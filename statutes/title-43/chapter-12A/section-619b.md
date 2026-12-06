@@ -3,15 +3,15 @@ title: "Section 619b - Reimbursement of funds advanced by non-Federal purchasers
 usc_title: 43
 usc_section: "619b"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 619b"
-generated_at: "2026-11-23T21:26:19.800Z"
+generated_at: "2026-12-06T16:16:34.936Z"
 status: "active"
 ---
 
 # § 619b. Reimbursement of funds advanced by non-Federal purchasers; uprating program; repayment requirement; visitor facilities program
 
-Reimbursement of funds advanced by non-Federal purchasers for the uprating program shall be a repayment requirement of the Boulder Canyon project beginning with the first day of the month following completion of each segment thereof. The cost of the visitor facilities program as defined in section 619(a) of this title shall become a repayment requirement beginning June 1, 1987 , or when substantially completed, as determined by the Secretary of the Interior, if later.
+Reimbursement of funds advanced by non-Federal purchasers for the uprating program shall be a repayment requirement of the Boulder Canyon project beginning with the first day of the month following completion of each segment thereof. The cost of the visitor facilities program as defined in section 619(a) of this title shall become a repayment requirement beginning June 1, 1987, or when substantially completed, as determined by the Secretary of the Interior, if later.
 
 
 ## Source Credit

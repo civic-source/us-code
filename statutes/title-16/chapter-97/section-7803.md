@@ -3,9 +3,9 @@ title: "Section 7803 - Authority and responsibility of the Secretary of State"
 usc_title: 16
 usc_section: "7803"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7803"
-generated_at: "2026-11-23T21:25:52.070Z"
+generated_at: "2026-12-06T16:16:07.801Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The Secretary of State may—
 
-  - **(1)** receive and transmit, on behalf of the United States, reports, requests, recommendations, proposals, decisions, and other communications of and to the Commission;
-  - **(2)** in consultation with the Secretary, act upon, or refer to other appropriate authority, any communication pursuant to paragraph (1); and
-  - **(3)** with the concurrence of the Secretary, and in accordance with the South Pacific Fishery Resources Convention, object to decisions of the Commission.
+- **(1)** receive and transmit, on behalf of the United States, reports, requests, recommendations, proposals, decisions, and other communications of and to the Commission;
+- **(2)** in consultation with the Secretary, act upon, or refer to other appropriate authority, any communication pursuant to paragraph (1); and
+- **(3)** with the concurrence of the Secretary, and in accordance with the South Pacific Fishery Resources Convention, object to decisions of the Commission.
 
 ## Source Credit
 

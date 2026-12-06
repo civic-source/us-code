@@ -3,9 +3,9 @@ title: "Section 623 - Continuing study of additional budget reform proposals"
 usc_title: 2
 usc_section: "623"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 623"
-generated_at: "2026-11-23T21:25:21.168Z"
+generated_at: "2026-12-06T16:15:39.519Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–344, title VII, § 703](https://www.govinfo.gov/link/plaw/93/public/344), July 12, 1974, [88 Stat. 326](https://www.govinfo.gov/link/statute/88/326).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1303 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877.

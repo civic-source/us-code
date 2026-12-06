@@ -3,9 +3,9 @@ title: "Section 1728 - Weight of mail increased fraudulently"
 usc_title: 18
 usc_section: "1728"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1728"
-generated_at: "2026-11-23T21:25:44.091Z"
+generated_at: "2026-12-06T16:16:04.812Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever places any matter in the mails during the regular weighing period, for t
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 785](https://www.govinfo.gov/link/statute/62/785); [Pub. L. 103–322, title XXXIII, § 330016(1)(N)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2148](https://www.govinfo.gov/link/statute/108/2148).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 358 (Mar. 4, 1909, ch. 321, § 228, 35 Stat. 1134). Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Minor verbal changes were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $20,000”.

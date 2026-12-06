@@ -3,9 +3,9 @@ title: "Section 283c - Office of Behavioral and Social Sciences Research"
 usc_title: 42
 usc_section: "283c"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 283c"
-generated_at: "2026-11-23T21:26:30.461Z"
+generated_at: "2026-12-06T16:16:42.522Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IV, § 404A, as added [Pub. L. 103–43, title II, § 203(a)](https://www.govinfo.gov/link/plaw/103/public/43), June 10, 1993, [107 Stat. 145](https://www.govinfo.gov/link/statute/107/145).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 103–43, title II, § 203(c), June 10, 1993, 107 Stat. 146, provided that: “The amendment described in subsection (a) [enacting this section] is made upon the date of the enactment of this Act [June 10, 1993] and takes effect July 1, 1993. Subsection (b) [107 Stat. 145] takes effect on such date.”

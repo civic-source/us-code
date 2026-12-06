@@ -3,9 +3,9 @@ title: "Section 1221 - Establishment"
 usc_title: 29
 usc_section: "1221"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1221"
-generated_at: "2026-11-23T21:26:02.280Z"
+generated_at: "2026-12-06T16:16:17.805Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The staffs of the Committee on Ways and Means and the Committee on Education and
 ## Source Credit
 
 *([Pub. L. 93–406, title III, § 3021](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 999](https://www.govinfo.gov/link/statute/88/999); [Pub. L. 94–455, title VIII, § 803(i)](https://www.govinfo.gov/link/plaw/94/public/455) (2)(A)(iii), title XIX, § 1907(a)(5), Oct. 4, 1976, [90 Stat. 1591](https://www.govinfo.gov/link/statute/90/1591), 1836.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455, § 803(i)(2)(A)(iii), substituted “Joint Pension, Profit-Sharing, and Employee Stock Ownership Plan Task Force” for “Joint Pension Task Force” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Education and Labor of House of Representatives changed to Committee on Education and the Workforce of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. “Joint Committee on Taxation” substituted for “Joint Committee on Internal Revenue Taxation” on authority of section 1907(a)(5) of Pub. L. 94–455. Committee on Labor and Public Welfare of Senate abolished and replaced by Committee on Human Resources of Senate, effective Feb. 11, 1977. See Rule XXV of Standing Rules of Senate, as amended by Senate Resolution No. 4 (popularly cited as the “Committee System Reorganization Amendments of 1977”), approved Feb. 4, 1977. Committee on Human Resources of Senate changed to Committee on Labor and Human Resources of Senate, effective Mar. 7, 1979, by Senate Resolution No. 30, 96th Congress. See, also, Rule XXV of Standing Rules of Senate adopted Nov. 14, 1979. Committee on Labor and Human Resources of Senate changed to Committee on Health, Education, Labor, and Pensions of Senate by Senate Resolution No. 20, One Hundred Sixth Congress, Jan. 19, 1999.

@@ -3,9 +3,9 @@ title: "Section 669a - Expanded research on worker health and safety"
 usc_title: 29
 usc_section: "669a"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 669a"
-generated_at: "2026-11-23T21:26:02.193Z"
+generated_at: "2026-12-06T16:16:17.656Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Health and Human Services (referred to in this section as the �
 ## Source Credit
 
 *([Pub. L. 107–188, title I, § 153](https://www.govinfo.gov/link/plaw/107/public/188), June 12, 2002, [116 Stat. 631](https://www.govinfo.gov/link/statute/116/631).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Public Health Security and Bioterrorism Preparedness and Response Act of 2002, and not as part of the Occupational Safety and Health Act of 1970 which comprises this chapter.

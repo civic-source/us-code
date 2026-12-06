@@ -3,9 +3,9 @@ title: "Section 5063 - Reduction of paperwork"
 usc_title: 42
 usc_section: "5063"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5063"
-generated_at: "2026-11-23T21:26:32.717Z"
+generated_at: "2026-12-06T16:16:45.118Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to reduce unnecessary, duplicative, or disruptive demands for informati
 ## Source Credit
 
 *([Pub. L. 93–113, title IV, § 423](https://www.govinfo.gov/link/plaw/93/public/113), as added [Pub. L. 96–143, § 14(a)](https://www.govinfo.gov/link/plaw/96/public/143), Dec. 13, 1979, [93 Stat. 1081](https://www.govinfo.gov/link/statute/93/1081).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–113, Oct. 1, 1973, 87 Stat. 394, known as the Domestic Volunteer Service Act of 1973, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4950 of this title and Tables.

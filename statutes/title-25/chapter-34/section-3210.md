@@ -3,21 +3,21 @@ title: "Section 3210 - Indian Child Protection and Family Violence Prevention Pr
 usc_title: 25
 usc_section: "3210"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3210"
-generated_at: "2026-11-23T21:25:54.688Z"
+generated_at: "2026-12-06T16:16:10.352Z"
 status: "active"
 ---
 
 # § 3210. Indian Child Protection and Family Violence Prevention Program
 
-- **(a)** The Secretary shall establish within the Bureau an Indian Child Protection and Family Violence Prevention Program to provide financial assistance to any Indian tribe, tribal organization, or inter-tribal consortium for the development of an Indian Child Protection and Family Violence Prevention program.
-- **(b)** The Secretary is authorized to enter into agreements with Indian tribes, tribal organizations, or inter-tribal consortia pursuant to the Indian Self-Determination Act [ 25 U.S.C. 5321 et seq.] for the establishment of Indian Child Protection and Family Violence Prevention programs on Indian reservations.
-- **(c)** An Indian tribe operating an Indian Child Protection and Family Violence Prevention program established under this section shall designate the agency or officials which shall be responsible—
+- **(a)** Establishment The Secretary shall establish within the Bureau an Indian Child Protection and Family Violence Prevention Program to provide financial assistance to any Indian tribe, tribal organization, or inter-tribal consortium for the development of an Indian Child Protection and Family Violence Prevention program.
+- **(b)** Indian Self-Determination Act agreements The Secretary is authorized to enter into agreements with Indian tribes, tribal organizations, or inter-tribal consortia pursuant to the Indian Self-Determination Act [25 U.S.C. 5321 et seq.] for the establishment of Indian Child Protection and Family Violence Prevention programs on Indian reservations.
+- **(c)** Investigation and treatment and prevention of child abuse and family violence An Indian tribe operating an Indian Child Protection and Family Violence Prevention program established under this section shall designate the agency or officials which shall be responsible—
   - **(1)** for the investigation of reported cases of child abuse and child neglect; and
   - **(2)** for the treatment and prevention of incidents of family violence; and
   - **(3)** for the provision of immediate shelter and related assistance for victims of family violence and their dependents.
-- **(d)** Funds provided pursuant to this section may be used for—
+- **(d)** Program responsibilities and functions Funds provided pursuant to this section may be used for—
   - **(1)** the establishment of a child protective services program which may include—
     - **(A)** the employment of child protective services staff to investigate cases of child abuse, neglect, or both,
     - **(B)** training programs for child protective services personnel, law enforcement personnel, and judicial personnel in the investigation, prevention, and treatment of cases of child abuse and child neglect,
@@ -38,15 +38,18 @@ status: "active"
   - **(5)** the establishment of training programs for—
     - **(A)** professional and paraprofessional personnel in the fields of medicine, law, education, social work, and other relevant fields who are engaged in, or intend to work in, the field of prevention, identification, investigation, and treatment of family violence, child abuse, and child neglect,
     - **(B)** instruction in methods of protecting children from abuse and neglect for persons responsible for the welfare of Indian children, including parents of, and persons who work with, Indian children, or
-    - **(C)** educational, identification, prevention and treatment services for child abuse and child neglect in cooperation with preschool, elementary and secondary schools, or tribally controlled college or university 1 1 So in original. Probably should be “colleges or universities”. (within the meaning of section 1801 of this title );
+    - **(C)** educational, identification, prevention and treatment services for child abuse and child neglect in cooperation with preschool, elementary and secondary schools, or tribally controlled college or university 1 1 So in original. Probably should be “colleges or universities”. (within the meaning of section 1801 of this title);
   - **(6)** other community education efforts for tribal members (including school children) regarding issues of family violence, child abuse, and child neglect; and
   - **(7)** such other innovative and culturally relevant programs and projects as the Secretary may approve, including programs and projects for—
     - **(A)** parental awareness and self-help,
     - **(B)** prevention and treatment of alcohol and drug-related family violence, child abuse, and child neglect, or
     - **(C)** home health visitor programs,
-- **(f)**
+
+    that show promise of successfully preventing and treating cases of family violence, child abuse, and child neglect.
+
+- **(f)** 2 2 So in original. No subsec. (e) has been enacted. Secretarial regulations; base support funding
   - **(1)** The Secretary, with the participation of Indian tribes, shall establish, and promulgate by regulations, a formula which establishes base support funding for Indian Child Protection and Family Violence Prevention programs.
-  - **(2)** In the development of regulations for base support funding for such programs, the Secretary shall develop, not later than one year after December 23, 2024 , in consultation with Indian Tribes, appropriate caseload standards and staffing requirements. Each level of funding assistance shall correspond to the staffing requirements established by the Secretary pursuant to this section.
+  - **(2)** In the development of regulations for base support funding for such programs, the Secretary shall develop, not later than one year after December 23, 2024, in consultation with Indian Tribes, appropriate caseload standards and staffing requirements. Each level of funding assistance shall correspond to the staffing requirements established by the Secretary pursuant to this section.
   - **(3)** Factors to be considered in the development of the base support funding formula shall include, but are not limited to—
     - **(A)** projected service population of the program;
     - **(B)** projected service area of the program;
@@ -54,16 +57,26 @@ status: "active"
     - **(D)** special circumstances warranting additional program resources, such as high incidence of child abuse and neglect, high incidence of family violence, high incidence of violent crimes against women, or the existence of a significant victim population within the community.
   - **(4)** The formula established pursuant to this subsection shall provide funding necessary to support not less than one child protective services or family violence caseworker, including fringe benefits and support costs, for each Indian Tribe.
   - **(5)** In any fiscal year that appropriations are not sufficient to fully fund Indian Child Protection and Family Violence Prevention programs at each level of assistance under the formula required to be established in this subsection, available funds for each level of assistance shall be evenly divided among the Indian Tribes qualifying for that level of assistance.
-- **(g)** Not later than 2 years after December 23, 2024 , the Secretary of the Interior, acting through the Bureau of Indian Affairs, shall submit a report to Congress on the award of grants under this section. The report shall contain—
+- **(g)** Report Not later than 2 years after December 23, 2024, the Secretary of the Interior, acting through the Bureau of Indian Affairs, shall submit a report to Congress on the award of grants under this section. The report shall contain—
   - **(1)** a description of treatment and services for which grantees have used funds awarded under this section; and
   - **(2)** any other information that the Secretary of the Interior requires.
-- **(h)** Each recipient of funds awarded pursuant to subsection (a) shall—
+- **(h)** Contract evaluation and annual report Each recipient of funds awarded pursuant to subsection (a) shall—
   - **(1)** furnish the Secretary with such information as the Secretary may require to—
     - **(A)** evaluate the program for which the award is made, and
     - **(B)** ensure that funds are expended for the purposes for which the award was made; and
   - **(2)** submit to the Secretary at the end of each fiscal year an annual report which shall include such information as the Secretary may require.
-- **(i)** There are authorized to be appropriated to carry out the provisions of this section $30,000,000 for each of the fiscal years 1992, 1993, 1994, 1995, 1996, and 1997.
+- **(i)** Authorization of appropriations There are authorized to be appropriated to carry out the provisions of this section $30,000,000 for each of the fiscal years 1992, 1993, 1994, 1995, 1996, and 1997.
 
 ## Source Credit
 
 *([Pub. L. 101–630, title IV, § 411](https://www.govinfo.gov/link/plaw/101/public/630), Nov. 28, 1990, [104 Stat. 4553](https://www.govinfo.gov/link/statute/104/4553); [Pub. L. 104–16, § 1](https://www.govinfo.gov/link/plaw/104/public/16), June 21, 1995, [109 Stat. 190](https://www.govinfo.gov/link/statute/109/190); [Pub. L. 105–244, title IX, § 901(d)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1828](https://www.govinfo.gov/link/statute/112/1828); [Pub. L. 110–315, title IX, § 941(k)(2)(J)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3467](https://www.govinfo.gov/link/statute/122/3467); [Pub. L. 118–160, § 2(4)](https://www.govinfo.gov/link/plaw/118/public/160), Dec. 23, 2024, [138 Stat. 2569](https://www.govinfo.gov/link/statute/138/2569).)*
+
+## Notes
+
+1 So in original. Probably should be “colleges or universities”.
+2 So in original. No subsec. (e) has been enacted.
+Editorial Notes
+References in Text The Indian Self-Determination Act, referred to in subsec. (b), is title I of Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2206, which is classified principally to subchapter I (§ 5321 et seq.) of chapter 46 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Amendments 2024—Subsec. (d)(1)(A). Pub. L. 118–160, § 2(4)(A)(i)(I), substituted “abuse, neglect, or both” for “abuse and child neglect”. Subsec. (d)(1)(D) to (F). Pub. L. 118–160, § 2(4)(A)(i)(II), (III), added subpars. (D) to (F). Subsec. (d)(2)(A). Pub. L. 118–160, § 2(4)(A)(ii)(I), inserted “in culturally appropriate ways” after “incidents of family violence”. Subsec. (d)(2)(C). Pub. L. 118–160, § 2(4)(A)(ii)(II), inserted “that may include culturally appropriate programs” after “training programs”. Subsec. (d)(3)(A). Pub. L. 118–160, § 2(4)(A)(iii)(I), inserted “and neglect” after “abuse”. Subsec. (d)(3)(B). Pub. L. 118–160, § 2(4)(A)(iii)(II), substituted “and neglect cases” for “cases, to the extent practicable,”. Subsec. (f)(2). Pub. L. 118–160, § 2(4)(B)(i), substituted “develop, not later than one year after December 23, 2024, in consultation with Indian Tribes, appropriate caseload standards and staffing requirements” for “develop, in consultation with Indian tribes, appropriate caseload standards and staffing requirements which are comparable to standards developed by the National Association of Social Work, the Child Welfare League of America and other professional associations in the field of social work and child welfare”. Subsec. (f)(3)(D). Pub. L. 118–160, § 2(4)(B)(ii), substituted “abuse and neglect, high incidence of family violence” for “sexual abuse”. Subsec. (f)(4). Pub. L. 118–160, § 2(4)(B)(iii), amended par. (4) generally. Prior to amendment, par. (4) read as follows: “The formula established pursuant to this subsection shall provide funding necessary to support— “(A) one child protective services or family violence caseworker, including fringe benefits and support costs, for each tribe; and “(B) an additional child protective services and family violence caseworker, including fringe benefits and support costs, for each level of assistance for which an Indian tribe qualifies.” Subsec. (f)(5). Pub. L. 118–160, § 2(4)(B)(iv), substituted “Indian Tribes” for “tribes”. Subsec. (g). Pub. L. 118–160, § 2(4)(C), amended subsec. (g) generally. Prior to amendment, subsec. (g) provided that services provided under contracts made under this section shall supplement, not supplant, services from any other funds available for the same general purposes. 2008—Subsec. (d)(5)(C). Pub. L. 110–315 substituted “tribally controlled college or university (within the meaning of section 1801 of this title)” for “tribally controlled community colleges (within the meaning of section 1801 of this title)”. 1998—Subsec. (d)(5)(C). Pub. L. 105–244 made technical amendment to reference in original act which appears in text as reference to section 1801 of this title. 1995—Subsec. (i). Pub. L. 104–16 substituted “1995, 1996, and 1997” for “and 1995”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–244 effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as a note under section 1001 of Title 20, Education.

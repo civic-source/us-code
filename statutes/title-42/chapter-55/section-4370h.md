@@ -3,9 +3,9 @@ title: "Section 4370h - Availability of funds for facilities"
 usc_title: 42
 usc_section: "4370h"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4370h"
-generated_at: "2026-11-23T21:26:32.663Z"
+generated_at: "2026-12-06T16:16:45.073Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For fiscal year 2009 and thereafter, the Science and Technology, Environmental P
 ## Source Credit
 
 *([Pub. L. 111–8, div. E, title II](https://www.govinfo.gov/link/plaw/111/public/8), Mar. 11, 2009, [123 Stat. 729](https://www.govinfo.gov/link/statute/123/729).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of the Interior, Environment, and Related Agencies Appropriations Act, 2009, and also as part of the Omnibus Appropriations Act, 2009, and not as part of the National Environmental Policy Act of 1969 which comprises this chapter.

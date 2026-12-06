@@ -3,18 +3,21 @@ title: "Section 119 - Protection of individuals performing certain official duti
 usc_title: 18
 usc_section: "119"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 119"
-generated_at: "2026-11-23T21:25:43.943Z"
+generated_at: "2026-12-06T16:16:04.661Z"
 status: "active"
 ---
 
 # § 119. Protection of individuals performing certain official duties
 
-- **(a)** Whoever knowingly makes restricted personal information about a covered person, or a member of the immediate family of that covered person, publicly available—
+- **(a)** In General.— Whoever knowingly makes restricted personal information about a covered person, or a member of the immediate family of that covered person, publicly available—
   - **(1)** with the intent to threaten, intimidate, or incite the commission of a crime of violence against that covered person, or a member of the immediate family of that covered person; or
   - **(2)** with the intent and knowledge that the restricted personal information will be used to threaten, intimidate, or facilitate the commission of a crime of violence against that covered person, or a member of the immediate family of that covered person,
-- **(b)** In this section—
+
+  shall be fined under this title, imprisoned not more than 5 years, or both.
+
+- **(b)** Definitions.— In this section—
   - **(1)** the term “restricted personal information” means, with respect to an individual, the Social Security number, the home address, home phone number, mobile phone number, personal email, or home fax number of, and identifiable to, that individual;
   - **(2)** the term “covered person” means—
     - **(A)** an individual designated in section 1114;
@@ -23,10 +26,6 @@ status: "active"
     - **(D)** a State or local officer or employee whose restricted personal information is made publicly available because of the participation in, or assistance provided to, a Federal criminal investigation by that officer or employee;
   - **(3)** the term “crime of violence” has the meaning given the term in section 16; and
   - **(4)** the term “immediate family” has the meaning given the term in section 115(c)(2).
-
-In General
-
-Definitions
 
 ## Source Credit
 

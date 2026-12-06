@@ -3,9 +3,9 @@ title: "Section 96 - Punishment for violation of prohibition"
 usc_title: 7
 usc_section: "96"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 96"
-generated_at: "2026-11-23T21:25:27.883Z"
+generated_at: "2026-12-06T16:15:45.876Z"
 status: "active"
 ---
 

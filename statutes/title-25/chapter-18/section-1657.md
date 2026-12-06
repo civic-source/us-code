@@ -3,23 +3,23 @@ title: "Section 1657 - Reports and records"
 usc_title: 25
 usc_section: "1657"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1657"
-generated_at: "2026-11-23T21:25:54.627Z"
+generated_at: "2026-12-06T16:16:10.241Z"
 status: "active"
 ---
 
 # § 1657. Reports and records
 
-- **(a)** For each fiscal year during which an urban Indian organization receives or expends funds pursuant to a contract entered into, or a grant received, pursuant to this subchapter, such organization shall submit to the Secretary a quarterly report including—
-  - **(1)** in the case of a contract or grant under section 1653 of this title , information gathered pursuant to clauses (10) and (11) of subsection (a) of such section;
+- **(a)** Quarterly reports For each fiscal year during which an urban Indian organization receives or expends funds pursuant to a contract entered into, or a grant received, pursuant to this subchapter, such organization shall submit to the Secretary a quarterly report including—
+  - **(1)** in the case of a contract or grant under section 1653 of this title, information gathered pursuant to clauses (10) and (11) of subsection (a) of such section;
   - **(2)** information on activities conducted by the organization pursuant to the contract or grant;
   - **(3)** an accounting of the amounts and purposes for which Federal funds were expended; and
   - **(4)** such other information as the Secretary may request.
-- **(b)** The reports and records of the urban Indian organization with respect to a contract or grant under this subchapter shall be subject to audit by the Secretary and the Comptroller General of the United States.
-- **(c)** The Secretary shall allow as a cost of any contract or grant entered into under section 1653 of this title the cost of an annual private audit conducted by a certified public accountant.
-- **(d)**
-  - **(1)** The Secretary, acting through the Service, shall submit a report to the Congress not later than March 31, 1992 , evaluating—
+- **(b)** Audit by Secretary and Comptroller General The reports and records of the urban Indian organization with respect to a contract or grant under this subchapter shall be subject to audit by the Secretary and the Comptroller General of the United States.
+- **(c)** Cost of annual private audit The Secretary shall allow as a cost of any contract or grant entered into under section 1653 of this title the cost of an annual private audit conducted by a certified public accountant.
+- **(d)** Health status, services, and areas of unmet needs; child welfare
+  - **(1)** The Secretary, acting through the Service, shall submit a report to the Congress not later than March 31, 1992, evaluating—
     - **(A)** the health status of urban Indians;
     - **(B)** the services provided to Indians through this subchapter;
     - **(C)** areas of unmet needs in urban areas served under this subchapter; and
@@ -27,8 +27,14 @@ status: "active"
   - **(2)** In preparing the report under paragraph (1), the Secretary shall consult with urban Indian health providers and may contract with a national organization representing urban Indian health concerns to conduct any aspect of the report.
   - **(3)** The Secretary and the Secretary of the Interior shall—
     - **(A)** assess the status of the welfare of urban Indian children, including the volume of child protection cases, the prevalence of child sexual abuse, and the extent of urban Indian coordination with tribal authorities with respect to child sexual abuse; and
-    - **(B)** submit a report on the assessment required under subparagraph (A), together with recommended legislation to improve Indian child protection in urban Indian populations, to the Congress no later than March 31, 1992 .
+    - **(B)** submit a report on the assessment required under subparagraph (A), together with recommended legislation to improve Indian child protection in urban Indian populations, to the Congress no later than March 31, 1992.
 
 ## Source Credit
 
 *([Pub. L. 94–437, title V, § 507](https://www.govinfo.gov/link/plaw/94/public/437), as added [Pub. L. 100–713, title V, § 501](https://www.govinfo.gov/link/plaw/100/public/713), Nov. 23, 1988, [102 Stat. 4823](https://www.govinfo.gov/link/statute/102/4823); amended [Pub. L. 101–630, title V, § 507](https://www.govinfo.gov/link/plaw/101/public/630), Nov. 28, 1990, [104 Stat. 4566](https://www.govinfo.gov/link/statute/104/4566); [Pub. L. 102–573, title V, § 501(b)(5)](https://www.govinfo.gov/link/plaw/102/public/573), Oct. 29, 1992, [106 Stat. 4568](https://www.govinfo.gov/link/statute/106/4568).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1657, Pub. L. 94–437, title V, § 507, Sept. 30, 1976, 90 Stat. 1412; Pub. L. 96–537, § 7, Dec. 17, 1980, 94 Stat. 3179, related to review of program by Secretary and report to Congress, prior to the general revision of this subchapter by Pub. L. 100–713.
+Amendments 1992—Subsec. (a). Pub. L. 102–573, § 501(b)(5)(A), inserted “, or a grant received,” after “entered into” in introductory provisions and “or grant” after “contract” in pars. (1) and (2). Subsecs. (b), (c). Pub. L. 102–573, § 501(b)(5)(B), inserted “or grant” after “contract”. 1990—Subsec. (d). Pub. L. 101–630 added subsec. (d).

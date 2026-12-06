@@ -3,9 +3,9 @@ title: "Section 355d - Internal committee for review of pediatric plans, assessm
 usc_title: 21
 usc_section: "355d"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 355d"
-generated_at: "2026-11-23T21:25:56.049Z"
+generated_at: "2026-12-06T16:16:11.199Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall establish an internal committee within the Food and Drug Adm
 ## Source Credit
 
 *(June 25, 1938, ch. 675, § 505C, as added [Pub. L. 110–85, title IV, § 403](https://www.govinfo.gov/link/plaw/110/public/85), Sept. 27, 2007, [121 Stat. 875](https://www.govinfo.gov/link/statute/121/875); amended [Pub. L. 112–144, title V, § 509(c)](https://www.govinfo.gov/link/plaw/112/public/144), July 9, 2012, [126 Stat. 1049](https://www.govinfo.gov/link/statute/126/1049); [Pub. L. 115–52, title V, § 505(f)](https://www.govinfo.gov/link/plaw/115/public/52), Aug. 18, 2017, [131 Stat. 1047](https://www.govinfo.gov/link/statute/131/1047).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Pub. L. 115–52 inserted “or pediatric rare diseases” after “psychiatry”. 2012—Pub. L. 112–144 inserted “deferral extensions,” after “deferrals,” in section catchline and “neonatology,” after “pediatric ethics,” in text.

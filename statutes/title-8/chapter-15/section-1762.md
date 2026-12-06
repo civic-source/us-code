@@ -3,24 +3,29 @@ title: "Section 1762 - Review of institutions and other entities authorized to e
 usc_title: 8
 usc_section: "1762"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1762"
-generated_at: "2026-11-23T21:25:25.217Z"
+generated_at: "2026-12-06T16:15:44.023Z"
 status: "active"
 ---
 
 # § 1762. Review of institutions and other entities authorized to enroll or sponsor certain nonimmigrants
 
-- **(a)** Not later than two years after May 14, 2002 , and every two years thereafter, the Commissioner of Immigration and Naturalization, in consultation with the Secretary of Education, shall conduct a review of the institutions certified to receive nonimmigrants under section 1101(a)(15)(F), (M), or (J) of this title. Each review shall determine whether the institutions are in compliance with—
+- **(a)** Periodic review of compliance Not later than two years after May 14, 2002, and every two years thereafter, the Commissioner of Immigration and Naturalization, in consultation with the Secretary of Education, shall conduct a review of the institutions certified to receive nonimmigrants under section 1101(a)(15)(F), (M), or (J) of this title. Each review shall determine whether the institutions are in compliance with—
   - **(1)** recordkeeping and reporting requirements to receive nonimmigrants under section 1101(a)(15)(F), (M), or (J) of this title; and
-  - **(2)** recordkeeping and reporting requirements under section 1372 of this title .
-- **(b)**
-  - **(1)** Not later than two years after May 14, 2002 , and every two years thereafter, the Secretary of State shall conduct a review of the entities designated to sponsor exchange visitor program participants under section 1101(a)(15)(J) of this title .
-  - **(2)** On the basis of reviews of entities under paragraph (1), the Secretary shall determine whether the entities are in compliance with—
-    - **(A)** recordkeeping and reporting requirements to receive nonimmigrant exchange visitor program participants under section 1101(a)(15)(J) of this title ; and
-    - **(B)** recordkeeping and reporting requirements under section 1372 of this title .
-- **(c)** Material failure of an institution or other entity to comply with the recordkeeping and reporting requirements to receive nonimmigrant students or exchange visitor program participants under section 1101(a)(15)(F), (M), or (J) of this title, or section 1372 of this title , shall result in the suspension for at least one year or termination, at the election of the Commissioner of Immigration and Naturalization, of the institution’s approval to receive such students, or result in the suspension for at least one year or termination, at the election of the Secretary of State, of the other entity’s designation to sponsor exchange visitor program participants, as the case may be.
+  - **(2)** recordkeeping and reporting requirements under section 1372 of this title.
+- **(b)** Periodic review of sponsors of exchange visitors
+  - **(1)** Requirement for reviews Not later than two years after May 14, 2002, and every two years thereafter, the Secretary of State shall conduct a review of the entities designated to sponsor exchange visitor program participants under section 1101(a)(15)(J) of this title.
+  - **(2)** Determinations On the basis of reviews of entities under paragraph (1), the Secretary shall determine whether the entities are in compliance with—
+    - **(A)** recordkeeping and reporting requirements to receive nonimmigrant exchange visitor program participants under section 1101(a)(15)(J) of this title; and
+    - **(B)** recordkeeping and reporting requirements under section 1372 of this title.
+- **(c)** Effect of material failure to comply Material failure of an institution or other entity to comply with the recordkeeping and reporting requirements to receive nonimmigrant students or exchange visitor program participants under section 1101(a)(15)(F), (M), or (J) of this title, or section 1372 of this title, shall result in the suspension for at least one year or termination, at the election of the Commissioner of Immigration and Naturalization, of the institution’s approval to receive such students, or result in the suspension for at least one year or termination, at the election of the Secretary of State, of the other entity’s designation to sponsor exchange visitor program participants, as the case may be.
 
 ## Source Credit
 
 *([Pub. L. 107–173, title V, § 502](https://www.govinfo.gov/link/plaw/107/public/173), May 14, 2002, [116 Stat. 563](https://www.govinfo.gov/link/statute/116/563).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

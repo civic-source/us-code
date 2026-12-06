@@ -3,23 +3,28 @@ title: "Section 3227d - National Intelligence University acceptance of grants"
 usc_title: 50
 usc_section: "3227d"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3227d"
-generated_at: "2026-11-23T21:26:39.025Z"
+generated_at: "2026-12-06T16:16:50.947Z"
 status: "active"
 ---
 
 # § 3227d. National Intelligence University acceptance of grants
 
-- **(a)** The Director of National Intelligence may authorize the President of the National Intelligence University to accept qualifying research grants.
-- **(b)** A qualifying research grant under this section is a grant that is awarded on a competitive basis by an entity referred to in subsection (c) for a research project with a scientific, literary, or educational purpose.
-- **(c)** A qualifying research grant may be accepted under this section only from a Federal agency or from a corporation, fund, foundation, educational institution, or similar entity that is organized and operated primarily for scientific, literary, or educational purposes.
-- **(d)**
-  - **(1)** The Director shall establish an account for administering funds received as qualifying research grants under this section.
-  - **(2)** The President of the University shall use the funds in the account established pursuant to paragraph (1) in accordance with applicable provisions of the regulations and the terms and conditions of the grants received.
-- **(e)** Subject to such limitations as may be provided in appropriations Acts, appropriations available for the National Intelligence University may be used to pay expenses incurred by the University in applying for, and otherwise pursuing, the award of qualifying research grants.
-- **(f)** The Director of National Intelligence shall prescribe regulations for the administration of this section.
+- **(a)** Authority The Director of National Intelligence may authorize the President of the National Intelligence University to accept qualifying research grants.
+- **(b)** Qualifying grants A qualifying research grant under this section is a grant that is awarded on a competitive basis by an entity referred to in subsection (c) for a research project with a scientific, literary, or educational purpose.
+- **(c)** Entities from which grants may be accepted A qualifying research grant may be accepted under this section only from a Federal agency or from a corporation, fund, foundation, educational institution, or similar entity that is organized and operated primarily for scientific, literary, or educational purposes.
+- **(d)** Administration of grant funds
+  - **(1)** Establishment of account The Director shall establish an account for administering funds received as qualifying research grants under this section.
+  - **(2)** Use of funds The President of the University shall use the funds in the account established pursuant to paragraph (1) in accordance with applicable provisions of the regulations and the terms and conditions of the grants received.
+- **(e)** Related expenses Subject to such limitations as may be provided in appropriations Acts, appropriations available for the National Intelligence University may be used to pay expenses incurred by the University in applying for, and otherwise pursuing, the award of qualifying research grants.
+- **(f)** Regulations The Director of National Intelligence shall prescribe regulations for the administration of this section.
 
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title X, § 1034, formerly § 1035, as added [Pub. L. 118–159, div. F, title LXIII, § 6305(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2474](https://www.govinfo.gov/link/statute/138/2474); renumbered § 1034, [Pub. L. 119–60, div. F, title LXVIII, § 6801(a)(4)(B)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1652](https://www.govinfo.gov/link/statute/139/1652).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1034 of act July 26, 1947, was renumbered section 1033 and is classified to section 3227c of this title.

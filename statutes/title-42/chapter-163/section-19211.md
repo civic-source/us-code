@@ -3,17 +3,17 @@ title: "Section 19211 - Early-career research fellowship program"
 usc_title: 42
 usc_section: "19211"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19211"
-generated_at: "2026-11-23T21:26:33.878Z"
+generated_at: "2026-12-06T16:16:46.108Z"
 status: "active"
 ---
 
 # § 19211. Early-career research fellowship program
 
-- **(a)** The Director of the National Science Foundation may establish a 2-year pilot program to make awards to highly qualified early-career investigators to carry out an independent research program at the institution of higher education or participating Federal research facility chosen by such investigator, to last for a period not greater than two years.
-- **(b)** The Director of the National Science Foundation shall select recipients under subsection (a) from among citizens, nationals, and lawfully admitted permanent resident aliens of the United States.
-- **(c)** The Director of the National Science Foundation shall conduct program outreach to recruit fellowship applicants—
+- **(a)** In general The Director of the National Science Foundation may establish a 2-year pilot program to make awards to highly qualified early-career investigators to carry out an independent research program at the institution of higher education or participating Federal research facility chosen by such investigator, to last for a period not greater than two years.
+- **(b)** Selection process The Director of the National Science Foundation shall select recipients under subsection (a) from among citizens, nationals, and lawfully admitted permanent resident aliens of the United States.
+- **(c)** Outreach The Director of the National Science Foundation shall conduct program outreach to recruit fellowship applicants—
   - **(1)** from all regions of the country;
   - **(2)** from historically underrepresented populations in the fields of science, technology, engineering, and mathematics; and
   - **(3)** who graduate from or intend to carry out research at a variety of types of institutions of higher education, including—
@@ -22,9 +22,9 @@ status: "active"
     - **(C)** minority-serving institutions;
     - **(D)** institutions of higher education that are not among the top 50 institutions in annual Federal funding for research; and
     - **(E)** EPSCoR institutions.
-- **(d)** The Director of the National Science Foundation shall give special consideration and priority to an application from an individual who graduated from or is intending to carry out research at an institution of the type specified in subsection (c)(3).
-- **(e)** Not later than 180 days after the end of the pilot program under this section, each early-career investigator who receives an award under the pilot program shall submit to the Director of the National Science Foundation a report that describes how the early-career investigator used the award funds.
-- **(f)** Not later than 90 days after the conclusion of the second year of the pilot program, the Director of the National Science Foundation shall submit to Congress a report that includes the following:
+- **(d)** Special consideration The Director of the National Science Foundation shall give special consideration and priority to an application from an individual who graduated from or is intending to carry out research at an institution of the type specified in subsection (c)(3).
+- **(e)** Reports from fellows Not later than 180 days after the end of the pilot program under this section, each early-career investigator who receives an award under the pilot program shall submit to the Director of the National Science Foundation a report that describes how the early-career investigator used the award funds.
+- **(f)** Report from the Director Not later than 90 days after the conclusion of the second year of the pilot program, the Director of the National Science Foundation shall submit to Congress a report that includes the following:
   - **(1)** A summary of the uses of award funds under this section and the impact of the pilot program under this section.
   - **(2)** Statistical summary data on fellowship awardees disaggregated by race, ethnicity, sex, geography, age, years since completion of doctoral degree, and institution type.
   - **(3)** If determined effective, a plan for permanent implementation of the pilot program.

@@ -3,9 +3,9 @@ title: "Section 1d - Increase in capital stock of Bank; subscription to addition
 usc_title: 22
 usc_section: "1d"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1d"
-generated_at: "2026-11-23T21:25:58.361Z"
+generated_at: "2026-12-06T16:16:13.707Z"
 status: "active"
 ---
 

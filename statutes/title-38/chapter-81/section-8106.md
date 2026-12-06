@@ -3,9 +3,9 @@ title: "Section 8106 - Construction contracts"
 usc_title: 38
 usc_section: "8106"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8106"
-generated_at: "2026-11-23T21:26:16.899Z"
+generated_at: "2026-12-06T16:16:31.813Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–22, title III, § 301(a)](https://www.govinfo.gov/link/plaw/96/public/22), June 13, 1979, [93 Stat. 58](https://www.govinfo.gov/link/statute/93/58), § 5006; renumbered § 8106, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); amended [Pub. L. 102–83, § 4(b)(1)](https://www.govinfo.gov/link/plaw/102/public/83), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 5006 of this title as this section. Pub. L. 102–83 substituted “Secretary” for “Administrator” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1979, but not applicable with respect to the acquisition, construction, or alteration of any medical facilities if the acquisition, construction, or alteration (not including exchange) was approved by the President before Oct. 1, 1979, see section 302 of Pub. L. 96–22, set out as a note under section 8101 of this title.

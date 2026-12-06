@@ -3,25 +3,31 @@ title: "Section 16502 - Advanced Biofuel Technologies Program"
 usc_title: 42
 usc_section: "16502"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16502"
-generated_at: "2026-11-23T21:26:33.745Z"
+generated_at: "2026-12-06T16:16:45.984Z"
 status: "active"
 ---
 
 # § 16502. Advanced Biofuel Technologies Program
 
-- **(a)** Subject to the availability of appropriations under subsection (d), the Administrator of the Environmental Protection Agency shall, in consultation with the Secretary of Agriculture and the Biomass Research and Development Technical Advisory Committee established under section 8605 1 1 See References in Text note below. of title 7, establish a program, to be known as the “Advanced Biofuel Technologies Program”, to demonstrate advanced technologies for the production of alternative transportation fuels.
-- **(b)** In carrying out the program under subsection (a), the Administrator shall give priority to projects that enhance the geographical diversity of alternative fuels production and utilize feedstocks that represent 10 percent or less of ethanol or biodiesel fuel production in the United States during the previous fiscal year.
-- **(c)**
-  - **(1)** As part of the program under subsection (a), the Administrator shall fund demonstration projects—
+- **(a)** In general Subject to the availability of appropriations under subsection (d), the Administrator of the Environmental Protection Agency shall, in consultation with the Secretary of Agriculture and the Biomass Research and Development Technical Advisory Committee established under section 8605 1 1 See References in Text note below. of title 7, establish a program, to be known as the “Advanced Biofuel Technologies Program”, to demonstrate advanced technologies for the production of alternative transportation fuels.
+- **(b)** Priority In carrying out the program under subsection (a), the Administrator shall give priority to projects that enhance the geographical diversity of alternative fuels production and utilize feedstocks that represent 10 percent or less of ethanol or biodiesel fuel production in the United States during the previous fiscal year.
+- **(c)** Demonstration projects
+  - **(1)** In general As part of the program under subsection (a), the Administrator shall fund demonstration projects—
     - **(A)** to develop not less than 4 different conversion technologies for producing cellulosic biomass ethanol; and
     - **(B)** to develop not less than 5 technologies for coproducing value-added bioproducts (such as fertilizers, herbicides, and pesticides) resulting from the production of biodiesel fuel.
-  - **(2)** Demonstration projects under this subsection shall be—
+  - **(2)** Administration Demonstration projects under this subsection shall be—
     - **(A)** conducted based on a merit-reviewed, competitive process; and
-    - **(B)** subject to the cost-sharing requirements of section 16352 of this title .
-- **(d)** There are authorized to be appropriated to carry out this section $110,000,000 for each of fiscal years 2005 through 2009.
+    - **(B)** subject to the cost-sharing requirements of section 16352 of this title.
+- **(d)** Authorization of appropriations There are authorized to be appropriated to carry out this section $110,000,000 for each of fiscal years 2005 through 2009.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title XV, § 1514](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 1090](https://www.govinfo.gov/link/statute/119/1090).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 8605 of title 7, referred to in subsec. (a), was repealed by Pub. L. 110–246, title IX, § 9001(b), June 18, 2008, 122 Stat. 2095. Provisions relating to a Biomass Research and Development Technical Advisory Committee are now contained in section 8108(d) of title 7, Agriculture.

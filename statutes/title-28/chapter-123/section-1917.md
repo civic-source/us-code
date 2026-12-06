@@ -3,9 +3,9 @@ title: "Section 1917 - District courts; fee on filing notice of or petition for 
 usc_title: 28
 usc_section: "1917"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1917"
-generated_at: "2026-11-23T21:26:01.114Z"
+generated_at: "2026-12-06T16:16:16.877Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Upon the filing of any separate or joint notice of appeal or application for app
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 955](https://www.govinfo.gov/link/statute/62/955).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 552 (Feb. 11, 1925, ch. 204, § 5, 43 Stat. 857; Jan. 31, 1928, ch. 14, § 1, 45 Stat. 54; Sept. 27, 1944, ch. 414, § 3, 58 Stat. 744). Words “to the clerk of the district court” were added to clarify the intent of Congress, as shown by the title of the 1944 act containing this section, and by the text of such Act in its entirety. Words “as an additional fee in said suit or action, or proceeding in bankruptcy” were omitted. The entire text of the basic 1944 act shows that Congress intended it to apply to all actions, suits and proceedings, including bankruptcy proceedings, and nowhere else in such act is any reference made to bankruptcy proceedings. Changes were made in phraseology.

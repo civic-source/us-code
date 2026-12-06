@@ -1,13 +1,17 @@
 ---
-title: "Section 2150 - Repealed. Pub. L. 94–279, § 14 , Apr. 22, 1976 , 90 Stat. 421"
+title: "Section 2150 - Repealed. Pub. L. 94–279, § 14, Apr. 22, 1976, 90 Stat. 421"
 usc_title: 7
 usc_section: "2150"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2150"
-generated_at: "2026-11-23T21:25:28.278Z"
+generated_at: "2026-12-06T16:15:46.317Z"
 status: "repealed"
 ---
 
-# § 2150. Repealed. Pub. L. 94–279, § 14 , Apr. 22, 1976 , 90 Stat. 421
+# § 2150. Repealed. Pub. L. 94–279, § 14, Apr. 22, 1976, 90 Stat. 421
 
+
+## Notes
+
+Section, Pub. L. 89–544, § 20, Aug. 24, 1966, 80 Stat. 353; Pub. L. 91–579, § 21, Dec. 24, 1970, 84 Stat. 1565, provided for issuance of cease and desist orders if Secretary had reason to believe that any research facility had violated any provision of this chapter, provided for a civil penalty, and provided appeal mechanism by which aggrieved person may have judicial review of such final order by Secretary. See section 2149 of this title.

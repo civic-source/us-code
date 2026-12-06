@@ -3,9 +3,9 @@ title: "Section 10709 - Distribution"
 usc_title: 46
 usc_section: "10709"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10709"
-generated_at: "2026-11-23T21:26:37.117Z"
+generated_at: "2026-12-06T16:16:49.426Z"
 status: "active"
 ---
 
@@ -32,3 +32,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 574](https://www.govinfo.gov/link/statute/97/574); [Pub. L. 99–307, § 1(15)](https://www.govinfo.gov/link/plaw/99/public/307), May 19, 1986, [100 Stat. 446](https://www.govinfo.gov/link/statute/100/446).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10709 46:627 Section 10709 instructs a district court to deliver a deceased seaman’s property and wages to the proper claimant or legal representative. It also discharges the court from liability.
+Editorial Notes
+Amendments 1986—Subsec. (a)(1). Pub. L. 99–307, in text preceding cl. (A), substituted “than $1,500 in value, the court,” for “then $1,500 in value, and” and “wages, may” for “wages, the court may”.

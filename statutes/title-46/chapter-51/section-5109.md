@@ -3,9 +3,9 @@ title: "Section 5109 - Reciprocity for foreign vessels"
 usc_title: 46
 usc_section: "5109"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 5109"
-generated_at: "2026-11-23T21:26:37.071Z"
+generated_at: "2026-12-06T16:16:49.387Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1917](https://www.govinfo.gov/link/statute/100/1917).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 5109 Source: Section (U.S. Code) 46 App. U.S.C. 86f, 88d. Section 5109(a) requires the Secretary to accept the load line mark and load line certificate of a vessel of a foreign country if the Secretary finds that the load line laws and regulations of that country are similar to those of this chapter, or if that country is a party to an international load line agreement to which the United States is a party.

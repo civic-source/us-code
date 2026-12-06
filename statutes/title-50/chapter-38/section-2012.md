@@ -3,9 +3,9 @@ title: "Section 2012 - Central Intelligence Agency Retirement and Disability Fun
 usc_title: 50
 usc_section: "2012"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2012"
-generated_at: "2026-11-23T21:26:38.952Z"
+generated_at: "2026-12-06T16:16:50.821Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Director shall maintain the fund in the Treasury known as the “Central Int
 ## Source Credit
 
 *([Pub. L. 88–643, title II, § 202](https://www.govinfo.gov/link/plaw/88/public/643), as added [Pub. L. 102–496, title VIII, § 802](https://www.govinfo.gov/link/plaw/102/public/496), Oct. 24, 1992, [106 Stat. 3201](https://www.govinfo.gov/link/statute/106/3201).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Central Intelligence Agency Retirement Act of 1964 for Certain Employees, referred to in text, is Pub. L. 88–643, Oct. 13, 1964, 78 Stat. 1043, which was formerly set out as a note under section 403 of this title. Pub. L. 88–643 was revised generally by Pub. L. 102–496, title VIII, § 802, Oct. 24, 1992, 106 Stat. 3196, and is now known as the Central Intelligence Agency Retirement Act. As so revised, title II of Pub. L. 88–643 is classified generally to this subchapter.
+Prior Provisions A prior section 202 of Pub. L. 88–643, title II, Oct. 13, 1964, 78 Stat. 1043, related to establishment and maintenance of the Central Intelligence Agency Retirement and Disability Fund and was set out as a note under section 403 of this title prior to the general amendment of Pub. L. 88–643 by section 802 of Pub. L. 102–496.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of fourth month beginning after Oct. 24, 1992, see section 805 of Pub. L. 102–496, set out as a note under section 2001 of this title.

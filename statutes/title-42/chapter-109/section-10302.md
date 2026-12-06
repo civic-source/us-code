@@ -3,9 +3,9 @@ title: "Section 10302 - Congressional declaration of purpose"
 usc_title: 42
 usc_section: "10302"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10302"
-generated_at: "2026-11-23T21:26:33.358Z"
+generated_at: "2026-12-06T16:16:45.694Z"
 status: "active"
 ---
 
@@ -13,14 +13,20 @@ status: "active"
 
 It is the purpose of this chapter to assist the Nation and the States in augmenting their water resources science and technology as a way to—
 
-  - **(1)** assure supplies of water sufficient in quantity and quality to meet the Nation’s expanding needs for the production of food, materials, and energy;
-  - **(2)** discover practical solutions to the Nation’s water and water resources related problems, particularly those problems related to impaired water quality;
-  - **(3)** assure the protection and enhancement of environmental and social values in connection with water resources management and utilization;
-  - **(4)** promote the interest of State and local governments as well as private industry in research and the development of technology that will reclaim waste water and to convert saline and other impaired waters to waters suitable for municipal, industrial, agricultural, recreational, and other beneficial uses;
-  - **(5)** promote more effective coordination of the Nation’s water resources research program;
-  - **(6)** promote the development of a cadre of trained research scientists, engineers, and technicians for future water resources problems; and
-  - **(7)** encourage long-term planning and research to meet future water management, quality, and supply challenges.
+- **(1)** assure supplies of water sufficient in quantity and quality to meet the Nation’s expanding needs for the production of food, materials, and energy;
+- **(2)** discover practical solutions to the Nation’s water and water resources related problems, particularly those problems related to impaired water quality;
+- **(3)** assure the protection and enhancement of environmental and social values in connection with water resources management and utilization;
+- **(4)** promote the interest of State and local governments as well as private industry in research and the development of technology that will reclaim waste water and to convert saline and other impaired waters to waters suitable for municipal, industrial, agricultural, recreational, and other beneficial uses;
+- **(5)** promote more effective coordination of the Nation’s water resources research program;
+- **(6)** promote the development of a cadre of trained research scientists, engineers, and technicians for future water resources problems; and
+- **(7)** encourage long-term planning and research to meet future water management, quality, and supply challenges.
 
 ## Source Credit
 
 *([Pub. L. 98–242, title I, § 103](https://www.govinfo.gov/link/plaw/98/public/242), Mar. 22, 1984, [98 Stat. 97](https://www.govinfo.gov/link/statute/98/97); [Pub. L. 101–397, § 1(a)](https://www.govinfo.gov/link/plaw/101/public/397), Sept. 28, 1990, [104 Stat. 852](https://www.govinfo.gov/link/statute/104/852); [Pub. L. 104–147, § 2](https://www.govinfo.gov/link/plaw/104/public/147), May 24, 1996, [110 Stat. 1375](https://www.govinfo.gov/link/statute/110/1375).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 98–242, Mar. 22, 1984, 98 Stat. 97, known as the Water Resources Research Act of 1984. For complete classification of this Act to the Code, see Short Title note set out under section 10301 of this title and Tables.
+Amendments 1996—Par. (5). Pub. L. 104–147, § 2(1), struck out “to” before “promote” and “and” after “program;”. Par. (6). Pub. L. 104–147, § 2(2), substituted “; and” for period at end. Par. (7). Pub. L. 104–147, § 2(3), added par. (7). 1990—Par. (5). Pub. L. 101–397 substituted “to promote more effective coordination of” for “coordinate more effectively”.

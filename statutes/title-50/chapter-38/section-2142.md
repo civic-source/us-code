@@ -3,17 +3,24 @@ title: "Section 2142 - Thrift Savings Plan participation"
 usc_title: 50
 usc_section: "2142"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2142"
-generated_at: "2026-11-23T21:26:38.960Z"
+generated_at: "2026-12-06T16:16:50.832Z"
 status: "active"
 ---
 
 # § 2142. Thrift Savings Plan participation
 
-- **(a)** Participants in the system shall be deemed to be employees for the purposes of section 8351 of title 5 .
-- **(b)** Subsections (k) and (m) of section 8461 of title 5 shall apply with respect to contributions made by participants to the Thrift Savings Fund under section 8351 of such title and to earnings attributable to the investment of such contributions.
+- **(a)** Eligibility for Thrift Savings Plan Participants in the system shall be deemed to be employees for the purposes of section 8351 of title 5.
+- **(b)** Management of Thrift Savings Plan accounts by Director Subsections (k) and (m) of section 8461 of title 5 shall apply with respect to contributions made by participants to the Thrift Savings Fund under section 8351 of such title and to earnings attributable to the investment of such contributions.
 
 ## Source Credit
 
 *([Pub. L. 88–643, title II, § 293](https://www.govinfo.gov/link/plaw/88/public/643), as added [Pub. L. 102–496, title VIII, § 802](https://www.govinfo.gov/link/plaw/102/public/496), Oct. 24, 1992, [106 Stat. 3242](https://www.govinfo.gov/link/statute/106/3242).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 293 of Pub. L. 88–643, as added Pub. L. 99–335, title V, § 504, June 6, 1986, 100 Stat. 623, related to Thrift Savings Fund participation by participants in the Central Intelligence Agency Retirement and Disability System and was set out as a note under section 403 of this title prior to the general amendment of Pub. L. 88–643 by section 802 of Pub. L. 102–496.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of fourth month beginning after Oct. 24, 1992, see section 805 of Pub. L. 102–496, set out as a note under section 2001 of this title.

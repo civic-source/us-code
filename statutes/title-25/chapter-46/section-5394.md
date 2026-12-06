@@ -3,18 +3,18 @@ title: "Section 5394 - Reports"
 usc_title: 25
 usc_section: "5394"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5394"
-generated_at: "2026-11-23T21:25:54.734Z"
+generated_at: "2026-12-06T16:16:10.429Z"
 status: "active"
 ---
 
 # § 5394. Reports
 
-- **(a)**
-  - **(1)** Not later than January 1 of each year after August 18, 2000 , the Secretary shall submit to the Committee on Indian Affairs of the Senate and the Committee on Resources of the House of Representatives a written report regarding the administration of this subchapter.
-  - **(2)** The report under paragraph (1) shall include a detailed analysis of the level of need being presently funded or unfunded for each Indian tribe, either directly by the Secretary, under self-determination contracts under subchapter I of this chapter, or under compacts and funding agreements authorized under this chapter. In compiling reports pursuant to this section, the Secretary may not impose any reporting requirements on participating Indian tribes or tribal organizations, not otherwise provided in this chapter.
-- **(b)** The report under subsection (a) of this section shall—
+- **(a)** Annual report
+  - **(1)** In general Not later than January 1 of each year after August 18, 2000, the Secretary shall submit to the Committee on Indian Affairs of the Senate and the Committee on Resources of the House of Representatives a written report regarding the administration of this subchapter.
+  - **(2)** Analysis The report under paragraph (1) shall include a detailed analysis of the level of need being presently funded or unfunded for each Indian tribe, either directly by the Secretary, under self-determination contracts under subchapter I of this chapter, or under compacts and funding agreements authorized under this chapter. In compiling reports pursuant to this section, the Secretary may not impose any reporting requirements on participating Indian tribes or tribal organizations, not otherwise provided in this chapter.
+- **(b)** Contents The report under subsection (a) of this section shall—
   - **(1)** be compiled from information contained in funding agreements, annual audit reports, and data of the Secretary regarding the disposition of Federal funds; and
   - **(2)** identify—
     - **(A)** the relative costs and benefits of self-governance;
@@ -25,8 +25,16 @@ status: "active"
   - **(3)** contain a description of the method or methods (or any revisions thereof) used to determine the individual tribal share of funds controlled by all components of the Indian Health Service (including funds assessed by any other Federal agency) for inclusion in self-governance compacts or funding agreements;
   - **(4)** before being submitted to Congress, be distributed to the Indian tribes for comment (with a comment period of no less than 30 days, beginning on the date of distribution); and
   - **(5)** include the separate views and comments of the Indian tribes or tribal organizations.
-- **(c)** Not later than 180 days after August 18, 2000 , the Secretary shall, after consultation with Indian tribes, submit a written report to the Committee on Resources of the House of Representatives and the Committee on Indian Affairs of the Senate that describes the method or methods used to determine the individual tribal share of funds controlled by all components of the Indian Health Service (including funds assessed by any other Federal agency) for inclusion in self-governance compacts or funding agreements.
+- **(c)** Report on fund distribution method Not later than 180 days after August 18, 2000, the Secretary shall, after consultation with Indian tribes, submit a written report to the Committee on Resources of the House of Representatives and the Committee on Indian Affairs of the Senate that describes the method or methods used to determine the individual tribal share of funds controlled by all components of the Indian Health Service (including funds assessed by any other Federal agency) for inclusion in self-governance compacts or funding agreements.
 
 ## Source Credit
 
 *([Pub. L. 93–638, title V, § 514](https://www.govinfo.gov/link/plaw/93/public/638), as added [Pub. L. 106–260, § 4](https://www.govinfo.gov/link/plaw/106/public/260), Aug. 18, 2000, [114 Stat. 728](https://www.govinfo.gov/link/statute/114/728).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapter I of this chapter, referred to in subsec. (a)(2), was in the original “title I”, meaning title I of Pub. L. 93–638, known as the Indian Self-Determination Act, which is classified principally to subchapter I (§ 5321 et seq.) of this chapter. For complete classification of title I to the Code, see Short Title note set out under section 5301 of this title and Tables. This chapter, referred to in subsec. (a)(2), was in the original “this Act”, meaning Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, known as the Indian Self-Determination and Education Assistance Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Codification Section was formerly classified to section 458aaa–13 of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Resources of House of Representatives changed to Committee on Natural Resources of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007.

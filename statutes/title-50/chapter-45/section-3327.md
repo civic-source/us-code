@@ -3,9 +3,9 @@ title: "Section 3327 - Limitation on transfer of funds between CIA and Departmen
 usc_title: 50
 usc_section: "3327"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3327"
-generated_at: "2026-11-23T21:26:39.032Z"
+generated_at: "2026-12-06T16:16:50.957Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ During the current fiscal year and thereafter, no funds may be made available th
 ## Source Credit
 
 *([Pub. L. 103–139, title VIII, § 8107](https://www.govinfo.gov/link/plaw/103/public/139), Nov. 11, 1993, [107 Stat. 1464](https://www.govinfo.gov/link/statute/107/1464).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified as a note under section 414 of this title prior to editorial reclassification as this section.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the intelligence community deemed to be a reference to the Director of National Intelligence. Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the Central Intelligence Agency deemed to be a reference to the Director of the Central Intelligence Agency. See section 1081(a), (b) of Pub. L. 108–458, set out as a note under section 3001 of this title.
+Similar Provisions Provisions similar to those in this section were contained in the following prior appropriation acts: Pub. L. 102–396, title IX, § 9014, Oct. 6, 1992, 106 Stat. 1903. Pub. L. 102–172, title VIII, § 8014, Nov. 26, 1991, 105 Stat. 1174. Pub. L. 101–511, title VIII, § 8015, Nov. 5, 1990, 104 Stat. 1878. Pub. L. 101–165, title IX, § 9022, Nov. 21, 1989, 103 Stat. 1134. Pub. L. 100–463, title VIII, § 8035, Oct. 1, 1988, 102 Stat. 2270–23. Pub. L. 100–202, § 101(b) [title VIII, § 8037], Dec. 22, 1987, 101 Stat. 1329–43, 1329–68.

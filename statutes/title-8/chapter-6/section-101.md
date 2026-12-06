@@ -3,11 +3,16 @@ title: "Section 101 - Transferred"
 usc_title: 8
 usc_section: "101"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 101"
-generated_at: "2026-11-23T21:25:25.096Z"
+generated_at: "2026-12-06T16:15:43.793Z"
 status: "transferred"
 ---
 
 # §§ 100, 101. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 100 transferred to section 1551 of this title. Section 101 transferred to section 1552 of this title.

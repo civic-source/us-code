@@ -1,13 +1,17 @@
 ---
-title: "Section 420 - Repealed. July 25, 1947, ch. 327, § 1 , 61 Stat. 449"
+title: "Section 420 - Repealed. July 25, 1947, ch. 327, § 1, 61 Stat. 449"
 usc_title: 22
 usc_section: "420"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 420"
-generated_at: "2026-11-23T21:25:58.386Z"
+generated_at: "2026-12-06T16:16:13.754Z"
 status: "repealed"
 ---
 
-# § 420. Repealed. July 25, 1947, ch. 327, § 1 , 61 Stat. 449
+# § 420. Repealed. July 25, 1947, ch. 327, § 1, 61 Stat. 449
 
+
+## Notes
+
+Section, acts May 2, 1941, ch. 84, § 5, 55 Stat. 150; June 16, 1942, ch. 416, 56 Stat. 370, related to application of sections 1119a and 1119b of former Title 46, Shipping, to functions of the Maritime Commission under sections 411, 412 and 413 to 419 of this title.

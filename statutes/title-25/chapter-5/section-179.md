@@ -3,9 +3,9 @@ title: "Section 179 - Driving stock to feed on lands"
 usc_title: 25
 usc_section: "179"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 179"
-generated_at: "2026-11-23T21:25:54.548Z"
+generated_at: "2026-12-06T16:16:09.998Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every person who drives or otherwise conveys any stock of horses, mules, or catt
 ## Source Credit
 
 *(R.S. § 2117; Mar. 1, 1901, ch. 676, § 37, [31 Stat. 871](https://www.govinfo.gov/link/statute/31/871); June 30, 1902, ch. 1323, § 17, [32 Stat. 504](https://www.govinfo.gov/link/statute/32/504).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2117 derived from act June 30, 1834, ch. 161, § 9, 4 Stat. 730.

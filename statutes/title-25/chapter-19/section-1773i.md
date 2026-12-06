@@ -3,11 +3,16 @@ title: "Section 1773i - Omitted"
 usc_title: 25
 usc_section: "1773i"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1773i"
-generated_at: "2026-11-23T21:25:54.640Z"
+generated_at: "2026-12-06T16:16:10.273Z"
 status: "omitted"
 ---
 
 # § 1773i. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 101–41, § 11, June 21, 1989, 103 Stat. 89, which required the Secretary to take such actions as needed to carry out this subchapter and the Settlement Agreement, was omitted from the Code as being of special and not general application.

@@ -3,15 +3,15 @@ title: "Section 41511 - Special prices for foreign air transportation"
 usc_title: 49
 usc_section: "41511"
 chapter: 415
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41511"
-generated_at: "2026-11-23T21:26:40.856Z"
+generated_at: "2026-12-06T16:16:53.258Z"
 status: "active"
 ---
 
 # § 41511. Special prices for foreign air transportation
 
-- **(a)** This chapter does not prohibit an air carrier or foreign air carrier, under terms the Secretary of Transportation prescribes, from issuing or interchanging tickets or passes for free or reduced-price foreign air transportation to or for the following:
+- **(a)** Free and Reduced Pricing.— This chapter does not prohibit an air carrier or foreign air carrier, under terms the Secretary of Transportation prescribes, from issuing or interchanging tickets or passes for free or reduced-price foreign air transportation to or for the following:
   - **(1)** a director, officer, or employee of the carrier (including a retired director, officer, or employee who is receiving retirement benefits from an air carrier or foreign air carrier).
   - **(2)** a parent or the immediate family of such an officer or employee or the immediate family of such a director.
   - **(3)** a widow, widower, or minor child of an employee of the carrier who died as a direct result of a personal injury sustained when performing a duty in the service of the carrier.
@@ -20,7 +20,7 @@ status: "active"
   - **(6)** a parent or the immediate family of an individual injured or killed in an aircraft accident when the transportation is related to the accident.
   - **(7)** an individual or property to provide relief in a general epidemic, pestilence, or other emergency.
   - **(8)** other individuals under other circumstances the Secretary prescribes by regulation.
-- **(b)** Under terms the Secretary prescribes, an air carrier or foreign air carrier may grant reduced-price foreign air transportation on a space-available basis to the following:
+- **(b)** Space-Available Basis.— Under terms the Secretary prescribes, an air carrier or foreign air carrier may grant reduced-price foreign air transportation on a space-available basis to the following:
   - **(1)** a minister of religion.
   - **(2)** an individual who is at least 60 years of age and no longer gainfully employed.
   - **(3)** an individual who is at least 65 years of age.
@@ -28,15 +28,11 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 41511(a) | 49 App.:1373(b)(1) (2d sentence). | Aug. 23, 1958 , Pub. L. 85–726, § 403(b)(1) (2d– last sentences), 72 Stat. 759 ; July 12, 1960 , Pub. L. 86–627 , 74 Stat. 445 ; Jan. 3, 1975 , Pub. L. 93–623, § 8(a) , 88 Stat. 2105 ; Nov. 9, 1977 , Pub. L. 95–163, § 8(a) , 91 Stat. 1281 . |
-|  | 49 App.:1551(a)(4)(B) (related to 49 App.:1373(b)(1)), (b)(1)(E). | Aug. 23, 1958 , Pub. L. 85–726 , 72 Stat. 731 , § 1601(a)(4)(B) (related to § 403(b)(1)), (b)(1)(E); added Oct. 4, 1984 , Pub. L. 98–443, § 3(c) , (e), 98 Stat. 1703 , 1704. |
+| 41511(a) | 49 App.:1373(b)(1) (2d sentence). | Aug. 23, 1958, Pub. L. 85–726, § 403(b)(1) (2d– last sentences), 72 Stat. 759; July 12, 1960, Pub. L. 86–627, 74 Stat. 445; Jan. 3, 1975, Pub. L. 93–623, § 8(a), 88 Stat. 2105; Nov. 9, 1977, Pub. L. 95–163, § 8(a), 91 Stat. 1281. |
+|  | 49 App.:1551(a)(4)(B) (related to 49 App.:1373(b)(1)), (b)(1)(E). | Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 1601(a)(4)(B) (related to § 403(b)(1)), (b)(1)(E); added Oct. 4, 1984, Pub. L. 98–443, § 3(c), (e), 98 Stat. 1703, 1704. |
 | 41511(b) | 49 App.:1373(b)(1) (3d–last sentences). |  |
 |  | 49 App.:1551(a)(4)(B) (related to 49 App.:1373(b)(1)), (b)(1)(E). |  |
 
-
-Free and Reduced Pricing
-
-Space-Available Basis
 
 Historical and Revision Notes
 
@@ -83,3 +79,9 @@ Pub. L. 98–443, § 3(c)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1139](https://www.govinfo.gov/link/statute/108/1139); [Pub. L. 118–63, title V, § 550(b)](https://www.govinfo.gov/link/plaw/118/public/63), May 16, 2024, [138 Stat. 1212](https://www.govinfo.gov/link/statute/138/1212).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 41511(a) 49 App.:1373(b)(1) (2d sentence). Aug. 23, 1958, Pub. L. 85–726, § 403(b)(1) (2d– last sentences), 72 Stat. 759; July 12, 1960, Pub. L. 86–627, 74 Stat. 445; Jan. 3, 1975, Pub. L. 93–623, § 8(a), 88 Stat. 2105; Nov. 9, 1977, Pub. L. 95–163, § 8(a), 91 Stat. 1281. 49 App.:1551(a)(4)(B) (related to 49 App.:1373(b)(1)), (b)(1)(E). Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 1601(a)(4)(B) (related to § 403(b)(1)), (b)(1)(E); added Oct. 4, 1984, Pub. L. 98–443, § 3(c), (e), 98 Stat. 1703, 1704. 41511(b) 49 App.:1373(b)(1) (3d–last sentences). 49 App.:1551(a)(4)(B) (related to 49 App.:1373(b)(1)), (b)(1)(E). In this section, the words “foreign air transportation” are substituted for “transportation” and “in the case of overseas or foreign air transportation” because 49 App.:1551(a)(4)(B) provides that 49 App.:1373 no longer applies to interstate or overseas air transportation and 49 App.:1376(a)–(e), restated in section 41901 of the revised title, governs rates for the transportation of mail by aircraft. See section 40102(a) of the revised title defining “air transportation” to mean interstate or foreign air transportation or the transportation of mail by aircraft. The word “conditions” is omitted as being included in “terms”. In subsection (a)(7), the words “or other emergency” are substituted for “other calamitous visitation” for consistency. In subsection (b)(2), the words “no longer gainfully employed” are substituted for “retired” and “For purposes of this subsection, the term ‘retired’ means no longer gainfully employed as defined by the Board” to eliminate unnecessary words. In subsection (b)(4), the words “an individual who has severely impaired vision or hearing or another physical or mental handicap” are substituted for “handicapped person” and “For the purposes of this subsection, the term ‘handicapped person’ means any person who has severely impaired vision or hearing, and any other physically or mentally handicapped person, as defined by the Board” to eliminate unnecessary words.
+Editorial Notes
+Amendments 2024—Subsec. (b)(4). Pub. L. 118–63 substituted “disability” for “handicap”.

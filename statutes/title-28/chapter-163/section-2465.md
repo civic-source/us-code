@@ -3,9 +3,9 @@ title: "Section 2465 - Return of property to claimant; liability for wrongful se
 usc_title: 28
 usc_section: "2465"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2465"
-generated_at: "2026-11-23T21:26:01.133Z"
+generated_at: "2026-12-06T16:16:16.916Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 - **(b)**
   - **(1)** Except as provided in paragraph (2), in any civil proceeding to forfeit property under any provision of Federal law in which the claimant substantially prevails, the United States shall be liable for—
     - **(A)** reasonable attorney fees and other litigation costs reasonably incurred by the claimant;
-    - **(B)** post-judgment interest, as set forth in section 1961 of this title ; and
+    - **(B)** post-judgment interest, as set forth in section 1961 of this title; and
     - **(C)** in cases involving currency, other negotiable instruments, or the proceeds of an interlocutory sale—
       - **(i)** interest actually paid to the United States from the date of seizure or arrest of the property that resulted from the investment of the property in an interest-bearing account or instrument; and
       - **(ii)** an imputed amount of interest that such currency, instruments, or proceeds would have earned at the rate applicable to the 30-day Treasury Bill, for any period during which no interest was paid (not including any period when the property reasonably was in use as evidence in an official proceeding or in conducting scientific tests for the purpose of collecting evidence), commencing 15 days after the property was seized by a Federal law enforcement agency, or was turned over to a Federal law enforcement agency by a State or local law enforcement agency.
@@ -34,3 +34,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 975](https://www.govinfo.gov/link/statute/62/975); [Pub. L. 106–185, § 4(a)](https://www.govinfo.gov/link/plaw/106/public/185), Apr. 25, 2000, [114 Stat. 211](https://www.govinfo.gov/link/statute/114/211).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 818, 827 (R.S. §§ 970, 979). Section consolidates sections 818 and 827 of title 28, U.S.C., 1940 ed., with changes of phraseology necessary to effect the consolidation. The words “in any proceeding to condemn or forfeit property” were inserted in conformity with the uniform course of judicial decisions. See Hammel v. Little, App.D.C. 1936, 87 F.2d 907, and cases there cited. The qualifying language of section 827 of title 28, U.S.C., 1940 ed., requiring the claimant to pay his own costs before the return of his property was omitted as unnecessary and involving a matter more properly for regulation by rule of court. (See sections 1913, 1914, and 1925 of this title.) (See also section 2006 of this title with respect to actions against internal revenue officers and their liability for acts in the performance of official duties.)
+Editorial Notes
+Amendments 2000—Pub. L. 106–185 amended section catchline and text generally. Prior to amendment, text read as follows: “Upon the entry of judgment for the claimant in any proceeding to condemn or forfeit property seized under any Act of Congress, such property shall be returned forthwith to the claimant or his agent; but if it appears that there was reasonable cause for the seizure, the court shall cause a proper certificate thereof to be entered and the claimant shall not, in such case, be entitled to costs, nor shall the person who made the seizure, nor the prosecutor, be liable to suit or judgment on account of such suit or prosecution.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–185 applicable to any forfeiture proceeding commenced on or after the date that is 120 days after Apr. 25, 2000, see section 21 of Pub. L. 106–185, set out as a note under section 1324 of Title 8, Aliens and Nationality.

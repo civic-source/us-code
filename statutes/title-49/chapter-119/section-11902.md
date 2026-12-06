@@ -3,9 +3,9 @@ title: "Section 11902 - Interference with railroad car supply"
 usc_title: 49
 usc_section: "11902"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11902"
-generated_at: "2026-11-23T21:26:40.680Z"
+generated_at: "2026-12-06T16:16:52.929Z"
 status: "active"
 ---
 
@@ -16,6 +16,16 @@ status: "active"
   - **(1)** intending to be influenced by it in an action of that person related to supply, distribution, or movement of cars, vehicles, or vessels used in the transportation of property; or
   - **(2)** because of the action of that person,
 
+  shall be fined not more than $1,000, imprisoned for not more than 2 years, or both.
+
+
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 850](https://www.govinfo.gov/link/statute/109/850).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11907 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). Prior sections 11902 and 11902a were omitted in the general amendment of this subtitle by Pub. L. 104–88, § 102(a). Section 11902, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1457, related to civil penalties for accepting rebates from common carriers. See section 14902 of this title. Section 11902a, added Pub. L. 96–296, § 15(b)(1), July 1, 1980, 94 Stat. 809, related to penalties for violations of rules relating to loading and unloading motor vehicles. See section 14905 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

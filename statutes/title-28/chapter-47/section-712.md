@@ -3,9 +3,9 @@ title: "Section 712 - Law clerks and secretaries"
 usc_title: 28
 usc_section: "712"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 712"
-generated_at: "2026-11-23T21:26:01.075Z"
+generated_at: "2026-12-06T16:16:16.816Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Circuit judges may appoint necessary law clerks and secretaries. A law clerk app
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 920](https://www.govinfo.gov/link/statute/62/920); [Pub. L. 100–702, title X, § 1003(a)(3)](https://www.govinfo.gov/link/plaw/100/public/702), Nov. 19, 1988, [102 Stat. 4665](https://www.govinfo.gov/link/statute/102/4665).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 222a (Mar. 3, 1911, ch. 231, § 118a, as added June 17, 1930, ch. 509, 46 Stat. 774). Provision of section 222a of title 28, U.S.C., 1940 ed., relating to compensation of law clerks is incorporated in section 604 of this title. (See reviser’s note under such section.) Words “with the approval of the Attorney General,” were omitted to confer on circuit judges the same authority given Supreme Court justices under section 675 of this title. The provision for appointment of secretaries is new. Existing law fixes compensation of secretaries but makes no provision for their appointment. (See section 604 of this title and reviser’s note thereunder.) Changes were made in phraseology.
+Editorial Notes
+Amendments 1988—Pub. L. 100–702 inserted at end “A law clerk appointed under this section shall be exempt from the provisions of subchapter I of chapter 63 of title 5, unless specifically included by the appointing judge or by local rule of court.”

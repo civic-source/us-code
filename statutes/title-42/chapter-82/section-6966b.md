@@ -3,25 +3,30 @@ title: "Section 6966b - Use of granular mine tailings"
 usc_title: 42
 usc_section: "6966b"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6966b"
-generated_at: "2026-11-23T21:26:33.021Z"
+generated_at: "2026-12-06T16:16:45.382Z"
 status: "active"
 ---
 
 # § 6966b. Use of granular mine tailings
 
-- **(a)**
-  - **(1)** Not later than 180 days after August 10, 2005 , the Administrator, in consultation with the Secretary of Transportation and heads of other Federal agencies, shall establish criteria (including an evaluation of whether to establish a numerical standard for concentration of lead and other hazardous substances) for the safe and environmentally protective use of granular mine tailings from the Tar Creek, Oklahoma Mining District, known as “chat”, for—
+- **(a)** Mine tailings
+  - **(1)** In general Not later than 180 days after August 10, 2005, the Administrator, in consultation with the Secretary of Transportation and heads of other Federal agencies, shall establish criteria (including an evaluation of whether to establish a numerical standard for concentration of lead and other hazardous substances) for the safe and environmentally protective use of granular mine tailings from the Tar Creek, Oklahoma Mining District, known as “chat”, for—
     - **(A)** cement or concrete projects; and
     - **(B)** transportation construction projects (including transportation construction projects involving the use of asphalt) that are carried out, in whole or in part, using Federal funds.
-  - **(2)** In establishing criteria under paragraph (1), the Administrator shall consider—
+  - **(2)** Requirements In establishing criteria under paragraph (1), the Administrator shall consider—
     - **(A)** the current and previous uses of granular mine tailings as an aggregate for asphalt; and
     - **(B)** any environmental and public health risks and benefits derived from the removal, transportation, and use in transportation projects of granular mine tailings.
-  - **(3)** In establishing the criteria under paragraph (1), the Administrator shall solicit and consider comments from the public.
-  - **(4)** On the establishment of the criteria under paragraph (1), any use of the granular mine tailings described in paragraph (1) in a transportation project that is carried out, in whole or in part, using Federal funds, shall meet the criteria established under paragraph (1).
-- **(b)** Nothing in this section or section 6966a of this title affects any requirement of any law (including a regulation) in effect on August 10, 2005 .
+  - **(3)** Public participation In establishing the criteria under paragraph (1), the Administrator shall solicit and consider comments from the public.
+  - **(4)** Applicability of criteria On the establishment of the criteria under paragraph (1), any use of the granular mine tailings described in paragraph (1) in a transportation project that is carried out, in whole or in part, using Federal funds, shall meet the criteria established under paragraph (1).
+- **(b)** Effect of sections Nothing in this section or section 6966a of this title affects any requirement of any law (including a regulation) in effect on August 10, 2005.
 
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 6006](https://www.govinfo.gov/link/plaw/89/public/272), as added [Pub. L. 109–59, title VI, § 6018(a)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1890](https://www.govinfo.gov/link/statute/119/1890).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 6966a of this title, referred to in subsec. (b), was in the original “section 6005” meaning section 6005 of Pub. L. 89–272, which was translated as meaning the section 6005 of Pub. L. 89–272 as added by section 6017(a) of Pub. L. 109–59, to reflect the probable intent of Congress.

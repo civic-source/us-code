@@ -3,9 +3,9 @@ title: "Section 5546a - Differential pay for certain employees of the Federal Av
 usc_title: 5
 usc_section: "5546a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5546a"
-generated_at: "2026-11-23T21:25:23.282Z"
+generated_at: "2026-12-06T16:15:41.190Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
     - **(A)** occupying a position in the air traffic controller series classified not lower than GS–9 and located in an air traffic control center or terminal or in a flight service station;
     - **(B)** assigned to a position classified not lower than GS–09 or WG–10 located in an airway facilities sector; or
     - **(C)** assigned to a flight inspection crew-member position classified not lower than GS–11 located in a flight inspection field office,
+
+    the duties of whose position are determined by the Administrator or the Secretary to be directly involved in or responsible for the operation and maintenance of the air traffic control system; and
+
   - **(2)** any employee of the Federal Aviation Administration or the Department of Defense who is assigned to a flight test pilot position classified not lower than GS-12 located in a region or center, the duties of whose position are determined by the Administrator or the Secretary to be unusually taxing, physically or mentally, and to be critical to the advancement of aviation safety; and
   - **(3)** any employee of the Federal Aviation Administration who occupies a position at the Federal Aviation Administration Academy, Oklahoma City, Oklahoma, the duties of which are determined by the Administrator to require the individual to be actively engaged in or directly responsible for training employees to perform the duties of a position described in subparagraph (a); (b); or (c) or paragraph (1) of this subsection, and who, immediately prior to assuming such position at such Academy, occupied a position referred to in subparagraph (a), (b), or (c) of paragraph (1) of this subsection.
 - **(b)** The premium pay payable under any subsection of this section is in addition to basic pay and to premium pay payable under any other subsection of this section and any other provision of this subchapter.
@@ -37,4 +40,13 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 97–276, § 151(c)(1)](https://www.govinfo.gov/link/plaw/97/public/276), (d), Oct. 2, 1982, [96 Stat. 1200](https://www.govinfo.gov/link/statute/96/1200), 1201; amended [Pub. L. 97–377, title I, § 145(a)](https://www.govinfo.gov/link/plaw/97/public/377), formerly § 145, Dec. 21, 1982, [96 Stat. 1917](https://www.govinfo.gov/link/statute/96/1917), renumbered [Pub. L. 98–78, title III, § 320(1)](https://www.govinfo.gov/link/plaw/98/public/78), Aug. 15, 1983, [97 Stat. 473](https://www.govinfo.gov/link/statute/97/473); [Pub. L. 98–525, title XV, § 1537(c)(1)](https://www.govinfo.gov/link/plaw/98/public/525) –(6)(A), Oct. 19, 1984, [98 Stat. 2635](https://www.govinfo.gov/link/statute/98/2635), 2636.)*
+*(Added [Pub. L. 97–276, § 151(c)(1)](https://www.govinfo.gov/link/plaw/97/public/276), (d), Oct. 2, 1982, [96 Stat. 1200](https://www.govinfo.gov/link/statute/96/1200), 1201; amended [Pub. L. 97–377, title I, § 145(a)](https://www.govinfo.gov/link/plaw/97/public/377), formerly § 145, Dec. 21, 1982, [96 Stat. 1917](https://www.govinfo.gov/link/statute/96/1917), renumbered [Pub. L. 98–78, title III, § 320(1)](https://www.govinfo.gov/link/plaw/98/public/78), Aug. 15, 1983, [97 Stat. 473](https://www.govinfo.gov/link/statute/97/473); [Pub. L. 98–525, title XV, § 1537(c)(1)](https://www.govinfo.gov/link/plaw/98/public/525)–(6)(A), Oct. 19, 1984, [98 Stat. 2635](https://www.govinfo.gov/link/statute/98/2635), 2636.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–525, § 1537(c)(6)(A), inserted “and the Department of Defense” in section catchline. Subsec. (a). Pub. L. 98–525, § 1537(c)(1)(A), inserted “and the Secretary of Defense (hereafter in this section referred to as the ‘Secretary’)” in provisions preceding par. (1). Subsec. (a)(1). Pub. L. 98–525, § 1537(c)(1)(B), inserted “or the Department of Defense” in provisions preceding subpar. (A) and “or the Secretary” in provisions following subpar. (C). Subsec. (a)(2). Pub. L. 98–525, § 1537(c)(1)(C), inserted “or the Department of Defense” and “or the Secretary”. Subsecs. (c)(1), (d), (e)(1), (f)(1). Pub. L. 98–525, § 1537(c)(2)–(5)(A), inserted “or the Secretary” after “Administrator” wherever appearing, and “or the Department of Defense” after “Administration” wherever appearing. Subsec. (f)(2). Pub. L. 98–525, § 1537(c)(5)(B), inserted “and the Secretary”. 1982—Subsec. (a)(3). Pub. L. 97–377 added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–525 effective Oct. 1, 1984, see section 1537(f) of Pub. L. 98–525, set out as a note under section 4109 of this title.
+Effective Date of 1982 Amendment Pub. L. 97–377, title I, § 145(b), as added by Pub. L. 98–78, title III, § 320(2), Aug. 15, 1983, 97 Stat. 473, provided that: “The amendment made by subsection (a) of this section [amending this section] shall be effective as of 5 o’clock ante meridian eastern daylight time, August 3, 1981.”
+Effective Date Pub. L. 97–276, § 151(h)(1), Oct. 2, 1982, 96 Stat. 1202, provided that: “(1) The amendments made by subsections 152 [151] (b), (c), (e), and (g) of this joint resolution [enacting subsecs. (a) and (b) of this section and amending sections 5532, 5547, and 8344 of this title] shall take effect at 5 o’clock ante meridian eastern daylight time, August 3, 1981. “(2) The amendments made by subsection 152 [151] (a) and subsection 152 [151] (d) of this joint resolution [enacting subsecs. (c)–(f) of this section and amending section 4109 of this title] shall take effect on the first day of the first applicable pay period beginning after the date of the enactment of this joint resolution [Oct. 2, 1982].”

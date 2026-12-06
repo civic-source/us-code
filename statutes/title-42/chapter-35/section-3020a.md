@@ -3,9 +3,9 @@ title: "Section 3020a - Application of other laws; costs of projects under this 
 usc_title: 42
 usc_section: "3020a"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3020a"
-generated_at: "2026-11-23T21:26:32.471Z"
+generated_at: "2026-12-06T16:16:44.917Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–73, title II, § 210](https://www.govinfo.gov/link/plaw/89/public/73), formerly § 211, as added [Pub. L. 94–135, title I, § 102](https://www.govinfo.gov/link/plaw/94/public/135), Nov. 28, 1975, [89 Stat. 713](https://www.govinfo.gov/link/statute/89/713); amended [Pub. L. 95–478, title I, § 102(h)](https://www.govinfo.gov/link/plaw/95/public/478), Oct. 18, 1978, [92 Stat. 1515](https://www.govinfo.gov/link/statute/92/1515); renumbered § 210 and amended [Pub. L. 97–115, § 2(e)(2)](https://www.govinfo.gov/link/plaw/97/public/115), (j), Dec. 29, 1981, [95 Stat. 1596](https://www.govinfo.gov/link/statute/95/1596).)*
+
+## Notes
+
+Editorial Notes
+Codification In subsec. (a), “chapter 71 of title 31” substituted for “the Act of December 5, 1974 (Public Law 93–510; 88 Stat. 1604) [42 U.S.C. 4251 et seq.]” on authority of Pub. L. 97–258, § 4(b), Sept. 13, 1982, 96 Stat. 1067, the first section of which enacted Title 31, Money and Finance.
+Prior Provisions A prior section 210 of Pub. L. 89–73 was renumbered section 209 and is classified to section 3020 of this title.
+Amendments 1981—Subsec. (a). Pub. L. 97–115, § (2)(j), struck out “and section 1469a of title 48” after “chapter 52A of this chapter”. 1978—Subsec. (a). Pub. L. 95–478, § 102(h)(1), (2), designated existing provisions as subsec. (a) and provided for nonapplication of provisions relating to Congressional declaration of policy respecting “Insular Areas”. Subsec. (b). Pub. L. 95–478, § 102(h)(1), added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–478 effective at close of Sept. 30, 1978, see section 504 of Pub. L. 95–478, set out as a note under section 3001 of this title.

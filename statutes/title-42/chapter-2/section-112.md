@@ -3,9 +3,9 @@ title: "Section 112 - Removal of revenue officers from port during epidemic"
 usc_title: 42
 usc_section: "112"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 112"
-generated_at: "2026-11-23T21:26:30.181Z"
+generated_at: "2026-12-06T16:16:42.313Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever, by the prevalence of any contagious or epidemic disease in or near the
 ## Source Credit
 
 *(R.S. § 4797; July 31, 1894, ch. 174, § 4, [28 Stat. 205](https://www.govinfo.gov/link/statute/28/205); June 10, 1921, ch. 18, § 301, [42 Stat. 23](https://www.govinfo.gov/link/statute/42/23); Feb. 17, 1922, ch. 55, [42 Stat. 366](https://www.govinfo.gov/link/statute/42/366).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. 4797 derived from act Feb. 23, 1799, ch. 12, § 4, 1 Stat. 620. Acts July 31, 1894, and June 10, 1921, abolished offices of First Comptroller and Comptroller of the Treasury. “Undersecretary of the Treasury” was substituted in text for “the First Comptroller” on authority of act Feb. 17, 1922.

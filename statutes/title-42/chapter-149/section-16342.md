@@ -3,22 +3,22 @@ title: "Section 16342 - International energy training"
 usc_title: 42
 usc_section: "16342"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16342"
-generated_at: "2026-11-23T21:26:33.734Z"
+generated_at: "2026-12-06T16:16:45.973Z"
 status: "active"
 ---
 
 # § 16342. International energy training
 
-- **(a)** The Secretary, in consultation with the Secretary of Commerce, the Secretary of the Interior, and Secretary of State, and the Federal Energy Regulatory Commission, shall coordinate training and outreach efforts for international commercial energy markets in countries with developing and restructuring economies.
-- **(b)** The training and outreach efforts referred to in subsection (a) may include—
+- **(a)** In general The Secretary, in consultation with the Secretary of Commerce, the Secretary of the Interior, and Secretary of State, and the Federal Energy Regulatory Commission, shall coordinate training and outreach efforts for international commercial energy markets in countries with developing and restructuring economies.
+- **(b)** Components The training and outreach efforts referred to in subsection (a) may include—
   - **(1)** production-related fiscal regimes;
   - **(2)** grid and network issues;
   - **(3)** energy user and demand side response;
   - **(4)** international trade of energy; and
   - **(5)** international transportation of energy.
-- **(c)** There is authorized to be appropriated to carry out this section $1,500,000 for each of fiscal years 2007 through 2010.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to carry out this section $1,500,000 for each of fiscal years 2007 through 2010.
 
 ## Source Credit
 

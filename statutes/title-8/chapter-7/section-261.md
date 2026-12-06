@@ -3,11 +3,16 @@ title: "Section 261 - Omitted"
 usc_title: 8
 usc_section: "261"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 261"
-generated_at: "2026-11-23T21:25:25.098Z"
+generated_at: "2026-12-06T16:15:43.798Z"
 status: "omitted"
 ---
 
 # § 261. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts Feb. 14, 1903, ch. 552, § 7, 32 Stat. 828; Mar. 4, 1913, ch. 141, § 3, 37 Stat. 737; Ex. Ord. No. 6166, § 14, June 10, 1933; 1940 Reorg. Plan No. V, eff. June 14, 1940, 5 F.R. 2423, 54 Stat. 1238, conferred upon the Attorney General the authority, power, and jurisdiction by virtue of any law relating to the exclusion from and residence within the United States, its Territories and the District of Columbia, of Chinese and persons of Chinese descent, and vested in the collectors of customs and collectors of internal revenue, under control of the Commissioner of Immigration and Naturalization, as the Attorney General might designate therefor, the authority, power, and jurisdiction in relation to such exclusion previously vested in such officers. It was omitted as obsolete in view of the repeal, by act Dec. 17, 1943, ch. 344, § 1, 57 Stat. 600, of sections 262 to 297 and 299 of this title.

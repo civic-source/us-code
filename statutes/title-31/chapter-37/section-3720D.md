@@ -3,9 +3,9 @@ title: "Section 3720D - Garnishment"
 usc_title: 31
 usc_section: "3720D"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3720D"
-generated_at: "2026-11-23T21:26:10.589Z"
+generated_at: "2026-12-06T16:16:25.692Z"
 status: "active"
 ---
 
@@ -45,4 +45,8 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 104–134, title III, § 31001](https://www.govinfo.gov/link/plaw/104/public/134) (o)(1), Apr. 26, 1996, [110 Stat. 1321–369](https://www.govinfo.gov/link/statute/110/1321).)*
+*(Added [Pub. L. 104–134, title III, § 31001](https://www.govinfo.gov/link/plaw/104/public/134)(o)(1), Apr. 26, 1996, [110 Stat. 1321–369](https://www.govinfo.gov/link/statute/110/1321).)*
+
+## Notes
+
+1 So in original. Probably should be subsection “(b)(5)”.

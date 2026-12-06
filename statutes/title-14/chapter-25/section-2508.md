@@ -3,27 +3,28 @@ title: "Section 2508 - Emergency leave retention authority"
 usc_title: 14
 usc_section: "2508"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2508"
-generated_at: "2026-11-23T21:25:35.430Z"
+generated_at: "2026-12-06T16:15:53.710Z"
 status: "active"
 ---
 
 # § 2508. Emergency leave retention authority
 
-- **(a)** A duty assignment for an active duty member of the Coast Guard in support of a declaration of a major disaster or emergency by the President under the Robert T. Stafford Disaster Relief and Emergency Assistance Act ( 42 U.S.C. 5121 et seq.) or in response to a spill of national significance shall be treated, for the purpose of section 701(e) of title 10 , as a duty assignment in support of a contingency operation.
-- **(b)** In this section:
-  - **(1)** The term “spill of national significance” means a discharge of oil or a hazardous substance that is declared by the Commandant to be a spill of national significance.
-  - **(2)** The term “discharge” has the meaning given that term in section 1001 of the Oil Pollution Act of 1990 ( 33 U.S.C. 2701 ).
-
-In General
-
-Definitions
-
-Spill of national significance
-
-Discharge
+- **(a)** In General.— A duty assignment for an active duty member of the Coast Guard in support of a declaration of a major disaster or emergency by the President under the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5121 et seq.) or in response to a spill of national significance shall be treated, for the purpose of section 701(e) of title 10, as a duty assignment in support of a contingency operation.
+- **(b)** Definitions.— In this section:
+  - **(1)** Spill of national significance.— The term “spill of national significance” means a discharge of oil or a hazardous substance that is declared by the Commandant to be a spill of national significance.
+  - **(2)** Discharge.— The term “discharge” has the meaning given that term in section 1001 of the Oil Pollution Act of 1990 (33 U.S.C. 2701).
 
 ## Source Credit
 
 *(Added [Pub. L. 111–281, title II, § 207(a)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2912](https://www.govinfo.gov/link/statute/124/2912), § 426; renumbered § 2508, [Pub. L. 115–282, title I, § 114(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4223](https://www.govinfo.gov/link/statute/132/4223); amended [Pub. L. 117–263, div. A, title VI, § 631(c)(1)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2631](https://www.govinfo.gov/link/statute/136/2631).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Robert T. Stafford Disaster Relief and Emergency Assistance Act, referred to in subsec. (a), is Pub. L. 93–288, May 22, 1974, 88 Stat. 143, which is classified principally to chapter 68 (§ 5121 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 5121 of Title 42 and Tables.
+Amendments 2022—Subsec. (a). Pub. L. 117–263 substituted “section 701(e)” for “section 701(f)(2)”. 2018—Pub. L. 115–282 renumbered section 426 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–232 effective Jan. 1, 2023, see section 631(d) of Pub. L. 117–263, set out as a note under section 701 of Title 10, Armed Forces.
+Effective Date Pub. L. 111–281, title II, § 207(c), Oct. 15, 2010, 124 Stat. 2912, provided that: “The amendments made by this section [enacting this section] shall be deemed to have been enacted on April 19, 2010.”

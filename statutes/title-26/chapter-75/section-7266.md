@@ -1,13 +1,19 @@
 ---
-title: "Section 7266 - Repealed. Pub. L. 93–490, § 3(b)(3) , Oct. 26, 1974 , 88 Stat. 1467 ]"
+title: "Section 7266 - Repealed. Pub. L. 93–490, § 3(b)(3), Oct. 26, 1974, 88 Stat. 1467]"
 usc_title: 26
 usc_section: "7266"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7266"
-generated_at: "2026-11-23T21:26:06.948Z"
+generated_at: "2026-12-06T16:16:23.288Z"
 status: "repealed"
 ---
 
-# [§ 7266. Repealed. Pub. L. 93–490, § 3(b)(3) , Oct. 26, 1974 , 88 Stat. 1467 ]
+# [§ 7266. Repealed. Pub. L. 93–490, § 3(b)(3), Oct. 26, 1974, 88 Stat. 1467]
 
+
+## Notes
+
+Section, act Aug. 16, 1954, ch. 736, 68A Stat. 863, set out offenses and penalties relating to filled cheese.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal applicable to filled cheese manufactured, imported, or sold after Oct. 26, 1974, see section 3(c) of Pub. L. 93–490, set out as a note under sections 4831 to 4834 of this title.

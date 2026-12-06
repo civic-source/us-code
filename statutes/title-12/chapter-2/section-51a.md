@@ -3,9 +3,9 @@ title: "Section 51a - Preferred stock; issuance authorized"
 usc_title: 12
 usc_section: "51a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 51a"
-generated_at: "2026-11-23T21:25:36.765Z"
+generated_at: "2026-12-06T16:15:55.576Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Notwithstanding any other provision of law, any national banking association may
 ## Source Credit
 
 *(Mar. 9, 1933, ch. 1, title III, § 301, [48 Stat. 5](https://www.govinfo.gov/link/statute/48/5); June 15, 1933, ch. 79, [48 Stat. 147](https://www.govinfo.gov/link/statute/48/147); Aug. 23, 1935, ch. 614, title III, § 336, [49 Stat. 720](https://www.govinfo.gov/link/statute/49/720); [Pub. L. 86–507, § 1(9)](https://www.govinfo.gov/link/plaw/86/public/507), June 11, 1960, [74 Stat. 200](https://www.govinfo.gov/link/statute/74/200).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1960—Pub. L. 86–507 inserted “or by certified mail” after “registered mail”. 1935—Act Aug. 23, 1935, amended last sentence generally. 1933—Act June 15, 1933, struck out all of former section and inserted a new section which incorporated all former provisions and inserted “of one or more classes,” in first sentence.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

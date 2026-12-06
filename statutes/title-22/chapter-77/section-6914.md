@@ -3,9 +3,9 @@ title: "Section 6914 - Votes of the Commission"
 usc_title: 22
 usc_section: "6914"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6914"
-generated_at: "2026-11-23T21:25:58.700Z"
+generated_at: "2026-12-06T16:16:14.324Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Decisions of the Commission, including adoption of reports and recommendations t
 ## Source Credit
 
 *([Pub. L. 106–286, div. B, title III, § 304](https://www.govinfo.gov/link/plaw/106/public/286), Oct. 10, 2000, [114 Stat. 899](https://www.govinfo.gov/link/statute/114/899).)*
+
+## Notes
+
+1 So in original. Probably should not be capitalized.

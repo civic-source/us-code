@@ -3,9 +3,9 @@ title: "Section 357 - State or local government rights; taxation"
 usc_title: 30
 usc_section: "357"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 357"
-generated_at: "2026-11-23T21:26:00.381Z"
+generated_at: "2026-12-06T16:16:16.084Z"
 status: "active"
 ---
 

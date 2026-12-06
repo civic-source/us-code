@@ -3,9 +3,9 @@ title: "Section 59q - Erie Basin, Buffalo Harbor, New York"
 usc_title: 33
 usc_section: "59q"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 59q"
-generated_at: "2026-11-23T21:26:11.284Z"
+generated_at: "2026-12-06T16:16:27.273Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ That portion of the Erie Basin in the Buffalo Harbor lying within the following 
 ## Source Credit
 
 *([Pub. L. 96–520, § 1](https://www.govinfo.gov/link/plaw/96/public/520), Dec. 12, 1980, [94 Stat. 3033](https://www.govinfo.gov/link/statute/94/3033).)*
+
+## Notes
+
+Editorial Notes
+References in Text The following described area, referred to in text, refers to the metes and bounds description of that portion of the Erie Basin in the Buffalo Harbor set out in the second paragraph of section 1 of Pub. L. 96–520, Dec. 12, 1980, 94 Stat. 3033–3035, which is not classified to the Code.

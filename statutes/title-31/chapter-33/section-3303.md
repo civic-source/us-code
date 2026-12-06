@@ -3,9 +3,9 @@ title: "Section 3303 - Designation of depositaries"
 usc_title: 31
 usc_section: "3303"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3303"
-generated_at: "2026-11-23T21:26:10.568Z"
+generated_at: "2026-12-06T16:16:25.652Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 | 3303(a) | (no source). |  |
-| 3303(b) | 31:473. | June 19, 1922, ch. 228 , 42 Stat. 662 . |
+| 3303(b) | 31:473. | June 19, 1922, ch. 228, 42 Stat. 662. |
 
 
 Historical and Revision Notes
@@ -33,3 +33,7 @@ June 19, 1922, ch. 228
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 949](https://www.govinfo.gov/link/statute/96/949).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3303(a) (no source). 3303(b) 31:473. June 19, 1922, ch. 228, 42 Stat. 662. Subsection (a) is added to inform the reader that there are numerous other laws providing for the designation of depositaries. These other laws are scattered throughout the titles of the United States Code. In subsection (b), the words “carry out” are substituted for “transaction” for consistency. The words “terms and . . . as to security and otherwise” and “of public moneys” are omitted as surplus. The words “territories and possessions of the United States” are substituted for “Territories and insular possessions of the United States” for consistency. The words “to receive deposits of public money” are added for clarity.

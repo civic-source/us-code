@@ -3,9 +3,9 @@ title: "Section 3911 - Congressional declaration of policy"
 usc_title: 20
 usc_section: "3911"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3911"
-generated_at: "2026-11-23T21:25:47.423Z"
+generated_at: "2026-12-06T16:16:03.764Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–377, title I, § 101](https://www.govinfo.gov/link/plaw/98/public/377), as added [Pub. L. 99–159, title II, § 201](https://www.govinfo.gov/link/plaw/99/public/159), Nov. 22, 1985, [99 Stat. 893](https://www.govinfo.gov/link/statute/99/893).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3911, Pub. L. 98–377, title I, § 101, Aug. 11, 1984, 98 Stat. 1268, related to grants for teacher institutes, prior to the general revision of this subchapter by section 201 of Pub. L. 99–159. See section 3913 of this title.
+Statutory Notes and Related Subsidiaries
+Undergraduate Science Improvement Pub. L. 100–570, title I, § 112, Oct. 31, 1988, 102 Stat. 2870, provided that: “(a) The Congress finds that the support of undergraduate science and engineering education is a critical component in a comprehensive national policy intended to ensure the Nation’s future supply of scientists and engineers. “(b) In accordance with the provisions of this Act [see Tables for classification], the Foundation shall support undergraduate science and engineering activities in instrumentation and laboratory improvement, undergraduate faculty enhancement, undergraduate research opportunities, undergraduate curriculum development, and efforts to encourage the participation of women, minorities, and the disabled in such fields. “(c) In carrying out the provisions of this section, the Foundation shall take into account the special needs of two-year and four-year colleges and universities.”

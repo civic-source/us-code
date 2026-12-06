@@ -3,9 +3,9 @@ title: "Section 204 - Venue"
 usc_title: 9
 usc_section: "204"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 204"
-generated_at: "2026-11-23T21:25:24.637Z"
+generated_at: "2026-12-06T16:15:42.603Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ An action or proceeding over which the district courts have jurisdiction pursuan
 ## Source Credit
 
 *(Added [Pub. L. 91–368, § 1](https://www.govinfo.gov/link/plaw/91/public/368), July 31, 1970, [84 Stat. 692](https://www.govinfo.gov/link/statute/84/692).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the entry into force of the Convention on Recognition and Enforcement of Foreign Arbitral Awards with respect to the United States (Dec. 29, 1970), see section 4 of Pub. L. 91–368, set out as a note under section 201 of this title.

@@ -3,9 +3,9 @@ title: "Section 3508 - Determination of necessity for information; hearing"
 usc_title: 44
 usc_section: "3508"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3508"
-generated_at: "2026-11-23T21:26:18.431Z"
+generated_at: "2026-12-06T16:16:34.348Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Before approving a proposed collection of information, the Director shall determ
 ## Source Credit
 
 *(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 179](https://www.govinfo.gov/link/statute/109/179).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3508, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2821, related to determination of whether collection of information is necessary for proper performance of functions of agency prior to the general amendment of this chapter by Pub. L. 104–13. Another prior section 3508, Pub. L. 90–620, Oct. 22, 1968, 82 Stat. 1304, related to unlawful disclosure of information, penalties, and release of information to other agencies, prior to the general amendment of this chapter by Pub. L. 96–511. See section 3510(b) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.

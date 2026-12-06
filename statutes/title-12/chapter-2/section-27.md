@@ -3,9 +3,9 @@ title: "Section 27 - Certificate of authority to commence banking"
 usc_title: 12
 usc_section: "27"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 27"
-generated_at: "2026-11-23T21:25:36.763Z"
+generated_at: "2026-12-06T16:15:55.573Z"
 status: "active"
 ---
 
@@ -19,3 +19,15 @@ status: "active"
 ## Source Credit
 
 *(R.S. § 5169; [Pub. L. 95–630, title XV, § 1504](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3713](https://www.govinfo.gov/link/statute/92/3713); [Pub. L. 96–221, title VII, § 712(a)](https://www.govinfo.gov/link/plaw/96/public/221), (c), Mar. 31, 1980, [94 Stat. 189](https://www.govinfo.gov/link/statute/94/189), 190; [Pub. L. 97–320, title IV, § 404(a)](https://www.govinfo.gov/link/plaw/97/public/320), Oct. 15, 1982, [96 Stat. 1511](https://www.govinfo.gov/link/statute/96/1511); [Pub. L. 103–325, title III, § 322(a)(2)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2227](https://www.govinfo.gov/link/statute/108/2227).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title 62 of the Revised Statutes, referred to in subsec. (a), was in the original “this Title” meaning title LXII of the Revised Statutes, consisting of R.S. §§ 5133 to 5244, which are classified to this section and sections 16, 21, 22 to 24a, 25a, 25b, 26, 29, 35 to 37, 39, 43, 52, 53, 55 to 57, 59 to 62, 66, 71, 72 to 76, 81, 83 to 86, 90, 91, 93, 93a, 94, 141 to 144, 161, 164, 181, 182, 192 to 194, 196, 215c, 481 to 485, 501, 541, 548, and 582 of this title. See, also, sections 8, 333, 334, 475, 656, 709, 1004, and 1005 of Title 18, Crimes and Criminal Procedure. For complete classification of R.S. §§ 5133 to 5244 to the Code, see Tables.
+Codification R.S. § 5169 derived from act June 3, 1864, ch. 106, §§ 12, 18, 13 Stat. 102, 104, which was the National Bank Act. See section 38 of this title.
+Amendments 1994—Subsec. (b)(1). Pub. L. 103–325, § 322(a)(2)(A), inserted “or depository institution holding companies” after “by other depository institutions”. Pub. L. 103–325, § 322(a)(2)(B), which directed substitution of “services to or for other depository institutions, their holding companies, and the officers, directors, and employees of such institutions and companies, and in providing correspondent banking services at the request of other depository institutions or their holding companies (also referred to as a ‘banker’s bank’)” for “services for other depository institutions and their officers, directors and employees”, was executed by making the substitution for “services for other depository institutions and their officers, directors, and employees” to reflect the probable intent of Congress. 1982—Pub. L. 97–320 designated existing provisions as subsec. (a) and added subsec. (b). 1980—Pub. L. 96–221, § 712(a), (c), temporarily inserted provisions relating to treatment of national banking associations as additional banks within the contemplation of section 1842 of this title. See Termination Date of 1980 Amendment note below. 1978—Pub. L. 95–630 inserted provision that a National Bank Association, to which the Comptroller of the Currency has heretofore issued or hereafter issues such certificate, is not illegally constituted solely because its operations are or have been required by the Comptroller of the Currency to be limited to those of a trust company and activities related thereto.
+Statutory Notes and Related Subsidiaries
+Termination Date of 1980 Amendment Pub. L. 96–221, title VII, § 712(c), Mar. 31, 1980, 94 Stat. 190, provided that: “The amendments made by this section [amending this section and section 1842 of this title] are hereby repealed on October 1, 1981.”
+Effective Date of 1978 Amendment Pub. L. 95–630, title XV, § 1505, Nov. 10, 1978, 92 Stat. 3713, provided that: “This title [amending this section and sections 1715z–10 and 2902 of this title and amending provisions set out as a note under section 1666f of Title 15, Commerce and Trade] shall take effect upon enactment [Nov. 10, 1978].”
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

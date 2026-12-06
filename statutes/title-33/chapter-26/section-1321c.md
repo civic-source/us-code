@@ -3,9 +3,9 @@ title: "Section 1321c - International efforts on enforcement"
 usc_title: 33
 usc_section: "1321c"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1321c"
-generated_at: "2026-11-23T21:26:11.387Z"
+generated_at: "2026-12-06T16:16:27.453Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the department in which the Coast Guard is operating, in consul
 ## Source Credit
 
 *([Pub. L. 111–281, title VII, § 709](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2986](https://www.govinfo.gov/link/statute/124/2986).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Coast Guard Authorization Act of 2010, and not as part of the Federal Water Pollution Control Act which comprises this chapter.

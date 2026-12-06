@@ -3,18 +3,22 @@ title: "Section 948 - Laws inapplicable"
 usc_title: 33
 usc_section: "948"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 948"
-generated_at: "2026-11-23T21:26:11.354Z"
+generated_at: "2026-12-06T16:16:27.388Z"
 status: "active"
 ---
 
 # § 948. Laws inapplicable
 
-  - **(1)** in any suit at law or in admiralty where an employer has failed to secure compensation as required by this chapter, or
-  - **(2)** in any proceeding for compensation, any addition to compensation, or any civil penalty.
+Nothing in sections 4283, 4284, 4285, 4286, or 4289 of the Revised Statutes, as amended, nor in section 18 of the Act entitled “An act to remove certain burdens on the American merchant marine and encourage the American foreign carrying trade, and for other purposes,” approved June 26, 1884, as amended, shall be held to limit the amount for which recovery may be had (1) in any suit at law or in admiralty where an employer has failed to secure compensation as required by this chapter, or (2) in any proceeding for compensation, any addition to compensation, or any civil penalty.
 
 
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 509, § 48, [44 Stat. 1446](https://www.govinfo.gov/link/statute/44/1446).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 4283, 4284, 4285, 4286, and 4289 of the Revised Statutes, referred to in text, were classified to sections 183, 184, 185, 186, and 188, respectively, of the former Appendix to Title 46, Shipping, and were repealed and restated in chapter 305 of Title 46, Shipping, by Pub. L. 109–304, §§ 6(c), 19, Oct. 6, 2006, 120 Stat. 1509, 1710. For disposition of sections of the former Appendix to Title 46, see Disposition Table preceding section 101 of Title 46. Section 18 of the Act entitled “An act to remove certain burdens on the American merchant marine and encourage the American foreign carrying trade, and for other purposes,” approved June 26, 1884, as amended, referred to in text, is section 18 of act June 26, 1884, ch. 121, 23 Stat. 57, which was classified to section 189 of the former Appendix to Title 46, Shipping, and was repealed and restated in section 30505 of Title 46, Shipping, by Pub. L. 109–304, §§ 6(c), 19, Oct. 6, 2006, 120 Stat. 1509, 1710. Section 30505 of Title 46 was subsequently renumbered section 30523 of Title 46 by Pub. L. 117–263, div. K, title CXV, § 11503(a)(3), Dec. 23, 2022, 136 Stat. 4130.

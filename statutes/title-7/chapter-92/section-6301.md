@@ -3,15 +3,15 @@ title: "Section 6301 - Findings and declaration of policy"
 usc_title: 7
 usc_section: "6301"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6301"
-generated_at: "2026-11-23T21:25:28.385Z"
+generated_at: "2026-12-06T16:15:46.481Z"
 status: "active"
 ---
 
 # § 6301. Findings and declaration of policy
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** soybeans are an important source of nutritious foods that are a valuable part of the human diet and are an important feedstuff for the livestock industry;
   - **(2)** the production of soybeans plays a significant role in the economy of the United States in that soybeans are produced by thousands of soybean producers, processed by numerous processing entities, and soybeans and soybean products produced in the United States are consumed by people and livestock throughout the United States and foreign countries;
   - **(3)** soybeans and soybean products should be readily available and marketed efficiently to ensure that consumers have an adequate supply of soybean products at a reasonable price;
@@ -19,9 +19,14 @@ status: "active"
   - **(5)** there exist established State and national organizations conducting soybean promotion, research, and consumer education programs that are valuable to the efforts of promoting the consumption of soybeans and soybean products;
   - **(6)** the cooperative development, financing, and implementation of a coordinated national program of soybean promotion, research, consumer information, and industry information are necessary to maintain and expand existing markets and develop new markets for soybeans and soybean products; and
   - **(7)** soybeans and soybean products move in interstate and foreign commerce, and soybeans and soybean products that do not move in such channels of commerce directly burden or affect interstate commerce in soybeans and soybean products.
-- **(b)** Congress declares that it is in the public interest to authorize the establishment, through the exercise of the powers provided in this chapter, of an orderly procedure for developing, financing through assessments on domestically-produced soybeans, and implementing a program of promotion, research, consumer information, and industry information designed to strengthen the soybean industry’s position in the marketplace, to maintain and expand existing domestic and foreign markets and uses for soybeans and soybean products, and to develop new markets and uses for soybeans and soybean products.
-- **(c)** Nothing in this chapter may be construed to provide for the control of production or otherwise limit the right of individual producers to produce soybeans.
+- **(b)** Policy Congress declares that it is in the public interest to authorize the establishment, through the exercise of the powers provided in this chapter, of an orderly procedure for developing, financing through assessments on domestically-produced soybeans, and implementing a program of promotion, research, consumer information, and industry information designed to strengthen the soybean industry’s position in the marketplace, to maintain and expand existing domestic and foreign markets and uses for soybeans and soybean products, and to develop new markets and uses for soybeans and soybean products.
+- **(c)** Construction Nothing in this chapter may be construed to provide for the control of production or otherwise limit the right of individual producers to produce soybeans.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XIX, § 1966](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3881](https://www.govinfo.gov/link/statute/104/3881).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–624, title XIX, § 1965, Nov. 28, 1990, 104 Stat. 3881, provided that: “This subtitle [subtitle E (§§ 1965–1976) of title XIX of Pub. L. 101–624, enacting this chapter] may be cited as the ‘Soybean Promotion, Research, and Consumer Information Act’.”

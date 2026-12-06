@@ -3,9 +3,9 @@ title: "Section 333 - Mutilation of national bank obligations"
 usc_title: 18
 usc_section: "333"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 333"
-generated_at: "2026-11-23T21:25:43.960Z"
+generated_at: "2026-12-06T16:16:04.684Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever mutilates, cuts, defaces, disfigures, or perforates, or unites or cement
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 700](https://www.govinfo.gov/link/statute/62/700); [Pub. L. 103–322, title XXXIII, § 330016(1)(B)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2146](https://www.govinfo.gov/link/statute/108/2146).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 291 (Mar. 4, 1909, ch. 321, § 176, 35 Stat. 1122). Words “or Federal Reserve bank, or the Federal Reserve System” were inserted because the paper of such banks has almost supplanted national bank currency. Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Minor changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $100”.

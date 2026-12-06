@@ -3,9 +3,9 @@ title: "Section 154 - National Labor Relations Board; eligibility for reappointm
 usc_title: 29
 usc_section: "154"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 154"
-generated_at: "2026-11-23T21:26:02.167Z"
+generated_at: "2026-12-06T16:16:17.608Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(July 5, 1935, ch. 372, § 4, [49 Stat. 451](https://www.govinfo.gov/link/statute/49/451); June 23, 1947, ch. 120, title I, § 101, [61 Stat. 139](https://www.govinfo.gov/link/statute/61/139); [Pub. L. 95–251, § 3](https://www.govinfo.gov/link/plaw/95/public/251), Mar. 27, 1978, [92 Stat. 184](https://www.govinfo.gov/link/statute/92/184).)*
+
+## Notes
+
+Editorial Notes
+Codification Provisions of subsec. (a) which prescribed the basic compensation of members of the Board and the General Counsel were omitted to conform to the provisions of the Executive Schedule. See sections 5314 and 5315 of Title 5, Government Organization and Employees. In subsec. (a), “administrative law judge’s” and “administrative law judge” substituted for “trial examiner’s” and “trial examiner”, respectively, pursuant to section 3105 of Title 5, and section 3 of Pub. L. 95–251, Mar. 27, 1978, 92 Stat. 184, which is set out as a note under section 3105 of Title 5.
+Amendments 1947—Act June 23, 1947, amended section generally by increasing Board members’ salaries from $10,000 to $12,000 per annum, by providing a salary of $12,000 per annum for the General Counsel, striking out former subsec. (b) relating to termination of “Old Board”, and redesignating subsec. (c) relating to payment of expenses of Board as subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1947 Amendment For effective date of amendment by act June 23, 1947, see section 104 of act June 23, 1947, set out as a note under section 151 of this title.

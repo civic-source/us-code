@@ -3,11 +3,16 @@ title: "Section 1813 - Omitted"
 usc_title: 16
 usc_section: "1813"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1813"
-generated_at: "2026-11-23T21:25:51.914Z"
+generated_at: "2026-12-06T16:16:07.567Z"
 status: "omitted"
 ---
 
 # § 1813. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 94–265, title I, § 103, Apr. 13, 1976, 90 Stat. 336, which related to exclusion of highly migratory species of fish from exclusive fishery management authority, was omitted in the general revision of this subchapter by section 101(b) of Pub. L. 99–659. See section 1812 of this title.

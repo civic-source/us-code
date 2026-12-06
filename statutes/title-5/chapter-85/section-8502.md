@@ -3,9 +3,9 @@ title: "Section 8502 - Compensation under State agreement"
 usc_title: 5
 usc_section: "8502"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8502"
-generated_at: "2026-11-23T21:25:23.438Z"
+generated_at: "2026-12-06T16:15:41.429Z"
 status: "active"
 ---
 
@@ -15,14 +15,14 @@ status: "active"
   - **(1)** pay, as agent of the United States, compensation under this subchapter to Federal employees; and
   - **(2)** otherwise cooperate with the Secretary and with other State agencies in paying compensation under this subchapter.
 - **(b)** The agreement shall provide that compensation will be paid by the State to a Federal employee in the same amount, on the same terms, and subject to the same conditions as the compensation which would be payable to him under the unemployment compensation law of the State if his Federal service and Federal wages assigned under section 8504 of this title to the State had been included as employment and wages under that State law.
-- **[(c)** Repealed. Pub. L. 90–83, § 1(86)(B) , Sept. 11, 1967 , 81 Stat. 218 .]
+- **[(c)** Repealed. Pub. L. 90–83, § 1(86)(B), Sept. 11, 1967, 81 Stat. 218.]
 - **(d)** A determination by a State agency with respect to entitlement to compensation under an agreement is subject to review in the same manner and to the same extent as determinations under the State unemployment compensation law, and only in that manner and to that extent.
 - **(e)** Each agreement shall provide the terms and conditions on which it may be amended or terminated.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 42 U.S.C. 1362 . | Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1502”, 68 Stat. 1131 . |
-|  |  | Sept. 13, 1960 , Pub. L. 86–778, § 542(b)(1)(A) , 74 Stat. 985 . |
+|  | 42 U.S.C. 1362. | Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1502”, 68 Stat. 1131. |
+|  |  | Sept. 13, 1960, Pub. L. 86–778, § 542(b)(1)(A), 74 Stat. 985. |
 
 
 Historical and Revision Notes
@@ -41,8 +41,11 @@ Pub. L. 86–778, § 542(b)(1)(A)
 
 74 Stat. 985
 
-Act
-
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 586](https://www.govinfo.gov/link/statute/80/586); [Pub. L. 90–83, § 1(86)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 218](https://www.govinfo.gov/link/statute/81/218).)*
+
+## Notes
+
+Historical and Revision Notes 1966 Act Derivation U.S. Code Revised Statutes and Statutes at Large 42 U.S.C. 1362. Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1502”, 68 Stat. 1131. Sept. 13, 1960, Pub. L. 86–778, § 542(b)(1)(A), 74 Stat. 985. In subsection (a), the words “under this subchapter” are substituted for “on the basis provided in subsection (b) of this section”. In subsection (b), the words “with respect to unemployment after December 31, 1954” are omitted as obsolete. In subsection (c), the words “with respect to unemployment after December 31, 1960” are omitted as obsolete. In the last sentence, the application to section 8503(b) is omitted and carried into that section. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+1967 Act This section amends 5 U.S.C. 8502 to eliminate certain provisions that are now obsolete. The obsolete provisions were based on section 542(b)(1)(A) of the act of September 13, 1960, 74 Stat. 985, that amended section 1502(b) of the Social Security Act effective January 1, 1961, but only in the case of weeks of unemployment beginning before January 1, 1966. Any existing rights are preserved by section 7 of this bill.

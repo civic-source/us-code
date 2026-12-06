@@ -1,13 +1,18 @@
 ---
-title: "Section 1782 - Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460"
+title: "Section 1782 - Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460"
 usc_title: 22
 usc_section: "1782"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1782"
-generated_at: "2026-11-23T21:25:58.415Z"
+generated_at: "2026-12-06T16:16:13.816Z"
 status: "repealed"
 ---
 
-# §§ 1781, 1782. Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460
+# §§ 1781, 1782. Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460
 
+
+## Notes
+
+Section 1781, acts Aug. 26, 1954, ch. 937, ch. IV, § 521, 68 Stat. 855; July 18, 1956, ch. 627, § 10(a), 70 Stat. 560; Aug. 14, 1957, Pub. L. 85–141, § 10(a), 71 Stat. 363; June 30, 1958, Pub. L. 85–477, ch. V, § 501(24), (25), 72 Stat. 271, empowered the President to delegate his authority and provided for the promulgation of rules and regulations. See section 2381 of this title.
+Section 1782, acts Aug. 26, 1954, ch. 937, ch. IV, § 522, 68 Stat. 855; July 18, 1956, ch. 627, § 10(b), 70 Stat. 560; June 30, 1958, Pub. L. 85–477, ch. V, § 501(26), 72 Stat. 272, related to allocation and transfer of funds among Government agencies, utilization of services and facilities, reimbursement for military assistance, commodities, services, and facilities, establishment of accounts, and to charge of expenses to appropriation. See section 2392 of this title.

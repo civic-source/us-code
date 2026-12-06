@@ -3,9 +3,9 @@ title: "Section 1844 - Political union between Territory of Guam and Commonwealt
 usc_title: 48
 usc_section: "1844"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1844"
-generated_at: "2026-11-23T21:26:38.032Z"
+generated_at: "2026-12-06T16:16:48.590Z"
 status: "active"
 ---
 
@@ -13,10 +13,18 @@ status: "active"
 
 In the event that a political union is effected at a future time between the Territory of Guam and the Commonwealth of the Northern Mariana Islands, the Federal Government and each of its agencies is authorized and directed to assure that—
 
-      - **(i)** there will be no diminution of any rights or entitlements otherwise eligible to said territory and Commonwealth in effect on the effective date of such union,
-      - **(ii)** there will be no adverse effect on any funds which have been or may hereafter be authorized or appropriated for said territory or Commonwealth, as of the effective date of such union, or
-      - **(iii)** no action is taken that would in any manner discourage such unification.
+- **(i)** there will be no diminution of any rights or entitlements otherwise eligible to said territory and Commonwealth in effect on the effective date of such union,
+- **(ii)** there will be no adverse effect on any funds which have been or may hereafter be authorized or appropriated for said territory or Commonwealth, as of the effective date of such union, or
+- **(iii)** no action is taken that would in any manner discourage such unification.
+
+Whenever any discrepancy exists or arises between the benefits available for either said territory or Commonwealth under any policies or programs authorized by law (including, but not limited to, any formulas for matching grants-in-aid or comparable programs or benefits), the most favorable terms available to either said territory or Commonwealth shall be deemed applicable to said unified area after the effective date of unification.
+
 
 ## Source Credit
 
 *([Pub. L. 96–597, title VI, § 602](https://www.govinfo.gov/link/plaw/96/public/597), Dec. 24, 1981, [94 Stat. 3480](https://www.govinfo.gov/link/statute/94/3480).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly set out as a note under section 1681 of this title.

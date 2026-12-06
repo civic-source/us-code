@@ -3,19 +3,24 @@ title: "Section 12645d - Matching funds for severely economically distressed com
 usc_title: 42
 usc_section: "12645d"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12645d"
-generated_at: "2026-11-23T21:26:33.516Z"
+generated_at: "2026-12-06T16:16:45.809Z"
 status: "active"
 ---
 
 # § 12645d. Matching funds for severely economically distressed communities
 
-- **(a)** Notwithstanding any other provision of law, a severely economically distressed community that receives assistance from the Corporation for any program under the national service laws shall not be subject to any requirements to provide matching funds for any such program, and the Federal share of such assistance for such a community may be 100 percent.
-- **(b)** For the purposes of this section, the term “severely economically distressed community” means—
+- **(a)** In general Notwithstanding any other provision of law, a severely economically distressed community that receives assistance from the Corporation for any program under the national service laws shall not be subject to any requirements to provide matching funds for any such program, and the Federal share of such assistance for such a community may be 100 percent.
+- **(b)** Severely economically distressed community For the purposes of this section, the term “severely economically distressed community” means—
   - **(1)** an area that has a mortgage foreclosure rate, home price decline, and unemployment rate all of which are above the national average for such rates or level, for the most recent 12 months for which satisfactory data are available; or
   - **(2)** a residential area that lacks basic living necessities, such as water and sewer systems, electricity, paved roads, and safe, sanitary housing.
 
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 189A](https://www.govinfo.gov/link/plaw/101/public/610), as added [Pub. L. 111–13, title I, § 1612](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1539](https://www.govinfo.gov/link/statute/123/1539).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

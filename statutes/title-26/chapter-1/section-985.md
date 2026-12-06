@@ -3,29 +3,33 @@ title: "Section 985 - Functional currency"
 usc_title: 26
 usc_section: "985"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 985"
-generated_at: "2026-11-23T21:26:06.448Z"
+generated_at: "2026-12-06T16:16:22.657Z"
 status: "active"
 ---
 
 # § 985. Functional currency
 
-- **(a)** Unless otherwise provided in regulations, all determinations under this subtitle shall be made in the taxpayer’s functional currency.
-- **(b)**
-  - **(1)** For purposes of this subtitle, the term “functional currency” means—
+- **(a)** In general Unless otherwise provided in regulations, all determinations under this subtitle shall be made in the taxpayer’s functional currency.
+- **(b)** Functional currency
+  - **(1)** In general For purposes of this subtitle, the term “functional currency” means—
     - **(A)** except as provided in subparagraph (B), the dollar, or
     - **(B)** in the case of a qualified business unit, the currency of the economic environment in which a significant part of such unit’s activities are conducted and which is used by such unit in keeping its books and records.
-  - **(2)** The functional currency of any qualified business unit shall be the dollar if activities of such unit are primarily conducted in dollars.
-  - **(3)** To the extent provided in regulations, the taxpayer may elect to use the dollar as the functional currency for any qualified business unit if—
+  - **(2)** Functional currency where activities primarily conducted in dollars The functional currency of any qualified business unit shall be the dollar if activities of such unit are primarily conducted in dollars.
+  - **(3)** Election To the extent provided in regulations, the taxpayer may elect to use the dollar as the functional currency for any qualified business unit if—
     - **(A)** such unit keeps its books and records in dollars, or
     - **(B)** the taxpayer uses a method of accounting that approximates a separate transactions method.
-  - **(4)** Any change in the functional currency shall be treated as a change in the taxpayer’s method of accounting for purposes of section 481 under procedures to be established by the Secretary.
 
-In general
+    Any such election shall apply to the taxable year for which made and all subsequent taxable years unless revoked with the consent of the Secretary.
 
-Special rules for purposes of sections 902 and 960
+  - **(4)** Change in functional currency treated as a change in method of accounting Any change in the functional currency shall be treated as a change in the taxpayer’s method of accounting for purposes of section 481 under procedures to be established by the Secretary.
 
 ## Source Credit
 
 *(Added [Pub. L. 99–514, title XII, § 1261(a)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2585](https://www.govinfo.gov/link/statute/100/2585).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 99–514, title XII, § 1261(e), Oct. 22, 1986, 100 Stat. 2591, provided that: “(1) In general.— Except as provided in paragraph (2), the amendments made by this section [enacting this subpart and amending sections 1092 and 1256 of this title] shall apply to taxable years beginning after December 31, 1986. “(2) Special rules for purposes of sections 902 and 960.— For purposes of applying sections [former] 902 and 960 of the Internal Revenue Code of 1986, the amendments made by this section shall apply to— “(A) earnings and profits of the foreign corporation for taxable years beginning after December 31, 1986, and “(B) foreign taxes paid or accrued by the foreign corporation with respect to such earnings and profits.”

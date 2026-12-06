@@ -3,16 +3,16 @@ title: "Section 13476 - Environmental restoration and waste management program"
 usc_title: 42
 usc_section: "13476"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13476"
-generated_at: "2026-11-23T21:26:33.610Z"
+generated_at: "2026-12-06T16:16:45.877Z"
 status: "active"
 ---
 
 # § 13476. Environmental restoration and waste management program
 
-- **(a)** There are authorized to be appropriated to the Secretary for fiscal year 1993 $70,000,000 for the Fast Flux Test Facility to maintain the operational status of the reactor, such sums to be derived from amounts appropriated to the Secretary for the environmental restoration and waste management program.
-- **(b)** The Secretary shall aggressively pursue the development and implementation of long-term missions for the Fast Flux Test Facility. Within 6 months after October 24, 1992 , the Secretary shall submit to the Congress a report on the progress made in carrying out this subsection.
+- **(a)** Authorization of appropriations There are authorized to be appropriated to the Secretary for fiscal year 1993 $70,000,000 for the Fast Flux Test Facility to maintain the operational status of the reactor, such sums to be derived from amounts appropriated to the Secretary for the environmental restoration and waste management program.
+- **(b)** Long-term missions The Secretary shall aggressively pursue the development and implementation of long-term missions for the Fast Flux Test Facility. Within 6 months after October 24, 1992, the Secretary shall submit to the Congress a report on the progress made in carrying out this subsection.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 30704 - Offshore performance of contracts for the procurement of
 usc_title: 51
 usc_section: "30704"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 30704"
-generated_at: "2026-11-23T21:26:42.537Z"
+generated_at: "2026-12-06T16:16:55.130Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 The Administrator shall submit to Congress, not later than 120 days after the end of each fiscal year, a report on the contracts and subcontracts performed overseas and the amount of purchases directly or indirectly by the Administration from foreign entities in that fiscal year. The report shall separately indicate—
 
-  - **(1)** the contracts and subcontracts and their dollar values for which the Administrator determines that essential goods or services under the contract are available only from a source outside the United States; and
-  - **(2)** the items and their dollar values for which the Buy American Act ( 41 U.S.C. 10a et seq.) 1 1 See References in Text note below. was waived pursuant to obligations of the United States under international agreements.
+- **(1)** the contracts and subcontracts and their dollar values for which the Administrator determines that essential goods or services under the contract are available only from a source outside the United States; and
+- **(2)** the items and their dollar values for which the Buy American Act (41 U.S.C. 10a et seq.) 1 1 See References in Text note below. was waived pursuant to obligations of the United States under international agreements.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30704 | 42 U.S.C. 16823 . | Pub. L. 109–155, title VII, § 709 , Dec. 30, 2005 , 119 Stat. 2938 . |
+| 30704 | 42 U.S.C. 16823. | Pub. L. 109–155, title VII, § 709, Dec. 30, 2005, 119 Stat. 2938. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,10 @@ Dec. 30, 2005
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3371](https://www.govinfo.gov/link/statute/124/3371).)*
+
+## Notes
+
+1 See References in Text note below.
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30704 42 U.S.C. 16823. Pub. L. 109–155, title VII, § 709, Dec. 30, 2005, 119 Stat. 2938. In the matter before paragraph (1), the words “beginning with the first fiscal year after the date of enactment of this Act [December 30, 2005]” are omitted as obsolete.
+Editorial Notes
+References in Text The Buy American Act, referred to in par. (2), is title III of act Mar. 3, 1933, ch. 212, 47 Stat. 1520, which was classified generally to sections 10a, 10b, and 10c of former Title 41, Public Contracts, and was substantially repealed and restated in chapter 83 (§ 8301 et seq.) of Title 41, Public Contracts, by Pub. L. 111–350, §§ 3, 7(b), Jan. 4, 2011, 124 Stat. 3677, 3855. For complete classification of this Act to the Code, see Short Title of 1933 Act note set out under section 101 of Title 41 and Tables. For disposition of sections of former Title 41, see Disposition Table preceding section 101 of Title 41.

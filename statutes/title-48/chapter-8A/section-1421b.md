@@ -3,9 +3,9 @@ title: "Section 1421b - Bill of rights"
 usc_title: 48
 usc_section: "1421b"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1421b"
-generated_at: "2026-11-23T21:26:37.992Z"
+generated_at: "2026-12-06T16:16:48.548Z"
 status: "active"
 ---
 
@@ -36,3 +36,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 1, 1950, ch. 512, § 5, [64 Stat. 385](https://www.govinfo.gov/link/statute/64/385); [Pub. L. 90–497, § 10](https://www.govinfo.gov/link/plaw/90/public/497), Sept. 11, 1968, [82 Stat. 847](https://www.govinfo.gov/link/statute/82/847).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Subsec. (u). Pub. L. 90–497 added subsec. (u).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Pub. L. 90–497, § 10, Sept. 11, 1968, 82 Stat. 847, provided that the amendment made by that section is effective on date of enactment of Pub. L. 90–497, which was approved Sept. 11, 1968.

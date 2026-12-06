@@ -3,17 +3,25 @@ title: "Section 5539 - Commissions and charges for public telephone or telecommu
 usc_title: 2
 usc_section: "5539"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5539"
-generated_at: "2026-11-23T21:25:21.334Z"
+generated_at: "2026-12-06T16:15:39.689Z"
 status: "active"
 ---
 
 # § 5539. Commissions and charges for public telephone or telecommunications services; deposit of receipts
 
-- **(a)** Effective October 1, 1988 , the Chief Administrative Officer of the House of Representatives is authorized to receive commissions for providing public telephone service in space occupied by the United States House of Representatives.
-- **(b)** Receipts from the commissions and charges set forth in subsection (a) of this section shall be deposited in the United States Treasury for credit to the appropriation for “Salaries and Expenses of the United States House of Representatives”, and shall be available for expenditure upon the approval of the Committee on Appropriations of the House of Representatives.
+- **(a)** Authority of Chief Administrative Officer to receive commissions for providing public telephone service in House occupied areas Effective October 1, 1988, the Chief Administrative Officer of the House of Representatives is authorized to receive commissions for providing public telephone service in space occupied by the United States House of Representatives.
+- **(b)** Deposit of receipts; availability for expenditure Receipts from the commissions and charges set forth in subsection (a) of this section shall be deposited in the United States Treasury for credit to the appropriation for “Salaries and Expenses of the United States House of Representatives”, and shall be available for expenditure upon the approval of the Committee on Appropriations of the House of Representatives.
 
 ## Source Credit
 
 *([Pub. L. 100–458, title III, § 306](https://www.govinfo.gov/link/plaw/100/public/458), Oct. 1, 1988, [102 Stat. 2182](https://www.govinfo.gov/link/statute/102/2182); [Pub. L. 104–186, title II, § 204(64)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1739](https://www.govinfo.gov/link/statute/110/1739); [Pub. L. 108–447, div. G, title I, § 102(d)](https://www.govinfo.gov/link/plaw/108/public/447), Dec. 8, 2004, [118 Stat. 3174](https://www.govinfo.gov/link/statute/118/3174).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 117f of this title prior to editorial reclassification and renumbering as this section. Section is from the Legislative Branch Appropriations Act, 1989.
+Amendments 2004—Subsecs. (b), (c). Pub. L. 108–447 redesignated subsec. (c) as (b), substituted “subsection (a)” for “subsections (a) and (b)”, and struck out heading and text of former subsec. (b). Text read as follows: “The Chief Administrative Officer is authorized to receive for deposit, amounts charged to any legislative branch entity, including the Congressional Budget Office and the Architect of the Capitol, for the provision of telephone or telecommunications services, except that no amount charged to the Members’ Representational Allowance shall be deposited in accordance with this section.” 1996—Subsec. (a). Pub. L. 104–186, § 204(64)(A), substituted “Chief Administrative Officer” for “Clerk”. Subsec. (b). Pub. L. 104–186, § 204(64)(B), substituted “Chief Administrative Officer” for “Clerk”, struck out “but not limited to Legislative Service Organizations,” after “entity, including”, and substituted “, except that no amount charged to the Members’ Representational Allowance” for “: Provided, That no amounts charged to the official expense allowances of Members of the House”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2004 Amendment Amendment by Pub. L. 108–447 applicable with respect to fiscal year 2005 and each succeeding fiscal year, see section 5538(f) of this title.

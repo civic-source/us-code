@@ -3,35 +3,39 @@ title: "Section 1171 - International railroad security program"
 usc_title: 6
 usc_section: "1171"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1171"
-generated_at: "2026-11-23T21:25:25.874Z"
+generated_at: "2026-12-06T16:15:43.305Z"
 status: "active"
 ---
 
 # § 1171. International railroad security program
 
-- **(a)**
+- **(a)** In general
   - **(1)** The Secretary shall develop a system to detect both undeclared passengers and contraband, with a primary focus on the detection of nuclear and radiological materials entering the United States by railroad.
-  - **(2)** In developing the system under paragraph (1), the Secretary may, in consultation with the Domestic Nuclear Detection Office, 1 1 See Change of Name note below. Customs and Border Protection, and the Transportation Security Administration—
+  - **(2)** System requirements.— In developing the system under paragraph (1), the Secretary may, in consultation with the Domestic Nuclear Detection Office,1 1 See Change of Name note below. Customs and Border Protection, and the Transportation Security Administration—
     - **(A)** deploy radiation detection equipment and nonintrusive imaging equipment at locations where railroad shipments cross an international border to enter the United States;
     - **(B)** consider the integration of radiation detection technologies with other nonintrusive inspection technologies where feasible;
     - **(C)** ensure appropriate training, operations, and response protocols are established for Federal, State, and local personnel;
     - **(D)** implement alternative procedures to check railroad shipments at locations where the deployment of nonintrusive inspection imaging equipment is determined to not be practicable;
     - **(E)** ensure, to the extent practicable, that such technologies deployed can detect terrorists or weapons, including weapons of mass destruction; and
     - **(F)** take other actions, as appropriate, to develop the system.
-- **(b)** The Secretary shall—
+- **(b)** Additional information The Secretary shall—
   - **(1)** identify and seek the submission of additional data elements for improved high-risk targeting related to the movement of cargo through the international supply chain utilizing a railroad prior to importation into the United States;
   - **(2)** utilize data collected and maintained by the Secretary of Transportation in the targeting of high-risk cargo identified under paragraph (1); and
   - **(3)** analyze the data provided in this subsection to identify high-risk cargo for inspection.
-- **(c)** Not later than September 30, 2008 , the Secretary shall transmit to the appropriate congressional committees a report that describes the progress of the system being developed under subsection (a).
-- **(d)** In this section:
-  - **(1)** The term “international supply chain” means the end-to-end process for shipping goods to or from the United States, beginning at the point of origin (including manufacturer, supplier, or vendor) through a point of distribution to the destination.
-  - **(2)** The term “radiation detection equipment” means any technology that is capable of detecting or identifying nuclear and radiological material or nuclear and radiological explosive devices.
-  - **(3)** The term “inspection” means the comprehensive process used by Customs and Border Protection to assess goods entering the United States to appraise them for duty purposes, to detect the presence of restricted or prohibited items, and to ensure compliance with all applicable laws.
-
-System requirements
+- **(c)** Report to Congress Not later than September 30, 2008, the Secretary shall transmit to the appropriate congressional committees a report that describes the progress of the system being developed under subsection (a).
+- **(d)** Definitions In this section:
+  - **(1)** International supply chain The term “international supply chain” means the end-to-end process for shipping goods to or from the United States, beginning at the point of origin (including manufacturer, supplier, or vendor) through a point of distribution to the destination.
+  - **(2)** Radiation detection equipment The term “radiation detection equipment” means any technology that is capable of detecting or identifying nuclear and radiological material or nuclear and radiological explosive devices.
+  - **(3)** Inspection The term “inspection” means the comprehensive process used by Customs and Border Protection to assess goods entering the United States to appraise them for duty purposes, to detect the presence of restricted or prohibited items, and to ensure compliance with all applicable laws.
 
 ## Source Credit
 
 *([Pub. L. 110–53, title XV, § 1524](https://www.govinfo.gov/link/plaw/110/public/53), Aug. 3, 2007, [121 Stat. 451](https://www.govinfo.gov/link/statute/121/451).)*
+
+## Notes
+
+1 See Change of Name note below.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Domestic Nuclear Detection Office deemed to be a reference to the Countering Weapons of Mass Destruction Office, see section 2(b)(1)(A) of Pub. L. 115–387, set out as a note under section 591 of this title.

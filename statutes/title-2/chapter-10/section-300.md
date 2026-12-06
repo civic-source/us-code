@@ -3,9 +3,9 @@ title: "Section 300 - Establishment of positions; payment from applicable accoun
 usc_title: 2
 usc_section: "300"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 300"
-generated_at: "2026-11-23T21:25:21.157Z"
+generated_at: "2026-12-06T16:15:39.492Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The committee may authorize the establishment of additional positions of the kin
 ## Source Credit
 
 *([Pub. L. 88–652, § 11](https://www.govinfo.gov/link/plaw/88/public/652), Oct. 13, 1964, [78 Stat. 1083](https://www.govinfo.gov/link/statute/78/1083); [Pub. L. 104–186, title II, § 209(3)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1743](https://www.govinfo.gov/link/statute/110/1743).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 88–652, Oct. 13, 1964, 78 Stat. 1079, known as the House Employees Position Classification Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 291 of this title and Tables.
+Amendments 1996—Pub. L. 104–186 substituted “applicable accounts” for “contingent fund”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1965, see section 17 of Pub. L. 88–652, set out as a note under section 291 of this title.

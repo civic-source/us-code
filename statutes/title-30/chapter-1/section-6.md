@@ -3,9 +3,9 @@ title: "Section 6 - Personal interest of director and members of Bureau in mines
 usc_title: 30
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 6"
-generated_at: "2026-11-23T21:26:00.359Z"
+generated_at: "2026-12-06T16:16:16.054Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In conducting inquiries and investigations authorized under sections 1, 3, and 5
 ## Source Credit
 
 *(May 16, 1910, ch. 240, § 4, [36 Stat. 370](https://www.govinfo.gov/link/statute/36/370); Feb. 25, 1913, ch. 72, § 4, [37 Stat. 682](https://www.govinfo.gov/link/statute/37/682); [Pub. L. 102–285, § 10(b)](https://www.govinfo.gov/link/plaw/102/public/285), May 18, 1992, [106 Stat. 172](https://www.govinfo.gov/link/statute/106/172).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Bureau of Mines” substituted in text for “Bureau of Mines” pursuant to section 10(b) of Pub. L. 102–285, set out as a note under section 1 of this title. For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see Transfer of Functions note set out under section 1 of this title.

@@ -1,13 +1,20 @@
 ---
-title: "Section 241bb - Repealed. Pub. L. 100–297, title V, § 5352(1) , Apr. 28, 1988 , 102 Stat. 414"
+title: "Section 241bb - Repealed. Pub. L. 100–297, title V, § 5352(1), Apr. 28, 1988, 102 Stat. 414"
 usc_title: 20
 usc_section: "241bb"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 241bb"
-generated_at: "2026-11-23T21:25:46.959Z"
+generated_at: "2026-12-06T16:16:03.384Z"
 status: "repealed"
 ---
 
-# §§ 241aa, 241bb. Repealed. Pub. L. 100–297, title V, § 5352(1) , Apr. 28, 1988 , 102 Stat. 414
+# §§ 241aa, 241bb. Repealed. Pub. L. 100–297, title V, § 5352(1), Apr. 28, 1988, 102 Stat. 414
 
+
+## Notes
+
+Section 241aa, act Sept. 30, 1950, ch. 1124, title III, § 302, as added June 23, 1972, Pub. L. 92–318, title IV, § 411(a), 86 Stat. 335; amended Nov. 1, 1978, Pub. L. 95–561, title XI, § 1142(a), 92 Stat. 2329; Oct. 19, 1984, Pub. L. 98–511, title V, § 513(a)(8), 98 Stat. 2400, related to Congressional declaration of policy.
+Section 241bb, act Sept. 30, 1950, ch. 1124, title III, § 303, as added June 23, 1972, Pub. L. 92–318, title IV, § 411(a), 86 Stat. 335; amended Aug. 21, 1974, Pub. L. 93–380, title VI, §§ 631(b), 632(b), 88 Stat. 585, 586; Apr. 21, 1976, Pub. L. 94–273, § 3(5), 90 Stat. 376; Nov. 1, 1978, Pub. L. 95–561, title XI, §§ 1141(b), 1143, 92 Stat. 2328, 2329; Oct. 19, 1984, Pub. L. 98–511, title V, § 513(a)(1)–(3), (8), 98 Stat. 2399, 2400, related to grants to local educational agencies.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective July 1, 1988, see section 6303 of Pub. L. 100–297, set out as an Effective Date of 1988 Amendment note under section 1071 of this title.

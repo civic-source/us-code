@@ -3,9 +3,9 @@ title: "Section 3746 - Applicability of regulations to subcontractors"
 usc_title: 10
 usc_section: "3746"
 chapter: 273
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3746"
-generated_at: "2026-11-23T21:25:32.738Z"
+generated_at: "2026-12-06T16:15:51.342Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The regulations referred to in sections 3744 and 3745(a) and (b) of this title s
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1832(a)](https://www.govinfo.gov/link/plaw/116/public/283), (e), Jan. 1, 2021, [134 Stat. 4218](https://www.govinfo.gov/link/statute/134/4218), 4221.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (g) of section 2324 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1832(e), was based on Pub. L. 99–145, title IX, § 911(a)(1), Nov. 8, 1985, 99 Stat. 684; Pub. L. 103–355, title II, § 2101(a)(7), Oct. 13, 1994, 108 Stat. 3308. Another section 1832(e) of Pub. L. 116–283 amended section 3745 of this title.
+Prior Provisions A prior section 3746 was renumbered section 7276 of this title.
+Amendments 2021—Pub. L. 116–283, § 1832(e), transferred subsec. (g) of section 2324 of this title to this section, struck out subsec. (g) designation and heading “Applicability of Regulations to Subcontractors” at beginning, and substituted “sections 3744 and 3745(a) and (b) of this title” for “subsections (e) and (f)(1)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

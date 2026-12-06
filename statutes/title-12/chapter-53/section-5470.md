@@ -3,9 +3,9 @@ title: "Section 5470 - Other authority"
 usc_title: 12
 usc_section: "5470"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5470"
-generated_at: "2026-11-23T21:25:37.271Z"
+generated_at: "2026-12-06T16:15:56.212Z"
 status: "active"
 ---
 

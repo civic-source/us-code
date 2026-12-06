@@ -3,19 +3,19 @@ title: "Section 6408 - Permissive terms"
 usc_title: 7
 usc_section: "6408"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6408"
-generated_at: "2026-11-23T21:25:28.389Z"
+generated_at: "2026-12-06T16:15:46.486Z"
 status: "active"
 ---
 
 # § 6408. Permissive terms
 
-- **(a)** Each order issued under this chapter may contain one or more of the terms and conditions described in this section.
-- **(b)** The order may provide for the establishment, issuance, effectuation, and administration of appropriate programs or projects for the advertising of fluid milk products and the use of funds collected under this chapter for such programs or projects.
-- **(c)** The order may provide for establishing and carrying out research projects and studies to support the advertising efforts for fluid milk products, and the use of funds collected under the order for such projects and studies.
-- **(d)** The order may provide authority to accumulate reserve funds from assessments collected pursuant to the order, to permit an effective and continuous coordinated program of research and advertising in years when the assessment income may be reduced, except that the total reserve fund may not exceed 25 percent of the amount budgeted for the operation in the current fiscal year of the order.
-- **(e)** The order may contain such other terms and conditions incidental to and not inconsistent with the terms and conditions specified in this chapter as are necessary to effectuate the other provisions of the order.
+- **(a)** In general Each order issued under this chapter may contain one or more of the terms and conditions described in this section.
+- **(b)** Advertising The order may provide for the establishment, issuance, effectuation, and administration of appropriate programs or projects for the advertising of fluid milk products and the use of funds collected under this chapter for such programs or projects.
+- **(c)** Research and development The order may provide for establishing and carrying out research projects and studies to support the advertising efforts for fluid milk products, and the use of funds collected under the order for such projects and studies.
+- **(d)** Reserve funds The order may provide authority to accumulate reserve funds from assessments collected pursuant to the order, to permit an effective and continuous coordinated program of research and advertising in years when the assessment income may be reduced, except that the total reserve fund may not exceed 25 percent of the amount budgeted for the operation in the current fiscal year of the order.
+- **(e)** Other terms The order may contain such other terms and conditions incidental to and not inconsistent with the terms and conditions specified in this chapter as are necessary to effectuate the other provisions of the order.
 
 ## Source Credit
 

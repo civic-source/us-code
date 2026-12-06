@@ -3,16 +3,16 @@ title: "Section 5508 - Assessment of Lockerbie experience"
 usc_title: 22
 usc_section: "5508"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5508"
-generated_at: "2026-11-23T21:25:58.664Z"
+generated_at: "2026-12-06T16:16:14.257Z"
 status: "active"
 ---
 
 # § 5508. Assessment of Lockerbie experience
 
-- **(a)** The Secretary of State shall compile an assessment of the Department of State response to the Pan American Airways Flight 103 aviation disaster over Lockerbie, Scotland, on December 21, 1988 .
-- **(b)** The Secretary of State shall establish, based on the assessment compiled under subsection (a) and other relevant factors, guidelines for future Department of State responses to comparable disasters and shall distribute such guidelines to all United States diplomatic and consular posts abroad.
+- **(a)** Assessment The Secretary of State shall compile an assessment of the Department of State response to the Pan American Airways Flight 103 aviation disaster over Lockerbie, Scotland, on December 21, 1988.
+- **(b)** Guidelines The Secretary of State shall establish, based on the assessment compiled under subsection (a) and other relevant factors, guidelines for future Department of State responses to comparable disasters and shall distribute such guidelines to all United States diplomatic and consular posts abroad.
 
 ## Source Credit
 

@@ -3,15 +3,15 @@ title: "Section 600e - Authorization of appropriations for public recreation fac
 usc_title: 43
 usc_section: "600e"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 600e"
-generated_at: "2026-11-23T21:26:19.793Z"
+generated_at: "2026-12-06T16:16:34.926Z"
 status: "active"
 ---
 
 # § 600e. Authorization of appropriations for public recreation facilities
 
-There are authorized to be appropriated such amounts, but not more than $1,100,000, as may be necessary for the investigation, preparation of plans, construction and acquisition of lands authorized in section 600d of this title .
+There are authorized to be appropriated such amounts, but not more than $1,100,000, as may be necessary for the investigation, preparation of plans, construction and acquisition of lands authorized in section 600d of this title.
 
 
 ## Source Credit

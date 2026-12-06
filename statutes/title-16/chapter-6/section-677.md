@@ -3,9 +3,9 @@ title: "Section 677 - Inclosure of Norbeck Wildlife Preserve"
 usc_title: 16
 usc_section: "677"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 677"
-generated_at: "2026-11-23T21:25:51.722Z"
+generated_at: "2026-12-06T16:16:07.294Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The State of South Dakota is authorized and permitted to erect and maintain a go
 ## Source Credit
 
 *(June 5, 1920, ch. 247, § 4, [41 Stat. 986](https://www.govinfo.gov/link/statute/41/986); Oct. 6, 1949, ch. 620, § 1, [63 Stat. 708](https://www.govinfo.gov/link/statute/63/708).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Custer State Park Game Sanctuary” changed to “Norbeck Wildlife Preserve” by act Oct. 6, 1949.

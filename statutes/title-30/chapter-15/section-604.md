@@ -3,9 +3,9 @@ title: "Section 604 - Disposal of sand, peat moss, etc., in Alaska; contracts"
 usc_title: 30
 usc_section: "604"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 604"
-generated_at: "2026-11-23T21:26:00.386Z"
+generated_at: "2026-12-06T16:16:16.090Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Subject to the provisions of this subchapter, the Secretary may dispose of sand,
 ## Source Credit
 
 *(July 31, 1947, ch. 406, § 4, as added Aug. 31, 1950, ch. 830, [64 Stat. 572](https://www.govinfo.gov/link/statute/64/572).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Secretary or other appropriate officer or entity in Departments of Agriculture and the Interior under this subchapter to Federal Inspector of Office of Federal Inspector for Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see note set out under section 601 of this title.
+Admission of Alaska as State Admission of Alaska into the Union was accomplished Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, as required by sections 1 and 8(c) of Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as notes preceding section 21 of Title 48, Territories and Insular Possessions.

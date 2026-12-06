@@ -3,9 +3,9 @@ title: "Section 588 - Separability"
 usc_title: 7
 usc_section: "588"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 588"
-generated_at: "2026-11-23T21:25:27.976Z"
+generated_at: "2026-12-06T16:15:45.969Z"
 status: "active"
 ---
 

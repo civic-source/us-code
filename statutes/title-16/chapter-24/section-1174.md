@@ -3,17 +3,22 @@ title: "Section 1174 - Penalties"
 usc_title: 16
 usc_section: "1174"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1174"
-generated_at: "2026-11-23T21:25:51.837Z"
+generated_at: "2026-12-06T16:16:07.453Z"
 status: "active"
 ---
 
 # § 1174. Penalties
 
 - **(a)** Any person who knowingly violates any provision of this chapter or of any permit or regulation issued thereunder shall, upon conviction, be fined not more than $20,000 for such violation, or imprisoned for not more than one year, or both.
-- **(b)** Any person who violates any provision of this chapter or any regulation or permit issued hereunder may be assessed a civil penalty by the Secretary of not more than $10,000 for each such violation. No penalty shall be assessed unless such person is given notice and opportunity for a hearing with respect to such violation. Hearings held during proceedings for the assessment of civil penalties authorized by this subsection shall be conducted in accordance with section 554 of title 5 . The Secretary may issue subpoenas for the attendance and testimony of witnesses and the production of relevant papers, books, and documents, and administer oaths. Witnesses summoned shall be paid the same fees and mileage that are paid to witnesses in the courts of the United States. In case of contumacy or refusal to obey a subpoena served upon any person pursuant to this paragraph, the district court of the United States for any district in which such person is found or resides or transacts business, upon application by the United States and after notice to such person, shall have jurisdiction to issue an order requiring such person to appear and give testimony before the Secretary or to appear and produce documents before the Secretary, or both, and any failure to obey such order of the court may be punished by such court as a contempt thereof. Any civil penalty assessed may be remitted or mitigated by the Secretary for good cause shown. Upon any failure to pay a penalty assessed under this subsection, the Secretary may request the Attorney General to institute civil action in a district court of the United States for any district in which such person is found, resides, or transacts business to collect the penalty, and such court shall have jurisdiction to hear and decide any such action.
+- **(b)** Any person who violates any provision of this chapter or any regulation or permit issued hereunder may be assessed a civil penalty by the Secretary of not more than $10,000 for each such violation. No penalty shall be assessed unless such person is given notice and opportunity for a hearing with respect to such violation. Hearings held during proceedings for the assessment of civil penalties authorized by this subsection shall be conducted in accordance with section 554 of title 5. The Secretary may issue subpoenas for the attendance and testimony of witnesses and the production of relevant papers, books, and documents, and administer oaths. Witnesses summoned shall be paid the same fees and mileage that are paid to witnesses in the courts of the United States. In case of contumacy or refusal to obey a subpoena served upon any person pursuant to this paragraph, the district court of the United States for any district in which such person is found or resides or transacts business, upon application by the United States and after notice to such person, shall have jurisdiction to issue an order requiring such person to appear and give testimony before the Secretary or to appear and produce documents before the Secretary, or both, and any failure to obey such order of the court may be punished by such court as a contempt thereof. Any civil penalty assessed may be remitted or mitigated by the Secretary for good cause shown. Upon any failure to pay a penalty assessed under this subsection, the Secretary may request the Attorney General to institute civil action in a district court of the United States for any district in which such person is found, resides, or transacts business to collect the penalty, and such court shall have jurisdiction to hear and decide any such action.
 
 ## Source Credit
 
 *([Pub. L. 89–702, title III, § 304](https://www.govinfo.gov/link/plaw/89/public/702), as added [Pub. L. 98–129, § 2](https://www.govinfo.gov/link/plaw/98/public/129), Oct. 14, 1983, [97 Stat. 845](https://www.govinfo.gov/link/statute/97/845).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1184 of this title, prior to the complete revision of this chapter by Pub. L. 98–129.

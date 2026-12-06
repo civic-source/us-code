@@ -3,9 +3,9 @@ title: "Section 2071 - Inland navigation rules"
 usc_title: 33
 usc_section: "2071"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2071"
-generated_at: "2026-11-23T21:26:11.420Z"
+generated_at: "2026-12-06T16:16:27.508Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Department in which the Coast Guard is operating may issue 
 ## Source Credit
 
 *([Pub. L. 96–591, § 3](https://www.govinfo.gov/link/plaw/96/public/591), Dec. 24, 1980, [94 Stat. 3433](https://www.govinfo.gov/link/statute/94/3433); [Pub. L. 108–293, title III, § 303(b)](https://www.govinfo.gov/link/plaw/108/public/293), Aug. 9, 2004, [118 Stat. 1042](https://www.govinfo.gov/link/statute/118/1042).)*
+
+## Notes
+
+Editorial Notes
+References in Text The International Regulations, referred to in text, came into effect pursuant to the Convention on the International Regulations for Preventing Collisions at Sea, 1972. See International Regulations for Preventing Collisions at Sea, 1972 note under section 1602 of this title.
+Amendments 2004—Pub. L. 108–293 amended section catchline and text generally. Prior to amendment, text read as follows: “The Secretary may issue regulations necessary to implement and interpret this chapter. The Secretary shall establish the following technical annexes to these Rules: Annex I, Positioning and Technical Details of Lights and Shapes; Annex II, Additional Signals for Fishing Vessels Fishing in Close Proximity; Annex III, Technical Details of Sound Appliances; and Annex IV, Distress Signals. These annexes shall be as consistent as possible with the respective annexes to the International Regulations. The Secretary may establish other technical annexes, including local pilot rules.”

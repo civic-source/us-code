@@ -3,9 +3,9 @@ title: "Section 1734 - Editorials and other matter as “advertisements”"
 usc_title: 18
 usc_section: "1734"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1734"
-generated_at: "2026-11-23T21:25:44.092Z"
+generated_at: "2026-12-06T16:16:04.812Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whoever, being an editor or publisher, prints in a publication entered as second
 ## Source Credit
 
 *(Added [Pub. L. 86–682, § 7](https://www.govinfo.gov/link/plaw/86/public/682), Sept. 2, 1960, [74 Stat. 706](https://www.govinfo.gov/link/statute/74/706); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Sept. 1, 1960, see section 11 of Pub. L. 86–682, Sept. 2, 1960, 74 Stat. 708.

@@ -3,9 +3,9 @@ title: "Section 141 - Short title"
 usc_title: 15
 usc_section: "141"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 141"
-generated_at: "2026-11-23T21:25:39.606Z"
+generated_at: "2026-12-06T16:15:58.151Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This chapter may be cited as the “China Trade Act, 1922.”
 ## Source Credit
 
 *(Sept. 19, 1922, ch. 346, § 1, [42 Stat. 849](https://www.govinfo.gov/link/statute/42/849).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Sept. 19, 1922, ch. 346, 42 Stat. 849. The Act (except sections 21 to 27) is classified to this chapter. Sections 21 to 27 of the Act amended title II of the Revenue Act of 1921, which was repealed by section 1100 of the Revenue Act of 1924 (43 Stat. 352).

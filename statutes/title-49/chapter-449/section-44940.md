@@ -3,16 +3,16 @@ title: "Section 44940 - Security service fee"
 usc_title: 49
 usc_section: "44940"
 chapter: 449
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44940"
-generated_at: "2026-11-23T21:26:40.935Z"
+generated_at: "2026-12-06T16:16:53.417Z"
 status: "active"
 ---
 
 # § 44940. Security service fee
 
-- **(a)**
-  - **(1)** The Administrator of the Transportation Security Administration shall impose a uniform fee, on passengers of air carriers and foreign air carriers in air transportation and intrastate air transportation originating at airports in the United States, to pay for the following costs of providing civil aviation security services:
+- **(a)** General Authority.—
+  - **(1)** Passenger fees.— The Administrator of the Transportation Security Administration shall impose a uniform fee, on passengers of air carriers and foreign air carriers in air transportation and intrastate air transportation originating at airports in the United States, to pay for the following costs of providing civil aviation security services:
     - **(A)** Salary, benefits, overtime, retirement and other costs of screening personnel, their supervisors and managers, and Federal law enforcement personnel deployed at airport security screening locations under section 44901.
     - **(B)** The costs of training personnel described in subparagraph (A), and the acquisition, operation, and maintenance of equipment used by such personnel.
     - **(C)** The costs of performing background investigations of personnel described in subparagraphs (A), (D), (F), and (G).
@@ -22,37 +22,37 @@ status: "active"
     - **(G)** The costs of deploying Federal law enforcement personnel pursuant to section 44903(h).
     - **(H)** The costs of security-related capital improvements at airports.
     - **(I)** The costs of training pilots and flight attendants under sections 44918 and 44921.
-  - **(2)**
-    - **(A)** The amount of the costs under paragraph (1) shall be determined by the Administrator of the Transportation Security Administration and shall not be subject to judicial review.
-    - **(B)** For purposes of paragraph (1)(A), the term “Federal law enforcement personnel” includes State and local law enforcement officers who are deputized under section 44922.
-- **(b)** In imposing fees under subsection (a), the Administrator of the Transportation Security Administration shall ensure that the fees are reasonably related to the Transportation Security Administration’s costs of providing services rendered.
-- **(c)**
-  - **(1)** Fees imposed under subsection (a)(1) shall be $5.60 per one-way trip in air transportation or intrastate air transportation that originates at an airport in the United States, except that the fee imposed per round trip shall not exceed $11.20.
-  - **(2)** In this subsection, the term “round trip” means a trip on an air travel itinerary that terminates or has a stopover at the origin point (or co-terminal).
-  - **(3)** Beginning on October 1, 2027 , fees collected under subsection (a)(1) for any fiscal year shall be credited as offsetting collections to appropriations made for aviation security measures carried out by the Transportation Security Administration, to remain available until expended.
-- **(d)**
-  - **(1)** Notwithstanding section 9701 of title 31 and the procedural requirements of section 553 of title 5 , the Administrator of the Transportation Security Administration shall impose the fee under subsection (a)(1) through the publication of notice of such fee in the Federal Register and begin collection of the fee as soon as possible.
-  - **(2)** A fee imposed under subsection (a)(1) through the procedures under paragraph (1) of this subsection shall apply only to tickets sold after the date on which such fee is imposed. If a fee imposed under subsection (a)(1) through the procedures under paragraph (1) of this subsection on transportation of a passenger of a carrier described in subsection (a)(1) is not collected from the passenger, the amount of the fee shall be paid by the carrier.
-  - **(3)** After imposing a fee in accordance with paragraph (1), the Administrator of the Transportation Security Administration may modify, from time to time through publication of notice in the Federal Register, the imposition or collection of such fee, or both.
-  - **(4)** No fee may be collected under this section, other than subsection (i), except to the extent that the expenditure of the fee to pay the costs of activities and services for which the fee is imposed is provided for in advance in an appropriations Act or in section 44923.
-- **(e)**
-  - **(1)** All fees imposed and amounts collected under this section are payable to the Administrator of the Transportation Security Administration.
-  - **(2)** A fee imposed under subsection (a)(1) shall be collected by the air carrier or foreign air carrier that sells a ticket for transportation described in subsection (a)(1).
-  - **(3)** A fee collected under this section shall be remitted on the last day of each calendar month by the carrier collecting the fee. The amount to be remitted shall be for the calendar month preceding the calendar month in which the remittance is made.
-  - **(4)** The Administrator of the Transportation Security Administration may require the provision of such information as the Administrator of the Transportation Security Administration decides is necessary to verify that fees have been collected and remitted at the proper times and in the proper amounts.
-  - **(5)** For purposes of section 4261 of the Internal Revenue Code of 1986 ( 26 U.S.C. 4261 ), a fee imposed under this section shall not be considered to be part of the amount paid for taxable transportation.
-  - **(6)** No portion of the fee collected under this section may be retained by the air carrier or foreign air carrier for the costs of collecting, handling, or remitting the fee except for interest accruing to the carrier after collection and before remittance.
-- **(f)** Notwithstanding section 3302 of title 31 , any fee collected under this section—
+  - **(2)** Determination of costs.—
+    - **(A)** In general.— The amount of the costs under paragraph (1) shall be determined by the Administrator of the Transportation Security Administration and shall not be subject to judicial review.
+    - **(B)** Definition of federal law enforcement personnel.— For purposes of paragraph (1)(A), the term “Federal law enforcement personnel” includes State and local law enforcement officers who are deputized under section 44922.
+- **(b)** Schedule of Fees.— In imposing fees under subsection (a), the Administrator of the Transportation Security Administration shall ensure that the fees are reasonably related to the Transportation Security Administration’s costs of providing services rendered.
+- **(c)** Limitation on Fee.—
+  - **(1)** Amount.— Fees imposed under subsection (a)(1) shall be $5.60 per one-way trip in air transportation or intrastate air transportation that originates at an airport in the United States, except that the fee imposed per round trip shall not exceed $11.20.
+  - **(2)** Definition of round trip.— In this subsection, the term “round trip” means a trip on an air travel itinerary that terminates or has a stopover at the origin point (or co-terminal).
+  - **(3)** Offsetting collections.— Beginning on October 1, 2027, fees collected under subsection (a)(1) for any fiscal year shall be credited as offsetting collections to appropriations made for aviation security measures carried out by the Transportation Security Administration, to remain available until expended.
+- **(d)** Imposition of Fee.—
+  - **(1)** In general.— Notwithstanding section 9701 of title 31 and the procedural requirements of section 553 of title 5, the Administrator of the Transportation Security Administration shall impose the fee under subsection (a)(1) through the publication of notice of such fee in the Federal Register and begin collection of the fee as soon as possible.
+  - **(2)** Special rules passenger fees.— A fee imposed under subsection (a)(1) through the procedures under paragraph (1) of this subsection shall apply only to tickets sold after the date on which such fee is imposed. If a fee imposed under subsection (a)(1) through the procedures under paragraph (1) of this subsection on transportation of a passenger of a carrier described in subsection (a)(1) is not collected from the passenger, the amount of the fee shall be paid by the carrier.
+  - **(3)** Subsequent modification of fee.— After imposing a fee in accordance with paragraph (1), the Administrator of the Transportation Security Administration may modify, from time to time through publication of notice in the Federal Register, the imposition or collection of such fee, or both.
+  - **(4)** Limitation on collection.— No fee may be collected under this section, other than subsection (i), except to the extent that the expenditure of the fee to pay the costs of activities and services for which the fee is imposed is provided for in advance in an appropriations Act or in section 44923.
+- **(e)** Administration of Fees.—
+  - **(1)** Fees payable to administrator.— All fees imposed and amounts collected under this section are payable to the Administrator of the Transportation Security Administration.
+  - **(2)** Fees collected by air carrier.— A fee imposed under subsection (a)(1) shall be collected by the air carrier or foreign air carrier that sells a ticket for transportation described in subsection (a)(1).
+  - **(3)** Due date for remittance.— A fee collected under this section shall be remitted on the last day of each calendar month by the carrier collecting the fee. The amount to be remitted shall be for the calendar month preceding the calendar month in which the remittance is made.
+  - **(4)** Information.— The Administrator of the Transportation Security Administration may require the provision of such information as the Administrator of the Transportation Security Administration decides is necessary to verify that fees have been collected and remitted at the proper times and in the proper amounts.
+  - **(5)** Fee not subject to tax.— For purposes of section 4261 of the Internal Revenue Code of 1986 (26 U.S.C. 4261), a fee imposed under this section shall not be considered to be part of the amount paid for taxable transportation.
+  - **(6)** Cost of collecting fee.— No portion of the fee collected under this section may be retained by the air carrier or foreign air carrier for the costs of collecting, handling, or remitting the fee except for interest accruing to the carrier after collection and before remittance.
+- **(f)** Receipts Credited as Offsetting Collections.— Notwithstanding section 3302 of title 31, any fee collected under this section—
   - **(1)** shall be credited as offsetting collections to the account that finances the activities and services for which the fee is imposed;
   - **(2)** shall be available for expenditure only to pay the costs of activities and services for which the fee is imposed; and
   - **(3)** shall remain available until expended.
-- **(g)** The Administrator of the Transportation Security Administration may refund any fee paid by mistake or any amount paid in excess of that required.
-- **(h)** The Administrator of the Transportation Security Administration may exempt from the passenger fee imposed under subsection (a)(1) any passenger enplaning at an airport in the United States that does not receive screening services under section 44901 for that segment of the trip for which the passenger does not receive screening.
-- **(i)**
-  - **(1)** Beginning in fiscal year 2014, out of fees received in a fiscal year under subsection (a)(1), after amounts are made available in the fiscal year under section 44923(h), the next funds derived from such fees in the fiscal year, in the amount specified for the fiscal year in paragraph (4), shall be credited as offsetting receipts and deposited in the general fund of the Treasury.
-  - **(2)** The Secretary of Homeland Security shall impose the fee authorized by subsection (a)(1) so as to collect in a fiscal year at least the amount specified in paragraph (4) for the fiscal year for making deposits under paragraph (1).
-  - **(3)** Subsections (b) and (f) shall not apply to amounts to be used for making deposits under this subsection.
-  - **(4)** For purposes of paragraphs (1) and (2), the fiscal year amounts are as follows:
+- **(g)** Refunds.— The Administrator of the Transportation Security Administration may refund any fee paid by mistake or any amount paid in excess of that required.
+- **(h)** Exemptions.— The Administrator of the Transportation Security Administration may exempt from the passenger fee imposed under subsection (a)(1) any passenger enplaning at an airport in the United States that does not receive screening services under section 44901 for that segment of the trip for which the passenger does not receive screening.
+- **(i)** Deposit of Receipts in General Fund.—
+  - **(1)** In general.— Beginning in fiscal year 2014, out of fees received in a fiscal year under subsection (a)(1), after amounts are made available in the fiscal year under section 44923(h), the next funds derived from such fees in the fiscal year, in the amount specified for the fiscal year in paragraph (4), shall be credited as offsetting receipts and deposited in the general fund of the Treasury.
+  - **(2)** Fee levels.— The Secretary of Homeland Security shall impose the fee authorized by subsection (a)(1) so as to collect in a fiscal year at least the amount specified in paragraph (4) for the fiscal year for making deposits under paragraph (1).
+  - **(3)** Relationship to other provisions.— Subsections (b) and (f) shall not apply to amounts to be used for making deposits under this subsection.
+  - **(4)** Fiscal year amounts.— For purposes of paragraphs (1) and (2), the fiscal year amounts are as follows:
     - **(A)** $1,320,000,000 for fiscal year 2018.
     - **(B)** $1,360,000,000 for fiscal year 2019.
     - **(C)** $1,400,000,000 for fiscal year 2020.
@@ -64,68 +64,21 @@ status: "active"
     - **(M)** 1 1 So in original. $1,640,000,000 for fiscal year 2026.
     - **(N)** 1 $1,680,000,000 for fiscal year 2027.
 
-General Authority.—
-
-Passenger fees
-
-Determination of costs.—
-
-In general
-
-Definition of federal law enforcement personnel
-
-Schedule of Fees
-
-Limitation on Fee.—
-
-Amount
-
-Definition of round trip
-
-Offsetting collections
-
-Imposition of Fee.—
-
-In general
-
-Special rules passenger fees
-
-Subsequent modification of fee
-
-Limitation on collection
-
-Administration of Fees.—
-
-Fees payable to administrator
-
-Fees collected by air carrier
-
-Due date for remittance
-
-Information
-
-Fee not subject to tax
-
-Cost of collecting fee
-
-Receipts Credited as Offsetting Collections
-
-Refunds
-
-Exemptions
-
-Deposit of Receipts in General Fund.—
-
-In general
-
-Fee levels
-
-Relationship to other provisions
-
-Fiscal year amounts
-
-“The Secretary of Homeland Security shall implement the fee increase authorized by the amendment made by subsection (b) [amending this section]—
-
 ## Source Credit
 
 *(Added [Pub. L. 107–71, title I, § 118(a)](https://www.govinfo.gov/link/plaw/107/public/71), Nov. 19, 2001, [115 Stat. 625](https://www.govinfo.gov/link/statute/115/625); amended [Pub. L. 108–7, div. I, title III, § 351(b)](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 420](https://www.govinfo.gov/link/statute/117/420); [Pub. L. 108–176, title VI, § 605(b)(1)](https://www.govinfo.gov/link/plaw/108/public/176), (2), Dec. 12, 2003, [117 Stat. 2568](https://www.govinfo.gov/link/statute/117/2568); [Pub. L. 110–53, title XVI, § 1601](https://www.govinfo.gov/link/plaw/110/public/53), Aug. 3, 2007, [121 Stat. 477](https://www.govinfo.gov/link/statute/121/477); [Pub. L. 110–161, div. E, title V, § 540](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 2079](https://www.govinfo.gov/link/statute/121/2079); [Pub. L. 113–67, div. A, title VI, § 601(a)(1)](https://www.govinfo.gov/link/plaw/113/public/67), (2), (b), (c), Dec. 26, 2013, [127 Stat. 1187](https://www.govinfo.gov/link/statute/127/1187); [Pub. L. 113–294, § 1(a)](https://www.govinfo.gov/link/plaw/113/public/294), Dec. 19, 2014, [128 Stat. 4009](https://www.govinfo.gov/link/statute/128/4009); [Pub. L. 114–41, title III, § 3001](https://www.govinfo.gov/link/plaw/114/public/41), July 31, 2015, [129 Stat. 460](https://www.govinfo.gov/link/statute/129/460); [Pub. L. 115–123, div. C, title II, § 30202](https://www.govinfo.gov/link/plaw/115/public/123), Feb. 9, 2018, [132 Stat. 126](https://www.govinfo.gov/link/statute/132/126); [Pub. L. 115–254, div. K, title I](https://www.govinfo.gov/link/plaw/115/public/254), §§ 1940, 1991(d)(31), Oct. 5, 2018, [132 Stat. 3582](https://www.govinfo.gov/link/statute/132/3582), 3639; [Pub. L. 118–47, div. G, title I, § 108(a)](https://www.govinfo.gov/link/plaw/118/public/47), Mar. 23, 2024, [138 Stat. 857](https://www.govinfo.gov/link/statute/138/857).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Codification Pub. L. 107–71, title I, § 118(a), Nov. 19, 2001, 115 Stat. 625, which directed the addition of section 44940 at end of subchapter II of chapter 449 without specifying the Code title to be amended, was executed by adding this section at the end of this subchapter, to reflect the probable intent of Congress.
+Amendments 2024—Subsec. (i)(4)(G). Pub. L. 118–47 substituted “$760,000,000” for “$1,560,000,000”. 2018—Subsec. (a)(1). Pub. L. 115–254, § 1991(d)(31)(A)(i)(II), struck out concluding provisions which read as follows: “The amount of such costs shall be determined by the Under Secretary and shall not be subject to judicial review. For purposes of subparagraph (A), the term ‘Federal law enforcement personnel’ includes State and local law enforcement officers who are deputized under section 44922.” Pub. L. 115–254, § 1991(d)(31)(A)(i)(I), substituted “Administrator of the Transportation Security Administration” for “Under Secretary of Transportation for Security” in introductory provisions. Subsec. (a)(2). Pub. L. 115–254, § 1991(d)(31)(A)(ii), added par. (2). Subsec. (b). Pub. L. 115–254, § 1991(d)(31)(B), substituted “Administrator of the Transportation Security Administration” for “Under Secretary”. Subsec. (c)(3). Pub. L. 115–254, § 1940, added par. (3). Subsec. (d)(1). Pub. L. 115–254, § 1991(d)(31)(C)(i), struck out “within 60 days of the date of enactment of this Act, or” after “of the fee” and “thereafter” before period at end. Pub. L. 115–254, § 1991(d)(31)(B), substituted “Administrator of the Transportation Security Administration” for “Under Secretary”. Subsec. (d)(2). Pub. L. 115–254, § 1991(d)(31)(C)(ii), substituted “paragraph (1) of this subsection” for “subsection (d)” in two places. Subsec. (d)(3). Pub. L. 115–254, § 1991(d)(31)(B), substituted “Administrator of the Transportation Security Administration” for “Under Secretary”. Subsec. (e)(1). Pub. L. 115–254, § 1991(d)(31)(D), substituted “Fees payable to Administrator” for “Fees payable to Under Secretary” in heading. Pub. L. 115–254, § 1991(d)(31)(B), substituted “Administrator of the Transportation Security Administration” for “Under Secretary”. Subsec. (e)(4). Pub. L. 115–254, § 1991(d)(31)(B), substituted “Administrator of the Transportation Security Administration” for “Under Secretary” in two places. Subsecs. (g), (h). Pub. L. 115–254, § 1991(d)(31)(B), substituted “Administrator of the Transportation Security Administration” for “Under Secretary”. Subsec. (i)(4)(A) to (L). Pub. L. 115–254, § 1991(d)(31)(E), redesignated subpars. (E) to (L) as (A) to (H), respectively, and struck out former subpars. (A) to (D) which read as follows: “(A) $390,000,000 for fiscal year 2014. “(B) $1,190,000,000 for fiscal year 2015. “(C) $1,250,000,000 for fiscal year 2016. “(D) $1,280,000,000 for fiscal year 2017.” Subsec. (i)(4)(M), (N). Pub. L. 115–123 added subpars. (M) and (N). 2015—Subsec. (i)(4)(K), (L). Pub. L. 114–41 added subpars. (K) and (L). 2014—Subsec. (c). Pub. L. 113–294 amended subsec. (c) generally. Prior to amendment, text read as follows: “Fees imposed under subsection (a)(1) shall be $5.60 per one-way trip in air transportation or intrastate air transportation that originates at an airport in the United States.” 2013—Subsec. (a)(2). Pub. L. 113–67, § 601(a)(1), struck out par. (2) which related to fees on air carriers and foreign air carriers engaged in air transportation and intrastate air transportation. Subsec. (c). Pub. L. 113–67, § 601(b), amended subsec. (c) generally. Prior to amendment, text read as follows: “Fees imposed under subsection (a)(1) may not exceed $2.50 per enplanement in air transportation or intrastate air transportation that originates at an airport in the United States, except that the total amount of such fees may not exceed $5.00 per one-way trip.” Subsec. (d)(1). Pub. L. 113–67, § 601(a)(2), struck out “, and may impose a fee under subsection (a)(2),” after “under subsection (a)(1)”. Subsec. (i). Pub. L. 113–67, § 601(c), amended subsec. (i) generally. Prior to amendment, subsec. (i) related to the Checkpoint Screening Security Fund. 2007—Subsec. (a)(2)(A), (B)(iv). Pub. L. 110–161, which directed amendment of subsec. (a)(2) “by striking the period in the last sentence of subparagraph (A) and the clause (iv) of subparagraph B and adding the following, ‘except for estimates and additional collections made pursuant to the appropriation for Aviation Security in Public Law 108–334: Provided, That such judicial review shall be pursuant to section 46110 of title 49, United States Code: Provided further, That such judicial review shall be limited only to additional amounts collected by the Secretary before October 1, 2007.’ ”, was executed by substituting the quoted language directed to be added for the period at the end of last sentence of subpar. (A) and for the period at the end of cl. (iv) of subpar. (B), to reflect the probable intent of Congress. Subsec. (d)(4). Pub. L. 110–53, § 1601(1), inserted “, other than subsection (i),” before “except to”. Subsec. (i). Pub. L. 110–53, § 1601(2), added subsec. (i). 2003—Subsec. (a)(1). Pub. L. 108–7 inserted at end of concluding provisions “For purposes of subparagraph (A), the term ‘Federal law enforcement personnel’ includes State and local law enforcement officers who are deputized under section 44922.” Subsec. (a)(1)(H), (I). Pub. L. 108–176, § 605(b)(1), added subpars. (H) and (I). Subsec. (d)(4). Pub. L. 108–176, § 605(b)(2), substituted “appropriations Act or in section 44923” for “appropriations Act”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2014 Amendment Pub. L. 113–294, § 1(b), Dec. 19, 2014, 128 Stat. 4009, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to a trip in air transportation or intrastate air transportation that is purchased on or after the date of the enactment of this Act [Dec. 19, 2014].”
+Effective Date of 2013 Amendment Pub. L. 113–67, div. A, title VI, § 601(a)(3), Dec. 26, 2013, 127 Stat. 1187, provided that: “The repeal made by paragraph (1) [amending this section] and the amendment made by paragraph (2) [amending this section] shall each take effect on October 1, 2014.”
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–176 applicable only to fiscal years beginning after Sept. 30, 2003, except as otherwise specifically provided, see section 3 of Pub. L. 108–176, set out as a note under section 106 of this title.
+Deemed References to Chapters 509 and 511 of Title 51 General references to “this title” deemed to refer also to chapters 509 and 511 of Title 51, National and Commercial Space Programs, see section 4(d)(8) of Pub. L. 111–314, set out as a note under section 101 of this title.
+Applicability Date of 2024 Amendment Pub. L. 118–47, div. G, title I, § 108(b), Mar. 23, 2024, 138 Stat. 857, provided that: “This section [amending this section] shall be applied as if it were in effect on October 1, 2023.”
+Imposition of Fee Increase Pub. L. 113–67, div. A, title VI, § 601(d), Dec. 26, 2013, 127 Stat. 1188, provided that: “The Secretary of Homeland Security shall implement the fee increase authorized by the amendment made by subsection (b) [amending this section]— “(1) beginning on July 1, 2014; and “(2) through the publication of notice of such fee in the Federal Register, notwithstanding section 9701 of title 31, United States Code, and the procedural requirements of section 553 of title 5, United States Code.”
+Continued Availability of Existing Balances Pub. L. 113–67, div. A, title VI, § 601(e), Dec. 26, 2013, 127 Stat. 1188, provided that: “The amendments made by this section [amending this section] shall not affect the availability of funds made available under section 44940(i) of title 49, United States Code, before the date of enactment of this Act [Dec. 26, 2013].”

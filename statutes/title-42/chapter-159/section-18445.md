@@ -3,29 +3,35 @@ title: "Section 18445 - Information security"
 usc_title: 42
 usc_section: "18445"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18445"
-generated_at: "2026-11-23T21:26:33.824Z"
+generated_at: "2026-12-06T16:16:46.063Z"
 status: "active"
 ---
 
 # § 18445. Information security
 
-- **(a)**
-  - **(1)** Not later than 120 days after October 11, 2010 , and on a biennial basis thereafter, the chief information officer of NASA, in coordination with other national security agencies, shall provide to the appropriate committees of Congress—
+- **(a)** Monitoring risk
+  - **(1)** Update on system implementation Not later than 120 days after October 11, 2010, and on a biennial basis thereafter, the chief information officer of NASA, in coordination with other national security agencies, shall provide to the appropriate committees of Congress—
     - **(A)** an update on efforts to implement a system to provide dynamic, comprehensive, real-time information regarding risk of unauthorized remote, proximity, and insider use or access, for all information infrastructure under the responsibility of the chief information officer, and mission-related networks, including contractor networks;
     - **(B)** an assessment of whether the system has demonstrably and quantifiably reduced network risk compared to alternative methods of measuring security; and
     - **(C)** an assessment of the progress that each center and facility has made toward implementing the system.
-  - **(2)** The assessments required of the Inspector General under section 3545 1 1 See References in Text note below. of title 44 shall evaluate the effectiveness of the system described in this subsection.
-- **(b)**
-  - **(1)** In consultation with the Department of Education, other national security agencies, and other agency directorates, the chief information officer shall institute an information security awareness and education program for all operators and users of NASA information infrastructure, with the goal of reducing unauthorized remote, proximity, and insider use or access.
-  - **(2)**
+  - **(2)** Existing assessments The assessments required of the Inspector General under section 3545 1 1 See References in Text note below. of title 44 shall evaluate the effectiveness of the system described in this subsection.
+- **(b)** Information security awareness and education
+  - **(1)** In general In consultation with the Department of Education, other national security agencies, and other agency directorates, the chief information officer shall institute an information security awareness and education program for all operators and users of NASA information infrastructure, with the goal of reducing unauthorized remote, proximity, and insider use or access.
+  - **(2)** Program requirements
     - **(A)** The program shall include, at a minimum, ongoing classified and unclassified threat-based briefings, and automated exercises and examinations that simulate common attack techniques.
     - **(B)** All agency employees and contractors engaged in the operation or use of agency information infrastructure shall participate in the program.
     - **(C)** Access to NASA information infrastructure shall only be granted to operators and users who regularly satisfy the requirements of the program.
     - **(D)** The chief human capital officer of NASA, in consultation with the chief information officer, shall create a system to reward operators and users of agency information infrastructure for continuous high achievement in the program.
-- **(c)** In this section, the term “information infrastructure” means the underlying framework that information systems and assets rely on to process, transmit, receive, or store information electronically, including programmable electronic devices and communications networks and any associated hardware, software, or data.
+- **(c)** Information infrastructure defined In this section, the term “information infrastructure” means the underlying framework that information systems and assets rely on to process, transmit, receive, or store information electronically, including programmable electronic devices and communications networks and any associated hardware, software, or data.
 
 ## Source Credit
 
 *([Pub. L. 111–267, title XII, § 1207](https://www.govinfo.gov/link/plaw/111/public/267), Oct. 11, 2010, [124 Stat. 2844](https://www.govinfo.gov/link/statute/124/2844).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 3545 of title 44, referred to in subsec. (a)(2), was repealed by Pub. L. 113–283, § 2(a), Dec. 18, 2014, 128 Stat. 3073. Provisions similar to section 3545 of title 44 are now contained in section 3555 of title 44, as enacted by Pub. L. 113–283.

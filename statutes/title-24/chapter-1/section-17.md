@@ -3,9 +3,9 @@ title: "Section 17 - Government of Naval Asylum"
 usc_title: 24
 usc_section: "17"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 17"
-generated_at: "2026-11-23T21:25:53.404Z"
+generated_at: "2026-12-06T16:16:09.154Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The asylum for disabled and decrepit Navy officers, seamen, and marines shall be
 ## Source Credit
 
 *(R.S. § 4811.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4811 derived from act Feb. 26, 1811, ch. 26, § 4, 2 Stat. 650.

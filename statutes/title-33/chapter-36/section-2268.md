@@ -3,17 +3,24 @@ title: "Section 2268 - Marine technology review"
 usc_title: 33
 usc_section: "2268"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2268"
-generated_at: "2026-11-23T21:26:11.432Z"
+generated_at: "2026-12-06T16:16:27.533Z"
 status: "active"
 ---
 
 # § 2268. Marine technology review
 
-- **(a)** The Secretary is authorized to conduct such studies as are necessary to provide a report to Congress on the dredging needs of the national ports and harbors of the United States. The report shall include existing and projected future project depths, types and sizes of ships in use, and world trade patterns, an assessment of the future national waterside infrastructure needs, and a comparison of drafts of United States and selected world ports.
-- **(b)** There is authorized to be appropriated $2,500,000 to carry out this section for fiscal years beginning after September 30, 1992 . Such sums shall remain available until expended.
+- **(a)** Dredging needs The Secretary is authorized to conduct such studies as are necessary to provide a report to Congress on the dredging needs of the national ports and harbors of the United States. The report shall include existing and projected future project depths, types and sizes of ships in use, and world trade patterns, an assessment of the future national waterside infrastructure needs, and a comparison of drafts of United States and selected world ports.
+- **(b)** Authorization of appropriations There is authorized to be appropriated $2,500,000 to carry out this section for fiscal years beginning after September 30, 1992. Such sums shall remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 102–580, title IV, § 402](https://www.govinfo.gov/link/plaw/102/public/580), Oct. 31, 1992, [106 Stat. 4862](https://www.govinfo.gov/link/statute/106/4862).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 1992, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 3 of Pub. L. 102–580, set out as a note under section 2201 of this title.

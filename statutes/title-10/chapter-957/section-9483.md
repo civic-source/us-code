@@ -3,15 +3,15 @@ title: "Section 9483 - Transportation and subsistence during travel"
 usc_title: 10
 usc_section: "9483"
 chapter: 957
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9483"
-generated_at: "2026-11-23T21:25:33.004Z"
+generated_at: "2026-12-06T16:15:51.822Z"
 status: "active"
 ---
 
 # § 9483. Transportation and subsistence during travel
 
-- **(a)** There may be furnished to a person attending a school or camp established under section 9481 of this title , for travel to and from that school or camp—
+- **(a)** There may be furnished to a person attending a school or camp established under section 9481 of this title, for travel to and from that school or camp—
   - **(1)** transportation and subsistence;
   - **(2)** transportation in kind and a subsistence allowance of one cent a mile; or
   - **(3)** a travel allowance of five cents a mile.
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9413(a), (b), (c) | 10:442 (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence). | June 3, 1916, ch. 134, § 47d (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence); added June 4, 1920, ch. 227, § 34 (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence of last par.), 41 Stat. 779 ; Mar. 9, 1928, ch. 161 , 45 Stat. 251 . |
+| 9413(a), (b), (c) | 10:442 (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence). | June 3, 1916, ch. 134, § 47d (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence); added June 4, 1920, ch. 227, § 34 (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence of last par.), 41 Stat. 779; Mar. 9, 1928, ch. 161, 45 Stat. 251. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,11 @@ Mar. 9, 1928, ch. 161
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 572, § 9413; renumbered § 9483 and amended [Pub. L. 115–232, div. A, title VIII](https://www.govinfo.gov/link/plaw/115/public/232), §§ 806(a)(2), 809(a), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832), 1840.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9413(a), (b), (c) 10:442 (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence). June 3, 1916, ch. 134, § 47d (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence); added June 4, 1920, ch. 227, § 34 (words between 1st and 3d semicolons, less 47 words after 1st semicolon, and less 72 words before 3d semicolon, of 1st sentence of last par.), 41 Stat. 779; Mar. 9, 1928, ch. 161, 45 Stat. 251. In subsection (a), the introductory clause is inserted for clarity. The words “at the option of the Secretary of the Army” are omitted as surplusage. In subsection (b), the words “of the actual performance of the same” are omitted as surplusage. Subsection (c) is substituted for the words “the most usual and direct route within such limits as to territory as the Secretary of the Army may prescribe * * * for the distance by the shortest usually traveled route from the places from which they are authorized to proceed to the camp, and for the return travel thereto”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232, § 806(a)(2), renumbered section 9413 of this title as this section. Subsec. (a). Pub. L. 115–232, § 809(a), substituted “section 9481” for “section 9411” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

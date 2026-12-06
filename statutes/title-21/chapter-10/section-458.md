@@ -3,9 +3,9 @@ title: "Section 458 - Prohibited acts"
 usc_title: 21
 usc_section: "458"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 458"
-generated_at: "2026-11-23T21:25:56.201Z"
+generated_at: "2026-12-06T16:16:11.333Z"
 status: "active"
 ---
 
@@ -29,3 +29,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–172, § 9](https://www.govinfo.gov/link/plaw/85/public/172), Aug. 28, 1957, [71 Stat. 445](https://www.govinfo.gov/link/statute/71/445); [Pub. L. 90–492, § 9](https://www.govinfo.gov/link/plaw/90/public/492), Aug. 18, 1968, [82 Stat. 800](https://www.govinfo.gov/link/statute/82/800).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Pub. L. 90–492 made revisions in form and phraseology, added to the enumerated prohibited acts slaughtering poultry or processing any poultry products capable of use as human food, except in compliance with the requirements of this chapter, selling and transporting adulterated or misbranded poultry products or uninspected poultry products, adulterating or misbranding poultry products while they are being transported in commerce or held for sale after such transportation, treating carcasses not in accordance with regulations promulgated by the Secretary, possessing, without notifying the Secretary, any official device or any counterfeit, simulated, etc., official certificate, or any device or label bearing any counterfeit, simulated, etc., official mark, and making false representations and statements, and clarified application to brand manufacturers and printers of existing provisions prohibiting the counterfeiting of official marks, labels, or certificates.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–492 effective Aug. 18, 1968, except that amendment of pars. (a)(2)(A) and (a)(3) effective upon the expiration of sixty days after Aug. 18, 1968, see section 20 of Pub. L. 90–492, set out as a note under section 451 of this title.

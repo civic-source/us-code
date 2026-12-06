@@ -3,26 +3,31 @@ title: "Section 4805 - Call report simplification"
 usc_title: 12
 usc_section: "4805"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4805"
-generated_at: "2026-11-23T21:25:37.221Z"
+generated_at: "2026-12-06T16:15:56.164Z"
 status: "active"
 ---
 
 # § 4805. Call report simplification
 
-- **(a)** In order to reduce the administrative requirements pertaining to bank reports of condition, savings association financial reports, and bank holding company consolidated and parent-only financial statements, and to improve the timeliness of such reports and statements, the Federal banking agencies shall—
+- **(a)** Modernization of call report filing and disclosure system In order to reduce the administrative requirements pertaining to bank reports of condition, savings association financial reports, and bank holding company consolidated and parent-only financial statements, and to improve the timeliness of such reports and statements, the Federal banking agencies shall—
   - **(1)** work jointly to develop a system under which—
     - **(A)** insured depository institutions and their affiliates may file such reports and statements electronically; and
     - **(B)** the Federal banking agencies may make such reports and statements available to the public electronically; and
-  - **(2)** not later than 1 year after September 23, 1994 , report to the Congress and make recommendations for legislation that would enhance efficiency for filers and users of such reports and statements.
-- **(b)** The Federal banking agencies shall, consistent with the principles of safety and soundness, work jointly—
+  - **(2)** not later than 1 year after September 23, 1994, report to the Congress and make recommendations for legislation that would enhance efficiency for filers and users of such reports and statements.
+- **(b)** Uniform reports and simplification of instructions The Federal banking agencies shall, consistent with the principles of safety and soundness, work jointly—
   - **(1)** to adopt a single form for the filing of core information required to be submitted under Federal law to all such agencies in the reports and statements referred to in subsection (a); and
   - **(2)** to simplify instructions accompanying such reports and statements and to provide an index to the instructions that is adequate to meet the needs of both filers and users.
-- **(c)** Each Federal banking agency shall—
+- **(c)** Review of call report schedule Each Federal banking agency shall—
   - **(1)** review the information required by schedules supplementing the core information referred to in subsection (b); and
   - **(2)** eliminate requirements that are not warranted for reasons of safety and soundness or other public purposes.
 
 ## Source Credit
 
 *([Pub. L. 103–325, title III, § 307](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2217](https://www.govinfo.gov/link/statute/108/2217).)*
+
+## Notes
+
+Editorial Notes
+Codification Provisions similar to this section are contained in section 4805a of this title.

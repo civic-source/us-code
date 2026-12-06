@@ -3,9 +3,9 @@ title: "Section 1531 - Regulatory process"
 usc_title: 2
 usc_section: "1531"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1531"
-generated_at: "2026-11-23T21:25:21.233Z"
+generated_at: "2026-12-06T16:15:39.592Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Each agency shall, unless otherwise prohibited by law, assess the effects of Fed
 ## Source Credit
 
 *([Pub. L. 104–4, title II, § 201](https://www.govinfo.gov/link/plaw/104/public/4), Mar. 22, 1995, [109 Stat. 64](https://www.govinfo.gov/link/statute/109/64).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 104–4, title II, § 209, Mar. 22, 1995, 109 Stat. 67, provided that: “This title [enacting this subchapter] and the amendments made by this title shall take effect on the date of the enactment of this Act [Mar. 22, 1995].”
+Executive Documents
+Regulatory Planning and Review For provisions stating regulatory philosophy and principles and setting forth regulatory organization, procedures, and guidelines for centralized review of new and existing regulations to make the regulatory process more efficient, see Ex. Ord. No. 12866, Sept. 30, 1993, 58 F.R. 51735, set out as a note under section 601 of Title 5, Government Organization and Employees.

@@ -3,15 +3,15 @@ title: "Section 3613 - Limitation of actions"
 usc_title: 15
 usc_section: "3613"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3613"
-generated_at: "2026-11-23T21:25:39.972Z"
+generated_at: "2026-12-06T16:15:58.605Z"
 status: "active"
 ---
 
 # § 3613. Limitation of actions
 
-No action shall be maintained to enforce any right or liability created by this chapter unless brought within six years after such cause of action accrued, except that an action pursuant to section 3608 of this title must be brought within four years after October 8, 1980 .
+No action shall be maintained to enforce any right or liability created by this chapter unless brought within six years after such cause of action accrued, except that an action pursuant to section 3608 of this title must be brought within four years after October 8, 1980.
 
 
 ## Source Credit

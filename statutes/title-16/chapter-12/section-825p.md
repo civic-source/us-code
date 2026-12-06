@@ -3,9 +3,9 @@ title: "Section 825p - Jurisdiction of offenses; enforcement of liabilities and 
 usc_title: 16
 usc_section: "825p"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 825p"
-generated_at: "2026-11-23T21:25:51.770Z"
+generated_at: "2026-12-06T16:16:07.370Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The District Courts of the United States, and the United States courts of any Te
 ## Source Credit
 
 *(June 10, 1920, ch. 285, pt. III, § 317, as added Aug. 26, 1935, ch. 687, title II, § 213, [49 Stat. 862](https://www.govinfo.gov/link/statute/49/862); amended June 25, 1936, ch. 804, [49 Stat. 1921](https://www.govinfo.gov/link/statute/49/1921); June 25, 1948, ch. 646, § 32(b), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107).)*
+
+## Notes
+
+Editorial Notes
+Codification As originally enacted, this section contained reference to the Supreme Court of the District of Columbia. Act June 25, 1936, substituted “the district court of the United States for the District of Columbia” for “the Supreme Court of the District of Columbia”, and act June 25, 1948, as amended by act May 24, 1949, substituted “United States District Court for the District of Columbia” for “district court of the United States for the District of Columbia”. However, the words “United States District Court for the District of Columbia” have been deleted entirely as superfluous in view of section 132(a) of Title 28, Judiciary and Judicial Procedure, which states that “There shall be in each judicial district a district court which shall be a court of record known as the United States District Court for the district”, and section 88 of Title 28 which states that “the District of Columbia constitutes one judicial district”. “Sections 1254, 1291, and 1292 of title 28”, referred to in text, were substituted for “sections 128 and 240 of the Judicial Code, as amended (U.S.C. title 28, secs. 225 and 347)” on authority of act June 25, 1948, ch. 646, 62 Stat. 869, the first section of which enacted Title 28, Judiciary and Judicial Procedure.

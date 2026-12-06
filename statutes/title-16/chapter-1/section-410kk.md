@@ -3,9 +3,9 @@ title: "Section 410kk - Establishment"
 usc_title: 16
 usc_section: "410kk"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 410kk"
-generated_at: "2026-11-23T21:25:51.448Z"
+generated_at: "2026-12-06T16:16:06.965Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to preserve in public ownership historically significant properties ass
 ## Source Credit
 
 *([Pub. L. 91–134, § 1](https://www.govinfo.gov/link/plaw/91/public/134), Dec. 2, 1969, [83 Stat. 274](https://www.govinfo.gov/link/statute/83/274); [Pub. L. 96–607, title VI, § 601(1)](https://www.govinfo.gov/link/plaw/96/public/607), (3), Dec. 28, 1980, [94 Stat. 3540](https://www.govinfo.gov/link/statute/94/3540).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Pub. L. 96–607 substituted “donated or appropriated funds” for “donated funds”, “drawings entitled ‘Boundary Map, Lyndon B. Johnson National Historical Park’, numbered 447–40,008B and 447–40,000A, and dated January 1980” for “drawing entitled ‘Lyndon B. Johnson National Historic Site Boundary Map’, numbered NHS–LBJ–20,000 and dated September 1969”, and “Lyndon B. Johnson National Historical Park” for “Lyndon B. Johnson National Historic Site”.

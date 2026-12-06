@@ -3,9 +3,9 @@ title: "Section 30144 - Partial invalidity"
 usc_title: 52
 usc_section: "30144"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 30144"
-generated_at: "2026-11-23T21:26:42.350Z"
+generated_at: "2026-12-06T16:16:54.930Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ If any provision of this Act, or the application thereof to any person or circum
 ## Source Credit
 
 *([Pub. L. 92–225, title IV, § 404](https://www.govinfo.gov/link/plaw/92/public/225), Feb. 7, 1972, [86 Stat. 20](https://www.govinfo.gov/link/statute/86/20).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means the Federal Election Campaign Act of 1971, as defined by section 30101 of this title.
+Codification Section was formerly classified to section 454 of Title 2, The Congress, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Severability Pub. L. 107–155, title IV, § 401, Mar. 27, 2002, 116 Stat. 112, provided that: “If any provision of this Act [see Tables for classification] or amendment made by this Act, or the application of a provision or amendment to any person or circumstance, is held to be unconstitutional, the remainder of this Act and amendments made by this Act, and the application of the provisions and amendment to any person or circumstance, shall not be affected by the holding.”

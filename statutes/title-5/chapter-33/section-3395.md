@@ -3,9 +3,9 @@ title: "Section 3395 - Reassignment and transfer within the Senior Executive Ser
 usc_title: 5
 usc_section: "3395"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3395"
-generated_at: "2026-11-23T21:25:23.166Z"
+generated_at: "2026-12-06T16:15:41.064Z"
 status: "active"
 ---
 
@@ -23,8 +23,8 @@ status: "active"
         - **(II)** the career appointee receives written notice of the reassignment, including a statement of the reasons for the reassignment, at least 60 days before the effective date of the reassignment.
       - **(ii)** Notice of reassignment under clause (i)(II) of this subparagraph may be waived with the written consent of the career appointee involved.
 - **(b)**
-  - **(1)** Notwithstanding section 3394(b) of this title , a limited emergency appointee may be reassigned to another Senior Executive Service position in the same agency established to meet a bona fide, unanticipated, urgent need, except that the appointee may not serve in one or more positions in such agency under such appointment in excess of 18 months.
-  - **(2)** Notwithstanding section 3394(b) of this title , a limited term appointee may be reassigned to another Senior Executive Service position in the same agency the duties of which will expire at the end of a term of 3 years or less, except that the appointee may not serve in one or more positions in the agency under such appointment in excess of 3 years.
+  - **(1)** Notwithstanding section 3394(b) of this title, a limited emergency appointee may be reassigned to another Senior Executive Service position in the same agency established to meet a bona fide, unanticipated, urgent need, except that the appointee may not serve in one or more positions in such agency under such appointment in excess of 18 months.
+  - **(2)** Notwithstanding section 3394(b) of this title, a limited term appointee may be reassigned to another Senior Executive Service position in the same agency the duties of which will expire at the end of a term of 3 years or less, except that the appointee may not serve in one or more positions in the agency under such appointment in excess of 3 years.
 - **(c)** A limited term appointee or a limited emergency appointee may not be appointed to, or continue to hold, a position under such an appointment if, within the preceding 48 months, the individual has served more than 36 months, in the aggregate, under any combination of such types of appointment.
 - **(d)** A noncareer appointee in an agency—
   - **(1)** may be reassigned to any general position in the agency for which the appointee is qualified; and
@@ -36,10 +36,19 @@ status: "active"
       - **(i)** is a noncareer appointee; and
       - **(ii)** has the authority to make an initial appraisal of the career appointee’s performance under subchapter II of chapter 43.
   - **(2)** Paragraph (1) of this subsection does not apply with respect to—
-    - **(A)** any reassignment under section 4314(b)(3) of this title ; or
+    - **(A)** any reassignment under section 4314(b)(3) of this title; or
     - **(B)** any disciplinary action initiated before an appointment referred to in paragraph (1) of this subsection.
   - **(3)** For the purpose of applying paragraph (1) to a career appointee, any days (not to exceed a total of 60) during which such career appointee is serving pursuant to a detail or other temporary assignment apart from such appointee’s regular position shall not be counted in determining the number of days that have elapsed since an appointment referred to in subparagraph (A) or (B) of such paragraph.
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1163](https://www.govinfo.gov/link/statute/92/1163); amended [Pub. L. 98–615, title III, § 304(a)](https://www.govinfo.gov/link/plaw/98/public/615), Nov. 8, 1984, [98 Stat. 3218](https://www.govinfo.gov/link/statute/98/3218); [Pub. L. 102–175, § 3](https://www.govinfo.gov/link/plaw/102/public/175), Dec. 2, 1991, [105 Stat. 1222](https://www.govinfo.gov/link/statute/105/1222).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3395, added Pub. L. 95–437, § 3(a), Oct. 10, 1978, 92 Stat. 1057, which related to nonapplicability of part-time career employment opportunities program was renumbered as section 3405 of this title by Pub. L. 95–454, title IX, § 906(c)(1)(B), Oct. 13, 1978, 92 Stat. 1226.
+Amendments 1991—Subsec. (e)(1)(B)(ii). Pub. L. 102–175, § 3(1), amended cl. (ii) generally. Prior to amendment, cl. (ii) read as follows: “has the authority to reassign the career appointee.” Subsec. (e)(3). Pub. L. 102–175, § 3(2), added par. (3). 1984—Subsec. (a)(2). Pub. L. 98–615 designated existing provisions as subpar. (A), inserted exception relating to subpar. (B), and added subpar. (B).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–615 effective Nov. 8, 1984, see section 307 of Pub. L. 98–615, set out as a note under section 3393 of this title.
+Effective Date Section effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of Pub. L. 95–454, see section 415(a)(1), (b) of Pub. L. 95–454, set out as an Effective Date note under section 3131 of this title.

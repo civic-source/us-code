@@ -3,23 +3,28 @@ title: "Section 396 - Lead system integrator; financial interests"
 usc_title: 6
 usc_section: "396"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 396"
-generated_at: "2026-11-23T21:25:25.788Z"
+generated_at: "2026-12-06T16:15:43.221Z"
 status: "active"
 ---
 
 # § 396. Lead system integrator; financial interests
 
-- **(a)** With respect to contracts entered into after July 1, 2007 , and except as provided in subsection (b), no entity performing lead system integrator functions in the acquisition of a major system by the Department of Homeland Security may have any direct financial interest in the development or construction of any individual system or element of any system of systems.
-- **(b)** An entity described in subsection (a) may have a direct financial interest in the development or construction of an individual system or element of a system of systems if—
+- **(a)** In general With respect to contracts entered into after July 1, 2007, and except as provided in subsection (b), no entity performing lead system integrator functions in the acquisition of a major system by the Department of Homeland Security may have any direct financial interest in the development or construction of any individual system or element of any system of systems.
+- **(b)** Exception An entity described in subsection (a) may have a direct financial interest in the development or construction of an individual system or element of a system of systems if—
   - **(1)** the Secretary of Homeland Security certifies to the Committees on Appropriations of the Senate and the House of Representatives, the Committee on Homeland Security of the House of Representatives, the Committee on Transportation and Infrastructure of the House of Representatives, the Committee on Homeland Security and Governmental Affairs of the Senate, and the Committee on Commerce, Science and Transportation of the Senate that—
     - **(A)** the entity was selected by the Department of Homeland Security as a contractor to develop or construct the system or element concerned through the use of competitive procedures; and
     - **(B)** the Department took appropriate steps to prevent any organizational conflict of interest in the selection process; or
   - **(2)** the entity was selected by a subcontractor to serve as a lower-tier subcontractor, through a process over which the entity exercised no control.
-- **(c)** Nothing in this section shall be construed to preclude an entity described in subsection (a) from performing work necessary to integrate two or more individual systems or elements of a system of systems with each other.
-- **(d)** Not later than July 1, 2007 , the Secretary of Homeland Security shall update the acquisition regulations of the Department of Homeland Security in order to specify fully in such regulations the matters with respect to lead system integrators set forth in this section. Included in such regulations shall be: (1) a precise and comprehensive definition of the term “lead system integrator”, modeled after that used by the Department of Defense; and (2) a specification of various types of contracts and fee structures that are appropriate for use by lead system integrators in the production, fielding, and sustainment of complex systems.
+- **(c)** Construction Nothing in this section shall be construed to preclude an entity described in subsection (a) from performing work necessary to integrate two or more individual systems or elements of a system of systems with each other.
+- **(d)** Regulations update Not later than July 1, 2007, the Secretary of Homeland Security shall update the acquisition regulations of the Department of Homeland Security in order to specify fully in such regulations the matters with respect to lead system integrators set forth in this section. Included in such regulations shall be: (1) a precise and comprehensive definition of the term “lead system integrator”, modeled after that used by the Department of Defense; and (2) a specification of various types of contracts and fee structures that are appropriate for use by lead system integrators in the production, fielding, and sustainment of complex systems.
 
 ## Source Credit
 
 *([Pub. L. 110–28, title VI, § 6405](https://www.govinfo.gov/link/plaw/110/public/28), May 25, 2007, [121 Stat. 176](https://www.govinfo.gov/link/statute/121/176).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the U.S. Troop Readiness, Veterans’ Care, Katrina Recovery, and Iraq Accountability Appropriations Act, 2007, and not as part of the Homeland Security Act of 2002 which comprises this chapter.

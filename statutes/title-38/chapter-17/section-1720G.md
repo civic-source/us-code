@@ -3,25 +3,25 @@ title: "Section 1720G - Assistance and support services for caregivers"
 usc_title: 38
 usc_section: "1720G"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1720G"
-generated_at: "2026-11-23T21:26:16.651Z"
+generated_at: "2026-12-06T16:16:31.488Z"
 status: "active"
 ---
 
 # § 1720G. Assistance and support services for caregivers
 
-- **(a)**
+- **(a)** Program of Comprehensive Assistance for Family Caregivers.—
   - **(1)**
     - **(A)** The Secretary shall establish a program of comprehensive assistance for family caregivers of eligible veterans.
     - **(B)** The Secretary shall only provide support under the program required by subparagraph (A) to a family caregiver of an eligible veteran if the Secretary determines it is in the best interest of the eligible veteran to do so.
   - **(2)** For purposes of this subsection, an eligible veteran is any individual who—
     - **(A)** is a veteran or member of the Armed Forces undergoing medical discharge from the Armed Forces;
     - **(B)** for assistance provided under this subsection—
-      - **(i)** before the date on which the Secretary submits to Congress a certification that the Department has fully implemented the information technology system required by section 162(a) of the Caring for Our Veterans Act of 2018, has a serious injury (including traumatic brain injury, psychological trauma, or other mental disorder) incurred or aggravated in the line of duty in the active military, naval, air, or space service on or after September 11, 2001 ;
+      - **(i)** before the date on which the Secretary submits to Congress a certification that the Department has fully implemented the information technology system required by section 162(a) of the Caring for Our Veterans Act of 2018, has a serious injury (including traumatic brain injury, psychological trauma, or other mental disorder) incurred or aggravated in the line of duty in the active military, naval, air, or space service on or after September 11, 2001;
       - **(ii)** during the 2-year period beginning on the date on which the Secretary submitted to Congress the certification described in clause (i), has a serious injury (including traumatic brain injury, psychological trauma, or other mental disorder) incurred or aggravated in the line of duty in the active military, naval, air, or space service—
-        - **(I)** on or before May 7, 1975 ; or
-        - **(II)** on or after September 11, 2001 ; or
+        - **(I)** on or before May 7, 1975; or
+        - **(II)** on or after September 11, 2001; or
       - **(iii)** after the date that is 2 years after the date on which the Secretary submits to Congress the certification described in clause (i), has a serious injury (including traumatic brain injury, psychological trauma, or other mental disorder) incurred or aggravated in the line of duty in the active military, naval, air, or space service; and
     - **(C)** is in need of personal care services because of—
       - **(i)** an inability to perform one or more activities of daily living;
@@ -34,12 +34,12 @@ status: "active"
         - **(I)** such instruction, preparation, and training as the Secretary considers appropriate for the family caregiver to provide personal care services to the eligible veteran;
         - **(II)** ongoing technical support consisting of information and assistance to address, in a timely manner, the routine, emergency, and specialized caregiving needs of the family caregiver in providing personal care services to the eligible veteran;
         - **(III)** counseling; and
-        - **(IV)** lodging and subsistence under section 111(e) of this title .
+        - **(IV)** lodging and subsistence under section 111(e) of this title.
       - **(ii)** To each family caregiver who is designated as the primary provider of personal care services for an eligible veteran under paragraph (7)—
         - **(I)** the assistance described in clause (i);
         - **(II)** such mental health services as the Secretary determines appropriate;
         - **(III)** covered respite care of not less than 30 days annually;
-        - **(IV)** medical care under section 1781 of this title ;
+        - **(IV)** medical care under section 1781 of this title;
         - **(V)** a monthly personal caregiver stipend; and
         - **(VI)** through the use of contracts with, or the provision of grants to, public or private entities—
     - **(B)**
@@ -113,10 +113,10 @@ status: "active"
   - **(14)**
     - **(A)** In the case of a veteran or caregiver who seeks services under this subsection and is denied such services, or a veteran or the family caregiver of a veteran who is discharged from the program under this subsection, the Secretary shall—
       - **(i)** if the veteran meets the requirements of a covered veteran under subsection (b), provide to such caregiver the option of enrolling in the program of general caregiver support services under such subsection;
-      - **(ii)** assess the veteran or caregiver for participation in any other available program of the Department for home- and community-based services (including the programs specified in section 1720L of this title ) for which the veteran or caregiver may be eligible and, with respect to the veteran, store (and make accessible to the veteran) the results of such assessment in the electronic medical record of the veteran; and
+      - **(ii)** assess the veteran or caregiver for participation in any other available program of the Department for home- and community-based services (including the programs specified in section 1720L of this title) for which the veteran or caregiver may be eligible and, with respect to the veteran, store (and make accessible to the veteran) the results of such assessment in the electronic medical record of the veteran; and
       - **(iii)** provide to the veteran or caregiver written information on any such program identified pursuant to the assessment under clause (ii), including information about facilities, eligibility requirements, and relevant contact information for each such program.
-    - **(B)** The Secretary shall, to the extent practicable, provide to a veteran or family caregiver the option of obtaining clinically appropriate services under any other available program of the Department for home- and community-based services (including the programs specified in section 1720L of this title ) for which the veteran or family caregiver may be eligible prior to discharging the veteran or family caregiver from the program under this subsection.
-    - **(C)** For each veteran or family caregiver who is discharged from the program under this subsection, a caregiver support coordinator shall provide for a smooth and personalized transition from such program to an appropriate program of the Department for home- and community-based services (including the programs specified in section 1720L of this title ), including by integrating caregiver support across programs.
+    - **(B)** The Secretary shall, to the extent practicable, provide to a veteran or family caregiver the option of obtaining clinically appropriate services under any other available program of the Department for home- and community-based services (including the programs specified in section 1720L of this title) for which the veteran or family caregiver may be eligible prior to discharging the veteran or family caregiver from the program under this subsection.
+    - **(C)** For each veteran or family caregiver who is discharged from the program under this subsection, a caregiver support coordinator shall provide for a smooth and personalized transition from such program to an appropriate program of the Department for home- and community-based services (including the programs specified in section 1720L of this title), including by integrating caregiver support across programs.
   - **(15)**
     - **(A)** Not less frequently than annually, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and the House of Representatives a comprehensive report on the program required by paragraph (1) that includes, with respect to the one-year period preceding the date of the submission of such report, the following:
       - **(i)** The number of applications received for such program.
@@ -132,7 +132,7 @@ status: "active"
       - **(vi)** With respect to each appeal described in clause (v), the decision rendered, if any.
       - **(vii)** A description of all tools used in assessments conducted for such program, including an explanation of how and by whom such tools are administered.
       - **(viii)** A description of procedures used under such program for reviewing and integrating clinical records from health care providers that includes an explanation of how such records are used in determinations of eligibility for such program.
-      - **(ix)** A description of procedures available under such program for health care providers to communicate medical opinions to the teams conducting assessments to determine eligibility for such program, including health care providers in the private sector and health care providers specified in subsection (c) of section 1703 of this title .
+      - **(ix)** A description of procedures available under such program for health care providers to communicate medical opinions to the teams conducting assessments to determine eligibility for such program, including health care providers in the private sector and health care providers specified in subsection (c) of section 1703 of this title.
       - **(x)** A description of information technology systems and processes used under such program to upload and integrate all clinical records from all non-Department providers, including providers in the private sector and providers under the Veterans Community Care Program established under such section.
     - **(B)** The Secretary shall ensure that all data included in a report under subparagraph (A)—
       - **(i)** relating to a decision made under the program required by paragraph (1), are disaggregated by the specific reason for the decision;
@@ -140,8 +140,8 @@ status: "active"
       - **(iii)** with respect to eligibility determinations relating to a serious injury of a veteran, specify—
         - **(I)** how many such determinations relate to the ability of the veteran to perform activities of daily living; and
         - **(II)** how many such determinations relate to the need of a veteran for supervision and protection.
-    - **(C)** The Secretary shall provide the data under paragraph (B) pursuant to Federal laws and in a manner that is wholly consistent with applicable Federal privacy and confidentiality laws, including the Privacy Act ( 5 U.S.C. 552a ), the Health Insurance Portability and Accountability Act ( Public Law 104–191 ; 42 U.S.C. 201 note) and regulations (title 45, Code of Federal Regulations, parts 160 and 164, or successor regulations), and sections 5701, 5705, and 7332 of this title to ensure that the provided data, or some portion of the data, will not undermine the anonymity of a veteran.
-- **(b)**
+    - **(C)** The Secretary shall provide the data under paragraph (B) pursuant to Federal laws and in a manner that is wholly consistent with applicable Federal privacy and confidentiality laws, including the Privacy Act (5 U.S.C. 552a), the Health Insurance Portability and Accountability Act (Public Law 104–191; 42 U.S.C. 201 note) and regulations (title 45, Code of Federal Regulations, parts 160 and 164, or successor regulations), and sections 5701, 5705, and 7332 of this title to ensure that the provided data, or some portion of the data, will not undermine the anonymity of a veteran.
+- **(b)** Program of General Caregiver Support Services.—
   - **(1)** The Secretary shall establish a program of support services for caregivers of covered veterans who are enrolled in the health care system established under section 1705(a) of this title (including caregivers who do not reside with such veterans).
   - **(2)** For purposes of this subsection, a covered veteran is any individual who needs personal care services because of—
     - **(A)** an inability to perform one or more activities of daily living;
@@ -153,18 +153,18 @@ status: "active"
         - **(I)** educational sessions made available both in person and on an Internet website;
         - **(II)** use of telehealth and other available technologies; and
         - **(III)** teaching techniques, strategies, and skills for caring for a disabled veteran;
-      - **(ii)** Counseling and other services under section 1782 of this title .
+      - **(ii)** Counseling and other services under section 1782 of this title.
       - **(iii)** Covered respite care of not less than 30 days annually.
       - **(iv)** Information concerning the supportive services available to caregivers under this subsection and other public, private, and nonprofit agencies that offer support to caregivers.
     - **(B)** If the Secretary certifies to the Committees on Veterans’ Affairs of the Senate and the House of Representatives that funding available for a fiscal year is insufficient to fund the provision of services specified in one or more subclauses of subparagraph (A)(i), the Secretary shall not be required under subparagraph (A) to provide the services so specified in the certification during the period beginning on the date that is 180 days after the date the certification is received by the Committees and ending on the last day of the fiscal year.
   - **(4)** In providing information under paragraph (3)(A)(iv), the Secretary shall collaborate with the Assistant Secretary for Aging of the Department of Health and Human Services in order to provide caregivers access to aging and disability resource centers under the Administration on Aging of the Department of Health and Human Services.
   - **(5)** In carrying out the program required by paragraph (1), the Secretary shall conduct outreach to inform covered veterans and caregivers of covered veterans about the program. The outreach shall include an emphasis on covered veterans and caregivers of covered veterans living in rural areas.
-- **(c)**
+- **(c)** Construction.—
   - **(1)** A decision by the Secretary under this section affecting the furnishing of assistance or support shall be considered a medical determination.
   - **(2)** Nothing in this section shall be construed to create—
     - **(A)** an employment relationship between the Secretary and an individual in receipt of assistance or support under this section; or
     - **(B)** any entitlement to any assistance or support provided under this section.
-- **(d)** In this section:
+- **(d)** Definitions.— In this section:
   - **(1)** The term “caregiver”, with respect to an eligible veteran under subsection (a), a veteran denied or discharged as specified in paragraph (14) of such subsection, or a covered veteran under subsection (b), means an individual who provides personal care services to the veteran.
   - **(2)** The term “covered respite care” means, with respect to a caregiver of a veteran, respite care under section 1720B of this title that—
     - **(A)** is medically and age appropriate for the veteran (including 24-hour per day care of the veteran commensurate with the care provided by the caregiver); and
@@ -182,134 +182,27 @@ status: "active"
     - **(A)** Assistance with one or more activities of daily living.
     - **(B)** Supervision or protection based on symptoms or residuals of neurological or other impairment or injury.
     - **(C)** Regular or extensive instruction or supervision without which the ability of the veteran to function in daily life would be seriously impaired.
-    - **(D)** Any other non-institutional extended care (as such term is used in section 1701(6)(E) of this title ).
-
-Program of Comprehensive Assistance for Family Caregivers
+    - **(D)** Any other non-institutional extended care (as such term is used in section 1701(6)(E) of this title).
 
 (aa) financial planning services relating to the needs of injured veterans and their caregivers; and
 
 (bb) legal services, including legal advice and consultation, relating to the needs of injured veterans and their caregivers.
 
-Program of General Caregiver Support Services
-
-Construction
-
-Definitions
-
-In general
-
-Implementation
-
-In General
-
-Solicitation of Feedback
-
-Limitation
-
-Formal Recognition of Caregivers.—
-
-Report.—
-
-In general
-
-Caregivers recognized
-
-Timeline
-
-Implementation
-
-Establishment
-
-Education Program.—
-
-In general
-
-Duration
-
-Scope.—
-
-Caregivers
-
-Family members
-
-Solicitation of applications
-
-Considerations
-
-Contracts.—
-
-In general
-
-Qualified entity described
-
-Priority
-
-Course of education described
-
-Surveys.—
-
-In general
-
-Compilation of information
-
-Reports.—
-
-Annual reports.—
-
-In general
-
-Elements
-
-Final report.—
-
-In general
-
-Elements
-
-Monitoring of Program
-
-Definitions
-
-Implementation of New System.—
-
-In general
-
-Elements of system
-
-Assessment of Program
-
-Ongoing Monitoring of and Modifications to Program.—
-
-Monitoring
-
-Modifications
-
-Reports.—
-
-Initial report.—
-
-In general
-
-Veterans described
-
-Notification by comptroller general
-
-Final report.—
-
-In general
-
-Elements
-
-Definitions
-
-Active military, naval, or air service
-
-Program
-
-In general
-
-Contents
-
 ## Source Credit
 
 *(Added [Pub. L. 111–163, title I, § 101(a)(1)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1132](https://www.govinfo.gov/link/statute/124/1132); amended [Pub. L. 114–58, title I, § 103](https://www.govinfo.gov/link/plaw/114/public/58), title VI, § 601(6), Sept. 30, 2015, [129 Stat. 532](https://www.govinfo.gov/link/statute/129/532), 538; [Pub. L. 114–228, title I, § 103](https://www.govinfo.gov/link/plaw/114/public/228), Sept. 29, 2016, [130 Stat. 937](https://www.govinfo.gov/link/statute/130/937); [Pub. L. 115–62, title I, § 103](https://www.govinfo.gov/link/plaw/115/public/62), Sept. 29, 2017, [131 Stat. 1161](https://www.govinfo.gov/link/statute/131/1161); [Pub. L. 115–182, title I, § 161(a)(1)(A)](https://www.govinfo.gov/link/plaw/115/public/182), (2)–(b), June 6, 2018, [132 Stat. 1438–1440](https://www.govinfo.gov/link/statute/132/1438); [Pub. L. 115–251, title I, § 103](https://www.govinfo.gov/link/plaw/115/public/251), Sept. 29, 2018, [132 Stat. 3168](https://www.govinfo.gov/link/statute/132/3168); [Pub. L. 116–278, § 2(b)](https://www.govinfo.gov/link/plaw/116/public/278), Dec. 31, 2020, [134 Stat. 3374](https://www.govinfo.gov/link/statute/134/3374); [Pub. L. 116–283, div. A, title IX, § 926(a)(28)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3830](https://www.govinfo.gov/link/statute/134/3830); [Pub. L. 118–210, title I](https://www.govinfo.gov/link/plaw/118/public/210), §§ 124(a)(1), (3), (b), 125, Jan. 2, 2025, [138 Stat. 2730](https://www.govinfo.gov/link/statute/138/2730), 2731.)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 162(a) of the Caring for Our Veterans Act of 2018, referred to in subsec. (a)(2)(B)(i), is section 162(a) of Pub. L. 115–182, June 6, 2018, 132 Stat. 1440, which is set out as a note under this section. The date of the enactment of the Transparency and Effective Accountability Measures for Veteran Caregivers Act, referred to in subsec. (a)(12)(B), is the date of enactment of Pub. L. 116–278, which was approved Dec. 31, 2020. The Health Insurance Portability and Accountability Act, referred to in subsec. (a)(15)(C), probably means the Health Insurance Portability and Accountability Act of 1996, Pub. L. 104–191, Aug. 21, 1996, 110 Stat. 1936. For complete classification of this Act to the Code, see Short Title note set out under section 201 of Title 42, The Public Health and Welfare, and Tables.
+Amendments 2025—Subsec. (a)(3)(A)(ii)(III). Pub. L. 118–210, § 124(b)(1)(A), amended subcl. (III) generally. Prior to amendment, subcl. (III) read as follows: “respite care of not less than 30 days annually, including 24-hour per day care of the veteran commensurate with the care provided by the family caregiver to permit extended respite;”. Subsec. (a)(3)(B) to (D). Pub. L. 118–210, § 124(b)(1)(B), redesignated subpars. (C) and (D) as (B) and (C), respectively, and struck out former subpar. (B) which read as follows: “Respite care provided under subparagraph (A)(ii)(III) shall be medically and age-appropriate and include in-home care.” Subsec. (a)(12)(A). Pub. L. 118–210, § 125(1)(A), inserted “, which shall include all criteria used to determine eligibility for such assistance and, in the case of a completed evaluation, how such criteria were used to evaluate information provided in assessments to determine such eligibility” before period at end. Subsec. (a)(12)(C)(i). Pub. L. 118–210, § 125(1)(B), substituted “who—” for “who”, designated remainder of existing provisions as subcl. (I), and added subcl. (II). Subsec. (a)(14). Pub. L. 118–210, § 124(a)(1), added par. (14). Subsec. (a)(15). Pub. L. 118–210, § 125(2), added par. (15). Subsec. (b)(3)(A)(iii). Pub. L. 118–210, § 124(b)(2), amended cl. (iii) generally. Prior to amendment, cl. (iii) read as follows: “Respite care under section 1720B of this title that is medically and age appropriate for the veteran (including 24-hour per day in-home care).” Subsec. (d)(1). Pub. L. 118–210, § 124(a)(3)(A), substituted “, a veteran denied or discharged as specified in paragraph (14) of such subsection, or a covered veteran” for “or a covered veteran”. Subsec. (d)(2). Pub. L. 118–210, § 124(b)(3), added par. (2). Former par. (2) redesignated (3). Pub. L. 118–210, § 124(a)(3)(B), substituted “under subsection (a) or a veteran denied or discharged as specified in paragraph (14) of such subsection, means” for “under subsection (a), means”. Subsec. (d)(3). Pub. L. 118–210, § 124(b)(3), redesignated par. (2) as (3). Former par. (3) redesignated (4). Pub. L. 118–210, § 124(a)(3)(B), substituted “under subsection (a) or a veteran denied or discharged as specified in paragraph (14) of such subsection, means” for “under subsection (a), means” in introductory provisions. Subsec. (d)(4). Pub. L. 118–210, § 124(b)(3), redesignated par. (3) as (4). Former par. (4) redesignated (5). Pub. L. 118–210, § 124(a)(3)(A), substituted “, a veteran denied or discharged as specified in paragraph (14) of such subsection, or a covered veteran” for “or a covered veteran”. Subsec. (d)(5). Pub. L. 118–210, § 124(b)(3), redesignated par. (4) as (5). 2021—Subsec. (a)(2)(B). Pub. L. 116–283 substituted “air, or space service” for “or air service” wherever appearing. 2020—Subsec. (a)(12), (13). Pub. L. 116–278 added pars. (12) and (13). 2018—Subsec. (a)(2)(B). Pub. L. 115–182, § 161(a)(1)(A), amended subpar. (B) generally. Prior to amendment, text read as follows: “has a serious injury (including traumatic brain injury, psychological trauma, or other mental disorder) incurred or aggravated in the line of duty in the active military, naval, or air service on or after September 11, 2001; and”. Subsec. (a)(2)(C)(iii), (iv). Pub. L. 115–182, § 161(a)(2), added cl. (iii) and redesignated former cl. (iii) as (iv). Subsec. (a)(3)(A)(ii)(VI). Pub. L. 115–182, § 161(a)(3), added subcl. (VI). Subsec. (a)(3)(C)(iii), (iv). Pub. L. 115–182, § 161(a)(4), added cl. (iii) and redesignated former cl. (iii) as (iv). Subsec. (a)(3)(D). Pub. L. 115–182, § 161(a)(5), added subpar. (D). Subsec. (a)(5). Pub. L. 115–182, § 161(a)(6), inserted “(in collaboration with the primary care team for the eligible veteran to the maximum extent practicable)” after “evaluate” in introductory provisions. Subsec. (a)(11). Pub. L. 115–182, § 161(a)(7), added par. (11). Subsec. (d)(4)(A). Pub. L. 115–182, § 161(b)(1), struck out “independent” before “activities of daily living”. Subsec. (d)(4)(B) to (D). Pub. L. 115–182, § 161(b)(2), (3), added subpars. (B) and (C) and redesignated former subpar. (B) as (D). Subsec. (e). Pub. L. 115–251 struck out subsec. (e) which authorized appropriations from fiscal years 2010 to 2019. 2017—Subsec. (e)(5). Pub. L. 115–62 added par. (5). 2016—Subsec. (e)(4). Pub. L. 114–228 added par. (4). 2015—Subsec. (a)(7)(B)(iii). Pub. L. 114–58, § 601(6), substituted “have” for “has”. Subsec. (e)(3). Pub. L. 114–58, § 103, added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2025 Amendment Pub. L. 118–210, title I, § 124(a)(2), Jan. 2, 2025, 138 Stat. 2731, provided that: “The amendments made by paragraph (1) [amending this section] shall apply with respect to denials and discharges occurring on or after the date that is 180 days after the date of the enactment of this Act [Jan. 2, 2025].”
+Effective Date Pub. L. 111–163, title I, § 101(a)(3), May 5, 2010, 124 Stat. 1137, provided that: “(A) In general.— The amendments made by this subsection [enacting this section] shall take effect on the date that is 270 days after the date of the enactment of this Act [May 5, 2010]. “(B) Implementation.— The Secretary of Veterans Affairs shall commence the programs required by subsections (a) and (b) of section 1720G of title 38, United States Code, as added by paragraph (1) of this subsection, on the date on which the amendments made by this subsection take effect.”
+Recognition of Organizations and Individuals to Assist Veterans, Family Members, and Caregivers Navigating Programs and Services of Veterans Health Administration Pub. L. 118–210, title I, § 129, Jan. 2, 2025, 138 Stat. 2738, provided that: “(a) In General.— Not later than one year after the date of the enactment of this Act [Jan. 2, 2025], the Secretary of Veterans Affairs shall establish a process through which the Department of Veterans Affairs may recognize organizations and individuals to assist a veteran, a family member of a veteran, or a caregiver of a veteran (as defined in section 1720G(d) of title 38, United States Code) in navigating the programs and services of the Veterans Health Administration. “(b) Solicitation of Feedback.— The Secretary shall solicit feedback and recommendations in the creation of the process under subsection (a) from such organizations as the Secretary may consider relevant. “(c) Limitation.— The Secretary may not recognize an organization or individual pursuant to the process established under subsection (a) unless the organization or individual has certified to the Secretary that no fee or compensation of any nature will be charged to any individual for services rendered in providing assistance pursuant to such subsection.” [For definition of “caregiver” as used in section 129 of Pub. L. 118–210, set out above, see section 133 of Pub. L. 118–210, set out as a note under section 1720L of this title.]
+Modification of Administration of Caregiver Programs of Department of Veterans Affairs Pub. L. 116–278, § 2(a), Dec. 31, 2020, 134 Stat. 3373, provided that: “(a) Formal Recognition of Caregivers.— “(1) Report.— “(A) In general.— Not later than 60 days after the date of the enactment of this Act [Dec. 31, 2020], the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report regarding the feasibility and advisability of formally recognizing all caregivers of veterans by identifying any caregiver of a veteran in the electronic health record of the veteran. “(B) Caregivers recognized.— The recognition of caregivers described in subparagraph (A) shall include recognition of— “(i) any family caregiver who is approved as a provider of personal care services for an eligible veteran under the program of comprehensive assistance for family caregivers under subsection (a) of section 1720G of title 38, United States Code; and “(ii) any caregiver of a covered veteran participating in the program of general caregiver support services under subsection (b) of such section. “(C) Timeline.— If the Secretary determines that formally recognizing all caregivers of veterans as described in subparagraph (A) is feasible and advisable, the report required by such subparagraph shall include a timeline for implementing such recognition. “(2) Implementation.— If the Secretary determines that formally recognizing all caregivers of veterans as described in paragraph (1)(A) is feasible and advisable, the Secretary shall implement such recognition in accordance with the timeline included in the report required by such paragraph.”
+Education Program for Family Members and Caregivers of Veterans With Mental Health Disorders Pub. L. 116–214, title II, § 202, Dec. 5, 2020, 134 Stat. 1033, provided that: “(a) Establishment.— Not later than 270 days after the date of the enactment of this Act [Dec. 5, 2020], the Secretary of Veterans Affairs shall establish an education program (in this section referred to as the ‘education program’) for the education and training of caregivers and family members of eligible veterans with mental health disorders. “(b) Education Program.— “(1) In general.— Under the education program, the Secretary shall provide a course of education to caregivers and family members of eligible veterans on matters relating to coping with mental health disorders in veterans. “(2) Duration.— The Secretary shall carry out the education program during the four-year period beginning on the date of the commencement of the education program. “(3) Scope.— “(A) Caregivers.— The Secretary, with respect to the component of the education program that relates to the education and training of caregivers, shall— “(i) include such component in the training provided pursuant to the program of comprehensive assistance for family caregivers of the Department of Veterans Affairs established under section 1720G(a) of title 38, United States Code; and “(ii) make such component available on the Internet website of the Department that relates to caregiver training. “(B) Family members.— The Secretary shall carry out the component of the education program that relates to the education and training of non-caregiver family members at facilities of the Department as follows: “(i) Not less than five medical centers of the Department. “(ii) Not less than five clinics of the Department. “(iii) Not less than five Vet Centers (as defined in section 1712A(h) of title 38, United States Code). “(C) Solicitation of applications.— In selecting locations pursuant to subparagraph (B), the Secretary shall solicit applications from eligible facilities of the Department that are interested in carrying out the education program. “(D) Considerations.— In selecting locations pursuant to subparagraph (B), the Secretary shall consider the feasibility and advisability of selecting locations in the following areas: “(i) Rural areas. “(ii) Areas that are not in close proximity to an active duty installation. “(iii) Areas in different geographic locations. “(4) Contracts.— “(A) In general.— In carrying out the education program, the Secretary shall enter into contracts with qualified entities described in subparagraph (B) to offer the course of education described in paragraph (5) to family members and caregivers of eligible veterans and covered veterans. “(B) Qualified entity described.— A qualified entity described in this subparagraph is a non-profit entity with experience in mental health education and outreach, including work with children, teens, and young adults, that— “(i) uses high quality, relevant, and age-appropriate information in educational programming, materials, and coursework, including such programming, materials, and coursework for children, teens, and young adults; and “(ii) works with agencies, departments, nonprofit mental health organizations, early childhood educators, and mental health providers to develop educational programming, materials, and coursework. “(C) Priority.— In entering into contracts under this paragraph, the Secretary shall give priority to qualified entities that have demonstrated cultural competence in serving military and veteran populations, and, to the extent practicable, use internet technology for the delivery of course content in an effort to expand the availability of support services, especially in rural areas. “(5) Course of education described.— The course of education described in this paragraph shall consist of curriculum that includes the following: “(A) General education on different mental health disorders, including information to improve understanding of the experiences of individuals suffering from such disorders. “(B) Techniques for handling crisis situations and administering mental health first aid to individuals suffering from a mental health disorder. “(C) Techniques for coping with the stress of living with an individual suffering from a mental health disorder. “(D) Information on additional services available for family members and caregivers through the Department or community organizations and providers related to mental health disorders. “(E) Such other matters as the Secretary considers appropriate. “(c) Surveys.— “(1) In general.— The Secretary shall conduct a comprehensive survey of the satisfaction of individuals that have participated in the course of education described in subsection (b)(5). Such survey shall include a solicitation of feedback on the following: “(A) The general satisfaction of those individuals with the education and assistance provided under the education program. “(B) The perceived effectiveness of the education program in providing education and assistance that is useful for those individuals. “(C) The applicability of the education program to the issues faced by those individuals. “(D) Such other matters as the Secretary considers appropriate. “(2) Compilation of information.— The information compiled as a result of the surveys conducted under paragraph (1) shall be— “(A) disaggregated by facility type at which the education program was carried out; and “(B) included in the annual reports under subsection (d)(1). “(d) Reports.— “(1) Annual reports.— “(A) In general.— Not later than one year after the date of the commencement of the education program and not later than September 30 each year thereafter until 2024, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on— “(i) the education program; and “(ii) the feasibility and advisability of expanding the education program to include the establishment of a peer support program composed of individuals who complete the education program (in this section referred to as a ‘peer support program’). “(B) Elements.— Each report submitted under subparagraph (A) shall include the following: “(i) The number of individuals that participated in the course of education described in subsection (b)(5) during the year preceding the submission of the report. “(ii) A detailed analysis of the surveys conducted under subsection (c) with respect to the individuals described in clause (i). “(iii) Any plans for expansion of the education program. “(iv) An analysis of the feasibility and advisability of establishing a peer support program. “(v) The interim findings and conclusions of the Secretary with respect to the success of the education program and the feasibility and advisability of establishing a peer support program. “(2) Final report.— “(A) In general.— Not later than one year after the completion of the education program, the Secretary shall submit to the Committees on Veterans’ Affairs of the House of Representatives and the Senate a final report on the feasibility and advisability of continuing the education program. “(B) Elements.— The final report under subparagraph (A) shall include the following: “(i) A detailed analysis of the surveys conducted under subsection (c). “(ii) An analysis of the feasibility and advisability of continuing the education program without entering into contracts for the course of education described in subsection (b)(5). “(iii) An analysis of the feasibility and advisability of expanding the education program. “(iv) An analysis of the feasibility and advisability of establishing a peer support program. “(e) Monitoring of Program.— The Secretary shall select mental health care providers of the Department to monitor the progress of the instruction provided under the education program. “(f) Definitions.— In this section: “(1) The term ‘eligible veteran’ means a veteran who is enrolled in the health care system established under section 1705(a) of title 38, United States Code. “(2) The terms ‘caregiver’ and ‘family member’ have the meaning given those terms in section 1720G(d) of title 38, United States Code.”
+Publication in Federal Register Pub. L. 115–182, title I, § 161(a)(1)(B), June 6, 2018, 132 Stat. 1439, as amended by Pub. L. 115–251, title II, § 211(b)(5), Sept. 29, 2018, 132 Stat. 3176, provided that: “Not later than 30 days after the date on which the Secretary of Veterans Affairs submits to Congress the certification described in subsection (a)(2)(B)(i) of section 1720G of title 38, United States Code, as amended by subparagraph (A) of this paragraph, the Secretary shall publish the date specified in such subsection in the Federal Register.”
+Implementation of Information Technology System of Department of Veterans Affairs To Assess and Improve the Family Caregiver Program Pub. L. 115–182, title I, § 162, June 6, 2018, 132 Stat. 1440, provided that: “(a) Implementation of New System.— “(1) In general.— Not later than October 1, 2018, the Secretary of Veterans Affairs shall implement an information technology system that fully supports the Program and allows for data assessment and comprehensive monitoring of the Program. “(2) Elements of system.— The information technology system required to be implemented under paragraph (1) shall include the following: “(A) The ability to easily retrieve data that will allow all aspects of the Program (at the medical center and aggregate levels) and the workload trends for the Program to be assessed and comprehensively monitored. “(B) The ability to manage data with respect to a number of caregivers that is more than the number of caregivers that the Secretary expects to apply for the Program. “(C) The ability to integrate the system with other relevant information technology systems of the Veterans Health Administration. “(b) Assessment of Program.— Not later than 180 days after implementing the system described in subsection (a), the Secretary shall, through the Under Secretary for Health, use data from the system and other relevant data to conduct an assessment of how key aspects of the Program are structured and carried out. “(c) Ongoing Monitoring of and Modifications to Program.— “(1) Monitoring.— The Secretary shall use the system implemented under subsection (a) to monitor and assess the workload of the Program, including monitoring and assessment of data on— “(A) the status of applications, appeals, and home visits in connection with the Program; and “(B) the use by caregivers participating in the Program of other support services under the Program such as respite care. “(2) Modifications.— Based on the monitoring and assessment conducted under paragraph (1), the Secretary shall identify and implement such modifications to the Program as the Secretary considers necessary to ensure the Program is functioning as intended and providing veterans and caregivers participating in the Program with services in a timely manner. “(d) Reports.— “(1) Initial report.— “(A) In general.— Not later than 90 days after the date of the enactment of this Act [June 6, 2018], the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate, the Committee on Veterans’ Affairs of the House of Representatives, and the Comptroller General of the United States a report that includes— “(i) the status of the planning, development, and deployment of the system required to be implemented under subsection (a), including any changes in the timeline for the implementation of the system; and “(ii) an assessment of the needs of family caregivers of veterans described in subparagraph (B), the resources needed for the inclusion of such family caregivers in the Program, and such changes to the Program as the Secretary considers necessary to ensure the successful expansion of the Program to include such family caregivers. “(B) Veterans described.— Veterans described in this subparagraph are veterans who are eligible for the Program under clause (ii) or (iii) of section 1720G(a)(2)(B) of title 38, United States Code, as amended by section 161(a)(1) of this title, solely due to a serious injury (including traumatic brain injury, psychological trauma, or other mental disorder) incurred or aggravated in the line of duty in the active military, naval, or air service before September 11, 2001. “(2) Notification by comptroller general.— The Comptroller General shall review the report submitted under paragraph (1) and notify the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives with respect to the progress of the Secretary in— “(A) fully implementing the system required under subsection (a); and “(B) implementing a process for using such system to monitor and assess the Program under subsection (c)(1) and modify the Program as considered necessary under subsection (c)(2). “(3) Final report.— “(A) In general.— Not later than October 1, 2019, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate, the Committee on Veterans’ Affairs of the House of Representatives, and the Comptroller General a report on the implementation of subsections (a) through (c). “(B) Elements.— The report required by subparagraph (A) shall include the following: “(i) A certification by the Secretary that the information technology system described in subsection (a) has been implemented. “(ii) A description of how the Secretary has implemented such system. “(iii) A description of the modifications to the Program, if any, that were identified and implemented under subsection (c)(2). “(iv) A description of how the Secretary is using such system to monitor the workload of the Program. “(e) Definitions.— In this section: “(1) Active military, naval, or air service.— The term ‘active military, naval, or air service’ has the meaning given that term in section 101 of title 38, United States Code. “(2) Program.— The term ‘Program’ means the program of comprehensive assistance for family caregivers under section 1720G(a) of title 38, United States Code, as amended by section 161 of this title.”
+Annual Evaluation Report Pub. L. 111–163, title I, § 101(c), May 5, 2010, 124 Stat. 1138, as amended by Pub. L. 115–182, title I, § 163, June 6, 2018, 132 Stat. 1442, provided that: “(1) In general.— Not later than 2 years after the date described in subsection (a)(3)(A) [see Effective Date note above] and annually thereafter, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a comprehensive report on the implementation of section 1720G of title 38, United States Code, as added by subsection (a)(1). “(2) Contents.— The report required by paragraph (1) shall include the following: “(A) With respect to the program of comprehensive assistance for family caregivers required by subsection (a)(1) of such section 1720G and the program of general caregiver support services required by subsection (b)(1) of such section— “(i) the number of caregivers that received assistance under such programs; “(ii) the cost to the Department of providing assistance under such programs; “(iii) a description of the outcomes achieved by, and any measurable benefits of, carrying out such programs; “(iv) an assessment of the effectiveness and the efficiency of the implementation of such programs, including a description of any barriers to accessing and receiving care and services under such programs; and “(v) such recommendations, including recommendations for legislative or administrative action, as the Secretary considers appropriate in light of carrying out such programs. “(B) With respect to the program of comprehensive assistance for family caregivers required by such subsection (a)(1)— “(i) a description of the outreach activities carried out by the Secretary under such program; “(ii) an assessment of the manner in which resources are expended by the Secretary under such program, particularly with respect to the provision of monthly personal caregiver stipends under paragraph (3)(A)(ii)(v) of such subsection (a); and “(iii) an evaluation of the sufficiency and consistency of the training provided to family caregivers under such program in preparing family caregivers to provide care to veterans under such program. “(C) With respect to the provision of general caregiver support services required by such subsection (b)(1)— “(i) a summary of the support services made available under the program; “(ii) the number of caregivers who received support services under the program; “(iii) the cost to the Department of providing each support service provided under the program; and “(iv) such other information as the Secretary considers appropriate.”

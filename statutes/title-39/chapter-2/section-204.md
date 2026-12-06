@@ -3,9 +3,9 @@ title: "Section 204 - General Counsel; Judicial Officer; Chief Postal Inspector"
 usc_title: 39
 usc_section: "204"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 204"
-generated_at: "2026-11-23T21:26:12.766Z"
+generated_at: "2026-12-06T16:16:28.891Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ There shall be within the Postal Service a General Counsel, such number of Assis
 
 ## Source Credit
 
-*([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 721](https://www.govinfo.gov/link/statute/84/721); [Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 662(f)(2)(A)]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–382.)*
+*([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 721](https://www.govinfo.gov/link/statute/84/721); [Pub. L. 104–208, div. A, title I, § 101(f) \[title VI, § 662(f)(2)(A)\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–382.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–208, § 101(f) [title VI, § 662(f)(2)(A)(i)], in section catchline substituted “General Counsel; Judicial Officer; Chief Postal Inspector” for “Assistant Postmasters General; General Counsel; Judicial Officer”. Pub. L. 104–208, § 101(f) [title VI, § 662(f)(2)(A)(ii)–(iv)], substituted “a Judicial Officer, and a Chief Postal Inspector.” for “and a Judicial Officer.” and “the Judicial Officer, and the Chief Postal Inspector” for “and the Judicial Officer”, and inserted at end “The Chief Postal Inspector shall report to, and be under the general supervision of, the Postmaster General. The Postmaster General shall promptly notify the Governors and both Houses of Congress in writing if he or she removes the Chief Postal Inspector or transfers the Chief Postal Inspector to another position or location within the Postal Service, and shall include in any such notification the reasons for the removal or transfer.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 20, 1971, pursuant to Resolution No. 71–7 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

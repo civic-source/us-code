@@ -3,9 +3,9 @@ title: "Section 17353 - Duties of Foundation"
 usc_title: 42
 usc_section: "17353"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17353"
-generated_at: "2026-11-23T21:26:33.788Z"
+generated_at: "2026-12-06T16:16:46.026Z"
 status: "active"
 ---
 
@@ -13,13 +13,18 @@ status: "active"
 
 The Foundation shall—
 
-  - **(1)** use the funds authorized by this part to make grants to promote projects outside of the United States that serve as models of how to significantly reduce the emissions of global greenhouse gases through clean and efficient energy technologies, processes, and services;
-  - **(2)** seek contributions from foreign governments, especially those rich in energy resources such as member countries of the Organization of the Petroleum Exporting Countries, and private organizations to supplement funds made available under this part;
-  - **(3)** harness global expertise through collaborative partnerships with foreign governments and domestic and foreign private actors, including nongovernmental organizations and private sector companies, by leveraging public and private capital, technology, expertise, and services towards innovative models that can be instituted to reduce global greenhouse gas emissions;
-  - **(4)** create a repository of information on best practices and lessons learned on the utilization and implementation of clean and efficient energy technologies and processes to be used for future initiatives to tackle the climate change crisis;
-  - **(5)** be committed to minimizing administrative costs and to maximizing the availability of funds for grants under this part; and
-  - **(6)** promote the use of American-made clean and efficient energy technologies, processes, and services by giving preference to entities incorporated in the United States and whose technology will be substantially manufactured in the United States.
+- **(1)** use the funds authorized by this part to make grants to promote projects outside of the United States that serve as models of how to significantly reduce the emissions of global greenhouse gases through clean and efficient energy technologies, processes, and services;
+- **(2)** seek contributions from foreign governments, especially those rich in energy resources such as member countries of the Organization of the Petroleum Exporting Countries, and private organizations to supplement funds made available under this part;
+- **(3)** harness global expertise through collaborative partnerships with foreign governments and domestic and foreign private actors, including nongovernmental organizations and private sector companies, by leveraging public and private capital, technology, expertise, and services towards innovative models that can be instituted to reduce global greenhouse gas emissions;
+- **(4)** create a repository of information on best practices and lessons learned on the utilization and implementation of clean and efficient energy technologies and processes to be used for future initiatives to tackle the climate change crisis;
+- **(5)** be committed to minimizing administrative costs and to maximizing the availability of funds for grants under this part; and
+- **(6)** promote the use of American-made clean and efficient energy technologies, processes, and services by giving preference to entities incorporated in the United States and whose technology will be substantially manufactured in the United States.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title IX, § 923](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1735](https://www.govinfo.gov/link/statute/121/1735).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

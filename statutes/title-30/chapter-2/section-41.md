@@ -3,9 +3,9 @@ title: "Section 41 - Intersecting or crossing veins"
 usc_title: 30
 usc_section: "41"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 41"
-generated_at: "2026-11-23T21:26:00.363Z"
+generated_at: "2026-12-06T16:16:16.059Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Where two or more veins intersect or cross each other, priority of title shall g
 ## Source Credit
 
 *(R.S. § 2336.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2336 derived from act May 10, 1872, ch. 152, § 14, 17 Stat. 96.

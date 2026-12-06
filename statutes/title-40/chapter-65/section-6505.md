@@ -3,41 +3,31 @@ title: "Section 6505 - Structural and mechanical care and security"
 usc_title: 40
 usc_section: "6505"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 6505"
-generated_at: "2026-11-23T21:26:14.888Z"
+generated_at: "2026-12-06T16:16:32.284Z"
 status: "active"
 ---
 
 # § 6505. Structural and mechanical care and security
 
-- **(a)** The Architect of the Capitol, under the direction of the Commission for the Judiciary Office Building—
-  - **(1)** is responsible for the structural and mechanical care and maintenance of the Thurgood Marshall Federal Judiciary Building and improvements, including the care and maintenance of the grounds of the Building, in the same manner and to the same extent as for the structural and mechanical care and maintenance of the Supreme Court Building under section 6111 of this title ; and
+- **(a)** Structural and Mechanical Care.— The Architect of the Capitol, under the direction of the Commission for the Judiciary Office Building—
+  - **(1)** is responsible for the structural and mechanical care and maintenance of the Thurgood Marshall Federal Judiciary Building and improvements, including the care and maintenance of the grounds of the Building, in the same manner and to the same extent as for the structural and mechanical care and maintenance of the Supreme Court Building under section 6111 of this title; and
   - **(2)** shall perform all other duties and work required for the operation and domestic care of the Building and improvements.
-- **(b)**
-  - **(1)** The United States Capitol Police—
+- **(b)** Security.—
+  - **(1)** Capitol police.— The United States Capitol Police—
     - **(A)** are responsible for all exterior security of the Building and other improvements constructed under this chapter; and
     - **(B)** may police the Building and other improvements, including the interior and exterior, and may make arrests within the interior and exterior of the Building and other improvements for any violation of federal or state law or the laws of the District of Columbia, or any regulation prescribed under any of those laws.
-  - **(2)** This chapter does not interfere with the obligation of the Marshal of the Supreme Court to protect justices, officers, employees, or other personnel of the Supreme Court who may occupy the Building and other improvements.
-  - **(3)** The Architect shall transfer from the account described in section 6507 of this title amounts necessary to reimburse the United States Capitol Police for expenses incurred in providing exterior security under this subsection. The Capitol Police may accept amounts the Architect transfers under this paragraph. Those amounts shall be credited to the appropriation account charged by the Capitol Police in carrying out security duties.
+  - **(2)** Marshal of the supreme court.— This chapter does not interfere with the obligation of the Marshal of the Supreme Court to protect justices, officers, employees, or other personnel of the Supreme Court who may occupy the Building and other improvements.
+  - **(3)** Reimbursement.— The Architect shall transfer from the account described in section 6507 of this title amounts necessary to reimburse the United States Capitol Police for expenses incurred in providing exterior security under this subsection. The Capitol Police may accept amounts the Architect transfers under this paragraph. Those amounts shall be credited to the appropriation account charged by the Capitol Police in carrying out security duties.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6505(a) | 40:1204(a). | Pub. L. 100–480, § 5 , Oct. 7, 1988 , 102 Stat. 2331 ; Pub. L. 102–392, title III, § 311(a) , Oct. 6, 1992 , 106 Stat. 1723 . |
+| 6505(a) | 40:1204(a). | Pub. L. 100–480, § 5, Oct. 7, 1988, 102 Stat. 2331; Pub. L. 102–392, title III, § 311(a), Oct. 6, 1992, 106 Stat. 1723. |
 | 6505(b)(1)(A) | 40:1204(b)(1). |  |
 | 6505(b)(1)(B) | 40:1204(c). |  |
 | 6505(b)(2), (3) | 40:1204(b)(2), (3). |  |
 
-
-Structural and Mechanical Care
-
-Security.—
-
-Capitol police
-
-Marshal of the supreme court
-
-Reimbursement
 
 Historical and Revision Notes
 
@@ -64,3 +54,7 @@ Oct. 6, 1992
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1190](https://www.govinfo.gov/link/statute/116/1190).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6505(a) 40:1204(a). Pub. L. 100–480, § 5, Oct. 7, 1988, 102 Stat. 2331; Pub. L. 102–392, title III, § 311(a), Oct. 6, 1992, 106 Stat. 1723. 6505(b)(1)(A) 40:1204(b)(1). 6505(b)(1)(B) 40:1204(c). 6505(b)(2), (3) 40:1204(b)(2), (3). In subsection (a), before clause (1), the words “Upon occupancy by the United States of the building and other improvements constructed under this chapter” are omitted as obsolete.

@@ -3,9 +3,9 @@ title: "Section 3021 - Supplemental educational assistance for additional servic
 usc_title: 38
 usc_section: "3021"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3021"
-generated_at: "2026-11-23T21:26:16.719Z"
+generated_at: "2026-12-06T16:16:31.580Z"
 status: "active"
 ---
 
@@ -30,3 +30,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–525, title VII, § 702(a)(1)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2558](https://www.govinfo.gov/link/statute/98/2558), § 1421; amended [Pub. L. 99–576, title III, § 321(5)](https://www.govinfo.gov/link/plaw/99/public/576), (6), Oct. 28, 1986, [100 Stat. 3278](https://www.govinfo.gov/link/statute/100/3278); [Pub. L. 100–689, title I, § 103(b)(5)](https://www.govinfo.gov/link/plaw/100/public/689), Nov. 18, 1988, [102 Stat. 4166](https://www.govinfo.gov/link/statute/102/4166); [Pub. L. 101–237, title IV, § 423(b)(4)(B)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); renumbered § 3021 and amended [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), (c)(1), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 3021 was renumbered section 5121 of this title.
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 1421 of this title as this section. Subsec. (a). Pub. L. 102–83, § 5(c)(1), substituted “3011 or 3018” for “1411 or 1418” in introductory provisions and “3011(a)(1)” for “1411(a)(1)” in par. (1). Subsec. (b). Pub. L. 102–83, § 5(c)(1), substituted “3012 or 3018” for “1412 or 1418” in introductory provisions and “3012(a)(1)” for “1412(a)(1)” in par. (1). 1989—Subsecs. (a), (b). Pub. L. 101–237 inserted “of Defense” after second reference to “Secretary”. 1988—Subsecs. (a), (b). Pub. L. 100–689 inserted reference to section 1418 of this title. 1986—Subsec. (a)(1). Pub. L. 99–576, § 321(5), substituted “after” for “in addition to”. Subsec. (b)(1). Pub. L. 99–576, § 321(5), substituted “after” for “in addition to” in two places. Subsec. (c)(1). Pub. L. 99–576, § 321(6), substituted “the member’s” for “his”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 98–525, title VII, § 702(b), Oct. 19, 1984, 98 Stat. 2563, provided that: “Subchapter III of chapter 30 of title 38, United States Code, as added by subsection (a), shall take effect on July 1, 1986.”

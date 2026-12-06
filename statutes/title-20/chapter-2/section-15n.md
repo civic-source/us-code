@@ -3,11 +3,15 @@ title: "Section 15n - Omitted"
 usc_title: 20
 usc_section: "15n"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 15n"
-generated_at: "2026-11-23T21:25:46.911Z"
+generated_at: "2026-12-06T16:16:03.333Z"
 status: "omitted"
 ---
 
 # § 15n. Omitted
 
+
+## Notes
+
+Section, act June 8, 1936, ch. 541, § 6a, 49 Stat. 1490, limited expenditures on industrial plant training and was omitted in the amendment of act June 8, 1936 by act Aug. 1, 1946, ch. 725, 60 Stat. 775.

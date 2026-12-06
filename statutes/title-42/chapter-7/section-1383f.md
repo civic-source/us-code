@@ -3,15 +3,15 @@ title: "Section 1383f - Annual report on program"
 usc_title: 42
 usc_section: "1383f"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1383f"
-generated_at: "2026-11-23T21:26:31.355Z"
+generated_at: "2026-12-06T16:16:43.935Z"
 status: "active"
 ---
 
 # § 1383f. Annual report on program
 
-- **(a)** Not later than May 30 of each year, the Commissioner of Social Security shall prepare and deliver a report annually to the President and the Congress regarding the program under this subchapter, including—
+- **(a)** In general Not later than May 30 of each year, the Commissioner of Social Security shall prepare and deliver a report annually to the President and the Congress regarding the program under this subchapter, including—
   - **(1)** a comprehensive description of the program;
   - **(2)** historical and current data on allowances and denials, including number of applications and allowance rates for initial determinations, reconsideration determinations, administrative law judge hearings, appeals council reviews, and Federal court decisions;
   - **(3)** historical and current data on characteristics of recipients and program costs, by recipient group (aged, blind, disabled adults, and disabled children);
@@ -24,7 +24,7 @@ status: "active"
   - **(10)** State supplementation program operations;
   - **(11)** a historical summary of statutory changes to this subchapter; and
   - **(12)** such other information as the Commissioner deems useful.
-- **(b)** Each member of the Social Security Advisory Board shall be permitted to provide an individual report, or a joint report if agreed, of views of the program under this subchapter, to be included in the annual report required under this section.
+- **(b)** Views of individual members of Social Security Advisory Board Each member of the Social Security Advisory Board shall be permitted to provide an individual report, or a joint report if agreed, of views of the program under this subchapter, to be included in the annual report required under this section.
 
 ## Source Credit
 

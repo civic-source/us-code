@@ -3,9 +3,9 @@ title: "Section 35 - Limitation of medical, surgical or hospital services"
 usc_title: 24
 usc_section: "35"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 35"
-generated_at: "2026-11-23T21:25:53.404Z"
+generated_at: "2026-12-06T16:16:09.155Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Hospitalization of the dependents of naval and Marine Corps personnel and of the
 ## Source Credit
 
 *(May 10, 1943, ch. 95, § 5, [57 Stat. 81](https://www.govinfo.gov/link/statute/57/81); [Pub. L. 99–251, title III, § 304](https://www.govinfo.gov/link/plaw/99/public/251), Feb. 27, 1986, [100 Stat. 26](https://www.govinfo.gov/link/statute/100/26).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Pub. L. 99–251 amended second sentence generally. Prior to amendment, second sentence read as follows: “Dental treatment shall be administered only as an adjunct to inpatient hospital care and shall not include dental prosthesis or orthodontia.”
+Statutory Notes and Related Subsidiaries
+Partial Repeal; Effective Date Act June 7, 1956, ch. 374, § 306(2), 70 Stat. 254, repealed this section except insofar as it relates to persons outside the Naval Service mentioned in section 34 of this title. Section 307 of act June 7, 1956, ch. 374, 70 Stat. 254, provided that such repeal was effective six months after June 7, 1956.

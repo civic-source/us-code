@@ -3,26 +3,28 @@ title: "Section 24310 - Management accountability"
 usc_title: 49
 usc_section: "24310"
 chapter: 243
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 24310"
-generated_at: "2026-11-23T21:26:40.738Z"
+generated_at: "2026-12-06T16:16:53.024Z"
 status: "active"
 ---
 
 # § 24310. Management accountability
 
-- **(a)** Within 3 years after the date of enactment of the Passenger Rail Investment and Improvement Act of 2008, and 2 years thereafter, the Inspector General of the Department of Transportation shall complete an overall assessment of the progress made by Amtrak management and the Department of Transportation in implementing the provisions of that Act.
-- **(b)** The management assessment undertaken by the Inspector General may include a review of—
+- **(a)** In General.— Within 3 years after the date of enactment of the Passenger Rail Investment and Improvement Act of 2008, and 2 years thereafter, the Inspector General of the Department of Transportation shall complete an overall assessment of the progress made by Amtrak management and the Department of Transportation in implementing the provisions of that Act.
+- **(b)** Assessment.— The management assessment undertaken by the Inspector General may include a review of—
   - **(1)** effectiveness in improving annual financial planning;
   - **(2)** effectiveness in implementing improved financial accounting;
   - **(3)** efforts to implement minimum train performance standards;
   - **(4)** progress maximizing revenues, minimizing Federal subsidies, and improving financial results; and
   - **(5)** any other aspect of Amtrak operations the Inspector General finds appropriate to review.
 
-In General
-
-Assessment
-
 ## Source Credit
 
 *(Added [Pub. L. 110–432, div. B, title II, § 221(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4931](https://www.govinfo.gov/link/statute/122/4931).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Passenger Rail Investment and Improvement Act of 2008, referred to in subsec. (a), is div. B of Pub. L. 110–432, Oct. 16, 2008, 122 Stat. 4907. For complete classification of this Act to the Code, see Short Title of 2008 Amendment note set out under section 20101 of this title and Tables.
+Prior Provisions A prior section 24310, Pub. L. 103–272, § 1(e), July 5, 1994, 108 Stat. 914, allowed petition or application for assistance in upgrading facilities to correct dangerous conditions or State and local violations, prior to repeal by Pub. L. 105–134, title IV, § 403, Dec. 2, 1997, 111 Stat. 2585.

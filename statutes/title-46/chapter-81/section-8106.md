@@ -3,15 +3,15 @@ title: "Section 8106 - Riding gangs"
 usc_title: 46
 usc_section: "8106"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 8106"
-generated_at: "2026-11-23T21:26:37.096Z"
+generated_at: "2026-12-06T16:16:49.410Z"
 status: "active"
 ---
 
 # § 8106. Riding gangs
 
-- **(a)** The owner or managing operator of a freight vessel of the United States on voyages covered by the International Convention for Safety of Life at Sea, 1974 (32 UST 47m) shall—
+- **(a)** In General.— The owner or managing operator of a freight vessel of the United States on voyages covered by the International Convention for Safety of Life at Sea, 1974 (32 UST 47m) shall—
   - **(1)** ensure that—
     - **(A)** subject to subsection (d), each riding gang member on the vessel—
       - **(i)** is a United States citizen or an alien lawfully admitted to the United States for permanent residence; or
@@ -32,59 +32,41 @@ status: "active"
   - **(6)** ensure and certify to the Secretary that the sum of—
     - **(A)** the number of riding gang members on board a freight vessel, and
     - **(B)** the number of individuals in addition to crew permitted under section 3304,
+
+    does not exceed 12;
+
   - **(7)** ensure that every riding gang member is employed on board the vessel under conditions that meet or exceed the minimum international standards of all applicable international labor conventions to which the United States is a party, including all of the merchant seamen protection and relief provided under United States law; and
   - **(8)** ensure that each riding gang member—
     - **(A)** is supervised by an individual who holds a license issued under chapter 71; and
     - **(B)** only performs work in conjunction with individuals who hold merchant mariners documents issued under chapter 73 and who are part of the vessel’s crew.
-- **(b)** Subject to subsection (f), a riding gang member on board a vessel to which subsection (a) applies who is neither a United States citizen nor an alien lawfully admitted to the United States for permanent residence may not perform any work on board the vessel other than—
+- **(b)** Permitted Work.— Subject to subsection (f), a riding gang member on board a vessel to which subsection (a) applies who is neither a United States citizen nor an alien lawfully admitted to the United States for permanent residence may not perform any work on board the vessel other than—
   - **(1)** work in preparation of a vessel entering a shipyard located outside of the United States;
   - **(2)** completion of the residual repairs after departing a shipyard located outside of the United States; or
   - **(3)** technical in-voyage repairs, in excess of any repairs that can be performed by the vessel’s crew, in order to advance the vessel’s useful life without having to actually enter a shipyard.
-- **(c)**
-  - **(1)** The maximum number of days in any calendar year that the owner or operator of a vessel to which subsection (a) applies may employ on board riding gang members who are neither United States citizens nor aliens lawfully admitted to the United States for permanent residence for work on board that vessel is 60 days. If the vessel is at sea on the 60th day, each riding gang member shall be discharged from the vessel at the next port of call reached by the vessel after the date on which the 60-workday limit is reached.
-  - **(2)** For the purpose of calculating the 60-workday limit under this subsection, each day worked by a riding gang member who is neither a United States citizen nor an alien lawfully admitted to the United States for permanent residence shall be counted against the limitation.
-- **(d)**
-  - **(1)** Subsections (b), (c), (e), and (f) do not apply to a riding gang member employed exclusively to perform, and who performs only, work that is—
+- **(c)** Workday Limit.—
+  - **(1)** In general.— The maximum number of days in any calendar year that the owner or operator of a vessel to which subsection (a) applies may employ on board riding gang members who are neither United States citizens nor aliens lawfully admitted to the United States for permanent residence for work on board that vessel is 60 days. If the vessel is at sea on the 60th day, each riding gang member shall be discharged from the vessel at the next port of call reached by the vessel after the date on which the 60-workday limit is reached.
+  - **(2)** Calculation.— For the purpose of calculating the 60-workday limit under this subsection, each day worked by a riding gang member who is neither a United States citizen nor an alien lawfully admitted to the United States for permanent residence shall be counted against the limitation.
+- **(d)** Exceptions for Warranty Work.—
+  - **(1)** In general.— Subsections (b), (c), (e), and (f) do not apply to a riding gang member employed exclusively to perform, and who performs only, work that is—
     - **(A)** customarily performed by original equipment manufacturers’ technical representatives;
     - **(B)** required by a manufacturer’s warranty on specific machinery and equipment; or
     - **(C)** required by a contractual guarantee or warranty on actual repairs performed in a shipyard located outside of the United States.
-  - **(2)** Subsection (a)(1)(A) applies only to a riding gang member described in paragraph (1) who is on the vessel when it calls at a United States port.
-- **(e)** In addition to the requirements of subsection (a), the owner or managing operator of a vessel to which subsection (a) applies shall ensure that all information necessary to ensure compliance with this section, as determined by the Secretary, is entered into the vessel’s official logbook required by chapter 113.
-- **(f)**
-  - **(1)** The owner or operator of a vessel to which subsection (a) applies may not employ a riding gang member who is neither a United States citizen nor an alien lawfully admitted to the United States for permanent residence to perform work described in subsection (b) unless the owner or operator determines, in accordance with procedures established by the Secretary to carry out section 8103(b)(3)(C), that there is not a sufficient number of United States citizens or individuals lawfully admitted to the United States for permanent residence who are qualified and available for the work for which the riding gang member is to be employed.
-  - **(2)** A violation of paragraph (1) is punishable by a civil penalty of not more than $10,000 for each day during which the violation continues.
-  - **(3)** The maximum amount of a civil penalty for a violation under this subsection shall be $100,000.
-  - **(4)** In determining the amount of the penalty, the Secretary shall take into account the nature, circumstances, extent, and gravity of the violation committed and, with respect to the violator, the degree of culpability, the history of prior offenses, the ability to pay, and such other matters as justice may require.
-  - **(5)** The Secretary may compromise, modify, or remit, with or without conditions, any civil penalty imposed under this section.
-
-In General
-
-Permitted Work
-
-Workday Limit.—
-
-In general
-
-Calculation
-
-Exceptions for Warranty Work.—
-
-In general
-
-Citizenship requirement
-
-Recordkeeping
-
-In general
-
-Civil penalty
-
-Continuing violations
-
-Determination of amount
-
-Compromise, modification, and remittal
+  - **(2)** Citizenship requirement.— Subsection (a)(1)(A) applies only to a riding gang member described in paragraph (1) who is on the vessel when it calls at a United States port.
+- **(e)** Recordkeeping.— In addition to the requirements of subsection (a), the owner or managing operator of a vessel to which subsection (a) applies shall ensure that all information necessary to ensure compliance with this section, as determined by the Secretary, is entered into the vessel’s official logbook required by chapter 113.
+- **(f)** Failure to Employ Qualified Available U.S. Citizens or Residents.—
+  - **(1)** In general.— The owner or operator of a vessel to which subsection (a) applies may not employ a riding gang member who is neither a United States citizen nor an alien lawfully admitted to the United States for permanent residence to perform work described in subsection (b) unless the owner or operator determines, in accordance with procedures established by the Secretary to carry out section 8103(b)(3)(C), that there is not a sufficient number of United States citizens or individuals lawfully admitted to the United States for permanent residence who are qualified and available for the work for which the riding gang member is to be employed.
+  - **(2)** Civil penalty.— A violation of paragraph (1) is punishable by a civil penalty of not more than $10,000 for each day during which the violation continues.
+  - **(3)** Continuing violations.— The maximum amount of a civil penalty for a violation under this subsection shall be $100,000.
+  - **(4)** Determination of amount.— In determining the amount of the penalty, the Secretary shall take into account the nature, circumstances, extent, and gravity of the violation committed and, with respect to the violator, the degree of culpability, the history of prior offenses, the ability to pay, and such other matters as justice may require.
+  - **(5)** Compromise, modification, and remittal.— The Secretary may compromise, modify, or remit, with or without conditions, any civil penalty imposed under this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 109–241, title III, § 312(a)](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 530](https://www.govinfo.gov/link/statute/120/530); amended [Pub. L. 115–232, div. C, title XXXV, § 3546(g)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2326](https://www.govinfo.gov/link/statute/132/2326).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (f)(3). Pub. L. 115–232 added par. (3) and struck out former par. (3) which related to continuing violations in fiscal years 2006 and 2007 and after fiscal year 2007.
+Statutory Notes and Related Subsidiaries
+International Convention for Safety of Life at Sea For International Conventions for the Safety of Life at Sea to which the United States has been a party, see section 1602 of Title 33, Navigation and Navigable Waters, and notes thereunder.

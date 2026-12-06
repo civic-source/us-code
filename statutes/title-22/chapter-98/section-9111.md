@@ -3,16 +3,16 @@ title: "Section 9111 - Annual Report"
 usc_title: 22
 usc_section: "9111"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9111"
-generated_at: "2026-11-23T21:25:58.763Z"
+generated_at: "2026-12-06T16:16:14.418Z"
 status: "active"
 ---
 
 # § 9111. Annual Report
 
-- **(a)** Not later than April 30 of each year, the Secretary of State shall submit to the appropriate congressional committees an Annual Report on International Child Abduction. The Secretary shall post the Annual Report to the publicly accessible website of the Department of State.
-- **(b)** Each Annual Report shall include—
+- **(a)** In general Not later than April 30 of each year, the Secretary of State shall submit to the appropriate congressional committees an Annual Report on International Child Abduction. The Secretary shall post the Annual Report to the publicly accessible website of the Department of State.
+- **(b)** Contents Each Annual Report shall include—
   - **(1)** a list of all countries in which there were 1 or more abduction cases, during the preceding calendar year, relating to a child whose habitual residence is the United States, including a description of whether each such country—
     - **(A)** is a Convention country;
     - **(B)** is a bilateral procedures country;
@@ -47,8 +47,8 @@ status: "active"
   - **(8)** a list of countries that became Convention countries with respect to the United States during the preceding year;
   - **(9)** information about efforts to seek resolution of abduction cases of children whose habitual residence is in the United States and whose abduction occurred before the Hague Abduction Convention entered into force with respect to the United States; and
   - **(10)** the total number of pending cases the Department of State has assigned to case officers and number of children involved for each country and as a total for all countries.
-- **(c)** Unless a left-behind parent provides written permission to the Central Authority of the United States to include personally identifiable information about the parent or the child in the Annual Report, the Annual Report may not include any personally identifiable information about any such parent, child, or party to an abduction or access case involving such parent or child.
-- **(d)** Each Annual Report shall also include—
+- **(c)** Exceptions Unless a left-behind parent provides written permission to the Central Authority of the United States to include personally identifiable information about the parent or the child in the Annual Report, the Annual Report may not include any personally identifiable information about any such parent, child, or party to an abduction or access case involving such parent or child.
+- **(d)** Additional sections Each Annual Report shall also include—
   - **(1)** information on the number of unresolved abduction cases affecting military parents;
   - **(2)** a description of the assistance offered to such military parents;
   - **(3)** information on the use of airlines in abductions, voluntary airline practices to prevent abductions, and recommendations for best airline practices to prevent abductions;
@@ -57,14 +57,20 @@ status: "active"
     - **(A)** abductions;
     - **(B)** the risk of loss of contact with children; and
     - **(C)** the legal means available to resolve such cases.
-- **(e)**
-- **(f)**
-  - **(1)** The Secretary of State shall include, in a separate section of the Annual Report, the Secretary’s determination, pursuant to the provisions under section 9122(b) of this title , of whether each country listed in the report has engaged in a pattern of noncompliance in cases of child abduction during the preceding 12 months.
-  - **(2)** The section described in paragraph (1)—
-    - **(A)** shall identify any action or actions described in section 9122(d) of this title (or commensurate action as provided in section 9122(e) of this title ) that have been taken by the Secretary with respect to each country;
+- **(e)** Omitted
+- **(f)** Notification to Congress on countries in noncompliance
+  - **(1)** In general The Secretary of State shall include, in a separate section of the Annual Report, the Secretary’s determination, pursuant to the provisions under section 9122(b) of this title, of whether each country listed in the report has engaged in a pattern of noncompliance in cases of child abduction during the preceding 12 months.
+  - **(2)** Contents The section described in paragraph (1)—
+    - **(A)** shall identify any action or actions described in section 9122(d) of this title (or commensurate action as provided in section 9122(e) of this title) that have been taken by the Secretary with respect to each country;
     - **(B)** shall describe the basis for the Secretary’s determination of the pattern of noncompliance by each country;
-    - **(C)** shall indicate whether noneconomic policy options designed to resolve the pattern of noncompliance have reasonably been exhausted, including the consultations required under section 9123 of this title .
+    - **(C)** shall indicate whether noneconomic policy options designed to resolve the pattern of noncompliance have reasonably been exhausted, including the consultations required under section 9123 of this title.
 
 ## Source Credit
 
 *([Pub. L. 113–150, title I, § 101](https://www.govinfo.gov/link/plaw/113/public/150), Aug. 8, 2014, [128 Stat. 1813](https://www.govinfo.gov/link/statute/128/1813); [Pub. L. 117–81, div. E, title LVII, § 5702](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2381](https://www.govinfo.gov/link/statute/135/2381).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 101 of Pub. L. 113–150. Subsec. (e) of section 101 of Pub. L. 113–150 repealed section 11611 of Title 42, The Public Health and Welfare.
+Amendments 2021—Subsec. (b)(2)(A). Pub. L. 117–81, § 5702(1)(A), inserted “, respectively,” after “access cases” and “and the number of children involved” before semicolon at end. Subsec. (b)(2)(D). Pub. L. 117–81, § 5702(1)(B), inserted “respectively, the number of children involved,” after “access cases,”. Subsec. (b)(7). Pub. L. 117–81, § 5702(2), inserted “, and number of children involved in such cases” before semicolon at end. Subsec. (b)(10). Pub. L. 117–81, § 5702(3)–(5), added par. (10).

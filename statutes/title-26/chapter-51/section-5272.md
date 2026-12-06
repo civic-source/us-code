@@ -3,17 +3,25 @@ title: "Section 5272 - Bonds"
 usc_title: 26
 usc_section: "5272"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5272"
-generated_at: "2026-11-23T21:26:06.716Z"
+generated_at: "2026-12-06T16:16:23.046Z"
 status: "active"
 ---
 
 # § 5272. Bonds
 
-- **(a)** Before any permit required by section 5271(a) is granted, the Secretary may require a bond, in such form and amount as he may prescribe, to insure compliance with the terms of the permit and the provisions of this chapter.
-- **(b)** No bond shall be required in the case of permits issued to the United States or any governmental agency thereof, or to the several States or any political subdivision thereof, or to the District of Columbia.
+- **(a)** Requirements Before any permit required by section 5271(a) is granted, the Secretary may require a bond, in such form and amount as he may prescribe, to insure compliance with the terms of the permit and the provisions of this chapter.
+- **(b)** Exceptions No bond shall be required in the case of permits issued to the United States or any governmental agency thereof, or to the several States or any political subdivision thereof, or to the District of Columbia.
 
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1372](https://www.govinfo.gov/link/statute/72/1372); amended [Pub. L. 94–455, title XIX](https://www.govinfo.gov/link/plaw/94/public/455), §§ 1905(c)(3), 1906(b)(13)(A), Oct. 4, 1976, [90 Stat. 1823](https://www.govinfo.gov/link/statute/90/1823), 1834.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5272, act Aug. 16, 1954, ch. 736, 68A Stat. 650, related to requirement and approval of bond as condition to commencing business of rectifier of spirits, prior to the general revision of this chapter by Pub. L. 85–859. See section 5173(a), (d) of this title. Provisions similar to those comprising this section were contained in prior sections 5304(a)(5) and 5310(d), act Aug. 16, 1954, ch. 736, 68A Stat. 655, 658, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1976—Subsec. (a). Pub. L. 94–455, § 1906(b)(13)(A), struck out “or his delegate” after “Secretary”. Subsec. (b). Pub. L. 94–455, § 1905(c)(3), struck out “and Territories” after “several States”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by section 1905(c)(3) of Pub. L. 94–455 effective on first day of first month which begins more than 90 days after Oct. 4, 1976, see section 1905(d) of Pub. L. 94–455, set out as a note under section 5005 of this title.

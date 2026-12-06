@@ -3,9 +3,9 @@ title: "Section 1506 - Condemnation and sale of lands in escheat proceedings"
 usc_title: 48
 usc_section: "1506"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1506"
-generated_at: "2026-11-23T21:26:38.007Z"
+generated_at: "2026-12-06T16:16:48.562Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If it shall be determined upon the trial of any such escheat proceedings that th
 ## Source Credit
 
 *(Mar. 3, 1887, ch. 340, § 6, as added Mar. 2, 1897, ch. 363, [29 Stat. 619](https://www.govinfo.gov/link/statute/29/619).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 76 of Title 8, Aliens and Nationality.

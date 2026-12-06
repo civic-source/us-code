@@ -3,9 +3,9 @@ title: "Section 607 - Removal of drift from New York Harbor"
 usc_title: 33
 usc_section: "607"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 607"
-generated_at: "2026-11-23T21:26:11.322Z"
+generated_at: "2026-12-06T16:16:27.327Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ So much as may be necessary of any appropriations made for specific portions of 
 ## Source Credit
 
 *(Aug. 8, 1917, ch. 49, § 1, [40 Stat. 252](https://www.govinfo.gov/link/statute/40/252); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from act Aug. 8, 1917, the Rivers and Harbors Appropriation Act of 1917.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.

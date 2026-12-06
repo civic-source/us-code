@@ -3,9 +3,9 @@ title: "Section 1392 - Local laws continued; courts"
 usc_title: 48
 usc_section: "1392"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1392"
-generated_at: "2026-11-23T21:26:37.986Z"
+generated_at: "2026-12-06T16:16:48.542Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Until Congress shall otherwise provide, insofar as compatible with the changed s
 ## Source Credit
 
 *(Mar. 3, 1917, ch. 171, § 2, [39 Stat. 1132](https://www.govinfo.gov/link/statute/39/1132); June 25, 1948, ch. 646, § 39, [62 Stat. 992](https://www.govinfo.gov/link/statute/62/992).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1391 of this title, referred to in text, was repealed by Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 643.
+Amendments 1948—Act June 25, 1948, repealed last sentence relating to appeals. See section 1294 of Title 28, Judiciary and Judicial Procedure.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1948 Amendment Amendment by act June 25, 1948, effective Sept. 1, 1948, see section 38 of that act set out as an Effective Date note preceding section 1 of Title 28, Judiciary and Judicial Procedure.

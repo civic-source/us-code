@@ -3,9 +3,9 @@ title: "Section 605 - Disclosure of names of persons on relief"
 usc_title: 18
 usc_section: "605"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 605"
-generated_at: "2026-11-23T21:25:43.974Z"
+generated_at: "2026-12-06T16:16:04.704Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, for political purposes, furnishes or discloses any list or names of per
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 722](https://www.govinfo.gov/link/statute/62/722); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 61e, 61g (Aug. 2, 1939, 11:50 a.m., E.S.T., ch. 410, §§ 6, 8, 53 Stat. 1148). This section consolidates sections 61e and 61g of title 18, U.S.C., 1940 ed. Reference to persons aiding or assisting, contained in words “or to aid or assist in furnishing or disclosing” was omitted as unnecessary as such persons are made principals by section 2 of this title. Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

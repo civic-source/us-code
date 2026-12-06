@@ -3,9 +3,9 @@ title: "Section 140102 - Purposes"
 usc_title: 36
 usc_section: "140102"
 chapter: 1401
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 140102"
-generated_at: "2026-11-23T21:26:13.633Z"
+generated_at: "2026-12-06T16:16:30.009Z"
 status: "active"
 ---
 
@@ -13,19 +13,19 @@ status: "active"
 
 The purposes of the corporation are—
 
-  - **(1)** to preserve the traditions and to promote the interests of the United States Marine Corps;
-  - **(2)** to band those who, on August 4, 1937 , were serving in the United States Marine Corps and those who have been honorably discharged from that service together in fellowship that they may effectively promote the ideals of American freedom and democracy;
-  - **(3)** to fit its members for the duties of citizenship and to encourage them to serve as ably as citizens as they have served the Nation under arms;
-  - **(4)** to hold sacred the history and memory of the men who have given their lives to the Nation;
-  - **(5)** to foster love for the principles which they have supported by blood and valor since the founding of the Republic;
-  - **(6)** to maintain true allegiance to American institutions;
-  - **(7)** to create a bond of comradeship between those in service and those who have returned to civil life;
-  - **(8)** to aid voluntarily and to render assistance to all marines and former marines as well as to their widows and orphans; and
-  - **(9)** to perpetuate the history of the United States Marine Corps and by fitting acts to observe the anniversaries of historical occasions of peculiar interest to marines.
+- **(1)** to preserve the traditions and to promote the interests of the United States Marine Corps;
+- **(2)** to band those who, on August 4, 1937, were serving in the United States Marine Corps and those who have been honorably discharged from that service together in fellowship that they may effectively promote the ideals of American freedom and democracy;
+- **(3)** to fit its members for the duties of citizenship and to encourage them to serve as ably as citizens as they have served the Nation under arms;
+- **(4)** to hold sacred the history and memory of the men who have given their lives to the Nation;
+- **(5)** to foster love for the principles which they have supported by blood and valor since the founding of the Republic;
+- **(6)** to maintain true allegiance to American institutions;
+- **(7)** to create a bond of comradeship between those in service and those who have returned to civil life;
+- **(8)** to aid voluntarily and to render assistance to all marines and former marines as well as to their widows and orphans; and
+- **(9)** to perpetuate the history of the United States Marine Corps and by fitting acts to observe the anniversaries of historical occasions of peculiar interest to marines.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 140102 | 36:57a. | Aug. 4, 1937, ch. 564, § 2 , 50 Stat. 558 . |
+| 140102 | 36:57a. | Aug. 4, 1937, ch. 564, § 2, 50 Stat. 558. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,7 @@ Aug. 4, 1937, ch. 564, § 2
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1379](https://www.govinfo.gov/link/statute/112/1379).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 140102 36:57a. Aug. 4, 1937, ch. 564, § 2, 50 Stat. 558.

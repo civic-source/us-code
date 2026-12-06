@@ -3,17 +3,22 @@ title: "Section 412 - Documents filed with Commission as public records; prima f
 usc_title: 47
 usc_section: "412"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 412"
-generated_at: "2026-11-23T21:26:36.024Z"
+generated_at: "2026-12-06T16:16:48.139Z"
 status: "active"
 ---
 
 # § 412. Documents filed with Commission as public records; prima facie evidence; confidential records
 
-The copies of schedules of charges, classifications, and of all contracts, agreements, and arrangements between common carriers filed with the Commission as herein provided, and the statistics, tables, and figures contained in the annual or other reports of carriers and other persons made to the Commission as required under the provisions of this chapter shall be preserved as public records in the custody of the secretary of the Commission, and shall be received as prima facie evidence of what they purport to be for the purpose of investigations by the Commission and in all judicial proceedings; and copies of and extracts from any of said schedules, classifications, contracts, agreements, arrangements, or reports, made public records as aforesaid, certified by the secretary, under the Commission’s seal, shall be received in evidence with like effect as the originals: Provided , That the Commission may, if the public interest will be served thereby, keep confidential any contract, agreement, or arrangement relating to foreign wire or radio communication when the publication of such contract, agreement, or arrangement would place American communication companies at a disadvantage in meeting the competition of foreign communication companies.
+The copies of schedules of charges, classifications, and of all contracts, agreements, and arrangements between common carriers filed with the Commission as herein provided, and the statistics, tables, and figures contained in the annual or other reports of carriers and other persons made to the Commission as required under the provisions of this chapter shall be preserved as public records in the custody of the secretary of the Commission, and shall be received as prima facie evidence of what they purport to be for the purpose of investigations by the Commission and in all judicial proceedings; and copies of and extracts from any of said schedules, classifications, contracts, agreements, arrangements, or reports, made public records as aforesaid, certified by the secretary, under the Commission’s seal, shall be received in evidence with like effect as the originals: Provided, That the Commission may, if the public interest will be served thereby, keep confidential any contract, agreement, or arrangement relating to foreign wire or radio communication when the publication of such contract, agreement, or arrangement would place American communication companies at a disadvantage in meeting the competition of foreign communication companies.
 
 
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title IV, § 412, [48 Stat. 1099](https://www.govinfo.gov/link/statute/48/1099).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.

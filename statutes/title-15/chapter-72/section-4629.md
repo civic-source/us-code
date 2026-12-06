@@ -3,9 +3,9 @@ title: "Section 4629 - Avoidance of duplication"
 usc_title: 15
 usc_section: "4629"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4629"
-generated_at: "2026-11-23T21:25:39.998Z"
+generated_at: "2026-12-06T16:15:58.637Z"
 status: "active"
 ---
 

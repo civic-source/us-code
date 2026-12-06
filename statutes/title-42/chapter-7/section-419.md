@@ -1,13 +1,19 @@
 ---
-title: "Section 419 - Repealed. Pub. L. 86–778, title I, § 103(j)(1) , Sept. 13, 1960 , 74 Stat. 937"
+title: "Section 419 - Repealed. Pub. L. 86–778, title I, § 103(j)(1), Sept. 13, 1960, 74 Stat. 937"
 usc_title: 42
 usc_section: "419"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 419"
-generated_at: "2026-11-23T21:26:31.043Z"
+generated_at: "2026-12-06T16:16:43.666Z"
 status: "repealed"
 ---
 
-# § 419. Repealed. Pub. L. 86–778, title I, § 103(j)(1) , Sept. 13, 1960 , 74 Stat. 937
+# § 419. Repealed. Pub. L. 86–778, title I, § 103(j)(1), Sept. 13, 1960, 74 Stat. 937
 
+
+## Notes
+
+Section, act Aug. 14, 1935, ch. 531, title II, § 219, as added Aug. 28, 1950, ch. 809, title I, § 107, 64 Stat. 517, prescribed the effective date of this subchapter in Puerto Rico as January 1 of the first calendar year which begins more than 90 days after the date on which the President received a certification from the Governor of Puerto Rico.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Sept. 13, 1960, see section 103(v)(1), (3) of Pub. L. 86–778, set out as an Effective Date of 1960 Amendment note under section 402 of this title.

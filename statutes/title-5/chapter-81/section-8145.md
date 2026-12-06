@@ -3,9 +3,9 @@ title: "Section 8145 - Administration"
 usc_title: 5
 usc_section: "8145"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8145"
-generated_at: "2026-11-23T21:25:23.359Z"
+generated_at: "2026-12-06T16:15:41.309Z"
 status: "active"
 ---
 
@@ -13,17 +13,17 @@ status: "active"
 
 The Secretary of Labor shall administer, and decide all questions arising under, this subchapter. He may—
 
-  - **(1)** appoint employees to administer this subchapter; and
-  - **(2)** delegate to any employee of the Department of Labor any of the powers conferred on him by this subchapter.
+- **(1)** appoint employees to administer this subchapter; and
+- **(2)** delegate to any employee of the Department of Labor any of the powers conferred on him by this subchapter.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 778 . | Sept. 7, 1916, ch. 458, § 28 , 39 Stat. 748 . |
-|  |  | Oct. 14, 1949, ch. 691, § 205(a) , (c)(1), 63 Stat. 864 . |
-|  | [Uncodified]. | 1946 Reorg. Plan No. 2, § 3 (less 2d sentence), eff. July 16, 1946 , 60 Stat. 1095 . |
-|  | [Uncodified]. | 1950 Reorg. Plan No. 19, § 1, eff. May 24, 1950 , 64 Stat. 1271 . |
-|  | 5 U.S.C. 781 . | Sept. 7, 1916, ch. 458, § 30 , 39 Stat. 748 . |
-|  | 5 U.S.C. 783 (last 9 words). | Sept. 7, 1916, ch. 458, § 32 (last 9 words), 39 Stat. 749 . |
+|  | 5 U.S.C. 778. | Sept. 7, 1916, ch. 458, § 28, 39 Stat. 748. |
+|  |  | Oct. 14, 1949, ch. 691, § 205(a), (c)(1), 63 Stat. 864. |
+|  | [Uncodified]. | 1946 Reorg. Plan No. 2, § 3 (less 2d sentence), eff. July 16, 1946, 60 Stat. 1095. |
+|  | [Uncodified]. | 1950 Reorg. Plan No. 19, § 1, eff. May 24, 1950, 64 Stat. 1271. |
+|  | 5 U.S.C. 781. | Sept. 7, 1916, ch. 458, § 30, 39 Stat. 748. |
+|  | 5 U.S.C. 783 (last 9 words). | Sept. 7, 1916, ch. 458, § 32 (last 9 words), 39 Stat. 749. |
 
 
 Historical and Revision Notes
@@ -61,3 +61,9 @@ Sept. 7, 1916, ch. 458, § 32
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 553](https://www.govinfo.gov/link/statute/80/553).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 778. Sept. 7, 1916, ch. 458, § 28, 39 Stat. 748. Oct. 14, 1949, ch. 691, § 205(a), (c)(1), 63 Stat. 864. [Uncodified]. 1946 Reorg. Plan No. 2, § 3 (less 2d sentence), eff. July 16, 1946, 60 Stat. 1095. [Uncodified]. 1950 Reorg. Plan No. 19, § 1, eff. May 24, 1950, 64 Stat. 1271. 5 U.S.C. 781. Sept. 7, 1916, ch. 458, § 30, 39 Stat. 748. 5 U.S.C. 783 (last 9 words). Sept. 7, 1916, ch. 458, § 32 (last 9 words), 39 Stat. 749. The last 20 words of former section 781 are omitted as unnecessary in view of the definition of “competitive service” in section 2102 and the provisions of subchapter I of chapter 33 concerning examination and certification for and appointment in the competitive service. Administration of this subchapter was transferred to the Secretary of Labor by section 1 of 1950 Reorg. Plan No. 19, 64 Stat. 1271. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Statutory Notes and Related Subsidiaries
+Processing of Claims Filed by District of Columbia Employees See Pub. L. 93–198, title II, § 204(e), Dec. 24, 1973, 87 Stat. 783, set out as a note under section 8101 of this title.

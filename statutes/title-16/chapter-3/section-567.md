@@ -1,13 +1,19 @@
 ---
-title: "Section 567 - Repealed. Pub. L. 95–313, § 16(a)(1) , formerly § 13(a)(1), July 1, 1978 , 92 Stat. 374 ; renumbered § 16(a)(1), Pub. L. 101–624, title XII, § 1215(1) , Nov. 28, 1990 , 104 Stat. 3525"
+title: "Section 567 - Repealed. Pub. L. 95–313, § 16(a)(1), formerly § 13(a)(1), July 1, 1978, 92 Stat. 374; renumbered § 16(a)(1), Pub. L. 101–624, title XII, § 1215(1), Nov. 28, 1990, 104 Stat. 3525"
 usc_title: 16
 usc_section: "567"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 567"
-generated_at: "2026-11-23T21:25:51.676Z"
+generated_at: "2026-12-06T16:16:07.233Z"
 status: "repealed"
 ---
 
-# § 567. Repealed. Pub. L. 95–313, § 16(a)(1) , formerly § 13(a)(1), July 1, 1978 , 92 Stat. 374 ; renumbered § 16(a)(1), Pub. L. 101–624, title XII, § 1215(1) , Nov. 28, 1990 , 104 Stat. 3525
+# § 567. Repealed. Pub. L. 95–313, § 16(a)(1), formerly § 13(a)(1), July 1, 1978, 92 Stat. 374; renumbered § 16(a)(1), Pub. L. 101–624, title XII, § 1215(1), Nov. 28, 1990, 104 Stat. 3525
 
+
+## Notes
+
+Section, acts June 7, 1924, ch. 348, § 4, 43 Stat. 654; Oct. 26, 1949, ch. 735, § 2, 63 Stat. 909, required cooperation between Secretary of Agriculture and States in procuring, etc., forest-tree seeds and plants.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1978, see section 17 of Pub. L. 95–313, set out as an Effective Date note under section 2101 of this title.

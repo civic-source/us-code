@@ -3,9 +3,9 @@ title: "Section 642a - Rank, pay, and allowances of Corps of Engineers officers 
 usc_title: 33
 usc_section: "642a"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 642a"
-generated_at: "2026-11-23T21:26:11.324Z"
+generated_at: "2026-12-06T16:16:27.331Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any officer of the Corps of Engineers who has served or shall serve four years a
 ## Source Credit
 
 *(June 15, 1936, ch. 548 (pt.), as added Aug. 18, 1941, ch. 377, § 3, [55 Stat. 644](https://www.govinfo.gov/link/statute/55/644).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1026b of title 10 prior to the general revision and enactment of Title 10, Armed Forces, by act Aug. 10, 1956, ch. 1041, § 1, 70A Stat. 1.

@@ -3,9 +3,9 @@ title: "Section 1352 - Printing of reentry permits and blank forms of manifest a
 usc_title: 8
 usc_section: "1352"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1352"
-generated_at: "2026-11-23T21:25:25.177Z"
+generated_at: "2026-12-06T16:15:43.960Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 9, § 282, [66 Stat. 231](https://www.govinfo.gov/link/statute/66/231); [Pub. L. 113–235, div. H, title I, § 1301(d)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Director of the Government Publishing Office” substituted for “Public Printer” in subsec. (b) on authority of section 1301(d) of Pub. L. 113–235, set out as a note under section 301 of Title 44, Public Printing and Documents.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

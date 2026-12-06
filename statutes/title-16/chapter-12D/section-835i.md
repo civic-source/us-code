@@ -3,9 +3,9 @@ title: "Section 835i - Contracts with State of Washington for maintenance and op
 usc_title: 16
 usc_section: "835i"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 835i"
-generated_at: "2026-11-23T21:25:51.781Z"
+generated_at: "2026-12-06T16:16:07.389Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In connection with fish hatcheries built or to be built as a part of the fish-pr
 ## Source Credit
 
 *(Oct. 9, 1940, ch. 794, [54 Stat. 1085](https://www.govinfo.gov/link/statute/54/1085); May 27, 1937, ch. 269, § 1, [50 Stat. 208](https://www.govinfo.gov/link/statute/50/208); Mar. 10, 1943, ch. 14, [57 Stat. 14](https://www.govinfo.gov/link/statute/57/14).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Act May 27, 1937, as amended by act Mar. 10, 1943, changed name of project from “Grand Coulee Dam” to “Columbia Basin”.

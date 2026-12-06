@@ -3,9 +3,9 @@ title: "Section 19193 - Definition"
 usc_title: 42
 usc_section: "19193"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19193"
-generated_at: "2026-11-23T21:26:33.877Z"
+generated_at: "2026-12-06T16:16:46.108Z"
 status: "active"
 ---
 

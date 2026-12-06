@@ -1,13 +1,17 @@
 ---
-title: "Section 2473d - Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444"
+title: "Section 2473d - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444"
 usc_title: 42
 usc_section: "2473d"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2473d"
-generated_at: "2026-11-23T21:26:32.424Z"
+generated_at: "2026-12-06T16:16:44.878Z"
 status: "repealed"
 ---
 
-# § 2473d. Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444
+# § 2473d. Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444
 
+
+## Notes
+
+Section, Pub. L. 106–391, title III, § 325, Oct. 30, 2000, 114 Stat. 1600, related to use of abandoned and underutilized buildings, grounds, and facilities. See section 30309 of Title 51, National and Commercial Space Programs.

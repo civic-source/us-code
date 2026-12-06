@@ -3,16 +3,16 @@ title: "Section 7403 - National Science Foundation research"
 usc_title: 15
 usc_section: "7403"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7403"
-generated_at: "2026-11-23T21:25:40.054Z"
+generated_at: "2026-12-06T16:15:58.708Z"
 status: "active"
 ---
 
 # § 7403. National Science Foundation research
 
-- **(a)**
-  - **(1)** The Director shall award grants for basic research on innovative approaches to the structure of computer and network hardware and software that are aimed at enhancing computer security. Research areas may include—
+- **(a)** Computer and network security research grants
+  - **(1)** In general The Director shall award grants for basic research on innovative approaches to the structure of computer and network hardware and software that are aimed at enhancing computer security. Research areas may include—
     - **(A)** authentication, cryptography, and other secure data communications technology;
     - **(B)** computer forensics and intrusion detection;
     - **(C)** reliability of computer and network applications, middleware, operating systems, control systems, and communications infrastructure;
@@ -39,23 +39,23 @@ status: "active"
     - **(P)** security of cloud infrastructure and services;
     - **(Q)** security of election-dedicated voting system software and hardware; and
     - **(R)** role of the human factor in cybersecurity and the interplay of computers and humans and the physical world.
-  - **(2)** Grants shall be awarded under this section on a merit-reviewed competitive basis.
-  - **(3)** There are authorized to be appropriated to the National Science Foundation to carry out this subsection—
+  - **(2)** Merit review; competition Grants shall be awarded under this section on a merit-reviewed competitive basis.
+  - **(3)** Authorization of appropriations There are authorized to be appropriated to the National Science Foundation to carry out this subsection—
     - **(A)** $35,000,000 for fiscal year 2003;
     - **(B)** $40,000,000 for fiscal year 2004;
     - **(C)** $46,000,000 for fiscal year 2005;
     - **(D)** $52,000,000 for fiscal year 2006; and
     - **(E)** $60,000,000 for fiscal year 2007.
-- **(b)**
-  - **(1)** The Director shall award multiyear grants, subject to the availability of appropriations, to institutions of higher education, nonprofit research institutions, or consortia thereof to establish multidisciplinary Centers for Computer and Network Security Research. Institutions of higher education, nonprofit research institutions, or consortia thereof receiving such grants may partner with 1 or more government laboratories or for-profit institutions, or other institutions of higher education or nonprofit research institutions.
-  - **(2)** Grants shall be awarded under this subsection on a merit-reviewed competitive basis.
-  - **(3)** The purpose of the Centers shall be to generate innovative approaches to computer and network security by conducting cutting-edge, multidisciplinary research in computer and network security, including improving the security and resiliency of information technology, reducing cyber vulnerabilities, and anticipating and mitigating consequences of cyber attacks on critical infrastructure, by conducting research in the areas described in subsection (a)(1).
-  - **(4)** An institution of higher education, nonprofit research institution, or consortia thereof seeking funding under this subsection shall submit an application to the Director at such time, in such manner, and containing such information as the Director may require. The application shall include, at a minimum, a description of—
+- **(b)** Computer and network security research centers
+  - **(1)** In general The Director shall award multiyear grants, subject to the availability of appropriations, to institutions of higher education, nonprofit research institutions, or consortia thereof to establish multidisciplinary Centers for Computer and Network Security Research. Institutions of higher education, nonprofit research institutions, or consortia thereof receiving such grants may partner with 1 or more government laboratories or for-profit institutions, or other institutions of higher education or nonprofit research institutions.
+  - **(2)** Merit review; competition Grants shall be awarded under this subsection on a merit-reviewed competitive basis.
+  - **(3)** Purpose The purpose of the Centers shall be to generate innovative approaches to computer and network security by conducting cutting-edge, multidisciplinary research in computer and network security, including improving the security and resiliency of information technology, reducing cyber vulnerabilities, and anticipating and mitigating consequences of cyber attacks on critical infrastructure, by conducting research in the areas described in subsection (a)(1).
+  - **(4)** Applications An institution of higher education, nonprofit research institution, or consortia thereof seeking funding under this subsection shall submit an application to the Director at such time, in such manner, and containing such information as the Director may require. The application shall include, at a minimum, a description of—
     - **(A)** the research projects that will be undertaken by the Center and the contributions of each of the participating entities;
     - **(B)** how the Center will promote active collaboration among scientists and engineers from different disciplines, such as computer scientists, engineers, mathematicians, and social science researchers;
     - **(C)** how the Center will contribute to increasing the number and quality of computer and network security researchers and other professionals, including individuals from groups historically underrepresented in these fields; and
     - **(D)** how the Center will disseminate research results quickly and widely to improve cyber security in information technology networks, products, and services.
-  - **(5)** In evaluating the applications submitted under paragraph (4), the Director shall consider, at a minimum—
+  - **(5)** Criteria In evaluating the applications submitted under paragraph (4), the Director shall consider, at a minimum—
     - **(A)** the ability of the applicant to generate innovative approaches to computer and network security and effectively carry out the research program;
     - **(B)** the experience of the applicant in conducting research on computer and network security and the capacity of the applicant to foster new multidisciplinary collaborations;
     - **(C)** the capacity of the applicant to attract and provide adequate support for a diverse group of undergraduate and graduate students and postdoctoral fellows to pursue computer and network security research;
@@ -67,8 +67,8 @@ status: "active"
     - **(I)** the applicant’s experience managing public-private partnerships to transition new technologies into a commercial setting or the government user community;
     - **(J)** the capability of the applicant to conduct interdisciplinary cybersecurity research, basic and applied, such as in law, economics, or behavioral sciences; and
     - **(K)** the capability of the applicant to conduct research in areas such as systems security, wireless security, networking and protocols, formal methods and networking and information technology, nanotechnology, or industrial control systems.
-  - **(6)** The Director shall convene an annual meeting of the Centers in order to foster collaboration and communication between Center participants.
-  - **(7)** There are authorized to be appropriated for the National Science Foundation to carry out this subsection—
+  - **(6)** Annual meeting The Director shall convene an annual meeting of the Centers in order to foster collaboration and communication between Center participants.
+  - **(7)** Authorization of appropriations There are authorized to be appropriated for the National Science Foundation to carry out this subsection—
     - **(A)** $12,000,000 for fiscal year 2003;
     - **(B)** $24,000,000 for fiscal year 2004;
     - **(C)** $36,000,000 for fiscal year 2005;
@@ -78,3 +78,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 107–305, § 4](https://www.govinfo.gov/link/plaw/107/public/305), Nov. 27, 2002, [116 Stat. 2368](https://www.govinfo.gov/link/statute/116/2368); [Pub. L. 113–274, title II](https://www.govinfo.gov/link/plaw/113/public/274), §§ 201(e), 202, Dec. 18, 2014, [128 Stat. 2978](https://www.govinfo.gov/link/statute/128/2978); [Pub. L. 114–329, title I](https://www.govinfo.gov/link/plaw/114/public/329), §§ 104(a), 105(r), Jan. 6, 2017, [130 Stat. 2975](https://www.govinfo.gov/link/statute/130/2975), 2984.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (a)(1)(Q), (R). Pub. L. 114–329, § 104(a), added subpars. (Q) and (R). Subsec. (b)(5)(K). Pub. L. 114–329, § 105(r), substituted “networking and information technology” for “high-performance computing”. 2014—Subsec. (a)(1)(J) to (P). Pub. L. 113–274, § 201(e), added subpars. (J) to (P). Subsec. (b)(3). Pub. L. 113–274, § 202(1), substituted “improving the security and resiliency of information technology, reducing cyber vulnerabilities, and anticipating and mitigating consequences of cyber attacks on critical infrastructure, by conducting research in the areas” for “the research areas”. Subsec. (b)(4)(D). Pub. L. 113–274, § 202(2), substituted “the Center” for “the center”. Subsec. (b)(5)(E) to (K). Pub. L. 113–274, § 202(3), added subpars. (E) to (K).

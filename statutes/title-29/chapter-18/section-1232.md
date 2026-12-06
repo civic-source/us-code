@@ -3,22 +3,22 @@ title: "Section 1232 - Protection for employees under Federal procurement, const
 usc_title: 29
 usc_section: "1232"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1232"
-generated_at: "2026-11-23T21:26:02.280Z"
+generated_at: "2026-12-06T16:16:17.806Z"
 status: "active"
 ---
 
 # § 1232. Protection for employees under Federal procurement, construction, and research contracts and grants
 
-- **(a)** The Secretary of Labor shall, during the 2–year period beginning on September 2, 1974 , conduct a full and complete study and investigation of the steps necessary to be taken to insure that professional, scientific, and technical personnel and others working in associated occupations employed under Federal procurement, construction, or research contracts or grants will, to the extent feasible, be protected against forfeitures of pension or retirement rights or benefits, otherwise provided, as a consequence of job transfers or loss of employment resulting from terminations or modifications of Federal contracts, grants, or procurement policies. The Secretary of Labor shall report the results of his study and investigation to the Congress within 2 years after September 2, 1974 . The Secretary of Labor is authorized, to the extent provided by law, to obtain the services of private research institutions and such other persons by contract or other arrangement as he determines necessary in carrying out the provisions of this section.
-- **(b)** In the course of conducting the study and investigation described in subsection (a), and in developing the regulations referred to in subsection (c), the Secretary of Labor shall consult—
+- **(a)** Study and investigation by Secretary of Labor The Secretary of Labor shall, during the 2–year period beginning on September 2, 1974, conduct a full and complete study and investigation of the steps necessary to be taken to insure that professional, scientific, and technical personnel and others working in associated occupations employed under Federal procurement, construction, or research contracts or grants will, to the extent feasible, be protected against forfeitures of pension or retirement rights or benefits, otherwise provided, as a consequence of job transfers or loss of employment resulting from terminations or modifications of Federal contracts, grants, or procurement policies. The Secretary of Labor shall report the results of his study and investigation to the Congress within 2 years after September 2, 1974. The Secretary of Labor is authorized, to the extent provided by law, to obtain the services of private research institutions and such other persons by contract or other arrangement as he determines necessary in carrying out the provisions of this section.
+- **(b)** Consultation In the course of conducting the study and investigation described in subsection (a), and in developing the regulations referred to in subsection (c), the Secretary of Labor shall consult—
   - **(1)** with appropriate professional societies, business organizations, and labor organizations, and
   - **(2)** with the heads of interested Federal departments and agencies.
-- **(c)** Within 1 year after the date on which he submits his report to the Congress under subsection (a), the Secretary of Labor shall, if he determines it to be feasible, develop regulations, which will provide the protection of pension and retirement rights and benefits referred to in subsection (a).
-- **(d)**
+- **(c)** Regulations Within 1 year after the date on which he submits his report to the Congress under subsection (a), the Secretary of Labor shall, if he determines it to be feasible, develop regulations, which will provide the protection of pension and retirement rights and benefits referred to in subsection (a).
+- **(d)** Congressional review of regulations; resolution of disapproval
   - **(1)** Any regulations developed pursuant to subsection (c) shall take effect if, and only if—
-    - **(A)** the Secretary of Labor, not later than the day which is 3 years after September 2, 1974 , delivers a copy of such regulations to the House of Representatives and a copy to the Senate, and
+    - **(A)** the Secretary of Labor, not later than the day which is 3 years after September 2, 1974, delivers a copy of such regulations to the House of Representatives and a copy to the Senate, and
     - **(B)** before the close of the 120–day period which begins on the day on which the copies of such regulations are delivered to the House of Representatives and to the Senate, neither the House of Representatives nor the Senate adopts, by an affirmative vote of a majority of those present and voting in that House, a resolution of disapproval.
   - **(2)** For purposes of this subsection, the term “resolution of disapproval” means only a resolution of either House of Congress, the matter after the resolving clause of which is as follows: “That the __ does not favor the taking effect of the regulations transmitted to the Congress by the Secretary of Labor on __”, the first blank space therein being filled with the name of the resolving House and the second blank space therein being filled with the day and year.
   - **(3)** A resolution of disapproval in the House of Representatives shall be referred to the Committee on Education and Labor. A resolution of disapproval in the Senate shall be referred to the Committee on Labor and Public Welfare.
@@ -43,3 +43,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–406, title III, § 3032](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 1000](https://www.govinfo.gov/link/statute/88/1000).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Education and Labor of House of Representatives changed to Committee on Education and the Workforce of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on Labor and Public Welfare of Senate abolished and replaced by Committee on Human Resources of Senate, effective Feb. 11, 1977. See Rule XXV of Standing Rules of Senate, as amended by Senate Resolution No. 4 (popularly cited as the “Committee System Reorganization Amendments of 1977”), approved Feb. 4, 1977. Committee on Human Resources of Senate changed to Committee on Labor and Human Resources of Senate, effective Mar. 7, 1979, by Senate Resolution No. 30, 96th Congress. See, also, Rule XXV of Standing Rules of Senate adopted Nov. 14, 1979. Committee on Labor and Human Resources of Senate changed to Committee on Health, Education, Labor, and Pensions of Senate by Senate Resolution No. 20, One Hundred Sixth Congress, Jan. 19, 1999.

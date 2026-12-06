@@ -3,18 +3,18 @@ title: "Section 10614 - Administration"
 usc_title: 34
 usc_section: "10614"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10614"
-generated_at: "2026-11-23T21:26:09.678Z"
+generated_at: "2026-12-06T16:16:26.367Z"
 status: "active"
 ---
 
 # § 10614. Administration
 
-- **(a)** The Attorney General shall consult with the Secretary of Health and Human Services and any other appropriate officials in carrying out this subchapter.
-- **(b)** The Attorney General may utilize any component or components of the Department of Justice in carrying out this subchapter.
-- **(c)** The Attorney General may issue regulations and guidelines necessary to carry out this subchapter.
-- **(d)** In addition to any other requirements that may be specified by the Attorney General, an application for a grant under this subchapter shall—
+- **(a)** Consultation The Attorney General shall consult with the Secretary of Health and Human Services and any other appropriate officials in carrying out this subchapter.
+- **(b)** Use of components The Attorney General may utilize any component or components of the Department of Justice in carrying out this subchapter.
+- **(c)** Regulatory authority The Attorney General may issue regulations and guidelines necessary to carry out this subchapter.
+- **(d)** Applications In addition to any other requirements that may be specified by the Attorney General, an application for a grant under this subchapter shall—
   - **(1)** include a long-term strategy and detailed implementation plan that shall provide for the consultation and coordination with appropriate State and local prosecutors, particularly when program participants fail to comply with program requirements;
   - **(2)** explain the applicant’s inability to fund the program adequately without Federal assistance;
   - **(3)** certify that the Federal support provided will be used to supplement, and not supplant, State, Indian tribal, and local sources of funding that would otherwise be available;
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2954](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 107–273, div. B, title II, § 2301(a)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1796](https://www.govinfo.gov/link/statute/116/1796).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3797u–3 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

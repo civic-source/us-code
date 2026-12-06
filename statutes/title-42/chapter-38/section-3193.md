@@ -3,17 +3,24 @@ title: "Section 3193 - Consultation with other persons and agencies"
 usc_title: 42
 usc_section: "3193"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3193"
-generated_at: "2026-11-23T21:26:32.544Z"
+generated_at: "2026-12-06T16:16:44.975Z"
 status: "active"
 ---
 
 # § 3193. Consultation with other persons and agencies
 
-- **(a)** The Secretary may consult with any persons, including representatives of labor, management, agriculture, and government, who can assist in addressing the problems of area and regional unemployment or underemployment.
-- **(b)** The Secretary may provide for such consultation with interested Federal agencies as the Secretary determines to be appropriate in the performance of the duties of the Secretary under this chapter.
+- **(a)** Consultation on problems relating to employment The Secretary may consult with any persons, including representatives of labor, management, agriculture, and government, who can assist in addressing the problems of area and regional unemployment or underemployment.
+- **(b)** Consultation on administration of chapter The Secretary may provide for such consultation with interested Federal agencies as the Secretary determines to be appropriate in the performance of the duties of the Secretary under this chapter.
 
 ## Source Credit
 
 *([Pub. L. 89–136, title V, § 503](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3610](https://www.govinfo.gov/link/statute/112/3610).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3193, Pub. L. 89–136, title V, § 514, as added Pub. L. 93–423, § 11, Sept. 27, 1974, 88 Stat. 1162, provided for the acquisition and disposal of excess property from the Administrator of General Services by the Federal cochairman of each regional action planning commission, prior to repeal by Pub. L. 94–519, §§ 6, 9, Oct. 17, 1976, 90 Stat. 2456, 2457, effective Oct. 17, 1977. A prior section 503 of Pub. L. 89–136 was classified to section 3183 of this title prior to repeal by Pub. L. 97–35, § 1821(a)(8).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.

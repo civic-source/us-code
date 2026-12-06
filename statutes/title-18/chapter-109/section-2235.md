@@ -3,9 +3,9 @@ title: "Section 2235 - Search warrant procured maliciously"
 usc_title: 18
 usc_section: "2235"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2235"
-generated_at: "2026-11-23T21:25:44.118Z"
+generated_at: "2026-12-06T16:16:04.841Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever maliciously and without probable cause procures a search warrant to be i
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 803](https://www.govinfo.gov/link/statute/62/803); [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498); [Pub. L. 107–273, div. B, title III, § 3002(a)(3)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1805](https://www.govinfo.gov/link/statute/116/1805).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 630 (June 15, 1917, ch. 30, title XI, § 20, 40 Stat. 230). Minor changes were made in phraseology.
+Editorial Notes
+Amendments 2002—Pub. L. 107–273 inserted “, or both” after “year”. 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000”.

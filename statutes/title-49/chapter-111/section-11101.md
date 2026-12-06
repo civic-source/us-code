@@ -3,9 +3,9 @@ title: "Section 11101 - Common carrier transportation, service, and rates"
 usc_title: 49
 usc_section: "11101"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11101"
-generated_at: "2026-11-23T21:26:40.677Z"
+generated_at: "2026-12-06T16:16:52.922Z"
 status: "active"
 ---
 
@@ -18,10 +18,18 @@ status: "active"
 - **(c)** A rail carrier may not increase any common carrier rates or change any common carrier service terms unless 20 days have expired after written or electronic notice is provided to any person who, within the previous 12 months—
   - **(1)** has requested such rates or terms under subsection (b); or
   - **(2)** has made arrangements with the carrier for a shipment that would be subject to such increased rates or changed terms.
-- **(d)** With respect to transportation of agricultural products, in addition to the requirements of subsections (a), (b), and (c), a rail carrier shall publish, make available, and retain for public inspection its common carrier rates, schedules of rates, and other service terms, and any proposed and actual changes to such rates and service terms. For purposes of this subsection, agricultural products shall include grain as defined in section 3 of the United States Grain Standards Act ( 7 U.S.C. 75 ) and all products thereof, and fertilizer.
+- **(d)** With respect to transportation of agricultural products, in addition to the requirements of subsections (a), (b), and (c), a rail carrier shall publish, make available, and retain for public inspection its common carrier rates, schedules of rates, and other service terms, and any proposed and actual changes to such rates and service terms. For purposes of this subsection, agricultural products shall include grain as defined in section 3 of the United States Grain Standards Act (7 U.S.C. 75) and all products thereof, and fertilizer.
 - **(e)** A rail carrier shall provide transportation or service in accordance with the rates and service terms, and any changes thereto, as published or otherwise made available under subsection (b), (c), or (d).
-- **(f)** The Board shall, by regulation, establish rules to implement this section. The regulations shall provide for immediate disclosure and dissemination of rates and service terms, including classifications, rules, and practices, and their effective dates. Final regulations shall be adopted by the Board not later than 180 days after January 1, 1996 .
+- **(f)** The Board shall, by regulation, establish rules to implement this section. The regulations shall provide for immediate disclosure and dissemination of rates and service terms, including classifications, rules, and practices, and their effective dates. Final regulations shall be adopted by the Board not later than 180 days after January 1, 1996.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 830](https://www.govinfo.gov/link/statute/109/830); amended [Pub. L. 104–287, § 5(25)](https://www.govinfo.gov/link/plaw/104/public/287), Oct. 11, 1996, [110 Stat. 3390](https://www.govinfo.gov/link/statute/110/3390).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 11101, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1419; Pub. L. 96–258, § 1(10), June 3, 1980, 94 Stat. 426; Pub. L. 96–448, title II, § 222, Oct. 14, 1980, 94 Stat. 1929; Pub. L. 99–521, § 9(a), Oct. 22, 1986, 100 Stat. 2997; Pub. L. 103–180, § 8, Dec. 3, 1993, 107 Stat. 2052, related to duties of carriers to provide transportation and service, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See sections 11101, 13710, 14101, and 15701 of this title.
+Amendments 1996—Subsec. (f). Pub. L. 104–287 substituted “January 1, 1996” for “the effective date of the ICC Termination Act of 1995”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

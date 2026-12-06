@@ -3,9 +3,9 @@ title: "Section 6306 - Annual leave; refund of lump-sum payment; recredit of ann
 usc_title: 5
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6306"
-generated_at: "2026-11-23T21:25:23.321Z"
+generated_at: "2026-12-06T16:15:41.248Z"
 status: "active"
 ---
 
@@ -16,9 +16,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 61b (3d–5th sentences). | Dec. 21, 1944, ch. 632, § 1 (1st proviso and so much of last sentence as precedes 2d proviso), 58 Stat. 845 . |
-|  |  | July 2, 1953, ch. 178, § 4(a) (2d–4th sentences), 67 Stat. 137 . |
-|  |  | Aug. 18, 1959 , Pub. L. 86–168, § 202(e) , 73 Stat. 389 . |
+|  | 5 U.S.C. 61b (3d–5th sentences). | Dec. 21, 1944, ch. 632, § 1 (1st proviso and so much of last sentence as precedes 2d proviso), 58 Stat. 845. |
+|  |  | July 2, 1953, ch. 178, § 4(a) (2d–4th sentences), 67 Stat. 137. |
+|  |  | Aug. 18, 1959, Pub. L. 86–168, § 202(e), 73 Stat. 389. |
 
 
 Historical and Revision Notes
@@ -42,3 +42,11 @@ Pub. L. 86–168, § 202(e)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 520](https://www.govinfo.gov/link/statute/80/520); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224); [Pub. L. 95–519, § 2](https://www.govinfo.gov/link/plaw/95/public/519), Oct. 25, 1978, [92 Stat. 1819](https://www.govinfo.gov/link/statute/92/1819).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 61b (3d–5th sentences). Dec. 21, 1944, ch. 632, § 1 (1st proviso and so much of last sentence as precedes 2d proviso), 58 Stat. 845. July 2, 1953, ch. 178, § 4(a) (2d–4th sentences), 67 Stat. 137. Aug. 18, 1959, Pub. L. 86–168, § 202(e), 73 Stat. 389. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1978—Subsec. (b). Pub. L. 95–519 substituted “6301(2)(x)–(xiii)” for “6301(2)(x)–(xii)”. Pub. L. 95–454 substituted “Office of Personnel Management” for “Civil Service Commission”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendments Amendment by Pub. L. 95–519 effective beginning on first day of first applicable pay period beginning on or after Oct. 25, 1978, see section 4(a) of Pub. L. 95–519, set out as a note under section 5551 of this title. Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

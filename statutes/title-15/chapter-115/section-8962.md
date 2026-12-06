@@ -3,15 +3,15 @@ title: "Section 8962 - PFAS research and development"
 usc_title: 15
 usc_section: "8962"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8962"
-generated_at: "2026-11-23T21:25:40.102Z"
+generated_at: "2026-12-06T16:15:58.746Z"
 status: "active"
 ---
 
 # § 8962. PFAS research and development
 
-- **(a)** The Administrator, acting through the Assistant Administrator for the Office of Research and Development, shall—
+- **(a)** In general The Administrator, acting through the Assistant Administrator for the Office of Research and Development, shall—
   - **(1)**
     - **(A)** further examine the effects of perfluoroalkyl and polyfluoroalkyl substances on human health and the environment; and
     - **(B)** make publicly available information relating to the findings under subparagraph (A);
@@ -22,7 +22,7 @@ status: "active"
   - **(3)** develop new tools to characterize and identify perfluoroalkyl and polyfluoroalkyl substances in the environment, including in drinking water, wastewater, surface water, groundwater, solids, and the air;
   - **(4)** evaluate approaches for the remediation of contamination by perfluoroalkyl and polyfluoroalkyl substances in the environment; and
   - **(5)** develop and implement new tools and materials to communicate with the public about perfluoroalkyl and polyfluoroalkyl substances.
-- **(b)** There is authorized to be appropriated to the Administrator to carry out this section $15,000,000 for each of fiscal years 2020 through 2024.
+- **(b)** Funding There is authorized to be appropriated to the Administrator to carry out this section $15,000,000 for each of fiscal years 2020 through 2024.
 
 ## Source Credit
 

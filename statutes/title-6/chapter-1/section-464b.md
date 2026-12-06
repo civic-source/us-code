@@ -3,9 +3,9 @@ title: "Section 464b - Staffing accreditation function"
 usc_title: 6
 usc_section: "464b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 464b"
-generated_at: "2026-11-23T21:25:25.796Z"
+generated_at: "2026-12-06T16:15:43.230Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In fiscal year 2004 and thereafter, the Center is authorized to accept detailees
 ## Source Credit
 
 *([Pub. L. 108–90, title IV](https://www.govinfo.gov/link/plaw/108/public/90), Oct. 1, 2003, [117 Stat. 1150](https://www.govinfo.gov/link/statute/117/1150).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Center, referred to in text, means the Federal Law Enforcement Training Center.
+Codification Section was enacted as part of the Department of Homeland Security Appropriations Act, 2004, and not as part of the Homeland Security Act of 2002 which comprises this chapter.
+Prior Provisions Similar provisions were contained in the following prior appropriation act: Pub. L. 108–7, div. J, title I, Feb. 20, 2003, 117 Stat. 431.

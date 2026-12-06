@@ -3,20 +3,20 @@ title: "Section 6320 - Solid Start program"
 usc_title: 38
 usc_section: "6320"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 6320"
-generated_at: "2026-11-23T21:26:16.832Z"
+generated_at: "2026-12-06T16:16:31.744Z"
 status: "active"
 ---
 
 # § 6320. Solid Start program
 
-- **(a)** The Secretary shall carry out a program, to be known as the “Solid Start program”, under which the Secretary shall—
+- **(a)** In General.— The Secretary shall carry out a program, to be known as the “Solid Start program”, under which the Secretary shall—
   - **(1)** build the capacity of the Department to efficiently and effectively respond to the queries and needs of veterans who have recently separated from the Armed Forces; and
   - **(2)** systemically integrate and coordinate efforts to assist veterans, including efforts—
     - **(A)** to proactively reach out to newly separated veterans to inform them of their eligibility for programs of and benefits provided by the Department, including how to enroll in the system of annual patient enrollment established and operated under section 1705 of this title and the ability to seek care and services under sections 1703 and 1710 of this title; and
     - **(B)** to connect veterans in crisis to resources that address their immediate needs.
-- **(b)**
+- **(b)** Activities of the Solid Start Program.—
   - **(1)** The Secretary, in coordination with the Secretary of Defense, shall carry out the Solid Start program of the Department by—
     - **(A)** collecting up-to-date contact information during transition classes or separation counseling for all members of the Armed Forces who are separating from the Armed Forces, while explaining the existence and purpose of the Solid Start program;
     - **(B)** calling each veteran, regardless of separation type or characterization of service, three times within the first year after separation of the veteran from the Armed Forces;
@@ -30,13 +30,14 @@ status: "active"
     - **(A)** encouraging members of the Armed Forces who are transitioning to civilian life to authorize alternate points of contact who can be reached should the member be unavailable during the first year following the separation of the member from the Armed Forces; and
     - **(B)** following up missed phone calls with tailored mailings to ensure the veteran still receives similar information.
   - **(3)** In this subsection:
-    - **(A)** The term “Vet Center” has the meaning given that term in section 1712A(h) of this title .
-    - **(B)** The term “veterans service organization” means an organization recognized by the Secretary for the representation of veterans under section 5902 of this title .
-
-In General
-
-Activities of the Solid Start Program
+    - **(A)** The term “Vet Center” has the meaning given that term in section 1712A(h) of this title.
+    - **(B)** The term “veterans service organization” means an organization recognized by the Secretary for the representation of veterans under section 5902 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–205, § 2(a)](https://www.govinfo.gov/link/plaw/117/public/205), Oct. 17, 2022, [136 Stat. 2232](https://www.govinfo.gov/link/statute/136/2232); amended [Pub. L. 118–210, title I, § 102(b)](https://www.govinfo.gov/link/plaw/118/public/210), Jan. 2, 2025, [138 Stat. 2710](https://www.govinfo.gov/link/statute/138/2710).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a)(2)(A). Pub. L. 118–210 inserted “, including how to enroll in the system of annual patient enrollment established and operated under section 1705 of this title and the ability to seek care and services under sections 1703 and 1710 of this title” before “; and”.

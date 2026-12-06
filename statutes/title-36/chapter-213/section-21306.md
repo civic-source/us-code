@@ -3,9 +3,9 @@ title: "Section 21306 - Historical collections"
 usc_title: 36
 usc_section: "21306"
 chapter: 213
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 21306"
-generated_at: "2026-11-23T21:26:13.524Z"
+generated_at: "2026-12-06T16:16:29.925Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Regents of the Smithsonian Institution may allow the corporation to deposit 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 21306 | 36:20 (last sentence). | Jan. 4, 1889, ch. 20 , (last sentence), 25 Stat. 640 . |
+| 21306 | 36:20 (last sentence). | Jan. 4, 1889, ch. 20, (last sentence), 25 Stat. 640. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Jan. 4, 1889, ch. 20
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1295](https://www.govinfo.gov/link/statute/112/1295).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 21306 36:20 (last sentence). Jan. 4, 1889, ch. 20, (last sentence), 25 Stat. 640. The words “historical material” are substituted for “material for history” for clarity. The words “at their discretion” are omitted as unnecessary.

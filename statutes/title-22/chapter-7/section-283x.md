@@ -3,9 +3,9 @@ title: "Section 283x - Subscription to additional shares; authorization of appro
 usc_title: 22
 usc_section: "283x"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 283x"
-generated_at: "2026-11-23T21:25:58.354Z"
+generated_at: "2026-12-06T16:16:13.697Z"
 status: "active"
 ---
 

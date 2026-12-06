@@ -1,13 +1,17 @@
 ---
-title: "Section 3a - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(D) , Apr. 4, 1996 , 110 Stat. 938"
+title: "Section 3a - Repealed. Pub. L. 104–127, title I, § 171(b)(2)(D), Apr. 4, 1996, 110 Stat. 938"
 usc_title: 7
 usc_section: "3a"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3a"
-generated_at: "2026-11-23T21:25:28.078Z"
+generated_at: "2026-12-06T16:15:46.085Z"
 status: "repealed"
 ---
 
-# § 1445b–3a. Repealed. Pub. L. 104–127, title I, § 171(b)(2)(D) , Apr. 4, 1996 , 110 Stat. 938
+# § 1445b–3a. Repealed. Pub. L. 104–127, title I, § 171(b)(2)(D), Apr. 4, 1996, 110 Stat. 938
 
+
+## Notes
+
+Section, act Oct. 31, 1949, ch. 792, title I, § 107B, as added Nov. 28, 1990, Pub. L. 101–624, title III, § 301(3), 104 Stat. 3382; amended Nov. 5, 1990, Pub. L. 101–508, title I, §§ 1101(a), 1102(a), 104 Stat. 1388–1; Dec. 13, 1991, Pub. L. 102–237, title I, §§ 102(d), 103(b), 106(d), 113(6), 105 Stat. 1822, 1823, 1826, 1837; Aug. 10, 1993, Pub. L. 103–66, title I, § 1102, 107 Stat. 314; Oct. 13, 1994, Pub. L. 103–354, title I, § 119(a)(5), 108 Stat. 3207, related to loans, payments, and acreage reduction programs for 1991 through 1995 crops of wheat.

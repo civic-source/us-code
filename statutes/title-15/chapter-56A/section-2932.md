@@ -3,16 +3,16 @@ title: "Section 2932 - Committee on Earth and Environmental Sciences"
 usc_title: 15
 usc_section: "2932"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2932"
-generated_at: "2026-11-23T21:25:39.958Z"
+generated_at: "2026-12-06T16:15:58.585Z"
 status: "active"
 ---
 
 # § 2932. Committee on Earth and Environmental Sciences
 
-- **(a)** The President, through the Council, shall establish a Committee on Earth and Environmental Sciences. The Committee shall carry out Council functions under section 6651 of title 42 relating to global change research, for the purpose of increasing the overall effectiveness and productivity of Federal global change research efforts.
-- **(b)** The Committee shall consist of at least one representative from—
+- **(a)** Establishment The President, through the Council, shall establish a Committee on Earth and Environmental Sciences. The Committee shall carry out Council functions under section 6651 of title 42 relating to global change research, for the purpose of increasing the overall effectiveness and productivity of Federal global change research efforts.
+- **(b)** Membership The Committee shall consist of at least one representative from—
   - **(1)** the National Science Foundation;
   - **(2)** the National Aeronautics and Space Administration;
   - **(3)** the National Oceanic and Atmospheric Administration of the Department of Commerce;
@@ -28,12 +28,15 @@ status: "active"
   - **(13)** the Council on Environmental Quality;
   - **(14)** the National Institute of Environmental Health Sciences of the National Institutes of Health; and
   - **(15)** such other agencies and departments of the United States as the President or the Chairman of the Council considers appropriate.
-- **(c)** The Chairman of the Council, in consultation with the Committee, biennially shall select one of the Committee members to serve as Chairperson. The Chairperson shall be knowledgeable and experienced with regard to the administration of scientific research programs, and shall be a representative of an agency that contributes substantially, in terms of scientific research capability and budget, to the Program.
-- **(d)** An Executive Secretary shall be appointed by the Chairperson of the Committee, with the approval of the Committee. The Executive Secretary shall be a permanent employee of one of the agencies or departments represented on the Committee, and shall remain in the employ of such agency or department. The Chairman of the Council shall have the authority to make personnel decisions regarding any employees detailed to the Council for purposes of working on business of the Committee pursuant to section 6651 of title 42 .
-- **(e)** The Council, through the Committee, shall be responsible for planning and coordinating the Program. In carrying out this responsibility, the Committee shall—
+
+  Such representatives shall be high ranking officials of their agency or department, wherever possible the head of the portion of that agency or department that is most revelant 1 1 So in original. Probably should be “relevant”. to the purpose of the subchapter described in section 2931(b) of this title.
+
+- **(c)** Chairperson The Chairman of the Council, in consultation with the Committee, biennially shall select one of the Committee members to serve as Chairperson. The Chairperson shall be knowledgeable and experienced with regard to the administration of scientific research programs, and shall be a representative of an agency that contributes substantially, in terms of scientific research capability and budget, to the Program.
+- **(d)** Support personnel An Executive Secretary shall be appointed by the Chairperson of the Committee, with the approval of the Committee. The Executive Secretary shall be a permanent employee of one of the agencies or departments represented on the Committee, and shall remain in the employ of such agency or department. The Chairman of the Council shall have the authority to make personnel decisions regarding any employees detailed to the Council for purposes of working on business of the Committee pursuant to section 6651 of title 42.
+- **(e)** Functions relative to global change The Council, through the Committee, shall be responsible for planning and coordinating the Program. In carrying out this responsibility, the Committee shall—
   - **(1)** serve as the forum for developing the Plan and for overseeing its implementation;
   - **(2)** improve cooperation among Federal agencies and departments with respect to global change research activities;
-  - **(3)** provide budgetary advice as specified in section 2935 of this title ;
+  - **(3)** provide budgetary advice as specified in section 2935 of this title;
   - **(4)** work with academic, State, industry, and other groups conducting global change research, to provide for periodic public and peer review of the Program;
   - **(5)** cooperate with the Secretary of State in—
     - **(A)** providing representation at international meetings and conferences on global change research in which the United States participates; and
@@ -44,3 +47,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–606, title I, § 102](https://www.govinfo.gov/link/plaw/101/public/606), Nov. 16, 1990, [104 Stat. 3097](https://www.govinfo.gov/link/statute/104/3097).)*
+
+## Notes
+
+1 So in original. Probably should be “relevant”.

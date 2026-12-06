@@ -3,28 +3,40 @@ title: "Section 4034 - Retroactive application for certain liquidations and reli
 usc_title: 19
 usc_section: "4034"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4034"
-generated_at: "2026-11-23T21:25:42.872Z"
+generated_at: "2026-12-06T16:16:01.812Z"
 status: "active"
 ---
 
 # § 4034. Retroactive application for certain liquidations and reliquidations of textile or apparel goods
 
-- **(a)** Notwithstanding section 1514 of this title or any other provision of law, and subject to subsection (c), an entry—
+- **(a)** In general Notwithstanding section 1514 of this title or any other provision of law, and subject to subsection (c), an entry—
   - **(1)** of a textile or apparel good—
     - **(A)** of a CAFTA–DR country that the United States Trade Representative has designated as an eligible country under subsection (b), and
     - **(B)** that would have qualified as an originating good under section 4033 of this title if the good had been entered after the date of entry into force of the Agreement for that country,
-  - **(2)** that was made on or after January 1, 2004 , and before the date of the entry into force of the Agreement with respect to that country or any other CAFTA–DR country, and
+  - **(2)** that was made on or after January 1, 2004, and before the date of the entry into force of the Agreement with respect to that country or any other CAFTA–DR country, and
   - **(3)** for which customs duties in excess of the applicable rate of duty for that good set out in the Schedule of the United States to Annex 3.3 of the Agreement were paid,
-- **(b)** The United States Trade Representative shall determine, in accordance with article 3.20 of the Agreement, which CAFTA–DR countries are eligible countries for purposes of this section, and shall publish a list of all such countries in the Federal Register.
-- **(c)** Liquidation or reliquidation may be made under subsection (a) with respect to an entry of a textile or apparel good only if a request therefor is filed with the Bureau of Customs and Border Protection, within such period as the Bureau of Customs and Border Protection shall establish by regulation in consultation with the Secretary of the Treasury, that contains sufficient information to enable the Bureau of Customs and Border Protection—
+
+  shall be liquidated or reliquidated at the applicable rate of duty for that good set out in the Schedule of the United States to Annex 3.3 of the Agreement, and the Secretary of the Treasury shall refund any excess customs duties paid with respect to such entry.
+
+- **(b)** Eligible country The United States Trade Representative shall determine, in accordance with article 3.20 of the Agreement, which CAFTA–DR countries are eligible countries for purposes of this section, and shall publish a list of all such countries in the Federal Register.
+- **(c)** Requests Liquidation or reliquidation may be made under subsection (a) with respect to an entry of a textile or apparel good only if a request therefor is filed with the Bureau of Customs and Border Protection, within such period as the Bureau of Customs and Border Protection shall establish by regulation in consultation with the Secretary of the Treasury, that contains sufficient information to enable the Bureau of Customs and Border Protection—
   - **(1)**
     - **(A)** to locate the entry; or
     - **(B)** to reconstruct the entry if it cannot be located; and
   - **(2)** to determine that the good satisfies the conditions set out in subsection (a).
-- **(d)** As used in this section, the term “entry” includes a withdrawal from warehouse for consumption.
+- **(d)** Definition As used in this section, the term “entry” includes a withdrawal from warehouse for consumption.
 
 ## Source Credit
 
 *([Pub. L. 109–53, title II, § 205](https://www.govinfo.gov/link/plaw/109/public/53), Aug. 2, 2005, [119 Stat. 483](https://www.govinfo.gov/link/statute/119/483); [Pub. L. 109–280, title XIV, § 1634(d)](https://www.govinfo.gov/link/plaw/109/public/280), Aug. 17, 2006, [120 Stat. 1168](https://www.govinfo.gov/link/statute/120/1168).)*
+
+## Notes
+
+Termination of Section For termination of section by section 107(d) of Pub. L. 109–53, see Effective and Termination Dates note below.
+Editorial Notes
+Amendments 2006—Subsec. (a)(2). Pub. L. 109–280 inserted “or any other CAFTA–DR country” after “that country”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Amendment by Pub. L. 109–280 applicable with respect to goods entered, or withdrawn from warehouse for consumption, on or after the 15th day after Aug. 17, 2006, see section 1641 of Pub. L. 109–280, set out as a note under section 58c of this title.
+Effective and Termination Dates Section effective on the date the Dominican Republic-Central America-United States Free Trade Agreement enters into force (Mar. 1, 2006) and to cease to have effect on the date the Agreement ceases to be in force with respect to the United States, and, during any period in which a country ceases to be a CAFTA–DR country, to cease to have effect with respect to such country, see section 107 of Pub. L. 109–53, set out as a note under section 4001 of this title.

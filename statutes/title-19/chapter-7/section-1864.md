@@ -3,9 +3,9 @@ title: "Section 1864 - Import sanctions for export violations"
 usc_title: 19
 usc_section: "1864"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1864"
-generated_at: "2026-11-23T21:25:42.762Z"
+generated_at: "2026-12-06T16:16:01.580Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any person who violates any national security export control imposed under secti
 ## Source Credit
 
 *([Pub. L. 87–794, title II, § 233](https://www.govinfo.gov/link/plaw/87/public/794), as added [Pub. L. 99–64, title I, § 121](https://www.govinfo.gov/link/plaw/99/public/64), July 12, 1985, [99 Stat. 155](https://www.govinfo.gov/link/statute/99/155); amended [Pub. L. 100–418, title II, § 2447(a)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1370](https://www.govinfo.gov/link/statute/102/1370).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 4604 of title 50, referred to in text, was repealed by Pub. L. 115–232, div. A, title XVII, § 1766(a), Aug. 13, 2018, 132 Stat. 2232.
+Amendments 1988—Pub. L. 100–418 struck out designation “(a)” and struck out subsec. (b) which related to prerequisites to imposition of sanctions.

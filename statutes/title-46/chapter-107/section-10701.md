@@ -3,9 +3,9 @@ title: "Section 10701 - Application"
 usc_title: 46
 usc_section: "10701"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10701"
-generated_at: "2026-11-23T21:26:37.116Z"
+generated_at: "2026-12-06T16:16:49.425Z"
 status: "active"
 ---
 
@@ -29,3 +29,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 572](https://www.govinfo.gov/link/statute/97/572).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10701 46:621 Section 10701 provides that the provisions in chapter 107 apply to vessels on voyages between U.S. ports and foreign countries (except Canada, Mexico, or the West Indies) and between United States ports on the Atlantic and United States ports on the Pacific. It does not apply to foreign vessels or vessels on which the seamen share the profits.

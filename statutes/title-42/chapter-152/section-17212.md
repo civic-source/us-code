@@ -3,9 +3,9 @@ title: "Section 17212 - Water power technology research, development, and demons
 usc_title: 42
 usc_section: "17212"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17212"
-generated_at: "2026-11-23T21:26:33.775Z"
+generated_at: "2026-12-06T16:16:46.016Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 The Secretary shall carry out a program to conduct research, development, demonstration, and commercial application of water power technologies in support of each of the following purposes:
 
-  - **(1)** To promote research, development, demonstration, and commercial application of water power generation technologies in order to increase capacity and reduce the cost of those technologies.
-  - **(2)** To promote research and development to improve the environmental impact of water power technologies.
-  - **(3)** To provide grid reliability and resilience, including through technologies that facilitate new market opportunities, such as ancillary services, for water power.
-  - **(4)** To promote the development of water power technologies to improve economic growth and enhance cross-institutional foundational workforce development in the water power sector, including in coastal communities.
+- **(1)** To promote research, development, demonstration, and commercial application of water power generation technologies in order to increase capacity and reduce the cost of those technologies.
+- **(2)** To promote research and development to improve the environmental impact of water power technologies.
+- **(3)** To provide grid reliability and resilience, including through technologies that facilitate new market opportunities, such as ancillary services, for water power.
+- **(4)** To promote the development of water power technologies to improve economic growth and enhance cross-institutional foundational workforce development in the water power sector, including in coastal communities.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title VI, § 633](https://www.govinfo.gov/link/plaw/110/public/140), as added [Pub. L. 116–260, div. Z, title III, § 3001(a)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2480](https://www.govinfo.gov/link/statute/134/2480).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 17212, Pub. L. 110–140, title VI, § 633, Dec. 19, 2007, 121 Stat. 1686, related to marine and hydrokinetic renewable energy research and development, prior to the general amendment of this part by Pub. L. 116–260.

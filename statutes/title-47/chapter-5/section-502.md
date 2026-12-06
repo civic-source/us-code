@@ -3,9 +3,9 @@ title: "Section 502 - Violation of rules, regulations, etc."
 usc_title: 47
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 502"
-generated_at: "2026-11-23T21:26:36.025Z"
+generated_at: "2026-12-06T16:16:48.140Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person who willfully and knowingly violates any rule, regulation, restrictio
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title V, § 502, [48 Stat. 1100](https://www.govinfo.gov/link/statute/48/1100).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.

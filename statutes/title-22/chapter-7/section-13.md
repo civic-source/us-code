@@ -3,18 +3,18 @@ title: "Section 13 - General callable capital increase"
 usc_title: 22
 usc_section: "13"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 13"
-generated_at: "2026-11-23T21:25:58.377Z"
+generated_at: "2026-12-06T16:16:13.742Z"
 status: "active"
 ---
 
 # § 290i–13. General callable capital increase
 
-- **(a)**
-  - **(1)** The United States Governor of the Bank may subscribe on behalf of the United States to 800,000 additional shares of the capital stock of the Bank.
-  - **(2)** Any subscription by the United States to the capital stock of the Bank shall be effective only to such extent and in such amounts as are provided in advance in appropriations Acts.
-- **(b)** For the increase in the United States subscription to the Bank under subsection (a), there is authorized to be appropriated, without fiscal year limitation, $7,800,000,000, for payment by the Secretary of the Treasury for callable shares of the Bank.
+- **(a)** Subscription authorized
+  - **(1)** In general The United States Governor of the Bank may subscribe on behalf of the United States to 800,000 additional shares of the capital stock of the Bank.
+  - **(2)** Limitation Any subscription by the United States to the capital stock of the Bank shall be effective only to such extent and in such amounts as are provided in advance in appropriations Acts.
+- **(b)** Authorization of appropriations For the increase in the United States subscription to the Bank under subsection (a), there is authorized to be appropriated, without fiscal year limitation, $7,800,000,000, for payment by the Secretary of the Treasury for callable shares of the Bank.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 4317 - Health plans"
 usc_title: 38
 usc_section: "4317"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4317"
-generated_at: "2026-11-23T21:26:16.803Z"
+generated_at: "2026-12-06T16:16:31.703Z"
 status: "active"
 ---
 
@@ -29,3 +29,14 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3161](https://www.govinfo.gov/link/statute/108/3161); amended [Pub. L. 104–275, title III, § 311(7)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3335](https://www.govinfo.gov/link/statute/110/3335); [Pub. L. 108–454, title II, § 201(a)](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3605](https://www.govinfo.gov/link/statute/118/3605); [Pub. L. 109–233, title III, § 303](https://www.govinfo.gov/link/plaw/109/public/233), June 15, 2006, [120 Stat. 406](https://www.govinfo.gov/link/statute/120/406).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 3(37) and 607(1) of the Employee Retirement Income Security Act of 1974, referred to in subsec. (a)(1), (3), are classified to sections 1002(37) and 1167(1), respectively, of Title 29, Labor. Section 4980B(f)(4) of the Internal Revenue Code of 1986, referred to in subsec. (a)(2), is classified to section 4980B(f)(4) of Title 26, Internal Revenue Code.
+Prior Provisions A prior section 4317 was renumbered section 7617 of this title.
+Amendments 2006—Subsec. (a)(1). Pub. L. 109–233, § 303(a), inserted “or such person becomes eligible for medical and dental care under chapter 55 of title 10 by reason of subsection (d) of section 1074 of that title,” after “by reason of service in the uniformed services,”. Subsec. (b)(1). Pub. L. 109–233, § 303(b)(1), inserted “or by reason of the person’s having become eligible for medical and dental care under chapter 55 of title 10 by reason of subsection (d) of section 1074 of that title,” after “by reason of service in the uniformed services,” and “or eligibility” after “such service”. Subsec. (b)(3). Pub. L. 109–233, § 303(b)(2), added par. (3). 2004—Subsec. (a)(1)(A). Pub. L. 108–454 substituted “24-month period” for “18-month period”. 1996—Subsec. (a). Pub. L. 104–275 substituted “(a)(1) In” for “(a)(1)(A) Subject to paragraphs (2) and (3), in”, redesignated cls. (i) and (ii) of par. (1) as subpars. (A) and (B), respectively, redesignated former subpars. (B) and (C) as pars. (2) and (3), respectively, and in par. (3), redesignated cls. (i) and (ii) as subpars. (A) and (B), respectively, and subcls. (I) and (II) as cls. (i) and (ii), respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2004 Amendment Pub. L. 108–454, title II, § 201(b), Dec. 10, 2004, 118 Stat. 3606, provided that: “The amendment made by subsection (a) [amending this section] shall apply to elections made under section 4317 of title 38, United States Code, on or after the date of the enactment of this Act [Dec. 10, 2004].”
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–275 effective Oct. 13, 1994, see section 313 of Pub. L. 104–275, set out as a note under section 4301 of this title.
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, except that a person on active duty on Oct. 13, 1994, or a family member or personal representative of such person, may, after Oct. 13, 1994, elect to reinstate or continue a health plan provided in this section, and the health plan shall remain in effect for the remaining portion of the 18-month period that began on the date of such person’s separation from civilian employment or the period of the person’s service in the uniformed service, whichever is of lesser duration, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

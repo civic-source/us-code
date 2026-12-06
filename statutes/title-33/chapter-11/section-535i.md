@@ -3,9 +3,9 @@ title: "Section 535i - Reservation of right to alter or repeal"
 usc_title: 33
 usc_section: "535i"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 535i"
-generated_at: "2026-11-23T21:26:11.313Z"
+generated_at: "2026-12-06T16:16:27.314Z"
 status: "active"
 ---
 

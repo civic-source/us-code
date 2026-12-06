@@ -3,9 +3,9 @@ title: "Section 2096 - Agreements for sharing gains or losses"
 usc_title: 12
 usc_section: "2096"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2096"
-generated_at: "2026-11-23T21:25:37.053Z"
+generated_at: "2026-12-06T16:15:56.018Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Each Farm Credit Bank may enter into agreements with Federal land bank associati
 ## Source Credit
 
 *([Pub. L. 92–181, title II, § 2](https://www.govinfo.gov/link/plaw/92/public/181).14, formerly § 2.15, as added [Pub. L. 100–233, title IV, § 401](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1636](https://www.govinfo.gov/link/statute/101/1636); renumbered § 2.14, [Pub. L. 100–399, title IV, § 401(w)](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 999](https://www.govinfo.gov/link/statute/102/999).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2096, Pub. L. 92–181, title II, § 2.15, Dec. 10, 1971, 85 Stat. 601; Pub. L. 96–592, title II, § 210, Dec. 24, 1980, 94 Stat. 3442; Pub. L. 99–205, title II, § 205(b), Dec. 23, 1985, 99 Stat. 1703; Pub. L. 100–233, title IV, § 431(f), title VIII, § 805(i), Jan. 6, 1988, 101 Stat. 1660, 1715; Pub. L. 100–399, title IV, § 415(b), Aug. 17, 1988, 102 Stat. 1004, related to short- and intermediate-term loans, participation, other financial assistance, terms, conditions, interest, and security, prior to the general amendment of this subchapter by Pub. L. 100–233, § 401. A prior section 2.14 of Pub. L. 92–181 was classified to section 2095 of this title and was repealed by Pub. L. 100–399, § 401(v).
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 100–233, title IV, § 401, Jan. 6, 1988, 101 Stat. 1622, provided that this section is effective 6 months after Jan. 6, 1988.

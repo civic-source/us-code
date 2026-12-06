@@ -3,9 +3,9 @@ title: "Section 7921 - Public participation; public hearings"
 usc_title: 42
 usc_section: "7921"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7921"
-generated_at: "2026-11-23T21:26:33.174Z"
+generated_at: "2026-12-06T16:16:45.537Z"
 status: "active"
 ---
 

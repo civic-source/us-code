@@ -3,15 +3,15 @@ title: "Section 1667 - Findings and purpose"
 usc_title: 25
 usc_section: "1667"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1667"
-generated_at: "2026-11-23T21:25:54.632Z"
+generated_at: "2026-12-06T16:16:10.252Z"
 status: "active"
 ---
 
 # § 1667. Findings and purpose
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)**
     - **(A)** the rate of suicide of American Indians and Alaska Natives is 1.9 times higher than the national average rate; and
     - **(B)** the rate of suicide of Indian and Alaska Native youth aged 15 through 24 is—
@@ -52,7 +52,7 @@ status: "active"
     - **(D)** the National Institutes of Health; and
     - **(E)** the Health Resources and Services Administration; and
   - **(11)** the Service and other agencies of the Department of Health and Human Services use information technology and other programs to address the suicide prevention and mental health needs of Indians and Alaska Natives.
-- **(b)** The purposes of this part are—
+- **(b)** Purposes The purposes of this part are—
   - **(1)** to authorize the Secretary to carry out a demonstration project to test the use of telemental health services in suicide prevention, intervention, and treatment of Indian youth, including through—
     - **(A)** the use of psychotherapy, psychiatric assessments, diagnostic interviews, therapies for mental health conditions predisposing to suicide, and alcohol and substance abuse treatment;
     - **(B)** the provision of clinical expertise to, consultation services with, and medical advice and training for frontline health care providers working with Indian youth;
@@ -65,3 +65,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–437, title VII, § 721](https://www.govinfo.gov/link/plaw/94/public/437), as added [Pub. L. 111–148, title X, § 10221(a)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 935](https://www.govinfo.gov/link/statute/124/935).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 721 of Pub. L. 94–437 is based on section 181 of title I of S. 1790, One Hundred Eleventh Congress, as reported by the Committee on Indian Affairs of the Senate in Dec. 2009, which was enacted into law by section 10221(a) of Pub. L. 111–148.

@@ -3,17 +3,25 @@ title: "Section 873 - Extra compensation for instrument observers, recorders and
 usc_title: 33
 usc_section: "873"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 873"
-generated_at: "2026-11-23T21:26:11.343Z"
+generated_at: "2026-12-06T16:16:27.368Z"
 status: "active"
 ---
 
 # § 873. Extra compensation for instrument observers, recorders and other Federal employees for oceanographic, seismographic and magnetic observations
 
-The Secretary of Commerce is authorized to pay extra compensation to members of crews of vessels when assigned duties as instrument observer or recorder, and to employees of other Federal agencies while observing tides or currents, or tending seismographs or magnetographs, at such rates as may be specified from time to time by him and without regard to section 5533 of title 5 .
+The Secretary of Commerce is authorized to pay extra compensation to members of crews of vessels when assigned duties as instrument observer or recorder, and to employees of other Federal agencies while observing tides or currents, or tending seismographs or magnetographs, at such rates as may be specified from time to time by him and without regard to section 5533 of title 5.
 
 
 ## Source Credit
 
-*(July 22, 1947, ch. 286, § 2, [61 Stat. 400](https://www.govinfo.gov/link/statute/61/400); [Pub. L. 86–397, § 1](https://www.govinfo.gov/link/plaw/86/public/397), Mar. 28, 1960, [74 Stat. 11](https://www.govinfo.gov/link/statute/74/11); [Pub. L. 88–448, title IV, § 401](https://www.govinfo.gov/link/plaw/88/public/448) (l), Aug. 19, 1964, [78 Stat. 491](https://www.govinfo.gov/link/statute/78/491).)*
+*(July 22, 1947, ch. 286, § 2, [61 Stat. 400](https://www.govinfo.gov/link/statute/61/400); [Pub. L. 86–397, § 1](https://www.govinfo.gov/link/plaw/86/public/397), Mar. 28, 1960, [74 Stat. 11](https://www.govinfo.gov/link/statute/74/11); [Pub. L. 88–448, title IV, § 401](https://www.govinfo.gov/link/plaw/88/public/448)(l), Aug. 19, 1964, [78 Stat. 491](https://www.govinfo.gov/link/statute/78/491).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 5533 of title 5” substituted in text for “section 301 of the Dual Compensation Act [5 U.S.C. 3105]” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees.
+Amendments 1964—Pub. L. 88–448 inserted “and without regard to section 301 of the Dual Compensation Act”. 1960—Pub. L. 86–397 substituted “Secretary of Commerce” for “Coast and Geodetic Survey” and “instrument observer or recorder” for “bombers or fathometer readers,” inserted reference to employees tending magnetographs, and authorized Secretary to establish rates of compensation.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1964 Amendment Amendment by Pub. L. 88–448 effective on first day of first month which begins later than the ninetieth day following Aug. 19, 1964, see section 403 of Pub. L. 88–448.

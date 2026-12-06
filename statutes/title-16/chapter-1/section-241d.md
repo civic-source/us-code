@@ -3,9 +3,9 @@ title: "Section 241d - Exclusion of lands"
 usc_title: 16
 usc_section: "241d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 241d"
-generated_at: "2026-11-23T21:25:51.398Z"
+generated_at: "2026-12-06T16:16:06.902Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The following area is excluded from the park: That portion of section 8 lying so
 ## Source Credit
 
 *(Mar. 24, 1956, ch. 94, § 2, [70 Stat. 56](https://www.govinfo.gov/link/statute/70/56).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Apr. 25, 1947, ch. 41, 61 Stat. 52, which comprises this subchapter.

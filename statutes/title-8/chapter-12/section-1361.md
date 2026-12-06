@@ -3,9 +3,9 @@ title: "Section 1361 - Burden of proof upon alien"
 usc_title: 8
 usc_section: "1361"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1361"
-generated_at: "2026-11-23T21:25:25.181Z"
+generated_at: "2026-12-06T16:15:43.966Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Whenever any person makes application for a visa or any other document required 
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 9, § 291, [66 Stat. 234](https://www.govinfo.gov/link/statute/66/234); [Pub. L. 97–116, § 18(k)(1)](https://www.govinfo.gov/link/plaw/97/public/116), Dec. 29, 1981, [95 Stat. 1620](https://www.govinfo.gov/link/statute/95/1620); [Pub. L. 104–208, div. C, title III, § 308(d)(4)(N)](https://www.govinfo.gov/link/plaw/104/public/208), (e)(1)(N), (g)(9)(A), Sept. 30, 1996, [110 Stat. 3009–618](https://www.govinfo.gov/link/statute/110/3009), 3009–619, 3009–624.)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original, “this Act”, meaning act June 27, 1952, ch. 477, 66 Stat. 163, known as the Immigration and Nationality Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of this title and Tables.
+Amendments 1996—Pub. L. 104–208, § 308(g)(9)(A), substituted “part IV” for “Part V”. Pub. L. 104–208, § 308(e)(1)(N), substituted “removal” for “deportation”. Pub. L. 104–208, § 308(d)(4)(N), substituted “inadmissible” for “subject to exclusion” in two places. 1981—Pub. L. 97–116 substituted “immigrant, special immigrant, immediate relative, or refugee” for “quota immigrant, or nonquota immigrant”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–208 effective, with certain transitional provisions, on the first day of the first month beginning more than 180 days after Sept. 30, 1996, see section 309 of Pub. L. 104–208, set out as a note under section 1101 of this title.
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–116 effective Dec. 29, 1981, see section 21(a) of Pub. L. 97–116, set out as a note under section 1101 of this title.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

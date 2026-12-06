@@ -3,9 +3,9 @@ title: "Section 73 - Presentation of claims"
 usc_title: 30
 usc_section: "73"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 73"
-generated_at: "2026-11-23T21:26:00.364Z"
+generated_at: "2026-12-06T16:16:16.061Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All claims under section 72 of this title must be presented to the register of t
 ## Source Credit
 
 *(R.S. § 2349.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2349 derived from act Mar. 3, 1873, ch. 279, § 3, 17 Stat. 607.
+Executive Documents
+Transfer of Functions Office of register of district land office abolished and all functions of register transferred to Secretary of the Interior, or to officers and agencies of Department of the Interior as Secretary may designate, by Reorg. Plan No. 3 of 1946, § 403, eff. July 16, 1946, 11 F.R. 7876, 60 Stat. 1100, set out in the Appendix to Title 5, Government Organization and Employees. See also note set out under section 1 of this title.
+Indian Lands Excepted See note set out under section 71 of this title.

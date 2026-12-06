@@ -3,16 +3,16 @@ title: "Section 321b - Disability Coordinator"
 usc_title: 6
 usc_section: "321b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 321b"
-generated_at: "2026-11-23T21:25:25.779Z"
+generated_at: "2026-12-06T16:15:43.208Z"
 status: "active"
 ---
 
 # § 321b. Disability Coordinator
 
-- **(a)** After consultation with organizations representing individuals with disabilities, the National Council on Disabilities, and the Interagency Coordinating Council on Preparedness and Individuals with Disabilities, established under Executive Order No. 13347, the Administrator shall appoint a Disability Coordinator. The Disability Coordinator shall report directly to the Administrator, in order to ensure that the needs of individuals with disabilities are being properly addressed in emergency preparedness and disaster relief.
-- **(b)** The Disability Coordinator shall be responsible for—
+- **(a)** In general After consultation with organizations representing individuals with disabilities, the National Council on Disabilities, and the Interagency Coordinating Council on Preparedness and Individuals with Disabilities, established under Executive Order No. 13347, the Administrator shall appoint a Disability Coordinator. The Disability Coordinator shall report directly to the Administrator, in order to ensure that the needs of individuals with disabilities are being properly addressed in emergency preparedness and disaster relief.
+- **(b)** Responsibilities The Disability Coordinator shall be responsible for—
   - **(1)** providing guidance and coordination on matters related to individuals with disabilities in emergency planning requirements and relief efforts in the event of a natural disaster, act of terrorism, or other man-made disaster;
   - **(2)** interacting with the staff of the Agency, the National Council on Disabilities, the Interagency Coordinating Council on Preparedness and Individuals with Disabilities established under Executive Order No. 13347, other agencies of the Federal Government, and State, local, and tribal government authorities regarding the needs of individuals with disabilities in emergency planning requirements and relief efforts in the event of a natural disaster, act of terrorism, or other man-made disaster;
   - **(3)** consulting with organizations that represent the interests and rights of individuals with disabilities about the needs of individuals with disabilities in emergency planning requirements and relief efforts in the event of a natural disaster, act of terrorism, or other man-made disaster;
@@ -22,9 +22,16 @@ status: "active"
   - **(7)** working to ensure that video programming distributors, including broadcasters, cable operators, and satellite television services, make emergency information accessible to individuals with hearing and vision disabilities;
   - **(8)** ensuring the availability of accessible transportation options for individuals with disabilities in the event of an evacuation;
   - **(9)** providing guidance and implementing policies to ensure that the rights and wishes of individuals with disabilities regarding post-evacuation residency and relocation are respected;
-  - **(10)** ensuring that meeting the needs of individuals with disabilities are included in the components of the national preparedness system established under section 744 of this title ; and
+  - **(10)** ensuring that meeting the needs of individuals with disabilities are included in the components of the national preparedness system established under section 744 of this title; and
   - **(11)** any other duties as assigned by the Administrator.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title V, § 513](https://www.govinfo.gov/link/plaw/107/public/296), as added [Pub. L. 109–295, title VI, § 611(13)](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1408](https://www.govinfo.gov/link/statute/120/1408).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Order No. 13347, referred to in subsecs. (a) and (b)(2), is set out as a note under section 314 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Any reference to the Administrator of the Federal Emergency Management Agency in title VI of Pub. L. 109–295 or an amendment by title VI to be considered to refer and apply to the Director of the Federal Emergency Management Agency until Mar. 31, 2007, see section 612(f)(2) of Pub. L. 109–295, set out as a note under section 313 of this title.

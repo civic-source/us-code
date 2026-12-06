@@ -3,9 +3,9 @@ title: "Section 1822 - Competency of interested persons; share of penalties paya
 usc_title: 28
 usc_section: "1822"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1822"
-generated_at: "2026-11-23T21:26:01.106Z"
+generated_at: "2026-12-06T16:16:16.870Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Any person interested in a share of any fine, penalty or forfeiture incurred und
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 950](https://www.govinfo.gov/link/statute/62/950).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 644 of title 18, U.S.C., 1940 ed., Criminal Code and Criminal Procedure, R.S. § 5295. Changes were made in phraseology.

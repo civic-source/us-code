@@ -3,9 +3,9 @@ title: "Section 749 - Command: commissioned officers in same grade or correspond
 usc_title: 10
 usc_section: "749"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 749"
-generated_at: "2026-11-23T21:25:32.318Z"
+generated_at: "2026-12-06T16:15:50.573Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 90–235, § 5(a)(1)(A)](https://www.govinfo.gov/link/plaw/90/public/235), Jan. 2, 1968, [81 Stat. 760](https://www.govinfo.gov/link/statute/81/760); amended [Pub. L. 116–283, div. A, title IX, § 924(b)(2)(A)(v)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3821](https://www.govinfo.gov/link/statute/134/3821).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “Marine Corps, Space Force,” for “Marine Corps,” in subsecs. (a) and (b).
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.
+Executive Documents
+Delegation of Authority For delegation of authority of President under this section, see section 1 of Ex. Ord. No. 12765, June 11, 1991, 56 F.R. 27401, set out as a note under section 113 of this title.

@@ -3,9 +3,9 @@ title: "Section 156 - Licenses conditioned on permitting inspection; suspension 
 usc_title: 21
 usc_section: "156"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 156"
-generated_at: "2026-11-23T21:25:55.963Z"
+generated_at: "2026-12-06T16:16:11.118Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All licenses issued under authority of this chapter to establishments where such
 ## Source Credit
 
 *(Mar. 4, 1913, ch. 145, § 1 (part), [37 Stat. 833](https://www.govinfo.gov/link/statute/37/833).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Mar. 4, 1913, ch. 145, 37 Stat. 828, which enacted this chapter, sections 155 and 393 of Title 7, Agriculture, section 316 of Title 15, Commerce and Trade, sections 501, 502, 512, 558, and 560 of Title 16, Conservation, and section 630 of former Title 31, Money and Finance, and amended section 83 of former Title 5, Executive Departments and Government Officers and Employees, and sections 518 and 673 of Title 16. Section 316 of Title 15 was omitted from the Code as superseded by section 5701 et seq. of Title 5, Government Organization and Employees. Section 630 of former Title 31 was repealed by act Sept. 12, 1950, ch. 946, title III, § 301(64), 64 Stat. 842. Section 83 of former Title 5 was repealed and reenacted as section 5946 of Title 5 by Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 514. For complete classification of act Mar. 4, 1913, to the Code, see Tables.
+Codification See note set out under section 151 of this title.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions of the Secretary of Agriculture relating to agricultural import and entry inspection activities under this chapter to the Secretary of Homeland Security, and for treatment of related references, see sections 231, 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

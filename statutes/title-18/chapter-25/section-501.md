@@ -3,9 +3,9 @@ title: "Section 501 - Postage stamps, postage meter stamps, and postal cards"
 usc_title: 18
 usc_section: "501"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 501"
-generated_at: "2026-11-23T21:25:43.967Z"
+generated_at: "2026-12-06T16:16:04.696Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whoever forges or counterfeits any postage stamp, postage meter stamp, or any st
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 713](https://www.govinfo.gov/link/statute/62/713); [Pub. L. 91–375, § 6(j)(6)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 777](https://www.govinfo.gov/link/statute/84/777); [Pub. L. 91–448, § 1(a)](https://www.govinfo.gov/link/plaw/91/public/448), Oct. 14, 1970, [84 Stat. 920](https://www.govinfo.gov/link/statute/84/920); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 348 (Mar. 4, 1909, ch. 321, § 219, 35 Stat. 1132). Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Minor changes of phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500” in last par. 1970—Pub. L. 91–448 inserted references to the Postal Service and to postage meter stamps. Pub. L. 91–448, § 1(b), repealed section 6(j)(6) of the Postal Reorganization Act, Pub. L. 91–375, Aug. 12, 1970, 84 Stat. 719, by which the references to the Postal Service had been inserted earlier. Pub. L. 91–375 inserted “or by the Postal Service,” after “Post Office Department,” and substituted “the Department or Postal Service” for “said department” in fourth par. and struck out the comma after “stamped envelope” and “to defraud” and inserted “or the Postal Service” after “Post Office Department” in fifth par.
+Statutory Notes and Related Subsidiaries
+Change of Name Post Office Department redesignated United States Postal Service pursuant to Pub. L. 91–375, § 6(o), Aug. 12, 1970, 84 Stat. 733, set out as a note preceding section 101 of Title 39, Postal Service.
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.

@@ -3,9 +3,9 @@ title: "Section 410cc - Congressional statement of findings and purpose"
 usc_title: 16
 usc_section: "410cc"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 410cc"
-generated_at: "2026-11-23T21:25:51.439Z"
+generated_at: "2026-12-06T16:16:06.952Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–290, § 1](https://www.govinfo.gov/link/plaw/95/public/290), June 5, 1978, [92 Stat. 290](https://www.govinfo.gov/link/statute/92/290).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2012 Amendment Pub. L. 112–182, § 1, Oct. 5, 2012, 126 Stat. 1420, provided that: “This Act [amending section 410cc–22 of this title] may be cited as the ‘Lowell National Historical Park Land Exchange Act of 2012’.”

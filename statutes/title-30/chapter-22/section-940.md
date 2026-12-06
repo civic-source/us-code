@@ -3,9 +3,9 @@ title: "Section 940 - Applicability of amendments to part B of this subchapter t
 usc_title: 30
 usc_section: "940"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 940"
-generated_at: "2026-11-23T21:26:00.408Z"
+generated_at: "2026-12-06T16:16:16.116Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The amendments made by the Black Lung Benefits Act of 1972, the Black Lung Benef
 ## Source Credit
 
 *([Pub. L. 91–173, title IV, § 430](https://www.govinfo.gov/link/plaw/91/public/173), as added [Pub. L. 92–303, § 5(10)](https://www.govinfo.gov/link/plaw/92/public/303), May 19, 1972, [86 Stat. 156](https://www.govinfo.gov/link/statute/86/156); amended [Pub. L. 95–239, § 10](https://www.govinfo.gov/link/plaw/95/public/239), Mar. 1, 1978, [92 Stat. 100](https://www.govinfo.gov/link/statute/92/100); [Pub. L. 97–119, title II, § 202(d)](https://www.govinfo.gov/link/plaw/97/public/119), Dec. 29, 1981, [95 Stat. 1643](https://www.govinfo.gov/link/statute/95/1643).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Black Lung Benefits Act of 1972, referred to in text, is Pub. L. 92–303, May 19, 1972, 86 Stat. 150, which is classified generally to sections 901, 902, 921 to 925, 931 to 934, and 936 to 941 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 901 of this title and Tables. The Black Lung Benefits Reform Act of 1977, referred to in text, is Pub. L. 95–239, Mar. 1, 1978, 92 Stat. 95. For complete classification of this Act to the Code, see Short Title of 1978 Amendment note set out under section 801 of this title and Tables. The Black Lung Benefits Amendments of 1981, referred to in text, is Pub. L. 97–119, title II, Dec. 29, 1981, 95 Stat. 1643, which amended this section and sections 901, 902, 921, 922, 923, and 932 of this title and enacted provisions set out as notes under section 901 of this title. For complete classification of this Act to the Code, see Short Title of 1981 Amendment note set out under section 801 of this title and Tables.
+Amendments 1981—Pub. L. 97–119 inserted “, and the Black Lung Benefits Amendments of 1981”. 1978—Pub. L. 95–239 inserted reference to amendments made by the Black Lung Benefits Reform Act of 1977 and struck out provision that, for the purpose of determining the applicability of the presumption established by 921(c)(4) of this title to claims filed under this part, no period of employment after June 30, 1971, could be considered in determining whether a miner was employed at least fifteen years in one or more underground mines.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–119 effective Jan. 1, 1982, except as otherwise provided, see section 206(a) of Pub. L. 97–119, set out as a note under section 901 of this title.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–239 effective Mar. 1, 1978, see section 20(a) of Pub. L. 95–239, set out as a note under section 901 of this title.

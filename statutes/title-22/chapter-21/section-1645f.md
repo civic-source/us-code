@@ -3,9 +3,9 @@ title: "Section 1645f - Certifications; assigned claims"
 usc_title: 22
 usc_section: "1645f"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1645f"
-generated_at: "2026-11-23T21:25:58.411Z"
+generated_at: "2026-12-06T16:16:13.808Z"
 status: "active"
 ---
 

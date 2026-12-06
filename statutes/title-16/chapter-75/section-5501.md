@@ -3,9 +3,9 @@ title: "Section 5501 - Purpose"
 usc_title: 16
 usc_section: "5501"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 5501"
-generated_at: "2026-11-23T21:25:52.030Z"
+generated_at: "2026-12-06T16:16:07.743Z"
 status: "active"
 ---
 
@@ -13,9 +13,17 @@ status: "active"
 
 It is the purpose of this chapter—
 
-  - **(1)** to implement the Agreement to Promote Compliance with International Conservation and Management Measures by Fishing Vessels on the High Seas, adopted by the Conference of the Food and Agriculture Organization of the United Nations on November 24, 1993 ; and
-  - **(2)** to establish a system of permitting, reporting, and regulation for vessels of the United States fishing on the high seas.
+- **(1)** to implement the Agreement to Promote Compliance with International Conservation and Management Measures by Fishing Vessels on the High Seas, adopted by the Conference of the Food and Agriculture Organization of the United Nations on November 24, 1993; and
+- **(2)** to establish a system of permitting, reporting, and regulation for vessels of the United States fishing on the high seas.
 
 ## Source Credit
 
 *([Pub. L. 104–43, title I, § 102](https://www.govinfo.gov/link/plaw/104/public/43), Nov. 3, 1995, [109 Stat. 367](https://www.govinfo.gov/link/statute/109/367).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, and was translated as reading “this title”, meaning title I of Pub. L. 104–43, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 104–43, title I, § 111, Nov. 3, 1995, 109 Stat. 376, provided that: “This title [enacting this chapter] shall take effect 120 days after the date of enactment of this Act [Nov. 3, 1995].”
+Short Title Pub. L. 104–43, § 1, Nov. 3, 1995, 109 Stat. 366, provided that: “This Act [enacting this chapter, chapters 76 (§ 5601 et seq.) and 77 (§ 5701 et seq.) of this title, sections 971j, 971k, and 1826d to 1826g of this title, and sections 1980a and 1980b of Title 22, Foreign Relations and Intercourse, amending sections 971, 971b, 971c to 971e, 971h, 971i, 973g, 1383a, and 5002 of this title and section 1977 of Title 22, enacting provisions set out as notes under this section, sections 971, 971c, 1383a, 1801, 1821, 1823, 1826d, 5601, and 5701 of this title, and section 1980a of Title 22, and amending provisions set out as a note under section 1823 of this title] may be cited as the ‘Fisheries Act of 1995’.” Pub. L. 104–43, title I, § 101, Nov. 3, 1995, 109 Stat. 367, provided that: “This title [enacting this chapter] may be cited as the ‘High Seas Fishing Compliance Act of 1995’.”

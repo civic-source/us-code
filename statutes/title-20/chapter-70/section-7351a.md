@@ -3,22 +3,30 @@ title: "Section 7351a - Uses of funds"
 usc_title: 20
 usc_section: "7351a"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7351a"
-generated_at: "2026-11-23T21:25:47.576Z"
+generated_at: "2026-12-06T16:16:03.877Z"
 status: "active"
 ---
 
 # § 7351a. Uses of funds
 
-- **(a)** Grant funds awarded to local educational agencies under this subpart shall be used for any of the following:
+- **(a)** Local awards Grant funds awarded to local educational agencies under this subpart shall be used for any of the following:
   - **(1)** Activities authorized under part A of subchapter I.
   - **(2)** Activities authorized under part A of subchapter II.
   - **(3)** Activities authorized under subchapter III.
   - **(4)** Activities authorized under part A of subchapter IV.
   - **(5)** Parental involvement activities.
-- **(b)** A State educational agency receiving a grant under this subpart may not use more than 5 percent of the amount of the grant for State administrative costs and to provide technical assistance to eligible local educational agencies.
+- **(b)** Administrative costs A State educational agency receiving a grant under this subpart may not use more than 5 percent of the amount of the grant for State administrative costs and to provide technical assistance to eligible local educational agencies.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title V, § 5222](https://www.govinfo.gov/link/plaw/89/public/10), formerly title VI, § 6222, as added [Pub. L. 107–110, title VI, § 601](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1895](https://www.govinfo.gov/link/statute/115/1895); renumbered title V, § 5222, and amended [Pub. L. 114–95, title V](https://www.govinfo.gov/link/plaw/114/public/95), §§ 5001(a)(4), 5003(5), Dec. 10, 2015, [129 Stat. 2039](https://www.govinfo.gov/link/statute/129/2039), 2040, 2043.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5222 of Pub. L. 89–10 was classified to section 7223a of this title, prior to repeal by Pub. L. 114–95.
+Amendments 2015—Subsec. (a). Pub. L. 114–95, § 5003(5), added pars. (1) to (5) and struck out former pars. (1) to (7) which set out various approved uses for grant funds.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

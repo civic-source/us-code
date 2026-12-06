@@ -3,27 +3,34 @@ title: "Section 3369b - Oversight of foreign influence in academia"
 usc_title: 50
 usc_section: "3369b"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3369b"
-generated_at: "2026-11-23T21:26:39.046Z"
+generated_at: "2026-12-06T16:16:50.978Z"
 status: "active"
 ---
 
 # § 3369b. Oversight of foreign influence in academia
 
-- **(a)** In this section:
-  - **(1)** The term “covered institution of higher education” means an institution described in section 1002 of title 20 that receives Federal funds in any amount and for any purpose.
-  - **(2)** The term “sensitive research subject” means a subject of research that is carried out at a covered institution of higher education that receives funds that were appropriated for—
+- **(a)** Definitions In this section:
+  - **(1)** Covered institution of higher education The term “covered institution of higher education” means an institution described in section 1002 of title 20 that receives Federal funds in any amount and for any purpose.
+  - **(2)** Sensitive research subject The term “sensitive research subject” means a subject of research that is carried out at a covered institution of higher education that receives funds that were appropriated for—
     - **(A)** the National Intelligence Program; or
     - **(B)** any Federal agency the Director of National Intelligence deems appropriate.
-- **(b)** Not later than 180 days after December 20, 2019 , and not less frequently than once each year thereafter, the Director of National Intelligence, in consultation with such elements of the intelligence community as the Director considers appropriate and consistent with the privacy protections afforded to United States persons, shall provide to congressional intelligence committees a briefing on risks to sensitive research subjects posed by foreign entities in order to provide Congress and covered institutions of higher education with more complete information on these risks and to help ensure academic freedom.
-- **(c)** The briefing required by subsection (b) shall include the following:
+- **(b)** Report required Not later than 180 days after December 20, 2019, and not less frequently than once each year thereafter, the Director of National Intelligence, in consultation with such elements of the intelligence community as the Director considers appropriate and consistent with the privacy protections afforded to United States persons, shall provide to congressional intelligence committees a briefing on risks to sensitive research subjects posed by foreign entities in order to provide Congress and covered institutions of higher education with more complete information on these risks and to help ensure academic freedom.
+- **(c)** Contents The briefing required by subsection (b) shall include the following:
   - **(1)** A list of sensitive research subjects that could affect national security.
   - **(2)** A list of foreign entities, including governments, corporations, nonprofit organizations and for-profit organizations, and any subsidiary or affiliate of such an entity, that the Director determines pose a counterintelligence, espionage (including economic espionage), or other national security threat with respect to sensitive research subjects.
   - **(3)** A list of any known or suspected attempts by foreign entities to exert pressure on covered institutions of higher education, including attempts to limit freedom of speech, propagate misinformation or disinformation, or to influence professors, researchers, or students.
   - **(4)** Recommendations for collaboration between covered institutions of higher education and the intelligence community to mitigate threats to sensitive research subjects associated with foreign influence in academia, including any necessary legislative or administrative action.
-- **(d)** Not later than 30 days after the date on which the Director identifies a change to either list described in paragraph (1) or (2) of subsection (c), the Director shall notify the congressional intelligence committees of the change.
+- **(d)** Congressional notifications required Not later than 30 days after the date on which the Director identifies a change to either list described in paragraph (1) or (2) of subsection (c), the Director shall notify the congressional intelligence committees of the change.
 
 ## Source Credit
 
 *([Pub. L. 116–92, div. E, title LVII, § 5713](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2172](https://www.govinfo.gov/link/statute/133/2172); [Pub. L. 118–159, div. F, title LXIX, § 6901(c)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2516](https://www.govinfo.gov/link/statute/138/2516).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (b). Pub. L. 118–159, § 6901(c)(1), substituted “shall provide” for “shall submit” and “briefing” for “report”. “Report” in subsec. heading was not amended. Subsec. (c). Pub. L. 118–159, § 6901(c)(2), substituted “briefing” for “report” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of “intelligence community” and “congressional intelligence committees” as used in this section, see section 5003 of div. E of Pub. L. 116–92, set out as a note under section 3003 of this title.

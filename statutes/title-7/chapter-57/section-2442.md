@@ -3,9 +3,9 @@ title: "Section 2442 - Notice of refusal; reconsideration"
 usc_title: 7
 usc_section: "2442"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2442"
-generated_at: "2026-11-23T21:25:28.298Z"
+generated_at: "2026-12-06T16:15:46.351Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–577, title II, § 62](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1549](https://www.govinfo.gov/link/statute/84/1549); [Pub. L. 103–349](https://www.govinfo.gov/link/plaw/103/public/349), §§ 6, 13(j), Oct. 6, 1994, [108 Stat. 3140](https://www.govinfo.gov/link/statute/108/3140), 3143.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–349 in first sentence substituted “mailing to an applicant” for “mailing to him”, “the applicant shall” for “an applicant shall”, “at least 30 days, and not more than 180 days” for “six months”, “the Secretary shall” for “the Secretary in exceptional circumstances shall”, and “as the Secretary may” for “as he may”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

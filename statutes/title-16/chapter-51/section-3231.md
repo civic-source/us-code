@@ -3,9 +3,9 @@ title: "Section 3231 - Areas subject to national need recommendation process"
 usc_title: 16
 usc_section: "3231"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3231"
-generated_at: "2026-11-23T21:25:51.966Z"
+generated_at: "2026-12-06T16:16:07.651Z"
 status: "active"
 ---
 

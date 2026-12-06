@@ -3,9 +3,9 @@ title: "Section 392 - Complaint and answer; jury trial"
 usc_title: 33
 usc_section: "392"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 392"
-generated_at: "2026-11-23T21:26:11.296Z"
+generated_at: "2026-12-06T16:16:27.282Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ At the summary trial of offenses against the laws for the protection of persons 
 ## Source Credit
 
 *(R.S. § 4301.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4301 derived from act June 11, 1864, ch. 121, §§ 3, 4, 13 Stat. 125.

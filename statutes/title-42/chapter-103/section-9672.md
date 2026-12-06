@@ -3,16 +3,16 @@ title: "Section 9672 - State laws; scope of subchapter"
 usc_title: 42
 usc_section: "9672"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9672"
-generated_at: "2026-11-23T21:26:33.274Z"
+generated_at: "2026-12-06T16:16:45.629Z"
 status: "active"
 ---
 
 # § 9672. State laws; scope of subchapter
 
-- **(a)** Nothing in this subchapter shall be construed to affect either the tort law or the law governing the interpretation of insurance contracts of any State. The definitions of pollution liability and pollution liability insurance under any State law shall not be applied for the purposes of this subchapter, including recognition or qualification of risk retention groups or purchasing groups.
-- **(b)** The authority to offer or to provide insurance under this subchapter shall be limited to coverage of pollution liability risks and this subchapter does not authorize a risk retention group or purchasing group to provide coverage of any other line of insurance.
+- **(a)** State laws Nothing in this subchapter shall be construed to affect either the tort law or the law governing the interpretation of insurance contracts of any State. The definitions of pollution liability and pollution liability insurance under any State law shall not be applied for the purposes of this subchapter, including recognition or qualification of risk retention groups or purchasing groups.
+- **(b)** Scope of subchapter The authority to offer or to provide insurance under this subchapter shall be limited to coverage of pollution liability risks and this subchapter does not authorize a risk retention group or purchasing group to provide coverage of any other line of insurance.
 
 ## Source Credit
 

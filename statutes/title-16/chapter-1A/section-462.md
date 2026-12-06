@@ -1,13 +1,17 @@
 ---
-title: "Section 462 - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 462 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "462"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 462"
-generated_at: "2026-11-23T21:25:51.636Z"
+generated_at: "2026-12-06T16:16:07.172Z"
 status: "repealed"
 ---
 
-# § 462. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 462. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, act Aug. 21, 1935, ch. 593, § 2, 49 Stat. 666; Pub. L. 89–249, § 8, Oct. 9, 1965, 79 Stat. 971, related to administration by Secretary of the Interior. See section 1866(a) of Title 18, Crimes and Criminal Procedure, and section 320102 of Title 54, National Park Service and Related Programs.

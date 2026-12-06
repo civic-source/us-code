@@ -3,9 +3,9 @@ title: "Section 18601 - Definitions"
 usc_title: 42
 usc_section: "18601"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18601"
-generated_at: "2026-11-23T21:26:33.825Z"
+generated_at: "2026-12-06T16:16:46.063Z"
 status: "active"
 ---
 
@@ -13,11 +13,18 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “Department” means the Department of Energy.
-  - **(2)** The term “Director” means the Director of the Office of Science of the Department, except as otherwise indicated.
-  - **(3)** The term “National Laboratory” has the meaning given that term in section 15801 of this title .
-  - **(4)** The term “Secretary” means the Secretary of Energy.
+- **(1)** Department The term “Department” means the Department of Energy.
+- **(2)** Director The term “Director” means the Director of the Office of Science of the Department, except as otherwise indicated.
+- **(3)** National Laboratory The term “National Laboratory” has the meaning given that term in section 15801 of this title.
+- **(4)** Secretary The term “Secretary” means the Secretary of Energy.
 
 ## Source Credit
 
 *([Pub. L. 115–246, § 2](https://www.govinfo.gov/link/plaw/115/public/246), Sept. 28, 2018, [132 Stat. 3130](https://www.govinfo.gov/link/statute/132/3130).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 115–246, Sept. 28, 2018, 132 Stat. 3130, known as the Department of Energy Research and Innovation Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out below and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 115–246, § 1(a), Sept. 28, 2018, 132 Stat. 3130, provided that: “This Act [see Short Title notes below and Tables for classification] may be cited as the ‘Department of Energy Research and Innovation Act’.” Pub. L. 115–246, title I, § 101, Sept. 28, 2018, 132 Stat. 3131, provided that: “This title [enacting subchapter I of this chapter and amending sections 16352 and 16391 of this title] may be cited as the ‘Laboratory Modernization and Technology Transfer Act’.” Pub. L. 115–246, title II, § 201, Sept. 28, 2018, 132 Stat. 3134, provided that: “This title [enacting subchapter II of this chapter and section 16358 of this title, amending sections 16357 and 16538 of this title, and repealing section 16358 of this title] may be cited as the ‘Department of Energy Research Coordination Act’.” Pub. L. 115–246, title III, § 301, Sept. 28, 2018, 132 Stat. 3140, provided that: “This title [enacting subchapter III of this chapter and amending sections 2053, 7139, 16313, 16315, 16316, and 16321 of this title, sections 5541 and 5542 of Title 15, Commerce and Trade, and provisions set out as a note under section 5501 of Title 15] may be cited as the ‘Department of Energy Office of Science Policy Act’.”

@@ -3,16 +3,16 @@ title: "Section 15009 - Rights of individuals with developmental disabilities"
 usc_title: 42
 usc_section: "15009"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15009"
-generated_at: "2026-11-23T21:26:33.651Z"
+generated_at: "2026-12-06T16:16:45.905Z"
 status: "active"
 ---
 
 # § 15009. Rights of individuals with developmental disabilities
 
-- **(a)** Congress makes the following findings respecting the rights of individuals with developmental disabilities:
-  - **(1)** Individuals with developmental disabilities have a right to appropriate treatment, services, and habilitation for such disabilities, consistent with section 15001(c) of this title .
+- **(a)** In general Congress makes the following findings respecting the rights of individuals with developmental disabilities:
+  - **(1)** Individuals with developmental disabilities have a right to appropriate treatment, services, and habilitation for such disabilities, consistent with section 15001(c) of this title.
   - **(2)** The treatment, services, and habitation 1 1 So in original. Probably should be “habilitation”. for an individual with developmental disabilities should be designed to maximize the potential of the individual and should be provided in the setting that is least restrictive of the individual’s personal liberty.
   - **(3)** The Federal Government and the States both have an obligation to ensure that public funds are provided only to institutional programs, residential programs, and other community programs, including educational programs in which individuals with developmental disabilities participate, that—
     - **(A)** provide treatment, services, and habilitation that are appropriate to the needs of such individuals; and
@@ -25,14 +25,18 @@ status: "active"
   - **(4)** All programs for individuals with developmental disabilities should meet standards—
     - **(A)** that are designed to assure the most favorable possible outcome for those served; and
     - **(B)**
-      - **(i)** in the case of residential programs serving individuals in need of comprehensive health-related, habilitative, assistive technology or rehabilitative services, that are at least equivalent to those standards applicable to intermediate care facilities for the mentally retarded, promulgated in regulations of the Secretary on June 3, 1988 , as appropriate, taking into account the size of the institutions and the service delivery arrangements of the facilities of the programs;
+      - **(i)** in the case of residential programs serving individuals in need of comprehensive health-related, habilitative, assistive technology or rehabilitative services, that are at least equivalent to those standards applicable to intermediate care facilities for the mentally retarded, promulgated in regulations of the Secretary on June 3, 1988, as appropriate, taking into account the size of the institutions and the service delivery arrangements of the facilities of the programs;
       - **(ii)** in the case of other residential programs for individuals with developmental disabilities, that assure that—
         - **(I)** care is appropriate to the needs of the individuals being served by such programs;
         - **(II)** the individuals admitted to facilities of such programs are individuals whose needs can be met through services provided by such facilities; and
         - **(III)** the facilities of such programs provide for the humane care of the residents of the facilities, are sanitary, and protect their rights; and
       - **(iii)** in the case of nonresidential programs, that assure that the care provided by such programs is appropriate to the individuals served by the programs.
-- **(b)** The rights of individuals with developmental disabilities described in findings made in this section shall be considered to be in addition to any constitutional or other rights otherwise afforded to all individuals.
+- **(b)** Clarification The rights of individuals with developmental disabilities described in findings made in this section shall be considered to be in addition to any constitutional or other rights otherwise afforded to all individuals.
 
 ## Source Credit
 
 *([Pub. L. 106–402, title I, § 109](https://www.govinfo.gov/link/plaw/106/public/402), Oct. 30, 2000, [114 Stat. 1692](https://www.govinfo.gov/link/statute/114/1692).)*
+
+## Notes
+
+1 So in original. Probably should be “habilitation”.

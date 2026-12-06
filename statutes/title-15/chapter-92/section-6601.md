@@ -3,19 +3,19 @@ title: "Section 6601 - Findings and purposes"
 usc_title: 15
 usc_section: "6601"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6601"
-generated_at: "2026-11-23T21:25:40.025Z"
+generated_at: "2026-12-06T16:15:58.675Z"
 status: "active"
 ---
 
 # § 6601. Findings and purposes
 
-- **(a)** The Congress finds the following:
+- **(a)** Findings The Congress finds the following:
   - **(1)**
-    - **(A)** Many information technology systems, devices, and programs are not capable of recognizing certain dates in 1999 and after December 31, 1999 , and will read dates in the year 2000 and thereafter as if those dates represent the year 1900 or thereafter or will fail to process dates after December 31, 1999 .
+    - **(A)** Many information technology systems, devices, and programs are not capable of recognizing certain dates in 1999 and after December 31, 1999, and will read dates in the year 2000 and thereafter as if those dates represent the year 1900 or thereafter or will fail to process dates after December 31, 1999.
     - **(B)** If not corrected, the problem described in subparagraph (A) and resulting failures could incapacitate systems that are essential to the functioning of markets, commerce, consumer products, utilities, Government, and safety and defense systems, in the United States and throughout the world.
-  - **(2)** It is in the national interest that producers and users of technology products concentrate their attention and resources in the time remaining before January 1, 2000 , on assessing, fixing, testing, and developing contingency plans to address any and all outstanding year 2000 computer date-change problems, so as to minimize possible disruptions associated with computer failures.
+  - **(2)** It is in the national interest that producers and users of technology products concentrate their attention and resources in the time remaining before January 1, 2000, on assessing, fixing, testing, and developing contingency plans to address any and all outstanding year 2000 computer date-change problems, so as to minimize possible disruptions associated with computer failures.
   - **(3)**
     - **(A)** Because year 2000 computer date-change problems may affect virtually all businesses and other users of technology products to some degree, there is a substantial likelihood that actual or potential year 2000 failures will prompt a significant volume of litigation, much of it insubstantial.
     - **(B)** The litigation described in subparagraph (A) would have a range of undesirable effects, including the following:
@@ -28,7 +28,7 @@ status: "active"
   - **(6)** Concern about the potential for liability—in particular, concern about the substantial litigation expense associated with defending against even the most insubstantial lawsuits—is prompting many persons and businesses with technical expertise to avoid projects aimed at curing year 2000 computer date-change problems.
   - **(7)** A proliferation of frivolous lawsuits relating to year 2000 computer date-change problems by opportunistic parties may further limit access to courts by straining the resources of the legal system and depriving deserving parties of their legitimate rights to relief.
   - **(8)** Congress encourages businesses to approach their disputes relating to year 2000 computer date-change problems responsibly, and to avoid unnecessary, time-consuming, and costly litigation about Y2K failures, particularly those that are not material. Congress supports good faith negotiations between parties when there is such a dispute, and, if necessary, urges the parties to enter into voluntary, nonbinding mediation rather than litigation.
-- **(b)** Based upon the power of the Congress under Article I, Section 8, Clause 3 of the Constitution of the United States, the purposes of this chapter are—
+- **(b)** Purposes Based upon the power of the Congress under Article I, Section 8, Clause 3 of the Constitution of the United States, the purposes of this chapter are—
   - **(1)** to establish uniform legal standards that give all businesses and users of technology products reasonable incentives to solve year 2000 computer date-change problems before they develop;
   - **(2)** to encourage continued remediation and testing efforts to solve such problems by providers, suppliers, customers, and other contracting partners;
   - **(3)** to encourage private and public parties alike to resolve disputes relating to year 2000 computer date-change problems by alternative dispute mechanisms in order to avoid costly and time-consuming litigation, to initiate those mechanisms as early as possible, and to encourage the prompt identification and correction of such problems; and
@@ -37,3 +37,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–37, § 2](https://www.govinfo.gov/link/plaw/106/public/37), July 20, 1999, [113 Stat. 185](https://www.govinfo.gov/link/statute/113/185).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 106–37, § 1(a), July 20, 1999, 113 Stat. 185, provided that: “This Act [enacting this chapter] may be cited as the ‘Y2K Act’.”

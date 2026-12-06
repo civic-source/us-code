@@ -1,13 +1,17 @@
 ---
-title: "Section 822 - Repealed. May 26, 1949, ch. 143, § 5 , 63 Stat. 111"
+title: "Section 822 - Repealed. May 26, 1949, ch. 143, § 5, 63 Stat. 111"
 usc_title: 22
 usc_section: "822"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 822"
-generated_at: "2026-11-23T21:25:58.390Z"
+generated_at: "2026-12-06T16:16:13.763Z"
 status: "repealed"
 ---
 
-# § 822. Repealed. May 26, 1949, ch. 143, § 5 , 63 Stat. 111
+# § 822. Repealed. May 26, 1949, ch. 143, § 5, 63 Stat. 111
 
+
+## Notes
+
+Section, act Aug. 13, 1946, ch. 957, title II, § 202, 60 Stat. 1000, related to Deputy Director General.

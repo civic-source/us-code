@@ -3,9 +3,9 @@ title: "Section 940 - Supplies and equipment from stock"
 usc_title: 14
 usc_section: "940"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 940"
-generated_at: "2026-11-23T21:25:35.390Z"
+generated_at: "2026-12-06T16:15:53.671Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Supplies and equipment for special work of the Coast Guard may be furnished from
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 550](https://www.govinfo.gov/link/statute/63/550), § 649; renumbered § 940, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 33, U.S.C., 1934 ed., § 726 (Mar. 4, 1913, ch. 168, 37 Stat. 1018). Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 649 of this title as this section.

@@ -3,30 +3,38 @@ title: "Section 634 - Concurrent resolution on the budget must be adopted before
 usc_title: 2
 usc_section: "634"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 634"
-generated_at: "2026-11-23T21:25:21.170Z"
+generated_at: "2026-12-06T16:15:39.525Z"
 status: "active"
 ---
 
 # § 634. Concurrent resolution on the budget must be adopted before budget-related legislation is considered
 
-- **(a)** Until the concurrent resolution on the budget for a fiscal year has been agreed to, it shall not be in order in the House of Representatives, with respect to the first fiscal year covered by that resolution, or the Senate, with respect to any fiscal year covered by that resolution, to consider any bill or joint resolution, amendment or motion thereto, or conference report thereon that—
+- **(a)** In general Until the concurrent resolution on the budget for a fiscal year has been agreed to, it shall not be in order in the House of Representatives, with respect to the first fiscal year covered by that resolution, or the Senate, with respect to any fiscal year covered by that resolution, to consider any bill or joint resolution, amendment or motion thereto, or conference report thereon that—
   - **(1)** first provides new budget authority for that fiscal year;
   - **(2)** first provides an increase or decrease in revenues during that fiscal year;
   - **(3)** provides an increase or decrease in the public debt limit to become effective during that fiscal year;
   - **(4)** in the Senate only, first provides new entitlement authority for that fiscal year; or
   - **(5)** in the Senate only, first provides for an increase or decrease in outlays for that fiscal year.
-- **(b)** In the House of Representatives, subsection (a) does not apply—
+- **(b)** Exceptions in House In the House of Representatives, subsection (a) does not apply—
   - **(1)**
     - **(A)** to any bill or joint resolution, as reported, providing advance discretionary new budget authority that first becomes available for the first or second fiscal year after the budget year; or
     - **(B)** to any bill or joint resolution, as reported, first increasing or decreasing revenues in a fiscal year following the fiscal year to which the concurrent resolution applies;
   - **(2)** after May 15, to any general appropriation bill or amendment thereto; or
   - **(3)** to any bill or joint resolution unless it is reported by a committee.
-- **(c)**
-  - **(1)** Until the concurrent resolution on the budget for a fiscal year has been agreed to and an allocation has been made to the Committee on Appropriations of the Senate under section 633(a) of this title for that year, it shall not be in order in the Senate to consider any appropriation bill or joint resolution, amendment or motion thereto, or conference report thereon for that year or any subsequent year.
-  - **(2)** Paragraph (1) does not apply to appropriations legislation making advance appropriations for the first or second fiscal year after the year the allocation referred to in that paragraph is made.
+- **(c)** Application to appropriation measures in Senate
+  - **(1)** In general Until the concurrent resolution on the budget for a fiscal year has been agreed to and an allocation has been made to the Committee on Appropriations of the Senate under section 633(a) of this title for that year, it shall not be in order in the Senate to consider any appropriation bill or joint resolution, amendment or motion thereto, or conference report thereon for that year or any subsequent year.
+  - **(2)** Exception Paragraph (1) does not apply to appropriations legislation making advance appropriations for the first or second fiscal year after the year the allocation referred to in that paragraph is made.
 
 ## Source Credit
 
 *([Pub. L. 93–344, title III, § 303](https://www.govinfo.gov/link/plaw/93/public/344), July 12, 1974, [88 Stat. 309](https://www.govinfo.gov/link/statute/88/309); [Pub. L. 99–177, title II, § 201(b)](https://www.govinfo.gov/link/plaw/99/public/177), Dec. 12, 1985, [99 Stat. 1046](https://www.govinfo.gov/link/statute/99/1046); [Pub. L. 101–508, title XIII](https://www.govinfo.gov/link/plaw/101/public/508), §§ 13205, 13207(a)(1)(C), Nov. 5, 1990, [104 Stat. 1388–616](https://www.govinfo.gov/link/statute/104/1388), 1388–617; [Pub. L. 105–33, title X, § 10107(a)](https://www.govinfo.gov/link/plaw/105/public/33), Aug. 5, 1997, [111 Stat. 683](https://www.govinfo.gov/link/statute/111/683).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1324 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877.
+Amendments 1997—Pub. L. 105–33 amended section catchline and text generally. Prior to amendment, text provided that concurrent resolution on the budget must be adopted before legislation providing new budget authority, new spending authority, new credit authority, or changes in revenues or public debt limit could be considered. 1990—Subsec. (a). Pub. L. 101–508, § 13207(a)(1)(C), substituted “bill, joint resolution, amendment, motion, or conference report” for “bill or resolution (or amendment thereto)”. Pub. L. 101–508, § 13205(a)(4), inserted “(or, in the Senate, a concurrent resolution on the budget covering such fiscal year)” after “fiscal year” in closing provisions. Subsec. (a)(5), (6). Pub. L. 101–508, § 13205(a)(1)–(3), added pars. (5) and (6) and struck out former par. (5) which read as follows: “new credit authority for a fiscal year,”. Subsec. (b). Pub. L. 101–508, § 13205(b), designated existing provisions as par. (1) and substituted “In the House of Representatives, subsection (a)” for “Subsection (a)”, redesignated former pars. (1) and (2) as subpars. (A) and (B), respectively, and added par. (2). 1985—Pub. L. 99–177 inserted reference to new credit authority in section catchline. Subsec. (a). Pub. L. 99–177 amended subsec. (a) generally, substituting provisions respecting new entitlement authority or new credit authority, for provisions respecting new spending authority. Subsec. (b). Pub. L. 99–177 amended subsec. (b) generally, inserting provisions relating to applicability of subsec. (a) after May 15 of any calendar year. Subsec. (c). Pub. L. 99–177 amended subsec. (c) generally, inserting references to amendments of bills or resolutions wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–177 effective Dec. 12, 1985, and applicable with respect to fiscal years beginning after Sept. 30, 1985, see section 275(a)(1) of Pub. L. 99–177, formerly set out as an Effective and Termination Dates note under section 900 of this title prior to repeal by Pub. L. 112–25, title I, § 104(a), Aug. 2, 2011, 125 Stat. 246.

@@ -3,9 +3,9 @@ title: "Section 7201 - Attempt to evade or defeat tax"
 usc_title: 26
 usc_section: "7201"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7201"
-generated_at: "2026-11-23T21:26:06.942Z"
+generated_at: "2026-12-06T16:16:23.283Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any person who willfully attempts in any manner to evade or defeat any tax impos
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 851; [Pub. L. 97–248, title III, § 329(a)](https://www.govinfo.gov/link/plaw/97/public/248), Sept. 3, 1982, [96 Stat. 618](https://www.govinfo.gov/link/statute/96/618).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1982—Pub. L. 97–248 substituted “$100,000 ($500,000 in the case of a corporation)” for “$10,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1982 Amendment Pub. L. 97–248, title III, § 329(e), Sept. 3, 1982, 96 Stat. 619, provided that: “The amendments made by this section [amending this section and sections 7203, 7206, and 7207 of this title] shall apply to offenses committed after the date of the enactment of this Act [Sept. 3, 1982].”

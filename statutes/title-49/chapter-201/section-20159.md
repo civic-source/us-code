@@ -3,9 +3,9 @@ title: "Section 20159 - Roadway user sight distance at highway-rail grade crossi
 usc_title: 49
 usc_section: "20159"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20159"
-generated_at: "2026-11-23T21:26:40.710Z"
+generated_at: "2026-12-06T16:16:52.979Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Not later than 18 months after the date of enactment of the Rail Safety Improvem
 ## Source Credit
 
 *(Added [Pub. L. 110–432, div. A, title II, § 203(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4869](https://www.govinfo.gov/link/statute/122/4869); amended [Pub. L. 114–94, div. A, title XI, § 11316(f)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1676](https://www.govinfo.gov/link/statute/129/1676).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the Rail Safety Improvement Act of 2008, referred to in text, is the date of enactment of div. A of Pub. L. 110–432, which was approved Oct. 16, 2008.
+Amendments 2015—Pub. L. 114–94 substituted “the Secretary of Transportation” for “the Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.

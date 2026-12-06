@@ -3,9 +3,9 @@ title: "Section 283 - Establishment; purposes; boundaries"
 usc_title: 16
 usc_section: "283"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 283"
-generated_at: "2026-11-23T21:25:51.406Z"
+generated_at: "2026-12-06T16:16:06.914Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–667, § 1](https://www.govinfo.gov/link/plaw/89/public/667), Oct. 15, 1966, [80 Stat. 920](https://www.govinfo.gov/link/statute/80/920); [Pub. L. 100–541, § 1](https://www.govinfo.gov/link/plaw/100/public/541), Oct. 28, 1988, [102 Stat. 2720](https://www.govinfo.gov/link/statute/102/2720).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–541 designated existing provisions as subsec. (a) and added subsec. (b).

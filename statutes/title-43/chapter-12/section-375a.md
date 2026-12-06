@@ -3,9 +3,9 @@ title: "Section 375a - Sale under sections 374 and 375 of lands appraised at not
 usc_title: 43
 usc_section: "375a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 375a"
-generated_at: "2026-11-23T21:26:19.757Z"
+generated_at: "2026-12-06T16:16:34.881Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary in his discretion, in any instances where property to be sold unde
 ## Source Credit
 
 *(Aug. 4, 1939, ch. 418, § 11, [53 Stat. 1197](https://www.govinfo.gov/link/statute/53/1197).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Reclamation Project Act of 1939. See sections 387 to 389 and 485 et seq. of this title.
+Statutory Notes and Related Subsidiaries
+Definitions The definitions in section 485a of this title apply to this section.

@@ -3,9 +3,9 @@ title: "Section 11363 - Protection of personally identifying information by vict
 usc_title: 42
 usc_section: "11363"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11363"
-generated_at: "2026-11-23T21:26:33.414Z"
+generated_at: "2026-12-06T16:16:45.733Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In the course of awarding grants or implementing programs under this subchapter,
 ## Source Credit
 
 *([Pub. L. 100–77, title IV, § 407](https://www.govinfo.gov/link/plaw/100/public/77), as added [Pub. L. 111–22, div. B, title I, § 1104](https://www.govinfo.gov/link/plaw/111/public/22), May 20, 2009, [123 Stat. 1677](https://www.govinfo.gov/link/statute/123/1677).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 1104 of Pub. L. 111–22, which directed amendment of subtitle A of the McKinney-Vento Homeless Assistance Act by adding this section at the end, was executed by adding this section at the end of subtitle A of title IV of Pub. L. 100–77 (this part), to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the earlier of 18 months after May 20, 2009, or 3 months after publication of certain final regulations by Secretary of Housing and Urban Development, see section 1503 of Pub. L. 111–22, set out as an Effective Date of 2009 Amendment note under section 11302 of this title.

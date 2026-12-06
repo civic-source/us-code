@@ -3,17 +3,22 @@ title: "Section 4369a - Reports on environmental research and development activi
 usc_title: 42
 usc_section: "4369a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4369a"
-generated_at: "2026-11-23T21:26:32.662Z"
+generated_at: "2026-12-06T16:16:45.072Z"
 status: "active"
 ---
 
 # § 4369a. Reports on environmental research and development activities of Agency
 
-- **(a)** The Administrator shall keep the appropriate committees of the House and the Senate fully and currently informed about all aspects of the environmental research and development activities of the Environmental Protection Agency.
-- **(b)**
+- **(a)** Reports to keep Congressional committees fully and currently informed The Administrator shall keep the appropriate committees of the House and the Senate fully and currently informed about all aspects of the environmental research and development activities of the Environmental Protection Agency.
+- **(b)** Omitted
 
 ## Source Credit
 
 *([Pub. L. 96–229, § 4](https://www.govinfo.gov/link/plaw/96/public/229), Apr. 7, 1980, [94 Stat. 328](https://www.govinfo.gov/link/statute/94/328).)*
+
+## Notes
+
+Editorial Notes
+Codification Subsec. (b) of this section, which required the Administrator to annually make available to the appropriate committees of Congress sufficient copies of a report fully describing funds requested and the environmental research and development activities to be carried out with these funds, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, item 24 on page 163 of House Document No. 103–7. Section was enacted as part of the Environmental Research, Development, and Demonstration Authorization Act of 1980, and not as part of the National Environmental Policy Act of 1969 which comprises this chapter.

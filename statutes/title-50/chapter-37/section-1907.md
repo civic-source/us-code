@@ -3,9 +3,9 @@ title: "Section 1907 - Government Accountability Office audits"
 usc_title: 50
 usc_section: "1907"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1907"
-generated_at: "2026-11-23T21:26:38.950Z"
+generated_at: "2026-12-06T16:16:50.817Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The conduct of the program required by this chapter may be audited by the Govern
 ## Source Credit
 
 *([Pub. L. 102–183, title VIII, § 807](https://www.govinfo.gov/link/plaw/102/public/183), Dec. 4, 1991, [105 Stat. 1276](https://www.govinfo.gov/link/statute/105/1276); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office” in section catchline and in two places in text.

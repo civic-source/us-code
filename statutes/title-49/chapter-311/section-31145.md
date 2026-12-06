@@ -3,9 +3,9 @@ title: "Section 31145 - Coordination of Governmental activities and paperwork"
 usc_title: 49
 usc_section: "31145"
 chapter: 311
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 31145"
-generated_at: "2026-11-23T21:26:40.787Z"
+generated_at: "2026-12-06T16:16:53.126Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of Transportation shall coordinate the activities of departments, 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31145 | 49 App.:2517(b). | Oct. 30, 1984 , Pub. L. 98–554, § 220(b) , 98 Stat. 2846 . |
+| 31145 | 49 App.:2517(b). | Oct. 30, 1984, Pub. L. 98–554, § 220(b), 98 Stat. 2846. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 98–554, § 220(b)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1012](https://www.govinfo.gov/link/statute/108/1012).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31145 49 App.:2517(b). Oct. 30, 1984, Pub. L. 98–554, § 220(b), 98 Stat. 2846.

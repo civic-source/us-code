@@ -3,9 +3,9 @@ title: "Section 1012 - Payments to counties"
 usc_title: 7
 usc_section: "1012"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1012"
-generated_at: "2026-11-23T21:25:28.020Z"
+generated_at: "2026-12-06T16:15:46.016Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ As soon as practicable after the end of each calendar year, the Secretary shall 
 ## Source Credit
 
 *(July 22, 1937, ch. 517, title III, § 33, [50 Stat. 526](https://www.govinfo.gov/link/statute/50/526).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Repeal; Savings Provision This section is section 33 of act July 22, 1937. Section is being treated as repealed by Pub. L. 94–579, title VII, § 706(a), Oct. 21, 1976, 90 Stat. 2793, effective on and after Oct. 21, 1976, insofar as applicable to the issuance of rights-of-way over, upon, under, and through the public lands and lands in the National Forest System. The table of repealed laws contained in section 706(a) of Pub. L. 94–579 did not list section 33 of act July 22, 1937, but did list section 1012 of Title 7. Such repeal not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701 of Pub. L. 94–579, set out as a note under section 1701 of Title 43, Public Lands.
+Existing Rights-of-Way Provisions of section 706(a) of Pub. L. 94–579, except as pertaining to rights-of-way, not to be construed as affecting the authority of the Secretary of Agriculture under this section, see note set out under section 1701 of Title 43, Public Lands.

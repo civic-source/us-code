@@ -3,9 +3,9 @@ title: "Section 19401 - Findings"
 usc_title: 42
 usc_section: "19401"
 chapter: 164
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19401"
-generated_at: "2026-11-23T21:26:33.886Z"
+generated_at: "2026-12-06T16:16:46.116Z"
 status: "active"
 ---
 
@@ -13,14 +13,19 @@ status: "active"
 
 Congress finds the following:
 
-  - **(1)** Sexual harassment and assault remain pervasive in the workplace and throughout civic society, affecting millions of Americans.
-  - **(2)** Eighty-one percent of women and 43 percent of men have experienced some form of sexual harassment or assault throughout their lifetime.
-  - **(3)** One in 3 women has faced sexual harassment in the workplace during her career, and an estimated 87 to 94 percent of those who experience sexual harassment never file a formal complaint.
-  - **(4)** Sexual harassment in the workplace forces many women to leave their occupation or industry, or pass up opportunities for advancement.
-  - **(5)** In order to combat sexual harassment and assault, it is essential that victims and survivors have the freedom to report and publicly disclose their abuse.
-  - **(6)** Nondisclosure and nondisparagement provisions in agreements between employers and current, former, and prospective employees, and independent contractors, and between providers of goods and services and consumers, can perpetuate illegal conduct by silencing those who are survivors of illegal sexual harassment and assault or illegal retaliation, or have knowledge of such conduct, while shielding perpetrators and enabling them to continue their abuse.
-  - **(7)** Prohibiting nondisclosure and nondisparagement clauses will empower survivors to come forward, hold perpetrators accountable for abuse, improve transparency around illegal conduct, enable the pursuit of justice, and make workplaces safer and more productive for everyone.
+- **(1)** Sexual harassment and assault remain pervasive in the workplace and throughout civic society, affecting millions of Americans.
+- **(2)** Eighty-one percent of women and 43 percent of men have experienced some form of sexual harassment or assault throughout their lifetime.
+- **(3)** One in 3 women has faced sexual harassment in the workplace during her career, and an estimated 87 to 94 percent of those who experience sexual harassment never file a formal complaint.
+- **(4)** Sexual harassment in the workplace forces many women to leave their occupation or industry, or pass up opportunities for advancement.
+- **(5)** In order to combat sexual harassment and assault, it is essential that victims and survivors have the freedom to report and publicly disclose their abuse.
+- **(6)** Nondisclosure and nondisparagement provisions in agreements between employers and current, former, and prospective employees, and independent contractors, and between providers of goods and services and consumers, can perpetuate illegal conduct by silencing those who are survivors of illegal sexual harassment and assault or illegal retaliation, or have knowledge of such conduct, while shielding perpetrators and enabling them to continue their abuse.
+- **(7)** Prohibiting nondisclosure and nondisparagement clauses will empower survivors to come forward, hold perpetrators accountable for abuse, improve transparency around illegal conduct, enable the pursuit of justice, and make workplaces safer and more productive for everyone.
 
 ## Source Credit
 
 *([Pub. L. 117–224, § 2](https://www.govinfo.gov/link/plaw/117/public/224), Dec. 7, 2022, [136 Stat. 2290](https://www.govinfo.gov/link/statute/136/2290).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 117–224, § 1, Dec. 7, 2022, 136 Stat. 2290, provided that: “This Act [enacting this chapter] may be cited as the ‘Speak Out Act’.”

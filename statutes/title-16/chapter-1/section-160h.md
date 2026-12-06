@@ -3,17 +3,15 @@ title: "Section 160h - Programs for development of area for recreational sports 
 usc_title: 16
 usc_section: "160h"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 160h"
-generated_at: "2026-11-23T21:25:51.385Z"
+generated_at: "2026-12-06T16:16:06.889Z"
 status: "active"
 ---
 
 # § 160h. Programs for development of area for recreational sports activities
 
-  - **(1)** winter sports, including the use of snowmobiles,
-  - **(2)** use by seaplanes, and
-  - **(3)** recreational use by all types of watercraft, including houseboats, runabouts, canoes, sailboats, fishing boats, and cabin cruisers.
+The Secretary may, when planning for development of the park, include appropriate provisions for (1) winter sports, including the use of snowmobiles, (2) use by seaplanes, and (3) recreational use by all types of watercraft, including houseboats, runabouts, canoes, sailboats, fishing boats, and cabin cruisers.
 
 
 ## Source Credit

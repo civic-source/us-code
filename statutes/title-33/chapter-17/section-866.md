@@ -1,13 +1,17 @@
 ---
-title: "Section 866 - Repealed. Aug. 6, 1947, ch. 504, § 10(1) , 61 Stat. 788"
+title: "Section 866 - Repealed. Aug. 6, 1947, ch. 504, § 10(1), 61 Stat. 788"
 usc_title: 33
 usc_section: "866"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 866"
-generated_at: "2026-11-23T21:26:11.343Z"
+generated_at: "2026-12-06T16:16:27.367Z"
 status: "repealed"
 ---
 
-# § 866. Repealed. Aug. 6, 1947, ch. 504, § 10(1) , 61 Stat. 788
+# § 866. Repealed. Aug. 6, 1947, ch. 504, § 10(1), 61 Stat. 788
 
+
+## Notes
+
+Section, act Jan. 31, 1925, ch. 121, 43 Stat. 802, related to seismological investigations. See section 883a of this title.

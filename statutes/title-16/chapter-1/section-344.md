@@ -3,9 +3,9 @@ title: "Section 344 - Establishment; maintenance"
 usc_title: 16
 usc_section: "344"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 344"
-generated_at: "2026-11-23T21:25:51.413Z"
+generated_at: "2026-12-06T16:16:06.919Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Zion National Monument, in the county of Washington, State of Utah, is decla
 ## Source Credit
 
 *(Nov. 19, 1919, ch. 110, § 1, [41 Stat. 356](https://www.govinfo.gov/link/statute/41/356).)*
+
+## Notes
+
+Editorial Notes
+Codification Recitation in this section as originally enacted of the fact that Zion National Monument was established under act June 8, 1906, ch. 3060, 34 Stat. 225, by Presidential proclamations of July 31, 1909, 36 Stat. 2498, and Mar. 18, 1918, 40 Stat. 1760, was omitted as historically obsolete.

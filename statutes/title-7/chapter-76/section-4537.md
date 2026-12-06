@@ -3,17 +3,17 @@ title: "Section 4537 - Termination of order, Institute, and Fund"
 usc_title: 7
 usc_section: "4537"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4537"
-generated_at: "2026-11-23T21:25:28.348Z"
+generated_at: "2026-12-06T16:15:46.421Z"
 status: "active"
 ---
 
 # § 4537. Termination of order, Institute, and Fund
 
-- **(a)** The Secretary, whenever the Secretary finds that the order issued under this subchapter or any provision of such order obstructs or does not tend to facilitate the expansion of markets for milk and dairy products marketed in the United States, shall terminate or suspend the operation of the order or such provision.
-- **(b)** If the Secretary terminates the order, the Institute shall be dissolved 180 days after the termination of the order.
-- **(c)** If the Institute is dissolved for any reason, the moneys remaining in the Fund shall be disposed of as shall be agreed to by the board and the Secretary.
+- **(a)** Termination or suspension of order The Secretary, whenever the Secretary finds that the order issued under this subchapter or any provision of such order obstructs or does not tend to facilitate the expansion of markets for milk and dairy products marketed in the United States, shall terminate or suspend the operation of the order or such provision.
+- **(b)** Dissolution of Institute If the Secretary terminates the order, the Institute shall be dissolved 180 days after the termination of the order.
+- **(c)** Disposal of moneys in Fund If the Institute is dissolved for any reason, the moneys remaining in the Fund shall be disposed of as shall be agreed to by the board and the Secretary.
 
 ## Source Credit
 

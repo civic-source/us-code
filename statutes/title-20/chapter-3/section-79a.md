@@ -3,9 +3,9 @@ title: "Section 79a - Preservation of natural features for scientific observatio
 usc_title: 20
 usc_section: "79a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 79a"
-generated_at: "2026-11-23T21:25:46.928Z"
+generated_at: "2026-12-06T16:16:03.354Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The purpose of setting aside such an area is to preserve and conserve its natura
 ## Source Credit
 
 *(July 2, 1940, ch. 516, § 2, [54 Stat. 724](https://www.govinfo.gov/link/statute/54/724); 1946 Reorg. Plan No. 3, § 801, eff. July 16, 1946, 11 F.R. 7877, [60 Stat. 1101](https://www.govinfo.gov/link/statute/60/1101).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1382 of Title 48, Territories and Insular Possessions.
+Executive Documents
+Transfer of Functions “Smithsonian Institution” substituted in text for “Board of Directors of the Canal Zone Biological Area” by Reorg. Plan No. 3 of 1946, set out in the Appendix to Title 5, Government Organization and Employees.

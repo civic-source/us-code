@@ -3,9 +3,9 @@ title: "Section 4208 - Valuation of foreign coins in payment of fees"
 usc_title: 22
 usc_section: "4208"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4208"
-generated_at: "2026-11-23T21:25:58.636Z"
+generated_at: "2026-12-06T16:16:14.218Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Consuls, vice consuls, and consular agents in the Dominion of Canada, in the col
 ## Source Credit
 
 *(R.S. § 1722.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1722 derived from act Mar. 3, 1869, ch. 125, § 3, 15 Stat. 321. Provisions of R.S. § 1722 that no consul, vice consul, or consular agent in the Dominion of Canada shall be allowed tonnage fees for any services, actual or constructive, rendered any vessel owned and registered in the United States that may touch at a Canadian port, were omitted as superseded by section 12 of act June 26, 1884, ch. 121, 23 Stat. 56, which is classified to section 4206 of this title. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1188 of this title, and prior thereto to section 91 of this title.

@@ -3,9 +3,9 @@ title: "Section 8574 - Savings provision"
 usc_title: 16
 usc_section: "8574"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8574"
-generated_at: "2026-11-23T21:25:52.084Z"
+generated_at: "2026-12-06T16:16:07.820Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No additional Federal funds are authorized to carry out the requirements of this
 ## Source Credit
 
 *([Pub. L. 118–234, title III, § 355](https://www.govinfo.gov/link/plaw/118/public/234), Jan. 4, 2025, [138 Stat. 2917](https://www.govinfo.gov/link/statute/138/2917).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 118–234, Jan. 4, 2025, 138 Stat. 2836, known as the Expanding Public Lands Outdoor Recreation Experiences Act and also as the EXPLORE Act, which enacted this chapter and enacted, amended, and repealed numerous other sections and notes in the Code. For complete classification of this Act to the Code, see Short Title note set out under section 8401 of this title and Tables.

@@ -3,18 +3,22 @@ title: "Section 3902 - Judicial review of regulations"
 usc_title: 28
 usc_section: "3902"
 chapter: 179
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 3902"
-generated_at: "2026-11-23T21:26:01.146Z"
+generated_at: "2026-12-06T16:16:16.935Z"
 status: "active"
 ---
 
 # § 3902. Judicial review of regulations
 
-    - **(A)** through
-    - **(D)** of section 706(2) of title 5 . If the court determines that the regulation is invalid, the court shall apply, to the extent necessary and appropriate, the most relevant substantive executive agency regulation promulgated to implement the statutory provisions with respect to which the invalid regulation was issued. Except as provided in this section, the validity of regulations issued under this chapter is not subject to judicial review.
+In any proceeding under section 1296 or 1346(g) of this title in which the application of a regulation issued under chapter 5 of title 3 is at issue, the court may review the validity of the regulation in accordance with the provisions of subparagraphs (A) through (D) of section 706(2) of title 5. If the court determines that the regulation is invalid, the court shall apply, to the extent necessary and appropriate, the most relevant substantive executive agency regulation promulgated to implement the statutory provisions with respect to which the invalid regulation was issued. Except as provided in this section, the validity of regulations issued under this chapter is not subject to judicial review.
 
 
 ## Source Credit
 
 *(Added [Pub. L. 104–331, § 3(c)](https://www.govinfo.gov/link/plaw/104/public/331), Oct. 26, 1996, [110 Stat. 4070](https://www.govinfo.gov/link/statute/110/4070).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1997, see section 3(d) of Pub. L. 104–331, set out as a note under section 1296 of this title.

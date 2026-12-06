@@ -3,18 +3,24 @@ title: "Section 8 - Time of payment of premium charges"
 usc_title: 12
 usc_section: "8"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 8"
-generated_at: "2026-11-23T21:25:36.919Z"
+generated_at: "2026-12-06T16:15:55.862Z"
 status: "active"
 ---
 
 # § 1735f–8. Time of payment of premium charges
 
-  - **(1)** in the case of loans or mortgages respecting one- to four-family residences, promptly upon their receipt from the borrower, and
-  - **(2)** in any other case, promptly when due to the Secretary; except that the Secretary may approve payment of such premiums within twenty-four months of such receipt or due date, as appropriate, if the financial institution, mortgagee, or agent thereof pays interest, at a rate specified by the Secretary, to the insurance fund for the period beginning twenty days after receipt from the borrower or after the due date, as appropriate, and ending upon payment of the premiums to the Federal Government.
+In carrying out the provisions of subchapters I, II, IV,1 1 See References in Text note below. VII, VIII, IX–B, and X pertaining to the payment of loan or mortgage insurance premium charges by a financial institution, other mortgagees, or agent thereof to the Federal Government in connection with a loan or mortgage insurance program established pursuant to any of these subchapters, the Secretary shall require that payment of such premiums be made (1) in the case of loans or mortgages respecting one- to four-family residences, promptly upon their receipt from the borrower, and (2) in any other case, promptly when due to the Secretary; except that the Secretary may approve payment of such premiums within twenty-four months of such receipt or due date, as appropriate, if the financial institution, mortgagee, or agent thereof pays interest, at a rate specified by the Secretary, to the insurance fund for the period beginning twenty days after receipt from the borrower or after the due date, as appropriate, and ending upon payment of the premiums to the Federal Government.
 
 
 ## Source Credit
 
 *(June 27, 1934, ch. 847, title V, § 530, as added [Pub. L. 96–399, title III, § 320](https://www.govinfo.gov/link/plaw/96/public/399), Oct. 8, 1980, [94 Stat. 1646](https://www.govinfo.gov/link/statute/94/1646); amended [Pub. L. 98–181, title I](https://www.govinfo.gov/link/plaw/98/public/181) [title IV, § 406], Nov. 30, 1983, [97 Stat. 1210](https://www.govinfo.gov/link/statute/97/1210); [Pub. L. 101–235, title I, § 133(d)(5)](https://www.govinfo.gov/link/plaw/101/public/235), Dec. 15, 1989, [103 Stat. 2027](https://www.govinfo.gov/link/statute/103/2027).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Subchapter IV of this chapter, referred to in text, was repealed by Pub. L. 101–73, title IV, § 407, Aug. 9, 1989, 103 Stat. 363.
+Amendments 1989—Pub. L. 101–235 struck out reference to subchapter IX–A after reference to subchapter VIII. 1983—Pub. L. 98–181 substituted “(1) in the case of loans or mortgages respecting one- to four-family residences, promptly upon their receipt from the borrower, and (2) in any other case, promptly when due to the Secretary” for “promptly upon their receipt from the borrower”, inserted “or due date, as appropriate,” after “such receipt”, and inserted “or after the due date, as appropriate,” before “and ending”.

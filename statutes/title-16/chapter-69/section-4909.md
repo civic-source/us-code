@@ -3,19 +3,19 @@ title: "Section 4909 - Petitions"
 usc_title: 16
 usc_section: "4909"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4909"
-generated_at: "2026-11-23T21:25:52.024Z"
+generated_at: "2026-12-06T16:16:07.732Z"
 status: "active"
 ---
 
 # § 4909. Petitions
 
-- **(a)** Any person may at any time submit to the Secretary a petition in writing requesting that the Secretary exercise authority of the Secretary under this chapter to—
+- **(a)** In general Any person may at any time submit to the Secretary a petition in writing requesting that the Secretary exercise authority of the Secretary under this chapter to—
   - **(1)** establish, modify, or terminate any prohibition, suspension, or quota under this chapter on importation of any species of exotic bird;
-  - **(2)** add a species of exotic bird to, or remove such a species from, a list under section 4905 of this title ; or
+  - **(2)** add a species of exotic bird to, or remove such a species from, a list under section 4905 of this title; or
   - **(3)** determine under section 4906 of this title whether an exotic bird breeding facility is a qualifying facility.
-- **(b)** For each petition submitted to the Secretary in accordance with subsection (a), the Secretary shall—
+- **(b)** Consideration and ruling For each petition submitted to the Secretary in accordance with subsection (a), the Secretary shall—
   - **(1)** within 90 days after receiving the petition, issue and publish in the Federal Register a preliminary ruling regarding whether the petition presents sufficient information indicating that the action requested in the petition might be warranted; and
   - **(2)** for each petition determined to present such sufficient information—
     - **(A)** provide an opportunity for the submission of public comment on the petition; and

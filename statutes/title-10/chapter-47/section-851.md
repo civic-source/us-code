@@ -3,9 +3,9 @@ title: "Section 851 - Art. 51. Voting and rulings"
 usc_title: 10
 usc_section: "851"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 851"
-generated_at: "2026-11-23T21:25:32.337Z"
+generated_at: "2026-12-06T16:15:50.614Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 851(a) 851(b) | 50:626(a). 50:626(b). | May 5, 1950, ch. 169, § 1 (Art. 51), 64 Stat. 124 . |
+| 851(a) 851(b) | 50:626(a). 50:626(b). | May 5, 1950, ch. 169, § 1 (Art. 51), 64 Stat. 124. |
 | 851(c) | 50:626(c). |  |
 
 
@@ -41,3 +41,12 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 54; [Pub. L. 90–632, § 2(21)](https://www.govinfo.gov/link/plaw/90/public/632), Oct. 24, 1968, [82 Stat. 1340](https://www.govinfo.gov/link/statute/82/1340); [Pub. L. 114–328, div. E, title LVII, § 5234](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2915](https://www.govinfo.gov/link/statute/130/2915).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 851(a) 851(b) 50:626(a). 50:626(b). May 5, 1950, ch. 169, § 1 (Art. 51), 64 Stat. 124. 851(c) 50:626(c). In subsection (a), the words “in each case” are omitted as surplusage. In subsection (b), the word “is” is substituted for the words “shall be” in the second sentence. The word “constitutes” is substituted for the words “shall constitute”. The word “However,” is substituted for the word “but”. The word “his” is substituted for the words “any such”. The words “the ruling is” are substituted for the words “such ruling be”. The words “voice vote” are substituted for the words “vote * * * viva voce”. In subsection (c), the word “must” is substituted for the word “shall” in clause (2), since a condition is prescribed, not a command. The words “United States” are substituted for the word “Government”.
+Editorial Notes
+Amendments 2016—Subsec. (a). Pub. L. 114–328, § 5234(1), struck out “, and by members of a court-martial without a military judge upon questions of challenge,” after “on the sentence”. Subsec. (b). Pub. L. 114–328, § 5234(2), struck out “and, except for questions of challenge, the president of a court-martial without a military judge” after “The military judge” and substituted “is final and constitutes the ruling of the court, except that the military judge may change a ruling at any time during trial.” for “, or by the president of a court-martial without a military judge upon any question of law other than a motion for a finding of not guilty, is final and constitutes the ruling of the court. However, the military judge or the president of a court-martial without a military judge may change his ruling at any time during trial. Unless the ruling is final, if any member objects thereto, the court shall be cleared and closed and the question decided by a voice vote as provided in section 852 of this title (article 52), beginning with the junior in rank.” Subsec. (c). Pub. L. 114–328, § 5234(3), struck out “or the president of a court-martial without a military judge” after “the military judge” in introductory provisions. 1968—Subsec. (a). Pub. L. 90–632, § 2(21)(A), limited the balloting on the question of challenges to courts-martial without military judges. Subsec. (b). Pub. L. 90–632, § 2(21)(B), substituted “military judge” for “law officer” and inserted reference to the military judge’s ruling upon challenges for cause when a military judge is part of a court-martial and reference to questions of law. Subsec. (c). Pub. L. 90–632, § 2(21)(C), substituted “military judge” for “law officer” and made minor changes in phraseology eliminating the division between general and special court-martials. Subsec. (d). Pub. L. 90–632, § 2(21)(D), added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–632 effective first day of tenth month following October 1968, see section 4 of Pub. L. 90–632, set out as a note under section 801 of this title.

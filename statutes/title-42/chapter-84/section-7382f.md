@@ -3,16 +3,16 @@ title: "Section 7382f - Authorization of appropriations"
 usc_title: 42
 usc_section: "7382f"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7382f"
-generated_at: "2026-11-23T21:26:33.067Z"
+generated_at: "2026-12-06T16:16:45.425Z"
 status: "active"
 ---
 
 # § 7382f. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated for the Program $700,000 for fiscal year 1995, and such sums as may be necessary for each of the four succeeding fiscal years.
-- **(b)** There are authorized to be appropriated for the WERC program under section 7382e of this title such sums as may be necessary for fiscal year 1995 and each of the four succeeding fiscal years.
+- **(a)** In general There are authorized to be appropriated for the Program $700,000 for fiscal year 1995, and such sums as may be necessary for each of the four succeeding fiscal years.
+- **(b)** WERC program There are authorized to be appropriated for the WERC program under section 7382e of this title such sums as may be necessary for fiscal year 1995 and each of the four succeeding fiscal years.
 
 ## Source Credit
 

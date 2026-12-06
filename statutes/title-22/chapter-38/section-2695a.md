@@ -3,16 +3,16 @@ title: "Section 2695a - Foreign language services"
 usc_title: 22
 usc_section: "2695a"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2695a"
-generated_at: "2026-11-23T21:25:58.530Z"
+generated_at: "2026-12-06T16:16:14.066Z"
 status: "active"
 ---
 
 # § 2695a. Foreign language services
 
-- **(a)** Notwithstanding any other provision of law, the Secretary of State is authorized to require the payment of an appropriate fee, surcharge, or reimbursement for providing other Federal agencies with foreign language translation and interpretation services.
-- **(b)** Funds collected under the authority of subsection (a) shall be deposited as an offsetting collection to any Department of State appropriation to recover the cost of providing translation or interpretation services in any foreign language. Such funds may remain available until expended.
+- **(a)** Surcharge for certain foreign language services Notwithstanding any other provision of law, the Secretary of State is authorized to require the payment of an appropriate fee, surcharge, or reimbursement for providing other Federal agencies with foreign language translation and interpretation services.
+- **(b)** Use of funds Funds collected under the authority of subsection (a) shall be deposited as an offsetting collection to any Department of State appropriation to recover the cost of providing translation or interpretation services in any foreign language. Such funds may remain available until expended.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 2901 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "2901"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2901"
-generated_at: "2026-11-23T21:25:28.307Z"
+generated_at: "2026-12-06T16:15:46.363Z"
 status: "active"
 ---
 
@@ -23,3 +23,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–294, § 2](https://www.govinfo.gov/link/plaw/94/public/294), May 28, 1976, [90 Stat. 529](https://www.govinfo.gov/link/statute/90/529); [Pub. L. 99–198, title XVI, § 1601(b)](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1597](https://www.govinfo.gov/link/statute/99/1597).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1985—Pub. L. 99–198 amended section generally.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Pub. L. 99–198, title XVI, § 1601(c), Dec. 23, 1985, 99 Stat. 1606, provided that: “The amendments made by this section [amending this section and sections 2902 to 2911 of this title, omitting sections 2912 to 2918 of this title and provisions set out as a note under this section, and enacting provisions set out as a note under this section] shall take effect on January 1, 1986.”
+Effective Date Pub. L. 94–294, § 21, May 28, 1976, 90 Stat. 538, provided that: “This Act [enacting this chapter and provisions set out as notes under this section] shall take effect upon enactment [May 28, 1976]”.
+Short Title of 1985 Amendment Pub. L. 99–198, title XVI, § 1601(a), Dec. 23, 1985, 99 Stat. 1597, provided that: “This section [amending this section and sections 2902 to 2911 of this title, omitting sections 2912 to 2918 of this title and provisions set out as a note under this section, and enacting provisions set out as a note under this section] may be cited as the ‘Beef Promotion and Research Act of 1985’.”
+Short Title Pub. L. 94–294, § 1, May 28, 1976, 90 Stat. 529, provided: “That this Act [enacting this chapter and provisions set out as notes under this section] shall be known as the ‘Beef Research and Information Act’.”
+Separability Pub. L. 94–294, § 19, May 28, 1976, 90 Stat. 537, which provided that if any provision of this Act [enacting this chapter and provisions set out as notes under this section] or the application thereof to any person or circumstances is held invalid, the validity of the remainder of the Act and of the application of such provision to other persons and circumstances shall not be affected thereby, was omitted in the general revision of sections 2 through 20 of Pub. L. 94–294 by Pub. L. 99–198, title XVI, § 1601(b), Dec. 28, 1985, 99 Stat. 1597.

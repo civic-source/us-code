@@ -3,9 +3,9 @@ title: "Section 3709 - Exemptions"
 usc_title: 46
 usc_section: "3709"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3709"
-generated_at: "2026-11-23T21:26:37.057Z"
+generated_at: "2026-12-06T16:16:49.375Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 524](https://www.govinfo.gov/link/statute/97/524).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3709 46:391a(7)(N) Section 3709 provides the Secretary with the authority to exempt certain minimum tanker requirements of sections 3704, 3705, and 3706 when shorebased reception facilities are a better way of handling ballast and when the facilities are adequate and readily available.

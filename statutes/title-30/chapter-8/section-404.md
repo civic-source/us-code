@@ -3,9 +3,9 @@ title: "Section 404 - Establishment of an advisory committee; composition and ap
 usc_title: 30
 usc_section: "404"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 404"
-generated_at: "2026-11-23T21:26:00.381Z"
+generated_at: "2026-12-06T16:16:16.085Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Interior, acting through the United States Bureau of Mines,
 ## Source Credit
 
 *(Mar. 25, 1948, ch. 146, § 4, [62 Stat. 85](https://www.govinfo.gov/link/statute/62/85).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see note set out under section 1 of this title.
+Termination of Advisory Committees Advisory committees in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided for by law. See section 1013 of Title 5, Government Organization and Employees.

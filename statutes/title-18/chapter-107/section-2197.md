@@ -3,9 +3,9 @@ title: "Section 2197 - Misuse of Federal certificate, license or document"
 usc_title: 18
 usc_section: "2197"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2197"
-generated_at: "2026-11-23T21:25:44.117Z"
+generated_at: "2026-12-06T16:16:04.840Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, not being lawfully entitled thereto, uses, exhibits, or attempts to use
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 801](https://www.govinfo.gov/link/statute/62/801); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 710a of title 46, U.S.C., 1940 ed., Shipping (June 25, 1936, ch. 816, § 6, 49 Stat. 1936). The phrase “the Bureau of Marine Inspection and Navigation,” identifying the agency issuing the certificate, license or document, was omitted without change of substance. The functions of the Bureau of Marine Inspection and Navigation were transferred to the Bureau of Customs and the Coast Guard by Executive Order 9083 Feb. 28, 1942, title 50, App. U.S.C., 1940 ed., following § 601. Such transfer is temporary under section 621 of title 50, App., U.S.C., 1940 ed. (First War Powers Act). As revised the section is broad enough to embrace certificates, licenses and documents issued by the officers or employees of the Coast Guard and Customs Service, as the case may be. Reference to persons causing, procuring, aiding or abetting was omitted as such persons are principals under section 2 of this title. Words “upon conviction thereof” were omitted as unnecessary, since punishment cannot be imposed until a conviction is secured. Changes were made in phraseology and arrangement.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in last par.

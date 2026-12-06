@@ -3,9 +3,9 @@ title: "Section 247a - Records of action on policy relating to open-market opera
 usc_title: 12
 usc_section: "247a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 247a"
-generated_at: "2026-11-23T21:25:36.778Z"
+generated_at: "2026-12-06T16:15:55.601Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Board of Governors of the Federal Reserve System shall keep a complete recor
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 10 (par.), as added Aug. 23, 1935, ch. 614, title II, § 203(d), [49 Stat. 705](https://www.govinfo.gov/link/statute/49/705).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of tenth par. of section 10 of act Dec. 23, 1913, as added Aug. 23, 1935. For classification to this title of other pars. of section 10, see Codification note set out under section 241 of this title.

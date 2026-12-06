@@ -3,15 +3,15 @@ title: "Section 402a - Utah National Park; change of name to Bryce Canyon Nation
 usc_title: 16
 usc_section: "402a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 402a"
-generated_at: "2026-11-23T21:25:51.422Z"
+generated_at: "2026-12-06T16:16:06.930Z"
 status: "active"
 ---
 
 # § 402a. Utah National Park; change of name to Bryce Canyon National Park
 
-The area within the State of Utah described in section 401 of this title , providing for the establishment of the Utah National Park, shall be, when established as a national park, known as the Bryce Canyon National Park.
+The area within the State of Utah described in section 401 of this title, providing for the establishment of the Utah National Park, shall be, when established as a national park, known as the Bryce Canyon National Park.
 
 
 ## Source Credit

@@ -3,16 +3,16 @@ title: "Section 2434 - Termination of authority"
 usc_title: 43
 usc_section: "2434"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2434"
-generated_at: "2026-11-23T21:26:19.897Z"
+generated_at: "2026-12-06T16:16:35.075Z"
 status: "active"
 ---
 
 # § 2434. Termination of authority
 
-- **(a)** Subject to subsection (b), the authority of the Secretary to carry out this subchapter terminates on the date that is 10 years after December 22, 2006 .
-- **(b)** The termination of authority under subsection (a) shall have no effect on—
+- **(a)** In general Subject to subsection (b), the authority of the Secretary to carry out this subchapter terminates on the date that is 10 years after December 22, 2006.
+- **(b)** Exception The termination of authority under subsection (a) shall have no effect on—
   - **(1)** any loans guaranteed by the United States under this subchapter; or
   - **(2)** the administration of any loan guaranteed under this subchapter before the effective date of the termination of authority.
 

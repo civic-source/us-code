@@ -3,17 +3,24 @@ title: "Section 1680u - Traditional health care practices"
 usc_title: 25
 usc_section: "1680u"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1680u"
-generated_at: "2026-11-23T21:25:54.637Z"
+generated_at: "2026-12-06T16:16:10.266Z"
 status: "active"
 ---
 
 # § 1680u. Traditional health care practices
 
-Although the Secretary may promote traditional health care practices, consistent with the Service standards for the provision of health care, health promotion, and disease prevention under this chapter, the United States is not liable for any provision of traditional health care practices pursuant to this chapter that results in damage, injury, or death to a patient. Nothing in this subsection shall be construed to alter any liability or other obligation that the United States may otherwise have under the Indian Self-Determination and Education Assistance Act ( 25 U.S.C. 450 et seq.) 1 1 See References in Text note below. or this chapter.
+Although the Secretary may promote traditional health care practices, consistent with the Service standards for the provision of health care, health promotion, and disease prevention under this chapter, the United States is not liable for any provision of traditional health care practices pursuant to this chapter that results in damage, injury, or death to a patient. Nothing in this subsection shall be construed to alter any liability or other obligation that the United States may otherwise have under the Indian Self-Determination and Education Assistance Act (25 U.S.C. 450 et seq.) 1 1 See References in Text note below. or this chapter.
 
 
 ## Source Credit
 
 *([Pub. L. 94–437, title VIII, § 831](https://www.govinfo.gov/link/plaw/94/public/437), as added [Pub. L. 111–148, title X, § 10221(a)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 935](https://www.govinfo.gov/link/statute/124/935).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 94–437, Sept. 30, 1976, 90 Stat. 1400, known as the Indian Health Care Improvement Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of this title and Tables. The Indian Self-Determination and Education Assistance Act (25 U.S.C. 450 et seq.), referred to in text, is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which was classified principally to subchapter II (§ 450 et seq.) of chapter 14 of this title prior to editorial reclassification as chapter 46 (§ 5301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Codification Section 831 of Pub. L. 94–437 is based on section 199A of title I of S. 1790, One Hundred Eleventh Congress, as reported by the Committee on Indian Affairs of the Senate in Dec. 2009, which was enacted into law by section 10221(a) of Pub. L. 111–148.

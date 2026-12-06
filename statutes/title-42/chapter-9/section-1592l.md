@@ -3,9 +3,9 @@ title: "Section 1592l - Authorization of appropriations"
 usc_title: 42
 usc_section: "1592l"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1592l"
-generated_at: "2026-11-23T21:26:32.103Z"
+generated_at: "2026-12-06T16:16:44.626Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ There are authorized to be appropriated—
 ## Source Credit
 
 *(Sept. 1, 1951, ch. 378, title III, § 313, [65 Stat. 308](https://www.govinfo.gov/link/statute/65/308); July 14, 1952, ch. 723, § 4, [66 Stat. 602](https://www.govinfo.gov/link/statute/66/602).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1952—Act July 14, 1952, increased appropriation authorization in subsec. (a) from $60,000,000 to $100,000,000 and in subsec. (b) from $50,000,000 to $100,000,000.

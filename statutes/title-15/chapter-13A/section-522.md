@@ -3,9 +3,9 @@ title: "Section 522 - Monopolies or restraints of trade; service of complaint by
 usc_title: 15
 usc_section: "522"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 522"
-generated_at: "2026-11-23T21:25:39.634Z"
+generated_at: "2026-12-06T16:15:58.196Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If the Secretary of Commerce shall have reason to believe that any such associat
 ## Source Credit
 
 *(June 25, 1934, ch. 742, § 2, [48 Stat. 1214](https://www.govinfo.gov/link/statute/48/1214); 1939 Reorg. Plan No. II, § 4(e), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1431](https://www.govinfo.gov/link/statute/53/1431); 1970 Reorg. Plan No. 4, eff. Oct. 3, 1970, 35 F.R. 15627, [84 Stat. 2090](https://www.govinfo.gov/link/statute/84/2090).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions “Secretary of Commerce” substituted in text for “Secretary of the Interior” in view of: creation of National Oceanic and Atmospheric Administration in Department of Commerce and Office of Administrator of such Administration; abolition of Bureau of Commercial Fisheries in Department of the Interior and Office of Director of such Bureau; transfers of functions, including functions formerly vested by law in Secretary of the Interior or Department of the Interior which were administered through Bureau of Commercial Fisheries or were primarily related to such Bureau, exclusive of certain enumerated functions with respect to Great Lakes fishery research, Missouri River Reservoir research, Gulf Breeze Biological Laboratory, and Trans-Alaska pipeline investigations; and transfer of marine sport fish program of Bureau of Sport Fisheries and Wildlife by Reorg. Plan No. 4 of 1970, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090, set out in the Appendix to Title 5, Government Organization and Employees. Functions of Secretary of Commerce under this section transferred to Secretary of the Interior by Reorg. Plan No. II of 1939, set out in the Appendix to Title 5, Government Organization and Employees, which transferred Bureau of Fisheries from Department of Commerce to Department of the Interior.

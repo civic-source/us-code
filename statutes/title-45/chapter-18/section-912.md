@@ -3,9 +3,9 @@ title: "Section 912 - Election"
 usc_title: 45
 usc_section: "912"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 912"
-generated_at: "2026-11-23T21:26:19.234Z"
+generated_at: "2026-12-06T16:16:35.396Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any employee who receives any assistance under section 909 or section 911 of thi
 ## Source Credit
 
 *([Pub. L. 96–101, § 13](https://www.govinfo.gov/link/plaw/96/public/101), Nov. 4, 1979, [93 Stat. 743](https://www.govinfo.gov/link/statute/93/743).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 909 of this title, referred to in text, was in the original “section 10”, meaning section 10 of Pub. L. 96–101, Nov. 4, 1979, 93 Stat. 741. Subsecs. (a) to (g) of section 10 are classified to section 909 of this title. Subsec. (h) of section 10 amended section 231f(b)(7) of this title. The Bankruptcy Act, referred to in text, is act July 1, 1898, ch. 541, 30 Stat. 544, which was classified generally to former Title 11, Bankruptcy. The Act was repealed effective Oct. 1, 1979, by Pub. L. 95–598, §§ 401(a), 402(a), Nov. 6, 1978, 92 Stat. 2682, section 101 of which enacted revised Title 11. For current provisions relating to railroad reorganization, see subchapter IV (§ 1161 et seq.) of chapter 11 of Title 11.

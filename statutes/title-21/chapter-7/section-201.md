@@ -3,9 +3,9 @@ title: "Section 201 - Doing business without a license unlawful; employment of C
 usc_title: 21
 usc_section: "201"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 201"
-generated_at: "2026-11-23T21:25:55.964Z"
+generated_at: "2026-12-06T16:16:11.119Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be unlawful in the consular districts of the United States in China for
 ## Source Credit
 
 *(Mar. 3, 1915, ch. 74, § 1, [38 Stat. 817](https://www.govinfo.gov/link/statute/38/817).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of part of section 1 of act Mar. 3, 1915. Remainder of such section 1 is classified to section 202 of this title.

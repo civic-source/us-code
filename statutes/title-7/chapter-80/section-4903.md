@@ -3,9 +3,9 @@ title: "Section 4903 - Issuance of plans"
 usc_title: 7
 usc_section: "4903"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4903"
-generated_at: "2026-11-23T21:25:28.355Z"
+generated_at: "2026-12-06T16:15:46.431Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ To effectuate the declared policy of this chapter, the Secretary shall, under th
 ## Source Credit
 
 *([Pub. L. 99–198, title XVI, § 1644](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1623](https://www.govinfo.gov/link/statute/99/1623); [Pub. L. 103–189](https://www.govinfo.gov/link/plaw/103/public/189), §§ 3(b), 8(b), Dec. 14, 1993, [107 Stat. 2259](https://www.govinfo.gov/link/statute/107/2259), 2261.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–189, in first sentence, substituted “, handlers, and importers” for “and handlers”, struck out after first sentence “Any order issued by the Secretary under this chapter shall hereinafter in this chapter be referred to as a ‘plan’.”, and in last sentence, struck out “the forty-eight contiguous States of” after “watermelons produced in”, and inserted “or imported into the United States” before period at end.

@@ -3,11 +3,16 @@ title: "Section 1613d - Omitted"
 usc_title: 22
 usc_section: "1613d"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1613d"
-generated_at: "2026-11-23T21:25:58.403Z"
+generated_at: "2026-12-06T16:16:13.794Z"
 status: "omitted"
 ---
 
 # §§ 1613 to 1613d. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections, acts Oct. 26, 1951, ch. 575, title III, §§ 301–305, 65 Stat. 647; Sept. 4, 1961, Pub. L. 87–195, pt. IV, § 703(a), 75 Stat. 463; Oct. 19, 1980, Pub. L. 96–470, title I, § 111(a), 94 Stat. 2239, were superseded, effective October 1, 1979, by former section 4619(e) of Title 50, War and National Defense. Section 1613 set forth provisions relating to cooperation in the program by non-recipient countries. Section 1613a related to duties of the Administrator with respect to this chapter. Section 1613b related to applicability of other Federal statutory provisions and to availability of funds. Section 1613c related to charging expenses to local-currency funds. Section 1613d authorized appropriations necessary to carry out the objectives of this chapter.

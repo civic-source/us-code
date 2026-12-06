@@ -3,9 +3,9 @@ title: "Section 897 - Art. 97. Unlawful detention"
 usc_title: 10
 usc_section: "897"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 897"
-generated_at: "2026-11-23T21:25:32.347Z"
+generated_at: "2026-12-06T16:15:50.641Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any person subject to this chapter who, except as provided by law, apprehends, a
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 897 | 50:691. | May 5, 1950, ch. 169, § 1 (Art. 97), 64 Stat. 137 . |
+| 897 | 50:691. | May 5, 1950, ch. 169, § 1 (Art. 97), 64 Stat. 137. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 69.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 897 50:691. May 5, 1950, ch. 169, § 1 (Art. 97), 64 Stat. 137.

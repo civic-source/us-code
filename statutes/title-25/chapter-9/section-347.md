@@ -3,9 +3,9 @@ title: "Section 347 - Limitations of actions for lands patented in severalty und
 usc_title: 25
 usc_section: "347"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 347"
-generated_at: "2026-11-23T21:25:54.564Z"
+generated_at: "2026-12-06T16:16:10.022Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1789a - Credit unions as depositaries of public money; fiscal ag
 usc_title: 12
 usc_section: "1789a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1789a"
-generated_at: "2026-11-23T21:25:36.957Z"
+generated_at: "2026-12-06T16:15:55.909Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any credit union the accounts of which are insured under this subchapter shall b
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title II, § 210, as added [Pub. L. 95–147, § 2(c)(1)](https://www.govinfo.gov/link/plaw/95/public/147), Oct. 28, 1977, [91 Stat. 1227](https://www.govinfo.gov/link/statute/91/1227).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 210 of act June 26, 1934, ch. 750, was renumbered section 211 and is classified to section 1790 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 10507 - Repealed. Pub. L. 103–206, title IV, § 415(a) , Dec. 20, 1993 , 107 Stat. 2438 ]"
+title: "Section 10507 - Repealed. Pub. L. 103–206, title IV, § 415(a), Dec. 20, 1993, 107 Stat. 2438]"
 usc_title: 46
 usc_section: "10507"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10507"
-generated_at: "2026-11-23T21:26:37.115Z"
+generated_at: "2026-12-06T16:16:49.424Z"
 status: "repealed"
 ---
 
-# [§ 10507. Repealed. Pub. L. 103–206, title IV, § 415(a) , Dec. 20, 1993 , 107 Stat. 2438 ]
+# [§ 10507. Repealed. Pub. L. 103–206, title IV, § 415(a), Dec. 20, 1993, 107 Stat. 2438]
 
+
+## Notes
+
+Section, Pub. L. 98–89, Aug. 26, 1983, 97 Stat. 571, related to duties of shipping commissioners.

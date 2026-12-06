@@ -3,9 +3,9 @@ title: "Section 1943 - Appointment of permanent commissioned teaching staff"
 usc_title: 14
 usc_section: "1943"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1943"
-generated_at: "2026-11-23T21:25:35.409Z"
+generated_at: "2026-12-06T16:15:53.687Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The President may appoint in the Coast Guard, by and with the advice and consent
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 509](https://www.govinfo.gov/link/statute/63/509), § 188; [Pub. L. 86–474, § 1(11)](https://www.govinfo.gov/link/plaw/86/public/474), May 14, 1960, [74 Stat. 145](https://www.govinfo.gov/link/statute/74/145); [Pub. L. 94–546, § 1(15)](https://www.govinfo.gov/link/plaw/94/public/546), Oct. 18, 1976, [90 Stat. 2520](https://www.govinfo.gov/link/statute/90/2520); renumbered § 1943, [Pub. L. 115–282, title I, § 110(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4212](https://www.govinfo.gov/link/statute/132/4212).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 15b (Apr. 16, 1937, ch. 107, § 1, 50 Stat. 66; May 2, 1942, ch. 273, 56 Stat. 265). Said section has been divided. That part of the first sentence which provides for the composition of the teaching staff is incorporated in section 187 of this title. The other provisions are incorporated in this section, except for the proviso which has been omitted as no longer needed. This section incorporates the following changes because of the new plan for the permanent teaching staff: the President is authorized to appoint a candidate to any of the grades prescribed; and the probationary term, applicable unless the candidate has served in the Coast Guard as prescribed in this section, is increased from two to four years. Authorization for appointment in any grade is deemed desirable in order to permit the acquisition of outstanding instructors for the staff. It is believed that the former two-year period was too short to fully evaluate the capabilities of a temporary appointee. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 188 of this title as this section. 1976—Pub. L. 94–546 substituted “grade in which permanently appointed” for “rank in which permanently appointed”. 1960—Pub. L. 86–474 substituted “and instructors who are to serve” for “and commissioned instructors who are to serve”, and “civilian member of the teaching staff” for “civilian instructor”.

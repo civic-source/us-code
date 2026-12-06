@@ -3,17 +3,24 @@ title: "Section 1435 - Access to books, documents, etc., for purpose of audit"
 usc_title: 42
 usc_section: "1435"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1435"
-generated_at: "2026-11-23T21:26:31.973Z"
+generated_at: "2026-12-06T16:16:44.511Z"
 status: "active"
 ---
 
 # § 1435. Access to books, documents, etc., for purpose of audit
 
-Every contract for loans or annual contributions under the United States Housing Act of 1937, as amended [ 42 U.S.C. 1437 et seq.], shall provide that the Secretary of Housing and Urban Development and the Comptroller General of the United States, or any of their duly authorized representatives, shall, for the purpose of audit and examination, have access to any books, documents, papers, and records of the public housing agency entering into such contract that are pertinent to its operations with respect to financial assistance under the United States Housing Act of 1937, as amended.
+Every contract for loans or annual contributions under the United States Housing Act of 1937, as amended [42 U.S.C. 1437 et seq.], shall provide that the Secretary of Housing and Urban Development and the Comptroller General of the United States, or any of their duly authorized representatives, shall, for the purpose of audit and examination, have access to any books, documents, papers, and records of the public housing agency entering into such contract that are pertinent to its operations with respect to financial assistance under the United States Housing Act of 1937, as amended.
 
 
 ## Source Credit
 
 *(Aug. 2, 1954, ch. 649, title VIII, § 816, [68 Stat. 647](https://www.govinfo.gov/link/statute/68/647); [Pub. L. 90–19, § 10(i)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 23](https://www.govinfo.gov/link/statute/81/23).)*
+
+## Notes
+
+Editorial Notes
+References in Text The United States Housing Act of 1937, as amended, referred to in text, is act Sept. 1, 1937, ch. 896, as revised generally by Pub. L. 93–383, title II, § 201(a), Aug. 22, 1974, 88 Stat. 653, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1437 of this title and Tables.
+Codification Section was not enacted as part of the United States Housing Act of 1937 which comprises this chapter.
+Amendments 1967—Pub. L. 90–19 substituted “Secretary of Housing and Urban Development” for “Public Housing Commissioner”.

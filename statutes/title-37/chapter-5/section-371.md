@@ -3,25 +3,19 @@ title: "Section 371 - Relationship to other incentives and pays"
 usc_title: 37
 usc_section: "371"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 371"
-generated_at: "2026-11-23T21:26:14.222Z"
+generated_at: "2026-12-06T16:16:29.325Z"
 status: "active"
 ---
 
 # § 371. Relationship to other incentives and pays
 
-- **(a)** A bonus or incentive pay paid to a member of the uniformed services under subchapter II is in addition to any other pay and allowance to which a member is entitled, unless otherwise provided under this chapter.
-- **(b)** A member may not receive a bonus or incentive pay under both subchapter I and subchapter II for the same activity, skill, or period of service.
-- **(c)** The amount of a bonus or incentive pay to which a member is entitled under subchapter II may not be included in computing the amount of—
+- **(a)** Treatment.— A bonus or incentive pay paid to a member of the uniformed services under subchapter II is in addition to any other pay and allowance to which a member is entitled, unless otherwise provided under this chapter.
+- **(b)** Exception.— A member may not receive a bonus or incentive pay under both subchapter I and subchapter II for the same activity, skill, or period of service.
+- **(c)** Relationship to Other Computations.— The amount of a bonus or incentive pay to which a member is entitled under subchapter II may not be included in computing the amount of—
   - **(1)** any increase in pay authorized by any other provision of this title; or
   - **(2)** any retired pay, retainer pay, separation pay, or disability severance pay.
-
-Treatment
-
-Exception
-
-Relationship to Other Computations
 
 ## Source Credit
 

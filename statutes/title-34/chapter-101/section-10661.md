@@ -3,20 +3,20 @@ title: "Section 10661 - Authority to make grants to address public safety and me
 usc_title: 34
 usc_section: "10661"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10661"
-generated_at: "2026-11-23T21:26:09.686Z"
+generated_at: "2026-12-06T16:16:26.373Z"
 status: "active"
 ---
 
 # § 10661. Authority to make grants to address public safety and methamphetamine manufacturing, sale, and use in hot spots
 
-- **(a)**
-  - **(1)** It is the purpose of this subchapter to assist States, territories, and Indian tribes (as defined in section 10554 of this title )—
+- **(a)** 1 1 So in original. No subsec. (b) has been enacted. Purpose and program authority
+  - **(1)** Purpose It is the purpose of this subchapter to assist States, territories, and Indian tribes (as defined in section 10554 of this title)—
     - **(A)** to carry out programs to address the manufacture, sale, and use of methamphetamine drugs; and
     - **(B)** to improve the ability of State, territorial, Tribal, and local government institutions of 2 2 So in original. The word “of” probably should not appear. to carry out such programs.
-  - **(2)** The Attorney General, through the Bureau of Justice Assistance in the Office of Justice Programs may make grants to States, territories, and Indian tribes to address the manufacture, sale, and use of methamphetamine to enhance public safety.
-  - **(3)** Grants made under subsection (a) may be used for programs, projects, and other activities to—
+  - **(2)** Grant authorization The Attorney General, through the Bureau of Justice Assistance in the Office of Justice Programs may make grants to States, territories, and Indian tribes to address the manufacture, sale, and use of methamphetamine to enhance public safety.
+  - **(3)** Grant projects to address methamphetamine manufacture sale and use Grants made under subsection (a) may be used for programs, projects, and other activities to—
     - **(A)** investigate, arrest and prosecute individuals violating laws related to the use, manufacture, or sale of methamphetamine;
     - **(B)** reimburse the Drug Enforcement Administration for expenses related to the clean up of methamphetamine clandestine labs;
     - **(C)** support State, Tribal, and local health department and environmental agency services deployed to address methamphetamine; and
@@ -25,3 +25,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2996](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 109–177, title VII, § 754](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 274](https://www.govinfo.gov/link/statute/120/274); amended [Pub. L. 110–161, div. B, title II, § 220(a)](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 1916](https://www.govinfo.gov/link/statute/121/1916).)*
+
+## Notes
+
+1 So in original. No subsec. (b) has been enacted.
+2 So in original. The word “of” probably should not appear.
+Editorial Notes
+Codification Section was formerly classified to section 3797cc of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Some section numbers or references in amendment notes below reflect the classification of such sections or references prior to editorial reclassification.
+Amendments 2007—Subsec. (a)(1). Pub. L. 110–161, § 220(a)(1)(A), inserted “, territories, and Indian tribes (as defined in section 3797d of this title)” after “to assist States” in introductory provisions. Subsec. (a)(1)(B). Pub. L. 110–161, § 220(a)(1)(B), substituted “, territorial, Tribal, and local” for “and local”. Subsec. (a)(2). Pub. L. 110–161, § 220(a)(2), inserted “, territories, and Indian tribes” after “make grants to States”. Subsec. (a)(3)(C). Pub. L. 110–161, § 220(a)(3), inserted “, Tribal,” after “support State”.

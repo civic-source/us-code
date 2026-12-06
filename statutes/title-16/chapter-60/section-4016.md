@@ -3,22 +3,22 @@ title: "Section 4016 - Enforcement"
 usc_title: 16
 usc_section: "4016"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4016"
-generated_at: "2026-11-23T21:25:52.010Z"
+generated_at: "2026-12-06T16:16:07.714Z"
 status: "active"
 ---
 
 # § 4016. Enforcement
 
-- **(a)**
+- **(a)** Authority
   - **(1)** The district courts of the United States shall have jurisdiction specifically to enforce and to prevent and restrain any person from violating any assessment, order or regulation made or issued under this chapter.
   - **(2)**
     - **(A)** If a council has reason to believe that a person subject to an assessment, order or regulation made or issued under this chapter is violating such assessment, order or regulation, it may refer the matter to the Secretary.
     - **(B)** Except as provided in subparagraphs (C) or (D) of this paragraph, any civil action authorized to be brought under this subsection, when referred by a council under subparagraph (A) of this paragraph, shall be referred to the Attorney General for appropriate action.
     - **(C)** If the Secretary believes that the administration and enforcement of the provisions of this chapter would be adequately served by taking administrative action under subsection (b) of this section or by providing written notice or warning to any person committing a violation of this chapter, the Secretary is not required to refer such violation to the Attorney General.
     - **(D)** Whenever a matter has been referred by a council under subparagraph (A) of this paragraph and the Secretary or the Attorney General fails within 60 days of such referral to take appropriate action, the council may, upon filing notice with the Secretary or Attorney General, as appropriate, and other interested parties, bring an action in its own name.
-- **(b)**
+- **(b)** Recovery of costs
   - **(1)**
     - **(A)** When a council brings an action under subsection (a)(2) of this section, the council may recover costs of litigation and, where the action is brought to collect an unpaid assessment, interest from the date the amount became due and payable.
     - **(B)** Any person who violates any provision of an order (including a cease and desist order previously issued under this paragraph) or regulation issued by the Secretary under this chapter, or who fails or refuses to pay, collect, or remit any assessment required under this chapter, may be assessed a civil penalty by the Secretary of not less than $500 nor more than $5,000 for each such violation. Each violation shall be a separate offense. In addition to, or in lieu of, a civil penalty under this subparagraph, the Secretary may issue an order requiring such person to cease and desist from continuing such violation.

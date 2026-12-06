@@ -3,9 +3,9 @@ title: "Section 1543 - Task force on job repatriation and manufacturing growth"
 usc_title: 15
 usc_section: "1543"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1543"
-generated_at: "2026-11-23T21:25:39.832Z"
+generated_at: "2026-12-06T16:15:58.431Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Commerce shall maintain a task force on job repatriation and ma
 ## Source Credit
 
 *([Pub. L. 113–235, div. B, title I](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2180](https://www.govinfo.gov/link/statute/128/2180).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the appropriation act cited as the credit to this section.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Similar provisions were contained in the following prior appropriation acts: Pub. L. 113–76, div. B, title I, Jan. 17, 2014, 128 Stat. 50. Pub. L. 113–6, div. B, title I, Mar. 26, 2013, 127 Stat. 240.

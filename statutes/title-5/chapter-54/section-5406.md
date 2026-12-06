@@ -3,9 +3,9 @@ title: "Section 5406 - Agency plan"
 usc_title: 5
 usc_section: "5406"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5406"
-generated_at: "2026-11-23T21:25:23.259Z"
+generated_at: "2026-12-06T16:15:41.165Z"
 status: "active"
 ---
 
@@ -30,3 +30,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–136, div. A, title XI, § 1129(a)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1644](https://www.govinfo.gov/link/statute/117/1644).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 1303(d) of the Homeland Security Act of 2002, referred to in subsec. (c), is section 1303(d) of Pub. L. 107–296, which is set out as a note under section 1401 of this title.
+Prior Provisions A prior section 5406, added Pub. L. 98–615, title II, § 201(a), Nov. 8, 1984, 98 Stat. 3211; amended Pub. L. 101–103, § 4, Sept. 30, 1989, 103 Stat. 671; Pub. L. 102–22, § 2(b), Mar. 28, 1991, 105 Stat. 71, related to performance awards, prior to repeal by Pub. L. 103–89, § 3(a)(1), (c), Sept. 30, 1993, 107 Stat. 981, 983, eff. Nov. 1, 1993.

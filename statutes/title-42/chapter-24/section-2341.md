@@ -3,9 +3,9 @@ title: "Section 2341 - Applicability of subchapter"
 usc_title: 42
 usc_section: "2341"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2341"
-generated_at: "2026-11-23T21:26:32.415Z"
+generated_at: "2026-12-06T16:16:44.869Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The provisions of this subchapter shall be made applicable at each community as 
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 5, § 51, [69 Stat. 476](https://www.govinfo.gov/link/statute/69/476).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

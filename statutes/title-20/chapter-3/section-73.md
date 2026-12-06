@@ -3,9 +3,9 @@ title: "Section 73 - Acceptance of gift from A. W. Mellon"
 usc_title: 20
 usc_section: "73"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 73"
-generated_at: "2026-11-23T21:25:46.916Z"
+generated_at: "2026-12-06T16:16:03.342Z"
 status: "active"
 ---
 

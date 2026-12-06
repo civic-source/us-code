@@ -3,9 +3,9 @@ title: "Section 9564 - Navy and Marine Corps: camp equipment and transportation;
 usc_title: 10
 usc_section: "9564"
 chapter: 965
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9564"
-generated_at: "2026-11-23T21:25:33.008Z"
+generated_at: "2026-12-06T16:15:51.828Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ While any detachment of the Navy or Marine Corps is on shore duty in cooperation
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9564 | 10:1259d. 10:1259e. 34:541. | R.S. 1143; June 28, 1950, ch. 383, § 402(a) , 64 Stat. 272 . |
-|  |  | R.S. 1135; June 28, 1950, ch. 383, § 402(a) , 64 Stat. 272 . |
+| 9564 | 10:1259d. 10:1259e. 34:541. | R.S. 1143; June 28, 1950, ch. 383, § 402(a), 64 Stat. 272. |
+|  |  | R.S. 1135; June 28, 1950, ch. 383, § 402(a), 64 Stat. 272. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,7 @@ June 28, 1950, ch. 383, § 402(a)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 578.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9564 10:1259d. 10:1259e. 34:541. R.S. 1143; June 28, 1950, ch. 383, § 402(a), 64 Stat. 272. R.S. 1135; June 28, 1950, ch. 383, § 402(a), 64 Stat. 272. The words “While * * * on shore duty” are substituted for the words “under orders to act on shore”, in 10:1259d and 1259e, and 34:541. The words “the Secretary of the Air Force” are substituted for the words “the branch, office, or officers of the Army, the Secretary of the Army may from time to time designate”, in 10:1259d and 1259e, and 34:541, since the functions which, for the Army, are assigned by statute to subordinate officers of the Army, are, for the Air Force, assigned to the Secretary of the Air Force. The words “during the time such detachment is so acting or proceeding to act”, in 10:1259d and 1259e, and 34:541, are omitted as surplusage. The words “their baggage, provisions, and cannon”, in 10:1259e and 34:541, are omitted as surplusage. The words “and shall furnish the naval officer commanding any such detachment, and his necessary aides, with horses, accouterments, and forage”, in 10:1259e and 34:541, are omitted as obsolete.

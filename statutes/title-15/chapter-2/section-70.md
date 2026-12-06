@@ -3,9 +3,9 @@ title: "Section 70 - Definitions"
 usc_title: 15
 usc_section: "70"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 70"
-generated_at: "2026-11-23T21:25:39.498Z"
+generated_at: "2026-12-06T16:15:58.007Z"
 status: "active"
 ---
 
@@ -24,6 +24,9 @@ As used in this subchapter—
   - **(1)** any fiber, whether in the finished or unfinished state, used or intended for use in household textile articles;
   - **(2)** any yarn or fabric, whether in the finished or unfinished state, used or intended for use in household textile articles; and
   - **(3)** any household textile article made in whole or in part of yarn or fabric;
+
+  except that such term does not include a product required to be labeled under the Wool Products Labeling Act of 1939 [15 U.S.C. 68 et seq.].
+
 - **(i)** The term “affixed” means attached to the textile fiber product in any manner.
 - **(j)** The term “Commission” means the Federal Trade Commission.
 - **(k)** The term “commerce” means commerce among the several States or with foreign nations, or in any Territory of the United States or in the District of Columbia, or between any such Territory and another, or between any such Territory and any State or foreign nation or between the District of Columbia and any State or Territory or foreign nation.
@@ -33,3 +36,12 @@ As used in this subchapter—
 ## Source Credit
 
 *([Pub. L. 85–897, § 2](https://www.govinfo.gov/link/plaw/85/public/897), Sept. 2, 1958, [72 Stat. 1717](https://www.govinfo.gov/link/statute/72/1717).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Wool Products Labeling Act of 1939, referred to in subsec. (h)(3), is act Oct. 14, 1940, ch. 871, 54 Stat. 1128, which is classified generally to subchapter III (§ 68 et seq.) of this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 68 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 85–897, § 15, Sept. 2, 1958, 72 Stat. 1724, provided that: “This Act [this subchapter] shall take effect eighteen months after enactment [Sept. 2, 1958], except for the promulgation of rules and regulations by the Commission, which shall be promulgated within nine months after the enactment of this Act. The Commission shall provide for the exception of any textile fiber product acquired prior to the effective date of this Act.”
+Short Title Pub. L. 85–897, § 1, Sept. 2, 1958, 72 Stat. 1717, provided: “That this Act [this subchapter] may be cited as the ‘Textile Fiber Products Identification Act’.”
+Separability Pub. L. 85–897, § 13, Sept. 2, 1958, 72 Stat. 1723, provided that: “If any provision of this Act [this subchapter], or the application thereof to any person, as that term is herein defined, is held invalid, the remainder of the Act and the application of the remaining provisions to any person shall not be affected thereby.”

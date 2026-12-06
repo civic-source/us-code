@@ -3,9 +3,9 @@ title: "Section 1420 - Conservation of natural resources"
 usc_title: 30
 usc_section: "1420"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1420"
-generated_at: "2026-11-23T21:26:00.437Z"
+generated_at: "2026-12-06T16:16:16.156Z"
 status: "active"
 ---
 

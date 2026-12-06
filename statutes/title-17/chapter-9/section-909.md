@@ -3,9 +3,9 @@ title: "Section 909 - Mask work notice"
 usc_title: 17
 usc_section: "909"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 909"
-generated_at: "2026-11-23T21:25:41.730Z"
+generated_at: "2026-12-06T16:16:00.413Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–620, title III, § 302](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3352](https://www.govinfo.gov/link/statute/98/3352); amended [Pub. L. 105–80, § 12(a)(22)](https://www.govinfo.gov/link/plaw/105/public/80), Nov. 13, 1997, [111 Stat. 1535](https://www.govinfo.gov/link/statute/111/1535).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1997—Subsec. (b)(1). Pub. L. 105–80 substituted “ ‘mask work’, the symbol” for “ ‘mask force’, the sumbol”.

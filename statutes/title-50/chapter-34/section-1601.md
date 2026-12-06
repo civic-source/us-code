@@ -3,22 +3,26 @@ title: "Section 1601 - Termination of existing declared emergencies"
 usc_title: 50
 usc_section: "1601"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1601"
-generated_at: "2026-11-23T21:26:38.918Z"
+generated_at: "2026-12-06T16:16:50.744Z"
 status: "active"
 ---
 
 # § 1601. Termination of existing declared emergencies
 
-- **(a)** All powers and authorities possessed by the President, any other officer or employee of the Federal Government, or any executive agency, as defined in section 105 of title 5 , as a result of the existence of any declaration of national emergency in effect on September 14, 1976 , are terminated two years from September 14, 1976 . Such termination shall not affect—
+- **(a)** All powers and authorities possessed by the President, any other officer or employee of the Federal Government, or any executive agency, as defined in section 105 of title 5, as a result of the existence of any declaration of national emergency in effect on September 14, 1976, are terminated two years from September 14, 1976. Such termination shall not affect—
   - **(1)** any action taken or proceeding pending not finally concluded or determined on such date;
   - **(2)** any action or proceeding based on any act committed prior to such date; or
   - **(3)** any rights or duties that matured or penalties that were incurred prior to such date.
 - **(b)** For the purpose of this section, the words “any national emergency in effect” means a general declaration of emergency made by the President.
 
-“This section [amending section 1481 of Title 8 , Aliens and Nationality and section 2667 of Title 10 , Armed Forces, and repealing section 249 of Title 12 , Banks and Banking, section 831d of Title 16 , Conservation, section 1383 of Title 18 , Crimes and Criminal Procedure, and section 211b of Title 42 , The Public Health and Welfare] shall not affect—
-
 ## Source Credit
 
 *([Pub. L. 94–412, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/412), Sept. 14, 1976, [90 Stat. 1255](https://www.govinfo.gov/link/statute/90/1255).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 94–412, § 1, Sept. 14, 1976, 90 Stat. 1255, provided: “That this Act [enacting this chapter, amending section 1481 of Title 8, Aliens and Nationality, and section 2667 of Title 10, Armed Forces, repealing section 249 of Title 12, Banks and Banking, section 831d of Title 16, Conservation, section 1383 of Title 18, Crimes and Criminal Procedure, section 211b of Title 42, The Public Health and Welfare, and section 1742 of the former Appendix to this title, and enacting provisions set out below] may be cited as the ‘National Emergencies Act’.”
+Savings Provision Pub. L. 94–412, title V, § 501(h), Sept. 14, 1976, 90 Stat. 1258, provided that: “This section [amending section 1481 of Title 8, Aliens and Nationality and section 2667 of Title 10, Armed Forces, and repealing section 249 of Title 12, Banks and Banking, section 831d of Title 16, Conservation, section 1383 of Title 18, Crimes and Criminal Procedure, and section 211b of Title 42, The Public Health and Welfare] shall not affect— “(1) any action taken or proceeding pending not finally concluded or determined at the time of repeal; “(2) any action or proceeding based on any act committed prior to repeal; or “(3) any rights or duties that matured or penalties that were incurred prior to repeal.”

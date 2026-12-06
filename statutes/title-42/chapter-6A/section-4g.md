@@ -1,13 +1,17 @@
 ---
-title: "Section 4g - Repealed. Pub. L. 113–55, title I, § 104(a) , Nov. 27, 2013 , 127 Stat. 643"
+title: "Section 4g - Repealed. Pub. L. 113–55, title I, § 104(a), Nov. 27, 2013, 127 Stat. 643"
 usc_title: 42
 usc_section: "4g"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4g"
-generated_at: "2026-11-23T21:26:30.266Z"
+generated_at: "2026-12-06T16:16:42.379Z"
 status: "repealed"
 ---
 
-# § 247b–4g. Repealed. Pub. L. 113–55, title I, § 104(a) , Nov. 27, 2013 , 127 Stat. 643
+# § 247b–4g. Repealed. Pub. L. 113–55, title I, § 104(a), Nov. 27, 2013, 127 Stat. 643
 
+
+## Notes
+
+Section, Pub. L. 109–450, § 5, Dec. 22, 2006, 120 Stat. 3343, related to establishment and activities of the Interagency Coordinating Council on Prematurity and Low Birthweight.

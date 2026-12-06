@@ -3,22 +3,29 @@ title: "Section 6617 - Coordination with other organizations"
 usc_title: 42
 usc_section: "6617"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6617"
-generated_at: "2026-11-23T21:26:32.966Z"
+generated_at: "2026-12-06T16:16:45.343Z"
 status: "active"
 ---
 
 # § 6617. Coordination with other organizations
 
-- **(a)** In exercising his functions under this chapter, the Director shall—
+- **(a)** Consultation and cooperation with Federal departments and agencies; utilization of consultants; establishment of advisory panels; consultation with State and local agencies, professional groups, and representatives of industry, etc.; hearings; utilization of services, personnel, equipment, etc., of public and private agencies and organizations, and individuals In exercising his functions under this chapter, the Director shall—
   - **(1)** work in close consultation and cooperation with the Domestic Council, the National Security Council, the Office of Homeland Security, the Council on Environmental Quality, the Council of Economic Advisers, the Office of Management and Budget, the National Science Board, and the Federal departments and agencies;
   - **(2)** utilize the services of consultants, establish such advisory panels, and, to the extent practicable, consult with State and local governmental agencies, with appropriate professional groups, and with such representatives of industry, the universities, agriculture, labor, consumers, conservation organizations, and such other public interest groups, organizations, and individuals as he deems advisable;
   - **(3)** hold such hearings in various parts of the Nation as he deems necessary, to determine the views of the agencies, groups, and organizations referred to in paragraph (2) of this subsection and of the general public, concerning national needs and trends in science and technology; and
   - **(4)** utilize with their consent to the fullest extent possible the services, personnel, equipment, facilities, and information (including statistical information) of public and private agencies and organizations, and individuals, in order to avoid duplication of effort and expense, and may transfer funds made available pursuant to this chapter to other Federal agencies as reimbursement for the utilization of such personnel, services, facilities, equipment, and information.
-- **(b)** Each department, agency, and instrumentality of the Executive Branch of the Government, including any independent agency, is authorized to furnish the Director such information as the Director deems necessary to carry out his functions under this chapter.
-- **(c)** Upon request, the Administrator of the National Aeronautics and Space Administration is authorized to assist the Director with respect to carrying out his activities conducted under paragraph (5) of section 6614(a) of this title .
+- **(b)** Information from Executive departments, agencies, and instrumentalities Each department, agency, and instrumentality of the Executive Branch of the Government, including any independent agency, is authorized to furnish the Director such information as the Director deems necessary to carry out his functions under this chapter.
+- **(c)** Assistance from Administrator of National Aeronautics and Space Administration Upon request, the Administrator of the National Aeronautics and Space Administration is authorized to assist the Director with respect to carrying out his activities conducted under paragraph (5) of section 6614(a) of this title.
 
 ## Source Credit
 
 *([Pub. L. 94–282, title II, § 208](https://www.govinfo.gov/link/plaw/94/public/282), May 11, 1976, [90 Stat. 467](https://www.govinfo.gov/link/statute/90/467); [Pub. L. 107–296, title XVII, § 1712(2)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2320](https://www.govinfo.gov/link/statute/116/2320).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (a)(1). Pub. L. 107–296 inserted “the Office of Homeland Security,” after “the National Security Council,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.

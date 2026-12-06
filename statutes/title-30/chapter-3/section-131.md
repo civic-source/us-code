@@ -3,11 +3,16 @@ title: "Section 131 - Omitted"
 usc_title: 30
 usc_section: "131"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 131"
-generated_at: "2026-11-23T21:26:00.366Z"
+generated_at: "2026-12-06T16:16:16.064Z"
 status: "omitted"
 ---
 
 # § 131. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Jan. 11, 1915, ch. 9, 38 Stat. 792, provided for perfection under placer mining laws of locations made in good faith prior to Jan. 11, 1915, on public lands containing deposits of phosphate rock.

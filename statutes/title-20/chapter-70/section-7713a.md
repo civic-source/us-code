@@ -3,9 +3,9 @@ title: "Section 7713a - School facilities for children of Government employees a
 usc_title: 20
 usc_section: "7713a"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7713a"
-generated_at: "2026-11-23T21:25:47.609Z"
+generated_at: "2026-12-06T16:16:03.905Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to facilitate the providing of educational opportunities for children o
 ## Source Credit
 
 *(July 16, 1940, ch. 629, [54 Stat. 761](https://www.govinfo.gov/link/statute/54/761).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Elementary and Secondary Education Act of 1965, which comprises this chapter. Section was formerly classified to section 244a of this title. Prior thereto, section was classified to section 76a of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

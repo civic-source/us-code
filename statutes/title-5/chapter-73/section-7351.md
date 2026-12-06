@@ -3,9 +3,9 @@ title: "Section 7351 - Gifts to superiors"
 usc_title: 5
 usc_section: "7351"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7351"
-generated_at: "2026-11-23T21:25:23.340Z"
+generated_at: "2026-12-06T16:15:41.282Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 113 . | R.S. § 1784. |
+|  | 5 U.S.C. 113. | R.S. § 1784. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 527](https://www.govinfo.gov/link/statute/80/527); [Pub. L. 101–194, title III, § 301](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1745](https://www.govinfo.gov/link/statute/103/1745); [Pub. L. 101–280, § 4(a)](https://www.govinfo.gov/link/plaw/101/public/280), May 4, 1990, [104 Stat. 157](https://www.govinfo.gov/link/statute/104/157).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 113. R.S. § 1784. The application of the section is confined to employees, since the President and Members of Congress, though officers, could not have been intended to be “summarily discharged”, and members of uniformed services are not covered by this statute. In the last sentence, the word “removed” is substituted for “summarily discharged” because of the provisions of the Lloyd-LaFollette Act, 37 Stat. 555, as amended, and the Veterans’ Preference Act of 1944, 58 Stat. 387, as amended, which are carried into this title. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1990—Subsec. (a)(2). Pub. L. 101–280, § 4(a)(1), inserted “or give a gift” after “donation as a gift”. Subsec. (c). Pub. L. 101–280, § 4(a)(2), substituted “Each supervising ethics office (as defined in section 7353(d)(1))” for “The Office of Government Ethics” and “circumstances in which gifts are traditionally given or exchanged” for “similar circumstances”. 1989—Pub. L. 101–194 designated existing provisions as subsec. (a), struck out “An employee who violates this section shall be removed from the service.” at end, and added subsecs. (b) and (c).
+Statutory Notes and Related Subsidiaries
+Inapplicability to Transfers of Unused Accrued Annual Leave by Federal Employees; Exception Pub. L. 100–284, Apr. 7, 1988, 102 Stat. 81, provided that section 7351 of this title would not apply to leave transfers under certain programs covering Federal employees during fiscal year ending on Sept. 30, 1988, except as the Office of Personnel Management may by regulation prescribe.

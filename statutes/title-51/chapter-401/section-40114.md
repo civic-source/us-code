@@ -3,25 +3,21 @@ title: "Section 40114 - Aviation safety and security research"
 usc_title: 51
 usc_section: "40114"
 chapter: 401
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 40114"
-generated_at: "2026-11-23T21:26:42.541Z"
+generated_at: "2026-12-06T16:16:55.135Z"
 status: "active"
 ---
 
 # § 40114. Aviation safety and security research
 
-- **(a)** The Aviation Safety and Security Research program shall pursue research and development activities that directly address the safety and security needs of the National Airspace System and the aircraft that fly in it. The program shall develop prevention, intervention, and mitigation technologies aimed at causal, contributory, or circumstantial factors of aviation accidents.
-- **(b)** Not later than 1 year after December 30, 2005 , the Administrator shall align the projects of the Aviation Safety and Security Research program so that they directly support the objectives of the Joint Planning and Development Office’s Next Generation Air Transportation System Integrated Plan.
+- **(a)** Objective.— The Aviation Safety and Security Research program shall pursue research and development activities that directly address the safety and security needs of the National Airspace System and the aircraft that fly in it. The program shall develop prevention, intervention, and mitigation technologies aimed at causal, contributory, or circumstantial factors of aviation accidents.
+- **(b)** Alignment.— Not later than 1 year after December 30, 2005, the Administrator shall align the projects of the Aviation Safety and Security Research program so that they directly support the objectives of the Joint Planning and Development Office’s Next Generation Air Transportation System Integrated Plan.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40114 | 42 U.S.C. 16724 . | Pub. L. 109–155, title IV, § 424 , Dec. 30, 2005 , 119 Stat. 2926 . |
+| 40114 | 42 U.S.C. 16724. | Pub. L. 109–155, title IV, § 424, Dec. 30, 2005, 119 Stat. 2926. |
 
-
-Objective
-
-Alignment
 
 Historical and Revision Notes
 
@@ -38,3 +34,7 @@ Dec. 30, 2005
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3380](https://www.govinfo.gov/link/statute/124/3380).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40114 42 U.S.C. 16724. Pub. L. 109–155, title IV, § 424, Dec. 30, 2005, 119 Stat. 2926. In subsection (b), the date “December 30, 2005” is substituted for “the date of enactment of this Act” to reflect the date of enactment of the National Aeronautics and Space Administration Authorization Act of 2005 (Public Law 109–155, 119 Stat. 2895).

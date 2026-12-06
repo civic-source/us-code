@@ -3,9 +3,9 @@ title: "Section 105 - Power of court"
 usc_title: 11
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 105"
-generated_at: "2026-11-23T21:25:34.886Z"
+generated_at: "2026-12-06T16:15:54.039Z"
 status: "active"
 ---
 
@@ -29,3 +29,16 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2555](https://www.govinfo.gov/link/statute/92/2555); [Pub. L. 98–353, title I, § 118](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 344](https://www.govinfo.gov/link/statute/98/344); [Pub. L. 99–554, title II, § 203](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3097](https://www.govinfo.gov/link/statute/100/3097); [Pub. L. 103–394, title I, § 104(a)](https://www.govinfo.gov/link/plaw/103/public/394), Oct. 22, 1994, [108 Stat. 4108](https://www.govinfo.gov/link/statute/108/4108); [Pub. L. 109–8, title IV, § 440](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 114](https://www.govinfo.gov/link/statute/119/114); [Pub. L. 111–327, § 2(a)(3)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3557](https://www.govinfo.gov/link/statute/124/3557).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 Section 105 is derived from section 2a (15) of present law [section 11(a)(15) of former title 11], with two changes. First, the limitation on the power of a bankruptcy judge (the power to enjoin a court being reserved to the district judge) is removed as inconsistent with the increased powers and jurisdiction of the new bankruptcy court. Second, the bankruptcy judge is prohibited from appointing a receiver in a case under title 11 under any circumstances. The bankruptcy code has ample provision for the appointment of a trustee when needed. Appointment of a receiver would simply circumvent the established procedures. This section is also an authorization, as required under 28 U.S.C. 2283, for a court of the United States to stay the action of a State court. As such, Toucey v. New York Life Insurance Company, 314 U.S. 118 (1941), is overruled.
+Editorial Notes
+References in Text The Federal Rules of Bankruptcy Procedure, referred to in subsec. (d)(2), are set out in the Appendix to this title.
+Amendments 2010—Subsec. (d)(2). Pub. L. 111–327 inserted “may” after “Procedure,” in introductory provisions. 2005—Subsec. (d). Pub. L. 109–8, § 440(1), struck out “, may” after “party in interest” in introductory provisions. Subsec. (d)(1). Pub. L. 109–8, § 440(2), added par. (1) and struck out former par. (1) which read as follows: “hold a status conference regarding any case or proceeding under this title after notice to the parties in interest; and”. 1994—Subsec. (d). Pub. L. 103–394 added subsec. (d). 1986—Subsec. (a). Pub. L. 99–554 inserted at end “No provision of this title providing for the raising of an issue by a party in interest shall be construed to preclude the court from, sua sponte, taking any action or making any determination necessary or appropriate to enforce or implement court orders or rules, or to prevent an abuse of process.” 1984—Subsecs. (a), (b). Pub. L. 98–353, § 118(1), struck out “bankruptcy” before “court”. Subsec. (c). Pub. L. 98–353, § 118(2), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–394 effective Oct. 22, 1994, and not applicable with respect to cases commenced under this title before Oct. 22, 1994, see section 702 of Pub. L. 103–394, set out as a note under section 101 of this title.
+Effective Date of 1986 Amendment Effective date and applicability of amendment by Pub. L. 99–554 dependent upon the judicial district involved, see section 302(d), (e) of Pub. L. 99–554, set out as a note under section 581 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective July 10, 1984, see section 122(a) of Pub. L. 98–353, set out as an Effective Date note under section 151 of Title 28, Judiciary and Judicial Procedure.

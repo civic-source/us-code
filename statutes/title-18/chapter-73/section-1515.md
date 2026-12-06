@@ -3,9 +3,9 @@ title: "Section 1515 - Definitions for certain provisions; general provision"
 usc_title: 18
 usc_section: "1515"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1515"
-generated_at: "2026-11-23T21:25:44.074Z"
+generated_at: "2026-12-06T16:16:04.797Z"
 status: "active"
 ---
 
@@ -40,3 +40,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–291, § 4(a)](https://www.govinfo.gov/link/plaw/97/public/291), Oct. 12, 1982, [96 Stat. 1252](https://www.govinfo.gov/link/statute/96/1252); amended [Pub. L. 99–646, § 50(b)](https://www.govinfo.gov/link/plaw/99/public/646), Nov. 10, 1986, [100 Stat. 3605](https://www.govinfo.gov/link/statute/100/3605); [Pub. L. 100–690, title VII, § 7029(b)](https://www.govinfo.gov/link/plaw/100/public/690), (d), Nov. 18, 1988, [102 Stat. 4398](https://www.govinfo.gov/link/statute/102/4398); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117); [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516); [Pub. L. 103–322, title XXXII, § 320604(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2118](https://www.govinfo.gov/link/statute/108/2118); [Pub. L. 104–292, § 3](https://www.govinfo.gov/link/plaw/104/public/292), Oct. 11, 1996, [110 Stat. 3460](https://www.govinfo.gov/link/statute/110/3460); [Pub. L. 104–294, title VI, § 604(b)(39)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3509](https://www.govinfo.gov/link/statute/110/3509).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (a)(1)(D). Pub. L. 104–294 struck out “or” after semicolon at end. Subsecs. (b), (c). Pub. L. 104–292 added subsec. (b) and redesignated former subsec. (b) as (c). 1994—Subsec. (a)(1)(D). Pub. L. 103–322 added subpar. (D). 1992—Subsec. (a)(1)(A). Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1988—Subsec. (a)(1)(A). Pub. L. 100–690, § 7029(b), inserted “a judge of the United States Tax Court, a special trial judge of the Tax Court, a judge of the United States Claims Court,” after “bankruptcy judge,”. Subsec. (a)(6). Pub. L. 100–690, § 7029(d), added par. (6). 1986—Pub. L. 99–646 inserted “; general provision” in section catchline, designated existing provisions as subsec. (a), and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judge” substituted for “United States magistrate” in subsec. (a)(1)(A) pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–294 effective Sept. 13, 1994, see section 604(d) of Pub. L. 104–294, set out as a note under section 13 of this title.
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.
+Effective Date Section effective Oct. 12, 1982, see section 9(a) of Pub. L. 97–291, set out as a note under section 1512 of this title.

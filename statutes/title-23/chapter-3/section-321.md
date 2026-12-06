@@ -3,9 +3,9 @@ title: "Section 321 - Signs identifying funding sources"
 usc_title: 23
 usc_section: "321"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 321"
-generated_at: "2026-11-23T21:25:53.921Z"
+generated_at: "2026-12-06T16:16:11.940Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If a State has a practice of erecting on projects under actual construction with
 ## Source Credit
 
 *(Added [Pub. L. 109–59, title I, § 1901(a)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1464](https://www.govinfo.gov/link/statute/119/1464).)*
+
+## Notes
+
+Editorial Notes
+Codification Section, as added by Pub. L. 109–59, consists of text of Pub. L. 100–17, title I, § 154, Apr. 2, 1987, 101 Stat. 209, which was formerly set out as a note under section 101 of this title, and was repealed by Pub. L. 109–59, title I, § 1901(c), Aug. 10, 2005, 119 Stat. 1464.
+Prior Provisions A prior section 321, added Pub. L. 91–605, title I, § 115(a), Dec. 31, 1970, 84 Stat. 1723; amended Pub. L. 96–106, § 11, Nov. 9, 1979, 93 Stat. 798; Pub. L. 100–17, title I, § 131, Apr. 2, 1987, 101 Stat. 170; Pub. L. 102–240, title VI, § 6002, Dec. 18, 1991, 105 Stat. 2166; Pub. L. 105–130, § 5(e)(3), Dec. 1, 1997, 111 Stat. 2557, related to National Highway Institute, prior to repeal by Pub. L. 105–178, title V, § 5119(b), June 9, 1998, 112 Stat. 452.

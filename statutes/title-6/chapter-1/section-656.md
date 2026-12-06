@@ -3,9 +3,9 @@ title: "Section 656 - NET Guard"
 usc_title: 6
 usc_section: "656"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 656"
-generated_at: "2026-11-23T21:25:25.818Z"
+generated_at: "2026-12-06T16:15:43.261Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Director of the Cybersecurity and Infrastructure Security Agency may establi
 ## Source Credit
 
 *([Pub. L. 107–296, title XXII, § 2206](https://www.govinfo.gov/link/plaw/107/public/296), formerly title II, § 224, Nov. 25, 2002, [116 Stat. 2156](https://www.govinfo.gov/link/statute/116/2156); [Pub. L. 110–53, title V, § 531(b)(1)(B)](https://www.govinfo.gov/link/plaw/110/public/53), Aug. 3, 2007, [121 Stat. 334](https://www.govinfo.gov/link/statute/121/334); renumbered title XXII, § 2206, and amended [Pub. L. 115–278, § 2(g)(2)(I)](https://www.govinfo.gov/link/plaw/115/public/278), (9)(A)(ii), Nov. 16, 2018, [132 Stat. 4178](https://www.govinfo.gov/link/statute/132/4178), 4180; [Pub. L. 117–263, div. G, title LXXI, § 7143(c)(7)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3663](https://www.govinfo.gov/link/statute/136/3663).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 144 of this title prior to renumbering by Pub. L. 115–278.
+Amendments 2022—Pub. L. 117–263 substituted “Director of the Cybersecurity and Infrastructure Security Agency” for “Director of Cybersecurity and Infrastructure Security”. 2018—Pub. L. 115–278, § 2(g)(9)(A)(ii), substituted “Director of Cybersecurity and Infrastructure Security” for “Assistant Secretary for Infrastructure Protection”. 2007—Pub. L. 110–53 substituted “Assistant Secretary for Infrastructure Protection” for “Under Secretary for Information Analysis and Infrastructure Protection”.
+Statutory Notes and Related Subsidiaries
+Rule of Construction Nothing in amendment made by Pub. L. 117–263 to be construed to alter the authorities, responsibilities, functions, or activities of any agency (as such term is defined in 44 U.S.C. 3502) or officer or employee of the United States on or before Dec. 23, 2022, see section 7143(f)(1) of Pub. L. 117–263, set out as a note under section 650 of this title.

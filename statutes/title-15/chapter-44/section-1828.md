@@ -3,9 +3,9 @@ title: "Section 1828 - Rules and regulations"
 usc_title: 15
 usc_section: "1828"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1828"
-generated_at: "2026-11-23T21:25:39.896Z"
+generated_at: "2026-12-06T16:15:58.504Z"
 status: "active"
 ---
 

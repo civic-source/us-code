@@ -3,9 +3,9 @@ title: "Section 461 - Relationship to other travel and transportation authoritie
 usc_title: 37
 usc_section: "461"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 461"
-generated_at: "2026-11-23T21:26:14.246Z"
+generated_at: "2026-12-06T16:16:29.351Z"
 status: "active"
 ---
 

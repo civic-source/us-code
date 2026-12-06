@@ -3,9 +3,9 @@ title: "Section 773 - When distinctive insignia required"
 usc_title: 10
 usc_section: "773"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 773"
-generated_at: "2026-11-23T21:25:32.318Z"
+generated_at: "2026-12-06T16:15:50.575Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 773(a) 773(b) | 10:1393 (words between 4th and 7th semicolons of 1st proviso, and 2d proviso, of 1st par.). 10:1393 (last proviso of 1st par.). | June 3, 1916, ch. 134, § 125 (words between 4th and 7th semicolons of 1st proviso, and 2d and last provisos, of 1st par.), 39 Stat. 216 ; June 4, 1920, ch. 228, § 8 , 41 Stat. 836 ; Sept. 15, 1951, ch. 402 , 65 Stat. 323 ; July 6, 1953, ch. 180, § 1 , 67 Stat. 140 . |
+| 773(a) 773(b) | 10:1393 (words between 4th and 7th semicolons of 1st proviso, and 2d proviso, of 1st par.). 10:1393 (last proviso of 1st par.). | June 3, 1916, ch. 134, § 125 (words between 4th and 7th semicolons of 1st proviso, and 2d and last provisos, of 1st par.), 39 Stat. 216; June 4, 1920, ch. 228, § 8, 41 Stat. 836; Sept. 15, 1951, ch. 402, 65 Stat. 323; July 6, 1953, ch. 180, § 1, 67 Stat. 140. |
 
 
 Historical and Revision Notes
@@ -49,3 +49,9 @@ July 6, 1953, ch. 180, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 35; [Pub. L. 85–355](https://www.govinfo.gov/link/plaw/85/public/355), Mar. 28, 1958, [72 Stat. 66](https://www.govinfo.gov/link/statute/72/66); [Pub. L. 116–283, div. A, title IX, § 924(b)(3)(P)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3821](https://www.govinfo.gov/link/statute/134/3821).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 773(a) 773(b) 10:1393 (words between 4th and 7th semicolons of 1st proviso, and 2d proviso, of 1st par.). 10:1393 (last proviso of 1st par.). June 3, 1916, ch. 134, § 125 (words between 4th and 7th semicolons of 1st proviso, and 2d and last provisos, of 1st par.), 39 Stat. 216; June 4, 1920, ch. 228, § 8, 41 Stat. 836; Sept. 15, 1951, ch. 402, 65 Stat. 323; July 6, 1953, ch. 180, § 1, 67 Stat. 140. In subsection (a), the word “mark” is omitted as surplusage. In subsection (a)(2), the words “persons discharged honorably or under honorable conditions from” are substituted for the words “entirely of honorably discharged officers or enlisted men, or both, of”. The words “Regular or Volunteer” are omitted as surplusage. The words “when authorized by regulations prescribed by” are substituted for the words “upon occasions authorized by regulations of”.
+Editorial Notes
+Amendments 2021—Subsecs. (a), (b). Pub. L. 116–283 substituted “Marine Corps, or Space Force” for “or Marine Corps” in subsec. (a) wherever appearing and in subsec. (b). 1958—Subsec. (c). Pub. L. 85–355 added subsec. (c).

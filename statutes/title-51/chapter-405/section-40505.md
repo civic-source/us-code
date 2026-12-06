@@ -3,9 +3,9 @@ title: "Section 40505 - Establishment of emergency medical service telemedicine 
 usc_title: 51
 usc_section: "40505"
 chapter: 405
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 40505"
-generated_at: "2026-11-23T21:26:42.543Z"
+generated_at: "2026-12-06T16:16:55.139Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator, the Administrator of the Federal Emergency Management Agency,
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40505 | 42 U.S.C. 2487f . | Pub. L. 102–588, title VI, § 607 , Nov. 4, 1992 , 106 Stat. 5131 ; Pub. L. 109–295, title VI, § 612(c) , Oct. 4, 2006 , 120 Stat. 1410 . |
+| 40505 | 42 U.S.C. 2487f. | Pub. L. 102–588, title VI, § 607, Nov. 4, 1992, 106 Stat. 5131; Pub. L. 109–295, title VI, § 612(c), Oct. 4, 2006, 120 Stat. 1410. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,7 @@ Oct. 4, 2006
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3389](https://www.govinfo.gov/link/statute/124/3389).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40505 42 U.S.C. 2487f. Pub. L. 102–588, title VI, § 607, Nov. 4, 1992, 106 Stat. 5131; Pub. L. 109–295, title VI, § 612(c), Oct. 4, 2006, 120 Stat. 1410. The words “Office of Foreign Disaster Assistance” are substituted for “Office of Foreign Disaster” to correct an error in the law.

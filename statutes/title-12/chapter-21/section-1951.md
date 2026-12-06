@@ -3,9 +3,9 @@ title: "Section 1951 - Congressional findings and declaration of purpose"
 usc_title: 12
 usc_section: "1951"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1951"
-generated_at: "2026-11-23T21:25:37.047Z"
+generated_at: "2026-12-06T16:15:56.006Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–508, title I, § 121](https://www.govinfo.gov/link/plaw/91/public/508), Oct. 26, 1970, [84 Stat. 1116](https://www.govinfo.gov/link/statute/84/1116).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 91–508, title IV, § 401(a), (b), Oct. 26, 1970, 84 Stat. 1125, provided that: “(a) Except as otherwise provided in this section, titles I, II, and III of this Act and the amendments made thereby [enacting this chapter and sections 1730d and 1829b of this title and section 1051 et seq. of former Title 31, Money and Finance, amending section 78g of Title 15, Commerce and Trade, and enacting provisions set out as notes under section 78g of Title 15 and section 1051 of former Title 31] take effect on the first day of the seventh calendar month which begins after the date of enactment [Oct. 26, 1970]. “(b) The Secretary of the Treasury may by regulation provide that any provision of title I or II or any amendment made thereby [enacting this chapter and sections 1730d and 1829b of this title] shall be effective on any date not earlier than the publication of the regulation in the Federal Register and not later than the first day of the thirteenth calendar month which begins after the date of enactment [Oct. 26, 1970].”
+Short Title of 2014 Amendment Pub. L. 113–156, § 1, Aug. 8, 2014, 128 Stat. 1829, provided that: “This Act [amending section 1958 of this title and section 5318 of Title 31, Money and Finance, and enacting provisions set out as a note under section 1958 of this title] may be cited as the ‘Money Remittances Improvement Act of 2014’.”
+Short Title Title I of Pub. L. 91–508, title II of Pub. L. 91–508, titles I and II of Pub. L. 91–508, and subchapter II of chapter 53 of Title 31, Money and Finance, have each been popularly known as the “Bank Secrecy Act”. Title I of Pub. L. 91–508, Oct. 26, 1970, 84 Stat. 1114, as amended, enacted this chapter, former section 1730d of this title, and section 1829b of this title. Title II of Pub. L. 91–508, Oct. 26, 1970, 84 Stat. 1118, as amended, also known as the Currency and Foreign Transactions Reporting Act, enacted chapter 21 (§ 1051 et seq.) of former Title 31, Money and Finance, which was repealed and reenacted as subchapter II of chapter 53 of Title 31, Money and Finance, by Pub. L. 97–258, § 4(b), Sept. 13, 1982, 96 Stat. 1067, the first section of which enacted Title 31. For complete classification of Pub. L. 91–508 to the Code, see Tables.

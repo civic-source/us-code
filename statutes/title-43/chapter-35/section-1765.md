@@ -3,9 +3,9 @@ title: "Section 1765 - Terms and conditions"
 usc_title: 43
 usc_section: "1765"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1765"
-generated_at: "2026-11-23T21:26:19.882Z"
+generated_at: "2026-12-06T16:16:35.053Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ Each right-of-way shall contain—
 ## Source Credit
 
 *([Pub. L. 94–579, title V, § 505](https://www.govinfo.gov/link/plaw/94/public/579), Oct. 21, 1976, [90 Stat. 2780](https://www.govinfo.gov/link/statute/90/2780).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in par. (a), is Pub. L. 94–579, Oct. 21, 1976, 90 Stat. 2743, known as the Federal Land Policy and Management Act of 1976. For complete classification of this Act to the Code, see Tables.
+Executive Documents
+Transfer of Functions See note set out under section 1763 of this title.

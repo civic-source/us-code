@@ -3,9 +3,9 @@ title: "Section 809 - Art. 9. Imposition of restraint"
 usc_title: 10
 usc_section: "809"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 809"
-generated_at: "2026-11-23T21:25:32.325Z"
+generated_at: "2026-12-06T16:15:50.591Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 809(a) 809(b) | 50:563(a). 50:563(b). | May 5, 1950, ch. 169, § 1 (Art. 9), 64 Stat. 111 . |
+| 809(a) 809(b) | 50:563(a). 50:563(b). | May 5, 1950, ch. 169, § 1 (Art. 9), 64 Stat. 111. |
 | 809(c) | 50:563(c). |  |
 | 809(d) | 50:563(d). |  |
 | 809(e) | 50:563(e). |  |
@@ -44,3 +44,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 40.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 809(a) 809(b) 50:563(a). 50:563(b). May 5, 1950, ch. 169, § 1 (Art. 9), 64 Stat. 111. 809(c) 50:563(c). 809(d) 50:563(d). 809(e) 50:563(e). In subsection (b), the word “commissioned” is inserted before the word “officer” for clarity. The words “member” and “members”, respectively, are substituted for the words “person” and “persons”. In subsection (c), the words “A commissioned” are substituted for the word “An” for clarity. The word “commissioned” is inserted after the word “another” for clarity. In subsection (d), the word “may” is substituted for the word “shall”. In subsection (e), the word “limits” is substituted for the words “shall be construed to limit”.

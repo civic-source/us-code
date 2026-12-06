@@ -3,30 +3,24 @@ title: "Section 606 - Regulations related to operation"
 usc_title: 40
 usc_section: "606"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 606"
-generated_at: "2026-11-23T21:26:14.831Z"
+generated_at: "2026-12-06T16:16:32.236Z"
 status: "active"
 ---
 
 # § 606. Regulations related to operation
 
-- **(a)** The Director of the Office of Personnel Management shall prescribe regulations to govern executive agencies in authorizing civilian personnel to operate Federal Government-owned motor vehicles for official purposes within the States of the United States, the District of Columbia, Puerto Rico, and the territories and possessions of the United States.
-- **(b)** The regulations shall prescribe standards of physical fitness for authorized operators. The regulations may require operators and prospective operators to obtain state and local licenses or permits that are required to operate similar vehicles for other than official purposes.
-- **(c)** The head of each executive agency shall issue orders and directives necessary for compliance with the regulations. The orders and directives shall provide for—
+- **(a)** In General.— The Director of the Office of Personnel Management shall prescribe regulations to govern executive agencies in authorizing civilian personnel to operate Federal Government-owned motor vehicles for official purposes within the States of the United States, the District of Columbia, Puerto Rico, and the territories and possessions of the United States.
+- **(b)** Elements of the Regulations.— The regulations shall prescribe standards of physical fitness for authorized operators. The regulations may require operators and prospective operators to obtain state and local licenses or permits that are required to operate similar vehicles for other than official purposes.
+- **(c)** Agency Orders.— The head of each executive agency shall issue orders and directives necessary for compliance with the regulations. The orders and directives shall provide for—
   - **(1)** periodically testing the physical fitness of operators and prospective operators; and
   - **(2)** suspension and revocation of authority to operate.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 606 | 40:491(j). | June 30, 1949, ch. 288 , title II, § 211(j), as added Sept. 5, 1950, ch. 849, § 5(c) , 64 Stat. 583 ; Sept. 1, 1954, ch. 1211, § 2 , 68 Stat. 1128 ; Pub. L. 86–624, § 27(b) , July 12, 1960 , 74 Stat. 418 . |
+| 606 | 40:491(j). | June 30, 1949, ch. 288, title II, § 211(j), as added Sept. 5, 1950, ch. 849, § 5(c), 64 Stat. 583; Sept. 1, 1954, ch. 1211, § 2, 68 Stat. 1128; Pub. L. 86–624, § 27(b), July 12, 1960, 74 Stat. 418. |
 
-
-In General
-
-Elements of the Regulations
-
-Agency Orders
 
 Historical and Revision Notes
 
@@ -51,3 +45,7 @@ July 12, 1960
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1123](https://www.govinfo.gov/link/statute/116/1123).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 606 40:491(j). June 30, 1949, ch. 288, title II, § 211(j), as added Sept. 5, 1950, ch. 849, § 5(c), 64 Stat. 583; Sept. 1, 1954, ch. 1211, § 2, 68 Stat. 1128; Pub. L. 86–624, § 27(b), July 12, 1960, 74 Stat. 418. In subsection (a), the words “Director of the Office of Personnel Management” are substituted for “United States Civil Service Commission” in section 211(j) of the Federal Property and Administrative Services Act of 1949 because of section 102 of Reorganization Plan No. 2 of 1978 (eff. Jan. 1, 1979, 92 Stat. 3783). The words “territories and” are added for consistency in the revised title and with other titles of the United States Code.

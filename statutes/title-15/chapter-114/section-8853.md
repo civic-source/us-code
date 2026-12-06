@@ -3,25 +3,25 @@ title: "Section 8853 - Department of Energy quantum network infrastructure resea
 usc_title: 15
 usc_section: "8853"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8853"
-generated_at: "2026-11-23T21:25:40.098Z"
+generated_at: "2026-12-06T16:15:58.743Z"
 status: "active"
 ---
 
 # § 8853. Department of Energy quantum network infrastructure research and development program
 
-- **(a)** The Secretary of Energy (referred to in this section as the “Secretary”) shall carry out a research, development, and demonstration program to accelerate innovation in quantum network infrastructure in order to—
+- **(a)** In general The Secretary of Energy (referred to in this section as the “Secretary”) shall carry out a research, development, and demonstration program to accelerate innovation in quantum network infrastructure in order to—
   - **(1)** facilitate the advancement of distributed quantum computing systems through the internet and intranet;
   - **(2)** improve the precision of measurements of scientific phenomena and physical imaging technologies;
   - **(3)** develop secure national quantum communications technologies and strategies;
   - **(4)** demonstrate quantum networking utilizing the Department of Energy’s Energy Sciences Network User Facility; and
   - **(5)** advance the relevant domestic supply chains, manufacturing capabilities, and associated simulations or modeling capabilities.
-- **(b)** In carrying out this section, the Secretary shall—
+- **(b)** Program In carrying out this section, the Secretary shall—
   - **(1)** coordinate with—
     - **(A)** the Director of the National Science Foundation;
     - **(B)** the Director of the National Institute of Standards and Technology;
-    - **(C)** the Chair of the Subcommittee on Quantum Information Science of the National Science and Technology Council established under section 8813(a) of this title ; and
+    - **(C)** the Chair of the Subcommittee on Quantum Information Science of the National Science and Technology Council established under section 8813(a) of this title; and
     - **(D)** the Chair of the Subcommittee on the Economic and Security Implications of Quantum Science;
   - **(2)** conduct cooperative research with industry, National Laboratories, institutions of higher education, and other research institutions to facilitate new quantum infrastructure methods and technologies, including—
     - **(A)** quantum-limited detectors, ultra-low loss optical channels, space-to-ground connections, and classical networking and cybersecurity protocols;
@@ -36,7 +36,7 @@ status: "active"
   - **(4)** advance basic research in advanced scientific computing, particle and nuclear physics, and material science to enhance the understanding, prediction, and manipulation of materials, processes, and physical phenomena relevant to quantum network infrastructure;
   - **(5)** develop experimental tools and testbeds in collaboration with the Energy Sciences Network User Facility necessary to support cross-cutting fundamental research and development activities with diverse stakeholders from industry, National Laboratories, and institutions of higher education; and
   - **(6)** consider quantum network infrastructure applications that span the Department of Energy’s missions in energy, environment, and national security.
-- **(c)** In carrying out this section, the Secretary shall leverage resources, infrastructure, and expertise across the Department of Energy and from—
+- **(c)** Leveraging In carrying out this section, the Secretary shall leverage resources, infrastructure, and expertise across the Department of Energy and from—
   - **(1)** the National Institute of Standards and Technology;
   - **(2)** the National Science Foundation;
   - **(3)** the National Aeronautics and Space Administration;
@@ -45,10 +45,14 @@ status: "active"
   - **(6)** industry stakeholders;
   - **(7)** institutions of higher education; and
   - **(8)** the National Quantum Information Science Research Centers.
-- **(d)** Not later than 180 days after August 9, 2022 , the Secretary shall submit to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a 4-year research plan that identifies and prioritizes basic research needs relating to quantum network infrastructure.
-- **(e)** The Secretary shall review activities carried out under this section to determine the achievement of technical milestones.
-- **(f)** Of the funds authorized to be appropriated for the Department of Energy’s Office of Science, there is authorized to be appropriated to the Secretary to carry out the activities under this section $100,000,000 for each of fiscal years 2023 through 2027.
+- **(d)** Research plan Not later than 180 days after August 9, 2022, the Secretary shall submit to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a 4-year research plan that identifies and prioritizes basic research needs relating to quantum network infrastructure.
+- **(e)** Standard of review The Secretary shall review activities carried out under this section to determine the achievement of technical milestones.
+- **(f)** Funding Of the funds authorized to be appropriated for the Department of Energy’s Office of Science, there is authorized to be appropriated to the Secretary to carry out the activities under this section $100,000,000 for each of fiscal years 2023 through 2027.
 
 ## Source Credit
 
 *([Pub. L. 115–368, title IV, § 403](https://www.govinfo.gov/link/plaw/115/public/368), as added [Pub. L. 117–167, div. B, title I, § 10104(b)(2)(A)](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1438](https://www.govinfo.gov/link/statute/136/1438).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a hyphen.

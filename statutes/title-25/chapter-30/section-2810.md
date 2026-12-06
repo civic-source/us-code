@@ -3,16 +3,16 @@ title: "Section 2810 - Assistant United States Attorney tribal liaisons"
 usc_title: 25
 usc_section: "2810"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2810"
-generated_at: "2026-11-23T21:25:54.678Z"
+generated_at: "2026-12-06T16:16:10.330Z"
 status: "active"
 ---
 
 # § 2810. Assistant United States Attorney tribal liaisons
 
-- **(a)** The United States Attorney for each district that includes Indian country shall appoint not less than 1 assistant United States Attorney to serve as a tribal liaison for the district.
-- **(b)** The duties of a tribal liaison shall include the following:
+- **(a)** Appointment The United States Attorney for each district that includes Indian country shall appoint not less than 1 assistant United States Attorney to serve as a tribal liaison for the district.
+- **(b)** Duties The duties of a tribal liaison shall include the following:
   - **(1)** Coordinating the prosecution of Federal crimes that occur in Indian country.
   - **(2)** Developing multidisciplinary teams to combat child abuse and domestic and sexual violence offenses against Indians.
   - **(3)** Consulting and coordinating with tribal justice officials and victims’ advocates to address any backlog in the prosecution of major crimes in Indian country in the district.
@@ -22,16 +22,16 @@ status: "active"
   - **(7)** Conducting training sessions and seminars to certify special law enforcement commissions to tribal justice officials and other individuals and entities responsible for responding to Indian country crimes.
   - **(8)** Coordinating with the Office of Tribal Justice, as necessary.
   - **(9)** Conducting such other activities to address and prevent violent crime in Indian country as the applicable United States Attorney determines to be appropriate.
-- **(c)** Nothing in this section limits the authority of any United States Attorney to determine the duties of a tribal liaison officer to meet the needs of the Indian tribes located within the relevant Federal district.
-- **(d)**
-  - **(1)** Each United States Attorney serving a district that includes Indian country is authorized and encouraged—
+- **(c)** Effect of section Nothing in this section limits the authority of any United States Attorney to determine the duties of a tribal liaison officer to meet the needs of the Indian tribes located within the relevant Federal district.
+- **(d)** Enhanced prosecution of minor crimes
+  - **(1)** In general Each United States Attorney serving a district that includes Indian country is authorized and encouraged—
     - **(A)** to appoint Special Assistant United States Attorneys pursuant to section 543(a) of title 28 to prosecute crimes in Indian country as necessary to improve the administration of justice, and particularly when—
       - **(i)** the crime rate exceeds the national average crime rate; or
       - **(ii)** the rate at which criminal offenses are declined to be prosecuted exceeds the national average declination rate;
     - **(B)** to coordinate with applicable United States district courts regarding scheduling of Indian country matters and holding trials or other proceedings in Indian country, as appropriate;
     - **(C)** to provide to appointed Special Assistant United States Attorneys appropriate training, supervision, and staff support; and
     - **(D)** to provide technical and other assistance to tribal governments and tribal court systems to ensure that the goals of this subsection are achieved.
-  - **(2)** It is the sense of Congress that, in appointing Special Assistant United States Attorneys under this subsection, a United States Attorney should consult with tribal justice officials of each Indian tribe that would be affected by the appointment.
+  - **(2)** Sense of Congress regarding consultation It is the sense of Congress that, in appointing Special Assistant United States Attorneys under this subsection, a United States Attorney should consult with tribal justice officials of each Indian tribe that would be affected by the appointment.
 
 ## Source Credit
 

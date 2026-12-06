@@ -3,9 +3,9 @@ title: "Section 7918 - Period of effectiveness"
 usc_title: 7
 usc_section: "7918"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7918"
-generated_at: "2026-11-23T21:25:28.455Z"
+generated_at: "2026-12-06T16:15:46.572Z"
 status: "active"
 ---
 

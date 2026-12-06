@@ -3,9 +3,9 @@ title: "Section 280E - Expenditures in connection with the illegal sale of drugs
 usc_title: 26
 usc_section: "280E"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 280E"
-generated_at: "2026-11-23T21:26:06.126Z"
+generated_at: "2026-12-06T16:16:22.275Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ No deduction or credit shall be allowed for any amount paid or incurred during t
 ## Source Credit
 
 *(Added [Pub. L. 97–248, title III, § 351(a)](https://www.govinfo.gov/link/plaw/97/public/248), Sept. 3, 1982, [96 Stat. 640](https://www.govinfo.gov/link/statute/96/640).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Controlled Substances Act, referred to in text, is title II of Pub. L. 91–513, Oct. 27, 1970, 84 Stat. 1242, which is classified principally to subchapter I (§ 801 et seq.) of chapter 13 of Title 21, Food and Drugs. Schedules I and II are set out in section 812 of Title 21. For complete classification of this Act to the Code, see Short Title note set out under section 801 of Title 21 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 97–248, title III, § 351(c), Sept. 3, 1982, 96 Stat. 640, provided that: “The amendments made by this section [enacting this section] shall apply to amounts paid or incurred after the date of the enactment of this Act [Sept. 3, 1982] in taxable years ending after such date.”

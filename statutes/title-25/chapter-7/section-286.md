@@ -3,9 +3,9 @@ title: "Section 286 - Sending child to school out of State without consent"
 usc_title: 25
 usc_section: "286"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 286"
-generated_at: "2026-11-23T21:25:54.553Z"
+generated_at: "2026-12-06T16:16:10.008Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ No Indian child shall be sent from any Indian reservation to a school beyond the
 ## Source Credit
 
 *(Aug. 15, 1894, ch. 290, § 11, [28 Stat. 313](https://www.govinfo.gov/link/statute/28/313); Mar. 2, 1895, ch. 188, § 1, [28 Stat. 906](https://www.govinfo.gov/link/statute/28/906).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Indian Agents The services of Indian agents have been dispensed with. See note set out under section 64 of this title.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

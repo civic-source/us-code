@@ -3,17 +3,17 @@ title: "Section 4644 - Assessments"
 usc_title: 19
 usc_section: "4644"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4644"
-generated_at: "2026-11-23T21:25:42.896Z"
+generated_at: "2026-12-06T16:16:01.844Z"
 status: "active"
 ---
 
 # § 4644. Assessments
 
-- **(a)** For the 10-year period beginning on January 29, 2020 , except as provided in subsection (b), the Interagency Labor Committee shall assess on a biannual basis the extent to which Mexico is in compliance with its obligations under Annex 23–A of the USMCA.
-- **(b)** On or after the date that is 5 years after January 29, 2020 , the Interagency Labor Committee may consult with the appropriate congressional committees with respect to the frequency of the assessment required under subsection (a) and, with the approval of both such committees, may conduct such assessment on an annual basis for the following 5 years.
-- **(c)** The assessment required under subsection (a) shall also include each of the following:
+- **(a)** Ongoing assessments For the 10-year period beginning on January 29, 2020, except as provided in subsection (b), the Interagency Labor Committee shall assess on a biannual basis the extent to which Mexico is in compliance with its obligations under Annex 23–A of the USMCA.
+- **(b)** Consultation relating to annual assessment On or after the date that is 5 years after January 29, 2020, the Interagency Labor Committee may consult with the appropriate congressional committees with respect to the frequency of the assessment required under subsection (a) and, with the approval of both such committees, may conduct such assessment on an annual basis for the following 5 years.
+- **(c)** Matters to be included The assessment required under subsection (a) shall also include each of the following:
   - **(1)** Whether Mexico is providing adequate funding to implement and enforce Mexico’s labor reform, including specifically whether Mexico has provided funding consistent with commitments made to contribute the following amounts for the labor reform implementation budget:
     - **(A)** $176,000,000 for 2021.
     - **(B)** $325,000,000 for 2022.

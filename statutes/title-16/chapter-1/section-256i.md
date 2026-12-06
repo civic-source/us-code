@@ -3,9 +3,9 @@ title: "Section 256i - Notice to Governor of Washington; application of laws to 
 usc_title: 16
 usc_section: "256i"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 256i"
-generated_at: "2026-11-23T21:25:51.401Z"
+generated_at: "2026-12-06T16:16:06.909Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior shall notify in writing the Governor of the State 
 ## Source Credit
 
 *(Mar. 6, 1942, ch. 151, § 10, [56 Stat. 137](https://www.govinfo.gov/link/statute/56/137).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Mar. 6, 1942, which is classified to sections 256 to 256i of this title. For complete classification of this Act to the Code, see Tables.

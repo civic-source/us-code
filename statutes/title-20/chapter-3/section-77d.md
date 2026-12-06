@@ -3,9 +3,9 @@ title: "Section 77d - Transfer or loan of aeronautical or space flight equipment
 usc_title: 20
 usc_section: "77d"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 77d"
-generated_at: "2026-11-23T21:25:46.927Z"
+generated_at: "2026-12-06T16:16:03.353Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The heads of executive departments and independent agencies of the Government ar
 ## Source Credit
 
 *(Aug. 12, 1946, ch. 955, § 5(a), [60 Stat. 998](https://www.govinfo.gov/link/statute/60/998); [Pub. L. 89–509](https://www.govinfo.gov/link/plaw/89/public/509), pt. I, § 8, July 19, 1966, [80 Stat. 311](https://www.govinfo.gov/link/statute/80/311).)*
+
+## Notes
+
+Editorial Notes
+Codification Section consists of subsec. (a) of section 5 of act Aug. 12, 1946. Subsec. (b) of said section is set out as a note below.
+Amendments 1966—Pub. L. 89–509 inserted “and independent agencies” after “departments”, “and space” after “national air”, “spacecraft,” after “aircraft,”, “and spacecraft” after “aircraft” in phrase “aircraft parts”, and “and space flight” after “aeronautical”.
+Statutory Notes and Related Subsidiaries
+Acceptance of Statue of General Mitchell Act Aug. 12, 1946, ch. 955, § 5(b), 60 Stat. 998, as amended by Pub. L. 89–509, pt. I, § 9, July 19, 1966, 80 Stat. 311, provided that: “The Secretary of the Smithsonian Institution, with the advice of the Commission of Fine Arts, is authorized (1) to accept as a gift to the Smithsonian Institution from George H. Stephenson, of Philadelphia, Pennsylvania, a statue of Brigadier General William L. Mitchell of such character as may be deemed appropriate, and (2) without expense to the United States, to cause such statue to be erected at a suitable location on the grounds of the national air and space museum.”

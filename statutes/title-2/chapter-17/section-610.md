@@ -3,23 +3,28 @@ title: "Section 610 - Repayment of student loan on behalf of employee"
 usc_title: 2
 usc_section: "610"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 610"
-generated_at: "2026-11-23T21:25:21.167Z"
+generated_at: "2026-12-06T16:15:39.515Z"
 status: "active"
 ---
 
 # § 610. Repayment of student loan on behalf of employee
 
-- **(a)** The Director of the Congressional Budget Office may, in order to recruit or retain qualified personnel, establish and maintain on and after November 12, 2001 , a program under which the Office may agree to repay (by direct payments on behalf of the employee) all or a portion of any student loan previously taken out by such employee.
-- **(b)** The Director may, by regulation, make applicable such provisions of section 5379 of title 5 as the Director determines necessary to provide for such program.
-- **(c)** The regulations shall provide the amount paid by the Office may not exceed—
+- **(a)** Authorization The Director of the Congressional Budget Office may, in order to recruit or retain qualified personnel, establish and maintain on and after November 12, 2001, a program under which the Office may agree to repay (by direct payments on behalf of the employee) all or a portion of any student loan previously taken out by such employee.
+- **(b)** Regulations The Director may, by regulation, make applicable such provisions of section 5379 of title 5 as the Director determines necessary to provide for such program.
+- **(c)** Maximum amount The regulations shall provide the amount paid by the Office may not exceed—
   - **(1)** $6,000 for any employee in any calendar year; or
   - **(2)** a total of $40,000 in the case of any employee.
-- **(d)** The Office may not reimburse an employee for any repayments made by such employee prior to the Office entering into an agreement under this section with such employee.
-- **(e)** Any amount repaid by, or recovered from, an individual under this section and its implementing regulations shall be credited to the appropriation account available for salaries and expenses of the Office at the time of repayment or recovery.
-- **(f)** This section shall apply to fiscal year 2002 and each fiscal year thereafter.
+- **(d)** Limitation The Office may not reimburse an employee for any repayments made by such employee prior to the Office entering into an agreement under this section with such employee.
+- **(e)** Accounting Any amount repaid by, or recovered from, an individual under this section and its implementing regulations shall be credited to the appropriation account available for salaries and expenses of the Office at the time of repayment or recovery.
+- **(f)** Applicability This section shall apply to fiscal year 2002 and each fiscal year thereafter.
 
 ## Source Credit
 
 *([Pub. L. 107–68, title I, § 127](https://www.govinfo.gov/link/plaw/107/public/68), Nov. 12, 2001, [115 Stat. 577](https://www.govinfo.gov/link/statute/115/577).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Congressional Operations Appropriations Act, 2002, which is title I of the Legislative Branch Appropriations Act, 2002, and not as part of title II of the Congressional Budget and Impoundment Control Act of 1974 which comprises this chapter.

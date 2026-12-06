@@ -3,9 +3,9 @@ title: "Section 3711 - Evidence of compliance by foreign vessels"
 usc_title: 46
 usc_section: "3711"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3711"
-generated_at: "2026-11-23T21:26:37.057Z"
+generated_at: "2026-12-06T16:16:49.375Z"
 status: "active"
 ---
 
@@ -27,3 +27,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 525](https://www.govinfo.gov/link/statute/97/525).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3711 46:391a(8)(B) 46:391a(8)(C) 46:391a(8)(E) Section 3711 prohibits any foreign vessel from operating on the navigable waters of the United States or from transferring oil or hazardous material in any port or place under the jurisdiction of the United States, unless it has a certificate of compliance issued by the Secretary indicating that the vessel has been examined and found to be in compliance with the provisions of the applicable regulations. It also authorizes the Secretary to accept, in whole or in part, an appropriate foreign certificate issued pursuant to any international agreement to which the United States is a party, as a basis for issuing the certificate of compliance. This means that the Secretary does not have to accept foreign certificates as evidence of compliance, but may take additional action to assure compliance with applicable domestic laws and regulations and international treaty provisions.

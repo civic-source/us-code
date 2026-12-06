@@ -3,9 +3,9 @@ title: "Section 1486 - Other citizens of United States"
 usc_title: 10
 usc_section: "1486"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1486"
-generated_at: "2026-11-23T21:25:32.491Z"
+generated_at: "2026-12-06T16:15:50.914Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1486(a) 1486(b) | 5:2158 (1st sentence as applicable to armed forces). 5:2158 (2d sentence, as applicable to armed forces). | July 15, 1954, ch. 507, § 8 (as applicable to armed forces), 68 Stat. 480 . |
+| 1486(a) 1486(b) | 5:2158 (1st sentence as applicable to armed forces). 5:2158 (2d sentence, as applicable to armed forces). | July 15, 1954, ch. 507, § 8 (as applicable to armed forces), 68 Stat. 480. |
 | 1486(c) | 5:2158 (less 1st and 2d sentences, as applicable to armed forces). |  |
 
 
@@ -42,3 +42,7 @@ July 15, 1954, ch. 507, § 8
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 114.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1486(a) 1486(b) 5:2158 (1st sentence as applicable to armed forces). 5:2158 (2d sentence, as applicable to armed forces). July 15, 1954, ch. 507, § 8 (as applicable to armed forces), 68 Stat. 480. 1486(c) 5:2158 (less 1st and 2d sentences, as applicable to armed forces). In subsection (a), the word “services” is substituted for the word “facilities”. The words “the continental limits * * * or in Alaska” are omitted as covered by definition of “United States” in section 101(1) of this title. In clause (3), the word “masters” is omitted as covered by the word “officer”. In clause (4), the words “under the jurisdiction of the Secretary” are inserted for clarity. In clause (5), the words “otherwise covered” are substituted for the words “specifically enumerated”. In clause (6), the words “who is covered” are substituted for the words “within the classes enumerated”. The words “outside the United States” are substituted for the word “abroad”. The words “that person” are substituted for the words “the supporting citizen concerned”. In subsection (b), the word “Government” is omitted as surplusage. In subsection (c), the words “the authority of” are omitted as surplusage. The words “at the time of reimbursement” are substituted for the word “current”.

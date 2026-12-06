@@ -3,9 +3,9 @@ title: "Section 2116 - Railway or steamboat post office"
 usc_title: 18
 usc_section: "2116"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2116"
-generated_at: "2026-11-23T21:25:44.114Z"
+generated_at: "2026-12-06T16:16:04.837Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, by violence, enters a post-office car, or any part of any car, steamboa
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 797](https://www.govinfo.gov/link/statute/62/797); [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 316 (Mar. 4, 1909, ch. 321, § 193, 35 Stat. 1125). Reference to persons aiding or assisting was deleted as unnecessary because such persons are made principals by section 2 of this title. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000”.

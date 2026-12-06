@@ -3,16 +3,16 @@ title: "Section 925 - Border Patrol unit for United States Virgin Islands"
 usc_title: 6
 usc_section: "925"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 925"
-generated_at: "2026-11-23T21:25:25.854Z"
+generated_at: "2026-12-06T16:15:43.289Z"
 status: "active"
 ---
 
 # § 925. Border Patrol unit for United States Virgin Islands
 
-- **(a)** The Secretary may establish at least 1 Border Patrol unit for the United States Virgin Islands.
-- **(b)** Not later than 180 days after October 13, 2006 , the Secretary shall submit a report to the appropriate congressional committees that includes the schedule, if any, for carrying out subsection (a).
+- **(a)** In general The Secretary may establish at least 1 Border Patrol unit for the United States Virgin Islands.
+- **(b)** Report Not later than 180 days after October 13, 2006, the Secretary shall submit a report to the appropriate congressional committees that includes the schedule, if any, for carrying out subsection (a).
 
 ## Source Credit
 

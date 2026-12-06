@@ -3,26 +3,31 @@ title: "Section 3914 - Materials development and methods research for mathematic
 usc_title: 20
 usc_section: "3914"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3914"
-generated_at: "2026-11-23T21:25:47.424Z"
+generated_at: "2026-12-06T16:16:03.764Z"
 status: "active"
 ---
 
 # § 3914. Materials development and methods research for mathematics, science, and engineering
 
-- **(a)** The Foundation is authorized, in accordance with the provisions of this subchapter, to award competitive grants to institutions of higher education, businesses, nonprofit private organizations, local education agencies, professional engineering and scientific associations, museums, libraries, public broadcasting entities (as defined in section 397(11) of title 47 ), and appropriate State agencies—
+- **(a)** Authorization to award competitive grants; covered institutions, businesses, etc.; purposes The Foundation is authorized, in accordance with the provisions of this subchapter, to award competitive grants to institutions of higher education, businesses, nonprofit private organizations, local education agencies, professional engineering and scientific associations, museums, libraries, public broadcasting entities (as defined in section 397(11) of title 47), and appropriate State agencies—
   - **(1)** for instructional curriculum improvement and faculty development in mathematics, science, and engineering;
   - **(2)** for programs designed to enhance public understanding of mathematics, science, and engineering, including the use of public broadcasting entities; and
   - **(3)** for research on methods of instruction and educational programs in mathematics, science, engineering, and critical foreign languages.
-- **(b)** Studies conducted under subsection (a)(3) may include—
+- **(b)** Scope of studies Studies conducted under subsection (a)(3) may include—
   - **(1)** teaching and learning research and its application to local and private sector instructional materials development and to improved teacher training programs;
   - **(2)** research on the use of local and informal science education activities;
   - **(3)** research on recruitment, retention, and improvement of mathematics, science, engineering, and critical languages faculties; and
   - **(4)** analysis of materials and methods for mathematics, science, and engineering education used in other countries and their potential application in the United States.
-- **(c)** Funds awarded for such competitive grants shall be expended through a system requiring matching of the grant. The minimum amount required as a match shall be equal to a percentage of the grant that is determined by the Foundation. Funds made available for matching purposes may include in-kind services or other resources.
-- **(d)** In making grant applications for materials or methods research for the purposes described in subsections (a)(1) and (a)(3), the Foundation shall assure the involvement of appropriate State or local education agencies in the case of applications submitted by other entities described in subsection (a), or that one or more of such other entities will be consulted in the case of applications submitted by State or local education agencies.
+- **(c)** Matching grant requirements Funds awarded for such competitive grants shall be expended through a system requiring matching of the grant. The minimum amount required as a match shall be equal to a percentage of the grant that is determined by the Foundation. Funds made available for matching purposes may include in-kind services or other resources.
+- **(d)** Materials or methods research application requirements In making grant applications for materials or methods research for the purposes described in subsections (a)(1) and (a)(3), the Foundation shall assure the involvement of appropriate State or local education agencies in the case of applications submitted by other entities described in subsection (a), or that one or more of such other entities will be consulted in the case of applications submitted by State or local education agencies.
 
 ## Source Credit
 
 *([Pub. L. 98–377, title I, § 104](https://www.govinfo.gov/link/plaw/98/public/377), as added [Pub. L. 99–159, title II, § 201](https://www.govinfo.gov/link/plaw/99/public/159), Nov. 22, 1985, [99 Stat. 895](https://www.govinfo.gov/link/statute/99/895).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3914, Pub. L. 98–377, title I, § 114, Aug. 11, 1984, 98 Stat. 1269, related to cooperation with business concerns, prior to the general revision of this subchapter by section 201 of Pub. L. 99–159. See section 3913(c) of this title.

@@ -3,9 +3,9 @@ title: "Section 6508 - Studies and reports"
 usc_title: 31
 usc_section: "6508"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6508"
-generated_at: "2026-11-23T21:26:10.641Z"
+generated_at: "2026-12-06T16:16:25.775Z"
 status: "active"
 ---
 
@@ -26,7 +26,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6508(a) | 42:4242. | Oct. 16, 1968 , Pub. L. 90–577 , §§ 602, 603, 82 Stat. 1107 . |
+| 6508(a) | 42:4242. | Oct. 16, 1968, Pub. L. 90–577, §§ 602, 603, 82 Stat. 1107. |
 | 6508(b) | 42:4243. |  |
 
 
@@ -45,3 +45,7 @@ Pub. L. 90–577
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1010](https://www.govinfo.gov/link/statute/96/1010).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6508(a) 42:4242. Oct. 16, 1968, Pub. L. 90–577, §§ 602, 603, 82 Stat. 1107. 6508(b) 42:4243. In the section, the words “of Congress” are added for clarity. The words “grant program” are substituted for “grant-in-aid program” for consistency in the chapter. In subsection (a)(1), before clause (A), the words “The study shall include a review of” are substituted for “to determine” for clarity. In clause (B), the words “among other relevant matters” are omitted as unnecessary. In subsection (b)(1)(B), the words “administration of the program by the United States Government” are substituted for “Federal administration” for consistency in the revised title. In subsection (b)(2), the words “requesting the study” are added for clarity.

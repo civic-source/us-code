@@ -3,9 +3,9 @@ title: "Section 753 - Duties and powers"
 usc_title: 31
 usc_section: "753"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 753"
-generated_at: "2026-11-23T21:26:10.532Z"
+generated_at: "2026-12-06T16:16:25.585Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 - **(a)** The General Accounting Office Personnel Appeals Board 1 1 See Change of Name note below. may consider and order corrective or disciplinary action in a case arising from—
   - **(1)** an officer or employee appeal about a removal, suspension for more than 14 days, reduction in grade or pay, or furlough of not more than 30 days;
-  - **(2)** a prohibited personnel practice under section 732(b)(2) of this title ;
-  - **(3)** a prohibited political activity under section 732(b)(3) of this title ;
+  - **(2)** a prohibited personnel practice under section 732(b)(2) of this title;
+  - **(3)** a prohibited political activity under section 732(b)(3) of this title;
   - **(4)** a decision of an appropriate unit of employees for collective bargaining;
   - **(5)** an election or certification of a collective bargaining representative;
-  - **(6)** a matter appealable to the Board under the labor-management relations program under section 732(e)(2) of this title , including a labor practice prohibited under section 732(e)(1) of this title ;
-  - **(7)** an action involving discrimination prohibited under section 732(f)(1) of this title ;
+  - **(6)** a matter appealable to the Board under the labor-management relations program under section 732(e)(2) of this title, including a labor practice prohibited under section 732(e)(1) of this title;
+  - **(7)** an action involving discrimination prohibited under section 732(f)(1) of this title;
   - **(8)** an issue about Office personnel the Comptroller General by regulation decides the Board shall resolve; and
   - **(9)** an action involving discrimination prohibited under section 312(e)(2) 2 2 See References in Text note below. of the Architect of the Capitol Human Resources Act.
 - **(b)** The Board has no authority to issue a stay of any reduction in force action.
@@ -30,7 +30,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 753(a) | 31:52–3(h). | Feb. 15, 1980 , Pub. L. 96–191, § 4(h) , (j), (k), (m), 94 Stat. 30 , 31. |
+| 753(a) | 31:52–3(h). | Feb. 15, 1980, Pub. L. 96–191, § 4(h), (j), (k), (m), 94 Stat. 30, 31. |
 | 753(b) | 31:52–3(j). |  |
 | 753(c) | 31:52–3(k). |  |
 | 753(d) | 31:52–3(m). |  |
@@ -55,3 +55,15 @@ Pub. L. 96–191, § 4(h)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 901](https://www.govinfo.gov/link/statute/96/901); [Pub. L. 103–283, title III, § 312(e)(4)(B)](https://www.govinfo.gov/link/plaw/103/public/283), July 22, 1994, [108 Stat. 1446](https://www.govinfo.gov/link/statute/108/1446); [Pub. L. 104–53, title II, § 213](https://www.govinfo.gov/link/plaw/104/public/53), Nov. 19, 1995, [109 Stat. 535](https://www.govinfo.gov/link/statute/109/535).)*
+
+## Notes
+
+1 See Change of Name note below.
+2 See References in Text note below.
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 753(a) 31:52–3(h). Feb. 15, 1980, Pub. L. 96–191, § 4(h), (j), (k), (m), 94 Stat. 30, 31. 753(b) 31:52–3(j). 753(c) 31:52–3(k). 753(d) 31:52–3(m). In the section, the words “officer or” are added for consistency in the revised title and with other titles of the United States Code. In subsection (a), before clause (1), the words “decide” and “(where appropriate)” are omitted as surplus. In clause (6), the words “relations program” are substituted for “system” for consistency. In clause (8), the words “most appropriately” are omitted as surplus. In subsection (b), the words “delegate . . . to act” are substituted for “designate . . . to take any action which the Board is authorized to take” for consistency and to eliminate unnecessary words. The words “individual” and “reopened and” are omitted as surplus. In subsection (c), the words “reopen and” are omitted as surplus. In subsection (d)(1), the words “the principles of” are omitted as surplus.
+Editorial Notes
+References in Text Section 312(e)(2) of the Architect of the Capitol Human Resources Act, referred to in subsec. (a)(9), was classified to section 1831(e)(2) of Title 2, The Congress, and was repealed by Pub. L. 104–1, title V, § 504(c)(1), Jan. 23, 1995, 109 Stat. 41, except as provided in section 1435 of Title 2.
+Amendments 1995—Subsec. (b). Pub. L. 104–53, § 213(2), added subsec. (b). Former subsec. (b) redesignated (c). Subsec. (c). Pub. L. 104–53, § 213(1), (3), redesignated subsec. (b) as (c) and in second sentence substituted “under subsection (d)” for “under subsection (c)”. Former subsec. (c) redesignated (d). Subsecs. (d), (e). Pub. L. 104–53, § 213(1), redesignated subsecs. (c) and (d) as (d) and (e), respectively. 1994—Subsec. (a)(9). Pub. L. 103–283 added par. (9). See Application of Provisions Amended by Pub. L. 103–283 note below.
+Statutory Notes and Related Subsidiaries
+Change of Name General Accounting Office redesignated Government Accountability Office. See section 8 of Pub. L. 108–271, set out as a note under section 702 of this title.
+Application of Provisions Amended by Pub. L. 103–283 Provisions of this section amended by section 312(e) of Pub. L. 103–283 to be applied and administered as if section 312(e) and the amendments made by section 312(e) had not been enacted, see section 504(c)(2) of Pub. L. 104–1, set out as a note under section 751 of this title.

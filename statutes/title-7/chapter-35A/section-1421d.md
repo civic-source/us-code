@@ -3,28 +3,33 @@ title: "Section 1421d - Commodity reports"
 usc_title: 7
 usc_section: "1421d"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1421d"
-generated_at: "2026-11-23T21:25:28.061Z"
+generated_at: "2026-12-06T16:15:46.066Z"
 status: "active"
 ---
 
 # § 1421d. Commodity reports
 
-- **(a)** The Secretary of Agriculture (hereafter in this section referred to as the “Secretary”) shall gather data from producers to be used to develop crop reports to be distributed by the Secretary during the growing season. The report shall contain statements of the conditions of those crops by State, with such explanations, comparisons, and information as may be useful for illustrating such reports.
-- **(b)**
-  - **(1)** In addition to the reports compiled pursuant to subsection (a), the Secretary shall annually survey producers for information for reports regarding supply, acreage, production, disposition, and prices for the following commodities as determined by the Secretary:
+- **(a)** Crop reports The Secretary of Agriculture (hereafter in this section referred to as the “Secretary”) shall gather data from producers to be used to develop crop reports to be distributed by the Secretary during the growing season. The report shall contain statements of the conditions of those crops by State, with such explanations, comparisons, and information as may be useful for illustrating such reports.
+- **(b)** Special reports
+  - **(1)** In general In addition to the reports compiled pursuant to subsection (a), the Secretary shall annually survey producers for information for reports regarding supply, acreage, production, disposition, and prices for the following commodities as determined by the Secretary:
     - **(A)** 25 fresh market vegetables;
     - **(B)** 3 processing vegetables;
     - **(C)** 6 fruits and nuts;
     - **(D)** 17 forage and turf seeds;
     - **(E)** 50 vegetable seeds; and
     - **(F)** maple syrup.
-  - **(2)** The Secretary shall annually prepare a report containing results of the surveys described in paragraph (1) in such States as determined by the Secretary. Such reports shall be submitted to and officially approved by the Secretary of Agriculture before being issued or published.
-- **(c)** The Secretary shall survey producers for information for reports regarding fruit and nut tree inventories. Such surveys and reports shall be conducted, printed, and distributed on a regular basis every 3 to 5 years as determined by the Secretary. Reports shall be submitted to and officially approved by the Secretary before being issued or published.
-- **(d)**
-- **(e)** There are authorized to be appropriated such sums as may be necessary to carry out this section.
+  - **(2)** Administrative The Secretary shall annually prepare a report containing results of the surveys described in paragraph (1) in such States as determined by the Secretary. Such reports shall be submitted to and officially approved by the Secretary of Agriculture before being issued or published.
+- **(c)** Tree inventories The Secretary shall survey producers for information for reports regarding fruit and nut tree inventories. Such surveys and reports shall be conducted, printed, and distributed on a regular basis every 3 to 5 years as determined by the Secretary. Reports shall be submitted to and officially approved by the Secretary before being issued or published.
+- **(d)** Omitted
+- **(e)** Authorization There are authorized to be appropriated such sums as may be necessary to carry out this section.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XXV, § 2514](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 4074](https://www.govinfo.gov/link/statute/104/4074).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Food, Agriculture, Conservation, and Trade Act of 1990, and not as part of the Agricultural Act of 1949 which is classified principally to this chapter. For complete classification of the 1949 Act to the Code, see Short Title note set out under section 1421 of this title and Tables. Section is comprised of section 2514 of Pub. L. 101–624. Subsec. (d) of section 2514 of Pub. L. 101–624 repealed section 411a of this title.

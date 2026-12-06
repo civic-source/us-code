@@ -3,9 +3,9 @@ title: "Section 843 - Licenses and user permits"
 usc_title: 18
 usc_section: "843"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 843"
-generated_at: "2026-11-23T21:25:43.997Z"
+generated_at: "2026-12-06T16:16:04.723Z"
 status: "active"
 ---
 
@@ -38,23 +38,23 @@ status: "active"
       - **(ii)** explains the grounds for the determination;
       - **(iii)** provides information on how the disability may be relieved; and
       - **(iv)** explains how the determination may be appealed.
-- **(i)**
-  - **(1)** Licensed manufacturers and licensed importers and persons who manufacture or import explosive materials or ammonium nitrate shall, when required by letter issued by the Secretary, 1 furnish—
+- **(i)** Furnishing of Samples.—
+  - **(1)** In general.— Licensed manufacturers and licensed importers and persons who manufacture or import explosive materials or ammonium nitrate shall, when required by letter issued by the Secretary,1 furnish—
     - **(A)** samples of such explosive materials or ammonium nitrate;
     - **(B)** information on chemical composition of those products; and
     - **(C)** any other information that the Secretary 1 determines is relevant to the identification of the explosive materials or to identification of the ammonium nitrate.
-  - **(2)** The Secretary 1 shall, by regulation, authorize reimbursement of the fair market value of samples furnished pursuant to this subsection, as well as the reasonable costs of shipment.
-
-Furnishing of Samples.—
-
-In general
-
-Reimbursement
-
-In general
-
-Exception
+  - **(2)** Reimbursement.— The Secretary 1 shall, by regulation, authorize reimbursement of the fair market value of samples furnished pursuant to this subsection, as well as the reasonable costs of shipment.
 
 ## Source Credit
 
 *(Added [Pub. L. 91–452, title XI, § 1102(a)](https://www.govinfo.gov/link/plaw/91/public/452), Oct. 15, 1970, [84 Stat. 955](https://www.govinfo.gov/link/statute/84/955); amended [Pub. L. 107–296, title XI](https://www.govinfo.gov/link/plaw/107/public/296), §§ 1112(e)(3), 1122(c)–(h), 1124, Nov. 25, 2002, [116 Stat. 2276](https://www.govinfo.gov/link/statute/116/2276), 2281, 2282, 2285.)*
+
+## Notes
+
+1 So in original. Probably should be “Attorney General”.
+2 So in original. Probably should be “Attorney General’s”.
+Editorial Notes
+Amendments 2002—Subsec. (a). Pub. L. 107–296, § 1122(c), in first sentence, inserted “or limited permit” after “user permit” and inserted before period at end “, including the names of and appropriate identifying information regarding all employees who will be authorized by the applicant to possess explosive materials, as well as fingerprints and a photograph of each responsible person”, in second sentence, substituted “$50 for a limited permit and $200 for any other” for “$200 for each”, inserted third and fourth sentences, and struck out former third sentence which read as follows: “Each license or permit shall be valid for no longer than three years from date of issuance and shall be renewable upon the same conditions and subject to the same restrictions as the original license or permit and upon payment of a renewal fee not to exceed one-half of the original fee.” Pub. L. 107–296, § 1112(e)(3), substituted “Attorney General” for “Secretary” in two places. Subsec. (b). Pub. L. 107–296, § 1112(e)(3), substituted “Attorney General” for “Secretary” in introductory provisions. Subsec. (b)(1). Pub. L. 107–296, § 1122(d)(1), added par. (1) and struck out former par. (1) which read as follows: “the applicant (including in the case of a corporation, partnership, or association, any individual possessing, directly or indirectly, the power to direct or cause the direction of the management and policies of the corporation, partnership, or association) is not a person to whom the distribution of explosive materials would be unlawful under section 842(d) of this chapter;”. Subsec. (b)(4). Pub. L. 107–296, § 1122(d)(2), designated existing provisions as subpar. (A), inserted “the Secretary verifies by inspection or, if the application is for an original limited permit or the first or second renewal of such a permit, by such other means as the Secretary determines appropriate, that” before “the applicant”, and added subpar. (B). Pub. L. 107–296, § 1112(e)(3), substituted “the Attorney General by regulations” for “the Secretary by regulations”. Subsec. (b)(6), (7). Pub. L. 107–296, § 1122(d)(3), (4), added pars. (6) and (7). Subsec. (c). Pub. L. 107–296, § 1122(e), substituted “90 days for licenses and permits,” for “forty-five days”. Pub. L. 107–296, § 1112(e)(3), substituted “Attorney General” for “Secretary” in two places. Subsecs. (d), (e). Pub. L. 107–296, § 1112(e)(3), substituted “Attorney General” for “Secretary” wherever appearing. Subsec. (f). Pub. L. 107–296, § 1122(f), in first sentence, substituted “Licensees and holders of user permits” for “Licensees and permittees” and inserted “licensees and permittees” before “shall submit”, in second sentence, substituted “holder of a user permit” for “permittee”, and inserted at end “The Secretary may inspect the places of storage for explosive materials of an applicant for a limited permit or, at the time of renewal of such permit, a holder of a limited permit, only as provided in subsection (b)(4).” Pub. L. 107–296, § 1112(e)(3), substituted “Attorney General” for “Secretary” wherever appearing. Subsec. (g). Pub. L. 107–296, § 1122(g), inserted “user” before “permits”. Subsec. (h). Pub. L. 107–296, § 1122(h), added subsec. (h). Subsec. (i). Pub. L. 107–296, § 1124, added subsec. (i).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by sections 1112(e)(3) and 1124 of Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security. Pub. L. 107–296, title XI, § 1122(i), Nov. 25, 2002, 116 Stat. 2283, provided that: “(1) In general.— The amendments made by this section [amending this section and sections 841 and 842 of this title] shall take effect 180 days after the date of enactment of this Act [Nov. 25, 2002]. “(2) Exception.— Notwithstanding any provision of this Act [see Tables for classification], a license or permit issued under section 843 of title 18, United States Code, before the date of enactment of this Act [Nov. 25, 2002], shall remain valid until that license or permit is revoked under section 843(d) or expires, or until a timely application for renewal is acted upon.”
+Continuation in Business or Operation of Any Person Engaged in Business or Operation on October 15, 1970 Filing of application for a license or permit prior to the effective date of this section as authorizing any person engaged in a business or operation requiring a license or a permit on Oct. 15, 1970 to continue such business or operation pending final action on such application, see section 1105(c) of Pub. L. 91–452, set out as a note under section 841 of this title.

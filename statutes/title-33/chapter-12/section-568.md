@@ -3,9 +3,9 @@ title: "Section 568 - Limitation on power of committee of Congress to consider p
 usc_title: 33
 usc_section: "568"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 568"
-generated_at: "2026-11-23T21:26:11.316Z"
+generated_at: "2026-12-06T16:16:27.319Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No project shall be considered by any committee of Congress with a view to its a
 ## Source Credit
 
 *(Sept. 22, 1922, ch. 427, § 9, [42 Stat. 1043](https://www.govinfo.gov/link/statute/42/1043).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from act Sept. 22, 1922, popularly known as the “Rivers and Harbors Appropriation Act of 1918”.

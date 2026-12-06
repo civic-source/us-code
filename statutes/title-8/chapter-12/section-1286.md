@@ -3,9 +3,9 @@ title: "Section 1286 - Discharge of alien crewmen; penalties"
 usc_title: 8
 usc_section: "1286"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1286"
-generated_at: "2026-11-23T21:25:25.170Z"
+generated_at: "2026-12-06T16:15:43.946Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It shall be unlawful for any person, including the owner, agent, consignee, char
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 6, § 256, [66 Stat. 223](https://www.govinfo.gov/link/statute/66/223); [Pub. L. 101–649, title V, § 543(a)(6)](https://www.govinfo.gov/link/plaw/101/public/649), Nov. 29, 1990, [104 Stat. 5058](https://www.govinfo.gov/link/statute/104/5058).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–649 substituted “Commissioner the sum of $3,000” for “collector of customs of the customs district in which the violation occurred the sum of $1,000” in second sentence, “Commissioner” for “collector of customs” in third sentence, and “$1,500” for “$500” in fourth sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–649 applicable to actions taken after Nov. 29, 1990, see section 543(c) of Pub. L. 101–649, set out as a note under section 1221 of this title.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

@@ -3,9 +3,9 @@ title: "Section 433k - Whitman Mission National Historic Site; acquisition of la
 usc_title: 16
 usc_section: "433k"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 433k"
-generated_at: "2026-11-23T21:25:51.526Z"
+generated_at: "2026-12-06T16:16:07.045Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of the Interior is authorized and directed to acquire, on behalf o
 ## Source Credit
 
 *(June 29, 1936, ch. 863, §§ 1, 2, [49 Stat. 2028](https://www.govinfo.gov/link/statute/49/2028); [Pub. L. 87–471](https://www.govinfo.gov/link/plaw/87/public/471), May 31, 1962, [76 Stat. 90](https://www.govinfo.gov/link/statute/76/90).)*
+
+## Notes
+
+1 So in original.
+Statutory Notes and Related Subsidiaries
+Change of Name “Whitman Mission National Historic Site” and “national historic site” substituted in text for “Whitman National Monument” and “national monument”, respectively, pursuant to Pub. L. 87–471, which redesignated Whitman National Monument as Whitman Mission National Historic Site. See section 433n of this title.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

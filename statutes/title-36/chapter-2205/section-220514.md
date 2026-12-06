@@ -3,21 +3,24 @@ title: "Section 220514 - Annual report on equal treatment of athletes"
 usc_title: 36
 usc_section: "220514"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220514"
-generated_at: "2026-11-23T21:26:13.749Z"
+generated_at: "2026-12-06T16:16:30.090Z"
 status: "active"
 ---
 
 # § 220514. Annual report on equal treatment of athletes
 
-- **(a)** Not less frequently than annually, the corporation shall submit to Congress a report on the compliance of the corporation with paragraphs (1)(D) and (2) of section 220505(d).
-- **(b)** Each report required by subsection (a) shall include detailed information on the median, minimum, and maximum stipends and bonuses provided to athletes, disaggregated by gender, race, and, as applicable, status of participation on a professional sports team.
-
-In General
-
-Matters To Be Included
+- **(a)** In General.— Not less frequently than annually, the corporation shall submit to Congress a report on the compliance of the corporation with paragraphs (1)(D) and (2) of section 220505(d).
+- **(b)** Matters To Be Included.— Each report required by subsection (a) shall include detailed information on the median, minimum, and maximum stipends and bonuses provided to athletes, disaggregated by gender, race, and, as applicable, status of participation on a professional sports team.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–340, § 2(a)(2)(A)](https://www.govinfo.gov/link/plaw/117/public/340), Jan. 5, 2023, [136 Stat. 6176](https://www.govinfo.gov/link/statute/136/6176).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 2(a)(2)(A) of Pub. L. 117–340, which directed that this section be added at the end of “subchapter I of title 36, United States Code”, was executed by adding this section at the end of subchapter I of this chapter, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Rule of Construction For construction of Pub. L. 117–340 as it pertains to certain rights of athletes, see section 2(d) of Pub. L. 117–340, set out as a note under section 220505 of this title.

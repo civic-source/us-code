@@ -3,9 +3,9 @@ title: "Section 677 - Sense of Congress"
 usc_title: 6
 usc_section: "677"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 677"
-generated_at: "2026-11-23T21:25:25.835Z"
+generated_at: "2026-12-06T16:15:43.276Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 It is the sense of Congress that—
 
-  - **(1)** the purpose of this part is to authorize the Secretary to declare that a significant incident has occurred and to establish the authorities that are provided under the declaration to respond to and recover from the significant incident; and
-  - **(2)** the authorities established under this part are intended to enable the Secretary to provide voluntary assistance to non-Federal entities impacted by a significant incident.
+- **(1)** the purpose of this part is to authorize the Secretary to declare that a significant incident has occurred and to establish the authorities that are provided under the declaration to respond to and recover from the significant incident; and
+- **(2)** the authorities established under this part are intended to enable the Secretary to provide voluntary assistance to non-Federal entities impacted by a significant incident.
 
 ## Source Credit
 

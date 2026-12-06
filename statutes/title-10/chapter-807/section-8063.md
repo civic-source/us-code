@@ -3,9 +3,9 @@ title: "Section 8063 - United States Marine Corps: composition; functions"
 usc_title: 10
 usc_section: "8063"
 chapter: 807
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8063"
-generated_at: "2026-11-23T21:25:32.888Z"
+generated_at: "2026-12-06T16:15:51.635Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5013 | 5 U.S.C. 411a(c) (less last 32 words of 1st sentence). | July 26, 1947, ch. 343, § 206(c) (less last 32 words of 1st sentence), 61 Stat. 502 ; as amended June 28, 1952, ch. 479, § 1 , 66 Stat. 282 . |
+| 5013 | 5 U.S.C. 411a(c) (less last 32 words of 1st sentence). | July 26, 1947, ch. 343, § 206(c) (less last 32 words of 1st sentence), 61 Stat. 502; as amended June 28, 1952, ch. 479, § 1, 66 Stat. 282. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,12 @@ June 28, 1952, ch. 479, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 278, § 5013; renumbered § 5063, [Pub. L. 99–433, title V, § 511(b)(3)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1043](https://www.govinfo.gov/link/statute/100/1043); renumbered § 8063, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 5013 5 U.S.C. 411a(c) (less last 32 words of 1st sentence). July 26, 1947, ch. 343, § 206(c) (less last 32 words of 1st sentence), 61 Stat. 502; as amended June 28, 1952, ch. 479, § 1, 66 Stat. 282.
+Prior Provisions A prior section 8066, acts Aug. 10, 1956, ch. 1041, 70A Stat. 494; Sept. 2, 1958, Pub. L. 85–861, § 33(a)(36), 72 Stat. 1566, authorized President, by and with consent of the Senate, to make temporary appointments in grades of general and lieutenant general from officers of Air Force on active duty in any grade above brigadier general and specified the number of positions in each such grade, prior to repeal by Pub. L. 96–513, title II, § 201, title VII, § 701, Dec. 12, 1980, 94 Stat. 2878, 2955, effective Sept. 15, 1981. See section 601 of this title. A prior section 8067 was renumbered section 9067 of this title. A prior section 8069 was renumbered section 9069 of this title.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 5063 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

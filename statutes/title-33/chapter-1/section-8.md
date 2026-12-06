@@ -3,9 +3,9 @@ title: "Section 8 - Toll free rivers in Alabama"
 usc_title: 33
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 8"
-generated_at: "2026-11-23T21:26:11.280Z"
+generated_at: "2026-12-06T16:16:27.268Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Tennessee, Coosa, Cahawba, and Black Warrior Rivers, within the State of Ala
 ## Source Credit
 
 *(R.S. § 5244.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5244 derived from act May 23, 1828, ch. 75, § 7, 4 Stat. 290. Another R.S. 5244 is classified to section 43 of Title 12, Banks and Banking.

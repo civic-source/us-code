@@ -3,9 +3,9 @@ title: "Section 4601 - Congressional declaration of findings and purposes"
 usc_title: 22
 usc_section: "4601"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4601"
-generated_at: "2026-11-23T21:25:58.646Z"
+generated_at: "2026-12-06T16:16:14.229Z"
 status: "active"
 ---
 
@@ -26,3 +26,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–525, title XVII, § 1702](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2649](https://www.govinfo.gov/link/statute/98/2649).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Education Amendments of 1978, referred to in subsec. (a)(7), is Pub. L. 95–561, Nov. 1, 1978, 92 Stat. 2143. Part B (§§ 1511–1519) of title XV of Pub. L. 95–561, which provided for the Commission on Proposals for the National Academy of Peace and Conflict Resolution, was set out as a note under section 1123 of Title 20, Education. For complete classification of this Act to the Code, see Short Title of 1978 Amendment note under section 6301 of Title 20 and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 98–525, title XVII, § 1701, Oct. 19, 1984, 98 Stat. 2649, provided that: “This title [enacting this chapter] may be cited as the ‘United States Institute of Peace Act’.”

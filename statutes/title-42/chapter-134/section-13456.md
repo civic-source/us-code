@@ -3,18 +3,18 @@ title: "Section 13456 - Improving efficiency in energy-intensive industries"
 usc_title: 42
 usc_section: "13456"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13456"
-generated_at: "2026-11-23T21:26:33.608Z"
+generated_at: "2026-12-06T16:16:45.876Z"
 status: "active"
 ---
 
 # § 13456. Improving efficiency in energy-intensive industries
 
-- **(a)** The Secretary, in accordance with sections 13541 and 13542 of this title, shall—
+- **(a)** Secretarial action The Secretary, in accordance with sections 13541 and 13542 of this title, shall—
   - **(1)** pursue a research, development, demonstration and commercial application program intended to improve energy efficiency and productivity in energy-intensive industries and industrial processes; and
   - **(2)** undertake joint ventures to encourage the commercialization of technologies developed under paragraph (1).
-- **(b)**
+- **(b)** Joint ventures
   - **(1)** The Secretary shall—
     - **(A)** conduct a competitive solicitation for proposals from private firms and investors for such joint ventures under subsection (a)(2); and
     - **(B)** provide financial assistance to at least five such joint ventures.

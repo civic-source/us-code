@@ -3,9 +3,9 @@ title: "Section 21101 - Definition"
 usc_title: 36
 usc_section: "21101"
 chapter: 211
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 21101"
-generated_at: "2026-11-23T21:26:13.514Z"
+generated_at: "2026-12-06T16:16:29.923Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ For purposes of this chapter, “State” includes the District of Columbia and 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 21101 | 36:2413. | June 12, 1984 , Pub. L. 98–314, § 14 , 98 Stat. 239 . |
+| 21101 | 36:2413. | June 12, 1984, Pub. L. 98–314, § 14, 98 Stat. 239. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 98–314, § 14
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1292](https://www.govinfo.gov/link/statute/112/1292).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 21101 36:2413. June 12, 1984, Pub. L. 98–314, § 14, 98 Stat. 239. The words “the Commonwealth of Puerto Rico” are omitted as included in “the territories and possessions of the United States”.

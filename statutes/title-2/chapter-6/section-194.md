@@ -3,9 +3,9 @@ title: "Section 194 - Certification of failure to testify or produce; grand jury
 usc_title: 2
 usc_section: "194"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 194"
-generated_at: "2026-11-23T21:25:21.150Z"
+generated_at: "2026-12-06T16:15:39.482Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever a witness summoned as mentioned in section 192 of this title fails to a
 ## Source Credit
 
 *(R.S. § 104; July 13, 1936, ch. 884, [49 Stat. 2041](https://www.govinfo.gov/link/statute/49/2041); June 22, 1938, ch. 594, [52 Stat. 942](https://www.govinfo.gov/link/statute/52/942).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 104 derived from act Jan. 24, 1857, ch. 19, § 3, 11 Stat. 156.
+Amendments 1938—Act June 22, 1938, substituted “section 102” for “section 102 of the Revised Statutes” and inserted “or any joint committee established by a joint or concurrent resolution of the two Houses of Congress”. 1936—Act July 13, 1936, substituted “section 102 of the Revised Statutes” for “section 102”, inserted provisions as to failure to produce and refusal to answer, required a statement of facts constituting the failure to be reported to and filed with the President of the Senate or the Speaker of the House, and directed that said President or Speaker certify the facts to the appropriate United States attorney in lieu of prior certification to the district attorney for the District of Columbia.

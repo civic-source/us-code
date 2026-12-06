@@ -3,11 +3,16 @@ title: "Section 17702 - Transferred"
 usc_title: 42
 usc_section: "17702"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17702"
-generated_at: "2026-11-23T21:26:33.796Z"
+generated_at: "2026-12-06T16:16:46.033Z"
 status: "transferred"
 ---
 
 # §§ 17701, 17702. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 17701, Pub. L. 110–422, § 2, Oct. 15, 2008, 122 Stat. 4781, which related to congressional findings on the 50th anniversary of the establishment of the National Aeronautics and Space Administration, was transferred and is set out as a note under section 20102 of Title 51, National and Commercial Space Programs. Section 17702, Pub. L. 110–422, § 3, Oct. 15, 2008, 122 Stat. 4782, which related to definitions, was transferred and is set out as a note under section 10101 of Title 51.

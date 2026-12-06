@@ -3,9 +3,9 @@ title: "Section 122a - Water quality of Crater Lake; studies and investigations;
 usc_title: 16
 usc_section: "122a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 122a"
-generated_at: "2026-11-23T21:25:51.381Z"
+generated_at: "2026-12-06T16:16:06.885Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized and directed to promptly instigate s
 ## Source Credit
 
 *([Pub. L. 97–250, § 1(c)](https://www.govinfo.gov/link/plaw/97/public/250), Sept. 8, 1982, [96 Stat. 709](https://www.govinfo.gov/link/statute/96/709).)*
+
+## Notes
+
+Editorial Notes
+References in Text The effective date of this provision, referred to in text, probably means the date of enactment of Pub. L. 97–250, which was approved Sept. 8, 1982.

@@ -3,9 +3,9 @@ title: "Section 1592f - Preservation of local civil and criminal jurisdiction, a
 usc_title: 42
 usc_section: "1592f"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1592f"
-generated_at: "2026-11-23T21:26:32.102Z"
+generated_at: "2026-12-06T16:16:44.625Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provisions of law, the acquisition by the United State
 ## Source Credit
 
 *(Sept. 1, 1951, ch. 378, title III, § 307, [65 Stat. 307](https://www.govinfo.gov/link/statute/65/307).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapter X of this chapter, referred to in text, was in the original “title IV of this Act”, meaning title IV of act Sept. 1, 1951, ch. 378, 65 Stat. 310, which enacted sections 1593 to 1593d of this title and was repealed by act June 30, 1953, ch. 170, § 19, 67 Stat. 126.

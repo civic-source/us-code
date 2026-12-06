@@ -3,9 +3,9 @@ title: "Section 1781 - Preschool programs"
 usc_title: 42
 usc_section: "1781"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1781"
-generated_at: "2026-11-23T21:26:32.174Z"
+generated_at: "2026-12-06T16:16:44.681Z"
 status: "active"
 ---
 

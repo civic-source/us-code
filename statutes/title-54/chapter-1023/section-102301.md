@@ -3,46 +3,30 @@ title: "Section 102301 - Volunteers in parks program"
 usc_title: 54
 usc_section: "102301"
 chapter: 1023
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 102301"
-generated_at: "2026-11-23T21:26:42.777Z"
+generated_at: "2026-12-06T16:16:55.426Z"
 status: "active"
 ---
 
 # § 102301. Volunteers in parks program
 
-- **(a)** The Secretary may recruit, train, and accept, without regard to chapter 51 and subchapter III of chapter 53 of title 5 or regulations prescribed under that chapter or subchapter, the services of individuals without compensation as volunteers for or in aid of interpretive functions or other visitor services or activities in and related to System units and related areas. In accepting those services, the Secretary shall not permit the use of volunteers in hazardous duty or law enforcement work or in policymaking processes, or to displace any employee. The services of individuals whom the Secretary determines are skilled in performing hazardous activities may be accepted.
-- **(b)** The Secretary may provide for incidental expenses of volunteers, such as transportation, uniforms, lodging, and subsistence.
-- **(c)**
-  - **(1)** Except as otherwise provided in this section, a volunteer shall not be deemed a Federal employee and shall not be subject to the provisions of law relating to Federal employment, including those relating to hours of work, rates of compensation, leave, unemployment compensation, and Federal employee benefits.
-  - **(2)** For the purpose of sections 1346(b) and 2401(b) and chapter 171 of title 28, a volunteer under this chapter shall be deemed a Federal employee.
-  - **(3)** For the purposes of subchapter I of chapter 81 of title 5, volunteers under this chapter shall be deemed civil employees of the United States within the meaning of the term “employee” as defined in section 8101 of title 5 , and subchapter I of chapter 81 of title 5 shall apply.
-  - **(4)** For the purpose of claims relating to damage to, or loss of, personal property of a volunteer incident to volunteer service, a volunteer under this chapter shall be deemed a Federal employee, and section 3721 of title 31 shall apply.
-- **(d)** There is authorized to be appropriated to carry out this section not more than $9,000,000 for each fiscal year.
+- **(a)** Establishment.— The Secretary may recruit, train, and accept, without regard to chapter 51 and subchapter III of chapter 53 of title 5 or regulations prescribed under that chapter or subchapter, the services of individuals without compensation as volunteers for or in aid of interpretive functions or other visitor services or activities in and related to System units and related areas. In accepting those services, the Secretary shall not permit the use of volunteers in hazardous duty or law enforcement work or in policymaking processes, or to displace any employee. The services of individuals whom the Secretary determines are skilled in performing hazardous activities may be accepted.
+- **(b)** Incidental Expenses.— The Secretary may provide for incidental expenses of volunteers, such as transportation, uniforms, lodging, and subsistence.
+- **(c)** Federal Employee Status for Volunteers.—
+  - **(1)** Employment status of volunteers.— Except as otherwise provided in this section, a volunteer shall not be deemed a Federal employee and shall not be subject to the provisions of law relating to Federal employment, including those relating to hours of work, rates of compensation, leave, unemployment compensation, and Federal employee benefits.
+  - **(2)** Tort claims.— For the purpose of sections 1346(b) and 2401(b) and chapter 171 of title 28, a volunteer under this chapter shall be deemed a Federal employee.
+  - **(3)** Volunteers deemed civil employees.— For the purposes of subchapter I of chapter 81 of title 5, volunteers under this chapter shall be deemed civil employees of the United States within the meaning of the term “employee” as defined in section 8101 of title 5, and subchapter I of chapter 81 of title 5 shall apply.
+  - **(4)** Compensation for losses and damages.— For the purpose of claims relating to damage to, or loss of, personal property of a volunteer incident to volunteer service, a volunteer under this chapter shall be deemed a Federal employee, and section 3721 of title 31 shall apply.
+- **(d)** Authorization of Appropriations.— There is authorized to be appropriated to carry out this section not more than $9,000,000 for each fiscal year.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 102301(a) | 16 U.S.C. 18g . | Pub. L. 91–357, § 1 , July 29, 1970 , 84 Stat. 472 ; Pub. L. 98–540, § 1(b) , Oct. 24, 1984 , 98 Stat. 2718 . |
-| 102301(b) | 16 U.S.C. 18h . | Pub. L. 91–357, § 2 , July 29, 1970 , 84 Stat. 472 . |
-| 102301(c) | 16 U.S.C. 18i . | Pub. L. 91–357, § 3 , July 29, 1970 , 84 Stat. 472 ; Pub. L. 101–286, title II, § 204(b) , May 9, 1990 , 104 Stat. 175 . |
-| 102301(d) | 16 U.S.C. 18j . | Pub. L. 91–357, § 4 , July 29, 1970 , 84 Stat. 472 ; Pub. L. 94–128 , Nov. 13, 1975 , 89 Stat. 682 ; Pub. L. 98–540, § 1(a) , Oct. 24, 1984 , 98 Stat. 2718 ; Pub. L. 104–333, div. I, title VIII, § 805 , Nov. 12, 1996 , 110 Stat. 4188 . |
+| 102301(a) | 16 U.S.C. 18g. | Pub. L. 91–357, § 1, July 29, 1970, 84 Stat. 472; Pub. L. 98–540, § 1(b), Oct. 24, 1984, 98 Stat. 2718. |
+| 102301(b) | 16 U.S.C. 18h. | Pub. L. 91–357, § 2, July 29, 1970, 84 Stat. 472. |
+| 102301(c) | 16 U.S.C. 18i. | Pub. L. 91–357, § 3, July 29, 1970, 84 Stat. 472; Pub. L. 101–286, title II, § 204(b), May 9, 1990, 104 Stat. 175. |
+| 102301(d) | 16 U.S.C. 18j. | Pub. L. 91–357, § 4, July 29, 1970, 84 Stat. 472; Pub. L. 94–128, Nov. 13, 1975, 89 Stat. 682; Pub. L. 98–540, § 1(a), Oct. 24, 1984, 98 Stat. 2718; Pub. L. 104–333, div. I, title VIII, § 805, Nov. 12, 1996, 110 Stat. 4188. |
 
-
-Establishment
-
-Incidental Expenses
-
-Federal Employee Status for Volunteers.—
-
-Employment status of volunteers
-
-Tort claims
-
-Volunteers deemed civil employees
-
-Compensation for losses and damages
-
-Authorization of Appropriations
 
 Historical and Revision Notes
 
@@ -119,3 +103,12 @@ Nov. 12, 1996
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3153](https://www.govinfo.gov/link/statute/128/3153); [Pub. L. 113–235, div. F, title I, § 118](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2421](https://www.govinfo.gov/link/statute/128/2421); [Pub. L. 114–113, div. G, title I, § 114](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2550](https://www.govinfo.gov/link/statute/129/2550); [Pub. L. 114–289, title III, § 303](https://www.govinfo.gov/link/plaw/114/public/289), Dec. 16, 2016, [130 Stat. 1487](https://www.govinfo.gov/link/statute/130/1487).)*
+
+## Notes
+
+Amendment Not Shown in Text Subsection (d) of this section was derived from section 18j of Title 16, Conservation, which was amended by Pub. L. 113–235, div. F, title I, § 118, Dec. 16, 2014, 128 Stat. 2421. For applicability of that amendment to this section, see section 6(b) of Pub. L. 113–287, set out as a Transitional and Savings Provisions note preceding section 100101 of this title. Former section 18j of Title 16 was amended by striking “$3,500,000” and inserting “$5,000,000”.
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 102301(a) 16 U.S.C. 18g. Pub. L. 91–357, § 1, July 29, 1970, 84 Stat. 472; Pub. L. 98–540, § 1(b), Oct. 24, 1984, 98 Stat. 2718. 102301(b) 16 U.S.C. 18h. Pub. L. 91–357, § 2, July 29, 1970, 84 Stat. 472. 102301(c) 16 U.S.C. 18i. Pub. L. 91–357, § 3, July 29, 1970, 84 Stat. 472; Pub. L. 101–286, title II, § 204(b), May 9, 1990, 104 Stat. 175. 102301(d) 16 U.S.C. 18j. Pub. L. 91–357, § 4, July 29, 1970, 84 Stat. 472; Pub. L. 94–128, Nov. 13, 1975, 89 Stat. 682; Pub. L. 98–540, § 1(a), Oct. 24, 1984, 98 Stat. 2718; Pub. L. 104–333, div. I, title VIII, § 805, Nov. 12, 1996, 110 Stat. 4188. In subsection (a), the words “chapter 51 and subchapter III of title 5” are substituted for “the civil service classification laws” for clarity and for consistency with other titles of the United States Code. The words “System units and related areas” are substituted for “areas administered by the Secretary through the National Park Service” for clarity and for consistency in the new title. In subsection (b), the words “of volunteers” are added for clarity. In subsection (c)(3), the words “relating to compensation to Federal employees for work injuries” are omitted as unnecessary. In subsection (d), the words “such sums as may be necessary” are omitted as unnecessary.
+Editorial Notes
+Amendments 2016—Subsec. (d). Pub. L. 114–289 substituted “not more than $9,000,000” for “not more than $7,000,000”. See Amendment Subject to Availability of Appropriations note below. 2015—Subsec. (d). Pub. L. 114–113 substituted “$7,000,000” for “$3,500,000”.
+Statutory Notes and Related Subsidiaries
+Amendment Subject to Availability of Appropriations Pub. L. 114–289, title III, § 303, Dec. 16, 2016, 130 Stat. 1487, provided that the amendment of this section by section 303 is subject to the availability of appropriations.

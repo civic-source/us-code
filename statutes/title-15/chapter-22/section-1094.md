@@ -3,9 +3,9 @@ title: "Section 1094 - Provisions of chapter applicable to registrations on supp
 usc_title: 15
 usc_section: "1094"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1094"
-generated_at: "2026-11-23T21:25:39.786Z"
+generated_at: "2026-12-06T16:15:58.378Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ The provisions of this chapter shall govern so far as applicable applications fo
 ## Source Credit
 
 *(July 5, 1946, ch. 540, title II, § 26, [60 Stat. 436](https://www.govinfo.gov/link/statute/60/436); [Pub. L. 100–667, title I, § 123](https://www.govinfo.gov/link/plaw/100/public/667), Nov. 16, 1988, [102 Stat. 3943](https://www.govinfo.gov/link/statute/102/3943); [Pub. L. 105–330, title II, § 201(a)(6)](https://www.govinfo.gov/link/plaw/105/public/330), Oct. 30, 1998, [112 Stat. 3070](https://www.govinfo.gov/link/statute/112/3070); [Pub. L. 116–260, div. Q, title II, § 225(e)(2)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2207](https://www.govinfo.gov/link/statute/134/2207).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Act Mar. 19, 1920, ch. 104, § 6, 41 Stat. 535.
+Amendments 2020—Pub. L. 116–260 inserted “Registrations on the supplemental register shall be subject to ex parte expungement and ex parte reexamination under sections 1066a and 1066b of this title, respectively.” at end. 1998—Pub. L. 105–330 substituted “, 1057(c),” for “1057(c),,”. 1988—Pub. L. 100–667 inserted reference to sections 1051(b) and 1057(c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2020 Amendment Amendment by Pub. L. 116–260 effective upon the expiration of the 1-year period beginning on Dec. 27, 2020, and applicable to any mark registered before, on, or after that effective date, see section 225(g) of div. Q of Pub. L. 116–260, set out as a note under section 1064 of this title.
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–330 effective Oct. 30, 1998, and applicable only to any civil action filed or proceeding before the United States Patent and Trademark Office commenced on or after such date relating to the registration of a mark, see section 201(b) of Pub. L. 105–330, set out as a note under section 1051 of this title.
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–667 effective one year after Nov. 16, 1988, see section 136 of Pub. L. 100–667, set out as a note under section 1051 of this title.
+Repeal and Effect on Existing Rights Repeal of inconsistent provisions, effect of this chapter on pending proceedings and existing registrations and rights under prior acts, see notes set out under section 1051 of this title.

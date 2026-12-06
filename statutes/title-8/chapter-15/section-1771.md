@@ -3,19 +3,25 @@ title: "Section 1771 - General Accounting Office study"
 usc_title: 8
 usc_section: "1771"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1771"
-generated_at: "2026-11-23T21:25:25.217Z"
+generated_at: "2026-12-06T16:15:44.023Z"
 status: "active"
 ---
 
 # § 1771. General Accounting Office study
 
-- **(a)**
-  - **(1)** The Comptroller General of the United States shall conduct a study to determine the feasibility and utility of implementing a requirement that each nonimmigrant alien in the United States submit to the Commissioner of Immigration and Naturalization each year a current address and, where applicable, the name and address of an employer.
-  - **(2)** In paragraph (1), the term “nonimmigrant alien” means an alien described in section 1101(a)(15) of this title .
-- **(b)** Not later than 1 year after May 14, 2002 , the Comptroller General shall submit to Congress a report on the results of the study under subsection (a). The report shall include the Comptroller General’s findings, together with any recommendations that the Comptroller General considers appropriate.
+- **(a)** Requirement for study
+  - **(1)** In general The Comptroller General of the United States shall conduct a study to determine the feasibility and utility of implementing a requirement that each nonimmigrant alien in the United States submit to the Commissioner of Immigration and Naturalization each year a current address and, where applicable, the name and address of an employer.
+  - **(2)** Nonimmigrant alien defined In paragraph (1), the term “nonimmigrant alien” means an alien described in section 1101(a)(15) of this title.
+- **(b)** Report Not later than 1 year after May 14, 2002, the Comptroller General shall submit to Congress a report on the results of the study under subsection (a). The report shall include the Comptroller General’s findings, together with any recommendations that the Comptroller General considers appropriate.
 
 ## Source Credit
 
 *([Pub. L. 107–173, title VI, § 602](https://www.govinfo.gov/link/plaw/107/public/173), May 14, 2002, [116 Stat. 564](https://www.govinfo.gov/link/statute/116/564).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name General Accounting Office redesignated Government Accountability Office by section 8 of Pub. L. 108–271, set out as a note under section 702 of Title 31, Money and Finance.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

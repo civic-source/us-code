@@ -3,16 +3,16 @@ title: "Section 6263 - Program to monitor department of energy workers exposed t
 usc_title: 10
 usc_section: "6263"
 chapter: 606
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6263"
-generated_at: "2026-11-23T21:25:32.825Z"
+generated_at: "2026-12-06T16:15:51.509Z"
 status: "active"
 ---
 
 # § 6263. Program to monitor department of energy workers exposed to hazardous and radioactive substances
 
-- **(a)** The Secretary of Energy shall establish and carry out a program for the identification and on-going medical evaluation of current and former Department of Energy employees who are subject to significant health risks as a result of the exposure of such employees to hazardous or radioactive substances during such employment.
-- **(b)**
+- **(a)** In General.— The Secretary of Energy shall establish and carry out a program for the identification and on-going medical evaluation of current and former Department of Energy employees who are subject to significant health risks as a result of the exposure of such employees to hazardous or radioactive substances during such employment.
+- **(b)** Implementation of Program.—
   - **(1)** The Secretary shall, with the concurrence of the Secretary of Health and Human Services, issue regulations under which the Secretary shall implement the program. Such regulations shall, to the extent practicable, provide for a process to—
     - **(A)** identify the hazardous substances and radioactive substances to which current and former Department of Energy employees may have been exposed as a result of such employment;
     - **(B)** identify employees referred to in subparagraph (A) who received a level of exposure identified under paragraph (2)(B);
@@ -30,20 +30,18 @@ status: "active"
     - **(D)** Any labor organization or other collective bargaining agent authorized to act on the behalf of employees of a Department of Energy defense nuclear facility.
   - **(4)** The Secretary shall provide for each employee identified under paragraph (1)(B) and provided with any medical examination or test under paragraph (1) to be notified by the appropriate medical personnel of the identification and the results of any such examination or test. Each notification under this paragraph shall be provided in a form that is readily understandable by the employee.
   - **(5)** The Secretary shall collect and assemble information relating to the examinations and tests carried out under paragraph (1).
-  - **(6)** The Secretary shall commence carrying out the program described in this subsection not later than October 23, 1993 .
-- **(c)** Not later than April 23, 1993 , the Secretary shall enter into an agreement with the Secretary of Health and Human Services relating to the establishment and conduct of the program required and regulations issued under this section.
-- **(d)** In this section:
+  - **(6)** The Secretary shall commence carrying out the program described in this subsection not later than October 23, 1993.
+- **(c)** Agreement With Secretary of Health and Human Services.— Not later than April 23, 1993, the Secretary shall enter into an agreement with the Secretary of Health and Human Services relating to the establishment and conduct of the program required and regulations issued under this section.
+- **(d)** Definitions.— In this section:
   - **(1)** The term “Department of Energy defense nuclear facility” has the meaning given that term in section 6243(f).
   - **(2)** The term “Department of Energy employee” means any employee of the Department of Energy employed at a Department of Energy defense nuclear facility, including any employee of a contractor or subcontractor of the Department of Energy employed at such a facility.
-
-In General
-
-Implementation of Program
-
-Agreement With Secretary of Health and Human Services
-
-Definitions
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2)(B), Dec. 18, 2025, [139 Stat. 1421](https://www.govinfo.gov/link/statute/139/1421), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2733 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins.

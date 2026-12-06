@@ -3,9 +3,9 @@ title: "Section 2512 - Disbursing officers; relief"
 usc_title: 28
 usc_section: "2512"
 chapter: 165
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2512"
-generated_at: "2026-11-23T21:26:01.135Z"
+generated_at: "2026-12-06T16:16:16.919Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever the United States Court of Federal Claims finds that any loss by a disb
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 978](https://www.govinfo.gov/link/statute/62/978); [Pub. L. 97–164, title I, § 139(j)(2)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 43](https://www.govinfo.gov/link/statute/96/43); [Pub. L. 102–572, title IX, § 902(a)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 253 (Mar. 3, 1911, ch. 231, § 147, 36 Stat. 1137; June 10, 1921, ch. 18, § 304, 42 Stat. 24). Words “paymaster, quartermaster, commissary of subsistence, or other” were omitted as covered by words “disbursing officer of the United States”. (See reviser’s note under section 1496 of this title.) Changes were made in phraseology.
+Editorial Notes
+Amendments 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 1992—Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1982—Pub. L. 97–164 substituted “United States Claims Court” for “Court of Claims”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of this title.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of this title.

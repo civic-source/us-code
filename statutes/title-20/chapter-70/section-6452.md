@@ -3,19 +3,27 @@ title: "Section 6452 - Programs operated by local educational agencies"
 usc_title: 20
 usc_section: "6452"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6452"
-generated_at: "2026-11-23T21:25:47.517Z"
+generated_at: "2026-12-06T16:16:03.834Z"
 status: "active"
 ---
 
 # § 6452. Programs operated by local educational agencies
 
-- **(a)** With funds made available under section 6422(b) of this title , the State educational agency shall award subgrants to local educational agencies with high numbers or percentages of children and youth residing in locally operated (including county operated) correctional facilities for children and youth (including facilities involved in community day programs).
-- **(b)** A local educational agency that serves a school operated by a correctional facility is not required to operate a program of support for children and youth returning from such school to a school that is not operated by a correctional agency but served by such local educational agency, if more than 30 percent of the children and youth attending the school operated by the correctional facility will reside outside the boundaries served by the local educational agency after leaving such facility.
-- **(c)** A State educational agency shall notify local educational agencies within the State of the eligibility of such agencies to receive a subgrant under this subpart.
-- **(d)** Transitional and supportive programs operated in local educational agencies under this subpart shall be designed primarily to meet the transitional and academic needs of students returning to local educational agencies or alternative education programs from correctional facilities. Services to students at-risk of dropping out of school shall not have a negative impact on meeting such transitional and academic needs of the students returning from correctional facilities.
+- **(a)** Local subgrants With funds made available under section 6422(b) of this title, the State educational agency shall award subgrants to local educational agencies with high numbers or percentages of children and youth residing in locally operated (including county operated) correctional facilities for children and youth (including facilities involved in community day programs).
+- **(b)** Special rule A local educational agency that serves a school operated by a correctional facility is not required to operate a program of support for children and youth returning from such school to a school that is not operated by a correctional agency but served by such local educational agency, if more than 30 percent of the children and youth attending the school operated by the correctional facility will reside outside the boundaries served by the local educational agency after leaving such facility.
+- **(c)** Notification A State educational agency shall notify local educational agencies within the State of the eligibility of such agencies to receive a subgrant under this subpart.
+- **(d)** Transitional and academic services Transitional and supportive programs operated in local educational agencies under this subpart shall be designed primarily to meet the transitional and academic needs of students returning to local educational agencies or alternative education programs from correctional facilities. Services to students at-risk of dropping out of school shall not have a negative impact on meeting such transitional and academic needs of the students returning from correctional facilities.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title I, § 1422](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 107–110, title I, § 101](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1587](https://www.govinfo.gov/link/statute/115/1587); amended [Pub. L. 114–95, title I, § 1401(9)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1903](https://www.govinfo.gov/link/statute/129/1903).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6452, Pub. L. 89–10, title I, § 1422, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3598, related to programs operated by local educational agencies, prior to the general amendment of this subchapter by Pub. L. 107–110.
+Amendments 2015—Subsec. (d). Pub. L. 114–95 substituted “impact on meeting such transitional” for “impact on meeting the transitional”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

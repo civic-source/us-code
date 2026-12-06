@@ -3,9 +3,9 @@ title: "Section 664 - Disclosure of trade secrets; protective orders"
 usc_title: 29
 usc_section: "664"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 664"
-generated_at: "2026-11-23T21:26:02.192Z"
+generated_at: "2026-12-06T16:16:17.655Z"
 status: "active"
 ---
 

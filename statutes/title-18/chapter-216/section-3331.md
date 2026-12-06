@@ -3,9 +3,9 @@ title: "Section 3331 - Summoning and term"
 usc_title: 18
 usc_section: "3331"
 chapter: 216
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3331"
-generated_at: "2026-11-23T21:25:44.199Z"
+generated_at: "2026-12-06T16:16:04.938Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 91–452, title I, § 101(a)](https://www.govinfo.gov/link/plaw/91/public/452), Oct. 15, 1970, [84 Stat. 923](https://www.govinfo.gov/link/statute/84/923); amended [Pub. L. 100–690, title VII, § 7020(d)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4396](https://www.govinfo.gov/link/statute/102/4396).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a). Pub. L. 100–690 inserted “, the Associate Attorney General” after “Deputy Attorney General”.

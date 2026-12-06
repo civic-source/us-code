@@ -3,9 +3,9 @@ title: "Section 499 - Discretionary power to transfer management"
 usc_title: 43
 usc_section: "499"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 499"
-generated_at: "2026-11-23T21:26:19.786Z"
+generated_at: "2026-12-06T16:16:34.914Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever any legally organized water-users’ association or irrigation district
 ## Source Credit
 
 *(Aug. 13, 1914, ch. 247, § 5, [38 Stat. 687](https://www.govinfo.gov/link/statute/38/687).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of part of first sentence of section 5 of act Aug. 13, 1914. Remainder of first sentence and second sentence of such section 5 are classified to section 492 of this title.

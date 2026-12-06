@@ -3,9 +3,9 @@ title: "Section 2388 - Activities affecting armed forces during war"
 usc_title: 18
 usc_section: "2388"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2388"
-generated_at: "2026-11-23T21:25:44.154Z"
+generated_at: "2026-12-06T16:16:04.880Z"
 status: "active"
 ---
 
@@ -19,3 +19,12 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 811](https://www.govinfo.gov/link/statute/62/811); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 33, 34, 35, 37 of title 50, U.S.C., 1940 ed., War and National Defense (June 15, 1917, ch. 30, title I, §§ 3, 4, 5, 8, 40 Stat. 219; Mar. 3, 1921, ch. 136, 41 Stat. 1359; Mar. 28, 1940, ch. 72, § 2, 54 Stat. 79). Sections 33, 34, 35, and 37 of title 50, U.S.C., 1940 ed., War and National Defense, were consolidated. Sections 34, 35, and 37 of title 50, U.S.C., 1940 ed., War and National Defense, are also incorporated in sections 791, 792, and 794 of this title, to which they relate. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000” in last par. of subsec. (a) and in subsec. (c).
+Statutory Notes and Related Subsidiaries
+Repeals Act June 30, 1953, ch. 175, § 7, 67 Stat. 134, repealed Joint Res. July 3, 1952, ch. 570, § 1(a)(29), 66 Stat. 333; Joint Res. Mar. 31, 1953, ch. 13, § 1, 67 Stat. 18, which had provided that this section should continue in force until six months after the termination of the National emergency proclaimed by 1950 Proc. No. 2914, which is set out as a note preceding section 1 of Title 50, War and National Defense.
+Repeal of Extensions of War-time Provisions Joint Res. July 3, 1952, ch. 570, § 6, 66 Stat. 334, repealed Joint Res. Apr. 14, 1952, ch. 204, 66 Stat. 54, as amended by Joint Res. May 28, 1952, ch. 339, 66 Stat. 96. Intermediate extensions by Joint Res. June 14, 1952, ch. 437, 66 Stat. 137, and Joint Res. June 30, 1952, ch. 526, 66 Stat. 296, which continued provisions until July 3, 1952, expired by their own terms.

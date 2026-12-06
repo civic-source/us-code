@@ -3,15 +3,15 @@ title: "Section 33113 - Theft reports"
 usc_title: 49
 usc_section: "33113"
 chapter: 331
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 33113"
-generated_at: "2026-11-23T21:26:40.818Z"
+generated_at: "2026-12-06T16:16:53.180Z"
 status: "active"
 ---
 
 # § 33113. Theft reports
 
-- **(a)** Not later than October 25, 1995 , the Secretary of Transportation shall submit a report to Congress that includes—
+- **(a)** Truck, Multipurpose Passenger Vehicle, and Motorcycle Report.— Not later than October 25, 1995, the Secretary of Transportation shall submit a report to Congress that includes—
   - **(1)** information on the number of trucks, multipurpose passenger vehicles, and motorcycles distributed for sale in interstate commerce that are stolen and recovered annually, compiled by model, make, and line;
   - **(2)** information on the extent to which trucks, multipurpose passenger vehicles, and motorcycles stolen annually are dismantled to recover parts or are exported;
   - **(3)** a description of the market for the stolen parts;
@@ -23,7 +23,7 @@ status: "active"
     - **(D)** to stem the export and import of those stolen motor vehicles or parts; or
     - **(E)** to have benefits greater than the costs of the identification; and
   - **(6)** recommendations on whether, and to what extent, the identification of trucks, multipurpose passenger vehicles, and motorcycles should be required by law.
-- **(b)** Not later than October 25, 1997 , the Secretary shall submit a report to Congress that includes—
+- **(b)** Motor Vehicle Report.— Not later than October 25, 1997, the Secretary shall submit a report to Congress that includes—
   - **(1)** information on—
     - **(A)** the methods and procedures used by public and private entities to collect, compile, and disseminate information on the theft and recovery of motor vehicles, including classes of motor vehicles; and
     - **(B)** the reliability and timeliness of the information and how the information can be improved;
@@ -52,7 +52,7 @@ status: "active"
     - **(B)** amending this chapter to cover more or fewer lines of passenger motor vehicles;
     - **(C)** amending this chapter to cover other classes of motor vehicles; or
     - **(D)** ending the standards for all future motor vehicles.
-- **(c)**
+- **(c)** Bases of Reports.—
   - **(1)** The reports under subsections (a) and (b) of this section each shall be based on—
     - **(A)** information reported under this chapter by insurers of motor vehicles and manufacturers of motor vehicles and major replacement parts;
     - **(B)** information provided by the Federal Bureau of Investigation;
@@ -67,14 +67,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 33113 | 15:2034. | Oct. 20, 1972 , Pub. L. 92–513 , 86 Stat. 947 , § 617; added Oct. 25, 1984 , Pub. L. 98–547, § 101(a) , 98 Stat. 2765 ; Oct. 25, 1992 , Pub. L. 102–519, § 306(a) , (e), 106 Stat. 3397 , 3400. |
+| 33113 | 15:2034. | Oct. 20, 1972, Pub. L. 92–513, 86 Stat. 947, § 617; added Oct. 25, 1984, Pub. L. 98–547, § 101(a), 98 Stat. 2765; Oct. 25, 1992, Pub. L. 102–519, § 306(a), (e), 106 Stat. 3397, 3400. |
 
-
-Truck, Multipurpose Passenger Vehicle, and Motorcycle Report
-
-Motor Vehicle Report
-
-Bases of Reports
 
 Historical and Revision Notes
 
@@ -101,3 +95,9 @@ Pub. L. 102–519, § 306(a)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1089](https://www.govinfo.gov/link/statute/108/1089).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 33113 15:2034. Oct. 20, 1972, Pub. L. 92–513, 86 Stat. 947, § 617; added Oct. 25, 1984, Pub. L. 98–547, § 101(a), 98 Stat. 2765; Oct. 25, 1992, Pub. L. 102–519, § 306(a), (e), 106 Stat. 3397, 3400. In this section, the word “information” is substituted for “data” for consistency in the revised title. The word “standards” is substituted for “standard” because there is more than one standard prescribed under this chapter. In subsection (a), before clause (1), the words “October 25, 1995” are substituted for “3 years after October 25, 1992” (the date of enactment of the Anti-Car Theft Act of 1992) for clarity and to eliminate unnecessary words. In clause (1), the words “distributed for sale in interstate commerce that are” are substituted for “for all such motor vehicles distributed for sale in interstate commerce” for clarity. In clause (5)(A), the word “decrease” is substituted for “have . . . a beneficial impact in decreasing” for consistency and to eliminate unnecessary words. In subsection (b), before clause (1), the words “October 25, 1997” are substituted for “5 years after October 25, 1992” (the date of enactment of the Anti-Car Theft Act of 1992) for clarity and to eliminate unnecessary words. In clause (1)(B), the word “accuracy” is omitted as redundant. In clause (2), the words “distributed for sale in interstate commerce that are” are substituted for “for all such motor vehicles distributed for sale in interstate commerce” for clarity. In clause (9)(A), the word “decrease” is substituted for “have . . . a beneficial impact in decreasing” for consistency and to eliminate unnecessary words. In subsection (c)(1)(C), the words “carrying out” are substituted for “the implementation, administration, and enforcement” for consistency and to eliminate unnecessary words.
+Editorial Notes
+References in Text The Motor Vehicle Theft Law Enforcement Act of 1984, referred to in subsecs. (b)(6)(A), (10) and (c)(1)(D), is Pub. L. 98–547, Oct. 25, 1984, 98 Stat. 2754. Titles II and III of that act enacted sections 511, 512, 553, and 2320 [now 2321] of Title 18, Crimes and Criminal Procedure, and section 1627 of Title 19, Customs Duties, and amended sections 1961, 2311, and 2313 of Title 18. For complete classification of this Act to the Code, see Short Title of 1984 Amendment note set out under section 1901 of Title 15, Commerce and Trade, and Tables.

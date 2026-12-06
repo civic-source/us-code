@@ -3,9 +3,9 @@ title: "Section 20905 - Administration of programs"
 usc_title: 52
 usc_section: "20905"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20905"
-generated_at: "2026-11-23T21:26:42.330Z"
+generated_at: "2026-12-06T16:16:54.898Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In administering the programs under this subchapter, the Administrator shall tak
 ## Source Credit
 
 *([Pub. L. 107–252, title I, § 105](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1673](https://www.govinfo.gov/link/statute/116/1673).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15305 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

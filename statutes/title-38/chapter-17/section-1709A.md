@@ -3,15 +3,15 @@ title: "Section 1709A - Teleconsultation"
 usc_title: 38
 usc_section: "1709A"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1709A"
-generated_at: "2026-11-23T21:26:16.624Z"
+generated_at: "2026-12-06T16:16:31.451Z"
 status: "active"
 ---
 
 # § 1709A. Teleconsultation
 
-- **(a)**
+- **(a)** Teleconsultation.—
   - **(1)** The Secretary shall carry out an initiative of teleconsultation for the provision of remote mental health and traumatic brain injury assessments in facilities of the Department that are not otherwise able to provide such assessments without contracting with third-party providers or reimbursing providers through a fee basis system.
   - **(2)** The Secretary shall, in consultation with appropriate professional societies, promulgate technical and clinical care standards for the use of teleconsultation services within facilities of the Department.
   - **(3)** In carrying out an initiative under paragraph (1), the Secretary shall ensure that facilities of the Department are able to provide a mental health or traumatic brain injury assessment to a veteran through contracting with a third-party provider or reimbursing a provider through a fee basis system when—
@@ -19,11 +19,7 @@ status: "active"
       - **(i)** such contracting or reimbursement; or
       - **(ii)** teleconsultation; and
     - **(B)** providing such assessment with such contracting or reimbursement is more clinically appropriate for the veteran than providing such assessment with teleconsultation.
-- **(b)** In this section, the term “teleconsultation” means the use by a health care specialist of telecommunications to assist another health care provider in rendering a diagnosis or treatment.
-
-Teleconsultation
-
-Teleconsultation Defined
+- **(b)** Teleconsultation Defined.— In this section, the term “teleconsultation” means the use by a health care specialist of telecommunications to assist another health care provider in rendering a diagnosis or treatment.
 
 ## Source Credit
 

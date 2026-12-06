@@ -3,24 +3,24 @@ title: "Section 322 - Special operations forces: training with friendly foreign 
 usc_title: 10
 usc_section: "322"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 322"
-generated_at: "2026-11-23T21:25:32.252Z"
+generated_at: "2026-12-06T16:15:50.415Z"
 status: "active"
 ---
 
 # § 322. Special operations forces: training with friendly foreign forces
 
-- **(a)** Under regulations prescribed pursuant to subsection (c), the commander of the special operations command established pursuant to section 167 of this title and the commander of any other unified or specified combatant command may pay, or authorize payment for, any of the following expenses:
+- **(a)** Authority To Pay Training Expenses.— Under regulations prescribed pursuant to subsection (c), the commander of the special operations command established pursuant to section 167 of this title and the commander of any other unified or specified combatant command may pay, or authorize payment for, any of the following expenses:
   - **(1)** Expenses of training special operations forces assigned to that command in conjunction with training, and training with, armed forces and other security forces of a friendly foreign country.
   - **(2)** Expenses of deploying such special operations forces for that training.
   - **(3)** In the case of training in conjunction with a friendly developing country, the incremental expenses incurred by that country as the direct result of such training.
-- **(b)** The primary purpose of the training for which payment may be made under subsection (a) shall be to train the special operations forces of the combatant command.
-- **(c)** The Secretary of Defense shall prescribe regulations for the administration of this section. The regulations shall require that training activities may be carried out under this section only with the prior approval of the Secretary of Defense. The regulations shall establish accounting procedures to ensure that the expenditures pursuant to this section are appropriate.
-- **(d)** In this section:
+- **(b)** Purpose of Training.— The primary purpose of the training for which payment may be made under subsection (a) shall be to train the special operations forces of the combatant command.
+- **(c)** Regulations.— The Secretary of Defense shall prescribe regulations for the administration of this section. The regulations shall require that training activities may be carried out under this section only with the prior approval of the Secretary of Defense. The regulations shall establish accounting procedures to ensure that the expenditures pursuant to this section are appropriate.
+- **(d)** Definitions.— In this section:
   - **(1)** The term “special operations forces” includes civil affairs forces and military information support operations forces.
   - **(2)** The term “incremental expenses”, with respect to a developing country, means the reasonable and proper cost of rations, fuel, training ammunition, transportation, and other goods and services consumed by such country, except that the term does not include pay, allowances, and other normal costs of such country’s personnel.
-- **(e)** Not later than April 1 of each year, the Secretary of Defense shall submit to Congress a report regarding training during the preceding fiscal year for which expenses were paid under this section. Each report shall specify the following:
+- **(e)** Reports.— Not later than April 1 of each year, the Secretary of Defense shall submit to Congress a report regarding training during the preceding fiscal year for which expenses were paid under this section. Each report shall specify the following:
   - **(1)** All countries in which that training was conducted.
   - **(2)** The type of training conducted, including whether such training was related to counter-narcotics or counter-terrorism activities, the duration of that training, the number of members of the armed forces involved, and expenses paid.
   - **(3)** The extent of participation by foreign military forces, including the number and service affiliation of foreign military personnel involved and physical and financial contribution of each host nation to the training effort.
@@ -28,20 +28,14 @@ status: "active"
   - **(5)** A summary of the expenditures under this section resulting from the training for which expenses were paid under this section.
   - **(6)** A discussion of the unique military training benefit to United States special operations forces derived from the training activities for which expenses were paid under this section.
 
-Authority To Pay Training Expenses
-
-Purpose of Training
-
-Regulations
-
-Definitions
-
-Reports
-
-To
-
-to
-
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title X, § 1052(a)(1)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1470](https://www.govinfo.gov/link/statute/105/1470), § 2011; amended [Pub. L. 104–106, div. A, title XV, § 1503(a)(18)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 512](https://www.govinfo.gov/link/statute/110/512); [Pub. L. 105–261, div. A, title X, § 1062](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2129](https://www.govinfo.gov/link/statute/112/2129); [Pub. L. 112–81, div. A, title X, § 1086(2)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1603](https://www.govinfo.gov/link/statute/125/1603); renumbered § 322, [Pub. L. 114–328, div. A, title XII, § 1244(b)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2518](https://www.govinfo.gov/link/statute/130/2518).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Pub. L. 114–328 renumbered section 2011 of this title as this section. 2011—Subsec. (d)(1). Pub. L. 112–81 substituted “military information support operations” for “psychological operations”. 1998—Subsec. (c). Pub. L. 105–261, § 1062(a), inserted after first sentence “The regulations shall require that training activities may be carried out under this section only with the prior approval of the Secretary of Defense.” Subsec. (e)(5), (6). Pub. L. 105–261, § 1062(b), added pars. (5) and (6). 1996—Subsec. (a). Pub. L. 104–106 substituted “To” for “to” in heading.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective Dec. 31, 2021, of provisions in subsec. (e) of this section requiring submittal of annual report to Congress, see section 1061 of Pub. L. 114–328, set out as a note under section 111 of this title.
+Training of General Purpose Forces of the United States Armed Forces With Military and Other Security Forces of Friendly Foreign Countries Pub. L. 113–66, div. A, title XII, § 1203, Dec. 26, 2013, 127 Stat. 894, related to the training of general purpose forces of the armed forces of the United States with military and other security forces of friendly foreign countries, prior to repeal by Pub. L. 114–328, div. A, title XII, § 1244(c), Dec. 23, 2016, 130 Stat. 2518.

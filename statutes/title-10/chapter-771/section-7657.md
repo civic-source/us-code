@@ -3,9 +3,9 @@ title: "Section 7657 - Sale of ammunition for avalanche-control purposes"
 usc_title: 10
 usc_section: "7657"
 chapter: 771
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7657"
-generated_at: "2026-11-23T21:25:32.874Z"
+generated_at: "2026-12-06T16:15:51.609Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Subject to the needs of the Army, the Secretary of the Army may sell ammunition 
 ## Source Credit
 
 *(Added [Pub. L. 98–525, title XV, § 1538(a)(1)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2636](https://www.govinfo.gov/link/statute/98/2636), § 4657; renumbered § 7657, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 7657 to 7681 were renumbered sections 8857 to 8881 of this title, respectively.
+Amendments 2018—Pub. L. 115–232 renumbered section 4657 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date Pub. L. 98–525, title XV, § 1538(b), Oct. 19, 1984, 98 Stat. 2636, provided that: “Section 4657 [now 7657] of title 10, United States Code, as added by subsection (a), shall take effect on October 1, 1984.”

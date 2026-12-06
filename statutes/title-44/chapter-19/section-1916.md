@@ -3,9 +3,9 @@ title: "Section 1916 - Designation of libraries of accredited law schools as dep
 usc_title: 44
 usc_section: "1916"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1916"
-generated_at: "2026-11-23T21:26:18.401Z"
+generated_at: "2026-12-06T16:16:34.307Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–261, § 1](https://www.govinfo.gov/link/plaw/95/public/261), Apr. 17, 1978, [92 Stat. 199](https://www.govinfo.gov/link/statute/92/199); amended [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2014—Subsec. (a). Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 95–261, § 3, Apr. 17, 1978, 92 Stat. 199, provided that: “The amendments made by this Act [enacting this section] shall take effect on October 1, 1978.”
+Transfer of Functions Functions of Commissioner of Education transferred to Secretary of Education pursuant to section 3441(a)(1) of Title 20, Education.

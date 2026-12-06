@@ -3,9 +3,9 @@ title: "Section 693d - Cooperation with public and private agencies; contributio
 usc_title: 16
 usc_section: "693d"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 693d"
-generated_at: "2026-11-23T21:25:51.724Z"
+generated_at: "2026-12-06T16:16:07.297Z"
 status: "active"
 ---
 

@@ -1,13 +1,22 @@
 ---
-title: "Section 1730e - Repealed. Pub. L. 96–221, title V, § 529 , Mar. 31, 1980 , 94 Stat. 168"
+title: "Section 1730e - Repealed. Pub. L. 96–221, title V, § 529, Mar. 31, 1980, 94 Stat. 168"
 usc_title: 12
 usc_section: "1730e"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1730e"
-generated_at: "2026-11-23T21:25:36.916Z"
+generated_at: "2026-12-06T16:15:55.857Z"
 status: "repealed"
 ---
 
-# § 1730e. Repealed. Pub. L. 96–221, title V, § 529 , Mar. 31, 1980 , 94 Stat. 168
+# § 1730e. Repealed. Pub. L. 96–221, title V, § 529, Mar. 31, 1980, 94 Stat. 168
 
+
+## Notes
+
+Section, act June 27, 1934, ch. 847, title IV, § 412, as added Dec. 28, 1979, Pub. L. 96–161, title II, § 203, 93 Stat. 1236, provided that if the applicable rate prescribed in this section exceeded the rate an insured institution would be permitted to charge in the absence of this section, then such institution could, for a business or agricultural loan of $25,000 or more, notwithstanding State law, take or charge on any evidence of debt, interest of not more than 5 per centum in excess of the discount rate in effect at the Federal Reserve bank in the district in which the institution was located, that the taking or charging of interest at a greater rate than that prescribed by this section, if knowingly done, would be deemed a forfeit of the entire interest on that particular evidence of debt, and that if such greater rate of interest had already been paid, the payor could recover twice the amount of such payment in a civil action commenced within two years of such payment. See section 1730g of this title.
+A prior section 1730e, act June 27, 1934, ch. 847, § 412, as added Nov. 5, 1979, Pub. L. 96–104, title I, § 103, 93 Stat. 790, identical to this section as added by Pub. L. 96–161, was repealed by section 212 of Pub. L. 96–161, effective at the close of Dec. 27, 1979, except that its provisions would continue to apply to any loan made in any State on or after Nov. 5, 1979, but prior to such repeal.
+A prior section 1730e, act June 27, 1934, ch. 847, § 412, as added Oct. 29, 1974, Pub. L. 93–501, title II, § 203, 88 Stat. 1559, identical to this section as added by Pub. L. 96–104, was repealed by section 1 of Pub. L. 96–104 except that its provisions shall continue to apply to any loan made in any State during the period specified in section 206 of Pub. L. 93–501.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 96–221, title V, § 529, Mar. 31, 1980, 94 Stat. 168, provided that the repeal of this section is effective at close of Mar. 31, 1980.
+Savings Provision Pub. L. 96–221, title V, § 529, Mar. 31, 1980, 94 Stat. 168, provided that, notwithstanding the repeal of Pub. L. 96–104 and title II of Pub. L. 96–161, this section [which had been enacted by those laws] shall continue to apply to any loan made, any deposit made, or any obligation issued in any State during any period when this section was in effect in such State.

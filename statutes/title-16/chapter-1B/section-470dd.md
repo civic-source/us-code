@@ -3,9 +3,9 @@ title: "Section 470dd - Custody of archaeological resources"
 usc_title: 16
 usc_section: "470dd"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 470dd"
-generated_at: "2026-11-23T21:25:51.639Z"
+generated_at: "2026-12-06T16:16:07.177Z"
 status: "active"
 ---
 
@@ -13,9 +13,17 @@ status: "active"
 
 The Secretary of the Interior may promulgate regulations providing for—
 
-  - **(1)** the exchange, where appropriate, between suitable universities, museums, or other scientific or educational institutions, of archaeological resources removed from public lands and Indian lands pursuant to this chapter, and
-  - **(2)** the ultimate disposition of such resources and other resources removed pursuant to chapter 3125 or chapter 3203 of title 54.
+- **(1)** the exchange, where appropriate, between suitable universities, museums, or other scientific or educational institutions, of archaeological resources removed from public lands and Indian lands pursuant to this chapter, and
+- **(2)** the ultimate disposition of such resources and other resources removed pursuant to chapter 3125 or chapter 3203 of title 54.
+
+Any exchange or ultimate disposition under such regulation of archaeological resources excavated or removed from Indian lands shall be subject to the consent of the Indian or Indian tribe which owns or has jurisdiction over such lands. Following promulgation of regulations under this section, notwithstanding any other provision of law, such regulations shall govern the disposition of archaeological resources removed from public lands and Indian lands pursuant to this chapter.
+
 
 ## Source Credit
 
 *([Pub. L. 96–95, § 5](https://www.govinfo.gov/link/plaw/96/public/95), Oct. 31, 1979, [93 Stat. 724](https://www.govinfo.gov/link/statute/93/724); [Pub. L. 113–287, § 5(d)(7)](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3264](https://www.govinfo.gov/link/statute/128/3264).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2014—Par. (2). Pub. L. 113–287 substituted “chapter 3125 or chapter 3203 of title 54” for “the Act of June 27, 1960 (16 U.S.C. 469–469c) or the Act of June 8, 1906 (16 U.S.C. 431–433)”.

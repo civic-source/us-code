@@ -3,16 +3,16 @@ title: "Section 718p - Authority to issue electronic duck stamps"
 usc_title: 16
 usc_section: "718p"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 718p"
-generated_at: "2026-11-23T21:25:51.737Z"
+generated_at: "2026-12-06T16:16:07.316Z"
 status: "active"
 ---
 
 # § 718p. Authority to issue electronic duck stamps
 
-- **(a)** The Secretary may authorize any State to issue electronic stamps in accordance with this subchapter.
-- **(b)** The Secretary shall implement this section in consultation with State management agencies.
+- **(a)** In general The Secretary may authorize any State to issue electronic stamps in accordance with this subchapter.
+- **(b)** Consultation The Secretary shall implement this section in consultation with State management agencies.
 
 ## Source Credit
 

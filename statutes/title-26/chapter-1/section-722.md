@@ -3,9 +3,9 @@ title: "Section 722 - Basis of contributing partner’s interest"
 usc_title: 26
 usc_section: "722"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 722"
-generated_at: "2026-11-23T21:26:06.374Z"
+generated_at: "2026-12-06T16:16:22.539Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The basis of an interest in a partnership acquired by a contribution of property
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 245; [Pub. L. 94–455, title XXI, § 2131(c)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1924](https://www.govinfo.gov/link/statute/90/1924); [Pub. L. 98–369, div. A, title VII, § 722(f)(1)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 974](https://www.govinfo.gov/link/statute/98/974).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–369 inserted “under section 721(b)” after “gain recognized”. 1976—Pub. L. 94–455 inserted “increased by the amount (if any) of gain recognized to the contributing partner at such time” after “at the time of the contribution”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Pub. L. 98–369, div. A, title VII, § 722(f)(2), July 18, 1984, 98 Stat. 974, provided that: “The amendments made by paragraph (1) [amending this section and section 723 of this title] shall take effect as if included in the amendments made by section 2131 of the Tax Reform Act of 1976 [Pub. L. 94–455].”
+Effective Date of 1976 Amendment For effective date of amendment made by Pub. L. 94–455, see section 2131(f)(3)–(5) of Pub. L. 94–455, set out as a note under section 721 of this title.

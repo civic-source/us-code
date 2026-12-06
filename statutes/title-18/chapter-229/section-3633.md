@@ -3,15 +3,15 @@ title: "Section 3633 - Evidence-based recidivism reduction program and recommend
 usc_title: 18
 usc_section: "3633"
 chapter: 229
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3633"
-generated_at: "2026-11-23T21:25:44.222Z"
+generated_at: "2026-12-06T16:16:04.974Z"
 status: "active"
 ---
 
 # § 3633. Evidence-based recidivism reduction program and recommendations
 
-- **(a)** Prior to releasing the System, in consultation with the Independent Review Committee authorized by the First Step Act of 2018, the Attorney General shall—
+- **(a)** In General.— Prior to releasing the System, in consultation with the Independent Review Committee authorized by the First Step Act of 2018, the Attorney General shall—
   - **(1)** review the effectiveness of evidence-based recidivism reduction programs that exist as of the date of enactment of this subchapter in prisons operated by the Bureau of Prisons;
   - **(2)** review available information regarding the effectiveness of evidence-based recidivism reduction programs and productive activities that exist in State-operated prisons throughout the United States;
   - **(3)** identify the most effective evidence-based recidivism reduction programs;
@@ -20,14 +20,15 @@ status: "active"
     - **(A)** evidence-based recidivism reduction programs;
     - **(B)** the ability for faith-based organizations to function as a provider of educational evidence-based programs outside of the religious classes and services provided through the Chaplaincy; and
     - **(C)** the addition of any new effective evidence-based recidivism reduction programs that the Attorney General finds.
-- **(b)** In carrying out subsection (a), the Attorney General shall consider the prevalence and mitigation of dyslexia in prisons, including by—
+- **(b)** Review and Recommendations Regarding Dyslexia Mitigation.— In carrying out subsection (a), the Attorney General shall consider the prevalence and mitigation of dyslexia in prisons, including by—
   - **(1)** reviewing statistics on the prevalence of dyslexia, and the effectiveness of any programs implemented to mitigate the effects of dyslexia, in prisons operated by the Bureau of Prisons and State-operated prisons throughout the United States; and
   - **(2)** incorporating the findings of the Attorney General under paragraph (1) of this subsection into any directives given to the Bureau of Prisons under paragraph (5) of subsection (a).
-
-In General
-
-Review and Recommendations Regarding Dyslexia Mitigation
 
 ## Source Credit
 
 *(Added [Pub. L. 115–391, title I, § 101(a)](https://www.govinfo.gov/link/plaw/115/public/391), Dec. 21, 2018, [132 Stat. 5204](https://www.govinfo.gov/link/statute/132/5204).)*
+
+## Notes
+
+Editorial Notes
+References in Text The First Step Act of 2018, referred to in subsec. (a), is Pub. L. 115–391, Dec. 21, 2018, 132 Stat. 5194. For complete classification of this Act to the Code, see Short Title of 2018 Amendment note under section 1 of this title and Tables. The date of enactment of this subchapter, referred to in subsec. (a)(1), is the date of enactment of Pub. L. 115–391, which was approved Dec. 21, 2018.

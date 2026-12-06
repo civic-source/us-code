@@ -3,9 +3,9 @@ title: "Section 3 - Duties of United States Bureau of Mines"
 usc_title: 30
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:00.358Z"
+generated_at: "2026-12-06T16:16:16.053Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be the province and duty of the United States Bureau of Mines, subject 
 ## Source Credit
 
 *(May 16, 1910, ch. 240, § 2, [36 Stat. 370](https://www.govinfo.gov/link/statute/36/370); Feb. 25, 1913, ch. 72, § 2, [37 Stat. 681](https://www.govinfo.gov/link/statute/37/681); Ex. Ord. No. 4239, June 4, 1925; Ex. Ord. No. 6611, Feb. 22, 1934; [Pub. L. 102–285, § 10(b)](https://www.govinfo.gov/link/plaw/102/public/285), May 18, 1992, [106 Stat. 172](https://www.govinfo.gov/link/statute/106/172).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Bureau of Mines” substituted in text for “Bureau of Mines” pursuant to section 10(b) of Pub. L. 102–285, set out as a note under section 1 of this title. For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see Transfer of Functions note set out under section 1 of this title.

@@ -3,11 +3,16 @@ title: "Section 755 - Omitted"
 usc_title: 48
 usc_section: "755"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 755"
-generated_at: "2026-11-23T21:26:37.974Z"
+generated_at: "2026-12-06T16:16:48.527Z"
 status: "omitted"
 ---
 
 # § 755. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Apr. 12, 1900, ch. 191, § 11, 31 Stat. 80, provided for redemption by Secretary of the Treasury of Puerto Rican silver coins known as the peso and all other Puerto Rican silver and coppers in circulation on Apr. 12, 1900, except those imported after Feb. 1, 1900, at rate of 60 cents per peso and for recoinage of such coins into United States coins, and made United States coins sole legal tender in payment of debts, except those owing prior to Apr. 12, 1900, which were payable in Puerto Rico coins or their exchanged equivalents.

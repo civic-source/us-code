@@ -3,9 +3,9 @@ title: "Section 7112 - Determination of appropriate units for labor organization
 usc_title: 5
 usc_section: "7112"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7112"
-generated_at: "2026-11-23T21:25:23.334Z"
+generated_at: "2026-12-06T16:15:41.267Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** The Authority shall determine the appropriateness of any unit. The Authority shall determine in each case whether, in order to ensure employees the fullest freedom in exercising the rights guaranteed under this chapter, the appropriate unit should be established on an agency, plant, installation, functional, or other basis and shall determine any unit to be an appropriate unit only if the determination will ensure a clear and identifiable community of interest among the employees in the unit and will promote effective dealings with, and efficiency of the operations of the agency involved.
 - **(b)** A unit shall not be determined to be appropriate under this section solely on the basis of the extent to which employees in the proposed unit have organized, nor shall a unit be determined to be appropriate if it includes—
-  - **(1)** except as provided under section 7135(a)(2) of this title , any management official or supervisor;
+  - **(1)** except as provided under section 7135(a)(2) of this title, any management official or supervisor;
   - **(2)** a confidential employee;
   - **(3)** an employee engaged in personnel work in other than a purely clerical capacity;
   - **(4)** an employee engaged in administering the provisions of this chapter;
@@ -28,3 +28,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1200](https://www.govinfo.gov/link/statute/92/1200); amended [Pub. L. 102–378, § 2(54)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1354](https://www.govinfo.gov/link/statute/106/1354).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (a). Pub. L. 102–378 struck out “(1)” after subsec. (a) designation.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.

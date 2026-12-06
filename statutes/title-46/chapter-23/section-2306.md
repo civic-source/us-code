@@ -3,9 +3,9 @@ title: "Section 2306 - Vessel reporting requirements"
 usc_title: 46
 usc_section: "2306"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2306"
-generated_at: "2026-11-23T21:26:37.036Z"
+generated_at: "2026-12-06T16:16:49.354Z"
 status: "active"
 ---
 
@@ -30,3 +30,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–498, title II, § 212(a)(3)](https://www.govinfo.gov/link/plaw/98/public/498), Oct. 19, 1984, [98 Stat. 2305](https://www.govinfo.gov/link/statute/98/2305); amended [Pub. L. 109–304, § 15(9)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1703](https://www.govinfo.gov/link/statute/120/1703); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(b)(2), Jan. 1, 2021, [134 Stat. 4751](https://www.govinfo.gov/link/statute/134/4751).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a)(3). Pub. L. 116–283 amended par. (3) generally. Prior to amendment, par. (3) read as follows: “A person notifying the Coast Guard under paragraph (1) or (2) of this subsection shall provide the name and identification number of the vessel, the names of individuals on board, and other information that may be requested by the Coast Guard. The owner, charterer, managing operator, or agent also shall submit written confirmation to the Coast Guard within 24 hours after nonwritten notification to the Coast Guard under those paragraphs.” 2006—Subsec. (a)(2). Pub. L. 109–304 substituted “section 50113 of this title” for “section 212(A) of the Merchant Marine Act, 1936 (46 App. U.S.C. 1122a),”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 98–498, title II, § 214, Oct. 19, 1984, 98 Stat. 2306, provided that: “Sections 211(a) and 212 of this subtitle [enacting this section and amending sections 2302, 3309, 6101, and 6103 of this title] are effective one hundred and eighty days after the date of enactment of this Act [Oct. 19, 1984].”
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

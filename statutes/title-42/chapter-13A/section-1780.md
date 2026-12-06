@@ -3,18 +3,27 @@ title: "Section 1780 - Prohibitions"
 usc_title: 42
 usc_section: "1780"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1780"
-generated_at: "2026-11-23T21:26:32.174Z"
+generated_at: "2026-12-06T16:16:44.681Z"
 status: "active"
 ---
 
 # § 1780. Prohibitions
 
-- **(a)** In carrying out the provisions of sections 1772 and 1773 of this title, the Secretary shall not impose any requirements with respect to teaching personnel, curriculum, instruction, methods of instruction, and materials of instruction.
-- **(b)** The value of assistance to children under this chapter shall not be considered to be income or resources for any purpose under any Federal or State laws including, but not limited to, laws relating to taxation, welfare, and public assistance programs. Expenditures of funds from State and local sources for the maintenance of food programs for children shall not be diminished as a result of funds received under this chapter.
-- **(c)** Section 1693 o –2 of title 15 shall not apply to electronic benefit transfer systems established under this chapter or the Richard B. Russell National School Lunch Act ( 42 U.S.C. 1751 et seq.).
+- **(a)** Interference with school personnel, curriculum, or instruction In carrying out the provisions of sections 1772 and 1773 of this title, the Secretary shall not impose any requirements with respect to teaching personnel, curriculum, instruction, methods of instruction, and materials of instruction.
+- **(b)** Inclusion of assistance in determining income or resources The value of assistance to children under this chapter shall not be considered to be income or resources for any purpose under any Federal or State laws including, but not limited to, laws relating to taxation, welfare, and public assistance programs. Expenditures of funds from State and local sources for the maintenance of food programs for children shall not be diminished as a result of funds received under this chapter.
+- **(c)** Federal law not applicable Section 1693o–2 of title 15 shall not apply to electronic benefit transfer systems established under this chapter or the Richard B. Russell National School Lunch Act (42 U.S.C. 1751 et seq.).
 
 ## Source Credit
 
 *([Pub. L. 89–642, § 11](https://www.govinfo.gov/link/plaw/89/public/642), Oct. 11, 1966, [80 Stat. 889](https://www.govinfo.gov/link/statute/80/889); [Pub. L. 97–35, title VIII, § 819(f)](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 533](https://www.govinfo.gov/link/statute/95/533); [Pub. L. 104–193, title VII, § 726](https://www.govinfo.gov/link/plaw/104/public/193), Aug. 22, 1996, [110 Stat. 2302](https://www.govinfo.gov/link/statute/110/2302); [Pub. L. 111–203, title X, § 1075(d)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2074](https://www.govinfo.gov/link/statute/124/2074).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Richard B. Russell National School Lunch Act, referred to in subsec. (c), is act June 4, 1946, ch. 281, 60 Stat. 230, which is classified generally to chapter 13 (§ 1751 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1751 of this title and Tables.
+Amendments 2010—Subsec. (c). Pub. L. 111–203 added subsec. (c). 1996—Subsec. (a). Pub. L. 104–193 substituted “the Secretary shall not” for “neither the Secretary nor the State shall”. 1981—Subsec. (a). Pub. L. 97–35 struck out reference to section 1774 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as an Effective Date note under section 5301 of Title 12, Banks and Banking.
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–35 effective Oct. 1, 1981, see section 820(a)(4) of Pub. L. 97–35, set out as a note under section 1753 of this title.

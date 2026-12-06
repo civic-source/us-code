@@ -3,17 +3,22 @@ title: "Section 283z - Proposal of light-capital or intermediate technologies as
 usc_title: 22
 usc_section: "283z"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 283z"
-generated_at: "2026-11-23T21:25:58.354Z"
+generated_at: "2026-12-06T16:16:13.697Z"
 status: "active"
 ---
 
 # § 283z. Proposal of light-capital or intermediate technologies as part of Bank’s development strategy
 
-- **(a)** The United States Executive Director of the Bank shall propose to the Board of Executive Directors of the Bank the adoption of a resolution providing (1) that the development and utilization of light-capital or intermediate technologies should be accepted as major facets of the Bank’s development strategy, and (2) that such light-capital or intermediate technologies should be developed and utilized as soon as possible in all Bank activities. Such resolution shall further provide that, by the close of the calendar year 1977, some projects that employ primarily such light-capital or intermediate technologies shall be designed and approved.
-- **(b)** The United States Governor of the Bank shall report to the Congress no later than six months after May 31, 1976 , on the proposal made under subsection (a), and no later than twelve months after such date on the progress that has been made with respect to such proposal.
+- **(a)** Contents of proposed resolution The United States Executive Director of the Bank shall propose to the Board of Executive Directors of the Bank the adoption of a resolution providing (1) that the development and utilization of light-capital or intermediate technologies should be accepted as major facets of the Bank’s development strategy, and (2) that such light-capital or intermediate technologies should be developed and utilized as soon as possible in all Bank activities. Such resolution shall further provide that, by the close of the calendar year 1977, some projects that employ primarily such light-capital or intermediate technologies shall be designed and approved.
+- **(b)** Progress report to Congress The United States Governor of the Bank shall report to the Congress no later than six months after May 31, 1976, on the proposal made under subsection (a), and no later than twelve months after such date on the progress that has been made with respect to such proposal.
 
 ## Source Credit
 
 *([Pub. L. 86–147, § 28](https://www.govinfo.gov/link/plaw/86/public/147), formerly § 29, as added [Pub. L. 94–302, title I, § 104](https://www.govinfo.gov/link/plaw/94/public/302), May 31, 1976, [90 Stat. 593](https://www.govinfo.gov/link/statute/90/593); renumbered § 28, [Pub. L. 96–259, title I, § 101(1)](https://www.govinfo.gov/link/plaw/96/public/259), June 3, 1980, [94 Stat. 429](https://www.govinfo.gov/link/statute/94/429).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 28 of Pub. L. 86–147, as added by section 103(a)(1) of Pub. L. 94–302, was classified to section 283y of this title prior to repeal by Pub. L. 95–118, title VII, § 702, Oct. 3, 1977, 91 Stat. 1070.

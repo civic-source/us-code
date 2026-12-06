@@ -3,25 +3,25 @@ title: "Section 6613 - Local uses of funds"
 usc_title: 20
 usc_section: "6613"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6613"
-generated_at: "2026-11-23T21:25:47.525Z"
+generated_at: "2026-12-06T16:16:03.840Z"
 status: "active"
 ---
 
 # § 6613. Local uses of funds
 
-- **(a)** A local educational agency that receives a subgrant under section 6612 of this title shall use the funds made available through the subgrant to develop, implement, and evaluate comprehensive programs and activities described in subsection (b), which may be carried out—
+- **(a)** In general A local educational agency that receives a subgrant under section 6612 of this title shall use the funds made available through the subgrant to develop, implement, and evaluate comprehensive programs and activities described in subsection (b), which may be carried out—
   - **(1)** through a grant or contract with a for-profit or nonprofit entity; or
-  - **(2)** in partnership with an institution of higher education or an Indian tribe or tribal organization (as such terms are defined under section 5304 of title 25 ).
-- **(b)** The programs and activities described in this subsection—
+  - **(2)** in partnership with an institution of higher education or an Indian tribe or tribal organization (as such terms are defined under section 5304 of title 25).
+- **(b)** Types of activities The programs and activities described in this subsection—
   - **(1)** shall be in accordance with the purpose of this subchapter;
   - **(2)** shall address the learning needs of all students, including children with disabilities, English learners, and gifted and talented students; and
   - **(3)** may include, among other programs and activities—
     - **(A)** developing or improving a rigorous, transparent, and fair evaluation and support system for teachers, principals, or other school leaders that—
       - **(i)** is based in part on evidence of student achievement, which may include student growth; and
       - **(ii)** shall include multiple measures of educator performance and provide clear, timely, and useful feedback to teachers, principals, or other school leaders;
-    - **(B)** developing and implementing initiatives to assist in recruiting, hiring, and retaining effective teachers, particularly in low-income schools with high percentages of ineffective teachers and high percentages of students who do not meet the challenging State academic standards, to improve within-district equity in the distribution of teachers, consistent with section 6311(g)(1)(B) of this title , such as initiatives that provide—
+    - **(B)** developing and implementing initiatives to assist in recruiting, hiring, and retaining effective teachers, particularly in low-income schools with high percentages of ineffective teachers and high percentages of students who do not meet the challenging State academic standards, to improve within-district equity in the distribution of teachers, consistent with section 6311(g)(1)(B) of this title, such as initiatives that provide—
       - **(i)** expert help in screening candidates and enabling early hiring;
       - **(ii)** differential and incentive pay for teachers, principals, or other school leaders in high-need academic subject areas and specialty areas, which may include performance-based pay systems;
       - **(iii)** teacher, paraprofessional, principal, or other school leader advancement and professional growth, and an emphasis on leadership opportunities, multiple career paths, and pay differentiation;
@@ -63,3 +63,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–10, title II, § 2103](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title II, § 2002](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1926](https://www.govinfo.gov/link/statute/129/1926).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6613, Pub. L. 89–10, title II, § 2113, as added Pub. L. 107–110, title II, § 201, Jan. 8, 2002, 115 Stat. 1625, related to State use of funds, prior to repeal by Pub. L. 114–95, § 5, title II, § 2002, Dec. 10, 2015, 129 Stat. 1806, 1913, effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs. A prior section 2103 of Pub. L. 89–10 was classified to section 6603 of this title, prior to repeal by Pub. L. 114–95. Another prior section 2103 of Pub. L. 89–10 was classified to section 6623 of this title, prior to the general amendment of this subchapter by Pub. L. 107–110. Another prior section 2103 of Pub. L. 89–10 was classified to section 3003 of this title, prior to the general amendment of Pub. L. 89–10 by Pub. L. 103–382.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

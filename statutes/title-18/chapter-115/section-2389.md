@@ -3,9 +3,9 @@ title: "Section 2389 - Recruiting for service against United States"
 usc_title: 18
 usc_section: "2389"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2389"
-generated_at: "2026-11-23T21:25:44.154Z"
+generated_at: "2026-12-06T16:16:04.880Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever recruits soldiers or sailors within the United States, or in any place s
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 811](https://www.govinfo.gov/link/statute/62/811); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 7 (Mar. 4, 1909, ch. 321, § 7, 35 Stat. 1089). Mandatory punishment provision was rephrased in the alternative. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000” in last par.

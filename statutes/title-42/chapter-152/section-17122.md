@@ -3,15 +3,15 @@ title: "Section 17122 - Research and development"
 usc_title: 42
 usc_section: "17122"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17122"
-generated_at: "2026-11-23T21:26:33.769Z"
+generated_at: "2026-12-06T16:16:46.010Z"
 status: "active"
 ---
 
 # § 17122. Research and development
 
-- **(a)** The Federal Director and the Commercial Director, jointly and in coordination with the Advisory Committee, shall—
+- **(a)** Establishment The Federal Director and the Commercial Director, jointly and in coordination with the Advisory Committee, shall—
   - **(1)**
     - **(A)** survey existing research and studies relating to high-performance green buildings; and
     - **(B)** coordinate activities of common interest;
@@ -30,13 +30,18 @@ status: "active"
       - **(i)** to monitor and assess the life-cycle performance of facilities (including demonstration projects) built as high-performance green buildings; and
       - **(ii)** to perform life-cycle assessments; and
     - **(C)** identifies and tests new and emerging technologies for high-performance green buildings;
-  - **(3)** assist the budget and life-cycle costing functions of the Directors’ Offices under section 17092(d) of this title ;
+  - **(3)** assist the budget and life-cycle costing functions of the Directors’ Offices under section 17092(d) of this title;
   - **(4)** study and identify potential benefits of green buildings relating to security, natural disaster, and emergency needs of the Federal Government; and
   - **(5)** support other research initiatives determined by the Directors’ Offices.
-- **(b)** The Federal Director, in consultation with the Administrator of the Environmental Protection Agency and the Advisory Committee, shall develop and carry out a comprehensive indoor air quality program for all Federal facilities to ensure the safety of Federal workers and facility occupants—
+- **(b)** Indoor air quality The Federal Director, in consultation with the Administrator of the Environmental Protection Agency and the Advisory Committee, shall develop and carry out a comprehensive indoor air quality program for all Federal facilities to ensure the safety of Federal workers and facility occupants—
   - **(1)** during new construction and renovation of facilities; and
   - **(2)** in existing facilities.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title IV, § 492](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1651](https://www.govinfo.gov/link/statute/121/1651).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

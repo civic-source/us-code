@@ -3,9 +3,9 @@ title: "Section 177 - Purchases or grants of lands from Indians"
 usc_title: 25
 usc_section: "177"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 177"
-generated_at: "2026-11-23T21:25:54.547Z"
+generated_at: "2026-12-06T16:16:09.998Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No purchase, grant, lease, or other conveyance of lands, or of any title or clai
 ## Source Credit
 
 *(R.S. § 2116.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2116 derived from act June 30, 1834, ch. 161, § 12, 4 Stat. 730.

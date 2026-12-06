@@ -3,9 +3,9 @@ title: "Section 5671 - Penalty and forfeiture for evasion of beer tax and fraudu
 usc_title: 26
 usc_section: "5671"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5671"
-generated_at: "2026-11-23T21:26:06.734Z"
+generated_at: "2026-12-06T16:16:23.062Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whoever evades or attempts to evade any tax imposed by section 5051, or with int
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1408](https://www.govinfo.gov/link/statute/72/1408); amended [Pub. L. 109–59, title XI, § 11125(b)(18)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1956](https://www.govinfo.gov/link/statute/119/1956).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5671, act Aug. 16, 1954, ch. 736, 68A Stat. 696, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 2005—Pub. L. 109–59 struck out “or 5091” after “section 5051”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–59 effective July 1, 2008, but inapplicable to taxes imposed for periods before such date, see section 11125(c) of Pub. L. 109–59, set out as a note under section 5002 of this title.
+Effective Date Section effective July 1, 1959, see section 210(a)(1) of Pub. L. 85–859, set out as a note under section 5001 of this title.

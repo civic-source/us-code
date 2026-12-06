@@ -3,21 +3,21 @@ title: "Section 220542 - Additional duties"
 usc_title: 36
 usc_section: "220542"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220542"
-generated_at: "2026-11-23T21:26:13.756Z"
+generated_at: "2026-12-06T16:16:30.095Z"
 status: "active"
 ---
 
 # § 220542. Additional duties
 
-- **(a)** The Center shall—
+- **(a)** In General.— The Center shall—
   - **(1)** develop training, oversight practices, policies, and procedures for implementation by a national governing body to prevent the abuse, including emotional, physical, and sexual abuse, of any amateur athlete; 1 1 So in original.
   - **(2)** include in the policies and procedures developed under section 220541(a)(3)— 2 2 See References in Text note below.
     - **(A)** a requirement that all adult members of a national governing body or a facility under the jurisdiction of a national governing body, and all adults authorized by such members to interact with an amateur athlete, report immediately any allegation of child abuse of an amateur athlete who is a minor to—
-      - **(i)** law enforcement consistent with section 226 of the Victims of Child Abuse Act of 1990 ( 34 U.S.C. 20341 ); and
+      - **(i)** law enforcement consistent with section 226 of the Victims of Child Abuse Act of 1990 (34 U.S.C. 20341); and
       - **(ii)** the Center, whenever such members or adults learn of facts leading them to suspect reasonably that an amateur athlete who is a minor has suffered an incident of child abuse;
-    - **(B)** a requirement that the Center shall immediately report to law enforcement consistent with section 226 of the Victims of Child Abuse Act of 1990 ( 34 U.S.C. 20341 ) any allegation of child abuse of an amateur athlete who is a minor, including any report of such abuse submitted to the Center by a minor or by any person who is not otherwise required to report such abuse;
+    - **(B)** a requirement that the Center shall immediately report to law enforcement consistent with section 226 of the Victims of Child Abuse Act of 1990 (34 U.S.C. 20341) any allegation of child abuse of an amateur athlete who is a minor, including any report of such abuse submitted to the Center by a minor or by any person who is not otherwise required to report such abuse;
     - **(C)** 1 or more policies that prohibit any individual who is an employee, contractor, or agent of the Center from assisting a member or former member in obtaining a new job (except for the routine transmission of administrative and personnel files) if the individual knows that such member or former member violated the policies or procedures of the Center related to sexual misconduct or was convicted of a crime involving sexual misconduct with a minor in violation of applicable law;
     - **(D)** a requirement that the Center, including any officer, agent, attorney, or staff member of the Center, shall not take any action to notify an alleged perpetrator of abuse of an amateur athlete of any ongoing investigation or accusation unless—
       - **(i)** the Center has reason to believe an imminent hazard will result from failing to so notify the alleged perpetrator; or
@@ -37,12 +37,16 @@ status: "active"
       - **(i)** any harm to the alleged victim; and
       - **(ii)** unfair prejudice to any party; and
     - **(K)** training for investigators on appropriate methods and techniques for ensuring sensitivity toward alleged victims during interviews and other investigative activities.
-- **(b)** Nothing in this section shall be construed to limit the ability of a national governing body to impose an interim measure to prevent an individual who is the subject of an allegation of sexual abuse from interacting with an amateur athlete prior to the Center exercising its jurisdiction over a matter.
-
-In General
-
-Rule of Construction
+- **(b)** Rule of Construction.— Nothing in this section shall be construed to limit the ability of a national governing body to impose an interim measure to prevent an individual who is the subject of an allegation of sexual abuse from interacting with an amateur athlete prior to the Center exercising its jurisdiction over a matter.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–126, title II, § 202(a)](https://www.govinfo.gov/link/plaw/115/public/126), Feb. 14, 2018, [132 Stat. 322](https://www.govinfo.gov/link/statute/132/322); amended [Pub. L. 116–189](https://www.govinfo.gov/link/plaw/116/public/189), §§ 7(a)(2)(A)(viii), 8(b), Oct. 30, 2020, [134 Stat. 957](https://www.govinfo.gov/link/statute/134/957), 966.)*
+
+## Notes
+
+1 So in original.
+2 See References in Text note below.
+Editorial Notes
+References in Text Par. (3) of section 220541(a), referred to in subsec. (a)(2), was struck out in the general amendment of subsection (a) of section 220541 of this title by Pub. L. 116–189, § 8(a)(1)(B), Oct. 30, 2020, 134 Stat. 960. See section 220541(a)(1)(C) of this title.
+Amendments 2020—Pub. L. 116–189, § 8(b)(1), struck out period at end of section catchline. Subsec. (a)(1). Pub. L. 116–189, § 8(b)(2)(A), substituted semicolon at end for “; and”. Pub. L. 116–189, § 7(a)(2)(A)(viii)(I), struck out “or paralympic sports organization” after “national governing body”. Subsec. (a)(2)(A). Pub. L. 116–189, § 8(b)(2)(B)(i), added cls. (i) and (ii) and struck out former cls. (i) and (ii) which read as follows: “(i) the Center, whenever such members or adults learn of facts leading them to suspect reasonably that an amateur athlete who is a minor has suffered an incident of child abuse; and “(ii) law enforcement consistent with section 226 of the Victims of Child Abuse Act of 1990 (34 U.S.C. 20341);”. Pub. L. 116–189, § 7(a)(2)(A)(viii)(I), (II)(aa), struck out “, a paralympic sports organization,” after “members of a national governing body” and “or paralympic sports organization” after “jurisdiction of a national governing body” in introductory provisions. Subsec. (a)(2)(B). Pub. L. 116–189, § 8(b)(2)(B)(iii), added subpar. (B). Former subpar. (B) redesignated (E). Subsec. (a)(2)(C), (D). Pub. L. 116–189, § 8(b)(2)(B)(iii), added subpars. (C) and (D). Former subpars. (C) and (D) redesignated (F) and (G), respectively. Pub. L. 116–189, § 7(a)(2)(A)(viii)(I), struck out “or paralympic sports organization” after “national governing body”. Subsec. (a)(2)(E). Pub. L. 116–189, § 8(b)(2)(B)(ii), redesignated subpar. (B) as (E). Former subpar. (E) redesignated (H). Pub. L. 116–189, § 7(a)(2)(A)(viii)(II)(bb), struck out “or a paralympic sports organization of each national governing body and paralympic sports organization” after “a national governing body”. Subsec. (a)(2)(F). Pub. L. 116–189, § 8(b)(2)(B)(ii), (iv), redesignated subpar. (C) as (F) and inserted “, including communications,” after “interactions”. Former subpar. (F) redesignated (I). Pub. L. 116–189, § 7(a)(2)(A)(viii)(I), struck out “or paralympic sports organization” after “a national governing body” in introductory provisions. Subsec. (a)(2)(F)(i). Pub. L. 116–189, § 7(a)(2)(A)(viii)(I), (II)(cc), substituted “a national governing body or an adult” for “a national governing body or paralympic sports organization, or an adult” and struck out “, paralympic sports organization,” after “by a national governing body” and “, paralympic sports organizations,” after “national governing bodies”. Subsec. (a)(2)(G). Pub. L. 116–189, § 8(b)(2)(B)(ii), (v), redesignated subpar. (D) as (G) and amended it generally. Prior to amendment, subpar. read as follows: “procedures to prohibit retaliation, by any national governing body or paralympic sports organization, against any individual who makes a report under subparagraph (A) or subparagraph (B);”. Subsec. (a)(2)(H), (I). Pub. L. 116–189, § 8(b)(2)(B)(ii), redesignated subpars. (E) and (F) as (H) and (I), respectively. Subsec. (a)(2)(J), (K). Pub. L. 116–189, § 8(b)(2)(B)(vi)–(viii), added subpars. (J) and (K). Subsec. (b). Pub. L. 116–189, § 7(a)(2)(A)(viii)(I), struck out “or paralympic sports organization” after “a national governing body”.

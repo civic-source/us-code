@@ -3,9 +3,9 @@ title: "Section 931 - Navigable rivers as public highways"
 usc_title: 43
 usc_section: "931"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 931"
-generated_at: "2026-11-23T21:26:19.814Z"
+generated_at: "2026-12-06T16:16:34.956Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All navigable rivers, within the territory occupied by the public lands, shall r
 ## Source Credit
 
 *(R.S. § 2476.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2476 derived from acts May 18, 1796, ch. 29, § 9, 1 Stat. 468; Mar. 3, 1803, ch. 27, § 17, 2 Stat. 235.

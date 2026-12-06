@@ -3,9 +3,9 @@ title: "Section 5556 - Regulations"
 usc_title: 26
 usc_section: "5556"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5556"
-generated_at: "2026-11-23T21:26:06.729Z"
+generated_at: "2026-12-06T16:16:23.058Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The regulations prescribed by the Secretary for enforcement of this chapter may 
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1396](https://www.govinfo.gov/link/statute/72/1396); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5556, act Aug. 16, 1954, ch. 736, 68A Stat. 681, authorized the Secretary to prescribe regulations, prior to the general revision of this chapter by Pub. L. 85–859. For application to vinegar plants of regulatory provisions of prior section 5556, see also section 5505(h) of this title.
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Applicability of Rules and Regulations Pub. L. 85–859, title II, § 210(e), Sept. 2, 1958, 72 Stat. 1435, provided that: “Until regulations are promulgated under any provision of this title [enacting sections 5849, 5854, 5855, and 7608 of this title, amending this chapter, chapter 52 of this title and sections 5801, 5811, 5814, 5821, 5843, 5848, 5851, 6071, 6207, 6422, 7214, 7272, 7301, 7324 to 7326, 7609, 7652 and 7655 of this title, and enacting notes set out under sections 5001, 5006, 5025, 5064, 5175, 5304 and 5601 of this title] which depends for its application upon the promulgation of regulations (or which is to be applied in such manner as may be prescribed by regulations) all instructions, rules, or regulations which are in effect immediately prior to the effective date of such provision shall, to the extent such instructions, rules, or regulations could be prescribed as regulations under authority of such provision, be applied as is promulgated as regulations under such provision.”

@@ -3,33 +3,33 @@ title: "Section 2073 - Additional enforcement of product safety rules and sectio
 usc_title: 15
 usc_section: "2073"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2073"
-generated_at: "2026-11-23T21:25:39.910Z"
+generated_at: "2026-12-06T16:15:58.526Z"
 status: "active"
 ---
 
 # § 2073. Additional enforcement of product safety rules and section 2064 orders
 
-- **(a)** Any interested person (including any individual or nonprofit, business, or other entity) may bring an action in any United States district court for the district in which the defendant is found or transacts business to enforce a consumer product safety rule or an order under section 2064 of this title , and to obtain appropriate injunctive relief. Not less than thirty days prior to the commencement of such action, such interested person shall give notice by registered mail to the Commission, to the Attorney General, and to the person against whom such action is directed. Such notice shall state the nature of the alleged violation of any such standard or order, the relief to be requested, and the court in which the action will be brought. No separate suit shall be brought under this section if at the time the suit is brought the same alleged violation is the subject of a pending civil or criminal action by the United States under this chapter. In any action under this section the court may in the interest of justice award the costs of suit, including reasonable attorneys’ fees (determined in accordance with section 2060(f) of this title ) and reasonable expert witnesses’ fees.
-- **(b)**
-  - **(1)** Except as provided in paragraph (5), the attorney general of a State, or other authorized State officer, alleging a violation of section 2068(a)(1), (2), (5), (6), (7), (9), or (12) of this title that affects or may affect such State or its residents may bring an action on behalf of the residents of the State in any United States district court for the district in which the defendant is found or transacts business to obtain appropriate injunctive relief.
-  - **(2)**
-    - **(A)** A State shall provide written notice to the Commission regarding any civil action under paragraph (1). Except when proceeding under subparagraph (C), the State shall provide the notice at least 30 days before the date on which the State intends to initiate the civil action by filing a complaint.
-    - **(B)** A State may initiate the civil action by filing a complaint—
+- **(a)** In general Any interested person (including any individual or nonprofit, business, or other entity) may bring an action in any United States district court for the district in which the defendant is found or transacts business to enforce a consumer product safety rule or an order under section 2064 of this title, and to obtain appropriate injunctive relief. Not less than thirty days prior to the commencement of such action, such interested person shall give notice by registered mail to the Commission, to the Attorney General, and to the person against whom such action is directed. Such notice shall state the nature of the alleged violation of any such standard or order, the relief to be requested, and the court in which the action will be brought. No separate suit shall be brought under this section if at the time the suit is brought the same alleged violation is the subject of a pending civil or criminal action by the United States under this chapter. In any action under this section the court may in the interest of justice award the costs of suit, including reasonable attorneys’ fees (determined in accordance with section 2060(f) of this title) and reasonable expert witnesses’ fees.
+- **(b)** State Attorney General enforcement
+  - **(1)** Right of action Except as provided in paragraph (5), the attorney general of a State, or other authorized State officer, alleging a violation of section 2068(a)(1), (2), (5), (6), (7), (9), or (12) of this title that affects or may affect such State or its residents may bring an action on behalf of the residents of the State in any United States district court for the district in which the defendant is found or transacts business to obtain appropriate injunctive relief.
+  - **(2)** Initiation of civil action
+    - **(A)** Notice to Commission required in all cases A State shall provide written notice to the Commission regarding any civil action under paragraph (1). Except when proceeding under subparagraph (C), the State shall provide the notice at least 30 days before the date on which the State intends to initiate the civil action by filing a complaint.
+    - **(B)** Filing of complaint A State may initiate the civil action by filing a complaint—
       - **(i)** at any time after the date on which the 30-day period ends; or
       - **(ii)** earlier than such date if the Commission consents to an earlier initiation of the civil action by the State.
-    - **(C)** Notwithstanding subparagraph (B), a State may initiate a civil action under paragraph (1) by filing a complaint immediately after notifying the Commission of the State’s determination that such immediate action is necessary to protect the residents of the State from a substantial product hazard (as defined in section 2064(a) of this title ).
-    - **(D)** The written notice required by this paragraph may be provided by electronic mail, facsimile machine, or any other means of communication accepted by the Commission.
-    - **(E)** A State shall provide a copy of the complaint to the Commission upon filing the complaint or as soon as possible thereafter.
-  - **(3)** The Commission may intervene in such civil action and upon intervening—
+    - **(C)** Actions involving substantial product hazard Notwithstanding subparagraph (B), a State may initiate a civil action under paragraph (1) by filing a complaint immediately after notifying the Commission of the State’s determination that such immediate action is necessary to protect the residents of the State from a substantial product hazard (as defined in section 2064(a) of this title).
+    - **(D)** Form of notice The written notice required by this paragraph may be provided by electronic mail, facsimile machine, or any other means of communication accepted by the Commission.
+    - **(E)** Copy of complaint A State shall provide a copy of the complaint to the Commission upon filing the complaint or as soon as possible thereafter.
+  - **(3)** Intervention by the Commission The Commission may intervene in such civil action and upon intervening—
     - **(A)** be heard on all matters arising in such civil action; and
     - **(B)** file petitions for appeal of a decision in such civil action.
-  - **(4)** Nothing in this section, section 1264(d) of this title , section 1477 of this title , or section 1194(a) of this title shall be construed—
+  - **(4)** Construction Nothing in this section, section 1264(d) of this title, section 1477 of this title, or section 1194(a) of this title shall be construed—
     - **(A)** to prevent the attorney general of a State, or other authorized State officer, from exercising the powers conferred on the attorney general, or other authorized State officer, by the laws of such State; or
     - **(B)** to prohibit the attorney general of a State, or other authorized State officer, from proceeding in State or Federal court on the basis of an alleged violation of any civil or criminal statute of that State.
-  - **(5)** No separate suit shall be brought under this subsection (other than a suit alleging a violation of paragraph (1) or (2) of section 2068(a) of this title ) if, at the time the suit is brought, the same alleged violation is the subject of a pending civil or criminal action by the United States under this chapter.
-  - **(6)** If private counsel is retained to assist in any civil action under paragraph (1), the private counsel retained to assist the State may not—
+  - **(5)** Limitation No separate suit shall be brought under this subsection (other than a suit alleging a violation of paragraph (1) or (2) of section 2068(a) of this title) if, at the time the suit is brought, the same alleged violation is the subject of a pending civil or criminal action by the United States under this chapter.
+  - **(6)** Restrictions on private counsel If private counsel is retained to assist in any civil action under paragraph (1), the private counsel retained to assist the State may not—
     - **(A)** share with participants in other private civil actions that arise out of the same operative facts any information that is—
       - **(i)** subject to attorney-client or work product privilege; and
       - **(ii)** was obtained during discovery in the action under paragraph (1); or
@@ -38,3 +38,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–573, § 24](https://www.govinfo.gov/link/plaw/92/public/573), Oct. 27, 1972, [86 Stat. 1226](https://www.govinfo.gov/link/statute/86/1226); [Pub. L. 94–284, § 10(d)](https://www.govinfo.gov/link/plaw/94/public/284), May 11, 1976, [90 Stat. 507](https://www.govinfo.gov/link/statute/90/507); [Pub. L. 97–35, title XII, § 1211(a)](https://www.govinfo.gov/link/plaw/97/public/35), (h)(3)(C), Aug. 13, 1981, [95 Stat. 721](https://www.govinfo.gov/link/statute/95/721), 723; [Pub. L. 110–314, title II, § 218(a)](https://www.govinfo.gov/link/plaw/110/public/314), Aug. 14, 2008, [122 Stat. 3060](https://www.govinfo.gov/link/statute/122/3060).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–314 substituted “Additional” for “Private” in section catchline, designated existing provisions as subsec. (a), inserted subsec. heading, and added subsec. (b). 1981—Pub. L. 97–35 substituted “Any interested person (including any individual or nonprofit, business, or other entity)” for “Any interested person”, and “section 2060(f) of this title” for “2059(e)(4) of this title”. 1976—Pub. L. 94–284 substituted provision permitting the court to award costs in the interest of justice for the provision which permitted costs to be demanded as part of the complaint and the court to award them to the prevailing party.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–35 effective Aug. 13, 1981, see section 1215 of Pub. L. 97–35, set out as a note under section 2052 of this title.
+Effective Date Section effective on the sixtieth day following Oct. 27, 1972, see section 34 of Pub. L. 92–573, set out as a note under section 2051 of this title.

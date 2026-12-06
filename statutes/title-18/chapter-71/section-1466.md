@@ -3,9 +3,9 @@ title: "Section 1466 - Engaging in the business of selling or transferring obsce
 usc_title: 18
 usc_section: "1466"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1466"
-generated_at: "2026-11-23T21:25:44.068Z"
+generated_at: "2026-12-06T16:16:04.791Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–690, title VII, § 7521(a)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4489](https://www.govinfo.gov/link/statute/102/4489); amended [Pub. L. 101–647, title XXXV, § 3548](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4926](https://www.govinfo.gov/link/statute/104/4926); [Pub. L. 109–248, title V, § 506(b)](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 630](https://www.govinfo.gov/link/statute/120/630).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a comma.
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–248, § 506(b)(1), inserted “producing with intent to distribute or sell, or” before “selling or transferring obscene matter,”. Subsec. (b). Pub. L. 109–248, § 506(b)(3), which directed amendment of subsec. (b) by inserting “production,” before “selling or transferring or offering to sell or transfer such material.”, was executed by making the insertion before “selling or transferring or offering to sell or transfer such material be”, to reflect the probable intent of Congress. Pub. L. 109–248, § 506(b)(2), inserted “produces” before “sells or transfers or offers to sell or transfer obscene matter”. 1990—Subsec. (b). Pub. L. 101–647 substituted “this section” for “this subsection” and “this subsection” for “subsection (b)”.

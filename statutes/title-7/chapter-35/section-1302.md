@@ -1,13 +1,17 @@
 ---
-title: "Section 1302 - Repealed. Oct. 31, 1949, ch. 792 , title IV, § 414, 63 Stat. 1057"
+title: "Section 1302 - Repealed. Oct. 31, 1949, ch. 792, title IV, § 414, 63 Stat. 1057"
 usc_title: 7
 usc_section: "1302"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1302"
-generated_at: "2026-11-23T21:25:28.026Z"
+generated_at: "2026-12-06T16:15:46.022Z"
 status: "repealed"
 ---
 
-# § 1302. Repealed. Oct. 31, 1949, ch. 792 , title IV, § 414, 63 Stat. 1057
+# § 1302. Repealed. Oct. 31, 1949, ch. 792, title IV, § 414, 63 Stat. 1057
 
+
+## Notes
+
+Section, acts Feb. 16, 1938, ch. 30, title III, § 302, 52 Stat. 43; June 21, 1938, ch. 554, title V, § 502, 52 Stat. 820; July 3, 1948, ch. 827, title II, § 202(a), 62 Stat. 1252, related to price support of agricultural commodities.

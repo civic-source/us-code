@@ -3,9 +3,9 @@ title: "Section 1772a - Gifts; acceptance of conditional gifts; deposit"
 usc_title: 12
 usc_section: "1772a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1772a"
-generated_at: "2026-11-23T21:25:36.939Z"
+generated_at: "2026-12-06T16:15:55.892Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Board is authorized to accept gifts of money made unconditionally by will or
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title I, § 127, formerly § 28, as added [Pub. L. 90–375, § 3](https://www.govinfo.gov/link/plaw/90/public/375), July 5, 1968, [82 Stat. 285](https://www.govinfo.gov/link/statute/82/285); amended [Pub. L. 91–206, § 2(1)](https://www.govinfo.gov/link/plaw/91/public/206), (3), Mar. 10, 1970, [84 Stat. 49](https://www.govinfo.gov/link/statute/84/49); renumbered title I, § 127, [Pub. L. 91–468, § 1(2)](https://www.govinfo.gov/link/plaw/91/public/468), Oct. 19, 1970, [84 Stat. 994](https://www.govinfo.gov/link/statute/84/994); amended [Pub. L. 95–630, title V, § 502(b)](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3681](https://www.govinfo.gov/link/statute/92/3681).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–630 substituted “Board” for “Administrator” in two places, and “it may expend” for “he may expend”. 1970—Pub. L. 91–206 substituted “Administrator” for “Director” and “Administration” for “Bureau” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–630 effective on expiration of 120 days after Nov. 10, 1978, and transitional provisions, see section 509 of Pub. L. 95–630, set out as a note under section 1752 of this title.

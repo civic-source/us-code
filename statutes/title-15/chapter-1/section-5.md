@@ -3,9 +3,9 @@ title: "Section 5 - Bringing in additional parties"
 usc_title: 15
 usc_section: "5"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5"
-generated_at: "2026-11-23T21:25:39.462Z"
+generated_at: "2026-12-06T16:15:57.972Z"
 status: "active"
 ---
 

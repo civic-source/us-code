@@ -3,9 +3,9 @@ title: "Section 705 - Transportation or importation of migratory birds; when unl
 usc_title: 16
 usc_section: "705"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 705"
-generated_at: "2026-11-23T21:25:51.732Z"
+generated_at: "2026-12-06T16:16:07.308Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ It shall be unlawful to ship, transport, or carry, by any means whatever, from o
 ## Source Credit
 
 *(July 3, 1918, ch. 128, § 4, [40 Stat. 755](https://www.govinfo.gov/link/statute/40/755); June 20, 1936, ch. 634, § 4, [49 Stat. 1556](https://www.govinfo.gov/link/statute/49/1556); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433); [Pub. L. 91–135, § 10](https://www.govinfo.gov/link/plaw/91/public/135), Dec. 5, 1969, [83 Stat. 282](https://www.govinfo.gov/link/statute/83/282).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1969—Pub. L. 91–135 repealed second par., which prohibited shipment of wild game mammals or parts thereof by any person of the United States to and from Mexico, except by permit from the Secretary of the Interior. 1936—Act June 20, 1936, inserted last sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1969 Amendment Pub. L. 91–135, § 11, Dec. 5, 1969, 83 Stat. 282, provided that: “The provisions of sections 1 through 10 of this Act [enacting sections 668cc–1 to 668cc–6 of this title and amending this section, sections 851, 852, 852a, and 852d of this title, and sections 43, 44, 3054, and 3112 of Title 18, Crimes and Criminal Procedure] shall be effective one hundred and eighty days after the date of enactment of this Act [Dec. 5, 1969].”
+Effective Date of 1936 Amendment Act June 20, 1936, ch. 634, § 4, 49 Stat. 1556, provided in part that the amendment by section 4 is effective as of the day aforesaid (June 30, 1937). See note under section 703 of this title.
+Executive Documents
+Transfer of Functions Transfer of functions of Secretary of Agriculture to Secretary of the Interior by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 701 of this title.

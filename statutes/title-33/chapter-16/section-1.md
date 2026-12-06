@@ -1,13 +1,19 @@
 ---
-title: "Section 1 - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8512(a)(10), Jan. 1, 2021 , 134 Stat. 4759"
+title: "Section 1 - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8512(a)(10), Jan. 1, 2021, 134 Stat. 4759"
 usc_title: 33
 usc_section: "1"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:11.340Z"
+generated_at: "2026-12-06T16:16:27.360Z"
 status: "repealed"
 ---
 
-# § 763a–1. Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8512(a)(10), Jan. 1, 2021 , 134 Stat. 4759
+# § 763a–1. Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8512(a)(10), Jan. 1, 2021, 134 Stat. 4759
 
+
+## Notes
+
+Section, act Aug. 10, 1939, ch. 642, 53 Stat. 1343, related to retirement with exceptions for age and period of service.
+Statutory Notes and Related Subsidiaries
+Certain Pay Increases Unaffected by Repeal For pay increases remaining in effect notwithstanding repeals by section 8512(a)(10) and (11) of Pub. L. 116–283, see section 8512(b)(2) of Pub. L. 116–283, set out as a note under section 763–1 of this title.

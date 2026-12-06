@@ -3,9 +3,9 @@ title: "Section 902 - Authority and functions of agency Chief Financial Officers
 usc_title: 31
 usc_section: "902"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 902"
-generated_at: "2026-11-23T21:26:10.536Z"
+generated_at: "2026-12-06T16:16:25.591Z"
 status: "active"
 ---
 
@@ -26,17 +26,17 @@ status: "active"
   - **(4)** make recommendations to the head of the agency regarding the selection of the Deputy Chief Financial Officer of the agency;
   - **(5)** direct, manage, and provide policy guidance and oversight of agency financial management personnel, activities, and operations, including—
     - **(A)** the preparation and annual revision of an agency plan to—
-      - **(i)** implement the 5-year financial management plan prepared by the Director of the Office of Management and Budget under section 3512(a)(3) of this title ; and
-      - **(ii)** comply with the requirements established under sections 3515 and subsections (e) and (f) of section 3521 of this title ;
+      - **(i)** implement the 5-year financial management plan prepared by the Director of the Office of Management and Budget under section 3512(a)(3) of this title; and
+      - **(ii)** comply with the requirements established under sections 3515 and subsections (e) and (f) of section 3521 of this title;
     - **(B)** the development of agency financial management budgets;
     - **(C)** the recruitment, selection, and training of personnel to carry out agency financial management functions;
     - **(D)** the approval and management of agency financial management systems design or enhancement projects;
     - **(E)** the implementation of agency asset management systems, including systems for cash management, credit management, debt collection, and property and inventory management and control;
-  - **(6)** prepare and transmit, by not later than 60 days after the submission of the audit report required by section 3521(f) of this title , an annual report to the agency head and the Director of the Office of Management and Budget, which shall include—
+  - **(6)** prepare and transmit, by not later than 60 days after the submission of the audit report required by section 3521(f) of this title, an annual report to the agency head and the Director of the Office of Management and Budget, which shall include—
     - **(A)** a description and analysis of the status of financial management of the agency;
-    - **(B)** the annual financial statements prepared under section 3515 of this title ;
-    - **(C)** the audit report transmitted to the head of the agency under section 3521(f) of this title ;
-    - **(D)** a summary of the reports on internal accounting and administrative control systems submitted to the President and the Congress under the amendments made by the Federal Managers’ Financial Integrity Act of 1982 ( Public Law 97–255 ); and
+    - **(B)** the annual financial statements prepared under section 3515 of this title;
+    - **(C)** the audit report transmitted to the head of the agency under section 3521(f) of this title;
+    - **(D)** a summary of the reports on internal accounting and administrative control systems submitted to the President and the Congress under the amendments made by the Federal Managers’ Financial Integrity Act of 1982 (Public Law 97–255); and
     - **(E)** other information the head of the agency considers appropriate to fully inform the President and the Congress concerning the financial management of the agency;
   - **(7)** monitor the financial execution of the budget of the agency in relation to actual expenditures, and prepare and submit to the head of the agency timely performance reports; and
   - **(8)** review, on a biennial basis, the fees, royalties, rents, and other charges imposed by the agency for services and things of value it provides, and make recommendations on revising those charges to reflect costs incurred by it in providing those services and things of value.
@@ -52,3 +52,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–576, title II, § 205(a)](https://www.govinfo.gov/link/plaw/101/public/576), Nov. 15, 1990, [104 Stat. 2843](https://www.govinfo.gov/link/statute/104/2843); amended [Pub. L. 117–286, § 4(b)(49)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4348](https://www.govinfo.gov/link/statute/136/4348).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Managers’ Financial Integrity Act of 1982, referred to in subsec. (a)(6)(D), is Pub. L. 97–255, Sept. 8, 1982, 96 Stat. 814, which added subsec. (d) to section 66a of former Title 31, Money and Finance. Section 66a of former Title 31 was repealed by Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068, and reenacted by the first section thereof as section 3512 of this title. Provisions relating to reports on internal accounting and administrative control systems are restated in section 3512(d)(2) and (3) of this title.
+Amendments 2022—Subsec. (b)(2). Pub. L. 117–286 substituted “chapter 4 of title 5.” for “the Inspector General Act of 1978 (5 U.S.C. App.).”

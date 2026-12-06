@@ -3,9 +3,9 @@ title: "Section 1398 - Withdrawal not to occur because of change in business for
 usc_title: 29
 usc_section: "1398"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1398"
-generated_at: "2026-11-23T21:26:02.301Z"
+generated_at: "2026-12-06T16:16:17.834Z"
 status: "active"
 ---
 
@@ -13,11 +13,25 @@ status: "active"
 
 Notwithstanding any other provision of this part, an employer shall not be considered to have withdrawn from a plan solely because—
 
-  - **(1)** an employer ceases to exist by reason of—
-    - **(A)** a change in corporate structure described in section 1369(b) of this title , or
-    - **(B)** a change to an unincorporated form of business enterprise,
-  - **(2)** an employer suspends contributions under the plan during a labor dispute involving its employees.
+- **(1)** an employer ceases to exist by reason of—
+  - **(A)** a change in corporate structure described in section 1369(b) of this title, or
+  - **(B)** a change to an unincorporated form of business enterprise,
+
+  if the change causes no interruption in employer contributions or obligations to contribute under the plan, or
+
+- **(2)** an employer suspends contributions under the plan during a labor dispute involving its employees.
+
+For purposes of this part, a successor or parent corporation or other entity resulting from any such change shall be considered the original employer.
+
 
 ## Source Credit
 
 *([Pub. L. 93–406, title IV, § 4218](https://www.govinfo.gov/link/plaw/93/public/406), as added [Pub. L. 96–364, title I, § 104(2)](https://www.govinfo.gov/link/plaw/96/public/364), Sept. 26, 1980, [94 Stat. 1236](https://www.govinfo.gov/link/statute/94/1236); amended [Pub. L. 99–514, title XVIII, § 1879(u)(4)](https://www.govinfo.gov/link/plaw/99/public/514), as added [Pub. L. 101–239, title VII, § 7862(b)(1)(C)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2432](https://www.govinfo.gov/link/statute/103/2432); [Pub. L. 101–239, title VII, § 7893(f)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2447](https://www.govinfo.gov/link/statute/103/2447).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Par. (1)(A). Pub. L. 101–239, § 7893(f), made identical amendment to that of Pub. L. 99–514, § 1879(u)(4), as added by Pub. L. 101–239, § 7862(b)(1)(C), see below. Pub. L. 101–239, § 7862(b)(1)(C), added Pub. L. 99–514, § 1879(u)(4), see 1986 Amendment note below. 1986—Par. (1)(A). Pub. L. 99–514, § 1879(u)(4), as added by Pub. L. 101–239, § 7862(b)(1)(C), substituted “section 1369(b) of this title” for “section 1362(d) of this title”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Amendment by section 7862(b)(1)(C) of Pub. L. 101–239 effective as if included in the provision of the Tax Reform Act of 1986, Pub. L. 99–514, to which such amendment relates, see section 7863 of Pub. L. 101–239, set out as a note under section 106 of Title 26, Internal Revenue Code. Amendment by section 7893(f) of Pub. L. 101–239 effective as if included in the provision of the Single-Employer Pension Plan Amendments Act of 1986, Pub. L. 99–272, title XI, to which such amendment relates, see section 7893(h) of Pub. L. 101–239, set out as a note under section 1002 of this title.
+Plan Amendments Not Required Until January 1, 1989 For provisions directing that if any amendments made by subtitle A or subtitle C of title XI [§§ 1101–1147 and 1171–1177] or title XVIII [§§ 1800–1899A] of Pub. L. 99–514 require an amendment to any plan, such plan amendment shall not be required to be made before the first plan year beginning on or after Jan. 1, 1989, see section 1140 of Pub. L. 99–514, as amended, set out as a note under section 401 of Title 26, Internal Revenue Code.

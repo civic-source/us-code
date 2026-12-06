@@ -3,26 +3,28 @@ title: "Section 44724 - Manipulation of flight controls"
 usc_title: 49
 usc_section: "44724"
 chapter: 447
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44724"
-generated_at: "2026-11-23T21:26:40.904Z"
+generated_at: "2026-12-06T16:16:53.358Z"
 status: "active"
 ---
 
 # § 44724. Manipulation of flight controls
 
-- **(a)** No pilot in command of an aircraft may allow an individual who does not hold—
+- **(a)** Prohibition.— No pilot in command of an aircraft may allow an individual who does not hold—
   - **(1)** a valid private pilots certificate issued by the Administrator of the Federal Aviation Administration under part 61 of title 14, Code of Federal Regulations; and
   - **(2)** the appropriate medical certificate issued by the Administrator under part 67 of such title,
-- **(b)** The Administrator shall issue an order revoking a certificate issued to an airman under section 44703 of this title if the Administrator finds that while acting as a pilot in command of an aircraft, the airman has permitted another individual to manipulate the controls of the aircraft in violation of subsection (a).
-- **(c)** In this section, the term “pilot in command” has the meaning given such term by section 1.1 of title 14, Code of Federal Regulations.
 
-Prohibition
+  to manipulate the controls of an aircraft if the pilot knows or should have known that the individual is attempting to set a record or engage in an aeronautical competition or aeronautical feat, as defined by the Administrator.
 
-Revocation of Airmen Certificates
-
-Pilot in Command Defined
+- **(b)** Revocation of Airmen Certificates.— The Administrator shall issue an order revoking a certificate issued to an airman under section 44703 of this title if the Administrator finds that while acting as a pilot in command of an aircraft, the airman has permitted another individual to manipulate the controls of the aircraft in violation of subsection (a).
+- **(c)** Pilot in Command Defined.— In this section, the term “pilot in command” has the meaning given such term by section 1.1 of title 14, Code of Federal Regulations.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–264, title VI, § 602(a)(1)](https://www.govinfo.gov/link/plaw/104/public/264), Oct. 9, 1996, [110 Stat. 3263](https://www.govinfo.gov/link/statute/110/3263).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Except as otherwise specifically provided, section applicable only to fiscal years beginning after Sept. 30, 1996, and not to be construed as affecting funds made available for a fiscal year ending before Oct. 1, 1996, see section 3 of Pub. L. 104–264, set out as an Effective Date of 1996 Amendment note under section 106 of this title.

@@ -3,11 +3,16 @@ title: "Section 2322 - Transferred"
 usc_title: 22
 usc_section: "2322"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2322"
-generated_at: "2026-11-23T21:25:58.468Z"
+generated_at: "2026-12-06T16:16:13.940Z"
 status: "transferred"
 ---
 
 # § 2322. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 87–195, pt. II, § 521, formerly § 514, as added Pub. L. 89–583, pt. II, § 201(f), Sept. 19, 1966, 80 Stat. 803; renumbered § 521, Pub. L. 90–137, pt. II, § 201(o)(1), Nov. 14, 1967, 81 Stat. 457, which related to administration of sales programs, was transferred to section 2341 of this title and subsequently repealed by Pub. L. 90–629, § 45(a), Oct. 22, 1968, 82 Stat. 1327.

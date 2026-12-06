@@ -3,15 +3,15 @@ title: "Section 30129 - Crash avoidance technology"
 usc_title: 49
 usc_section: "30129"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 30129"
-generated_at: "2026-11-23T21:26:40.762Z"
+generated_at: "2026-12-06T16:16:53.083Z"
 status: "active"
 ---
 
 # § 30129. Crash avoidance technology
 
-- **(a)** The Secretary of Transportation shall promulgate a rule—
+- **(a)** In General.— The Secretary of Transportation shall promulgate a rule—
   - **(1)** to establish minimum performance standards with respect to crash avoidance technology; and
   - **(2)** to require that all passenger motor vehicles manufactured for sale in the United States on or after the compliance date described in subsection (b) shall be equipped with—
     - **(A)** a forward collision warning and automatic emergency braking system that—
@@ -22,11 +22,7 @@ status: "active"
     - **(B)** a lane departure warning and lane-keeping assist system that—
       - **(i)** warns the driver to maintain the lane of travel; and
       - **(ii)** corrects the course of travel if the driver fails to do so.
-- **(b)** The Secretary of Transportation shall determine the appropriate effective date, and any phasing-in of requirements, of the final rule promulgated pursuant to subsection (a).
-
-In General
-
-Compliance Date
+- **(b)** Compliance Date.— The Secretary of Transportation shall determine the appropriate effective date, and any phasing-in of requirements, of the final rule promulgated pursuant to subsection (a).
 
 ## Source Credit
 

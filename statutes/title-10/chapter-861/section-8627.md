@@ -3,9 +3,9 @@ title: "Section 8627 - Foreign naval vessels and aircraft: supplies and services
 usc_title: 10
 usc_section: "8627"
 chapter: 861
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8627"
-generated_at: "2026-11-23T21:25:32.935Z"
+generated_at: "2026-12-06T16:15:51.709Z"
 status: "active"
 ---
 
@@ -24,7 +24,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7227 | 34 U.S.C. 555d , 34 U.S.C. 555e . | May 27, 1953, ch. 67 , 67 Stat. 34 . |
+| 7227 | 34 U.S.C. 555d, 34 U.S.C. 555e. | May 27, 1953, ch. 67, 67 Stat. 34. |
 
 
 Historical and Revision Notes
@@ -42,3 +42,12 @@ May 27, 1953, ch. 67
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 447, § 7227; [Pub. L. 86–55, § 1](https://www.govinfo.gov/link/plaw/86/public/55), June 23, 1959, [73 Stat. 89](https://www.govinfo.gov/link/statute/73/89); [Pub. L. 98–94, title XII, § 1219(a)](https://www.govinfo.gov/link/plaw/98/public/94), Sept. 24, 1983, [97 Stat. 691](https://www.govinfo.gov/link/statute/97/691); [Pub. L. 98–525, title XIV, § 1405(49)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2625](https://www.govinfo.gov/link/statute/98/2625); [Pub. L. 102–190, div. A, title X, § 1048](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1468](https://www.govinfo.gov/link/statute/105/1468); renumbered § 8627, [Pub. L. 115–232, div. A, title VIII, § 807(d)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7227 34 U.S.C. 555d, 34 U.S.C. 555e. May 27, 1953, ch. 67, 67 Stat. 34.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7227 of this title as this section. 1991—Subsec. (a). Pub. L. 102–190, § 1048(a), struck out “friendly” before “foreign country” in introductory provisions and “friendly” before “foreign countries” in pars. (1) to (4). Subsec. (b)(2). Pub. L. 102–190, § 1048(b), struck out subpar. (A) designation, substituted “naval vessels of a foreign country” for “naval vessels of an allied country”, inserted after first sentence “When furnishing routine airport services under this section to military aircraft of a foreign country, the Secretary may furnish such services without reimbursement if such services are provided under an agreement that provides for the reciprocal furnishing by such country of routine airport services to military aircraft of the United States without reimbursement.”, designated last sentence relating to furnishing of routine services by a working-capital fund activity of the Navy as par. (3), and struck out former subpar. (B) which defined “allied country”. Subsec. (b)(3). Pub. L. 102–190, § 1048(b)(5), designated last sentence of par. (2) relating to furnishing of routine services by a working-capital fund activity of the Navy as par. (3) and substituted “port or airport services” for “port services” and “paragraph (2)” for “this paragraph”. 1984—Subsec. (a)(1), (2). Pub. L. 98–525, § 1405(49)(A), (C), in cls. (1) and (2), substituted “Routine” for “routine” and a period for the semicolon at the end. Subsec. (a)(3). Pub. L. 98–525, § 1405(49)(B), (D), substituted “Miscellaneous” for “miscellaneous” and a period for “; and”. 1983—Subsec. (b). Pub. L. 98–94 designated existing provisions as par. (1) and added par. (2). 1959—Pub. L. 86–55 authorized supplies and services to be furnished by any United States naval vessel or activity, and the furnishing of supplies and services to aircraft, eliminated provisions which limited the furnishing of supplies on a reimbursable basis to ships of foreign countries that had entered into a prior reciprocal agreement, and which permitted services, including overhauling, repairs, alterations and installation of equipment, to be furnished only if funds to cover the estimated cost thereof were advanced, and permitted the furnishing of routine port and airport services at no cost where such services are without direct cost to the Navy.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1983 Amendment Pub. L. 98–94, title XII, § 1219(b), Sept. 24, 1983, 97 Stat. 691, provided that: “The amendments made by subsection (a) [amending this section] shall take effect on October 1, 1983.”

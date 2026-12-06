@@ -3,9 +3,9 @@ title: "Section 690b - Establishment"
 usc_title: 15
 usc_section: "690b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 690b"
-generated_at: "2026-11-23T21:25:39.721Z"
+generated_at: "2026-12-06T16:15:58.316Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The Administrator shall establish a Renewable Fuel Capital Investment Program, under which the Administrator may—
 
-  - **(1)** enter into participation agreements for the purposes described in section 690a of this title ; and
-  - **(2)** guarantee the debentures issued by Renewable Fuel Capital Investment companies as provided in section 690d of this title .
+- **(1)** enter into participation agreements for the purposes described in section 690a of this title; and
+- **(2)** guarantee the debentures issued by Renewable Fuel Capital Investment companies as provided in section 690d of this title.
 
 ## Source Credit
 

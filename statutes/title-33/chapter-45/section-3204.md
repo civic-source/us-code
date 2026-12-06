@@ -3,21 +3,21 @@ title: "Section 3204 - National tsunami hazard mitigation program"
 usc_title: 33
 usc_section: "3204"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3204"
-generated_at: "2026-11-23T21:26:11.480Z"
+generated_at: "2026-12-06T16:16:27.599Z"
 status: "active"
 ---
 
 # § 3204. National tsunami hazard mitigation program
 
-- **(a)** The Administrator, in coordination with the Administrator of the Federal Emergency Management Agency and the heads of such other agencies as the Administrator considers relevant, shall conduct a community-based tsunami hazard mitigation program to improve tsunami preparedness and resiliency of at-risk areas in the United States and the territories of the United States.
-- **(b)** In conducting the program under this section, the Administrator shall establish a coordinating committee comprising representatives of Federal, State, local, and tribal government officials. The Administrator may establish subcommittees to address region-specific issues. The committee shall—
+- **(a)** Program required The Administrator, in coordination with the Administrator of the Federal Emergency Management Agency and the heads of such other agencies as the Administrator considers relevant, shall conduct a community-based tsunami hazard mitigation program to improve tsunami preparedness and resiliency of at-risk areas in the United States and the territories of the United States.
+- **(b)** Coordinating committee In conducting the program under this section, the Administrator shall establish a coordinating committee comprising representatives of Federal, State, local, and tribal government officials. The Administrator may establish subcommittees to address region-specific issues. The committee shall—
   - **(1)** recommend how funds appropriated for carrying out the program under this section will be allocated;
   - **(2)** ensure that areas described in section 3203(c) of this title in the United States and its territories can have the opportunity to participate in the program;
   - **(3)** provide recommendations to the National Weather Service on how to improve the TsunamiReady program, particularly on ways to make communities more tsunami resilient through the use of inundation maps and other mitigation practices; and
   - **(4)** ensure that all components of the program are integrated with ongoing hazard warning and risk management activities, emergency response plans, and mitigation programs in affected areas, including integrating information to assist in tsunami evacuation route planning.
-- **(c)** The Program conducted under subsection (a) shall include the following:
+- **(c)** Program components The Program conducted under subsection (a) shall include the following:
   - **(1)** Technical and financial assistance to coastal States, territories, tribes, and local governments to develop and implement activities under this section.
   - **(2)** Integration of tsunami preparedness and mitigation programs into ongoing State-based hazard warning, resilience planning, and risk management activities, including predisaster planning, emergency response, evacuation planning, disaster recovery, hazard mitigation, and community development and redevelopment planning programs in affected areas.
   - **(3)** Coordination with other Federal preparedness and mitigation programs to leverage Federal investment, avoid duplication, and maximize effort.
@@ -44,7 +44,7 @@ status: "active"
       - **(ii)** inundation models; and
       - **(iii)** effective emergency exercises; and
     - **(B)** recommended guidance for at-risk port and harbor tsunami warning, evacuation, and response procedures in coordination with the Coast Guard and the Federal Emergency Management Agency.
-- **(d)** In addition to activities conducted under subsection (c), the program conducted under subsection (a) may include the following:
+- **(d)** Authorized activities In addition to activities conducted under subsection (c), the program conducted under subsection (a) may include the following:
   - **(1)** Multidisciplinary vulnerability assessment research, education, and training to help integrate risk management and resilience objectives with community development planning and policies.
   - **(2)** Risk management training for local officials and community organizations to enhance understanding and preparedness.
   - **(3)** In coordination with the Federal Emergency Management Agency, interagency, Federal, State, tribal, and territorial intergovernmental tsunami response exercise planning and implementation in high risk areas.
@@ -53,9 +53,15 @@ status: "active"
     - **(A)** access to data and products derived from observing and detection systems; and
     - **(B)** development and maintenance of new integrated data products to support risk management, risk assessment, and resilience programs.
   - **(6)** Risk notification systems that coordinate with and build upon existing systems and actively engage decisionmakers, State, local, tribal, and territorial governments and agencies, business communities, nongovernmental organizations, and the media.
-- **(e)** The establishment of national standards for inundation models under this section shall not prevent States, territories, tribes, and local governments from designating additional areas as being at risk based on knowledge of local conditions.
-- **(f)** Nothing in this chapter may be construed as establishing new regulatory authority for any Federal agency.
+- **(e)** No preemption with respect to designation of at-risk areas The establishment of national standards for inundation models under this section shall not prevent States, territories, tribes, and local governments from designating additional areas as being at risk based on knowledge of local conditions.
+- **(f)** No new regulatory authority Nothing in this chapter may be construed as establishing new regulatory authority for any Federal agency.
 
 ## Source Credit
 
 *([Pub. L. 109–424, § 5](https://www.govinfo.gov/link/plaw/109/public/424), Dec. 20, 2006, [120 Stat. 2906](https://www.govinfo.gov/link/statute/120/2906); [Pub. L. 109–479, title VIII, § 805](https://www.govinfo.gov/link/plaw/109/public/479), Jan. 12, 2007, [120 Stat. 3657](https://www.govinfo.gov/link/statute/120/3657); [Pub. L. 115–25, title V](https://www.govinfo.gov/link/plaw/115/public/25), §§ 505(a), (b), 512(a), Apr. 18, 2017, [131 Stat. 121](https://www.govinfo.gov/link/statute/131/121), 128.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 109–424 and title VIII of Pub. L. 109–479 enacted substantially identical sections. Pub. L. 109–424 was repealed by section 512(a) of Pub. L. 115–25.
+Amendments 2017—Subsec. (a). Pub. L. 115–25, § 505(a), amended subsec. (a) generally. Prior to amendment, text read as follows: “The Administrator, through the National Weather Service and in consultation with other relevant Administration offices, shall conduct a community-based tsunami hazard mitigation program to improve tsunami preparedness of at-risk areas in the United States and its territories.” Subsecs. (c) to (f). Pub. L. 115–25, § 505(b), added subsecs. (c) to (f) and struck out former subsecs. (c) and (d) which related to program components and provided a savings clause, respectively.

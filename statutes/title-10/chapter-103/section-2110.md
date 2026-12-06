@@ -3,9 +3,9 @@ title: "Section 2110 - Logistical support"
 usc_title: 10
 usc_section: "2110"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2110"
-generated_at: "2026-11-23T21:25:32.554Z"
+generated_at: "2026-12-06T16:15:51.008Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 88–647, title II, § 201(1)](https://www.govinfo.gov/link/plaw/88/public/647), Oct. 13, 1964, [78 Stat. 1069](https://www.govinfo.gov/link/statute/78/1069); amended [Pub. L. 89–718, § 18](https://www.govinfo.gov/link/plaw/89/public/718), Nov. 2, 1966, [80 Stat. 1118](https://www.govinfo.gov/link/statute/80/1118); [Pub. L. 94–273, § 11(2)](https://www.govinfo.gov/link/plaw/94/public/273), Apr. 21, 1976, [90 Stat. 378](https://www.govinfo.gov/link/statute/90/378); [Pub. L. 97–375, title I, § 104(c)](https://www.govinfo.gov/link/plaw/97/public/375), Dec. 21, 1982, [96 Stat. 1819](https://www.govinfo.gov/link/statute/96/1819).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1982—Subsec. (b). Pub. L. 97–375 struck out requirement that the Secretary of each military department report annually to Congress in April on the progress of the flight instruction program. 1976—Subsec. (b). Pub. L. 94–273 substituted “April” for “January”. 1966—Subsec. (a)(1). Pub. L. 89–718 substituted “educational” for “education”.

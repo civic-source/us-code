@@ -3,15 +3,15 @@ title: "Section 16492 - Regulation of certain oil used in transformers"
 usc_title: 42
 usc_section: "16492"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16492"
-generated_at: "2026-11-23T21:26:33.744Z"
+generated_at: "2026-12-06T16:16:45.983Z"
 status: "active"
 ---
 
 # § 16492. Regulation of certain oil used in transformers
 
-Notwithstanding any other provision of law, or rule promulgated by the Environmental Protection Agency, vegetable oil made from soybeans and used in electric transformers as thermal insulation shall not be regulated as an oil identified under section 2720(a)(1)(B) of title 33 .
+Notwithstanding any other provision of law, or rule promulgated by the Environmental Protection Agency, vegetable oil made from soybeans and used in electric transformers as thermal insulation shall not be regulated as an oil identified under section 2720(a)(1)(B) of title 33.
 
 
 ## Source Credit

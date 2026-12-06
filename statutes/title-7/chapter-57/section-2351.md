@@ -3,9 +3,9 @@ title: "Section 2351 - Day for taking action falling on Saturday, Sunday, or hol
 usc_title: 7
 usc_section: "2351"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2351"
-generated_at: "2026-11-23T21:25:28.297Z"
+generated_at: "2026-12-06T16:15:46.348Z"
 status: "active"
 ---
 

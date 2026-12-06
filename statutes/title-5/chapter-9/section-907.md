@@ -3,9 +3,9 @@ title: "Section 907 - Effect on other laws, pending legal proceedings, and unexp
 usc_title: 5
 usc_section: "907"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 907"
-generated_at: "2026-11-23T21:25:23.091Z"
+generated_at: "2026-12-06T16:15:40.957Z"
 status: "active"
 ---
 
@@ -18,8 +18,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| (a)–(c) | 5 U.S.C. 133z–7 . | June 20, 1949, ch. 226, § 9 , 63 Stat. 206 . |
-| (d) | 5 U.S.C. 133z–8 . | June 20, 1949, ch. 226, § 10 , 63 Stat. 206 . |
+| (a)–(c) | 5 U.S.C. 133z–7. | June 20, 1949, ch. 226, § 9, 63 Stat. 206. |
+| (d) | 5 U.S.C. 133z–8. | June 20, 1949, ch. 226, § 10, 63 Stat. 206. |
 
 
 Historical and Revision Notes
@@ -43,3 +43,9 @@ June 20, 1949, ch. 226, § 10
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 396](https://www.govinfo.gov/link/statute/80/396); [Pub. L. 95–17, § 2](https://www.govinfo.gov/link/plaw/95/public/17), Apr. 6, 1977, [91 Stat. 32](https://www.govinfo.gov/link/statute/91/32).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large (a)–(c) 5 U.S.C. 133z–7. June 20, 1949, ch. 226, § 9, 63 Stat. 206. (d) 5 U.S.C. 133z–8. June 20, 1949, ch. 226, § 10, 63 Stat. 206. In subsections (a) and (c), the words “the provisions of” in the phrase “under this chapter” are omitted as unnecessary. In subsection (c), the words “the suit, action, or other proceeding” are substituted for “the same”. In subsection (d), the words “shall revert” are substituted for “shall be . . . returned”, and the words “impounded and” are omitted as unnecessary. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1977—Subsecs. (a), (b). Pub. L. 95–17 reenacted subsecs. (a) and (b) without change. Subsec. (c). Pub. L. 95–17 substituted “twelve months” for “12 months”. Subsec. (d). Pub. L. 95–17 reenacted subsec. (d) without change.

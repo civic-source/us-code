@@ -3,9 +3,9 @@ title: "Section 2717 - Discharge"
 usc_title: 28
 usc_section: "2717"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2717"
-generated_at: "2026-11-23T21:26:01.140Z"
+generated_at: "2026-12-06T16:16:16.928Z"
 status: "active"
 ---
 
@@ -13,9 +13,19 @@ status: "active"
 
 The court, or a judge thereof, upon—
 
-  - **(1)** application of the party when property has been attached and
-  - **(2)** execution to the United States of a penal bond, approved by a judge, in double the value of the property attached and conditioned upon the return of the property or the payment of any judgment rendered by the court
+- **(1)** application of the party when property has been attached and
+- **(2)** execution to the United States of a penal bond, approved by a judge, in double the value of the property attached and conditioned upon the return of the property or the payment of any judgment rendered by the court
+
+may discharge the warrant of attachment as to the property of the applicant.
+
 
 ## Source Credit
 
 *(Added [Pub. L. 86–682, § 9](https://www.govinfo.gov/link/plaw/86/public/682), Sept. 2, 1960, [74 Stat. 708](https://www.govinfo.gov/link/statute/74/708).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was derived from R.S. § 931, which was originally classified to section 744 of former Title 28. Following the general revision and enactment of Title 28 by act June 25, 1948, R.S. § 931 was reclassified to section 844 of Title 39. R.S. § 931 was repealed by Pub. L. 86–682, § 12(c), Sept. 2, 1960, 74 Stat. 708, (section 1 of which revised and enacted Title 39), and reenacted by section 9 thereof as section 2717 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Sept. 1, 1960, see section 11 of Pub. L. 86–682, 74 Stat. 708.

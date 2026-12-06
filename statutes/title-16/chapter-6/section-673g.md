@@ -3,9 +3,9 @@ title: "Section 673g - Plan for elk restoration and conservation; coordination o
 usc_title: 16
 usc_section: "673g"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 673g"
-generated_at: "2026-11-23T21:25:51.721Z"
+generated_at: "2026-12-06T16:16:07.293Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Interior, in coordination with all Federal, State, and othe
 ## Source Credit
 
 *([Pub. L. 94–389, § 3](https://www.govinfo.gov/link/plaw/94/public/389), formerly § 4, Aug. 14, 1976, [90 Stat. 1190](https://www.govinfo.gov/link/statute/90/1190); [Pub. L. 97–375, title I, § 108(a)](https://www.govinfo.gov/link/plaw/97/public/375), Dec. 21, 1982, [96 Stat. 1820](https://www.govinfo.gov/link/statute/96/1820); renumbered § 3, [Pub. L. 105–362, title IX, § 901(b)(2)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3289](https://www.govinfo.gov/link/statute/112/3289).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3 of Pub. L. 94–389 was classified to section 673f of this title, prior to repeal by Pub. L. 105–362.
+Amendments 1982—Pub. L. 97–375 struck out requirement that the Secretary’s annual report to Congress describe the development and implementation of the plan.

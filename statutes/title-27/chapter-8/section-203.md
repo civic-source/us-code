@@ -3,9 +3,9 @@ title: "Section 203 - Unlawful businesses without permit; application to State a
 usc_title: 27
 usc_section: "203"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "27 U.S.C. § 203"
-generated_at: "2026-11-23T21:26:00.004Z"
+generated_at: "2026-12-06T16:16:15.768Z"
 status: "active"
 ---
 
@@ -23,6 +23,20 @@ In order effectively to regulate interstate and foreign commerce in distilled sp
   - **(1)** to engage in the business of purchasing for resale at wholesale distilled spirits, wine, or malt beverages; or
   - **(2)** for any person so engaged to receive or to sell, offer or deliver for sale, contract to sell, or ship, in interstate or foreign commerce, directly or indirectly or through an affiliate, distilled spirits, wine, or malt beverages so purchased.
 
+  This subsection shall take effect July 1, 1936.
+
+
+  This section shall not apply to any agency of a State or political subdivision thereof or any officer or employee of any such agency, and no such agency or officer or employee shall be required to obtain a basic permit under this subchapter.
+
+
 ## Source Credit
 
 *(Aug. 29, 1935, ch. 814, title I, § 103, formerly § 3, [49 Stat. 978](https://www.govinfo.gov/link/statute/49/978); Feb. 29, 1936, ch. 105, § 1, [49 Stat. 1152](https://www.govinfo.gov/link/statute/49/1152); 1940 Reorg. Plan No. III, § 2, eff. June 30, 1940, 5 F.R. 2108, [54 Stat. 1232](https://www.govinfo.gov/link/statute/54/1232); renumbered title I, § 103, and amended [Pub. L. 100–690, title VIII, § 8001(a)(1)](https://www.govinfo.gov/link/plaw/100/public/690), (2), (b)(2), Nov. 18, 1988, [102 Stat. 4517](https://www.govinfo.gov/link/statute/102/4517), 4521.)*
+
+## Notes
+
+Editorial Notes
+Codification In the original, subsections (a) and (b) of this section contained a final paragraph which provided as follows: “This subsection shall take effect sixty days after the date upon which the Administrator first appointed under this title takes office.”
+Amendments 1988—Pub. L. 100–690, § 8001(b)(2), substituted “subchapter” for “chapter” wherever appearing. 1936—Subsec. (c). Act Feb. 29, 1936, extended the effective date from March 1, 1936, to July 1, 1936.
+Executive Documents
+Transfer of Functions “Secretary of the Treasury” was substituted in text for “Administrator”, meaning the Administrator of the Federal Alcohol Administration, pursuant to Reorg. Plan No. III of 1940, see note set out under section 201 of this title.

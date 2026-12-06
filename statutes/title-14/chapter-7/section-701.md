@@ -3,9 +3,9 @@ title: "Section 701 - Cooperation with other agencies, States, territories, and 
 usc_title: 14
 usc_section: "701"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 701"
-generated_at: "2026-11-23T21:25:35.379Z"
+generated_at: "2026-12-06T16:15:53.662Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 505](https://www.govinfo.gov/link/statute/63/505), § 141; [Pub. L. 104–324, title IV, § 405(a)](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3924](https://www.govinfo.gov/link/statute/110/3924); renumbered § 701 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 106(b), 123(c)(6), Dec. 4, 2018, [132 Stat. 4203](https://www.govinfo.gov/link/statute/132/4203), 4241.)*
+
+## Notes
+
+Historical and Revision Notes This section is based in part on title 33, U.S.C., 1946 ed., § 756 (Mar. 3, 1915, ch. 81, § 6, 38 Stat. 928), and authorizes the Coast Guard to use its personnel and facilities to assist other Government agencies when requested and, correlatively, authorizes the Coast Guard to utilize the personnel and facilities of other agencies. It is believed desirable to have this authority spelled out by statute because in times of emergency, for example floods, it sometimes becomes most advantageous to cooperate in this manner. 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 701 was renumbered section 3701 of this title.
+Amendments 2018—Pub. L. 115–282, § 106(b), renumbered section 141 of this title as this section. Subsec. (a). Pub. L. 115–282, § 123(c)(6), substituted “chapter 39” for “chapter 23”. 1996—Pub. L. 104–324, § 405(a)(1), amended section catchline generally, substituting “Cooperation with other agencies, States, territories, and political subdivisions” for “General”. Subsec. (a). Pub. L. 104–324, § 405(a)(2), (3), inserted “(including members of the Auxiliary and facilities governed under chapter 23)” after “personnel and facilities” and “The Commandant may prescribe conditions, including reimbursement, under which personnel and facilities may be provided under this subsection.” at end.

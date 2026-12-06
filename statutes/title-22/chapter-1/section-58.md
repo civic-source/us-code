@@ -1,13 +1,19 @@
 ---
-title: "Section 58 - Repealed. Aug. 13, 1946, ch. 957 , title XI, § 1131(8), 60 Stat. 1036"
+title: "Section 58 - Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(8), 60 Stat. 1036"
 usc_title: 22
 usc_section: "58"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 58"
-generated_at: "2026-11-23T21:25:58.315Z"
+generated_at: "2026-12-06T16:16:13.644Z"
 status: "repealed"
 ---
 
-# § 58. Repealed. Aug. 13, 1946, ch. 957 , title XI, § 1131(8), 60 Stat. 1036
+# § 58. Repealed. Aug. 13, 1946, ch. 957, title XI, § 1131(8), 60 Stat. 1036
 
+
+## Notes
+
+Section, R.S. § 1696, related to expenses of vice consulate or consular agency.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective three months after Aug. 13, 1946, see act Aug. 13, 1946, ch. 957, title XI, § 1141, 60 Stat. 1040.

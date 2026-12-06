@@ -3,9 +3,9 @@ title: "Section 1640 - Relinquishment of selections partly within conservation u
 usc_title: 43
 usc_section: "1640"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1640"
-generated_at: "2026-11-23T21:26:19.868Z"
+generated_at: "2026-12-06T16:16:35.036Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever a valid State or Native selection is partly in and partly out of the bo
 ## Source Credit
 
 *([Pub. L. 96–487, title XIV, § 1415](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2499](https://www.govinfo.gov/link/statute/94/2499).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Alaska Statehood Act as amended by this Act, referred to in text, is Pub. L. 85–508, July 7, 1958, 72 Stat. 339 as amended by Pub. L. 96–487, Dec. 2, 1980, 96 Stat. 2371, which is set out as a note preceding section 21 of Title 48, Territories and Insular Possessions. This Act, referred to in text, is Pub. L. 96–487, Dec. 2, 1980, 94 Stat. 2371, known as the Alaska National Interest Lands Conservation Act. For complete classification of this Act to the Code, see Short Title note set out under section 3101 of Title 16, Conservation, and Tables.
+Codification Section was not enacted as part of title IX of Pub. L. 96–487 which comprises this chapter.

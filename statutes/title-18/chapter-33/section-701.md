@@ -3,9 +3,9 @@ title: "Section 701 - Official badges, identification cards, other insignia"
 usc_title: 18
 usc_section: "701"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 701"
-generated_at: "2026-11-23T21:25:43.987Z"
+generated_at: "2026-12-06T16:16:04.713Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever manufactures, sells, or possesses any badge, identification card, or oth
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 731](https://www.govinfo.gov/link/statute/62/731); [Pub. L. 103–322, title XXXIII, § 330016(1)(E)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2146](https://www.govinfo.gov/link/statute/108/2146).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 76a, 76b (June 29, 1932, ch. 306, §§ 1, 2, 47 Stat. 342; May 22, 1939, ch. 141, 53 Stat. 752). Sections were consolidated. The term “department or agency” was substituted for “department or independent office” in two places to embrace all properly constituted agencies as defined in section 6 of this title and to eliminate any possible ambiguity as to scope of section. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $250”.

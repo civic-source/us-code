@@ -3,9 +3,9 @@ title: "Section 558e - Consideration as Federal employee"
 usc_title: 16
 usc_section: "558e"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 558e"
-generated_at: "2026-11-23T21:25:51.675Z"
+generated_at: "2026-12-06T16:16:07.230Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** Except as otherwise provided in this section, a volunteer shall not be deemed a Federal employee and shall not be subject to the provisions of law relating to Federal employment, including those relating to hours of work, rates of compensation, leave, unemployment compensation, and Federal employee benefits.
 - **(b)** For the purpose of the tort claim provisions of title 28, a volunteer under this Act shall be considered a Federal employee.
-- **(c)** For the purposes of subchapter I of chapter 81 of title 5, relating to compensation to Federal employees for work injuries, volunteers under this Act shall be deemed civil employees of the United States within the meaning of the term “employee” as defined in section 8101 of title 5 , and the provisions of that subchapter shall apply.
+- **(c)** For the purposes of subchapter I of chapter 81 of title 5, relating to compensation to Federal employees for work injuries, volunteers under this Act shall be deemed civil employees of the United States within the meaning of the term “employee” as defined in section 8101 of title 5, and the provisions of that subchapter shall apply.
 - **(d)** For the purposes of claims relating to damage to, or loss of, personal property of a volunteer incident to volunteer service, a volunteer under this Act shall be considered a Federal employee, and the provisions of section 3721 of title 31 shall apply.
 - **(e)** For the purposes of subsections (b), (c), and (d), the term “volunteer” includes a person providing volunteer services to either of the Secretaries who—
   - **(1)** is recruited, trained, and supported by a cooperator under a mutual benefit agreement or cooperative agreement with either of the Secretaries; and
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–300, § 6](https://www.govinfo.gov/link/plaw/92/public/300), as added [Pub. L. 118–234, title III, § 341](https://www.govinfo.gov/link/plaw/118/public/234), Jan. 4, 2025, [138 Stat. 2913](https://www.govinfo.gov/link/statute/138/2913).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsecs. (b) to (d), is Pub. L. 92–300, May 18, 1972, 86 Stat. 147, as amended generally by Pub. L. 118–234, title III, § 341, Jan. 4, 2025, 138 Stat. 2913, known as the Volunteers in the National Forests and Public Lands Act, which enacted sections 558a to 558g of this title. For complete classification of this Act to the Code, see Short Title note set out under section 558a of this title and Tables.

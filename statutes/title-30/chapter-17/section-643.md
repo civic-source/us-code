@@ -3,9 +3,9 @@ title: "Section 643 - “Exploration” defined"
 usc_title: 30
 usc_section: "643"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 643"
-generated_at: "2026-11-23T21:26:00.387Z"
+generated_at: "2026-12-06T16:16:16.091Z"
 status: "active"
 ---
 

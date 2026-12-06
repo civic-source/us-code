@@ -3,9 +3,9 @@ title: "Section 440a - Change in name of Fort McHenry Park"
 usc_title: 16
 usc_section: "440a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 440a"
-generated_at: "2026-11-23T21:25:51.527Z"
+generated_at: "2026-12-06T16:16:07.047Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Fort McHenry National Park, in the State of Maryland, authorized by sections
 ## Source Credit
 
 *(Aug. 11, 1939, ch. 686, [53 Stat. 1405](https://www.govinfo.gov/link/statute/53/1405).)*
+
+## Notes
+
+Editorial Notes
+Codification Section consists of a part of act Aug. 11, 1939. The remainder, relating to changing the name of “Abraham Lincoln National Park” to “Abraham Lincoln National Historical Park” (now “Abraham Lincoln Birthplace National Historical Park”) is set out as section 217 of this title.

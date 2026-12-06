@@ -1,13 +1,17 @@
 ---
-title: "Section 1762 - Repealed. Pub. L. 105–219, title III, § 301(g)(3) , Aug. 7, 1998 , 112 Stat. 931"
+title: "Section 1762 - Repealed. Pub. L. 105–219, title III, § 301(g)(3), Aug. 7, 1998, 112 Stat. 931"
 usc_title: 12
 usc_section: "1762"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1762"
-generated_at: "2026-11-23T21:25:36.937Z"
+generated_at: "2026-12-06T16:15:55.889Z"
 status: "repealed"
 ---
 
-# § 1762. Repealed. Pub. L. 105–219, title III, § 301(g)(3) , Aug. 7, 1998 , 112 Stat. 931
+# § 1762. Repealed. Pub. L. 105–219, title III, § 301(g)(3), Aug. 7, 1998, 112 Stat. 931
 
+
+## Notes
+
+Section, acts June 26, 1934, ch. 750, title I, § 116, formerly § 12, 48 Stat. 1221; Oct. 25, 1949, ch. 713, § 3, 63 Stat. 890; renumbered § 17 and amended Pub. L. 86–354, § 1, Sept. 22, 1959, 73 Stat. 634; Pub. L. 91–206, § 2(1), Mar. 10, 1970, 84 Stat. 49; renumbered title I, § 116, and amended Pub. L. 91–468, §§ 1(2), 9, Oct. 19, 1970, 84 Stat. 994, 1017; Pub. L. 95–22, title III, § 305, Apr. 19, 1977, 91 Stat. 52; Pub. L. 95–630, title V, § 502(b), Nov. 10, 1978, 92 Stat. 3681, related to requirement of reserves against losses and authorization of Board to decrease reserve requirement or to require special reserves. See section 1790d(e) of this title.

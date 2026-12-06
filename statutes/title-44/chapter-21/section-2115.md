@@ -3,9 +3,9 @@ title: "Section 2115 - Reports; correction of violations"
 usc_title: 44
 usc_section: "2115"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2115"
-generated_at: "2026-11-23T21:26:18.409Z"
+generated_at: "2026-12-06T16:16:34.319Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1290](https://www.govinfo.gov/link/statute/82/1290), § 2111; [Pub. L. 94–575, § 4(b)](https://www.govinfo.gov/link/plaw/94/public/575), Oct. 21, 1976, [90 Stat. 2727](https://www.govinfo.gov/link/statute/90/2727); renumbered § 2115 and amended [Pub. L. 98–497, title I](https://www.govinfo.gov/link/plaw/98/public/497), §§ 102(a)(1), 107(a)(8), Oct. 19, 1984, [98 Stat. 2280](https://www.govinfo.gov/link/statute/98/2280), 2286; [Pub. L. 113–187, § 9(e)](https://www.govinfo.gov/link/plaw/113/public/187), Nov. 26, 2014, [128 Stat. 2014](https://www.govinfo.gov/link/statute/128/2014).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 398 (June 30, 1949, ch. 288, title V, § 508, as added Sept. 5, 1950, ch. 849, § 6(d), 64 Stat. 583).
+Editorial Notes
+Amendments 2014—Subsec. (a). Pub. L. 113–187, § 9(e)(1), substituted “the duties” for “their respective duties” and struck out “and the Administrator” after “the Archivist” and “each” before “obtain reports”. Subsec. (b). Pub. L. 113–187, § 9(e)(2), struck out “either” after “When”, struck out “or the Administrator” after “the Archivist” in two places, and substituted “demonstrably commenced” for “inaugurated”. 1984—Pub. L. 98–497, § 107(a)(8), amended section generally, inserting reference to Archivist and striking out reference to chapter 27 of this title. 1976—Subsec. (b). Pub. L. 94–575 inserted reference to chapter 33 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.

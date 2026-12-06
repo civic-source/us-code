@@ -3,9 +3,9 @@ title: "Section 12531 - Juvenile anti-drug and anti-gang grants in federally ass
 usc_title: 34
 usc_section: "12531"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12531"
-generated_at: "2026-11-23T21:26:09.756Z"
+generated_at: "2026-12-06T16:16:26.434Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Grants authorized in this Act to reduce or prevent juvenile drug and gang-relate
 ## Source Credit
 
 *([Pub. L. 103–322, title XV, § 150007](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2035](https://www.govinfo.gov/link/statute/108/2035).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 103–322, Sept. 13, 1994, 108 Stat. 1796, known as the Violent Crime Control and Law Enforcement Act of 1994. For complete classification of this Act to the Code, see Short Title of 1994 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 14061 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

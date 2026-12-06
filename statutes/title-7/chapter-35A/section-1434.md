@@ -3,9 +3,9 @@ title: "Section 1434 - Encouragement of production of crops of which United Stat
 usc_title: 7
 usc_section: "1434"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1434"
-generated_at: "2026-11-23T21:25:28.070Z"
+generated_at: "2026-12-06T16:15:46.075Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Notwithstanding any other provisions of this Act, the Secretary shall encourage 
 ## Source Credit
 
 *([Pub. L. 91–524, title VIII, § 814](https://www.govinfo.gov/link/plaw/91/public/524), as added [Pub. L. 93–86, § 1(27)(B)](https://www.govinfo.gov/link/plaw/93/public/86), Aug. 10, 1973, [87 Stat. 240](https://www.govinfo.gov/link/statute/87/240).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 91–524, Nov. 30, 1970, 84 Stat. 1358, known as the Agricultural Act of 1970. For complete classification of this Act to the Code, see Short Title of 1970 Amendment note set out under section 1281 of this title and Tables.
+Codification Section was enacted as part of the Agricultural Act of 1970 as added by the Agriculture and Consumer Protection Act of 1973, and not as part of the Agricultural Act of 1949 which is classified principally to this chapter. For complete classification of the 1949 Act to the Code, see Short Title note set out under section 1421 of this title and Tables.

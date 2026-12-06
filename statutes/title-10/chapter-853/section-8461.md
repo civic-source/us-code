@@ -3,9 +3,9 @@ title: "Section 8461 - Midshipmen: dismissal for best interests of the service"
 usc_title: 10
 usc_section: "8461"
 chapter: 853
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8461"
-generated_at: "2026-11-23T21:25:32.922Z"
+generated_at: "2026-12-06T16:15:51.690Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6961 | 34 U.S.C. 1062 . | Apr. 9, 1906, ch. 1370, § 1 , 34 Stat. 104 . |
+| 6961 | 34 U.S.C. 1062. | Apr. 9, 1906, ch. 1370, § 1, 34 Stat. 104. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,13 @@ Apr. 9, 1906, ch. 1370, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 432, § 6961; renumbered § 8461, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6961 34 U.S.C. 1062. Apr. 9, 1906, ch. 1370, § 1, 34 Stat. 104. The words “court of inquiry” are substituted for the words “board of inquiry” to conform to the terminology of the Uniform Code of Military Justice. The words “under the rules and regulations for the government of the Navy” are omitted as unnecessary.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6961 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Executive Documents
+Delegation of Functions For delegation to Secretary of Defense of authority vested in President by section 1062 of former Title 34, see Ex. Ord. No. 10621, July 1, 1955, 20 F.R. 4759, set out as a note under section 301 of Title 3, The President.

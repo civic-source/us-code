@@ -3,9 +3,9 @@ title: "Section 44104 - Civil penalty"
 usc_title: 46
 usc_section: "44104"
 chapter: 441
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 44104"
-generated_at: "2026-11-23T21:26:37.206Z"
+generated_at: "2026-12-06T16:16:49.494Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A person that violates section 44102 or 44103 of this title is liable to the Uni
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 44104 | 46 App.:817d(c). | Pub. L. 89–777 , §§ 2(c), 3(c), Nov. 6, 1966 , 80 Stat. 1357 . |
+| 44104 | 46 App.:817d(c). | Pub. L. 89–777, §§ 2(c), 3(c), Nov. 6, 1966, 80 Stat. 1357. |
 |  | 46 App.:817e(c). |  |
 
 
@@ -33,3 +33,7 @@ Nov. 6, 1966
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1555](https://www.govinfo.gov/link/statute/120/1555).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 44104 46 App.:817d(c). Pub. L. 89–777, §§ 2(c), 3(c), Nov. 6, 1966, 80 Stat. 1357. 46 App.:817e(c).

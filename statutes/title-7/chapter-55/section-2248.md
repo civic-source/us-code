@@ -3,9 +3,9 @@ title: "Section 2248 - Statistics relating to turpentine and rosin"
 usc_title: 7
 usc_section: "2248"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2248"
-generated_at: "2026-11-23T21:25:28.287Z"
+generated_at: "2026-12-06T16:15:46.335Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Agriculture is authorized and directed to collect and/or compil
 ## Source Credit
 
 *(Aug. 15, 1935, ch. 548, [49 Stat. 653](https://www.govinfo.gov/link/statute/49/653).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 556b of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

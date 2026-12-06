@@ -3,9 +3,9 @@ title: "Section 14501 - Application"
 usc_title: 46
 usc_section: "14501"
 chapter: 145
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 14501"
-generated_at: "2026-11-23T21:26:37.149Z"
+generated_at: "2026-12-06T16:16:49.455Z"
 status: "active"
 ---
 
@@ -13,9 +13,15 @@ status: "active"
 
 This chapter applies to the following:
 
-  - **(1)** A vessel not measured under chapter 143 of this title if the application of an international agreement or other law of the United States to the vessel depends on the vessel’s tonnage.
-  - **(2)** A vessel measured under chapter 143 of this title if the owner requests that the vessel also be measured under this chapter as provided in section 14305 of this title .
+- **(1)** A vessel not measured under chapter 143 of this title if the application of an international agreement or other law of the United States to the vessel depends on the vessel’s tonnage.
+- **(2)** A vessel measured under chapter 143 of this title if the owner requests that the vessel also be measured under this chapter as provided in section 14305 of this title.
 
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(3)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1923](https://www.govinfo.gov/link/statute/100/1923); [Pub. L. 111–281, title III, § 303(g)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2925](https://www.govinfo.gov/link/statute/124/2925).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 14501 Source: Section (U.S. Code) 46 App. U.S.C. 71. Section 14501 delineates the vessels that must be measured under this chapter, i.e. under the regulatory tonnage measurement system. Section 14501(1) states that a vessel must be measured under this chapter if the vessel has not been measured under the International Convention on Tonnage Measurement of Ships, and if the vessel is to be documented as a vessel of the United States under chapter 121 of this subtitle, or if the application of a United States law depends on the vessels tonnage. Section 14501(2) states that a vessel must be measured under the regulatory measurement system if the owner requests.
+Editorial Notes
+Amendments 2010—Par. (1). Pub. L. 111–281, § 303(g)(1), amended par. (1) generally. Prior to amendment, par. (1) read as follows: “a vessel not measured under chapter 143 of this title if— “(A) the vessel is to be documented under chapter 121 of this title; or “(B) the application of a law of the United States to the vessel depends on the vessel’s tonnage.” Par. (2). Pub. L. 111–281, § 303(g)(2), substituted “A vessel” for “a vessel”.

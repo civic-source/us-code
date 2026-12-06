@@ -3,9 +3,9 @@ title: "Section 3298 - Trafficking-related offenses"
 usc_title: 18
 usc_section: "3298"
 chapter: 213
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3298"
-generated_at: "2026-11-23T21:25:44.198Z"
+generated_at: "2026-12-06T16:16:04.937Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No person shall be prosecuted, tried, or punished for any non-capital offense or
 ## Source Credit
 
 *(Added [Pub. L. 109–162, title XI, § 1182(a)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3126](https://www.govinfo.gov/link/statute/119/3126).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 274(a) of the Immigration and Nationality Act, referred to in text, is classified to section 1324(a) of Title 8, Aliens and Nationality.

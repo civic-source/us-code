@@ -3,11 +3,16 @@ title: "Section 6 - Transferred"
 usc_title: 50
 usc_section: "6"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 6"
-generated_at: "2026-11-23T21:26:38.904Z"
+generated_at: "2026-12-06T16:16:50.717Z"
 status: "transferred"
 ---
 
 # § 415a–6. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 415a–6, comprising section 506D of the National Security Act of 1947, act July 26, 1947, ch. 343, was editorially reclassified as section 3100 of this title.

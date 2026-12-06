@@ -3,9 +3,9 @@ title: "Section 4115 - Collection of training information"
 usc_title: 5
 usc_section: "4115"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4115"
-generated_at: "2026-11-23T21:25:23.186Z"
+generated_at: "2026-12-06T16:15:41.081Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Office of Personnel Management, to the extent it considers appropriate in th
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2315 . | July 7, 1958 , Pub. L. 85–507, § 16 , 72 Stat. 335 . |
+|  | 5 U.S.C. 2315. | July 7, 1958, Pub. L. 85–507, § 16, 72 Stat. 335. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,14 @@ Pub. L. 85–507, § 16
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 438](https://www.govinfo.gov/link/statute/80/438); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), (3), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2315. July 7, 1958, Pub. L. 85–507, § 16, 72 Stat. 335. In the first sentence, the words “from time to time” are omitted as unnecessary. In the second sentence, the word “appropriate” is omitted as unnecessary. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1978—Pub. L. 95–454 substituted “Office of Personnel Management” and “Office” for “Civil Service Commission” and “Commission”, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Executive Documents
+Department of Homeland Security Exception from provisions of this section of those elements of the Department of Homeland Security that are supervised by the Under Secretary of Homeland Security for Information Analysis and Infrastructure Protection through the Department’s Assistant Secretary for Information Analysis, see Ex. Ord. No. 13286, § 86, Feb. 28, 2003, 68 F.R. 10632, set out as a note under section 111 of Title 6, Domestic Security.
+Central Intelligence Agency Exception of Central Intelligence Agency from provisions of this section, see Ex. Ord. No. 10805, Feb. 18, 1959, 24 F.R. 1301, set out as a note under section 4102 of this title.

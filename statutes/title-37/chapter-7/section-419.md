@@ -3,9 +3,9 @@ title: "Section 419 - Civilian clothing allowance"
 usc_title: 37
 usc_section: "419"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 419"
-generated_at: "2026-11-23T21:26:14.237Z"
+generated_at: "2026-12-06T16:16:29.341Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Under regulations prescribed by the Secretary of Defense, an officer of an armed
 ## Source Credit
 
 *(Added [Pub. L. 100–180, div. A, title VI, § 611(a)(1)(B)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1093](https://www.govinfo.gov/link/statute/101/1093); amended [Pub. L. 100–456, div. A, title VI, § 625](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 1984](https://www.govinfo.gov/link/statute/102/1984); [Pub. L. 101–189, div. A, title VI, § 653(c)(2)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1462](https://www.govinfo.gov/link/statute/103/1462).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 419 was renumbered section 420 of this title.
+Amendments 1989—Pub. L. 101–189 substituted “an officer” for “a officer” in two places and struck out “to” after “may be paid”. 1988—Pub. L. 100–456 substituted “officer” for “member” in three places, “may be paid” for “is entitled”, and “officer’s” for “member’s”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 100–180, div. A, title VI, § 611(b), Dec. 4, 1987, 101 Stat. 1093, provided that: “Section 419 of title 37, United States Code, as added by subsection (a), shall take effect on the date of the enactment of this Act [Dec. 4, 1987]. No member may be paid a clothing allowance under such section for any period before such date.”

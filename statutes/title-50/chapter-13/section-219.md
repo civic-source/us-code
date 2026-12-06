@@ -3,9 +3,9 @@ title: "Section 219 - Removal of customhouse and detention of vessels thereat"
 usc_title: 50
 usc_section: "219"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 219"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-12-06T16:16:50.711Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever, at any port of entry, the duties on imports cannot, in the judgment of
 ## Source Credit
 
 *(R.S. § 5315.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 218 of this title, referred to in text, was repealed by Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632.
+Codification R.S. § 5315 derived from acts July 13, 1861, ch. 3, § 2, 12 Stat. 256; Mar. 3, 1875, ch. 136, § 2, 18 Stat. 469.
+Executive Documents
+Transfer of Functions All offices of collector of customs, comptroller of customs, surveyor of customs, and appraiser of merchandise of the Bureau of Customs of Department of the Treasury to which appointments were required to be made by President with advice and consent of Senate ordered abolished, with such offices to be terminated not later than Dec. 31, 1966, by Reorg. Plan No. 1, of 1965, eff. May 25, 1965, 30 F.R. 7035, 79 Stat. 1317, set out in the Appendix to Title 5, Government Organization and Employees. All functions of offices eliminated were already vested in Secretary of the Treasury by Reorg. Plan No. 26 of 1950, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, set out in the Appendix to Title 5.

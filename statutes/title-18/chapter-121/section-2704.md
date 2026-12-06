@@ -3,15 +3,15 @@ title: "Section 2704 - Backup preservation"
 usc_title: 18
 usc_section: "2704"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2704"
-generated_at: "2026-11-23T21:25:44.166Z"
+generated_at: "2026-12-06T16:16:04.894Z"
 status: "active"
 ---
 
 # § 2704. Backup preservation
 
-- **(a)**
+- **(a)** Backup Preservation.—
   - **(1)** A governmental entity acting under section 2703(b)(2) may include in its subpoena or court order a requirement that the service provider to whom the request is directed create a backup copy of the contents of the electronic communications sought in order to preserve those communications. Without notifying the subscriber or customer of such subpoena or court order, such service provider shall create such backup copy as soon as practicable consistent with its regular business practices and shall confirm to the governmental entity that such backup copy has been made. Such backup copy shall be created within two business days after receipt by the service provider of the subpoena or court order.
   - **(2)** Notice to the subscriber or customer shall be made by the governmental entity within three days after receipt of such confirmation, unless such notice is delayed pursuant to section 2705(a).
   - **(3)** The service provider shall not destroy such backup copy until the later of—
@@ -21,7 +21,7 @@ status: "active"
     - **(A)** has not received notice from the subscriber or customer that the subscriber or customer has challenged the governmental entity’s request; and
     - **(B)** has not initiated proceedings to challenge the request of the governmental entity.
   - **(5)** A governmental entity may seek to require the creation of a backup copy under subsection (a)(1) of this section if in its sole discretion such entity determines that there is reason to believe that notification under section 2703 of this title of the existence of the subpoena or court order may result in destruction of or tampering with evidence. This determination is not subject to challenge by the subscriber or customer or service provider.
-- **(b)**
+- **(b)** Customer Challenges.—
   - **(1)** Within fourteen days after notice by the governmental entity to the subscriber or customer under subsection (a)(2) of this section, such subscriber or customer may file a motion to quash such subpoena or vacate such court order, with copies served upon the governmental entity and with written notice of such challenge to the service provider. A motion to vacate a court order shall be filed in the court which issued such order. A motion to quash a subpoena shall be filed in the appropriate United States district court or State court. Such motion or application shall contain an affidavit or sworn statement—
     - **(A)** stating that the applicant is a customer or subscriber to the service from which the contents of electronic communications maintained for him have been sought; and
     - **(B)** stating the applicant’s reasons for believing that the records sought are not relevant to a legitimate law enforcement inquiry or that there has not been substantial compliance with the provisions of this chapter in some other respect.
@@ -30,10 +30,13 @@ status: "active"
   - **(4)** If the court finds that the applicant is not the subscriber or customer for whom the communications sought by the governmental entity are maintained, or that there is a reason to believe that the law enforcement inquiry is legitimate and that the communications sought are relevant to that inquiry, it shall deny the motion or application and order such process enforced. If the court finds that the applicant is the subscriber or customer for whom the communications sought by the governmental entity are maintained, and that there is not a reason to believe that the communications sought are relevant to a legitimate law enforcement inquiry, or that there has not been substantial compliance with the provisions of this chapter, it shall order the process quashed.
   - **(5)** A court order denying a motion or application under this section shall not be deemed a final order and no interlocutory appeal may be taken therefrom by the customer.
 
-Backup Preservation
-
-Customer Challenges
-
 ## Source Credit
 
-*(Added [Pub. L. 99–508, title II, § 201[(a)]](https://www.govinfo.gov/link/plaw/99/public/508), Oct. 21, 1986, [100 Stat. 1863](https://www.govinfo.gov/link/statute/100/1863).)*
+*(Added [Pub. L. 99–508, title II, § 201\[(a)\]](https://www.govinfo.gov/link/plaw/99/public/508), Oct. 21, 1986, [100 Stat. 1863](https://www.govinfo.gov/link/statute/100/1863).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in subsec. (b)(2), are set out in the Appendix to Title 28, Judiciary and Judicial Procedure.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 21, 1986, and, in the case of conduct pursuant to a court order or extension, applicable only with respect to court orders or extensions made after such effective date, see section 202 of Pub. L. 99–508, set out as a note under section 2701 of this title.

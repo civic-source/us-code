@@ -3,9 +3,9 @@ title: "Section 1037 - Counsel before foreign judicial tribunals and administrat
 usc_title: 10
 usc_section: "1037"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1037"
-generated_at: "2026-11-23T21:25:32.376Z"
+generated_at: "2026-12-06T16:15:50.700Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1037(a) | 50:751. 50:752. | July 24, 1956, ch. 689 (less § 3), 70 Stat. 630 . |
+| 1037(a) | 50:751. 50:752. | July 24, 1956, ch. 689 (less § 3), 70 Stat. 630. |
 | 1037(b) | 50:754. |  |
 | 1037(c) | 50:755. |  |
 
@@ -37,3 +37,14 @@ July 24, 1956, ch. 689
 ## Source Credit
 
 *(Added [Pub. L. 85–861, § 1(24)(A)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1445](https://www.govinfo.gov/link/statute/72/1445); amended [Pub. L. 96–513, title I, § 511(31)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2922](https://www.govinfo.gov/link/statute/94/2922); [Pub. L. 99–145, title VI, § 681(a)](https://www.govinfo.gov/link/plaw/99/public/145), Nov. 8, 1985, [99 Stat. 665](https://www.govinfo.gov/link/statute/99/665); [Pub. L. 107–296, title XVII, § 1704(b)(1)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2314](https://www.govinfo.gov/link/statute/116/2314).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1037(a) 50:751. 50:752. July 24, 1956, ch. 689 (less § 3), 70 Stat. 630. 1037(b) 50:754. 1037(c) 50:755. In subsection (a), the words “Under regulations to be prescribed by him” and the last sentence are substituted for 50:752. In subsection (b), the words “subject to the Uniform Code of Military Justice” are omitted as surplusage. In subsection (c), the words “the terms and provisions of” are omitted as surplusage.
+Editorial Notes
+References in Text The Uniform Code of Military Justice, referred to in subsec. (a), is classified to chapter 47 (§ 801 et seq.) of this title.
+Amendments 2002—Subsec. (c). Pub. L. 107–296 substituted “Department of Homeland Security” for “Department of Transportation”. 1985—Subsec. (a). Pub. L. 99–145 provided for payment of expenses for legal representation of civilians overseas. 1980—Subsec. (c). Pub. L. 96–513 substituted “Department of Transportation” for “Department of the Treasury”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective on the date of transfer of the Coast Guard to the Department of Homeland Security, see section 1704(g) of Pub. L. 107–296, set out as a note under section 101 of this title.
+Effective Date of 1985 Amendment Pub. L. 99–145, title VI, § 681(b), Nov. 8, 1985, 99 Stat. 665, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to costs incurred after September 30, 1985.”
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.

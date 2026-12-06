@@ -3,9 +3,9 @@ title: "Section 5033 - Custody prior to appearance before magistrate judge"
 usc_title: 18
 usc_section: "5033"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 5033"
-generated_at: "2026-11-23T21:25:44.247Z"
+generated_at: "2026-12-06T16:16:05.004Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever a juvenile is taken into custody for an alleged act of juvenile delinqu
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 857](https://www.govinfo.gov/link/statute/62/857); [Pub. L. 93–415, title V, § 503](https://www.govinfo.gov/link/plaw/93/public/415), Sept. 7, 1974, [88 Stat. 1135](https://www.govinfo.gov/link/statute/88/1135); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 922, 923 (June 16, 1938, ch. 486, §§ 2, 3, 52 Stat. 765). This section consolidates said section 923, and the final sentence of said section 922, of title 18, U.S.C., 1940 ed., with such changes of phraseology as were necessary to effect the consolidation. This revised section and section 5032 of this title were rewritten to make clear the legislative intent that a juvenile delinquency proceeding shall result in the adjudication of a status rather than the conviction of a crime. The other provisions of said section 922 are incorporated in section 5032 of this title.
+Editorial Notes
+Amendments 1974—Pub. L. 93–415 amended section generally, substituting “Custody prior to appearance before magistrate”, for “Jurisdiction; written consent; jury trial precluded” in section catchline, and substituting provisions relating to advice of rights by arresting officer, notification of Attorney General, parents, guardian or custodian, and appearance before magistrate, for provisions relating to jurisdiction of district courts, jury, consent by juvenile, and apprisal of rights by Judge of District Court.
+Statutory Notes and Related Subsidiaries
+Change of Name Words “magistrate judge” substituted for “magistrate” in catchline and wherever appearing in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.
+Repeals Pub. L. 93–415, title V, § 503, Sept. 7, 1974, 88 Stat. 1135, cited as a credit to this section, was repealed by Pub. L. 115–385, title III, § 307, Dec. 21, 2018, 132 Stat. 5152.

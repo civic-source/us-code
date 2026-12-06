@@ -3,19 +3,19 @@ title: "Section 1815 - Monetary allowance"
 usc_title: 38
 usc_section: "1815"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1815"
-generated_at: "2026-11-23T21:26:16.668Z"
+generated_at: "2026-12-06T16:16:31.512Z"
 status: "active"
 ---
 
 # § 1815. Monetary allowance
 
-- **(a)** The Secretary shall pay a monthly allowance to any eligible child for any disability resulting from the covered birth defects of that child.
-- **(b)**
+- **(a)** Monetary Allowance.— The Secretary shall pay a monthly allowance to any eligible child for any disability resulting from the covered birth defects of that child.
+- **(b)** Schedule for Rating Disabilities.—
   - **(1)** The amount of the monthly allowance paid under this section shall be based on the degree of disability suffered by the child concerned, as determined in accordance with a schedule for rating disabilities resulting from covered birth defects that is prescribed by the Secretary.
   - **(2)** In prescribing a schedule for rating disabilities for the purposes of this section, the Secretary shall establish four levels of disability upon which the amount of the allowance provided by this section shall be based. The levels of disability established may take into account functional limitations, including limitations on cognition, communication, motor abilities, activities of daily living, and employability.
-- **(c)** The amount of the monthly allowance paid under this section shall be as follows:
+- **(c)** Amount of Monthly Allowance.— The amount of the monthly allowance paid under this section shall be as follows:
   - **(1)** In the case of a child suffering from the lowest level of disability prescribed in the schedule for rating disabilities under subsection (b), $100.
   - **(2)** In the case of a child suffering from the lower intermediate level of disability prescribed in the schedule for rating disabilities under subsection (b), the greater of—
     - **(A)** $214; or
@@ -26,16 +26,13 @@ status: "active"
   - **(4)** In the case of a child suffering from the highest level of disability prescribed in the schedule for rating disabilities under subsection (b), the greater of—
     - **(A)** $1,272; or
     - **(B)** the monthly amount payable under section 1805(b)(3) of this title for the highest level of disability prescribed for purposes of that section.
-- **(d)** Amounts under paragraphs (1), (2)(A), (3)(A), and (4)(A) of subsection (c) shall be subject to adjustment from time to time under section 5312 of this title .
-
-Monetary Allowance
-
-Schedule for Rating Disabilities
-
-Amount of Monthly Allowance
-
-Indexing to Social Security Benefit Increases
+- **(d)** Indexing to Social Security Benefit Increases.— Amounts under paragraphs (1), (2)(A), (3)(A), and (4)(A) of subsection (c) shall be subject to adjustment from time to time under section 5312 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 106–419, title IV, § 401(a)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1858](https://www.govinfo.gov/link/statute/114/1858).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1815 was renumbered section 3703(a)(2) of this title.

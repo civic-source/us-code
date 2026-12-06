@@ -3,9 +3,9 @@ title: "Section 1252a - Reservoir projects, water storage; modification; storage
 usc_title: 33
 usc_section: "1252a"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1252a"
-generated_at: "2026-11-23T21:26:11.360Z"
+generated_at: "2026-12-06T16:16:27.405Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In the case of any reservoir project authorized for construction by the Corps of
 ## Source Credit
 
 *([Pub. L. 93–251, title I, § 65](https://www.govinfo.gov/link/plaw/93/public/251), Mar. 7, 1974, [88 Stat. 30](https://www.govinfo.gov/link/statute/88/30).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Federal Water Pollution Control Act which comprises this chapter.

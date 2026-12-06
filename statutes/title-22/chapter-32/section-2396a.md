@@ -3,17 +3,23 @@ title: "Section 2396a - Property Management Fund"
 usc_title: 22
 usc_section: "2396a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2396a"
-generated_at: "2026-11-23T21:25:58.488Z"
+generated_at: "2026-12-06T16:16:13.986Z"
 status: "active"
 ---
 
 # § 2396a. Property Management Fund
 
 - **(a)** The proceeds of overseas property acquired by the Agency for International Development under the authority of section 2396(c) of this title may be deposited in a separate fund, which shall be known as the Property Management Fund. Such proceeds shall be available for use only for the purposes of section 2396(c) of this title and for maintenance, and shall remain available until expended. The Administrator of the Agency for International Development shall report all uses of funds deposited into the Property Management Fund as part of the annual Congressional Presentation materials submitted by the Agency for International Development.
-- **(b)** The provisions of subsection (a) shall be applicable to property acquired prior to November 5, 1990 , and at any time thereafter.
+- **(b)** The provisions of subsection (a) shall be applicable to property acquired prior to November 5, 1990, and at any time thereafter.
 
 ## Source Credit
 
 *([Pub. L. 101–513, title V, § 585](https://www.govinfo.gov/link/plaw/101/public/513), Nov. 5, 1990, [104 Stat. 2047](https://www.govinfo.gov/link/statute/104/2047); [Pub. L. 113–76, div. K, title VII, § 7034(q)](https://www.govinfo.gov/link/plaw/113/public/76), Jan. 17, 2014, [128 Stat. 517](https://www.govinfo.gov/link/statute/128/517).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Foreign Operations, Export Financing, and Related Programs Appropriations Act, 1991, and not as part of the Foreign Assistance Act of 1961 which comprises this chapter.
+Amendments 2014—Subsec. (a). Pub. L. 113–76 inserted “and for maintenance” after “purposes of section 2396(c) of this title”.

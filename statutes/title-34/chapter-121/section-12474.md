@@ -3,20 +3,20 @@ title: "Section 12474 - Collaborative grants to increase the long-term stability
 usc_title: 34
 usc_section: "12474"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12474"
-generated_at: "2026-11-23T21:26:09.748Z"
+generated_at: "2026-12-06T16:16:26.428Z"
 status: "active"
 ---
 
 # § 12474. Collaborative grants to increase the long-term stability of victims
 
-- **(a)**
-  - **(1)** The Secretary of Health and Human Services, acting through the Administration for Children and Families, in partnership with the Secretary of Housing and Urban Development, shall award grants, contracts, or cooperative agreements for a period of not less than 2 years to eligible entities to develop long-term sustainability and self-sufficiency options for adult and youth victims of domestic violence, dating violence, sexual assault, and stalking who are currently homeless or at risk for becoming homeless.
-  - **(2)** The Secretary of Health and Human Services shall award funds in amounts—
+- **(a)** Grants authorized
+  - **(1)** In general The Secretary of Health and Human Services, acting through the Administration for Children and Families, in partnership with the Secretary of Housing and Urban Development, shall award grants, contracts, or cooperative agreements for a period of not less than 2 years to eligible entities to develop long-term sustainability and self-sufficiency options for adult and youth victims of domestic violence, dating violence, sexual assault, and stalking who are currently homeless or at risk for becoming homeless.
+  - **(2)** Amount The Secretary of Health and Human Services shall award funds in amounts—
     - **(A)** not less than $25,000 per year; and
     - **(B)** not more than $1,000,000 per year.
-- **(b)** To be eligible to receive funds under this section, an entity shall demonstrate that it is a coalition or partnership, applying jointly, that—
+- **(b)** Eligible entities To be eligible to receive funds under this section, an entity shall demonstrate that it is a coalition or partnership, applying jointly, that—
   - **(1)** shall include a domestic violence victim service provider;
   - **(2)** shall include—
     - **(A)** a homeless service provider;
@@ -29,8 +29,8 @@ status: "active"
   - **(7)** may include other nonprofit, nongovernmental organizations participating in the Department of Housing and Urban Development’s Continuum of Care process;
   - **(8)** may include a State, tribal, territorial, or local government or government agency; and
   - **(9)** may include any other agencies or nonprofit, nongovernmental organizations with the capacity to provide effective help to adult and youth victims of domestic violence, dating violence, sexual assault, or stalking.
-- **(c)** Each eligible entity seeking funds under this section shall submit an application to the Secretary of Health and Human Services at such time, in such manner, and containing such information as the Secretary of Health and Human Services may require.
-- **(d)** Funds awarded to eligible entities under subsection (a) shall be used to design or replicate and implement new activities, services, and programs to increase the stability and self-sufficiency of, and create partnerships to develop long-term housing options for adult and youth victims of domestic violence, dating violence, sexual assault, or stalking, and their dependents, who are currently homeless or at risk of becoming homeless. Such activities, services, or programs—
+- **(c)** Application Each eligible entity seeking funds under this section shall submit an application to the Secretary of Health and Human Services at such time, in such manner, and containing such information as the Secretary of Health and Human Services may require.
+- **(d)** Use of funds Funds awarded to eligible entities under subsection (a) shall be used to design or replicate and implement new activities, services, and programs to increase the stability and self-sufficiency of, and create partnerships to develop long-term housing options for adult and youth victims of domestic violence, dating violence, sexual assault, or stalking, and their dependents, who are currently homeless or at risk of becoming homeless. Such activities, services, or programs—
   - **(1)** shall develop sustainable long-term living solutions in the community by—
     - **(A)** coordinating efforts and resources among the various groups and organizations comprised in the entity to access existing private and public funding;
     - **(B)** assisting with the placement of individuals and families in long-term housing; and
@@ -38,26 +38,31 @@ status: "active"
   - **(2)** may develop partnerships with individuals, organizations, corporations, or other entities that provide capital costs for the purchase, preconstruction, construction, renovation, repair, or conversion of affordable housing units;
   - **(3)** may use funds for the administrative expenses related to the continuing operation, upkeep, maintenance, and use of housing described in paragraph (2); and
   - **(4)** may provide to the community information about housing and housing programs, and the process to locate and obtain long-term housing.
-- **(e)** Funds provided under paragraph 1 1 So in original. Probably should be “subsection”. (a) shall not be used for construction, modernization or renovation.
-- **(f)** In awarding grants under this section, the Secretary of Health and Human Services shall—
+- **(e)** Limitation Funds provided under paragraph 1 1 So in original. Probably should be “subsection”. (a) shall not be used for construction, modernization or renovation.
+- **(f)** Underserved populations and priorities In awarding grants under this section, the Secretary of Health and Human Services shall—
   - **(1)** give priority to linguistically and culturally specific services;
   - **(2)** give priority to applications from entities that include a sexual assault service provider as described in subsection (b)(3); and
   - **(3)** award a minimum of 15 percent of the funds appropriated under this section in any fiscal year to tribal organizations.
-- **(g)** For purposes of this section:
-  - **(1)** The term “affordable housing” means housing that complies with the conditions set forth in section 12745 of title 42 .
-  - **(2)** The term “long-term housing” means housing that is sustainable, accessible, affordable, and safe for the foreseeable future and is—
+- **(g)** Definitions For purposes of this section:
+  - **(1)** Affordable housing The term “affordable housing” means housing that complies with the conditions set forth in section 12745 of title 42.
+  - **(2)** Long-term housing The term “long-term housing” means housing that is sustainable, accessible, affordable, and safe for the foreseeable future and is—
     - **(A)** rented or owned by the individual;
     - **(B)** subsidized by a voucher or other program which is not time-limited and is available for as long as the individual meets the eligibility requirements for the voucher or program; or
     - **(C)** provided directly by a program, agency, or organization and is not time-limited and is available for as long as the individual meets the eligibility requirements for the program, agency, or organization.
-- **(h)** For purposes of this section—
+- **(h)** Evaluation, monitoring, administration, and technical assistance For purposes of this section—
   - **(1)** up to 5 percent of the funds appropriated under subsection (i) for each fiscal year may be used by the Secretary of Health and Human Services for evaluation, monitoring, and administration costs under this section; and
   - **(2)** up to 8 percent of the funds appropriated under subsection (i) for each fiscal year may be used to provide technical assistance to grantees under this section.
-- **(i)** There are authorized to be appropriated $4,000,000 for each of fiscal years 2023 through 2027 to carry out the provisions of this section.
-
-In general
-
-Activities, services, programs
+- **(i)** Authorization of appropriations There are authorized to be appropriated $4,000,000 for each of fiscal years 2023 through 2027 to carry out the provisions of this section.
 
 ## Source Credit
 
 *([Pub. L. 103–322, title IV, § 41404](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 109–162, title VI, § 601](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3033](https://www.govinfo.gov/link/statute/119/3033); amended [Pub. L. 109–271, § 5(a)](https://www.govinfo.gov/link/plaw/109/public/271), Aug. 12, 2006, [120 Stat. 759](https://www.govinfo.gov/link/statute/120/759); [Pub. L. 113–4, title VI, § 603(1)](https://www.govinfo.gov/link/plaw/113/public/4), Mar. 7, 2013, [127 Stat. 110](https://www.govinfo.gov/link/statute/127/110); [Pub. L. 117–103, div. W, title VI, § 605(b)](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 886](https://www.govinfo.gov/link/statute/136/886).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection”.
+Editorial Notes
+Codification Section was formerly classified to section 14043e–3 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2022—Subsec. (i). Pub. L. 117–103 substituted “2023 through 2027” for “2014 through 2018”. 2013—Subsec. (i). Pub. L. 113–4 substituted “$4,000,000 for each of fiscal years 2014 through 2018” for “$10,000,000 for each of fiscal years 2007 through 2011”. 2006—Subsec. (a)(1). Pub. L. 109–271, § 5(a)(1), substituted “for Children” for “of Children”. Subsec. (d). Pub. L. 109–271, § 5(a)(2), struck out “(1) In general.—” before “Funds awarded to”, inserted “Such activities, services, or programs—” after “becoming homeless.”, substituted “(1)” for “(2) Activities, services, programs.—Such activities, services, or programs described in paragraph (1)”, redesignated pars. (3) to (5) as (2) to (4), respectively, and substituted “paragraph (2)” for “paragraph (3)” in par. (3), as so redesignated.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–103 not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as an Effective Date note under section 6851 of Title 15, Commerce and Trade.

@@ -3,9 +3,9 @@ title: "Section 200308 - Principal office"
 usc_title: 36
 usc_section: "200308"
 chapter: 2003
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 200308"
-generated_at: "2026-11-23T21:26:13.731Z"
+generated_at: "2026-12-06T16:16:30.076Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The principal office of the corporation shall be in Trenton, New Jersey, or anot
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 200308 | 36:539(a). | Aug. 20, 1954, ch. 774, § 9(a) , 68 Stat. 751 . |
+| 200308 | 36:539(a). | Aug. 20, 1954, ch. 774, § 9(a), 68 Stat. 751. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 20, 1954, ch. 774, § 9(a)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1454](https://www.govinfo.gov/link/statute/112/1454).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 200308 36:539(a). Aug. 20, 1954, ch. 774, § 9(a), 68 Stat. 751. The word “various” is omitted as unnecessary.

@@ -3,9 +3,9 @@ title: "Section 6505 - Appropriations for contingent expenses of Senate; restric
 usc_title: 2
 usc_section: "6505"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6505"
-generated_at: "2026-11-23T21:25:21.355Z"
+generated_at: "2026-12-06T16:15:39.703Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Appropriations made for contingent expenses of the Senate shall not be used for 
 ## Source Credit
 
 *(Feb. 14, 1902, ch. 17, § 1, [32 Stat. 26](https://www.govinfo.gov/link/statute/32/26); June 10, 1921, ch. 18, title III, § 304, [42 Stat. 24](https://www.govinfo.gov/link/statute/42/24); [Pub. L. 104–186, title II, § 204(45)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1737](https://www.govinfo.gov/link/statute/110/1737); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 68–2 of this title prior to editorial reclassification and renumbering as this section, and to section 671 of former Title 31, prior to the enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877. Section is based on provisions of proviso on 32 Stat. 26, act of Feb. 14, 1902, ch. 17, the Urgent Deficiency Appropriation Act for the fiscal year 1902, as those provisions relate to appropriations for contingent expenses of Senate. Provisions of that proviso relating to appropriations for expenses of House of Representatives are classified to section 5506 of this title.
+Amendments 1996—Pub. L. 104–186 amended provisions relating to appropriations for expenses of House. See Codification note above.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Government Accountability Office” substituted in text for “General Accounting Office” pursuant to section 8 of Pub. L. 108–271, set out as a note under section 702 of Title 31, Money and Finance, which redesignated the General Accounting Office and any references thereto as the Government Accountability Office. Previously, “General Accounting Office” substituted in text for “accounting officers of the Treasury” pursuant to act June 10, 1921, which transferred powers and duties of Comptroller, six auditors, and certain other employees of the Treasury to General Accounting Office. See section 701 et seq. of Title 31.

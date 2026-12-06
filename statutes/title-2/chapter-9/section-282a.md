@@ -3,9 +3,9 @@ title: "Section 282a - Staff; Deputy Legislative Counsel; delegation of function
 usc_title: 2
 usc_section: "282a"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 282a"
-generated_at: "2026-11-23T21:25:21.152Z"
+generated_at: "2026-12-06T16:15:39.486Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–510, title V, § 522](https://www.govinfo.gov/link/plaw/91/public/510), Oct. 26, 1970, [84 Stat. 1203](https://www.govinfo.gov/link/statute/84/1203); [Pub. L. 92–51, § 101](https://www.govinfo.gov/link/plaw/92/public/51), July 9, 1971, [85 Stat. 132](https://www.govinfo.gov/link/statute/85/132); [Pub. L. 118–263, § 2](https://www.govinfo.gov/link/plaw/118/public/263), Jan. 4, 2025, [138 Stat. 2978](https://www.govinfo.gov/link/statute/138/2978).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (b)(1). Pub. L. 118–263, § 2(a), substituted “The Legislative Counsel shall designate one or more of the attorneys appointed under subsection (a) as a Deputy Legislative Counsel.” for “One of the attorneys appointed under subsection (a) shall be designated by the Legislative Counsel as Deputy Legislative Counsel.” and “the functions of the Legislative Counsel shall be performed by a Deputy Legislative Counsel. If there is more than one Deputy Legislative Counsel, the Deputy Legislative Counsel who shall perform such functions shall be determined in accordance with the order specified in a notice filed with the Speaker and the Minority Leader of the House by the Legislative Counsel.” for “the Deputy Legislative Counsel shall perform the functions of the Legislative Counsel.” Subsec. (b)(2). Pub. L. 118–263, § 2(b), substituted “Deputy Legislative Counsels” for “Deputy Legislative Counsel”. 1971—Subsec. (b). Pub. L. 92–51 substituted provisions for designation of one attorney as Deputy Legislative Counsel to perform functions of Legislative Counsel during his absence or disability or when office is vacant and for delegation of functions to Deputy Legislative Counsel and other employees for former provisions for appointment of full-time Office Administrator to exercise management, supervisory, and administrative functions of the Office as delegated to him by the Legislative Counsel.

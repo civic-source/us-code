@@ -3,15 +3,15 @@ title: "Section 2734f - Strategic staffing plan for the Department of State"
 usc_title: 22
 usc_section: "2734f"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2734f"
-generated_at: "2026-11-23T21:25:58.540Z"
+generated_at: "2026-12-06T16:16:14.082Z"
 status: "active"
 ---
 
 # § 2734f. Strategic staffing plan for the Department of State
 
-- **(a)** Not later than 18 months after December 27, 2021 , the Secretary shall submit to the appropriate congressional committees and the Committees on Appropriations of the Senate and the House of Representatives a comprehensive 5-year strategic staffing plan for the Department that is aligned with and furthers the objectives of the National Security Strategy of the United States of America issued in December 2017, or any subsequent strategy issued not later than 18 months after December 27, 2021 , which shall include the following:
+- **(a)** In general Not later than 18 months after December 27, 2021, the Secretary shall submit to the appropriate congressional committees and the Committees on Appropriations of the Senate and the House of Representatives a comprehensive 5-year strategic staffing plan for the Department that is aligned with and furthers the objectives of the National Security Strategy of the United States of America issued in December 2017, or any subsequent strategy issued not later than 18 months after December 27, 2021, which shall include the following:
   - **(1)** A dataset displaying comprehensive workforce data, including all shortages in bureaus described in GAO report GAO–19–220, for all current and planned employees of the Department, disaggregated by—
     - **(A)** Foreign Service officer and Foreign Service specialist rank;
     - **(B)** civil service job skill code, grade level, and bureau of assignment;
@@ -20,10 +20,15 @@ status: "active"
     - **(E)** overseas region.
   - **(2)** Recommendations on the number of Foreign Service officers disaggregated by service cone that should be posted at each United States diplomatic post and in the District of Columbia, with a detailed basis for such recommendations.
   - **(3)** Recommendations on the number of civil service officers that should be employed by the Department, with a detailed basis for such recommendations.
-- **(b)** The dataset required under subsection (a)(1) shall be maintained and updated on a regular basis.
-- **(c)** The Secretary shall lead the development of the plan required under subsection (a) but may consult or partner with private sector entities with expertise in labor economics, management, or human resources, as well as organizations familiar with the demands and needs of the Department’s workforce.
-- **(d)** Not later than 120 days after December 27, 2021 , the Secretary of State shall submit to the appropriate congressional committees a report regarding root causes of Foreign Service and civil service shortages, the effect of such shortages on national security objectives, and the Department’s plan to implement recommendations described in GAO–19–220.
+- **(b)** Maintenance The dataset required under subsection (a)(1) shall be maintained and updated on a regular basis.
+- **(c)** Consultation The Secretary shall lead the development of the plan required under subsection (a) but may consult or partner with private sector entities with expertise in labor economics, management, or human resources, as well as organizations familiar with the demands and needs of the Department’s workforce.
+- **(d)** Report Not later than 120 days after December 27, 2021, the Secretary of State shall submit to the appropriate congressional committees a report regarding root causes of Foreign Service and civil service shortages, the effect of such shortages on national security objectives, and the Department’s plan to implement recommendations described in GAO–19–220.
 
 ## Source Credit
 
 *([Pub. L. 117–81, div. E, title LIII, § 5313](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2365](https://www.govinfo.gov/link/statute/135/2365).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of “Secretary”, “appropriate congressional committees”, and “Department” as used in this section, see section 5002 of Pub. L. 117–81, set out as a note under section 263c of this title.

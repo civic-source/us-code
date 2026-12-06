@@ -3,9 +3,9 @@ title: "Section 8462 - Cost-of-living adjustments"
 usc_title: 5
 usc_section: "8462"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8462"
-generated_at: "2026-11-23T21:25:23.432Z"
+generated_at: "2026-12-06T16:15:41.423Z"
 status: "active"
 ---
 
@@ -53,3 +53,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 572](https://www.govinfo.gov/link/statute/100/572); amended [Pub. L. 99–556, title I, § 117(b)](https://www.govinfo.gov/link/plaw/99/public/556), Oct. 27, 1986, [100 Stat. 3134](https://www.govinfo.gov/link/statute/100/3134); [Pub. L. 117–225, § 3(b)(2)(A)(vi)](https://www.govinfo.gov/link/plaw/117/public/225), Dec. 9, 2022, [136 Stat. 2296](https://www.govinfo.gov/link/statute/136/2296).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (c)(3)(B)(ii). Pub. L. 117–225 inserted “(1)” after “subsection (d)”. 1986—Subsec. (b)(3). Pub. L. 99–556 inserted provision relating to the computation of any amount under section 8443(a)(2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–225 effective Dec. 9, 2022, and applicable to an individual who suffers an illness or injury described in certain Code provisions on or after the date that is 2 years after Dec. 9, 2022, see section 3(f) of Pub. L. 117–225, set out as a note under section 8336 of this title.
+Delay in Cost-of-Living Adjustments During Fiscal Years 1994, 1995, and 1996 Any cost-of-living increase scheduled to take effect during fiscal year 1994, 1995, or 1996 under subsec. (b) of this section delayed until first day of third calendar month after date such increase would otherwise take effect, see section 11001 of Pub. L. 103–66, set out as a note under section 8340 of this title.

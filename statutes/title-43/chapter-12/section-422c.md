@@ -3,9 +3,9 @@ title: "Section 422c - Proposals; submission; payment for cost of examination"
 usc_title: 43
 usc_section: "422c"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 422c"
-generated_at: "2026-11-23T21:26:19.777Z"
+generated_at: "2026-12-06T16:16:34.902Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any organization desiring to avail itself of the benefits provided in this subch
 ## Source Credit
 
 *(Aug. 6, 1956, ch. 972, § 3, [70 Stat. 1044](https://www.govinfo.gov/link/statute/70/1044); [Pub. L. 99–546, title III, § 303](https://www.govinfo.gov/link/plaw/99/public/546), Oct. 27, 1986, [100 Stat. 3053](https://www.govinfo.gov/link/statute/100/3053).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Pub. L. 99–546 substituted “$5,000” for “$1,000”.

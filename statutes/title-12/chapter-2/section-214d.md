@@ -3,9 +3,9 @@ title: "Section 214d - Prohibition on conversion"
 usc_title: 12
 usc_section: "214d"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 214d"
-generated_at: "2026-11-23T21:25:36.774Z"
+generated_at: "2026-12-06T16:15:55.591Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A national banking association may not convert to a State bank or State savings 
 ## Source Credit
 
 *(Aug. 17, 1950, ch. 729, § 10, as added [Pub. L. 111–203, title VI, § 612(a)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1612](https://www.govinfo.gov/link/statute/124/1612).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.

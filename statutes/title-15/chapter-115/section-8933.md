@@ -3,16 +3,16 @@ title: "Section 8933 - Nationwide sampling"
 usc_title: 15
 usc_section: "8933"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8933"
-generated_at: "2026-11-23T21:25:40.101Z"
+generated_at: "2026-12-06T16:15:58.745Z"
 status: "active"
 ---
 
 # § 8933. Nationwide sampling
 
-- **(a)** The Director shall carry out a nationwide sampling to determine the concentration of highly fluorinated compounds in estuaries, lakes, streams, springs, wells, wetlands, rivers, aquifers, and soil using the performance standard developed under section 8932(a) of this title .
-- **(b)** In carrying out the sampling under subsection (a), the Director shall—
+- **(a)** In general The Director shall carry out a nationwide sampling to determine the concentration of highly fluorinated compounds in estuaries, lakes, streams, springs, wells, wetlands, rivers, aquifers, and soil using the performance standard developed under section 8932(a) of this title.
+- **(b)** Requirements In carrying out the sampling under subsection (a), the Director shall—
   - **(1)** first carry out the sampling at sources of drinking water near locations with known or suspected releases of highly fluorinated compounds;
   - **(2)** when carrying out sampling of sources of drinking water under paragraph (1), carry out the sampling prior to and, at the request of the Administrator, after any treatment of the water;
   - **(3)** survey for ecological exposure to highly fluorinated compounds, with a priority in determining direct human exposure through drinking water; and
@@ -21,7 +21,7 @@ status: "active"
     - **(B)** the Administrator—
       - **(i)** to enhance coverage of the sampling; and
       - **(ii)** to avoid unnecessary duplication.
-- **(c)** Not later than 120 days after the completion of the sampling under subsection (a), the Director shall prepare a report describing the results of the sampling and submit the report to—
+- **(c)** Report Not later than 120 days after the completion of the sampling under subsection (a), the Director shall prepare a report describing the results of the sampling and submit the report to—
   - **(1)** the Committee on Environment and Public Works and the Committee on Energy and Natural Resources of the Senate;
   - **(2)** the Committee on Energy and Commerce and the Committee on Natural Resources of the House of Representatives;
   - **(3)** the Senators of each State in which the Director carried out the sampling; and

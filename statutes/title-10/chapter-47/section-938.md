@@ -3,9 +3,9 @@ title: "Section 938 - Art. 138. Complaints of wrongs"
 usc_title: 10
 usc_section: "938"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 938"
-generated_at: "2026-11-23T21:25:32.356Z"
+generated_at: "2026-12-06T16:15:50.660Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any member of the armed forces who believes himself wronged by his commanding of
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 938 | 50:734. | May 5, 1950, ch. 169, § 1 (Art. 138), 64 Stat. 144 . |
+| 938 | 50:734. | May 5, 1950, ch. 169, § 1 (Art. 138), 64 Stat. 144. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 78.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 938 50:734. May 5, 1950, ch. 169, § 1 (Art. 138), 64 Stat. 144. The words “commanding officer” are substituted for the word “commander”. The word “who” is inserted after the word “and”. The word “commissioned” is inserted after the word “superior” for clarity. The words “The officer exercising general court-martial jurisdiction” are substituted for the words “That officer” for clarity. The word “send” is substituted for the word “transmit”. The word “Secretary” is substituted for the word “Department” for accuracy, since the “Department”, as an entity, could not act upon the complaint.

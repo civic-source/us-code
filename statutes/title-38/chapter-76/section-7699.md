@@ -3,35 +3,32 @@ title: "Section 7699 - Eligibility; agreement"
 usc_title: 38
 usc_section: "7699"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7699"
-generated_at: "2026-11-23T21:26:16.892Z"
+generated_at: "2026-12-06T16:16:31.805Z"
 status: "active"
 ---
 
 # § 7699. Eligibility; agreement
 
-- **(a)** An individual is eligible to participate in the Program, as determined by the Readjustment Counseling Service of the Department, if the individual—
-  - **(1)** is accepted for enrollment or enrolled (as described in section 7602 of this title ) in a program of study at an accredited educational institution, school, or training program leading to a terminal degree in psychology, social work, marriage and family therapy, or mental health counseling that would meet the education requirements for appointment to a position under section 7402(b) of this title ; and
+- **(a)** In General.— An individual is eligible to participate in the Program, as determined by the Readjustment Counseling Service of the Department, if the individual—
+  - **(1)** is accepted for enrollment or enrolled (as described in section 7602 of this title) in a program of study at an accredited educational institution, school, or training program leading to a terminal degree in psychology, social work, marriage and family therapy, or mental health counseling that would meet the education requirements for appointment to a position under section 7402(b) of this title; and
   - **(2)** enters into an agreement with the Secretary under subsection (c).
-- **(b)** In selecting individuals to participate in the Program, the Secretary shall give priority to the following individuals:
+- **(b)** Priority.— In selecting individuals to participate in the Program, the Secretary shall give priority to the following individuals:
   - **(1)** An individual who agrees to be employed by a Vet Center located in a community that is—
-    - **(A)** designated as a medically underserved population under section 330(b)(3) of the Public Health Service Act ( 42 U.S.C. 254b(b)(3) ); and
+    - **(A)** designated as a medically underserved population under section 330(b)(3) of the Public Health Service Act (42 U.S.C. 254b(b)(3)); and
     - **(B)** in a State with a per capita population of veterans of more than five percent according to the National Center for Veterans Analysis and Statistics and the Bureau of the Census.
   - **(2)** An individual who is a veteran.
-- **(c)** An agreement between the Secretary and a participant in the Program shall (in addition to the requirements set forth in section 7604 of this title ) include the following:
-  - **(1)** An agreement by the Secretary to provide the participant with a scholarship under the Program for a specified number of school years during which the participant pursues a program of study described in subsection (a)(1) that meets the requirements set forth in section 7602(a) of this title .
+- **(c)** Agreement.— An agreement between the Secretary and a participant in the Program shall (in addition to the requirements set forth in section 7604 of this title) include the following:
+  - **(1)** An agreement by the Secretary to provide the participant with a scholarship under the Program for a specified number of school years during which the participant pursues a program of study described in subsection (a)(1) that meets the requirements set forth in section 7602(a) of this title.
   - **(2)** An agreement by the participant to serve as a full-time employee of the Department at a Vet Center for a six-year period following the completion by the participant of such program of study (in this subchapter referred to as the “period of obligated service”).
-- **(d)** In this section, the term “Vet Center” has the meaning given that term in section 1712A(h) of this title .
-
-In General
-
-Priority
-
-Agreement
-
-Vet Center Defined
+- **(d)** Vet Center Defined.— In this section, the term “Vet Center” has the meaning given that term in section 1712A(h) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 116–171, title V, § 502(a)](https://www.govinfo.gov/link/plaw/116/public/171), Oct. 17, 2020, [134 Stat. 815](https://www.govinfo.gov/link/statute/134/815).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Secretary of Veterans Affairs to begin awarding scholarships under this subchapter for programs of study beginning no later than one year after Oct. 17, 2020, see section 502(c) of Pub. L. 116–171, set out as a note under section 7698 of this title.

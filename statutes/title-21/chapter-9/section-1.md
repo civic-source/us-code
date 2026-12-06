@@ -3,22 +3,29 @@ title: "Section 1 - Enforcement action plan for advertising and promotion restri
 usc_title: 21
 usc_section: "1"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:56.184Z"
+generated_at: "2026-12-06T16:16:11.321Z"
 status: "active"
 ---
 
 # § 387f–1. Enforcement action plan for advertising and promotion restrictions
 
-- **(a)**
-  - **(1)** Not later than 6 months after June 22, 2009 , the Secretary of Health and Human Services (in this section referred to as the “Secretary”) shall develop and publish an action plan to enforce restrictions adopted pursuant to section 387f of this title , as added by section 101(b) of this division, or pursuant to section 387a–1(a) of this title , on promotion and advertising of menthol and other cigarettes to youth.
-  - **(2)** The action plan required by paragraph (1) shall be developed in consultation with public health organizations and other stakeholders with demonstrated expertise and experience in serving minority communities.
-  - **(3)** The action plan required by paragraph (1) shall include provisions designed to ensure enforcement of the restrictions described in paragraph (1) in minority communities.
-- **(b)**
-  - **(1)** Not later than 3 months after June 22, 2009 , the Secretary shall inform State, local, and tribal governments of the authority provided to such entities under section 1334(c) of title 15 , as added by section 203 of this division, or preserved by such entities under section 387p of this title , as added by section 101(b) of this division.
-  - **(2)** At the request of communities seeking assistance to prevent underage tobacco use, the Secretary shall provide such assistance, including assistance with strategies to address the prevention of underage tobacco use in communities with a disproportionate use of menthol cigarettes by minors.
+- **(a)** Action plan
+  - **(1)** Development Not later than 6 months after June 22, 2009, the Secretary of Health and Human Services (in this section referred to as the “Secretary”) shall develop and publish an action plan to enforce restrictions adopted pursuant to section 387f of this title, as added by section 101(b) of this division, or pursuant to section 387a–1(a) of this title, on promotion and advertising of menthol and other cigarettes to youth.
+  - **(2)** Consultation The action plan required by paragraph (1) shall be developed in consultation with public health organizations and other stakeholders with demonstrated expertise and experience in serving minority communities.
+  - **(3)** Priority The action plan required by paragraph (1) shall include provisions designed to ensure enforcement of the restrictions described in paragraph (1) in minority communities.
+- **(b)** State and local activities
+  - **(1)** Information on authority Not later than 3 months after June 22, 2009, the Secretary shall inform State, local, and tribal governments of the authority provided to such entities under section 1334(c) of title 15, as added by section 203 of this division, or preserved by such entities under section 387p of this title, as added by section 101(b) of this division.
+  - **(2)** Community assistance At the request of communities seeking assistance to prevent underage tobacco use, the Secretary shall provide such assistance, including assistance with strategies to address the prevention of underage tobacco use in communities with a disproportionate use of menthol cigarettes by minors.
 
 ## Source Credit
 
 *([Pub. L. 111–31, div. A, title I, § 105](https://www.govinfo.gov/link/plaw/111/public/31), June 22, 2009, [123 Stat. 1841](https://www.govinfo.gov/link/statute/123/1841).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Family Smoking Prevention and Tobacco Control Act, and not as part of the Federal Food, Drug, and Cosmetic Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Modification of Deadlines for Secretarial Action With respect to any time periods specified in div. A of Pub. L. 111–31 that begin on June 22, 2009, within which the Secretary of Health and Human Services is required to carry out and complete specified activities, with certain limitations, the calculation of such time periods shall commence on the first day of the first fiscal quarter following the initial 2 consecutive fiscal quarters of fiscal year 2010 for which the Secretary has collected fees under section 387s of this title, and the Secretary may extend or reduce the duration of one or more such time periods, except that no such period shall be extended for more than 90 days, see section 6 of Pub. L. 111–31, set out as a note under section 387 of this title.

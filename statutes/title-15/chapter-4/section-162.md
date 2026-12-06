@@ -3,9 +3,9 @@ title: "Section 162 - Creation of China corporations restricted"
 usc_title: 15
 usc_section: "162"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 162"
-generated_at: "2026-11-23T21:25:39.608Z"
+generated_at: "2026-12-06T16:15:58.156Z"
 status: "active"
 ---
 

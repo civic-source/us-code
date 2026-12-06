@@ -3,16 +3,16 @@ title: "Section 2405 - Deputy Administrator for Defense Nuclear Nonproliferation
 usc_title: 50
 usc_section: "2405"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2405"
-generated_at: "2026-11-23T21:26:38.972Z"
+generated_at: "2026-12-06T16:16:50.845Z"
 status: "active"
 ---
 
 # § 2405. Deputy Administrator for Defense Nuclear Nonproliferation
 
-- **(a)** There is in the Administration a Deputy Administrator for Defense Nuclear Nonproliferation, who is appointed by the President, by and with the advice and consent of the Senate.
-- **(b)** Subject to the authority, direction, and control of the Administrator, the Deputy Administrator for Defense Nuclear Nonproliferation shall perform such duties and exercise such powers as the Administrator may prescribe, including the following:
+- **(a)** In general There is in the Administration a Deputy Administrator for Defense Nuclear Nonproliferation, who is appointed by the President, by and with the advice and consent of the Senate.
+- **(b)** Duties Subject to the authority, direction, and control of the Administrator, the Deputy Administrator for Defense Nuclear Nonproliferation shall perform such duties and exercise such powers as the Administrator may prescribe, including the following:
   - **(1)** Preventing the spread of materials, technology, and expertise relating to weapons of mass destruction.
   - **(2)** Detecting the proliferation of weapons of mass destruction worldwide.
   - **(3)** Eliminating inventories of surplus fissile materials usable for nuclear weapons.
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–65, div. C, title XXXII, § 3215](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 959](https://www.govinfo.gov/link/statute/113/959).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 1, 2000, see section 3299 of Pub. L. 106–65, set out as a note under section 2401 of this title.

@@ -3,9 +3,9 @@ title: "Section 1a - Transfer of activities, employees, records, etc., from Bure
 usc_title: 30
 usc_section: "1a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1a"
-generated_at: "2026-11-23T21:26:00.358Z"
+generated_at: "2026-12-06T16:16:16.053Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There is hereby transferred from the Department of Commerce, Bureau of Foreign a
 ## Source Credit
 
 *(May 9, 1935, ch. 101, § 1, [49 Stat. 205](https://www.govinfo.gov/link/statute/49/205); [Pub. L. 102–285, § 10(b)](https://www.govinfo.gov/link/plaw/102/public/285), May 18, 1992, [106 Stat. 172](https://www.govinfo.gov/link/statute/106/172).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Bureau of Mines” substituted in text for “Bureau of Mines” pursuant to section 10(b) of Pub. L. 102–285, set out as a note under section 1 of this title. For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see Transfer of Functions note set out under section 1 of this title.

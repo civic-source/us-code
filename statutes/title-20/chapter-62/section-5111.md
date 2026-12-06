@@ -1,13 +1,17 @@
 ---
-title: "Section 5111 - Repealed. Pub. L. 103–382, title III, § 391(i) , Oct. 20, 1994 , 108 Stat. 4023"
+title: "Section 5111 - Repealed. Pub. L. 103–382, title III, § 391(i), Oct. 20, 1994, 108 Stat. 4023"
 usc_title: 20
 usc_section: "5111"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5111"
-generated_at: "2026-11-23T21:25:47.461Z"
+generated_at: "2026-12-06T16:16:03.790Z"
 status: "repealed"
 ---
 
-# § 5111. Repealed. Pub. L. 103–382, title III, § 391(i) , Oct. 20, 1994 , 108 Stat. 4023
+# § 5111. Repealed. Pub. L. 103–382, title III, § 391(i), Oct. 20, 1994, 108 Stat. 4023
 
+
+## Notes
+
+Section, Pub. L. 100–418, title VI, § 6121, Aug. 23, 1988, 102 Stat. 1508, related to replication models for technical education programs designed to improve the quality of education for America’s technically trained workforce.

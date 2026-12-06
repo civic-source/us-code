@@ -1,13 +1,19 @@
 ---
-title: "Section 608e - Repealed. July 3, 1948, ch. 827 , title III, § 302(d), 62 Stat. 1258"
+title: "Section 608e - Repealed. July 3, 1948, ch. 827, title III, § 302(d), 62 Stat. 1258"
 usc_title: 7
 usc_section: "608e"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 608e"
-generated_at: "2026-11-23T21:25:27.984Z"
+generated_at: "2026-12-06T16:15:45.977Z"
 status: "repealed"
 ---
 
-# § 608e. Repealed. July 3, 1948, ch. 827 , title III, § 302(d), 62 Stat. 1258
+# § 608e. Repealed. July 3, 1948, ch. 827, title III, § 302(d), 62 Stat. 1258
 
+
+## Notes
+
+Section, act May 12, 1933, ch. 25, title I, § 8e, as added Aug. 24, 1935, ch. 641, § 6, 49 Stat. 762; amended June 3, 1937, ch. 296, § 1, 50 Stat. 246, related to determination of base period.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Jan. 1, 1950, see section 303 of act July 3, 1948 set out as an Effective Date of 1948 Amendment note under section 1301 of this title.

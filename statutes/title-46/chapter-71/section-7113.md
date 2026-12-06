@@ -3,9 +3,9 @@ title: "Section 7113 - Exemption from draft"
 usc_title: 46
 usc_section: "7113"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7113"
-generated_at: "2026-11-23T21:26:37.078Z"
+generated_at: "2026-12-06T16:16:49.393Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 541](https://www.govinfo.gov/link/statute/97/541).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7113 46:225 Section 7113 exempts licensed masters, mates, pilots, and engineers of inspected vessels that are propelled by machinery or carrying hazardous liquid cargo from the Selective Service draft in time of war. This section also provides that, while serving in that capacity during war, they shall be entitled to the highest rate of pay paid in the U.S. merchant marine for similar services. If a master, mate, pilot, or engineer is killed or wounded when performing those duties during a war, these individuals, their heirs or legal representatives, are entitled to all the privileges provided to members of the Armed Forces under the pension laws of the United States.

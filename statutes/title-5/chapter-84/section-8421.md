@@ -3,9 +3,9 @@ title: "Section 8421 - Annuity supplement"
 usc_title: 5
 usc_section: "8421"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8421"
-generated_at: "2026-11-23T21:25:23.415Z"
+generated_at: "2026-12-06T16:15:41.404Z"
 status: "active"
 ---
 
@@ -41,3 +41,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 533](https://www.govinfo.gov/link/statute/100/533); amended [Pub. L. 101–194, title V, § 506(b)(10)](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1759](https://www.govinfo.gov/link/statute/103/1759); [Pub. L. 102–378, § 2(65)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1354](https://www.govinfo.gov/link/statute/106/1354); [Pub. L. 107–296, title XIII, § 1321(a)(5)(B)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2297](https://www.govinfo.gov/link/statute/116/2297); [Pub. L. 117–225, § 3(b)(2)(A)(iii)](https://www.govinfo.gov/link/plaw/117/public/225), Dec. 9, 2022, [136 Stat. 2295](https://www.govinfo.gov/link/statute/136/2295).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsecs. (a)(3)(B) and (b)(2), (4)(A), (B), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title II of the Social Security Act is classified generally to subchapter II (§ 401 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. Sections 202, 203, 214, and 215 of the Social Security Act are classified to sections 402, 403, 414, and 415, respectively, of Title 42. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Amendments 2022—Subsec. (a)(1). Pub. L. 117–225 inserted “(1)” after “(d)”. 2002—Subsec. (a)(2). Pub. L. 107–296, which directed amendment of par. (2) by striking “, except that an individual entitled to an annuity under section 8414(a) for failure to be recertified as a senior executive shall be entitled to an annuity supplement without regard to such applicable retirement age”, was executed by striking out “, except that an individual entitled to an annuity under section 8414(a) for failure to be recertified as a senior executive shall be entitled to an annuity supplement without regard to such applicable minimum retirement age” before period at end, to reflect the probable intent of Congress. 1992—Subsec. (a)(2). Pub. L. 102–378 inserted period at end. 1989—Subsec. (a)(2). Pub. L. 101–194 substituted “, except that an individual entitled to an annuity under section 8414(a) for failure to be recertified as a senior executive shall be entitled to an annuity supplement without regard to such applicable minimum retirement age” for period at end.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–225 effective Dec. 9, 2022, and applicable to an individual who suffers an illness or injury described in certain Code provisions on or after the date that is 2 years after Dec. 9, 2022, see section 3(f) of Pub. L. 117–225, set out as a note under section 8336 of this title.
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.
+Effective Date of 1989 Amendment Amendment by Pub. L. 101–194 effective Jan. 1, 1991, see section 506(d) of Pub. L. 101–194, set out as a note under section 3151 of this title.

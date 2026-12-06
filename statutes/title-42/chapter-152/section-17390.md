@@ -3,21 +3,21 @@ title: "Section 17390 - Voluntary model pathways"
 usc_title: 42
 usc_section: "17390"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17390"
-generated_at: "2026-11-23T21:26:33.794Z"
+generated_at: "2026-12-06T16:16:46.031Z"
 status: "active"
 ---
 
 # § 17390. Voluntary model pathways
 
-- **(a)**
-  - **(1)** Not later than 90 days after December 27, 2020 , the Secretary of Energy (in this section referred to as the “Secretary”), in consultation with the steering committee established under paragraph (3), shall initiate the development of voluntary model pathways for modernizing the electric grid through a collaborative, public-private effort that—
+- **(a)** Establishment of voluntary model pathways
+  - **(1)** Establishment Not later than 90 days after December 27, 2020, the Secretary of Energy (in this section referred to as the “Secretary”), in consultation with the steering committee established under paragraph (3), shall initiate the development of voluntary model pathways for modernizing the electric grid through a collaborative, public-private effort that—
     - **(A)** produces illustrative policy pathways encompassing a diverse range of technologies that can be adapted for State and regional applications by regulators and policymakers;
     - **(B)** facilitates the modernization of the electric grid and associated communications networks to achieve the objectives described in paragraph (2);
     - **(C)** ensures a reliable, resilient, affordable, safe, and secure electric grid; and
     - **(D)** acknowledges and accounts for different priorities, electric systems, and rate structures across States and regions.
-  - **(2)** The pathways established under paragraph (1) shall facilitate achievement of as many of the following objectives as practicable:
+  - **(2)** Objectives The pathways established under paragraph (1) shall facilitate achievement of as many of the following objectives as practicable:
     - **(A)** Near real-time situational awareness of the electric system.
     - **(B)** Data visualization.
     - **(C)** Advanced monitoring and control of the advanced electric grid.
@@ -31,7 +31,7 @@ status: "active"
       - **(iii)** predictive modeling and capacity forecasting.
     - **(I)** Reduced cost of service for consumers.
     - **(J)** Diversification of generation sources.
-  - **(3)** Not later than 90 days after December 27, 2020 , the Secretary shall establish a steering committee to help develop the pathways under paragraph (1), to be composed of members appointed by the Secretary, consisting of persons with appropriate expertise representing a diverse range of interests in the public, private, and academic sectors, including representatives of—
+  - **(3)** Steering committee Not later than 90 days after December 27, 2020, the Secretary shall establish a steering committee to help develop the pathways under paragraph (1), to be composed of members appointed by the Secretary, consisting of persons with appropriate expertise representing a diverse range of interests in the public, private, and academic sectors, including representatives of—
     - **(A)** the Federal Energy Regulatory Commission;
     - **(B)** the National Laboratories;
     - **(C)** States;
@@ -41,8 +41,13 @@ status: "active"
     - **(G)** institutions of higher education;
     - **(H)** independent research institutes; and
     - **(I)** other entities.
-- **(b)** The Secretary may provide technical assistance to States, Indian Tribes, or units of local government to adopt or implement one or more elements of the pathways developed under subsection (a)(1), including on a pilot basis.
+- **(b)** Technical assistance The Secretary may provide technical assistance to States, Indian Tribes, or units of local government to adopt or implement one or more elements of the pathways developed under subsection (a)(1), including on a pilot basis.
 
 ## Source Credit
 
 *([Pub. L. 116–260, div. Z, title VIII, § 8008](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2586](https://www.govinfo.gov/link/statute/134/2586).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Energy Act of 2020, and not as part of the Energy Independence and Security Act of 2007 which comprises this chapter.

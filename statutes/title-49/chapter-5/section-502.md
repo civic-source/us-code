@@ -3,9 +3,9 @@ title: "Section 502 - General authority"
 usc_title: 49
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 502"
-generated_at: "2026-11-23T21:26:40.594Z"
+generated_at: "2026-12-06T16:16:52.788Z"
 status: "active"
 ---
 
@@ -31,9 +31,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 502 | 49:1655(f)(2). | Oct. 15, 1966 , Pub. L. 89–670, § 6(f)(2) , 80 Stat. 940 . |
-| 502(c)–(f) | 49:304(a)(3) (last sentence) (related to “Sec. 305”). | Feb. 4, 1887, ch. 104 , 24 Stat. 379 , § 204(a)(3) (last sentence) (related to “Sec. 205”); added Aug. 9, 1935, ch. 498 , 49 Stat. 546 . |
-|  | 49:304(a)(3a) (last sentence) (related to “Sec. 305”). | Feb. 4, 1887, ch. 104 , 24 Stat. 379 , § 204(a)(3a) (last sentence) (related to “Sec. 205”); added Aug. 3, 1956, ch. 905, § 2 , 70 Stat. 958 . |
+| 502 | 49:1655(f)(2). | Oct. 15, 1966, Pub. L. 89–670, § 6(f)(2), 80 Stat. 940. |
+| 502(c)–(f) | 49:304(a)(3) (last sentence) (related to “Sec. 305”). | Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3) (last sentence) (related to “Sec. 205”); added Aug. 9, 1935, ch. 498, 49 Stat. 546. |
+|  | 49:304(a)(3a) (last sentence) (related to “Sec. 305”). | Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3a) (last sentence) (related to “Sec. 205”); added Aug. 3, 1956, ch. 905, § 2, 70 Stat. 958. |
 
 | Section 502 | 49 U.S. Code | Revised Section |
 | --- | --- | --- |
@@ -96,3 +96,11 @@ Aug. 3, 1956, ch. 905, § 2
 ## Source Credit
 
 *([Pub. L. 97–449, § 1(b)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2431](https://www.govinfo.gov/link/statute/96/2431); [Pub. L. 103–272, § 4(j)(12)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1368](https://www.govinfo.gov/link/statute/108/1368).)*
+
+## Notes
+
+Historical and Revision Notes Pub. L. 97–449 Revised Section Source (U.S. Code) Source (Statutes at Large) 502 49:1655(f)(2). Oct. 15, 1966, Pub. L. 89–670, § 6(f)(2), 80 Stat. 940. 502(c)–(f) 49:304(a)(3) (last sentence) (related to “Sec. 305”). Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3) (last sentence) (related to “Sec. 205”); added Aug. 9, 1935, ch. 498, 49 Stat. 546. 49:304(a)(3a) (last sentence) (related to “Sec. 305”). Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3a) (last sentence) (related to “Sec. 205”); added Aug. 3, 1956, ch. 905, § 2, 70 Stat. 958. The section is included because 49:1655(f)(2) gave the same administrative powers exercised by the Interstate Commerce Commission under certain sections of title 49 to the Secretary of Transportation to carry out duties transferred to the Secretary by 49:1655(e). See the revision notes for section 501 of the revised title for an explanation of the transfer under 49:1655(f)(2). The powers of the Commission have been codified in subtitle IV of the revised title. The comparable provisions of title 49 that are represented by the section may be found as follows:
+Section 502 49 U.S. Code Revised Section (a), (b) 12(1)(a) (1st sentence, 2d sentence, and last sentence words before 1st semicolon). 10321 304(a) (matter before (1)), (6), (7) (less words after semicolon). 10321 (c) 305(f). 11502 (d) 12(1)(a) (last sentence words after last semicolon), (2), (3). 10321 305(d) (related to Commission subpena power). 10321 (e)(1)–(3) 12(4). 10321 305(d) (related to depositions taken by Commission). 10321 (e)(4) and (5) 12(5), (6). 10321 305(d) (related to depositions taken by Commission). 10321 (f) 12(7). 10321 18(1) (last sentence). 10321 305(d) (related to depositions taken by Commission). 10321 See the revision notes for the revised sections for an explanation of changes made in the text. Changes not accounted for in those revision notes are as follows: The text of 49:305(a)–(c), (e), and (g)–(j) is not included for motor carriers of migrant workers and motor private carriers because those provisions, while included in the enumeration in 49:304(a)(3) and (3a), are not included in the specific enumeration of 49:1655(f)(2)(B)(ii). In subsection (b), the text of 49:12(1)(a) (2d sentence words after semicolon) is omitted as unnecessary because the Secretary of Transportation already has authority under chapter 3 of the revised title to make recommendations to Congress. In subsections (c)–(f), the text of 49:304(a)(3) (last sentence 1st–7th words) and (3a) (last sentence 1st–5th words) is omitted as executed. In subsection (c), the words “economic and” are omitted as not being transferred to the Secretary. The text of 49:305(f) (last sentence) is omitted as not applicable to this chapter. In subsection (d), the reference to joint boards in 49:305(d) is omitted as not applicable to this chapter because 49:305(a) (establishing joint boards) is not included in the specific enumeration of 49:1655(f)(2)(B)(ii).
+Pub. L. 103–272 Section 4(j)(12) amends 49:502(e)(2) and 10321(d)(3) to reflect the change in the name of United States magistrates to United States magistrate judges made by section 321 of the Judicial Improvements Act of 1990 (Public Law 101–650, 104 Stat. 5117).
+Editorial Notes
+Amendments 1994—Subsec. (e)(2). Pub. L. 103–272 inserted “judge” after “United States magistrate”.

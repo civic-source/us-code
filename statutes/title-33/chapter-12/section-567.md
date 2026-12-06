@@ -3,9 +3,9 @@ title: "Section 567 - Navigation and flood control improvements by Minnesota, No
 usc_title: 33
 usc_section: "567"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 567"
-generated_at: "2026-11-23T21:26:11.316Z"
+generated_at: "2026-12-06T16:16:27.318Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Congress consents that the States of Minnesota, North Dakota, and South Dakota, 
 ## Source Credit
 
 *(Aug. 8, 1917, ch. 49, § 5, [40 Stat. 266](https://www.govinfo.gov/link/statute/40/266); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from a part of section 5 of act Aug. 8, 1917, which act was popularly known as the “Rivers and Harbors Appropriation Act for 1917”. The omitted part of such section read as follows: “That the sum of $25,000, or so much thereof as may be necessary, is hereby appropriated, out of any funds in the Treasury of the United States not otherwise appropriated, for the purpose of enabling the Secretary of War to make the surveys and estimates herein contemplated.”
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.

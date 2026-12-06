@@ -3,9 +3,9 @@ title: "Section 154504 - Membership"
 usc_title: 36
 usc_section: "154504"
 chapter: 1545
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 154504"
-generated_at: "2026-11-23T21:26:13.705Z"
+generated_at: "2026-12-06T16:16:30.061Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Eligibility for membership in the corporation and the rights and privileges of m
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 154504 | 36:2805. | Oct. 19, 1984 , Pub. L. 98–520, § 5 , 98 Stat. 2428 . |
+| 154504 | 36:2805. | Oct. 19, 1984, Pub. L. 98–520, § 5, 98 Stat. 2428. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 98–520, § 5
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1436](https://www.govinfo.gov/link/statute/112/1436).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 154504 36:2805. Oct. 19, 1984, Pub. L. 98–520, § 5, 98 Stat. 2428.

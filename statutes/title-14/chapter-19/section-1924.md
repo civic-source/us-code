@@ -3,9 +3,9 @@ title: "Section 1924 - Conduct"
 usc_title: 14
 usc_section: "1924"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1924"
-generated_at: "2026-11-23T21:25:35.407Z"
+generated_at: "2026-12-06T16:15:53.686Z"
 status: "active"
 ---
 

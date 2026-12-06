@@ -1,13 +1,19 @@
 ---
-title: "Section 377 - Repealed. Pub. L. 96–363, § 2(a) , Sept. 26, 1980 , 94 Stat. 1207"
+title: "Section 377 - Repealed. Pub. L. 96–363, § 2(a), Sept. 26, 1980, 94 Stat. 1207"
 usc_title: 25
 usc_section: "377"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 377"
-generated_at: "2026-11-23T21:25:54.568Z"
+generated_at: "2026-12-06T16:16:10.026Z"
 status: "repealed"
 ---
 
-# § 377. Repealed. Pub. L. 96–363, § 2(a) , Sept. 26, 1980 , 94 Stat. 1207
+# § 377. Repealed. Pub. L. 96–363, § 2(a), Sept. 26, 1980, 94 Stat. 1207
 
+
+## Notes
+
+Section, acts Jan. 24, 1923, ch. 42, 42 Stat. 1185; May 29, 1928, ch. 901, § 1(84), 45 Stat. 992, related to payment or deduction from trust funds, etc., of cost of determining heirs, and set forth a schedule of fees.
+Statutory Notes and Related Subsidiaries
+Cancellation of Assessed Unpaid Fees Pub. L. 96–363, § 2(b), Sept. 26, 1980, 94 Stat. 1207, provided that: “The Secretary of the Interior may cancel any unpaid fees assessed under the provisions repealed by this section [sections 375b and 377 of this title].”

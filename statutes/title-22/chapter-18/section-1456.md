@@ -3,9 +3,9 @@ title: "Section 1456 - Utilization of facilities and personnel of other Governme
 usc_title: 22
 usc_section: "1456"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1456"
-generated_at: "2026-11-23T21:25:58.396Z"
+generated_at: "2026-12-06T16:16:13.780Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary is authorized, in carrying on any activity under the authority of 
 ## Source Credit
 
 *(Jan. 27, 1948, ch. 36, title IV, § 401, [62 Stat. 8](https://www.govinfo.gov/link/statute/62/8).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1439 of this title, referred to in text, was repealed by Pub. L. 96–470, title I, § 117, Oct. 19, 1980, 94 Stat. 2240.

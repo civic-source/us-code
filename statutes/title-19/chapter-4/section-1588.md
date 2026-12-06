@@ -3,9 +3,9 @@ title: "Section 1588 - Transportation between American ports via foreign ports"
 usc_title: 19
 usc_section: "1588"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1588"
-generated_at: "2026-11-23T21:25:42.728Z"
+generated_at: "2026-12-06T16:16:01.527Z"
 status: "active"
 ---
 

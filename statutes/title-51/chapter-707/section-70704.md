@@ -3,67 +3,39 @@ title: "Section 70704 - Composition of Commission"
 usc_title: 51
 usc_section: "70704"
 chapter: 707
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 70704"
-generated_at: "2026-11-23T21:26:42.567Z"
+generated_at: "2026-12-06T16:16:55.179Z"
 status: "active"
 ---
 
 # § 70704. Composition of Commission
 
-- **(a)** A Commission established pursuant to this chapter shall consist of 15 members.
-- **(b)** The members of a Commission shall be chosen in the following manner:
-  - **(1)** The President shall appoint the members, and shall designate the Chairman and Vice Chairman of the Commission from among its members.
-  - **(2)** The majority leader of the Senate, the minority leader of the Senate, the Speaker of the House of Representatives, and the minority leader of the House of Representatives shall each provide to the President a list of candidates for membership on the Commission. The President may select one of the candidates from each of the 4 lists for membership on the Commission.
-  - **(3)** No officer or employee of the Federal Government or Member of Congress shall serve as a member of the Commission.
-  - **(4)** No member of the Commission shall have, or have pending, a contractual relationship with the Administration.
-  - **(5)** The President shall not appoint any individual as a member of a Commission under this section who has a current or former relationship with the Administrator that the President determines would constitute a conflict of interest.
-  - **(6)** To the extent practicable, the President shall ensure that the members of the Commission include some individuals with experience relative to human carrying spacecraft, as well as some individuals with investigative experience and some individuals with legal experience.
-  - **(7)** To the extent practicable, the President shall seek diversity in the membership of the Commission.
-- **(c)** All members of a Commission established under this chapter shall be appointed no later than 30 days after the incident.
-- **(d)** A Commission shall meet and begin operations as soon as practicable.
-- **(e)** After its initial meeting, a Commission shall meet upon the call of the Chairman or a majority of its members.
-- **(f)** Eight members of a Commission shall constitute a quorum.
-- **(g)** Any vacancy in a Commission shall not affect its powers, but shall be filled in the same manner in which the original appointment was made.
+- **(a)** Number of Commissioners.— A Commission established pursuant to this chapter shall consist of 15 members.
+- **(b)** Selection.— The members of a Commission shall be chosen in the following manner:
+  - **(1)** Appointment by president.— The President shall appoint the members, and shall designate the Chairman and Vice Chairman of the Commission from among its members.
+  - **(2)** Lists provided by leaders of congress.— The majority leader of the Senate, the minority leader of the Senate, the Speaker of the House of Representatives, and the minority leader of the House of Representatives shall each provide to the President a list of candidates for membership on the Commission. The President may select one of the candidates from each of the 4 lists for membership on the Commission.
+  - **(3)** Prohibition regarding federal officers and employees and members of congress.— No officer or employee of the Federal Government or Member of Congress shall serve as a member of the Commission.
+  - **(4)** Prohibition regarding contractors.— No member of the Commission shall have, or have pending, a contractual relationship with the Administration.
+  - **(5)** Prohibition regarding conflict of interest.— The President shall not appoint any individual as a member of a Commission under this section who has a current or former relationship with the Administrator that the President determines would constitute a conflict of interest.
+  - **(6)** Experience.— To the extent practicable, the President shall ensure that the members of the Commission include some individuals with experience relative to human carrying spacecraft, as well as some individuals with investigative experience and some individuals with legal experience.
+  - **(7)** Diversity.— To the extent practicable, the President shall seek diversity in the membership of the Commission.
+- **(c)** Deadline for Appointment.— All members of a Commission established under this chapter shall be appointed no later than 30 days after the incident.
+- **(d)** Initial Meeting.— A Commission shall meet and begin operations as soon as practicable.
+- **(e)** Subsequent Meetings.— After its initial meeting, a Commission shall meet upon the call of the Chairman or a majority of its members.
+- **(f)** Quorum.— Eight members of a Commission shall constitute a quorum.
+- **(g)** Vacancies.— Any vacancy in a Commission shall not affect its powers, but shall be filled in the same manner in which the original appointment was made.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70704(a) | 42 U.S.C. 16844(a) . | Pub. L. 109–155, title VIII, § 824 , Dec. 30, 2005 , 119 Stat. 2942 . |
-| 70704(b) | 42 U.S.C. 16844(b) . |  |
-| 70704(c) | 42 U.S.C. 16844(c) . |  |
-| 70704(d) | 42 U.S.C. 16844(d) . |  |
+| 70704(a) | 42 U.S.C. 16844(a). | Pub. L. 109–155, title VIII, § 824, Dec. 30, 2005, 119 Stat. 2942. |
+| 70704(b) | 42 U.S.C. 16844(b). |  |
+| 70704(c) | 42 U.S.C. 16844(c). |  |
+| 70704(d) | 42 U.S.C. 16844(d). |  |
 | 70704(e) | 42 U.S.C. 16844(e) (1st sentence). |  |
 | 70704(f) | 42 U.S.C. 16844(e) (2d sentence). |  |
 | 70704(g) | 42 U.S.C. 16844(e) (last sentence). |  |
 
-
-Number of Commissioners
-
-Selection
-
-Appointment by president
-
-Lists provided by leaders of congress
-
-Prohibition regarding federal officers and employees and members of congress
-
-Prohibition regarding contractors
-
-Prohibition regarding conflict of interest
-
-Experience
-
-Diversity
-
-Deadline for Appointment
-
-Initial Meeting
-
-Subsequent Meetings
-
-Quorum
-
-Vacancies
 
 Historical and Revision Notes
 
@@ -104,3 +76,7 @@ Dec. 30, 2005
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3433](https://www.govinfo.gov/link/statute/124/3433).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70704(a) 42 U.S.C. 16844(a). Pub. L. 109–155, title VIII, § 824, Dec. 30, 2005, 119 Stat. 2942. 70704(b) 42 U.S.C. 16844(b). 70704(c) 42 U.S.C. 16844(c). 70704(d) 42 U.S.C. 16844(d). 70704(e) 42 U.S.C. 16844(e) (1st sentence). 70704(f) 42 U.S.C. 16844(e) (2d sentence). 70704(g) 42 U.S.C. 16844(e) (last sentence).

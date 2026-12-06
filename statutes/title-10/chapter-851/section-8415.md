@@ -3,9 +3,9 @@ title: "Section 8415 - Reserve student aviation pilots; reserve aviation pilots:
 usc_title: 10
 usc_section: "8415"
 chapter: 851
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8415"
-generated_at: "2026-11-23T21:25:32.916Z"
+generated_at: "2026-12-06T16:15:51.683Z"
 status: "active"
 ---
 
@@ -22,8 +22,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6915 | 34 U.S.C. 841a–841e . | Nov. 5, 1941, ch. 468 , §§ 1–5, 55 Stat. 759 . |
-|  | 34 U.S.C. 841h . | Nov. 5, 1941, ch. 468, § 8 ; added Aug. 4, 1942, ch. 547, § 15(h) , 56 Stat. 740 . |
+| 6915 | 34 U.S.C. 841a–841e. | Nov. 5, 1941, ch. 468, §§ 1–5, 55 Stat. 759. |
+|  | 34 U.S.C. 841h. | Nov. 5, 1941, ch. 468, § 8; added Aug. 4, 1942, ch. 547, § 15(h), 56 Stat. 740. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,13 @@ Aug. 4, 1942, ch. 547, § 15(h)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 427, § 6915; [Pub. L. 87–649, § 14c(51)](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 501](https://www.govinfo.gov/link/statute/76/501); [Pub. L. 96–513, title V, § 513(21)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2932](https://www.govinfo.gov/link/statute/94/2932); [Pub. L. 109–163, div. A, title V, § 515(b)(1)(P)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3233](https://www.govinfo.gov/link/statute/119/3233); renumbered § 8415, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6915 34 U.S.C. 841a–841e. Nov. 5, 1941, ch. 468, §§ 1–5, 55 Stat. 759. 34 U.S.C. 841h. Nov. 5, 1941, ch. 468, § 8; added Aug. 4, 1942, ch. 547, § 15(h), 56 Stat. 740. In subsection (a) the authority to designate student aviation pilots is expressly set forth. The portion of 34 U.S.C. 841h that provides that student aviation pilots who are qualified civilian aviators shall be given a brief refresher course in flight training is contained in subsection (c). The remainder of 34 U.S.C. 841h, which provides that such pilots shall not be considered as having been designated pursuant to 34 U.S.C. 841a–841h, is reflected in subsection (b) by making that subsection applicable only to student aviation pilots who are not qualified civilian aviators. No other consequences attach to designation as student aviation pilots under the particular provisions. In subsection (b) the word “continuous” is omitted as covered by the word “period”, and the subsection is written as a condition precedent to designation, because it is so interpreted. In subsection (c) the words “enlisted in or transferred to pilot ratings” are omitted as surplusage. Subsection (e) states expressly the authority to designate aviation pilots, which is implied in 34 U.S.C. 841a, 841b, and 841d. In subsection (f) the words “pay grade E–5” are substituted for the words “third grade” in 34 U.S.C. 841b to conform to the terminology of the Career Compensation Act of 1949 (37 U.S.C. 231 et seq.). In subsection (h) the words “of the Naval Reserve or the Marine Corps Reserve” are substituted for the words “designated as such in accordance with sections 841a and 841b of this title” for uniformity.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6915 of this title as this section. 2006—Subsecs. (a), (e), (g), (h). Pub. L. 109–163 substituted “Navy Reserve” for “Naval Reserve” wherever appearing. 1980—Subsecs. (f) to (i). Pub. L. 96–513 redesignated subsecs. (g), (h), and (i) as (f), (g), and (h), respectively. 1962—Subsec. (f). Pub. L. 87–649 repealed subsec. (f) which provided that while on active duty, an aviation pilot of the Naval Reserve or the Marine Corps Reserve is entitled to the pay of an enlisted member in pay grade E–5 or that of his grade, whichever is greater. See section 201 of Title 37, Pay and Allowances of the Uniformed Services.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Effective Date of 1962 Amendment Amendment by Pub. L. 87–649 effective Nov. 1, 1962, see section 15 of Pub. L. 87–649, set out as an Effective Date note preceding section 101 of Title 37, Pay and Allowances of the Uniformed Services.

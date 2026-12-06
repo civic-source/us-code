@@ -3,9 +3,9 @@ title: "Section 10311 - Certificates of discharge"
 usc_title: 46
 usc_section: "10311"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10311"
-generated_at: "2026-11-23T21:26:37.110Z"
+generated_at: "2026-12-06T16:16:49.421Z"
 status: "active"
 ---
 
@@ -40,3 +40,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 564](https://www.govinfo.gov/link/statute/97/564); [Pub. L. 103–206, title IV, § 409](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2436](https://www.govinfo.gov/link/statute/107/2436).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10311 46:643 Section 10311 requires a shipping commissioner, when discharging a seaman, either to provide the seaman with a certificate of discharge or to make an entry in the seaman’s continuous discharge book. It requires that certain facts be included in the certificate or in the entry, prohibits other information from being included, and requires the Secretary to keep records of all discharges, copies of which must be furnished to seamen at cost upon request. These discharges are used to substantiate the nature and duration of the seaman’s employment on a particular vessel. This section does not apply to fishing vessels, whaling vessels, or yachts.
+Editorial Notes
+Amendments 1993—Subsec. (a). Pub. L. 103–206, § 409(1), substituted “master or individual in charge” for “shipping commissioner”. Subsec. (b). Pub. L. 103–206, § 409(2), substituted “by the master and the seaman” for “by the master, the seaman, and the shipping commissioner as witness”. Subsec. (d)(1). Pub. L. 103–206, § 409(3), substituted “owner, charterer, managing operator, master, or individual in charge” for “Secretary”. Subsec. (d)(2). Pub. L. 103–206, § 409(4), substituted “at the request of the seaman” for “at a cost prescribed by regulation”.

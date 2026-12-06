@@ -3,9 +3,9 @@ title: "Section 1211 - Establishment"
 usc_title: 5
 usc_section: "1211"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1211"
-generated_at: "2026-11-23T21:25:23.107Z"
+generated_at: "2026-12-06T16:15:40.972Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–12, § 3(a)(11)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 19](https://www.govinfo.gov/link/statute/103/19), § 1211(a), and [Pub. L. 95–454, title II, § 202(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1122](https://www.govinfo.gov/link/statute/92/1122), § 1204; renumbered § 1211(b) and amended [Pub. L. 101–12, § 3(a)(6)](https://www.govinfo.gov/link/plaw/101/public/12), (12), Apr. 10, 1989, [103 Stat. 17](https://www.govinfo.gov/link/statute/103/17), 19; [Pub. L. 103–424, § 3(a)](https://www.govinfo.gov/link/plaw/103/public/424), Oct. 29, 1994, [108 Stat. 4361](https://www.govinfo.gov/link/statute/108/4361).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–424 inserted after first sentence “The Special Counsel may continue to serve beyond the expiration of the term until a successor is appointed and has qualified, except that the Special Counsel may not continue to serve for more than one year after the date on which the term of the Special Counsel would otherwise expire under this subsection.” 1989—Subsec. (b). Pub. L. 101–12, § 3(a)(6), (12), renumbered section 1204 of this title as subsec. (b) of this section, substituted “Special Counsel shall be appointed by the President” for “Special Counsel of the Merit Systems Protection Board shall be appointed by the President from attorneys”, substituted “The Special Counsel shall be an attorney who, by demonstrated ability, background, training, or experience, is especially qualified to carry out the functions of the position. A Special Counsel appointed to fill a vacancy occurring before the end of a term of office of the Special Counsel’s predecessor serves for the remainder of the term.” for “A Special Counsel appointed to fill a vacancy occurring before the end of a term of office of his predecessor serves for the remainder of the term.”, and inserted at end “The Special Counsel may not hold another office or position in the Government of the United States, except as otherwise provided by law or at the direction of the President.”
+Statutory Notes and Related Subsidiaries
+Effective Date Subchapter effective 90 days following Apr. 10, 1989, see section 11 of Pub. L. 101–12, set out as a note under section 1201 of this title.
+Allegations of Wrongdoing Against Special Counsel or Deputy Special Counsel Pub. L. 110–409, § 7(b), Oct. 14, 2008, 122 Stat. 4312, which provided for review by the Integrity Committee of allegations of wrongdoing against the Special Counsel or the Deputy Special Counsel, was repealed by Pub. L. 114–317, § 7(a)(1), Dec. 16, 2016, 130 Stat. 1605. See section 424(d)(12) of this title.
+Transfer of Funds Pub. L. 101–12, § 8(c), Apr. 10, 1989, 103 Stat. 34, provided that: “The personnel, assets, liabilities, contracts, property, records, and unexpended balances of appropriations, authorizations, allocations, and other funds employed, held, used, arising from, available or to be made available to the Special Counsel of the Merit Systems Protection Board are, subject to section 1531 of title 31, United States Code, transferred to the Special Counsel referred to in section 1211 of title 5, United States Code (as added by section 3(a) of this Act), for appropriate allocation.”

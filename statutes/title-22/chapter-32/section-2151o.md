@@ -1,13 +1,18 @@
 ---
-title: "Section 2151o - Repealed. Pub. L. 103–149, § 4(a)(3)(B) , Nov. 23, 1993 , 107 Stat. 1505"
+title: "Section 2151o - Repealed. Pub. L. 103–149, § 4(a)(3)(B), Nov. 23, 1993, 107 Stat. 1505"
 usc_title: 22
 usc_section: "2151o"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2151o"
-generated_at: "2026-11-23T21:25:58.437Z"
+generated_at: "2026-12-06T16:16:13.876Z"
 status: "repealed"
 ---
 
-# § 2151o. Repealed. Pub. L. 103–149, § 4(a)(3)(B) , Nov. 23, 1993 , 107 Stat. 1505
+# § 2151o. Repealed. Pub. L. 103–149, § 4(a)(3)(B), Nov. 23, 1993, 107 Stat. 1505
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. I, § 117, as added Pub. L. 99–440, title II, § 201(b), Oct. 2, 1986, 100 Stat. 1094, related to assistance for disadvantaged South Africans.
+A prior section 2151o, Pub. L. 87–195, pt. 1, § 117, as added Pub. L. 95–88, title I, § 112, Aug. 3, 1977, 91 Stat. 537, related to a strategy for programs of nutrition and health improvement for mothers and children, prior to repeal by Pub. L. 95–424, title I, § 103(c), Oct. 6, 1978, 92 Stat. 945, eff. Oct. 1, 1978.

@@ -3,9 +3,9 @@ title: "Section 6339 - Additional leave transfer programs"
 usc_title: 5
 usc_section: "6339"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6339"
-generated_at: "2026-11-23T21:25:23.329Z"
+generated_at: "2026-12-06T16:15:41.256Z"
 status: "active"
 ---
 
@@ -39,3 +39,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–566, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/566), Oct. 31, 1988, [102 Stat. 2838](https://www.govinfo.gov/link/statute/102/2838); amended [Pub. L. 103–359, title V, § 501(i)](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3429](https://www.govinfo.gov/link/statute/108/3429); [Pub. L. 104–201, div. A, title XI, § 1122(a)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2687](https://www.govinfo.gov/link/statute/110/2687); [Pub. L. 107–306, title III, § 322](https://www.govinfo.gov/link/plaw/107/public/306), Nov. 27, 2002, [116 Stat. 2391](https://www.govinfo.gov/link/statute/116/2391); [Pub. L. 110–417](https://www.govinfo.gov/link/plaw/110/public/417), [div. A], title IX, § 931(a)(1), Oct. 14, 2008, [122 Stat. 4575](https://www.govinfo.gov/link/statute/122/4575).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (a)(1)(E), (2)(E). Pub. L. 110–417 substituted “National Geospatial-Intelligence Agency” for “National Imagery and Mapping Agency” wherever appearing. 2002—Subsec. (b). Pub. L. 107–306, § 322(a)(1), (2), redesignated subsec. (c) as (b) and struck out former subsec. (b) which read as follows: “Notwithstanding any other provision of this subchapter, neither an excepted agency nor any individual employed in or under an excepted agency may be included in a leave transfer program established under any of the preceding provisions of this subchapter.” Subsec. (b)(2). Pub. L. 107–306, § 322(b)(1), substituted “under this subsection” for “under this section” in introductory provisions. Subsec. (c). Pub. L. 107–306, § 322(a)(3), added subsec. (c). Former subsec. (c) redesignated (b). Subsec. (d). Pub. L. 107–306, § 322(b)(2), struck out “of Personnel Management” after “The Office”. 1996—Subsec. (a)(1)(E). Pub. L. 104–201, § 1122(a)(1), substituted “National Imagery and Mapping Agency” for “Central Imagery Office”. Subsec. (a)(2)(E). Pub. L. 104–201, § 1122(a)(2), substituted “National Imagery and Mapping Agency, the Director of the National Imagery and Mapping Agency” for “Central Imagery Office, the Director of the Central Imagery Office”. 1994—Subsec. (a)(1)(E), (F). Pub. L. 103–359, § 501(i)(1), added subpar. (E) and redesignated former subpar. (E) as (F). Subsec. (a)(2)(E), (F). Pub. L. 103–359, § 501(i)(2), added subpar. (E), redesignated former subpar. (E) as (F), and substituted “paragraph (1)(F)” for “paragraph (1)(E)” in two places in subpar. (F).
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the intelligence community deemed to be a reference to the Director of National Intelligence. Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the Central Intelligence Agency deemed to be a reference to the Director of the Central Intelligence Agency. See section 1081(a), (b) of Pub. L. 108–458, set out as a note under section 3001 of Title 50, War and National Defense.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–201 effective Oct. 1, 1996, see section 1124 of Pub. L. 104–201, set out as a note under section 193 of Title 10, Armed Forces.

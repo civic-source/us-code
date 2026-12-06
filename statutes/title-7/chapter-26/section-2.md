@@ -3,9 +3,9 @@ title: "Section 2 - Technical support to exporters and importers of United State
 usc_title: 7
 usc_section: "2"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:27.989Z"
+generated_at: "2026-12-06T16:15:45.985Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Department of Agriculture shall provide technical support to exporters and i
 ## Source Credit
 
 *([Pub. L. 91–524, title VIII, § 811](https://www.govinfo.gov/link/plaw/91/public/524), as added [Pub. L. 93–86, § 1(27)(B)](https://www.govinfo.gov/link/plaw/93/public/86), Aug. 10, 1973, [87 Stat. 238](https://www.govinfo.gov/link/statute/87/238).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Agricultural Adjustment Act which comprises this chapter.

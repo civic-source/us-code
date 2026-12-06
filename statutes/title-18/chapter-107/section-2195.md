@@ -3,9 +3,9 @@ title: "Section 2195 - Abandonment of sailors"
 usc_title: 18
 usc_section: "2195"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2195"
-generated_at: "2026-11-23T21:25:44.116Z"
+generated_at: "2026-12-06T16:16:04.839Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being master or commander of a vessel of the United States, while abroa
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 801](https://www.govinfo.gov/link/statute/62/801); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 486 (Mar. 4, 1909, ch. 321, § 295, 35 Stat. 1146).
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

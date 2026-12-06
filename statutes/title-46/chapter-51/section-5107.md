@@ -3,9 +3,9 @@ title: "Section 5107 - Delegation of authority"
 usc_title: 46
 usc_section: "5107"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 5107"
-generated_at: "2026-11-23T21:26:37.071Z"
+generated_at: "2026-12-06T16:16:49.387Z"
 status: "active"
 ---
 
@@ -19,3 +19,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1916](https://www.govinfo.gov/link/statute/100/1916).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 5107 Source: Section (U.S. Code) 46 App. U.S.C. 86d, 88b. Section 5107(a) requires the Secretary to delegate the performance of various load line functions to the American Bureau of Shipping or other similarly qualified organizations. In providing for the delegation to a “similarly qualified organization,” the Committee expects that the Secretary will ensure that that organization complies with the same stringent standards and requirements for conducting business that apply to the American Bureau of Shipping. Section 5107(b) permits an appeal to the Secretary of a decision by an organization that has received delegated authority. This ensures that the Secretary has full oversight of the delegated load line functions. Section 5107(c) permits the Secretary to delegate various load line functions to another country for vessels that are engaged on a foreign voyage, provided that the country is a party to the International Convention on Load Lines, 1966. Section 5107(d) clarifies the Secretary’s authority to revoke a delegation at any time without cause. This authority is given so that no delay occurs administratively in revoking a delegation whenever the Secretary decides a revocation is warranted.

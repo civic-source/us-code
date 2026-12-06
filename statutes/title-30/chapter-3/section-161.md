@@ -3,9 +3,9 @@ title: "Section 161 - Entry of building-stone lands; previous law unaffected"
 usc_title: 30
 usc_section: "161"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 161"
-generated_at: "2026-11-23T21:26:00.366Z"
+generated_at: "2026-12-06T16:16:16.064Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any person authorized to enter lands under the mining laws of the United States 
 ## Source Credit
 
 *(Aug. 4, 1892, ch. 375, §§ 1, 3, [27 Stat. 348](https://www.govinfo.gov/link/statute/27/348).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 471 of title 16, referred to in text, was repealed by Pub. L. 94–579, title VII, § 704(a), Oct. 21, 1976, 90 Stat. 2792, effective on and after Oct. 21, 1976.
+Codification First two sentences of this section are from section 1 and last sentence of this section is from section 3 of act Aug. 4, 1892.

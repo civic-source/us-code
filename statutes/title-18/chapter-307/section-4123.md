@@ -3,9 +3,9 @@ title: "Section 4123 - New industries"
 usc_title: 18
 usc_section: "4123"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4123"
-generated_at: "2026-11-23T21:25:44.241Z"
+generated_at: "2026-12-06T16:16:04.994Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Any industry established under this chapter shall be so operated as not to curta
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 851](https://www.govinfo.gov/link/statute/62/851).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 744c (May 27, 1930, ch. 340, § 3, 46 Stat. 391). A part of said section 744c of title 18, U.S.C., 1940 ed., is incorporated in section 4122 of this title. References to the Attorney General were omitted because section 744k of title 18, U.S.C., 1940 ed., as originally enacted, provided for the transfer to Federal Prison Industries of the powers and duties then vested in the Attorney General. References to “this chapter” were substituted for “this section” since the general authority to establish and supervise prison industries is contained in this chapter. Minor changes of phraseology were made.

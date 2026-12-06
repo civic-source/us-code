@@ -3,9 +3,9 @@ title: "Section 1857 - Fences destroyed; livestock entering"
 usc_title: 18
 usc_section: "1857"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1857"
-generated_at: "2026-11-23T21:25:44.099Z"
+generated_at: "2026-12-06T16:16:04.818Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever knowingly and unlawfully breaks, opens, or destroys any gate, fence, hed
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 788](https://www.govinfo.gov/link/statute/62/788); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 111 (Mar. 4, 1909, ch. 321, § 56, 35 Stat. 1099). Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500” in fourth par.

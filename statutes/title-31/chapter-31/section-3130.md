@@ -3,18 +3,18 @@ title: "Section 3130 - Annual public debt report"
 usc_title: 31
 usc_section: "3130"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3130"
-generated_at: "2026-11-23T21:26:10.567Z"
+generated_at: "2026-12-06T16:16:25.651Z"
 status: "active"
 ---
 
 # § 3130. Annual public debt report
 
-- **(a)** On or before June 1 of each calendar year after 1993, the Secretary of the Treasury shall submit a report to the Committee on Ways and Means of the House of Representatives and the Committee on Finance of the Senate on—
+- **(a)** General Rule.— On or before June 1 of each calendar year after 1993, the Secretary of the Treasury shall submit a report to the Committee on Ways and Means of the House of Representatives and the Committee on Finance of the Senate on—
   - **(1)** the Treasury’s public debt activities, and
   - **(2)** the operations of the Federal Financing Bank.
-- **(b)** Each report submitted under subsection (a) shall include the following information:
+- **(b)** Required Information on Public Debt Activities.— Each report submitted under subsection (a) shall include the following information:
   - **(1)** A table showing the following information with respect to the total public debt:
     - **(A)** The past levels of such debt and the projected levels of such debt as of the close of the current fiscal year and as of the close of the next 5 fiscal years under the most recent current services baseline projection of the executive branch.
     - **(B)** The past debt to GDP ratios and the projected debt to GDP ratios as of the close of the current fiscal year and as of the close of the next 5 fiscal years under such most recent current services baseline projection.
@@ -29,34 +29,14 @@ status: "active"
     - **(B)** The portions of the total public debt held by each of such categories.
   - **(5)** A table showing the relationship of federally assisted borrowing to total Federal borrowing as of the time the report is submitted and for prior years.
   - **(6)** A table showing the annual principal and interest payments which would be required to amortize in equal annual payments the level (as of the time the report is submitted) of the net public debt over the longest remaining term to maturity of any obligation which is a part of such debt.
-- **(c)** Each report submitted under subsection (a) shall include (but not be limited to) information on the financial operations of the Federal Financing Bank, including loan payments and prepayments, and on the levels and categories of the lending activities of the Federal Financing Bank, for the current fiscal year and for prior fiscal years.
-- **(d)** The Secretary of the Treasury may include in any report submitted under subsection (a) such recommendations to improve the issuance and sale of public debt obligations (and with respect to other matters) as he may deem advisable.
-- **(e)** For purposes of this section—
-  - **(1)** The term “current fiscal year” means the fiscal year ending in the calendar year in which the report is submitted.
-  - **(2)** The term “total public debt” means the total amount of the obligations subject to the public debt limit established in section 3101 of this title .
-  - **(3)** The term “net public debt” means the portion of the total public debt which is held by the public.
-  - **(4)** The term “debt to GDP ratio” means the percentage obtained by dividing the level of the total public debt or net public debt, as the case may be, by the gross domestic product.
-  - **(5)** The term “interest cost to outlay ratio” means, with respect to any fiscal year, the percentage obtained by dividing the interest cost for such fiscal year on the net public debt by the total amount of Federal outlays for such fiscal year.
-
-General Rule
-
-Required Information on Public Debt Activities
-
-Required Information on Federal Financing Bank
-
-Recommendations
-
-Definitions
-
-Current fiscal year
-
-Total public debt
-
-Net public debt
-
-Debt to gdp ratio
-
-Interest cost to outlay ratio
+- **(c)** Required Information on Federal Financing Bank.— Each report submitted under subsection (a) shall include (but not be limited to) information on the financial operations of the Federal Financing Bank, including loan payments and prepayments, and on the levels and categories of the lending activities of the Federal Financing Bank, for the current fiscal year and for prior fiscal years.
+- **(d)** Recommendations.— The Secretary of the Treasury may include in any report submitted under subsection (a) such recommendations to improve the issuance and sale of public debt obligations (and with respect to other matters) as he may deem advisable.
+- **(e)** Definitions.— For purposes of this section—
+  - **(1)** Current fiscal year.— The term “current fiscal year” means the fiscal year ending in the calendar year in which the report is submitted.
+  - **(2)** Total public debt.— The term “total public debt” means the total amount of the obligations subject to the public debt limit established in section 3101 of this title.
+  - **(3)** Net public debt.— The term “net public debt” means the portion of the total public debt which is held by the public.
+  - **(4)** Debt to gdp ratio.— The term “debt to GDP ratio” means the percentage obtained by dividing the level of the total public debt or net public debt, as the case may be, by the gross domestic product.
+  - **(5)** Interest cost to outlay ratio.— The term “interest cost to outlay ratio” means, with respect to any fiscal year, the percentage obtained by dividing the interest cost for such fiscal year on the net public debt by the total amount of Federal outlays for such fiscal year.
 
 ## Source Credit
 

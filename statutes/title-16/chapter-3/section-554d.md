@@ -3,9 +3,9 @@ title: "Section 554d - Recreation facilities for employees of Forest Service and
 usc_title: 16
 usc_section: "554d"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 554d"
-generated_at: "2026-11-23T21:25:51.674Z"
+generated_at: "2026-12-06T16:16:07.228Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Not to exceed $100,000 annually of funds available to the Forest Service may be 
 ## Source Credit
 
 *([Pub. L. 87–869, § 3](https://www.govinfo.gov/link/plaw/87/public/869), Oct. 23, 1962, [76 Stat. 1157](https://www.govinfo.gov/link/statute/76/1157); [Pub. L. 101–512, title II](https://www.govinfo.gov/link/plaw/101/public/512), Nov. 5, 1990, [104 Stat. 1944](https://www.govinfo.gov/link/statute/104/1944).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–512 substituted “$100,000” for “$35,000”.

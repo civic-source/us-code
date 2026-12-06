@@ -3,9 +3,9 @@ title: "Section 5301 - Short title"
 usc_title: 22
 usc_section: "5301"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5301"
-generated_at: "2026-11-23T21:25:58.656Z"
+generated_at: "2026-12-06T16:16:14.247Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This subchapter may be cited as the “Exchange Rates and International Economic
 ## Source Credit
 
 *([Pub. L. 100–418, title III, § 3001](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1372](https://www.govinfo.gov/link/statute/102/1372).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this subtitle”, meaning subtitle A (§§ 3001–3006) of title III of Pub. L. 100–418, Aug. 23, 1988, 102 Stat. 1372, which is classified principally to this subchapter. For complete classification of subtitle A to the Code, see Tables.

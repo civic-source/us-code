@@ -3,9 +3,9 @@ title: "Section 7278a - Availability of funds for energy and water development f
 usc_title: 42
 usc_section: "7278a"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7278a"
-generated_at: "2026-11-23T21:26:33.062Z"
+generated_at: "2026-12-06T16:16:45.418Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Notwithstanding section 301(c) of this Act, none of the funds made available und
 ## Source Credit
 
 *([Pub. L. 114–113, div. D, title III, § 306](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2418](https://www.govinfo.gov/link/statute/129/2418).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 301(c) of this Act, referred to in text, means section 301(c) of Pub. L. 114–113, div. D, title III, Dec. 18, 2015, 129 Stat. 2416, which is not classified to the Code.
+Codification Section was enacted as part of the Energy and Water Development and Related Agencies Appropriations Act, 2016, and also as part of the Consolidated Appropriations Act, 2016, and not as part of the Department of Energy Organization Act which comprises this chapter.

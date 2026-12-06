@@ -3,9 +3,9 @@ title: "Section 879 - Search warrants"
 usc_title: 21
 usc_section: "879"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 879"
-generated_at: "2026-11-23T21:25:56.254Z"
+generated_at: "2026-12-06T16:16:11.386Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ A search warrant relating to offenses involving controlled substances may be ser
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 509](https://www.govinfo.gov/link/plaw/91/public/513), Oct. 27, 1970, [84 Stat. 1274](https://www.govinfo.gov/link/statute/84/1274); [Pub. L. 93–481, § 3](https://www.govinfo.gov/link/plaw/93/public/481), Oct. 26, 1974, [88 Stat. 1455](https://www.govinfo.gov/link/statute/88/1455); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1974—Pub. L. 93–481 struck out designation “(a)” before “A search warrant”, and struck out subsec. (b) which permitted officers authorized to execute search warrants to break open and enter premises under certain circumstances and which required that such officers identify themselves and give reasons and authority for their entry after such entry.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judge” substituted in text for “United States magistrate” pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.

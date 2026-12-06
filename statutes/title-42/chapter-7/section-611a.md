@@ -3,9 +3,9 @@ title: "Section 611a - State required to provide certain information"
 usc_title: 42
 usc_section: "611a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 611a"
-generated_at: "2026-11-23T21:26:31.089Z"
+generated_at: "2026-12-06T16:16:43.710Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each State to which a grant is made under section 603 of this title shall, at le
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title IV, § 411A, as added [Pub. L. 104–193, title IV, § 404(b)](https://www.govinfo.gov/link/plaw/104/public/193), Aug. 22, 1996, [110 Stat. 2267](https://www.govinfo.gov/link/statute/110/2267).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of Title 8, Aliens and Nationality.

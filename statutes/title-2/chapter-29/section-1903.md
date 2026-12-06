@@ -3,23 +3,23 @@ title: "Section 1903 - Chief Administrative Officer"
 usc_title: 2
 usc_section: "1903"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1903"
-generated_at: "2026-11-23T21:25:21.252Z"
+generated_at: "2026-12-06T16:15:39.614Z"
 status: "active"
 ---
 
 # § 1903. Chief Administrative Officer
 
-- **(a)**
-  - **(1)** There shall be within the United States Capitol Police an Office of Administration, to be headed by the Chief Administrative Officer, who shall report to and serve at the pleasure of the Chief of the Capitol Police.
-  - **(2)** The Chief Administrative Officer shall be appointed by the Chief of the United States Capitol Police, after consultation with the Capitol Police Board, without regard to political affiliation and solely on the basis of fitness to perform the duties of the position.
-  - **(3)** The annual rate of pay for the Chief Administrative Officer shall be the amount equal to $1,000 less than the annual rate of pay in effect for the Chief of the Capitol Police.
-- **(b)** The Chief Administrative Officer shall have the following areas of responsibility:
-  - **(1)** The Chief Administrative Officer shall—
+- **(a)** Chief Administrative Officer
+  - **(1)** Establishment There shall be within the United States Capitol Police an Office of Administration, to be headed by the Chief Administrative Officer, who shall report to and serve at the pleasure of the Chief of the Capitol Police.
+  - **(2)** Appointment The Chief Administrative Officer shall be appointed by the Chief of the United States Capitol Police, after consultation with the Capitol Police Board, without regard to political affiliation and solely on the basis of fitness to perform the duties of the position.
+  - **(3)** Compensation The annual rate of pay for the Chief Administrative Officer shall be the amount equal to $1,000 less than the annual rate of pay in effect for the Chief of the Capitol Police.
+- **(b)** Responsibilities The Chief Administrative Officer shall have the following areas of responsibility:
+  - **(1)** Budgeting The Chief Administrative Officer shall—
     - **(A)** prepare and submit to the Capitol Police Board an annual budget for the Capitol Police; and
     - **(B)** execute the budget and monitor through periodic examinations the execution of the Capitol Police budget in relation to actual obligations and expenditures.
-  - **(2)** The Chief Administrative Officer shall—
+  - **(2)** Financial management The Chief Administrative Officer shall—
     - **(A)** oversee all financial management activities relating to the programs and operations of the Capitol Police;
     - **(B)** develop and maintain an integrated accounting and financial system for the Capitol Police, including financial reporting and internal controls, which—
       - **(i)** complies with applicable accounting principles, standards, and requirements, and internal control standards;
@@ -33,15 +33,28 @@ status: "active"
       - **(i)** the recruitment, selection, and training of personnel to carry out Capitol Police financial management functions; and
       - **(ii)** the implementation of Capitol Police asset management systems, including systems for cash management, debt collection, and property and inventory management and control; and
     - **(D)** Prepare 1 1 So in original. Probably should not be capitalized. annual financial statements for the Capitol Police, and such financial statements shall be audited by the Inspector General of the Capitol Police or by an independent public accountant, as determined by the Inspector General.
-  - **(3)** The Chief Administrative Officer shall—
+  - **(3)** Information technology The Chief Administrative Officer shall—
     - **(A)** direct, coordinate, and oversee the acquisition, use, and management of information technology by the Capitol Police;
     - **(B)** promote and oversee the use of information technology to improve the efficiency and effectiveness of programs of the Capitol Police; and
     - **(C)** establish and enforce information technology principles, guidelines, and objectives, including developing and maintaining an information technology architecture for the Capitol Police.
-  - **(4)** The Chief Administrative Officer shall—
+  - **(4)** Human resources The Chief Administrative Officer shall—
     - **(A)** direct, coordinate, and oversee human resources management activities of the Capitol Police;
     - **(B)** develop and monitor payroll and time and attendance systems and employee services; and
     - **(C)** develop and monitor processes for recruiting, selecting, appraising, and promoting employees.
 
 ## Source Credit
 
-*([Pub. L. 106–554, § 1(a)(2) [title I, § 108]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–104; [Pub. L. 106–346, § 101(a) [title V, § 507(a)]](https://www.govinfo.gov/link/plaw/106/public/346), Oct. 23, 2000, [114 Stat. 1356](https://www.govinfo.gov/link/statute/114/1356), 1356A–55; [Pub. L. 107–68, title I, § 122(a)](https://www.govinfo.gov/link/plaw/107/public/68), Nov. 12, 2001, [115 Stat. 576](https://www.govinfo.gov/link/statute/115/576); [Pub. L. 108–7, div. H, title I, § 1013(c)](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 361](https://www.govinfo.gov/link/statute/117/361); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814); [Pub. L. 109–55, title I, § 1004(g)](https://www.govinfo.gov/link/plaw/109/public/55), Aug. 2, 2005, [119 Stat. 575](https://www.govinfo.gov/link/statute/119/575); [Pub. L. 111–145](https://www.govinfo.gov/link/plaw/111/public/145), §§ 2(a)(1), (2), 6(a), Mar. 4, 2010, [124 Stat. 49](https://www.govinfo.gov/link/statute/124/49), 54.)*
+*([Pub. L. 106–554, § 1(a)(2) \[title I, § 108\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–104; [Pub. L. 106–346, § 101(a) \[title V, § 507(a)\]](https://www.govinfo.gov/link/plaw/106/public/346), Oct. 23, 2000, [114 Stat. 1356](https://www.govinfo.gov/link/statute/114/1356), 1356A–55; [Pub. L. 107–68, title I, § 122(a)](https://www.govinfo.gov/link/plaw/107/public/68), Nov. 12, 2001, [115 Stat. 576](https://www.govinfo.gov/link/statute/115/576); [Pub. L. 108–7, div. H, title I, § 1013(c)](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 361](https://www.govinfo.gov/link/statute/117/361); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814); [Pub. L. 109–55, title I, § 1004(g)](https://www.govinfo.gov/link/plaw/109/public/55), Aug. 2, 2005, [119 Stat. 575](https://www.govinfo.gov/link/statute/119/575); [Pub. L. 111–145](https://www.govinfo.gov/link/plaw/111/public/145), §§ 2(a)(1), (2), 6(a), Mar. 4, 2010, [124 Stat. 49](https://www.govinfo.gov/link/statute/124/49), 54.)*
+
+## Notes
+
+1 So in original. Probably should not be capitalized.
+Editorial Notes
+Codification Section was classified to section 206a–9 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.
+Amendments 2010—Subsec. (a). Pub. L. 111–145, § 2(a)(1), amended subsec. (a) generally. Prior to amendment, subsec. (a) related to the establishment of the Office of Administration and the appointment and compensation of the Chief Administrative Officer. Subsec. (c). Pub. L. 111–145, § 2(a)(2), struck out subsec. (c) which related to the Chief Administrative Officer’s employment of personnel and access to resources of other agencies. Subsecs. (d) to (g). Pub. L. 111–145, § 6(a), struck out subsecs. (d) to (g) which related to a plan for office policies, procedures, and actions, a report on progress made in such planning, submission of the plan and report to the appropriate congressional committees, and termination of the role of the Comptroller General. 2005—Subsec. (b)(2)(D). Pub. L. 109–55 amended subpar. (D) generally. Prior to amendment, subpar. (D) read as follows: “shall prepare annual financial statements for the Capitol Police and provide for an annual audit of the financial statements by an independent public accountant in accordance with generally accepted government auditing standards.” 2004—Subsec. (a)(5). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 2003—Subsec. (a)(4). Pub. L. 108–7 amended par. (4) generally. Prior to amendment, par. (4) read as follows: “The Chief Administrative Officer shall receive basic pay at a rate determined by the Chief of the Capitol Police, but not to exceed $1,000 less than the annual rate of pay for the Chief of the Capitol Police.” 2001—Subsec. (a)(4). Pub. L. 107–68 substituted “the Chief of the Capitol Police, but not to exceed $1,000 less than the annual rate of pay for the Chief of the Capitol Police” for “the Capitol Police Board, but not to exceed the annual rate of basic pay payable for ES–2 of the Senior Executive Service, as established under subchapter VIII of chapter 53 of title 5 (taking into account any comparability payments made under section 5304(h) of such title)”. 2000—Pub. L. 106–346 amended section generally, substituting present provisions for similar provisions establishing within the Capitol Police an Office of Administration to be headed by a Chief Administrative Officer, providing that the Chief Administrative Officer would be appointed and his pay rate would be set by the Comptroller General, setting out the powers and duties of the Chief Administrative Officer, and providing that as of Oct. 1, 2002, the Chief Administrative Officer would cease to be an employee of the General Accounting Office, would become an employee of the Capitol Police, and the Capitol Police Board would assume all responsibilities of the Comptroller General under this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–55 effective Aug. 2, 2005, see section 1909(f) of this title.
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–7 applicable with respect to the first pay period beginning on or after Feb. 20, 2003, see section 1013(d) of Pub. L. 108–7, set out as a note under section 1902 of this title.
+Effective Date of 2001 Amendment Pub. L. 107–68, title I, § 122(b), Nov. 12, 2001, 115 Stat. 576, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to pay periods beginning on or after October 1, 2001.”
+Effective Date of 2000 Amendment Pub. L. 106–346, § 101(a) [title V, § 507(b)], Oct. 23, 2000, 114 Stat. 1356, 1356A–57, provided that: “The amendments made by subsection (a) [amending this section] shall take effect as if included in the enactment of the Legislative Branch Appropriations Act, 2001 [H.R. 5657, as enacted by section 1(a)(2) of Pub. L. 106–554].”
+Construction of 2010 Amendment Pub. L. 111–145, § 2(a)(6), Mar. 4, 2010, 124 Stat. 50, provided that: “Nothing in the amendments made by this subsection [amending this section and sections 1301, 1904, and 1907 of this title and repealing sections 1928 and 1929 of this title] may be construed to affect the status of any individual serving as an officer or employee of the United States Capitol Police as of the date of the enactment of this Act [Mar. 4, 2010].”

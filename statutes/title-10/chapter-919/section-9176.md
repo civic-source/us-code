@@ -3,9 +3,9 @@ title: "Section 9176 - Retention on active duty"
 usc_title: 10
 usc_section: "9176"
 chapter: 919
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9176"
-generated_at: "2026-11-23T21:25:32.981Z"
+generated_at: "2026-12-06T16:15:51.785Z"
 status: "active"
 ---
 
@@ -13,16 +13,16 @@ status: "active"
 
 The President may retain on active duty a disabled officer until—
 
-  - **(1)** the physical condition of the officer is such that the officer will not be further benefited by retention in a military hospital or a medical facility of the Department of Veterans Affairs; or
-  - **(2)** the officer is processed for physical disability benefits provided by law.
+- **(1)** the physical condition of the officer is such that the officer will not be further benefited by retention in a military hospital or a medical facility of the Department of Veterans Affairs; or
+- **(2)** the officer is processed for physical disability benefits provided by law.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8446 | 10:499. | June 19, 1948, ch. 511 , 62 Stat. 489 . |
+| 8446 | 10:499. | June 19, 1948, ch. 511, 62 Stat. 489. |
 
 | 1958 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8446 | 10 App.:499. | June 15, 1956, ch. 388 , 70 Stat. 282 . |
+| 8446 | 10 App.:499. | June 15, 1956, ch. 388, 70 Stat. 282. |
 
 
 Historical and Revision Notes
@@ -46,3 +46,12 @@ June 15, 1956, ch. 388
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 522, § 8446; [Pub. L. 85–861, § 1(180)(C)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1532](https://www.govinfo.gov/link/statute/72/1532); [Pub. L. 101–189, div. A, title XVI, § 1621(a)(10)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1603](https://www.govinfo.gov/link/statute/103/1603); [Pub. L. 102–25, title VII, § 701(j)(6)](https://www.govinfo.gov/link/plaw/102/public/25), Apr. 6, 1991, [105 Stat. 116](https://www.govinfo.gov/link/statute/105/116); renumbered § 9176, [Pub. L. 115–232, div. A, title VIII, § 806(b)(4)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832).)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 8446 10:499. June 19, 1948, ch. 511, 62 Stat. 489. The word “Shall” is substituted for the words “authorized and directed”. The words “on active duty” are substituted for the words “in service”. The words “warrant officers, and flight officers” are omitted, since the definition of “officer” in section 101(14) of this title covers commissioned, warrant, and flight officers. The words “who has only a temporary appointment” are substituted for the words “of the Air Force * * * of the United States”. The words “his physical condition is such that he” are substituted for the words “their treatment for physical reconstruction has reached a point where they”. The words “in the Air Force” are substituted for the words “in the military service”.
+1958 Act Revised section Source (U.S. Code) Source (Statutes at Large) 8446 10 App.:499. June 15, 1956, ch. 388, 70 Stat. 282. The words “commissioned officers and warrant” are omitted as covered by the definition of the word “officer” in section 101(14) of this title. The words “condition is such that” are substituted for the words “reconstruction has reached a point where”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 8446 of this title as this section. 1991—Par. (2). Pub. L. 102–25 struck out “as” before “provided by law”. 1989—Pub. L. 101–189 amended section generally. Prior to amendment, section read as follows: “Notwithstanding any other provision of law, the President may retain on active duty any disabled officer until his physical condition is such that he will not be further benefited by retention in a military or Veterans’ Administration hospital or until he is processed for physical disability benefits provided by law.” 1958—Pub. L. 85–861 substituted “may retain on active duty any disabled officer” for “shall retain on active duty any disabled officer who has only a temporary appointment”, and “military or Veterans’ Administration hospital or until he is processed for physical disability benefits provided by law”, for “military hospital or in the Army”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

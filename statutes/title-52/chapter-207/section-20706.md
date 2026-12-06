@@ -3,9 +3,9 @@ title: "Section 20706 - “Officer of election” defined"
 usc_title: 52
 usc_section: "20706"
 chapter: 207
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20706"
-generated_at: "2026-11-23T21:26:42.329Z"
+generated_at: "2026-12-06T16:16:54.897Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ As used in this chapter, the term “officer of election” means any person who
 ## Source Credit
 
 *([Pub. L. 86–449, title III, § 306](https://www.govinfo.gov/link/plaw/86/public/449), May 6, 1960, [74 Stat. 88](https://www.govinfo.gov/link/statute/74/88).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1974e of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

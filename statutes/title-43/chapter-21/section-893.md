@@ -3,9 +3,9 @@ title: "Section 893 - Rights of permissive settlers on railroad lands restored t
 usc_title: 43
 usc_section: "893"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 893"
-generated_at: "2026-11-23T21:26:19.813Z"
+generated_at: "2026-12-06T16:16:34.955Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All persons who shall have settled and made valuable and permanent improvements 
 ## Source Credit
 
 *(Jan. 13, 1881, ch. 19, [21 Stat. 315](https://www.govinfo.gov/link/statute/21/315); Mar. 3, 1891, ch. 561, §§ 1, 4, [26 Stat. 1095](https://www.govinfo.gov/link/statute/26/1095), 1097; Mar. 3, 1893, ch. 208, [27 Stat. 593](https://www.govinfo.gov/link/statute/27/593); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Secretary of the Interior, or such officer as he may designate,” substituted for “Commissioner of the General Land Office” on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

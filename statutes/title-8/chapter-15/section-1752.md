@@ -3,9 +3,9 @@ title: "Section 1752 - Staffing levels at ports of entry"
 usc_title: 8
 usc_section: "1752"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1752"
-generated_at: "2026-11-23T21:25:25.217Z"
+generated_at: "2026-12-06T16:15:44.021Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Immigration and Naturalization Service shall staff ports of entry at such le
 ## Source Credit
 
 *([Pub. L. 107–173, title IV, § 403(b)](https://www.govinfo.gov/link/plaw/107/public/173), May 14, 2002, [116 Stat. 559](https://www.govinfo.gov/link/statute/116/559).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

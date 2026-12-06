@@ -3,9 +3,9 @@ title: "Section 1360 - Definitions"
 usc_title: 22
 usc_section: "1360"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1360"
-generated_at: "2026-11-23T21:25:58.394Z"
+generated_at: "2026-12-06T16:16:13.775Z"
 status: "active"
 ---
 
@@ -36,3 +36,11 @@ status: "active"
 ## Source Credit
 
 *(Apr. 30, 1946, ch. 244, title I, § 2, [60 Stat. 141](https://www.govinfo.gov/link/statute/60/141).)*
+
+## Notes
+
+Suspension of Provisions Section not applicable during such time as the revised agreement between the United States and the Philippines is in effect, see section 1373 of this title.
+Editorial Notes
+References in Text Subchapters I to IV of this chapter, referred to in subsecs. (a) and (d), was in the original “this Act”, meaning act Apr. 30, 1946, ch. 244, 60 Stat. 141, known as the Philippine Trade Act of 1946, which is classified principally to subchapters I to IV of this chapter. Subchapters I, II, and III of this chapter, which include sections 1271 and 1311 of this title, referred to in subsec. (b), were omitted from the Code. For complete classification of this Act to the Code, see Short Title note set out under section 1354 of this title and Tables. Sections 2470 and 2491(c) of the Internal Revenue Code, referred to in subsec. (a)(3)(E), (8)(A), are references to sections 2470 and 2491(c) of the Internal Revenue Code of 1939, which were repealed by section 7851 of the Internal Revenue Code of 1954, Title 26. The Internal Revenue Code of 1954 was redesignated the Internal Revenue Code of 1986 by Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095. Section 2470 was reenacted as sections 4511 and 4513 of Title 26, and section 2491 was reenacted as part of sections 4581 and 4582 of Title 26. Sections 4511, 4513, 4581, and 4582 of Title 26 were repealed by Pub. L. 87–456, title III, § 302(d), May 24, 1962, 76 Stat. 77, effective Aug. 31, 1963. Section 3500 of the Internal Revenue Code, referred to in subsec. (a)(3)(E), (8)(A), is reference to section 3500 of the Internal Revenue Code of 1939, which was repealed by section 7851 of the Internal Revenue Code of 1954, Title 26. The Internal Revenue Code of 1954 was redesignated the Internal Revenue Code of 1986 by Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095. See section 4501 of Title 26, Internal Revenue Code.
+Executive Documents
+Admission of Alaska and Hawaii to Statehood Alaska was admitted into the Union on Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, and Hawaii was admitted into the Union on Aug. 21, 1959, on issuance of Proc. No. 3309, Aug. 21, 1959, 24 F.R. 6868, 73 Stat. c74. For Alaska Statehood Law, see Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as a note preceding section 21 of Title 48, Territories and Insular Possessions. For Hawaii Statehood Law, see Pub. L. 86–3, Mar. 18, 1959, 73 Stat. 4, set out as a note preceding section 491 of Title 48.

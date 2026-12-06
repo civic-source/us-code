@@ -3,19 +3,19 @@ title: "Section 124k - Interagency Threat Assessment and Coordination Group"
 usc_title: 6
 usc_section: "124k"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 124k"
-generated_at: "2026-11-23T21:25:25.751Z"
+generated_at: "2026-12-06T16:15:43.166Z"
 status: "active"
 ---
 
 # § 124k. Interagency Threat Assessment and Coordination Group
 
-- **(a)** To improve the sharing of information within the scope of the information sharing environment established under section 485 of this title with State, local, tribal, and private sector officials, the Director of National Intelligence, through the program manager for the information sharing environment, in coordination with the Secretary, shall coordinate and oversee the creation of an Interagency Threat Assessment and Coordination Group (referred to in this section as the “ITACG”).
-- **(b)** The ITACG shall consist of—
+- **(a)** In general To improve the sharing of information within the scope of the information sharing environment established under section 485 of this title with State, local, tribal, and private sector officials, the Director of National Intelligence, through the program manager for the information sharing environment, in coordination with the Secretary, shall coordinate and oversee the creation of an Interagency Threat Assessment and Coordination Group (referred to in this section as the “ITACG”).
+- **(b)** Composition of ITACG The ITACG shall consist of—
   - **(1)** an ITACG Advisory Council to set policy and develop processes for the integration, analysis, and dissemination of federally-coordinated information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information; and
   - **(2)** an ITACG Detail comprised of State, local, and tribal homeland security and law enforcement officers and intelligence analysts detailed to work in the National Counterterrorism Center with Federal intelligence analysts for the purpose of integrating, analyzing, and assisting in the dissemination of federally-coordinated information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information, through appropriate channels identified by the ITACG Advisory Council.
-- **(c)** The Secretary, or the Secretary’s designee, in coordination with the Director of the National Counterterrorism Center and the ITACG Advisory Council, shall—
+- **(c)** Responsibilities of Secretary The Secretary, or the Secretary’s designee, in coordination with the Director of the National Counterterrorism Center and the ITACG Advisory Council, shall—
   - **(1)** create policies and standards for the creation of information products derived from information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information, that are suitable for dissemination to State, local, and tribal governments and the private sector;
   - **(2)** evaluate and develop processes for the timely dissemination of federally-coordinated information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information, to State, local, and tribal governments and the private sector;
   - **(3)** establish criteria and a methodology for indicating to State, local, and tribal governments and the private sector the reliability of information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information, disseminated to them;
@@ -33,7 +33,7 @@ status: "active"
     - **(C)** in coordination with the Director of the Federal Bureau of Investigation, and subject to the approval of the Director of the National Counterterrorism Center, select a deputy from the pool of available detailees from the Federal Bureau of Investigation in the National Counterterrorism Center;
   - **(7)** establish, within the ITACG Advisory Council, a mechanism to select law enforcement officers and intelligence analysts for placement in the National Counterterrorism Center consistent with paragraph (5), using criteria developed by the ITACG Advisory Council that shall encourage participation from a broadly representative group of State, local, and tribal homeland security and law enforcement agencies; and
   - **(8)** compile an annual assessment of the ITACG Detail’s performance, including summaries of customer feedback, in preparing, disseminating, and requesting the dissemination of intelligence products intended for State, local and tribal government (including State, local, and tribal law enforcement agencies) and private sector entities.
-- **(d)** The Secretary, or the Secretary’s designee, shall serve as the chair of the ITACG Advisory Council, which shall include—
+- **(d)** Membership The Secretary, or the Secretary’s designee, shall serve as the chair of the ITACG Advisory Council, which shall include—
   - **(1)** representatives of—
     - **(A)** the Department;
     - **(B)** the Federal Bureau of Investigation;
@@ -42,22 +42,30 @@ status: "active"
     - **(E)** the Department of Energy;
     - **(F)** the Department of State; and
     - **(G)** other Federal entities as appropriate;
-  - **(2)** the program manager of the information sharing environment, designated under section 485(f) of this title , or the program manager’s designee; and
+  - **(2)** the program manager of the information sharing environment, designated under section 485(f) of this title, or the program manager’s designee; and
   - **(3)** executive level law enforcement and intelligence officials from State, local, and tribal governments.
-- **(e)** The Secretary, in consultation with the Director of National Intelligence, the Attorney General, and the program manager of the information sharing environment established under section 485 of this title , shall—
+- **(e)** Criteria The Secretary, in consultation with the Director of National Intelligence, the Attorney General, and the program manager of the information sharing environment established under section 485 of this title, shall—
   - **(1)** establish procedures for selecting members of the ITACG Advisory Council and for the proper handling and safeguarding of products derived from information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information, by those members; and
   - **(2)** ensure that at least 50 percent of the members of the ITACG Advisory Council are from State, local, and tribal governments.
-- **(f)**
-  - **(1)** Beginning not later than 90 days after August 3, 2007 , the ITACG Advisory Council shall meet regularly, but not less than quarterly, at the facilities of the National Counterterrorism Center of the Office of the Director of National Intelligence.
-  - **(2)** Pursuant to section 3056(f)(E) 1 1 So in original. Probably should be section “3056(f)(1)(E)”. of title 50, the Director of the National Counterterrorism Center, acting through the senior intelligence official from the Department of Homeland Security detailed pursuant to subsection (d)(6), 2 2 See References in Text note below. shall ensure that—
+- **(f)** Operations
+  - **(1)** In general Beginning not later than 90 days after August 3, 2007, the ITACG Advisory Council shall meet regularly, but not less than quarterly, at the facilities of the National Counterterrorism Center of the Office of the Director of National Intelligence.
+  - **(2)** Management Pursuant to section 3056(f)(E) 1 1 So in original. Probably should be section “3056(f)(1)(E)”. of title 50, the Director of the National Counterterrorism Center, acting through the senior intelligence official from the Department of Homeland Security detailed pursuant to subsection (d)(6),2 2 See References in Text note below. shall ensure that—
     - **(A)** the products derived from information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information, prepared by the National Counterterrorism Center and the ITACG Detail for distribution to State, local, and tribal homeland security and law enforcement agencies reflect the requirements of such agencies and are produced consistently with the policies, processes, procedures, standards, and guidelines established by the ITACG Advisory Council;
     - **(B)** in consultation with the ITACG Advisory Council and consistent with sections 3024(e)(1)(B)(iii) and 3056(f)(E) 1 of title 50, all products described in subparagraph (A) are disseminated through existing channels of the Department and the Department of Justice and other appropriate channels to State, local, and tribal government officials and other entities;
     - **(C)** all detailees under subsection (d)(5) 2 have appropriate access to all relevant information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information, available at the National Counterterrorism Center in order to accomplish the objectives under that paragraph;
     - **(D)** all detailees under subsection (d)(5) 2 have the appropriate security clearances and are trained in the procedures for handling, processing, storing, and disseminating classified products derived from information within the scope of the information sharing environment, including homeland security information, terrorism information, and weapons of mass destruction information; and
     - **(E)** all detailees under subsection (d)(5) 2 complete appropriate privacy and civil liberties training.
-- **(g)** Chapter 10 of title 5 shall not apply to the ITACG or any subsidiary groups thereof.
-- **(h)** There are authorized to be appropriated such sums as may be necessary for each of fiscal years 2008 through 2012 to carry out this section, including to obtain security clearances for the State, local, and tribal participants in the ITACG.
+- **(g)** Inapplicability of chapter 10 of title 5 Chapter 10 of title 5 shall not apply to the ITACG or any subsidiary groups thereof.
+- **(h)** Authorization of appropriations There are authorized to be appropriated such sums as may be necessary for each of fiscal years 2008 through 2012 to carry out this section, including to obtain security clearances for the State, local, and tribal participants in the ITACG.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title II, § 210D](https://www.govinfo.gov/link/plaw/107/public/296), as added [Pub. L. 110–53, title V, § 521(a)](https://www.govinfo.gov/link/plaw/110/public/53), Aug. 3, 2007, [121 Stat. 328](https://www.govinfo.gov/link/statute/121/328); amended [Pub. L. 111–258, § 5(b)(2)](https://www.govinfo.gov/link/plaw/111/public/258), (c), Oct. 7, 2010, [124 Stat. 2650](https://www.govinfo.gov/link/statute/124/2650), 2651; [Pub. L. 116–92, div. E, title LXVII, § 6726(b)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2236](https://www.govinfo.gov/link/statute/133/2236); [Pub. L. 117–286, § 4(a)(12)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4306](https://www.govinfo.gov/link/statute/136/4306); [Pub. L. 119–60, div. F, title LXIV, § 6402(c)(2)(I)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1616](https://www.govinfo.gov/link/statute/139/1616).)*
+
+## Notes
+
+1 So in original. Probably should be section “3056(f)(1)(E)”.
+2 See References in Text note below.
+Editorial Notes
+References in Text Subsection (d)(5) and (6), referred to in subsec. (f)(2), was redesignated subsec. (c)(5) and (6), respectively, by Pub. L. 116–92, div. E, title LXVII, § 6726(b)(2), Dec. 20, 2019, 133 Stat. 2236.
+Amendments 2025—Subsec. (f)(2)(B). Pub. L. 119–60 substituted “sections 3024(e)(1)(B)(iii)” for “sections 3024(f)(1)(B)(iii)”. 2022—Subsec. (g). Pub. L. 117–286, which directed amendment of subsec. (h) by substituting “chapter 10 of title 5” for “the Federal Advisory Committee Act” in heading and “Chapter 10 of title 5” for “The Federal Advisory Committee Act (5 U.S.C. App.)” in text, was executed by making the substitutions in subsec. (g) to reflect the probable intent of Congress and the prior amendment by Pub. L. 116–92. See 2019 Amendment below. 2019—Subsec. (c). Pub. L. 116–92, § 6726(b)(1), (2), redesignated subsec. (d) as (c) and struck out former subsec. (c) which related to responsibilities of program manager. Subsec. (c)(9). Pub. L. 116–92, § 6726(b)(3), struck out par. (9) which read as follows: “provide the assessment developed pursuant to paragraph (8) to the program manager for use in the annual reports required by subsection (c)(2).” Subsecs. (d) to (i). Pub. L. 116–92, § 6726(b)(2), redesignated subsecs. (e) to (i) as (d) to (h), respectively. 2010—Subsec. (c). Pub. L. 111–258, § 5(c)(1), struck out “, in consultation with the Information Sharing Council,” after “program manager” in introductory provisions. Subsec. (c)(3). Pub. L. 111–258, § 5(c)(2)–(4), added par. (3). Subsec. (d)(5)(E), (F). Pub. L. 111–258, § 5(b)(2)(A), added subpar. (E) and redesignated former subpar. (E) as (F). Subsec. (d)(8), (9). Pub. L. 111–258, § 5(b)(2)(B)–(D), added pars. (8) and (9).

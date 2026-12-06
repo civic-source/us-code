@@ -3,9 +3,9 @@ title: "Section 5321 - Short title"
 usc_title: 22
 usc_section: "5321"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5321"
-generated_at: "2026-11-23T21:25:58.657Z"
+generated_at: "2026-12-06T16:16:14.247Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This subchapter may be cited as the “International Debt Management Act of 1988
 ## Source Credit
 
 *([Pub. L. 100–418, title III, § 3101](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1375](https://www.govinfo.gov/link/statute/102/1375).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this subtitle”, meaning subtitle B (§§ 3101–3123) of title III of Pub. L. 100–418, Aug. 23, 1988, 102 Stat. 1375, which is classified principally to this subchapter. For complete classification of subtitle B to the Code, see Tables.

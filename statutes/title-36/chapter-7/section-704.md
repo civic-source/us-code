@@ -3,9 +3,9 @@ title: "Section 704 - Activities"
 usc_title: 36
 usc_section: "704"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 704"
-generated_at: "2026-11-23T21:26:13.485Z"
+generated_at: "2026-12-06T16:16:29.900Z"
 status: "active"
 ---
 
@@ -13,14 +13,14 @@ status: "active"
 
 In cooperation with appropriate State and local government authorities, each Federal land management agency shall plan for and carry out activities on Carl Garner Federal Lands Cleanup Day that—
 
-  - **(1)** encourage continuing public and private sector cooperation in preserving the beauty and safety of areas within the jurisdiction of the agency;
-  - **(2)** increase citizens’ sense of ownership and community pride in those areas;
-  - **(3)** reduce litter on Federal lands, along trails and waterways, and within those areas; and
-  - **(4)** maintain and improve trails, recreation areas, waterways, and facilities.
+- **(1)** encourage continuing public and private sector cooperation in preserving the beauty and safety of areas within the jurisdiction of the agency;
+- **(2)** increase citizens’ sense of ownership and community pride in those areas;
+- **(3)** reduce litter on Federal lands, along trails and waterways, and within those areas; and
+- **(4)** maintain and improve trails, recreation areas, waterways, and facilities.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 704 | 36:169i–1(b). | Aug. 27, 1986 , Pub. L. 99–402, § 4(b) , 100 Stat. 911 ; Nov. 12, 1996 , Pub. L. 104–333, § 806 , 110 Stat. 4188 . |
+| 704 | 36:169i–1(b). | Aug. 27, 1986, Pub. L. 99–402, § 4(b), 100 Stat. 911; Nov. 12, 1996, Pub. L. 104–333, § 806, 110 Stat. 4188. |
 
 
 Historical and Revision Notes
@@ -42,3 +42,7 @@ Pub. L. 104–333, § 806
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1267](https://www.govinfo.gov/link/statute/112/1267).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 704 36:169i–1(b). Aug. 27, 1986, Pub. L. 99–402, § 4(b), 100 Stat. 911; Nov. 12, 1996, Pub. L. 104–333, § 806, 110 Stat. 4188. In this section, before clause (1), the word “county” is omitted as unnecessary. The word “authorities” is substituted for “agencies” for consistency in the revised title and with other titles of the United States Code.

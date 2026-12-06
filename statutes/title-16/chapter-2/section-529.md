@@ -3,9 +3,9 @@ title: "Section 529 - Authorization of development and administration considerat
 usc_title: 16
 usc_section: "529"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 529"
-generated_at: "2026-11-23T21:25:51.654Z"
+generated_at: "2026-12-06T16:16:07.199Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized and directed to develop and administe
 ## Source Credit
 
 *([Pub. L. 86–517, § 2](https://www.govinfo.gov/link/plaw/86/public/517), June 12, 1960, [74 Stat. 215](https://www.govinfo.gov/link/statute/74/215).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Enforcement functions of Secretary or other official in Department of Agriculture, insofar as they involve lands and programs under jurisdiction of that Department, related to compliance with provisions of sections 528 to 531 of this title with respect to pre-construction, construction, and initial operation of transportation system for Canadian and Alaskan natural gas transferred to Federal Inspector, Office of Federal Inspector for Alaska Natural Gas Transportation System, until first anniversary of date of initial operation of Alaska Natural Gas Transportation System, see Reorg. Plan No. 1 of 1979, §§ 102(f), 203(a), 44 F.R. 33663, 33666, 93 Stat. 1373, 1376, effective July 1, 1979, set out in the Appendix to Title 5, Government Organization and Employees. Office of Federal Inspector for the Alaska Natural Gas Transportation System abolished and functions and authority vested in Inspector transferred to Secretary of Energy by section 3012(b) of Pub. L. 102–486, set out as an Abolition of Office of Federal Inspector note under section 719e of Title 15, Commerce and Trade. Functions and authority vested in Secretary of Energy subsequently transferred to Federal Coordinator for Alaska Natural Gas Transportation Projects by section 720d(f) of Title 15.

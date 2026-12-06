@@ -3,15 +3,15 @@ title: "Section 13433 - Alternative fuel vehicle program"
 usc_title: 42
 usc_section: "13433"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13433"
-generated_at: "2026-11-23T21:26:33.605Z"
+generated_at: "2026-12-06T16:16:45.874Z"
 status: "active"
 ---
 
 # § 13433. Alternative fuel vehicle program
 
-- **(a)** The Secretary shall carry out a program, in accordance with sections 13541 and 13542 of this title, on techniques related to improving natural gas and other alternative fuel vehicle technology, including—
+- **(a)** Program direction The Secretary shall carry out a program, in accordance with sections 13541 and 13542 of this title, on techniques related to improving natural gas and other alternative fuel vehicle technology, including—
   - **(1)** fuel injection;
   - **(2)** carburetion;
   - **(3)** manifolding;
@@ -27,8 +27,8 @@ status: "active"
   - **(13)** advanced storage systems;
   - **(14)** advanced gaseous fueling technologies; and
   - **(15)** the incorporation of advanced materials in these areas.
-- **(b)** The Secretary may enter into cooperative agreements with, and provide financial assistance to, public or private entities willing to provide 50 percent of the costs of a program to perform activities under subsection (a).
-- **(c)** For purposes of this section—
+- **(b)** Cooperative agreements and assistance The Secretary may enter into cooperative agreements with, and provide financial assistance to, public or private entities willing to provide 50 percent of the costs of a program to perform activities under subsection (a).
+- **(c)** Definitions For purposes of this section—
   - **(1)** the term “alternative fuel vehicle” means a motor vehicle that operates on alternative fuels; and
   - **(2)** the term “motor vehicle” includes any automobile, truck, bus, van, or other on-road or off-road motor vehicle, including a boat.
 

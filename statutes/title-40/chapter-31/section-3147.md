@@ -3,9 +3,9 @@ title: "Section 3147 - Suspension of this subchapter during a national emergency
 usc_title: 40
 usc_section: "3147"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 3147"
-generated_at: "2026-11-23T21:26:14.856Z"
+generated_at: "2026-12-06T16:16:32.254Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The President may suspend the provisions of this subchapter during a national em
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3147 | 40:276a–5. | Mar. 3, 1931, ch. 411, § 6 , 46 Stat. 1494 ; Aug. 30, 1935, ch. 825 , 49 Stat. 1013 . |
+| 3147 | 40:276a–5. | Mar. 3, 1931, ch. 411, § 6, 46 Stat. 1494; Aug. 30, 1935, ch. 825, 49 Stat. 1013. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,9 @@ Aug. 30, 1935, ch. 825
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1153](https://www.govinfo.gov/link/statute/116/1153).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3147 40:276a–5. Mar. 3, 1931, ch. 411, § 6, 46 Stat. 1494; Aug. 30, 1935, ch. 825, 49 Stat. 1013.
+Statutory Notes and Related Subsidiaries
+Termination of War and Emergencies Joint Res. July 25, 1947, ch. 327, § 3, 61 Stat. 451, provided that in the interpretation of former 40 U.S.C. 276a–5, the date July 25, 1947, was to be deemed to be the date of termination of any state of war theretofore declared by Congress and of the national emergencies proclaimed by the President on September 8, 1939, and May 27, 1941.

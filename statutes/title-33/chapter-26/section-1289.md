@@ -3,18 +3,23 @@ title: "Section 1289 - Basin planning"
 usc_title: 33
 usc_section: "1289"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1289"
-generated_at: "2026-11-23T21:26:11.372Z"
+generated_at: "2026-12-06T16:16:27.429Z"
 status: "active"
 ---
 
 # § 1289. Basin planning
 
-- **(a)** The President, acting through the Water Resources Council, shall, as soon as practicable, prepare a Level B plan under the Water Resources Planning Act [ 42 U.S.C. 1962 et seq.] for all basins in the United States. All such plans shall be completed not later than January 1, 1980 , except that priority in the preparation of such plans shall be given to those basins and portions thereof which are within those areas designated under paragraphs (2), (3), and (4) of subsection (a) of section 1288 of this title .
-- **(b)** The President, acting through the Water Resources Council, shall report annually to Congress on progress being made in carrying out this section. The first such report shall be submitted not later than January 31, 1973 .
-- **(c)** There is authorized to be appropriated to carry out this section not to exceed $200,000,000.
+- **(a)** Preparation of Level B plans The President, acting through the Water Resources Council, shall, as soon as practicable, prepare a Level B plan under the Water Resources Planning Act [42 U.S.C. 1962 et seq.] for all basins in the United States. All such plans shall be completed not later than January 1, 1980, except that priority in the preparation of such plans shall be given to those basins and portions thereof which are within those areas designated under paragraphs (2), (3), and (4) of subsection (a) of section 1288 of this title.
+- **(b)** Reporting requirements The President, acting through the Water Resources Council, shall report annually to Congress on progress being made in carrying out this section. The first such report shall be submitted not later than January 31, 1973.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to carry out this section not to exceed $200,000,000.
 
 ## Source Credit
 
 *(June 30, 1948, ch. 758, title II, § 209, as added [Pub. L. 92–500, § 2](https://www.govinfo.gov/link/plaw/92/public/500), Oct. 18, 1972, [86 Stat. 843](https://www.govinfo.gov/link/statute/86/843).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Water Resources Planning Act, referred to in subsec. (a), is Pub. L. 89–80, July 22, 1965, 79 Stat. 244, which is classified generally to chapter 19B (§ 1962 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 1962 of Title 42 and Tables.

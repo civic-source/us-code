@@ -1,13 +1,17 @@
 ---
-title: "Section 748 - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8512(a)(8), Jan. 1, 2021 , 134 Stat. 4759"
+title: "Section 748 - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8512(a)(8), Jan. 1, 2021, 134 Stat. 4759"
 usc_title: 33
 usc_section: "748"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 748"
-generated_at: "2026-11-23T21:26:11.340Z"
+generated_at: "2026-12-06T16:16:27.359Z"
 status: "repealed"
 ---
 
-# § 748. Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8512(a)(8), Jan. 1, 2021 , 134 Stat. 4759
+# § 748. Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8512(a)(8), Jan. 1, 2021, 134 Stat. 4759
 
+
+## Notes
+
+Section, act June 20, 1918, ch. 103, § 2, 40 Stat. 608; 1939 Reorg. Plan No. II, § 2(a), eff. July 1, 1939, 4 F.R. 2731, 53 Stat. 1432; Pub. L. 89–670, § 6(b)(1), Oct. 15, 1966, 80 Stat. 938, related to teachers for children of lighthouse keepers.

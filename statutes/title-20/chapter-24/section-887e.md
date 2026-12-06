@@ -3,11 +3,16 @@ title: "Section 887e - Transferred"
 usc_title: 20
 usc_section: "887e"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 887e"
-generated_at: "2026-11-23T21:25:46.969Z"
+generated_at: "2026-12-06T16:16:03.398Z"
 status: "transferred"
 ---
 
 # § 887e. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 89–10, title VIII, § 812, as added Pub. L. 93–380, title I, § 110, Aug. 21, 1974, 88 Stat. 513, which provided for open meetings of educational agencies, was renumbered Pub. L. 89–10, title X, § 1006, by Pub. L. 95–561, title VIII, § 801(1), (2), Nov. 1, 1978, 92 Stat. 2284, and transferred to section 3386 of this title, and was subsequently omitted in the general amendment of Pub. L. 89–10 by Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3519.

@@ -1,13 +1,17 @@
 ---
-title: "Section 171 - Repealed. Pub. L. 90–620, § 3 , Oct. 22, 1968 , 82 Stat. 1308"
+title: "Section 171 - Repealed. Pub. L. 90–620, § 3, Oct. 22, 1968, 82 Stat. 1308"
 usc_title: 15
 usc_section: "171"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 171"
-generated_at: "2026-11-23T21:25:39.608Z"
+generated_at: "2026-12-06T16:15:58.156Z"
 status: "repealed"
 ---
 
-# § 171. Repealed. Pub. L. 90–620, § 3 , Oct. 22, 1968 , 82 Stat. 1308
+# § 171. Repealed. Pub. L. 90–620, § 3, Oct. 22, 1968, 82 Stat. 1308
 
+
+## Notes
+
+Section, acts Aug. 23, 1912, ch. 350, § 1, 37 Stat. 407; Mar. 4, 1913, ch. 141, § 1, 37 Stat. 736, directed that, as of July 12, 1912, the Bureau of Manufactures and the Bureau of Statistics, both of the Department of Commerce, be consolidated into one bureau to be known as the Bureau of Foreign and Domestic Commerce, and that the duties required by law to be performed by the Bureau of Manufactures and the Bureau of Statistics be transferred to and performed by the Bureau of Foreign and Domestic Commerce. Pursuant to the powers transferred to and vested in the Secretary of Commerce under Reorg. Plan No. 5 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1263, set out in the Appendix to Title 5, Government Organization and Employees, which transferred the functions of officers of the Department of Commerce and the functions of all agencies and employees of such Department, with a few exceptions, to the Secretary of Commerce, with power vested in him to authorize their performance or the performance of any of his functions by any of such officers, agencies, and employees, the Secretary, through internal reorganizations, has reassigned the functions of the Bureau of Foreign and Domestic Commerce to other offices of the Department.

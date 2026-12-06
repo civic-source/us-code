@@ -3,19 +3,25 @@ title: "Section 6943 - Rural Housing and Community Development Service"
 usc_title: 7
 usc_section: "6943"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6943"
-generated_at: "2026-11-23T21:25:28.406Z"
+generated_at: "2026-12-06T16:15:46.507Z"
 status: "active"
 ---
 
 # § 6943. Rural Housing and Community Development Service
 
-- **(a)** Notwithstanding any other provision of law, the Secretary is authorized to establish and maintain within the Department the Rural Housing and Community Development Service and to assign to the Service such functions as the Secretary considers appropriate.
-- **(b)** If the Secretary establishes the Rural Housing and Community Development Service under subsection (a), the Secretary is authorized to assign to the Service jurisdiction over the following:
-  - **(1)** Programs and activities under title V of the Housing Act of 1949 ( 42 U.S.C. 1471 et seq.).
-  - **(2)** Programs and activities that relate to rural community lending programs, including programs authorized by section 2008d of this title .
+- **(a)** Establishment authorized Notwithstanding any other provision of law, the Secretary is authorized to establish and maintain within the Department the Rural Housing and Community Development Service and to assign to the Service such functions as the Secretary considers appropriate.
+- **(b)** Functions If the Secretary establishes the Rural Housing and Community Development Service under subsection (a), the Secretary is authorized to assign to the Service jurisdiction over the following:
+  - **(1)** Programs and activities under title V of the Housing Act of 1949 (42 U.S.C. 1471 et seq.).
+  - **(2)** Programs and activities that relate to rural community lending programs, including programs authorized by section 2008d of this title.
 
 ## Source Credit
 
 *([Pub. L. 103–354, title II, § 233](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3219](https://www.govinfo.gov/link/statute/108/3219); [Pub. L. 104–127, title VII](https://www.govinfo.gov/link/plaw/104/public/127), §§ 747(b)(3), 753(b)(2), Apr. 4, 1996, [110 Stat. 1128](https://www.govinfo.gov/link/statute/110/1128), 1131.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Housing Act of 1949, referred to in subsec. (b)(1), is act July 15, 1949, ch. 338, 63 Stat. 413. Title V of the Act is classified generally to subchapter III (§ 1471 et seq.) of chapter 8A of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 1441 of Title 42 and Tables.
+Amendments 1996—Subsec. (b)(2), (3). Pub. L. 104–127 redesignated par. (3) as (2), substituted “section 2008d of this title” for “sections 2008 through 2008d of this title”, and struck out former par. (2) which read as follows: “Programs and activities authorized under section 1932(i) of this title and related provisions of law.”

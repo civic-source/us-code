@@ -3,19 +3,19 @@ title: "Section 4453 - Report on compliance with prohibition on importation of g
 usc_title: 19
 usc_section: "4453"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4453"
-generated_at: "2026-11-23T21:25:42.887Z"
+generated_at: "2026-12-06T16:16:01.832Z"
 status: "active"
 ---
 
 # § 4453. Report on compliance with prohibition on importation of goods made with convict, forced, or indentured labor
 
-Not later than 180 days after February 24, 2016 , and annually thereafter, the Commissioner shall submit to the Committee on Finance of the Senate and the Committee on Ways and Means of the House of Representatives a report on compliance with section 1307 of this title that includes the following:
+Not later than 180 days after February 24, 2016, and annually thereafter, the Commissioner shall submit to the Committee on Finance of the Senate and the Committee on Ways and Means of the House of Representatives a report on compliance with section 1307 of this title that includes the following:
 
-  - **(1)** The number of instances in which merchandise was denied entry pursuant to that section during the 1-year period preceding the submission of the report.
-  - **(2)** A description of the merchandise denied entry pursuant to that section.
-  - **(3)** Such other information as the Commissioner considers appropriate with respect to monitoring and enforcing compliance with that section.
+- **(1)** The number of instances in which merchandise was denied entry pursuant to that section during the 1-year period preceding the submission of the report.
+- **(2)** A description of the merchandise denied entry pursuant to that section.
+- **(3)** Such other information as the Commissioner considers appropriate with respect to monitoring and enforcing compliance with that section.
 
 ## Source Credit
 

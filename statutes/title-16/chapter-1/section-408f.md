@@ -3,15 +3,15 @@ title: "Section 408f - Former Siskiwit Islands Bird Reservation"
 usc_title: 16
 usc_section: "408f"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 408f"
-generated_at: "2026-11-23T21:25:51.431Z"
+generated_at: "2026-12-06T16:16:06.940Z"
 status: "active"
 ---
 
 # § 408f. Former Siskiwit Islands Bird Reservation
 
-The Siskiwit Islands Bird Reservation is abolished and shall after March 6, 1942 , be a part of the Isle Royale National Park.
+The Siskiwit Islands Bird Reservation is abolished and shall after March 6, 1942, be a part of the Isle Royale National Park.
 
 
 ## Source Credit

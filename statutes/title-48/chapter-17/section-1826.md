@@ -3,9 +3,9 @@ title: "Section 1826 - Authorization of appropriations"
 usc_title: 48
 usc_section: "1826"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1826"
-generated_at: "2026-11-23T21:26:38.031Z"
+generated_at: "2026-12-06T16:16:48.589Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is authorized to be appropriated such sums as may be necessary to carry ou
 ## Source Credit
 
 *([Pub. L. 95–157, § 6](https://www.govinfo.gov/link/plaw/95/public/157), Nov. 8, 1977, [91 Stat. 1267](https://www.govinfo.gov/link/statute/91/1267).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1694e of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date For effective date of this section, see section 1825 of this title and Effective Date of Constitution note thereunder.

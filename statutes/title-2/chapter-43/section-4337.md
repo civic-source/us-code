@@ -3,22 +3,27 @@ title: "Section 4337 - Transfer of funds by Chairman of Senate Committee on Appr
 usc_title: 2
 usc_section: "4337"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4337"
-generated_at: "2026-11-23T21:25:21.300Z"
+generated_at: "2026-12-06T16:15:39.652Z"
 status: "active"
 ---
 
 # § 4337. Transfer of funds by Chairman of Senate Committee on Appropriations
 
-- **(a)**
+- **(a)** In general
   - **(1)** The Chairman of the Appropriations Committee of the Senate may, during any fiscal year, at his or her election transfer funds from the appropriation account for salaries for the Appropriations Committee of the Senate, to the account, within the contingent fund of the Senate, from which expenses are payable for such committee.
   - **(2)** The Chairman of the Appropriations Committee of the Senate may, during any fiscal year, at his or her election transfer funds from the appropriation account for expenses, within the contingent fund of the Senate, for the Appropriations Committee of the Senate, to the account from which salaries are payable for such committee.
-- **(b)** Any funds transferred under this section shall be—
+- **(b)** Availability of funds; times of transfer Any funds transferred under this section shall be—
   - **(1)** available for expenditure by such committee in like manner and for the same purposes as are other moneys which are available for expenditure by such committee from the account to which the funds were transferred; and
   - **(2)** made at such time or times as the Chairman shall specify in writing to the Senate Disbursing Office.
-- **(c)** This section shall take effect on October 1, 1998 , and shall be effective with respect to fiscal years beginning on or after that date.
+- **(c)** Effective date This section shall take effect on October 1, 1998, and shall be effective with respect to fiscal years beginning on or after that date.
 
 ## Source Credit
 
 *([Pub. L. 105–275, title I, § 11](https://www.govinfo.gov/link/plaw/105/public/275), Oct. 21, 1998, [112 Stat. 2435](https://www.govinfo.gov/link/statute/112/2435).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 72d–1 of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1999, which is title I of the Legislative Branch Appropriations Act, 1999.

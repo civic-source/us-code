@@ -3,9 +3,9 @@ title: "Section 2111 - Personnel: administrators and instructors"
 usc_title: 10
 usc_section: "2111"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2111"
-generated_at: "2026-11-23T21:25:32.554Z"
+generated_at: "2026-12-06T16:15:51.008Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ The Secretary of the military department concerned may detail regular or reserve
 
 ## Source Credit
 
-*(Added [Pub. L. 88–647, title II, § 201(1)](https://www.govinfo.gov/link/plaw/88/public/647), Oct. 13, 1964, [78 Stat. 1069](https://www.govinfo.gov/link/statute/78/1069); amended [Pub. L. 118–31, div. A, title XVII, § 1722](https://www.govinfo.gov/link/plaw/118/public/31) (l)(3), Dec. 22, 2023, [137 Stat. 674](https://www.govinfo.gov/link/statute/137/674).)*
+*(Added [Pub. L. 88–647, title II, § 201(1)](https://www.govinfo.gov/link/plaw/88/public/647), Oct. 13, 1964, [78 Stat. 1069](https://www.govinfo.gov/link/statute/78/1069); amended [Pub. L. 118–31, div. A, title XVII, § 1722](https://www.govinfo.gov/link/plaw/118/public/31)(l)(3), Dec. 22, 2023, [137 Stat. 674](https://www.govinfo.gov/link/statute/137/674).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Pub. L. 118–31 inserted at end “The Secretary of the Air Force may detail members of the Space Force in the same manner as regular and reserve members of the Air Force.”
+Statutory Notes and Related Subsidiaries
+Demonstration Project for Instruction and Support of Army ROTC Units by Army Reserve and National Guard Pub. L. 104–201, div. A, title V, § 554, Sept. 23, 1996, 110 Stat. 2527, directed the Secretary of the Army to carry out a demonstration project in order to assess the feasibility and advisability of providing instruction and similar support to units of the Senior Reserve Officers’ Training Corps of the Army through members of the Army Reserve, including members of the Individual Ready Reserve, and members of the Army National Guard, at at least one institution of higher education, and to submit to Congress a report assessing the activities under the project not later than Feb. 1 in each of 1998 and 1999, and provided that the Secretary’s authority to carry out the project would expire three years after Sept. 23, 1996.

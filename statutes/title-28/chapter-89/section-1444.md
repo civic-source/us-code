@@ -3,9 +3,9 @@ title: "Section 1444 - Foreclosure action against United States"
 usc_title: 28
 usc_section: "1444"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1444"
-generated_at: "2026-11-23T21:26:01.090Z"
+generated_at: "2026-12-06T16:16:16.847Z"
 status: "active"
 ---
 
@@ -14,10 +14,14 @@ status: "active"
 Any action brought under section 2410 of this title against the United States in any State court may be removed by the United States to the district court of the United States for the district and division in which the action is pending.
 
 
-Act
-
-Act
-
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 938](https://www.govinfo.gov/link/statute/62/938); May 24, 1949, ch. 139, § 82, [63 Stat. 101](https://www.govinfo.gov/link/statute/63/101).)*
+
+## Notes
+
+Historical and Revision Notes
+1948 Act Based on title 28, U.S.C., 1940 ed., § 903 (Mar. 4, 1931, ch. 515, § 3, 46 Stat. 1529). The procedural provisions of section 903 of title 28, U.S.C., 1940 ed., were omitted as covered by section 1446 of this title. Changes were made in phraseology.
+1949 Act This section corrects typographical errors in section 1444 of title 28, U.S.C.
+Editorial Notes
+Amendments 1949—Act May 24, 1949, inserted “court” between “State” and “may”, and substituted “division” for “divisions”.

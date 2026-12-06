@@ -3,9 +3,9 @@ title: "Section 5582 - Designation of beneficiary; order of precedence"
 usc_title: 5
 usc_section: "5582"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5582"
-generated_at: "2026-11-23T21:25:23.288Z"
+generated_at: "2026-12-06T16:15:41.201Z"
 status: "active"
 ---
 
@@ -19,8 +19,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| (a) | 5 U.S.C. 61j . | Aug. 3, 1950, ch. 518, § 5 , 64 Stat. 396 . |
-| (b) | 5 U.S.C. 61f . | Aug. 3, 1950, ch. 518, § 1 , 64 Stat. 395 . |
+| (a) | 5 U.S.C. 61j. | Aug. 3, 1950, ch. 518, § 5, 64 Stat. 396. |
+| (b) | 5 U.S.C. 61f. | Aug. 3, 1950, ch. 518, § 1, 64 Stat. 395. |
 
 
 Historical and Revision Notes
@@ -44,3 +44,9 @@ Aug. 3, 1950, ch. 518, § 1
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 495](https://www.govinfo.gov/link/statute/80/495); [Pub. L. 104–316, title I, § 103(c)](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3828](https://www.govinfo.gov/link/statute/110/3828).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large (a) 5 U.S.C. 61j. Aug. 3, 1950, ch. 518, § 5, 64 Stat. 396. (b) 5 U.S.C. 61f. Aug. 3, 1950, ch. 518, § 1, 64 Stat. 395. Subsection (a) is restated for clarity. The word “officers” is omitted as included in “employee”. In subsection (b), so much of the first 35 words of former section 61f as states the application is carried into the definition of “employee” in section 5581(1). The word “officer” is omitted as included in “employee”. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1996—Subsec. (a). Pub. L. 104–316 substituted “An employee may change or revoke a designation at any time under regulations promulgated—” for “An employee may change or revoke a designation at any time under such regulations as the Comptroller General of the United States may prescribe.” in introductory provisions and added pars. (1) to (3).

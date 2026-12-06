@@ -3,16 +3,16 @@ title: "Section 508 - Coast Guard health-care professionals; licensure portabili
 usc_title: 14
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 508"
-generated_at: "2026-11-23T21:25:35.367Z"
+generated_at: "2026-12-06T16:15:53.655Z"
 status: "active"
 ---
 
 # § 508. Coast Guard health-care professionals; licensure portability
 
-- **(a)** Notwithstanding any other provision of law regarding the licensure of health-care providers, a health-care professional described in subsection (b) may practice the health profession or professions of the health-care professional at any location in any State, the District of Columbia, or a Commonwealth, territory, or possession of the United States, regardless of where such health-care professional or the patient is located, if the practice is within the scope of the authorized Federal duties of such health-care professional.
-- **(b)** A health-care professional described in this subsection is an individual—
+- **(a)** In General.— Notwithstanding any other provision of law regarding the licensure of health-care providers, a health-care professional described in subsection (b) may practice the health profession or professions of the health-care professional at any location in any State, the District of Columbia, or a Commonwealth, territory, or possession of the United States, regardless of where such health-care professional or the patient is located, if the practice is within the scope of the authorized Federal duties of such health-care professional.
+- **(b)** Described Individuals.— A health-care professional described in this subsection is an individual—
   - **(1)** who is—
     - **(A)** a member of the Coast Guard;
     - **(B)** a civilian employee of the Coast Guard;
@@ -21,14 +21,13 @@ status: "active"
   - **(2)** who—
     - **(A)** has a current license to practice medicine, osteopathic medicine, dentistry, or another health profession; and
     - **(B)** is performing authorized duties for the Coast Guard.
-- **(c)** In this section, the terms “license” and “health-care professional” have the meanings given those terms in section 1094(e) of title 10 .
-
-In General
-
-Described Individuals
-
-Definitions
+- **(c)** Definitions.— In this section, the terms “license” and “health-care professional” have the meanings given those terms in section 1094(e) of title 10.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–282, title III, § 305(a)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4245](https://www.govinfo.gov/link/statute/132/4245).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 508 was renumbered section 2711 of this title.

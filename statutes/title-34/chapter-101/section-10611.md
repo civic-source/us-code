@@ -3,15 +3,15 @@ title: "Section 10611 - Grant authority"
 usc_title: 34
 usc_section: "10611"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10611"
-generated_at: "2026-11-23T21:26:09.677Z"
+generated_at: "2026-12-06T16:16:26.366Z"
 status: "active"
 ---
 
 # § 10611. Grant authority
 
-- **(a)** The Attorney General may make grants to States, State courts, local courts, units of local government, and Indian tribal governments, acting directly or through agreements with other public or private entities, for adult drug courts, juvenile drug courts, family drug courts, and tribal drug courts that involve—
+- **(a)** In general The Attorney General may make grants to States, State courts, local courts, units of local government, and Indian tribal governments, acting directly or through agreements with other public or private entities, for adult drug courts, juvenile drug courts, family drug courts, and tribal drug courts that involve—
   - **(1)** continuing judicial supervision over offenders, and other individuals under the jurisdiction of the court, with substance abuse problems, including co-occurring substance abuse and mental health problems, who are not violent offenders;
   - **(2)** coordination with the appropriate State or local prosecutor; and
   - **(3)** the integrated administration of other sanctions and services, which shall include—
@@ -21,14 +21,14 @@ status: "active"
     - **(D)** offender management, and aftercare services such as relapse prevention, health care, education, vocational training, job placement, housing placement, and child care or other family support services for each participant who requires such services;
     - **(E)** payment, in whole or part, by the offender of treatment costs, to the extent practicable, such as costs for urinalysis or counseling; and
     - **(F)** payment, in whole or part, by the offender of restitution, to the extent practicable, to either a victim of the offender’s offense or to a restitution or similar victim support fund.
-- **(b)** Economic sanctions imposed on an offender pursuant to this section shall not be at a level that would interfere with the offender’s rehabilitation.
-- **(c)**
-  - **(1)** Grant amounts under this subchapter may be used for a drug court only if the drug court has mandatory periodic testing as described in subsection (a)(3)(A). The Attorney General shall, by prescribing guidelines or regulations, specify standards for the timing and manner of complying with such requirements. The standards—
+- **(b)** Limitation Economic sanctions imposed on an offender pursuant to this section shall not be at a level that would interfere with the offender’s rehabilitation.
+- **(c)** Mandatory drug testing and mandatory sanctions
+  - **(1)** Mandatory testing Grant amounts under this subchapter may be used for a drug court only if the drug court has mandatory periodic testing as described in subsection (a)(3)(A). The Attorney General shall, by prescribing guidelines or regulations, specify standards for the timing and manner of complying with such requirements. The standards—
     - **(A)** shall ensure that—
       - **(i)** each participant is tested for every controlled substance that the participant has been known to abuse, and for any other controlled substance the Attorney General or the court may require; and
       - **(ii)** the testing is accurate and practicable; and
     - **(B)** may require approval of the drug testing regime to ensure that adequate testing occurs.
-  - **(2)** The Attorney General shall, by prescribing guidelines or regulations, specify that grant amounts under this subchapter may be used for a drug court only if the drug court imposes graduated sanctions that increase punitive measures, therapeutic measures, or both whenever a participant fails a drug test. Such sanctions and measures may include, but are not limited to, one or more of the following:
+  - **(2)** Mandatory sanctions The Attorney General shall, by prescribing guidelines or regulations, specify that grant amounts under this subchapter may be used for a drug court only if the drug court imposes graduated sanctions that increase punitive measures, therapeutic measures, or both whenever a participant fails a drug test. Such sanctions and measures may include, but are not limited to, one or more of the following:
     - **(A)** Incarceration.
     - **(B)** Detoxification treatment.
     - **(C)** Residential treatment.
@@ -47,3 +47,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2951](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 107–273, div. B, title II, § 2301(a)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1794](https://www.govinfo.gov/link/statute/116/1794); amended [Pub. L. 109–162, title XI, § 1143](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3111](https://www.govinfo.gov/link/statute/119/3111); [Pub. L. 109–177, title VII, § 751](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 273](https://www.govinfo.gov/link/statute/120/273); [Pub. L. 114–255, div. B, title XIV, § 14007(1)](https://www.govinfo.gov/link/plaw/114/public/255), Dec. 13, 2016, [130 Stat. 1296](https://www.govinfo.gov/link/statute/130/1296).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3797u of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2016—Subsec. (a)(1). Pub. L. 114–255 inserted “, including co-occurring substance abuse and mental health problems,” after “abuse problems”. 2006—Subsec. (a)(1). Pub. L. 109–162 substituted “offenders, and other individuals under the jurisdiction of the court, with substance abuse problems” for “offenders with substance abuse problems”. Subsec. (c). Pub. L. 109–177 added subsec. (c).

@@ -3,9 +3,9 @@ title: "Section 1991 - Entering train to commit crime"
 usc_title: 18
 usc_section: "1991"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1991"
-generated_at: "2026-11-23T21:25:44.112Z"
+generated_at: "2026-12-06T16:16:04.834Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, in any Territory or District, or within or upon any place within the ex
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 794](https://www.govinfo.gov/link/statute/62/794); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 522 (Mar. 4, 1909, ch. 321, § 322, 35 Stat. 1150). After the word “Whoever” the following was inserted: “in any Territory or District, or within or upon any place within the exclusive jurisdiction of the United States” as based upon the express provisions of title 18, U.S.C., 1940 ed., § 511, wherein this section is made applicable only “in any Territory or District, or within or upon any place within the exclusive jurisdiction of the United States.” Words “whoever shall counsel, aid, abet, or assist in the perpetration of any of the offenses set forth in this section shall be deemed to be a principal therein” were omitted as unnecessary. Such persons are made principals by section 2 of this title. Minor changes also were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000” in second par. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in first par.

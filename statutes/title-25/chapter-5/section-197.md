@@ -3,9 +3,9 @@ title: "Section 197 - Disposition of dead timber on reservations in Minnesota"
 usc_title: 25
 usc_section: "197"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 197"
-generated_at: "2026-11-23T21:25:54.549Z"
+generated_at: "2026-12-06T16:16:09.999Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior may in his discretion, from year to year, under su
 ## Source Credit
 
 *(June 7, 1897, ch. 3, [30 Stat. 90](https://www.govinfo.gov/link/statute/30/90).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Chippewa Reservation and Ceded Lands in Minnesota Act June 27, 1902, ch. 1157, § 4, 32 Stat. 404, provided: “That so much of the Act of June seventh, eighteen hundred and ninety-seven, entitled ‘An Act making appropriations for the current and contingent expenses of the Indian Department and fulfilling treaty stipulations with various Indian tribes for the fiscal year ending June thirtieth, eighteen hundred and ninety-eight, and for other purposes,’ as authorizes the sale of dead timber, standing or fallen, under regulations prescribed by the Secretary of the Interior, on the Chippewa reservations and ceded lands in the State of Minnesota, is hereby repealed: Provided, That nothing herein contained shall be held in any way to affect contracts already entered into and now in force for the sale and cutting of dead timber, standing or fallen, on said reservations and ceded lands.”

@@ -3,28 +3,31 @@ title: "Section 14122 - Records: form; inspection; preservation"
 usc_title: 49
 usc_section: "14122"
 chapter: 141
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 14122"
-generated_at: "2026-11-23T21:26:40.688Z"
+generated_at: "2026-12-06T16:16:52.945Z"
 status: "active"
 ---
 
 # § 14122. Records: form; inspection; preservation
 
-- **(a)** The Secretary or the Board, as applicable, may prescribe the form of records required to be prepared or compiled under this subchapter by carriers and brokers, including records related to movement of traffic and receipts and expenditures of money.
-- **(b)** The Secretary or Board, or an employee designated by the Secretary or Board, may on demand and display of proper credentials, in person or in writing—
+- **(a)** Form of Records.— The Secretary or the Board, as applicable, may prescribe the form of records required to be prepared or compiled under this subchapter by carriers and brokers, including records related to movement of traffic and receipts and expenditures of money.
+- **(b)** Right of Inspection.— The Secretary or Board, or an employee designated by the Secretary or Board, may on demand and display of proper credentials, in person or in writing—
   - **(1)** inspect and examine the lands, buildings, and equipment of a carrier or broker; and
   - **(2)** inspect and copy any record of—
     - **(A)** a carrier, broker, or association; and
     - **(B)** a person controlling, controlled by, or under common control with a carrier if the Secretary or Board, as applicable, considers inspection relevant to that person’s relation to, or transaction with, that carrier.
-- **(c)** The Secretary or Board, as applicable, may prescribe the time period during which operating, accounting, and financial records must be preserved by carriers and brokers.
-
-Form of Records
-
-Right of Inspection
-
-Period for Preservation of Records
+- **(c)** Period for Preservation of Records.— The Secretary or Board, as applicable, may prescribe the time period during which operating, accounting, and financial records must be preserved by carriers and brokers.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 103](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 893](https://www.govinfo.gov/link/statute/109/893); amended [Pub. L. 112–141, div. C, title II, § 32501(d)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 803](https://www.govinfo.gov/link/statute/126/803).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11144 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Amendments 2012—Subsec. (b). Pub. L. 112–141 inserted “, in person or in writing” after “proper credentials”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

@@ -3,17 +3,25 @@ title: "Section 1646 - Derivative eligibility for benefits"
 usc_title: 8
 usc_section: "1646"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1646"
-generated_at: "2026-11-23T21:25:25.214Z"
+generated_at: "2026-12-06T16:15:44.016Z"
 status: "active"
 ---
 
 # § 1646. Derivative eligibility for benefits
 
-Notwithstanding any other provision of law, an alien who under the provisions of this chapter is ineligible for benefits under the food stamp program (as defined in section 1612(a)(3)(B) of this title ) shall not be eligible for such benefits because the alien receives benefits under the supplemental security income program (as defined in section 1612(a)(3)(A) of this title ).
+Notwithstanding any other provision of law, an alien who under the provisions of this chapter is ineligible for benefits under the food stamp program (as defined in section 1612(a)(3)(B) of this title) shall not be eligible for such benefits because the alien receives benefits under the supplemental security income program (as defined in section 1612(a)(3)(A) of this title).
 
 
 ## Source Credit
 
 *([Pub. L. 104–193, title IV, § 436](https://www.govinfo.gov/link/plaw/104/public/193), as added [Pub. L. 105–33, title V, § 5305(a)](https://www.govinfo.gov/link/plaw/105/public/33), Aug. 5, 1997, [111 Stat. 601](https://www.govinfo.gov/link/statute/111/601).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title” meaning title IV of Pub. L. 104–193, Aug. 22, 1996, 110 Stat. 2260, which enacted this chapter, section 1183a of this title, and sections 611a and 1437y of Title 42, The Public Health and Welfare, amended section 1383 of this title, sections 32 and 6213 of Title 26, Internal Revenue Code, and sections 1436a and 1471 of Title 42, and enacted provisions set out as notes under section 1183a of this title and section 32 of Title 26. For complete classification of title IV to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Change of Name References to the food stamp program established under the Food and Nutrition Act of 2008 considered to refer to the supplemental nutrition assistance program established under that Act, see section 4002(c) of Pub. L. 110–246, set out as a note under section 2012 of Title 7, Agriculture.
+Effective Date Section effective, except as otherwise provided, as if included in the enactment of title IV of the Personal Responsibility and Work Opportunity Reconciliation Act of 1996, Pub. L. 104–193, see section 5308 of Pub. L. 105–33, set out as an Effective Date of 1997 Amendment note under section 1612 of this title.

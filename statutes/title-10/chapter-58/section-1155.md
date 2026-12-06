@@ -3,22 +3,18 @@ title: "Section 1155 - Statement of benefits"
 usc_title: 10
 usc_section: "1155"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1155"
-generated_at: "2026-11-23T21:25:32.437Z"
+generated_at: "2026-12-06T16:15:50.840Z"
 status: "active"
 ---
 
 # § 1155. Statement of benefits
 
-- **(a)** Not later than 30 days before a member retires, is released, is discharged, or otherwise separates from the armed forces (or as soon as is practicable in the case of an unanticipated separation), the Secretary concerned shall provide that member with a current assessment of all benefits to which that member may be entitled under laws administered by—
+- **(a)** Before Separation.— Not later than 30 days before a member retires, is released, is discharged, or otherwise separates from the armed forces (or as soon as is practicable in the case of an unanticipated separation), the Secretary concerned shall provide that member with a current assessment of all benefits to which that member may be entitled under laws administered by—
   - **(1)** the Secretary of Defense; and
   - **(2)** the Secretary of Veterans Affairs.
-- **(b)** The Secretary concerned shall provide a member of a reserve component with a current assessment of benefits described in subsection (a) upon release of that member from active duty.
-
-Before Separation
-
-Statement for Reserves
+- **(b)** Statement for Reserves.— The Secretary concerned shall provide a member of a reserve component with a current assessment of benefits described in subsection (a) upon release of that member from active duty.
 
 ## Source Credit
 

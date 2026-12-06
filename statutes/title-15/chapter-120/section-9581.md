@@ -3,9 +3,9 @@ title: "Section 9581 - General duties"
 usc_title: 15
 usc_section: "9581"
 chapter: 120
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9581"
-generated_at: "2026-11-23T21:25:40.151Z"
+generated_at: "2026-12-06T16:15:58.784Z"
 status: "active"
 ---
 

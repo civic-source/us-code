@@ -1,13 +1,19 @@
 ---
-title: "Section 439b - Repealed. Pub. L. 96–187, title I, § 105(1) , Jan. 8, 1980 , 93 Stat. 1354"
+title: "Section 439b - Repealed. Pub. L. 96–187, title I, § 105(1), Jan. 8, 1980, 93 Stat. 1354"
 usc_title: 2
 usc_section: "439b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 439b"
-generated_at: "2026-11-23T21:25:21.162Z"
+generated_at: "2026-12-06T16:15:39.501Z"
 status: "repealed"
 ---
 
-# § 439b. Repealed. Pub. L. 96–187, title I, § 105(1) , Jan. 8, 1980 , 93 Stat. 1354
+# § 439b. Repealed. Pub. L. 96–187, title I, § 105(1), Jan. 8, 1980, 93 Stat. 1354
 
+
+## Notes
+
+Section, Pub. L. 92–225, title III, § 318, formerly § 319, as added Pub. L. 93–443, title II, § 210, Oct. 15, 1974, 88 Stat. 1289; renumbered § 318, Pub. L. 94–283, title I, § 105, May 11, 1976, 90 Stat. 481, set forth prohibitions respecting franked solicitations.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Jan. 8, 1980, see section 301(a) of Pub. L. 96–187, set out as an Effective Date of 1980 Amendment note under section 30101 of Title 52, Voting and Elections.

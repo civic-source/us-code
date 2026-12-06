@@ -3,11 +3,16 @@ title: "Section 1007a - Omitted"
 usc_title: 7
 usc_section: "1007a"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1007a"
-generated_at: "2026-11-23T21:25:28.019Z"
+generated_at: "2026-12-06T16:15:46.015Z"
 status: "omitted"
 ---
 
 # § 1007a. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act July 1, 1941, ch. 267, § 1, 55 Stat. 440, providing that rural rehabilitation loans should be subject to the conditions and penalties prescribed by former sections 1020k and 1020n of Title 12, Banks and Banking, was superseded by the repeal of those sections by act Aug. 14, 1946, ch. 964, § 2(a)(2), 60 Stat. 1062. Section was not a part of the Bankhead-Jones Farm Tenant Act which constitutes major part of this chapter.

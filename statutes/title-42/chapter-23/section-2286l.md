@@ -3,9 +3,9 @@ title: "Section 2286l - Authority of Inspector General"
 usc_title: 42
 usc_section: "2286l"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2286l"
-generated_at: "2026-11-23T21:26:32.397Z"
+generated_at: "2026-12-06T16:16:44.857Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Notwithstanding any other provision of law, in this fiscal year and each fiscal 
 ## Source Credit
 
 *([Pub. L. 113–235, div. D, title IV](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2330](https://www.govinfo.gov/link/statute/128/2330); [Pub. L. 117–286, § 4(b)(81)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4351](https://www.govinfo.gov/link/statute/136/4351).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the appropriation act cited in the credit of this section, and not as part of the Atomic Energy Act of 1954 which comprises this chapter.
+Amendments 2022—Pub. L. 117–286 substituted “chapter 4 of title 5” for “the Inspector General Act of 1978 (5 U.S.C. App.)”.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Provisions similar to the text of this section were contained in the following prior appropriation act: Pub. L. 113–76, div. D, title IV, § 401, Jan. 17, 2014, 128 Stat. 182.

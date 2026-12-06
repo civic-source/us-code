@@ -3,9 +3,9 @@ title: "Section 20 - Apples in interstate commerce; standard grades"
 usc_title: 21
 usc_section: "20"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 20"
-generated_at: "2026-11-23T21:25:55.947Z"
+generated_at: "2026-12-06T16:16:11.111Z"
 status: "active"
 ---
 

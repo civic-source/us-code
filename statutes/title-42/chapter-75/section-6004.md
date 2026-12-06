@@ -1,13 +1,18 @@
 ---
-title: "Section 6004 - Repealed. Pub. L. 103–230, title I, § 106 , Apr. 6, 1994 , 108 Stat. 293"
+title: "Section 6004 - Repealed. Pub. L. 103–230, title I, § 106, Apr. 6, 1994, 108 Stat. 293"
 usc_title: 42
 usc_section: "6004"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6004"
-generated_at: "2026-11-23T21:26:32.843Z"
+generated_at: "2026-12-06T16:16:45.246Z"
 status: "repealed"
 ---
 
-# § 6004. Repealed. Pub. L. 103–230, title I, § 106 , Apr. 6, 1994 , 108 Stat. 293
+# § 6004. Repealed. Pub. L. 103–230, title I, § 106, Apr. 6, 1994, 108 Stat. 293
 
+
+## Notes
+
+Section, Pub. L. 88–164, title I, § 105, as added Pub. L. 98–527, § 2, Oct. 19, 1984, 98 Stat. 2667, related to recovery of Federal share of costs of facilities constructed under subchapters II and IV of this chapter under certain conditions.
+A prior section 6004, Pub. L. 88–164, title I, § 105, as added Pub. L. 94–103, title I, § 125, Oct. 4, 1975, 89 Stat. 498, related to records and audits, prior to the general amendment of this chapter by Pub. L. 98–527.

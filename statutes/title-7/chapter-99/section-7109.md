@@ -3,16 +3,16 @@ title: "Section 7109 - Administrative provisions"
 usc_title: 7
 usc_section: "7109"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7109"
-generated_at: "2026-11-23T21:25:28.416Z"
+generated_at: "2026-12-06T16:15:46.519Z"
 status: "active"
 ---
 
 # § 7109. Administrative provisions
 
-- **(a)** Nothing in this chapter preempts or supersedes any other program relating to sheep promotion, research, or information organized and operated under the laws of the United States or any State.
-- **(b)** The provisions of this chapter applicable to an order shall be applicable to amendments to the order, except that the Secretary is not required to conduct a referendum on a proposed amendment to an order.
+- **(a)** Construction Nothing in this chapter preempts or supersedes any other program relating to sheep promotion, research, or information organized and operated under the laws of the United States or any State.
+- **(b)** Amendments to orders The provisions of this chapter applicable to an order shall be applicable to amendments to the order, except that the Secretary is not required to conduct a referendum on a proposed amendment to an order.
 
 ## Source Credit
 

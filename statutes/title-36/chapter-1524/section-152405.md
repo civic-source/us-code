@@ -3,19 +3,19 @@ title: "Section 152405 - Powers"
 usc_title: 36
 usc_section: "152405"
 chapter: 1524
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 152405"
-generated_at: "2026-11-23T21:26:13.680Z"
+generated_at: "2026-12-06T16:16:30.039Z"
 status: "active"
 ---
 
 # § 152405. Powers
 
-- **(a)** The corporation may—
+- **(a)** General.— The corporation may—
   - **(1)** adopt a constitution and bylaws;
   - **(2)** adopt a seal which shall be judicially noticed; and
   - **(3)** do any other act necessary to carry out this chapter.
-- **(b)** To carry out its purposes, the corporation has the usual powers of a corporation acting as a trustee in the jurisdiction in which the principal office of the corporation is located, including the power—
+- **(b)** Powers as Trustee.— To carry out its purposes, the corporation has the usual powers of a corporation acting as a trustee in the jurisdiction in which the principal office of the corporation is located, including the power—
   - **(1)** to accept, receive, solicit, hold, administer, and use any gift, devise, or bequest, either absolutely or in trust, of property or any income from or other interest in property;
   - **(2)** to acquire property or an interest in property by purchase or exchange;
   - **(3)** unless otherwise required by an instrument of transfer, to sell, donate, lease, invest, or otherwise dispose of any property or income from property;
@@ -23,14 +23,13 @@ status: "active"
   - **(5)** to make contracts and other arrangements with public agencies and private organizations and persons and to make payments necessary to carry out its functions;
   - **(6)** to sue and be sued; and
   - **(7)** to do any other act necessary and proper to carry out the purposes of the corporation.
-- **(c)** A gift, devise, or bequest may be accepted by the corporation even though it is encumbered, restricted, or subject to beneficial interests of private persons, if any current or future interest is for the benefit of the corporation.
-
-General
-
-Powers as Trustee
-
-Encumbered or Restricted Gifts
+- **(c)** Encumbered or Restricted Gifts.— A gift, devise, or bequest may be accepted by the corporation even though it is encumbered, restricted, or subject to beneficial interests of private persons, if any current or future interest is for the benefit of the corporation.
 
 ## Source Credit
 
 *(Added [Pub. L. 106–474, title II, § 201(a)](https://www.govinfo.gov/link/plaw/106/public/474), Nov. 9, 2000, [114 Stat. 2093](https://www.govinfo.gov/link/statute/114/2093); amended [Pub. L. 110–336, § 2(b)(3)(B)](https://www.govinfo.gov/link/plaw/110/public/336), Oct. 2, 2008, [122 Stat. 3727](https://www.govinfo.gov/link/statute/122/3727).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (b). Pub. L. 110–336 substituted “jurisdiction in which the principal office of the corporation is located,” for “District of Columbia,” in introductory provisions.

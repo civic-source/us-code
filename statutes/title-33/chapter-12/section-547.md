@@ -3,9 +3,9 @@ title: "Section 547 - Reports as to local benefits of improvement and recommenda
 usc_title: 33
 usc_section: "547"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 547"
-generated_at: "2026-11-23T21:26:11.314Z"
+generated_at: "2026-12-06T16:16:27.316Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every report submitted to Congress in pursuance of any provision of law for a su
 ## Source Credit
 
 *(June 5, 1920, ch. 252, § 2, [41 Stat. 1010](https://www.govinfo.gov/link/statute/41/1010).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from act June 5, 1920, popularly known as the “Rivers and Harbors Appropriation Act of 1921”.

@@ -3,9 +3,9 @@ title: "Section 123 - Settlement, residence, lumbering, or business within park 
 usc_title: 16
 usc_section: "123"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 123"
-generated_at: "2026-11-23T21:25:51.381Z"
+generated_at: "2026-12-06T16:16:06.886Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It shall be unlawful for any person to establish any settlement or residence wit
 ## Source Credit
 
 *(May 22, 1902, ch. 820, § 3, [32 Stat. 203](https://www.govinfo.gov/link/statute/32/203); [Pub. L. 94–429, § 3(a)](https://www.govinfo.gov/link/plaw/94/public/429), Sept. 28, 1976, [90 Stat. 1342](https://www.govinfo.gov/link/statute/90/1342).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–429 struck out provision that the park be open, under the supervision of the Secretary of the Interior, to the location and working of mining claims.
+Statutory Notes and Related Subsidiaries
+Mining Rights Existing Prior to 1976 Amendment Section 3 of Pub. L. 94–429 provided in part that this section was amended as indicated in order to close area to entry and location under the Mining Law of 1872, subject to valid existing rights.

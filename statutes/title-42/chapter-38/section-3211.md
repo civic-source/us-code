@@ -3,15 +3,15 @@ title: "Section 3211 - Powers of Secretary"
 usc_title: 42
 usc_section: "3211"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3211"
-generated_at: "2026-11-23T21:26:32.546Z"
+generated_at: "2026-12-06T16:16:44.976Z"
 status: "active"
 ---
 
 # § 3211. Powers of Secretary
 
-- **(a)** In carrying out the duties of the Secretary under this chapter, the Secretary may—
+- **(a)** In general In carrying out the duties of the Secretary under this chapter, the Secretary may—
   - **(1)** adopt, alter, and use a seal, which shall be judicially noticed;
   - **(2)** subject to the civil service and classification laws, select, employ, appoint, and fix the compensation of such personnel as are necessary to carry out this chapter;
   - **(3)** hold such hearings, sit and act at such times and places, and take such testimony, as the Secretary determines to be appropriate;
@@ -31,41 +31,44 @@ status: "active"
     - **(A)** officers or employees of the Department;
     - **(B)** the employment of persons under contracts entered into for such purposes; or
     - **(C)** grants to persons, using funds made available to carry out this chapter;
-  - **(12)** conduct environmental reviews and incur necessary expenses to evaluate and monitor the environmental impact of economic development assistance provided and proposed to be provided under this chapter, including expenses associated with the representation and defense of the actions of the Secretary relating to the environmental impact of the assistance, using any funds made available to carry out section 3147 of this title ;
+  - **(12)** conduct environmental reviews and incur necessary expenses to evaluate and monitor the environmental impact of economic development assistance provided and proposed to be provided under this chapter, including expenses associated with the representation and defense of the actions of the Secretary relating to the environmental impact of the assistance, using any funds made available to carry out section 3147 of this title;
   - **(13)** sue and be sued in any court of record of a State having general jurisdiction or in any United States district court, except that no attachment, injunction, garnishment, or other similar process, mesne or final, shall be issued against the Secretary or the property of the Secretary; and
   - **(14)** establish such rules, regulations, and procedures as the Secretary considers appropriate for carrying out this chapter.
-- **(b)** The authority under subsection (a)(7) to pursue claims shall include the authority to obtain deficiency judgments or otherwise pursue claims relating to mortgages assigned to the Secretary.
-- **(c)** Section 6101 of title 41 shall not apply to any contract of hazard insurance or to any purchase or contract for services or supplies on account of property obtained by the Secretary as a result of assistance provided under this chapter if the premium for the insurance or the amount of the services or supplies does not exceed $1,000.
-- **(d)**
-  - **(1)** The powers of the Secretary under this section, relating to property acquired by the Secretary in connection with assistance provided under this chapter, shall extend to property interests of the Secretary relating to projects approved under—
+- **(b)** Deficiency judgments The authority under subsection (a)(7) to pursue claims shall include the authority to obtain deficiency judgments or otherwise pursue claims relating to mortgages assigned to the Secretary.
+- **(c)** Inapplicability of certain other requirements Section 6101 of title 41 shall not apply to any contract of hazard insurance or to any purchase or contract for services or supplies on account of property obtained by the Secretary as a result of assistance provided under this chapter if the premium for the insurance or the amount of the services or supplies does not exceed $1,000.
+- **(d)** Property interests
+  - **(1)** In general The powers of the Secretary under this section, relating to property acquired by the Secretary in connection with assistance provided under this chapter, shall extend to property interests of the Secretary relating to projects approved under—
     - **(A)** this chapter;
-    - **(B)** title I of the Public Works Employment Act of 1976 ( 42 U.S.C. 6701 et seq.);
-    - **(C)** title II of the Trade Act of 1974 ( 19 U.S.C. 2251 et seq.); and
-    - **(D)** the Community Emergency Drought Relief Act of 1977 ( 42 U.S.C. 5184 note; Public Law 95–31 ).
-  - **(2)**
-    - **(A)** Except as provided in subparagraph (B), the Secretary may release, in whole or in part, any real property interest, or tangible personal property interest, in connection with a grant after the date that is 20 years after the date on which the grant was awarded.
-    - **(B)**
-      - **(i)** On written request from a recipient of a grant under section 3149(d) 1 1 See References in Text note below. of this title, the Secretary shall release, in accordance with this subparagraph, any Federal interest in connection with the grant, if—
+    - **(B)** title I of the Public Works Employment Act of 1976 (42 U.S.C. 6701 et seq.);
+    - **(C)** title II of the Trade Act of 1974 (19 U.S.C. 2251 et seq.); and
+    - **(D)** the Community Emergency Drought Relief Act of 1977 (42 U.S.C. 5184 note; Public Law 95–31).
+  - **(2)** Release
+    - **(A)** In general Except as provided in subparagraph (B), the Secretary may release, in whole or in part, any real property interest, or tangible personal property interest, in connection with a grant after the date that is 20 years after the date on which the grant was awarded.
+    - **(B)** Certain releases
+      - **(i)** In general On written request from a recipient of a grant under section 3149(d) 1 1 See References in Text note below. of this title, the Secretary shall release, in accordance with this subparagraph, any Federal interest in connection with the grant, if—
         - **(I)** the request is made not less than 7 years after the final disbursement of the original grant;
         - **(II)** the recipient has complied with the terms and conditions of the grant to the satisfaction of the Secretary;
         - **(III)** any proceeds realized from the grant will be used for 1 or more activities that continue to carry out the economic development purposes of this chapter; and
         - **(IV)** the recipient includes in the written request a description of how the recipient will use the proceeds of the grant in accordance with subclause (III).
-      - **(ii)**
-        - **(I)** Except as provided in subclause (II), the Secretary shall complete all closeout actions for the grant by not later than 180 days after receipt and acceptance of the written request under clause (i).
-        - **(II)** The Secretary may extend a deadline under subclause (I) by an additional 180 days if the Secretary determines the extension to be necessary.
-      - **(iii)** Section 3212 of this title shall continue to apply to a project assisted with a grant under section 3149(d) 1 of this title regardless of whether the Secretary releases a Federal interest under clause (i).
-- **(e)** The power to convey and to execute, in the name of the Secretary, deeds of conveyance, deeds of release, assignments and satisfactions of mortgages, and any other written instrument relating to real or personal property or any interest in such property acquired by the Secretary under this chapter may be exercised by the Secretary, or by any officer or agent appointed by the Secretary for that purpose, without the execution of any express delegation of power or power of attorney.
-
-In General
-
-Requirements
-
-Rulemaking
-
-‘economic development assistance programs’
-
-‘Economic Development Administration’
+      - **(ii)** Deadline
+        - **(I)** In general Except as provided in subclause (II), the Secretary shall complete all closeout actions for the grant by not later than 180 days after receipt and acceptance of the written request under clause (i).
+        - **(II)** Extension The Secretary may extend a deadline under subclause (I) by an additional 180 days if the Secretary determines the extension to be necessary.
+      - **(iii)** Savings provision Section 3212 of this title shall continue to apply to a project assisted with a grant under section 3149(d) 1 of this title regardless of whether the Secretary releases a Federal interest under clause (i).
+- **(e)** Powers of conveyance and execution The power to convey and to execute, in the name of the Secretary, deeds of conveyance, deeds of release, assignments and satisfactions of mortgages, and any other written instrument relating to real or personal property or any interest in such property acquired by the Secretary under this chapter may be exercised by the Secretary, or by any officer or agent appointed by the Secretary for that purpose, without the execution of any express delegation of power or power of attorney.
 
 ## Source Credit
 
 *([Pub. L. 89–136, title VI, § 601](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3611](https://www.govinfo.gov/link/statute/112/3611); amended [Pub. L. 116–192, § 2](https://www.govinfo.gov/link/plaw/116/public/192), Oct. 30, 2020, [134 Stat. 978](https://www.govinfo.gov/link/statute/134/978).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Public Works Employment Act of 1976, referred to in subsec. (d)(1)(B), is Pub. L. 94–369, July 22, 1976, 90 Stat. 999. Title I of the Act, known as the Local Public Works Capital Development and Investment Act of 1976, is classified generally to subchapter I (§ 6701 et seq.) of chapter 80 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 6701 of this title and Tables. The Trade Act of 1974, referred to in subsec. (d)(1)(C), is Pub. L. 93–618, Jan. 3, 1975, 88 Stat. 1978. Title II of the Act is classified generally to subchapter II (§ 2251 et seq.) of chapter 12 of Title 19, Customs Duties. For complete classification of this Act to the Code, see section 2101 of Title 19 and Tables. The Community Emergency Drought Relief Act of 1977, referred to in subsec. (d)(1)(D), is Pub. L. 95–31, May 23, 1977, 91 Stat. 169. Title I of the Act is set out as a note under section 5184 of this title. For complete classification of this Act to the Code, see Tables. Section 3149(d) of this title, referred to in subsec. (d)(2)(B)(i), (iii), was redesignated section 3149(f) of this title by Pub. L. 118–272, div. B, title II, § 2219(2), Jan. 4, 2025, 138 Stat. 3183.
+Codification In subsec. (c), “Section 6101 of title 41” substituted for “Section 3709 of the Revised Statutes (41 U.S.C. 5)” on authority of Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.
+Prior Provisions A prior section 3211, Pub. L. 89–136, title VII, § 701, Aug. 26, 1965, 79 Stat. 570, set forth powers of Secretary, prior to repeal by Pub. L. 105–393, § 102(b)(3). A prior section 601(a) of Pub. L. 89–136 was classified to section 3201 of this title prior to repeal by Pub. L. 105–393, § 102(a).
+Amendments 2020—Subsec. (d)(2). Pub. L. 116–192 designated existing provisions as subpar. (A), inserted heading, substituted “Except as provided in subparagraph (B), the Secretary may” for “The Secretary may”, and added subpar. (B).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.
+Modernization of Environmental Reviews Pub. L. 118–272, div. B, title II, § 2232, Jan. 4, 2025, 138 Stat. 3197, provided that: “(a) In General.— Not later than 180 days after the date of enactment of this Act [Jan. 4, 2025], the Secretary of Commerce (referred to in this section as the ‘Secretary’) shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report on the efforts of the Secretary to facilitate efficient, timely, and predictable environmental reviews of projects funded by the Public Works and Economic Development Act of 1965 (42 U.S.C. 3121 et seq.), including through expanded use of categorical exclusions or programmatic environmental documents (as those terms are defined in section 111 of the National Environmental Policy Act of 1969 (42 U.S.C. 4336e)). “(b) Requirements.— In completing the report under subsection (a), the Secretary shall— “(1) describe the actions the Secretary will take to implement the amendments to the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.) made by section 321 of the Fiscal Responsibility Act of 2023 (Public Law 118–5; 137 Stat. 38) [enacting sections 4336 to 4336e of this title and amending section 4332 of this title]; “(2) describe the existing categorical exclusions most frequently used by the Secretary to streamline the environmental review of projects funded by the Public Works and Economic Development Act of 1965 (42 U.S.C. 3121 et seq.); and “(3) consider— “(A) the adoption of additional categorical exclusions, including those used by other Federal agencies, that would facilitate the environmental review of projects funded by the Public Works and Economic Development Act of 1965 (42 U.S.C. 3121 et seq.); “(B) the adoption of new programmatic environmental documents that would facilitate the environmental review of projects funded by the Public Works and Economic Development Act of 1965 (42 U.S.C. 3121 et seq.); and “(C) agreements with other Federal agencies that would facilitate a more efficient process for the environmental review of projects funded by the Public Works and Economic Development Act of 1965 (42 U.S.C. 3121 et seq.). “(c) Rulemaking.— Not later than 2 years after the submission of the report under subsection (a), the Secretary shall promulgate a final rule implementing, to the maximum extent practicable, measures considered by the Secretary under subsection (b) that are necessary to streamline the environmental review of projects funded by the Public Works and Economic Development Act of 1965 (42 U.S.C. 3121 et seq.).”
+Authorization for Temporary Personnel To Respond to Coronavirus Pub. L. 116–136, div. B, title II, Mar. 27, 2020, 134 Stat. 510, provided in part: “That the Secretary of Commerce is authorized to appoint and fix the compensation of such temporary personnel as may be necessary to implement the requirements under this heading [‘economic development assistance programs’ under ‘Economic Development Administration’] in this Act [div. B of Pub. L. 116–136] to prevent, prepare for, and respond to coronavirus, without regard to the provisions of title 5, United States Code, governing appointments in competitive service: Provided further, That the Secretary of Commerce is authorized to appoint such temporary personnel, after serving continuously for 2 years, to positions in the Economic Development Administration in the same manner that competitive service employees with competitive status are considered for transfer, reassignment, or promotion to such positions and an individual appointed under this provision shall become a career-conditional employee, unless the employee has already completed the service requirements for career tenure”. [For definition of “coronavirus” as used in provision of title II of div. B of Pub. L. 116–136, set out above, see section 23005 of div. B of Pub. L. 116–136, set out as a note under section 162b of Title 2, The Congress.]

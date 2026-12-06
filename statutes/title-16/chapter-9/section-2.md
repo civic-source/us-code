@@ -3,9 +3,9 @@ title: "Section 2 - Uniform allowance"
 usc_title: 16
 usc_section: "2"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:51.743Z"
+generated_at: "2026-12-06T16:16:07.325Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Notwithstanding subsection 1 1 So in original. Probably should be “section”.
 ## Source Credit
 
 *(Aug. 8, 1956, ch. 1036, § 14, as added [Pub. L. 96–291, § 2](https://www.govinfo.gov/link/plaw/96/public/291), June 28, 1980, [94 Stat. 608](https://www.govinfo.gov/link/statute/94/608).)*
+
+## Notes
+
+1 So in original. Probably should be “section”.

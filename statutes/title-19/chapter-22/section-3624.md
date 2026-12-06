@@ -3,20 +3,30 @@ title: "Section 3624 - Additional program funding"
 usc_title: 19
 usc_section: "3624"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3624"
-generated_at: "2026-11-23T21:25:42.848Z"
+generated_at: "2026-12-06T16:16:01.741Z"
 status: "active"
 ---
 
 # § 3624. Additional program funding
 
-- **(a)** Consistent, as determined by the President, with the obligations undertaken by the United States set forth in the Uruguay Round Agreements, the Commodity Credit Corporation shall use, in addition to any other funds appropriated or made available for such purposes, any funds made available under subsection (b) for authorized export promotion, foreign market development, export credit financing, and promoting the development, commercialization, and marketing of products resulting from alternative uses of agricultural commodities.
-- **(b)** Amounts shall be credited to the Commodity Credit Corporation in fiscal year 1995 equal to the lesser of the dollar amount of—
+- **(a)** Use of additional funds Consistent, as determined by the President, with the obligations undertaken by the United States set forth in the Uruguay Round Agreements, the Commodity Credit Corporation shall use, in addition to any other funds appropriated or made available for such purposes, any funds made available under subsection (b) for authorized export promotion, foreign market development, export credit financing, and promoting the development, commercialization, and marketing of products resulting from alternative uses of agricultural commodities.
+- **(b)** Amount of additional funds Amounts shall be credited to the Commodity Credit Corporation in fiscal year 1995 equal to the lesser of the dollar amount of—
   - **(1)** the fiscal year 1995 Pay-As-You-Go savings; and
   - **(2)** the 5-year Pay-As-You-Go savings;
-- **(c)** This section shall take effect on December 8, 1994 .
+
+  under section 902 of title 2, resulting from the enactment of the Federal Crop Insurance Reform Act of 1994.
+
+- **(c)** Effective date This section shall take effect on December 8, 1994.
 
 ## Source Credit
 
 *([Pub. L. 103–465, title IV, § 426](https://www.govinfo.gov/link/plaw/103/public/465), Dec. 8, 1994, [108 Stat. 4966](https://www.govinfo.gov/link/statute/108/4966).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Crop Insurance Reform Act of 1994, referred to in subsec. (b), is title I of Pub. L. 103–354, Oct. 13, 1994, 108 Stat. 3179. For complete classification of this Act to the Code, see Short Title of 1994 Amendment note set out under section 1501 of Title 7, Agriculture, and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date of entry into force of the WTO Agreement with respect to the United States (Jan. 1, 1995), except as otherwise provided, see section 451 of Pub. L. 103–465, set out as a note under section 3601 of this title.

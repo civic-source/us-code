@@ -3,9 +3,9 @@ title: "Section 4108 - Fee limitation for representing claimants; penalties"
 usc_title: 50
 usc_section: "4108"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4108"
-generated_at: "2026-11-23T21:26:39.087Z"
+generated_at: "2026-12-06T16:16:51.042Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ No remuneration on account of services rendered or to be rendered to or on behal
 ## Source Credit
 
 *(July 3, 1948, ch. 826, title I, § 10, [62 Stat. 1246](https://www.govinfo.gov/link/statute/62/1246); [Pub. L. 87–846, title I, § 102](https://www.govinfo.gov/link/plaw/87/public/846), Oct. 22, 1962, [76 Stat. 1107](https://www.govinfo.gov/link/statute/76/1107).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title I of act July 3, 1948, ch. 826, 62 Stat. 1240, which is classified principally to this subchapter. For complete classification of title I to the Code, see Tables.
+Codification Section was formerly classified to section 2009 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Amendments 1962—Pub. L. 87–846 made technical amendment to reference in original act which appears in text in two places as reference to this subchapter.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For provisions transferring Foreign Claims Settlement Commission of the United States to Department of Justice, as a separate agency, see section 1622a et seq. of Title 22, Foreign Relations and Intercourse.
+Executive Documents
+Transfer of Functions War Claims Commission, including offices of its members, abolished and functions transferred to Foreign Claims Settlement Commission of the United States by Reorg. Plan No. 1 of 1954, §§ 2, 4, eff. July 1, 1954, 19 F.R. 3985, 68 Stat. 1279, set out in the Appendix to Title 5, Government Organization and Employees. See, also, section 4101 of this title and notes thereunder.

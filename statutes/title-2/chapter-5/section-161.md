@@ -3,9 +3,9 @@ title: "Section 161 - Tax exemption of gifts, etc., to Library of Congress"
 usc_title: 2
 usc_section: "161"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 161"
-generated_at: "2026-11-23T21:25:21.138Z"
+generated_at: "2026-12-06T16:15:39.469Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Gifts or bequests or devises to or for the benefit of the Library of Congress, i
 ## Source Credit
 
 *(Mar. 3, 1925, ch. 423, § 5, [43 Stat. 1108](https://www.govinfo.gov/link/statute/43/1108); Oct. 2, 1942, ch. 576, [56 Stat. 765](https://www.govinfo.gov/link/statute/56/765).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1942—Act Oct. 2, 1942, included devises in the exemptions, and exempted gifts, bequests and devises, and the income therefrom, from taxes levied by the District of Columbia.

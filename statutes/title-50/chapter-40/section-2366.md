@@ -1,13 +1,17 @@
 ---
-title: "Section 2366 - Repealed. Pub. L. 112–239, div. A, title X, § 1065(c) , Jan. 2, 2013 , 126 Stat. 1943 , and Pub. L. 112–277, title III, § 310(a)(1) , Jan. 14, 2013 , 126 Stat. 2474"
+title: "Section 2366 - Repealed. Pub. L. 112–239, div. A, title X, § 1065(c), Jan. 2, 2013, 126 Stat. 1943, and Pub. L. 112–277, title III, § 310(a)(1), Jan. 14, 2013, 126 Stat. 2474"
 usc_title: 50
 usc_section: "2366"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2366"
-generated_at: "2026-11-23T21:26:38.966Z"
+generated_at: "2026-12-06T16:16:50.841Z"
 status: "repealed"
 ---
 
-# § 2366. Repealed. Pub. L. 112–239, div. A, title X, § 1065(c) , Jan. 2, 2013 , 126 Stat. 1943 , and Pub. L. 112–277, title III, § 310(a)(1) , Jan. 14, 2013 , 126 Stat. 2474
+# § 2366. Repealed. Pub. L. 112–239, div. A, title X, § 1065(c), Jan. 2, 2013, 126 Stat. 1943, and Pub. L. 112–277, title III, § 310(a)(1), Jan. 14, 2013, 126 Stat. 2474
 
+
+## Notes
+
+Section, Pub. L. 104–293, title VII, § 721, Oct. 11, 1996, 110 Stat. 3474; Pub. L. 107–306, title VIII, § 811(b)(5)(C), Nov. 27, 2002, 116 Stat. 2424; Pub. L. 108–177, title III, § 361(k), Dec. 13, 2003, 117 Stat. 2626, required annual reports on acquisition of technology relating to weapons of mass destruction and advanced conventional munitions.

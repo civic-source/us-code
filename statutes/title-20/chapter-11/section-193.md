@@ -3,9 +3,9 @@ title: "Section 193 - Administration of arboretum"
 usc_title: 20
 usc_section: "193"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 193"
-generated_at: "2026-11-23T21:25:46.955Z"
+generated_at: "2026-12-06T16:16:03.380Z"
 status: "active"
 ---
 

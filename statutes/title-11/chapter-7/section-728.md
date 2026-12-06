@@ -1,13 +1,19 @@
 ---
-title: "Section 728 - Repealed. Pub. L. 109–8, title VII, § 719(b)(1) , Apr. 20, 2005 , 119 Stat. 133 ]"
+title: "Section 728 - Repealed. Pub. L. 109–8, title VII, § 719(b)(1), Apr. 20, 2005, 119 Stat. 133]"
 usc_title: 11
 usc_section: "728"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 728"
-generated_at: "2026-11-23T21:25:34.938Z"
+generated_at: "2026-12-06T16:15:54.100Z"
 status: "repealed"
 ---
 
-# [§ 728. Repealed. Pub. L. 109–8, title VII, § 719(b)(1) , Apr. 20, 2005 , 119 Stat. 133 ]
+# [§ 728. Repealed. Pub. L. 109–8, title VII, § 719(b)(1), Apr. 20, 2005, 119 Stat. 133]
 
+
+## Notes
+
+Section, Pub. L. 95–598, Nov. 6, 1978, 92 Stat. 2611; Pub. L. 98–353, title III, § 481, July 10, 1984, 98 Stat. 382; Pub. L. 99–554, title II, § 257(t), Oct. 27, 1986, 100 Stat. 3116, related to special tax provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

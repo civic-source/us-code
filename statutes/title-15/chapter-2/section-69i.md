@@ -3,9 +3,9 @@ title: "Section 69i - Criminal penalty"
 usc_title: 15
 usc_section: "69i"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 69i"
-generated_at: "2026-11-23T21:25:39.493Z"
+generated_at: "2026-12-06T16:15:58.007Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Aug. 8, 1951, ch. 298, § 11, [65 Stat. 181](https://www.govinfo.gov/link/statute/65/181).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of Federal Trade Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 8 of 1950, § 1, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1264, set out under section 41 of this title.

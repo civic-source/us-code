@@ -3,16 +3,16 @@ title: "Section 1671h - Conditional payment of countervailing duty"
 usc_title: 19
 usc_section: "1671h"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1671h"
-generated_at: "2026-11-23T21:25:42.742Z"
+generated_at: "2026-12-06T16:16:01.554Z"
 status: "active"
 ---
 
 # § 1671h. Conditional payment of countervailing duty
 
-- **(a)** For all entries, or withdrawals from warehouse, for consumption of merchandise subject to a countervailing duty order on or after the date of publication of such order, no customs officer may deliver merchandise of that class or kind to the person by whom or for whose account it was imported unless that person complies with the requirement of subsection (b) and deposits with the appropriate customs officer an estimated countervailing duty in an amount determined by the administering authority.
-- **(b)** In order to meet the requirements of this subsection, a person shall—
+- **(a)** In general For all entries, or withdrawals from warehouse, for consumption of merchandise subject to a countervailing duty order on or after the date of publication of such order, no customs officer may deliver merchandise of that class or kind to the person by whom or for whose account it was imported unless that person complies with the requirement of subsection (b) and deposits with the appropriate customs officer an estimated countervailing duty in an amount determined by the administering authority.
+- **(b)** Importer requirements In order to meet the requirements of this subsection, a person shall—
   - **(1)** furnish, or arrange to have furnished, to the appropriate customs officer such information as the administering authority deems necessary for ascertaining any countervailing duty to be imposed under this part,
   - **(2)** maintain and furnish to the customs officer such records concerning such merchandise as the administering authority, by regulation, requires, and
   - **(3)** pay, or agree to pay on demand, to the customs officer the amount of countervailing duty imposed under this part on that merchandise.
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title VII, § 709, as added [Pub. L. 98–573, title VI, § 608](https://www.govinfo.gov/link/plaw/98/public/573), Oct. 30, 1984, [98 Stat. 3029](https://www.govinfo.gov/link/statute/98/3029).)*
+
+## Notes
+
+Editorial Notes
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 30, 1984, see section 626(a) of Pub. L. 98–573, set out as an Effective Date of 1984 Amendment note under section 1671 of this title.

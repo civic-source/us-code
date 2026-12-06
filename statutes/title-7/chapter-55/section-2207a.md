@@ -3,9 +3,9 @@ title: "Section 2207a - Reports to Congress on obligation and expenditure"
 usc_title: 7
 usc_section: "2207a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2207a"
-generated_at: "2026-11-23T21:25:28.283Z"
+generated_at: "2026-12-06T16:15:46.327Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–161, title VI, § 641](https://www.govinfo.gov/link/plaw/101/public/161), Nov. 21, 1989, [103 Stat. 986](https://www.govinfo.gov/link/statute/103/986); [Pub. L. 104–316, title I, § 104(b)](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3829](https://www.govinfo.gov/link/statute/110/3829).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–316, in subsec. (a), struck out par. (1) designation before “Not later than”, struck out subpar. (A) designation before “submit to Congress”, struck out “, and (B) transmit a copy of such report to the Comptroller General of the United States” after “and assistance services”, redesignated par. (2) as subsec. (b) and in introductory provisions substituted “subsection (a) of this section shall” for “paragraph (1) shall”, redesignated subpars. (A) to (C) as pars. (1) to (3), respectively, and struck out former subsec. (b) which read as follows: “The Comptroller General of the United States shall review the reports submitted under subsection (a) of this section and transmit to Congress any comments and recommendations the Comptroller General considers appropriate regarding the matter contained in such reports.”

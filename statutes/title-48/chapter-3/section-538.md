@@ -3,11 +3,16 @@ title: "Section 538 - Omitted"
 usc_title: 48
 usc_section: "538"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 538"
-generated_at: "2026-11-23T21:26:37.968Z"
+generated_at: "2026-12-06T16:16:48.520Z"
 status: "omitted"
 ---
 
 # §§ 537, 538. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections 537 and 538, relating to Territory of Hawaii, were omitted in view of admission of Hawaii into the Union. Section 537, act Apr. 30, 1900, ch. 339, § 71, 31 Stat. 154, prescribed powers and duties of attorney general of Hawaii. Section 538, act Apr. 30, 1900, ch. 339, § 72, 31 Stat. 154, prescribed powers and duties of treasurer of Hawaii.

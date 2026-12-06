@@ -3,15 +3,15 @@ title: "Section 104 - Citizen of the United States"
 usc_title: 46
 usc_section: "104"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 104"
-generated_at: "2026-11-23T21:26:37.021Z"
+generated_at: "2026-12-06T16:16:49.337Z"
 status: "active"
 ---
 
 # § 104. Citizen of the United States
 
-In this title, the term “citizen of the United States”, when used in reference to a natural person, means an individual who is a national of the United States as defined in section 101(a)(22) of the Immigration and Nationality Act ( 8 U.S.C. 1101(a)(22) ).
+In this title, the term “citizen of the United States”, when used in reference to a natural person, means an individual who is a national of the United States as defined in section 101(a)(22) of the Immigration and Nationality Act (8 U.S.C. 1101(a)(22)).
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 109–304, § 4](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1486](https://www.govinfo.gov/link/statute/120/1486).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 104 46:2101(3a). The words “when used in reference to a natural person” are added because of provisions in the title which treat entities as citizens. The words “or an individual citizen of the Trust Territory of the Pacific Islands who is exclusively domiciled in the Northern Mariana Islands within the meaning of section 1005(e) of the Covenant to Establish a Commonwealth of the Northern Mariana Islands in Political Union with the United States of America (48 U.S.C. 1801 note)” are omitted because the Covenant referred to became effective November 4, 1986, making citizens of the Northern Mariana Islands citizens or non-citizen nationals of the United States.

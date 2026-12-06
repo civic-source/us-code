@@ -3,9 +3,9 @@ title: "Section 5242 - Denaturing materials"
 usc_title: 26
 usc_section: "5242"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5242"
-generated_at: "2026-11-23T21:26:06.715Z"
+generated_at: "2026-12-06T16:16:23.045Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Methanol or other denaturing materials suitable to the use for which the denatur
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1369](https://www.govinfo.gov/link/statute/72/1369); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5242, acts Aug. 16, 1954, ch. 736, 68A Stat. 645; Sept. 2, 1958, Pub. L. 85–859, title II, § 206(e), 72 Stat. 1431, related to deposit of spirits in warehouses, prior to the general revision of this chapter by Pub. L. 85–859. Provisions similar to those comprising this section were contained in prior sections 5303, 5310(a) and 5331(a)(1), (2), act Aug. 16, 1954, ch. 736, 68A Stat. 655, 658, 661, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”.

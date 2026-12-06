@@ -3,9 +3,9 @@ title: "Section 8303 - Abusive swaps"
 usc_title: 15
 usc_section: "8303"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8303"
-generated_at: "2026-11-23T21:25:40.078Z"
+generated_at: "2026-12-06T16:15:58.727Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 The Commodity Futures Trading Commission or the Securities and Exchange Commission, or both, individually may, by rule or order—
 
-  - **(1)** collect information as may be necessary concerning the markets for any types of—
-    - **(A)** swap (as defined in section 1a of title 7 ); or
-    - **(B)** security-based swap (as defined in section 1a of title 7 ); and
-  - **(2)** issue a report with respect to any types of swaps or security-based swaps that the Commodity Futures Trading Commission or the Securities and Exchange Commission determines to be detrimental to—
-    - **(A)** the stability of a financial market; or
-    - **(B)** participants in a financial market.
+- **(1)** collect information as may be necessary concerning the markets for any types of—
+  - **(A)** swap (as defined in section 1a of title 7); or
+  - **(B)** security-based swap (as defined in section 1a of title 7); and
+- **(2)** issue a report with respect to any types of swaps or security-based swaps that the Commodity Futures Trading Commission or the Securities and Exchange Commission determines to be detrimental to—
+  - **(A)** the stability of a financial market; or
+  - **(B)** participants in a financial market.
 
 ## Source Credit
 

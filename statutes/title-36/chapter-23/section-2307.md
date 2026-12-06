@@ -3,9 +3,9 @@ title: "Section 2307 - Gifts, bequests, and devises of property; tax treatment"
 usc_title: 36
 usc_section: "2307"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 2307"
-generated_at: "2026-11-23T21:26:13.493Z"
+generated_at: "2026-12-06T16:16:29.908Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Museum may solicit, and the Museum may accept, hold, administer, invest, and
 ## Source Credit
 
 *(Added [Pub. L. 106–292, § 1](https://www.govinfo.gov/link/plaw/106/public/292), Oct. 12, 2000, [114 Stat. 1033](https://www.govinfo.gov/link/statute/114/1033).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2307, Pub. L. 105–225, Aug. 12, 1998, 112 Stat. 1279, provided for administrative provisions, prior to the general amendment of this chapter by Pub. L. 106–292.

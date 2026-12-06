@@ -3,9 +3,9 @@ title: "Section 3484 - Apprenticeship or other on-job training; correspondence c
 usc_title: 38
 usc_section: "3484"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3484"
-generated_at: "2026-11-23T21:26:16.743Z"
+generated_at: "2026-12-06T16:16:31.612Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any eligible veteran may pursue a program of apprenticeship or other on-job trai
 ## Source Credit
 
 *(Added [Pub. L. 92–540, title III, § 304](https://www.govinfo.gov/link/plaw/92/public/540), Oct. 24, 1972, [86 Stat. 1081](https://www.govinfo.gov/link/statute/86/1081), § 1684; renumbered § 3484 and amended [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), (c)(1), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83 renumbered section 1684 of this title as this section and substituted “3687 or 3686” for “1787 or 1786”.

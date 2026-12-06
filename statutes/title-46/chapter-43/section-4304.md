@@ -3,9 +3,9 @@ title: "Section 4304 - Importation of nonconforming vessels and equipment"
 usc_title: 46
 usc_section: "4304"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 4304"
-generated_at: "2026-11-23T21:26:37.062Z"
+generated_at: "2026-12-06T16:16:49.379Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 531](https://www.govinfo.gov/link/statute/97/531).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 4304 46:1460 Section 4304 requires the regulation and control of the importation of nonconforming recreational vessels and associated equipment. This is to assure United States manufacturers that foreign imports comply with those regulations and standards in effect for United States products so that all manufacturers will be on this same competitive footing. This is being done in lieu of providing a specific prohibition against the importation of these vessels and equipment that might be considered an imposition of a non-tariff barrier to trade.

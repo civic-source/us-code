@@ -3,9 +3,9 @@ title: "Section 155 - Compensation and expenses of Library of Congress Trust Fun
 usc_title: 2
 usc_section: "155"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 155"
-generated_at: "2026-11-23T21:25:21.138Z"
+generated_at: "2026-12-06T16:15:39.468Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No compensation shall be paid to the members of the board for their services as 
 ## Source Credit
 
 *(Mar. 3, 1925, ch. 423, § 1, [43 Stat. 1107](https://www.govinfo.gov/link/statute/43/1107).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of second par. of section 1 of act Mar. 3, 1925. First par. of section 1 is classified to section 154 of this title.

@@ -3,9 +3,9 @@ title: "Section 4223 - General duty to account for fees"
 usc_title: 22
 usc_section: "4223"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4223"
-generated_at: "2026-11-23T21:25:58.638Z"
+generated_at: "2026-12-06T16:16:14.220Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ All fees, official or unofficial, received by any officer in the Consular Servic
 ## Source Credit
 
 *(Apr. 5, 1906, ch. 1366, § 8, [34 Stat. 101](https://www.govinfo.gov/link/statute/34/101); Feb. 5, 1915, ch. 23, §§ 3, 6, [38 Stat. 805](https://www.govinfo.gov/link/statute/38/805), 806; May 24, 1924, ch. 182, § 11, [43 Stat. 142](https://www.govinfo.gov/link/statute/43/142); Aug. 13, 1946, ch. 957, title XI, § 1131(26), [60 Stat. 1037](https://www.govinfo.gov/link/statute/60/1037).)*
+
+## Notes
+
+Editorial Notes
+Codification Compensation provisions pertaining to the positions of vice-consuls-general, deputy consuls-general, and deputy consuls were omitted from this section on the authority of act Feb. 5, 1915. Section was not enacted as a part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 99 of this title.
+Amendments 1946—Act Aug. 13, 1946, struck out “but this shall not apply to consular agents, who shall be paid one-half of the fees received in their offices, up to a maximum sum of one thousand dollars in any one year, the other half being accounted for and paid into the Treasury of the United States.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1946 Amendment Amendment by act Aug. 13, 1946, effective three months after Aug. 13, 1946.
+Repeals Act Aug. 13, 1946, ch. 957, title XI, § 1131(26), 60 Stat. 1037, cited as a credit to this section, was repealed by Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159.

@@ -3,9 +3,9 @@ title: "Section 6535 - Compensation of Parliamentarian of Senate"
 usc_title: 2
 usc_section: "6535"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6535"
-generated_at: "2026-11-23T21:25:21.359Z"
+generated_at: "2026-12-06T16:15:39.708Z"
 status: "active"
 ---
 
@@ -14,8 +14,17 @@ status: "active"
 The Parliamentarian of the Senate may be paid at a maximum annual rate of compensation not to exceed $39,000.
 
 
-Adjustment in Compensation Not To Supersede Adjustments in Compensation or Limitations by President Pro Tempore of the Senate
-
 ## Source Credit
 
 *(Aug. 5, 1955, ch. 568, [69 Stat. 499](https://www.govinfo.gov/link/statute/69/499); June 27, 1956, ch. 453, [70 Stat. 356](https://www.govinfo.gov/link/statute/70/356); [Pub. L. 93–371, § 4](https://www.govinfo.gov/link/plaw/93/public/371), Aug. 13, 1974, [88 Stat. 429](https://www.govinfo.gov/link/statute/88/429); [Pub. L. 94–59, title I, § 105](https://www.govinfo.gov/link/plaw/94/public/59), July 25, 1975, [89 Stat. 275](https://www.govinfo.gov/link/statute/89/275); [Pub. L. 116–94, div. E, title II, § 212(a)(3)(A)](https://www.govinfo.gov/link/plaw/116/public/94), Dec. 20, 2019, [133 Stat. 2775](https://www.govinfo.gov/link/statute/133/2775).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 61b of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2019—Pub. L. 116–94 repealed Pub. L. 94–59, § 105. See 1975 Amendment note below. 1975—Pub. L. 94–59, which substituted “$39,000” for “$37,620”, effective July 1, 1975, was repealed by Pub. L. 116–94. See above. 1974—Pub. L. 93–371 substituted provisions authorizing a maximum annual rate of compensation not to exceed $37,620 for Parliamentarian, for provisions authorizing a gross annual compensation of $15,500 for Parliamentarian and $7,620 for Assistant Parliamentarian, effective July 1, 1974. 1956—Act June 27, 1956, increased compensation of Parliamentarian of Senate from $8,820 basic annual compensation to $15,500 gross annual compensation, and basic annual compensation of Assistant Parliamentarian of Senate from $7,260 to $7,620, effective July 1, 1956.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2019 Amendment Amendment by Pub. L. 116–94 effective on the later of the first day of the first applicable pay period beginning on or after Jan. 1, 2020, or the first day of the first applicable pay period beginning on or after Dec. 20, 2019, see section 212(c) of Pub. L. 116–94, set out as a note under section 282b of this title.
+1974 Adjustment in Compensation Not To Supersede Adjustments in Compensation or Limitations by President Pro Tempore of the Senate Adjustment in compensation by Pub. L. 93–371 not to supersede order of President pro tempore of the Senate authorizing higher rate of compensation or any authority of the President pro tempore to adjust rates of compensation or limitations under section 4 of the Federal Pay Comparability Act of 1970, see section 4 of Pub. L. 93–371, set out in part as a note under section 273 of this title.
+Increases in Compensation Increases in compensation for Senate officers and employees under authority of Federal Salary Act of 1967 (Pub. L. 90–206) and Federal Pay Comparability Act of 1970 (Pub. L. 91–656), see section 4571 of this title, and Salary Directives of President pro tempore of the Senate set out as notes under that section.
+Secretary of Senate To Fix Compensation of Assistant Parliamentarian Pub. L. 86–213, Sept. 1, 1959, 73 Stat. 443, authorized Secretary of Senate to fix compensation of Assistant Parliamentarian, on and after Sept. 1, 1959, at not to exceed $7,620 basic per annum. See section 6539 of this title.

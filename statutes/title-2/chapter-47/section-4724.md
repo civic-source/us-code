@@ -3,9 +3,9 @@ title: "Section 4724 - Amendment to Senate conflict of interest rule"
 usc_title: 2
 usc_section: "4724"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4724"
-generated_at: "2026-11-23T21:25:21.319Z"
+generated_at: "2026-12-06T16:15:39.675Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–194, title IX, § 903](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1781](https://www.govinfo.gov/link/statute/103/1781).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 60–2 of this title prior to editorial reclassification and renumbering as this section.

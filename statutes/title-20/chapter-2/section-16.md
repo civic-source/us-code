@@ -1,13 +1,17 @@
 ---
-title: "Section 16 - Repealed. Pub. L. 105–33, title VI, § 6201 , Aug. 5, 1997 , 111 Stat. 653"
+title: "Section 16 - Repealed. Pub. L. 105–33, title VI, § 6201, Aug. 5, 1997, 111 Stat. 653"
 usc_title: 20
 usc_section: "16"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 16"
-generated_at: "2026-11-23T21:25:46.911Z"
+generated_at: "2026-12-06T16:16:03.333Z"
 status: "repealed"
 ---
 
-# § 16. Repealed. Pub. L. 105–33, title VI, § 6201 , Aug. 5, 1997 , 111 Stat. 653
+# § 16. Repealed. Pub. L. 105–33, title VI, § 6201, Aug. 5, 1997, 111 Stat. 653
 
+
+## Notes
+
+Section, acts Feb. 23, 1917, ch. 114, § 5, 39 Stat. 931; Ex. Ord. No. 6166, § 15, June 10, 1933; 1939 Reorg. Plan No. I, §§ 201, 204, eff. July 1, 1939, 4 F.R. 2728, 53 Stat. 1424; 1953 Reorg. Plan No. 1, §§ 5, 8, eff. Apr. 11, 1953, 18 F.R. 2053, 67 Stat. 631; Oct. 17, 1979, Pub. L. 96–88, title III, § 301, title V, § 507, 93 Stat. 677, 692, provided for State acceptance of appropriations provided by sections 11 to 14 of this title and provided for creation of State boards.

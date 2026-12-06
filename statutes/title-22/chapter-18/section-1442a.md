@@ -3,22 +3,27 @@ title: "Section 1442a - National security measures"
 usc_title: 22
 usc_section: "1442a"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1442a"
-generated_at: "2026-11-23T21:25:58.396Z"
+generated_at: "2026-12-06T16:16:13.779Z"
 status: "active"
 ---
 
 # § 1442a. National security measures
 
-- **(a)** In coordination with other appropriate executive branch officials, the Secretary of State shall take all appropriate steps to—
+- **(a)** Restriction In coordination with other appropriate executive branch officials, the Secretary of State shall take all appropriate steps to—
   - **(1)** prevent any agent of a foreign power from participating in educational and cultural exchange programs under this chapter;
-  - **(2)** ensure that no person who is involved in the research, development, design, testing, evaluation, or production of missiles or weapons of mass destruction is a participant in any program of educational or cultural exchange under this chapter if such person is employed by, or attached to, an entity within a country that has been identified by any element of the United States intelligence community (as defined by section 3003(4) of title 50 ) within the previous 5 years as having been involved in the proliferation of missiles or weapons of mass destruction; and
+  - **(2)** ensure that no person who is involved in the research, development, design, testing, evaluation, or production of missiles or weapons of mass destruction is a participant in any program of educational or cultural exchange under this chapter if such person is employed by, or attached to, an entity within a country that has been identified by any element of the United States intelligence community (as defined by section 3003(4) of title 50) within the previous 5 years as having been involved in the proliferation of missiles or weapons of mass destruction; and
   - **(3)** ensure that no person who is involved in the research, development, design, testing, evaluation, or production of chemical or biological weapons for offensive purposes is a participant in any program of educational or cultural exchange under this chapter.
-- **(b)**
-  - **(1)** The term “appropriate executive branch officials” means officials from the elements of the United States Government listed pursuant to section 101 of the Intelligence Authorization Act for Fiscal Year 1999 ( Public Law 105–272 ).
-  - **(2)** The term “agent of a foreign power” has the same meaning as set forth in section 1801(b)(1)(B) and (b)(2) of title 50, and does not include any person who acts in the capacity defined under section 1801(b)(1)(A) of title 50 .
+- **(b)** Definitions
+  - **(1)** The term “appropriate executive branch officials” means officials from the elements of the United States Government listed pursuant to section 101 of the Intelligence Authorization Act for Fiscal Year 1999 (Public Law 105–272).
+  - **(2)** The term “agent of a foreign power” has the same meaning as set forth in section 1801(b)(1)(B) and (b)(2) of title 50, and does not include any person who acts in the capacity defined under section 1801(b)(1)(A) of title 50.
 
 ## Source Credit
 
-*(Jan. 27, 1948, ch. 36, title X, § 1012, as added [Pub. L. 106–113, div. B, § 1000(a)(7) [div. A, title IV, § 403]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–446.)*
+*(Jan. 27, 1948, ch. 36, title X, § 1012, as added [Pub. L. 106–113, div. B, § 1000(a)(7) \[div. A, title IV, § 403\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–446.)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 101 of the Intelligence Authorization Act for Fiscal Year 1999, referred to in subsec. (b)(1), is section 101 of Pub. L. 105–272, title I, Oct. 20, 1998, 112 Stat. 2397, which is not classified to the Code.

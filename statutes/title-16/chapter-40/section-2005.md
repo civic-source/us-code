@@ -3,15 +3,15 @@ title: "Section 2005 - Soil and water conservation program"
 usc_title: 16
 usc_section: "2005"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2005"
-generated_at: "2026-11-23T21:25:51.938Z"
+generated_at: "2026-12-06T16:16:07.607Z"
 status: "active"
 ---
 
 # § 2005. Soil and water conservation program
 
-- **(a)** The Secretary is hereby authorized and directed to develop in cooperation with and participation by the public through conservation districts, State, tribal, and national organizations and agencies, and other appropriate means, a national soil and water conservation program (hereinafter called the “program”) to be used as a guide in carrying out the activities of the Secretary which assist landowners and land users, at their request, in furthering soil and water conservation on the private, tribal, and non-Federal lands of the Nation. The program shall set forth direction for future soil and water conservation efforts of the United States Department of Agriculture based on the current soil, water, and related resource appraisal developed in accordance with section 2004 of this title , taking into consideration both the long- and short-term needs of the Nation, the landowners, and the land users, and the roles and responsibilities of Federal, State, tribal, and local governments in such conservation efforts. The program shall also include but not be limited to—
+- **(a)** Program development The Secretary is hereby authorized and directed to develop in cooperation with and participation by the public through conservation districts, State, tribal, and national organizations and agencies, and other appropriate means, a national soil and water conservation program (hereinafter called the “program”) to be used as a guide in carrying out the activities of the Secretary which assist landowners and land users, at their request, in furthering soil and water conservation on the private, tribal, and non-Federal lands of the Nation. The program shall set forth direction for future soil and water conservation efforts of the United States Department of Agriculture based on the current soil, water, and related resource appraisal developed in accordance with section 2004 of this title, taking into consideration both the long- and short-term needs of the Nation, the landowners, and the land users, and the roles and responsibilities of Federal, State, tribal, and local governments in such conservation efforts. The program shall also include but not be limited to—
   - **(1)** analysis of the Nation’s soil, water, and related resource problems;
   - **(2)** analysis of existing Federal, State, tribal, and local government authorities and adjustments needed;
   - **(3)** an evaluation of the effectiveness of the soil and water conservation ongoing programs and the overall progress being achieved by Federal, State, tribal, and local programs and the landowners and land users in meeting the soil and water conservation objectives of this chapter;
@@ -20,10 +20,20 @@ status: "active"
   - **(6)** analysis of the Federal and non-Federal inputs required to implement the program;
   - **(7)** analysis of costs and benefits of alternative soil and water conservation practices; and
   - **(8)** investigation and analysis of alternative irrigation techniques regarding their costs, benefits, and impact on soil and water conservation, crop production, and environmental factors.
-- **(b)** In evaluating existing conservation programs, the Secretary shall emphasize demonstration, innovation, and monitoring of specific program components in order to encourage further development and adoption of practices and performance-based standards.
-- **(c)** In developing a national soil and water conservation program under subsection (a), the Secretary shall solicit and evaluate recommendations for improving the program, including the content, scope, process, participation in, and other elements of the program, as determined by the Secretary.
-- **(d)** The initial program shall be completed not later than December 31, 2011 , and December 31, 2016 , and a program update shall be completed by December 31, 2023 .
+- **(b)** Evaluation of existing conservation programs In evaluating existing conservation programs, the Secretary shall emphasize demonstration, innovation, and monitoring of specific program components in order to encourage further development and adoption of practices and performance-based standards.
+- **(c)** Improvement to program In developing a national soil and water conservation program under subsection (a), the Secretary shall solicit and evaluate recommendations for improving the program, including the content, scope, process, participation in, and other elements of the program, as determined by the Secretary.
+- **(d)** Completion dates The initial program shall be completed not later than December 31, 2011, and December 31, 2016, and a program update shall be completed by December 31, 2023.
 
 ## Source Credit
 
 *([Pub. L. 95–192, § 6](https://www.govinfo.gov/link/plaw/95/public/192), Nov. 18, 1977, [91 Stat. 1409](https://www.govinfo.gov/link/statute/91/1409); [Pub. L. 99–198, title XII, § 1252(b)](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1516](https://www.govinfo.gov/link/statute/99/1516); [Pub. L. 103–354, title II, § 246(f)(2)(C)](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3225](https://www.govinfo.gov/link/statute/108/3225); [Pub. L. 110–234, title II, § 2804(c)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1087](https://www.govinfo.gov/link/statute/122/1087); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title II, § 2804(c), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1815; [Pub. L. 113–79, title II, § 2508(c)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 756](https://www.govinfo.gov/link/statute/128/756); [Pub. L. 115–334, title II, § 2402(2)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4571](https://www.govinfo.gov/link/statute/132/4571).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2018—Subsec. (d). Pub. L. 115–334 substituted “December 31, 2016, and a program update shall be completed by December 31, 2023” for “December 31, 2016, respectively”. 2014—Subsec. (a). Pub. L. 113–79 inserted “, tribal,” after “conservation districts, State” and “, tribal,” after “private” in introductory provisions, and “, tribal” after “Federal, State” wherever appearing. 2008—Subsecs. (b) to (d). Pub. L. 110–246, § 2804(c), added subsecs. (b) and (c), redesignated former subsec. (b) as (d), and substituted “December 31, 2011, and December 31, 2016” for “December 31, 1979, and program updates shall be completed by December 31, 1987, December 31, 1997, and December 31, 2007”. 1994—Subsec. (a). Pub. L. 103–354 in first sentence of introductory provisions substituted “Secretary” for “Soil Conservation Service” before “which assist”. 1985—Subsec. (b). Pub. L. 99–198 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “The program plan shall be completed not later than December 31, 1979, and be updated at each five-year interval thereafter during the period this chapter is in effect.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of Title 7, Agriculture.
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Secretary or other official in Department of Agriculture under this chapter to Federal Inspector, Office of Federal Inspector for Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see note set out under section 2002 of this title.

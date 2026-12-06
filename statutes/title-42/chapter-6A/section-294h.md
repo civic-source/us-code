@@ -1,13 +1,18 @@
 ---
-title: "Section 294h - Repealed. Pub. L. 113–4, title V, § 501(b)(2) , Mar. 7, 2013 , 127 Stat. 101"
+title: "Section 294h - Repealed. Pub. L. 113–4, title V, § 501(b)(2), Mar. 7, 2013, 127 Stat. 101"
 usc_title: 42
 usc_section: "294h"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 294h"
-generated_at: "2026-11-23T21:26:30.640Z"
+generated_at: "2026-12-06T16:16:42.688Z"
 status: "repealed"
 ---
 
-# § 294h. Repealed. Pub. L. 113–4, title V, § 501(b)(2) , Mar. 7, 2013 , 127 Stat. 101
+# § 294h. Repealed. Pub. L. 113–4, title V, § 501(b)(2), Mar. 7, 2013, 127 Stat. 101
 
+
+## Notes
+
+Section, act July 1, 1944, ch. 373, title VII, § 758, as added Pub. L. 109–162, title V, § 503, Jan. 5, 2006, 119 Stat. 3024; amended Pub. L. 109–271, § 4(c), Aug. 12, 2006, 120 Stat. 758, provided for grants for interdisciplinary training and education on domestic violence and other types of violence and abuse.
+A prior section 294h, act July 1, 1944, ch. 373, title VII, § 735, as added Oct. 12, 1976, Pub. L. 94–484, title IV, § 401(b)(3), 90 Stat. 2263; amended Aug. 1, 1977, Pub. L. 95–83, title III, § 307(c)(5), 91 Stat. 390; Aug. 13, 1981, Pub. L. 97–35, title XXVII, § 2709(e)(4)(B), 95 Stat. 911; Nov. 16, 1990, Pub. L. 101–597, title IV, § 401(b)[(a)], 104 Stat. 3035, related to functions, powers, and duties of the Secretary under the Federal student loan insurance program, prior to the general amendment of this subchapter by Pub. L. 102–408. See section 292j of this title.

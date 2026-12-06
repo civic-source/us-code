@@ -3,9 +3,9 @@ title: "Section 2032 - Annual report to Congress"
 usc_title: 19
 usc_section: "2032"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2032"
-generated_at: "2026-11-23T21:25:42.765Z"
+generated_at: "2026-12-06T16:16:01.587Z"
 status: "active"
 ---
 
@@ -13,13 +13,20 @@ status: "active"
 
 The President shall submit to the Congress an annual report on the implementation of this chapter. Such report shall include information regarding new negotiations, reductions or eliminations of duties, reciprocal concessions obtained, and other information relating to activities under this chapter. Such report shall also include information providing an evaluation of the Agreement and this chapter in relation to the total national interest, and specifically shall include, to the extent practicable, information with respect to—
 
-  - **(1)** the production of motor vehicles and motor vehicle parts in the United States and Canada.
-  - **(2)** the retail prices of motor vehicles and motor vehicle parts in the United States and Canada.
-  - **(3)** employment in the motor vehicle industry and motor vehicle parts industry in the United States and Canada, and
-  - **(4)** United States and Canadian trade in motor vehicles and motor vehicle parts, particularly trade between the United States and Canada.
+- **(1)** the production of motor vehicles and motor vehicle parts in the United States and Canada.
+- **(2)** the retail prices of motor vehicles and motor vehicle parts in the United States and Canada.
+- **(3)** employment in the motor vehicle industry and motor vehicle parts industry in the United States and Canada, and
+- **(4)** United States and Canadian trade in motor vehicles and motor vehicle parts, particularly trade between the United States and Canada.
 
 George Bush.
 
 ## Source Credit
 
 *([Pub. L. 89–283, title V, § 502](https://www.govinfo.gov/link/plaw/89/public/283), Oct. 21, 1965, [79 Stat. 1025](https://www.govinfo.gov/link/statute/79/1025).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 89–283, Oct. 21, 1965, 79 Stat. 1016. For complete classification of this Act to the Code, see Short Title note set out under section 2001 of this title and Tables.
+Executive Documents
+Ex. Ord. No. 12713. Delegation of Authority for Submission of Report Ex. Ord. No. 12713, May 1, 1990, 55 F.R. 18719, provided: By the authority vested in me as President by the Constitution and laws of the United States of America, including the Automotive Products Trade Act of 1965 (19 U.S.C. 2001 et seq.) (“Act”), and in order to provide for the submission to the Congress of the annual report required by section 502 of the Act (19 U.S.C. 2032), it is hereby ordered that authority for submission of the report is delegated to the Secretary of Commerce. George Bush.

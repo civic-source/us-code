@@ -3,9 +3,9 @@ title: "Section 1362 - Publication of marketing quota; mailing of allotment noti
 usc_title: 7
 usc_section: "1362"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1362"
-generated_at: "2026-11-23T21:25:28.051Z"
+generated_at: "2026-12-06T16:15:46.050Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All acreage allotments, and the farm marketing quotas established for farms in a
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 362, [52 Stat. 62](https://www.govinfo.gov/link/statute/52/62); Aug. 29, 1949, ch. 518, § 2(c), [63 Stat. 676](https://www.govinfo.gov/link/statute/63/676).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1949—Act Aug. 29, 1949, inserted paragraph providing for mailing of notice of allotment.

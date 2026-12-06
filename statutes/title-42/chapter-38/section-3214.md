@@ -3,24 +3,31 @@ title: "Section 3214 - Delegation of functions and transfer of funds among Feder
 usc_title: 42
 usc_section: "3214"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3214"
-generated_at: "2026-11-23T21:26:32.547Z"
+generated_at: "2026-12-06T16:16:44.977Z"
 status: "active"
 ---
 
 # § 3214. Delegation of functions and transfer of funds among Federal agencies
 
-- **(a)** The Secretary may—
+- **(a)** Delegation of functions to other Federal agencies The Secretary may—
   - **(1)** delegate to the heads of other Federal agencies such functions, powers, and duties of the Secretary under this chapter as the Secretary determines to be appropriate; and
   - **(2)** authorize the redelegation of the functions, powers, and duties by the heads of the agencies.
-- **(b)** Funds authorized to be appropriated to carry out this chapter may be transferred between Federal agencies, if the funds are used for the purposes for which the funds are specifically authorized and appropriated.
-- **(c)**
-  - **(1)** Subject to paragraph (2), for the purposes of this chapter, the Secretary may accept transfers of funds from other Federal agencies if the funds are used for the purposes for which (and in accordance with the terms under which) the funds are specifically authorized and appropriated.
-  - **(2)** The transferred funds—
+- **(b)** Transfer of funds to other Federal agencies Funds authorized to be appropriated to carry out this chapter may be transferred between Federal agencies, if the funds are used for the purposes for which the funds are specifically authorized and appropriated.
+- **(c)** Transfer of funds from other Federal agencies
+  - **(1)** In general Subject to paragraph (2), for the purposes of this chapter, the Secretary may accept transfers of funds from other Federal agencies if the funds are used for the purposes for which (and in accordance with the terms under which) the funds are specifically authorized and appropriated.
+  - **(2)** Use of funds The transferred funds—
     - **(A)** shall remain available until expended; and
     - **(B)** may, to the extent necessary to carry out this chapter, be transferred to and merged by the Secretary with the appropriations for salaries and expenses.
 
 ## Source Credit
 
 *([Pub. L. 89–136, title VI, § 604](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3614](https://www.govinfo.gov/link/statute/112/3614).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3214, Pub. L. 89–136, title VII, § 704, Aug. 26, 1965, 79 Stat. 572; Pub. L. 94–487, title I, § 120, Oct. 12, 1976, 90 Stat. 2336, related to transfer of functions of Area Redevelopment Administration, prior to repeal by Pub. L. 105–393, § 102(b)(3). A prior section 604 of Pub. L. 89–136 was classified to section 3204 of this title prior to repeal by Pub. L. 105–393, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.

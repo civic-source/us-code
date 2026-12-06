@@ -3,9 +3,9 @@ title: "Section 514 - Bounties prohibited; substitutes prohibited"
 usc_title: 10
 usc_section: "514"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 514"
-generated_at: "2026-11-23T21:25:32.282Z"
+generated_at: "2026-12-06T16:15:50.485Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 514(a) 514(b) | 50 App.:458 (1st sentence, less applicability to induction). 50 App.:458 (last sentence, less applicability to induction). | June 24, 1948, ch. 625, § 8 (less applicability to induction), 62 Stat. 614 . |
+| 514(a) 514(b) | 50 App.:458 (1st sentence, less applicability to induction). 50 App.:458 (last sentence, less applicability to induction). | June 24, 1948, ch. 625, § 8 (less applicability to induction), 62 Stat. 614. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ June 24, 1948, ch. 625, § 8
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 19.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 514(a) 514(b) 50 App.:458 (1st sentence, less applicability to induction). 50 App.:458 (last sentence, less applicability to induction). June 24, 1948, ch. 625, § 8 (less applicability to induction), 62 Stat. 614. In subsection (b), the words “active duty” are substituted for the words “training and service”. The word “may” is substituted for the words “shall be permitted or allowed”. The last sentence is substituted for 50 App.:458 (words between 1st and last semicolons). 50 App.:458 (words after last semicolon) is omitted as applicable only to induction.

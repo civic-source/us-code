@@ -3,9 +3,9 @@ title: "Section 430d - Repair of roads; historical markers"
 usc_title: 16
 usc_section: "430d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 430d"
-generated_at: "2026-11-23T21:25:51.513Z"
+generated_at: "2026-12-06T16:16:07.033Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior shall open or repair such roads in such park as ma
 ## Source Credit
 
 *(Mar. 3, 1931, ch. 437, § 5, [46 Stat. 1508](https://www.govinfo.gov/link/statute/46/1508); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933.)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Transfer of administrative functions of park, see note set out under section 430a of this title.

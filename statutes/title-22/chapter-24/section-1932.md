@@ -1,13 +1,18 @@
 ---
-title: "Section 1932 - Repealed. Pub. L. 86–472 , ch. II, § 204(k), May 14, 1960 , 74 Stat. 138"
+title: "Section 1932 - Repealed. Pub. L. 86–472, ch. II, § 204(k), May 14, 1960, 74 Stat. 138"
 usc_title: 22
 usc_section: "1932"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1932"
-generated_at: "2026-11-23T21:25:58.418Z"
+generated_at: "2026-12-06T16:16:13.827Z"
 status: "repealed"
 ---
 
-# § 1932. Repealed. Pub. L. 86–472 , ch. II, § 204(k), May 14, 1960 , 74 Stat. 138
+# § 1932. Repealed. Pub. L. 86–472, ch. II, § 204(k), May 14, 1960, 74 Stat. 138
 
+
+## Notes
+
+Section, act Aug. 26, 1954, ch. 937, ch. II, § 412, as added July 24, 1959, Pub. L. 86–108, ch. II, § 205(l), 73 Stat. 250, authorized appropriations for President’s special education and training fund.
+A prior section 412 of act Aug. 26, 1954, which authorized assistance to selected Chinese and Korean students for studying or teaching, or for research and related academic and technical activities in the United States, was repealed by Pub. L. 85–141, § 8(l), Aug. 14, 1957, 71 Stat. 362.

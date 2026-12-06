@@ -3,9 +3,9 @@ title: "Section 201 - Penalties; how recovered"
 usc_title: 25
 usc_section: "201"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 201"
-generated_at: "2026-11-23T21:25:54.549Z"
+generated_at: "2026-12-06T16:16:10.000Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ All penalties which shall accrue under title 28 of the Revised Statutes shall be
 ## Source Credit
 
 *(R.S. § 2124.)*
+
+## Notes
+
+Editorial Notes
+References in Text Title 28 of the Revised Statutes, referred to in text, was in the original “this Title”, meaning title 28 of the Revised Statutes, consisting of R.S. §§ 2039 to 2157. For complete classification of R.S. §§ 2039 to 2157 to the Code, see Tables.
+Codification R.S. § 2124 derived from act June 30, 1834, ch. 161, § 27, 4 Stat. 733.

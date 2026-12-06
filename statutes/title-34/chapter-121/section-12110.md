@@ -3,19 +3,26 @@ title: "Section 12110 - Payments to eligible States for incarceration of crimina
 usc_title: 34
 usc_section: "12110"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12110"
-generated_at: "2026-11-23T21:26:09.725Z"
+generated_at: "2026-12-06T16:16:26.410Z"
 status: "active"
 ---
 
 # § 12110. Payments to eligible States for incarceration of criminal aliens
 
-- **(a)** The Attorney General shall make a payment to each State which is eligible under section 1252(j) 1 1 See References in Text note below. of title 8 in such amount as is determined under section 1252(j) 1 of title 8, and for which payment is not made to such State for such fiscal year under such section.
-- **(b)** Notwithstanding any other provision of this part, there are authorized to be appropriated to carry out this section from amounts authorized under section 12108 of this title , an amount which when added to amounts appropriated to carry out section 1252(j) 1 of title 8 for fiscal year 1996 equals $500,000,000 and for each of the fiscal years 1997 through 2000 does not exceed $650,000,000.
-- **(c)** The amounts appropriated to carry out this section shall be reserved from the total amount appropriated for each fiscal year and shall be added to the other funds appropriated to carry out section 1252(j) 1 of title 8 and administered under such section.
-- **(d)** Not later than May 15, 1999 , the Attorney General shall submit a report to the Congress which contains the recommendation of the Attorney General concerning the extension of the program under this section.
+- **(a)** In general The Attorney General shall make a payment to each State which is eligible under section 1252(j) 1 1 See References in Text note below. of title 8 in such amount as is determined under section 1252(j) 1 of title 8, and for which payment is not made to such State for such fiscal year under such section.
+- **(b)** Authorization of appropriations Notwithstanding any other provision of this part, there are authorized to be appropriated to carry out this section from amounts authorized under section 12108 of this title, an amount which when added to amounts appropriated to carry out section 1252(j) 1 of title 8 for fiscal year 1996 equals $500,000,000 and for each of the fiscal years 1997 through 2000 does not exceed $650,000,000.
+- **(c)** Administration The amounts appropriated to carry out this section shall be reserved from the total amount appropriated for each fiscal year and shall be added to the other funds appropriated to carry out section 1252(j) 1 of title 8 and administered under such section.
+- **(d)** Report to Congress Not later than May 15, 1999, the Attorney General shall submit a report to the Congress which contains the recommendation of the Attorney General concerning the extension of the program under this section.
 
 ## Source Credit
 
-*([Pub. L. 103–322, title II, § 20110](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 104–134, title I, § 101[(a)]](https://www.govinfo.gov/link/plaw/104/public/134) [title I, § 114(a)], Apr. 26, 1996, [110 Stat. 1321](https://www.govinfo.gov/link/statute/110/1321), 1321–21; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+*([Pub. L. 103–322, title II, § 20110](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 104–134, title I, § 101\[(a)\]](https://www.govinfo.gov/link/plaw/104/public/134) [title I, § 114(a)], Apr. 26, 1996, [110 Stat. 1321](https://www.govinfo.gov/link/statute/110/1321), 1321–21; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1252(j) of title 8, referred to in subsecs. (a) to (c), was redesignated section 1231(i) of title 8 by Pub. L. 104–208, div. C, title III, § 306(a)(1), Sept. 30, 1996, 110 Stat. 3009–607.
+Codification Section was formerly classified to section 13710 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

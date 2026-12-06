@@ -3,9 +3,9 @@ title: "Section 8664 - Suspension of construction in case of treaty"
 usc_title: 10
 usc_section: "8664"
 chapter: 863
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8664"
-generated_at: "2026-11-23T21:25:32.937Z"
+generated_at: "2026-12-06T16:15:51.713Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In case of a treaty for the limitation of naval armament to which the United Sta
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7294 | 34 U.S.C. 498h (as applicable to vessels). | May 17, 1938, ch. 243, § 9 (as applicable to vessels), 52 Stat. 403 . |
+| 7294 | 34 U.S.C. 498h (as applicable to vessels). | May 17, 1938, ch. 243, § 9 (as applicable to vessels), 52 Stat. 403. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,11 @@ May 17, 1938, ch. 243, § 9
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 449, § 7294; renumbered § 8664, [Pub. L. 115–232, div. A, title VIII, § 807(d)(2)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7294 34 U.S.C. 498h (as applicable to vessels). May 17, 1938, ch. 243, § 9 (as applicable to vessels), 52 Stat. 403. The words “the United States would welcome and support an international conference for naval limitations” are omitted as a declaration of purpose without permanent or general significance. The word “further” is omitted since there is no such agreement in existence today. The word “international” is omitted as unnecessary since the word “treaty” necessarily involves an international understanding. The word “may” is substituted for the words “is hereby authorized and empowered to” for brevity.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7294 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

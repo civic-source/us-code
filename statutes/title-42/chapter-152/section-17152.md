@@ -3,16 +3,16 @@ title: "Section 17152 - Energy Efficiency and Conservation Block Grant Program"
 usc_title: 42
 usc_section: "17152"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17152"
-generated_at: "2026-11-23T21:26:33.770Z"
+generated_at: "2026-12-06T16:16:46.011Z"
 status: "active"
 ---
 
 # § 17152. Energy Efficiency and Conservation Block Grant Program
 
-- **(a)** The Secretary shall establish a program, to be known as the “Energy Efficiency and Conservation Block Grant Program”, under which the Secretary shall provide grants to eligible entities in accordance with this part.
-- **(b)** The purpose of the program shall be to assist eligible entities in implementing strategies—
+- **(a)** Establishment The Secretary shall establish a program, to be known as the “Energy Efficiency and Conservation Block Grant Program”, under which the Secretary shall provide grants to eligible entities in accordance with this part.
+- **(b)** Purpose The purpose of the program shall be to assist eligible entities in implementing strategies—
   - **(1)** to reduce fossil fuel emissions created as a result of activities within the jurisdictions of eligible entities in a manner that—
     - **(A)** is environmentally sustainable; and
     - **(B)** to the maximum extent practicable, maximizes benefits for local and regional communities;
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 110–140, title V, § 542](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1668](https://www.govinfo.gov/link/statute/121/1668).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

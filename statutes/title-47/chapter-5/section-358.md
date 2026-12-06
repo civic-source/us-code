@@ -3,9 +3,9 @@ title: "Section 358 - Master’s control over operations"
 usc_title: 47
 usc_section: "358"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 358"
-generated_at: "2026-11-23T21:26:36.011Z"
+generated_at: "2026-12-06T16:16:48.128Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The radio installation, the operators, the regulation of their watches, the tran
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 360, formerly § 358, as added May 20, 1937, ch. 229, § 10(b), [50 Stat. 195](https://www.govinfo.gov/link/statute/50/195); renumbered § 360, ch. 729, § 2(a)(1), Aug. 13, 1954, [68 Stat. 706](https://www.govinfo.gov/link/statute/68/706).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective May 20, 1937, see section 16 of act May 20, 1937, set out as a note under section 351 of this title.

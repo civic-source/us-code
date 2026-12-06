@@ -3,9 +3,9 @@ title: "Section 690h - “Person” defined"
 usc_title: 16
 usc_section: "690h"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 690h"
-generated_at: "2026-11-23T21:25:51.723Z"
+generated_at: "2026-12-06T16:16:07.296Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ As used in sections 690 to 690i of this title the term “person” includes an 
 ## Source Credit
 
 *(Apr. 23, 1928, ch. 413, § 10, [45 Stat. 450](https://www.govinfo.gov/link/statute/45/450).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 690i, included within the reference to sections 690 to 690i, was omitted from the Code.

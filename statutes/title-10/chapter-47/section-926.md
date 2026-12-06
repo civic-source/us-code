@@ -3,28 +3,22 @@ title: "Section 926 - Art. 126. Arson; burning property with intent to defraud"
 usc_title: 10
 usc_section: "926"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 926"
-generated_at: "2026-11-23T21:25:32.353Z"
+generated_at: "2026-12-06T16:15:50.654Z"
 status: "active"
 ---
 
 # § 926. Art. 126. Arson; burning property with intent to defraud
 
-- **(a)** Any person subject to this chapter who, willfully and maliciously, burns or sets on fire an inhabited dwelling, or any other structure, movable or immovable, wherein, to the knowledge of that person, there is at the time a human being, is guilty of aggravated arson and shall be punished as a court-martial may direct.
-- **(b)** Any person subject to this chapter who, willfully and maliciously, burns or sets fire to the property of another is guilty of simple arson and shall be punished as a court-martial may direct.
-- **(c)** Any person subject to this chapter who, willfully, maliciously, and with intent to defraud, burns or sets fire to any property shall be punished as a court-martial may direct.
+- **(a)** Aggravated Arson.— Any person subject to this chapter who, willfully and maliciously, burns or sets on fire an inhabited dwelling, or any other structure, movable or immovable, wherein, to the knowledge of that person, there is at the time a human being, is guilty of aggravated arson and shall be punished as a court-martial may direct.
+- **(b)** Simple Arson.— Any person subject to this chapter who, willfully and maliciously, burns or sets fire to the property of another is guilty of simple arson and shall be punished as a court-martial may direct.
+- **(c)** Burning Property With Intent to Defraud.— Any person subject to this chapter who, willfully, maliciously, and with intent to defraud, burns or sets fire to any property shall be punished as a court-martial may direct.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 926(a) 926(b) | 50:720(a). 50:720(b). | May 5, 1950, ch. 169, § 1 (Art. 126), 64 Stat. 141 . |
+| 926(a) 926(b) | 50:720(a). 50:720(b). | May 5, 1950, ch. 169, § 1 (Art. 126), 64 Stat. 141. |
 
-
-Aggravated Arson
-
-Simple Arson
-
-Burning Property With Intent to Defraud
 
 Historical and Revision Notes
 
@@ -39,3 +33,11 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 74; [Pub. L. 114–328, div. E, title LX, § 5440](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2953](https://www.govinfo.gov/link/statute/130/2953).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 926(a) 926(b) 50:720(a). 50:720(b). May 5, 1950, ch. 169, § 1 (Art. 126), 64 Stat. 141. In subsection (b), the words “of this section” are omitted as surplusage.
+Editorial Notes
+Amendments 2016—Pub. L. 114–328 amended section generally. Prior to amendment, section related to the offenses of aggravated arson and simple arson.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

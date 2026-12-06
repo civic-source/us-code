@@ -3,9 +3,9 @@ title: "Section 38 - Oklawaha River, Florida; Kyle and Young Canal and “Morris
 usc_title: 33
 usc_section: "38"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 38"
-generated_at: "2026-11-23T21:26:11.281Z"
+generated_at: "2026-12-06T16:16:27.270Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon the conveyance to the United States, free of cost, title to the land occupi
 ## Source Credit
 
 *(July 27, 1916, ch. 260, § 1, [39 Stat. 396](https://www.govinfo.gov/link/statute/39/396); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.

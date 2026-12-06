@@ -1,13 +1,17 @@
 ---
-title: "Section 3123b - Repealed. Pub. L. 115–334, title VII, § 7105 , Dec. 20, 2018 , 132 Stat. 4783"
+title: "Section 3123b - Repealed. Pub. L. 115–334, title VII, § 7105, Dec. 20, 2018, 132 Stat. 4783"
 usc_title: 7
 usc_section: "3123b"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3123b"
-generated_at: "2026-11-23T21:25:28.313Z"
+generated_at: "2026-12-06T16:15:46.374Z"
 status: "repealed"
 ---
 
-# § 3123b. Repealed. Pub. L. 115–334, title VII, § 7105 , Dec. 20, 2018 , 132 Stat. 4783
+# § 3123b. Repealed. Pub. L. 115–334, title VII, § 7105, Dec. 20, 2018, 132 Stat. 4783
 
+
+## Notes
+
+Section, Pub. L. 95–113, title XIV, § 1408B, as added Pub. L. 110–234, title VII, § 7104, May 22, 2008, 122 Stat. 1216, and Pub. L. 110–246, § 4(a), title VII, § 7104, June 18, 2008, 122 Stat. 1664, 1977, related to the establishment of a renewable energy committee.

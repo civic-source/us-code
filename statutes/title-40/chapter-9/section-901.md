@@ -3,9 +3,9 @@ title: "Section 901 - Purpose and policy"
 usc_title: 40
 usc_section: "901"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 901"
-generated_at: "2026-11-23T21:26:14.836Z"
+generated_at: "2026-12-06T16:16:32.239Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The purpose of this chapter is to promote harmonious intergovernmental relations
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 901 | 40:531. | June 30, 1949, ch. 288 , title VIII, § 802, as added Pub. L. 90–577, title V, § 501 , Oct. 16, 1968 , 82 Stat. 1104 . |
+| 901 | 40:531. | June 30, 1949, ch. 288, title VIII, § 802, as added Pub. L. 90–577, title V, § 501, Oct. 16, 1968, 82 Stat. 1104. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 16, 1968
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1127](https://www.govinfo.gov/link/statute/116/1127).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 901 40:531. June 30, 1949, ch. 288, title VIII, § 802, as added Pub. L. 90–577, title V, § 501, Oct. 16, 1968, 82 Stat. 1104.

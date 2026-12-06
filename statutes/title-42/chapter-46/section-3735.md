@@ -3,11 +3,17 @@ title: "Section 3735 - Transferred"
 usc_title: 42
 usc_section: "3735"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3735"
-generated_at: "2026-11-23T21:26:32.593Z"
+generated_at: "2026-12-06T16:16:45.012Z"
 status: "transferred"
 ---
 
 # § 3735. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 3735 was editorially reclassified as section 10134 of Title 34, Crime Control and Law Enforcement.
+Prior Provisions Prior sections 3735 to 3739 were omitted in the general amendment of title I of Pub. L. 90–351 by Pub. L. 96–157. Section 3735, Pub. L. 90–351, title I, § 305, June 19, 1968, 82 Stat. 202; Pub. L. 91–644, title I, § 4(7), Jan. 2, 1971, 84 Stat. 1883; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 203, related to reallocation of funds. Section 3736, Pub. L. 90–351, title I, § 306, June 19, 1968, 82 Stat. 202; Pub. L. 91–644, title I, § 4(8), Jan. 2, 1971, 84 Stat. 1883; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 203; Pub. L. 94–503, title I, § 113, Oct. 15, 1976, 90 Stat. 2415, related to allocation of funds. Section 3737, Pub. L. 90–351, title I, § 307, June 19, 1968, 82 Stat. 202; Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 204; Pub. L. 94–503, title I, § 114, Oct. 15, 1976, 90 Stat. 2415, related to priority programs and projects. Section 3738, Pub. L. 90–351, title I, § 308, as added Pub. L. 93–83, § 2, Aug. 6, 1973, 87 Stat. 204; amended Pub. L. 94–503, title I, § 115, Oct. 15, 1976, 90 Stat. 2415, related to Administration action upon State plans within prescribed time after date of submission. Section 3739, Pub. L. 90–351, title I, § 309, as added Pub. L. 94–503, title I, § 116, Oct. 15, 1976, 90 Stat. 2415, related to assistance and grants to aid State antitrust enforcement.

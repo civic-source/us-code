@@ -3,9 +3,9 @@ title: "Section 1221 - Individual right of action in certain reprisal cases"
 usc_title: 5
 usc_section: "1221"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1221"
-generated_at: "2026-11-23T21:25:23.112Z"
+generated_at: "2026-12-06T16:15:40.980Z"
 status: "active"
 ---
 
@@ -39,7 +39,7 @@ status: "active"
       - **(ii)** back pay and related benefits, medical costs incurred, travel expenses, any other reasonable and foreseeable consequential damages, and compensatory damages (including interest, reasonable expert witness fees, and costs).
     - **(B)** Corrective action shall include attorney’s fees and costs as provided for under paragraphs (2) and (3).
   - **(2)** If an employee, former employee, or applicant for employment is the prevailing party before the Merit Systems Protection Board, and the decision is based on a finding of a prohibited personnel practice, the agency involved shall be liable to the employee, former employee, or applicant for reasonable attorney’s fees and any other reasonable costs incurred.
-  - **(3)** If an employee, former emloyee, 1 1 So in original. Probably should be “employee,”. or applicant for employment is the prevailing party in an appeal from the Merit Systems Protection Board, the agency involved shall be liable to the employee, former employee, or applicant for reasonable attorney’s fees and any other reasonable costs incurred, regardless of the basis of the decision.
+  - **(3)** If an employee, former emloyee,1 1 So in original. Probably should be “employee,”. or applicant for employment is the prevailing party in an appeal from the Merit Systems Protection Board, the agency involved shall be liable to the employee, former employee, or applicant for reasonable attorney’s fees and any other reasonable costs incurred, regardless of the basis of the decision.
   - **(4)** Any corrective action ordered under this section to correct a prohibited personnel practice may include fees, costs, or damages reasonably incurred due to an agency investigation of the employee, if such investigation was commenced, expanded, or extended in retaliation for the disclosure or protected activity that formed the basis of the corrective action.
 - **(h)**
   - **(1)** An employee, former employee, or applicant for employment adversely affected or aggrieved by a final order or decision of the Board under this section may obtain judicial review of the order or decision.
@@ -51,3 +51,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–12, § 3(a)(13)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 29](https://www.govinfo.gov/link/statute/103/29); amended [Pub. L. 103–424](https://www.govinfo.gov/link/plaw/103/public/424), §§ 4, 8(b), Oct. 29, 1994, [108 Stat. 4363](https://www.govinfo.gov/link/statute/108/4363), 4365; [Pub. L. 112–199, title I](https://www.govinfo.gov/link/plaw/112/public/199), §§ 101(b)(1)(A), (2)(A), 104(c)(2), 107(b), 114(b), Nov. 27, 2012, [126 Stat. 1465](https://www.govinfo.gov/link/statute/126/1465), 1468, 1469, 1472; [Pub. L. 115–73, title I, § 102(b)](https://www.govinfo.gov/link/plaw/115/public/73), Oct. 26, 2017, [131 Stat. 1236](https://www.govinfo.gov/link/statute/131/1236); [Pub. L. 115–91, div. A, title X, § 1097(c)(3)(B)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1619](https://www.govinfo.gov/link/statute/131/1619).)*
+
+## Notes
+
+1 So in original. Probably should be “employee,”.
+Editorial Notes
+Amendments 2017—Subsec. (k). Pub. L. 115–91 added subsec. (k) and struck out former subsec. (k) which read as follows: “If the Merit Systems Protection Board grants a stay to an employee in probationary status under subsection (c), the head of the agency employing the employee shall give priority to a request for a transfer submitted by the employee.” Pub. L. 115–73 added subsec. (k). 2012—Subsec. (a). Pub. L. 112–199, § 101(b)(1)(A), inserted “or section 2302(b)(9)(A)(i), (B), (C), or (D)” after “section 2302(b)(8)”. Subsec. (e)(1). Pub. L. 112–199, § 101(b)(1)(A), (2)(A), inserted “or section 2302(b)(9)(A)(i), (B), (C), or (D)” after “section 2302(b)(8)” in two places and inserted “or protected activity” after “disclosure” wherever appearing. Subsec. (e)(2). Pub. L. 112–199, § 114(b), inserted “, after a finding that a protected disclosure was a contributing factor,” after “ordered if”. Subsec. (g)(1)(A)(ii). Pub. L. 112–199, § 107(b), substituted “any other reasonable and foreseeable consequential damages, and compensatory damages (including interest, reasonable expert witness fees, and costs).” for “and any other reasonable and foreseeable consequential changes.” Subsec. (g)(4). Pub. L. 112–199, § 104(c)(2), added par. (4). Subsec. (i). Pub. L. 112–199, § 101(b)(1)(A), inserted “or section 2302(b)(9)(A)(i), (B), (C), or (D)” after “section 2302(b)(8)”. 1994—Subsec. (d)(1). Pub. L. 103–424, § 4(a), added par. (1) and struck out former par. (1) which read as follows: “At the request of an employee, former employee, or applicant for employment seeking corrective action under subsection (a), the Board may issue a subpoena for the attendance and testimony of any person or the production of documentary or other evidence from any person if the Board finds that such subpoena is necessary for the development of relevant evidence.” Subsec. (e)(1). Pub. L. 103–424, § 4(b), which directed the amendment of section 1221(e)(1), without specifying the Code title to be amended, by inserting at end “The employee may demonstrate that the disclosure was a contributing factor in the personnel action through circumstantial evidence, such as evidence that— “(A) the official taking the personnel action knew of the disclosure; and “(B) the personnel action occurred within a period of time such that a reasonable person could conclude that the disclosure was a contributing factor in the personnel action.”, was executed to subsec. (e)(1) of this section to reflect the probable intent of Congress. Subsec. (f)(3). Pub. L. 103–424, § 4(c), added par. (3). Subsec. (g). Pub. L. 103–424, § 8(b), added par. (1) and redesignated former pars. (1) and (2) as (2) and (3), respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–199 effective 30 days after Nov. 27, 2012, see section 202 of Pub. L. 112–199, set out as a note under section 1204 of this title.
+Effective Date Subchapter effective 90 days following Apr. 10, 1989, see section 11 of Pub. L. 101–12, set out as an Effective Date of 1989 Amendment note under section 1201 of this title.

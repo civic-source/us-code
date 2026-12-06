@@ -3,9 +3,9 @@ title: "Section 4174 - Contracts: acquisition, construction, or furnishing of te
 usc_title: 10
 usc_section: "4174"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4174"
-generated_at: "2026-11-23T21:25:32.762Z"
+generated_at: "2026-12-06T16:15:51.400Z"
 status: "active"
 ---
 
@@ -36,7 +36,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2353(a) | 5:235e (1st sentence; and 2d sentence, less 2d and last provisos). 5:475j (1st sentence; and 2d sentence, less 2d and last provisos). | July 16, 1952, ch. 882, § 4 (less 3d and last sentences), 66 Stat. 725 . |
+| 2353(a) | 5:235e (1st sentence; and 2d sentence, less 2d and last provisos). 5:475j (1st sentence; and 2d sentence, less 2d and last provisos). | July 16, 1952, ch. 882, § 4 (less 3d and last sentences), 66 Stat. 725. |
 |  | 5:628e (1st sentence; and 2d sentence, less 2d and last provisos). |  |
 | 2353(b) | 5:235e (2d proviso of 2d sentence). |  |
 |  | 5:475j (2d proviso of 2d sentence). |  |
@@ -61,3 +61,13 @@ July 16, 1952, ch. 882, § 4
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 134, § 2353; [Pub. L. 115–232, div. B, title XXVIII, § 2801](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2260](https://www.govinfo.gov/link/statute/132/2260); renumbered § 4174 and amended [Pub. L. 116–283, div. A, title XVIII](https://www.govinfo.gov/link/plaw/116/public/283), §§ 1844(b)(1), 1845(b), Jan. 1, 2021, [134 Stat. 4245](https://www.govinfo.gov/link/statute/134/4245), 4247; [Pub. L. 117–81, div. A, title XVII, § 1701(u)(5)(B)](https://www.govinfo.gov/link/plaw/117/public/81), (6)(B), Dec. 27, 2021, [135 Stat. 2154](https://www.govinfo.gov/link/statute/135/2154); [Pub. L. 119–60, div. A, title II, § 214(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 774](https://www.govinfo.gov/link/statute/139/774).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2353(a) 5:235e (1st sentence; and 2d sentence, less 2d and last provisos). 5:475j (1st sentence; and 2d sentence, less 2d and last provisos). July 16, 1952, ch. 882, § 4 (less 3d and last sentences), 66 Stat. 725. 5:628e (1st sentence; and 2d sentence, less 2d and last provisos). 2353(b) 5:235e (2d proviso of 2d sentence). 5:475j (2d proviso of 2d sentence). 5:628e (2d proviso of 2d sentence). 2353(c) 5:235e (last proviso of 2d sentence). 5:475j (last proviso of 2d sentence). 5:628e (last proviso of 2d sentence). In subsection (a), the words “furnished to” and “for the use thereof” are omitted as surplusage. In subsections (a) and (b), the words “United States” are substituted for the word “Government”. In subsection (b), the introductory clause is substituted for 5:235e (words of 2d proviso before clause (1)), 475j, and 628e. The words “that * * * considers” are substituted for the words “as will in the opinion”. The words “an alternative” are substituted for the words “such other”. In subsection (c), the words “Proceeds of” are substituted for the words “That all moneys arising from”.
+Editorial Notes
+Amendments 2025—Subsec. (a). Pub. L. 119–60, § 214(a)(1), substituted “A covered contract” for “A contract of a military department”. Subsecs. (d) to (f). Pub. L. 119–60, § 214(a)(2), added subsecs. (d) to (f). 2021—Pub. L. 116–283, § 1845(b), as amended by Pub. L. 117–81, § 1701(u)(6)(B), renumbered section 2353 of this title as this section. Pub. L. 116–283, § 1844(b)(1), which directed the renumbering of section 2353 of this title as section 4141 instead of this section, was repealed by Pub. L. 117–81, § 1701(u)(5)(B). 2018—Subsec. (a). Pub. L. 115–232 inserted after first sentence “The acquisition or construction of these research, developmental, or test facilities shall be subject to the cost principles applicable to allowable contract expenses.” and at end “The Secretary of Defense and the Secretaries of the military departments shall promulgate regulations necessary to give full force and effect to this section.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 applicable as if included in the enactment of title XVIII of Pub. L. 116–283 as enacted, see section 1701(a)(2) of Pub. L. 117–81, set out in a note preceding section 3001 of this title and note below. Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.
+Regulations Pub. L. 119–60, div. A, title II, § 214(b), Dec. 18, 2025, 139 Stat. 775, provided that: “Not later than 180 days after the date of the enactment of this Act [Dec. 18, 2025], the Secretary of Defense shall issue or revise regulations (as necessary) to implement the amendments made by subsection (a) [amending this section].”
+Limitations on Modifications of Certain Government-Furnished Equipment; One-Time Authority To Transfer a Certain Military Prototype Pub. L. 111–84, div. A, title X, § 1043, Oct. 28, 2009, 123 Stat. 2456, as amended by Pub. L. 111–383, div. A, title X, § 1075(d)(12), Jan. 7, 2011, 124 Stat. 4373, which prohibited the transfer of an article of military equipment that was an end item of a major weapon system to a private entity for research, development, test and evaluation if significant modification of the equipment would be needed unless certain written certification was provided to Congress and allowed the Secretary of the Navy to make a certain one-time transfer, was repealed by Pub. L. 119–60, div. A, title VIII, § 811(b)(13)(B), Dec. 18, 2025, 139 Stat. 949.

@@ -3,9 +3,9 @@ title: "Section 10307 - Types of research and development"
 usc_title: 42
 usc_section: "10307"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10307"
-generated_at: "2026-11-23T21:26:33.360Z"
+generated_at: "2026-12-06T16:16:45.695Z"
 status: "active"
 ---
 
@@ -13,17 +13,22 @@ status: "active"
 
 The type of research and development to be undertaken under the authority of sections 10304 and 10305 of this title and to be encouraged by the institutes established under section 10303 of this title shall include the following:
 
-  - **(1)** Aspects of the hydrologic cycle;
-  - **(2)** Supply and demand for water;
-  - **(3)** Demineralization of saline and other impaired waters;
-  - **(4)** Conservation and best use of available supplies of water and methods of increasing such supplies;
-  - **(5)** Water reuse;
-  - **(6)** Depletion, contamination, and degradation of groundwater supplies;
-  - **(7)** Improvements in the productivity of water when used for agricultural, municipal, and commercial purposes;
-  - **(8)** The economic, legal, engineering, social, recreational, biological, geographic, ecological, and other aspects of water quality and quantity problems;
-  - **(9)** Scientific information dissemination activities, including identifying, assembling, and interpreting the results of scientific and engineering research on water resources problems; and
-  - **(10)** Providing means for improved communication of research results, having due regard for the varying conditions and needs for the respective States and regions.
+- **(1)** Aspects of the hydrologic cycle;
+- **(2)** Supply and demand for water;
+- **(3)** Demineralization of saline and other impaired waters;
+- **(4)** Conservation and best use of available supplies of water and methods of increasing such supplies;
+- **(5)** Water reuse;
+- **(6)** Depletion, contamination, and degradation of groundwater supplies;
+- **(7)** Improvements in the productivity of water when used for agricultural, municipal, and commercial purposes;
+- **(8)** The economic, legal, engineering, social, recreational, biological, geographic, ecological, and other aspects of water quality and quantity problems;
+- **(9)** Scientific information dissemination activities, including identifying, assembling, and interpreting the results of scientific and engineering research on water resources problems; and
+- **(10)** Providing means for improved communication of research results, having due regard for the varying conditions and needs for the respective States and regions.
 
 ## Source Credit
 
 *([Pub. L. 98–242, title I, § 108](https://www.govinfo.gov/link/plaw/98/public/242), Mar. 22, 1984, [98 Stat. 101](https://www.govinfo.gov/link/statute/98/101); [Pub. L. 101–397, § 1(k)](https://www.govinfo.gov/link/plaw/101/public/397), (l), Sept. 28, 1990, [104 Stat. 853](https://www.govinfo.gov/link/statute/104/853).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Par. (6). Pub. L. 101–397, § 1(k), which directed that “, contamination,” be inserted after “depletion”, was executed by making the insertion after “Depletion” to reflect the probable intent of Congress. Par. (8). Pub. L. 101–397, § 1(l), inserted “quality and quantity” after “water”.

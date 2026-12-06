@@ -3,17 +3,22 @@ title: "Section 502 - Remedies for infringement: Injunctions"
 usc_title: 17
 usc_section: "502"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 502"
-generated_at: "2026-11-23T21:25:41.719Z"
+generated_at: "2026-12-06T16:16:00.403Z"
 status: "active"
 ---
 
 # § 502. Remedies for infringement: Injunctions
 
-- **(a)** Any court having jurisdiction of a civil action arising under this title may, subject to the provisions of section 1498 of title 28 , grant temporary and final injunctions on such terms as it may deem reasonable to prevent or restrain infringement of a copyright.
+- **(a)** Any court having jurisdiction of a civil action arising under this title may, subject to the provisions of section 1498 of title 28, grant temporary and final injunctions on such terms as it may deem reasonable to prevent or restrain infringement of a copyright.
 - **(b)** Any such injunction may be served anywhere in the United States on the person enjoined; it shall be operative throughout the United States and shall be enforceable, by proceedings in contempt or otherwise, by any United States court having jurisdiction of that person. The clerk of the court granting the injunction shall, when requested by any other court in which enforcement of the injunction is sought, transmit promptly to the other court a certified copy of all the papers in the case on file in such clerk’s office.
 
 ## Source Credit
 
 *([Pub. L. 94–553, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2584](https://www.govinfo.gov/link/statute/90/2584).)*
+
+## Notes
+
+Historical and Revision Notes
+house report no. 94–1476 Section 502(a) [subsec. (a) of this section] reasserts the discretionary power of courts to grant injunctions and restraining orders, whether “preliminary,” “temporary,” “interlocutory,” “permanent,” or “final,” to prevent or stop infringements of copyright. This power is made subject to the provisions of section 1498 of title 28 dealing with infringement actions against the United States. The latter reference in section 502(a) makes it clear that the bill would not permit the granting of an injunction against an infringement for which the Federal Government is liable under section 1498. Under subsection (b), which is the counterpart of provisions in sections 112 and 113 of the present statute [sections 112 and 113 of former title 17], a copyright owner who has obtained an injunction in one State will be able to enforce it against a defendant located anywhere else in the United States.

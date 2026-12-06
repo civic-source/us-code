@@ -3,22 +3,22 @@ title: "Section 6804a - Availability of Federal, State, and local recreation pas
 usc_title: 16
 usc_section: "6804a"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6804a"
-generated_at: "2026-11-23T21:25:52.053Z"
+generated_at: "2026-12-06T16:16:07.780Z"
 status: "active"
 ---
 
 # § 6804a. Availability of Federal, State, and local recreation passes
 
-- **(a)**
-  - **(1)** To improve the availability of Federal, State, and local outdoor recreation passes, the Secretaries are encouraged to coordinate with States and counties regarding the availability of Federal, State, and local recreation passes to allow a purchaser to buy a Federal recreation pass, State recreation pass, and local recreation pass in a single transaction.
-  - **(2)** Passes covered by the program established under paragraph (1) include—
-    - **(A)** an America the Beautiful—the National Parks and Federal Recreational Lands Pass under section 6804 of this title ; and
+- **(a)** Establishment of program
+  - **(1)** In general To improve the availability of Federal, State, and local outdoor recreation passes, the Secretaries are encouraged to coordinate with States and counties regarding the availability of Federal, State, and local recreation passes to allow a purchaser to buy a Federal recreation pass, State recreation pass, and local recreation pass in a single transaction.
+  - **(2)** Included passes Passes covered by the program established under paragraph (1) include—
+    - **(A)** an America the Beautiful—the National Parks and Federal Recreational Lands Pass under section 6804 of this title; and
     - **(B)** any pass covering any fees charged by participating States and counties for entrance and recreational use of parks and public land in the participating States.
-- **(b)**
-  - **(1)** The Secretaries, after consultation with the States and counties, may enter into agreements with States and counties to coordinate the availability of passes as described in subsection (a).
-  - **(2)** Agreements between the Secretaries, States, and counties entered into pursuant to this section shall ensure that—
+- **(b)** Agreements with States and counties
+  - **(1)** In general The Secretaries, after consultation with the States and counties, may enter into agreements with States and counties to coordinate the availability of passes as described in subsection (a).
+  - **(2)** Revenue from pass sales Agreements between the Secretaries, States, and counties entered into pursuant to this section shall ensure that—
     - **(A)** funds from the sale of State or local passes are transferred to the appropriate State agency or county government;
     - **(B)** funds from the sale of Federal passes are transferred to the appropriate Federal agency; and
     - **(C)** fund transfers are completed by the end of a fiscal year for all pass sales occurring during the fiscal year.

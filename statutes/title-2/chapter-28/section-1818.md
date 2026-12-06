@@ -3,9 +3,9 @@ title: "Section 1818 - Rental or lease of storage space"
 usc_title: 2
 usc_section: "1818"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1818"
-generated_at: "2026-11-23T21:25:21.245Z"
+generated_at: "2026-12-06T16:15:39.603Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, the Architect of the Capitol, with t
 ## Source Credit
 
 *([Pub. L. 93–180, § 1](https://www.govinfo.gov/link/plaw/93/public/180), Dec. 13, 1973, [87 Stat. 704](https://www.govinfo.gov/link/statute/87/704).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 166d of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.

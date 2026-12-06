@@ -3,9 +3,9 @@ title: "Section 60702 - Establishment"
 usc_title: 34
 usc_section: "60702"
 chapter: 607
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 60702"
-generated_at: "2026-11-23T21:26:09.864Z"
+generated_at: "2026-12-06T16:16:26.525Z"
 status: "active"
 ---
 

@@ -3,15 +3,15 @@ title: "Section 6438 - Transition services"
 usc_title: 20
 usc_section: "6438"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6438"
-generated_at: "2026-11-23T21:25:47.516Z"
+generated_at: "2026-12-06T16:16:03.833Z"
 status: "active"
 ---
 
 # § 6438. Transition services
 
-- **(a)** Each State agency shall reserve not less than 15 percent and not more than 30 percent of the amount such agency receives under this subpart for any fiscal year to support—
+- **(a)** Transition services Each State agency shall reserve not less than 15 percent and not more than 30 percent of the amount such agency receives under this subpart for any fiscal year to support—
   - **(1)** projects that facilitate the transition of children and youth between State-operated institutions, or institutions in the State operated by the Secretary of the Interior, and schools served by local educational agencies or schools operated or funded by the Bureau of Indian Education; or
   - **(2)** the successful reentry of youth offenders, who are age 20 or younger and have received a regular high school diploma or its recognized equivalent, into postsecondary education, or career and technical training programs, through strategies designed to expose the youth to, and prepare the youth for, postsecondary education, or career and technical training programs, such as—
     - **(A)** preplacement programs that allow adjudicated or incarcerated youth to audit or attend courses on college, university, or community college campuses, or through programs provided in institutional settings;
@@ -22,9 +22,17 @@ status: "active"
       - **(iii)** information concerning, and assistance in obtaining, available student financial aid;
       - **(iv)** counseling services; and
       - **(v)** job placement services.
-- **(b)** A project supported under this section may be conducted directly by the State agency, or through a contract or other arrangement with one or more local educational agencies, other public agencies, or private nonprofit organizations.
-- **(c)** Nothing in this section shall be construed to prohibit a school that receives funds under subsection (a) from serving neglected and delinquent children and youth simultaneously with students with similar educational needs, in the same educational settings where appropriate.
+- **(b)** Conduct of projects A project supported under this section may be conducted directly by the State agency, or through a contract or other arrangement with one or more local educational agencies, other public agencies, or private nonprofit organizations.
+- **(c)** Rule of construction Nothing in this section shall be construed to prohibit a school that receives funds under subsection (a) from serving neglected and delinquent children and youth simultaneously with students with similar educational needs, in the same educational settings where appropriate.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title I, § 1418](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 107–110, title I, § 101](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1586](https://www.govinfo.gov/link/statute/115/1586); amended [Pub. L. 114–95, title I, § 1401(6)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1903](https://www.govinfo.gov/link/statute/129/1903).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6438, Pub. L. 89–10, title I, § 1418, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3597, related to transition services, prior to the general amendment of this subchapter by Pub. L. 107–110.
+Amendments 2015—Subsec. (a)(1). Pub. L. 114–95, § 1401(6)(A), added par. (1) and struck out former par. (1) which read as follows: “projects that facilitate the transition of children and youth from State-operated institutions to schools served by local educational agencies; or”. Subsec. (a)(2). Pub. L. 114–95, § 1401(6)(B), substituted “regular high school diploma” for “secondary school diploma” in introductory provisions and substituted “career” for “vocational” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

@@ -3,9 +3,9 @@ title: "Section 706 - Bills and resolutions: number and distribution"
 usc_title: 44
 usc_section: "706"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 706"
-generated_at: "2026-11-23T21:26:18.380Z"
+generated_at: "2026-12-06T16:16:34.289Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ There shall be printed of each Senate and House public bill and joint resolution
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1248](https://www.govinfo.gov/link/statute/82/1248).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 189 (Jan. 12, 1895, ch. 23, § 55, 28 Stat. 609; Jan. 20, 1905, ch. 50, § 2, 33 Stat. 611).

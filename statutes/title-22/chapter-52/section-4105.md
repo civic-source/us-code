@@ -3,9 +3,9 @@ title: "Section 4105 - Management rights"
 usc_title: 22
 usc_section: "4105"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4105"
-generated_at: "2026-11-23T21:25:58.626Z"
+generated_at: "2026-12-06T16:16:14.210Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 - **(a)** Subject to subsection (b), nothing in this subchapter shall affect the authority of any management official of the Department, in accordance with applicable law—
   - **(1)** to determine the mission, budget, organization, and internal security practices of the Department, and the number of individuals in the Service or in the Department;
-  - **(2)** to hire, assign, direct, lay off, and retain individuals in the Service or in the Department, to suspend, remove, or take other disciplinary action against such individuals, and to determine the number of members of the Service to be promoted and to remove the name of or delay the promotion of any member in accordance with regulations prescribed under section 4005(b) of this title ;
-  - **(3)** to conduct reductions in force, and to prescribe regulations for the separation of employees pursuant to such reductions in force conducted under section 4010a of this title ;
+  - **(2)** to hire, assign, direct, lay off, and retain individuals in the Service or in the Department, to suspend, remove, or take other disciplinary action against such individuals, and to determine the number of members of the Service to be promoted and to remove the name of or delay the promotion of any member in accordance with regulations prescribed under section 4005(b) of this title;
+  - **(3)** to conduct reductions in force, and to prescribe regulations for the separation of employees pursuant to such reductions in force conducted under section 4010a of this title;
   - **(4)** to assign work, to make determinations with respect to contracting out, and to determine the personnel by which the operations of the Department shall be conducted;
   - **(5)** to fill positions from any appropriate source;
   - **(6)** to determine the need for uniform personnel policies and procedures between or among the agencies to which this subchapter applies; and
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–465, title I, § 1005](https://www.govinfo.gov/link/plaw/96/public/465), Oct. 17, 1980, [94 Stat. 2131](https://www.govinfo.gov/link/statute/94/2131); [Pub. L. 103–236, title I, § 181(b)](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 417](https://www.govinfo.gov/link/statute/108/417); [Pub. L. 103–415, § 1(jj)(2)](https://www.govinfo.gov/link/plaw/103/public/415), Oct. 25, 1994, [108 Stat. 4303](https://www.govinfo.gov/link/statute/108/4303).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a)(3) to (7). Pub. L. 103–236, as amended by Pub. L. 103–415, added par. (3) and redesignated former pars. (3) to (6) as (4) to (7), respectively.

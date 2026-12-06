@@ -3,9 +3,9 @@ title: "Section 4331 - Regulations"
 usc_title: 38
 usc_section: "4331"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4331"
-generated_at: "2026-11-23T21:26:16.810Z"
+generated_at: "2026-12-06T16:16:31.708Z"
 status: "active"
 ---
 
@@ -17,8 +17,16 @@ status: "active"
   - **(2)** The following entities may prescribe regulations to carry out the activities of such entities under this chapter:
     - **(A)** The Merit Systems Protection Board.
     - **(B)** The Office of Special Counsel.
-    - **(C)** The agencies referred to in section 2302(a)(2)(C)(ii) of title 5 .
+    - **(C)** The agencies referred to in section 2302(a)(2)(C)(ii) of title 5.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3168](https://www.govinfo.gov/link/statute/108/3168); amended [Pub. L. 109–233, title V, § 503(14)](https://www.govinfo.gov/link/plaw/109/public/233), June 15, 2006, [120 Stat. 417](https://www.govinfo.gov/link/statute/120/417).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 4331 was renumbered section 7631 of this title.
+Amendments 2006—Subsec. (b)(2)(C). Pub. L. 109–233 substituted “section 2302(a)(2)(C)(ii)” for “section 2303(a)(2)(C)(ii)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

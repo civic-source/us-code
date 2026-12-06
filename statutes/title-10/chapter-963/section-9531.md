@@ -3,20 +3,20 @@ title: "Section 9531 - Commercial Augmentation Space Reserve"
 usc_title: 10
 usc_section: "9531"
 chapter: 963
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9531"
-generated_at: "2026-11-23T21:25:33.007Z"
+generated_at: "2026-12-06T16:15:51.826Z"
 status: "active"
 ---
 
 # § 9531. Commercial Augmentation Space Reserve
 
-- **(a)** The Secretary may carry out a program to be known as the “Commercial Augmentation Space Reserve” program. Under the program, the Secretary may include in a contract for the procurement of space products or services one or more provisions under which a qualified contractor agrees to provide additional space products or services to the Department of Defense on an as-needed basis under circumstances determined by the Secretary.
-- **(b)** In carrying out the program under subsection (a), the Secretary—
+- **(a)** Program.— The Secretary may carry out a program to be known as the “Commercial Augmentation Space Reserve” program. Under the program, the Secretary may include in a contract for the procurement of space products or services one or more provisions under which a qualified contractor agrees to provide additional space products or services to the Department of Defense on an as-needed basis under circumstances determined by the Secretary.
+- **(b)** Security Measures.— In carrying out the program under subsection (a), the Secretary—
   - **(1)** shall ensure that each contract under, and qualified contractor participating in, the program complies with applicable security measures, including any security measures required under the National Industrial Security program (or any successor to such program); and
   - **(2)** may establish and implement such additional security measures as the Secretary determines appropriate to protect the national security interests of the United States.
-- **(c)** In determining the quantity of business to be received under a space product or services contract pursuant to subsection (a), the Secretary may use as a factor the relative amount of space product or service committed to the program under subsection (a) by the qualified contractor involved.
-- **(d)** In this section:
+- **(c)** Commitment of Space Products or Services as a Business Factor.— In determining the quantity of business to be received under a space product or services contract pursuant to subsection (a), the Secretary may use as a factor the relative amount of space product or service committed to the program under subsection (a) by the qualified contractor involved.
+- **(d)** Definitions.— In this section:
   - **(1)** The term “citizen of the United States” means—
     - **(A)** an individual who is a citizen of the United States;
     - **(B)** a partnership each of whose partners is an individual who is a citizen of the United States; or
@@ -25,14 +25,12 @@ status: "active"
   - **(3)** The term “Secretary” means the Secretary of Defense.
   - **(4)** The term “space products or services” means commercial products and commercial services (as those terms are defined in section 2.101 of the Federal Acquisition Regulation) and noncommercial products and noncommercial services offered by commercial companies that operate to, through, or from space, including any required terrestrial ground, support, and network systems and associated services that can be used to support military functions and missions.
 
-Program
-
-Security Measures
-
-Commitment of Space Products or Services as a Business Factor
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 118–159, div. A, title XVI, § 1602(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2158](https://www.govinfo.gov/link/statute/138/2158); amended [Pub. L. 119–60, div. A, title XVII, § 1701(a)(39)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1210](https://www.govinfo.gov/link/statute/139/1210).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 9531, act Aug. 10, 1956, ch. 1041, 70A Stat. 575, authorized Secretary of the Air Force to procure aircraft and equipment and facilities necessary for the maintenance and operation of the Air Force, prior to repeal by Pub. L. 103–160, div. A, title VIII, § 823(2), Nov. 30, 1993, 107 Stat. 1707.
+Amendments 2025—Pub. L. 119–60 struck out period after “Reserve” in section catchline.

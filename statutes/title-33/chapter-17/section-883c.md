@@ -3,9 +3,9 @@ title: "Section 883c - Geomagnetic data; collection, correlation, and disseminat
 usc_title: 33
 usc_section: "883c"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 883c"
-generated_at: "2026-11-23T21:26:11.344Z"
+generated_at: "2026-12-06T16:16:27.370Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ To provide for the orderly collection of geomagnetic data from domestic and fore
 ## Source Credit
 
 *(Aug. 6, 1947, ch. 504, § 3, [61 Stat. 787](https://www.govinfo.gov/link/statute/61/787); 1965 Reorg. Plan No. 2, eff. July 13, 1965, 30 F.R. 8819, [79 Stat. 1318](https://www.govinfo.gov/link/statute/79/1318); 1970 Reorg. Plan No. 4, eff. Oct. 3, 1970, 35 F.R. 15627, [84 Stat. 2090](https://www.govinfo.gov/link/statute/84/2090).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Office of Director of Coast and Geodetic Survey abolished and Coast and Geodetic Survey consolidated with Weather Bureau to form a new agency in Department of Commerce to be known as Environmental Science Services Administration, by Reorg. Plan No. 2 of 1965, eff. July 13, 1965, 30 F.R. 8819, 79 Stat. 1318, set out as a note under section 851 of this title. The Reorg. Plan also transferred to Secretary of Commerce all functions of Coast and Geodetic Survey and Director. Subsequently, Environmental Science Services Administration abolished and National Oceanic and Atmospheric Administration established by Reorg. Plan No. 4 of 1970, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090, set out in the Appendix to Title 5, Government Organization and Employees. By Department Organization Order 25–5A, Secretary delegated to NOAA his functions under this chapter of the Code. By order of Acting Associate Administrator of NOAA, organizational name of Coast and Geodetic Survey changed to National Ocean Survey. For further details, see note set out under section 851 of this title.

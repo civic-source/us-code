@@ -3,9 +3,9 @@ title: "Section 672 - Marshal"
 usc_title: 28
 usc_section: "672"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 672"
-generated_at: "2026-11-23T21:26:01.071Z"
+generated_at: "2026-12-06T16:16:16.815Z"
 status: "active"
 ---
 
@@ -26,3 +26,12 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 918](https://www.govinfo.gov/link/statute/62/918); [Pub. L. 88–279, § 2](https://www.govinfo.gov/link/plaw/88/public/279), Mar. 10, 1964, [78 Stat. 158](https://www.govinfo.gov/link/statute/78/158); [Pub. L. 97–390, § 2](https://www.govinfo.gov/link/plaw/97/public/390), Dec. 29, 1982, [96 Stat. 1958](https://www.govinfo.gov/link/statute/96/1958).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 325, 331, and section 13d of title 40, U.S.C., 1940 ed., Public Buildings, Property and Works (Mar. 3, 1911, ch. 231, §§ 219, 224, 36 Stat. 1152, 1153; April 11, 1928, ch. 358, 45 Stat. 424; May 7, 1934, ch. 222, § 4, 48 Stat. 668). This section consolidates part of section 325 of title 28, U.S.C., 1940 ed., with section 331 of such title and section 13d of title 40, U.S.C., 1940 ed. Provisions of section 325 of title 28, U.S.C., 1940 ed., relating to appointment of clerk and reporter of the Supreme Court are incorporated in sections 671 and 673 of this title. Provision of section 331 of title 28, U.S.C., 1940 ed., fixing the marshal’s salary at “not to exceed $5,500 per annum” was omitted and the court given authority to fix the salary in conformity with sections 671 and 673 of this title relating to the clerk and the reporter. Part of subsection (c)(5) is new. It recognizes the propriety of certification by the Court Librarian of vouchers for expenditures for the library. (See reviser’s note under section 674 of this title.) The marshal’s duties as superintendent of the Supreme Court building are incorporated in section 13c of title 40, U.S.C., 1940 ed. Changes were made in phraseology.
+Editorial Notes
+Amendments 1982—Subsec. (c)(8). Pub. L. 97–390 added par. (8). 1964—Subsec. (c)(6). Pub. L. 88–279, § 2(a), struck out “except the clerk, his deputies and employees,” after “employees of the Court”. Subsec. (c)(7). Pub. L. 88–279, § 2(b), added par. (7).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1964 Amendment Amendment by Pub. L. 88–279 effective upon appropriation and availability of funds to pay salaries and other expenses of the clerk’s office, see section 4 of Pub. L. 88–279, set out as a note under section 671 of this title.
+Appropriations Annual appropriations to carry out amendment of this section by Pub. L. 88–279, see section 3 of Pub. L. 88–279, set out as a note under section 671 of this title.

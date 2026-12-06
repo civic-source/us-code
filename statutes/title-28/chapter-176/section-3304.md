@@ -3,22 +3,22 @@ title: "Section 3304 - Transfer fraudulent as to a debt to the United States"
 usc_title: 28
 usc_section: "3304"
 chapter: 176
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 3304"
-generated_at: "2026-11-23T21:26:01.145Z"
+generated_at: "2026-12-06T16:16:16.934Z"
 status: "active"
 ---
 
 # § 3304. Transfer fraudulent as to a debt to the United States
 
-- **(a)** Except as provided in section 3307, a transfer made or obligation incurred by a debtor is fraudulent as to a debt to the United States which arises before the transfer is made or the obligation is incurred if—
+- **(a)** Debt Arising Before Transfer.— Except as provided in section 3307, a transfer made or obligation incurred by a debtor is fraudulent as to a debt to the United States which arises before the transfer is made or the obligation is incurred if—
   - **(1)**
     - **(A)** the debtor makes the transfer or incurs the obligation without receiving a reasonably equivalent value in exchange for the transfer or obligation; and
     - **(B)** the debtor is insolvent at that time or the debtor becomes insolvent as a result of the transfer or obligation; or
   - **(2)**
     - **(A)** the transfer was made to an insider for an antecedent debt, the debtor was insolvent at the time; and
     - **(B)** the insider had reasonable cause to believe that the debtor was insolvent.
-- **(b)**
+- **(b)** Transfers Without Regard to Date of Judgment.—
   - **(1)** Except as provided in section 3307, a transfer made or obligation incurred by a debtor is fraudulent as to a debt to the United States, whether such debt arises before or after the transfer is made or the obligation is incurred, if the debtor makes the transfer or incurs the obligation—
     - **(A)** with actual intent to hinder, delay, or defraud a creditor; or
     - **(B)** without receiving a reasonably equivalent value in exchange for the transfer or obligation if the debtor—
@@ -37,10 +37,11 @@ status: "active"
     - **(J)** the transfer occurred shortly before or shortly after a substantial debt was incurred; and
     - **(K)** the debtor transferred the essential assets of the business to a lienor who transferred the assets to an insider of the debtor.
 
-Debt Arising Before Transfer
-
-Transfers Without Regard to Date of Judgment
-
 ## Source Credit
 
 *(Added [Pub. L. 101–647, title XXXVI, § 3611](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4961](https://www.govinfo.gov/link/statute/104/4961).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Nov. 29, 1990, and applicable with respect to certain actions for debts owed the United States pending in court on that effective date, see section 3631 of Pub. L. 101–647, set out as a note under section 3001 of this title.

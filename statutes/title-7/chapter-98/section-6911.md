@@ -1,15 +1,19 @@
 ---
-title: "Section 6911 - Repealed. Pub. L. 115–334, title XII, § 12414(a)(1) , Dec. 20, 2018 , 132 Stat. 4981"
+title: "Section 6911 - Repealed. Pub. L. 115–334, title XII, § 12414(a)(1), Dec. 20, 2018, 132 Stat. 4981"
 usc_title: 7
 usc_section: "6911"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6911"
-generated_at: "2026-11-23T21:25:28.402Z"
+generated_at: "2026-12-06T16:15:46.500Z"
 status: "repealed"
 ---
 
-# § 6911. Repealed. Pub. L. 115–334, title XII, § 12414(a)(1) , Dec. 20, 2018 , 132 Stat. 4981
+# § 6911. Repealed. Pub. L. 115–334, title XII, § 12414(a)(1), Dec. 20, 2018, 132 Stat. 4981
 
 
-“Nothing in the amendments made by this section [repealing sections 6911, 6913, 6914, 6917, 6935, 6963, 6972, and 7013 of this title] shall be construed as affecting—
+## Notes
+
+Section, Pub. L. 103–354, title II, § 211, Oct. 13, 1994, 108 Stat. 3209; Pub. L. 104–127, title VII, § 722(c), Apr. 4, 1996, 110 Stat. 1115; Pub. L. 107–171, title VI, § 6201(d)(3), May 13, 2002, 116 Stat. 419, related to transfer of Department functions to Secretary of Agriculture.
+Statutory Notes and Related Subsidiaries
+Construction of 2018 Amendment Pub. L. 115–334, title XII, § 12414(c), Dec. 20, 2018, 132 Stat. 4981, provided that: “Nothing in the amendments made by this section [repealing sections 6911, 6913, 6914, 6917, 6935, 6963, 6972, and 7013 of this title] shall be construed as affecting— “(1) the authority of the Secretary to continue to carry out a function vested in, and performed by, the Secretary as of the date of enactment of this Act [Dec. 20, 2018] under any provision of Federal law other than the provisions repealed by subsections (a) and (b); or “(2) the authority of an agency, office, officer, or employee of the Department of Agriculture to continue to perform all functions delegated or assigned to the agency, office, officer, or employee as of the date of enactment of this Act any provision of Federal law other than the provisions repealed by subsections (a) and (b).”

@@ -3,38 +3,31 @@ title: "Section 2 - Pretrial conference"
 usc_title: 10
 usc_section: "2"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:32.362Z"
+generated_at: "2026-12-06T16:15:50.672Z"
 status: "active"
 ---
 
 # § 949p–2. Pretrial conference
 
-- **(a)** At any time after service of charges, any party may move for a pretrial conference to consider matters relating to classified information that may arise in connection with the prosecution.
-- **(b)** Following a motion under subsection (a), or sua sponte, the military judge shall promptly hold a pretrial conference. Upon request by either party, the court shall hold such conference ex parte to the extent necessary to protect classified information from disclosure, in accordance with the practice of the Federal courts under the Classified Information Procedures Act (18 U.S.C. App.).
-- **(c)**
-  - **(1)** At the pretrial conference, the military judge shall establish the timing of—
+- **(a)** Motion.— At any time after service of charges, any party may move for a pretrial conference to consider matters relating to classified information that may arise in connection with the prosecution.
+- **(b)** Conference.— Following a motion under subsection (a), or sua sponte, the military judge shall promptly hold a pretrial conference. Upon request by either party, the court shall hold such conference ex parte to the extent necessary to protect classified information from disclosure, in accordance with the practice of the Federal courts under the Classified Information Procedures Act (18 U.S.C. App.).
+- **(c)** Matters To Be Established at Pretrial Conference.—
+  - **(1)** Timing of subsequent actions.— At the pretrial conference, the military judge shall establish the timing of—
     - **(A)** requests for discovery;
-    - **(B)** the provision of notice required by section 949p–5 of this title ; and
-    - **(C)** the initiation of the procedure established by section 949p–6 of this title .
-  - **(2)** At the pretrial conference, the military judge may also consider any matter—
+    - **(B)** the provision of notice required by section 949p–5 of this title; and
+    - **(C)** the initiation of the procedure established by section 949p–6 of this title.
+  - **(2)** Other matters.— At the pretrial conference, the military judge may also consider any matter—
     - **(A)** which relates to classified information; or
     - **(B)** which may promote a fair and expeditious trial.
-- **(d)** No admission made by the accused or by any counsel for the accused at a pretrial conference under this section may be used against the accused unless the admission is in writing and is signed by the accused and by the counsel for the accused.
-
-Motion
-
-Conference
-
-Matters To Be Established at Pretrial Conference.—
-
-Timing of subsequent actions
-
-Other matters
-
-Effect of Admissions by Accused at Pretrial Conference
+- **(d)** Effect of Admissions by Accused at Pretrial Conference.— No admission made by the accused or by any counsel for the accused at a pretrial conference under this section may be used against the accused unless the admission is in writing and is signed by the accused and by the counsel for the accused.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–84, div. A, title XVIII, § 1802](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2591](https://www.govinfo.gov/link/statute/123/2591).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Classified Information Procedures Act, referred to in subsec. (b), is Pub. L. 96–456, Oct. 15, 1980, 94 Stat. 2025, which is set out in the Appendix to Title 18, Crimes and Criminal Procedure.

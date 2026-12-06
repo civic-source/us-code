@@ -3,41 +3,29 @@ title: "Section 51309 - Academic degree"
 usc_title: 46
 usc_section: "51309"
 chapter: 513
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 51309"
-generated_at: "2026-11-23T21:26:37.229Z"
+generated_at: "2026-12-06T16:16:49.533Z"
 status: "active"
 ---
 
 # § 51309. Academic degree
 
-- **(a)**
-  - **(1)** The Superintendent of the United States Merchant Marine Academy may confer the degree of bachelor of science on an individual who—
+- **(a)** Bachelor’s Degree.—
+  - **(1)** In general.— The Superintendent of the United States Merchant Marine Academy may confer the degree of bachelor of science on an individual who—
     - **(A)** has met the conditions prescribed by the Secretary of Transportation; and
     - **(B)** if a citizen of the United States, has passed the examination for a merchant marine officer’s license.
-  - **(2)** An individual not able or allowed to take the examination for a merchant marine officer’s license solely due to a documented medical or psychological condition shall not be denied a degree for not taking the examination.
-- **(b)** The Superintendent of the Academy may confer a master’s degree on an individual who has met the conditions prescribed by the Secretary. A master’s degree program may be funded through non-appropriated funds. To maintain the appropriate academic standards, the program shall be accredited by the appropriate accreditation body. Nonappropriated funds received for this purpose shall be credited to the Maritime Administration’s Operations and Training appropriation, to remain available until expended, for those expenses directly related to the purpose of such receipts. The Superintendent shall maintain a separate and detailed accounting of nonappropriated fund receipts and all associated expenses. The Secretary may prescribe regulations necessary to administer such a program.
-- **(c)** Graduation from the Academy does not entitle an individual to hold a license authorizing service on a merchant vessel.
-- **(d)** In this section the term “documented medical or psychological condition” means, with respect to an individual, a physical disqualification or psychological condition, including a mental health condition arising from sexual assault or sexual harassment, for which the individual has been treated or is being treated by a medical or psychological provider.
+  - **(2)** Effect of physical or psychological disqualification.— An individual not able or allowed to take the examination for a merchant marine officer’s license solely due to a documented medical or psychological condition shall not be denied a degree for not taking the examination.
+- **(b)** Master’s Degree.— The Superintendent of the Academy may confer a master’s degree on an individual who has met the conditions prescribed by the Secretary. A master’s degree program may be funded through non-appropriated funds. To maintain the appropriate academic standards, the program shall be accredited by the appropriate accreditation body. Nonappropriated funds received for this purpose shall be credited to the Maritime Administration’s Operations and Training appropriation, to remain available until expended, for those expenses directly related to the purpose of such receipts. The Superintendent shall maintain a separate and detailed accounting of nonappropriated fund receipts and all associated expenses. The Secretary may prescribe regulations necessary to administer such a program.
+- **(c)** Graduation Not Entitlement To Hold License.— Graduation from the Academy does not entitle an individual to hold a license authorizing service on a merchant vessel.
+- **(d)** Definition of Documented Medical or Psychological Condition.— In this section the term “documented medical or psychological condition” means, with respect to an individual, a physical disqualification or psychological condition, including a mental health condition arising from sexual assault or sexual harassment, for which the individual has been treated or is being treated by a medical or psychological provider.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 51309(a) | 46 App.:1295b(g)(1). | June 29, 1936, ch. 858 , title XIII, § 1303(g), as added Pub. L. 96–453, § 2 , Oct. 15, 1980 , 94 Stat. 2002 ; restated Pub. L. 108–136, title XXXV, § 3515(c) , Nov. 24, 2003 , 117 Stat. 1794 . |
+| 51309(a) | 46 App.:1295b(g)(1). | June 29, 1936, ch. 858, title XIII, § 1303(g), as added Pub. L. 96–453, § 2, Oct. 15, 1980, 94 Stat. 2002; restated Pub. L. 108–136, title XXXV, § 3515(c), Nov. 24, 2003, 117 Stat. 1794. |
 | 51309(b) | 46 App.:1295b(g)(2). |  |
-| 51309(c) | 46 App.:1295b(b)(8). | June 29, 1936, ch. 858 , title XIII, § 1303(b)(8), as added Pub. L. 96–453, § 2 , Oct. 15, 1980 , 94 Stat. 1997 ; Pub. L. 99–368, § 5 , Aug. 1, 1986 , 100 Stat. 776 . |
+| 51309(c) | 46 App.:1295b(b)(8). | June 29, 1936, ch. 858, title XIII, § 1303(b)(8), as added Pub. L. 96–453, § 2, Oct. 15, 1980, 94 Stat. 1997; Pub. L. 99–368, § 5, Aug. 1, 1986, 100 Stat. 776. |
 
-
-Bachelor’s Degree
-
-In general
-
-Effect of physical or psychological disqualification
-
-Master’s Degree
-
-Graduation Not Entitlement To Hold License
-
-Definition of Documented Medical or Psychological Condition
 
 Historical and Revision Notes
 
@@ -78,3 +66,9 @@ Aug. 1, 1986
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1574](https://www.govinfo.gov/link/statute/120/1574); [Pub. L. 111–84, div. C, title XXXV, § 3514](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2724](https://www.govinfo.gov/link/statute/123/2724); [Pub. L. 117–263, div. C, title XXXV, § 3511](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3065](https://www.govinfo.gov/link/statute/136/3065).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 51309(a) 46 App.:1295b(g)(1). June 29, 1936, ch. 858, title XIII, § 1303(g), as added Pub. L. 96–453, § 2, Oct. 15, 1980, 94 Stat. 2002; restated Pub. L. 108–136, title XXXV, § 3515(c), Nov. 24, 2003, 117 Stat. 1794. 51309(b) 46 App.:1295b(g)(2). 51309(c) 46 App.:1295b(b)(8). June 29, 1936, ch. 858, title XIII, § 1303(b)(8), as added Pub. L. 96–453, § 2, Oct. 15, 1980, 94 Stat. 1997; Pub. L. 99–368, § 5, Aug. 1, 1986, 100 Stat. 776.
+Editorial Notes
+Amendments 2022—Subsec. (a)(2). Pub. L. 117–263, § 3511(1), in heading, inserted “or psychological” after “physical”, and, in text, inserted “able or” before “allowed” and substituted “solely due to a documented medical or psychological condition shall” for “only because of physical disqualification may”. Subsec. (d). Pub. L. 117–263, § 3511(2), added subsec. (d). 2009—Subsec. (b). Pub. L. 111–84 inserted before last sentence “Nonappropriated funds received for this purpose shall be credited to the Maritime Administration’s Operations and Training appropriation, to remain available until expended, for those expenses directly related to the purpose of such receipts. The Superintendent shall maintain a separate and detailed accounting of nonappropriated fund receipts and all associated expenses.”

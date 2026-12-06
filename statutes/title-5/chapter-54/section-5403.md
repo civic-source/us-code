@@ -3,9 +3,9 @@ title: "Section 5403 - Human Capital Performance Fund"
 usc_title: 5
 usc_section: "5403"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5403"
-generated_at: "2026-11-23T21:25:23.259Z"
+generated_at: "2026-12-06T16:15:41.164Z"
 status: "active"
 ---
 
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–136, div. A, title XI, § 1129(a)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1642](https://www.govinfo.gov/link/statute/117/1642).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5403, added Pub. L. 95–454, title V, § 501, Oct. 13, 1978, 92 Stat. 1182; amended Pub. L. 98–615, title II, § 201(a), Nov. 8, 1984, 98 Stat. 3209; Pub. L. 101–509, title V, § 529 [title I, § 101(b)(4)(C)], Nov. 5, 1990, 104 Stat. 1427, 1439; Pub. L. 102–378, § 2(38), Oct. 2, 1992, 106 Stat. 1351, related to general pay increases, prior to repeal by Pub. L. 103–89, § 3(a)(1), (c), Sept. 30, 1993, 107 Stat. 981, 983, eff. Nov. 1, 1993.

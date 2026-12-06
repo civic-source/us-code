@@ -3,9 +3,9 @@ title: "Section 1701n - Reduction of vulnerability of congested urban areas to e
 usc_title: 12
 usc_section: "1701n"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1701n"
-generated_at: "2026-11-23T21:25:36.850Z"
+generated_at: "2026-12-06T16:15:55.751Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Department of Housing and Urban Development, and any other departments or ag
 ## Source Credit
 
 *(Aug. 2, 1954, ch. 649, title VIII, § 811, [68 Stat. 646](https://www.govinfo.gov/link/statute/68/646); [Pub. L. 90–19, § 10(g)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 23](https://www.govinfo.gov/link/statute/81/23).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Housing Act of 1954, and not as part of the National Housing Act which comprises this chapter.
+Amendments 1967—Pub. L. 90–19 substituted “Department of Housing and Urban Development” for “Housing and Home Finance Agency, including its constituent agencies”.

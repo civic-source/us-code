@@ -3,9 +3,9 @@ title: "Section 1404 - Alternative method of withdrawal liability payments"
 usc_title: 29
 usc_section: "1404"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1404"
-generated_at: "2026-11-23T21:26:02.302Z"
+generated_at: "2026-12-06T16:16:17.836Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A multiemployer plan may adopt rules providing for other terms and conditions fo
 ## Source Credit
 
 *([Pub. L. 93–406, title IV, § 4224](https://www.govinfo.gov/link/plaw/93/public/406), as added [Pub. L. 96–364, title I, § 104(2)](https://www.govinfo.gov/link/plaw/96/public/364), Sept. 26, 1980, [94 Stat. 1242](https://www.govinfo.gov/link/statute/94/1242).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–406, known as the Employee Retirement Income Security Act of 1974. Titles I, III, and IV of such Act are classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1001 of this title and Tables.

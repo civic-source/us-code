@@ -1,13 +1,19 @@
 ---
-title: "Section 1382k - Repealed. Pub. L. 97–123, § 2(h) , Dec. 29, 1981 , 95 Stat. 1661"
+title: "Section 1382k - Repealed. Pub. L. 97–123, § 2(h), Dec. 29, 1981, 95 Stat. 1661"
 usc_title: 42
 usc_section: "1382k"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1382k"
-generated_at: "2026-11-23T21:26:31.343Z"
+generated_at: "2026-12-06T16:16:43.924Z"
 status: "repealed"
 ---
 
-# § 1382k. Repealed. Pub. L. 97–123, § 2(h) , Dec. 29, 1981 , 95 Stat. 1661
+# § 1382k. Repealed. Pub. L. 97–123, § 2(h), Dec. 29, 1981, 95 Stat. 1661
 
+
+## Notes
+
+Section, act Aug. 14, 1935, ch. 531, title XVI, § 1622, as added Aug. 13, 1981, Pub. L. 97–35, title XXII, § 2201(g), 95 Stat. 833, related to benefits for individuals formerly receiving minimum benefits.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective with respect to benefits for months after December 1981, see section 2(j)(2) of Pub. L. 97–123, set out as an Effective Date of 1981 Amendment note under section 415 of this title. Pub. L. 97–35, title XXII, § 2201(h), Aug. 13, 1981, 95 Stat. 834, which provided for the effective date of this section and the other enactments and amendments made by section 2201 of Pub. L. 97–35, was repealed by Pub. L. 97–123, § 2(j)(1), Dec. 29, 1981, 95 Stat. 1661.

@@ -3,9 +3,9 @@ title: "Section 433a - Perry’s Victory and International Peace Memorial; estab
 usc_title: 16
 usc_section: "433a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 433a"
-generated_at: "2026-11-23T21:25:51.525Z"
+generated_at: "2026-12-06T16:16:07.044Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President of the United States is authorized to establish by proclamation th
 ## Source Credit
 
 *(June 2, 1936, ch. 477, § 1, [49 Stat. 1393](https://www.govinfo.gov/link/statute/49/1393); [Pub. L. 92–568, § 1](https://www.govinfo.gov/link/plaw/92/public/568), Oct. 26, 1972, [86 Stat. 1181](https://www.govinfo.gov/link/statute/86/1181).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Perry’s Victory and International Peace Memorial” substituted in text for “Perry’s Victory and International Peace Memorial National Monument” to conform to the redesignation provided in section 1 of Pub. L. 92–568, classified to section 433f–1 of this title.
+Executive Documents
+Establishment of Memorial; Boundaries Memorial and boundaries established by Presidential Proc. No. 2182, July 6, 1936, 50 Stat. 1734.

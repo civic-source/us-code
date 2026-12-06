@@ -3,9 +3,9 @@ title: "Section 130a - Financial and program audit by Secretary"
 usc_title: 20
 usc_section: "130a"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 130a"
-generated_at: "2026-11-23T21:25:46.954Z"
+generated_at: "2026-12-06T16:16:03.378Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Funds appropriated in this Act or subsequent Departments of Labor, Health and Hu
 ## Source Credit
 
 *([Pub. L. 102–394, title III, § 301](https://www.govinfo.gov/link/plaw/102/public/394), Oct. 6, 1992, [106 Stat. 1819](https://www.govinfo.gov/link/statute/106/1819).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Departments of Labor, Health and Human Services, and Education, and Related Agencies Appropriations Act, 1993, and contained additional provisions relating to the American Printing House for the Blind, Gallaudet University, and the National Technical Institute for the Deaf, which are set out as sections 106a and 4363 of this title, respectively.

@@ -3,9 +3,9 @@ title: "Section 923 - Notice"
 usc_title: 11
 usc_section: "923"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 923"
-generated_at: "2026-11-23T21:25:34.945Z"
+generated_at: "2026-12-06T16:15:54.108Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There shall be given notice of the commencement of a case under this chapter, no
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2623](https://www.govinfo.gov/link/statute/92/2623).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 923 of the House amendment represents a compromise with respect to the notice provisions contained in comparable provisions of the House bill and Senate amendment. As a general matter, title 11 leaves most procedural issues to be determined by the Rules of Bankruptcy Procedure. Section 923 of the House amendment contains certain important aspects of procedure that have been retained from present law. It is anticipated that the Rules of Bankruptcy Procedure will adopt rules similar to the present rules for chapter IX of the Bankruptcy Act [chapter 9 of former title 11].
+house report no. 95–595 The notice provisions in section 923 are significantly more sparse than those provided under section 85(d) of chapter IX [section 405(d) of former title 11]. The exact contours of the notice to be given under chapter 9 are left to the Rules. Because the Rules deal with notice in a municipal case (Rule 9–14), and because section 405(d) of title IV of the bill continues those Rules in effect to the extent not inconsistent with the bill, the notice provisions of current law and Rules would continue to apply.

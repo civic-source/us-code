@@ -3,9 +3,9 @@ title: "Section 46 - Duties of Secretary"
 usc_title: 20
 usc_section: "46"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 46"
-generated_at: "2026-11-23T21:25:46.913Z"
+generated_at: "2026-12-06T16:16:03.336Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Board of Regents shall take charge of the building and prop
 ## Source Credit
 
 *(R.S. § 5583; Oct. 25, 1951, ch. 562, § 2(4), [65 Stat. 639](https://www.govinfo.gov/link/statute/65/639).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5583 derived from act Aug. 10, 1846, ch. 178, § 7, 9 Stat. 105.
+Amendments 1951—Act Oct. 25, 1951, inserted “until no longer needed in conducting current business”.

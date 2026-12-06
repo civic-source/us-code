@@ -3,18 +3,18 @@ title: "Section 4815 - Enforcement"
 usc_title: 7
 usc_section: "4815"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4815"
-generated_at: "2026-11-23T21:25:28.354Z"
+generated_at: "2026-12-06T16:15:46.430Z"
 status: "active"
 ---
 
 # § 4815. Enforcement
 
-- **(a)**
+- **(a)** Jurisdiction of district court; referral of civil actions to Attorney General
   - **(1)** A district court of the United States shall have jurisdiction specifically to enforce, and to prevent and restrain a person from violating an order, rule, or regulation issued under this chapter.
   - **(2)** A civil action authorized to be brought under this subsection shall be referred to the Attorney General for appropriate action, except that the Secretary is not required to refer to the Attorney General a violation of this chapter if the Secretary believes that the administration and enforcement of this chapter would be adequately served by providing a suitable written notice or warning to a person who committed such violation or by administrative action under subsection (b).
-- **(b)**
+- **(b)** Penalties for willful violations; issuance of cease-and-desist orders; judicial review of orders; penalty for failure to obey cease-and-desist order
   - **(1)**
     - **(A)** A person who willfully violates an order, rule, or regulation issued by the Secretary under this chapter may be assessed—
       - **(i)** a civil penalty by the Secretary of not more than $1,000 for each such violation; and
@@ -35,8 +35,13 @@ status: "active"
   - **(4)**
     - **(A)** If a person fails to pay a valid civil penalty imposed under this subsection by the Secretary, the Secretary shall refer the matter to the Attorney General for recovery of the amount assessed in an appropriate district court of the United States.
     - **(B)** In such action, the validity and appropriateness of the order imposing such civil penalty shall not be subject to review.
-- **(c)** The remedies provided in subsections (a) and (b) shall be in addition to, and not exclusive of, other remedies that may be available.
+- **(c)** Availability of additional remedies The remedies provided in subsections (a) and (b) shall be in addition to, and not exclusive of, other remedies that may be available.
 
 ## Source Credit
 
 *([Pub. L. 99–198, title XVI, § 1626](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1620](https://www.govinfo.gov/link/statute/99/1620).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1986, see section 1631 of Pub. L. 99–198, set out as a note under section 4801 of this title.

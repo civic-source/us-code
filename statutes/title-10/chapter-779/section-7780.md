@@ -3,9 +3,9 @@ title: "Section 7780 - Acquisition of buildings in District of Columbia"
 usc_title: 10
 usc_section: "7780"
 chapter: 779
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7780"
-generated_at: "2026-11-23T21:25:32.879Z"
+generated_at: "2026-12-06T16:15:51.616Z"
 status: "active"
 ---
 
@@ -17,10 +17,13 @@ status: "active"
   - **(2)** a building occupied by any other agency of the United States; or
   - **(3)** space in such a dwelling house or building.
 
+  The Secretary shall determine, and pay out of funds appropriated for the payment of rent by the Department of the Army, just compensation for that use. If the amount of the compensation is not satisfactory to the person entitled to it, the Secretary shall pay 75 percent of it to that person, and the claimant is entitled to recover by action against the United States an additional amount that, when added to the amount paid by the Secretary, is determined by the court to be just compensation for that use.
+
+
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4780(a) | 40:37. | July 9, 1918, ch. 143 (3d proviso under “Barracks and Quarters”), 40 Stat. 861 . |
-| 4780(b) | 40:41. | July 8, 1918, ch. 139 (2d par. under “War Department”), 40 Stat. 826 . |
+| 4780(a) | 40:37. | July 9, 1918, ch. 143 (3d proviso under “Barracks and Quarters”), 40 Stat. 861. |
+| 4780(b) | 40:41. | July 8, 1918, ch. 139 (2d par. under “War Department”), 40 Stat. 826. |
 
 
 Historical and Revision Notes
@@ -40,3 +43,11 @@ July 8, 1918, ch. 139
 ## Source Credit
 
 *(Added [Pub. L. 85–861, § 1(105)(A)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1489](https://www.govinfo.gov/link/statute/72/1489), § 4780; renumbered § 7780, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4780(a) 40:37. July 9, 1918, ch. 143 (3d proviso under “Barracks and Quarters”), 40 Stat. 861. 4780(b) 40:41. July 8, 1918, ch. 139 (2d par. under “War Department”), 40 Stat. 826. In subsection (a), the words “may acquire by lease” are substituted for the words “is authorized, in his discretion, to rent or lease”. The word “needed” is substituted for the word “required”. In subsection (b), the words “At any time” are inserted for clarity. The word “may” is substituted for the words “is authorized”. The word “agency” is substituted for the word “branch”. Clause (3) is inserted for clarity. The word “determine” is substituted for the word “ascertain”. The words “out of funds appropriated for the payment of rent by” are substituted for the words “within the limits of the appropriations for rent made by any act making appropriations for”. The word “is” is substituted for the word “be”. The words “so ascertained” and “in the manner provided by sections 41(20) and 250 of Title 28” are omitted as surplusage, since those sections were repealed in 1948 and replaced by sections 1346, 1491, 1496, 1501, 1503, 2401, 2402, and 2501 of that title.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4780 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

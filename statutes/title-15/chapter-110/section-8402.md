@@ -3,15 +3,15 @@ title: "Section 8402 - Prohibitions against certain unfair and deceptive Interne
 usc_title: 15
 usc_section: "8402"
 chapter: 110
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8402"
-generated_at: "2026-11-23T21:25:40.082Z"
+generated_at: "2026-12-06T16:15:58.729Z"
 status: "active"
 ---
 
 # § 8402. Prohibitions against certain unfair and deceptive Internet sales practices
 
-- **(a)** It shall be unlawful for any post-transaction third party seller to charge or attempt to charge any consumer’s credit card, debit card, bank account, or other financial account for any good or service sold in a transaction effected on the Internet, unless—
+- **(a)** Requirements for certain Internet-based sales It shall be unlawful for any post-transaction third party seller to charge or attempt to charge any consumer’s credit card, debit card, bank account, or other financial account for any good or service sold in a transaction effected on the Internet, unless—
   - **(1)** before obtaining the consumer’s billing information, the post-transaction third party seller has clearly and conspicuously disclosed to the consumer all material terms of the transaction, including—
     - **(A)** a description of the goods or services being offered;
     - **(B)** the fact that the post-transaction third party seller is not affiliated with the initial merchant, which may include disclosure of the name of the post-transaction third party in a manner that clearly differentiates the post-transaction third party seller from the initial merchant; and
@@ -21,11 +21,11 @@ status: "active"
       - **(i)** the full account number of the account to be charged; and
       - **(ii)** the consumer’s name and address and a means to contact the consumer; and
     - **(B)** requiring the consumer to perform an additional affirmative action, such as clicking on a confirmation button or checking a box that indicates the consumer’s consent to be charged the amount disclosed.
-- **(b)** It shall be unlawful for an initial merchant to disclose a credit card, debit card, bank account, or other financial account number, or to disclose other billing information that is used to charge a customer of the initial merchant, to any post-transaction third party seller for use in an Internet-based sale of any goods or services from that post-transaction third party seller.
-- **(c)** Nothing in this chapter shall be construed to supersede, modify, or otherwise affect the requirements of the Electronic Funds 1 1 So in original. Probably should be “Fund”. Transfer Act ( 15 U.S.C. 1693 et seq.) or any regulation promulgated thereunder.
-- **(d)** In this section:
-  - **(1)** The term “initial merchant” means a person that has obtained a consumer’s billing information directly from the consumer through an Internet transaction initiated by the consumer.
-  - **(2)** The term “post-transaction third party seller” means a person that—
+- **(b)** Prohibition on data-pass used to facilitate certain deceptive Internet sales transactions It shall be unlawful for an initial merchant to disclose a credit card, debit card, bank account, or other financial account number, or to disclose other billing information that is used to charge a customer of the initial merchant, to any post-transaction third party seller for use in an Internet-based sale of any goods or services from that post-transaction third party seller.
+- **(c)** Application with other law Nothing in this chapter shall be construed to supersede, modify, or otherwise affect the requirements of the Electronic Funds 1 1 So in original. Probably should be “Fund”. Transfer Act (15 U.S.C. 1693 et seq.) or any regulation promulgated thereunder.
+- **(d)** Definitions In this section:
+  - **(1)** Initial merchant The term “initial merchant” means a person that has obtained a consumer’s billing information directly from the consumer through an Internet transaction initiated by the consumer.
+  - **(2)** Post-transaction third party seller The term “post-transaction third party seller” means a person that—
     - **(A)** sells, or offers for sale, any good or service on the Internet;
     - **(B)** solicits the purchase of such goods or services on the Internet through an initial merchant after the consumer has initiated a transaction with the initial merchant; and
     - **(C)** is not—
@@ -36,3 +36,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–345, § 3](https://www.govinfo.gov/link/plaw/111/public/345), Dec. 29, 2010, [124 Stat. 3619](https://www.govinfo.gov/link/statute/124/3619).)*
+
+## Notes
+
+1 So in original. Probably should be “Fund”.
+Editorial Notes
+References in Text The Electronic Fund Transfer Act, referred to in subsec. (c), is title IX of Pub. L. 90–321, as added by Pub. L. 95–630, title XX, § 2001, Nov. 10, 1978, 92 Stat. 3728, which is classified generally to subchapter VI (§ 1693 et seq.) of chapter 41 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of this title and Tables.

@@ -3,9 +3,9 @@ title: "Section 2216 - Rate of interest"
 usc_title: 33
 usc_section: "2216"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2216"
-generated_at: "2026-11-23T21:26:11.424Z"
+generated_at: "2026-12-06T16:16:27.518Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever a non-Federal interest is required or elects to repay an amount under t
 ## Source Credit
 
 *([Pub. L. 99–662, title I, § 106](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4089](https://www.govinfo.gov/link/statute/100/4089).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 99–662, Nov. 17, 1986, 100 Stat. 4082, known as the Water Resources Development Act of 1986. For complete classification of this Act to the Code, see Short Title note set out under section 2201 of this title and Tables.

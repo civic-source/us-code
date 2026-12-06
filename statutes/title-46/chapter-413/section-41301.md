@@ -3,30 +3,24 @@ title: "Section 41301 - Complaints"
 usc_title: 46
 usc_section: "41301"
 chapter: 413
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 41301"
-generated_at: "2026-11-23T21:26:37.196Z"
+generated_at: "2026-12-06T16:16:49.487Z"
 status: "active"
 ---
 
 # § 41301. Complaints
 
-- **(a)** A person may file with the Federal Maritime Commission a sworn complaint alleging a violation of this part, except section 41307(b)(1). If the complaint is filed within 3 years after the claim accrues, the complainant may seek reparations for an injury to the complainant caused by the violation.
-- **(b)** The Commission shall provide a copy of the complaint to the person named in the complaint. Within a reasonable time specified by the Commission, the person shall satisfy the complaint or answer it in writing.
-- **(c)** If the complaint is not satisfied, the Commission shall investigate the complaint in an appropriate manner and make an appropriate order.
+- **(a)** In General.— A person may file with the Federal Maritime Commission a sworn complaint alleging a violation of this part, except section 41307(b)(1). If the complaint is filed within 3 years after the claim accrues, the complainant may seek reparations for an injury to the complainant caused by the violation.
+- **(b)** Notice and Response.— The Commission shall provide a copy of the complaint to the person named in the complaint. Within a reasonable time specified by the Commission, the person shall satisfy the complaint or answer it in writing.
+- **(c)** If Complaint Not Satisfied.— If the complaint is not satisfied, the Commission shall investigate the complaint in an appropriate manner and make an appropriate order.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 41301(a) | 46 App.:1710(a), (g) (related to time limit). | Pub. L. 98–237, § 11(a) , (b), (g) (related to time limit), Mar. 20, 1984 , 98 Stat. 80 ; Pub. L. 98–595, § 3(b)(2) , Oct. 30, 1984 , 98 Stat. 3132 ; Pub. L. 105–258, title I, § 110 , Oct. 14, 1998 , 112 Stat. 1911 . |
+| 41301(a) | 46 App.:1710(a), (g) (related to time limit). | Pub. L. 98–237, § 11(a), (b), (g) (related to time limit), Mar. 20, 1984, 98 Stat. 80; Pub. L. 98–595, § 3(b)(2), Oct. 30, 1984, 98 Stat. 3132; Pub. L. 105–258, title I, § 110, Oct. 14, 1998, 112 Stat. 1911. |
 | 41301(b) | 46 App.:1710(b) (1st sentence). |  |
 | 41301(c) | 46 App.:1710(b) (last sentence). |  |
 
-
-In General
-
-Notice and Response
-
-If Complaint Not Satisfied
 
 Historical and Revision Notes
 
@@ -57,3 +51,7 @@ Oct. 14, 1998
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1545](https://www.govinfo.gov/link/statute/120/1545).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 41301(a) 46 App.:1710(a), (g) (related to time limit). Pub. L. 98–237, § 11(a), (b), (g) (related to time limit), Mar. 20, 1984, 98 Stat. 80; Pub. L. 98–595, § 3(b)(2), Oct. 30, 1984, 98 Stat. 3132; Pub. L. 105–258, title I, § 110, Oct. 14, 1998, 112 Stat. 1911. 41301(b) 46 App.:1710(b) (1st sentence). 41301(c) 46 App.:1710(b) (last sentence). In subsection (a), the words “If the complaint is filed within 3 years after the claim accrues” are substituted for “For any complaint filed within 3 years after the cause of action accrued” in 46 App. U.S.C. 1710(g) to alert the reader to that time limitation.

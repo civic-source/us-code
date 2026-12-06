@@ -3,18 +3,25 @@ title: "Section 8354 - Expenditures for cooperative agreements to lease aircraft
 usc_title: 7
 usc_section: "8354"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8354"
-generated_at: "2026-11-23T21:25:28.475Z"
+generated_at: "2026-12-06T16:15:46.597Z"
 status: "active"
 ---
 
 # § 8354. Expenditures for cooperative agreements to lease aircraft
 
-  - **(1)** serve a mutual interest of the parties to the agreement in carrying out the programs administered by the Animal and Plant Health Inspection Service, Wildlife Services; and
-  - **(2)** all parties will contribute resources to the accomplishment of these objectives; award of a cooperative agreement authorized by the Secretary may be made for an initial term not to exceed 5 years.
+On and after November 10, 2005, notwithstanding any other provision of law, the Secretary of Agriculture may use appropriations available to the Secretary for activities authorized under sections 8351 to 8353 1 1 See Reference in Text note below. of this title, under this or any other Act, to enter into cooperative agreements, with a State, political subdivision, or agency thereof, a public or private agency, organization, or any other person, to lease aircraft if the Secretary determines that the objectives of the agreement will: (1) serve a mutual interest of the parties to the agreement in carrying out the programs administered by the Animal and Plant Health Inspection Service, Wildlife Services; and (2) all parties will contribute resources to the accomplishment of these objectives; award of a cooperative agreement authorized by the Secretary may be made for an initial term not to exceed 5 years.
 
 
 ## Source Credit
 
 *([Pub. L. 109–97, title VII, § 749](https://www.govinfo.gov/link/plaw/109/public/97), Nov. 10, 2005, [119 Stat. 2156](https://www.govinfo.gov/link/statute/119/2156).)*
+
+## Notes
+
+1 See Reference in Text note below.
+Editorial Notes
+References in Text Sections 8351 to 8353 of this title, referred to in text, was in the original a reference to “sections 426–426c of title 7, United States Code” and was translated as meaning act Mar. 2, 1931, ch. 370, 46 Stat. 1468, and Pub. L. 100–202, §101(k) [title I], Dec. 22, 1987, 101 Stat. 1329–322, 1329–331, which were formerly classified to sections 426 to 426c of this title. Sections 1 and 3 of the act of Mar. 2, 1931, which were formerly classified to sections 426 and 426b of this title, were editorially reclassified as sections 8351 and 8352, respectively, of this title. Section 2 of the act of Mar. 2, 1931, which was formerly classified to section 426a of this title, was omitted from the Code as obsolete. Pub. L. 100–202, §101(k) [title I], Dec. 22, 1987, 101 Stat. 1329–322, 1329–331, which was formerly classified to section 426c of this title, was editorially reclassified as section 8353 of this title.
+Codification Section was formerly classified to section 426d of this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions Provisions similar to those in this section were contained in the following prior appropriation acts: Pub. L. 108–447, div. A, title VII, § 758, Dec. 8, 2004, 118 Stat. 2846. Pub. L. 108–199, div. A, title VII, § 776, Jan. 23, 2004, 118 Stat. 41.

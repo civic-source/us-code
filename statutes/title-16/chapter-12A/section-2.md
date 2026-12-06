@@ -3,9 +3,9 @@ title: "Section 2 - Bonds; limitation of issuance under sections 831n and 831n�
 usc_title: 16
 usc_section: "2"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:51.775Z"
+generated_at: "2026-12-06T16:16:07.377Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No bonds shall be issued by the Corporation after the date of enactment of this 
 ## Source Credit
 
 *(May 18, 1933, ch. 32, § 15b, as added July 26, 1939, ch. 366, [53 Stat. 1083](https://www.govinfo.gov/link/statute/53/1083).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in text, probably means July 26, 1939.

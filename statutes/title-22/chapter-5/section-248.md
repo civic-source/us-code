@@ -1,13 +1,17 @@
 ---
-title: "Section 248 - Repealed. June 25, 1948, ch. 645, § 21 , 62 Stat. 862 , eff. Sept. 1, 1948"
+title: "Section 248 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff. Sept. 1, 1948"
 usc_title: 22
 usc_section: "248"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 248"
-generated_at: "2026-11-23T21:25:58.317Z"
+generated_at: "2026-12-06T16:16:13.651Z"
 status: "repealed"
 ---
 
-# § 248. Repealed. June 25, 1948, ch. 645, § 21 , 62 Stat. 862 , eff. Sept. 1, 1948
+# § 248. Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff. Sept. 1, 1948
 
+
+## Notes
+
+Section, act June 20, 1936, ch. 635, §§ 1, 2, 49 Stat. 1557, related to prohibition against commercial use of arms of Swiss Confederation. See former section 708 of Title 18, Crimes and Criminal Procedure.

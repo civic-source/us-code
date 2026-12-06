@@ -3,9 +3,9 @@ title: "Section 1469 - Authority to invest in State housing corporations"
 usc_title: 12
 usc_section: "1469"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1469"
-generated_at: "2026-11-23T21:25:36.846Z"
+generated_at: "2026-12-06T16:15:55.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Congress finds that Federal savings and loan associations and national banks
 ## Source Credit
 
 *([Pub. L. 93–100, § 5(a)](https://www.govinfo.gov/link/plaw/93/public/100), Aug. 16, 1973, [87 Stat. 343](https://www.govinfo.gov/link/statute/87/343).)*
+
+## Notes
+
+Editorial Notes
+References in Text This section, referred to in text, means section 5 of Pub. L. 93–100, which enacted this section and section 1470 of this title and amended sections 24 and 1464 of this title.
+Codification Section was not enacted as part of the Home Owners’ Loan Act of 1933 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 93–100, § 8, Aug. 16, 1973, 87 Stat. 348, provided that: “The provisions of this Act [enacting this section and sections 1470 and 1832 of this title, amending sections 24, 461 note, 1464, 1725, 1727 and 1828 of this title, and enacting provisions set out as notes under section 548 of this title] shall take effect on the thirtieth day after the date of its enactment [Aug. 16, 1973], except that the amendments made by sections 1 and 5 [enacting this section and section 1470 of this title and amending sections 24, 461 note, and 1464 of this title] shall take effect on the date of enactment of this Act [Aug. 16, 1973].”

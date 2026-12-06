@@ -3,15 +3,15 @@ title: "Section 6902 - Objectives and national policy"
 usc_title: 42
 usc_section: "6902"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6902"
-generated_at: "2026-11-23T21:26:32.991Z"
+generated_at: "2026-12-06T16:16:45.362Z"
 status: "active"
 ---
 
 # § 6902. Objectives and national policy
 
-- **(a)** The objectives of this chapter are to promote the protection of health and the environment and to conserve valuable material and energy resources by—
+- **(a)** Objectives The objectives of this chapter are to promote the protection of health and the environment and to conserve valuable material and energy resources by—
   - **(1)** providing technical and financial assistance to State and local governments and interstate agencies for the development of solid waste management plans (including resource recovery and resource conservation systems) which will promote improved solid waste management techniques (including more effective organizational arrangements), new and improved methods of collection, separation, and recovery of solid waste, and the environmentally safe disposal of nonrecoverable residues;
   - **(2)** providing training grants in occupations involving the design, operation, and maintenance of solid waste disposal systems;
   - **(3)** prohibiting future open dumping on the land and requiring the conversion of existing open dumps to facilities which do not pose a danger to the environment or to health;
@@ -23,8 +23,14 @@ status: "active"
   - **(9)** promoting a national research and development program for improved solid waste management and resource conservation techniques, more effective organizational arrangements, and new and improved methods of collection, separation, and recovery, and recycling of solid wastes and environmentally safe disposal of nonrecoverable residues;
   - **(10)** promoting the demonstration, construction, and application of solid waste management, resource recovery, and resource conservation systems which preserve and enhance the quality of air, water, and land resources; and
   - **(11)** establishing a cooperative effort among the Federal, State, and local governments and private enterprise in order to recover valuable materials and energy from solid waste.
-- **(b)** The Congress hereby declares it to be the national policy of the United States that, wherever feasible, the generation of hazardous waste is to be reduced or eliminated as expeditiously as possible. Waste that is nevertheless generated should be treated, stored, or disposed of so as to minimize the present and future threat to human health and the environment.
+- **(b)** National policy The Congress hereby declares it to be the national policy of the United States that, wherever feasible, the generation of hazardous waste is to be reduced or eliminated as expeditiously as possible. Waste that is nevertheless generated should be treated, stored, or disposed of so as to minimize the present and future threat to human health and the environment.
 
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 1003](https://www.govinfo.gov/link/plaw/89/public/272), as added [Pub. L. 94–580, § 2](https://www.govinfo.gov/link/plaw/94/public/580), Oct. 21, 1976, [90 Stat. 2798](https://www.govinfo.gov/link/statute/90/2798); amended [Pub. L. 98–616, title I, § 101(b)](https://www.govinfo.gov/link/plaw/98/public/616), Nov. 8, 1984, [98 Stat. 3224](https://www.govinfo.gov/link/statute/98/3224).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 3251 of this title, prior to the general amendment of the Solid Waste Disposal Act by Pub. L. 94–580.
+Amendments 1984—Subsec. (a). Pub. L. 98–616, § 101(b)(1), designated existing provisions as subsec. (a). Subsec. (a)(4) to (11). Pub. L. 98–616, § 101(b)(2), struck out par. (4) which provided for regulating the treatment, storage, transportation, and disposal of hazardous wastes which have adverse effects on health and the environment, added pars. (4) to (7), and redesignated former pars. (5) to (8) as (8) to (11), respectively. Subsec. (b). Pub. L. 98–616, § 101(b)(1), added subsec. (b).

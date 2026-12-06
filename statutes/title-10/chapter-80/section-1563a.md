@@ -3,15 +3,15 @@ title: "Section 1563a - Honorary promotions on the initiative of the Department 
 usc_title: 10
 usc_section: "1563a"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1563a"
-generated_at: "2026-11-23T21:25:32.509Z"
+generated_at: "2026-12-06T16:15:50.938Z"
 status: "active"
 ---
 
 # § 1563a. Honorary promotions on the initiative of the Department of Defense
 
-- **(a)**
+- **(a)** In General.—
   - **(1)** Under regulations prescribed by the Secretary of Defense, the Secretary of a military department may make an honorary promotion, including a posthumous honorary promotion, of a former member or retired member of the armed forces to any grade not exceeding the grade of major general or rear admiral (upper half).
   - **(2)** The honorary grade to which a member described in paragraph (1) is promoted shall be commensurate with such member’s contributions to the armed forces or the national defense.
   - **(3)** The Secretary of a military department is not authorized to make an honorary promotion under paragraph (1) solely on the basis that a member described in paragraph (1) was recommended for such promotion prior to separating from the armed forces.
@@ -20,18 +20,15 @@ status: "active"
     - **(B)** For purposes of this paragraph, an officer is an independent officer if—
       - **(i)** the officer has no relationship with the former member or retired member of the armed forces whose proposed honorary promotion is the subject of review by the board on which such officer will serve under this paragraph; and
       - **(ii)** the officer has no personal interest in the proposed honorary promotion.
-- **(b)** The Secretary of a military department may not make an honorary promotion pursuant to subsection (a) until 60 days after the date on which the Secretary submits to the Committees on Armed Services of the Senate and the House of Representatives a notice of the determination to make the promotion, including a detailed discussion of the rationale supporting the determination.
-- **(c)** Upon making an honorary promotion pursuant to subsection (a), the Secretary of the military department concerned shall expeditiously notify the former member or retired member concerned, or the next of kin of such former member or retired member if such former member or retired member is deceased, of the promotion.
-- **(d)** Any promotion pursuant to this section is honorary, and shall not affect the pay, retired pay, or other benefits from the United States to which the former member or retired member concerned is entitled or would have been entitled based on the military service of such former member or retired member, nor affect any benefits to which any other person is or may become entitled based on the military service of such former member or retired member.
-
-In General
-
-Notice to Congress
-
-Notice of Promotion
-
-Nature of Promotion
+- **(b)** Notice to Congress.— The Secretary of a military department may not make an honorary promotion pursuant to subsection (a) until 60 days after the date on which the Secretary submits to the Committees on Armed Services of the Senate and the House of Representatives a notice of the determination to make the promotion, including a detailed discussion of the rationale supporting the determination.
+- **(c)** Notice of Promotion.— Upon making an honorary promotion pursuant to subsection (a), the Secretary of the military department concerned shall expeditiously notify the former member or retired member concerned, or the next of kin of such former member or retired member if such former member or retired member is deceased, of the promotion.
+- **(d)** Nature of Promotion.— Any promotion pursuant to this section is honorary, and shall not affect the pay, retired pay, or other benefits from the United States to which the former member or retired member concerned is entitled or would have been entitled based on the military service of such former member or retired member, nor affect any benefits to which any other person is or may become entitled based on the military service of such former member or retired member.
 
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. A, title V, § 523(a)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3597](https://www.govinfo.gov/link/statute/134/3597); amended [Pub. L. 118–31, div. A, title XVII, § 1741(a)(6)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 680](https://www.govinfo.gov/link/statute/137/680); [Pub. L. 119–60, div. A, title V, § 523](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 864](https://www.govinfo.gov/link/statute/139/864).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a)(1). Pub. L. 119–60, § 523(1)(A), substituted “the Secretary of a military department may make an honorary promotion, including a posthumous honorary promotion, of a former” for “the Secretary may make an honorary promotion (whether or not posthumous) of a former” and struck out “if the Secretary determines that the promotion is merited” before period at end. Subsec. (a)(2) to (4). Pub. L. 119–60, § 523(1)(B), added pars. (2) to (4) and struck out former par. (2) which read as follows: “The authority to make an honorary promotion under this subsection shall apply notwithstanding that the promotion is not otherwise authorized by law.” Subsec. (b). Pub. L. 119–60, § 523(2), substituted “The Secretary of a military department” for “The Secretary”. Subsec. (c). Pub. L. 119–60, § 523(3), substituted “the Secretary of the military department concerned” for “the Secretary”. 2023—Subsec. (a)(1). Pub. L. 118–31 substituted “general or” for “general,” and struck out “, or an equivalent grade in the Space Force” after “rear admiral (upper half)”.

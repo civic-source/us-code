@@ -3,9 +3,9 @@ title: "Section 320303 - Regulations"
 usc_title: 54
 usc_section: "320303"
 chapter: 3203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 320303"
-generated_at: "2026-11-23T21:26:42.806Z"
+generated_at: "2026-12-06T16:16:55.467Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary, the Secretary of Agriculture, and the Secretary of the Army shall
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 320303 | 16 U.S.C. 432 (last sentence). | June 8, 1906, ch. 3060, § 4 , 34 Stat. 225 . |
+| 320303 | 16 U.S.C. 432 (last sentence). | June 8, 1906, ch. 3060, § 4, 34 Stat. 225. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ June 8, 1906, ch. 3060, § 4
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3260](https://www.govinfo.gov/link/statute/128/3260).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 320303 16 U.S.C. 432 (last sentence). June 8, 1906, ch. 3060, § 4, 34 Stat. 225.

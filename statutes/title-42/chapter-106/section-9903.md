@@ -3,22 +3,27 @@ title: "Section 9903 - Authorization of appropriations"
 usc_title: 42
 usc_section: "9903"
 chapter: 106
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9903"
-generated_at: "2026-11-23T21:26:33.323Z"
+generated_at: "2026-12-06T16:16:45.669Z"
 status: "active"
 ---
 
 # § 9903. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated such sums as may be necessary for each of fiscal years 1999 through 2003 to carry out the provisions of this chapter (other than sections 9922 and 9923 of this title).
-- **(b)** Of the amounts appropriated under subsection (a) for each fiscal year, the Secretary shall reserve—
+- **(a)** In general There are authorized to be appropriated such sums as may be necessary for each of fiscal years 1999 through 2003 to carry out the provisions of this chapter (other than sections 9922 and 9923 of this title).
+- **(b)** Reservations Of the amounts appropriated under subsection (a) for each fiscal year, the Secretary shall reserve—
   - **(1)** ½ of 1 percent for carrying out section 9905 of this title (relating to payments for territories);
   - **(2)** 1½ percent for activities authorized in sections 9913 through 9918 of this title, of which—
-    - **(A)** not less than ½ of the amount reserved by the Secretary under this paragraph shall be distributed directly to eligible entities, organizations, or associations described in section 9913(c)(2) of this title for the purpose of carrying out activities described in section 9913(c) of this title ; and
+    - **(A)** not less than ½ of the amount reserved by the Secretary under this paragraph shall be distributed directly to eligible entities, organizations, or associations described in section 9913(c)(2) of this title for the purpose of carrying out activities described in section 9913(c) of this title; and
     - **(B)** ½ of the remainder of the amount reserved by the Secretary under this paragraph shall be used by the Secretary to carry out evaluation and to assist States in carrying out corrective action activities and monitoring (to correct programmatic deficiencies of eligible entities), as described in sections 9914(c) and 9913 of this title; and
-  - **(3)** 9 percent for carrying out section 9921 of this title (relating to discretionary activities) and section 9917(b)(2) of this title .
+  - **(3)** 9 percent for carrying out section 9921 of this title (relating to discretionary activities) and section 9917(b)(2) of this title.
 
 ## Source Credit
 
 *([Pub. L. 97–35, title VI, § 674](https://www.govinfo.gov/link/plaw/97/public/35), as added [Pub. L. 105–285, title II, § 201](https://www.govinfo.gov/link/plaw/105/public/285), Oct. 27, 1998, [112 Stat. 2730](https://www.govinfo.gov/link/statute/112/2730).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 9903, Pub. L. 97–35, title VI, § 674, Aug. 13, 1981, 95 Stat. 512; Pub. L. 99–425, title IV, § 405(c)(1), Sept. 30, 1986, 100 Stat. 970; Pub. L. 101–501, title IV, § 403, Nov. 3, 1990, 104 Stat. 1251; Pub. L. 103–171, § 7(c)(2), Dec. 2, 1993, 107 Stat. 1994; Pub. L. 103–252, title II, § 202(b), May 18, 1994, 108 Stat. 651, related to State allocations for technical assistance and training, prior to the general amendment of this chapter by Pub. L. 105–285.

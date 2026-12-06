@@ -3,9 +3,9 @@ title: "Section 7514 - Authority to prescribe or modify seals"
 usc_title: 26
 usc_section: "7514"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7514"
-generated_at: "2026-11-23T21:26:06.979Z"
+generated_at: "2026-12-06T16:16:23.321Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary is authorized to prescribe or modify seals of office for the distr
 ## Source Credit
 
 *(Added [Pub. L. 85–866, title I, § 91(a)](https://www.govinfo.gov/link/plaw/85/public/866), Sept. 2, 1958, [72 Stat. 1667](https://www.govinfo.gov/link/statute/72/1667); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), (M), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834), 1835.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 substituted “functions of the Secretary of the Treasury” for “functions of the Secretary” after “whom any of the” and struck out “or his delegate” after “Secretary” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Aug. 17, 1954, see section 1(c) of Pub. L. 85–866, set out as an Effective Date of 1958 Amendment note under section 165 of this title.

@@ -3,9 +3,9 @@ title: "Section 1371 - Reports"
 usc_title: 8
 usc_section: "1371"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1371"
-generated_at: "2026-11-23T21:25:25.185Z"
+generated_at: "2026-12-06T16:15:43.973Z"
 status: "active"
 ---
 
@@ -13,10 +13,19 @@ status: "active"
 
 Not later than 180 days after the end of each fiscal year, the Attorney General shall submit a report to the Inspector General of the Department of Justice and the Committees on the Judiciary of the House of Representatives and of the Senate describing the following:
 
-  - **(1)** The number of aliens deported on public charge grounds under section 1227(a)(5) 1 1 See References in Text note below. of this title during the previous fiscal year.
-  - **(2)** The number of determinations made under section 1631(e) of this title during the previous fiscal year.
-  - **(3)** The number of actions brought, and the amount of each action, for reimbursement under section 1183a of this title (including private collections) for the costs of providing public benefits.
+- **(1)** Public charge deportations The number of aliens deported on public charge grounds under section 1227(a)(5) 1 1 See References in Text note below. of this title during the previous fiscal year.
+- **(2)** Indigent sponsors The number of determinations made under section 1631(e) of this title during the previous fiscal year.
+- **(3)** Reimbursement actions The number of actions brought, and the amount of each action, for reimbursement under section 1183a of this title (including private collections) for the costs of providing public benefits.
 
 ## Source Credit
 
 *([Pub. L. 104–208, div. C, title V, § 565](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–684](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1227(a)(5) of this title, referred to in par. (1), was in the original a reference to “section 241(a)(5) of the Immigration and Nationality Act”, which has been translated as referring to section 237(a)(5) of the Immigration and Nationality Act to reflect the probable intent of Congress and the renumbering of section 241 as 237 by Pub. L. 104–208, div. C, title III, § 305(a)(2), Sept. 30, 1996, 110 Stat. 3009–598. Pub. L. 104–208, § 305(a)(3), enacted a new section 241 of the Immigration and Nationality Act which is classified to section 1231 of this title, but subsec. (a)(5) of that section does not relate to deportation on public charge grounds.
+Codification Section was enacted as part of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996, and also as part of the Omnibus Consolidated Appropriations Act, 1997, and not as part of the Immigration and Nationality Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

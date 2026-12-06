@@ -3,9 +3,9 @@ title: "Section 1342 - Fictitious name or address"
 usc_title: 18
 usc_section: "1342"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1342"
-generated_at: "2026-11-23T21:25:44.055Z"
+generated_at: "2026-12-06T16:16:04.781Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever, for the purpose of conducting, promoting, or carrying on by means of th
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 763](https://www.govinfo.gov/link/statute/62/763); [Pub. L. 91–375, § 6(j)(12)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 778](https://www.govinfo.gov/link/statute/84/778); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 339 (Mar. 4, 1909, ch. 321, § 216, 35 Stat. 1131). The punishment language used in section 1341 of this title was substituted in lieu of the reference to it in this section. Minor changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”. 1970—Pub. L. 91–375 substituted “Postal Service” for “Post Office Department of the United States”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.

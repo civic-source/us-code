@@ -3,9 +3,9 @@ title: "Section 371 - Use of free bathhouses limited"
 usc_title: 16
 usc_section: "371"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 371"
-generated_at: "2026-11-23T21:25:51.416Z"
+generated_at: "2026-12-06T16:16:06.923Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Only persons who are without and unable to obtain the means to pay for baths and
 ## Source Credit
 
 *(Mar. 2, 1911, ch. 200, [36 Stat. 1015](https://www.govinfo.gov/link/statute/36/1015); Mar. 4, 1921, ch. 161, § 1, [41 Stat. 1407](https://www.govinfo.gov/link/statute/41/1407); June 26, 1936, ch. 843, [49 Stat. 1979](https://www.govinfo.gov/link/statute/49/1979).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1936—Act June 26, 1936, increased fine from not more than $25 to not less than $25 nor more than $300 and maximum prison term from not more than 30 days to not more than 60 days.
+Statutory Notes and Related Subsidiaries
+Change of Name “Hot Springs National Park” substituted in text for “Hot Springs Reservation” pursuant to act Mar. 4, 1921.

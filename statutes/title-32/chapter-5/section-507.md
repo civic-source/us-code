@@ -3,9 +3,9 @@ title: "Section 507 - Instruction in firing; supply of ammunition"
 usc_title: 32
 usc_section: "507"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 507"
-generated_at: "2026-11-23T21:26:08.295Z"
+generated_at: "2026-12-06T16:16:24.794Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Ammunition for instruction in firing and for target practice may be furnished, i
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 507 | 32:71. | Jan. 21, 1903, ch. 196, § 21 , 32 Stat. 779 . |
+| 507 | 32:71. | Jan. 21, 1903, ch. 196, § 21, 32 Stat. 779. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Jan. 21, 1903, ch. 196, § 21
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 612.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 507 32:71. Jan. 21, 1903, ch. 196, § 21, 32 Stat. 779. The words “post camp, or air base” are substituted for the words “military post or camp”. The words “such amounts” are omitted as surplusage. The words “National Guard” are substituted for the words “troops of the militia”, since the source statute historically applied only to the organized militia (see opinion of the Judge Advocate General of the Army (JAGA 1952/4374, 9 July 1952)). The word “commissioned” is inserted, since 32:71 historically applied only to commissioned officers (see opinion of the Judge Advocate General of the Army (JAGA 1953/4078, 6 May 1953)).

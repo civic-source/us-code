@@ -3,21 +3,27 @@ title: "Section 1727b - Indian Youth Service Corps"
 usc_title: 16
 usc_section: "1727b"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1727b"
-generated_at: "2026-11-23T21:25:51.912Z"
+generated_at: "2026-12-06T16:16:07.559Z"
 status: "active"
 ---
 
 # § 1727b. Indian Youth Service Corps
 
-- **(a)** There is established within the Public Lands Corps a program to be known as the “Indian Youth Service Corps” that—
+- **(a)** In general There is established within the Public Lands Corps a program to be known as the “Indian Youth Service Corps” that—
   - **(1)** enrolls participants between the ages of 16 and 30, inclusive, and veterans age 35 or younger, a majority of whom are Indians;
   - **(2)** is established pursuant to an agreement between an Indian tribe and a qualified youth or conservation corps for the benefit of the members of the Indian tribe; and
   - **(3)** carries out appropriate conservation projects on eligible service land.
-- **(b)** The Secretary may enter into cooperative agreements with Indian tribes and qualified youth or conservation corps for the establishment and administration of the Indian Youth Service Corps.
-- **(c)** Not later than 18 months after March 12, 2019 , the Secretary of the Interior, in consultation with Indian tribes, shall issue guidelines for the management of the Indian Youth Service Corps, in accordance with this subchapter and any other applicable Federal laws.
+- **(b)** Authorization of cooperative agreements The Secretary may enter into cooperative agreements with Indian tribes and qualified youth or conservation corps for the establishment and administration of the Indian Youth Service Corps.
+- **(c)** Guidelines Not later than 18 months after March 12, 2019, the Secretary of the Interior, in consultation with Indian tribes, shall issue guidelines for the management of the Indian Youth Service Corps, in accordance with this subchapter and any other applicable Federal laws.
 
 ## Source Credit
 
 *([Pub. L. 91–378, title II, § 210](https://www.govinfo.gov/link/plaw/91/public/378), as added [Pub. L. 116–9, title IX, § 9003(g)](https://www.govinfo.gov/link/plaw/116/public/9), Mar. 12, 2019, [133 Stat. 835](https://www.govinfo.gov/link/statute/133/835).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsec. (c), was in the original “this Act”, and was translated as reading “this title”, meaning title II of Pub. L. 91–378, known as the Public Lands Corps Act of 1993, to reflect the probable intent of Congress.
+Prior Provisions A prior section 210 of Pub. L. 91–379 was renumbered section 212 and is classified to section 1729 of this title.

@@ -3,16 +3,16 @@ title: "Section 1612 - Merit system principles and civil service protections: ap
 usc_title: 10
 usc_section: "1612"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1612"
-generated_at: "2026-11-23T21:25:32.527Z"
+generated_at: "2026-12-06T16:15:50.959Z"
 status: "active"
 ---
 
 # § 1612. Merit system principles and civil service protections: applicability
 
-- **(a)** Section 2301 of title 5 shall apply to the exercise of authority under this subchapter (other than sections 1605 and 1611).
-- **(b)**
+- **(a)** Applicability of Merit System Principles.— Section 2301 of title 5 shall apply to the exercise of authority under this subchapter (other than sections 1605 and 1611).
+- **(b)** Civil Service Protections.—
   - **(1)** If, in the case of a position established under authority other than section 1601(a)(1) of this title that is reestablished as an excepted service position under that section, the provisions of law referred to in paragraph (2) applied to the person serving in that position immediately before the position is so reestablished and such provisions of law would not otherwise apply to the person while serving in the position as so reestablished, then such provisions of law shall, subject to paragraph (3), continue to apply to the person with respect to service in that position for as long as the person continues to serve in the position without a break in service.
   - **(2)** The provisions of law referred to in paragraph (1) are the following provisions of title 5:
     - **(A)** Section 2302, relating to prohibited personnel practices.
@@ -21,10 +21,11 @@ status: "active"
     - **(A)** Notwithstanding any provision of chapter 75 of title 5, an appeal of an adverse action by an individual employee covered by paragraph (1) shall be determined within the Department of Defense if the employee so elects.
     - **(B)** The Secretary of Defense shall prescribe the procedures for initiating and determining appeals of adverse actions pursuant to elections made under subparagraph (A).
 
-Applicability of Merit System Principles
-
-Civil Service Protections
-
 ## Source Credit
 
 *(Added [Pub. L. 104–201, div. A, title XVI, § 1632(d)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2750](https://www.govinfo.gov/link/statute/110/2750).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1996, see section 1635 of Pub. L. 104–201, set out as an Effective Date of 1996 Amendment note under section 1593 of this title.

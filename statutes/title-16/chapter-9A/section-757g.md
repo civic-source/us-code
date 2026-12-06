@@ -1,13 +1,17 @@
 ---
-title: "Section 757g - Repealed. Pub. L. 105–146, § 3(a) , Dec. 16, 1997 , 111 Stat. 2677"
+title: "Section 757g - Repealed. Pub. L. 105–146, § 3(a), Dec. 16, 1997, 111 Stat. 2677"
 usc_title: 16
 usc_section: "757g"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 757g"
-generated_at: "2026-11-23T21:25:51.746Z"
+generated_at: "2026-12-06T16:16:07.330Z"
 status: "repealed"
 ---
 
-# § 757g. Repealed. Pub. L. 105–146, § 3(a) , Dec. 16, 1997 , 111 Stat. 2677
+# § 757g. Repealed. Pub. L. 105–146, § 3(a), Dec. 16, 1997, 111 Stat. 2677
 
+
+## Notes
+
+Section, Pub. L. 89–304, § 7, as added Pub. L. 96–118, § 4, Nov. 16, 1979, 93 Stat. 859; amended Pub. L. 97–453, § 14(b)(3), Jan. 12, 1983, 96 Stat. 2492; Pub. L. 98–613, § 10(a), Oct. 31, 1984, 98 Stat. 3190; Pub. L. 99–432, § 6, Oct. 1, 1986, 100 Stat. 990; Pub. L. 100–589, § 3, Nov. 3, 1988, 102 Stat. 2984; Pub. L. 102–130, § 3, Oct. 17, 1991, 105 Stat. 626, related to striped bass population studies.

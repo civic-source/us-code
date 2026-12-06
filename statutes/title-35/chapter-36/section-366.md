@@ -3,9 +3,9 @@ title: "Section 366 - Withdrawn international application"
 usc_title: 35
 usc_section: "366"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 366"
-generated_at: "2026-11-23T21:26:08.634Z"
+generated_at: "2026-12-06T16:16:24.968Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Subject to section 367 of this part, if an international application designating
 ## Source Credit
 
 *(Added [Pub. L. 94–131, § 1](https://www.govinfo.gov/link/plaw/94/public/131), Nov. 14, 1975, [89 Stat. 687](https://www.govinfo.gov/link/statute/89/687); amended [Pub. L. 98–622, title IV, § 401(b)](https://www.govinfo.gov/link/plaw/98/public/622), Nov. 8, 1984, [98 Stat. 3391](https://www.govinfo.gov/link/statute/98/3391); [Pub. L. 112–211, title I, § 102(9)](https://www.govinfo.gov/link/plaw/112/public/211), Dec. 18, 2012, [126 Stat. 1532](https://www.govinfo.gov/link/statute/126/1532).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Amendments 2012—Pub. L. 112–211 substituted “unless a claim for benefit of a prior filing date under section 365(c) of this section was made in a national application, or an international application designating the United States, or a claim for benefit under section 386(c) was made in an international design application designating the United States, filed before the date of such withdrawal.” for “unless a claim for the benefit of a prior filing date under section 365(c) of this part was made in a national application, or an international application designating the United States, filed before the date of such withdrawal.” and “However, such withdrawn international application may serve as the basis for a claim of priority under section 365(a) and (b), or under section 386(a) or (b), if it designated a country other than the United States.” for “However, such withdrawn international application may serve as the basis for a claim of priority under section 365(a) and (b) of this part, if it designated a country other than the United States.” 1984—Pub. L. 98–622 inserted “after the date of withdrawal,” after “effect” and “, unless a claim for the benefit of a prior filing date under section 365(c) of this part was made in a national application, or an international application designating the United States, filed before the date of such withdrawal” after “having been made” in first sentence, and inserted “withdrawn” after “such” in second sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–211 effective on the later of the date that is 1 year after Dec. 18, 2012, or the date that the Geneva Act of the Hague Agreement Concerning the International Registration of Industrial Designs enters into force with respect to the United States (May 13, 2015), and applicable only to certain applications filed on and after that effective date and patents issuing thereon, see section 103 of Pub. L. 112–211, set out as a note under section 100 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–622 effective six months after Nov. 8, 1984, see section 406(b) of Pub. L. 98–622, set out as a note under section 3 of this title.
+Effective Date Section effective Jan. 24, 1978, and applicable to international and national applications filed on and after that date, see section 11 of Pub. L. 94–131, set out as a note under section 351 of this title.

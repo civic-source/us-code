@@ -3,9 +3,9 @@ title: "Section 925 - Budget request for school construction funds for Director 
 usc_title: 20
 usc_section: "925"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 925"
-generated_at: "2026-11-23T21:25:46.973Z"
+generated_at: "2026-12-06T16:16:03.402Z"
 status: "active"
 ---
 

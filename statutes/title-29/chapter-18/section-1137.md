@@ -3,9 +3,9 @@ title: "Section 1137 - Administration"
 usc_title: 29
 usc_section: "1137"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1137"
-generated_at: "2026-11-23T21:26:02.264Z"
+generated_at: "2026-12-06T16:16:17.784Z"
 status: "active"
 ---
 
@@ -18,3 +18,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–406, title I, § 507](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 894](https://www.govinfo.gov/link/statute/88/894); [Pub. L. 101–239, title VII, § 7891(a)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2445](https://www.govinfo.gov/link/statute/103/2445).)*
+
+## Notes
+
+Editorial Notes
+Codification Subsec. (b) of this section amended section 5108 of Title 5, Government Organization and Employees.
+Amendments 1989—Subsec. (c). Pub. L. 101–239 substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954”, which for purposes of codification was translated as “title 26” thus requiring no change in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Amendment by Pub. L. 101–239 effective, except as otherwise provided, as if included in the provision of the Tax Reform Act of 1986, Pub. L. 99–514, to which such amendment relates, see section 7891(f) of Pub. L. 101–239, set out as a note under section 1002 of this title.
+Regulations Secretary authorized, effective Sept. 2, 1974, to promulgate regulations wherever provisions of this subchapter call for the promulgation of regulations, see section 1031 of this title.

@@ -3,9 +3,9 @@ title: "Section 3707 - United States release from liability"
 usc_title: 16
 usc_section: "3707"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3707"
-generated_at: "2026-11-23T21:25:51.981Z"
+generated_at: "2026-12-06T16:16:07.669Z"
 status: "active"
 ---
 

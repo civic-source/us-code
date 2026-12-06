@@ -3,24 +3,24 @@ title: "Section 20115 - User fees"
 usc_title: 49
 usc_section: "20115"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20115"
-generated_at: "2026-11-23T21:26:40.703Z"
+generated_at: "2026-12-06T16:16:52.969Z"
 status: "active"
 ---
 
 # § 20115. User fees
 
-- **(a)** The Secretary of Transportation shall prescribe by regulation a schedule of fees for railroad carriers subject to this chapter. The fees—
+- **(a)** Schedule of Fees.— The Secretary of Transportation shall prescribe by regulation a schedule of fees for railroad carriers subject to this chapter. The fees—
   - **(1)** shall cover the costs of carrying out this chapter (except section 20108(a));
   - **(2)** shall be imposed fairly on the railroad carriers, in reasonable relationship to an appropriate combination of criteria such as revenue ton-miles, track miles, passenger miles, or other relevant factors; and
   - **(3)** may not be based on that part of industry revenues attributable to a railroad carrier or class of railroad carriers.
-- **(b)** The Secretary shall prescribe procedures to collect the fees. The Secretary may use the services of a department, agency, or instrumentality of the United States Government or of a State or local authority to collect the fees, and may reimburse the department, agency, or instrumentality a reasonable amount for its services.
-- **(c)**
+- **(b)** Collection Procedures.— The Secretary shall prescribe procedures to collect the fees. The Secretary may use the services of a department, agency, or instrumentality of the United States Government or of a State or local authority to collect the fees, and may reimburse the department, agency, or instrumentality a reasonable amount for its services.
+- **(c)** Collection, Deposit, and Use.—
   - **(1)** The Secretary shall impose and collect fees under this section for each fiscal year before the end of the fiscal year.
   - **(2)** Fees collected under this section shall be deposited in the general fund of the Treasury as offsetting receipts. The fees may be used, to the extent provided in advance in an appropriation law, only to carry out this chapter.
   - **(3)** Fees prescribed under this section shall be imposed in an amount sufficient to pay for the costs of activities under this chapter. However, the total fees received for a fiscal year may not be more than 105 percent of the total amount of the appropriations for the fiscal year for activities to be financed by the fees.
-- **(d)**
+- **(d)** Annual Report.—
   - **(1)** Not later than 90 days after the end of each fiscal year in which fees are collected under this section, the Secretary shall report to Congress on—
     - **(A)** the amount of fees collected during that fiscal year;
     - **(B)** the impact of the fees on the financial health of the railroad industry and its competitive position relative to each competing mode of transportation; and
@@ -28,26 +28,16 @@ status: "active"
   - **(2)** Not later than 90 days after submitting a report for a fiscal year, the Secretary shall submit to Congress recommendations for corrective legislation if the report includes a finding that—
     - **(A)** there has been an impact from the fees on the financial health of the railroad industry or its competitive position relative to each competing mode of transportation; or
     - **(B)** there is a significant difference in the burden of Government user fees on the railroad industry and other competing modes of transportation.
-- **(e)** This section expires on September 30, 1995 .
+- **(e)** Expiration.— This section expires on September 30, 1995.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20115(a) | 45:447(a)(1), (3). | Oct. 16, 1970 , Pub. L. 91–458 , 84 Stat. 971 , § 216; added Nov. 5, 1990 , Pub. L. 101–508, § 10501(a) , 104 Stat. 1388–399 . |
+| 20115(a) | 45:447(a)(1), (3). | Oct. 16, 1970, Pub. L. 91–458, 84 Stat. 971, § 216; added Nov. 5, 1990, Pub. L. 101–508, § 10501(a), 104 Stat. 1388–399. |
 | 20115(b) | 45:447(a)(2). |  |
 | 20115(c) | 45:447(b)–(d). |  |
 | 20115(d) | 45:447(e). |  |
 | 20115(e) | 45:447(f). |  |
 
-
-Schedule of Fees
-
-Collection Procedures
-
-Collection, Deposit, and Use
-
-Annual Report
-
-Expiration
 
 Historical and Revision Notes
 
@@ -76,3 +66,7 @@ Pub. L. 101–508, § 10501(a)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 870](https://www.govinfo.gov/link/statute/108/870).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20115(a) 45:447(a)(1), (3). Oct. 16, 1970, Pub. L. 91–458, 84 Stat. 971, § 216; added Nov. 5, 1990, Pub. L. 101–508, § 10501(a), 104 Stat. 1388–399. 20115(b) 45:447(a)(2). 20115(c) 45:447(b)–(d). 20115(d) 45:447(e). 20115(e) 45:447(f). In subsection (a), before clause (1), the words “after notice and comment” are omitted as unnecessary because of 5:553. In subsection (c), the words “beginning on March 1, 1991” are omitted as obsolete.

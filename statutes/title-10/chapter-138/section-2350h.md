@@ -3,9 +3,9 @@ title: "Section 2350h - Memorandums of agreement: Department of Defense ombudsma
 usc_title: 10
 usc_section: "2350h"
 chapter: 138
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2350h"
-generated_at: "2026-11-23T21:25:32.603Z"
+generated_at: "2026-12-06T16:15:51.102Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Defense shall designate an official to act as ombudsman within 
 ## Source Credit
 
 *(Added [Pub. L. 101–510, div. A, title XIV, § 1452(a)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1693](https://www.govinfo.gov/link/statute/104/1693).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Deadline for Designation of Ombudsman Pub. L. 101–510, div. A, title XIV, § 1452(b), Nov. 5, 1990, 104 Stat. 1694, provided that the official required to be designated under this section was to be designated by the Secretary of Defense not later than 90 days after Nov. 5, 1990.

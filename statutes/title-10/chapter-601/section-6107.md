@@ -3,16 +3,16 @@ title: "Section 6107 - Establishment of Center for Security Technology, Analysis
 usc_title: 10
 usc_section: "6107"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6107"
-generated_at: "2026-11-23T21:25:32.810Z"
+generated_at: "2026-12-06T16:15:51.491Z"
 status: "active"
 ---
 
 # § 6107. Establishment of Center for Security Technology, Analysis, Response, and Testing
 
-- **(a)** The Administrator for Nuclear Security shall establish within the nuclear security enterprise a Center for Security Technology, Analysis, Response, and Testing.
-- **(b)** The center established under subsection (a) shall carry out the following:
+- **(a)** Establishment.— The Administrator for Nuclear Security shall establish within the nuclear security enterprise a Center for Security Technology, Analysis, Response, and Testing.
+- **(b)** Duties.— The center established under subsection (a) shall carry out the following:
   - **(1)** Provide to the Administrator, the Chief of Defense Nuclear Security, and the management and operating contractors of the nuclear security enterprise a wide range of objective expertise on security technologies, systems, analysis, testing, and response forces.
   - **(2)** Assist the Administrator in developing standards, requirements, analysis methods, and testing criteria with respect to security.
   - **(3)** Collect, analyze, and distribute lessons learned with respect to security.
@@ -22,10 +22,11 @@ status: "active"
   - **(7)** Advocate for continual improvement and security excellence throughout the nuclear security enterprise.
   - **(8)** Such other duties as the Administrator may assign.
 
-Establishment
-
-Duties
-
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1343](https://www.govinfo.gov/link/statute/139/1343).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2515 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(2).

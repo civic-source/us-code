@@ -3,21 +3,21 @@ title: "Section 4129 - Joint Federated Assurance Center"
 usc_title: 10
 usc_section: "4129"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4129"
-generated_at: "2026-11-23T21:25:32.758Z"
+generated_at: "2026-12-06T16:15:51.389Z"
 status: "active"
 ---
 
 # § 4129. Joint Federated Assurance Center
 
-- **(a)** There is in the Office of the Under Secretary of Defense for Research and Engineering a Joint Federated Assurance Center (referred to in this section as the “Center”).
-- **(b)** The purpose of the Center shall be to serve as a joint, Department-wide federation of organizations and capabilities to support the assurance needs of the Department of Defense by ensuring, pursuant to policies related to hardware and software assurance and supply chain risk management, that the software and hardware developed, acquired, maintained, and used by the Department are free from intentional and unintentional vulnerability during the life-cycle of development and deployment of assured, trustworthy defense systems.
-- **(c)**
+- **(a)** Establishment.— There is in the Office of the Under Secretary of Defense for Research and Engineering a Joint Federated Assurance Center (referred to in this section as the “Center”).
+- **(b)** Purpose.— The purpose of the Center shall be to serve as a joint, Department-wide federation of organizations and capabilities to support the assurance needs of the Department of Defense by ensuring, pursuant to policies related to hardware and software assurance and supply chain risk management, that the software and hardware developed, acquired, maintained, and used by the Department are free from intentional and unintentional vulnerability during the life-cycle of development and deployment of assured, trustworthy defense systems.
+- **(c)** Governance.—
   - **(1)** The Center shall be governed by an Executive Steering Group. The Executive Steering Group shall continually evaluate the Center’s capabilities to support the hardware and software assurance needs of the Department.
   - **(2)** The Executive Steering Group shall be composed of one or more representatives from each of the organizations that comprise the Center.
   - **(3)** The Under Secretary of Defense for Research and Engineering and the Under Secretary of Defense for Acquisition and Sustainment shall serve as co-Chairpersons of the Executive Steering Group.
-- **(d)** The duties of the Center are as follows:
+- **(d)** Duties.— The duties of the Center are as follows:
   - **(1)** Providing knowledge management capabilities for hardware and software assurance for the Department.
   - **(2)** Providing Department-wide visibility on strategy, use cases, procurement, investment, and other relevant activities to aggregate, to the extent practicable, assurance tool purchases by the Department.
   - **(3)** Developing and standardizing policies, procedures, competencies, risk assessment methodologies, and independent validation and verification test capabilities—
@@ -39,22 +39,19 @@ status: "active"
     - **(A)** development and assessment of validation methods for such processes and techniques, in coordination with the developmental and operational test and evaluation community, as the Executive Steering Group determines necessary;
     - **(B)** development and assessment of threat models that comprehensively characterize the threat to microelectronics confidentiality, integrity, and availability across the entire supply chain, and the design, production, packaging, and deployment cycle to support risk management and risk mitigation; and
     - **(C)** support development of guides to inform use and decision-making by program evaluators, program offices, and industry to meet software and hardware assurance requirements.
-- **(e)** Not later than 180 days after the date of the enactment of this section, the Secretary of Defense shall issue a revised charter for the Center. The charter shall set forth—
+- **(e)** Revised Charter.— Not later than 180 days after the date of the enactment of this section, the Secretary of Defense shall issue a revised charter for the Center. The charter shall set forth—
   - **(1)** the role and authorities of the Center and the Executive Steering Group;
   - **(2)** the requirement of the Center to establish guidelines for the development of improved software code vulnerability analysis and testing tools;
   - **(3)** the requirement of the Center to establish guidelines for the development of improved hardware vulnerability testing and protection tools; and
   - **(4)** the manner in which the Center will connect to the Department’s major governance and resourcing processes to ensure the continuation of Center duties.
 
-Establishment
-
-Purpose
-
-Governance.—
-
-Duties
-
-Revised Charter
-
 ## Source Credit
 
 *(Added [Pub. L. 118–159, div. A, title IX, § 922(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2037](https://www.govinfo.gov/link/statute/138/2037), § 4128; renumbered § 4129, [Pub. L. 119–60, div. A, title XVII, § 1701(a)(28)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1209](https://www.govinfo.gov/link/statute/139/1209).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this section, referred to in subsec. (e), is the date of enactment of Pub. L. 118–159, which was approved Dec. 23, 2024.
+Prior Provisions Provisions requiring the establishment of a joint federation of capabilities to support the trusted defense system needs of the Department were contained in Pub. L. 113–66, div. A, title IX, § 937, Dec. 26, 2013, 127 Stat. 834, as amended by Pub. L. 114–92, div. A, title II, § 231, Nov. 25, 2015, 129 Stat. 778, which was set out in a note under section 2224 of this title, prior to repeal by Pub. L. 118–159, div. A, title IX, § 922(c), Dec. 23, 2024, 138 Stat. 2039.
+Amendments 2025—Pub. L. 119–60 renumbered section 4128 of this title, relating to the Joint Federated Assurance Center, as this section.

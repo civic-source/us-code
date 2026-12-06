@@ -3,16 +3,16 @@ title: "Section 3406 - Trilateral scientific and technological cooperation by Eg
 usc_title: 22
 usc_section: "3406"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3406"
-generated_at: "2026-11-23T21:25:58.587Z"
+generated_at: "2026-12-06T16:16:14.148Z"
 status: "active"
 ---
 
 # § 3406. Trilateral scientific and technological cooperation by Egypt, Israel, and United States
 
-- **(a)** It is the sense of the Congress that, in order to continue to build the structure of peace in the Middle East, the United States should be prepared to participate, at an appropriate time, in trilateral cooperative projects of a scientific and technological nature involving Egypt, Israel, and the United States.
-- **(b)** Therefore, the President shall develop a plan to guide the participation of both United States Government agencies and private institutions in such projects. This plan shall identify—
+- **(a)** Preparation for United States participation It is the sense of the Congress that, in order to continue to build the structure of peace in the Middle East, the United States should be prepared to participate, at an appropriate time, in trilateral cooperative projects of a scientific and technological nature involving Egypt, Israel, and the United States.
+- **(b)** Plan development Therefore, the President shall develop a plan to guide the participation of both United States Government agencies and private institutions in such projects. This plan shall identify—
   - **(1)** potential projects in a variety of areas appropriate for scientific and technological cooperation by the three countries, including agriculture, health, energy, the environment, education, and water resources;
   - **(2)** the resources which are available or which would be needed to implement such projects; and
   - **(3)** the means by which such projects would be implemented.
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–35, § 8](https://www.govinfo.gov/link/plaw/96/public/35), July 20, 1979, [93 Stat. 92](https://www.govinfo.gov/link/statute/93/92); [Pub. L. 97–113, title VII, § 734(a)(4)](https://www.govinfo.gov/link/plaw/97/public/113), Dec. 29, 1981, [95 Stat. 1560](https://www.govinfo.gov/link/statute/95/1560).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1981—Subsec. (c). Pub. L. 97–113 struck out subsec. (c) which required Presidential report to Congress no later than twelve months after July 20, 1979, respecting trilateral cooperative projects between Egypt, Israel, and the United States.

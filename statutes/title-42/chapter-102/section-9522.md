@@ -3,16 +3,16 @@ title: "Section 9522 - Report on shelter and basic living needs of chronically m
 usc_title: 42
 usc_section: "9522"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9522"
-generated_at: "2026-11-23T21:26:33.239Z"
+generated_at: "2026-12-06T16:16:45.600Z"
 status: "active"
 ---
 
 # § 9522. Report on shelter and basic living needs of chronically mentally ill individuals
 
-- **(a)** The Secretary of Health and Human Services and the Secretary of Housing and Urban Development shall jointly submit a report to the Committees on Labor and Human Resources and Banking, Housing, and Urban Affairs of the Senate, and the Committees on Energy and Commerce and Banking, Finance, and Urban Affairs of the House of Representatives, relating to Federal efforts to respond to the shelter and basic living needs of chronically mentally ill individuals.
-- **(b)** The report required by subsection (a) shall include—
+- **(a)** Submission to Congressional committees by Secretaries of Health and Human Services and Housing and Urban Development The Secretary of Health and Human Services and the Secretary of Housing and Urban Development shall jointly submit a report to the Committees on Labor and Human Resources and Banking, Housing, and Urban Affairs of the Senate, and the Committees on Energy and Commerce and Banking, Finance, and Urban Affairs of the House of Representatives, relating to Federal efforts to respond to the shelter and basic living needs of chronically mentally ill individuals.
+- **(b)** Contents The report required by subsection (a) shall include—
   - **(1)** an analysis of the extent to which chronically mentally ill individuals remain inappropriately housed in institutional facilities or have otherwise inadequate or inappropriate housing arrangements;
   - **(2)** an analysis of available permanent noninstitutional housing arrangements for the chronically mentally ill;
   - **(3)** an evaluation of ongoing permanent and demonstration programs, funded in whole or in part by Federal funds, which are designed to provide noninstitutional shelter and basic living services for the chronically mentally ill, including—
@@ -22,8 +22,13 @@ status: "active"
   - **(4)** recommendations of measures to encourage States to coordinate and link the provisions in State health plans which relate to mental health and, in particular, the shelter and basic living needs of chronically mentally ill individuals, with local and State housing plans;
   - **(5)** recommendations for Federal legislation relating to the provision of permanent residential noninstitutional housing arrangements and basic living services for chronically mentally ill individuals, including an estimate of the cost of such recommendations; and
   - **(6)** any other recommendations for Federal initiatives which, in the judgment of the Secretary of Health and Human Services and the Secretary of Housing and Urban Development, will lead to improved shelter and basic living services for chronically mentally ill individuals.
-- **(c)** The report required by subsection (a) shall be submitted to the committees referred to in subsection (a) no later than January 1, 1981 .
+- **(c)** Submission date The report required by subsection (a) shall be submitted to the committees referred to in subsection (a) no later than January 1, 1981.
 
 ## Source Credit
 
 *([Pub. L. 96–398, title VIII, § 802](https://www.govinfo.gov/link/plaw/96/public/398), Oct. 7, 1980, [94 Stat. 1606](https://www.govinfo.gov/link/statute/94/1606); H. Res. 549, Mar. 25, 1980.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Labor and Human Resources of Senate changed to Committee on Health, Education, Labor, and Pensions of Senate by Senate Resolution No. 20, One Hundred Sixth Congress, Jan. 19, 1999. Committee on Banking, Finance and Urban Affairs of House of Representatives treated as referring to Committee on Banking and Financial Services of House of Representatives by section 1(a) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2. Committee on Banking and Financial Services of House of Representatives abolished and replaced by Committee on Financial Services of House of Representatives, and jurisdiction over matters relating to securities and exchanges and insurance generally transferred from Committee on Energy and Commerce of House of Representatives by House Resolution No. 5, One Hundred Seventh Congress, Jan. 3, 2001.

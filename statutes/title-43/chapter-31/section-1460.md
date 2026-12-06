@@ -3,9 +3,9 @@ title: "Section 1460 - Copies of records, documents, etc.; charges; disposition 
 usc_title: 43
 usc_section: "1460"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1460"
-generated_at: "2026-11-23T21:26:19.838Z"
+generated_at: "2026-12-06T16:16:34.992Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of the Interior, or any of the officers of that Department may, wh
 ## Source Credit
 
 *(Aug. 24, 1912, ch. 370, § 1, [37 Stat. 497](https://www.govinfo.gov/link/statute/37/497); July 30, 1947, ch. 354, § 1, [61 Stat. 521](https://www.govinfo.gov/link/statute/61/521); Aug. 3, 1950, ch. 526, [64 Stat. 402](https://www.govinfo.gov/link/statute/64/402).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 488 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Amendments 1950—Act Aug. 3, 1950, included within the price of copies of records furnished by the Department the cost of the administrative expenses involved as well as the cost of production. 1947—Act July 30, 1947, omitted specific charges for copies of books, records, etc., inserted provision that charge for copies would amount to cost of production as determined by the Secretary of the Interior or his designee, and inserted provision relating to deposit of receipts.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title.

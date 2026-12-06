@@ -3,18 +3,23 @@ title: "Section 284k - References"
 usc_title: 16
 usc_section: "284k"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 284k"
-generated_at: "2026-11-23T21:25:51.408Z"
+generated_at: "2026-12-06T16:16:06.916Z"
 status: "active"
 ---
 
 # § 284k. References
 
-- **(a)** The Secretary of the Interior, any other Federal employee, and any employee of the Foundation, with respect to any reference to the park in any map, publication, sign, notice, or other official document or communication of the Federal Government or Foundation shall refer to the park as “Wolf Trap National Park for the Performing Arts”.
-- **(b)** Any directional or official sign or notice pertaining to the park shall refer to the park as “Wolf Trap National Park for the Performing Arts”.
-- **(c)** Any reference in any law (other than this subchapter), regulation, document, record, map, or other paper of the United States to “Wolf Trap Farm Park” shall be considered to be a reference to “Wolf Trap National Park for the Performing Arts”.
+- **(a)** By Federal employees The Secretary of the Interior, any other Federal employee, and any employee of the Foundation, with respect to any reference to the park in any map, publication, sign, notice, or other official document or communication of the Federal Government or Foundation shall refer to the park as “Wolf Trap National Park for the Performing Arts”.
+- **(b)** Other signs and notices Any directional or official sign or notice pertaining to the park shall refer to the park as “Wolf Trap National Park for the Performing Arts”.
+- **(c)** Federal laws and documents Any reference in any law (other than this subchapter), regulation, document, record, map, or other paper of the United States to “Wolf Trap Farm Park” shall be considered to be a reference to “Wolf Trap National Park for the Performing Arts”.
 
 ## Source Credit
 
 *([Pub. L. 89–671, § 14](https://www.govinfo.gov/link/plaw/89/public/671), as added [Pub. L. 107–219, § 1(a)(3)](https://www.govinfo.gov/link/plaw/107/public/219), Aug. 21, 2002, [116 Stat. 1330](https://www.govinfo.gov/link/statute/116/1330).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Applicability Pub. L. 107–219, § 1(b), Aug. 21, 2002, 116 Stat. 1330, provided that: “Section 14(c) of the Wolf Trap Farm Park Act [16 U.S.C. 284k(c)] (as added by subsection (a) of this section) shall not apply to this Act [enacting this section and amending former section 1e and sections 284, 284a, 284c, and 284j of this title and provisions set out as notes under section 284c of this title].”

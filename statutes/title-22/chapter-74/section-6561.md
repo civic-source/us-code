@@ -3,19 +3,23 @@ title: "Section 6561 - Abolition of United States International Development Coop
 usc_title: 22
 usc_section: "6561"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6561"
-generated_at: "2026-11-23T21:25:58.692Z"
+generated_at: "2026-12-06T16:16:14.311Z"
 status: "active"
 ---
 
 # § 6561. Abolition of United States International Development Cooperation Agency
 
-- **(a)** Except for the components specified in subsection (b), the United States International Development Cooperation Agency (including the Institute for Scientific and Technological Cooperation) is abolished.
-- **(b)** Subsection (a) does not apply to the Agency for International Development or the Overseas Private Investment Corporation.
-
-“This title [see Tables for classification], and the amendments made by this title, shall take effect on the earlier of—
+- **(a)** In general Except for the components specified in subsection (b), the United States International Development Cooperation Agency (including the Institute for Scientific and Technological Cooperation) is abolished.
+- **(b)** AID and OPIC exempted Subsection (a) does not apply to the Agency for International Development or the Overseas Private Investment Corporation.
 
 ## Source Credit
 
 *([Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XIV, § 1411, Oct. 21, 1998, [112 Stat. 2681–790](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 105–277, div. G, subdiv. A, title XIV, § 1401, Oct. 21, 1998, 112 Stat. 2681–790, provided that: “This title [see Tables for classification], and the amendments made by this title, shall take effect on the earlier of— “(1) April 1, 1999; or “(2) the date of abolition [Apr. 1, 1999] of the United States International Development Cooperation Agency pursuant to the reorganization plan described in section 1601 [22 U.S.C. 6601].”
+Transfer of Functions For transfer of functions, personnel, assets, and liabilities of the Overseas Private Investment Corporation to the United States International Development Finance Corporation and treatment of related references, see sections 9683 and 9686(d) of this title.

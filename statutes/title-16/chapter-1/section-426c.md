@@ -3,9 +3,9 @@ title: "Section 426c - Assistants to commission; expenses of commission"
 usc_title: 16
 usc_section: "426c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 426c"
-generated_at: "2026-11-23T21:25:51.507Z"
+generated_at: "2026-12-06T16:16:07.027Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized to assign any officials of the Inter
 ## Source Credit
 
 *(Mar. 3, 1927, ch. 374, § 4, [44 Stat. 1400](https://www.govinfo.gov/link/statute/44/1400); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933.)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Transfer of administrative functions of park, see note set out under section 426 of this title.

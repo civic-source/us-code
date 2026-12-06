@@ -3,18 +3,18 @@ title: "Section 6125 - Selected acquisition reports 1 1 So in original. Probably
 usc_title: 10
 usc_section: "6125"
 chapter: 602
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6125"
-generated_at: "2026-11-23T21:25:32.812Z"
+generated_at: "2026-12-06T16:15:51.495Z"
 status: "active"
 ---
 
 # § 6125. Selected acquisition reports 1 1 So in original. Probably should be “Selected Acquisition Reports”. and independent cost estimates and reviews of certain programs and facilities
 
-- **(a)**
+- **(a)** Selected Acquisition Reports.—
   - **(1)** At the end of the first quarter of each fiscal year, the Secretary of Energy, acting through the Administrator, shall submit to the congressional defense committees a report on each nuclear weapon system undergoing life extension and each major alteration project (as defined in section 6284(a)(2)) during the preceding fiscal year. The reports shall be known as Selected Acquisition Reports for the weapon system concerned.
   - **(2)** The information contained in the Selected Acquisition Report for a fiscal year for a nuclear weapon system shall be the information contained in the Selected Acquisition Report for each fiscal-year quarter in that fiscal year for a major defense acquisition program under section 4351 or any successor system, expressed in terms of the nuclear weapon system.
-- **(b)**
+- **(b)** Independent Cost Estimates and Reviews.—
   - **(1)** The Secretary, acting through the Administrator, shall submit to the congressional defense committees and the Nuclear Weapons Council the following:
     - **(A)** An independent cost estimate of the following:
       - **(i)** Each nuclear weapon system undergoing life extension at the completion of phase 6.2A or new weapon system at the completion of phase 2A, relating to design definition and cost study.
@@ -32,14 +32,15 @@ status: "active"
     - **(A)** in the case of a nuclear weapons system, such system completes a phase specified in such paragraph; or
     - **(B)** in the case of a nuclear facility, such facility achieves critical decision 1 as specified in subparagraph (A)(v) of such paragraph.
   - **(5)** Each independent cost estimate or independent cost review submitted under this subsection shall be submitted in unclassified form, but may include a classified annex if necessary.
-- **(c)** Upon the request of the Administrator, the Secretary of Defense, acting through the Director of Cost Assessment and Program Evaluation and in consultation with the Administrator, may conduct an independent cost assessment of any initiative or program of the Administration that is estimated to cost more than $500,000,000.
-
-Selected Acquisition Reports
-
-Independent Cost Estimates and Reviews
-
-Authority for Further Assessments
+- **(c)** Authority for Further Assessments.— Upon the request of the Administrator, the Secretary of Defense, acting through the Director of Cost Assessment and Program Evaluation and in consultation with the Administrator, may conduct an independent cost assessment of any initiative or program of the Administration that is estimated to cost more than $500,000,000.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2)(B), Dec. 18, 2025, [139 Stat. 1360](https://www.govinfo.gov/link/statute/139/1360), 1462.)*
+
+## Notes
+
+1 So in original. Probably should be “Selected Acquisition Reports”.
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2537 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins.

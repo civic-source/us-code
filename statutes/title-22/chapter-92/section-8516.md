@@ -3,9 +3,9 @@ title: "Section 8516 - Authority to implement United Nations Security Council re
 usc_title: 22
 usc_section: "8516"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8516"
-generated_at: "2026-11-23T21:25:58.743Z"
+generated_at: "2026-12-06T16:16:14.388Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In addition to any other authority of the President with respect to implementing
 ## Source Credit
 
 *([Pub. L. 111–195, title I, § 108](https://www.govinfo.gov/link/plaw/111/public/195), July 1, 2010, [124 Stat. 1337](https://www.govinfo.gov/link/statute/124/1337).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 8551(a) of this title.

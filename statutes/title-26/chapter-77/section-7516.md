@@ -3,9 +3,9 @@ title: "Section 7516 - Supplying training and training aids on request"
 usc_title: 26
 usc_section: "7516"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7516"
-generated_at: "2026-11-23T21:26:06.980Z"
+generated_at: "2026-12-06T16:16:23.321Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary is authorized within his discretion, upon written request, to admi
 ## Source Credit
 
 *(Added [Pub. L. 87–870, § 3(a)(1)](https://www.govinfo.gov/link/plaw/87/public/870), Oct. 23, 1962, [76 Stat. 1160](https://www.govinfo.gov/link/statute/76/1160); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary” wherever appearing.

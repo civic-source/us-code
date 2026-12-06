@@ -3,9 +3,9 @@ title: "Section 48105 - Weather reporting services"
 usc_title: 49
 usc_section: "48105"
 chapter: 481
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 48105"
-generated_at: "2026-11-23T21:26:41.001Z"
+generated_at: "2026-12-06T16:16:53.507Z"
 status: "active"
 ---
 
@@ -13,15 +13,15 @@ status: "active"
 
 To sustain the aviation weather reporting programs of the Federal Aviation Administration, the Secretary of Transportation may expend from amounts available under section 48104 of this title not more than the following amounts:
 
-  - **(1)** for the fiscal year ending September 30, 1993 , $35,596,000.
-  - **(2)** for the fiscal year ending September 30, 1994 , $37,800,000.
-  - **(3)** for the fiscal year ending September 30, 1995 , $39,000,000.
-  - **(4)** $39,000,000 for each of fiscal years 2019 through 2023.
-  - **(5)** $60,000,000 for each of fiscal years 2024 through 2028.
+- **(1)** for the fiscal year ending September 30, 1993, $35,596,000.
+- **(2)** for the fiscal year ending September 30, 1994, $37,800,000.
+- **(3)** for the fiscal year ending September 30, 1995, $39,000,000.
+- **(4)** $39,000,000 for each of fiscal years 2019 through 2023.
+- **(5)** $60,000,000 for each of fiscal years 2024 through 2028.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 48105 | 49 App.:2205(d). | Sept. 3, 1982 , Pub. L. 97–248, § 506(d) , 96 Stat. 678 ; Dec. 30, 1987 , Pub. L. 100–223, § 105(c)(2) , 101 Stat. 1493 ; Nov. 5, 1990 , Pub. L. 101–508 , §§ 9108, 9204, 104 Stat. 1388–355 , 1388–373; Oct. 31, 1992 , Pub. L. 102–581, § 103(d) , 106 Stat. 4877 . |
+| 48105 | 49 App.:2205(d). | Sept. 3, 1982, Pub. L. 97–248, § 506(d), 96 Stat. 678; Dec. 30, 1987, Pub. L. 100–223, § 105(c)(2), 101 Stat. 1493; Nov. 5, 1990, Pub. L. 101–508, §§ 9108, 9204, 104 Stat. 1388–355, 1388–373; Oct. 31, 1992, Pub. L. 102–581, § 103(d), 106 Stat. 4877. |
 
 
 Historical and Revision Notes
@@ -55,3 +55,9 @@ Pub. L. 102–581, § 103(d)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1296](https://www.govinfo.gov/link/statute/108/1296); [Pub. L. 115–254, div. B, title I, § 114](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3201](https://www.govinfo.gov/link/statute/132/3201); [Pub. L. 118–15, div. B, title II, § 2202(j)](https://www.govinfo.gov/link/plaw/118/public/15), Sept. 30, 2023, [137 Stat. 83](https://www.govinfo.gov/link/statute/137/83); [Pub. L. 118–34, title I, § 102(j)](https://www.govinfo.gov/link/plaw/118/public/34), Dec. 26, 2023, [137 Stat. 1113](https://www.govinfo.gov/link/statute/137/1113); [Pub. L. 118–41, title I, § 102(j)](https://www.govinfo.gov/link/plaw/118/public/41), Mar. 8, 2024, [138 Stat. 22](https://www.govinfo.gov/link/statute/138/22); [Pub. L. 118–63, title I, § 104(c)](https://www.govinfo.gov/link/plaw/118/public/63), May 16, 2024, [138 Stat. 1035](https://www.govinfo.gov/link/statute/138/1035).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 48105 49 App.:2205(d). Sept. 3, 1982, Pub. L. 97–248, § 506(d), 96 Stat. 678; Dec. 30, 1987, Pub. L. 100–223, § 105(c)(2), 101 Stat. 1493; Nov. 5, 1990, Pub. L. 101–508, §§ 9108, 9204, 104 Stat. 1388–355, 1388–373; Oct. 31, 1992, Pub. L. 102–581, § 103(d), 106 Stat. 4877. The words “for fiscal years beginning after September 30, 1982” are omitted as obsolete. The words “Secretary of Commerce” are substituted for “National Oceanic and Atmospheric Administration” because of 15:1501. The words “The Federal Aviation Administration with” are omitted as surplus.
+Editorial Notes
+Amendments 2024—Par. (5). Pub. L. 118–63 added par. (5) and struck out former par. (5) which read as follows: “$23,762,295 for the period beginning on October 1, 2023, and ending on May 10, 2024.” Pub. L. 118–41 added par. (5) and struck out former par. (5) which read as follows: “$17,049,180 for the period beginning on October 1, 2023, and ending on March 8, 2024.” 2023—Par. (5). Pub. L. 118–34 added par. (5) and struck out former par. (5) which read as follows: “$9,803,278 for the period beginning on October 1, 2023, and ending on December 31, 2023.” Pub. L. 118–15 added par. (5). 2018—Pub. L. 115–254, § 114(1), substituted “To sustain the aviation weather reporting programs of the Federal Aviation Administration, the Secretary of Transportation” for “To reimburse the Secretary of Commerce for the cost incurred by the National Oceanic and Atmospheric Administration of providing weather reporting services to the Federal Aviation Administration, the Secretary of Transportation” in introductory provisions. Par. (4). Pub. L. 115–254, § 114(2), added par. (4).

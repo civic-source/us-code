@@ -3,18 +3,22 @@ title: "Section 380 - Lease of inherited allotments by superintendent"
 usc_title: 25
 usc_section: "380"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 380"
-generated_at: "2026-11-23T21:25:54.568Z"
+generated_at: "2026-12-06T16:16:10.026Z"
 status: "active"
 ---
 
 # § 380. Lease of inherited allotments by superintendent
 
-  - **(1)** when the heirs or devisees of such decedents have not been determined and
-  - **(2)** when the heirs or devisees of the decedents have been determined, and such lands are not in use by any of the heirs and the heirs have not been able during a three-months’ period to agree upon a lease by reason of the number of the heirs, their absence from the reservation, or for other cause, under such rules and regulations as the Secretary of the Interior may prescribe. The proceeds derived from such leases shall be credited to the estates or other accounts of the individuals entitled thereto in accordance with their respective interests.
+Restricted allotments of deceased Indians may be leased, except for oil and gas mining purposes, by the superintendents of the reservation within which the lands are located (1) when the heirs or devisees of such decedents have not been determined and (2) when the heirs or devisees of the decedents have been determined, and such lands are not in use by any of the heirs and the heirs have not been able during a three-months’ period to agree upon a lease by reason of the number of the heirs, their absence from the reservation, or for other cause, under such rules and regulations as the Secretary of the Interior may prescribe. The proceeds derived from such leases shall be credited to the estates or other accounts of the individuals entitled thereto in accordance with their respective interests.
 
 
 ## Source Credit
 
 *(July 8, 1940, ch. 554, [54 Stat. 745](https://www.govinfo.gov/link/statute/54/745).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 3706 - Notice of default and foreclosure sale; condition and ter
 usc_title: 12
 usc_section: "3706"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3706"
-generated_at: "2026-11-23T21:25:37.146Z"
+generated_at: "2026-12-06T16:15:56.101Z"
 status: "active"
 ---
 
@@ -24,8 +24,13 @@ status: "active"
   - **(1)** Except as provided in paragraph (2)(A), the Secretary may require, as a condition and term of sale, that the purchaser at a foreclosure sale under this chapter agree to continue to operate the security property in accordance with the terms of the program under which the mortgage insurance or assistance was provided, or any applicable regulatory or other agreement in effect with respect to such property immediately prior to the time of foreclosure sale.
   - **(2)**
     - **(A)** In any case where the majority of the residential units in a property subject to such a sale are occupied by residential tenants at the time of the sale, the Secretary shall require, as a condition and term of sale, any purchaser (other than the Secretary) to operate the property in accordance with such terms, as appropriate, of the programs referred to in paragraph (1).
-    - **(B)** In any case where the Secretary is the purchaser of a multifamily project, the Secretary shall manage and dispose of such project in accordance with the provisions of section 203 of the Housing and Community Development Amendments of 1978 [ 12 U.S.C. 1701z–11 ].
+    - **(B)** In any case where the Secretary is the purchaser of a multifamily project, the Secretary shall manage and dispose of such project in accordance with the provisions of section 203 of the Housing and Community Development Amendments of 1978 [12 U.S.C. 1701z–11].
 
 ## Source Credit
 
 *([Pub. L. 97–35, title III, § 367](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 424](https://www.govinfo.gov/link/statute/95/424); [Pub. L. 102–550, title V, § 517(d)](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3792](https://www.govinfo.gov/link/statute/106/3792).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (b)(1). Pub. L. 102–550 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “Except as provided in paragraph (2)(A), the Secretary may require, as a condition and term of sale, that the purchaser at a foreclosure sale under this chapter agree to continue to operate the security property in accordance with the terms, as appropriate, of the loan program under section 312 of the Housing Act of 1964, the program under which insurance under title II of the National Housing Act was originally provided with respect to such property, or any applicable regulatory or other agreement in effect with respect to such property immediately prior to the time of foreclosure sale.”

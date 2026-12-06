@@ -3,24 +3,30 @@ title: "Section 6104 - Mansfield Fellows on detail from Government service"
 usc_title: 22
 usc_section: "6104"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6104"
-generated_at: "2026-11-23T21:25:58.679Z"
+generated_at: "2026-12-06T16:16:14.287Z"
 status: "active"
 ---
 
 # § 6104. Mansfield Fellows on detail from Government service
 
-- **(a)**
+- **(a)** In general
   - **(1)** An agency head may detail, for a period of not more than 2 years, an employee of the agency who has been awarded a Mansfield Fellowship, to the Center.
   - **(2)** Each fellow who is detailed under this section shall enter into a written agreement with the Federal Government before receiving a fellowship that the fellow will—
     - **(A)** continue in the service of the fellow’s agency at the end of the fellowship for a period of at least 2 years unless the fellow is involuntarily separated from the service of such agency; and
     - **(B)** pay to the United States Information Agency any additional expenses incurred by the Federal Government in connection with the fellowship if the fellow is voluntarily separated from service with the fellow’s agency before the end of the period for which the fellow has agreed to continue in the service of such agency.
   - **(3)** The payment agreed to under paragraph (2)(B) may not be required of a fellow who leaves the service of such agency to enter into the service of another agency in any branch of the United States Government unless the head of the agency that authorized the fellowship notifies the employee before the effective date of entry into the service of the other agency that payment will be required under this section.
-- **(b)** A fellow detailed under subsection (a) is deemed, for the purpose of preserving allowances, privileges, rights, seniority, and other benefits, an employee of the agency from which detailed, and is entitled to pay, allowances, and benefits from funds available to that agency. The authorization and payment of such allowances and other benefits from appropriations available therefore 1 1 So in original. Probably should be “therefor”. is deemed to comply with section 5536 of title 5 .
-- **(c)** Fellows may be detailed under subsection (a) without reimbursement to the United States by the Center.
-- **(d)** A fellow detailed under subsection (a) may be paid by the Center for allowances and benefits listed in section 6102(4)(B) of this title .
+- **(b)** Status as Government employee A fellow detailed under subsection (a) is deemed, for the purpose of preserving allowances, privileges, rights, seniority, and other benefits, an employee of the agency from which detailed, and is entitled to pay, allowances, and benefits from funds available to that agency. The authorization and payment of such allowances and other benefits from appropriations available therefore 1 1 So in original. Probably should be “therefor”. is deemed to comply with section 5536 of title 5.
+- **(c)** Reimbursement Fellows may be detailed under subsection (a) without reimbursement to the United States by the Center.
+- **(d)** Allowances and benefits A fellow detailed under subsection (a) may be paid by the Center for allowances and benefits listed in section 6102(4)(B) of this title.
 
 ## Source Credit
 
 *([Pub. L. 103–236, title II, § 255](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 431](https://www.govinfo.gov/link/statute/108/431).)*
+
+## Notes
+
+1 So in original. Probably should be “therefor”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions United States Information Agency (other than Broadcasting Board of Governors and International Broadcasting Bureau) abolished and functions transferred to Secretary of State, see sections 6531 and 6532 of this title.

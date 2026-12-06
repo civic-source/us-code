@@ -3,9 +3,9 @@ title: "Section 510 - Remedies for alteration of programming by cable systems"
 usc_title: 17
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 510"
-generated_at: "2026-11-23T21:25:41.721Z"
+generated_at: "2026-12-06T16:16:00.405Z"
 status: "active"
 ---
 
@@ -18,4 +18,11 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 94–553, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2587](https://www.govinfo.gov/link/statute/90/2587); [Pub. L. 106–113, div. B, § 1000(a)(9) [title I, § 1011(a)(1), (3)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–543.)*
+*([Pub. L. 94–553, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2587](https://www.govinfo.gov/link/statute/90/2587); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title I, § 1011(a)(1), (3)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–543.)*
+
+## Notes
+
+Historical and Revision Notes
+house report no. 94–1476 Section 509(b) specifies a new discretionary remedy for alteration of programming by cable systems in violation of section 111(c)(3): the court in such cases may decree that, “for a period not to exceed thirty days, the cable system shall be deprived of the benefit of a compulsory license for one or more distant signals carried by such cable system.” The term “distant signals” in this provision is intended to have a meaning consistent with the definition of “distant signal equivalent” in section 111. Under section 509(a), four types of plaintiffs are entitled to bring an action in cases of alteration of programming by cable systems in violation of section 111(c)(3). For regular copyright owners and local broadcaster-licensees, the full battery of remedies for infringement would be available. The two new classes of potential plaintiffs under section 501(d)—the distant-signal transmitter and other local stations—would be limited to the following remedies: (i) discretionary injunctions; (ii) discretionary costs and attorney’s fees; (iii) any actual damages the plaintiff can prove were attributable to the act of altering program content; and (iv) the new discretionary remedy of suspension of compulsory licensing.
+Editorial Notes
+Amendments 1999—Pub. L. 106–113, § 1000(a)(9) [title I, § 1011(a)(1)], substituted “programming” for “programing” in section catchline. Subsec. (b). Pub. L. 106–113, § 1000(a)(9) [title I, § 1011(a)(3)], substituted “statutory” for “compulsory”.

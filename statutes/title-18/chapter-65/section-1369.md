@@ -3,9 +3,9 @@ title: "Section 1369 - Destruction of veterans’ memorials"
 usc_title: 18
 usc_section: "1369"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1369"
-generated_at: "2026-11-23T21:25:44.060Z"
+generated_at: "2026-12-06T16:16:04.787Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–29, § 2(a)](https://www.govinfo.gov/link/plaw/108/public/29), May 29, 2003, [117 Stat. 772](https://www.govinfo.gov/link/statute/117/772).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2003 Amendment Pub. L. 108–29, § 1, May 29, 2003, 117 Stat. 772, provided that: “This Act [enacting this section and provisions set out as a note under section 109 of Title 23, Highways] may be cited as the ‘Veterans’ Memorial Preservation and Recognition Act of 2003’.”

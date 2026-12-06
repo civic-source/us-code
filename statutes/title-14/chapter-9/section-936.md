@@ -3,9 +3,9 @@ title: "Section 936 - Confidentiality of medical quality assurance records; qual
 usc_title: 14
 usc_section: "936"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 936"
-generated_at: "2026-11-23T21:25:35.389Z"
+generated_at: "2026-12-06T16:15:53.670Z"
 status: "active"
 ---
 
@@ -28,9 +28,9 @@ status: "active"
     - **(E)** To an officer, member, employee, or contractor of the Coast Guard or the Public Health Service assigned to the Coast Guard if for official purposes.
     - **(F)** To a criminal or civil law enforcement agency or instrumentality charged under applicable law with the protection of the public health or safety, if a qualified representative of the agency or instrumentality makes a written request that the record or testimony be provided for a purpose authorized by law.
     - **(G)** In an administrative or judicial proceeding commenced by a criminal or civil law enforcement agency or instrumentality referred to in subparagraph (F), but only with respect to the subject of the proceeding.
-  - **(2)** Except in a quality assurance action, the identity of any individual receiving health care services from the Coast Guard or the identity of any other individual associated with the agency for the purposes of a medical quality assurance program that is disclosed in a medical quality assurance record shall be deleted from that record or document before any disclosure of the record is made outside the Coast Guard. This requirement does not apply to the release of information under section 552a of title 5 .
+  - **(2)** Except in a quality assurance action, the identity of any individual receiving health care services from the Coast Guard or the identity of any other individual associated with the agency for the purposes of a medical quality assurance program that is disclosed in a medical quality assurance record shall be deleted from that record or document before any disclosure of the record is made outside the Coast Guard. This requirement does not apply to the release of information under section 552a of title 5.
 - **(e)** Except as provided in this section, a person having possession of or access to a record or testimony described by this section may not disclose the contents of the record or testimony.
-- **(f)** Medical quality assurance records may not be made available to any person under section 552 of title 5 .
+- **(f)** Medical quality assurance records may not be made available to any person under section 552 of title 5.
 - **(g)** An individual who participates in or provides information to an individual that reviews or creates medical quality assurance records is not civilly liable for participating or providing the information if the participation or provision of information was in good faith based on prevailing professional standards at the time the medical quality assurance program activity took place.
 - **(h)** Nothing in this section shall be construed as—
   - **(1)** authority to withhold from any person aggregate statistical information regarding the results of Coast Guard medical quality assurance programs;
@@ -41,3 +41,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–587, title V, § 5203(a)](https://www.govinfo.gov/link/plaw/102/public/587), Nov. 4, 1992, [106 Stat. 5072](https://www.govinfo.gov/link/statute/106/5072), § 645; amended [Pub. L. 104–324, title VII, § 746(b)](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3943](https://www.govinfo.gov/link/statute/110/3943); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814); renumbered § 936, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 645 of this title as this section. 2004—Subsec. (h)(2). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 1996—Subsecs. (d) to (h). Pub. L. 104–324 redesignated subsec. (d), relating to disclosure by person with access to a record or testimony, as (e) and redesignated former subsecs. (e) to (h) as (f) to (i), respectively.

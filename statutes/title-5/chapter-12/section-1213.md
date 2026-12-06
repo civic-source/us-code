@@ -3,9 +3,9 @@ title: "Section 1213 - Provisions relating to disclosures of violations of law, 
 usc_title: 5
 usc_section: "1213"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1213"
-generated_at: "2026-11-23T21:25:23.109Z"
+generated_at: "2026-12-06T16:15:40.973Z"
 status: "active"
 ---
 
@@ -15,6 +15,9 @@ status: "active"
   - **(1)** any disclosure of information by an employee, former employee, or applicant for employment which the employee, former employee, or applicant reasonably believes evidences—
     - **(A)** a violation of any law, rule, or regulation; or
     - **(B)** gross mismanagement, a gross waste of funds, an abuse of authority, or a substantial and specific danger to public health or safety;
+
+    if such disclosure is not specifically prohibited by law and if such information is not specifically required by Executive order to be kept secret in the interest of national defense or the conduct of foreign affairs; and
+
   - **(2)** any disclosure by an employee, former employee, or applicant for employment to the Special Counsel or to the Inspector General of an agency or another employee designated by the head of the agency to receive such disclosures of information which the employee, former employee, or applicant reasonably believes evidences—
     - **(A)** a violation of any law, rule, or regulation; or
     - **(B)** gross mismanagement, a gross waste of funds, an abuse of authority, or a substantial and specific danger to public health or safety.
@@ -64,3 +67,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–12, § 3(a)(13)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 21](https://www.govinfo.gov/link/statute/103/21); amended [Pub. L. 104–316, title I, § 103(a)](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3828](https://www.govinfo.gov/link/statute/110/3828); [Pub. L. 107–304, § 3](https://www.govinfo.gov/link/plaw/107/public/304), Nov. 27, 2002, [116 Stat. 2364](https://www.govinfo.gov/link/statute/116/2364); [Pub. L. 115–91, div. A, title X, § 1097(c)(2)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1618](https://www.govinfo.gov/link/statute/131/1618).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (b). Pub. L. 115–91, § 1097(c)(2)(A), substituted “45 days” for “15 days”. Subsec. (e)(1). Pub. L. 115–91, § 1097(c)(2)(B)(i), substituted “Any report required under subsection (c) or paragraph (5) of this subsection” for “Any such report”. Subsec. (e)(2). Pub. L. 115–91, § 1097(c)(2)(B)(ii), added par. (2) and struck out former par. (2) which related to review of any report of the head of an agency required under subsection (c). Subsec. (e)(3). Pub. L. 115–91, § 1097(c)(2)(B)(iii), substituted “report submitted to the Special Counsel by the head of an agency under subsection (c) or paragraph (5) of this subsection” for “agency report received pursuant to subsection (c) of this section”. Subsec. (e)(5). Pub. L. 115–91, § 1097(c)(2)(B)(iv), added par. (5). 2002—Subsec. (g)(1). Pub. L. 107–304, § 3(1), struck out at end “If the Special Counsel does not transmit the information to the head of the agency, the Special Counsel shall return any documents and other matter provided by the individual who made the disclosure.” Subsec. (g)(3). Pub. L. 107–304, § 3(2), added par. (3) and struck out former par. (3) which read as follows: “If the Special Counsel does not transmit the information to the head of the agency under paragraph (2), the Special Counsel shall— “(A) return any documents and other matter provided by the individual who made the disclosure; and “(B) inform the individual of— “(i) the reasons why the disclosure may not be further acted on under this chapter; and “(ii) other offices available for receiving disclosures, should the individual wish to pursue the matter further.” 1996—Subsec. (e)(3). Pub. L. 104–316, § 103(a)(1), substituted “President and” for “President,” and struck out “, and the Comptroller General” before period at end. Subsec. (e)(4). Pub. L. 104–316, § 103(a)(2), substituted “President and” for “President,” and struck out “, and the Comptroller General” before “together with a”.

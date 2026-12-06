@@ -3,17 +3,17 @@ title: "Section 2 - Oversight of NSF major multi-user research facility projects
 usc_title: 42
 usc_section: "2"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:32.222Z"
+generated_at: "2026-12-06T16:16:44.722Z"
 status: "active"
 ---
 
 # § 1862s–2. Oversight of NSF major multi-user research facility projects
 
-- **(a)**
-  - **(1)** The Director of the Foundation shall strengthen oversight and accountability over the full life-cycle of each major multi-user research facility project, including planning, development, procurement, construction, operations, and support, and shut-down of the facility, in order to maximize research investment.
-  - **(2)** In carrying out paragraph (1), the Director shall—
+- **(a)** Facilities oversight
+  - **(1)** In general The Director of the Foundation shall strengthen oversight and accountability over the full life-cycle of each major multi-user research facility project, including planning, development, procurement, construction, operations, and support, and shut-down of the facility, in order to maximize research investment.
+  - **(2)** Requirements In carrying out paragraph (1), the Director shall—
     - **(A)** prioritize the scientific outcomes of a major multi-user research facility project and the internal management and financial oversight of the major multi-user research facility project;
     - **(B)** clarify the roles and responsibilities of all organizations, including offices, panels, committees, and directorates, involved in supporting a major multi-user research facility project, including the role of the Major Research Equipment and Facilities Construction Panel;
     - **(C)** establish policies and procedures for the planning, management, and oversight of a major multi-user research facility project at each phase of the life-cycle of the major multi-user research facility project;
@@ -26,49 +26,58 @@ status: "active"
       - **(iii)** coordinating and collaborating with research directorates to share best management practices and lessons learned from prior major multi-user research facility projects; and
       - **(iv)** assessing each major multi-user research facility project for cost and schedule risk; and
     - **(H)** appoint a senior agency official whose responsibility is oversight of the development, construction, and operations of major multi-user research facilities across the Foundation.
-- **(b)**
-  - **(1)** Subject to subsection (c)(1), the Director of the Foundation shall require that any pre-award analysis of a major multi-user research facility project includes the development and consideration of the full life-cycle cost (as defined in section 2 of the National Science Foundation Authorization Act of 1998 ( 42 U.S.C. 1862k note)) in accordance with section 1862n–4 of this title .
-  - **(2)** Based on the pre-award analysis described in paragraph (1), the Director of the Foundation shall include projected operational costs within the Foundation’s out-years as part of the President’s annual budget submission to Congress under section 1105 of title 31 .
-- **(c)**
-  - **(1)**
-    - **(A)** The Director of the Foundation and the National Science Board may not approve or execute any agreement to start construction on any proposed major multi-user research facility project unless—
+- **(b)** Facilities full life-cycle costs
+  - **(1)** In general Subject to subsection (c)(1), the Director of the Foundation shall require that any pre-award analysis of a major multi-user research facility project includes the development and consideration of the full life-cycle cost (as defined in section 2 of the National Science Foundation Authorization Act of 1998 (42 U.S.C. 1862k note)) in accordance with section 1862n–4 of this title.
+  - **(2)** Implementation Based on the pre-award analysis described in paragraph (1), the Director of the Foundation shall include projected operational costs within the Foundation’s out-years as part of the President’s annual budget submission to Congress under section 1105 of title 31.
+- **(c)** Cost oversight
+  - **(1)** Pre-award analysis
+    - **(A)** In general The Director of the Foundation and the National Science Board may not approve or execute any agreement to start construction on any proposed major multi-user research facility project unless—
       - **(i)** an external analysis of the proposed budget has been conducted to ensure the proposal is complete and reasonable;
       - **(ii)** the analysis under clause (i) follows the Government Accountability Office Cost Estimating and Assessment Guide;
       - **(iii)** except as provided under subparagraph (C), an analysis of the accounting systems has been conducted;
       - **(iv)** an independent cost estimate of the construction of the project has been conducted using the same detailed technical information as the project proposal estimate to determine whether the estimate is well-supported and realistic; and
       - **(v)** the Foundation and the National Science Board have considered the analyses under clauses (i) and (iii) and the independent cost estimate under clause (iv) and resolved any major issues identified therein.
-    - **(B)** An external analysis under subparagraph (A)(i) may include an audit.
-    - **(C)** The Director of the Foundation, at the Director’s discretion, may waive the requirement under subparagraph (A)(iii) if a similar analysis of the accounting systems was conducted in the prior years.
-  - **(2)** The Director of the Foundation shall require for each major multi-user research facility project—
+    - **(B)** Audits An external analysis under subparagraph (A)(i) may include an audit.
+    - **(C)** Exception The Director of the Foundation, at the Director’s discretion, may waive the requirement under subparagraph (A)(iii) if a similar analysis of the accounting systems was conducted in the prior years.
+  - **(2)** Construction oversight The Director of the Foundation shall require for each major multi-user research facility project—
     - **(A)** periodic external reviews on project management and performance;
     - **(B)** adequate internal controls, policies, and procedures, and reliable accounting systems in preparation for the incurred cost audits under subparagraph (D);
     - **(C)** annual incurred cost submissions of financial expenditures; and
     - **(D)** an incurred cost audit of the major multi-user research facility project in accordance with Government Accountability Office Government Auditing Standards—
       - **(i)** at least once during construction at a time determined based on risk analysis and length of the award, except that the length of time between audits may not exceed 3 years; and
       - **(ii)** at the completion of the construction phase.
-  - **(3)** The Director of the Foundation shall require an independent cost analysis of the operational proposal for each major multi-user research facility project.
-- **(d)**
-  - **(1)** The Director of the Foundation shall strengthen internal controls to improve oversight of contingency on a major multi-user research facility project.
-  - **(2)** In carrying out paragraph (1), the Director of the Foundation shall—
+  - **(3)** Operations cost analysis The Director of the Foundation shall require an independent cost analysis of the operational proposal for each major multi-user research facility project.
+- **(d)** Contingency
+  - **(1)** In general The Director of the Foundation shall strengthen internal controls to improve oversight of contingency on a major multi-user research facility project.
+  - **(2)** Requirements In carrying out paragraph (1), the Director of the Foundation shall—
     - **(A)** only include contingency amounts in an award in accordance with section 200.433 of title 2, Code of Federal Regulations (relating to contingency provisions), or any successor regulation;
     - **(B)** retain control over funds budgeted for contingency, except that the Director may disburse budgeted contingency funds incrementally to the awardee to ensure project stability and continuity;
     - **(C)** track contingency use; and
     - **(D)** ensure that contingency amounts allocated to the performance baseline are reasonable and allowable.
-- **(e)**
-  - **(1)** It is the sense of Congress that—
+- **(e)** Use of fees
+  - **(1)** Sense of Congress It is the sense of Congress that—
     - **(A)** the use of taxpayer-funded award fees should be transparent and explicable; and
     - **(B)** the Foundation should implement an award fee policy that ensures more transparency and accountability in the funding of necessary and appropriate expenses directly related to the construction and operation of major multi-user research facilities.
-  - **(2)** The Director of the Foundation shall establish guidelines for awardees regarding inappropriate expenditures associated with all fee types used in cooperative agreements, including for alcoholic beverages, lobbying, meals or entertainment for non-business purposes, non-business travel, and any other purpose the Director determines is inappropriate.
-- **(f)** The Director of the Foundation shall—
-  - **(1)** not later than 90 days after January 6, 2017 , and periodically thereafter until the completion date, provide a briefing to the appropriate committees of Congress on the response to or progress made toward implementation of—
+  - **(2)** Reporting and recordkeeping The Director of the Foundation shall establish guidelines for awardees regarding inappropriate expenditures associated with all fee types used in cooperative agreements, including for alcoholic beverages, lobbying, meals or entertainment for non-business purposes, non-business travel, and any other purpose the Director determines is inappropriate.
+- **(f)** Oversight implementation progress The Director of the Foundation shall—
+  - **(1)** not later than 90 days after January 6, 2017, and periodically thereafter until the completion date, provide a briefing to the appropriate committees of Congress on the response to or progress made toward implementation of—
     - **(A)** this section;
     - **(B)** all of the issues and recommendations identified in cooperative agreement audit reports and memoranda issued by the Inspector General of the Foundation in the last 5 years; and
     - **(C)** all of the issues and recommendations identified by a panel of the National Academy of Public Administration in the December 2015 report entitled “National Science Foundation: Use of Cooperative Agreements to Support Large Scale Investment in Research”; and
-  - **(2)** not later than 1 year after January 6, 2017 , notify the appropriate committees of Congress when the Foundation has implemented the recommendations identified in a panel of the National Academy of Public Administration report issued December 2015.
-- **(g)** In this section:
-  - **(1)** The term “appropriate committees of Congress” means the Committee on Commerce, Science, and Transportation and the Committee on Appropriations of the Senate and the Committee on Science, Space, and Technology and the Committee on Appropriations of the House of Representatives.
-  - **(2)** The term “major multi-user research facility project” means a science and engineering facility project that exceeds $100,000,000 in total construction, acquisition, or upgrade costs to the Foundation.
+  - **(2)** not later than 1 year after January 6, 2017, notify the appropriate committees of Congress when the Foundation has implemented the recommendations identified in a panel of the National Academy of Public Administration report issued December 2015.
+- **(g)** Definitions In this section:
+  - **(1)** Appropriate committees of Congress The term “appropriate committees of Congress” means the Committee on Commerce, Science, and Transportation and the Committee on Appropriations of the Senate and the Committee on Science, Space, and Technology and the Committee on Appropriations of the House of Representatives.
+  - **(2)** Major multi-user research facility project The term “major multi-user research facility project” means a science and engineering facility project that exceeds $100,000,000 in total construction, acquisition, or upgrade costs to the Foundation.
 
 ## Source Credit
 
 *([Pub. L. 114–329, title I, § 110](https://www.govinfo.gov/link/plaw/114/public/329), Jan. 6, 2017, [130 Stat. 2988](https://www.govinfo.gov/link/statute/130/2988); [Pub. L. 116–283, div. A, title II, § 267](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3502](https://www.govinfo.gov/link/statute/134/3502).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 2 of the National Science Foundation Authorization Act of 1998, referred to in subsec. (b)(1), is section 2 of Pub. L. 105–207, July 29, 1998, 112 Stat. 869, which is set out as a note under section 1862k of this title.
+Codification Section was enacted as part of the American Innovation and Competitiveness Act, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.
+Amendments 2021—Subsec. (g)(2). Pub. L. 116–283 added par. (2) and struck out former par. (2) which defined “major multi-user research facility project”.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of terms used in this section, see section 2 of Pub. L. 114–329, set out as a note under section 1862s of this title.

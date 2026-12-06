@@ -3,15 +3,15 @@ title: "Section 7424 - Travel expenses of certain employees"
 usc_title: 38
 usc_section: "7424"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7424"
-generated_at: "2026-11-23T21:26:16.873Z"
+generated_at: "2026-12-06T16:16:31.785Z"
 status: "active"
 ---
 
 # § 7424. Travel expenses of certain employees
 
-- **(a)** The Secretary may pay the expenses (other than membership fees) of persons described in sections 7306 and 7401(1) of this title (including persons in positions described in section 7401(1) of this title who are appointed on a temporary full-time basis or a part-time basis under section 7405 of this title ) who are detailed by the Under Secretary for Health to attend meetings of associations for the promotion of medical and related science.
+- **(a)** The Secretary may pay the expenses (other than membership fees) of persons described in sections 7306 and 7401(1) of this title (including persons in positions described in section 7401(1) of this title who are appointed on a temporary full-time basis or a part-time basis under section 7405 of this title) who are detailed by the Under Secretary for Health to attend meetings of associations for the promotion of medical and related science.
 - **(b)**
   - **(1)** The Secretary may prescribe regulations establishing conditions under which officers and employees of the Administration who are nationally recognized principal investigators in medical research may be permitted to accept payment, in cash or in kind, from non-Federal agencies, organizations, and individuals for travel and such reasonable subsistence expenses as are approved by the Secretary pursuant to such regulations—
     - **(A)** in connection with their attendance at meetings or in performing advisory services concerned with the functions or activities of the Department; or
@@ -21,3 +21,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(b)(3)(B)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 230](https://www.govinfo.gov/link/statute/105/230); amended [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in sections 4108(d) and 4113 of this title prior to the repeal of those sections as part of the complete revision of chapter 73 of this title by Pub. L. 102–40.
+Amendments 1992—Subsec. (a). Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director”.

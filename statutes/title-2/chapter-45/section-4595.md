@@ -3,20 +3,26 @@ title: "Section 4595 - Payment for unaccrued leave"
 usc_title: 2
 usc_section: "4595"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4595"
-generated_at: "2026-11-23T21:25:21.317Z"
+generated_at: "2026-12-06T16:15:39.674Z"
 status: "active"
 ---
 
 # § 4595. Payment for unaccrued leave
 
-- **(a)** The Financial Clerk of the Senate is authorized to accept from an individual whose pay is disbursed by the Secretary of 1 1 So in original. Probably should be followed by “the”. Senate a payment representing pay for any period of unaccrued annual leave used by that individual, as certified by the head of the employing office of the individual making the payment.
-- **(b)** The Financial Clerk of the Senate is authorized to withhold the amount referred to in subsection (a) from any amount which is disbursed by the Secretary of the Senate and which is due to or on behalf of the individual described in subsection (a).
-- **(c)** Any payment accepted under this section shall be deposited in the general fund of the Treasury as miscellaneous receipts.
-- **(d)** As used in this section, the term “head of the employing office” means any person with the final authority to appoint, hire, discharge, and set the terms, conditions, or privileges of the employment of an individual whose pay is disbursed by the Secretary of the Senate.
-- **(e)** This section shall apply to fiscal year 1996 and each fiscal year thereafter.
+- **(a)** In general The Financial Clerk of the Senate is authorized to accept from an individual whose pay is disbursed by the Secretary of 1 1 So in original. Probably should be followed by “the”. Senate a payment representing pay for any period of unaccrued annual leave used by that individual, as certified by the head of the employing office of the individual making the payment.
+- **(b)** Withholding The Financial Clerk of the Senate is authorized to withhold the amount referred to in subsection (a) from any amount which is disbursed by the Secretary of the Senate and which is due to or on behalf of the individual described in subsection (a).
+- **(c)** Deposit Any payment accepted under this section shall be deposited in the general fund of the Treasury as miscellaneous receipts.
+- **(d)** “Head of the employing office” defined As used in this section, the term “head of the employing office” means any person with the final authority to appoint, hire, discharge, and set the terms, conditions, or privileges of the employment of an individual whose pay is disbursed by the Secretary of the Senate.
+- **(e)** Applicability This section shall apply to fiscal year 1996 and each fiscal year thereafter.
 
 ## Source Credit
 
 *([Pub. L. 104–197, title I, § 9](https://www.govinfo.gov/link/plaw/104/public/197), Sept. 16, 1996, [110 Stat. 2398](https://www.govinfo.gov/link/statute/110/2398).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “the”.
+Editorial Notes
+Codification Section was formerly classified to section 60p of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1997, which is title I of the Legislative Branch Appropriations Act, 1997.

@@ -3,17 +3,23 @@ title: "Section 4553 - Gratuities for survivors of deceased House employees; com
 usc_title: 2
 usc_section: "4553"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4553"
-generated_at: "2026-11-23T21:25:21.306Z"
+generated_at: "2026-12-06T16:15:39.658Z"
 status: "active"
 ---
 
 # § 4553. Gratuities for survivors of deceased House employees; computation
 
-The Chief Administrative Officer of the House of Representatives is on and after July 2, 1954 , authorized to pay, from the applicable accounts of the House of Representatives, a gratuity to the widow, widower, or heirs-at-law, of each deceased employee of the House an amount equal to one month’s salary for each year or part of year of the first six years service of such employee plus one-half of one month’s salary for each year or part of year of such service in excess of six years to and including the eighteenth year of such service. Service computed hereunder shall include all Federal civilian employment, and military service where such service interrupted Federal civilian employment.
+The Chief Administrative Officer of the House of Representatives is on and after July 2, 1954, authorized to pay, from the applicable accounts of the House of Representatives, a gratuity to the widow, widower, or heirs-at-law, of each deceased employee of the House an amount equal to one month’s salary for each year or part of year of the first six years service of such employee plus one-half of one month’s salary for each year or part of year of such service in excess of six years to and including the eighteenth year of such service. Service computed hereunder shall include all Federal civilian employment, and military service where such service interrupted Federal civilian employment.
 
 
 ## Source Credit
 
 *(July 2, 1954, ch. 455, title I, [68 Stat. 403](https://www.govinfo.gov/link/statute/68/403); [Pub. L. 104–186, title II, § 204(70)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1740](https://www.govinfo.gov/link/statute/110/1740).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 125 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer of the House of Representatives” for “Clerk of the House” and “applicable accounts of the House of Representatives” for “contingent fund of the House”.

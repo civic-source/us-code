@@ -3,21 +3,24 @@ title: "Section 14110 - Reports of promotion boards: review by Secretary"
 usc_title: 10
 usc_section: "14110"
 chapter: 1403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 14110"
-generated_at: "2026-11-23T21:25:33.058Z"
+generated_at: "2026-12-06T16:15:51.912Z"
 status: "active"
 ---
 
 # § 14110. Reports of promotion boards: review by Secretary
 
-- **(a)** Upon receipt of the report of a promotion board submitted under section 14109(a) of this title , the Secretary of the military department concerned shall review the report to determine whether the board has acted contrary to law or regulation or to guidelines furnished the board under section 14107(a) of this title . Following that review, unless the Secretary concerned makes a determination as described in subsection (b), the Secretary shall submit the report as required by section 14111 of this title .
-- **(b)** If, on the basis of a review of the report under subsection (a), the Secretary of the military department concerned determines that the board acted contrary to law or regulation or to guidelines furnished the board under section 14107(a) of this title , the Secretary shall return the report, together with a written explanation of the basis for such determination, to the board for further proceedings. Upon receipt of a report returned by the Secretary concerned under this subsection, the selection board (or a subsequent selection board convened under section 14101(a) of this title for the same grade and competitive category) shall conduct such proceedings as may be necessary in order to revise the report to be consistent with law, regulation, and such guidelines and shall resubmit the report, as revised, to the Secretary in accordance with section 14109 of this title .
-
-Review of Report
-
-Return of Report for Further Proceedings
+- **(a)** Review of Report.— Upon receipt of the report of a promotion board submitted under section 14109(a) of this title, the Secretary of the military department concerned shall review the report to determine whether the board has acted contrary to law or regulation or to guidelines furnished the board under section 14107(a) of this title. Following that review, unless the Secretary concerned makes a determination as described in subsection (b), the Secretary shall submit the report as required by section 14111 of this title.
+- **(b)** Return of Report for Further Proceedings.— If, on the basis of a review of the report under subsection (a), the Secretary of the military department concerned determines that the board acted contrary to law or regulation or to guidelines furnished the board under section 14107(a) of this title, the Secretary shall return the report, together with a written explanation of the basis for such determination, to the board for further proceedings. Upon receipt of a report returned by the Secretary concerned under this subsection, the selection board (or a subsequent selection board convened under section 14101(a) of this title for the same grade and competitive category) shall conduct such proceedings as may be necessary in order to revise the report to be consistent with law, regulation, and such guidelines and shall resubmit the report, as revised, to the Secretary in accordance with section 14109 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1611](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2929](https://www.govinfo.gov/link/statute/108/2929).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 5898(a) of this title, prior to repeal by Pub. L. 103–337, § 1629(b)(2).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1996, see section 1691(b)(1) of Pub. L. 103–337, set out as a note under section 10001 of this title.

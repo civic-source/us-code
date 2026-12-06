@@ -3,9 +3,9 @@ title: "Section 1365 - Institution of proceeding for court review of committee f
 usc_title: 7
 usc_section: "1365"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1365"
-generated_at: "2026-11-23T21:25:28.052Z"
+generated_at: "2026-12-06T16:15:46.050Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If the farmer is dissatisfied with the determination of the review committee, he
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 365, [52 Stat. 63](https://www.govinfo.gov/link/statute/52/63); [Pub. L. 86–507, § 1(5)](https://www.govinfo.gov/link/plaw/86/public/507), June 11, 1960, [74 Stat. 200](https://www.govinfo.gov/link/statute/74/200).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1960—Pub. L. 86–507 inserted “or by certified mail” after “registered mail”.

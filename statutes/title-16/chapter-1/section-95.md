@@ -3,9 +3,9 @@ title: "Section 95 - Jurisdiction by the United States; fugitives from justice"
 usc_title: 16
 usc_section: "95"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 95"
-generated_at: "2026-11-23T21:25:51.379Z"
+generated_at: "2026-12-06T16:16:06.882Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Sole and exclusive jurisdiction is assumed by the United States over the territo
 ## Source Credit
 
 *(June 30, 1916, ch. 197, § 1, [39 Stat. 243](https://www.govinfo.gov/link/statute/39/243).)*
+
+## Notes
+
+Editorial Notes
+Codification A provision accepting the act of the legislature of the State of Washington which ceded to the United States exclusive jurisdiction over the territory referred to in this section has been omitted as executed.

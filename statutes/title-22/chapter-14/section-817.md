@@ -1,13 +1,20 @@
 ---
-title: "Section 817 - Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159"
+title: "Section 817 - Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159"
 usc_title: 22
 usc_section: "817"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 817"
-generated_at: "2026-11-23T21:25:58.390Z"
+generated_at: "2026-12-06T16:16:13.762Z"
 status: "repealed"
 ---
 
-# §§ 816, 817. Repealed. Pub. L. 96–465, title II, § 2205(1) , Oct. 17, 1980 , 94 Stat. 2159
+# §§ 816, 817. Repealed. Pub. L. 96–465, title II, § 2205(1), Oct. 17, 1980, 94 Stat. 2159
 
+
+## Notes
+
+Section 816, act Aug. 13, 1946, ch. 957, title X, § 1081, as added Dec. 16, 1963, Pub. L. 88–205, pt. IV, § 404(d), 77 Stat. 391, related to educational facilities for children of employees.
+Section 817, act Aug. 13, 1946, ch. 957, title X, § 1091, as added July 12, 1976, Pub. L. 94–350, title I, § 119, 90 Stat. 827, related to malpractice protection.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Feb. 15, 1981, except as otherwise provided, see section 2403 of Pub. L. 96–465, set out as an Effective Date note under section 3901 of this title.

@@ -3,9 +3,9 @@ title: "Section 301 - Freedom from tolls"
 usc_title: 23
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 301"
-generated_at: "2026-11-23T21:25:53.918Z"
+generated_at: "2026-12-06T16:16:11.936Z"
 status: "active"
 ---
 

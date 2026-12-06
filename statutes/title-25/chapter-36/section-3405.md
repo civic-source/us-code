@@ -3,9 +3,9 @@ title: "Section 3405 - Plan requirements"
 usc_title: 25
 usc_section: "3405"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3405"
-generated_at: "2026-11-23T21:25:54.691Z"
+generated_at: "2026-12-06T16:16:10.356Z"
 status: "active"
 ---
 
@@ -13,18 +13,23 @@ status: "active"
 
 A plan submitted to the Secretary for approval under this chapter shall—
 
-  - **(1)** identify the programs to be integrated and consolidated;
-  - **(2)** be consistent with the purposes of this chapter;
-  - **(3)** describe—
-    - **(A)** a comprehensive strategy identifying the full range of potential employment opportunities on and near the service area of the Indian tribe;
-    - **(B)** the education, training, and related services to be provided to assist Indians to access those employment opportunities;
-    - **(C)** the way in which services and program funds are to be integrated, consolidated, and delivered; and
-    - **(D)** the results expected, including the expected number of program participants in unsubsidized employment during the second quarter after exit from the program, from the plan;
-  - **(4)** identify the projected expenditures under the plan in a single budget covering all consolidated funds;
-  - **(5)** identify any agency of the Indian tribe to be involved in the delivery of the services integrated under the plan;
-  - **(6)** identify any statutory provisions, regulations, policies, or procedures that the Indian tribe believes need to be waived to implement the plan; and
-  - **(7)** be approved by the governing body of the Indian tribe.
+- **(1)** identify the programs to be integrated and consolidated;
+- **(2)** be consistent with the purposes of this chapter;
+- **(3)** describe—
+  - **(A)** a comprehensive strategy identifying the full range of potential employment opportunities on and near the service area of the Indian tribe;
+  - **(B)** the education, training, and related services to be provided to assist Indians to access those employment opportunities;
+  - **(C)** the way in which services and program funds are to be integrated, consolidated, and delivered; and
+  - **(D)** the results expected, including the expected number of program participants in unsubsidized employment during the second quarter after exit from the program, from the plan;
+- **(4)** identify the projected expenditures under the plan in a single budget covering all consolidated funds;
+- **(5)** identify any agency of the Indian tribe to be involved in the delivery of the services integrated under the plan;
+- **(6)** identify any statutory provisions, regulations, policies, or procedures that the Indian tribe believes need to be waived to implement the plan; and
+- **(7)** be approved by the governing body of the Indian tribe.
 
 ## Source Credit
 
 *([Pub. L. 102–477, § 6](https://www.govinfo.gov/link/plaw/102/public/477), Oct. 23, 1992, [106 Stat. 2303](https://www.govinfo.gov/link/statute/106/2303); [Pub. L. 115–93, § 7](https://www.govinfo.gov/link/plaw/115/public/93), Dec. 18, 2017, [131 Stat. 2028](https://www.govinfo.gov/link/statute/131/2028).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Pub. L. 115–93 amended section generally. Prior to amendment, section related to plan requirements, consisting of eight pars.

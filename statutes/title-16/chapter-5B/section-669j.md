@@ -1,13 +1,17 @@
 ---
-title: "Section 669j - Repealed. Aug. 7, 1946, ch. 770, § 1(14) , 60 Stat. 867"
+title: "Section 669j - Repealed. Aug. 7, 1946, ch. 770, § 1(14), 60 Stat. 867"
 usc_title: 16
 usc_section: "669j"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 669j"
-generated_at: "2026-11-23T21:25:51.717Z"
+generated_at: "2026-12-06T16:16:07.284Z"
 status: "repealed"
 ---
 
-# § 669j. Repealed. Aug. 7, 1946, ch. 770, § 1(14) , 60 Stat. 867
+# § 669j. Repealed. Aug. 7, 1946, ch. 770, § 1(14), 60 Stat. 867
 
+
+## Notes
+
+Section, act Sept. 2, 1937, ch. 899, § 11, 50 Stat. 919; Reorg. Plan No. II, § 4(f) of 1939, eff. July 1, 1939, 4 F.R. 2731, 53 Stat. 1433, related to annual report to Congress by the Secretary of the Interior.

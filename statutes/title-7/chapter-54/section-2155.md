@@ -3,11 +3,16 @@ title: "Section 2155 - Omitted"
 usc_title: 7
 usc_section: "2155"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2155"
-generated_at: "2026-11-23T21:25:28.279Z"
+generated_at: "2026-12-06T16:15:46.317Z"
 status: "omitted"
 ---
 
 # § 2155. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 89–544, § 25, as added Pub. L. 91–579, § 22, Dec. 24, 1970, 84 Stat. 1565; amended Pub. L. 94–279, § 16, Apr. 22, 1976, 90 Stat. 421; Pub. L. 104–66, title I, § 1012(a), Dec. 21, 1995, 109 Stat. 711, which required the Secretary of Agriculture to submit an annual report to the President of the Senate and the Speaker of the House of Representatives on licensing, investigation, inspection, and other activity related to carrying out this chapter, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 44 of House Document No. 103–7.

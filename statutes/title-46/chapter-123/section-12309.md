@@ -3,9 +3,9 @@ title: "Section 12309 - Penalties"
 usc_title: 46
 usc_section: "12309"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12309"
-generated_at: "2026-11-23T21:26:37.142Z"
+generated_at: "2026-12-06T16:16:49.443Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** A person willfully violating this chapter or a regulation prescribed under this chapter shall be fined not more than $5,000, imprisoned for not more than one year, or both.
 - **(b)** A person violating this chapter or a regulation prescribed under this chapter is liable to the United States Government for a civil penalty of not more than $1,000. If the violation involves the operation of a vessel, the vessel also is liable in rem for the penalty.
-- **(c)** When a civil penalty of not more than $200 has been assessed under this chapter, the Secretary may refer the matter of collection of the penalty directly to the United States magistrate judge of the jurisdiction in which the person liable may be found for collection procedures under supervision of the district court and under an order issued by the court delegating this authority under section 636(b) of title 28 .
+- **(c)** When a civil penalty of not more than $200 has been assessed under this chapter, the Secretary may refer the matter of collection of the penalty directly to the United States magistrate judge of the jurisdiction in which the person liable may be found for collection procedures under supervision of the district court and under an order issued by the court delegating this authority under section 636(b) of title 28.
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
@@ -33,3 +33,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 592](https://www.govinfo.gov/link/statute/97/592); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 12309(a) 46:1483 12309(b) 46:1484(b) 12309(c) 46:1484(d) Section 12309 provides for civil and criminal penalties for violation of the vessel numbering provisions in this title.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judge” substituted for “United States magistrate” in subsec. (c) pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.

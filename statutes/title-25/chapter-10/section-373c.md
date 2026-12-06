@@ -3,9 +3,9 @@ title: "Section 373c - Sections 373a and 373b as inapplicable to certain Indians
 usc_title: 25
 usc_section: "373c"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 373c"
-generated_at: "2026-11-23T21:25:54.567Z"
+generated_at: "2026-12-06T16:16:10.025Z"
 status: "active"
 ---
 

@@ -3,16 +3,16 @@ title: "Section 4 - Cooperative agreements"
 usc_title: 16
 usc_section: "4"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4"
-generated_at: "2026-11-23T21:25:51.684Z"
+generated_at: "2026-12-06T16:16:07.249Z"
 status: "active"
 ---
 
 # § 583k–4. Cooperative agreements
 
-- **(a)** The Secretary may enter into a cooperative agreement with any State, tribal, local governmental, and private entity to carry out this subchapter.
-- **(b)** Cooperative agreements authorized under this section may—
+- **(a)** In general The Secretary may enter into a cooperative agreement with any State, tribal, local governmental, and private entity to carry out this subchapter.
+- **(b)** Contents Cooperative agreements authorized under this section may—
   - **(1)** improve trail maintenance in a priority area;
   - **(2)** implement the strategy; or
   - **(3)** advance trail maintenance in a manner deemed appropriate by the Secretary.

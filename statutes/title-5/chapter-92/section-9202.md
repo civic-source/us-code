@@ -3,41 +3,34 @@ title: "Section 9202 - Limitations on requests for criminal history record infor
 usc_title: 5
 usc_section: "9202"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9202"
-generated_at: "2026-11-23T21:25:23.460Z"
+generated_at: "2026-12-06T16:15:41.472Z"
 status: "active"
 ---
 
 # § 9202. Limitations on requests for criminal history record information
 
-- **(a)** Except as provided in subsections (b) and (c), an employee of an agency may not request, in oral or written form (including through the Declaration for Federal Employment (Office of Personnel Management Optional Form 306) or any similar successor form, the USAJOBS internet website, or any other electronic means) that an applicant for an appointment to a position in the civil service disclose criminal history record information regarding the applicant before the appointing authority extends a conditional offer to the applicant.
-- **(b)** The prohibition under subsection (a) shall not apply with respect to an applicant for a position in the civil service if consideration of criminal history record information prior to a conditional offer with respect to the position is otherwise required by law.
-- **(c)**
-  - **(1)** The prohibition under subsection (a) shall not apply with respect to an applicant for an appointment to a position—
+- **(a)** Inquiries Prior to Conditional Offer.— Except as provided in subsections (b) and (c), an employee of an agency may not request, in oral or written form (including through the Declaration for Federal Employment (Office of Personnel Management Optional Form 306) or any similar successor form, the USAJOBS internet website, or any other electronic means) that an applicant for an appointment to a position in the civil service disclose criminal history record information regarding the applicant before the appointing authority extends a conditional offer to the applicant.
+- **(b)** Otherwise Required by Law.— The prohibition under subsection (a) shall not apply with respect to an applicant for a position in the civil service if consideration of criminal history record information prior to a conditional offer with respect to the position is otherwise required by law.
+- **(c)** Exception for Certain Positions.—
+  - **(1)** In general.— The prohibition under subsection (a) shall not apply with respect to an applicant for an appointment to a position—
     - **(A)** that requires a determination of eligibility described in clause (i), (ii), or (iii) of section 9101(b)(1)(A);
-    - **(B)** as a Federal law enforcement officer (as defined in section 115(c) of title 18 ); or
+    - **(B)** as a Federal law enforcement officer (as defined in section 115(c) of title 18); or
     - **(C)** identified by the Director of the Office of Personnel Management in the regulations issued under paragraph (2).
-  - **(2)**
-    - **(A)** The Director of the Office of Personnel Management shall issue regulations identifying additional positions with respect to which the prohibition under subsection (a) shall not apply, giving due consideration to positions that involve interaction with minors, access to sensitive information, or managing financial transactions.
-    - **(B)** The regulations issued under subparagraph (A) shall—
-      - **(i)** be consistent with, and in no way supersede, restrict, or limit the application of title VII of the Civil Rights Act of 1964 ( 42 U.S.C. 2000e et seq.) or other relevant Federal civil rights laws; and
+  - **(2)** Regulations.—
+    - **(A)** Issuance.— The Director of the Office of Personnel Management shall issue regulations identifying additional positions with respect to which the prohibition under subsection (a) shall not apply, giving due consideration to positions that involve interaction with minors, access to sensitive information, or managing financial transactions.
+    - **(B)** Compliance with civil rights laws.— The regulations issued under subparagraph (A) shall—
+      - **(i)** be consistent with, and in no way supersede, restrict, or limit the application of title VII of the Civil Rights Act of 1964 (42 U.S.C. 2000e et seq.) or other relevant Federal civil rights laws; and
       - **(ii)** ensure that all hiring activities conducted pursuant to the regulations are conducted in a manner consistent with relevant Federal civil rights laws.
-
-Inquiries Prior to Conditional Offer
-
-Otherwise Required by Law
-
-Exception for Certain Positions.—
-
-In general
-
-Regulations.—
-
-Issuance
-
-Compliance with civil rights laws
 
 ## Source Credit
 
 *(Added [Pub. L. 116–92, div. A, title XI, § 1122(a)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1606](https://www.govinfo.gov/link/statute/133/1606).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Civil Rights Act of 1964, referred to in subsec. (c)(2)(B)(i), is Pub. L. 88–352, July 2, 1964, 78 Stat. 241. Title VII of the Act is classified generally to subchapter VI (§ 2000e et seq.) of chapter 21 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 2000a of Title 42 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 116–92, div. A, title XI, subtitle B, § 1122(b)(2), Dec. 20, 2019, 133 Stat. 1608, provided that: “Section 9202 of title 5, United States Code (as added by this subtitle), shall take effect on the date that is 2 years after the date of enactment of this subtitle [Dec. 20, 2019].”

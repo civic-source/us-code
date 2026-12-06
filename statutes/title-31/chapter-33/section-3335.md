@@ -3,9 +3,9 @@ title: "Section 3335 - Timely disbursement of Federal funds"
 usc_title: 31
 usc_section: "3335"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3335"
-generated_at: "2026-11-23T21:26:10.572Z"
+generated_at: "2026-12-06T16:16:25.660Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–453, § 4(a)](https://www.govinfo.gov/link/plaw/101/public/453), Oct. 24, 1990, [104 Stat. 1058](https://www.govinfo.gov/link/statute/104/1058).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Regulations Pub. L. 101–453, § 4(c), Oct. 24, 1990, 104 Stat. 1059, as amended by Pub. L. 102–589, § 2(1), Nov. 10, 1992, 106 Stat. 5133, provided that: “The Secretary of the Treasury shall prescribe regulations under section 3335 of title 31, United States Code, as added by subsection (a), to ensure the full implementation of that section.”

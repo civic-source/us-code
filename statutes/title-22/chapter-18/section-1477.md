@@ -3,9 +3,9 @@ title: "Section 1477 - Transfer of funds"
 usc_title: 22
 usc_section: "1477"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1477"
-generated_at: "2026-11-23T21:25:58.402Z"
+generated_at: "2026-12-06T16:16:13.791Z"
 status: "active"
 ---
 

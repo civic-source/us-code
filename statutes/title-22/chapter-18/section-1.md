@@ -3,9 +3,9 @@ title: "Section 1 - Mission of United States Information Agency"
 usc_title: 22
 usc_section: "1"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:58.397Z"
+generated_at: "2026-12-06T16:16:13.782Z"
 status: "active"
 ---
 
@@ -13,14 +13,22 @@ status: "active"
 
 The mission of the United States Information Agency shall be to further the national interest by improving United States relations with other countries and peoples through the broadest possible sharing of ideas, information, and educational and cultural activities. In carrying out this mission, the United States Information Agency shall, among other activities—
 
-  - **(1)** conduct Government-sponsored information, educational, and cultural activities designed—
-    - **(A)** to provide other peoples with a better understanding of the policies, values, institutions, and culture of the United States; and
-    - **(B)** within the statutory limits governing domestic activities of the Agency, to enhance understanding on the part of the Government and people of the United States of the history, culture, attitudes, perceptions, and aspirations of others;
-  - **(2)** encourage private institutions in the United States to develop their own exchange activities, and provide assistance for those exchange activities which are in the broadest national interest;
-  - **(3)** coordinate international informational, educational, or cultural activities conducted or planned by departments and agencies of the United States Government;
-  - **(4)** assist in the development of a comprehensive national policy on international communications; and
-  - **(5)** promote United States participation in international events relevant to the mission of the Agency.
+- **(1)** conduct Government-sponsored information, educational, and cultural activities designed—
+  - **(A)** to provide other peoples with a better understanding of the policies, values, institutions, and culture of the United States; and
+  - **(B)** within the statutory limits governing domestic activities of the Agency, to enhance understanding on the part of the Government and people of the United States of the history, culture, attitudes, perceptions, and aspirations of others;
+- **(2)** encourage private institutions in the United States to develop their own exchange activities, and provide assistance for those exchange activities which are in the broadest national interest;
+- **(3)** coordinate international informational, educational, or cultural activities conducted or planned by departments and agencies of the United States Government;
+- **(4)** assist in the development of a comprehensive national policy on international communications; and
+- **(5)** promote United States participation in international events relevant to the mission of the Agency.
 
 ## Source Credit
 
 *([Pub. L. 95–426, title II, § 202](https://www.govinfo.gov/link/plaw/95/public/426), Oct. 7, 1978, [92 Stat. 972](https://www.govinfo.gov/link/statute/92/972); [Pub. L. 97–241, title III, § 303(b)](https://www.govinfo.gov/link/plaw/97/public/241), Aug. 24, 1982, [96 Stat. 291](https://www.govinfo.gov/link/statute/96/291).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Foreign Relations Authorization Act, Fiscal Year 1979, and not as part of the United States Information and Educational Exchange Act of 1948 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “United States Information Agency” substituted in text for “International Communication Agency” pursuant to section 303(b) of Pub. L. 97–241, set out as a note under section 1461 of this title. United States Information Agency (other than Broadcasting Board of Governors and International Broadcasting Bureau) abolished and functions transferred to Secretary of State, see sections 6531 and 6532 of this title.
+Increase in Financial Resources of Agency for Exchange-of-Persons Activities Pub. L. 95–426, title II, § 203, Oct. 7, 1978, 92 Stat. 973, as amended by Pub. L. 97–241, title III, § 303(b), Aug. 24, 1982, 96 Stat. 291, required the President, by a process of gradual expansion during the four-year period beginning Oct. 1, 1979, to increase significantly the financial resources expended annually by the United States Information Agency for exchange-of-persons activities.

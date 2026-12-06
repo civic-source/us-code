@@ -3,11 +3,16 @@ title: "Section 1300f - Omitted"
 usc_title: 25
 usc_section: "1300f"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1300f"
-generated_at: "2026-11-23T21:25:54.598Z"
+generated_at: "2026-12-06T16:16:10.100Z"
 status: "omitted"
 ---
 
 # § 1300f. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 95–375, § 1, Sept. 18, 1978, 92 Stat. 712; Pub. L. 103–357, § 1(a), Oct. 14, 1994, 108 Stat. 3418, which related to eligibility of tribe members for services and assistance, administration of tribal lands, and exercise of criminal and civil jurisdiction over such lands, was omitted from the Code as being of special and not general application.

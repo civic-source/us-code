@@ -3,15 +3,15 @@ title: "Section 19156 - Existing activities"
 usc_title: 42
 usc_section: "19156"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19156"
-generated_at: "2026-11-23T21:26:33.875Z"
+generated_at: "2026-12-06T16:16:46.106Z"
 status: "active"
 ---
 
 # § 19156. Existing activities
 
-A Federal research agency may satisfy requirements under this part through activities and programs in existence as of August 9, 2022 .
+A Federal research agency may satisfy requirements under this part through activities and programs in existence as of August 9, 2022.
 
 
 ## Source Credit

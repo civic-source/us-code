@@ -3,26 +3,27 @@ title: "Section 2461a - Development and implementation of system for monitoring 
 usc_title: 10
 usc_section: "2461a"
 chapter: 146
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2461a"
-generated_at: "2026-11-23T21:25:32.614Z"
+generated_at: "2026-12-06T16:15:51.122Z"
 status: "active"
 ---
 
 # § 2461a. Development and implementation of system for monitoring cost saving resulting from public-private competitions
 
-- **(a)**
-  - **(1)** The Secretary of Defense shall monitor the performance, including the cost of performance, of each function of the Department of Defense that, after October 30, 2000 , is the subject of a public-private competition conducted under section 2461 of this title .
+- **(a)** System for Monitoring Performance.—
+  - **(1)** The Secretary of Defense shall monitor the performance, including the cost of performance, of each function of the Department of Defense that, after October 30, 2000, is the subject of a public-private competition conducted under section 2461 of this title.
   - **(2)** In carrying out paragraph (1), the Secretary shall—
     - **(A)** compare the cost of performing the function before the public-private competition to the cost of performing the function after the implementation of the results of the public-private competition; and
     - **(B)** identify any actual savings of the Department of Defense after the implementation of the results of the public-private competition and compare such savings to the estimated savings identified pursuant to section 2461(a)(1)(E) of this title for that public-private competition;
   - **(3)** The monitoring of a function shall continue under this section for at least five years after the conversion, reorganization, or reengineering of the function pursuant to such a public-private competition.
-- **(b)** In preparing the future-years defense program under section 221 of this title , the Secretary of Defense shall, for the fiscal years covered by the program, estimate and take into account the costs to be incurred and the savings to be derived from the performance of functions by workforces selected in public-private competitions conducted under section 2461 of this title . The Secretary shall consider the results of the monitoring under this section in making the estimates.
-
-System for Monitoring Performance
-
-Consideration in Preparation of Future-Years Defense Program
+- **(b)** Consideration in Preparation of Future-Years Defense Program.— In preparing the future-years defense program under section 221 of this title, the Secretary of Defense shall, for the fiscal years covered by the program, estimate and take into account the costs to be incurred and the savings to be derived from the performance of functions by workforces selected in public-private competitions conducted under section 2461 of this title. The Secretary shall consider the results of the monitoring under this section in making the estimates.
 
 ## Source Credit
 
-*(Added [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 354(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–73; amended [Pub. L. 107–107, div. A, title X, § 1048(a)(21)](https://www.govinfo.gov/link/plaw/107/public/107), (c)(11), Dec. 28, 2001, [115 Stat. 1224](https://www.govinfo.gov/link/statute/115/1224), 1226; [Pub. L. 109–163, div. A, title III, § 341(d)](https://www.govinfo.gov/link/plaw/109/public/163), (g)(2)(C), Jan. 6, 2006, [119 Stat. 3199](https://www.govinfo.gov/link/statute/119/3199), 3200.)*
+*(Added [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 354(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–73; amended [Pub. L. 107–107, div. A, title X, § 1048(a)(21)](https://www.govinfo.gov/link/plaw/107/public/107), (c)(11), Dec. 28, 2001, [115 Stat. 1224](https://www.govinfo.gov/link/statute/115/1224), 1226; [Pub. L. 109–163, div. A, title III, § 341(d)](https://www.govinfo.gov/link/plaw/109/public/163), (g)(2)(C), Jan. 6, 2006, [119 Stat. 3199](https://www.govinfo.gov/link/statute/119/3199), 3200.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Pub. L. 109–163, § 341(g)(2)(C), substituted “Development and implementation of system for monitoring cost saving resulting from public-private competitions” for “Development of system for monitoring cost savings resulting from workforce reductions” in section catchline. Subsec. (a). Pub. L. 109–163, § 341(d)(1), (2), redesignated subsec. (b) as (a) and struck out former subsec. (a) which defined “workforce review”. Subsec. (a)(1). Pub. L. 109–163, § 341(d)(3)(A), substituted “monitor” for “establish a system for monitoring” and “a public-private competition conducted under section 2461 of this title” for “a workforce review”. Subsec. (a)(2). Pub. L. 109–163, § 341(d)(3)(B), added par. (2) and struck out former par. (2) which established requirements for the monitoring system. Subsec. (a)(3). Pub. L. 109–163, § 341(d)(3)(C), inserted “pursuant to such a public-private competition” after “reengineering of the function”. Subsec. (b). Pub. L. 109–163, § 341(d)(4), substituted “public-private competitions conducted under section 2461 of this title” for “workforce reviews”. Pub. L. 109–163, § 341(d)(2), redesignated subsec. (e) as (b). Former subsec. (b) redesignated (a). Subsecs. (c) to (e). Pub. L. 109–163, § 341(d)(1), (2), redesignated subsec. (e) as (b) and struck out former subsecs. (c) and (d) which related to waiver for certain workforce reviews and annual report, respectively. 2001—Subsec. (a)(2). Pub. L. 107–107, § 1048(a)(21), substituted “efficiency” for “effeciency”. Subsec. (b)(1). Pub. L. 107–107, § 1048(c)(11), substituted “October 30, 2000,” for “the date of the enactment of this section,”.

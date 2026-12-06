@@ -3,9 +3,9 @@ title: "Section 9012 - Department of the Air Force: seal"
 usc_title: 10
 usc_section: "9012"
 chapter: 903
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9012"
-generated_at: "2026-11-23T21:25:32.969Z"
+generated_at: "2026-12-06T16:15:51.763Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of the Air Force shall have a seal for the Department of the Air F
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8011 | 5:626(g). | July 26, 1947, ch. 343, § 207(g) , 61 Stat 503. |
+| 8011 | 5:626(g). | July 26, 1947, ch. 343, § 207(g), 61 Stat 503. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,13 @@ Harry S. Truman.
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 488, § 8011; renumbered § 8012, [Pub. L. 99–433, title V, § 521(a)(1)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1055](https://www.govinfo.gov/link/statute/100/1055); renumbered § 9012, [Pub. L. 115–232, div. A, title VIII, § 806(c)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1833](https://www.govinfo.gov/link/statute/132/1833).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 8011 5:626(g). July 26, 1947, ch. 343, § 207(g), 61 Stat 503. The words “of office” are omitted as surplusage. The words “a design” are substituted for the words “such device”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 8012 of this title as this section. 1986—Pub. L. 99–433 renumbered section 8011 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Executive Documents
+Ex. Ord. No. 9902. Seal for the Department of the Air Force Ex. Ord. No. 9902, Nov. 1, 1947, 12 F.R. 7153, provided: WHEREAS section 207(g) of the National Security Act of 1947, approved July 26, 1947 (Public Law 253, 80th Congress 1st Session) provides, in part, that the Secretary of the Air Force shall cause a seal of office to be made for the Department of the Air Force of such device as the President shall approve; and WHEREAS the Secretary of the Air Force has caused to be made and has recommended that I approve a seal the design of which accompanies and is hereby made a part of this order, and which is described in heraldic terms as follows: SHIELD: Per fess nebuly abased azure and argent, in chief a thunderbolt or inflamed proper. CREST: On a wreath argent and azure an American bald eagle, wings displayed and partially elevated proper in front of a cloud argent. Encircling the shield and crest an arc of thirteen stars and below the shield the inscription “MCMXLVII”. On a band encircling the whole the inscriptions “Department of the Air Force” and “United States of America.” When illustrating the seal in color the background shall be ultramarine blue, the shield a light blue and white, and the thunderbolt in gold with flames in natural color. The twists of the wreath shall be alternated white and blue, and the eagle shall be in natural color in front of a white cloud. The thirteen stars shall be white, and the Roman numerals shall be gold. The encircling band shall be white edged in gold with black letters. AND WHEREAS it appears that such seal is of suitable design and is appropriate for establishment as the official seal of the Department of the Air Force: NOW, THEREFORE, by virtue of and pursuant to the authority vested in me by the said section 207(g) of the National Security Act of 1947, I hereby approve such seal as the official seal of the Department of the Air Force. Harry S. Truman.

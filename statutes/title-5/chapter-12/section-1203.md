@@ -3,9 +3,9 @@ title: "Section 1203 - Chairman; Vice Chairman"
 usc_title: 5
 usc_section: "1203"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1203"
-generated_at: "2026-11-23T21:25:23.106Z"
+generated_at: "2026-12-06T16:15:40.970Z"
 status: "active"
 ---
 
@@ -18,3 +18,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title II, § 202(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1122](https://www.govinfo.gov/link/statute/92/1122); amended [Pub. L. 101–12, § 3(a)(4)](https://www.govinfo.gov/link/plaw/101/public/12), (5), Apr. 10, 1989, [103 Stat. 17](https://www.govinfo.gov/link/statute/103/17).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Subsec. (a). Pub. L. 101–12, § 3(a)(4), struck out the comma after “time” in first sentence. Subsec. (c). Pub. L. 101–12, § 3(a)(5), substituted “the Chairman and the Vice Chairman” for “the Chairman and Vice Chairman” after “both”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Amendment by Pub. L. 101–12 effective 90 days following Apr. 10, 1989, see section 11 of Pub. L. 101–12, set out as a note under section 1201 of this title.

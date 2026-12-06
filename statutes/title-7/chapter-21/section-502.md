@@ -3,9 +3,9 @@ title: "Section 502 - Standards for classification; returns and blanks"
 usc_title: 7
 usc_section: "502"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 502"
-generated_at: "2026-11-23T21:25:27.969Z"
+generated_at: "2026-12-06T16:15:45.963Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture shall establish standards for the classification of
 ## Source Credit
 
 *(Jan. 14, 1929, ch. 69, § 2, [45 Stat. 1079](https://www.govinfo.gov/link/statute/45/1079); Aug. 27, 1935, ch. 749, § 2, [49 Stat. 894](https://www.govinfo.gov/link/statute/49/894).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1935—Act Aug. 27, 1935, inserted “and such returns shall show the types, groups of grades, qualities, colors, and/or grades and such other information as the Secretary may require” in last sentence.

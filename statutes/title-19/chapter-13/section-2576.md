@@ -3,18 +3,18 @@ title: "Section 2576 - General"
 usc_title: 19
 usc_section: "2576"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2576"
-generated_at: "2026-11-23T21:25:42.818Z"
+generated_at: "2026-12-06T16:16:01.693Z"
 status: "active"
 ---
 
 # § 2576. General
 
-- **(a)** Nothing in this subpart shall be construed—
+- **(a)** No bar to engaging in standards activity Nothing in this subpart shall be construed—
   - **(1)** to prohibit a Federal agency from engaging in activity related to standards-related measures, including any such measure relating to safety, the protection of human, animal, or plant life or health, the environment or consumers; or
   - **(2)** to limit the authority of a Federal agency to determine the level it considers appropriate of safety or of protection of human, animal, or plant life or health, the environment or consumers.
-- **(b)** This subpart does not apply to—
+- **(b)** Exclusion This subpart does not apply to—
   - **(1)** technical specifications prepared by a Federal agency for production or consumption requirements of the agency; or
   - **(2)** sanitary or phytosanitary measures under subpart 1.
 

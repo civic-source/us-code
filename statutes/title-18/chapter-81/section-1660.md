@@ -3,9 +3,9 @@ title: "Section 1660 - Receipt of pirate property"
 usc_title: 18
 usc_section: "1660"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1660"
-generated_at: "2026-11-23T21:25:44.083Z"
+generated_at: "2026-12-06T16:16:04.805Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whoever, without lawful authority, receives or takes into custody any vessel, go
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 775](https://www.govinfo.gov/link/statute/62/775).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 552 (Mar. 4, 1909, ch. 321, § 334, 35 Stat. 1152). Provision relating to concealment of pirate and words “is an accessory after the fact to such robbery or piracy” were omitted in view of definitive section 3 of this title.

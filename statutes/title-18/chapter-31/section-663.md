@@ -3,9 +3,9 @@ title: "Section 663 - Solicitation or use of gifts"
 usc_title: 18
 usc_section: "663"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 663"
-generated_at: "2026-11-23T21:25:43.986Z"
+generated_at: "2026-12-06T16:16:04.710Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever solicits any gift of money or other property, and represents that such g
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 731](https://www.govinfo.gov/link/statute/62/731); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 641e of title 50, App. U.S.C., 1940 ed., War and National Defense (Mar. 27, 1942, 3 p. m., E. W. T., c. 199, Title XI, § 1106, 56 Stat. 184). This section was taken from the Second War Powers Act of 1942, which was temporary legislation. However, the subject matter was so independent of the war effort as to warrant its inclusion in this title as a permanent provision. Words “shall be guilty of a felony” were omitted. See Reviser’s Note under section 550 of this title. Words “and upon conviction thereof” were omitted as unnecessary since punishment cannot be imposed until a conviction is secured.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

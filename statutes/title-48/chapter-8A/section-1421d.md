@@ -3,9 +3,9 @@ title: "Section 1421d - Salaries and allowances of officers and employees"
 usc_title: 48
 usc_section: "1421d"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1421d"
-generated_at: "2026-11-23T21:26:37.992Z"
+generated_at: "2026-12-06T16:16:48.548Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The salaries and travel allowances of the Governor, Lieutenant Governor, the hea
 ## Source Credit
 
 *(Aug. 1, 1950, ch. 512, § 26, [64 Stat. 391](https://www.govinfo.gov/link/statute/64/391); Aug. 1, 1956, ch. 852, § 21, [70 Stat. 911](https://www.govinfo.gov/link/statute/70/911); [Pub. L. 89–100](https://www.govinfo.gov/link/plaw/89/public/100), July 30, 1965, [79 Stat. 424](https://www.govinfo.gov/link/statute/79/424); [Pub. L. 90–497, § 9](https://www.govinfo.gov/link/plaw/90/public/497), Sept. 11, 1968, [82 Stat. 847](https://www.govinfo.gov/link/statute/82/847).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Subsec. (c). Pub. L. 90–497, § 9(a), repealed subsec. (c) which provided for the payment of transportation expenses by the United States of all officers and employees of the government of Guam if their homes were outside Guam. Pub. L. 90–497, § 9(b), removed subsection designations and substituted provisions that the government of Guam pay the salaries and travel expenses of the Governor, Lieutenant Governor, heads of executive departments, members of the legislature, and government officers and employees at rates prescribed by the laws of Guam for provisions setting the salary for the Governor and Secretary of Guam and allowing for the payment of transportation expenses and salaries of certain officers and employees by the United States. 1965—Subsec. (e). Pub. L. 89–100 substituted provisions empowering the government of Guam to fix and pay legislative salaries and expenses for provisions which specifically fixed a sum of $15 per day to be paid each member for every day the legislature is in session payable out of Congressional appropriations and which required all other expenses to be paid by the government of Guam. 1956—Subsec. (a). Act Aug. 1, 1956, substituted “the Governor of the Virgin Islands in the Executive Pay Act of 1949, as heretofore or hereafter amended,” for “Governors of Territories and possessions in the Executive Pay Act of 1949, but not to exceed $13,125,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Pub. L. 90–497, § 9(a), Sept. 11, 1968, 82 Stat. 847, provided that the amendment made by that section is effective on date of enactment of Pub. L. 90–497, which was approved Sept. 11, 1968. Pub. L. 90–497, § 9(b), Sept. 11, 1968, 82 Stat. 847, provided that the amendment made by that section is effective Jan. 4, 1971.

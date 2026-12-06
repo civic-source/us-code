@@ -3,9 +3,9 @@ title: "Section 3806 - Collection of civil penalties and assessments"
 usc_title: 31
 usc_section: "3806"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3806"
-generated_at: "2026-11-23T21:26:10.600Z"
+generated_at: "2026-12-06T16:16:25.703Z"
 status: "active"
 ---
 
@@ -26,7 +26,7 @@ status: "active"
         - **(II)** remain available until expended.
     - **(B)** Any amount remaining after reimbursements described in subparagraph (A) shall be deposited as miscellaneous receipts in the Treasury of the United States.
   - **(2)**
-    - **(A)** Any amount of a penalty or assessment imposed by the United States Postal Service under this chapter shall be deposited in the Postal Service Fund established by section 2003 of title 39 .
+    - **(A)** Any amount of a penalty or assessment imposed by the United States Postal Service under this chapter shall be deposited in the Postal Service Fund established by section 2003 of title 39.
     - **(B)** Any amount of a penalty or assessment imposed by the Secretary of Health and Human Services under this chapter with respect to a claim or statement made in connection with old age and survivors benefits under title II of the Social Security Act shall be deposited in the Federal Old-Age and Survivors Insurance Trust Fund.
     - **(C)** Any amount of a penalty or assessment imposed by the Secretary of Health and Human Services under this chapter with respect to a claim or statement made in connection with disability benefits under title II of the Social Security Act shall be deposited in the Federal Disability Insurance Trust Fund.
     - **(D)** Any amount of a penalty or assessment imposed by the Secretary of Health and Human Services under this chapter with respect to a claim or statement made in connection with benefits under part A of title XVIII of the Social Security Act shall be deposited in the Federal Hospital Insurance Trust Fund.
@@ -41,3 +41,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–509, title VI, § 6103(a)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1945](https://www.govinfo.gov/link/statute/100/1945); amended [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516); [Pub. L. 118–159, div. E, title LII, § 5203(d)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2440](https://www.govinfo.gov/link/statute/138/2440).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (g)(2)(B) to (E), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title II and parts A and B of title XVIII of the Social Security Act are classified generally to subchapter II (§ 401 et seq.) and parts A (§ 1395c et seq.) and B (§ 1395j et seq.) of subchapter XVIII, respectively, of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Amendments 2024—Subsec. (g)(1). Pub. L. 118–159 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “Except as provided in paragraph (2) of this subsection, any amount of penalty or assessment collected under this chapter shall be deposited as miscellaneous receipts in the Treasury of the United States.” 1992—Subsec. (e). Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.

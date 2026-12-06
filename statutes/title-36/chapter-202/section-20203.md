@@ -3,15 +3,15 @@ title: "Section 20203 - Purposes"
 usc_title: 36
 usc_section: "20203"
 chapter: 202
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20203"
-generated_at: "2026-11-23T21:26:13.501Z"
+generated_at: "2026-12-06T16:16:29.914Z"
 status: "active"
 ---
 
 # § 20203. Purposes
 
-- **(a)** The purposes of the corporation are as provided in its bylaws and articles of incorporation and include—
+- **(a)** General.— The purposes of the corporation are as provided in its bylaws and articles of incorporation and include—
   - **(1)** helping to maintain a highly dedicated and professional corps of enlisted personnel within the United States Air Force, including the United States Air Force Reserve, and the Air National Guard;
   - **(2)** supporting fair and equitable legislation and Department of the Air Force policies and influencing by lawful means departmental plans, programs, policies, and legislative proposals that affect enlisted personnel of the Regular Air Force, the Air Force Reserve, and the Air National Guard, its retirees, and other veterans of enlisted service in the Air Force;
   - **(3)** actively publicizing the roles of enlisted personnel in the United States Air Force;
@@ -22,17 +22,13 @@ status: "active"
   - **(8)** maintaining an adequate Air Force for our beloved country;
   - **(9)** fostering among the members of the corporation a devotion to fellow airmen; and
   - **(10)** serving the United States and the United States Air Force loyally, and doing all else necessary to uphold and defend the Constitution of the United States.
-- **(b)** The corporation shall function as an educational, patriotic, civic, historical, and research organization under the laws of the District of Columbia.
+- **(b)** Corporate Function.— The corporation shall function as an educational, patriotic, civic, historical, and research organization under the laws of the District of Columbia.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20203(a) | 36 App.:5803. | Nov. 18, 1997 , Pub. L. 105–85, title XV , §§ 1503, 1508(f), 111 Stat. 1963 , 1965. |
+| 20203(a) | 36 App.:5803. | Nov. 18, 1997, Pub. L. 105–85, title XV, §§ 1503, 1508(f), 111 Stat. 1963, 1965. |
 | 20203(b) | 36 App.:5808(f). |  |
 
-
-General
-
-Corporate Function
 
 Historical and Revision Notes
 
@@ -49,3 +45,7 @@ Pub. L. 105–85, title XV
 ## Source Credit
 
 *(Added [Pub. L. 105–354, § 1(4)(A)](https://www.govinfo.gov/link/plaw/105/public/354), Nov. 3, 1998, [112 Stat. 3240](https://www.govinfo.gov/link/statute/112/3240).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20203(a) 36 App.:5803. Nov. 18, 1997, Pub. L. 105–85, title XV, §§ 1503, 1508(f), 111 Stat. 1963, 1965. 20203(b) 36 App.:5808(f).

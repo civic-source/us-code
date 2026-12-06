@@ -3,21 +3,26 @@ title: "Section 3707 - NASA ocean acidification activities"
 usc_title: 33
 usc_section: "3707"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3707"
-generated_at: "2026-11-23T21:26:11.490Z"
+generated_at: "2026-12-06T16:16:27.613Z"
 status: "active"
 ---
 
 # § 3707. NASA ocean acidification activities
 
-- **(a)** The Administrator of the National Aeronautics and Space Administration, in coordination with other relevant agencies, shall ensure that space-based monitoring assets are used in as productive a manner as possible for monitoring of ocean acidification and coastal acidification and their respective impacts.
-- **(b)** The Administrator shall ensure that the Agency’s research and monitoring activities on ocean acidification and coastal acidification are carried out in a manner consistent with the strategic research plan developed by the Subcommittee under section 3704 of this title .
-- **(c)** The Administrator shall encourage coordination of the Agency’s ocean acidification and coastal acidification activities with such activities of other nations and international organizations.
-- **(d)** Researchers from the National Aeronautics and Space Administration under this subtitle that collect data described under section 3705(d) of this title shall—
-  - **(1)** collect such data in accordance with the standards, protocols, or procedures established pursuant to section 3705(d) of this title ; and
+- **(a)** Ocean acidification activities The Administrator of the National Aeronautics and Space Administration, in coordination with other relevant agencies, shall ensure that space-based monitoring assets are used in as productive a manner as possible for monitoring of ocean acidification and coastal acidification and their respective impacts.
+- **(b)** Program consistency The Administrator shall ensure that the Agency’s research and monitoring activities on ocean acidification and coastal acidification are carried out in a manner consistent with the strategic research plan developed by the Subcommittee under section 3704 of this title.
+- **(c)** Coordination The Administrator shall encourage coordination of the Agency’s ocean acidification and coastal acidification activities with such activities of other nations and international organizations.
+- **(d)** Requirement Researchers from the National Aeronautics and Space Administration under this subtitle that collect data described under section 3705(d) of this title shall—
+  - **(1)** collect such data in accordance with the standards, protocols, or procedures established pursuant to section 3705(d) of this title; and
   - **(2)** submit such data to the Administrator and the Secretary, in accordance with any rules promulgated by the Administrator or the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 111–11, title XII, § 12408](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1441](https://www.govinfo.gov/link/statute/123/1441); [Pub. L. 117–167, div. B, title VI, § 10648](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1681](https://www.govinfo.gov/link/statute/136/1681).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–167, § 10648(1), substituted “ocean acidification and coastal acidification” for “ocean acidification” wherever appearing in text. Subsec. (a). Pub. L. 117–167, § 10648(2), substituted “their respective impacts” for “its impacts”. Subsec. (d). Pub. L. 117–167, § 10648(3), added subsec. (d).

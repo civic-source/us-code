@@ -1,13 +1,19 @@
 ---
-title: "Section 1438 - Repealed. Pub. L. 105–276, title V, § 582(a)(15) , Oct. 21, 1998 , 112 Stat. 2644"
+title: "Section 1438 - Repealed. Pub. L. 105–276, title V, § 582(a)(15), Oct. 21, 1998, 112 Stat. 2644"
 usc_title: 42
 usc_section: "1438"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1438"
-generated_at: "2026-11-23T21:26:32.041Z"
+generated_at: "2026-12-06T16:16:44.580Z"
 status: "repealed"
 ---
 
-# § 1438. Repealed. Pub. L. 105–276, title V, § 582(a)(15) , Oct. 21, 1998 , 112 Stat. 2644
+# § 1438. Repealed. Pub. L. 105–276, title V, § 582(a)(15), Oct. 21, 1998, 112 Stat. 2644
 
+
+## Notes
+
+Section, Pub. L. 93–383, title II, § 209, Aug. 22, 1974, 88 Stat. 669; Pub. L. 98–479, title II, § 201(g), Oct. 17, 1984, 98 Stat. 2228; Pub. L. 102–550, title VI, § 625(b), Oct. 28, 1992, 106 Stat. 3820, related to special low-income housing projects for elderly or disabled families.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective and applicable beginning upon Oct. 1, 1999, except as otherwise provided, with provision that Secretary may implement repeal before such date, and with savings provision, see section 503 of Pub. L. 105–276, set out as an Effective Date of 1998 Amendment note under section 1437 of this title.

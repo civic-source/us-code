@@ -3,9 +3,9 @@ title: "Section 717u - Jurisdiction of offenses; enforcement of liabilities and 
 usc_title: 15
 usc_section: "717u"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 717u"
-generated_at: "2026-11-23T21:25:39.750Z"
+generated_at: "2026-12-06T16:15:58.343Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The District Courts of the United States and the United States courts of any Ter
 ## Source Credit
 
 *(June 21, 1938, ch. 556, § 24, formerly § 22, [52 Stat. 833](https://www.govinfo.gov/link/statute/52/833); June 25, 1948, ch. 646, § 1, [62 Stat. 875](https://www.govinfo.gov/link/statute/62/875), 895; renumbered § 24, [Pub. L. 109–58, title III, § 314(b)(1)(A)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 690](https://www.govinfo.gov/link/statute/119/690).)*
+
+## Notes
+
+Editorial Notes
+Codification The words “the District Court of the United States for the District of Columbia” following “The District Courts of the United States” omitted as superfluous in view of section 132(a) of Title 28, Judiciary and Judicial Procedure, which states that “There shall be in each judicial district a district court which shall be a court of record known as the United States District Court for the district” and section 88 of title 28 which states that “The District of Columbia constitutes one judicial district”. “Sections 1254, 1291, and 1292 of title 28” substituted in text for “sections 128 and 240 of the Judicial Code, as amended [28 U.S.C. 225 and 347]” on authority of act June 25, 1948, ch. 646, 62 Stat. 869, the first section of which enacted Title 28.
+Prior Provisions A prior section 24 of act June 21, 1938, was renumbered section 26 and is classified to section 717w of this title.

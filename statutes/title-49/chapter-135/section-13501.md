@@ -3,9 +3,9 @@ title: "Section 13501 - General jurisdiction"
 usc_title: 49
 usc_section: "13501"
 chapter: 135
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 13501"
-generated_at: "2026-11-23T21:26:40.682Z"
+generated_at: "2026-12-06T16:16:52.931Z"
 status: "active"
 ---
 
@@ -13,14 +13,21 @@ status: "active"
 
 The Secretary and the Board have jurisdiction, as specified in this part, over transportation by motor carrier and the procurement of that transportation, to the extent that passengers, property, or both, are transported by motor carrier—
 
-  - **(1)** between a place in—
-    - **(A)** a State and a place in another State;
-    - **(B)** a State and another place in the same State through another State;
-    - **(C)** the United States and a place in a territory or possession of the United States to the extent the transportation is in the United States;
-    - **(D)** the United States and another place in the United States through a foreign country to the extent the transportation is in the United States; or
-    - **(E)** the United States and a place in a foreign country to the extent the transportation is in the United States; and
-  - **(2)** in a reservation under the exclusive jurisdiction of the United States or on a public highway.
+- **(1)** between a place in—
+  - **(A)** a State and a place in another State;
+  - **(B)** a State and another place in the same State through another State;
+  - **(C)** the United States and a place in a territory or possession of the United States to the extent the transportation is in the United States;
+  - **(D)** the United States and another place in the United States through a foreign country to the extent the transportation is in the United States; or
+  - **(E)** the United States and a place in a foreign country to the extent the transportation is in the United States; and
+- **(2)** in a reservation under the exclusive jurisdiction of the United States or on a public highway.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 103](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 859](https://www.govinfo.gov/link/statute/109/859).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 10521 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

@@ -3,9 +3,9 @@ title: "Section 283ee - Federal Reserve banks as depositories"
 usc_title: 22
 usc_section: "283ee"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 283ee"
-generated_at: "2026-11-23T21:25:58.356Z"
+generated_at: "2026-12-06T16:16:13.699Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ Any Federal Reserve bank which is requested to do so by the Corporation shall ac
 
 ## Source Credit
 
-*([Pub. L. 98–473, title I, § 101(1) [title I]](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1884](https://www.govinfo.gov/link/statute/98/1884), 1885.)*
+*([Pub. L. 98–473, title I, § 101(1) \[title I\]](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1884](https://www.govinfo.gov/link/statute/98/1884), 1885.)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 206 of title II of S. 2416, Ninety-eighth Congress, as introduced Mar. 13, 1984, and enacted into law by Pub. L. 98–473.

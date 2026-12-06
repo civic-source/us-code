@@ -3,9 +3,9 @@ title: "Section 1455 - Boarding and discharging inspectors"
 usc_title: 19
 usc_section: "1455"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1455"
-generated_at: "2026-11-23T21:25:42.706Z"
+generated_at: "2026-12-06T16:16:01.488Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The appropriate customs officer for the district in which any vessel or vehicle 
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 455, [46 Stat. 716](https://www.govinfo.gov/link/statute/46/716); [Pub. L. 91–271, title III, § 301(b)](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 287](https://www.govinfo.gov/link/statute/84/287).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Sept. 21, 1922, ch. 356, title IV, § 454, 42 Stat. 955. That section was superseded by section 455 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act. Provisions on the subject matter of this section were contained in R.S. §§ 2834 (as amended by act Mar. 3, 1897, ch. 389, § 15, 29 Stat. 691), 2875, and 3070; and special provisions for particular ports in sections 2588, 2590 and 2832. Provisions as to the duties of inspectors, the records to be kept and returns to be made by them and the comparison of their returns with the manifests and entries, were contained in R.S. §§ 2876, 2877, 2888 and 2889. All the foregoing sections were repealed by act Sept. 21, 1922, ch. 356, title IV, § 642, 42 Stat. 989.
+Amendments 1970—Pub. L. 91–271 substituted reference to appropriate customs officer for reference to collector.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment For effective date of amendment by Pub. L. 91–271, see section 203 of Pub. L. 91–271, set out as a note under section 1500 of this title.

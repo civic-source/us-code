@@ -3,9 +3,9 @@ title: "Section 1781 - Transmittal of letter rogatory or request"
 usc_title: 28
 usc_section: "1781"
 chapter: 117
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1781"
-generated_at: "2026-11-23T21:26:01.104Z"
+generated_at: "2026-12-06T16:16:16.868Z"
 status: "active"
 ---
 
@@ -21,3 +21,9 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 948](https://www.govinfo.gov/link/statute/62/948); [Pub. L. 88–619, § 8(a)](https://www.govinfo.gov/link/plaw/88/public/619), Oct. 3, 1964, [78 Stat. 996](https://www.govinfo.gov/link/statute/78/996).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 653 (R.S. § 875; Feb. 27, 1877, ch. 69, § 1, 19 Stat. 241; Mar. 3, 1911, ch. 231, § 291, 36 Stat. 1167). Word “officer” was substituted for “commissioner” to obviate uncertainty as to the person to whom the letters or commissioned may be issued. The third sentence of section 653 of title 28, U.S.C., 1940 ed., providing for admission of testimony “so taken and returned” without objection as to the method of return, was omitted as unnecessary. Obviously, if the method designated by Congress is followed, it cannot be objected to. The last sentence of section 653 of title 26, U.S.C., 1940 ed., relating to letters rogatory from courts of foreign countries, is incorporated in section 1782 of this title. The revised section extends the provisions of section 653 of title 28, U.S.C., 1940 ed., which applied only to cases wherein the United States was a party or was interested, so as to insure a uniform method of taking foreign depositions in all cases. Words “courts of the United States” were inserted to make certain that the section is addressed to the Federal rather than the State courts as obviously intended by Congress. Changes were made in phraseology.
+Editorial Notes
+Amendments 1964—Pub. L. 88–619 substituted provisions authorizing the Department of State to transmit a letter rogatory or request by a foreign or international tribunal, or by a tribunal in the United States, to the tribunal, officer or agency in the United States or its foreign or international counterpart, to whom addressed, and to return it after execution, and providing that this section does not preclude direct transmission of letters rogatory or requests between interested tribunals, officers or agencies of foreign, international and of United States origin, for provisions authorizing United States ministers or consuls, whenever a United States court issues letters rogatory or a commission to take a deposition, to receive the executed letters or commissions from foreign courts or officers, endorse them with the place and date of receipt and any change in the deposition, and transmit it to the clerk of the issuing court in the same manner as his official dispatches, in text and “Transmittal of letter rogatory or request” for “Foreign witnesses” in section catchline.

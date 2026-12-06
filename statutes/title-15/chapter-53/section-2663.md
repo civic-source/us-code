@@ -3,18 +3,18 @@ title: "Section 2663 - EPA citizen’s guide"
 usc_title: 15
 usc_section: "2663"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2663"
-generated_at: "2026-11-23T21:25:39.948Z"
+generated_at: "2026-12-06T16:15:58.575Z"
 status: "active"
 ---
 
 # § 2663. EPA citizen’s guide
 
-- **(a)** In order to make continuous progress toward the long-term goal established in section 2661 of this title , the Administrator of the Environmental Protection Agency shall, not later than June 1, 1989 , publish and make available to the public an updated version of its document titled “A Citizen’s Guide to Radon”. The Administrator shall revise and republish the guide as necessary thereafter.
-- **(b)**
-  - **(1)** The updated citizen’s guide published as provided in subsection (a) shall include a description of a series of action levels indicating the health risk associated with different levels of radon exposure.
-  - **(2)** The updated citizen’s guide shall also include information with respect to each of the following:
+- **(a)** Publication In order to make continuous progress toward the long-term goal established in section 2661 of this title, the Administrator of the Environmental Protection Agency shall, not later than June 1, 1989, publish and make available to the public an updated version of its document titled “A Citizen’s Guide to Radon”. The Administrator shall revise and republish the guide as necessary thereafter.
+- **(b)** Information included
+  - **(1)** Action levels The updated citizen’s guide published as provided in subsection (a) shall include a description of a series of action levels indicating the health risk associated with different levels of radon exposure.
+  - **(2)** Other information The updated citizen’s guide shall also include information with respect to each of the following:
     - **(A)** The increased health risk associated with the exposure of potentially sensitive populations to different levels of radon.
     - **(B)** The increased health risk associated with the exposure to radon of persons engaged in potentially risk-increasing behavior.
     - **(C)** The cost and technological feasibility of reducing radon concentrations within existing and new buildings.
@@ -24,3 +24,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–469, title III, § 303](https://www.govinfo.gov/link/plaw/94/public/469), as added [Pub. L. 100–551, § 1(a)](https://www.govinfo.gov/link/plaw/100/public/551), Oct. 28, 1988, [102 Stat. 2755](https://www.govinfo.gov/link/statute/102/2755).)*
+
+## Notes
+
+1 So in original. Probably should be “action”.

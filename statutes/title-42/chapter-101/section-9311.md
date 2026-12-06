@@ -1,13 +1,17 @@
 ---
-title: "Section 9311 - Repealed. Pub. L. 104–66, title I, § 1051(n) , Dec. 21, 1995 , 109 Stat. 717"
+title: "Section 9311 - Repealed. Pub. L. 104–66, title I, § 1051(n), Dec. 21, 1995, 109 Stat. 717"
 usc_title: 42
 usc_section: "9311"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9311"
-generated_at: "2026-11-23T21:26:33.237Z"
+generated_at: "2026-12-06T16:16:45.598Z"
 status: "repealed"
 ---
 
-# § 9311. Repealed. Pub. L. 104–66, title I, § 1051(n) , Dec. 21, 1995 , 109 Stat. 717
+# § 9311. Repealed. Pub. L. 104–66, title I, § 1051(n), Dec. 21, 1995, 109 Stat. 717
 
+
+## Notes
+
+Section, Pub. L. 96–386, § 12, Oct. 7, 1980, 94 Stat. 1544, directed Secretary of Energy to submit annual report of activities pursuant to this chapter as a separate part of the annual report submitted pursuant to section 7321 of this title.

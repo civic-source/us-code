@@ -3,9 +3,9 @@ title: "Section 298 - Reductions in compensation level"
 usc_title: 2
 usc_section: "298"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 298"
-generated_at: "2026-11-23T21:25:21.157Z"
+generated_at: "2026-12-06T16:15:39.492Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each employee in a position of a compensation level of the House Employees Sched
 ## Source Credit
 
 *([Pub. L. 88–652, § 9](https://www.govinfo.gov/link/plaw/88/public/652), Oct. 13, 1964, [78 Stat. 1083](https://www.govinfo.gov/link/statute/78/1083).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1965, see section 17 of Pub. L. 88–652, set out as a note under section 291 of this title.

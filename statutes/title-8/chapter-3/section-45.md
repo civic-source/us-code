@@ -1,13 +1,18 @@
 ---
-title: "Section 45 - Repealed. June 25, 1948, ch. 645, § 21 , 62 Stat. 862 , eff. Sept. 1, 1948"
+title: "Section 45 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff. Sept. 1, 1948"
 usc_title: 8
 usc_section: "45"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 45"
-generated_at: "2026-11-23T21:25:25.095Z"
+generated_at: "2026-12-06T16:15:43.792Z"
 status: "repealed"
 ---
 
-# §§ 44, 45. Repealed. June 25, 1948, ch. 645, § 21 , 62 Stat. 862 , eff. Sept. 1, 1948
+# §§ 44, 45. Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff. Sept. 1, 1948
 
+
+## Notes
+
+Section 44, act Mar. 1, 1875, ch. 114, § 4, 18 Stat. 336, related to exclusion of jurors on account of race or color. See section 243 of Title 18, Crimes and Criminal Procedure.
+Section 45, acts Mar. 1, 1875, ch. 114, § 3, 18 Stat. 336; May 28, 1896, ch. 252, § 19, 29 Stat. 184, related to prosecutions for banning jurors because of race or color. See section 243 of Title 18.

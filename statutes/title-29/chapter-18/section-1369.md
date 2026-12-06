@@ -3,20 +3,25 @@ title: "Section 1369 - Treatment of transactions to evade liability; effect of c
 usc_title: 29
 usc_section: "1369"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1369"
-generated_at: "2026-11-23T21:26:02.296Z"
+generated_at: "2026-12-06T16:16:17.830Z"
 status: "active"
 ---
 
 # § 1369. Treatment of transactions to evade liability; effect of corporate reorganization
 
-- **(a)** If a principal purpose of any person in entering into any transaction is to evade liability to which such person would be subject under this subtitle and the transaction becomes effective within five years before the termination date of the termination on which such liability would be based, then such person and the members of such person’s controlled group (determined as of the termination date) shall be subject to liability under this subtitle in connection with such termination as if such person were a contributing sponsor of the terminated plan as of the termination date. This subsection shall not cause any person to be liable under this subtitle in connection with such plan termination for any increases or improvements in the benefits provided under the plan which are adopted after the date on which the transaction referred to in the preceding sentence becomes effective.
-- **(b)** For purposes of this subtitle, the following rules apply in the case of certain corporate reorganizations:
-  - **(1)** If a person ceases to exist by reason of a reorganization which involves a mere change in identity, form, or place of organization, however effected, a successor corporation resulting from such reorganization shall be treated as the person to whom this subtitle applies.
-  - **(2)** If a person ceases to exist by reason of liquidation into a parent corporation, the parent corporation shall be treated as the person to whom this subtitle applies.
-  - **(3)** If a person ceases to exist by reason of a merger, consolidation, or division, the successor corporation or corporations shall be treated as the person to whom this subtitle applies.
+- **(a)** Treatment of transactions to evade liability If a principal purpose of any person in entering into any transaction is to evade liability to which such person would be subject under this subtitle and the transaction becomes effective within five years before the termination date of the termination on which such liability would be based, then such person and the members of such person’s controlled group (determined as of the termination date) shall be subject to liability under this subtitle in connection with such termination as if such person were a contributing sponsor of the terminated plan as of the termination date. This subsection shall not cause any person to be liable under this subtitle in connection with such plan termination for any increases or improvements in the benefits provided under the plan which are adopted after the date on which the transaction referred to in the preceding sentence becomes effective.
+- **(b)** Effect of corporate reorganization For purposes of this subtitle, the following rules apply in the case of certain corporate reorganizations:
+  - **(1)** Change of identity, form, etc. If a person ceases to exist by reason of a reorganization which involves a mere change in identity, form, or place of organization, however effected, a successor corporation resulting from such reorganization shall be treated as the person to whom this subtitle applies.
+  - **(2)** Liquidation into parent corporation If a person ceases to exist by reason of liquidation into a parent corporation, the parent corporation shall be treated as the person to whom this subtitle applies.
+  - **(3)** Merger, consolidation, or division If a person ceases to exist by reason of a merger, consolidation, or division, the successor corporation or corporations shall be treated as the person to whom this subtitle applies.
 
 ## Source Credit
 
 *([Pub. L. 93–406, title IV, § 4069](https://www.govinfo.gov/link/plaw/93/public/406), as added [Pub. L. 99–272, title XI, § 11013(a)](https://www.govinfo.gov/link/plaw/99/public/272), Apr. 7, 1986, [100 Stat. 260](https://www.govinfo.gov/link/statute/100/260).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 99–272, title XI, § 11013(b), Apr. 7, 1986, 100 Stat. 261, provided that: “Section 4069(a) of the Employee Retirement Income Security Act of 1974 (as added by subsection (a)) [subsec. (a) of this section] shall apply with respect to transactions becoming effective on or after January 1, 1986.” Section effective Jan. 1, 1986, with certain exceptions, see section 11019 of Pub. L. 99–272, set out as an Effective Date of 1986 Amendment note under section 1341 of this title.

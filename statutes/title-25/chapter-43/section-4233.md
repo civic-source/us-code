@@ -3,15 +3,15 @@ title: "Section 4233 - Lease requirements and tenant selection"
 usc_title: 25
 usc_section: "4233"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 4233"
-generated_at: "2026-11-23T21:25:54.713Z"
+generated_at: "2026-12-06T16:16:10.392Z"
 status: "active"
 ---
 
 # § 4233. Lease requirements and tenant selection
 
-- **(a)** Except to the extent otherwise provided by or inconsistent with the laws of the State of Hawaii, in renting dwelling units in affordable housing assisted with grant amounts provided under this subchapter, the Director, owner, or manager shall use leases that—
+- **(a)** Leases Except to the extent otherwise provided by or inconsistent with the laws of the State of Hawaii, in renting dwelling units in affordable housing assisted with grant amounts provided under this subchapter, the Director, owner, or manager shall use leases that—
   - **(1)** do not contain unreasonable terms and conditions;
   - **(2)** require the Director, owner, or manager to maintain the housing in compliance with applicable housing codes and quality standards;
   - **(3)** require the Director, owner, or manager to give adequate written notice of termination of the lease, which shall be the period of time required under applicable State or local law;
@@ -21,13 +21,18 @@ status: "active"
     - **(A)** threatens the health or safety of, or right to peaceful enjoyment of the premises by, other residents or employees of the Department, owner, or manager;
     - **(B)** threatens the health or safety of, or right to peaceful enjoyment of their premises by, persons residing in the immediate vicinity of the premises; or
     - **(C)** is criminal activity (including drug-related criminal activity) on or off the premises.
-- **(b)** As a condition to receiving grant amounts under this subchapter, the Director shall adopt and use written tenant and homebuyer selection policies and criteria that—
+- **(b)** Tenant or homebuyer selection As a condition to receiving grant amounts under this subchapter, the Director shall adopt and use written tenant and homebuyer selection policies and criteria that—
   - **(1)** are consistent with the purpose of providing housing for low-income families;
   - **(2)** are reasonably related to program eligibility and the ability of the applicant to perform the obligations of the lease; and
   - **(3)** provide for—
-    - **(A)** the selection of tenants and homebuyers from a written waiting list in accordance with the policies and goals set forth in an applicable housing plan approved under section 4223 of this title ; and
+    - **(A)** the selection of tenants and homebuyers from a written waiting list in accordance with the policies and goals set forth in an applicable housing plan approved under section 4223 of this title; and
     - **(B)** the prompt notification in writing of any rejected applicant of the grounds for that rejection.
 
 ## Source Credit
 
 *([Pub. L. 104–330, title VIII, § 814](https://www.govinfo.gov/link/plaw/104/public/330), as added [Pub. L. 106–568, title II, § 203](https://www.govinfo.gov/link/plaw/106/public/568), Dec. 27, 2000, [114 Stat. 2889](https://www.govinfo.gov/link/statute/114/2889), and [Pub. L. 106–569, title V, § 513](https://www.govinfo.gov/link/plaw/106/public/569), Dec. 27, 2000, [114 Stat. 2983](https://www.govinfo.gov/link/statute/114/2983).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 106–568, § 203, and Pub. L. 106–569, § 513, enacted identical sections 814 of Pub. L. 104–330. This section is based on the text of section 814 of Pub. L. 104–330, as added by Pub. L. 106–569, § 513.

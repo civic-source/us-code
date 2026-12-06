@@ -3,9 +3,9 @@ title: "Section 3713 - Priority of Government claims"
 usc_title: 31
 usc_section: "3713"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3713"
-generated_at: "2026-11-23T21:26:10.586Z"
+generated_at: "2026-12-06T16:16:25.684Z"
 status: "active"
 ---
 
@@ -23,8 +23,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3713(a) | 31:191. | R.S. § 3466; Nov. 6, 1978 , Pub. L. 95–598, § 322(a) , 92 Stat. 2678 . |
-| 3713(b) | 31:192. | R.S. § 3467; restated May 10, 1934, ch. 277, § 518(a) , 48 Stat. 760 ; Nov. 6, 1978 , Pub. L. 95–598, § 322(b) , 92 Stat. 2679 . |
+| 3713(a) | 31:191. | R.S. § 3466; Nov. 6, 1978, Pub. L. 95–598, § 322(a), 92 Stat. 2678. |
+| 3713(b) | 31:192. | R.S. § 3467; restated May 10, 1934, ch. 277, § 518(a), 48 Stat. 760; Nov. 6, 1978, Pub. L. 95–598, § 322(b), 92 Stat. 2679. |
 
 
 Historical and Revision Notes
@@ -52,3 +52,7 @@ Pub. L. 95–598, § 322(b)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 972](https://www.govinfo.gov/link/statute/96/972).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3713(a) 31:191. R.S. § 3466; Nov. 6, 1978, Pub. L. 95–598, § 322(a), 92 Stat. 2678. 3713(b) 31:192. R.S. § 3467; restated May 10, 1934, ch. 277, § 518(a), 48 Stat. 760; Nov. 6, 1978, Pub. L. 95–598, § 322(b), 92 Stat. 2679. In the section, the word “claim” is substituted for “debts” for consistency. The word “due” is omitted as unnecessary. In subsection (a)(1), before clause (A), the word “paid” is substituted for “satisfied” for consistency. In clause (A)(i), the words “and the priority established shall extend as well to cases in which” are omitted because of the restatement. In clause (A)(ii), the word “property” is substituted for “estate and effects” to eliminate unnecessary words. The words “absconding, concealed, or” and “by process of law” are omitted as surplus. In subsection (a)(2), the words “The priority established under . . . however” are omitted as surplus. In subsection (b), the words “A representative of a person or an estate” are substituted for “executor, administrator, or assignee, or other” for clarity and to eliminate unnecessary words. The words “for whom or for which he acts”, “satisfies and”, and “from such person or estate” are omitted as surplus. The word “liable” is substituted for “answerable in his own person and estate” for consistency.

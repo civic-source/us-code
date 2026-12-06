@@ -3,9 +3,9 @@ title: "Section 388 - Contracts for materials; liability of United States"
 usc_title: 43
 usc_section: "388"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 388"
-generated_at: "2026-11-23T21:26:19.759Z"
+generated_at: "2026-12-06T16:16:34.883Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When appropriations have been made for the commencement or continuation of const
 ## Source Credit
 
 *(Aug. 4, 1939, ch. 418, § 12, [53 Stat. 1197](https://www.govinfo.gov/link/statute/53/1197).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions The definitions in section 485a of this title apply to this section.

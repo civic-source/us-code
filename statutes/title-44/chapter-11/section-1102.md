@@ -3,9 +3,9 @@ title: "Section 1102 - Printing to be authorized by law and necessary to the pub
 usc_title: 44
 usc_section: "1102"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1102"
-generated_at: "2026-11-23T21:26:18.384Z"
+generated_at: "2026-12-06T16:16:34.295Z"
 status: "active"
 ---
 
@@ -18,3 +18,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1261](https://www.govinfo.gov/link/statute/82/1261); [Pub. L. 113–235, div. H, title I, § 1301(c)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., §§ 213, 219 (Jan. 12, 1895, ch. 23, § 89, 94, 28 Stat. 622). This section incorporates the first paragraph of former section 213 and the first clause of former section 219. The balance of former section 213 will be found in sections 1116, 1302, 1308, 1309, 1310, 1336 of the revision; that of former section 219 in section 1113 of the revision.
+Editorial Notes
+Amendments 2014—Pub. L. 113–235, § 1301(c)(2), substituted “Director of the Government Publishing Office” for “Public Printer” in section catchline. Subsecs. (a), (c). Pub. L. 113–235, § 1301(c)(1), substituted “Director of the Government Publishing Office” for “Public Printer”.

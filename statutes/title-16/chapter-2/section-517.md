@@ -3,9 +3,9 @@ title: "Section 517 - Title to lands to be acquired"
 usc_title: 16
 usc_section: "517"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 517"
-generated_at: "2026-11-23T21:25:51.652Z"
+generated_at: "2026-12-06T16:16:07.196Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Agriculture may do all things necessary to secure the safe titl
 ## Source Credit
 
 *(Mar. 1, 1911, ch. 186, § 8 (part), [36 Stat. 962](https://www.govinfo.gov/link/statute/36/962); [Pub. L. 91–393, § 3](https://www.govinfo.gov/link/plaw/91/public/393), Sept. 1, 1970, [84 Stat. 835](https://www.govinfo.gov/link/statute/84/835).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means act Mar. 1, 1911, ch. 186, 36 Stat. 961, popularly known as the Weeks Law, which enacted this section, former sections 513 and 514 of this title, and sections 515, 516, 517a to 519, 521, 552, and 563 of this title and amended sections 480 and 500 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 552 of this title and Tables.
+Codification Section was amended by act Dec. 11, 1926, ch. 5, 44 Stat. 919. The amendment added a proviso at the end of this section which is set out as section 517a of this title.
+Amendments 1970—Pub. L. 91–393 inserted “or his designee” after “Attorney General”.

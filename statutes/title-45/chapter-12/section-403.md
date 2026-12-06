@@ -3,9 +3,9 @@ title: "Section 403 - Appropriation to railroad unemployment insurance account; 
 usc_title: 45
 usc_section: "403"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 403"
-generated_at: "2026-11-23T21:26:19.213Z"
+generated_at: "2026-12-06T16:16:35.366Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ There are authorized to be appropriated to the railroad unemployment insurance a
 ## Source Credit
 
 *([Pub. L. 87–7, § 4](https://www.govinfo.gov/link/plaw/87/public/7), Mar. 24, 1961, [75 Stat. 17](https://www.govinfo.gov/link/statute/75/17); [Pub. L. 88–133, title III, § 303(c)](https://www.govinfo.gov/link/plaw/88/public/133), Oct. 5, 1963, [77 Stat. 222](https://www.govinfo.gov/link/statute/77/222).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1963—Pub. L. 88–133 repealed provision for repayment of advances by transfers from account to general fund of Treasury when funds of account derived from increase in employers’ contribution rate are adequate for such purpose, which is now covered by section 303(b) of Pub. L. 88–133, set out as a note below.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1963 Amendment Pub. L. 88–133, title III, § 303(c), Oct. 5, 1963, 77 Stat. 222, provided that the amendment made by such section 303(c) is effective with respect to contributions collected on compensation paid after Dec. 31, 1963.
+Repayment by Account of Advances From General Fund of Treasury From Contributions Collected on Compensation Paid After December 31, 1963 Pub. L. 88–133, title III, § 303(b), Oct. 5, 1963, 77 Stat. 222, provided that: “Effective with respect to contributions collected by the Railroad Retirement Board pursuant to section 8(f) of the Railroad Unemployment Insurance Act [section 358(f) of this title] on compensation paid after December 31, 1963, that part of such contributions equal to one-fourth of 1 per centum of the compensation on which such contributions are based shall, notwithstanding the provisions of section 10(b) of such Act [section 360(b) of this title], be applied by the Board exclusively for transfers from the railroad unemployment insurance account to the general fund of the Treasury until the full amount advanced from the general fund of the Treasury to the railroad unemployment insurance account pursuant to section 4 of the Temporary Extended Railroad Unemployment Insurance Benefits Act of 1961 [this section] has been repaid.”

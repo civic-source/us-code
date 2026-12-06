@@ -3,26 +3,31 @@ title: "Section 3056m - Report on service to minority individuals"
 usc_title: 42
 usc_section: "3056m"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3056m"
-generated_at: "2026-11-23T21:26:32.516Z"
+generated_at: "2026-12-06T16:16:44.951Z"
 status: "active"
 ---
 
 # § 3056m. Report on service to minority individuals
 
-- **(a)** The Secretary shall annually prepare a report on the levels of participation and performance outcomes of minority individuals served by the program carried out under this subchapter.
-- **(b)**
-  - **(1)** Such report shall present information on the levels of participation and the outcomes achieved by such minority individuals with respect to each grantee under this subchapter, by service area, and in the aggregate, beginning with data that applies to program year 2005.
-  - **(2)** The report shall also include a description of each grantee’s efforts to serve minority individuals, based on information submitted to the Secretary by each grantee at such time and in such manner as the Secretary determines to be appropriate.
-  - **(3)** The report shall also include—
+- **(a)** In general The Secretary shall annually prepare a report on the levels of participation and performance outcomes of minority individuals served by the program carried out under this subchapter.
+- **(b)** Contents
+  - **(1)** Organization and data Such report shall present information on the levels of participation and the outcomes achieved by such minority individuals with respect to each grantee under this subchapter, by service area, and in the aggregate, beginning with data that applies to program year 2005.
+  - **(2)** Efforts The report shall also include a description of each grantee’s efforts to serve minority individuals, based on information submitted to the Secretary by each grantee at such time and in such manner as the Secretary determines to be appropriate.
+  - **(3)** Related matters The report shall also include—
     - **(A)** an assessment of individual grantees based on the criteria established under subsection (c);
     - **(B)** an analysis of whether any changes in grantees have affected participation rates of such minority individuals;
     - **(C)** information on factors affecting participation rates among such minority individuals; and
     - **(D)** recommendations for increasing participation of minority individuals in the program.
-- **(c)** The Secretary shall establish criteria for determining the effectiveness of grantees in serving minority individuals in accordance with the goals set forth in section 3056(a)(1) of title.
-- **(d)** The Secretary shall annually submit such a report to the appropriate committees of Congress.
+- **(c)** Criteria The Secretary shall establish criteria for determining the effectiveness of grantees in serving minority individuals in accordance with the goals set forth in section 3056(a)(1) of title.
+- **(d)** Submission The Secretary shall annually submit such a report to the appropriate committees of Congress.
 
 ## Source Credit
 
 *([Pub. L. 89–73, title V, § 515](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 109–365, title V, § 501](https://www.govinfo.gov/link/plaw/109/public/365), Oct. 17, 2006, [120 Stat. 2587](https://www.govinfo.gov/link/statute/120/2587).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3056m, Pub. L. 89–73, title V, § 515, as added Pub. L. 106–501, title V, § 501, Nov. 13, 2000, 114 Stat. 2286, related to authorization of appropriations, prior to the general amendment of this subchapter by Pub. L. 109–365. See section 3056o of this title.

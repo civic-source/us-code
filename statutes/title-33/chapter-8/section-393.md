@@ -3,9 +3,9 @@ title: "Section 393 - Amendments of complaint and adjournments"
 usc_title: 33
 usc_section: "393"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 393"
-generated_at: "2026-11-23T21:26:11.296Z"
+generated_at: "2026-12-06T16:16:27.283Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It shall be lawful for the court to allow the United States attorney to amend hi
 ## Source Credit
 
 *(R.S. § 4302; June 25, 1948, ch. 646, § 1, [62 Stat. 909](https://www.govinfo.gov/link/statute/62/909).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4302 derived from act June 11, 1864, ch. 121, § 6, 13 Stat. 125.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, substituted “United States attorney” for “district attorney”. See section 541 of Title 28, Judiciary and Judicial Procedure, and Historical and Revision Notes set out thereunder.

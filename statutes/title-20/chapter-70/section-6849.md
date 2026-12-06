@@ -3,9 +3,9 @@ title: "Section 6849 - Prohibition"
 usc_title: 20
 usc_section: "6849"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6849"
-generated_at: "2026-11-23T21:25:47.540Z"
+generated_at: "2026-12-06T16:16:03.851Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In carrying out this part, the Secretary shall neither mandate nor preclude the 
 ## Source Credit
 
 *([Pub. L. 89–10, title III, § 3128](https://www.govinfo.gov/link/plaw/89/public/10), formerly § 3129, as added [Pub. L. 107–110, title III, § 301](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1706](https://www.govinfo.gov/link/statute/115/1706); renumbered § 3128 and amended [Pub. L. 114–95, title III](https://www.govinfo.gov/link/plaw/114/public/95), §§ 3001(2)(B), 3003(l), Dec. 10, 2015, [129 Stat. 1953](https://www.govinfo.gov/link/statute/129/1953), 1964.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3128 of Pub. L. 89–10 was renumbered section 3127 and is classified to section 6848 of this title.
+Amendments 2015—Pub. L. 114–95, § 3003(l), substituted “English learners” for “limited English proficient children”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

@@ -3,9 +3,9 @@ title: "Section 389 - Officer and witness fees"
 usc_title: 2
 usc_section: "389"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 389"
-generated_at: "2026-11-23T21:25:21.161Z"
+generated_at: "2026-12-06T16:15:39.499Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–138, § 10](https://www.govinfo.gov/link/plaw/91/public/138), Dec. 5, 1969, [83 Stat. 288](https://www.govinfo.gov/link/statute/83/288).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to any general or special election for Representative in, or Resident Commissioner to, the Congress of the United States occurring after Dec. 5, 1969, see section 19 of Pub. L. 91–138, set out as a note under section 381 of this title.

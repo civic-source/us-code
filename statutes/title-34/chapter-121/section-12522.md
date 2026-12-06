@@ -3,20 +3,25 @@ title: "Section 12522 - Enhanced penalties for illegal drug use in Federal priso
 usc_title: 34
 usc_section: "12522"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12522"
-generated_at: "2026-11-23T21:26:09.755Z"
+generated_at: "2026-12-06T16:16:26.434Z"
 status: "active"
 ---
 
 # § 12522. Enhanced penalties for illegal drug use in Federal prisons and for smuggling drugs into Federal prisons
 
-- **(a)** It is the policy of the Federal Government that the use or distribution of illegal drugs in the Nation’s Federal prisons will not be tolerated and that such crimes shall be prosecuted to the fullest extent of the law.
-- **(b)** Pursuant to its authority under section 994 of title 28 , the United States Sentencing Commission shall amend its sentencing guidelines to appropriately enhance the penalty for a person convicted of an offense—
+- **(a)** Declaration of policy It is the policy of the Federal Government that the use or distribution of illegal drugs in the Nation’s Federal prisons will not be tolerated and that such crimes shall be prosecuted to the fullest extent of the law.
+- **(b)** Sentencing guidelines Pursuant to its authority under section 994 of title 28, the United States Sentencing Commission shall amend its sentencing guidelines to appropriately enhance the penalty for a person convicted of an offense—
   - **(1)** under section 844 of title 21 involving simple possession of a controlled substance within a Federal prison or other Federal detention facility; or
   - **(2)** under section 841(b) of title 21 involving the smuggling of a controlled substance into a Federal prison or other Federal detention facility or the distribution or intended distribution of a controlled substance within a Federal prison or other Federal detention facility.
-- **(c)** Notwithstanding any other law, the court shall not sentence a person convicted of an offense described in subsection (b) to probation.
+- **(c)** No probation Notwithstanding any other law, the court shall not sentence a person convicted of an offense described in subsection (b) to probation.
 
 ## Source Credit
 
 *([Pub. L. 103–322, title IX, § 90103](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1987](https://www.govinfo.gov/link/statute/108/1987).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14052 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Section is comprised of section 90103 of Pub. L. 103–322. Subsec. (b) of section 90103 of Pub. L. 103–322 is also listed in a table relating to sentencing guidelines set out under section 994 of Title 28, Judiciary and Judicial Procedure.

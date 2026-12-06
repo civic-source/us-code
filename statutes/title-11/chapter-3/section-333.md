@@ -3,9 +3,9 @@ title: "Section 333 - Appointment of patient care ombudsman"
 usc_title: 11
 usc_section: "333"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 333"
-generated_at: "2026-11-23T21:25:34.895Z"
+generated_at: "2026-12-06T16:15:54.048Z"
 status: "active"
 ---
 
@@ -28,3 +28,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title XI, § 1104(a)(1)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 191](https://www.govinfo.gov/link/statute/119/191).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Older Americans Act of 1965, referred to in subsecs. (a)(2)(B), (C) and (c)(2), is Pub. L. 89–73, July 14, 1965, 79 Stat. 218, which is classified generally to chapter 35 (§ 3001 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 3001 of Title 42 and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

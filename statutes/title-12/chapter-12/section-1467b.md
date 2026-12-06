@@ -3,44 +3,52 @@ title: "Section 1467b - Intermediate holding companies"
 usc_title: 12
 usc_section: "1467b"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1467b"
-generated_at: "2026-11-23T21:25:36.846Z"
+generated_at: "2026-12-06T16:15:55.742Z"
 status: "active"
 ---
 
 # § 1467b. Intermediate holding companies
 
-- **(a)** For purposes of this section:
-  - **(1)** The term “financial activities” means activities described in clauses (i) and (ii) of section 1467a(c)(9)(A) of this title .
-  - **(2)** The term “grandfathered unitary savings and loan holding company” means a company described in section 1467a(c)(9)(C) of this title .
-  - **(3)** The term “internal financial activities” includes—
+- **(a)** Definition For purposes of this section:
+  - **(1)** Financial activities The term “financial activities” means activities described in clauses (i) and (ii) of section 1467a(c)(9)(A) of this title.
+  - **(2)** Grandfathered unitary savings and loan holding company The term “grandfathered unitary savings and loan holding company” means a company described in section 1467a(c)(9)(C) of this title.
+  - **(3)** Internal financial activities The term “internal financial activities” includes—
     - **(A)** internal financial activities conducted by a grandfathered savings and loan holding company or any affiliate; and
     - **(B)** internal treasury, investment, and employee benefit functions.
-- **(b)**
-  - **(1)**
-    - **(A)** If a grandfathered unitary savings and loan holding company conducts activities other than financial activities, the Board may require such company to establish and conduct all or a portion of such financial activities in or through an intermediate holding company, which shall be a savings and loan holding company, established pursuant to regulations of the Board, not later than 90 days (or such longer period as the Board may deem appropriate) after the transfer date. 1 1 See References in Text note below.
-    - **(B)** Notwithstanding subparagraph (A), the Board shall require a grandfathered unitary savings and loan holding company to establish an intermediate holding company if the Board makes a determination that the establishment of such intermediate holding company is necessary—
+- **(b)** Requirement
+  - **(1)** In general
+    - **(A)** Activities other than financial activities If a grandfathered unitary savings and loan holding company conducts activities other than financial activities, the Board may require such company to establish and conduct all or a portion of such financial activities in or through an intermediate holding company, which shall be a savings and loan holding company, established pursuant to regulations of the Board, not later than 90 days (or such longer period as the Board may deem appropriate) after the transfer date.1 1 See References in Text note below.
+    - **(B)** Other activities Notwithstanding subparagraph (A), the Board shall require a grandfathered unitary savings and loan holding company to establish an intermediate holding company if the Board makes a determination that the establishment of such intermediate holding company is necessary—
       - **(i)** to appropriately supervise activities that are determined to be financial activities; or
       - **(ii)** to ensure that supervision by the Board does not extend to the activities of such company that are not financial activities.
-  - **(2)**
-    - **(A)** For purposes of this subsection, the internal financial activities of a grandfathered unitary savings and loan holding company shall not be required to be placed in an intermediate holding company.
-    - **(B)** A grandfathered unitary savings and loan holding company may continue to engage in an internal financial activity, subject to review by the Board to determine whether engaging in such activity presents undue risk to the grandfathered unitary savings and loan holding company or to the financial stability of the United States, if—
-      - **(i)** the grandfathered unitary savings and loan holding company engaged in the activity during the year before July 21, 2010 ; and
+  - **(2)** Internal financial activities
+    - **(A)** Treatment of internal financial activities For purposes of this subsection, the internal financial activities of a grandfathered unitary savings and loan holding company shall not be required to be placed in an intermediate holding company.
+    - **(B)** Grandfathered activities A grandfathered unitary savings and loan holding company may continue to engage in an internal financial activity, subject to review by the Board to determine whether engaging in such activity presents undue risk to the grandfathered unitary savings and loan holding company or to the financial stability of the United States, if—
+      - **(i)** the grandfathered unitary savings and loan holding company engaged in the activity during the year before July 21, 2010; and
       - **(ii)** at least ⅔ of the assets or ⅔ of the revenues generated from the activity are from or attributable to the grandfathered unitary savings and loan holding company.
-  - **(3)** A grandfathered unitary savings and loan holding company that directly or indirectly controls an intermediate holding company established under this section shall serve as a source of strength to its subsidiary intermediate holding company.
-  - **(4)** The Board, may from time to time, examine and require reports under oath from a grandfathered unitary savings and loan holding company that controls an intermediate holding company, and from the appropriate officers or directors of such company, solely for purposes of ensuring compliance with the provisions of this section, including assessing the ability of the company to serve as a source of strength to its subsidiary intermediate holding company as required under paragraph (3) and enforcing compliance with such requirement.
-  - **(5)**
-    - **(A)** In addition to any other authority of the Board, the Board may enforce compliance with the provisions of this subsection that are applicable to any company described in paragraph (1)(A) that controls an intermediate holding company under section 8 of the Federal Deposit Insurance Act [ 12 U.S.C. 1818 ], and a company described in paragraph (1)(A) shall be subject to such section (solely for purposes of this subparagraph) in the same manner and to the same extent as if the company described in paragraph (1)(A) were a savings and loan holding company.
-    - **(B)** Any violation of this subsection by a grandfathered unitary savings and loan holding company that controls an intermediate holding company may also be treated as a violation of the Federal Deposit Insurance Act [ 12 U.S.C. 1811 et seq.] for purposes of subparagraph (A).
-    - **(C)** No provision of this paragraph shall be construed as limiting any authority of the Board or any other Federal agency under any other provision of law.
-- **(c)** The Board—
+  - **(3)** Source of strength A grandfathered unitary savings and loan holding company that directly or indirectly controls an intermediate holding company established under this section shall serve as a source of strength to its subsidiary intermediate holding company.
+  - **(4)** Parent company reports The Board, may from time to time, examine and require reports under oath from a grandfathered unitary savings and loan holding company that controls an intermediate holding company, and from the appropriate officers or directors of such company, solely for purposes of ensuring compliance with the provisions of this section, including assessing the ability of the company to serve as a source of strength to its subsidiary intermediate holding company as required under paragraph (3) and enforcing compliance with such requirement.
+  - **(5)** Limited parent company enforcement
+    - **(A)** In general In addition to any other authority of the Board, the Board may enforce compliance with the provisions of this subsection that are applicable to any company described in paragraph (1)(A) that controls an intermediate holding company under section 8 of the Federal Deposit Insurance Act [12 U.S.C. 1818], and a company described in paragraph (1)(A) shall be subject to such section (solely for purposes of this subparagraph) in the same manner and to the same extent as if the company described in paragraph (1)(A) were a savings and loan holding company.
+    - **(B)** Application of other Act Any violation of this subsection by a grandfathered unitary savings and loan holding company that controls an intermediate holding company may also be treated as a violation of the Federal Deposit Insurance Act [12 U.S.C. 1811 et seq.] for purposes of subparagraph (A).
+    - **(C)** No effect on other authority No provision of this paragraph shall be construed as limiting any authority of the Board or any other Federal agency under any other provision of law.
+- **(c)** Regulations The Board—
   - **(1)** shall promulgate regulations to establish the criteria for determining whether to require a grandfathered unitary savings and loan holding company to establish an intermediate holding company under subsection (b); and
   - **(2)** may promulgate regulations to establish any restrictions or limitations on transactions between an intermediate holding company or a parent of such company and its affiliates, as necessary to prevent unsafe and unsound practices in connection with transactions between the intermediate holding company, or any subsidiary thereof, and its parent company or affiliates that are not subsidiaries of the intermediate holding company, except that such regulations shall not restrict or limit any transaction in connection with the bona fide acquisition or lease by an unaffiliated person of assets, goods, or services.
-- **(d)**
-  - **(1)** Nothing in this section shall be construed to require a grandfathered unitary savings and loan holding company to conform its activities to permissible activities.
-  - **(2)** The formation of an intermediate holding company as required in subsection (b) shall be presumed to be a permissible corporate reorganization as described in section 1467a(c)(9)(D) of this title .
+- **(d)** Rules of construction
+  - **(1)** Activities Nothing in this section shall be construed to require a grandfathered unitary savings and loan holding company to conform its activities to permissible activities.
+  - **(2)** Permissible corporate reorganization The formation of an intermediate holding company as required in subsection (b) shall be presumed to be a permissible corporate reorganization as described in section 1467a(c)(9)(D) of this title.
 
 ## Source Credit
 
 *(June 13, 1933, ch. 64, § 10A, as added [Pub. L. 111–203, title VI, § 626](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1638](https://www.govinfo.gov/link/statute/124/1638).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The transfer date, referred to in subsec. (b)(1)(A), probably means the transfer date defined in section 5301 of this title. The Federal Deposit Insurance Act, referred to in subsec. (b)(5)(B), is act Sept. 21, 1950, ch. 967, § 2, 64 Stat. 873, which is classified generally to chapter 16 (§ 1811 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1811 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.

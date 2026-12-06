@@ -3,9 +3,9 @@ title: "Section 11317 - Significant deviations"
 usc_title: 40
 usc_section: "11317"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 11317"
-generated_at: "2026-11-23T21:26:14.946Z"
+generated_at: "2026-12-06T16:16:32.326Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The head of each executive agency shall identify in the strategic information re
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 11317 | 40:1427. | Pub. L. 104–106, div. E, title LI, § 5127 , Feb. 10, 1996 , 110 Stat. 687 . |
+| 11317 | 40:1427. | Pub. L. 104–106, div. E, title LI, § 5127, Feb. 10, 1996, 110 Stat. 687. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Feb. 10, 1996
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1242](https://www.govinfo.gov/link/statute/116/1242).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 11317 40:1427. Pub. L. 104–106, div. E, title LI, § 5127, Feb. 10, 1996, 110 Stat. 687.

@@ -3,9 +3,9 @@ title: "Section 1171 - Seizure and forfeiture of vessels"
 usc_title: 16
 usc_section: "1171"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1171"
-generated_at: "2026-11-23T21:25:51.836Z"
+generated_at: "2026-12-06T16:16:07.453Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–702, title III, § 301](https://www.govinfo.gov/link/plaw/89/public/702), Nov. 2, 1966, [80 Stat. 1096](https://www.govinfo.gov/link/statute/80/1096); [Pub. L. 98–129, § 2](https://www.govinfo.gov/link/plaw/98/public/129), Oct. 14, 1983, [97 Stat. 844](https://www.govinfo.gov/link/statute/97/844).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1983—Pub. L. 98–129 amended section generally, substituting provisions, which were contained in section 1181 of this title, relating to seizure and forfeiture of vessels for provisions prohibiting the taking of sea otters on the high seas.

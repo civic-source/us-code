@@ -3,9 +3,9 @@ title: "Section 20932 - Immunity for good faith conduct"
 usc_title: 34
 usc_section: "20932"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20932"
-generated_at: "2026-11-23T21:26:09.800Z"
+generated_at: "2026-12-06T16:16:26.473Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Federal Government, jurisdictions, political subdivisions of jurisdictions, 
 ## Source Credit
 
 *([Pub. L. 109–248, title I, § 131](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 601](https://www.govinfo.gov/link/statute/120/601).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title I of Pub. L. 109–248, July 27, 2006, 120 Stat. 590, known as the Sex Offender Registration and Notification Act. For complete classification of title I to the Code, see Short Title of 2006 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 16929 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

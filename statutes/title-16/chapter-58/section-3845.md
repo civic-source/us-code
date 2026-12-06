@@ -3,24 +3,24 @@ title: "Section 3845 - Environmental services markets"
 usc_title: 16
 usc_section: "3845"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3845"
-generated_at: "2026-11-23T21:25:52.001Z"
+generated_at: "2026-12-06T16:16:07.701Z"
 status: "active"
 ---
 
 # § 3845. Environmental services markets
 
-- **(a)** The Secretary shall establish technical guidelines that outline science-based methods to measure the environmental services benefits from conservation and land management activities in order to facilitate the participation of farmers, ranchers, and forest landowners in emerging environmental services markets. The Secretary shall give priority to the establishment of guidelines related to farmer, rancher, and forest landowner participation in carbon markets.
-- **(b)** The Secretary shall establish guidelines under subsection (a) for use in developing the following:
+- **(a)** Technical guidelines required The Secretary shall establish technical guidelines that outline science-based methods to measure the environmental services benefits from conservation and land management activities in order to facilitate the participation of farmers, ranchers, and forest landowners in emerging environmental services markets. The Secretary shall give priority to the establishment of guidelines related to farmer, rancher, and forest landowner participation in carbon markets.
+- **(b)** Establishment The Secretary shall establish guidelines under subsection (a) for use in developing the following:
   - **(1)** A procedure to measure environmental services benefits.
   - **(2)** A protocol to report environmental services benefits.
   - **(3)** A registry to collect, record and maintain the benefits measured.
-- **(c)**
-  - **(1)** The Secretary shall establish guidelines for a process to verify that a farmer, rancher, or forest landowner who reports an environmental services benefit pursuant to the protocol required by paragraph (2) of subsection (b) for inclusion in the registry required by paragraph (3) of such subsection has implemented the conservation or land management activity covered by the report.
-  - **(2)** In establishing the verification guidelines required by paragraph (1), the Secretary shall consider the role of third-parties in conducting independent verification of benefits produced for environmental services markets and other functions, as determined by the Secretary.
-- **(d)** In carrying out subsection (b), the Secretary shall build on activities or information in existence on the date of the enactment of the Food, Conservation, and Energy Act of 2008 regarding environmental services markets.
-- **(e)** In carrying out this section, the Secretary shall consult with the following:
+- **(c)** Verification requirements
+  - **(1)** Verification of reports The Secretary shall establish guidelines for a process to verify that a farmer, rancher, or forest landowner who reports an environmental services benefit pursuant to the protocol required by paragraph (2) of subsection (b) for inclusion in the registry required by paragraph (3) of such subsection has implemented the conservation or land management activity covered by the report.
+  - **(2)** Role of third parties In establishing the verification guidelines required by paragraph (1), the Secretary shall consider the role of third-parties in conducting independent verification of benefits produced for environmental services markets and other functions, as determined by the Secretary.
+- **(d)** Use of existing information In carrying out subsection (b), the Secretary shall build on activities or information in existence on the date of the enactment of the Food, Conservation, and Energy Act of 2008 regarding environmental services markets.
+- **(e)** Consultation In carrying out this section, the Secretary shall consult with the following:
   - **(1)** Federal and State government agencies.
   - **(2)** Nongovernmental interests including—
     - **(A)** farm, ranch, and forestry producers;
@@ -33,3 +33,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XII, § 1245](https://www.govinfo.gov/link/plaw/99/public/198), as added [Pub. L. 110–234, title II, § 2709](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1081](https://www.govinfo.gov/link/statute/122/1081), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title II, § 2709, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1809.)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the Food, Conservation, and Energy Act of 2008, referred to in subsec (d), is the date of enactment of Pub. L. 110–246, which was approved June 18, 2008.
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Prior Provisions A prior section 3845, Pub. L. 99–198, title XII, § 1245, Dec. 23, 1985, 99 Stat. 1516; Pub. L. 101–624, title XIV, § 1443, Nov. 28, 1990, 104 Stat. 3602; Pub. L. 102–552, title V, § 516(b)(1), Oct. 28, 1992, 106 Stat. 4137, related to authorization of appropriations, prior to the general amendment of this subchapter by Pub. L. 104–127.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of Title 7, Agriculture.

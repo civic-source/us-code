@@ -3,9 +3,9 @@ title: "Section 18381 - Technology development"
 usc_title: 42
 usc_section: "18381"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18381"
-generated_at: "2026-11-23T21:26:33.823Z"
+generated_at: "2026-12-06T16:16:46.061Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Administrator shall ensure that the Science Mission Directorate maintains a 
 ## Source Credit
 
 *([Pub. L. 111–267, title VIII, § 801](https://www.govinfo.gov/link/plaw/111/public/267), Oct. 11, 2010, [124 Stat. 2832](https://www.govinfo.gov/link/statute/124/2832).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 905 of this Act, referred to in text, is Pub. L. 111–267, title IX, § 905, Oct. 11, 2010, 124 Stat. 2836, which is not classified to the Code.

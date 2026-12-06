@@ -3,9 +3,9 @@ title: "Section 509B - Section to enforce human rights laws"
 usc_title: 28
 usc_section: "509B"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 509B"
-generated_at: "2026-11-23T21:26:01.047Z"
+generated_at: "2026-12-06T16:16:16.765Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 111–122, § 2(b)](https://www.govinfo.gov/link/plaw/111/public/122), Dec. 22, 2009, [123 Stat. 3480](https://www.govinfo.gov/link/statute/123/3480).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the Human Rights Enforcement Act of 2009, referred to in subsec. (a), is the date of enactment of Pub. L. 111–122, which was approved Dec. 22, 2009.

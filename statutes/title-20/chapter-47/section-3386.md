@@ -3,11 +3,16 @@ title: "Section 3386 - Omitted"
 usc_title: 20
 usc_section: "3386"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3386"
-generated_at: "2026-11-23T21:25:47.401Z"
+generated_at: "2026-12-06T16:16:03.741Z"
 status: "omitted"
 ---
 
 # § 3386. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 89–10, title IX, § 9005, formerly title VIII, § 812, as added Pub. L. 93–380, title I, § 110, Aug. 21, 1974, 88 Stat. 513; renumbered title IX, § 1006, Pub. L. 95–561, title VIII, § 801 (1), (2), Nov. 1, 1978, 92 Stat. 2284; renumbered title X, § 1006, Pub. L. 96–46, § 2(a)(1), Aug. 6, 1979, 93 Stat. 340; Pub. L. 96–88, title III, § 301(a)(1), title V, § 507, Oct. 17, 1979, 93 Stat. 677, 692; renumbered § 8005, Pub. L. 100–297, title I, § 1002(a), Apr. 28, 1988, 102 Stat. 293; renumbered title IX, § 9005, Pub. L. 103–227, title X, § 1032(1), (2), Mar. 31, 1994, 108 Stat. 270, which related to open meetings of educational agencies, was omitted in the general amendment of the Elementary and Secondary Education Act of 1965, Pub. L. 89–10, by Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3519.

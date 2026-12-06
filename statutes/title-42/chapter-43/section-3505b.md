@@ -3,9 +3,9 @@ title: "Section 3505b - Functions and duties of Deputy Assistant Secretary for P
 usc_title: 42
 usc_section: "3505b"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3505b"
-generated_at: "2026-11-23T21:26:32.564Z"
+generated_at: "2026-12-06T16:16:44.989Z"
 status: "active"
 ---
 
@@ -13,13 +13,18 @@ status: "active"
 
 The Secretary shall utilize the Deputy Assistant Secretary for Population Affairs—
 
-  - **(1)** to administer all Federal laws for which the Secretary has administrative responsibility and which provide for or authorize the making of grants or contracts related to population research and family planning programs;
-  - **(2)** to administer and be responsible for all population and family planning research carried on directly by the Department of Health and Human Services or supported by the Department through grants to, or contracts with, entities and individuals;
-  - **(3)** to act as a clearinghouse for information pertaining to domestic and international population research and family planning programs for use by all interested persons and public and private entities;
-  - **(4)** to provide a liaison with the activities carried on by other agencies and instrumentalities of the Federal Government relating to population research and family planning;
-  - **(5)** to provide or support training for necessary manpower for domestic programs of population research and family planning programs of service and research; and
-  - **(6)** to coordinate and be responsible for the evaluation of the other Department of Health and Human Services programs related to population research and family planning and to make periodic recommendations to the Secretary.
+- **(1)** to administer all Federal laws for which the Secretary has administrative responsibility and which provide for or authorize the making of grants or contracts related to population research and family planning programs;
+- **(2)** to administer and be responsible for all population and family planning research carried on directly by the Department of Health and Human Services or supported by the Department through grants to, or contracts with, entities and individuals;
+- **(3)** to act as a clearinghouse for information pertaining to domestic and international population research and family planning programs for use by all interested persons and public and private entities;
+- **(4)** to provide a liaison with the activities carried on by other agencies and instrumentalities of the Federal Government relating to population research and family planning;
+- **(5)** to provide or support training for necessary manpower for domestic programs of population research and family planning programs of service and research; and
+- **(6)** to coordinate and be responsible for the evaluation of the other Department of Health and Human Services programs related to population research and family planning and to make periodic recommendations to the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 91–572, § 4](https://www.govinfo.gov/link/plaw/91/public/572), Dec. 24, 1970, [84 Stat. 1505](https://www.govinfo.gov/link/statute/84/1505); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Department of Health and Human Services” substituted for “Department of Health, Education, and Welfare” in pars. (2) and (6) pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.

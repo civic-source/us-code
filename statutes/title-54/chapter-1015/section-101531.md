@@ -3,9 +3,9 @@ title: "Section 101531 - Fee for use of transportation services"
 usc_title: 54
 usc_section: "101531"
 chapter: 1015
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101531"
-generated_at: "2026-11-23T21:26:42.767Z"
+generated_at: "2026-12-06T16:16:55.419Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Notwithstanding any other provision of law, where the Service or an entity under
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 101531 | 16 U.S.C. 5981 . | Pub. L. 105–391, title IV, § 501 , Nov. 13, 1998 , 112 Stat. 3518 ; Pub. L. 109–131, title I, § 102(b) , Dec. 20, 2005 , 119 Stat. 2568 . |
+| 101531 | 16 U.S.C. 5981. | Pub. L. 105–391, title IV, § 501, Nov. 13, 1998, 112 Stat. 3518; Pub. L. 109–131, title I, § 102(b), Dec. 20, 2005, 119 Stat. 2568. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,7 @@ Dec. 20, 2005
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3134](https://www.govinfo.gov/link/statute/128/3134).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101531 16 U.S.C. 5981. Pub. L. 105–391, title IV, § 501, Nov. 13, 1998, 112 Stat. 3518; Pub. L. 109–131, title I, § 102(b), Dec. 20, 2005, 119 Stat. 2568.

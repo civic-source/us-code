@@ -3,9 +3,9 @@ title: "Section 10724 - Application"
 usc_title: 34
 usc_section: "10724"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10724"
-generated_at: "2026-11-23T21:26:09.690Z"
+generated_at: "2026-12-06T16:16:26.376Z"
 status: "active"
 ---
 

@@ -1,13 +1,17 @@
 ---
-title: "Section 246 - Repealed. June 10, 1948, ch. 437, § 1 , 62 Stat. 352"
+title: "Section 246 - Repealed. June 10, 1948, ch. 437, § 1, 62 Stat. 352"
 usc_title: 16
 usc_section: "246"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 246"
-generated_at: "2026-11-23T21:25:51.399Z"
+generated_at: "2026-12-06T16:16:06.903Z"
 status: "repealed"
 ---
 
-# § 246. Repealed. June 10, 1948, ch. 437, § 1 , 62 Stat. 352
+# § 246. Repealed. June 10, 1948, ch. 437, § 1, 62 Stat. 352
 
+
+## Notes
+
+Section, act Apr. 25, 1947, ch. 41, § 6, 61 Stat. 54, related to construction of a monument to Theodore Roosevelt.

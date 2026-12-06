@@ -3,9 +3,9 @@ title: "Section 915 - Foreign diplomats, consuls or officers"
 usc_title: 18
 usc_section: "915"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 915"
-generated_at: "2026-11-23T21:25:44.002Z"
+generated_at: "2026-12-06T16:16:04.729Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, with intent to defraud within the United States, falsely assumes or pre
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 743](https://www.govinfo.gov/link/statute/62/743); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 232 of title 22, U.S.C., 1940 ed., Foreign Relations and Intercourse (June 15, 1917, ch. 30, title VIII, § 2, 40 Stat. 226; Mar. 28, 1940, ch. 72, § 6, 54 Stat. 80). Reference to “jurisdiction” of the United States was omitted as unnecessary in view of definition of “United States” in section 5 of this title. Mandatory punishment provision was rephrased in the alternative. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

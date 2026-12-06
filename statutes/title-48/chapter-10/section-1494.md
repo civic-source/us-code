@@ -3,9 +3,9 @@ title: "Section 1494 - Purposes"
 usc_title: 48
 usc_section: "1494"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1494"
-generated_at: "2026-11-23T21:26:38.006Z"
+generated_at: "2026-12-06T16:16:48.560Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The purposes of sections 1494 to 1494c of this title are to improve enforcement 
 ## Source Credit
 
 *([Pub. L. 99–570, title V, § 5002](https://www.govinfo.gov/link/plaw/99/public/570), Oct. 27, 1986, [100 Stat. 3207–154](https://www.govinfo.gov/link/statute/100/3207); [Pub. L. 100–690, title IX, § 9308](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4538](https://www.govinfo.gov/link/statute/102/4538).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–690 inserted “and the Trust Territory of the Pacific Islands (or successor governments)” after “commonwealths of the United States”, “and other substance” before “prevention”, and “associated” before “insular areas.”.
+Statutory Notes and Related Subsidiaries
+Short Title of 1988 Amendment Pub. L. 100–690, title IX, § 9301(a), Nov. 18, 1988, 102 Stat. 4535, provided that: “This subtitle [subtitle D (§§ 9301–9310) of title IX of Pub. L. 100–690, enacting section 1494c of this title and amending this section and sections 1494a and 1494b of this title and section 10603 of Title 42, The Public Health and Welfare] may be cited as the ‘Insular Areas Drug Abuse Amendments of 1988’.”
+Short Title Pub. L. 99–570, title V, § 5001, Oct. 27, 1986, 100 Stat. 3207–154, provided that: “This subtitle [subtitle A (§§ 5001–5004) of title V of Pub. L. 99–570, enacting this section and sections 1494a and 1494b of this title] may be cited as the ‘United States Insular Areas Drug Abuse Act of 1986’.”
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of this title.

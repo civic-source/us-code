@@ -3,15 +3,15 @@ title: "Section 4336d - E-NEPA"
 usc_title: 42
 usc_section: "4336d"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4336d"
-generated_at: "2026-11-23T21:26:32.649Z"
+generated_at: "2026-12-06T16:16:45.067Z"
 status: "active"
 ---
 
 # § 4336d. E-NEPA
 
-- **(a)** The Council on Environmental Quality shall conduct a study and submit a report to Congress within 1 year of the enactment of this Act 1 1 See References in Text note below. on the potential for online and digital technologies to address delays in reviews and improve public accessibility and transparency under section 4332(2)(C) of this title including, but not limited to, a unified permitting portal that would—
+- **(a)** Permitting portal study The Council on Environmental Quality shall conduct a study and submit a report to Congress within 1 year of the enactment of this Act 1 1 See References in Text note below. on the potential for online and digital technologies to address delays in reviews and improve public accessibility and transparency under section 4332(2)(C) of this title including, but not limited to, a unified permitting portal that would—
   - **(1)** allow applicants to—
     - **(A)** submit required documents or materials for their project in one unified portal;
     - **(B)** upload and collaborate with the applicable agencies to edit documents in real-time, as required;
@@ -27,8 +27,15 @@ status: "active"
     - **(A)** scientific data and analysis; and
     - **(B)** anticipated agency process and timeline; and
   - **(4)** include examples describing how at least five permits would be reviewed and processed through this portal.
-- **(b)** There is authorized to be appropriated $500,000 for the Council on Environmental Quality to carry out the study directed by this section.
+- **(b)** Authorization of appropriations There is authorized to be appropriated $500,000 for the Council on Environmental Quality to carry out the study directed by this section.
 
 ## Source Credit
 
 *([Pub. L. 91–190, title I, § 110](https://www.govinfo.gov/link/plaw/91/public/190), as added [Pub. L. 118–5, div. C, title III, § 321(b)](https://www.govinfo.gov/link/plaw/118/public/5), June 3, 2023, [137 Stat. 44](https://www.govinfo.gov/link/statute/137/44).)*
+
+## Notes
+
+1 See References in Text note below.
+2 So in original. Probably should be “being”.
+Editorial Notes
+References in Text The enactment of this Act, referred to in subsec. (a), probably means the enactment of Pub. L. 118–5, which added this section to title I of Pub. L. 91–190 and was approved June 3, 2023.

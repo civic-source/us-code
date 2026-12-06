@@ -3,9 +3,9 @@ title: "Section 1614 - Timber sale contracts; modification; timber from continge
 usc_title: 43
 usc_section: "1614"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1614"
-generated_at: "2026-11-23T21:26:19.856Z"
+generated_at: "2026-12-06T16:16:35.022Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–203, § 15](https://www.govinfo.gov/link/plaw/92/public/203), Dec. 18, 1971, [85 Stat. 705](https://www.govinfo.gov/link/statute/85/705); [Pub. L. 96–487, title IX, § 908](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2447](https://www.govinfo.gov/link/statute/94/2447).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Alaska National Interest Lands Conservation Act, referred to subsec. (b), is Pub. L. 96–487, Dec. 2, 1980, 94 Stat. 2371. For complete classification of this Act to the Code, see Short Title note set out under section 3101 of Title 16, Conservation, and Tables.
+Amendments 1980—Pub. L. 96–487 designated existing provision as subsec. (a) and added subsec. (b).

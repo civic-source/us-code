@@ -3,21 +3,21 @@ title: "Section 13526 - Uncosted obligations"
 usc_title: 42
 usc_section: "13526"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13526"
-generated_at: "2026-11-23T21:26:33.616Z"
+generated_at: "2026-12-06T16:16:45.880Z"
 status: "active"
 ---
 
 # § 13526. Uncosted obligations
 
-- **(a)** Along with the submission of each of the President’s annual budget requests to Congress, the Secretary shall submit to Congress a report which—
+- **(a)** Report Along with the submission of each of the President’s annual budget requests to Congress, the Secretary shall submit to Congress a report which—
   - **(1)** identifies the amount of Department of Energy funds that were, as of the end of the previous fiscal year—
     - **(A)** committed uncosted obligations; and
     - **(B)** uncommitted uncosted obligations;
   - **(2)** specifically describes the purposes for which all such funds are intended; and
   - **(3)** explains the effect that information contained in the report has had on the annual budget request for the Department of Energy being simultaneously submitted.
-- **(b)** Within 90 days after October 24, 1992 , the Secretary shall submit a report to the Congress containing definitions of the terms “uncosted obligation”, “committed uncosted obligation”, and “uncommitted uncosted obligation” for purposes of reports to be submitted under subsection (a).
+- **(b)** Definitions Within 90 days after October 24, 1992, the Secretary shall submit a report to the Congress containing definitions of the terms “uncosted obligation”, “committed uncosted obligation”, and “uncommitted uncosted obligation” for purposes of reports to be submitted under subsection (a).
 
 ## Source Credit
 

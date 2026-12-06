@@ -3,15 +3,15 @@ title: "Section 1143 - Grants"
 usc_title: 33
 usc_section: "1143"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1143"
-generated_at: "2026-11-23T21:26:11.358Z"
+generated_at: "2026-12-06T16:16:27.400Z"
 status: "active"
 ---
 
 # § 1143. Grants
 
-- **(a)** In carrying out the Program, the Secretary shall make competitive grants to support new and established local and regional training, education, outreach, and technical assistance initiatives for young fishermen, including programs, workshops, and services relating to—
+- **(a)** In general In carrying out the Program, the Secretary shall make competitive grants to support new and established local and regional training, education, outreach, and technical assistance initiatives for young fishermen, including programs, workshops, and services relating to—
   - **(1)** seamanship, navigation, electronics, and safety;
   - **(2)** vessel and engine care, maintenance, and repair;
   - **(3)** innovative conservation fishing gear engineering and technology;
@@ -23,30 +23,37 @@ status: "active"
   - **(9)** State and Federal fisheries policy and management;
   - **(10)** mentoring, apprenticeships, or internships; and
   - **(11)** any other activities, opportunities, or programs, as the Secretary determines appropriate.
-- **(b)**
-  - **(1)** To be eligible to receive a grant under the Program, a recipient shall be a collaborative State, Tribal, local, or regionally based network or partnership of public or private entities, which may include—
+- **(b)** Eligibility
+  - **(1)** Applicants To be eligible to receive a grant under the Program, a recipient shall be a collaborative State, Tribal, local, or regionally based network or partnership of public or private entities, which may include—
     - **(A)** a Sea Grant Institution;
     - **(B)** a Federal or State agency or a Tribal organization;
     - **(C)** a community-based nongovernmental organization;
     - **(D)** fishermen’s cooperatives or associations;
     - **(E)** an institution of higher education (including an institution awarding an associate’s degree), or a foundation maintained by an institution of higher education; or
     - **(F)** any other appropriate entity, as the Secretary determines appropriate.
-  - **(2)** All young fishermen seeking to participate in the commercial fisheries of the United States and the Great Lakes are eligible to participate in the activities funded through grants provided for in this section, except that participants in such activities shall be selected by each grant recipient.
-- **(c)**
-  - **(1)** A grant under this section shall—
+  - **(2)** Participants All young fishermen seeking to participate in the commercial fisheries of the United States and the Great Lakes are eligible to participate in the activities funded through grants provided for in this section, except that participants in such activities shall be selected by each grant recipient.
+- **(c)** Maximum term and amount of grant
+  - **(1)** In general A grant under this section shall—
     - **(A)** have a term of no more than 3 fiscal years; and
     - **(B)** be in an amount that is not more than $200,000 for each fiscal year.
-  - **(2)** An eligible recipient may receive consecutive grants under this section.
-- **(d)** To be eligible to receive a grant under this section, a recipient shall provide a match in the form of cash or in-kind contributions from the recipient in the amount equal to or greater than 25 percent of the funds provided by the grant.
-- **(e)** In making grants under this section, the Secretary shall, to the maximum extent practicable, ensure geographic diversity.
-- **(f)** In carrying out this section and in developing criteria for evaluating grant applications, the Secretary shall consult, to the maximum extent practicable, with—
+  - **(2)** Consecutive grants An eligible recipient may receive consecutive grants under this section.
+- **(d)** Matching requirement To be eligible to receive a grant under this section, a recipient shall provide a match in the form of cash or in-kind contributions from the recipient in the amount equal to or greater than 25 percent of the funds provided by the grant.
+- **(e)** Regional balance In making grants under this section, the Secretary shall, to the maximum extent practicable, ensure geographic diversity.
+- **(f)** Cooperation and evaluation criteria In carrying out this section and in developing criteria for evaluating grant applications, the Secretary shall consult, to the maximum extent practicable, with—
   - **(1)** Sea Grant Institutions and extension agents of such institutions;
   - **(2)** community-based nongovernmental fishing organizations;
-  - **(3)** Federal and State agencies, including Regional Fishery Management Councils established under the Magnuson-Stevens Fishery Conservation and Management Act ( 16 U.S.C. 1851 et seq.); 1 1 See References in Text note below.
+  - **(3)** Federal and State agencies, including Regional Fishery Management Councils established under the Magnuson-Stevens Fishery Conservation and Management Act (16 U.S.C. 1851 et seq.); 1 1 See References in Text note below.
   - **(4)** institutions of higher education with fisheries expertise and programs; and
   - **(5)** partners, as the Secretary determines.
-- **(g)** A grant under this section may not be used to purchase any fishing license, permit, quota, or other harvesting right.
+- **(g)** Prohibition A grant under this section may not be used to purchase any fishing license, permit, quota, or other harvesting right.
 
 ## Source Credit
 
 *([Pub. L. 116–289, § 4](https://www.govinfo.gov/link/plaw/116/public/289), Jan. 5, 2021, [134 Stat. 4886](https://www.govinfo.gov/link/statute/134/4886).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Magnuson-Stevens Fishery Conservation and Management Act, referred to in subsec. (f)(3), is Pub. L. 94–265, Apr. 13, 1976, 90 Stat. 331, which is classified principally to chapter 38 (§ 1801 et seq.) of Title 16, Conservation. Title III of the Act is classified generally to subchapter IV (§ 1851 et seq.) of chapter 38 of Title 16. For complete classification of this Act to the Code, see Short Title note set out under section 1801 of Title 16 and Tables.
+Codification Section was enacted as part of the Young Fishermen’s Development Act, and not as part of titles I and II of Pub. L. 89–454 which comprise this chapter.

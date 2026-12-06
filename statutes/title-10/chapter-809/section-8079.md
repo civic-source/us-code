@@ -3,9 +3,9 @@ title: "Section 8079 - Appointment of chiropractors in the Medical Service Corps
 usc_title: 10
 usc_section: "8079"
 chapter: 809
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8079"
-generated_at: "2026-11-23T21:25:32.889Z"
+generated_at: "2026-12-06T16:15:51.638Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Chiropractors who are qualified under regulations prescribed by the Secretary of
 ## Source Credit
 
 *(Added [Pub. L. 102–484, div. A, title V, § 505(b)(1)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2404](https://www.govinfo.gov/link/statute/106/2404), § 5139; renumbered § 8079, [Pub. L. 115–232, div. A, title VIII, § 807(a)(2)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 8079 and 8080 were repealed by Pub. L. 103–337, div. A, title XVI, §§ 1661(a)(3)(A), 1691, Oct. 5, 1994, 108 Stat. 2980, 3026, effective Dec. 1, 1994. Section 8079, act Aug. 10, 1956, ch. 1041, 70A Stat. 496, related to status of Air National Guard of United States when not in Federal service. See section 10113 of this title. Section 8080, added Pub. L. 86–603, § 1(3)(A), July 7, 1960, 74 Stat. 357, related to authority of officers of Air National Guard of United States with respect to Federal status. See section 10215 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 5139 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Regulations Regulations required to be prescribed by amendment made by section 505 of Pub. L. 102–484 to be prescribed not later than 180 days after Oct. 23, 1992, see section 505(d) of Pub. L. 102–484, set out as a note under section 7070 of this title.

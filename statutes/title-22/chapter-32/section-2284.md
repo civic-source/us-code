@@ -3,9 +3,9 @@ title: "Section 2284 - Eligible countries"
 usc_title: 22
 usc_section: "2284"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2284"
-generated_at: "2026-11-23T21:25:58.453Z"
+generated_at: "2026-12-06T16:16:13.911Z"
 status: "active"
 ---
 
@@ -13,10 +13,15 @@ status: "active"
 
 In order for a foreign country to be eligible to participate in a debt-for-nature exchange under this part, the Administrator of the Agency for International Development shall determine that—
 
-  - **(1)** the host country is fully committed to the long-term viability of the program or project that is to be undertaken through the debt-for-nature exchange;
-  - **(2)** a long-term plan has been prepared by the host country, or private conservation group, which adequately provides for the long-term viability of the program or project that is to be undertaken through the debt-for-nature exchange or that such a plan will be prepared in a timely manner; and
-  - **(3)** there is a government agency or a local nongovernmental organization, or combination thereof, in the host country with the capability, commitment, and record of environmental concern to oversee the long-term viability of the program or project that is to be undertaken through the debt-for-nature exchange.
+- **(1)** the host country is fully committed to the long-term viability of the program or project that is to be undertaken through the debt-for-nature exchange;
+- **(2)** a long-term plan has been prepared by the host country, or private conservation group, which adequately provides for the long-term viability of the program or project that is to be undertaken through the debt-for-nature exchange or that such a plan will be prepared in a timely manner; and
+- **(3)** there is a government agency or a local nongovernmental organization, or combination thereof, in the host country with the capability, commitment, and record of environmental concern to oversee the long-term viability of the program or project that is to be undertaken through the debt-for-nature exchange.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 464 [474], as added [Pub. L. 101–240, title VII, § 711](https://www.govinfo.gov/link/plaw/101/public/240), Dec. 19, 1989, [103 Stat. 2522](https://www.govinfo.gov/link/statute/103/2522).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 464 of Pub. L. 87–195 is classified to section 2274 of this title.

@@ -3,9 +3,9 @@ title: "Section 7942 - Purpose"
 usc_title: 20
 usc_section: "7942"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7942"
-generated_at: "2026-11-23T21:25:47.628Z"
+generated_at: "2026-12-06T16:16:03.919Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The purpose of this subpart is to provide teachers, principals, and other school
 ## Source Credit
 
 *([Pub. L. 89–10, title VIII, § 8552](https://www.govinfo.gov/link/plaw/89/public/10), formerly title II, § 2362, as added [Pub. L. 107–110, title II, § 201](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1667](https://www.govinfo.gov/link/statute/115/1667); renumbered title IX, § 9542, renumbered title VIII, § 8552, [Pub. L. 114–95, title II, § 2001(a)(3)(A)](https://www.govinfo.gov/link/plaw/114/public/95), (B), (D), title VIII, § 8001(a)(7), Dec. 10, 2015, [129 Stat. 1913](https://www.govinfo.gov/link/statute/129/1913), 2088, 2089.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 6732 of this title prior to renumbering by Pub. L. 114–95.

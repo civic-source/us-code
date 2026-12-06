@@ -3,9 +3,9 @@ title: "Section 804 - Art. 4. Dismissed officer’s right to trial by court-mart
 usc_title: 10
 usc_section: "804"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 804"
-generated_at: "2026-11-23T21:25:32.324Z"
+generated_at: "2026-12-06T16:15:50.588Z"
 status: "active"
 ---
 
@@ -18,7 +18,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 804(a) 804(b) | 50:554(a). 50:554(b). | May 5, 1950, ch. 169, § 1 (Art. 4), 64 Stat. 110 . |
+| 804(a) 804(b) | 50:554(a). 50:554(b). | May 5, 1950, ch. 169, § 1 (Art. 4), 64 Stat. 110. |
 | 804(c) | 50:554(c). |  |
 | 804(d) | 50:554(d). |  |
 
@@ -40,3 +40,9 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 38.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 804(a) 804(b) 50:554(a). 50:554(b). May 5, 1950, ch. 169, § 1 (Art. 4), 64 Stat. 110. 804(c) 50:554(c). 804(d) 50:554(d). In subsection (a), the word “If” is substituted for the word “When”. The word “commissioned” is inserted before the word “officer”. The word “considered” is substituted for the word “held”. In subsections (a) and (b), the words “Secretary concerned” are substituted for the words “Secretary of the Department”. In subsection (c), the word “If” is substituted for the word “Where”. The words “the authority of” are omitted as surplusage. The words “grade and with such rank” are substituted for the words “rank and precedence”, since a person is appointed to a grade, not to a position of precedence, and the word “rank” is the accepted military word denoting the general idea of precedence. The words “the existence of a” are substituted for the word “position” for clarity. The word “receive” is omitted as surplusage. In subsection (d), the word “If” is substituted for the word “When”. The words “he has no” are substituted for the words “there shall not be a”.
+Executive Documents
+Delegation of Functions For delegation to Secretary of Homeland Security of certain authority vested in President by this section, see section 2 of Ex. Ord. No. 10637, Sept. 16, 1955, 20 F.R. 7025, as amended, set out as a note under section 301 of Title 3, The President.

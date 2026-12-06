@@ -1,13 +1,17 @@
 ---
-title: "Section 1833 - Repealed. Pub. L. 104–208, div. A, title II, § 2224(b) , Sept. 30, 1996 , 110 Stat. 3009–415"
+title: "Section 1833 - Repealed. Pub. L. 104–208, div. A, title II, § 2224(b), Sept. 30, 1996, 110 Stat. 3009–415"
 usc_title: 12
 usc_section: "1833"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1833"
-generated_at: "2026-11-23T21:25:37.033Z"
+generated_at: "2026-12-06T16:15:55.987Z"
 status: "repealed"
 ---
 
-# § 1833. Repealed. Pub. L. 104–208, div. A, title II, § 2224(b) , Sept. 30, 1996 , 110 Stat. 3009–415
+# § 1833. Repealed. Pub. L. 104–208, div. A, title II, § 2224(b), Sept. 30, 1996, 110 Stat. 3009–415
 
+
+## Notes
+
+Section, Pub. L. 101–73, title IX, § 918, Aug. 9, 1989, 103 Stat. 487, required certain agencies to annually report to Congress detailing civil and criminal actions and investigations undertaken during preceding 12-month period.

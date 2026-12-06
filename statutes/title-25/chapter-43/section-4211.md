@@ -3,21 +3,28 @@ title: "Section 4211 - 50-year leasehold interest in trust or restricted lands f
 usc_title: 25
 usc_section: "4211"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 4211"
-generated_at: "2026-11-23T21:25:54.711Z"
+generated_at: "2026-12-06T16:16:10.388Z"
 status: "active"
 ---
 
 # § 4211. 50-year leasehold interest in trust or restricted lands for housing purposes
 
-- **(a)** Notwithstanding any other provision of law, any trust or restricted Indian lands, whether tribally or individually owned, may be leased by the Indian owners, subject to the approval of the affected Indian tribe and the Secretary of the Interior, for housing development and residential purposes.
-- **(b)** Each lease pursuant to subsection (a) shall be for a term not exceeding 50 years.
-- **(c)** This section may not be construed to repeal, limit, or affect any authority to lease any trust or restricted Indian lands that—
+- **(a)** Authority to lease Notwithstanding any other provision of law, any trust or restricted Indian lands, whether tribally or individually owned, may be leased by the Indian owners, subject to the approval of the affected Indian tribe and the Secretary of the Interior, for housing development and residential purposes.
+- **(b)** Term Each lease pursuant to subsection (a) shall be for a term not exceeding 50 years.
+- **(c)** Rule of construction This section may not be construed to repeal, limit, or affect any authority to lease any trust or restricted Indian lands that—
   - **(1)** is conferred by or pursuant to any other provision of law; or
   - **(2)** provides for leases for any period exceeding 50 years.
-- **(d)** This section is intended to be self-implementing and shall not require the issuance of any rule, regulation, or order to take effect as provided in section 705.
+- **(d)** Self-implementation This section is intended to be self-implementing and shall not require the issuance of any rule, regulation, or order to take effect as provided in section 705.
 
 ## Source Credit
 
 *([Pub. L. 104–330, title VII, § 702](https://www.govinfo.gov/link/plaw/104/public/330), Oct. 26, 1996, [110 Stat. 4050](https://www.govinfo.gov/link/statute/110/4050).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 705, referred to in subsec. (d), is section 705 of Pub. L. 104–330, which is set out as an Effective Date note below.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 104–330, title VII, § 705, Oct. 26, 1996, 110 Stat. 4052, provided that: “This title [enacting this subchapter and amending sections 1715z–13a and 1721 of Title 12, Banks and Banking, and sections 11902 to 11905 of Title 42, The Public Health and Welfare] and the amendments made by this title (but not including the amendments made by section 704 [amending sections 11902 to 11905 of Title 42]) shall take effect on the date of the enactment of this Act [Oct. 26, 1996].”

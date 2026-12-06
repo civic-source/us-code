@@ -3,18 +3,18 @@ title: "Section 1543a - Report on hostilities involving United States Armed Forc
 usc_title: 50
 usc_section: "1543a"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1543a"
-generated_at: "2026-11-23T21:26:38.917Z"
+generated_at: "2026-12-06T16:16:50.743Z"
 status: "active"
 ---
 
 # § 1543a. Report on hostilities involving United States Armed Forces
 
-- **(a)** Not later than 48 hours after any incident in which the United States Armed Forces are involved in an attack or hostilities, whether in an offensive or defensive capacity, the President shall transmit to the congressional defense committees, the Committee on Foreign Relations of the Senate, and the Committee on Foreign Affairs of the House of Representatives a report on the incident, unless the President—
-  - **(1)** otherwise reports the incident within 48 hours pursuant to section 1543 of this title ; or
-  - **(2)** has determined prior to the incident, and so reported pursuant to section 1549 of this title , that the United States Armed Forces involved in the incident would be operating under specific statutory authorization within the meaning of section 1544(b) of this title .
-- **(b)** Each report required by subsection (a) shall include—
+- **(a)** In general Not later than 48 hours after any incident in which the United States Armed Forces are involved in an attack or hostilities, whether in an offensive or defensive capacity, the President shall transmit to the congressional defense committees, the Committee on Foreign Relations of the Senate, and the Committee on Foreign Affairs of the House of Representatives a report on the incident, unless the President—
+  - **(1)** otherwise reports the incident within 48 hours pursuant to section 1543 of this title; or
+  - **(2)** has determined prior to the incident, and so reported pursuant to section 1549 of this title, that the United States Armed Forces involved in the incident would be operating under specific statutory authorization within the meaning of section 1544(b) of this title.
+- **(b)** Matters to be included Each report required by subsection (a) shall include—
   - **(1)** the authority or authorities under which the United States Armed Forces were operating when the incident occurred;
   - **(2)** the date, location, and duration of the incident and the other parties involved;
   - **(3)** a description of the United States Armed Forces involved in the incident and the mission of such Armed Forces;
@@ -26,3 +26,12 @@ J.R. Biden, Jr.
 ## Source Credit
 
 *([Pub. L. 118–31, div. A, title XII, § 1230](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 457](https://www.govinfo.gov/link/statute/137/457).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the National Defense Authorization Act for Fiscal Year 2024, and not as part of the War Powers Resolution which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Congressional Defense Committees” Defined Congressional defense committees means the Committees on Armed Services and Appropriations of the Senate and the House of Representatives, see section 3 of Pub. L. 118–31, 137 Stat. 164. See note under section 101 of Title 10, Armed Forces.
+Executive Documents
+Delegation of Authority Under Section 1230 of the National Defense Authorization Act for Fiscal Year 2024 Memorandum of President of the United States, Feb. 16, 2024, 89 F.R. 13261, provided: Memorandum for the Secretary of State[,] the Secretary of Defense[, and] the Attorney General By the authority vested in me as President by the Constitution and the laws of the United States of America, including section 301 of title 3, United States Code, I hereby delegate to the Secretary of Defense, in consultation with the Secretary of State and, as appropriate, the Attorney General, the authority to transmit to certain congressional committees the report required by section 1230 of the National Defense Authorization Act for Fiscal Year 2024 (Public Law 118–31) [50 U.S.C. 1543a]. The delegation in this memorandum shall apply to any provision of any future public law that is the same or substantially the same as the provision referenced in this memorandum. The Secretary of Defense is authorized and directed to publish this memorandum in the Federal Register. J.R. Biden, Jr.

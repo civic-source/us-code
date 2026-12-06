@@ -3,9 +3,9 @@ title: "Section 3194 - Administration, operation, and maintenance"
 usc_title: 42
 usc_section: "3194"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3194"
-generated_at: "2026-11-23T21:26:32.544Z"
+generated_at: "2026-12-06T16:16:44.975Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary shall approve Federal assistance under this chapter only if the Se
 ## Source Credit
 
 *([Pub. L. 89–136, title V, § 504](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3610](https://www.govinfo.gov/link/statute/112/3610).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3194, Pub. L. 89–136, title V, § 515, as added Pub. L. 94–188, title II, § 204, Dec. 31, 1975, 89 Stat. 1088, related to energy demonstration projects and programs, prior to repeal by Pub. L. 97–35, title XVIII, § 1821(a)(8), Aug. 13, 1981, 95 Stat. 766, effective Sept. 30, 1981. A prior section 504 of Pub. L. 89–136 was classified to section 3184 of this title prior to repeal by Pub. L. 97–35, § 1821(a)(8).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.

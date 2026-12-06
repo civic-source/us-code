@@ -3,9 +3,9 @@ title: "Section 6024 - Severability"
 usc_title: 22
 usc_section: "6024"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6024"
-generated_at: "2026-11-23T21:25:58.675Z"
+generated_at: "2026-12-06T16:16:14.281Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any provision of this chapter or the amendments made by this chapter or the a
 ## Source Credit
 
 *([Pub. L. 104–114, § 5](https://www.govinfo.gov/link/plaw/104/public/114), Mar. 12, 1996, [110 Stat. 791](https://www.govinfo.gov/link/statute/110/791).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 104–114, Mar. 12, 1996, 110 Stat. 785, known as the Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 6021 of this title and Tables.

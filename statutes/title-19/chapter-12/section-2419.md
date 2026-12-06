@@ -3,9 +3,9 @@ title: "Section 2419 - Administration"
 usc_title: 19
 usc_section: "2419"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2419"
-generated_at: "2026-11-23T21:25:42.803Z"
+generated_at: "2026-12-06T16:16:01.664Z"
 status: "active"
 ---
 
@@ -13,14 +13,19 @@ status: "active"
 
 The Trade Representative shall—
 
-  - **(1)** issue regulations concerning the filing of petitions and the conduct of investigations and hearings under this subchapter,
-  - **(2)** keep the petitioner regularly informed of all determinations and developments regarding the investigation conducted with respect to the petition under this subchapter, including the reasons for any undue delays, and
-  - **(3)** submit a report to the House of Representatives and the Senate semiannually describing—
-    - **(A)** the petitions filed and the determinations made (and reasons therefor) under section 2412 of this title ,
-    - **(B)** developments in, and the current status of, each investigation or proceeding under this subchapter,
-    - **(C)** the actions taken, or the reasons for no action, by the Trade Representative under section 2411 of this title with respect to investigations conducted under this subchapter, and
-    - **(D)** the commercial effects of actions taken under section 2411 of this title .
+- **(1)** issue regulations concerning the filing of petitions and the conduct of investigations and hearings under this subchapter,
+- **(2)** keep the petitioner regularly informed of all determinations and developments regarding the investigation conducted with respect to the petition under this subchapter, including the reasons for any undue delays, and
+- **(3)** submit a report to the House of Representatives and the Senate semiannually describing—
+  - **(A)** the petitions filed and the determinations made (and reasons therefor) under section 2412 of this title,
+  - **(B)** developments in, and the current status of, each investigation or proceeding under this subchapter,
+  - **(C)** the actions taken, or the reasons for no action, by the Trade Representative under section 2411 of this title with respect to investigations conducted under this subchapter, and
+  - **(D)** the commercial effects of actions taken under section 2411 of this title.
 
 ## Source Credit
 
 *([Pub. L. 93–618, title III, § 309](https://www.govinfo.gov/link/plaw/93/public/618), as added [Pub. L. 100–418, title I, § 1301(a)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1175](https://www.govinfo.gov/link/statute/102/1175).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to petitions filed, and investigations initiated, under section 2412 of this title on or after Aug. 23, 1988, and petitions filed, and investigations initiated, before Aug. 23, 1988, if by such date no decision had been made under section 2414 of this title regarding the petition or investigation, see section 1301(c) of Pub. L. 100–418, set out as an Effective Date of 1988 Amendment note under section 2411 of this title.

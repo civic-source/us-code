@@ -1,13 +1,19 @@
 ---
-title: "Section 5083 - Repealed. Pub. L. 103–149, § 4(a)(1) , Nov. 23, 1993 , 107 Stat. 1504"
+title: "Section 5083 - Repealed. Pub. L. 103–149, § 4(a)(1), Nov. 23, 1993, 107 Stat. 1504"
 usc_title: 22
 usc_section: "5083"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5083"
-generated_at: "2026-11-23T21:25:58.656Z"
+generated_at: "2026-12-06T16:16:14.246Z"
 status: "repealed"
 ---
 
-# §§ 5081 to 5083. Repealed. Pub. L. 103–149, § 4(a)(1) , Nov. 23, 1993 , 107 Stat. 1504
+# §§ 5081 to 5083. Repealed. Pub. L. 103–149, § 4(a)(1), Nov. 23, 1993, 107 Stat. 1504
 
+
+## Notes
+
+Section 5081, Pub. L. 99–440, title IV, § 401, Oct. 2, 1986, 100 Stat. 1106; Pub. L. 99–631, § 1(a)(24), Nov. 7, 1986, 100 Stat. 3518, related to negotiating authority of President to reach agreements on multilateral measures to undermine apartheid.
+Section 5082, Pub. L. 99–440, title IV, § 402, Oct. 2, 1986, 100 Stat. 1107; Pub. L. 99–631, § 1(a)(25), Nov. 7, 1986, 100 Stat. 3518, authorized President to limit imports from foreign countries benefitting from sanctions or prohibitions imposed under this chapter.
+Section 5083, Pub. L. 99–440, title IV, § 403, Oct. 2, 1986, 100 Stat. 1107, related to private right of action.

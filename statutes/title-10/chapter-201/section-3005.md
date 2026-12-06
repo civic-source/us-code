@@ -3,9 +3,9 @@ title: "Section 3005 - [Reserved]"
 usc_title: 10
 usc_section: "3005"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3005"
-generated_at: "2026-11-23T21:25:32.711Z"
+generated_at: "2026-12-06T16:15:51.292Z"
 status: "reserved"
 ---
 
@@ -15,3 +15,11 @@ status: "reserved"
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. A, title XVIII, § 1806(a)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4152](https://www.govinfo.gov/link/statute/134/4152); amended [Pub. L. 117–81, div. A, title XVII, § 1701(i)(1)(C)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2141](https://www.govinfo.gov/link/statute/135/2141).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 117–81, § 1701(i)(1)(C), amended Pub. L. 116–283, § 1806(a)(1), which enacted this section, by adding section 3005 designation and heading “[Reserved]” and striking out former section 3005 heading and catchline “Service chief concerned”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment made to Pub. L. 116–283 by Pub. L. 117–81, resulting in omission of this section, applicable as if included in the enactment of title XVIII of Pub. L. 116–283 as enacted, see section 1701(a)(2) of Pub. L. 117–81, set out in a note preceding section 3001 of this title and Effective Date note below.
+Effective Date Section effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

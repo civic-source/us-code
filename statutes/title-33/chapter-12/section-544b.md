@@ -3,17 +3,22 @@ title: "Section 544b - Employment of physicians to examine employees; fee or emp
 usc_title: 33
 usc_section: "544b"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 544b"
-generated_at: "2026-11-23T21:26:11.314Z"
+generated_at: "2026-12-06T16:16:27.315Z"
 status: "active"
 ---
 
 # § 544b. Employment of physicians to examine employees; fee or employment basis; validation of prior agreements
 
-The Chief of Engineers may authorize the employment of physicians under agreement, to make such physical examinations of employees or prospective employees as he may consider essential, on a fee or regular employment basis, and all agreements entered into prior to March 2, 1945 , for such purposes are validated, and the Comptroller General is authorized and directed to allow credit in the accounts of disbursing officers for reasonable payments made prior to March 2, 1945 , for such services.
+The Chief of Engineers may authorize the employment of physicians under agreement, to make such physical examinations of employees or prospective employees as he may consider essential, on a fee or regular employment basis, and all agreements entered into prior to March 2, 1945, for such purposes are validated, and the Comptroller General is authorized and directed to allow credit in the accounts of disbursing officers for reasonable payments made prior to March 2, 1945, for such services.
 
 
 ## Source Credit
 
 *(Mar. 2, 1945, ch. 19, § 5, [59 Stat. 24](https://www.govinfo.gov/link/statute/59/24).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of certain functions insofar as they pertain to Air Force, and to extent that they were not previously transferred to Secretary of the Air Force and Department of the Air Force from Secretary of the Army and Department of the Army, see Secretary of Defense Transfer Order No. 40, July 22, 1949.

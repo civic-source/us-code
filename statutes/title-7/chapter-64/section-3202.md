@@ -3,15 +3,15 @@ title: "Section 3202 - Research and education grants for the study of antibiotic
 usc_title: 7
 usc_section: "3202"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3202"
-generated_at: "2026-11-23T21:25:28.323Z"
+generated_at: "2026-12-06T16:15:46.388Z"
 status: "active"
 ---
 
 # § 3202. Research and education grants for the study of antibiotic-resistant bacteria
 
-- **(a)** The Secretary shall provide research and education grants, on a competitive basis—
+- **(a)** In general The Secretary shall provide research and education grants, on a competitive basis—
   - **(1)** to study the development of antibiotic-resistant bacteria, including—
     - **(A)** movement of antibiotic-resistant bacteria into groundwater and surface water; and
     - **(B)** the effect on antibiotic resistance from various drug use regimens; and
@@ -20,9 +20,17 @@ status: "active"
     - **(B)** safe and effective alternatives to antibiotics;
     - **(C)** the development of better veterinary diagnostics to improve decisionmaking; and
     - **(D)** the identification of conditions or factors that affect antibiotic use on farms.
-- **(b)** Paragraphs (4), (7), (8), and (11)(B) of subsection (b) of section 3157 of this title shall apply with respect to the making of grants under this section.
-- **(c)** There are authorized to be appropriated such sums as are necessary to carry out this section for each of fiscal years 2008 through 2012.
+- **(b)** Administration Paragraphs (4), (7), (8), and (11)(B) of subsection (b) of section 3157 of this title shall apply with respect to the making of grants under this section.
+- **(c)** Authorization of appropriations There are authorized to be appropriated such sums as are necessary to carry out this section for each of fiscal years 2008 through 2012.
 
 ## Source Credit
 
 *([Pub. L. 110–234, title VII, § 7521](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1271](https://www.govinfo.gov/link/statute/122/1271); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VII, § 7521, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2033.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246. Section was enacted as part of the Food, Conservation, and Energy Act of 2008, and not as part of the National Agricultural Research, Extension, and Teaching Policy Act of 1977 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of this title.
+Definition of “Secretary” “Secretary” as meaning the Secretary of Agriculture, see section 8701 of this title.

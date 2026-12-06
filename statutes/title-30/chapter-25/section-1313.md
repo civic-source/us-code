@@ -3,9 +3,9 @@ title: "Section 1313 - Limitation on payments"
 usc_title: 30
 usc_section: "1313"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1313"
-generated_at: "2026-11-23T21:26:00.434Z"
+generated_at: "2026-12-06T16:16:16.152Z"
 status: "active"
 ---
 

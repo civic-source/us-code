@@ -3,16 +3,16 @@ title: "Section 459 - Office of International Affairs"
 usc_title: 6
 usc_section: "459"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 459"
-generated_at: "2026-11-23T21:25:25.795Z"
+generated_at: "2026-12-06T16:15:43.226Z"
 status: "active"
 ---
 
 # § 459. Office of International Affairs
 
-- **(a)** There is established within the Office of the Secretary an Office of International Affairs. The Office shall be headed by a Director, who shall be a senior official appointed by the Secretary.
-- **(b)** The Director shall have the following duties:
+- **(a)** Establishment There is established within the Office of the Secretary an Office of International Affairs. The Office shall be headed by a Director, who shall be a senior official appointed by the Secretary.
+- **(b)** Duties of the Director The Director shall have the following duties:
   - **(1)** To promote information and education exchange with nations friendly to the United States in order to promote sharing of best practices and technologies relating to homeland security. Such exchange shall include the following:
     - **(A)** Exchange of information on research and development on homeland security technologies.
     - **(B)** Joint training exercises of first responders.

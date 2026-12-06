@@ -3,9 +3,9 @@ title: "Section 3321 - Number of grand jurors; summoning additional jurors"
 usc_title: 18
 usc_section: "3321"
 chapter: 215
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3321"
-generated_at: "2026-11-23T21:25:44.198Z"
+generated_at: "2026-12-06T16:16:04.938Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Every grand jury impaneled before any district court shall consist of not less t
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 829](https://www.govinfo.gov/link/statute/62/829).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 419 of title 28, U.S.C., 1940 ed., Judicial Code and Judiciary (Mar. 3, 1911, ch. 231, § 282, 36 Stat. 1165). The provisions of the first sentence are embodied in rule 6(a) of the Federal Rules of Criminal Procedure, but it has been retained because of its relation to the remainder of the text which is not covered by said rule.

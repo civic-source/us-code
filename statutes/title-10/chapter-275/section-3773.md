@@ -3,9 +3,9 @@ title: "Section 3773 - Domestic business concerns: programs for replenishment pa
 usc_title: 10
 usc_section: "3773"
 chapter: 275
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3773"
-generated_at: "2026-11-23T21:25:32.740Z"
+generated_at: "2026-12-06T16:15:51.346Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of Defense shall by regulation establish programs which provide do
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1833(a)(1)](https://www.govinfo.gov/link/plaw/116/public/283), (d), Jan. 1, 2021, [134 Stat. 4226](https://www.govinfo.gov/link/statute/134/4226), 4229.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (d) of section 2320 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1833(d), was based on Pub. L. 98–525, title XII, § 1216(a), Oct. 19, 1984, 98 Stat. 2597.
+Amendments 2021—Pub. L. 116–283, § 1833(d), transferred subsec. (d) of section 2320 of this title to this section, struck out subsec. (d) designation at beginning, and substituted “this section” for “this subsection”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

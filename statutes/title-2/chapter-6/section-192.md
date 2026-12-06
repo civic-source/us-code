@@ -3,9 +3,9 @@ title: "Section 192 - Refusal of witness to testify or produce papers"
 usc_title: 2
 usc_section: "192"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 192"
-generated_at: "2026-11-23T21:25:21.150Z"
+generated_at: "2026-12-06T16:15:39.482Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Every person who having been summoned as a witness by the authority of either Ho
 ## Source Credit
 
 *(R.S. § 102; June 22, 1938, ch. 594, [52 Stat. 942](https://www.govinfo.gov/link/statute/52/942).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 102 derived from act Jan. 24, 1857, ch. 19, § 1, 11 Stat. 155.
+Amendments 1938—Act June 22, 1938, reenacted section without change.

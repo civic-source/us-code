@@ -3,18 +3,23 @@ title: "Section 1184a - Philippine Traders as nonimmigrants"
 usc_title: 8
 usc_section: "1184a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1184a"
-generated_at: "2026-11-23T21:25:25.143Z"
+generated_at: "2026-12-06T16:15:43.895Z"
 status: "active"
 ---
 
 # § 1184a. Philippine Traders as nonimmigrants
 
-      - **(i)** or
-      - **(ii)** of said section.
+Upon a basis of reciprocity secured by agreement entered into by the President of the United States and the President of the Philippines, a national of the Philippines, and the spouse and children of any such national if accompanying or following to join him, may, if otherwise eligible for a visa and if otherwise admissible into the United States under the Immigration and Nationality Act [8 U.S.C. 1101 et seq.] (66 Stat. 163), be considered to be classifiable as a nonimmigrant under section 101(a)(15)(E) of said Act if entering solely for the purposes specified in subsection (i) or (ii) of said section.
 
 
 ## Source Credit
 
 *(June 18, 1954, ch. 323, [68 Stat. 264](https://www.govinfo.gov/link/statute/68/264).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Immigration and Nationality Act, referred to in text, is act June 27, 1952, ch. 477, 66 Stat. 163, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of this title and Tables.
+Codification Section was not enacted as a part of the Immigration and Nationality Act which comprises this chapter.

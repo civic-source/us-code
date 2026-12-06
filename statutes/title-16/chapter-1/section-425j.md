@@ -3,9 +3,9 @@ title: "Section 425j - Authorization of appropriation"
 usc_title: 16
 usc_section: "425j"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 425j"
-generated_at: "2026-11-23T21:25:51.506Z"
+generated_at: "2026-12-06T16:16:07.026Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ To enable the Secretary of the Interior to begin to carry out the provisions of 
 ## Source Credit
 
 *(Feb. 14, 1927, ch. 127, § 11, [44 Stat. 1094](https://www.govinfo.gov/link/statute/44/1094); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933.)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Transfer of administrative functions of park, see note set out under section 425 of this title.

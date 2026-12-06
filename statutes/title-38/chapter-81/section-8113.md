@@ -3,9 +3,9 @@ title: "Section 8113 - Property formerly owned by National Home for Disabled Vol
 usc_title: 38
 usc_section: "8113"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8113"
-generated_at: "2026-11-23T21:26:16.902Z"
+generated_at: "2026-12-06T16:16:31.819Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ If by reason of any defeasance or conditional clause or clauses contained in any
 ## Source Credit
 
 *(Added [Pub. L. 96–22, title III, § 301(a)](https://www.govinfo.gov/link/plaw/96/public/22), June 13, 1979, [93 Stat. 61](https://www.govinfo.gov/link/statute/93/61), § 5013; renumbered § 8113, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those comprising this section were contained in former section 5006 of this title prior to the general revision of this subchapter by Pub. L. 96–22.
+Amendments 1991—Pub. L. 102–40 renumbered section 5013 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1979, but not applicable with respect to the acquisition, construction, or alteration of any medical facilities if the acquisition, construction, or alteration (not including exchange) was approved by the President before Oct. 1, 1979, see section 302 of Pub. L. 96–22, set out as a note under section 8101 of this title.

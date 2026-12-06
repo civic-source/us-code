@@ -3,17 +3,22 @@ title: "Section 6517 - Effect of subchapter"
 usc_title: 16
 usc_section: "6517"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6517"
-generated_at: "2026-11-23T21:25:52.043Z"
+generated_at: "2026-12-06T16:16:07.763Z"
 status: "active"
 ---
 
 # § 6517. Effect of subchapter
 
-- **(a)** Nothing in this subchapter affects, or otherwise biases, the use by the Secretary of other statutory or administrative authority (including categorical exclusions adopted to implement the National Environmental Policy Act of 1969 ( 42 U.S.C. 4321 et seq.)) to conduct a hazardous fuel reduction project on Federal land (including Federal land identified in section 6512(d) of this title ) that is not conducted using the process authorized by section 6514 of this title .
-- **(b)** For projects and activities of the National Forest System other than authorized hazardous fuel reduction projects, nothing in this subchapter affects, or otherwise biases, the notice, comment, and appeal procedures for projects and activities of the National Forest System contained in part 215 of title 36, Code of Federal Regulations, or the consideration or disposition of any legal action brought with respect to the procedures.
+- **(a)** Other authority Nothing in this subchapter affects, or otherwise biases, the use by the Secretary of other statutory or administrative authority (including categorical exclusions adopted to implement the National Environmental Policy Act of 1969 (42 U.S.C. 4321 et seq.)) to conduct a hazardous fuel reduction project on Federal land (including Federal land identified in section 6512(d) of this title) that is not conducted using the process authorized by section 6514 of this title.
+- **(b)** National Forest System For projects and activities of the National Forest System other than authorized hazardous fuel reduction projects, nothing in this subchapter affects, or otherwise biases, the notice, comment, and appeal procedures for projects and activities of the National Forest System contained in part 215 of title 36, Code of Federal Regulations, or the consideration or disposition of any legal action brought with respect to the procedures.
 
 ## Source Credit
 
 *([Pub. L. 108–148, title I, § 107](https://www.govinfo.gov/link/plaw/108/public/148), Dec. 3, 2003, [117 Stat. 1900](https://www.govinfo.gov/link/statute/117/1900).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Environmental Policy Act of 1969, referred to in subsec. (a), is Pub. L. 91–190, Jan. 1, 1970, 83 Stat. 852, which is classified generally to chapter 55 (§ 4321 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 4321 of Title 42 and Tables.

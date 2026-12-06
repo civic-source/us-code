@@ -3,16 +3,16 @@ title: "Section 8221 - Regulation of credit for reinsurance and reinsurance agre
 usc_title: 15
 usc_section: "8221"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8221"
-generated_at: "2026-11-23T21:25:40.076Z"
+generated_at: "2026-12-06T16:15:58.725Z"
 status: "active"
 ---
 
 # § 8221. Regulation of credit for reinsurance and reinsurance agreements
 
-- **(a)** If the State of domicile of a ceding insurer is an NAIC-accredited State, or has financial solvency requirements substantially similar to the requirements necessary for NAIC accreditation, and recognizes credit for reinsurance for the insurer’s ceded risk, then no other State may deny such credit for reinsurance.
-- **(b)** In addition to the application of subsection (a), all laws, regulations, provisions, or other actions of a State that is not the domiciliary State of the ceding insurer, except those with respect to taxes and assessments on insurance companies or insurance income, are preempted to the extent that they—
+- **(a)** Credit for reinsurance If the State of domicile of a ceding insurer is an NAIC-accredited State, or has financial solvency requirements substantially similar to the requirements necessary for NAIC accreditation, and recognizes credit for reinsurance for the insurer’s ceded risk, then no other State may deny such credit for reinsurance.
+- **(b)** Additional preemption of extraterritorial application of State law In addition to the application of subsection (a), all laws, regulations, provisions, or other actions of a State that is not the domiciliary State of the ceding insurer, except those with respect to taxes and assessments on insurance companies or insurance income, are preempted to the extent that they—
   - **(1)** restrict or eliminate the rights of the ceding insurer or the assuming insurer to resolve disputes pursuant to contractual arbitration to the extent such contractual provision is not inconsistent with the provisions of title 9;
   - **(2)** require that a certain State’s law shall govern the reinsurance contract, disputes arising from the reinsurance contract, or requirements of the reinsurance contract;
   - **(3)** attempt to enforce a reinsurance contract on terms different than those set forth in the reinsurance contract, to the extent that the terms are not inconsistent with this subchapter; or

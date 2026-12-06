@@ -3,9 +3,9 @@ title: "Section 823a - Principal office in District of Columbia; proceedings hel
 usc_title: 30
 usc_section: "823a"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 823a"
-generated_at: "2026-11-23T21:26:00.393Z"
+generated_at: "2026-12-06T16:16:16.103Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The principal office of the Commission shall be in the District of Columbia. Whe
 ## Source Credit
 
 *([Pub. L. 95–164, title III, § 302(d)](https://www.govinfo.gov/link/plaw/95/public/164), Nov. 9, 1977, [91 Stat. 1320](https://www.govinfo.gov/link/statute/91/1320).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of Pub. L. 95–164, known as the Federal Mine Safety and Health Amendments Act of 1977, and not as part of Pub. L. 91–173, Dec. 30, 1969, 83 Stat. 742, known as the Federal Mine Safety and Health Act of 1977 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 120 days after Nov. 9, 1977, see section 307 of Pub. L. 95–164, set out as an Effective Date of 1977 Amendment note under section 801 of this title.

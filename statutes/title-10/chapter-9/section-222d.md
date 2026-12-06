@@ -3,16 +3,16 @@ title: "Section 222d - Annual report on industrial base constraints for munition
 usc_title: 10
 usc_section: "222d"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 222d"
-generated_at: "2026-11-23T21:25:32.242Z"
+generated_at: "2026-12-06T16:15:50.382Z"
 status: "active"
 ---
 
 # § 222d. Annual report on industrial base constraints for munitions
 
-- **(a)** Not later than 30 days after the submission of all reports required under section 222c(a) of this title , the Under Secretary of Defense for Acquisition and Sustainment, in coordination with the service acquisition executive of each military department, shall submit to the congressional defense committees a report detailing the industrial base constraints for each munition identified in the Out-Year Unconstrained Total Munitions Requirement.
-- **(b)** The report required under subsection (a) shall include the following elements, broken down by munition:
+- **(a)** In General.— Not later than 30 days after the submission of all reports required under section 222c(a) of this title, the Under Secretary of Defense for Acquisition and Sustainment, in coordination with the service acquisition executive of each military department, shall submit to the congressional defense committees a report detailing the industrial base constraints for each munition identified in the Out-Year Unconstrained Total Munitions Requirement.
+- **(b)** Elements.— The report required under subsection (a) shall include the following elements, broken down by munition:
   - **(1)** Programmed purchase quantities per year.
   - **(2)** Average procurement unit cost per year.
   - **(3)** Contract type.
@@ -31,15 +31,15 @@ status: "active"
     - **(G)** direct investments in technologies or methods to enable increased scalability and reduced complexity of production processes for current or future munitions.
   - **(10)** A list of each contract for a munition with a priority rating of “critical to national defense” (commonly referred to as a “DO-rated order”) or a priority rating of “highest national defense urgency” (commonly referred to as a “DX-rated order”) in the Defense Priorities and Allocation System pursuant to part 700 of title 15, Code of Federal Regulations (or any successor regulation).
   - **(11)** A prioritized list of munitions judged to have high value for export for which additional investments would be necessary to enable export, including a description of such investments required.
-  - **(12)** A list of munitions subject to the requirements of chapter 2 of the Arms Export Control Act ( 22 U.S.C. 2761 et seq.) relating to foreign military sales that are anticipated to be exported based on developments in the conflict in Ukraine.
-- **(c)** In this section, the term “munition” has the meaning given that term by the Under Secretary of Defense for Acquisition and Sustainment.
-
-In General
-
-Elements
-
-Munition Defined
+  - **(12)** A list of munitions subject to the requirements of chapter 2 of the Arms Export Control Act (22 U.S.C. 2761 et seq.) relating to foreign military sales that are anticipated to be exported based on developments in the conflict in Ukraine.
+- **(c)** Munition Defined.— In this section, the term “munition” has the meaning given that term by the Under Secretary of Defense for Acquisition and Sustainment.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–263, div. A, title XVII, § 1701(d)(1)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2965](https://www.govinfo.gov/link/statute/136/2965); amended [Pub. L. 119–60, div. A, title XVII, § 1701(a)(6)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1208](https://www.govinfo.gov/link/statute/139/1208).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Arms Export Control Act, referred to in subsec. (b)(12), is Pub. L. 90–629, Oct. 22, 1968, 82 Stat. 1320. Chapter 2 of the Act is classified generally to subchapter II (§ 2761 et seq.) of chapter 39 of Title 22, Foreign Relations and Intercourse. For complete classification of this Act to the Code, see Short Title note set out under section 2751 of Title 22 and Tables.
+Amendments 2025—Subsec. (c). Pub. L. 119–60 inserted “that term” after “meaning given” and “and Sustainment” after “Under Secretary of Defense for Acquisition”.

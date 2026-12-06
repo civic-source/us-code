@@ -3,9 +3,9 @@ title: "Section 519 - Noncompliance with orders; penalties; removal of bridge"
 usc_title: 33
 usc_section: "519"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 519"
-generated_at: "2026-11-23T21:26:11.311Z"
+generated_at: "2026-12-06T16:16:27.311Z"
 status: "active"
 ---
 

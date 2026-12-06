@@ -3,9 +3,9 @@ title: "Section 32102 - Authorization of appropriations"
 usc_title: 49
 usc_section: "32102"
 chapter: 321
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 32102"
-generated_at: "2026-11-23T21:26:40.798Z"
+generated_at: "2026-12-06T16:16:53.145Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ There is authorized to be appropriated to the Secretary $9,562,500 for the Natio
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 32102 | 15:1392 (note). | Dec. 18, 1991 , Pub. L. 102–240, § 2501(b) , 105 Stat. 2081 . |
+| 32102 | 15:1392 (note). | Dec. 18, 1991, Pub. L. 102–240, § 2501(b), 105 Stat. 2081. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ Pub. L. 102–240, § 2501(b)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1035](https://www.govinfo.gov/link/statute/108/1035); [Pub. L. 105–178, title VII, § 7102(b)](https://www.govinfo.gov/link/plaw/105/public/178), June 9, 1998, [112 Stat. 465](https://www.govinfo.gov/link/statute/112/465); [Pub. L. 106–39, § 1(b)](https://www.govinfo.gov/link/plaw/106/public/39), July 28, 1999, [113 Stat. 206](https://www.govinfo.gov/link/statute/113/206).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 32102 15:1392 (note). Dec. 18, 1991, Pub. L. 102–240, § 2501(b), 105 Stat. 2081. The reference to fiscal year 1992 is omitted as obsolete.
+Editorial Notes
+Amendments 1999—Pub. L. 106–39 substituted “$9,562,500” for “$6,200,000”. 1998—Pub. L. 105–178 reenacted section catchline without change and amended text generally. Prior to amendment, text read as follows: “The following amounts may be appropriated to the Secretary of Transportation for the National Highway Traffic Safety Administration to carry out this part: “(1) $6,731,430 for the fiscal year ending September 30, 1993. “(2) $6,987,224 for the fiscal year ending September 30, 1994. “(3) $7,252,739 for the fiscal year ending September 30, 1995.”

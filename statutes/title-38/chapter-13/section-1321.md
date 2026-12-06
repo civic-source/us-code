@@ -3,9 +3,9 @@ title: "Section 1321 - Certifications with respect to pay grade"
 usc_title: 38
 usc_section: "1321"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1321"
-generated_at: "2026-11-23T21:26:16.601Z"
+generated_at: "2026-12-06T16:16:31.361Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary concerned shall, at the request of the Secretary, certify to the S
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1132](https://www.govinfo.gov/link/statute/72/1132), § 421; [Pub. L. 91–96, § 4](https://www.govinfo.gov/link/plaw/91/public/96), Oct. 27, 1969, [83 Stat. 145](https://www.govinfo.gov/link/statute/83/145); [Pub. L. 94–433, title IV, § 405(17)](https://www.govinfo.gov/link/plaw/94/public/433), Sept. 30, 1976, [90 Stat. 1380](https://www.govinfo.gov/link/statute/90/1380); renumbered § 1321 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 421 of this title as this section. Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary, certify to the Secretary” for “Administrator, certify to the Administrator” and “upon the Secretary” for “upon the Administrator”. 1976—Pub. L. 94–433 substituted “to the Administrator” for “to him”. 1969—Pub. L. 91–96 substituted “Certifications with respect to pay grade” for “Certifications with respect to basic pay” in section catchline and substituted provisions authorizing certifications with respect to the pay grade of deceased persons for provisions authorizing certifications with respect to the basic pay of deceased persons, considering rank or grade and cumulative years of service for pay purposes, and struck out the provision requiring the adjustment of basic pay as determined by this chapter whenever basic pay (as defined under the former provisions of section 401 of this title) is adjusted.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–433 effective Oct. 1, 1976, see section 406 of Pub. L. 94–433, set out as a note under section 1101 of this title.
+Effective Date of 1969 Amendment Amendment by Pub. L. 91–96 effective first day of second calendar month which begins after Oct. 27, 1969, see section 8 of Pub. L. 91–96, set out as a note under section 1302 of this title.

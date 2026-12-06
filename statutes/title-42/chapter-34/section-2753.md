@@ -3,11 +3,16 @@ title: "Section 2753 - Transferred"
 usc_title: 42
 usc_section: "2753"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2753"
-generated_at: "2026-11-23T21:26:32.433Z"
+generated_at: "2026-12-06T16:16:44.888Z"
 status: "transferred"
 ---
 
 # § 2753. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 2753, originally enacted as section 123 of Pub. L. 88–452, was renumbered, repealed, and reenacted as section 443 of Pub. L. 89–329 and transferred to section 1087–53 of Title 20, Education.

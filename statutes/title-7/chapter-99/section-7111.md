@@ -3,16 +3,16 @@ title: "Section 7111 - Authorization of appropriations"
 usc_title: 7
 usc_section: "7111"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7111"
-generated_at: "2026-11-23T21:25:28.416Z"
+generated_at: "2026-12-06T16:15:46.519Z"
 status: "active"
 ---
 
 # § 7111. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated for each fiscal year such sums as are necessary to carry out this chapter.
-- **(b)** Funds appropriated under subsection (a) shall not be available for payment of the expenses or expenditures of the Board in administering any provision of any order issued under this chapter.
+- **(a)** In general There are authorized to be appropriated for each fiscal year such sums as are necessary to carry out this chapter.
+- **(b)** Administrative expenses Funds appropriated under subsection (a) shall not be available for payment of the expenses or expenditures of the Board in administering any provision of any order issued under this chapter.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 121 - Annual report of president and directors"
 usc_title: 20
 usc_section: "121"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 121"
-generated_at: "2026-11-23T21:25:46.952Z"
+generated_at: "2026-12-06T16:16:03.377Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The president and directors of Howard University shall report to the Secretary o
 ## Source Credit
 
 *(July 1, 1898, ch. 546, § 1, [30 Stat. 624](https://www.govinfo.gov/link/statute/30/624); 1940 Reorg. Plan No. IV, § 11(c), eff. June 30, 1940, 5 F.R. 2422, [54 Stat. 1237](https://www.govinfo.gov/link/statute/54/1237); 1953 Reorg. Plan No. 1, §§ 5, 8, eff. Apr. 11, 1953, 18 F.R. 2053, [67 Stat. 631](https://www.govinfo.gov/link/statute/67/631); [Pub. L. 96–88, title III, § 301(a)(2)(M)](https://www.govinfo.gov/link/plaw/96/public/88), title V, § 507, Oct. 17, 1979, [93 Stat. 678](https://www.govinfo.gov/link/statute/93/678), 692.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Secretary of Education” substituted in text for “Secretary of Health, Education, and Welfare” pursuant to sections 301(a)(2)(M) and 507 of Pub. L. 96–88, which are classified to sections 3441(a)(2)(M) and 3507 of this title and which transferred all functions of Secretary of Health, Education, and Welfare under this subchapter to Secretary of Education.
+Similar Provisions A similar requirement of a report of the expenditures of the University accompanied the appropriation for the same purposes in the following prior acts: Mar. 3, 1893, ch. 208, 27 Stat. 595. Aug. 5, 1892, ch. 380, 27 Stat. 372. Mar. 3, 1891, ch. 542, 26 Stat. 973.
+Executive Documents
+Transfer of Functions Functions of Federal Security Administrator transferred to Secretary of Health, Education, and Welfare and all agencies of Federal Security Agency transferred to Department of Health, Education, and Welfare by section 5 of Reorg. Plan No. 1 of 1953, set out in the Appendix to Title 5, Government Organization and Employees. Federal Security Agency and office of Administrator abolished by section 8 of Reorg. Plan No. 1 of 1953. Functions of Department of the Interior relating to administration of Howard University transferred to Federal Security Agency to be administered under direction and supervision of Federal Security Administrator, and annual report required to be furnished to Secretary of the Interior by President and directors of said University was directed to be furnished to Federal Security Administrator, by Reorg. Plan No. IV of 1940, set out in the Appendix to Title 5.

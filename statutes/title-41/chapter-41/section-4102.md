@@ -3,9 +3,9 @@ title: "Section 4102 - Authorities or responsibilities not affected"
 usc_title: 41
 usc_section: "4102"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 4102"
-generated_at: "2026-11-23T21:26:18.812Z"
+generated_at: "2026-12-06T16:16:34.066Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ This chapter does not modify or supersede, and is not intended to impair or rest
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4102 | 41:253h note. | Pub. L. 103–355, § 1054(b) , Oct. 13, 1994 , 108 Stat. 3265 . |
+| 4102 | 41:253h note. | Pub. L. 103–355, § 1054(b), Oct. 13, 1994, 108 Stat. 3265. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3778](https://www.govinfo.gov/link/statute/124/3778).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 4102 41:253h note. Pub. L. 103–355, § 1054(b), Oct. 13, 1994, 108 Stat. 3265. The text of section 1054(b)(1) of the Federal Acquisition Streamlining Act of 1994 (Pub. L. 103–355, 41:253h note) is omitted as obsolete.

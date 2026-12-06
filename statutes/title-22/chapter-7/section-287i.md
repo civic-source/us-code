@@ -3,17 +3,22 @@ title: "Section 287i - Deduction of principal and interest from annual payment o
 usc_title: 22
 usc_section: "287i"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 287i"
-generated_at: "2026-11-23T21:25:58.370Z"
+generated_at: "2026-12-06T16:16:13.729Z"
 status: "active"
 ---
 
 # § 287i. Deduction of principal and interest from annual payment of assessed share of United States of budget
 
-There shall be deducted from the annual payment of the assessed share of the United States of the budget of the United Nations an amount equal to the corresponding annual installment of principal and interest due to the United States on account of the loan made pursuant to section 287g of this title .
+There shall be deducted from the annual payment of the assessed share of the United States of the budget of the United Nations an amount equal to the corresponding annual installment of principal and interest due to the United States on account of the loan made pursuant to section 287g of this title.
 
 
 ## Source Credit
 
 *([Pub. L. 87–731, § 3](https://www.govinfo.gov/link/plaw/87/public/731), Oct. 2, 1962, [76 Stat. 696](https://www.govinfo.gov/link/statute/76/696).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Dec. 20, 1945, ch. 583, 59 Stat. 619, known as the United Nations Participation Act of 1945, which comprises this subchapter.

@@ -1,13 +1,19 @@
 ---
-title: "Section 5328 - Repealed. Pub. L. 112–141, div. B, § 20002(a) , July 6, 2012 , 126 Stat. 622 ]"
+title: "Section 5328 - Repealed. Pub. L. 112–141, div. B, § 20002(a), July 6, 2012, 126 Stat. 622]"
 usc_title: 49
 usc_section: "5328"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 5328"
-generated_at: "2026-11-23T21:26:40.653Z"
+generated_at: "2026-12-06T16:16:52.875Z"
 status: "repealed"
 ---
 
-# [§ 5328. Repealed. Pub. L. 112–141, div. B, § 20002(a) , July 6, 2012 , 126 Stat. 622 ]
+# [§ 5328. Repealed. Pub. L. 112–141, div. B, § 20002(a), July 6, 2012, 126 Stat. 622]
 
+
+## Notes
+
+Section, Pub. L. 103–272, § 1(d), July 5, 1994, 108 Stat. 828; Pub. L. 104–205, title III, § 336, Sept. 30, 1996, 110 Stat. 2974; Pub. L. 104–287, § 5(9), Oct. 11, 1996, 110 Stat. 3389; Pub. L. 105–178, title III, § 3009(h)(2), (3)(B), (C), June 9, 1998, 112 Stat. 356; Pub. L. 105–206, title IX, § 9009(h)(2), (3), July 22, 1998, 112 Stat. 856; Pub. L. 109–59, title III, § 3027, Aug. 10, 2005, 119 Stat. 1623, related to project review and advancement by the Secretary.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.

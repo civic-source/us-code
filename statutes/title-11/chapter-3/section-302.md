@@ -3,9 +3,9 @@ title: "Section 302 - Joint cases"
 usc_title: 11
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 302"
-generated_at: "2026-11-23T21:25:34.890Z"
+generated_at: "2026-12-06T16:15:54.043Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2558](https://www.govinfo.gov/link/statute/92/2558).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 A joint case is a voluntary bankruptcy case concerning a wife and husband. Under current law, there is no explicit provision for joint cases. Very often, however, in the consumer debtor context, a husband and wife are jointly liable on their debts, and jointly hold most of their property. A joint case will facilitate consolidation of their estates, to the benefit of both the debtors and their creditors, because the cost of administration will be reduced, and there will be only one filing fee. Section 302 specifies that a joint case is commenced by the filing of a petition under an appropriate chapter by an individual and that individual’s spouse. Thus, one spouse cannot take the other into bankruptcy without the other’s knowledge or consent. The filing of the petition constitutes an order for relief under the chapter selected. Subsection (b) requires the court to determine the extent, if any, to which the estates of the two debtors will be consolidated; that is, assets and liabilities combined in a single pool to pay creditors. Factors that will be relevant in the court’s determination include the extent of jointly held property and the amount of jointly-owned debts. The section, of course, is not license to consolidate in order to avoid other provisions of the title to the detriment of either the debtors or their creditors. It is designed mainly for ease of administration.

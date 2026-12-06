@@ -3,9 +3,9 @@ title: "Section 7257 - Recall of retired judges"
 usc_title: 38
 usc_section: "7257"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7257"
-generated_at: "2026-11-23T21:26:16.838Z"
+generated_at: "2026-12-06T16:16:31.754Z"
 status: "active"
 ---
 
@@ -24,7 +24,7 @@ status: "active"
 - **(c)** A retired judge who is recalled under this section may exercise all of the judicial powers and duties of the office of a judge in active service.
 - **(d)**
   - **(1)** The pay of a recall-eligible retired judge to whom section 7296(c)(1)(B) of this title applies is the pay specified in that section.
-  - **(2)** A judge who is recalled under this section who retired under chapter 83 or 84 of title 5 or to whom section 7296(c)(1)(A) of this title applies shall be paid, during the period for which the judge serves in recall status, pay at the rate of pay in effect under section 7253(e) of this title for a judge performing active service, less the amount of the judge’s annuity under the applicable provisions of chapter 83 or 84 of title 5 or the judge’s annuity under section 7296(c)(1)(A) of this title , whichever is applicable.
+  - **(2)** A judge who is recalled under this section who retired under chapter 83 or 84 of title 5 or to whom section 7296(c)(1)(A) of this title applies shall be paid, during the period for which the judge serves in recall status, pay at the rate of pay in effect under section 7253(e) of this title for a judge performing active service, less the amount of the judge’s annuity under the applicable provisions of chapter 83 or 84 of title 5 or the judge’s annuity under section 7296(c)(1)(A) of this title, whichever is applicable.
 - **(e)**
   - **(1)** Except as provided in subsection (d), a judge who is recalled under this section who retired under chapter 83 or 84 of title 5 shall be considered to be a reemployed annuitant under that chapter.
   - **(2)** Nothing in this section affects the right of a judge who retired under chapter 83 or 84 of title 5 to serve as a reemployed annuitant in accordance with the provisions of title 5.
@@ -32,3 +32,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–117, title X, § 1021(a)](https://www.govinfo.gov/link/plaw/106/public/117), Nov. 30, 1999, [113 Stat. 1590](https://www.govinfo.gov/link/statute/113/1590); amended [Pub. L. 110–389, title VI, § 603(a)](https://www.govinfo.gov/link/plaw/110/public/389), (b)(3)–(c), Oct. 10, 2008, [122 Stat. 4177](https://www.govinfo.gov/link/statute/122/4177), 4178.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (a)(1). Pub. L. 110–389, § 603(b)(4), amended last sentence generally. Prior to amendment, last sentence read as follows: “Such a notice provided by a retired judge is irrevocable.” Subsec. (b)(2). Pub. L. 110–389, § 603(a), struck out “or for more than a total of 180 days (or the equivalent) during any calendar year” before period at end. Subsec. (b)(3). Pub. L. 110–389, § 603(c), inserted at end “This paragraph shall not apply to a judge to whom section 7296(c)(1)(A) or 7296(c)(1)(B) of this title applies and who has, in the aggregate, served at least five years of recalled service on the Court under this section.” Subsec. (d). Pub. L. 110–389, § 603(b)(3), amended subsec. (d) generally. Prior to amendment, subsec. (d) read as follows: “(d)(1) The pay of a recall-eligible retired judge who retired under section 7296 of this title is specified in subsection (c) of that section. “(2) A judge who is recalled under this section who retired under chapter 83 or 84 of title 5 shall be paid, during the period for which the judge serves in recall status, pay at the rate of pay in effect under section 7253(e) of this title for a judge performing active service, less the amount of the judge’s annuity under the applicable provisions of chapter 83 or 84 of title 5.”

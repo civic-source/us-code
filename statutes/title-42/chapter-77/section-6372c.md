@@ -3,19 +3,19 @@ title: "Section 6372c - State plans"
 usc_title: 42
 usc_section: "6372c"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6372c"
-generated_at: "2026-11-23T21:26:32.949Z"
+generated_at: "2026-12-06T16:16:45.326Z"
 status: "active"
 ---
 
 # § 6372c. State plans
 
-- **(a)** The Secretary shall invite the State energy agency of each State to submit, within 90 days after the effective date of the guidelines prescribed pursuant to section 6372a of this title , or such longer period as the Secretary may, for good cause, allow, a proposed State plan under this section for such State. Such plan shall include—
-  - **(1)** the results of preliminary energy audits conducted in accordance with the guidelines prescribed pursuant to section 6372a(a)(1) of this title , and an estimate of the energy savings that may result from the modification of maintenance and operating procedures in buildings owned by units of local government and public care institutions;
+- **(a)** The Secretary shall invite the State energy agency of each State to submit, within 90 days after the effective date of the guidelines prescribed pursuant to section 6372a of this title, or such longer period as the Secretary may, for good cause, allow, a proposed State plan under this section for such State. Such plan shall include—
+  - **(1)** the results of preliminary energy audits conducted in accordance with the guidelines prescribed pursuant to section 6372a(a)(1) of this title, and an estimate of the energy savings that may result from the modification of maintenance and operating procedures in buildings owned by units of local government and public care institutions;
   - **(2)** a recommendation as to the types of technical assistance programs considered appropriate for buildings owned by units of local government and public care institutions in such State, together with an estimate of the costs of carrying out such programs;
   - **(3)** a program for identifying persons qualified to carry out technical assistance programs;
-  - **(4)** procedures for the coordination among technical assistance programs within any State and for coordination of programs authorized under this part with other State energy conservation programs, 1 1 So in original. The comma probably should be a semicolon.
+  - **(4)** procedures for the coordination among technical assistance programs within any State and for coordination of programs authorized under this part with other State energy conservation programs,1 1 So in original. The comma probably should be a semicolon.
   - **(5)** a description of the policies and procedures to be followed in the allocation of funds among eligible applicants for technical assistance within such State, including procedures to insure that funds will be allocated among eligible applicants on the basis of relative need and including recommendations as to how priorities should be established between buildings owned by units of local government and public care institutions, and among competing proposals taking into account such factors as cost, energy consumption, and energy savings;
   - **(6)** procedures to assure that all grants for technical assistance provided under this part are expended in compliance with the requirements of an approved State plan for such State and in compliance with the requirements of this part (including requirements contained in rules promulgated under this part); and
   - **(7)** policies and procedures designed to assure that financial assistance provided under this part in such State will be used to supplement, and not to supplant State, local, or other funds.
@@ -24,3 +24,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–163, title III, § 400D](https://www.govinfo.gov/link/plaw/94/public/163), as added [Pub. L. 95–619, title III, § 311(a)](https://www.govinfo.gov/link/plaw/95/public/619), Nov. 9, 1978, [92 Stat. 3251](https://www.govinfo.gov/link/statute/92/3251); amended [Pub. L. 105–388, § 5(a)(12)](https://www.govinfo.gov/link/plaw/105/public/388), Nov. 13, 1998, [112 Stat. 3479](https://www.govinfo.gov/link/statute/112/3479).)*
+
+## Notes
+
+1 So in original. The comma probably should be a semicolon.
+Editorial Notes
+Amendments 1998—Subsec. (a)(1). Pub. L. 105–388 substituted semicolon for comma at end. Subsec. (a)(2). Pub. L. 105–388, which directed substitution of semicolon for comma at end, could not be executed because comma does not appear at end. Subsec. (a)(3). Pub. L. 105–388 substituted semicolon for comma at end.

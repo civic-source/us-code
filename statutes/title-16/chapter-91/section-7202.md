@@ -3,16 +3,16 @@ title: "Section 7202 - Establishment of the National Landscape Conservation Syst
 usc_title: 16
 usc_section: "7202"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7202"
-generated_at: "2026-11-23T21:25:52.065Z"
+generated_at: "2026-12-06T16:16:07.794Z"
 status: "active"
 ---
 
 # § 7202. Establishment of the National Landscape Conservation System
 
-- **(a)** In order to conserve, protect, and restore nationally significant landscapes that have outstanding cultural, ecological, and scientific values for the benefit of current and future generations, there is established in the Bureau of Land Management the National Landscape Conservation System.
-- **(b)** The system shall include each of the following areas administered by the Bureau of Land Management:
+- **(a)** Establishment In order to conserve, protect, and restore nationally significant landscapes that have outstanding cultural, ecological, and scientific values for the benefit of current and future generations, there is established in the Bureau of Land Management the National Landscape Conservation System.
+- **(b)** Components The system shall include each of the following areas administered by the Bureau of Land Management:
   - **(1)** Each area that is designated as—
     - **(A)** a national monument;
     - **(B)** a national conservation area;
@@ -26,18 +26,23 @@ status: "active"
     - **(C)** the Yaquina Head Outstanding Natural Area;
     - **(D)** public land within the California Desert Conservation Area administered by the Bureau of Land Management for conservation purposes; and
     - **(E)** any additional area designated by Congress for inclusion in the system.
-- **(c)** The Secretary shall manage the system—
+- **(c)** Management The Secretary shall manage the system—
   - **(1)** in accordance with any applicable law (including regulations) relating to any component of the system included under subsection (b); and
   - **(2)** in a manner that protects the values for which the components of the system were designated.
-- **(d)**
-  - **(1)** Nothing in this chapter enhances, diminishes, or modifies any law or proclamation (including regulations relating to the law or proclamation) under which the components of the system described in subsection (b) were established or are managed, including—
-    - **(A)** the Alaska National Interest Lands Conservation Act ( 16 U.S.C. 3101 et seq.);
-    - **(B)** the Wilderness Act ( 16 U.S.C. 1131 et seq.);
-    - **(C)** the Wild and Scenic Rivers Act ( 16 U.S.C. 1271 et seq.);
-    - **(D)** the National Trails System Act ( 16 U.S.C. 1241 et seq.); and
-    - **(E)** the Federal Land Policy and Management Act of 1976 ( 43 U.S.C. 1701 et seq.).
-  - **(2)** Nothing in this chapter shall be construed as affecting the authority, jurisdiction, or responsibility of the several States to manage, control, or regulate fish and resident wildlife under State law or regulations, including the regulation of hunting, fishing, trapping and recreational shooting on public land managed by the Bureau of Land Management. Nothing in this chapter shall be construed as limiting access for hunting, fishing, trapping, or recreational shooting.
+- **(d)** Effect
+  - **(1)** In general Nothing in this chapter enhances, diminishes, or modifies any law or proclamation (including regulations relating to the law or proclamation) under which the components of the system described in subsection (b) were established or are managed, including—
+    - **(A)** the Alaska National Interest Lands Conservation Act (16 U.S.C. 3101 et seq.);
+    - **(B)** the Wilderness Act (16 U.S.C. 1131 et seq.);
+    - **(C)** the Wild and Scenic Rivers Act (16 U.S.C. 1271 et seq.);
+    - **(D)** the National Trails System Act (16 U.S.C. 1241 et seq.); and
+    - **(E)** the Federal Land Policy and Management Act of 1976 (43 U.S.C. 1701 et seq.).
+  - **(2)** Fish and wildlife Nothing in this chapter shall be construed as affecting the authority, jurisdiction, or responsibility of the several States to manage, control, or regulate fish and resident wildlife under State law or regulations, including the regulation of hunting, fishing, trapping and recreational shooting on public land managed by the Bureau of Land Management. Nothing in this chapter shall be construed as limiting access for hunting, fishing, trapping, or recreational shooting.
 
 ## Source Credit
 
 *([Pub. L. 111–11, title II, § 2002](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1095](https://www.govinfo.gov/link/statute/123/1095).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Alaska National Interest Lands Conservation Act, referred to in subsec. (d)(1)(A), is Pub. L. 96–487, Dec. 2, 1980, 94 Stat. 2371. For complete classification of this Act to the Code, see Short Title note set out under section 3101 of this title and Tables. The Wilderness Act, referred to in subsec. (d)(1)(B), is Pub. L. 88–577, Sept. 3, 1964, 78 Stat. 890, which is classified generally to chapter 23 (§ 1131 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1131 of this title and Tables. The Wild and Scenic Rivers Act, referred to in subsec. (d)(1)(C), is Pub. L. 90–542, Oct. 2, 1968, 82 Stat. 906, which is classified generally to chapter 28 (§ 1271 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1271 of this title and Tables. The National Trails System Act, referred to in subsec. (d)(1)(D), is Pub. L. 90–543, Oct. 2, 1968, 82 Stat. 919, which is classified generally to chapter 27 (§ 1241 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1241 of this title and Tables. The Federal Land Policy and Management Act of 1976, referred to in subsec. (d)(1)(E), is Pub. L. 94–579, Oct. 21, 1976, 90 Stat. 2743, which is classified principally to chapter 35 (§ 1701 et seq.) of Title 43, Public Lands. For complete classification of this Act to the Code, see Short Title note set out under section 1701 of Title 43 and Tables.

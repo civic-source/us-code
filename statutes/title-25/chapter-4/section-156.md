@@ -3,9 +3,9 @@ title: "Section 156 - Deposit of funds from sales of lands and property of Five 
 usc_title: 25
 usc_section: "156"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 156"
-generated_at: "2026-11-23T21:25:54.545Z"
+generated_at: "2026-12-06T16:16:09.996Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The net receipts from the sales of surplus and unallotted lands and other tribal
 ## Source Credit
 
 *(Mar. 3, 1911, ch. 210, § 17, [36 Stat. 1070](https://www.govinfo.gov/link/statute/36/1070).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

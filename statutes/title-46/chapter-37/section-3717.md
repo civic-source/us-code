@@ -3,9 +3,9 @@ title: "Section 3717 - Marine safety information system"
 usc_title: 46
 usc_section: "3717"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3717"
-generated_at: "2026-11-23T21:26:37.059Z"
+generated_at: "2026-12-06T16:16:49.376Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
   - **(2)** details of compliance with the financial responsibility requirements of applicable laws or regulations;
   - **(3)** registration information, including all changes in the name of the vessel;
   - **(4)** the history of marine casualties and serious repair problems of the vessel; and
-  - **(5)** a record of all inspections and examinations of a vessel conducted under section 3714 of this title .
+  - **(5)** a record of all inspections and examinations of a vessel conducted under section 3714 of this title.
 - **(b)** On written request from the Secretary, the head of each department, agency, or instrumentality of the United States Government shall provide available information that the Secretary considers necessary to confirm the information received under subsection (a) of this section.
 
 | Historical and Revision Notes | Col 2 |
@@ -31,3 +31,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 527](https://www.govinfo.gov/link/statute/97/527).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3717 46:391a(16) Section 3717 requires the Secretary to establish a marine safety information system which is to contain selected information on any tank vessel, foreign or domestic, that comes within the jurisdiction of the United States. This information must be recorded and maintained up-to-date and is available from a number of sources. In some instances, this information is required as a condition of entry. This information shall include certain ownership interests, financial responsibility information, all registered names that the vessel has had since it was built, the present and prior countries of registry, history of accidents or serious repair problems, record of the various inspections or examinations required, and any other data the Secretary deems appropriate to carry out the intent of the section. The section also provides for interagency cooperation and the furnishing of available data and information.

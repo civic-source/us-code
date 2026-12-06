@@ -3,9 +3,9 @@ title: "Section 611 - Voting by aliens"
 usc_title: 18
 usc_section: "611"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 611"
-generated_at: "2026-11-23T21:25:43.975Z"
+generated_at: "2026-12-06T16:16:04.705Z"
 status: "active"
 ---
 
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–208, div. C, title II, § 216(a)](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–572](https://www.govinfo.gov/link/statute/110/3009); amended [Pub. L. 106–395, title II, § 201(d)(1)](https://www.govinfo.gov/link/plaw/106/public/395), Oct. 30, 2000, [114 Stat. 1635](https://www.govinfo.gov/link/statute/114/1635).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 611, acts June 25, 1948, ch. 645, 62 Stat. 724; Feb. 7, 1972, Pub. L. 92–225, title II, § 206, 86 Stat. 10; Oct. 15, 1974, Pub. L. 93–443, title I, §§ 101(e)(2), 103, 88 Stat. 1267, 1272, prohibited campaign contributions by government contractors, prior to repeal by Pub. L. 94–283, title II, § 201(a), May 11, 1976, 90 Stat. 496. See section 30119 of Title 52, Voting and Elections.
+Amendments 2000—Subsec. (c). Pub. L. 106–395 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Pub. L. 106–395, title II, § 201(d)(3), Oct. 30, 2000, 114 Stat. 1636, provided that: “The amendment made by paragraph (1) [amending this section] shall be effective as if included in the enactment of section 216 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (Public Law 104–208; 110 Stat. 3009–572). The amendment made by paragraph (2) [amending section 1015 of this title] shall be effective as if included in the enactment of section 215 of the Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (Public Law 104–208; 110 Stat. 3009–572). The amendments made by paragraphs (1) and (2) shall apply to an alien prosecuted on or after September 30, 1996, except in the case of an alien whose criminal proceeding (including judicial review thereof) has been finally concluded before the date of the enactment of this Act [Oct. 30, 2000].”

@@ -1,13 +1,19 @@
 ---
-title: "Section 1311 - Repealed. Pub. L. 109–280, title V, § 501(b)(1) , Aug. 17, 2006 , 120 Stat. 939"
+title: "Section 1311 - Repealed. Pub. L. 109–280, title V, § 501(b)(1), Aug. 17, 2006, 120 Stat. 939"
 usc_title: 29
 usc_section: "1311"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1311"
-generated_at: "2026-11-23T21:26:02.285Z"
+generated_at: "2026-12-06T16:16:17.817Z"
 status: "repealed"
 ---
 
-# § 1311. Repealed. Pub. L. 109–280, title V, § 501(b)(1) , Aug. 17, 2006 , 120 Stat. 939
+# § 1311. Repealed. Pub. L. 109–280, title V, § 501(b)(1), Aug. 17, 2006, 120 Stat. 939
 
+
+## Notes
+
+Section, Pub. L. 93–406, title IV, § 4011, as added Pub. L. 103–465, title VII, § 775(a), Dec. 8, 1994, 108 Stat. 5046, related to notice to participants of plan’s funding status and limitations on corporation’s guaranty.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal applicable to plan years beginning after Dec. 31, 2006, see section 501(d)(1) of Pub. L. 109–280, set out as an Effective Date of 2006 Amendment note under section 1021 of this title.

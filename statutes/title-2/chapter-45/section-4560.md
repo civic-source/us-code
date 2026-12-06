@@ -3,9 +3,9 @@ title: "Section 4560 - Deductions by Chief Administrative Officer in disbursemen
 usc_title: 2
 usc_section: "4560"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4560"
-generated_at: "2026-11-23T21:25:21.308Z"
+generated_at: "2026-12-06T16:15:39.661Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Chief Administrative Officer of the House of Representatives is authorized, 
 ## Source Credit
 
 *(May 29, 1928, ch. 853, § 1, [45 Stat. 885](https://www.govinfo.gov/link/statute/45/885); [Pub. L. 104–186, title II, § 204(26)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1734](https://www.govinfo.gov/link/statute/110/1734).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 80a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer of the House of Representatives” for “Sergeant-at-Arms of the House”.

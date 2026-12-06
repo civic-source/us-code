@@ -3,9 +3,9 @@ title: "Section 2256 - Inspections, analyses, and tests for other Government dep
 usc_title: 7
 usc_section: "2256"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2256"
-generated_at: "2026-11-23T21:25:28.289Z"
+generated_at: "2026-12-06T16:15:46.337Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The head of any department or independent establishment of the Government requir
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title VII, § 702(a), [58 Stat. 741](https://www.govinfo.gov/link/statute/58/741).)*
+
+## Notes
+
+Editorial Notes
+Codification This section was enacted as part of the Department of Agriculture Organic Act of 1944. Section was formerly classified to section 571 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

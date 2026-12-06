@@ -3,16 +3,16 @@ title: "Section 8851 - Quantum information science research program"
 usc_title: 15
 usc_section: "8851"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8851"
-generated_at: "2026-11-23T21:25:40.098Z"
+generated_at: "2026-12-06T16:15:58.743Z"
 status: "active"
 ---
 
 # § 8851. Quantum information science research program
 
-- **(a)** The Secretary of Energy shall carry out a basic research program on quantum information science.
-- **(b)** In carrying out the program under subsection (a), the Secretary of Energy shall—
+- **(a)** In general The Secretary of Energy shall carry out a basic research program on quantum information science.
+- **(b)** Program components In carrying out the program under subsection (a), the Secretary of Energy shall—
   - **(1)** formulate goals for quantum information science research to be supported by the Department of Energy;
   - **(2)** leverage the collective body of knowledge from existing quantum information science research;
   - **(3)** provide research experiences and training for additional undergraduate and graduate students in quantum information science, including in the fields of—

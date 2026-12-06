@@ -1,13 +1,17 @@
 ---
-title: "Section 1428a - Repealed. Pub. L. 101–73, title VII, § 718 , Aug. 9, 1989 , 103 Stat. 422"
+title: "Section 1428a - Repealed. Pub. L. 101–73, title VII, § 718, Aug. 9, 1989, 103 Stat. 422"
 usc_title: 12
 usc_section: "1428a"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1428a"
-generated_at: "2026-11-23T21:25:36.821Z"
+generated_at: "2026-12-06T16:15:55.668Z"
 status: "repealed"
 ---
 
-# § 1428a. Repealed. Pub. L. 101–73, title VII, § 718 , Aug. 9, 1989 , 103 Stat. 422
+# § 1428a. Repealed. Pub. L. 101–73, title VII, § 718, Aug. 9, 1989, 103 Stat. 422
 
+
+## Notes
+
+Section, act July 22, 1932, ch. 522, § 8a, as added May 28, 1935, ch. 150, § 4, 49 Stat. 294; amended 1947 Reorg. Plan No. 3, eff. July 27, 1947, 12 F.R. 4981, 61 Stat. 954; Dec. 26, 1974, Pub. L. 93–541, § 6, 88 Stat. 1739; Oct. 15, 1982, Pub. L. 97–320, title III, § 354, 96 Stat. 1508, established Federal Savings and Loan Advisory Council.

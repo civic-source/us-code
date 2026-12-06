@@ -3,9 +3,9 @@ title: "Section 561 - Records and papers and furniture transferred to Department
 usc_title: 29
 usc_section: "561"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 561"
-generated_at: "2026-11-23T21:26:02.185Z"
+generated_at: "2026-12-06T16:16:17.643Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The official records and papers on file in and pertaining exclusively to the bus
 ## Source Credit
 
 *(Mar. 4, 1913, ch. 141, § 5, [37 Stat. 737](https://www.govinfo.gov/link/statute/37/737).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Mar. 4, 1913, ch. 141, 37 Stat. 736, which is classified principally to sections 2, 551, and 555 to 562 of this title. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 621 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 1, 1966, 80 Stat. 378.

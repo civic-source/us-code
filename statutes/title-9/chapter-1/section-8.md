@@ -3,9 +3,9 @@ title: "Section 8 - Proceedings begun by libel in admiralty and seizure of vesse
 usc_title: 9
 usc_section: "8"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 8"
-generated_at: "2026-11-23T21:25:24.635Z"
+generated_at: "2026-12-06T16:15:42.601Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ If the basis of jurisdiction be a cause of action otherwise justiciable in admir
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 672](https://www.govinfo.gov/link/statute/61/672).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 8, 43 Stat 884.

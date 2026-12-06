@@ -3,9 +3,9 @@ title: "Section 7 - Chief of examining division"
 usc_title: 12
 usc_section: "7"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 7"
-generated_at: "2026-11-23T21:25:36.759Z"
+generated_at: "2026-12-06T16:15:55.567Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Comptroller of the Currency may designate a national bank examiner to act as
 ## Source Credit
 
 *(Jan. 3, 1923, ch. 22, [42 Stat. 1096](https://www.govinfo.gov/link/statute/42/1096).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on Treasury Department Appropriation Act, 1924, act Jan. 3, 1923.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Similar provisions were contained in act Feb. 17, 1922, ch. 55, 42 Stat. 375, and in earlier appropriation acts.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

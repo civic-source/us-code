@@ -3,9 +3,9 @@ title: "Section 50 - Grants to States or corporations not to include mineral lan
 usc_title: 30
 usc_section: "50"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 50"
-generated_at: "2026-11-23T21:26:00.364Z"
+generated_at: "2026-12-06T16:16:16.061Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No act passed at the first session of the Thirty-eighth Congress, granting lands
 ## Source Credit
 
 *(R.S. § 2346.)*
+
+## Notes
+
+Editorial Notes
+References in Text The first session of the Thirty-eighth Congress, referred to in text, was begun Dec. 7, 1863, and ended July 4, 1864, 13 Stat. 1 to 417, contain legislation passed at such session.
+Codification R.S. § 2346 derived from Res. Jan. 30, 1865, No. 10, 13 Stat. 567.

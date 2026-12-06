@@ -3,9 +3,9 @@ title: "Section 7452 - Nurses and other health-care personnel: administration of
 usc_title: 38
 usc_section: "7452"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7452"
-generated_at: "2026-11-23T21:26:16.877Z"
+generated_at: "2026-12-06T16:16:31.790Z"
 status: "active"
 ---
 
@@ -28,7 +28,7 @@ status: "active"
   - **(5)** Whenever the director of a health-care facility makes an appointment described in paragraph (1) on the basis of a determination described in paragraph (2), the covered employee appointed may continue to receive pay at a rate higher than that which would otherwise be applicable to that employee only so long as the employee continues to serve in a position requiring the specialized skills with respect to which the determination was made.
 - **(d)** Whenever the director of a health-care facility makes an appointment described in subsection (c)(1), the director may (without a regard to any requirement for prior approval at any higher level of authority within the Department) increase the rate of pay of other employees in the same covered position at that facility who are in the grade in which the appointment is made and are serving in a position requiring the specialized skills with respect to which the determination under subsection (c)(2) concerning the appointment was made. Any such increase shall continue in effect with respect to any employee only so long as the employee continues to serve in such a position.
 - **(e)** An employee in a covered position employed under section 7401(1) of this title who (without a break in employment) transfers from one Department health-care facility to another may not be reduced in grade or step within grade (except pursuant to a disciplinary action otherwise authorized by law) if the duties of the position to which the employee transfers are similar to the duties of the position from which the employee transferred. The rate of basic pay of such employee shall be established at the new health-care facility in a manner consistent with the practices at that facility for an employee of that grade and step, except that in the case of an employee whose transfer (other than pursuant to a disciplinary action otherwise authorized by law) to another health-care facility is at the request of the Secretary, the Secretary may provide that for at least the first year following such transfer the employee shall be paid at a rate of basic pay up to the rate applicable to such employee before the transfer, if the Secretary determines that such rate of pay is necessary to fill the position. Whenever the Secretary exercises the authority under the preceding sentence relating to the rate of basic pay of a transferred employee, the Secretary shall, in the next annual report required under section 7451(g) 1 of this title, provide justification for doing so.
-- **(f)** In this section, the term “covered position” has the meaning given that term in section 7451 of this title .
+- **(f)** In this section, the term “covered position” has the meaning given that term in section 7451 of this title.
 - **(g)**
   - **(1)** In order to recruit and retain highly qualified Department nurse executives, the Secretary may, in accordance with regulations prescribed by the Secretary, pay special pay to the nurse executive at each location as follows:
     - **(A)** Each Department health care facility.
@@ -40,3 +40,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–366, title I, § 102(b)](https://www.govinfo.gov/link/plaw/101/public/366), Aug. 15, 1990, [104 Stat. 435](https://www.govinfo.gov/link/statute/104/435), § 4142; renumbered § 7452 and amended [Pub. L. 102–40, title III, § 301(d)](https://www.govinfo.gov/link/plaw/102/public/40), title IV, § 401(c)(1)(A), (3), May 7, 1991, [105 Stat. 208](https://www.govinfo.gov/link/statute/105/208), 238; [Pub. L. 102–585, title III, § 304(a)](https://www.govinfo.gov/link/plaw/102/public/585), Nov. 4, 1992, [106 Stat. 4952](https://www.govinfo.gov/link/statute/106/4952); [Pub. L. 108–445, § 5](https://www.govinfo.gov/link/plaw/108/public/445), Dec. 3, 2004, [118 Stat. 2645](https://www.govinfo.gov/link/statute/118/2645); [Pub. L. 111–163, title VI, § 601(i)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1170](https://www.govinfo.gov/link/statute/124/1170).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 7451(g) of this title, referred to in subsecs. (b)(2) and (e), was repealed and subsec. (h) of section 7451 was redesignated (g) by Pub. L. 106–419, title II, § 201(a)(4), Nov. 1, 2000, 114 Stat. 1840.
+Amendments 2010—Subsec. (g)(2). Pub. L. 111–163 substituted “$100,000” for “$25,000”. 2004—Subsec. (g). Pub. L. 108–445 added subsec. (g). 1992—Subsec. (e). Pub. L. 102–585 inserted before period at end “, except that in the case of an employee whose transfer (other than pursuant to a disciplinary action otherwise authorized by law) to another health-care facility is at the request of the Secretary, the Secretary may provide that for at least the first year following such transfer the employee shall be paid at a rate of basic pay up to the rate applicable to such employee before the transfer, if the Secretary determines that such rate of pay is necessary to fill the position. Whenever the Secretary exercises the authority under the preceding sentence relating to the rate of basic pay of a transferred employee, the Secretary shall, in the next annual report required under section 7451(g) of this title, provide justification for doing so”. 1991—Pub. L. 102–40, § 401(c)(1)(A), renumbered section 4142 of this title as this section. Subsec. (a)(1). Pub. L. 102–40, § 401(c)(3)(A)(i), substituted “7451(a)” for “4141(a)”. Subsec. (a)(2). Pub. L. 102–40, § 401(c)(3)(A)(ii), substituted “7451(c)(1)” for “4141(c)(1)”. Subsec. (a)(3). Pub. L. 102–40, § 301(d), substituted “paid” for “appointed”. Subsec. (b)(2). Pub. L. 102–40, § 401(c)(3)(B), substituted “7451(g)” for “4141(g)”. Subsec. (c)(1). Pub. L. 102–40, § 401(c)(3)(C), substituted “7401(1)” for “4104(1)”. Subsec. (e). Pub. L. 102–40, § 401(c)(3)(C), substituted “7401(1)” for “4104(1)”. Subsec. (f). Pub. L. 102–40, § 401(c)(3)(D), substituted “7451” for “4141”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–585 effective with respect to first pay period beginning on or after end of six-month period beginning on Nov. 4, 1992, see section 308 of Pub. L. 102–585, set out as a note under section 7404 of this title.

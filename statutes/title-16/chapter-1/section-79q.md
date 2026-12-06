@@ -3,9 +3,9 @@ title: "Section 79q - Pledge of full faith and credit of United States for payme
 usc_title: 16
 usc_section: "79q"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 79q"
-generated_at: "2026-11-23T21:25:51.374Z"
+generated_at: "2026-12-06T16:16:06.876Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Congress further acknowledges and directs that the full faith and credit of 
 ## Source Credit
 
 *([Pub. L. 95–250, title I, § 108](https://www.govinfo.gov/link/plaw/95/public/250), Mar. 27, 1978, [92 Stat. 172](https://www.govinfo.gov/link/statute/92/172).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means Pub. L. 95–250, Mar. 27, 1978, 92 Stat. 163, which, insofar as classified to the Code, enacted sections 79c–1 and 79k to 79q of this title, amended former section 1a–1 and sections 79b and 79c of this title, and enacted provisions set out and formerly set out as notes under section 79k of this title. For complete classification of this Act to the Code, see Tables.
+Codification Section was not enacted as part of Pub. L. 90–545, Oct. 2, 1968, 82 Stat. 931, which comprises this subchapter.

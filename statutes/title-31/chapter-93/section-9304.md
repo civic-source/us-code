@@ -3,9 +3,9 @@ title: "Section 9304 - Surety corporations"
 usc_title: 31
 usc_section: "9304"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 9304"
-generated_at: "2026-11-23T21:26:10.658Z"
+generated_at: "2026-12-06T16:16:25.797Z"
 status: "active"
 ---
 
@@ -33,3 +33,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1047](https://www.govinfo.gov/link/statute/96/1047).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 9304 6:6. Subsection (a) is substituted for 6:6(1st sentence) to eliminate unnecessary words and for clarity and consistency. Clause (3) is added for clarity. In subsection (b), the words “Each surety bond” are substituted for “Such recognizance, stipulation, bond, or undertaking”, the words “official of the Government” are substituted for “head of department, court, judge, officer, board, or body executive, legislative, or judicial”, and the word “official” is substituted for “officer or person having the approval of any bond”, to eliminate unnecessary words and for clarity and consistency.

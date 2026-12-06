@@ -3,9 +3,9 @@ title: "Section 128 - Public hearings"
 usc_title: 23
 usc_section: "128"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 128"
-generated_at: "2026-11-23T21:25:53.873Z"
+generated_at: "2026-12-06T16:16:11.868Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–767](https://www.govinfo.gov/link/plaw/85/public/767), Aug. 27, 1958, [72 Stat. 902](https://www.govinfo.gov/link/statute/72/902); [Pub. L. 90–495, § 24](https://www.govinfo.gov/link/plaw/90/public/495), Aug. 23, 1968, [82 Stat. 828](https://www.govinfo.gov/link/statute/82/828); [Pub. L. 91–605, title I, § 135](https://www.govinfo.gov/link/plaw/91/public/605), Dec. 31, 1970, [84 Stat. 1734](https://www.govinfo.gov/link/statute/84/1734); [Pub. L. 105–178, title I, § 1212(a)(2)(A)(i)](https://www.govinfo.gov/link/plaw/105/public/178), June 9, 1998, [112 Stat. 193](https://www.govinfo.gov/link/statute/112/193).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Pub. L. 105–178 substituted “State transportation department” for “State highway department” wherever appearing. 1970—Subsec. (a). Pub. L. 91–605, § 135(a), provided for submission of a report by the State highway department involved indicating consideration given to economic, social, environmental, and other effects of the plan or highway location or design plus the various alternatives which were considered. Subsec. (b). Pub. L. 91–605, § 135(b), inserted reference to report to be submitted by the State highway department together with the certification of public hearings. 1968—Subsec. (a). Pub. L. 90–495 inserted social effect of projects, the impact on environment, and their consistency with the goals and objectives of such urban planning as has been promulgated by the community to the list of factors to be considered by State highway departments in looking over projects involving the bypassing or passing through of municipalities.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–495 effective Aug. 23, 1968, see section 37 of Pub. L. 90–495, set out as a note under section 101 of this title.

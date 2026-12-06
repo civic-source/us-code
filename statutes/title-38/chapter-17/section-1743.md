@@ -3,9 +3,9 @@ title: "Section 1743 - Applications"
 usc_title: 38
 usc_section: "1743"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1743"
-generated_at: "2026-11-23T21:26:16.665Z"
+generated_at: "2026-12-06T16:16:31.506Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Payments on account of any veteran cared for in a State home shall be made under
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1147](https://www.govinfo.gov/link/statute/72/1147), § 643; [Pub. L. 97–251, § 7](https://www.govinfo.gov/link/plaw/97/public/251), Sept. 8, 1982, [96 Stat. 716](https://www.govinfo.gov/link/statute/96/716); renumbered § 1743 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 1743 was renumbered section 3543 of this title.
+Amendments 1991—Pub. L. 102–83 renumbered section 643 of this title as this section and substituted “Secretary” for “Administrator” in two places. 1982—Pub. L. 97–251 struck out “of any war” after “Payments on account of any veteran”.

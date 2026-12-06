@@ -3,41 +3,34 @@ title: "Section 2108 - Specially adapted housing assistive technology grant prog
 usc_title: 38
 usc_section: "2108"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2108"
-generated_at: "2026-11-23T21:26:16.699Z"
+generated_at: "2026-12-06T16:16:31.554Z"
 status: "active"
 ---
 
 # § 2108. Specially adapted housing assistive technology grant program
 
-- **(a)** The Secretary shall make grants to encourage the development of new assistive technologies for specially adapted housing.
-- **(b)** A person or entity seeking a grant under this section shall submit to the Secretary an application for the grant in such form and manner as the Secretary shall specify.
-- **(c)**
+- **(a)** Authority to Make Grants.— The Secretary shall make grants to encourage the development of new assistive technologies for specially adapted housing.
+- **(b)** Application.— A person or entity seeking a grant under this section shall submit to the Secretary an application for the grant in such form and manner as the Secretary shall specify.
+- **(c)** Grant Funds.—
   - **(1)** Each grant awarded under this section shall be in an amount of not more than $200,000 per fiscal year.
   - **(2)** For each fiscal year in which the Secretary makes a grant under this section, the Secretary shall make the grant by not later than April 1 of that year.
-- **(d)** The recipient of a grant under this section shall use the grant to develop assistive technologies for use in specially adapted housing.
-- **(e)** Not later than March 1 of each fiscal year following a fiscal year in which the Secretary makes a grant, the Secretary shall submit to Congress a report containing information related to each grant awarded under this section during the preceding fiscal year, including—
+- **(d)** Use of Funds.— The recipient of a grant under this section shall use the grant to develop assistive technologies for use in specially adapted housing.
+- **(e)** Report.— Not later than March 1 of each fiscal year following a fiscal year in which the Secretary makes a grant, the Secretary shall submit to Congress a report containing information related to each grant awarded under this section during the preceding fiscal year, including—
   - **(1)** the name of the grant recipient;
   - **(2)** the amount of the grant; and
   - **(3)** the goal of the grant.
-- **(f)** From amounts appropriated to the Department for readjustment benefits for each fiscal year for which the Secretary is authorized to make a grant under this section, $1,000,000 shall be available for that fiscal year for the purposes of the program under this section.
-- **(g)** The authority to make a grant under this section shall begin on October 1, 2011 , and shall terminate on December 11, 2026 .
-
-Authority to Make Grants
-
-Application
-
-Grant Funds
-
-Use of Funds
-
-Report
-
-Funding
-
-Duration
+- **(f)** Funding.— From amounts appropriated to the Department for readjustment benefits for each fiscal year for which the Secretary is authorized to make a grant under this section, $1,000,000 shall be available for that fiscal year for the purposes of the program under this section.
+- **(g)** Duration.— The authority to make a grant under this section shall begin on October 1, 2011, and shall terminate on December 11, 2026.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–275, title II, § 203(a)](https://www.govinfo.gov/link/plaw/111/public/275), Oct. 13, 2010, [124 Stat. 2874](https://www.govinfo.gov/link/statute/124/2874); amended [Pub. L. 114–228, title IV, § 409](https://www.govinfo.gov/link/plaw/114/public/228), Sept. 29, 2016, [130 Stat. 940](https://www.govinfo.gov/link/statute/130/940); [Pub. L. 115–62, title IV, § 408](https://www.govinfo.gov/link/plaw/115/public/62), Sept. 29, 2017, [131 Stat. 1164](https://www.govinfo.gov/link/statute/131/1164); [Pub. L. 115–251, title I, § 122](https://www.govinfo.gov/link/plaw/115/public/251), Sept. 29, 2018, [132 Stat. 3169](https://www.govinfo.gov/link/statute/132/3169); [Pub. L. 116–159, div. E, title II, § 5201](https://www.govinfo.gov/link/plaw/116/public/159), Oct. 1, 2020, [134 Stat. 749](https://www.govinfo.gov/link/statute/134/749); [Pub. L. 117–180, div. E, title II, § 205](https://www.govinfo.gov/link/plaw/117/public/180), Sept. 30, 2022, [136 Stat. 2138](https://www.govinfo.gov/link/statute/136/2138); [Pub. L. 118–83, div. B, title III, § 322](https://www.govinfo.gov/link/plaw/118/public/83), Sept. 26, 2024, [138 Stat. 1540](https://www.govinfo.gov/link/statute/138/1540); [Pub. L. 119–37, div. G, title III, § 7306](https://www.govinfo.gov/link/plaw/119/public/37), Nov. 12, 2025, [139 Stat. 651](https://www.govinfo.gov/link/statute/139/651); [Pub. L. 119–103, div. D, title III, § 4308](https://www.govinfo.gov/link/plaw/119/public/103), Sept. 2, 2026, [140 Stat. 1008](https://www.govinfo.gov/link/statute/140/1008).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2026—Subsec. (g). Pub. L. 119–103 substituted “December 11, 2026” for “September 30, 2026”. 2025—Subsec. (g). Pub. L. 119–37 substituted “September 30, 2026” for “September 30, 2025”. 2024—Subsec. (g). Pub. L. 118–83 substituted “September 30, 2025” for “September 30, 2024”. 2022—Subsec. (g). Pub. L. 117–180 substituted “September 30, 2024” for “September 30, 2022”. 2020—Subsec. (g). Pub. L. 116–159 substituted “September 30, 2022” for “September 30, 2020”. 2018—Subsec. (g). Pub. L. 115–251 substituted “September 30, 2020” for “September 30, 2018”. 2017—Subsec. (g). Pub. L. 115–62 substituted “September 30, 2018” for “September 30, 2017”. 2016—Subsec. (g). Pub. L. 114–228 substituted “September 30, 2017” for “September 30, 2016”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2025 Amendment Amendment by Pub. L. 119–37 effective as if enacted on Sept. 30, 2025, see section 7406 of Pub. L. 119–37, set out as a note under section 111A of this title.

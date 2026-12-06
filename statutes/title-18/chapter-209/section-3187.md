@@ -3,9 +3,9 @@ title: "Section 3187 - Provisional arrest and detention within extra­territoria
 usc_title: 18
 usc_section: "3187"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3187"
-generated_at: "2026-11-23T21:25:44.191Z"
+generated_at: "2026-12-06T16:16:04.931Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The provisional arrest and detention of a fugitive, under sections 3042 and 3183
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 824](https://www.govinfo.gov/link/statute/62/824).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 662d (Mar. 22, 1934, ch. 73, § 3, 48 Stat. 455). Provision for expense to be borne by the demanding authority is incorporated in section 3195 of this title. Changes were made in phraseology and arrangement.

@@ -3,9 +3,9 @@ title: "Section 174 - Co-equal obligations of employees, their representatives, 
 usc_title: 29
 usc_section: "174"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 174"
-generated_at: "2026-11-23T21:26:02.170Z"
+generated_at: "2026-12-06T16:16:17.612Z"
 status: "active"
 ---
 
@@ -19,3 +19,7 @@ status: "active"
 ## Source Credit
 
 *(June 23, 1947, ch. 120, title II, § 204, [61 Stat. 154](https://www.govinfo.gov/link/statute/61/154).)*
+
+## Notes
+
+1 So in original. No subsec. (b) has been enacted.

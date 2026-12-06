@@ -3,9 +3,9 @@ title: "Section 150711 - Service of process"
 usc_title: 36
 usc_section: "150711"
 chapter: 1507
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150711"
-generated_at: "2026-11-23T21:26:13.655Z"
+generated_at: "2026-12-06T16:16:30.022Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall have a designated agent in the District of Columbia to rec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 150711 | 36:435(b). | Aug. 13, 1953, ch. 427, § 5(b) , 67 Stat. 563 . |
+| 150711 | 36:435(b). | Aug. 13, 1953, ch. 427, § 5(b), 67 Stat. 563. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 13, 1953, ch. 427, § 5(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1394](https://www.govinfo.gov/link/statute/112/1394).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 150711 36:435(b). Aug. 13, 1953, ch. 427, § 5(b), 67 Stat. 563. The word “have” is substituted for “maintain” for consistency in the revised title. The words “at all times” are omitted as unnecessary. The words “to receive” are substituted for “authorized to accept”, and the words “is notice to or service on” are substituted for “shall be deemed sufficient notice or service upon”, for consistency in the revised title.

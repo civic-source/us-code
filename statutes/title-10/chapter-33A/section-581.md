@@ -3,15 +3,15 @@ title: "Section 581 - Selective retirement"
 usc_title: 10
 usc_section: "581"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 581"
-generated_at: "2026-11-23T21:25:32.290Z"
+generated_at: "2026-12-06T16:15:50.509Z"
 status: "active"
 ---
 
 # § 581. Selective retirement
 
-- **(a)** A regular warrant officer who holds a warrant officer grade above warrant officer, W–1, and whose name is not on a list of warrant officers recommended for promotion and who is eligible to retire under any provision of law may be considered for retirement by a selection board convened under section 573(c) of this title . The Secretary concerned shall specify the maximum number of warrant officers that such a board may recommend for retirement.
+- **(a)** A regular warrant officer who holds a warrant officer grade above warrant officer, W–1, and whose name is not on a list of warrant officers recommended for promotion and who is eligible to retire under any provision of law may be considered for retirement by a selection board convened under section 573(c) of this title. The Secretary concerned shall specify the maximum number of warrant officers that such a board may recommend for retirement.
 - **(b)** A warrant officer who is recommended for retirement under this section and whose retirement is approved by the Secretary concerned shall be retired, under any provision of law under which he is eligible to retire, on the date requested by him and approved by the Secretary concerned, which date shall be not later than the first day of the seventh calendar month beginning after the month in which the Secretary concerned approves the report of the board which recommended the officer for retirement.
 - **(c)** The retirement of a warrant officer pursuant to this section shall be considered to be an involuntary retirement for purposes of any other provision of law.
 - **(d)**
@@ -27,3 +27,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title XI, § 1112(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1500](https://www.govinfo.gov/link/statute/105/1500); amended [Pub. L. 102–484, div. A, title X, § 1052(5)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2499](https://www.govinfo.gov/link/statute/106/2499); [Pub. L. 103–337, div. A, title V, § 541(b)(6)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2765](https://www.govinfo.gov/link/statute/108/2765); [Pub. L. 104–106, div. A, title V, § 504(a)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 295](https://www.govinfo.gov/link/statute/110/295); [Pub. L. 113–291, div. A, title V](https://www.govinfo.gov/link/plaw/113/public/291), §§ 501, 502(a), Dec. 19, 2014, [128 Stat. 3353](https://www.govinfo.gov/link/statute/128/3353).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2014—Subsec. (d). Pub. L. 113–291, § 501, redesignated second sentence of par. (1) as (2) and former par. (2) as (3), and, in par. (2), substituted “the list shall include—” for “the list shall include each”, inserted “(A) the name of each” before “warrant officer on the active-duty list”, substituted “; or” for period at end, and added subpar. (B). Subsec. (e). Pub. L. 113–291, § 502(a), designated existing provisions as par. (1), substituted “three months” for “90 days”, and added par. (2). 1996—Subsec. (e). Pub. L. 104–106 added subsec. (e). 1994—Subsec. (a). Pub. L. 103–337 struck out “in the Army, Navy, Air Force, or Marine Corps” after “A regular warrant officer”. 1992—Subsec. (d)(2). Pub. L. 102–484 substituted “board” for “Board” in two places in first sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective on the first day of the fourth month beginning after Oct. 5, 1994, see section 541(h) of Pub. L. 103–337, set out as a note under section 571 of this title.
+Effective Date Section effective Feb. 1, 1992, see section 1132 of Pub. L. 102–190, set out as an Effective Date of 1991 Amendment note under section 521 of this title.

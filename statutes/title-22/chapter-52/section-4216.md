@@ -3,9 +3,9 @@ title: "Section 4216 - Posting rates of fees"
 usc_title: 22
 usc_section: "4216"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4216"
-generated_at: "2026-11-23T21:25:58.637Z"
+generated_at: "2026-12-06T16:16:14.219Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be the duty of all consular officers at all times to keep posted up in 
 ## Source Credit
 
 *(R.S. § 1731.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1731 derived from act Aug. 18, 1856, ch. 127, § 16, 11 Stat. 57. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1197 of this title, and prior thereto to section 101 of this title.

@@ -3,16 +3,16 @@ title: "Section 2353 - Comprehensive preparedness program"
 usc_title: 50
 usc_section: "2353"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2353"
-generated_at: "2026-11-23T21:26:38.965Z"
+generated_at: "2026-12-06T16:16:50.839Z"
 status: "active"
 ---
 
 # § 2353. Comprehensive preparedness program
 
-- **(a)** The President, acting through the Committee on Nonproliferation established under section 2352 of this title , shall develop a comprehensive program for carrying out this chapter.
-- **(b)** The program set forth in the report shall include specific plans as follows:
+- **(a)** Program required The President, acting through the Committee on Nonproliferation established under section 2352 of this title, shall develop a comprehensive program for carrying out this chapter.
+- **(b)** Content of program The program set forth in the report shall include specific plans as follows:
   - **(1)** Plans for countering proliferation of weapons of mass destruction and related materials and technologies.
   - **(2)** Plans for training and equipping Federal, State, and local officials for managing a crisis involving a use or threatened use of a weapon of mass destruction, including the consequences of the use of such a weapon.
   - **(3)** Plans for providing for regular sharing of information among intelligence, law enforcement, and customs agencies.
@@ -25,8 +25,8 @@ status: "active"
     - **(A)** consideration of the desirability and feasibility of a United States-Russian agreement governing fissile material disposition and the specific technologies and approaches to be used for disposition of excess plutonium; and
     - **(B)** an assessment of the options for United States cooperation with Russia in the disposition of Russian plutonium.
   - **(10)** Plans for studying the merits and costs of establishing a global network of means for detecting and responding to terroristic or other criminal use of biological agents against people or other forms of life in the United States or any foreign country.
-- **(c)**
-  - **(1)** At the same time that the President submits the budget for fiscal year 1998 to Congress pursuant to section 1105(a) of title 31 , the President shall submit to Congress a report that sets forth the comprehensive program developed under subsection (a).
+- **(c)** Report
+  - **(1)** At the same time that the President submits the budget for fiscal year 1998 to Congress pursuant to section 1105(a) of title 31, the President shall submit to Congress a report that sets forth the comprehensive program developed under subsection (a).
   - **(2)** The report shall include the following:
     - **(A)** The specific plans for the program that are required under subsection (b).
     - **(B)** Estimates of the funds necessary, by agency or department, for carrying out such plans in fiscal year 1998 and the following five fiscal years.
@@ -35,3 +35,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 104–201, div. A, title XIV, § 1443](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2728](https://www.govinfo.gov/link/statute/110/2728).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this title”, meaning title XIV of div. A of Pub. L. 104–201, Sept. 23, 1996, 110 Stat. 2714, which is classified principally to this chapter. For complete classification of title XIV to the Code, see Short Title note set out under section 2301 of this title and Tables.

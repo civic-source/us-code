@@ -3,9 +3,9 @@ title: "Section 858 - Applicability to Canal Zone"
 usc_title: 50
 usc_section: "858"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 858"
-generated_at: "2026-11-23T21:26:38.909Z"
+generated_at: "2026-12-06T16:16:50.726Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ This subchapter applies to and within the Canal Zone.
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 849, § 10, as added [Pub. L. 87–845, § 13](https://www.govinfo.gov/link/plaw/87/public/845), Oct. 18, 1962, 76A Stat. 700.)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of Canal Zone, referred to in text, see section 3602(b) of Title 22, Foreign Relations and Intercourse.
+Codification Section was not enacted as part of the Internal Security Act of 1950 which comprises subchapters I to III of this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 2, 1963, see section 25 of Pub. L. 87–845, set out as an Effective Date of 1962 Amendment note under section 414 of Title 28, Judiciary and Judicial Procedure.

@@ -3,9 +3,9 @@ title: "Section 3062 - Relative rank of officers when serving with Army, Navy, o
 usc_title: 33
 usc_section: "3062"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3062"
-generated_at: "2026-11-23T21:26:11.477Z"
+generated_at: "2026-12-06T16:16:27.595Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When serving with the Army, Navy, or Air Force, an officer of the Administration
 ## Source Credit
 
 *([Pub. L. 107–372, title II, § 252](https://www.govinfo.gov/link/plaw/107/public/372), Dec. 19, 2002, [116 Stat. 3091](https://www.govinfo.gov/link/statute/116/3091).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 856 of this title prior to repeal by Pub. L. 107–372.

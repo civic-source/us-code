@@ -3,30 +3,35 @@ title: "Section 698s - Acquisition"
 usc_title: 16
 usc_section: "698s"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 698s"
-generated_at: "2026-11-23T21:25:51.728Z"
+generated_at: "2026-12-06T16:16:07.302Z"
 status: "active"
 ---
 
 # § 698s. Acquisition
 
-- **(a)**
-  - **(1)** Subject to paragraphs (2) and (3), the Secretary is authorized to acquire lands, waters, and interests in lands and waters within the boundaries of the Preserve by donation, purchase with donated or appropriated funds, or exchange.
-  - **(2)** The Secretary may not acquire lands, waters, or interests in lands and waters for the Preserve without the consent of the owner.
-  - **(3)** Lands, waters, and interests in lands and waters within the boundaries of the Preserve that are owned by the State of Alabama, or any political subdivision of the State, may be acquired only by donation or exchange.
-- **(b)**
-  - **(1)** Immediately after publication of a description of the boundaries of the Preserve in accordance with section 698q(d) of this title , the Secretary shall commence negotiations for the acquisition of the lands, waters, and interests in lands and waters within the boundaries of the Preserve.
-  - **(2)** Not later than 1 year after October 21, 1992 , the Secretary shall submit, in writing, a detailed schedule of actions and a progress report regarding the acquisition to—
+- **(a)** Authorization
+  - **(1)** In general Subject to paragraphs (2) and (3), the Secretary is authorized to acquire lands, waters, and interests in lands and waters within the boundaries of the Preserve by donation, purchase with donated or appropriated funds, or exchange.
+  - **(2)** Consent of the owner The Secretary may not acquire lands, waters, or interests in lands and waters for the Preserve without the consent of the owner.
+  - **(3)** State lands Lands, waters, and interests in lands and waters within the boundaries of the Preserve that are owned by the State of Alabama, or any political subdivision of the State, may be acquired only by donation or exchange.
+- **(b)** Negotiations for acquisition
+  - **(1)** Commencement of negotiations Immediately after publication of a description of the boundaries of the Preserve in accordance with section 698q(d) of this title, the Secretary shall commence negotiations for the acquisition of the lands, waters, and interests in lands and waters within the boundaries of the Preserve.
+  - **(2)** Report to Congress Not later than 1 year after October 21, 1992, the Secretary shall submit, in writing, a detailed schedule of actions and a progress report regarding the acquisition to—
     - **(A)** the Committee on Energy and Natural Resources of the Senate;
     - **(B)** the Committee on Natural Resources of the House of Representatives; and
     - **(C)** the Committees on Appropriations of Congress.
-  - **(3)** The Secretary shall substantially complete the acquisition of the lands, waters, and interests in lands and waters within the Preserve, in accordance with the purposes of sections 698q to 698t of this title, not later than 2 years after October 21, 1992 , subject to the availability of funds.
-- **(c)**
-  - **(1)** Promptly following completion of any environmental audit performed by or on behalf of the Secretary with respect to any property proposed to be acquired for the purposes of sections 698q to 698t of this title, the Secretary shall make available to the owner of the property a copy of the audit.
-  - **(2)** Any audit described in paragraph (1), and any environmental audit performed by the owner of the property and submitted to the Secretary prior to the date of the acquisition, shall be included as part of the documents transferring title to the property to the United States.
-- **(d)** No lands or interest in lands may be added to the Preserve after October 21, 1992 , without specific authorization by Congress and the consent of the owner of the lands or interest.
+  - **(3)** Acquisition deadline The Secretary shall substantially complete the acquisition of the lands, waters, and interests in lands and waters within the Preserve, in accordance with the purposes of sections 698q to 698t of this title, not later than 2 years after October 21, 1992, subject to the availability of funds.
+- **(c)** Environmental audits
+  - **(1)** Availability to owner Promptly following completion of any environmental audit performed by or on behalf of the Secretary with respect to any property proposed to be acquired for the purposes of sections 698q to 698t of this title, the Secretary shall make available to the owner of the property a copy of the audit.
+  - **(2)** Inclusion in documents transferring title Any audit described in paragraph (1), and any environmental audit performed by the owner of the property and submitted to the Secretary prior to the date of the acquisition, shall be included as part of the documents transferring title to the property to the United States.
+- **(d)** Future additions No lands or interest in lands may be added to the Preserve after October 21, 1992, without specific authorization by Congress and the consent of the owner of the lands or interest.
 
 ## Source Credit
 
 *([Pub. L. 102–427, § 4](https://www.govinfo.gov/link/plaw/102/public/427), Oct. 21, 1992, [106 Stat. 2181](https://www.govinfo.gov/link/statute/106/2181); [Pub. L. 103–437, § 6(d)(36)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4585](https://www.govinfo.gov/link/statute/108/4585).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (b)(2)(B). Pub. L. 103–437 substituted “Natural Resources” for “Interior and Insular Affairs”.

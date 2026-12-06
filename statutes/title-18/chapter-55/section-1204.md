@@ -3,9 +3,9 @@ title: "Section 1204 - International parental kidnapping"
 usc_title: 18
 usc_section: "1204"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1204"
-generated_at: "2026-11-23T21:25:44.052Z"
+generated_at: "2026-12-06T16:16:04.778Z"
 status: "active"
 ---
 
@@ -21,8 +21,15 @@ status: "active"
   - **(1)** the defendant acted within the provisions of a valid court order granting the defendant legal custody or visitation rights and that order was obtained pursuant to the Uniform Child Custody Jurisdiction Act or the Uniform Child Custody Jurisdiction and Enforcement Act and was in effect at the time of the offense;
   - **(2)** the defendant was fleeing an incidence or pattern of domestic violence; or
   - **(3)** the defendant had physical custody of the child pursuant to a court order granting legal custody or visitation rights and failed to return the child as a result of circumstances beyond the defendant’s control, and the defendant notified or made reasonable attempts to notify the other parent or lawful custodian of the child of such circumstances within 24 hours after the visitation period had expired and returned the child as soon as possible.
-- **(d)** This section does not detract from The Hague Convention on the Civil Aspects of International Parental Child Abduction, done at The Hague on October 25, 1980 .
+- **(d)** This section does not detract from The Hague Convention on the Civil Aspects of International Parental Child Abduction, done at The Hague on October 25, 1980.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–173, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/173), Dec. 2, 1993, [107 Stat. 1998](https://www.govinfo.gov/link/statute/107/1998); amended [Pub. L. 108–21, title I, § 107](https://www.govinfo.gov/link/plaw/108/public/21), Apr. 30, 2003, [117 Stat. 655](https://www.govinfo.gov/link/statute/117/655).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2003—Subsec. (a). Pub. L. 108–21, § 107(1), inserted “, or attempts to do so,” before “or retains”. Subsec. (c)(1). Pub. L. 108–21, § 107(2)(A), inserted “or the Uniform Child Custody Jurisdiction and Enforcement Act” before “and was”. Subsec. (c)(2). Pub. L. 108–21, § 107(2)(B), inserted “or” after semicolon at end.
+Statutory Notes and Related Subsidiaries
+Sense of Congress Regarding Use of Procedures Under The Hague Convention on the Civil Aspects of International Parental Child Abduction Pub. L. 103–173, § 2(b), Dec. 2, 1993, 107 Stat. 1999, provided that: “It is the sense of the Congress that, inasmuch as use of the procedures under the Hague Convention on the Civil Aspects of International Parental Child Abduction has resulted in the return of many children, those procedures, in circumstances in which they are applicable, should be the option of first choice for a parent who seeks the return of a child who has been removed from the parent.”

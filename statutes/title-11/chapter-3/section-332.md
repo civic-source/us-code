@@ -3,9 +3,9 @@ title: "Section 332 - Consumer privacy ombudsman"
 usc_title: 11
 usc_section: "332"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 332"
-generated_at: "2026-11-23T21:25:34.895Z"
+generated_at: "2026-12-06T16:15:54.048Z"
 status: "active"
 ---
 
@@ -22,3 +22,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title II, § 232(a)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 73](https://www.govinfo.gov/link/statute/119/73); amended [Pub. L. 111–16, § 2(3)](https://www.govinfo.gov/link/plaw/111/public/16), May 7, 2009, [123 Stat. 1607](https://www.govinfo.gov/link/statute/123/1607).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (a). Pub. L. 111–16 substituted “7 days” for “5 days”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–16 effective Dec. 1, 2009, see section 7 of Pub. L. 111–16, set out as a note under section 109 of this title.
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

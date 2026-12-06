@@ -3,9 +3,9 @@ title: "Section 523 - Coordination and promotion of other programs affecting vet
 usc_title: 38
 usc_section: "523"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 523"
-generated_at: "2026-11-23T21:26:16.557Z"
+generated_at: "2026-12-06T16:16:31.299Z"
 status: "active"
 ---
 
@@ -17,32 +17,14 @@ status: "active"
   - **(1)** veterans who recently separated from active military, naval, air, or space service; or
   - **(2)** dependents of veterans described in paragraph (1).
 
-Pilot Program Required
-
-Duration of Program
-
-Program Locations.—
-
-In general
-
-Considerations
-
-Grants
-
-Selection of Grant Recipients.—
-
-In general
-
-Elements
-
-Use of Grant Funds
-
-Report on Program.—
-
-In general
-
-Elements
-
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 390](https://www.govinfo.gov/link/statute/105/390); amended [Pub. L. 119–60, div. A, title V, § 571(e)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 885](https://www.govinfo.gov/link/statute/139/885).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 523 and 524 were renumbered sections 1523 and 1524 of this title, respectively. Provisions similar to those in this section were contained in section 220 of this title prior to repeal by Pub. L. 102–83, § 2(a).
+Amendments 2025—Subsec. (c). Pub. L. 119–60 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Pilot Program on Use of Community-Based Organizations and Local and State Government Entities To Ensure That Veterans Receive Care and Benefits for Which They Are Eligible Pub. L. 111–163, title V, § 506, May 5, 2010, 124 Stat. 1160, as amended by Pub. L. 114–228, title I, § 108, Sept. 29, 2016, 130 Stat. 938, provided that: “(a) Pilot Program Required.— The Secretary of Veterans Affairs shall carry out a pilot program to assess the feasibility and advisability of using community-based organizations and local and State government entities— “(1) to increase the coordination of community, local, State, and Federal providers of health care and benefits for veterans to assist veterans who are transitioning from military service to civilian life in such transition; “(2) to increase the availability of high quality medical and mental health services to veterans transitioning from military service to civilian life; “(3) to provide assistance to families of veterans who are transitioning from military service to civilian life to help such families adjust to such transition; and “(4) to provide outreach to veterans and their families to inform them about the availability of benefits and connect them with appropriate care and benefit programs. “(b) Duration of Program.— The pilot program shall be carried out during the 2-year period beginning on the date that is 180 days after the date of the enactment of this Act [May 5, 2010]. “(c) Program Locations.— “(1) In general.— The pilot program shall be carried out at five locations selected by the Secretary for purposes of the pilot program. “(2) Considerations.— In selecting locations for the pilot program, the Secretary shall consider the advisability of selecting locations in— “(A) rural areas; “(B) areas with populations that have a high proportion of minority group representation; “(C) areas with populations that have a high proportion of individuals who have limited access to health care; and “(D) areas that are not in close proximity to an active duty military installation. “(d) Grants.— The Secretary shall carry out the pilot program through the award of grants to community-based organizations and local and State government entities. “(e) Selection of Grant Recipients.— “(1) In general.— A community-based organization or local or State government entity seeking a grant under the pilot program shall submit to the Secretary an application therefor in such form and in such manner as the Secretary considers appropriate. “(2) Elements.— Each application submitted under paragraph (1) shall include the following: “(A) A description of the consultations, if any, with the Department of Veterans Affairs in the development of the proposal under the application. “(B) A plan to coordinate activities under the pilot program, to the greatest extent possible, with the local, State, and Federal providers of services for veterans to reduce duplication of services and to enhance the effect of such services. “(f) Use of Grant Funds.— The Secretary shall prescribe appropriate uses of grant funds received under the pilot program. “(g) Report on Program.— “(1) In general.— Not later than September 30, 2017, the Secretary shall submit to Congress a report on the pilot program. “(2) Elements.— The report required by paragraph (1) shall include the following: “(A) The findings and conclusions of the Secretary with respect to the pilot program. “(B) An assessment of the benefits to veterans of the pilot program. “(C) The recommendations of the Secretary as to the advisability of continuing the pilot program.”

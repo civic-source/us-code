@@ -3,16 +3,14 @@ title: "Section 3110 - Property defined—(Rule)"
 usc_title: 18
 usc_section: "3110"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3110"
-generated_at: "2026-11-23T21:25:44.178Z"
+generated_at: "2026-12-06T16:16:04.910Z"
 status: "active"
 ---
 
 # § 3110. Property defined—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,5 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Term “property” as used in Rule 41 includes documents, books, papers and any other tangible objects, Rule 41(g).
+Editorial Notes
+References in Text Rule 41(g), referred to in text, was redesignated 41(h) by 1972 amendment eff. Oct. 1, 1972.

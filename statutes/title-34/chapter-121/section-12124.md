@@ -3,24 +3,24 @@ title: "Section 12124 - Correctional job training and placement"
 usc_title: 34
 usc_section: "12124"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12124"
-generated_at: "2026-11-23T21:26:09.727Z"
+generated_at: "2026-12-06T16:16:26.411Z"
 status: "active"
 ---
 
 # § 12124. Correctional job training and placement
 
-- **(a)** It is the purpose of this section to encourage and support job training programs, and job placement programs, that provide services to incarcerated persons or ex-offenders.
-- **(b)** As used in this section:
-  - **(1)** The term “correctional institution” means any prison, jail, reformatory, work farm, detention center, or halfway house, or any other similar institution designed for the confinement or rehabilitation of criminal offenders.
-  - **(2)** The term “correctional job training or placement program” means an activity that provides job training or job placement services to incarcerated persons or ex-offenders, or that assists incarcerated persons or ex-offenders in obtaining such services.
-  - **(3)** The term “ex-offender” means any individual who has been sentenced to a term of probation by a Federal or State court, or who has been released from a Federal, State, or local correctional institution.
-  - **(4)** The term “incarcerated person” means any individual incarcerated in a Federal or State correctional institution who is charged with or convicted of any criminal offense.
-- **(c)**
-  - **(1)** The Attorney General shall establish within the Department of Justice an Office of Correctional Job Training and Placement. The Office shall be headed by a Director, who shall be appointed by the Attorney General.
-  - **(2)** The Attorney General shall carry out this subsection not later than 6 months after September 13, 1994 .
-- **(d)** The Attorney General, acting through the Director of the Office of Correctional Job Training and Placement, in consultation with the Secretary of Labor, shall—
+- **(a)** Purpose It is the purpose of this section to encourage and support job training programs, and job placement programs, that provide services to incarcerated persons or ex-offenders.
+- **(b)** Definitions As used in this section:
+  - **(1)** Correctional institution The term “correctional institution” means any prison, jail, reformatory, work farm, detention center, or halfway house, or any other similar institution designed for the confinement or rehabilitation of criminal offenders.
+  - **(2)** Correctional job training or placement program The term “correctional job training or placement program” means an activity that provides job training or job placement services to incarcerated persons or ex-offenders, or that assists incarcerated persons or ex-offenders in obtaining such services.
+  - **(3)** Ex-offender The term “ex-offender” means any individual who has been sentenced to a term of probation by a Federal or State court, or who has been released from a Federal, State, or local correctional institution.
+  - **(4)** Incarcerated person The term “incarcerated person” means any individual incarcerated in a Federal or State correctional institution who is charged with or convicted of any criminal offense.
+- **(c)** Establishment of Office
+  - **(1)** In general The Attorney General shall establish within the Department of Justice an Office of Correctional Job Training and Placement. The Office shall be headed by a Director, who shall be appointed by the Attorney General.
+  - **(2)** Timing The Attorney General shall carry out this subsection not later than 6 months after September 13, 1994.
+- **(d)** Functions of Office The Attorney General, acting through the Director of the Office of Correctional Job Training and Placement, in consultation with the Secretary of Labor, shall—
   - **(1)** assist in coordinating the activities of the Federal Bonding Program of the Department of Labor, the activities of the Department of Labor related to the certification of eligibility for targeted jobs credits under section 51 of title 26 with respect to ex-offenders, and any other correctional job training or placement program of the Department of Justice or Department of Labor;
   - **(2)** provide technical assistance to State and local employment and training agencies that—
     - **(A)** receive financial assistance under this Act; or
@@ -39,3 +39,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 103–322, title II, § 20418](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1835](https://www.govinfo.gov/link/statute/108/1835).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (d)(2)(A), (6)(A), is Pub. L. 103–322, Sept. 13, 1994, 108 Stat. 1796, known as the Violent Crime Control and Law Enforcement Act of 1994. For complete classification of this Act to the Code, see Short Title of 1994 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 13725 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

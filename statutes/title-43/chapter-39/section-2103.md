@@ -3,22 +3,30 @@ title: "Section 2103 - Rights of access"
 usc_title: 43
 usc_section: "2103"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2103"
-generated_at: "2026-11-23T21:26:19.890Z"
+generated_at: "2026-12-06T16:16:35.067Z"
 status: "active"
 ---
 
 # § 2103. Rights of access
 
-- **(a)** In order to—
+- **(a)** Access rights In order to—
   - **(1)** clarify that State waters and shipwrecks offer recreational and educational opportunities to sport divers and other interested groups, as well as irreplaceable State resources for tourism, biological sanctuaries, and historical research; and
-  - **(2)** provide that reasonable access by the public to such abandoned shipwrecks be permitted by the State holding title to such shipwrecks pursuant to section 2105 of this title ,
-    - **(A)** protect natural resources and habitat areas;
-    - **(B)** guarantee recreational exploration of shipwreck sites; and
-    - **(C)** allow for appropriate public and private sector recovery of shipwrecks consistent with the protection of historical values and environmental integrity of the shipwrecks and the sites.
-- **(b)** In managing the resources subject to the provisions of this chapter, States are encouraged to create underwater parks or areas to provide additional protection for such resources. Funds available to States from grants from the Historic Preservation Fund shall be available, in accordance with the provisions of chapter 3029 of title 54, for the study, interpretation, protection, and preservation of historic shipwrecks and properties.
+  - **(2)** provide that reasonable access by the public to such abandoned shipwrecks be permitted by the State holding title to such shipwrecks pursuant to section 2105 of this title,
+
+  it is the declared policy of the Congress that States carry out their responsibilities under this chapter to develop appropriate and consistent policies so as to—
+
+  - **(A)** protect natural resources and habitat areas;
+  - **(B)** guarantee recreational exploration of shipwreck sites; and
+  - **(C)** allow for appropriate public and private sector recovery of shipwrecks consistent with the protection of historical values and environmental integrity of the shipwrecks and the sites.
+- **(b)** Parks and protected areas In managing the resources subject to the provisions of this chapter, States are encouraged to create underwater parks or areas to provide additional protection for such resources. Funds available to States from grants from the Historic Preservation Fund shall be available, in accordance with the provisions of chapter 3029 of title 54, for the study, interpretation, protection, and preservation of historic shipwrecks and properties.
 
 ## Source Credit
 
 *([Pub. L. 100–298, § 4](https://www.govinfo.gov/link/plaw/100/public/298), Apr. 28, 1988, [102 Stat. 433](https://www.govinfo.gov/link/statute/102/433).)*
+
+## Notes
+
+Editorial Notes
+Codification In subsec. (b), “chapter 3029 of title 54” substituted for “title I of the National Historic Preservation Act” on authority of Pub. L. 113–287, § 6(e), Dec. 19, 2014, 128 Stat. 3272, which Act enacted Title 54, National Park Service and Related Programs.

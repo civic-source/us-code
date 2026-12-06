@@ -1,13 +1,17 @@
 ---
-title: "Section 509 - Repealed. Pub. L. 87–869, § 4 , Oct. 23, 1962 , 76 Stat. 1157"
+title: "Section 509 - Repealed. Pub. L. 87–869, § 4, Oct. 23, 1962, 76 Stat. 1157"
 usc_title: 16
 usc_section: "509"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 509"
-generated_at: "2026-11-23T21:25:51.652Z"
+generated_at: "2026-12-06T16:16:07.195Z"
 status: "repealed"
 ---
 
-# § 509. Repealed. Pub. L. 87–869, § 4 , Oct. 23, 1962 , 76 Stat. 1157
+# § 509. Repealed. Pub. L. 87–869, § 4, Oct. 23, 1962, 76 Stat. 1157
 
+
+## Notes
+
+Section, act June 11, 1906, ch. 3074, § 5, 34 Stat. 234, related to future settlements on lands within reserves and rights of former bona fide settlers.

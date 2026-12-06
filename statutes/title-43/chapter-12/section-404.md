@@ -1,13 +1,18 @@
 ---
-title: "Section 404 - Repealed. June 30, 1947, ch. 166 , title II, § 206(c), 61 Stat. 208"
+title: "Section 404 - Repealed. June 30, 1947, ch. 166, title II, § 206(c), 61 Stat. 208"
 usc_title: 43
 usc_section: "404"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 404"
-generated_at: "2026-11-23T21:26:19.775Z"
+generated_at: "2026-12-06T16:16:34.897Z"
 status: "repealed"
 ---
 
-# §§ 403, 404. Repealed. June 30, 1947, ch. 166 , title II, § 206(c), 61 Stat. 208
+# §§ 403, 404. Repealed. June 30, 1947, ch. 166, title II, § 206(c), 61 Stat. 208
 
+
+## Notes
+
+Section 403, acts May 12, 1933, ch. 25, title II, § 36, 48 Stat. 49; June 16, 1933, ch. 101, § 19, 48 Stat. 308; June 19, 1934, ch. 653, § 11, 48 Stat. 1110; June 27, 1934, ch. 851, 48 Stat. 1269, related to refinancing agricultural improvement districts.
+Section 404, act May 12, 1933, ch. 25, title II, § 37, 48 Stat. 50, related to advances by the former Reconstruction Finance Corporation.

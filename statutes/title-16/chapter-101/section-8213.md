@@ -3,9 +3,9 @@ title: "Section 8213 - Prohibition against implementation of regulatory authorit
 usc_title: 16
 usc_section: "8213"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8213"
-generated_at: "2026-11-23T21:25:52.076Z"
+generated_at: "2026-12-06T16:16:07.809Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Any Partnership designated under this chapter—
 
-  - **(1)** shall be for the sole purpose of promoting fish conservation; and
-  - **(2)** shall not be used to implement any regulatory authority of any Federal agency.
+- **(1)** shall be for the sole purpose of promoting fish conservation; and
+- **(2)** shall not be used to implement any regulatory authority of any Federal agency.
 
 ## Source Credit
 

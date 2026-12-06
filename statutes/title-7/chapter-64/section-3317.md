@@ -3,9 +3,9 @@ title: "Section 3317 - Program evaluation studies"
 usc_title: 7
 usc_section: "3317"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3317"
-generated_at: "2026-11-23T21:25:28.331Z"
+generated_at: "2026-12-06T16:15:46.398Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1471](https://www.govinfo.gov/link/plaw/95/public/113), as added [Pub. L. 97–98, title XIV, § 1439(a)](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1314](https://www.govinfo.gov/link/statute/95/1314).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of “this chapter”, referred to in subsec. (a), see note set out under section 3102 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 22, 1981, see section 1801 of Pub. L. 97–98, set out as a note under section 4301 of this title.

@@ -3,51 +3,33 @@ title: "Section 40308 - Space grant review panel"
 usc_title: 51
 usc_section: "40308"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 40308"
-generated_at: "2026-11-23T21:26:42.542Z"
+generated_at: "2026-12-06T16:16:55.137Z"
 status: "active"
 ---
 
 # § 40308. Space grant review panel
 
-- **(a)** The Administrator shall establish an independent committee known as the space grant review panel, which shall not be subject to the provisions of chapter 10 of title 5.
-- **(b)** The panel shall take such steps as may be necessary to review, and shall advise the Administrator with respect to—
+- **(a)** Establishment.— The Administrator shall establish an independent committee known as the space grant review panel, which shall not be subject to the provisions of chapter 10 of title 5.
+- **(b)** Duties.— The panel shall take such steps as may be necessary to review, and shall advise the Administrator with respect to—
   - **(1)** applications or proposals for, and performance under, grants and contracts awarded pursuant to sections 40304 and 40305 of this title;
   - **(2)** the space grant fellowship program;
   - **(3)** the designation and operation of space grant colleges and space grant regional consortia, and the operation of space grant and fellowship programs;
-  - **(4)** the formulation and application of the planning guidelines and priorities pursuant to subsections (a) and (b)(1) of section 40303 of this title ; and
+  - **(4)** the formulation and application of the planning guidelines and priorities pursuant to subsections (a) and (b)(1) of section 40303 of this title; and
   - **(5)** such other matters as the Administrator refers to the panel for review and advice.
-- **(c)** The Administrator shall make available to the panel any information, personnel, and administrative services and assistance which is reasonable to carry out the duties of the panel.
-- **(d)**
-  - **(1)** The Administrator shall appoint the voting members of the panel. A majority of the voting members shall be individuals who, by reason of knowledge, experience, or training, are especially qualified in one or more of the disciplines and fields related to space. The other voting members shall be individuals who, by reason of knowledge, experience, or training, are especially qualified in, or representative of, education, extension services, State government, industry, economics, planning, or any other activity related to efforts to enhance the understanding, assessment, development, or utilization of space resources. The Administrator shall consider the potential conflict of interest of any individual in making appointments to the panel.
-  - **(2)** The Administrator shall select one voting member to serve as the Chairman and another voting member to serve as the Vice Chairman. The Vice Chairman shall act as Chairman in the absence or incapacity of the Chairman.
-  - **(3)** Voting members of the panel who are not Federal employees shall be reimbursed for actual and reasonable expenses incurred in the performance of such duties.
-  - **(4)** The panel shall meet on a biannual basis and, at any other time, at the call of the Chairman or upon the request of a majority of the voting members or of the Administrator.
-  - **(5)** The panel may exercise such powers as are reasonably necessary in order to carry out the duties enumerated in subsection (b).
+- **(c)** Personnel and Administrative Services.— The Administrator shall make available to the panel any information, personnel, and administrative services and assistance which is reasonable to carry out the duties of the panel.
+- **(d)** Members.—
+  - **(1)** Appointment.— The Administrator shall appoint the voting members of the panel. A majority of the voting members shall be individuals who, by reason of knowledge, experience, or training, are especially qualified in one or more of the disciplines and fields related to space. The other voting members shall be individuals who, by reason of knowledge, experience, or training, are especially qualified in, or representative of, education, extension services, State government, industry, economics, planning, or any other activity related to efforts to enhance the understanding, assessment, development, or utilization of space resources. The Administrator shall consider the potential conflict of interest of any individual in making appointments to the panel.
+  - **(2)** Chairman and vice chairman.— The Administrator shall select one voting member to serve as the Chairman and another voting member to serve as the Vice Chairman. The Vice Chairman shall act as Chairman in the absence or incapacity of the Chairman.
+  - **(3)** Reimbursement for expenses.— Voting members of the panel who are not Federal employees shall be reimbursed for actual and reasonable expenses incurred in the performance of such duties.
+  - **(4)** Meetings.— The panel shall meet on a biannual basis and, at any other time, at the call of the Chairman or upon the request of a majority of the voting members or of the Administrator.
+  - **(5)** Powers.— The panel may exercise such powers as are reasonably necessary in order to carry out the duties enumerated in subsection (b).
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40308 | 42 U.S.C. 2486h . | Pub. L. 100–147, title II, § 210 , Oct. 30, 1987 , 101 Stat. 874 . |
+| 40308 | 42 U.S.C. 2486h. | Pub. L. 100–147, title II, § 210, Oct. 30, 1987, 101 Stat. 874. |
 
-
-Establishment
-
-Duties
-
-Personnel and Administrative Services
-
-Members.—
-
-Appointment
-
-Chairman and vice chairman
-
-Reimbursement for expenses
-
-Meetings
-
-Powers
 
 Historical and Revision Notes
 
@@ -64,3 +46,9 @@ Oct. 30, 1987
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3387](https://www.govinfo.gov/link/statute/124/3387); [Pub. L. 117–286, § 4(a)(325)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4341](https://www.govinfo.gov/link/statute/136/4341).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40308 42 U.S.C. 2486h. Pub. L. 100–147, title II, § 210, Oct. 30, 1987, 101 Stat. 874. In subsection (a), the word “provisions” is substituted for “provisons” to correct an error in the law.
+Editorial Notes
+Amendments 2022—Subsec. (a). Pub. L. 117–286 substituted “chapter 10 of title 5.” for “the Federal Advisory Committee Act (5 App. U.S.C.).”

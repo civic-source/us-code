@@ -3,9 +3,9 @@ title: "Section 1695 - Federal education and health care programs; nonapplicabil
 usc_title: 48
 usc_section: "1695"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1695"
-generated_at: "2026-11-23T21:26:38.021Z"
+generated_at: "2026-12-06T16:16:48.574Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, except in cases in which the Federal
 ## Source Credit
 
 *([Pub. L. 96–205, title I, § 104](https://www.govinfo.gov/link/plaw/96/public/205), Mar. 12, 1980, [94 Stat. 85](https://www.govinfo.gov/link/statute/94/85); [Pub. L. 96–597, title IV, § 403](https://www.govinfo.gov/link/plaw/96/public/597), Dec. 24, 1980, [94 Stat. 3479](https://www.govinfo.gov/link/statute/94/3479).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Pub. L. 96–597 substituted “and shall continue to be available to the extent said territory or its successor or successors are eligible to participate in such programs. Participation” for “nor shall participation”, “governments shall not be denied” for “governments be denied” and inserted “and shall continue at such levels as the Congress may provide in appropriation Acts.” after “United States Congress”.

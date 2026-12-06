@@ -3,9 +3,9 @@ title: "Section 1389 - Personnel"
 usc_title: 7
 usc_section: "1389"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1389"
-generated_at: "2026-11-23T21:25:28.059Z"
+generated_at: "2026-12-06T16:15:46.062Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary is authorized and directed to provide for the execution by the Agr
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 389, [52 Stat. 69](https://www.govinfo.gov/link/statute/52/69).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title. Functions of Agricultural Adjustment Administration transferred to Secretary of Agriculture by 1946 Reorg. Plan No. 3, § 501, eff. July 16, 1946, 11 F.R. 7877, 60 Stat. 1100, set out in the Appendix to Title 5, Government Organization and Employees. See note set out under section 610 of this title. Agricultural Adjustment Administration consolidated with other agencies into Agricultural Conservation and Adjustment Administration for duration of war, see Ex. Ord. No. 9069.

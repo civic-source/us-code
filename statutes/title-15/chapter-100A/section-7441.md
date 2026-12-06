@@ -3,32 +3,32 @@ title: "Section 7441 - Cybersecurity competitions and challenges"
 usc_title: 15
 usc_section: "7441"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7441"
-generated_at: "2026-11-23T21:25:40.058Z"
+generated_at: "2026-12-06T16:15:58.711Z"
 status: "active"
 ---
 
 # § 7441. Cybersecurity competitions and challenges
 
-- **(a)** The Secretary of Commerce, Director of the National Science Foundation, and Secretary of Homeland Security, in consultation with the Director of the Office of Personnel Management, shall—
-  - **(1)** support competitions and challenges under section 3719 of this title (as amended by section 105 of the America COMPETES Reauthorization Act of 2010 ( 124 Stat. 3989 )) or any other provision of law, as appropriate—
+- **(a)** In general The Secretary of Commerce, Director of the National Science Foundation, and Secretary of Homeland Security, in consultation with the Director of the Office of Personnel Management, shall—
+  - **(1)** support competitions and challenges under section 3719 of this title (as amended by section 105 of the America COMPETES Reauthorization Act of 2010 (124 Stat. 3989)) or any other provision of law, as appropriate—
     - **(A)** to identify, develop, and recruit talented individuals to perform duties relating to the security of information technology in Federal, State, local, and tribal government agencies, and the private sector; or
     - **(B)** to stimulate innovation in basic and applied cybersecurity research, technology development, and prototype demonstration that has the potential for application to the information technology activities of the Federal Government; and
   - **(2)** ensure the effective operation of the competitions and challenges under this section.
-- **(b)** Participants in the competitions and challenges under subsection (a)(1) may include—
+- **(b)** Participation Participants in the competitions and challenges under subsection (a)(1) may include—
   - **(1)** students enrolled in grades 9 through 12;
   - **(2)** students enrolled in a postsecondary program of study leading to a baccalaureate degree at an institution of higher education;
   - **(3)** students enrolled in a postbaccalaureate program of study at an institution of higher education;
   - **(4)** institutions of higher education and research institutions;
   - **(5)** veterans; and
   - **(6)** other groups or individuals that the Secretary of Commerce, Director of the National Science Foundation, and Secretary of Homeland Security determine appropriate.
-- **(c)** Competitions and challenges under this section may be carried out through affiliation and cooperative agreements with—
+- **(c)** Affiliation and cooperative agreements Competitions and challenges under this section may be carried out through affiliation and cooperative agreements with—
   - **(1)** Federal agencies;
   - **(2)** regional, State, or school programs supporting the development of cyber professionals;
   - **(3)** State, local, and tribal governments; or
   - **(4)** other private sector organizations.
-- **(d)** Competitions and challenges under subsection (a)(1)(A) shall be designed to identify, develop, and recruit exceptional talent relating to—
+- **(d)** Areas of skill Competitions and challenges under subsection (a)(1)(A) shall be designed to identify, develop, and recruit exceptional talent relating to—
   - **(1)** ethical hacking;
   - **(2)** penetration testing;
   - **(3)** vulnerability assessment;
@@ -37,11 +37,16 @@ status: "active"
   - **(6)** cyber forensics;
   - **(7)** offensive and defensive cyber operations; and
   - **(8)** other areas the Secretary of Commerce, Director of the National Science Foundation, and Secretary of Homeland Security consider necessary to fulfill the cybersecurity mission.
-- **(e)** In selecting topics for competitions and challenges under subsection (a)(1), the Secretary of Commerce, Director of the National Science Foundation, and Secretary of Homeland Security—
+- **(e)** Topics In selecting topics for competitions and challenges under subsection (a)(1), the Secretary of Commerce, Director of the National Science Foundation, and Secretary of Homeland Security—
   - **(1)** shall consult widely both within and outside the Federal Government; and
   - **(2)** may empanel advisory committees.
-- **(f)** The Director of the Office of Personnel Management may support, as appropriate, internships or other work experience in the Federal Government to the winners of the competitions and challenges under this section.
+- **(f)** Internships The Director of the Office of Personnel Management may support, as appropriate, internships or other work experience in the Federal Government to the winners of the competitions and challenges under this section.
 
 ## Source Credit
 
 *([Pub. L. 113–274, title III, § 301](https://www.govinfo.gov/link/plaw/113/public/274), Dec. 18, 2014, [128 Stat. 2981](https://www.govinfo.gov/link/statute/128/2981).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 3719 of this title (as amended by section 105 of the America COMPETES Reauthorization Act of 2010 (124 Stat. 3989)), referred to in subsec. (a)(1), probably means section 3719 of this title as enacted by section 105(a) of Pub. L. 111–358.

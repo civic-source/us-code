@@ -3,9 +3,9 @@ title: "Section 1582 - Search of persons and baggage; regulations"
 usc_title: 19
 usc_section: "1582"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1582"
-generated_at: "2026-11-23T21:25:42.727Z"
+generated_at: "2026-12-06T16:16:01.525Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Treasury may prescribe regulations for the search of person
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 582, [46 Stat. 748](https://www.govinfo.gov/link/statute/46/748).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in R.S. § 3064, which was superseded by act Sept. 21, 1922, ch. 356, title IV, § 582, 42 Stat. 979, and was repealed by section 642 thereof. Section 582 of the 1922 act was superseded by section 582 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.

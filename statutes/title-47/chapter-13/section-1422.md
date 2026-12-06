@@ -3,16 +3,16 @@ title: "Section 1422 - Public safety broadband network"
 usc_title: 47
 usc_section: "1422"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1422"
-generated_at: "2026-11-23T21:26:36.096Z"
+generated_at: "2026-12-06T16:16:48.193Z"
 status: "active"
 ---
 
 # § 1422. Public safety broadband network
 
-- **(a)** The First Responder Network Authority shall ensure the establishment of a nationwide, interoperable public safety broadband network.
-- **(b)** The nationwide public safety broadband network shall be based on a single, national network architecture that evolves with technological advancements and initially consists of—
+- **(a)** Establishment The First Responder Network Authority shall ensure the establishment of a nationwide, interoperable public safety broadband network.
+- **(b)** Network components The nationwide public safety broadband network shall be based on a single, national network architecture that evolves with technological advancements and initially consists of—
   - **(1)** a core network that—
     - **(A)** consists of national and regional data centers, and other elements and functions that may be distributed geographically, all of which shall be based on commercial standards; and
     - **(B)** provides the connectivity between—
@@ -20,7 +20,7 @@ status: "active"
       - **(ii)** the public Internet or the public switched network, or both; and
   - **(2)** a radio access network that—
     - **(A)** consists of all cell site equipment, antennas, and backhaul equipment, based on commercial standards, that are required to enable wireless communications with devices using the public safety broadband spectrum; and
-    - **(B)** shall be developed, constructed, managed, maintained, and operated taking into account the plans developed in the State, local, and tribal planning and implementation grant program under section 1442(a) of this title .
+    - **(B)** shall be developed, constructed, managed, maintained, and operated taking into account the plans developed in the State, local, and tribal planning and implementation grant program under section 1442(a) of this title.
 
 ## Source Credit
 

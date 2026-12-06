@@ -3,15 +3,15 @@ title: "Section 6503 - Training and monitoring"
 usc_title: 5
 usc_section: "6503"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6503"
-generated_at: "2026-11-23T21:25:23.332Z"
+generated_at: "2026-12-06T16:15:41.260Z"
 status: "active"
 ---
 
 # § 6503. Training and monitoring
 
-- **(a)** The head of each executive agency shall ensure that—
+- **(a)** In General.— The head of each executive agency shall ensure that—
   - **(1)** an interactive telework training program is provided to—
     - **(A)** employees eligible to participate in the telework program of the agency; and
     - **(B)** all managers of teleworkers;
@@ -22,12 +22,13 @@ status: "active"
     - **(C)** work requirements; or
     - **(D)** other acts involving managerial discretion; and
   - **(4)** when determining what constitutes diminished employee performance, the agency shall consult the performance management guidelines of the Office of Personnel Management.
-- **(b)** The head of an executive agency may provide for an exemption from the training requirements under subsection (a), if the head of that agency determines that the training would be unnecessary because the employee is already teleworking under a work arrangement in effect before the date of enactment of this chapter.
-
-In General
-
-Training Requirement Exemptions
+- **(b)** Training Requirement Exemptions.— The head of an executive agency may provide for an exemption from the training requirements under subsection (a), if the head of that agency determines that the training would be unnecessary because the employee is already teleworking under a work arrangement in effect before the date of enactment of this chapter.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–292, § 2(a)](https://www.govinfo.gov/link/plaw/111/public/292), Dec. 9, 2010, [124 Stat. 3166](https://www.govinfo.gov/link/statute/124/3166).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this chapter, referred to in subsec. (b), is the date of enactment of Pub. L. 111–292, which was approved Dec. 9, 2010.

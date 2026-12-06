@@ -3,9 +3,9 @@ title: "Section 11323 - Consolidation, merger, and acquisition of control"
 usc_title: 49
 usc_section: "11323"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11323"
-generated_at: "2026-11-23T21:26:40.678Z"
+generated_at: "2026-12-06T16:16:52.925Z"
 status: "active"
 ---
 
@@ -27,3 +27,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 838](https://www.govinfo.gov/link/statute/109/838).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11343 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). A prior section 11323, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1433; Pub. L. 99–521, § 10(a), (b)(1), Oct. 22, 1986, 100 Stat. 2997, related to limitation on ownership of other carriers by household goods freight forwarders, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

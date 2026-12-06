@@ -3,22 +3,22 @@ title: "Section 4107 - Functions of Foreign Service Labor Relations Board"
 usc_title: 22
 usc_section: "4107"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4107"
-generated_at: "2026-11-23T21:25:58.626Z"
+generated_at: "2026-12-06T16:16:14.210Z"
 status: "active"
 ---
 
 # § 4107. Functions of Foreign Service Labor Relations Board
 
-- **(a)** The Board shall—
+- **(a)** General provisions The Board shall—
   - **(1)** supervise or conduct elections and determine whether a labor organization has been selected as the exclusive representative by a majority of employees who cast valid ballots and otherwise administer the provisions of this subchapter relating to the according of exclusive recognition to a labor organization;
   - **(2)** resolve complaints of alleged unfair labor practices;
   - **(3)** resolve issues relating to the obligation to bargain in good faith;
-  - **(4)** resolve disputes concerning the effect, the interpretation, or a claim of breach of a collective bargaining agreement, in accordance with section 4114 of this title ; and
+  - **(4)** resolve disputes concerning the effect, the interpretation, or a claim of breach of a collective bargaining agreement, in accordance with section 4114 of this title; and
   - **(5)** take any action considered necessary to administer effectively the provisions of this subchapter.
-- **(b)** Decisions of the Board under this subchapter shall be consistent with decisions rendered by the Authority under chapter 71 of title 5, other than in cases in which the Board finds that special circumstances require otherwise. Decisions of the Board under this subchapter shall not be construed as precedent by the Authority, or any court or other authority, for any decision under chapter 71 of title 5.
-- **(c)** In order to carry out its functions under this subchapter—
+- **(b)** Consistency or precedence of decisions under other provisions of law Decisions of the Board under this subchapter shall be consistent with decisions rendered by the Authority under chapter 71 of title 5, other than in cases in which the Board finds that special circumstances require otherwise. Decisions of the Board under this subchapter shall not be construed as precedent by the Authority, or any court or other authority, for any decision under chapter 71 of title 5.
+- **(c)** Implementation In order to carry out its functions under this subchapter—
   - **(1)** the Board shall by regulation adopt procedures to apply in the administration of this subchapter; and
   - **(2)** the Board may—
     - **(A)** adopt other regulations concerning its functions under this subchapter;

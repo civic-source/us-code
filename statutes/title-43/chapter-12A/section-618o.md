@@ -3,9 +3,9 @@ title: "Section 618o - Short title"
 usc_title: 43
 usc_section: "618o"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 618o"
-generated_at: "2026-11-23T21:26:19.798Z"
+generated_at: "2026-12-06T16:16:34.934Z"
 status: "active"
 ---
 

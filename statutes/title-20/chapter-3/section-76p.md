@@ -3,9 +3,9 @@ title: "Section 76p - Acceptance and disposition of gifts to the United States c
 usc_title: 20
 usc_section: "76p"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 76p"
-generated_at: "2026-11-23T21:25:46.923Z"
+generated_at: "2026-12-06T16:16:03.349Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Treasury is authorized to accept on behalf of the United St
 ## Source Credit
 
 *([Pub. L. 85–874, § 10](https://www.govinfo.gov/link/plaw/85/public/874), as added [Pub. L. 88–260, § 1(6)](https://www.govinfo.gov/link/plaw/88/public/260), Jan. 23, 1964, [78 Stat. 5](https://www.govinfo.gov/link/statute/78/5); amended [Pub. L. 103–279, § 6](https://www.govinfo.gov/link/plaw/103/public/279), July 21, 1994, [108 Stat. 1415](https://www.govinfo.gov/link/statute/108/1415).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–279 substituted “which the Secretary finds” for “which he finds” and “the judgment of the Secretary” for “his judgment”.

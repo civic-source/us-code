@@ -3,9 +3,9 @@ title: "Section 3020 - Advance funding"
 usc_title: 42
 usc_section: "3020"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3020"
-generated_at: "2026-11-23T21:26:32.471Z"
+generated_at: "2026-12-06T16:16:44.917Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–73, title II, § 209](https://www.govinfo.gov/link/plaw/89/public/73), formerly § 210, as added [Pub. L. 93–29, title II, § 201(c)](https://www.govinfo.gov/link/plaw/93/public/29), May 3, 1973, [87 Stat. 36](https://www.govinfo.gov/link/statute/87/36); renumbered § 209 and amended [Pub. L. 97–115, § 2(e)(2)](https://www.govinfo.gov/link/plaw/97/public/115), (i), Dec. 29, 1981, [95 Stat. 1596](https://www.govinfo.gov/link/statute/95/1596).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 209 of Pub. L. 89–73 was renumbered section 208 and is classified to section 3019 of this title.
+Amendments 1981—Subsec. (b). Pub. L. 97–115, § 2(i), substituted “subsection (a) shall apply” for “the amendment made by subsection (a) shall apply”.

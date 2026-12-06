@@ -3,17 +3,22 @@ title: "Section 1971 - Contributions of meals and refreshments during emergency 
 usc_title: 2
 usc_section: "1971"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1971"
-generated_at: "2026-11-23T21:25:21.266Z"
+generated_at: "2026-12-06T16:15:39.623Z"
 status: "active"
 ---
 
 # § 1971. Contributions of meals and refreshments during emergency duty
 
-At any time on or after November 12, 2001 , the United States Capitol Police may accept contributions of meals and refreshments in support of activities of the United States Capitol Police during a period of emergency (as determined by the Capitol Police Board).
+At any time on or after November 12, 2001, the United States Capitol Police may accept contributions of meals and refreshments in support of activities of the United States Capitol Police during a period of emergency (as determined by the Capitol Police Board).
 
 
 ## Source Credit
 
 *([Pub. L. 107–68, title I, § 121](https://www.govinfo.gov/link/plaw/107/public/68), Nov. 12, 2001, [115 Stat. 576](https://www.govinfo.gov/link/statute/115/576).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 206d of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.

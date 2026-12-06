@@ -3,21 +3,25 @@ title: "Section 4501 - Purpose"
 usc_title: 19
 usc_section: "4501"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4501"
-generated_at: "2026-11-23T21:25:42.888Z"
+generated_at: "2026-12-06T16:16:01.833Z"
 status: "active"
 ---
 
 # § 4501. Purpose
 
-The purpose of this Act is to approve and implement the Agreement between the United States of America, the United Mexican States, and Canada entered into under the authority of section 4202(b) of this title .
+The purpose of this Act is to approve and implement the Agreement between the United States of America, the United Mexican States, and Canada entered into under the authority of section 4202(b) of this title.
 
-
-In General
-
-Proclamation Authority
 
 ## Source Credit
 
 *([Pub. L. 116–113, § 2](https://www.govinfo.gov/link/plaw/116/public/113), Jan. 29, 2020, [134 Stat. 13](https://www.govinfo.gov/link/statute/134/13).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 116–113, Jan. 29, 2020, 134 Stat. 11, known as the United States-Mexico-Canada Agreement Implementation Act. For complete classification of this Act to the Code, see Short Title note set out below and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 116–113, § 1(a), Jan. 29, 2020, 134 Stat. 11, provided that: “This Act [enacting this chapter, repealing chapter 21 of this title, and enacting, amending, and repealing numerous sections and provisions set out as notes in this title and in Title 8, Aliens and Nationality, Title 15, Commerce and Trade, Title 22, Foreign Relations and Intercourse, Title 26, Internal Revenue Code, Title 28, Judiciary and Judicial Procedure, Title 42, The Public Health and Welfare, and Title 49, Transportation] may be cited as the ‘United States-Mexico-Canada Agreement Implementation Act’.”
+Effective Date Pub. L. 116–113, title I, § 107, Jan. 29, 2020, 134 Stat. 19, provided that: “(a) In General.— Sections 1 through 3 [enacting this section, section 4502 of this title, and provisions set out as a note under this section] and this title [enacting subchapter I of this chapter] (other than section 103(c) [19 U.S.C. 4513(c)]) shall take effect on the date of the enactment of this Act [Jan. 29, 2020]. “(b) Proclamation Authority.— Section 103(c) shall take effect on the date on which the USMCA enters into force [July 1, 2020].” [For definition of “USMCA” as used in section 107(b) of Pub. L. 116–113, set out above, see section 4502 of this title.]

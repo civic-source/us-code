@@ -3,9 +3,9 @@ title: "Section 3172 - Termination or modification of economic development distr
 usc_title: 42
 usc_section: "3172"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3172"
-generated_at: "2026-11-23T21:26:32.543Z"
+generated_at: "2026-12-06T16:16:44.974Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary shall, by regulation, promulgate standards for the termination or 
 ## Source Credit
 
 *([Pub. L. 89–136, title IV, § 402](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 105–393, title I, § 102(a)](https://www.govinfo.gov/link/plaw/105/public/393), Nov. 13, 1998, [112 Stat. 3609](https://www.govinfo.gov/link/statute/112/3609).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3172, Pub. L. 89–136, title IV, § 404, as added Pub. L. 93–423, § 8, Sept. 27, 1974, 88 Stat. 1162; amended Pub. L. 94–487, title I, § 116, Oct. 12, 1976, 90 Stat. 2335; Pub. L. 96–506, § 1(8), Dec. 8, 1980, 94 Stat. 2745; Pub. L. 97–35, title XVIII, § 1821(a)(7), Aug. 13, 1981, 95 Stat. 766, authorized additional appropriations for Indian economic development, prior to repeal by Pub. L. 105–393, § 102(a). A prior section 402 of Pub. L. 89–136 was classified to section 3162 of this title prior to repeal by Pub. L. 105–393, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 11, 1999, see section 105 of Pub. L. 105–393, set out as a note under section 3121 of this title.

@@ -3,9 +3,9 @@ title: "Section 1866 - Divisions within Foundation"
 usc_title: 42
 usc_section: "1866"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1866"
-generated_at: "2026-11-23T21:26:32.230Z"
+generated_at: "2026-12-06T16:16:44.727Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ There shall be within the Foundation such Divisions as the Director, in consulta
 ## Source Credit
 
 *(May 10, 1950, ch. 171, § 8, formerly § 7, [64 Stat. 152](https://www.govinfo.gov/link/statute/64/152); renumbered § 8 and amended [Pub. L. 90–407](https://www.govinfo.gov/link/plaw/90/public/407), §§ 4, 6, July 18, 1968, [82 Stat. 363](https://www.govinfo.gov/link/statute/82/363), 364.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 8 of act May 10, 1950, which was classified to section 1867 of this title, was repealed by Pub. L. 90–407, § 4, July 18, 1968, 82 Stat. 363.
+Amendments 1968—Pub. L. 90–407, § 6, substituted provisions that there be within the Foundation such divisions as the Director, in consultation with the Board, may from time to time determine for provisions that, unless otherwise provided by the Board, there be within the Foundation a Division of Medical Research, a Division of Mathematical, Physical, and Engineering Sciences, a Division of Biological Sciences, a Division of Scientific Personnel and Education, and such other divisions as the Board deems necessary.
+Statutory Notes and Related Subsidiaries
+Consolidation of Directorates Pub. L. 96–516, § 18, Dec. 12, 1980, 94 Stat. 3009, directed National Science Foundation to consolidate all Directorates, including Science Education Directorate, under one roof, in present location of central administrative offices, on or before Aug. 1, 1982.
+Continuation of Existing Offices, Procedures, and Organization of the National Science Foundation Amendment by Pub. L. 90–407 intended to continue in effect the existing offices, procedures, and organization of the Foundation, see section 16 of Pub. L. 90–407, set out as a note under section 1862 of this title.

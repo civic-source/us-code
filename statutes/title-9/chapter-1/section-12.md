@@ -3,9 +3,9 @@ title: "Section 12 - Notice of motions to vacate or modify; service; stay of pro
 usc_title: 9
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 12"
-generated_at: "2026-11-23T21:25:24.636Z"
+generated_at: "2026-12-06T16:15:42.602Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Notice of a motion to vacate, modify, or correct an award must be served upon th
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 673](https://www.govinfo.gov/link/statute/61/673).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 12, 43 Stat. 885.

@@ -3,9 +3,9 @@ title: "Section 11123 - Situations requiring immediate action to serve the publi
 usc_title: 49
 usc_section: "11123"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11123"
-generated_at: "2026-11-23T21:26:40.677Z"
+generated_at: "2026-12-06T16:16:52.923Z"
 status: "active"
 ---
 
@@ -37,8 +37,18 @@ status: "active"
     - **(B)** the funding for such directed service required by subparagraph (B) of subsection (b)(3) is provided in advance in appropriations Acts.
 - **(d)** In carrying out this section, the Board shall require, to the maximum extent practicable, the use of employees who would normally have performed work in connection with the traffic subject to the action of the Board.
 - **(e)** For purposes of this section, the National Railroad Passenger Corporation and any entity providing commuter rail passenger transportation shall be considered rail carriers subject to the Board’s jurisdiction.
-- **(f)** For purposes of this section, the term “commuter rail passenger transportation” has the meaning given that term in section 24102(4). 1 1 See References in Text note below.
+- **(f)** For purposes of this section, the term “commuter rail passenger transportation” has the meaning given that term in section 24102(4).1 1 See References in Text note below.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 833](https://www.govinfo.gov/link/statute/109/833); amended [Pub. L. 108–199, div. F, title I, § 150(1)](https://www.govinfo.gov/link/plaw/108/public/199), Jan. 23, 2004, [118 Stat. 302](https://www.govinfo.gov/link/statute/118/302).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 24102 of this title, referred to in subsec. (f), was subsequently amended, and section 24102(4) no longer defines “commuter rail passenger transportation”. However, such term is defined elsewhere in that section.
+Prior Provisions A prior section 11123, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1422; Pub. L. 96–448, title II, § 226, Oct. 14, 1980, 94 Stat. 1930, related to situations requiring immediate action, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Amendments 2004—Subsec. (a). Pub. L. 108–199, § 150(1)(A)(i), inserted “failure of existing commuter rail passenger transportation operations caused by a cessation of service by the National Railroad Passenger Corporation,” after “cessation of operations,” in introductory provisions. Subsec. (a)(5). Pub. L. 108–199, § 150(1)(A)(ii)–(iv), added par. (5). Subsec. (b)(3). Pub. L. 108–199, § 150(1)(B), designated existing provisions as subpar. (A), substituted “Except as provided in subparagraph (B), when” for “When”, and added subpar. (B). Subsec. (c)(4). Pub. L. 108–199, § 150(1)(C), added par. (4). Subsecs. (e), (f). Pub. L. 108–199, § 150(1)(D), added subsecs. (e) and (f).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

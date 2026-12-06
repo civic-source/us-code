@@ -3,9 +3,9 @@ title: "Section 1547 - Alternative imprisonment maximum for certain offenses"
 usc_title: 18
 usc_section: "1547"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1547"
-generated_at: "2026-11-23T21:25:44.077Z"
+generated_at: "2026-12-06T16:16:04.800Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Notwithstanding any other provision of this title, the maximum term of imprisonment that may be imposed for an offense under this chapter (other than an offense under section 1545)—
 
-  - **(1)** if committed to facilitate a drug trafficking crime (as defined in 929(a)) is 15 years; and
-  - **(2)** if committed to facilitate an act of international terrorism (as defined in section 2331) is 20 years.
+- **(1)** if committed to facilitate a drug trafficking crime (as defined in 929(a)) is 15 years; and
+- **(2)** if committed to facilitate an act of international terrorism (as defined in section 2331) is 20 years.
 
 ## Source Credit
 

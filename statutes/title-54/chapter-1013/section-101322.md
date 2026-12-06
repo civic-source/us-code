@@ -3,9 +3,9 @@ title: "Section 101322 - Management development and training"
 usc_title: 54
 usc_section: "101322"
 chapter: 1013
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101322"
-generated_at: "2026-11-23T21:26:42.764Z"
+generated_at: "2026-12-06T16:16:55.410Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary shall maintain a clear plan for management training and developmen
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 101322 | 16 U.S.C. 5913 . | Pub. L. 105–391, title I, § 103 , Nov. 13, 1998 , 112 Stat. 3498 . |
+| 101322 | 16 U.S.C. 5913. | Pub. L. 105–391, title I, § 103, Nov. 13, 1998, 112 Stat. 3498. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Nov. 13, 1998
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3126](https://www.govinfo.gov/link/statute/128/3126).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101322 16 U.S.C. 5913. Pub. L. 105–391, title I, § 103, Nov. 13, 1998, 112 Stat. 3498. The word “maintain” is substituted for “Within 2 years after November 13, 1998 . . . develop” to eliminate obsolete words.

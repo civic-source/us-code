@@ -3,19 +3,19 @@ title: "Section 3351 - Special authorization for biosecurity planning and respon
 usc_title: 7
 usc_section: "3351"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3351"
-generated_at: "2026-11-23T21:25:28.335Z"
+generated_at: "2026-12-06T16:15:46.404Z"
 status: "active"
 ---
 
 # § 3351. Special authorization for biosecurity planning and response
 
-- **(a)** In addition to amounts for agricultural research, extension, and education under this chapter, there are authorized to be appropriated for agricultural research, education, and extension activities for biosecurity planning and response—
+- **(a)** Authorization of appropriations In addition to amounts for agricultural research, extension, and education under this chapter, there are authorized to be appropriated for agricultural research, education, and extension activities for biosecurity planning and response—
   - **(1)** such sums as are necessary for each of fiscal years 2002 through 2013;
   - **(2)** $20,000,000 for each of fiscal years 2014 through 2018; and
   - **(3)** $30,000,000 for each of fiscal years 2019 through 2023.
-- **(b)** Using any authority available to the Secretary, the Secretary shall use funds made available under this section to carry out agricultural research, education, and extension activities (including through competitive grants and cooperative agreements) for the following:
+- **(b)** Use of funds Using any authority available to the Secretary, the Secretary shall use funds made available under this section to carry out agricultural research, education, and extension activities (including through competitive grants and cooperative agreements) for the following:
   - **(1)** To reduce the vulnerability of the United States food and agricultural system to chemical or biological attack.
   - **(2)** To continue partnerships with institutions of higher education and other institutions to help form stable, long-term programs to enhance the biosecurity of the United States, including the coordination of the development, implementation, and enhancement of diverse capabilities for addressing threats to the Nation’s agricultural economy and food supply with special emphasis on planning, training, outreach, and research activities related to vulnerability analyses, incident response, and detection and prevention technologies.
   - **(3)** To award competitive grants and cooperative agreements to universities and qualified research institutions for research on counterbioterrorism.
@@ -25,3 +25,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1484](https://www.govinfo.gov/link/plaw/95/public/113), as added [Pub. L. 107–171, title VII, § 7221(a)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 452](https://www.govinfo.gov/link/statute/116/452); amended [Pub. L. 110–234, title VII, § 7142](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1232](https://www.govinfo.gov/link/statute/122/1232); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VII, § 7142, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1993; [Pub. L. 113–79, title VII, § 7126](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 877](https://www.govinfo.gov/link/statute/128/877); [Pub. L. 115–334, title VII, § 7135](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4802](https://www.govinfo.gov/link/statute/132/4802).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, and was translated as reading “this title”, meaning title XIV of Pub. L. 95–113, Sept. 29, 1977, 91 Stat. 981, known as the National Agricultural Research, Extension, and Teaching Policy Act of 1977, which is classified principally to this chapter, to reflect the probable intent of Congress. For complete classification of title XIV to the Code, see References in Text note set out under section 3102 of this title and Tables.
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2018—Subsec. (a)(3). Pub. L. 115–334, § 7135(1), added par. (3). Subsec. (b). Pub. L. 115–334, § 7135(2)(A), inserted “and cooperative agreements” after “competitive grants” in introductory provisions. Subsec. (b)(3). Pub. L. 115–334, § 7135(2)(B), substituted “award competitive grants and cooperative agreements” for “make competitive grants”. Subsec. (b)(5). Pub. L. 115–334, § 7135(2)(C), added par. (5). 2014—Subsec. (a). Pub. L. 113–79 substituted “response—” for “response such sums as are necessary for each of fiscal years 2002 through 2012.” and added pars. (1) and (2). 2008—Subsec. (a). Pub. L. 110–246, § 7142, substituted “2012” for “2007”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.

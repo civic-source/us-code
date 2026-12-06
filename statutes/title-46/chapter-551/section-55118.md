@@ -3,9 +3,9 @@ title: "Section 55118 - Foreign railroads whose road enters by ferry, tugboat, o
 usc_title: 46
 usc_section: "55118"
 chapter: 551
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 55118"
-generated_at: "2026-11-23T21:26:37.305Z"
+generated_at: "2026-12-06T16:16:49.593Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A foreign railroad, whose road enters the United States by ferry, tugboat, or to
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 55118 | 46 App.:316(c). | R.S. § 4370(c); restated June 11, 1940, ch. 324 , 54 Stat. 304 . |
+| 55118 | 46 App.:316(c). | R.S. § 4370(c); restated June 11, 1940, ch. 324, 54 Stat. 304. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ June 11, 1940, ch. 324
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1640](https://www.govinfo.gov/link/statute/120/1640).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 55118 46 App.:316(c). R.S. § 4370(c); restated June 11, 1940, ch. 324, 54 Stat. 304. The words “company or corporation” after “foreign railroad” are omitted as unnecessary. The words “vessel not having a coastwise endorsement” are substituted for “such vessel” (referring to a vessel described in 46 App. U.S.C. 316(a)) for clarity and because of the reorganization of the source material in the revised title. The words “However, the foreign railroad is subject to the same restrictions imposed by law on a vessel of the United States entering a port of the United States from the same foreign country” are substituted for “without being subject to any other or different restrictions than those imposed by law on any vessel of the United States entering ports of the United States from ports in the same foreign country” to eliminate unnecessary words. The words “Except as otherwise authorized by this chapter” are substituted for “except as authorized by section 883 of this Appendix” because of the reorganization of the source material in the revised title. The words “its Territories or possessions” are omitted as unnecessary because of the definition of “United States” in chapter 1 of the revised title.

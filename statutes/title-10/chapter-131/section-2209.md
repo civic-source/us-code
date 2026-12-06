@@ -3,9 +3,9 @@ title: "Section 2209 - Management funds"
 usc_title: 10
 usc_section: "2209"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2209"
-generated_at: "2026-11-23T21:25:32.573Z"
+generated_at: "2026-12-06T16:15:51.038Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2209(a) 2209(b) 2209(c) | 5:172e(a), (b). 5:172e(c) (last sentence). 5:172e(c) (less last sentence). 5:172e(d). | July 3, 1942, ch. 484 ; restated Aug. 10, 1949, ch. 412, § 11 (16th through 19th pars.), 63 Stat. 588 . |
+| 2209(a) 2209(b) 2209(c) | 5:172e(a), (b). 5:172e(c) (last sentence). 5:172e(c) (less last sentence). 5:172e(d). | July 3, 1942, ch. 484; restated Aug. 10, 1949, ch. 412, § 11 (16th through 19th pars.), 63 Stat. 588. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,7 @@ Aug. 10, 1949, ch. 412, § 11
 ## Source Credit
 
 *(Added [Pub. L. 87–651, title II, § 207(a)](https://www.govinfo.gov/link/plaw/87/public/651), Sept. 7, 1962, [76 Stat. 522](https://www.govinfo.gov/link/statute/76/522).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2209(a) 2209(b) 2209(c) 5:172e(a), (b). 5:172e(c) (last sentence). 5:172e(c) (less last sentence). 5:172e(d). July 3, 1942, ch. 484; restated Aug. 10, 1949, ch. 412, § 11 (16th through 19th pars.), 63 Stat. 588. In subsection (a), the second sentence is substituted for the second sentence of 5 U.S.C. 172e(a) and the first sentence (less last 21 words) of 5 U.S.C. 172e(b) which are omitted as unnecessary. In subsection (c), the 13th through 33d words of 5 U.S.C. 172e(d) are omitted as surplusage.

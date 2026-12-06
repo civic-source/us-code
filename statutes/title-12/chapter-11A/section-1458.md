@@ -3,9 +3,9 @@ title: "Section 1458 - Territorial applicability"
 usc_title: 12
 usc_section: "1458"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1458"
-generated_at: "2026-11-23T21:25:36.834Z"
+generated_at: "2026-12-06T16:15:55.689Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 153107 - Annual report"
 usc_title: 36
 usc_section: "153107"
 chapter: 1531
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 153107"
-generated_at: "2026-11-23T21:26:13.691Z"
+generated_at: "2026-12-06T16:16:30.047Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall submit an annual report to the Secretary of the Smithsonia
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 153107 | 36:18b (1st sentence). | Feb. 20, 1896, ch. 23, § 3 (1st sentence), 29 Stat. 9 . |
+| 153107 | 36:18b (1st sentence). | Feb. 20, 1896, ch. 23, § 3 (1st sentence), 29 Stat. 9. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ Feb. 20, 1896, ch. 23, § 3
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1423](https://www.govinfo.gov/link/statute/112/1423).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 153107 36:18b (1st sentence). Feb. 20, 1896, ch. 23, § 3 (1st sentence), 29 Stat. 9. The words “submit an annual report” are substituted for “report annually” for consistency in the revised title.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a report required under this section is listed on page 192), see section 3003 of Pub. L. 104–66, set out as a note under section 1113 of Title 31, Money and Finance.

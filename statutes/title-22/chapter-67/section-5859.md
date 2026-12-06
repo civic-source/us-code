@@ -3,17 +3,23 @@ title: "Section 5859 - International nonproliferation initiative"
 usc_title: 22
 usc_section: "5859"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5859"
-generated_at: "2026-11-23T21:25:58.671Z"
+generated_at: "2026-12-06T16:16:14.274Z"
 status: "active"
 ---
 
 # § 5859. International nonproliferation initiative
 
-- **(a)**
-- **(f)** This section shall not apply if the National Defense Authorization Act for Fiscal Year 1993 enacts the same authorities and requirements as are contained in this section and authorizes the appropriation of the same (or a greater) amount to carry out such authorities.
+- **(a)** to (e) Omitted
+- **(f)** Avoidance of duplicative authorizations This section shall not apply if the National Defense Authorization Act for Fiscal Year 1993 enacts the same authorities and requirements as are contained in this section and authorizes the appropriation of the same (or a greater) amount to carry out such authorities.
 
 ## Source Credit
 
 *([Pub. L. 102–511, title V, § 509](https://www.govinfo.gov/link/plaw/102/public/511), Oct. 24, 1992, [106 Stat. 3343](https://www.govinfo.gov/link/statute/106/3343).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Defense Authorization Act for Fiscal Year 1993, referred to in subsec. (f), is Pub. L. 102–484, Oct. 23, 1992, 106 Stat. 2315. For complete classification of this Act to the Code, see Tables. See Codification note below.
+Codification Section is comprised of section 509 of Pub. L. 102–511. Subsecs. (a) to (e) were omitted pursuant to subsec. (f) because section 1505 of the National Defense Authorization Act for Fiscal Year 1993, Pub. L. 102–484, which is classified to section 5859a of this title, enacted the same authorities and requirements as contained in subsecs. (a) to (e) and authorized the appropriation of the same or a greater amount to carry out such authorities.

@@ -3,9 +3,9 @@ title: "Section 102 - Dependent parents"
 usc_title: 38
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 102"
-generated_at: "2026-11-23T21:26:16.545Z"
+generated_at: "2026-12-06T16:16:31.277Z"
 status: "active"
 ---
 
@@ -18,3 +18,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1109](https://www.govinfo.gov/link/statute/72/1109); [Pub. L. 89–358, § 4(e)](https://www.govinfo.gov/link/plaw/89/public/358), (f), Mar. 3, 1966, [80 Stat. 24](https://www.govinfo.gov/link/statute/80/24); [Pub. L. 92–540, title IV, § 408](https://www.govinfo.gov/link/plaw/92/public/540), Oct. 24, 1972, [86 Stat. 1092](https://www.govinfo.gov/link/statute/86/1092); [Pub. L. 94–432, title IV, § 402](https://www.govinfo.gov/link/plaw/94/public/432), Sept. 30, 1976, [90 Stat. 1372](https://www.govinfo.gov/link/statute/90/1372); [Pub. L. 99–576, title VII, § 701(1)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3289](https://www.govinfo.gov/link/statute/100/3289); [Pub. L. 102–54, § 14(a)(2)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 282](https://www.govinfo.gov/link/statute/105/282); [Pub. L. 102–83, § 4(a)(1)](https://www.govinfo.gov/link/plaw/102/public/83), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 403–405](https://www.govinfo.gov/link/statute/105/403).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Subsecs. (a), (b). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. Subsec. (c). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary shall” for “Administrator shall”. Pub. L. 102–83, § 4(a)(1), substituted “administered by the Secretary” for “administered by the Veterans’ Administration”. Pub. L. 102–54 substituted “(c)” for “(C)” as subsec. designation. 1986—Pub. L. 99–576, § 701(1)(B), substituted “Dependent parents” for “Dependent parents; husbands” in section catchline. Subsec. (a). Pub. L. 99–576, § 701(1)(A)(ii), (iii), (v), struck out par. (1) designation and redesignated par. (2) of subsec. (a) as subsec. (b) and par. (3) of subsec. (a) as subsec. (C). Subsec. (b). Pub. L. 99–576, § 701(1)(A)(i), (iii), (iv), redesignated former subsec. (a)(2) as subsec. (b) and substituted “(1)” and “(2)” for “(A)” and “(B)”, respectively. Former subsec. (b), which read “For the purposes of this title, (1) the term ‘wife’ includes the husband of any female veteran; and (2) the term ‘widow’ includes the widower of any female veteran”, was struck out. Subsec. (c). Pub. L. 99–576, § 701(1)(A)(v), redesignated former subsec. (a)(3) as subsec. (C) and substituted “For the purposes of this section,” for “For the purposes of this subsection”. 1976—Subsec. (a)(2). Pub. L. 94–432 substituted prohibition against denial of dependency of a parent “(B) in any case in any State where the monthly income for a mother or father does not exceed minimum levels which the Administrator shall prescribe by regulation, giving due regard to the marital status of the mother or father and additional members of the family whom the mother or father is under a moral or legal obligation to support” for such prohibition “(B) in any case in any State where the monthly income for a mother or father, not living together, is not more than $105, or where the monthly income for a mother and father living together, is not more than $175, plus, in either case, $45, for each additional member of the family whom the father or mother is under a moral or legal obligation to support, as determined by the Administrator”. 1972—Pub. L. 92–540, § 408(2), substituted “Dependent parents; husbands” for “Dependent parents and dependent husbands” in section catchline. Subsec. (b). Pub. L. 92–540, § 408(1), struck out exception which made definition of terms inapplicable to chapter 19 of this title and struck out from definitions of “wife” and “widow” provisions relating to the ability of such persons to maintain and support themselves. 1966—Subsec. (a)(2). Pub. L. 89–358, § 4(e), substituted “Dependency” for “Except for the purposes of chapter 33 of this title, dependency”. Subsec. (b). Pub. L. 89–358, § 4(f), struck out from introductory parenthetical phrase reference to chapter 33 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–432 effective Sept. 30, 1976, see section 405(a) of Pub. L. 94–432, set out as a note under section 1521 of this title.

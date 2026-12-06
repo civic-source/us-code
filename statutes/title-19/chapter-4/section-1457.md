@@ -3,9 +3,9 @@ title: "Section 1457 - Time for unlading"
 usc_title: 19
 usc_section: "1457"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1457"
-generated_at: "2026-11-23T21:25:42.706Z"
+generated_at: "2026-12-06T16:16:01.488Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever any merchandise remains on board any vessel or vehicle from a foreign p
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 457, [46 Stat. 716](https://www.govinfo.gov/link/statute/46/716); [Pub. L. 91–271, title III, § 301(b)](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 287](https://www.govinfo.gov/link/statute/84/287).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in R.S. §§ 2879, 2880 and 2969 (as amended by act May 9, 1896, ch. 164, 29 Stat. 115), which were superseded by act Sept. 21, 1922, ch. 356, title IV, § 456, 42 Stat. 955, and were repealed by section 642 thereof. Section 456 of the 1922 act was superseded by section 457 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.
+Amendments 1970—Pub. L. 91–271 substituted reference to appropriate customs officer for reference to collector.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment For effective date of amendment by Pub. L. 91–271, see section 203 of Pub. L. 91–271, set out as a note under section 1500 of this title.

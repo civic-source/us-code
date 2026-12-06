@@ -3,9 +3,9 @@ title: "Section 190 - Sale of plants or tracts not needed for administrative or 
 usc_title: 25
 usc_section: "190"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 190"
-generated_at: "2026-11-23T21:25:54.548Z"
+generated_at: "2026-12-06T16:16:09.999Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Subject to applicable regulations under chapters 1 to 11 of title 40 and divisio
 ## Source Credit
 
 *(Apr. 12, 1924, ch. 93, [43 Stat. 93](https://www.govinfo.gov/link/statute/43/93); Oct. 31, 1951, ch. 654, § 2(16), [65 Stat. 707](https://www.govinfo.gov/link/statute/65/707).)*
+
+## Notes
+
+Editorial Notes
+Codification In text, “chapters 1 to 11 of title 40 and division C (except sections 3302, 3306(f), 3307(e), 3501(b), 3509, 3906, 4104, 4710, and 4711) of subtitle I of title 41” substituted for “the Federal Property and Administrative Services Act of 1949, as amended” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, which Act enacted Title 40, Public Buildings, Property, and Works, and Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.
+Amendments 1951—Act Oct. 31, 1951, inserted reference to applicable regulations of Federal Property and Administrative Services Act of 1949, as amended, at beginning of first par., and, in third par., struck out requirement that net proceeds of sales of Government-owned nontribal plants or lands be deposited in Treasury of United States.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

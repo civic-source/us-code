@@ -3,9 +3,9 @@ title: "Section 2134 - Art exhibits"
 usc_title: 2
 usc_section: "2134"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2134"
-generated_at: "2026-11-23T21:25:21.283Z"
+generated_at: "2026-12-06T16:15:39.638Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No work of art or manufacture other than the property of the United States shall
 ## Source Credit
 
 *(R.S. § 1815; Mar. 3, 1875, ch. 130, [18 Stat. 376](https://www.govinfo.gov/link/statute/18/376); Mar. 3, 1879, ch. 182, [20 Stat. 391](https://www.govinfo.gov/link/statute/20/391); [Pub. L. 110–437, title I, § 101(f)(2)](https://www.govinfo.gov/link/plaw/110/public/437), Oct. 20, 2008, [122 Stat. 4985](https://www.govinfo.gov/link/statute/122/4985).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 189 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. Section is based on act Mar. 3, 1879, popularly known as the “Sundry Civil Appropriation Act, fiscal year 1879”. R.S. § 1815 derived from act July 20, 1868, ch. 176, § 6, 15 Stat. 110.
+Amendments 2008—Pub. L. 110–437 inserted “Emancipation Hall of the Capitol Visitor Center,” after “Rotunda,”.

@@ -1,13 +1,19 @@
 ---
-title: "Section 6591 - Repealed. Pub. L. 116–94, div. E, title II, § 212(a)(3)(H) , Dec. 20, 2019 , 133 Stat. 2776"
+title: "Section 6591 - Repealed. Pub. L. 116–94, div. E, title II, § 212(a)(3)(H), Dec. 20, 2019, 133 Stat. 2776"
 usc_title: 2
 usc_section: "6591"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6591"
-generated_at: "2026-11-23T21:25:21.363Z"
+generated_at: "2026-12-06T16:15:39.712Z"
 status: "repealed"
 ---
 
-# § 6591. Repealed. Pub. L. 116–94, div. E, title II, § 212(a)(3)(H) , Dec. 20, 2019 , 133 Stat. 2776
+# § 6591. Repealed. Pub. L. 116–94, div. E, title II, § 212(a)(3)(H), Dec. 20, 2019, 133 Stat. 2776
 
+
+## Notes
+
+Section, Pub. L. 88–426, title II, § 203(g), Aug. 14, 1964, 78 Stat. 415; Pub. L. 93–371, § 4, Aug. 13, 1974, 88 Stat. 429; Pub. L. 94–59, title I, § 105, July 25, 1975, 89 Stat. 275; Pub. L. 116–94, div. E, title II, § 212(a)(3)(A), Dec. 20, 2019, 133 Stat. 2775, related to compensation of Sergeant at Arms and Doorkeeper of Senate.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on the later of the first day of the first applicable pay period beginning on or after Jan. 1, 2020, or the first day of the first applicable pay period beginning on or after Dec. 20, 2019, see section 212(c) of Pub. L. 116–94, set out as a note under section 282b of this title.

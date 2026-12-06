@@ -1,13 +1,20 @@
 ---
-title: "Section 4358 - Repealed. Pub. L. 105–244, title IX, § 920 , Oct. 7, 1998 , 112 Stat. 1831"
+title: "Section 4358 - Repealed. Pub. L. 105–244, title IX, § 920, Oct. 7, 1998, 112 Stat. 1831"
 usc_title: 20
 usc_section: "4358"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4358"
-generated_at: "2026-11-23T21:25:47.441Z"
+generated_at: "2026-12-06T16:16:03.777Z"
 status: "repealed"
 ---
 
-# § 4358. Repealed. Pub. L. 105–244, title IX, § 920 , Oct. 7, 1998 , 112 Stat. 1831
+# § 4358. Repealed. Pub. L. 105–244, title IX, § 920, Oct. 7, 1998, 112 Stat. 1831
 
+
+## Notes
+
+Section, Pub. L. 99–371, title II, § 208, as added Pub. L. 102–421, title I, § 138, Oct. 16, 1992, 106 Stat. 2162, related to scholarship program for deaf education or special education careers.
+A prior section 4358, Pub. L. 99–371, title II, § 208, formerly title IV, § 408, Aug. 4, 1986, 100 Stat. 792; renumbered title II, § 208, Pub. L. 102–421, title I, § 101(b)(5), (6), Oct. 16, 1992, 106 Stat. 2151, provided for a National Technical Institute for the Deaf endowment program, prior to repeal effective Oct. 1, 1992, by Pub. L. 102–421, title I, §§ 137(1), 161, Oct. 16, 1992, 106 Stat. 2159, 2164. See section 4357 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as an Effective Date of 1998 Amendment note under section 1001 of this title.

@@ -3,9 +3,9 @@ title: "Section 8988 - Premiums"
 usc_title: 5
 usc_section: "8988"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8988"
-generated_at: "2026-11-23T21:25:23.458Z"
+generated_at: "2026-12-06T16:15:41.469Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 - **(c)** The amount necessary to pay the premiums for enrollment may—
   - **(1)** in the case of an employee, be withheld from the pay of such an employee;
   - **(2)** in the case of an annuitant, be withheld from the annuity of such an annuitant;
-  - **(3)** in the case of a covered TRICARE-eligible individual who receives pay from the Federal Government or an annuity from the Federal Government due to the death of a member of the uniformed services (as defined in section 101 of title 10 ), and is not a former spouse of a member of the uniformed services, be withheld from—
+  - **(3)** in the case of a covered TRICARE-eligible individual who receives pay from the Federal Government or an annuity from the Federal Government due to the death of a member of the uniformed services (as defined in section 101 of title 10), and is not a former spouse of a member of the uniformed services, be withheld from—
     - **(A)** the pay (including retired pay) of such individual; or
     - **(B)** the annuity paid to such individual; or
   - **(4)** in the case of a covered TRICARE-eligible individual who is not described in paragraph (3), be billed to such individual directly.
@@ -31,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–496, § 3](https://www.govinfo.gov/link/plaw/108/public/496), Dec. 23, 2004, [118 Stat. 4009](https://www.govinfo.gov/link/statute/118/4009); amended [Pub. L. 114–328, div. A, title VII, § 715(b)(2)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2222](https://www.govinfo.gov/link/statute/130/2222).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsec. (c)(3), (4). Pub. L. 114–328 added pars. (3) and (4).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 applicable with respect to the first contract year for chapter 89A or 89B of this title, as applicable, that begins on or after Jan. 1, 2018, see section 715(c) of Pub. L. 114–328, set out as a note under section 8951 of this title.
+Effective Date Section effective Dec. 23, 2004, and applicable to contracts that take effect with respect to the calendar year 2006, see section 7 of Pub. L. 108–496, set out as a note under section 8951 of this title.

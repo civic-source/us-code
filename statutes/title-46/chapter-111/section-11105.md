@@ -3,9 +3,9 @@ title: "Section 11105 - Wages on discharge when vessel sold"
 usc_title: 46
 usc_section: "11105"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11105"
-generated_at: "2026-11-23T21:26:37.121Z"
+generated_at: "2026-12-06T16:16:49.428Z"
 status: "active"
 ---
 
@@ -30,3 +30,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 579](https://www.govinfo.gov/link/statute/97/579).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 11105 46:684 Section 11105 provides that when a United States vessel is sold in a foreign port, the seamen must be provided employment on another vessel, or passage to the port of original shipment.

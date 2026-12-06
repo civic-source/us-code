@@ -3,19 +3,22 @@ title: "Section 7384m - Expansion of list of beryllium vendors"
 usc_title: 42
 usc_section: "7384m"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7384m"
-generated_at: "2026-11-23T21:26:33.069Z"
+generated_at: "2026-12-06T16:16:45.428Z"
 status: "active"
 ---
 
 # § 7384m. Expansion of list of beryllium vendors
 
-  - **(6)** of this title any vendor, processor, or producer of beryllium or related products not previously listed under or designated for purposes of such section 7384 l
-  - **(6)** of this title if the President finds that such vendor, processor, or producer has been engaged in activities related to the production or processing of beryllium for sale to, or use by, the Department of Energy in a manner similar to the entities listed in such section 7384 l
-  - **(6)** of this title.
+Not later than December 31, 2002, the President may, in consultation with the Secretary of Energy, designate as a beryllium vendor for purposes of section 7384l(6) of this title any vendor, processor, or producer of beryllium or related products not previously listed under or designated for purposes of such section 7384l(6) of this title if the President finds that such vendor, processor, or producer has been engaged in activities related to the production or processing of beryllium for sale to, or use by, the Department of Energy in a manner similar to the entities listed in such section 7384l(6) of this title.
 
 
 ## Source Credit
 
-*([Pub. L. 106–398, § 1 [div. C, title XXXVI, § 3622]](https://www.govinfo.gov/link/plaw/106/public/398), Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–502.)*
+*([Pub. L. 106–398, § 1 \[div. C, title XXXVI, § 3622\]](https://www.govinfo.gov/link/plaw/106/public/398), Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–502.)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions For delegation of certain functions of the President under this section, see Ex. Ord. No. 13179, Dec. 7, 2000, 65 F.R. 77487, set out as a note under section 7384 of this title.

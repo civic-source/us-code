@@ -3,28 +3,28 @@ title: "Section 1813 - Procedures for the retention of incidentally acquired com
 usc_title: 50
 usc_section: "1813"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1813"
-generated_at: "2026-11-23T21:26:38.937Z"
+generated_at: "2026-12-06T16:16:50.796Z"
 status: "active"
 ---
 
 # § 1813. Procedures for the retention of incidentally acquired communications
 
-- **(a)** In this section:
-  - **(1)** The term “covered communication” means any nonpublic telephone or electronic communication acquired without the consent of a person who is a party to the communication, including communications in electronic storage.
-  - **(2)** The term “head of an element of the intelligence community” means, as appropriate—
+- **(a)** Definitions In this section:
+  - **(1)** Covered communication The term “covered communication” means any nonpublic telephone or electronic communication acquired without the consent of a person who is a party to the communication, including communications in electronic storage.
+  - **(2)** Head of an element of the intelligence community The term “head of an element of the intelligence community” means, as appropriate—
     - **(A)** the head of an element of the intelligence community; or
     - **(B)** the head of the department or agency containing such element.
-  - **(3)** The term “United States person” has the meaning given that term in section 1801 of this title .
-- **(b)**
-  - **(1)** Not later than 2 years after December 19, 2014 , each head of an element of the intelligence community shall adopt procedures approved by the Attorney General for such element that ensure compliance with the requirements of paragraph (3).
-  - **(2)** The procedures required by paragraph (1) shall be—
+  - **(3)** United States person The term “United States person” has the meaning given that term in section 1801 of this title.
+- **(b)** Procedures for covered communications
+  - **(1)** Requirement to adopt Not later than 2 years after December 19, 2014, each head of an element of the intelligence community shall adopt procedures approved by the Attorney General for such element that ensure compliance with the requirements of paragraph (3).
+  - **(2)** Coordination and approval The procedures required by paragraph (1) shall be—
     - **(A)** prepared in coordination with the Director of National Intelligence; and
     - **(B)** approved by the Attorney General prior to issuance.
-  - **(3)**
-    - **(A)** The procedures required by paragraph (1) shall apply to any intelligence collection activity not otherwise authorized by court order (including an order or certification issued by a court established under subsection (a) or (b) of section 1803 of this title ), subpoena, or similar legal process that is reasonably anticipated to result in the acquisition of a covered communication to or from a United States person and shall permit the acquisition, retention, and dissemination of covered communications subject to the limitation in subparagraph (B).
-    - **(B)** A covered communication shall not be retained in excess of 5 years, unless—
+  - **(3)** Procedures
+    - **(A)** Application The procedures required by paragraph (1) shall apply to any intelligence collection activity not otherwise authorized by court order (including an order or certification issued by a court established under subsection (a) or (b) of section 1803 of this title), subpoena, or similar legal process that is reasonably anticipated to result in the acquisition of a covered communication to or from a United States person and shall permit the acquisition, retention, and dissemination of covered communications subject to the limitation in subparagraph (B).
+    - **(B)** Limitation on retention A covered communication shall not be retained in excess of 5 years, unless—
       - **(i)** the communication has been affirmatively determined, in whole or in part, to constitute foreign intelligence or counterintelligence or is necessary to understand or assess foreign intelligence or counterintelligence;
       - **(ii)** the communication is reasonably believed to constitute evidence of a crime and is retained by a law enforcement agency;
       - **(iii)** the communication is enciphered or reasonably believed to have a secret meaning;
@@ -40,3 +40,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 113–293, title III, § 309](https://www.govinfo.gov/link/plaw/113/public/293), Dec. 19, 2014, [128 Stat. 3998](https://www.govinfo.gov/link/statute/128/3998).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Intelligence Authorization Act for Fiscal Year 2015, and not as part of the Foreign Intelligence Surveillance Act of 1978 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of “congressional intelligence committees” and “intelligence community” as used in this section, see section 2 of Pub. L. 113–293, set out as a note under section 3003 of this title.

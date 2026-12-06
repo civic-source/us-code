@@ -3,9 +3,9 @@ title: "Section 1771 - Conversion from Federal to State credit union and from St
 usc_title: 12
 usc_section: "1771"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1771"
-generated_at: "2026-11-23T21:25:36.939Z"
+generated_at: "2026-12-06T16:15:55.892Z"
 status: "active"
 ---
 
@@ -23,3 +23,12 @@ status: "active"
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title I, § 125, formerly § 26, as added [Pub. L. 86–354, § 1](https://www.govinfo.gov/link/plaw/86/public/354), Sept. 22, 1959, [73 Stat. 638](https://www.govinfo.gov/link/statute/73/638); amended [Pub. L. 91–206, § 2(1)](https://www.govinfo.gov/link/plaw/91/public/206), (3), Mar. 10, 1970, [84 Stat. 49](https://www.govinfo.gov/link/statute/84/49); renumbered title I, § 125, [Pub. L. 91–468, § 1(2)](https://www.govinfo.gov/link/plaw/91/public/468), Oct. 19, 1970, [84 Stat. 994](https://www.govinfo.gov/link/statute/84/994); amended [Pub. L. 95–630, title V, § 502(b)](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3681](https://www.govinfo.gov/link/statute/92/3681); [Pub. L. 97–320, title V, § 527](https://www.govinfo.gov/link/plaw/97/public/320), Oct. 15, 1982, [96 Stat. 1535](https://www.govinfo.gov/link/statute/96/1535).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of Canal Zone, referred to in text, see section 3602(b) of Title 22, Foreign Relations and Intercourse.
+Prior Provisions A prior section 1771, act June 26, 1934, ch. 750, § 21, as added July 9, 1937, ch. 471, 50 Stat. 487, related to allotment of space in Federal buildings, prior to the amendment of act June 26, 1934, by Pub. L. 86–354. See section 1770 of this title.
+Amendments 1982—Subsec. (a)(1). Pub. L. 97–320 substituted “of the credit union who vote on the proposal” for “, in person or in writing”, and inserted provision that the written notice of the proposition shall in boldface type state that the issue will be decided by a majority of the members who vote. 1978—Subsec. (b). Pub. L. 95–630 substituted “Board” for “Administrator” in two places. 1970—Pub. L. 91–206 substituted “Administration” for “Bureau” and “Administrator” for “Director” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–630 effective on expiration of 120 days after Nov. 10, 1978, and transitional provisions, see section 509 of Pub. L. 95–630, set out as a note under section 1752 of this title.

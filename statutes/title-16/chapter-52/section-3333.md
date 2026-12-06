@@ -3,18 +3,18 @@ title: "Section 3333 - Program approval"
 usc_title: 16
 usc_section: "3333"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3333"
-generated_at: "2026-11-23T21:25:51.968Z"
+generated_at: "2026-12-06T16:16:07.653Z"
 status: "active"
 ---
 
 # § 3333. Program approval
 
-- **(a)** The State shall submit its program and submit revisions, modifications, or amendments to the Secretary in accordance with standards established pursuant to section 3332 of this title and in such manner and form as the Secretary shall prescribe.
-- **(b)** Prior to approving such program or any revision, modification, or amendment, and authorizing Federal funds to be distributed in accordance with this subchapter, the Secretary must find that—
+- **(a)** Submission for approval The State shall submit its program and submit revisions, modifications, or amendments to the Secretary in accordance with standards established pursuant to section 3332 of this title and in such manner and form as the Secretary shall prescribe.
+- **(b)** Requirements for approval Prior to approving such program or any revision, modification, or amendment, and authorizing Federal funds to be distributed in accordance with this subchapter, the Secretary must find that—
   - **(1)** the State, acting through its chosen agency or agencies, has authority to carry out a commercial and charter vessel fleet reduction program in accordance with the provisions of this subchapter;
-  - **(2)** the State program provides that a fishing or charter vessel may not be purchased by the State from other than the person who owned the vessel on December 22, 1980 ;
+  - **(2)** the State program provides that a fishing or charter vessel may not be purchased by the State from other than the person who owned the vessel on December 22, 1980;
   - **(3)** the State program prevents the expenditure of a disproportionate amount of funds available for vessel acquisition on vessels owned by any one person;
   - **(4)** the State program prohibits the purchase of any fishing or charter vessel unless all State commercial and charter salmon fishing licenses attached to the vessel are also sold to the State;
   - **(5)** the State program provides that no person may purchase from the State any vessel which that person or a member of that person’s immediate family had previously sold to the State;
@@ -27,8 +27,12 @@ status: "active"
   - **(9)** the State program provides, with respect to marginally productive commercial salmon fishermen, for the purchase of their salmon fishing licenses, but not their fishing vessels;
   - **(10)** the State maintains a moratorium, or similar program, to preclude the issuance of new commercial or charter salmon fishing licenses; and
   - **(11)** the State has established a revolving fund for the operation of the fleet reduction program that includes an individual account for each category of fishing license (based on type of fishing gear used) and that any moneys received by the State or its agents from the resale of any fishing vessel or gear purchased under the program (A) shall be placed in such revolving fund, (B) shall, for at least 2 years from the date of the program’s inception, be placed in the appropriate individual account, and (C) shall be used exclusively to purchase commercial fishing and charter vessels and licenses in accordance with the provisions of this subchapter.
-- **(c)** The Secretary shall approve such program within ninety days of the date of receipt of the program if found to be consistent with this chapter and other applicable law. If the Secretary finds that such program is not in conformity with the provisions of this chapter or other applicable law, he shall return such program to the State with recommendations. Any revision, modification, or amendment to the program shall be approved within thirty days of receipt unless found to be inconsistent with this chapter or other applicable law.
+- **(c)** Secretarial action The Secretary shall approve such program within ninety days of the date of receipt of the program if found to be consistent with this chapter and other applicable law. If the Secretary finds that such program is not in conformity with the provisions of this chapter or other applicable law, he shall return such program to the State with recommendations. Any revision, modification, or amendment to the program shall be approved within thirty days of receipt unless found to be inconsistent with this chapter or other applicable law.
 
 ## Source Credit
 
 *([Pub. L. 96–561, title I, § 132](https://www.govinfo.gov/link/plaw/96/public/561), Dec. 22, 1980, [94 Stat. 3284](https://www.govinfo.gov/link/statute/94/3284).)*
+
+## Notes
+
+1 So in original. Probably should be “with”.

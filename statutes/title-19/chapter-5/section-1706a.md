@@ -3,9 +3,9 @@ title: "Section 1706a - Civil penalties for trading without required certificate
 usc_title: 19
 usc_section: "1706a"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1706a"
-generated_at: "2026-11-23T21:25:42.761Z"
+generated_at: "2026-12-06T16:16:01.577Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever a vessel, entitled to be documented and not so documented, is employed 
 ## Source Credit
 
 *(June 19, 1886, ch. 421, § 7, [24 Stat. 81](https://www.govinfo.gov/link/statute/24/81); Aug. 5, 1935, ch. 438, title III, § 314, [49 Stat. 529](https://www.govinfo.gov/link/statute/49/529); [Pub. L. 96–594, title I, § 126(e)](https://www.govinfo.gov/link/plaw/96/public/594), Dec. 24, 1980, [94 Stat. 3459](https://www.govinfo.gov/link/statute/94/3459).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Aug. 5, 1935, ch. 438, which comprises this chapter. Section was classified to section 319 of the former Appendix to Title 46, Shipping, prior to the completion of the enactment of Title 46 by Pub. L. 109–304, Oct. 6, 2006, 120 Stat. 1485.
+Amendments 1980—Pub. L. 96–594 substituted provisions relating to violations and penalties for employment in a trade of a vessel entitled to be documented but not so documented for provisions relating to fines and penalties for trading without a license by a vessel twenty tons or upward, and struck out provisions respecting expiration of a license while a vessel is at sea. 1935—Act Aug. 5, 1935, provided for forfeiture, to deem marks, etc., prima facie evidence of foreign origin of merchandise, and to substitute “said fine or forfeiture” for “said fine of $30” in last sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Pub. L. 96–594, title I, § 128, Dec. 24, 1980, 94 Stat. 3461, provided in part that the amendment made by Pub. L. 96–594 is effective on first day of eighteenth month following December 1980.

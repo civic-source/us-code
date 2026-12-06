@@ -1,13 +1,17 @@
 ---
-title: "Section 2487d - Repealed. Pub. L. 105–362, title XI, § 1101(g) , Nov. 10, 1998 , 112 Stat. 3292"
+title: "Section 2487d - Repealed. Pub. L. 105–362, title XI, § 1101(g), Nov. 10, 1998, 112 Stat. 3292"
 usc_title: 42
 usc_section: "2487d"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2487d"
-generated_at: "2026-11-23T21:26:32.424Z"
+generated_at: "2026-12-06T16:16:44.879Z"
 status: "repealed"
 ---
 
-# § 2487d. Repealed. Pub. L. 105–362, title XI, § 1101(g) , Nov. 10, 1998 , 112 Stat. 3292
+# § 2487d. Repealed. Pub. L. 105–362, title XI, § 1101(g), Nov. 10, 1998, 112 Stat. 3292
 
+
+## Notes
+
+Section, Pub. L. 102–588, title VI, § 605, Nov. 4, 1992, 106 Stat. 5131, related to joint studies with the republics of former Soviet Union in biomedical research.

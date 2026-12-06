@@ -3,9 +3,9 @@ title: "Section 51905 - Flags and grave markers"
 usc_title: 46
 usc_section: "51905"
 chapter: 519
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 51905"
-generated_at: "2026-11-23T21:26:37.245Z"
+generated_at: "2026-12-06T16:16:49.546Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Except as authorized under another law, the Secretary of Transportation may issu
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 51905 | 46 App.:2005. | Pub. L. 100–324, § 6 , May 30, 1988 , 102 Stat. 577 . |
+| 51905 | 46 App.:2005. | Pub. L. 100–324, § 6, May 30, 1988, 102 Stat. 577. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ May 30, 1988
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1585](https://www.govinfo.gov/link/statute/120/1585).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 51905 46 App.:2005. Pub. L. 100–324, § 6, May 30, 1988, 102 Stat. 577.

@@ -3,9 +3,9 @@ title: "Section 702 - Importation of eggs of game birds for propagation"
 usc_title: 16
 usc_section: "702"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 702"
-generated_at: "2026-11-23T21:25:51.731Z"
+generated_at: "2026-12-06T16:16:07.306Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior shall have the power to authorize the importation 
 ## Source Credit
 
 *(June 3, 1902, ch. 983, [32 Stat. 285](https://www.govinfo.gov/link/statute/32/285); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Transfer of functions of Secretary of Agriculture to Secretary of the Interior by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 701 of this title.

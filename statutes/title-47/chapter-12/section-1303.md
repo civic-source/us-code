@@ -3,23 +3,23 @@ title: "Section 1303 - Improving Federal data on broadband"
 usc_title: 47
 usc_section: "1303"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1303"
-generated_at: "2026-11-23T21:26:36.090Z"
+generated_at: "2026-12-06T16:16:48.189Z"
 status: "active"
 ---
 
 # § 1303. Improving Federal data on broadband
 
-- **(a)**
-- **(b)**
-  - **(1)** As part of its report under section 163 of this title , the Federal Communications Commission shall include information comparing the extent of broadband service capability (including data transmission speeds and price for broadband service capability) in a total of 75 communities in at least 25 countries abroad for each of the data rate benchmarks for broadband service utilized by the Commission to reflect different speed tiers.
-  - **(2)** The Commission shall choose communities for the comparison under this subsection in a manner that will offer, to the extent possible, communities of a population size, population density, topography, and demographic profile that are comparable to the population size, population density, topography, and demographic profile of various communities within the United States. The Commission shall include in the comparison under this subsection—
+- **(a)** Omitted
+- **(b)** International comparison
+  - **(1)** In general As part of its report under section 163 of this title, the Federal Communications Commission shall include information comparing the extent of broadband service capability (including data transmission speeds and price for broadband service capability) in a total of 75 communities in at least 25 countries abroad for each of the data rate benchmarks for broadband service utilized by the Commission to reflect different speed tiers.
+  - **(2)** Contents The Commission shall choose communities for the comparison under this subsection in a manner that will offer, to the extent possible, communities of a population size, population density, topography, and demographic profile that are comparable to the population size, population density, topography, and demographic profile of various communities within the United States. The Commission shall include in the comparison under this subsection—
     - **(A)** a geographically diverse selection of countries; and
     - **(B)** communities including the capital cities of such countries.
-  - **(3)** The Commission shall identify relevant similarities and differences in each community, including their market structures, the number of competitors, the number of facilities-based providers, the types of technologies deployed by such providers, the applications and services those technologies enable, the regulatory model under which broadband service capability is provided, the types of applications and services used, business and residential use of such services, and other media available to consumers.
-- **(c)**
-  - **(1)** For the purpose of evaluating, on a statistically significant basis, the national characteristics of the use of broadband service capability, the Commission shall conduct and make public periodic surveys of consumers in urban, suburban, and rural areas in the large business, small business, and residential consumer markets to determine—
+  - **(3)** Similarities and differences The Commission shall identify relevant similarities and differences in each community, including their market structures, the number of competitors, the number of facilities-based providers, the types of technologies deployed by such providers, the applications and services those technologies enable, the regulatory model under which broadband service capability is provided, the types of applications and services used, business and residential use of such services, and other media available to consumers.
+- **(c)** Consumer survey of broadband service capability
+  - **(1)** In general For the purpose of evaluating, on a statistically significant basis, the national characteristics of the use of broadband service capability, the Commission shall conduct and make public periodic surveys of consumers in urban, suburban, and rural areas in the large business, small business, and residential consumer markets to determine—
     - **(A)** the types of technology used to provide the broadband service capability to which consumers subscribe;
     - **(B)** the amounts consumers pay per month for such capability;
     - **(C)** the actual data transmission speeds of such capability;
@@ -27,10 +27,16 @@ status: "active"
     - **(E)** for consumers who have declined to subscribe to broadband service capability, the reasons given by such consumers for declining such capability;
     - **(F)** other sources of broadband service capability which consumers regularly use or on which they rely; and
     - **(G)** any other information the Commission deems appropriate for such purpose.
-  - **(2)** The Commission shall make publicly available the results of surveys conducted under this subsection at least once per year.
-- **(d)** The Secretary of Commerce, in consultation with the Federal Communications Commission, shall expand the American Community Survey conducted by the Bureau of the Census to elicit information for residential households, including those located on native lands, to determine whether persons at such households own or use a computer at that address, whether persons at that address subscribe to Internet service and, if so, whether such persons subscribe to dial-up or broadband Internet service at that address.
-- **(e)** Nothing in this chapter shall reduce or remove any obligation the Commission has to protect proprietary information, nor shall this chapter be construed to compel the Commission to make publicly available any proprietary information.
+  - **(2)** Public availability The Commission shall make publicly available the results of surveys conducted under this subsection at least once per year.
+- **(d)** Improving Census data on broadband The Secretary of Commerce, in consultation with the Federal Communications Commission, shall expand the American Community Survey conducted by the Bureau of the Census to elicit information for residential households, including those located on native lands, to determine whether persons at such households own or use a computer at that address, whether persons at that address subscribe to Internet service and, if so, whether such persons subscribe to dial-up or broadband Internet service at that address.
+- **(e)** Proprietary information Nothing in this chapter shall reduce or remove any obligation the Commission has to protect proprietary information, nor shall this chapter be construed to compel the Commission to make publicly available any proprietary information.
 
 ## Source Credit
 
 *([Pub. L. 110–385, title I, § 103](https://www.govinfo.gov/link/plaw/110/public/385), Oct. 10, 2008, [122 Stat. 4096](https://www.govinfo.gov/link/statute/122/4096); [Pub. L. 115–141, div. P, title IV, § 402(c)](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1089](https://www.govinfo.gov/link/statute/132/1089).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 103 of Pub. L. 110–385. Subsec. (a) of section 103 of Pub. L. 110–385 amended section 1302 of this title.
+Amendments 2018—Subsec. (b)(1). Pub. L. 115–141 substituted “its report under section 163 of this title, the Federal Communications Commission” for “the assessment and report required by section 1302 of this title, the Federal Communications Commission”.

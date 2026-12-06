@@ -3,9 +3,9 @@ title: "Section 32501 - Purpose"
 usc_title: 49
 usc_section: "32501"
 chapter: 325
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 32501"
-generated_at: "2026-11-23T21:26:40.802Z"
+generated_at: "2026-12-06T16:16:53.150Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The purpose of this chapter is to reduce economic loss resulting from damage to 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 32501 | 15:1911. | Oct. 20, 1972 , Pub. L. 92–513, § 101 , 86 Stat. 948 . |
+| 32501 | 15:1911. | Oct. 20, 1972, Pub. L. 92–513, § 101, 86 Stat. 948. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 92–513, § 101
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1042](https://www.govinfo.gov/link/statute/108/1042).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 32501 15:1911. Oct. 20, 1972, Pub. L. 92–513, § 101, 86 Stat. 948. The words “The Congress finds that it is necessary” are omitted as surplus. The word “maintenance” is substituted for “promulgation” for clarity.

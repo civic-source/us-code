@@ -3,17 +3,24 @@ title: "Section 1541 - Administrative Law Judges"
 usc_title: 15
 usc_section: "1541"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1541"
-generated_at: "2026-11-23T21:25:39.832Z"
+generated_at: "2026-12-06T16:15:58.430Z"
 status: "active"
 ---
 
 # § 1541. Administrative Law Judges
 
-Notwithstanding section 559 of title 5 , with respect to any marine resource conservation law or regulation administered by the Secretary of Commerce acting through the National Oceanic and Atmospheric Administration, all adjudicatory functions which are required by chapter 5 of title 5 to be performed by an Administrative Law Judge may be performed by another Federal agency on a reimbursable basis. Should another Federal agency require the detail of an Administrative Law Judge to perform any of these functions, it may request such temporary or occasional assistance from the Office of Personnel Management pursuant to section 3344 of title 5 .
+Notwithstanding section 559 of title 5, with respect to any marine resource conservation law or regulation administered by the Secretary of Commerce acting through the National Oceanic and Atmospheric Administration, all adjudicatory functions which are required by chapter 5 of title 5 to be performed by an Administrative Law Judge may be performed by another Federal agency on a reimbursable basis. Should another Federal agency require the detail of an Administrative Law Judge to perform any of these functions, it may request such temporary or occasional assistance from the Office of Personnel Management pursuant to section 3344 of title 5.
 
 
 ## Source Credit
 
 *([Pub. L. 105–160, § 10](https://www.govinfo.gov/link/plaw/105/public/160), Mar. 6, 1998, [112 Stat. 27](https://www.govinfo.gov/link/statute/112/27); [Pub. L. 114–327, title I, § 122](https://www.govinfo.gov/link/plaw/114/public/327), Dec. 16, 2016, [130 Stat. 1985](https://www.govinfo.gov/link/statute/130/1985).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Pub. L. 114–327 substituted “another Federal agency” for “the United States Coast Guard” in two places.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

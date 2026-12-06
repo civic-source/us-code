@@ -3,9 +3,9 @@ title: "Section 933 - Coast Guard ensigns and pennants"
 usc_title: 14
 usc_section: "933"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 933"
-generated_at: "2026-11-23T21:25:35.389Z"
+generated_at: "2026-12-06T16:15:53.670Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 546](https://www.govinfo.gov/link/statute/63/546), § 638; [Pub. L. 111–281, title II, § 213(b)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2915](https://www.govinfo.gov/link/statute/124/2915); renumbered § 933, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(a)(9), Jan. 1, 2021, [134 Stat. 4748](https://www.govinfo.gov/link/statute/134/4748).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 64 (R.S. 2764; Aug. 5, 1935, ch. 438, title III, § 308, 49 Stat. 528). Aircraft are included within the provisions of this section. The Secretary rather than the President is given the authority to design ensigns and pennants. Unauthorized display of such insignia is made illegal anywhere rather than only “within the jurisdiction of the United States”. The language is broadened to include “any person violating this section”; existing law applies to masters of offending vessels only. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2021—Subsec. (b). Pub. L. 116–283 substituted “An individual” for “Every person”. 2018—Pub. L. 115–282 renumbered section 638 of this title as this section. 2010—Subsec. (a). Pub. L. 111–281 substituted “Vessels and aircraft authorized by the Secretary” for “Coast Guard vessels and aircraft”.

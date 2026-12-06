@@ -3,9 +3,9 @@ title: "Section 4293 - Exemption for United States and possessions"
 usc_title: 26
 usc_section: "4293"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 4293"
-generated_at: "2026-11-23T21:26:06.619Z"
+generated_at: "2026-12-06T16:16:22.932Z"
 status: "active"
 ---
 
@@ -17,3 +17,15 @@ The Secretary of the Treasury may authorize exemption from the taxes imposed by 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 511; [Pub. L. 91–258, title II, § 205(a)(3)](https://www.govinfo.gov/link/plaw/91/public/258), May 21, 1970, [84 Stat. 241](https://www.govinfo.gov/link/statute/84/241); [Pub. L. 94–455, title XIX, § 1906(b)(13)(B)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 95–227, § 2(b)(3)](https://www.govinfo.gov/link/plaw/95/public/227), Feb. 10, 1978, [92 Stat. 12](https://www.govinfo.gov/link/statute/92/12); [Pub. L. 95–502, title II, § 202(b)](https://www.govinfo.gov/link/plaw/95/public/502), Oct. 21, 1978, [92 Stat. 1697](https://www.govinfo.gov/link/statute/92/1697); [Pub. L. 95–618, title II, § 201(c)(2)](https://www.govinfo.gov/link/plaw/95/public/618), Nov. 9, 1978, [92 Stat. 3184](https://www.govinfo.gov/link/statute/92/3184); [Pub. L. 100–647, title VI, § 6103(a)](https://www.govinfo.gov/link/plaw/100/public/647), Nov. 10, 1988, [102 Stat. 3711](https://www.govinfo.gov/link/statute/102/3711); [Pub. L. 101–508, title XI, § 11221(c)](https://www.govinfo.gov/link/plaw/101/public/508), Nov. 5, 1990, [104 Stat. 1388–444](https://www.govinfo.gov/link/statute/104/1388); [Pub. L. 113–295, div. A, title II, § 221(a)(103)(B)(iii)](https://www.govinfo.gov/link/plaw/113/public/295), Dec. 19, 2014, [128 Stat. 4053](https://www.govinfo.gov/link/statute/128/4053).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2014—Pub. L. 113–295 struck out “subchapter A of chapter 31,” after “imposed by”. 1990—Pub. L. 101–508 inserted “subchapter A of chapter 31,” before “section 4041”. 1988—Pub. L. 100–647 inserted reference to section 4051 of this title. 1978—Pub. L. 95–618 substituted “taxes imposed by sections 4064 and 4121” for “tax imposed by section 4121”. Pub. L. 95–502 substituted “section 4041, chapter 32” for “chapters 31 and 32”. Pub. L. 95–227 inserted “(other than the tax imposed by section 4121)” after “chapters 31 and 32”. 1976—Pub. L. 94–455 substituted “Secretary of the Treasury” for “Secretary” after “The”. 1970—Pub. L. 91–258 substituted “subchapter B” for “subchapters B and C”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2014 Amendment Amendment by Pub. L. 113–295 effective Dec. 19, 2014, subject to a savings provision, see section 221(b) of Pub. L. 113–295, set out as a note under section 1 of this title.
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–508 effective Jan. 1, 1991, with exception for contracts binding on Sept. 30, 1990, and at all times thereafter, see section 11221(f) of Pub. L. 101–508, set out as a note under section 4221 of this title.
+Effective Date of 1988 Amendment Pub. L. 100–647, title VI, § 6103(b), Nov. 10, 1988, 102 Stat. 3711, provided that: “The amendment made by subsection (a) [amending this section] shall take effect on the date of the enactment of this Act [Nov. 10, 1988].”
+Effective Date of 1978 Amendments Amendment by Pub. L. 95–618 applicable with respect to 1980 and later model year automobiles, see section 201(g) of Pub. L. 95–618, set out as an Effective Date note under section 4064 of this title. Amendment by Pub. L. 95–502 effective Oct. 1, 1980, see section 202(d) of Pub. L. 95–502, set out as an Effective Date note under section 4042 of this title. Amendment by Pub. L. 95–227 applicable with respect to sales after Mar. 31, 1978, see section 2(d) of Pub. L. 95–227, set out as an Effective Date note under section 4121 of this title.
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–455 effective on first day of first month which begins more than 90 days after Oct. 4, 1976, see section 1906(d) of Pub. L. 94–455, set out as a note under section 6013 of this title.
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–258 effective July 1, 1970, see section 211(a) of Pub. L. 91–258, set out as a note under section 4041 of this title.

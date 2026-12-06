@@ -3,9 +3,9 @@ title: "Section 9 - Voting for Representatives"
 usc_title: 2
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:21.107Z"
+generated_at: "2026-12-06T16:15:39.419Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All votes for Representatives in Congress must be by written or printed ballot, 
 ## Source Credit
 
 *(R.S. § 27; Feb. 14, 1899, ch. 154, [30 Stat. 836](https://www.govinfo.gov/link/statute/30/836).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 27 derived from acts Feb. 28, 1871, ch. 99, § 19, 16 Stat. 440, and May 30, 1872, ch. 239, 17 Stat. 192.

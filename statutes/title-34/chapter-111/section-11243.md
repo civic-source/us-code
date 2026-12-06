@@ -3,16 +3,16 @@ title: "Section 11243 - Authority to make grants for research, evaluation, demon
 usc_title: 34
 usc_section: "11243"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 11243"
-generated_at: "2026-11-23T21:26:09.707Z"
+generated_at: "2026-12-06T16:16:26.395Z"
 status: "active"
 ---
 
 # § 11243. Authority to make grants for research, evaluation, demonstration, and service projects
 
-- **(a)** The Secretary may make grants to States, localities, and private entities (and combinations of such entities) to carry out research, evaluation, demonstration, and service projects regarding activities under this subchapter designed to increase knowledge concerning, and to improve services for, runaway youth and homeless youth.
-- **(b)** In selecting among applications for grants under subsection (a), the Secretary shall give priority to proposed projects relating to—
+- **(a)** Authorization; purposes The Secretary may make grants to States, localities, and private entities (and combinations of such entities) to carry out research, evaluation, demonstration, and service projects regarding activities under this subchapter designed to increase knowledge concerning, and to improve services for, runaway youth and homeless youth.
+- **(b)** Selection factors; priority In selecting among applications for grants under subsection (a), the Secretary shall give priority to proposed projects relating to—
   - **(1)** youth who repeatedly leave and remain away from their homes;
   - **(2)** transportation of runaway youth and homeless youth in connection with services authorized to be provided under this subchapter;
   - **(3)** the special needs of runaway youth and homeless youth programs in rural areas;
@@ -26,7 +26,7 @@ status: "active"
   - **(8)** increasing access to quality health care (including behavioral health care) for runaway youth and homeless youth;
   - **(9)** increasing access to education for runaway youth and homeless youth, including access to educational and workforce programs to achieve outcomes such as decreasing secondary school dropout rates, increasing rates of attaining a secondary school diploma or its recognized equivalent, or increasing placement and retention in postsecondary education or advanced workforce training programs; and
   - **(10)** providing programs, including innovative programs, that assist youth in obtaining and maintaining safe and stable housing, and which may include programs with supportive services that continue after the youth complete the remainder of the programs.
-- **(c)** In selecting among applicants for grants under subsection (a), the Secretary shall—
+- **(c)** Applicant experience and diversity In selecting among applicants for grants under subsection (a), the Secretary shall—
   - **(1)** give priority to applicants who have experience working with runaway or homeless youth; and
   - **(2)** ensure that the applicants selected—
     - **(A)** represent diverse geographic regions of the United States; and
@@ -35,3 +35,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–415, title III, § 343](https://www.govinfo.gov/link/plaw/93/public/415), as added [Pub. L. 102–586, § 3(g)(1)(C)](https://www.govinfo.gov/link/plaw/102/public/586), Nov. 4, 1992, [106 Stat. 5023](https://www.govinfo.gov/link/statute/106/5023); amended [Pub. L. 106–71, § 3(h)](https://www.govinfo.gov/link/plaw/106/public/71), Oct. 12, 1999, [113 Stat. 1038](https://www.govinfo.gov/link/statute/113/1038); [Pub. L. 108–96, title I, § 113](https://www.govinfo.gov/link/plaw/108/public/96), Oct. 10, 2003, [117 Stat. 1170](https://www.govinfo.gov/link/statute/117/1170); [Pub. L. 110–378, § 5](https://www.govinfo.gov/link/plaw/110/public/378), Oct. 8, 2008, [122 Stat. 4069](https://www.govinfo.gov/link/statute/122/4069); [Pub. L. 114–22, title II, § 201(1)](https://www.govinfo.gov/link/plaw/114/public/22), May 29, 2015, [129 Stat. 248](https://www.govinfo.gov/link/statute/129/248).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 7102(9), (10), and (15) of title 22, referred to in subsec. (b)(5), was redesignated section 7102(11), (12), and (17), respectively, of title 22 by Pub. L. 115–427, § 2(1), Jan. 9, 2019, 132 Stat. 5503.
+Codification Section was formerly classified to section 5714–23 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2015—Subsec. (b)(5)(A). Pub. L. 114–22, § 201(1)(A), inserted “, severe forms of trafficking in persons (as defined in section 7102(9) of title 22), and sex trafficking (as defined in section 7102(10) of title 22)” before semicolon at end. Subsec. (b)(5)(B). Pub. L. 114–22, § 201(1)(B), inserted “, severe forms of trafficking in persons (as defined in section 7102(9) of title 22), or sex trafficking (as defined in section 7102(10) of title 22)” before “; and” at end. Subsec. (b)(5)(C). Pub. L. 114–22, § 201(1)(C), inserted “, including such youth who are victims of trafficking (as defined in section 7102(15) of title 22)” before semicolon at end. 2008—Subsec. (b). Pub. L. 110–378, § 5(1)(A), substituted “priority” for “special consideration” in introductory provisions. Subsec. (b)(8). Pub. L. 110–378, § 5(1)(B), substituted “to quality health” for “to health” and “behavioral health care” for “mental health care” and struck out “and” at end. Subsec. (b)(9). Pub. L. 110–378, § 5(1)(C), substituted “, including access to educational and workforce programs to achieve outcomes such as decreasing secondary school dropout rates, increasing rates of attaining a secondary school diploma or its recognized equivalent, or increasing placement and retention in postsecondary education or advanced workforce training programs; and” for period at end. Subsec. (b)(10). Pub. L. 110–378, § 5(1)(D), added par. (10). Subsec. (c). Pub. L. 110–378, § 5(2), added subsec. (c) and struck out former subsec. (c). Prior to amendment, text read as follows: “In selecting among applicants for grants under subsection (a) of this section, the Secretary shall give priority to applicants who have experience working with runaway youth or homeless youth.” 2003—Subsec. (a). Pub. L. 108–96 inserted “regarding activities under this subchapter” after “service projects”. 1999—Pub. L. 106–71, § 3(h)(1), inserted “evaluation,” after “research,” in section catchline. Subsec. (a). Pub. L. 106–71, § 3(h)(2), inserted “evaluation,” after “research,”. Subsec. (b)(2) to (10). Pub. L. 106–71, § 3(h)(3), redesignated pars. (3) to (10) as (2) to (9), respectively, and struck out former par. (2) which read as follows: “home-based and street-based services for, and outreach to, runaway youth and homeless youth;”.

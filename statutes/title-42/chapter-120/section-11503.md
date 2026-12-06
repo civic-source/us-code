@@ -3,19 +3,24 @@ title: "Section 11503 - Interaction with other Federal programs"
 usc_title: 42
 usc_section: "11503"
 chapter: 120
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11503"
-generated_at: "2026-11-23T21:26:33.434Z"
+generated_at: "2026-12-06T16:16:45.750Z"
 status: "active"
 ---
 
 # § 11503. Interaction with other Federal programs
 
-- **(a)** The designation of an enterprise zone under section 11501 of this title shall not—
-  - **(1)** constitute approval of a Federal or federally assisted program or project (within the meaning of the Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970 ( 42 U.S.C. 4601 et seq.)); or
+- **(a)** Coordination with relocation assistance The designation of an enterprise zone under section 11501 of this title shall not—
+  - **(1)** constitute approval of a Federal or federally assisted program or project (within the meaning of the Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970 (42 U.S.C. 4601 et seq.)); or
   - **(2)** entitle any person displaced from real property located in such zone to any rights or any benefits under such Act.
-- **(b)** Any area that is designated as an enterprise zone under section 11501 of this title shall be treated for all purposes under Federal law as a labor surplus area.
+- **(b)** Enterprise zones treated as labor surplus areas Any area that is designated as an enterprise zone under section 11501 of this title shall be treated for all purposes under Federal law as a labor surplus area.
 
 ## Source Credit
 
 *([Pub. L. 100–242, title VII, § 703](https://www.govinfo.gov/link/plaw/100/public/242), Feb. 5, 1988, [101 Stat. 1961](https://www.govinfo.gov/link/statute/101/1961).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Uniform Relocation Assistance and Real Property Acquisition Policy Act of 1970, referred to in subsec. (a), probably means the Uniform Relocation Assistance and Real Property Acquisition Policies Act of 1970, Pub. L. 91–646, Jan. 2, 1971, 84 Stat. 1894, which is classified principally to chapter 61 (§ 4601 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 4601 of this title and Tables.

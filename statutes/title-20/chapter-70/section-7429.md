@@ -3,17 +3,25 @@ title: "Section 7429 - State educational agency review"
 usc_title: 20
 usc_section: "7429"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7429"
-generated_at: "2026-11-23T21:25:47.583Z"
+generated_at: "2026-12-06T16:16:03.883Z"
 status: "active"
 ---
 
 # § 7429. State educational agency review
 
-Before submitting an application to the Secretary under section 7424 of this title , a local educational agency shall submit the application to the State educational agency, which may comment on such application. If the State educational agency comments on the application, the agency shall comment on all applications submitted by local educational agencies in the State and shall provide those comments to the respective local educational agencies, with an opportunity to respond.
+Before submitting an application to the Secretary under section 7424 of this title, a local educational agency shall submit the application to the State educational agency, which may comment on such application. If the State educational agency comments on the application, the agency shall comment on all applications submitted by local educational agencies in the State and shall provide those comments to the respective local educational agencies, with an opportunity to respond.
 
 
 ## Source Credit
 
 *([Pub. L. 89–10, title VI, § 6119](https://www.govinfo.gov/link/plaw/89/public/10), formerly title VII, § 7119, as added [Pub. L. 107–110, title VII, § 701](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1919](https://www.govinfo.gov/link/statute/115/1919); renumbered title VI, § 6119, and amended [Pub. L. 114–95, title VI, § 6001(a)](https://www.govinfo.gov/link/plaw/114/public/95), (b)(1), (9), Dec. 10, 2015, [129 Stat. 2046](https://www.govinfo.gov/link/statute/129/2046), 2047.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7429, Pub. L. 89–10, title VII, § 7119, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3727, authorized subgrants, prior to the general amendment of former subchapter VII of this chapter by Pub. L. 107–110. Prior sections 7430 to 7434 were omitted in the general amendment of former subchapter VII of this chapter by Pub. L. 107–110. Section 7430, Pub. L. 89–10, title VII, § 7120, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3727, related to priority on funding of programs for limited English proficient students. Section 7431, Pub. L. 89–10, title VII, § 7121, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3728, related to coordination with other programs. Section 7432, Pub. L. 89–10, title VII, § 7122, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3728, related to programs for Native Americans and Puerto Rico. Section 7433, Pub. L. 89–10, title VII, § 7123, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3728, related to evaluations. Section 7434, Pub. L. 89–10, title VII, § 7124, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3728, related to construction of provisions.
+Amendments 2015—Pub. L. 114–95, § 6001(b)(9), made technical amendment to reference in original act which appears in text as reference to section 7424 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

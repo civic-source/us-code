@@ -3,9 +3,9 @@ title: "Section 7305 - Oaths for holders of merchant mariners’ documents"
 usc_title: 46
 usc_section: "7305"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7305"
-generated_at: "2026-11-23T21:26:37.079Z"
+generated_at: "2026-12-06T16:16:49.395Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 542](https://www.govinfo.gov/link/statute/97/542).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7305 .............................................. The requirement for an oath, drawn from a clause which had appeared in 46 U.S.C. 672(g), and administered by the Coast Guard to all applicants, was repealed in a 1980 amendment by section 4 of Public Law 96–378 (94 Stat. 1516). Since no specific comment was made regarding the elimination in 1980 and the agency has continued to administer an oath to all applicants, this provision is being reinstated. The Committee believes the oath will contribute to the discipline and order necessary in the merchant marine.

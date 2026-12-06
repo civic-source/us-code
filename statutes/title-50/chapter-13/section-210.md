@@ -3,9 +3,9 @@ title: "Section 210 - Penalties for unauthorized trading, etc.; jurisdiction of 
 usc_title: 50
 usc_section: "210"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 210"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-12-06T16:16:50.705Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every officer of the United States, civil, military, or naval, and every sutler,
 ## Source Credit
 
 *(R.S. § 5306.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5306 derived from act July 2, 1864, ch. 225, § 10, 13 Stat. 377.

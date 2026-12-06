@@ -3,9 +3,9 @@ title: "Section 4191 - General application of provisions to consular officers"
 usc_title: 22
 usc_section: "4191"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4191"
-generated_at: "2026-11-23T21:25:58.635Z"
+generated_at: "2026-12-06T16:16:14.217Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The various provisions of title 18 of the Revised Statutes which are expressed i
 ## Source Credit
 
 *(R.S. § 1689; [Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. B, title XXII, § 2222(b), Oct. 21, 1998, [112 Stat. 2681–818](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title 18 of the Revised Statutes, referred to in text, was in the original “this Title”, meaning title 18 of the Revised Statutes, consisting of R.S. §§ 1674 to 1752, and insofar as classified to the Code, is classified to sections 4191, 4193 to 4197, 4200, 4202, 4204, 4205, 4207 to 4214, and 4216 to 4221 of this title. For complete classification of R.S. §§ 1674 to 1752 to the Code, see Tables.
+Codification R.S. § 1689 derived from act Aug. 18, 1856, ch. 127, § 31, 11 Stat. 64. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1171 of this title, and prior thereto to section 53 of this title.
+Amendments 1998—Pub. L. 105–277 inserted “and to such other United States citizen employees of the Department of State as may be designated by the Secretary of State pursuant to such regulations as the Secretary may prescribe” after “such officers”.

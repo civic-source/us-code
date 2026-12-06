@@ -3,9 +3,9 @@ title: "Section 3507 - Special master at foreign deposition"
 usc_title: 18
 usc_section: "3507"
 chapter: 223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3507"
-generated_at: "2026-11-23T21:25:44.203Z"
+generated_at: "2026-12-06T16:16:04.944Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon application of a party to a criminal case, a United States district court b
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 1217(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2166](https://www.govinfo.gov/link/statute/98/2166).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 30 days after Oct. 12, 1984, see section 1220 of Pub. L. 98–473, set out as a note under section 3505 of this title.

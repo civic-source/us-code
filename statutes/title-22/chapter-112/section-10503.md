@@ -3,20 +3,20 @@ title: "Section 10503 - Minimum standards for the elimination of corruption and 
 usc_title: 22
 usc_section: "10503"
 chapter: 112
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10503"
-generated_at: "2026-11-23T21:25:58.799Z"
+generated_at: "2026-12-06T16:16:14.472Z"
 status: "active"
 ---
 
 # § 10503. Minimum standards for the elimination of corruption and assessment of efforts to combat corruption
 
-- **(a)** The government of a country is complying with the minimum standards for the elimination of corruption if the government—
+- **(a)** In general The government of a country is complying with the minimum standards for the elimination of corruption if the government—
   - **(1)** has enacted and implemented laws and established government structures, policies, and practices that prohibit corruption, including significant corruption;
   - **(2)** enforces the laws described in paragraph (1) by punishing any person who is found, through a fair judicial process, to have violated such laws;
   - **(3)** prescribes punishment for significant corruption that is commensurate with the punishment prescribed for serious crimes; and
   - **(4)** is making serious and sustained efforts to address corruption, including through prevention.
-- **(b)** In determining whether a government is making serious and sustained efforts to address corruption, the Secretary of State shall consider, to the extent relevant or appropriate, factors such as—
+- **(b)** Factors for assessing government efforts to combat corruption In determining whether a government is making serious and sustained efforts to address corruption, the Secretary of State shall consider, to the extent relevant or appropriate, factors such as—
   - **(1)** whether the government of the country has criminalized corruption, investigates and prosecutes acts of corruption, and convicts and sentences persons responsible for such acts over which it has jurisdiction, including, as appropriate, incarcerating individuals convicted of such acts;
   - **(2)** whether the government of the country vigorously investigates, prosecutes, convicts, and sentences public officials who participate in or facilitate corruption, including nationals of the country who are deployed in foreign military assignments, trade delegations abroad, or other similar missions, who engage in or facilitate significant corruption;
   - **(3)** whether the government of the country has adopted measures to prevent corruption, such as measures to inform and educate the public, including potential victims, about the causes and consequences of corruption;
@@ -30,13 +30,18 @@ status: "active"
   - **(11)** whether the government of the country is taking steps to implement financial transparency measures in line with the Financial Action Task Force recommendations, including due diligence and beneficial ownership transparency requirements;
   - **(12)** whether the government of the country is facilitating corruption in other countries in connection with state-directed investment, loans or grants for major infrastructure, or other initiatives; and
   - **(13)** such other information relating to corruption as the Secretary of State considers appropriate.
-- **(c)** In determining whether a government is making serious and sustained efforts to address corruption, the Secretary of State shall consider the government of a country’s compliance with the following, as relevant:
-  - **(1)** The Inter-American Convention against Corruption of the Organization of American States, done at Caracas March 29, 1996 .
-  - **(2)** The Convention on Combating Bribery of Foreign Public Officials in International Business Transactions of the Organisation of 1 1 So in original. Probably should be “for”. Economic Co-operation and Development, done at Paris December 21, 2 2 So in original. Probably should be “17,”. 1997 (commonly referred to as the “Anti-Bribery Convention”).
-  - **(3)** The United Nations Convention against Transnational Organized Crime, done at New York November 15, 2000 .
-  - **(4)** The United Nations Convention against Corruption, done at New York October 31, 2003 .
+- **(c)** Assessing government efforts to combat corruption in relation to relevant international commitments In determining whether a government is making serious and sustained efforts to address corruption, the Secretary of State shall consider the government of a country’s compliance with the following, as relevant:
+  - **(1)** The Inter-American Convention against Corruption of the Organization of American States, done at Caracas March 29, 1996.
+  - **(2)** The Convention on Combating Bribery of Foreign Public Officials in International Business Transactions of the Organisation of 1 1 So in original. Probably should be “for”. Economic Co-operation and Development, done at Paris December 21,2 2 So in original. Probably should be “17,”. 1997 (commonly referred to as the “Anti-Bribery Convention”).
+  - **(3)** The United Nations Convention against Transnational Organized Crime, done at New York November 15, 2000.
+  - **(4)** The United Nations Convention against Corruption, done at New York October 31, 2003.
   - **(5)** Such other treaties or conventions ratified by the United States as the Secretary of State considers appropriate.
 
 ## Source Credit
 
 *([Pub. L. 118–31, div. E, title LIV, § 5404](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 945](https://www.govinfo.gov/link/statute/137/945).)*
+
+## Notes
+
+1 So in original. Probably should be “for”.
+2 So in original. Probably should be “17,”.

@@ -3,9 +3,9 @@ title: "Section 2012 - Furniture for House of Representatives"
 usc_title: 2
 usc_section: "2012"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2012"
-generated_at: "2026-11-23T21:25:21.271Z"
+generated_at: "2026-12-06T16:15:39.628Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Chief Administrative Officer of the House of Representatives shall supervise
 ## Source Credit
 
 *(Apr. 28, 1902, ch. 594, [32 Stat. 125](https://www.govinfo.gov/link/statute/32/125); [Pub. L. 111–248, § 3(a)](https://www.govinfo.gov/link/plaw/111/public/248), Sept. 30, 2010, [124 Stat. 2626](https://www.govinfo.gov/link/statute/124/2626).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 169 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. Section is based on par. from act Apr. 28, 1902, popularly known as the “Legislative, Executive, and Judicial Appropriation Act, fiscal year 1903”.
+Amendments 2010—Pub. L. 111–248 amended section generally. Prior to amendment, text read as follows: “The Architect of the Capitol shall supervise and direct the care and repair of all furniture in the Hall, cloakrooms, lobby, committee rooms, and offices of the House, and all furniture required for the House of Representatives or for any of its committee rooms or offices shall be procured on designs and specifications made or approved by the said Architect.”

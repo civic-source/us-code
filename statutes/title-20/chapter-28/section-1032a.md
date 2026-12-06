@@ -3,18 +3,18 @@ title: "Section 1032a - Uses of funds"
 usc_title: 20
 usc_section: "1032a"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1032a"
-generated_at: "2026-11-23T21:25:47.026Z"
+generated_at: "2026-12-06T16:16:03.443Z"
 status: "active"
 ---
 
 # § 1032a. Uses of funds
 
-- **(a)** An eligible consortium that receives a grant or enters into a contract or cooperative agreement under this subpart shall use funds made available under this subpart to carry out a project that—
+- **(a)** In general An eligible consortium that receives a grant or enters into a contract or cooperative agreement under this subpart shall use funds made available under this subpart to carry out a project that—
   - **(1)** develops long-term partnerships among members of the consortium that are focused on effective teaching with modern digital tools and content that substantially connect preservice preparation of teacher candidates with high-need schools; or
   - **(2)** transforms the way departments, schools, and colleges of education teach classroom technology integration, including the principles of universal design, to teacher candidates.
-- **(b)** In carrying out a project under subsection (a)(1), an eligible consortium shall—
+- **(b)** Uses of funds for partnership grants In carrying out a project under subsection (a)(1), an eligible consortium shall—
   - **(1)** provide teacher candidates, early in their preparation, with field experiences with technology in educational settings;
   - **(2)** build the skills of teacher candidates to support technology-rich instruction, assessment and learning management in content areas, technology literacy, an understanding of the principles of universal design, and the development of other skills for entering the workforce;
   - **(3)** provide professional development in the use of technology for teachers, administrators, and content specialists who participate in field placement;
@@ -23,7 +23,7 @@ status: "active"
   - **(6)** evaluate teacher candidates during the first years of teaching to fully assess outcomes of the project;
   - **(7)** build collaborative learning communities for technology integration within the consortium to sustain meaningful applications of technology in the classroom during teacher preparation and early career practice; and
   - **(8)** evaluate the effectiveness of the project.
-- **(c)** In carrying out a project under subsection (a)(2), an eligible consortium shall—
+- **(c)** Uses of funds for transformation grants In carrying out a project under subsection (a)(2), an eligible consortium shall—
   - **(1)** redesign curriculum to require collaboration between the department, school, or college of education faculty and the department, school, or college of arts and sciences faculty who teach content or methods courses for training teacher candidates;
   - **(2)** collaborate between the department, school, or college of education faculty and the department, school, or college of arts and science faculty and academic content specialists at the local educational agency to educate preservice teachers who can integrate technology and pedagogical skills in content areas;
   - **(3)** collaborate between the department, school, or college of education faculty and the department, school, or college of arts and sciences faculty who teach courses to preservice teachers to—
@@ -36,3 +36,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–329, title II, § 232](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title II, § 201(3)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3155](https://www.govinfo.gov/link/statute/122/3155).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 232 of Pub. L. 89–329 was classified to section 1042 of this title, prior to repeal by Pub. L. 104–208. Another prior section 232 of Pub. L. 89–329 was classified to section 1042 of this title, prior to the general amendment of this subchapter by Pub. L. 96–374. Another prior section 232 of Pub. L. 89–329 was classified to section 1042 of this title, prior to the general amendment of former part C of this subchapter by Pub. L. 94–482.

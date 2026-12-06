@@ -3,9 +3,9 @@ title: "Section 100703 - Cooperative study units"
 usc_title: 54
 usc_section: "100703"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100703"
-generated_at: "2026-11-23T21:26:42.756Z"
+generated_at: "2026-12-06T16:16:55.398Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary shall enter into cooperative agreements with colleges and universi
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 100703 | 16 U.S.C. 5933(a) . | Pub. L. 105–391, title II, § 203(a) , Nov. 13, 1998 , 112 Stat. 3500 . |
+| 100703 | 16 U.S.C. 5933(a). | Pub. L. 105–391, title II, § 203(a), Nov. 13, 1998, 112 Stat. 3500. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Nov. 13, 1998
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3105](https://www.govinfo.gov/link/statute/128/3105).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 100703 16 U.S.C. 5933(a). Pub. L. 105–391, title II, § 203(a), Nov. 13, 1998, 112 Stat. 3500.

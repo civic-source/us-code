@@ -3,26 +3,33 @@ title: "Section 2296 - United States assistance to promote reconciliation and re
 usc_title: 22
 usc_section: "2296"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2296"
-generated_at: "2026-11-23T21:25:58.460Z"
+generated_at: "2026-12-06T16:16:13.928Z"
 status: "active"
 ---
 
 # § 2296. United States assistance to promote reconciliation and recovery from regional conflicts
 
-- **(a)** The purposes of assistance under this section include—
+- **(a)** Purpose of assistance The purposes of assistance under this section include—
   - **(1)** the creation of the basis for reconciliation between belligerents;
   - **(2)** the promotion of economic development in areas of the countries of the South Caucasus and Central Asia impacted by civil conflict and war; and
   - **(3)** the encouragement of broad regional cooperation among countries of the South Caucasus and Central Asia that have been destabilized by internal conflicts.
-- **(b)**
-  - **(1)** To carry out the purposes of subsection (a), the President is authorized to provide humanitarian assistance and economic reconstruction assistance for the countries of the South Caucasus and Central Asia to support the activities described in subsection (c).
-  - **(2)** In this subsection, the term “humanitarian assistance” means assistance to meet humanitarian needs, including needs for food, medicine, medical supplies and equipment, education, and clothing.
-- **(c)** Activities that may be supported by assistance under subsection (b) include—
+- **(b)** Authorization for assistance
+  - **(1)** In general To carry out the purposes of subsection (a), the President is authorized to provide humanitarian assistance and economic reconstruction assistance for the countries of the South Caucasus and Central Asia to support the activities described in subsection (c).
+  - **(2)** Definition of humanitarian assistance In this subsection, the term “humanitarian assistance” means assistance to meet humanitarian needs, including needs for food, medicine, medical supplies and equipment, education, and clothing.
+- **(c)** Activities supported Activities that may be supported by assistance under subsection (b) include—
   - **(1)** providing for the humanitarian needs of victims of the conflicts;
   - **(2)** facilitating the return of refugees and internally displaced persons to their homes; and
   - **(3)** assisting in the reconstruction of residential and economic infrastructure destroyed by war.
 
 ## Source Credit
 
-*([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 499, as added [Pub. L. 106–113, div. B, § 1000(a)(2) [title V, § 596(b)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–123.)*
+*([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 499, as added [Pub. L. 106–113, div. B, § 1000(a)(2) \[title V, § 596(b)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–123.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2296, Pub. L. 87–195, pt. I, § 499, as added Pub. L. 102–391, title V, § 594(a), Oct. 6, 1992, 106 Stat. 1692, authorized reduction of certain debts owed to the United States, prior to repeal by Pub. L. 102–549, title VI, § 602(b), Oct. 28, 1992, 106 Stat. 3669.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

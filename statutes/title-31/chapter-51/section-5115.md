@@ -3,9 +3,9 @@ title: "Section 5115 - United States currency notes"
 usc_title: 31
 usc_section: "5115"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5115"
-generated_at: "2026-11-23T21:26:10.609Z"
+generated_at: "2026-12-06T16:16:25.721Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 | 5115(a) | 31:401. | R.S. § 3571. |
-| 5115(b) | 31:402. | June 20, 1874, ch. 343, § 6 , 18 Stat. 124 ; Jan. 14, 1875, ch. 15, § 3 , 18 Stat. 296 . |
+| 5115(b) | 31:402. | June 20, 1874, ch. 343, § 6, 18 Stat. 124; Jan. 14, 1875, ch. 15, § 3, 18 Stat. 296. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,7 @@ Jan. 14, 1875, ch. 15, § 3
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 983](https://www.govinfo.gov/link/statute/96/983).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5115(a) 31:401. R.S. § 3571. 5115(b) 31:402. June 20, 1874, ch. 343, § 6, 18 Stat. 124; Jan. 14, 1875, ch. 15, § 3, 18 Stat. 296. In the section, the words “United States currency notes” are substituted for “United States notes” for clarity and consistency in the revised title. In subsection (a), the first sentence is added for clarity and because of the restatement. The words “shall not bear interest” are omitted because of the source provisions restated in section 5118 of the revised title. In subsection (b), before clause (1), the words “in circulation” are substituted for “to be used as a part of the circulation medium” to eliminate unnecessary words. In clause (1), the words “the sum of” are omitted as surplus. The words “which said sum shall appear in each monthly statement of the public debt” are omitted because of the source provisions restated in section 5118 of the revised title. In clause (2), the words “and no part thereof shall” are omitted because of the restatement. The text of section 3(less 2d sentence) of the Act of January 14, 1875 (ch. 15, 18 Stat. 296), is omitted as executed.

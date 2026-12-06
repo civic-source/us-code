@@ -3,9 +3,9 @@ title: "Section 825h - Administrative powers of Commission; rules, regulations, 
 usc_title: 16
 usc_section: "825h"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 825h"
-generated_at: "2026-11-23T21:25:51.769Z"
+generated_at: "2026-12-06T16:16:07.368Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Commission shall have power to perform any and all acts, and to prescribe, i
 ## Source Credit
 
 *(June 10, 1920, ch. 285, pt. III, § 309, as added Aug. 26, 1935, ch. 687, title II, § 213, [49 Stat. 858](https://www.govinfo.gov/link/statute/49/858).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Commission Review Pub. L. 99–495, § 4(c), Oct. 16, 1986, 100 Stat. 1248, provided that: “In order to ensure that the provisions of Part I of the Federal Power Act [16 U.S.C. 791a et seq.], as amended by this Act, are fully, fairly, and efficiently implemented, that other governmental agencies identified in such Part I are able to carry out their responsibilities, and that the increased workload of the Federal Energy Regulatory Commission and other agencies is facilitated, the Commission shall, consistent with the provisions of section 309 of the Federal Power Act [16 U.S.C. 825h], review all provisions of that Act [16 U.S.C. 791a et seq.] requiring an action within a 30-day period and, as the Commission deems appropriate, amend its regulations to interpret such period as meaning ‘working days’, rather than ‘calendar days’ unless calendar days is specified in such Act for such action.”

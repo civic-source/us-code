@@ -3,9 +3,9 @@ title: "Section 5111 - Allotments or holdings outside of reservations"
 usc_title: 25
 usc_section: "5111"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5111"
-generated_at: "2026-11-23T21:25:54.718Z"
+generated_at: "2026-12-06T16:16:10.399Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Nothing contained in this Act shall be construed to relate to Indian holdings of
 ## Source Credit
 
 *(June 18, 1934, ch. 576, § 8, [48 Stat. 986](https://www.govinfo.gov/link/statute/48/986).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act June 18, 1934, ch. 576, 48 Stat. 984, popularly known as the Indian Reorganization Act, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5101 of this title and Tables.
+Codification Section was formerly classified to section 468 of this title prior to editorial reclassification and renumbering as this section.

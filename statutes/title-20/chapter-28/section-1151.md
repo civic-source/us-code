@@ -1,13 +1,19 @@
 ---
-title: "Section 1151 - Repealed. Pub. L. 113–128, title V, § 511(b) , July 22, 2014 , 128 Stat. 1705"
+title: "Section 1151 - Repealed. Pub. L. 113–128, title V, § 511(b), July 22, 2014, 128 Stat. 1705"
 usc_title: 20
 usc_section: "1151"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1151"
-generated_at: "2026-11-23T21:25:47.262Z"
+generated_at: "2026-12-06T16:16:03.636Z"
 status: "repealed"
 ---
 
-# § 1151. Repealed. Pub. L. 113–128, title V, § 511(b) , July 22, 2014 , 128 Stat. 1705
+# § 1151. Repealed. Pub. L. 113–128, title V, § 511(b), July 22, 2014, 128 Stat. 1705
 
+
+## Notes
+
+Section, Pub. L. 105–244, title VIII, § 821, Oct. 7, 1998, 112 Stat. 1813; Pub. L. 110–315, title IX, § 932, Aug. 14, 2008, 122 Stat. 3456; Pub. L. 111–39, title VIII, § 802(a)(1), July 1, 2009, 123 Stat. 1956, related to grants to States for workplace and community transition training for incarcerated individuals.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see section 506 of Pub. L. 113–128, set out as an Effective Date note under section 3101 of Title 29, Labor.

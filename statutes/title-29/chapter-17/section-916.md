@@ -1,13 +1,19 @@
 ---
-title: "Section 916 - Repealed. Pub. L. 97–14, § 3 , June 16, 1981 , 95 Stat. 98"
+title: "Section 916 - Repealed. Pub. L. 97–14, § 3, June 16, 1981, 95 Stat. 98"
 usc_title: 29
 usc_section: "916"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 916"
-generated_at: "2026-11-23T21:26:02.222Z"
+generated_at: "2026-12-06T16:16:17.707Z"
 status: "repealed"
 ---
 
-# § 916. Repealed. Pub. L. 97–14, § 3 , June 16, 1981 , 95 Stat. 98
+# § 916. Repealed. Pub. L. 97–14, § 3, June 16, 1981, 95 Stat. 98
 
+
+## Notes
+
+Section, Pub. L. 93–203, title IV, § 441, as added Pub. L. 95–524, § 2, Oct. 27, 1978, 92 Stat. 1989, provided that, of the sums available for carrying out the provisions of this part, 15 percent would be available for subpart 1, 15 percent would be available for subpart 2, and 70 percent would be available for subpart 3.
+A prior section 916, Pub. L. 93–203, title IV, § 406, Dec. 28, 1973, 87 Stat. 865, related to enrollment and assignment in the Job Corps, prior to the general revision of Pub. L. 93–203 by Pub. L. 95–524.
+Provisions similar to those comprising this section were contained in former section 895 of this title prior to the general revision of Pub. L. 93–203 by Pub. L. 95–524.

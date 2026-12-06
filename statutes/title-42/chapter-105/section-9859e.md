@@ -3,15 +3,15 @@ title: "Section 9859e - Use of funds"
 usc_title: 42
 usc_section: "9859e"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9859e"
-generated_at: "2026-11-23T21:26:33.320Z"
+generated_at: "2026-12-06T16:16:45.666Z"
 status: "active"
 ---
 
 # § 9859e. Use of funds
 
-- **(a)** A State that receives an allotment under section 9859c of this title shall use the funds made available through the allotment to carry out two or more activities consisting of—
+- **(a)** In general A State that receives an allotment under section 9859c of this title shall use the funds made available through the allotment to carry out two or more activities consisting of—
   - **(1)** providing training and education to eligible child care providers on preventing injuries and illnesses in children, and promoting health-related practices;
   - **(2)** strengthening licensing, regulation, or registration standards for eligible child care providers;
   - **(3)** assisting eligible child care providers in meeting licensing, regulation, or registration standards, including rehabilitating the facilities of the providers, in order to bring the facilities into compliance with the standards;
@@ -21,7 +21,7 @@ status: "active"
   - **(7)** conducting criminal background checks for eligible child care providers and other individuals who have contact with children in the facilities of the providers;
   - **(8)** providing information to parents on what factors to consider in choosing a safe and healthy child care setting; or
   - **(9)** assisting in improving the safety of transportation practices for children enrolled in child care programs with eligible child care providers.
-- **(b)** Funds appropriated pursuant to the authority of this subchapter shall be used to supplement and not supplant other Federal, State, and local public funds expended to provide services for eligible individuals.
+- **(b)** Supplement, not supplant Funds appropriated pursuant to the authority of this subchapter shall be used to supplement and not supplant other Federal, State, and local public funds expended to provide services for eligible individuals.
 
 ## Source Credit
 

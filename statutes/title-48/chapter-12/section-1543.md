@@ -3,9 +3,9 @@ title: "Section 1543 - United States citizenship requirement for government offi
 usc_title: 48
 usc_section: "1543"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1543"
-generated_at: "2026-11-23T21:26:38.008Z"
+generated_at: "2026-12-06T16:16:48.563Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All members of the Legislature of the Virgin Islands, the Governor, the Lieutena
 ## Source Credit
 
 *(July 22, 1954, ch. 558, § 29, [68 Stat. 509](https://www.govinfo.gov/link/statute/68/509); [Pub. L. 98–213, § 5(a)](https://www.govinfo.gov/link/plaw/98/public/213), Dec. 8, 1983, [97 Stat. 1460](https://www.govinfo.gov/link/statute/97/1460).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1983—Pub. L. 98–213 amended section generally, substituting provisions requiring United States citizenship for all members of the Legislature of the Virgin Islands, the Governor, Lieutenant Governor and all officials who report directly to the Governor for provisions requiring such citizenship for all officers of the Virgin Islands, and struck out provisions requiring written oaths and prescribing the oath.

@@ -3,18 +3,18 @@ title: "Section 243 - Maritime operations coordination plan"
 usc_title: 6
 usc_section: "243"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 243"
-generated_at: "2026-11-23T21:25:25.771Z"
+generated_at: "2026-12-06T16:15:43.196Z"
 status: "active"
 ---
 
 # § 243. Maritime operations coordination plan
 
-- **(a)** Not later than 180 days after October 5, 2018 , and biennially thereafter, the Secretary shall—
-  - **(1)** update the Maritime Operations Coordination Plan, published by the Department on July 7, 2011 , to strengthen coordination, planning, information sharing, and intelligence integration for maritime operations of components and offices of the Department with responsibility for maritime security missions; and
+- **(a)** In general Not later than 180 days after October 5, 2018, and biennially thereafter, the Secretary shall—
+  - **(1)** update the Maritime Operations Coordination Plan, published by the Department on July 7, 2011, to strengthen coordination, planning, information sharing, and intelligence integration for maritime operations of components and offices of the Department with responsibility for maritime security missions; and
   - **(2)** submit each update to the Committee on Commerce, Science, and Transportation and the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Transportation and Infrastructure and the Committee on Homeland Security of the House of Representatives.
-- **(b)** Each update shall address the following:
+- **(b)** Contents Each update shall address the following:
   - **(1)** Coordinating the planning, integration of maritime operations, and development of joint maritime domain awareness efforts of any component or office of the Department with responsibility for maritime security missions.
   - **(2)** Maintaining effective information sharing and, as appropriate, intelligence integration, with Federal, State, and local officials and the private sector, regarding threats to maritime security.
   - **(3)** Cooperating and coordinating with Federal departments and agencies, and State and local agencies, in the maritime environment, in support of maritime security missions.

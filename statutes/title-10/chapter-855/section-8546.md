@@ -3,9 +3,9 @@ title: "Section 8546 - Officers of foreign countries: admission"
 usc_title: 10
 usc_section: "8546"
 chapter: 855
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8546"
-generated_at: "2026-11-23T21:25:32.928Z"
+generated_at: "2026-12-06T16:15:51.699Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7046 | 34 U.S.C. 1076d . | July 31, 1947, ch. 420, § 5 , 61 Stat. 706 . |
+| 7046 | 34 U.S.C. 1076d. | July 31, 1947, ch. 420, § 5, 61 Stat. 706. |
 
 
 Historical and Revision Notes
@@ -33,3 +33,12 @@ July 31, 1947, ch. 420, § 5
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 438, § 7046; renumbered § 8546, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7046 34 U.S.C. 1076d. July 31, 1947, ch. 420, § 5, 61 Stat. 706. In subsection (b) the words “rules and” are omitted. The words “United States naval service” are substituted for the words “United States Navy” for uniformity. In subsection (c) the words “to any office or position” are omitted as surplusage. The words “or Marine Corps” are inserted, as the word “Navy” in this context has been interpreted to include officers of the Marine Corps.
+Editorial Notes
+Prior Provisions A prior section 8546, act Aug. 10, 1956, ch. 1041, 70A Stat. 528, required medical officers and contract surgeons to attend families of members of Air Force, prior to repeal by Pub. L. 85–861, § 36B(26), Sept. 2, 1958, 72 Stat. 1571.
+Amendments 2018—Pub. L. 115–232 renumbered section 7046 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

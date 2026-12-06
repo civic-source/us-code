@@ -3,9 +3,9 @@ title: "Section 7276a - Technical assistance"
 usc_title: 42
 usc_section: "7276a"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7276a"
-generated_at: "2026-11-23T21:26:33.060Z"
+generated_at: "2026-12-06T16:16:45.417Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Administrator may provide technical assistance to customers to, among other 
 ## Source Credit
 
 *([Pub. L. 98–381, title II, § 203](https://www.govinfo.gov/link/plaw/98/public/381), as added [Pub. L. 102–486, title I, § 114](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2800](https://www.govinfo.gov/link/statute/106/2800).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Hoover Power Plant Act of 1984, and not as part of the Department of Energy Organization Act which comprises this chapter.

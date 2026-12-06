@@ -3,9 +3,9 @@ title: "Section 179 - Donations of buildings and other property"
 usc_title: 16
 usc_section: "179"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 179"
-generated_at: "2026-11-23T21:25:51.387Z"
+generated_at: "2026-12-06T16:16:06.891Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized, in his discretion, to accept buildi
 ## Source Credit
 
 *(July 1, 1916, ch. 209, § 1, [39 Stat. 308](https://www.govinfo.gov/link/statute/39/308); June 12, 1917, ch. 27, § 1, [40 Stat. 151](https://www.govinfo.gov/link/statute/40/151).)*
+
+## Notes
+
+Editorial Notes
+Codification The first sentence of this section is from section 1 of act June 12, 1917, and the last sentence from section 1 of act July 1, 1916.

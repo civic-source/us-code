@@ -3,28 +3,38 @@ title: "Section 6543 - Savings provisions"
 usc_title: 22
 usc_section: "6543"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6543"
-generated_at: "2026-11-23T21:25:58.692Z"
+generated_at: "2026-12-06T16:16:14.310Z"
 status: "active"
 ---
 
 # § 6543. Savings provisions
 
-- **(a)** All orders, determinations, rules, regulations, permits, agreements, grants, contracts, certificates, licenses, registrations, privileges, and other administrative actions—
+- **(a)** Continuing legal force and effect All orders, determinations, rules, regulations, permits, agreements, grants, contracts, certificates, licenses, registrations, privileges, and other administrative actions—
   - **(1)** that have been issued, made, granted, or allowed to become effective by the President, any Federal agency or official thereof, or by a court of competent jurisdiction, in the performance of functions exercised by the Broadcasting Board of Governors of the United States Information Agency on the day before the effective date of this subchapter, and
   - **(2)** that are in effect at the time this subchapter takes effect, or were final before the effective date of this subchapter and are to become effective on or after the effective date of this subchapter,
-- **(b)**
-  - **(1)** The provisions of this part, or amendments made by this part, shall not affect any proceedings, including notices of proposed rulemaking, or any application for any license, permit, certificate, or financial assistance pending before the Broadcasting Board of Governors of the United States Information Agency at the time this subchapter takes effect, with respect to functions exercised by the Board as of the effective date of this subchapter but such proceedings and applications shall be continued.
-  - **(2)** Orders shall be issued in such proceedings, appeals shall be taken therefrom, and payments shall be made pursuant to such orders, as if this part had not been enacted, and orders issued in any such proceedings shall continue in effect until modified, terminated, superseded, or revoked by a duly authorized official, by a court of competent jurisdiction, or by operation of law.
-  - **(3)** Nothing in this subsection shall be deemed to prohibit the discontinuance or modification of any such proceeding under the same terms and conditions and to the same extent that such proceeding could have been discontinued or modified if this part had not been enacted.
-- **(c)** No suit, action, or other proceeding commenced by or against any officer in the official capacity of such individual as an officer of the Broadcasting Board of Governors, or any commission or component thereof, shall abate by reason of the enactment of this part. No cause of action by or against the Broadcasting Board of Governors, or any commission or component thereof, or by or against any officer thereof in the official capacity of such officer, shall abate by reason of the enactment of this part.
-- **(d)**
-  - **(1)** If, before the effective date of this subchapter, USIA or the Broadcasting Board of Governors, or any officer thereof in the official capacity of such officer, is a party to a suit which is related to the functions transferred by this part, then effective on such date such suit shall be continued with the Broadcasting Board of Governors or other appropriate official of the Board substituted or added as a party.
-  - **(2)** The Board shall participate in suits continued under paragraph (1) where the Broadcasting Board of Governors or other appropriate official of the Board is added as a party and shall be liable for any judgments or remedies in those suits or proceedings arising from the exercise of the functions transferred by this part to the same extent that USIA would have been liable if such judgment or remedy had been rendered on the day before the abolition of USIA.
-- **(e)** Any administrative action relating to the preparation or promulgation of a regulation by the Broadcasting Board of Governors relating to a function exercised by the Board before the effective date of this subchapter may be continued by the Board with the same effect as if this part had not been enacted.
-- **(f)** Reference in any other Federal law, Executive order, rule, regulation, or delegation of authority, or any document of or relating to the Broadcasting Board of Governors of the United States Information Agency with regard to functions exercised before the effective date of this subchapter, shall be deemed to refer to the Board.
+
+  shall continue in effect according to their terms until modified, terminated, superseded, set aside, or revoked in accordance with law by the President, the Broadcasting Board of Governors, or other authorized official, a court of competent jurisdiction, or by operation of law.
+
+- **(b)** Pending proceedings
+  - **(1)** In general The provisions of this part, or amendments made by this part, shall not affect any proceedings, including notices of proposed rulemaking, or any application for any license, permit, certificate, or financial assistance pending before the Broadcasting Board of Governors of the United States Information Agency at the time this subchapter takes effect, with respect to functions exercised by the Board as of the effective date of this subchapter but such proceedings and applications shall be continued.
+  - **(2)** Orders, appeals, and payments Orders shall be issued in such proceedings, appeals shall be taken therefrom, and payments shall be made pursuant to such orders, as if this part had not been enacted, and orders issued in any such proceedings shall continue in effect until modified, terminated, superseded, or revoked by a duly authorized official, by a court of competent jurisdiction, or by operation of law.
+  - **(3)** Statutory construction Nothing in this subsection shall be deemed to prohibit the discontinuance or modification of any such proceeding under the same terms and conditions and to the same extent that such proceeding could have been discontinued or modified if this part had not been enacted.
+- **(c)** Nonabatement of proceedings No suit, action, or other proceeding commenced by or against any officer in the official capacity of such individual as an officer of the Broadcasting Board of Governors, or any commission or component thereof, shall abate by reason of the enactment of this part. No cause of action by or against the Broadcasting Board of Governors, or any commission or component thereof, or by or against any officer thereof in the official capacity of such officer, shall abate by reason of the enactment of this part.
+- **(d)** Continuation of proceedings with substitution of parties
+  - **(1)** Substitution of parties If, before the effective date of this subchapter, USIA or the Broadcasting Board of Governors, or any officer thereof in the official capacity of such officer, is a party to a suit which is related to the functions transferred by this part, then effective on such date such suit shall be continued with the Broadcasting Board of Governors or other appropriate official of the Board substituted or added as a party.
+  - **(2)** Liability of the Board The Board shall participate in suits continued under paragraph (1) where the Broadcasting Board of Governors or other appropriate official of the Board is added as a party and shall be liable for any judgments or remedies in those suits or proceedings arising from the exercise of the functions transferred by this part to the same extent that USIA would have been liable if such judgment or remedy had been rendered on the day before the abolition of USIA.
+- **(e)** Administrative actions relating to promulgation of regulations Any administrative action relating to the preparation or promulgation of a regulation by the Broadcasting Board of Governors relating to a function exercised by the Board before the effective date of this subchapter may be continued by the Board with the same effect as if this part had not been enacted.
+- **(f)** References Reference in any other Federal law, Executive order, rule, regulation, or delegation of authority, or any document of or relating to the Broadcasting Board of Governors of the United States Information Agency with regard to functions exercised before the effective date of this subchapter, shall be deemed to refer to the Board.
 
 ## Source Credit
 
 *([Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XIII, § 1327, Oct. 21, 1998, [112 Stat. 2681–783](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text For the effective date of this subchapter, referred to in subsecs. (a), (b)(1), (d)(1), (e), and (f), meaning the effective date of title XIII of subdiv. A of div. G of Pub. L. 105–277, see section 1301 of Pub. L. 105–277, set out as a note under section 6531 of this title. This part, referred to in subsecs. (b) to (e), was in the original “this chapter”, meaning chapter 3 (§§ 1321–1328) of title XIII of subdiv. A of div. G of Pub. L. 105–277, Oct. 21, 1998, 112 Stat. 2681–777. For complete classification of chapter 3 to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Change of Name Broadcasting Board of Governors renamed United States Agency for Global Media pursuant to section 6204(a)(21) of this title. The renaming was effectuated by notice to congressional appropriations committees dated May 24, 2018, and became effective Aug. 22, 2018.

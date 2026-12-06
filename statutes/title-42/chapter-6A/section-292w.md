@@ -3,9 +3,9 @@ title: "Section 292w - Procedures for appeal of termination of agreements"
 usc_title: 42
 usc_section: "292w"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 292w"
-generated_at: "2026-11-23T21:26:30.624Z"
+generated_at: "2026-12-06T16:16:42.670Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In any case in which the Secretary intends to terminate an agreement with a scho
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title VII, § 727, as added [Pub. L. 102–408, title I, § 102](https://www.govinfo.gov/link/plaw/102/public/408), Oct. 13, 1992, [106 Stat. 2020](https://www.govinfo.gov/link/statute/106/2020).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 727 of act July 1, 1944, was classified to section 294 of this title prior to the general revision of this subchapter by Pub. L. 102–408. Another prior section 727 of act July 1, 1944, was classified to section 293g of this title prior to renumbering by Pub. L. 94–484.

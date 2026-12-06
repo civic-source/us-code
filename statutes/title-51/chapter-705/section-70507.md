@@ -3,9 +3,9 @@ title: "Section 70507 - Technology development"
 usc_title: 51
 usc_section: "70507"
 chapter: 705
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 70507"
-generated_at: "2026-11-23T21:26:42.567Z"
+generated_at: "2026-12-06T16:16:55.178Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator shall establish an intra-Directorate long-term technology deve
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70507 | 42 U.S.C. 17741 . | Pub. L. 110–422, title V, § 501 , Oct. 15, 2008 , 122 Stat. 4791 . |
+| 70507 | 42 U.S.C. 17741. | Pub. L. 110–422, title V, § 501, Oct. 15, 2008, 122 Stat. 4791. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 15, 2008
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3431](https://www.govinfo.gov/link/statute/124/3431).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70507 42 U.S.C. 17741. Pub. L. 110–422, title V, § 501, Oct. 15, 2008, 122 Stat. 4791.

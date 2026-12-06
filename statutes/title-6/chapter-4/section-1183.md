@@ -3,21 +3,21 @@ title: "Section 1183 - Over-the-road bus exercises"
 usc_title: 6
 usc_section: "1183"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1183"
-generated_at: "2026-11-23T21:25:25.875Z"
+generated_at: "2026-12-06T16:15:43.307Z"
 status: "active"
 ---
 
 # § 1183. Over-the-road bus exercises
 
-- **(a)** The Secretary shall establish a program for conducting security exercises for over-the-road bus transportation for the purpose of assessing and improving the capabilities of entities described in subsection (b) to prevent, prepare for, mitigate, respond to, and recover from acts of terrorism.
-- **(b)** Entities to be assessed under the program shall include—
+- **(a)** In general The Secretary shall establish a program for conducting security exercises for over-the-road bus transportation for the purpose of assessing and improving the capabilities of entities described in subsection (b) to prevent, prepare for, mitigate, respond to, and recover from acts of terrorism.
+- **(b)** Covered entities Entities to be assessed under the program shall include—
   - **(1)** Federal, State, and local agencies and tribal governments;
   - **(2)** over-the-road bus operators and over-the-road bus terminal owners and operators;
   - **(3)** governmental and nongovernmental emergency response providers and law enforcement agencies; and
   - **(4)** any other organization or entity that the Secretary determines appropriate.
-- **(c)** The Secretary shall ensure that the program—
+- **(c)** Requirements The Secretary shall ensure that the program—
   - **(1)** consolidates existing security exercises for over-the-road bus operators and terminals administered by the Department and the Department of Transportation, as jointly determined by the Secretary and the Secretary of Transportation, unless the Secretary waives this consolidation requirement, as appropriate;
   - **(2)** consists of exercises that are—
     - **(A)** scaled and tailored to the needs of the over-the-road bus operators and terminals, including addressing the needs of the elderly and individuals with disabilities;
@@ -32,7 +32,7 @@ status: "active"
     - **(C)** used to develop recommendations, as appropriate, provided to over-the-road bus operators and terminal owners and operators on remedial action to be taken in response to lessons learned;
   - **(4)** allows for proper advanced notification of communities and local governments in which exercises are held, as appropriate; and
   - **(5)** assists State, local, and tribal governments and over-the-road bus operators and terminal owners and operators in designing, implementing, and evaluating additional exercises that conform to the requirements of paragraph (2).
-- **(d)** The Secretary shall ensure that the exercise program developed under subsection (c) is consistent with the National Exercise Program established under section 748 of this title .
+- **(d)** National Exercise Program The Secretary shall ensure that the exercise program developed under subsection (c) is consistent with the National Exercise Program established under section 748 of this title.
 
 ## Source Credit
 

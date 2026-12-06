@@ -3,20 +3,28 @@ title: "Section 4630 - Requirements for relocation payments and assistance of fe
 usc_title: 42
 usc_section: "4630"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4630"
-generated_at: "2026-11-23T21:26:32.682Z"
+generated_at: "2026-12-06T16:16:45.088Z"
 status: "active"
 ---
 
 # § 4630. Requirements for relocation payments and assistance of federally assisted program; assurances of availability of housing
 
-Notwithstanding any other law, the head of a Federal agency shall not approve any grant to, or contract or agreement with, a displacing agency (other than a Federal agency), under which Federal financial assistance will be available to pay all or part of the cost of any program or project which will result in the displacement of any person on or after January 2, 1971 , unless he receives satisfactory assurances from such displacing agency that—
+Notwithstanding any other law, the head of a Federal agency shall not approve any grant to, or contract or agreement with, a displacing agency (other than a Federal agency), under which Federal financial assistance will be available to pay all or part of the cost of any program or project which will result in the displacement of any person on or after January 2, 1971, unless he receives satisfactory assurances from such displacing agency that—
 
-  - **(1)** fair and reasonable relocation payments and assistance shall be provided to or for displaced persons, as are required to be provided by a Federal agency under sections 4622, 4623, and 4624 of this title;
-  - **(2)** relocation assistance programs offering the services described in section 4625 of this title shall be provided to such displaced persons;
-  - **(3)** within a reasonable period of time prior to displacement, comparable replacement dwellings will be available to displaced persons in accordance with section 4625(c)(3) of this title .
+- **(1)** fair and reasonable relocation payments and assistance shall be provided to or for displaced persons, as are required to be provided by a Federal agency under sections 4622, 4623, and 4624 of this title;
+- **(2)** relocation assistance programs offering the services described in section 4625 of this title shall be provided to such displaced persons;
+- **(3)** within a reasonable period of time prior to displacement, comparable replacement dwellings will be available to displaced persons in accordance with section 4625(c)(3) of this title.
 
 ## Source Credit
 
 *([Pub. L. 91–646, title II, § 210](https://www.govinfo.gov/link/plaw/91/public/646), Jan. 2, 1971, [84 Stat. 1899](https://www.govinfo.gov/link/statute/84/1899); [Pub. L. 100–17, title IV, § 410](https://www.govinfo.gov/link/plaw/100/public/17), Apr. 2, 1987, [101 Stat. 254](https://www.govinfo.gov/link/statute/101/254).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1987—Pub. L. 100–17 in introductory provisions substituted “displacing agency (other than a Federal agency)” for “State agency” and “assurances from such displacing agency” for “assurances from such State agency”, and in par. (3) substituted “comparable replacement dwellings” for “decent, safe, and sanitary replacement dwellings”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1987 Amendment Amendment by Pub. L. 100–17 effective on effective date provided in regulations promulgated under section 4633 of this title (as amended by section 412 of Pub. L. 100–17), but not later than 2 years after Apr. 2, 1987, see section 418 of Pub. L. 100–17, set out as a note under section 4601 of this title.
+Effective Date Section as completely applicable to all States after July 1, 1972, but until such date applicable to a State to extent the State is able under its laws to comply with this section, see section 221(b) of Pub. L. 91–646, set out as a note under section 4601 of this title.

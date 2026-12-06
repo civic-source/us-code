@@ -1,13 +1,17 @@
 ---
-title: "Section 201 - Repealed. July 16, 1951, ch. 226, § 5(a) , 65 Stat. 122 ]"
+title: "Section 201 - Repealed. July 16, 1951, ch. 226, § 5(a), 65 Stat. 122]"
 usc_title: 3
 usc_section: "201"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 201"
-generated_at: "2026-11-23T21:25:20.107Z"
+generated_at: "2026-12-06T16:15:38.805Z"
 status: "repealed"
 ---
 
-# [§ 201. Repealed. July 16, 1951, ch. 226, § 5(a) , 65 Stat. 122 ]
+# [§ 201. Repealed. July 16, 1951, ch. 226, § 5(a), 65 Stat. 122]
 
+
+## Notes
+
+Section, act June 25, 1948, ch. 644, 62 Stat. 680, related to protection of President and family. See section 3056 of Title 18, Crimes and Criminal Procedure.

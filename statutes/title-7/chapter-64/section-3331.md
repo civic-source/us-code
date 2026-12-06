@@ -3,9 +3,9 @@ title: "Section 3331 - Congressional statement of purpose"
 usc_title: 7
 usc_section: "3331"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3331"
-generated_at: "2026-11-23T21:25:28.334Z"
+generated_at: "2026-12-06T16:15:46.403Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is the purpose of this subchapter to promote the general welfare through impr
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1478](https://www.govinfo.gov/link/plaw/95/public/113), as added [Pub. L. 97–98, title XIV, § 1440(a)](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1318](https://www.govinfo.gov/link/statute/95/1318).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 22, 1981, see section 1801 of Pub. L. 97–98, set out as a note under section 4301 of this title.

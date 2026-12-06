@@ -3,15 +3,15 @@ title: "Section 1097b - TRICARE program: financial management"
 usc_title: 10
 usc_section: "1097b"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1097b"
-generated_at: "2026-11-23T21:25:32.422Z"
+generated_at: "2026-12-06T16:15:50.806Z"
 status: "active"
 ---
 
 # § 1097b. TRICARE program: financial management
 
-- **(a)**
+- **(a)** Reimbursement of Providers.—
   - **(1)** Subject to paragraph (2), the Secretary of Defense may reimburse health care providers under the TRICARE program at rates higher than the reimbursement rates otherwise authorized for the providers under that program if the Secretary determines that application of the higher rates is necessary in order to ensure the availability of an adequate number of qualified health care providers under that program.
   - **(2)** The amount of reimbursement provided under paragraph (1) with respect to a health care service may not exceed the lesser of the following:
     - **(A)** The amount equal to the local fee for service charge for the service in the service area in which the service is provided as determined by the Secretary based on one or more of the following payment rates:
@@ -22,7 +22,7 @@ status: "active"
       - **(v)** Sliding scale individual fee allowances.
     - **(B)** The amount equal to 115 percent of the CHAMPUS maximum allowable charge for the service.
   - **(3)** In establishing rates and procedures for reimbursement of providers and other administrative requirements, including those contained in provider network agreements, the Secretary shall, to the extent practicable, maintain adequate networks of providers, including institutional, professional, and pharmacy. For the purpose of determining whether network providers under such provider network agreements are subcontractors for purposes of the Federal Acquisition Regulation or any other law, a TRICARE managed care support contract that includes the requirement to establish, manage, or maintain a network of providers may not be considered to be a contract for the performance of health care services or supplies on the basis of such requirement.
-- **(b)**
+- **(b)** Third-Party Collections.—
   - **(1)** A medical treatment facility of the uniformed services under the TRICARE program has the same right as the United States under section 1095 of this title to collect from a third-party payer the reasonable charges for health care services described in paragraph (2) that are incurred by the facility on behalf of a covered beneficiary under that program.
   - **(2)** The Secretary of Defense shall prescribe regulations for the administration of this subsection. The regulations shall set forth the method to be used for the computation of the reasonable charges for inpatient, outpatient, and other health care services. The method of computation may be—
     - **(A)** a method that is based on—
@@ -31,14 +31,16 @@ status: "active"
       - **(iii)** diagnosis-related groups; or
       - **(iv)** rates prescribed under the regulations implementing sections 1079 and 1086 of this title; or
     - **(B)** any other method considered appropriate.
-- **(c)** The Secretary of Defense shall carry out the responsibilities under this section after consultation with the other administering Secretaries.
-
-Reimbursement of Providers
-
-Third-Party Collections
-
-Consultation Requirement
+- **(c)** Consultation Requirement.— The Secretary of Defense shall carry out the responsibilities under this section after consultation with the other administering Secretaries.
 
 ## Source Credit
 
 *(Added [Pub. L. 106–65, div. A, title VII, § 716(a)(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 690](https://www.govinfo.gov/link/statute/113/690); amended [Pub. L. 112–81, div. A, title VII, § 715](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1477](https://www.govinfo.gov/link/statute/125/1477).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Subsec. (a)(3). Pub. L. 112–81 added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 106–65, div. A, title VII, § 716(d), Oct. 5, 1999, 113 Stat. 692, provided that: “The amendments made by subsection (a) [enacting this section] shall take effect one year after the date of the enactment of this Act [Oct. 5, 1999].”
+Report on Implementation Pub. L. 106–65, div. A, title VII, § 716(b), Oct. 5, 1999, 113 Stat. 691, directed the Secretary of Defense to submit to Congress a report assessing the effects of the implementation of the requirements and authorities set forth in this section not later than 6 months after Oct. 5, 1999.

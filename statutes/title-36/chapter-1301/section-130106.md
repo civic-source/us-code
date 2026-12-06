@@ -3,9 +3,9 @@ title: "Section 130106 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "130106"
 chapter: 1301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 130106"
-generated_at: "2026-11-23T21:26:13.625Z"
+generated_at: "2026-12-06T16:16:29.999Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation and its subordinate divisions have the exclusive right to use th
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 130106 | 36:78 o . | June 17, 1959 , Pub. L. 86–47, § 16 , 73 Stat. 79 . |
+| 130106 | 36:78o. | June 17, 1959, Pub. L. 86–47, § 16, 73 Stat. 79. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 86–47, § 16
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1372](https://www.govinfo.gov/link/statute/112/1372).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 130106 36:78o. June 17, 1959, Pub. L. 86–47, § 16, 73 Stat. 79. The word “sole” is omitted as included in “exclusive”. The words “allow others to use” are substituted for “allow or refuse the use of”, and the words “the corporation adopts” are substituted for “as have heretofore been used by the Ladies of the Grand Army of the Republic”, for consistency in the revised title.

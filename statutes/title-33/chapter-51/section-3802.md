@@ -3,15 +3,15 @@ title: "Section 3802 - Covered vessels"
 usc_title: 33
 usc_section: "3802"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3802"
-generated_at: "2026-11-23T21:26:11.490Z"
+generated_at: "2026-12-06T16:16:27.614Z"
 status: "active"
 ---
 
 # § 3802. Covered vessels
 
-- **(a)** Except as provided in subsection (b), after the Convention enters into force for the United States, the following vessels are subject to the requirements of this chapter:
+- **(a)** Included vessel Except as provided in subsection (b), after the Convention enters into force for the United States, the following vessels are subject to the requirements of this chapter:
   - **(1)** A vessel documented under chapter 121 of title 46 or one operated under the authority of the United States, wherever located.
   - **(2)** Any vessel permitted by a Federal agency to operate on the Outer Continental Shelf.
   - **(3)** Any other vessel when—
@@ -19,14 +19,19 @@ status: "active"
     - **(B)** in any port, shipyard, offshore terminal, or other place in the United States;
     - **(C)** lightering in the territorial sea; or
     - **(D)** to the extent consistent with international law, anchoring in the territorial sea of the United States.
-- **(b)**
-  - **(1)** The following vessels are not subject to the requirements of this chapter:
+- **(b)** Excluded vessels
+  - **(1)** In general The following vessels are not subject to the requirements of this chapter:
     - **(A)** Any warship, naval auxiliary, or other vessel owned or operated by a foreign state, and used, for the time being, only on government noncommercial service.
     - **(B)** Except as provided in paragraph (2), any warship, naval auxiliary, or other vessel owned or operated by the United States and used for the time being only on government noncommercial service.
-  - **(2)**
-    - **(A)** The Administrator may apply any requirement of this chapter to one or more classes of vessels described in paragraph (1)(B), if the head of the Federal department or agency under which those vessels operate concurs in that application.
-    - **(B)** Subparagraph (A) shall not apply to combat-related vessels.
+  - **(2)** Application to United States government vessels
+    - **(A)** In general The Administrator may apply any requirement of this chapter to one or more classes of vessels described in paragraph (1)(B), if the head of the Federal department or agency under which those vessels operate concurs in that application.
+    - **(B)** Limitation for combat-related vessel Subparagraph (A) shall not apply to combat-related vessels.
 
 ## Source Credit
 
 *([Pub. L. 111–281, title X, § 1012](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 3024](https://www.govinfo.gov/link/statute/124/3024).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title X of Pub. L. 111–281, Oct. 15, 2010, 124 Stat. 3023, which enacted this chapter and repealed chapter 37 (§ 2401 et seq.) of this title. For complete classification of title X to the Code, see Tables.

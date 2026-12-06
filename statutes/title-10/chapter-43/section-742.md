@@ -3,9 +3,9 @@ title: "Section 742 - Rank: warrant officers"
 usc_title: 10
 usc_section: "742"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 742"
-generated_at: "2026-11-23T21:25:32.317Z"
+generated_at: "2026-12-06T16:15:50.572Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title XI, § 1114(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1502](https://www.govinfo.gov/link/statute/105/1502).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 742, act Aug. 10, 1956, ch. 1041, 70A Stat. 34, related to rank of regular officers and reserve officers, prior to repeal by Pub. L. 85–861, § 36B(4), Sept. 2, 1958, 72 Stat. 1570.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 1, 1992, see section 1132 of Pub. L. 102–190, set out as an Effective Date of 1991 Amendment note under section 521 of this title.

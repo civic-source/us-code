@@ -3,9 +3,9 @@ title: "Section 8767 - Equipment for instruction in seamanship: loan to military
 usc_title: 10
 usc_section: "8767"
 chapter: 875
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8767"
-generated_at: "2026-11-23T21:25:32.954Z"
+generated_at: "2026-12-06T16:15:51.742Z"
 status: "active"
 ---
 
@@ -24,7 +24,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7547 | 34 U.S.C. 1128 . | Mar. 3, 1901, ch. 863 , 31 Stat. 1440 ; June 29, 1906, ch. 3612 , 34 Stat. 620 ; June 24, 1910, ch. 378 , 36 Stat. 613 (1st par.). |
+| 7547 | 34 U.S.C. 1128. | Mar. 3, 1901, ch. 863, 31 Stat. 1440; June 29, 1906, ch. 3612, 34 Stat. 620; June 24, 1910, ch. 378, 36 Stat. 613 (1st par.). |
 
 
 Historical and Revision Notes
@@ -48,3 +48,11 @@ June 24, 1910, ch. 378
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 466, § 7547; renumbered § 8767, [Pub. L. 115–232, div. A, title VIII, § 807(d)(8)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7547 34 U.S.C. 1128. Mar. 3, 1901, ch. 863, 31 Stat. 1440; June 29, 1906, ch. 3612, 34 Stat. 620; June 24, 1910, ch. 378, 36 Stat. 613 (1st par.). In subsection (a) the word “lend” is substituted for the word “furnish” because of the provision for return of the equipment. The words “man-of-war’s” are omitted as obsolete. The words “attending the school” are substituted for the words “in actual attendance”. In subsection (b) the words “To be eligible for a loan under this section” are added, and the subsection is phrased as a condition.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7547 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

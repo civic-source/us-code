@@ -3,16 +3,16 @@ title: "Section 18044 - Level playing field"
 usc_title: 42
 usc_section: "18044"
 chapter: 157
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18044"
-generated_at: "2026-11-23T21:26:33.810Z"
+generated_at: "2026-12-06T16:16:46.048Z"
 status: "active"
 ---
 
 # § 18044. Level playing field
 
-- **(a)** Notwithstanding any other provision of law, any health insurance coverage offered by a private health insurance issuer shall not be subject to any Federal or State law described in subsection (b) if a qualified health plan offered under the Consumer Operated and Oriented Plan program under section 18042 of this title , or a multi-State qualified health plan under section 18054 of this title , is not subject to such law.
-- **(b)** The Federal and State laws described in this subsection are those Federal and State laws relating to—
+- **(a)** In general Notwithstanding any other provision of law, any health insurance coverage offered by a private health insurance issuer shall not be subject to any Federal or State law described in subsection (b) if a qualified health plan offered under the Consumer Operated and Oriented Plan program under section 18042 of this title, or a multi-State qualified health plan under section 18054 of this title, is not subject to such law.
+- **(b)** Laws described The Federal and State laws described in this subsection are those Federal and State laws relating to—
   - **(1)** guaranteed renewal;
   - **(2)** rating;
   - **(3)** preexisting conditions;
@@ -30,3 +30,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–148, title I, § 1324](https://www.govinfo.gov/link/plaw/111/public/148), title X, § 10104(n), Mar. 23, 2010, [124 Stat. 199](https://www.govinfo.gov/link/statute/124/199), 902.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (a). Pub. L. 111–148, § 10104(n), substituted “, or a multi-State qualified health plan under section 18054 of this title” for “, a community health insurance option under section 18043 of this title, or a nationwide qualified health plan under section 18053(b) of this title”.

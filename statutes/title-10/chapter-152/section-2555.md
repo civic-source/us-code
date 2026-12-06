@@ -3,9 +3,9 @@ title: "Section 2555 - Transportation services: international Girl Scout events"
 usc_title: 10
 usc_section: "2555"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2555"
-generated_at: "2026-11-23T21:25:32.625Z"
+generated_at: "2026-12-06T16:15:51.141Z"
 status: "active"
 ---
 
@@ -17,4 +17,10 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 95–492, § 1](https://www.govinfo.gov/link/plaw/95/public/492), Oct. 20, 1978, [92 Stat. 1642](https://www.govinfo.gov/link/statute/92/1642), § 2545; renumbered § 2555, [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1033(b)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–260; [Pub. L. 107–107, div. A, title IX, § 931(a)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1200](https://www.govinfo.gov/link/statute/115/1200).)*
+*(Added [Pub. L. 95–492, § 1](https://www.govinfo.gov/link/plaw/95/public/492), Oct. 20, 1978, [92 Stat. 1642](https://www.govinfo.gov/link/statute/92/1642), § 2545; renumbered § 2555, [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1033(b)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–260; [Pub. L. 107–107, div. A, title IX, § 931(a)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1200](https://www.govinfo.gov/link/statute/115/1200).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 2555 was renumbered section 2565 of this title.
+Amendments 2001—Subsec. (a). Pub. L. 107–107 substituted “Air Mobility Command” for “Military Airlift Command”. 2000—Pub. L. 106–398 renumbered section 2545 of this title as this section.

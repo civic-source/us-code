@@ -3,18 +3,18 @@ title: "Section 1525 - Assistance for facilities subject to inspection under Che
 usc_title: 50
 usc_section: "1525"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1525"
-generated_at: "2026-11-23T21:26:38.915Z"
+generated_at: "2026-12-06T16:16:50.739Z"
 status: "active"
 ---
 
 # § 1525. Assistance for facilities subject to inspection under Chemical Weapons Convention
 
-- **(a)** Upon the request of the owner or operator of a facility that is subject to a routine inspection or a challenge inspection under the Chemical Weapons Convention, the Secretary of Defense may provide technical assistance to that owner or operator related to compliance of that facility with the Convention. Any such assistance shall be provided through the On-Site Inspection Agency of the Department of Defense.
-- **(b)** The Secretary may provide assistance under subsection (a) only to the extent that the Secretary determines that the Department of Defense will be reimbursed for costs incurred in providing the assistance. The United States National Authority may provide such reimbursement from amounts available to it. Any such reimbursement shall be credited to amounts available for the On-Site Inspection Agency.
-- **(c)** In this section:
-  - **(1)** The terms “Chemical Weapons Convention” and “Convention” mean the Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on Their Destruction, ratified by the United States on April 25, 1997 , and entered into force on April 29, 1997 .
+- **(a)** Assistance authorized Upon the request of the owner or operator of a facility that is subject to a routine inspection or a challenge inspection under the Chemical Weapons Convention, the Secretary of Defense may provide technical assistance to that owner or operator related to compliance of that facility with the Convention. Any such assistance shall be provided through the On-Site Inspection Agency of the Department of Defense.
+- **(b)** Reimbursement requirement The Secretary may provide assistance under subsection (a) only to the extent that the Secretary determines that the Department of Defense will be reimbursed for costs incurred in providing the assistance. The United States National Authority may provide such reimbursement from amounts available to it. Any such reimbursement shall be credited to amounts available for the On-Site Inspection Agency.
+- **(c)** Definitions In this section:
+  - **(1)** The terms “Chemical Weapons Convention” and “Convention” mean the Convention on the Prohibition of the Development, Production, Stockpiling and Use of Chemical Weapons and on Their Destruction, ratified by the United States on April 25, 1997, and entered into force on April 29, 1997.
   - **(2)** The term “facility that is subject to a routine inspection” means a declared facility, as defined in paragraph 15 of part X of the Annex on Implementation and Verification of the Convention.
   - **(3)** The term “challenge inspection” means an inspection conducted under Article IX of the Convention.
   - **(4)** The term “United States National Authority” means the United States National Authority established or designated pursuant to Article VII, paragraph 4, of the Convention.
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 105–85, div. A, title XIII, § 1303](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1951](https://www.govinfo.gov/link/statute/111/1951).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the National Defense Authorization Act for Fiscal Year 1998, and not as part of Pub. L. 91–121, title IV, § 409, Nov. 19, 1969, 83 Stat. 209, which comprises this chapter.

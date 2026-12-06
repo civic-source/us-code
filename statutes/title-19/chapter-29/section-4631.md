@@ -3,9 +3,9 @@ title: "Section 4631 - Definitions"
 usc_title: 19
 usc_section: "4631"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4631"
-generated_at: "2026-11-23T21:25:42.895Z"
+generated_at: "2026-12-06T16:16:01.843Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “labor attaché” means an individual hired under part B.
-  - **(2)** The term “labor obligations” means the obligations under chapter 23 of the USMCA (relating to labor).
-  - **(3)** The term “Mexico’s labor reform” means the legislation on labor reform enacted by Mexico on May 1, 2019 .
+- **(1)** Labor attaché The term “labor attaché” means an individual hired under part B.
+- **(2)** Labor obligations The term “labor obligations” means the obligations under chapter 23 of the USMCA (relating to labor).
+- **(3)** Mexico’s labor reform The term “Mexico’s labor reform” means the legislation on labor reform enacted by Mexico on May 1, 2019.
 
 ## Source Credit
 

@@ -3,25 +3,25 @@ title: "Section 6633 - Reports"
 usc_title: 20
 usc_section: "6633"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6633"
-generated_at: "2026-11-23T21:25:47.527Z"
+generated_at: "2026-12-06T16:16:03.841Z"
 status: "active"
 ---
 
 # § 6633. Reports
 
-- **(a)** Each eligible entity receiving a grant under this subpart shall provide to the Secretary a summary of the activities assisted under the grant.
-- **(b)** The Secretary shall provide to Congress an annual report on the implementation of the program carried out under this subpart, including—
+- **(a)** Activities summary Each eligible entity receiving a grant under this subpart shall provide to the Secretary a summary of the activities assisted under the grant.
+- **(b)** Report The Secretary shall provide to Congress an annual report on the implementation of the program carried out under this subpart, including—
   - **(1)** information on eligible entities that received grant funds under this subpart, including—
-    - **(A)** information provided by eligible entities to the Secretary in the applications submitted under section 6632(c) of this title ;
+    - **(A)** information provided by eligible entities to the Secretary in the applications submitted under section 6632(c) of this title;
     - **(B)** the summaries received under subsection (a); and
     - **(C)** grant award amounts; and
   - **(2)** student academic achievement and, as applicable, growth data from the schools participating in the programs supported under the grant.
-- **(c)**
-  - **(1)** Of the total amount reserved for this subpart for a fiscal year, the Secretary may reserve for such fiscal year not more than 1 percent for the cost of the evaluation under paragraph (2) and for technical assistance in carrying out this subpart.
-  - **(2)** From amounts reserved under paragraph (1), the Secretary, acting through the Director of the Institute of Education Sciences, shall carry out an independent evaluation to measure the effectiveness of the program assisted under this subpart.
-  - **(3)** The evaluation under paragraph (2) shall measure—
+- **(c)** Evaluation and technical assistance
+  - **(1)** Reservation of funds Of the total amount reserved for this subpart for a fiscal year, the Secretary may reserve for such fiscal year not more than 1 percent for the cost of the evaluation under paragraph (2) and for technical assistance in carrying out this subpart.
+  - **(2)** Evaluation From amounts reserved under paragraph (1), the Secretary, acting through the Director of the Institute of Education Sciences, shall carry out an independent evaluation to measure the effectiveness of the program assisted under this subpart.
+  - **(3)** Contents The evaluation under paragraph (2) shall measure—
     - **(A)** the effectiveness of the program in improving student academic achievement;
     - **(B)** the satisfaction of the participating teachers, principals, or other school leaders; and
     - **(C)** the extent to which the program assisted the eligible entities in recruiting and retaining high-quality teachers, principals, or other school leaders, especially in high-need subject areas.
@@ -29,3 +29,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–10, title II, § 2213](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title II, § 2002](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1935](https://www.govinfo.gov/link/statute/129/1935).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 6633 and 6634 were repealed by Pub. L. 114–95, § 5, title II, § 2002, Dec. 10, 2015, 129 Stat. 1806, 1913, effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs. Section 6633, Pub. L. 89–10, title II, § 2133, as added Pub. L. 107–110, title II, § 201, Jan. 8, 2002, 115 Stat. 1633, related to subgrant applications. Section 6634, Pub. L. 89–10, title II, § 2134, as added Pub. L. 107–110, title II, § 201, Jan. 8, 2002, 115 Stat. 1633, related to use of funds.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

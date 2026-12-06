@@ -1,13 +1,17 @@
 ---
-title: "Section 3722 - Repealed. Pub. L. 104–66, title II, § 2201(a) , Dec. 21, 1995 , 109 Stat. 732"
+title: "Section 3722 - Repealed. Pub. L. 104–66, title II, § 2201(a), Dec. 21, 1995, 109 Stat. 732"
 usc_title: 22
 usc_section: "3722"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3722"
-generated_at: "2026-11-23T21:25:58.595Z"
+generated_at: "2026-12-06T16:16:14.163Z"
 status: "repealed"
 ---
 
-# § 3722. Repealed. Pub. L. 104–66, title II, § 2201(a) , Dec. 21, 1995 , 109 Stat. 732
+# § 3722. Repealed. Pub. L. 104–66, title II, § 2201(a), Dec. 21, 1995, 109 Stat. 732
 
+
+## Notes
+
+Section, Pub. L. 96–70, title I, § 1312, Sept. 27, 1979, 93 Stat. 479, related to annual reports to President and Congress.

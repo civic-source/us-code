@@ -3,16 +3,16 @@ title: "Section 304 - Biannual report on overseas capital construction projects"
 usc_title: 22
 usc_section: "304"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 304"
-generated_at: "2026-11-23T21:25:58.385Z"
+generated_at: "2026-12-06T16:16:13.752Z"
 status: "active"
 ---
 
 # § 304. Biannual report on overseas capital construction projects
 
-- **(a)** Not later than 180 days after December 27, 2021 , and every 180 days thereafter until the date that is 4 years after such date, the Secretary shall submit to the appropriate congressional committees and the Committees on Appropriations of the Senate and the House of Representatives a comprehensive report regarding all ongoing overseas capital construction projects and major embassy security upgrade projects.
-- **(b)** Each report required under subsection (a) shall include the following with respect to each ongoing overseas capital construction project and major embassy security upgrade project:
+- **(a)** In general Not later than 180 days after December 27, 2021, and every 180 days thereafter until the date that is 4 years after such date, the Secretary shall submit to the appropriate congressional committees and the Committees on Appropriations of the Senate and the House of Representatives a comprehensive report regarding all ongoing overseas capital construction projects and major embassy security upgrade projects.
+- **(b)** Contents Each report required under subsection (a) shall include the following with respect to each ongoing overseas capital construction project and major embassy security upgrade project:
   - **(1)** The initial cost estimate as specified in the proposed allocation of capital construction and maintenance funds required by the Committees on Appropriations for Acts making appropriations for the Department of State, foreign operations, and related programs.
   - **(2)** The current cost estimate.
   - **(3)** The value of each request for equitable adjustment received by the Department to date.
@@ -22,7 +22,7 @@ status: "active"
   - **(7)** An enumerated list of each request for equitable adjustment and certified claim that has been fully adjudicated or that the Department has settled, and the final dollar amount of each adjudication or settlement.
   - **(8)** The date of estimated completion specified in the proposed allocation of capital construction and maintenance funds required by the Committees on Appropriations not later than 45 days after the date of the enactment of an Act making appropriations for the Department of State, foreign operations, and related programs.
   - **(9)** The current date of estimated completion.
-- **(c)** The first report required under subsection (a) shall include an annex regarding all embassy construction projects and major embassy security upgrade projects completed during the 10-year period ending on December 16, 2016 , including, for each such project, the following:
+- **(c)** Initial report The first report required under subsection (a) shall include an annex regarding all embassy construction projects and major embassy security upgrade projects completed during the 10-year period ending on December 16, 2016, including, for each such project, the following:
   - **(1)** The initial cost estimate.
   - **(2)** The amount actually expended on the project.
   - **(3)** Any additional time required to complete the project beyond the initial timeline.
@@ -31,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 114–323, title I, § 118](https://www.govinfo.gov/link/plaw/114/public/323), Dec. 16, 2016, [130 Stat. 1912](https://www.govinfo.gov/link/statute/130/1912); [Pub. L. 115–94, § 2(b)](https://www.govinfo.gov/link/plaw/115/public/94), Dec. 18, 2017, [131 Stat. 2038](https://www.govinfo.gov/link/statute/131/2038); [Pub. L. 117–81, div. E, title LII, § 5203(a)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2353](https://www.govinfo.gov/link/statute/135/2353).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of State Authorities Act, Fiscal Year 2017, and not as part of the Foreign Service Buildings Act, 1926, which comprises this chapter.
+Amendments 2021—Pub. L. 117–81, § 5203(a)(1), substituted “Biannual report on overseas capital construction projects” for “Annual report on embassy construction costs” in section catchline. Subsec. (a). Pub. L. 117–81, § 5203(a)(2), added subsec. (a) and struck out former subsec. (a). Prior to amendment, text read as follows: “Not later than 180 days after December 16, 2016, and annually thereafter, the Secretary shall submit to the appropriate congressional committees and the Committees on Appropriations of the Senate and the House of Representatives a comprehensive report regarding all ongoing embassy construction projects and major embassy security upgrade projects.” Subsec. (b). Pub. L. 117–81, § 5203(a)(2), added subsec. (b) and struck out former subsec. (b). Prior to amendment, text read as follows: “Each report required under subsection (a) shall include the following with respect to each ongoing embassy construction projects and major embassy security upgrade projects: “(1) The initial cost estimate. “(2) The amount expended on the project to date. “(3) The projected timeline for completing the project. “(4) Any cost overruns incurred by the project.” 2017—Subsec. (a). Pub. L. 115–94 inserted “and the Committees on Appropriations of the Senate and the House of Representatives” after “appropriate congressional committees”.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of “Secretary” and “appropriate congressional committees” as used in this section, see section 2 of Pub. L. 114–323, set out as a note under section 2651 of this title.

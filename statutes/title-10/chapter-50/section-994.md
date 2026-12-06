@@ -3,23 +3,17 @@ title: "Section 994 - Military working dogs: veterinary care for retired militar
 usc_title: 10
 usc_section: "994"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 994"
-generated_at: "2026-11-23T21:25:32.373Z"
+generated_at: "2026-12-06T16:15:50.693Z"
 status: "active"
 ---
 
 # § 994. Military working dogs: veterinary care for retired military working dogs
 
-- **(a)** The Secretary of Defense may establish and maintain a system to provide for the veterinary care of retired military working dogs. No funds may be provided by the Federal Government for this purpose.
-- **(b)** A retired military working dog eligible for veterinary care under this section is any military working dog adopted under section 2583 of this title .
-- **(c)** The veterinary care provided under the system authorized by this section shall meet such standards as the Secretary shall establish and from time to time update.
-
-In General
-
-Eligible Dogs
-
-Standards of Care
+- **(a)** In General.— The Secretary of Defense may establish and maintain a system to provide for the veterinary care of retired military working dogs. No funds may be provided by the Federal Government for this purpose.
+- **(b)** Eligible Dogs.— A retired military working dog eligible for veterinary care under this section is any military working dog adopted under section 2583 of this title.
+- **(c)** Standards of Care.— The veterinary care provided under the system authorized by this section shall meet such standards as the Secretary shall establish and from time to time update.
 
 ## Source Credit
 

@@ -1,13 +1,19 @@
 ---
-title: "Section 313 - Repealed. Pub. L. 96–513, title IV, § 414(a) , Dec. 12, 1980 , 94 Stat. 2906 ]"
+title: "Section 313 - Repealed. Pub. L. 96–513, title IV, § 414(a), Dec. 12, 1980, 94 Stat. 2906]"
 usc_title: 37
 usc_section: "313"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 313"
-generated_at: "2026-11-23T21:26:14.206Z"
+generated_at: "2026-12-06T16:16:29.311Z"
 status: "repealed"
 ---
 
-# [§ 313. Repealed. Pub. L. 96–513, title IV, § 414(a) , Dec. 12, 1980 , 94 Stat. 2906 ]
+# [§ 313. Repealed. Pub. L. 96–513, title IV, § 414(a), Dec. 12, 1980, 94 Stat. 2906]
 
+
+## Notes
+
+Section, added Pub. L. 93–274, § 1(4), May 6, 1974, 88 Stat. 95; amended Pub. L. 94–273, § 43, Apr. 21, 1976, 90 Stat. 381; Pub. L. 96–107, title VIII, § 804(b), Nov. 9, 1979, 93 Stat. 812; Pub. L. 96–284, § 3(b)(1)–(5), June 28, 1980, 94 Stat. 590, 591, related to special pay for medical officers of the Public Health Service who execute active duty agreements.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Sept. 15, 1981, see section 701 of Pub. L. 96–513, set out as an Effective Date of 1981 Amendment note under section 101 of Title 10, Armed Forces.

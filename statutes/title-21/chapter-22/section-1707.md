@@ -1,13 +1,17 @@
 ---
-title: "Section 1707 - Repealed. Pub. L. 115–271, title VIII, § 8222(3) , Oct. 24, 2018 , 132 Stat. 4143"
+title: "Section 1707 - Repealed. Pub. L. 115–271, title VIII, § 8222(3), Oct. 24, 2018, 132 Stat. 4143"
 usc_title: 21
 usc_section: "1707"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1707"
-generated_at: "2026-11-23T21:25:56.290Z"
+generated_at: "2026-12-06T16:16:11.425Z"
 status: "repealed"
 ---
 
-# § 1707. Repealed. Pub. L. 115–271, title VIII, § 8222(3) , Oct. 24, 2018 , 132 Stat. 4143
+# § 1707. Repealed. Pub. L. 115–271, title VIII, § 8222(3), Oct. 24, 2018, 132 Stat. 4143
 
+
+## Notes
+
+Section, Pub. L. 105–277, div. C, title VII, §§ 708, 715, Oct. 21, 1998, 112 Stat. 2681–687, 2681–693; Pub. L. 109–469, title IV, § 401, title VI, § 602, Dec. 29, 2006, 120 Stat. 3525, 3533; Pub. L. 115–271, title VIII, § 8202(a), (b)(2), Oct. 24, 2018, 132 Stat. 4110, related to Counter-Drug Technology Assessment Center.

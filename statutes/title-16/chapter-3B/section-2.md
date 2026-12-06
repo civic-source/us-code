@@ -3,9 +3,9 @@ title: "Section 2 - Voluntary relinquishment of allotments"
 usc_title: 16
 usc_section: "2"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:51.692Z"
+generated_at: "2026-12-06T16:16:07.256Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, the Secretary may provide for the re
 ## Source Credit
 
 *([Pub. L. 91–524, title VIII, § 803](https://www.govinfo.gov/link/plaw/91/public/524), Nov. 30, 1970, [84 Stat. 1381](https://www.govinfo.gov/link/statute/84/1381).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Agriculture Act of 1970, and not as part of the Soil Conservation and Domestic Allotment Act which comprises this chapter.

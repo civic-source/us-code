@@ -3,31 +3,46 @@ title: "Section 5712 - Export reporting and contract sanctity"
 usc_title: 7
 usc_section: "5712"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5712"
-generated_at: "2026-11-23T21:25:28.366Z"
+generated_at: "2026-12-06T16:15:46.455Z"
 status: "active"
 ---
 
 # § 5712. Export reporting and contract sanctity
 
-- **(a)**
-  - **(1)** All exporters of wheat and wheat flour, feed grains, oil seeds, cotton, pork, beef, and products thereof, and other commodities that the Secretary may designate produced in the United States shall report to the Secretary of Agriculture, on a weekly basis, the following information regarding any contract for export sales entered into or subsequently modified in any manner during the reporting period:
+- **(a)** Export sales reports
+  - **(1)** In general All exporters of wheat and wheat flour, feed grains, oil seeds, cotton, pork, beef, and products thereof, and other commodities that the Secretary may designate produced in the United States shall report to the Secretary of Agriculture, on a weekly basis, the following information regarding any contract for export sales entered into or subsequently modified in any manner during the reporting period:
     - **(A)** type, class, and quantity of the commodity sought to be exported;
     - **(B)** the marketing year of shipment; and
     - **(C)** destination, if known.
-  - **(2)** Individual reports shall remain confidential but shall be compiled by the Secretary and published in compilation form each week following the week of reporting.
-  - **(3)** All exporters of agricultural commodities produced in the United States shall, upon request of the Secretary, immediately report to the Secretary any information with respect to export sales of agricultural commodities and at such times as the Secretary may request. When the Secretary requires that such information be reported by exporters on a daily basis, the information compiled from individual reports shall be made available to the public daily.
-  - **(4)** The Secretary may, with respect to any commodity or type or class thereof during any period in which the Secretary determines that—
+  - **(2)** Confidentiality and compilation of reports Individual reports shall remain confidential but shall be compiled by the Secretary and published in compilation form each week following the week of reporting.
+  - **(3)** Immediate reporting All exporters of agricultural commodities produced in the United States shall, upon request of the Secretary, immediately report to the Secretary any information with respect to export sales of agricultural commodities and at such times as the Secretary may request. When the Secretary requires that such information be reported by exporters on a daily basis, the information compiled from individual reports shall be made available to the public daily.
+  - **(4)** Monthly reporting permitted The Secretary may, with respect to any commodity or type or class thereof during any period in which the Secretary determines that—
     - **(A)** there is a domestic supply of such commodity substantially in excess of the quantity needed to meet domestic requirements,
     - **(B)** total supplies of such commodity in the exporting countries are estimated to be in surplus,
     - **(C)** anticipated exports will not result in excessive drain on domestic supplies, and
     - **(D)** to require the reports to be made will unduly hamper export sales,
-- **(b)** Any person who knowingly fails to make any report required under this section shall be fined not more than $25,000 or imprisoned for not more than 1 year, or both.
-- **(c)** Notwithstanding any other provision of law, the President shall not prohibit or curtail the export of any agricultural commodity under an export sales contract—
+
+    provide for such reports by exporters and publishing of such data to be on a monthly basis rather than on a weekly basis.
+
+- **(b)** Failure to report Any person who knowingly fails to make any report required under this section shall be fined not more than $25,000 or imprisoned for not more than 1 year, or both.
+- **(c)** Contract sanctity Notwithstanding any other provision of law, the President shall not prohibit or curtail the export of any agricultural commodity under an export sales contract—
   - **(1)** that is entered into before the President announces an action that would otherwise prohibit or curtail the export of the commodity, and
   - **(2)** the terms of which require delivery of the commodity within 270 days after the date of the suspension of trade is imposed,
+
+  except that the President may prohibit or curtail the export of any agricultural commodity during a period for which the President has declared a national emergency or for which the Congress has declared war.
+
 
 ## Source Credit
 
 *([Pub. L. 95–501, title VI, § 602](https://www.govinfo.gov/link/plaw/95/public/501), as added [Pub. L. 101–624, title XV, § 1531](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3688](https://www.govinfo.gov/link/statute/104/3688); amended [Pub. L. 102–237, title III, § 327](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1858](https://www.govinfo.gov/link/statute/105/1858); [Pub. L. 106–78, title IX, § 921](https://www.govinfo.gov/link/plaw/106/public/78), Oct. 22, 1999, [113 Stat. 1206](https://www.govinfo.gov/link/statute/113/1206); [Pub. L. 111–239, § 2(c)](https://www.govinfo.gov/link/plaw/111/public/239), Sept. 27, 2010, [124 Stat. 2502](https://www.govinfo.gov/link/statute/124/2502).)*
+
+## Notes
+
+Amendment of Section For termination of authority provided by amendment by section 942 of Pub. L. 106–78, see Termination Date of 1999 Amendment note below.
+Editorial Notes
+Prior Provisions A prior section 602 of Pub. L. 95–501 enacted section 1765b–1 of this title prior to the complete revision of Pub. L. 95–501 by Pub. L. 101–624.
+Amendments 2010—Subsec. (a)(1). Pub. L. 111–239 substituted “cotton, pork,” for “cotton,”. 1999—Subsec. (a)(1). Pub. L. 106–78, §§ 921, 942, temporarily inserted “, beef,” after “cotton” in introductory provisions. See Termination Date of 1999 Amendment note below. 1991—Subsec. (a)(1). Pub. L. 102–237, § 327(1), substituted “designate produced” for “designate as produced” in introductory provisions. Subsec. (a)(2). Pub. L. 102–237, § 327(2), struck out “in accordance with subsection (c)” after “shall remain confidential”.
+Statutory Notes and Related Subsidiaries
+Termination Date of 1999 Amendment Authority provided by amendment by Pub. L. 106–78 to terminate Sept. 30, 2026, see section 942 of Pub. L. 106–78, set out in a Livestock Mandatory Reporting note under section 1635 of this title.

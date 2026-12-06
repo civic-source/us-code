@@ -3,17 +3,25 @@ title: "Section 6160 - Expense allowance for Chairmen of Majority and Minority P
 usc_title: 2
 usc_section: "6160"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6160"
-generated_at: "2026-11-23T21:25:21.348Z"
+generated_at: "2026-12-06T16:15:39.698Z"
 status: "active"
 ---
 
 # § 6160. Expense allowance for Chairmen of Majority and Minority Policy Committees of Senate; method of payment; taxability
 
-For each fiscal year (commencing with the fiscal year ending September 30, 2001 ), there is authorized an expense allowance for the Chairmen of the Majority and Minority Policy Committees which shall not exceed $5,000 each fiscal year for each such Chairman; and amounts from such allowance shall be paid to either of such Chairmen only as reimbursement for actual expenses incurred by him and upon certification and documentation of such expenses, and amounts so paid shall not be reported as income and shall not be allowed as a deduction under title 26.
+For each fiscal year (commencing with the fiscal year ending September 30, 2001), there is authorized an expense allowance for the Chairmen of the Majority and Minority Policy Committees which shall not exceed $5,000 each fiscal year for each such Chairman; and amounts from such allowance shall be paid to either of such Chairmen only as reimbursement for actual expenses incurred by him and upon certification and documentation of such expenses, and amounts so paid shall not be reported as income and shall not be allowed as a deduction under title 26.
 
 
 ## Source Credit
 
-*([Pub. L. 106–554, § 1(a)(2) [title I, § 5]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–97; [Pub. L. 108–7, div. H, title I, § 1(e)](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 349](https://www.govinfo.gov/link/statute/117/349).)*
+*([Pub. L. 106–554, § 1(a)(2) \[title I, § 5\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–97; [Pub. L. 108–7, div. H, title I, § 1(e)](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 349](https://www.govinfo.gov/link/statute/117/349).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 31a–4 of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 2001, which is title I of the Legislative Branch Appropriations Act, 2001.
+Amendments 2003—Pub. L. 108–7 substituted “$5,000” for “$3,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–7 applicable to fiscal year 2003 and each fiscal year thereafter, see section 1(f) of Pub. L. 108–7, set out as a note under section 6102 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 1736 - Repealed. Pub. L. 107–107, div. A, title X, § 1048(e)(6)(A) , Dec. 28, 2001 , 115 Stat. 1227 ]"
+title: "Section 1736 - Repealed. Pub. L. 107–107, div. A, title X, § 1048(e)(6)(A), Dec. 28, 2001, 115 Stat. 1227]"
 usc_title: 10
 usc_section: "1736"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1736"
-generated_at: "2026-11-23T21:25:32.535Z"
+generated_at: "2026-12-06T16:15:50.973Z"
 status: "repealed"
 ---
 
-# [§ 1736. Repealed. Pub. L. 107–107, div. A, title X, § 1048(e)(6)(A) , Dec. 28, 2001 , 115 Stat. 1227 ]
+# [§ 1736. Repealed. Pub. L. 107–107, div. A, title X, § 1048(e)(6)(A), Dec. 28, 2001, 115 Stat. 1227]
 
+
+## Notes
+
+Section, added Pub. L. 101–510, div. A, title XII, § 1202(a), Nov. 5, 1990, 104 Stat. 1649, related to applicability of the qualification requirements.

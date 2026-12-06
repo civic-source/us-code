@@ -3,9 +3,9 @@ title: "Section 140407 - Tax-exempt status required as condition of charter"
 usc_title: 36
 usc_section: "140407"
 chapter: 1404
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 140407"
-generated_at: "2026-11-23T21:26:13.636Z"
+generated_at: "2026-12-06T16:16:30.010Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If the corporation fails to maintain its status as an organization exempt from t
 ## Source Credit
 
 *(Added [Pub. L. 111–95, § 1(a)](https://www.govinfo.gov/link/plaw/111/public/95), Nov. 6, 2009, [123 Stat. 3003](https://www.govinfo.gov/link/statute/123/3003).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Internal Revenue Code of 1986, referred to in text, is classified generally to Title 26, Internal Revenue Code.

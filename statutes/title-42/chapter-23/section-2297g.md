@@ -3,18 +3,18 @@ title: "Section 2297g - Uranium Enrichment Decontamination and Decommissioning F
 usc_title: 42
 usc_section: "2297g"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2297g"
-generated_at: "2026-11-23T21:26:32.403Z"
+generated_at: "2026-12-06T16:16:44.861Z"
 status: "active"
 ---
 
 # § 2297g. Uranium Enrichment Decontamination and Decommissioning Fund
 
-- **(a)** There is established in the Treasury of the United States an account to be known as the Uranium Enrichment Decontamination and Decommissioning Fund (referred to in this subchapter as the “Fund”). The Fund, and any amounts deposited in it, including any interest earned thereon, shall be available to the Secretary subject to appropriations for the exclusive purpose of carrying out this subchapter.
-- **(b)**
-  - **(1)** The Secretary of the Treasury shall hold the Fund and, after consultation with the Secretary, annually report to the Congress on the financial condition and operations of the Fund during the preceding fiscal year.
-  - **(2)** The Secretary of the Treasury shall invest amounts contained within the Fund in obligations of the United States—
+- **(a)** Establishment There is established in the Treasury of the United States an account to be known as the Uranium Enrichment Decontamination and Decommissioning Fund (referred to in this subchapter as the “Fund”). The Fund, and any amounts deposited in it, including any interest earned thereon, shall be available to the Secretary subject to appropriations for the exclusive purpose of carrying out this subchapter.
+- **(b)** Administration
+  - **(1)** In general The Secretary of the Treasury shall hold the Fund and, after consultation with the Secretary, annually report to the Congress on the financial condition and operations of the Fund during the preceding fiscal year.
+  - **(2)** Investments The Secretary of the Treasury shall invest amounts contained within the Fund in obligations of the United States—
     - **(A)** having maturities determined by the Secretary of the Treasury to be appropriate for what the Department determines to be the needs of the Fund; and
     - **(B)** bearing interest at rates determined to be appropriate by the Secretary of the Treasury, taking into consideration the current average market yield on outstanding marketable obligations of the United States with remaining periods to maturity comparable to these obligations.
 

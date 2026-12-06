@@ -3,9 +3,9 @@ title: "Section 483 - Application of other laws; existing rights and remedies; e
 usc_title: 29
 usc_section: "483"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 483"
-generated_at: "2026-11-23T21:26:02.183Z"
+generated_at: "2026-12-06T16:16:17.639Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No labor organization shall be required by law to conduct elections of officers 
 ## Source Credit
 
 *([Pub. L. 86–257, title IV, § 403](https://www.govinfo.gov/link/plaw/86/public/257), Sept. 14, 1959, [73 Stat. 534](https://www.govinfo.gov/link/statute/73/534).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable ninety days after Sept. 14, 1959, in the case of certain labor organizations, see section 404 of Pub. L. 86–257, set out as a note under section 481 of this title.

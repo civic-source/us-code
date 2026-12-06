@@ -3,9 +3,9 @@ title: "Section 450 - Liability of vessel"
 usc_title: 33
 usc_section: "450"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 450"
-generated_at: "2026-11-23T21:26:11.304Z"
+generated_at: "2026-12-06T16:16:27.295Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any boat or vessel used or employed in violating any provision of this subchapte
 ## Source Credit
 
 *(June 29, 1888, ch. 496, § 4, [25 Stat. 210](https://www.govinfo.gov/link/statute/25/210).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of section 4 of act June 29, 1888, which enacted sections 449 and 450 of this title.

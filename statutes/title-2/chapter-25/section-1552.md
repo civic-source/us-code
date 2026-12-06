@@ -3,15 +3,15 @@ title: "Section 1552 - Report on Federal mandates by Advisory Commission on Inte
 usc_title: 2
 usc_section: "1552"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1552"
-generated_at: "2026-11-23T21:25:21.234Z"
+generated_at: "2026-12-06T16:15:39.593Z"
 status: "active"
 ---
 
 # § 1552. Report on Federal mandates by Advisory Commission on Intergovernmental Relations
 
-- **(a)** The Advisory Commission on Intergovernmental Relations shall in accordance with this section—
+- **(a)** In general The Advisory Commission on Intergovernmental Relations shall in accordance with this section—
   - **(1)** investigate and review the role of Federal mandates in intergovernmental relations and their impact on State, local, tribal, and Federal government objectives and responsibilities, and their impact on the competitive balance between State, local, and tribal governments, and the private sector and consider views of and the impact on working men and women on those same matters;
   - **(2)** investigate and review the role of unfunded State mandates imposed on local governments;
   - **(3)** make recommendations to the President and the Congress regarding—
@@ -27,23 +27,28 @@ status: "active"
   - **(4)** identify and consider in each recommendation made under paragraph (3), to the extent practicable—
     - **(A)** the specific Federal mandates to which the recommendation applies, including requirements of the departments, agencies, and other entities of the Federal Government that State, local, and tribal governments utilize metric systems of measurement; and
     - **(B)** any negative impact on the private sector that may result from implementation of the recommendation.
-- **(b)**
-  - **(1)** The Commission shall establish criteria for making recommendations under subsection (a).
-  - **(2)** The Commission shall issue proposed criteria under this subsection no later than 60 days after March 22, 1995 , and thereafter provide a period of 30 days for submission by the public of comments on the proposed criteria.
-  - **(3)** No later than 45 days after the date of issuance of proposed criteria, the Commission shall—
+- **(b)** Criteria
+  - **(1)** In general The Commission shall establish criteria for making recommendations under subsection (a).
+  - **(2)** Issuance of proposed criteria The Commission shall issue proposed criteria under this subsection no later than 60 days after March 22, 1995, and thereafter provide a period of 30 days for submission by the public of comments on the proposed criteria.
+  - **(3)** Final criteria No later than 45 days after the date of issuance of proposed criteria, the Commission shall—
     - **(A)** consider comments on the proposed criteria received under paragraph (2);
     - **(B)** adopt and incorporate in final criteria any recommendations submitted in those comments that the Commission determines will aid the Commission in carrying out its duties under this section; and
     - **(C)** issue final criteria under this subsection.
-- **(c)**
-  - **(1)** No later than 9 months after March 22, 1995 , the Commission shall—
+- **(c)** Preliminary report
+  - **(1)** In general No later than 9 months after March 22, 1995, the Commission shall—
     - **(A)** prepare and publish a preliminary report on its activities under this subchapter, including preliminary recommendations pursuant to subsection (a);
     - **(B)** publish in the Federal Register a notice of availability of the preliminary report; and
     - **(C)** provide copies of the preliminary report to the public upon request.
-  - **(2)** The Commission shall hold public hearings on the preliminary recommendations contained in the preliminary report of the Commission under this subsection.
-- **(d)** No later than 3 months after the date of the publication of the preliminary report under subsection (c), the Commission shall submit to the Congress, including the Committee on Government Reform and Oversight of the House of Representatives, the Committee on Governmental Affairs of the Senate, the Committee on the Budget of the Senate, and the Committee on the Budget of the House of Representatives, and to the President a final report on the findings, conclusions, and recommendations of the Commission under this section.
-- **(e)** In carrying out this section, the Advisory Commission shall give the highest priority to immediately investigating, reviewing, and making recommendations regarding Federal mandates that are the subject of judicial proceedings between the United States and a State, local, or tribal government.
-- **(f)** For purposes of this section the term “State mandate” means any provision in a State statute or regulation that imposes an enforceable duty on local governments, the private sector, or individuals, including a condition of State assistance or a duty arising from participation in a voluntary State program.
+  - **(2)** Public hearings The Commission shall hold public hearings on the preliminary recommendations contained in the preliminary report of the Commission under this subsection.
+- **(d)** Final report No later than 3 months after the date of the publication of the preliminary report under subsection (c), the Commission shall submit to the Congress, including the Committee on Government Reform and Oversight of the House of Representatives, the Committee on Governmental Affairs of the Senate, the Committee on the Budget of the Senate, and the Committee on the Budget of the House of Representatives, and to the President a final report on the findings, conclusions, and recommendations of the Commission under this section.
+- **(e)** Priority to mandates that are subject of judicial proceedings In carrying out this section, the Advisory Commission shall give the highest priority to immediately investigating, reviewing, and making recommendations regarding Federal mandates that are the subject of judicial proceedings between the United States and a State, local, or tribal government.
+- **(f)** “State mandate” defined For purposes of this section the term “State mandate” means any provision in a State statute or regulation that imposes an enforceable duty on local governments, the private sector, or individuals, including a condition of State assistance or a duty arising from participation in a voluntary State program.
 
 ## Source Credit
 
 *([Pub. L. 104–4, title III, § 302](https://www.govinfo.gov/link/plaw/104/public/4), Mar. 22, 1995, [109 Stat. 67](https://www.govinfo.gov/link/statute/109/67).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004. Committee on Government Reform and Oversight of House of Representatives changed to Committee on Government Reform of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999. Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

@@ -3,9 +3,9 @@ title: "Section 10704 - Authority and criteria: rates, classifications, rules, a
 usc_title: 49
 usc_section: "10704"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 10704"
-generated_at: "2026-11-23T21:26:40.674Z"
+generated_at: "2026-12-06T16:16:52.915Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
     - **(A)** provide a flow of net income plus depreciation adequate to support prudent capital outlays, assure the repayment of a reasonable level of debt, permit the raising of needed equity capital, and cover the effects of inflation; and
     - **(B)** attract and retain capital in amounts adequate to provide a sound transportation system in the United States.
   - **(3)** On the basis of the standards and procedures described in paragraph (2), the Board shall annually determine which rail carriers are earning adequate revenues.
-- **(b)** The Board may begin a proceeding under this section only on complaint. A complaint under subsection (a) of this section must be made under section 11701 of this title , but the proceeding may also be in extension of a complaint pending before the Board.
+- **(b)** The Board may begin a proceeding under this section only on complaint. A complaint under subsection (a) of this section must be made under section 11701 of this title, but the proceeding may also be in extension of a complaint pending before the Board.
 - **(c)** In a proceeding to challenge the reasonableness of a rate, the Board shall make its determination as to the reasonableness of the challenged rate—
   - **(1)** within 9 months after the close of the administrative record if the determination is based upon a stand-alone cost presentation; or
   - **(2)** within 6 months after the close of the administrative record if the determination is based upon the methodology adopted by the Board pursuant to section 10701(d)(3).
@@ -34,3 +34,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 810](https://www.govinfo.gov/link/statute/109/810); amended [Pub. L. 104–287, § 5(23)](https://www.govinfo.gov/link/plaw/104/public/287), Oct. 11, 1996, [110 Stat. 3390](https://www.govinfo.gov/link/statute/110/3390); [Pub. L. 114–110](https://www.govinfo.gov/link/plaw/114/public/110), §§ 11(b), 16, Dec. 18, 2015, [129 Stat. 2233](https://www.govinfo.gov/link/statute/129/2233), 2238.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 10704, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1373; Pub. L. 96–296, § 13(b), July 1, 1980, 94 Stat. 803; Pub. L. 96–448, title II, § 205(b), Oct. 14, 1980, 94 Stat. 1906; Pub. L. 97–261, § 9(b), Sept. 20, 1982, 96 Stat. 1109; Pub. L. 99–521, § 7(b), Oct. 22, 1986, 100 Stat. 2994, related to authority and criteria for rates, classifications, rules, and practices prescribed by Interstate Commerce Commission, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See sections 10704, 13701, and 15503 of this title.
+Amendments 2015—Subsec. (a)(2). Pub. L. 114–110, § 16, inserted “for the infrastructure and investment needed to meet the present and future demand for rail services and” after “management,” in introductory provisions. Subsec. (d). Pub. L. 114–110, § 11(b), designated existing provisions as par. (1), substituted “The Board shall maintain procedures to ensure the expeditious handling of challenges to the reasonableness of railroad rates.” for “Within 9 months after January 1, 1996, the Board shall establish procedures to ensure expeditious handling of challenges to the reasonableness of railroad rates.”, and added par. (2). 1996—Subsec. (d). Pub. L. 104–287 substituted “January 1, 1996” for “the effective date of the ICC Termination Act of 1995”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

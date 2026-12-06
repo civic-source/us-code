@@ -3,52 +3,52 @@ title: "Section 20942 - Project Safe Childhood"
 usc_title: 34
 usc_section: "20942"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20942"
-generated_at: "2026-11-23T21:26:09.800Z"
+generated_at: "2026-12-06T16:16:26.473Z"
 status: "active"
 ---
 
 # § 20942. Project Safe Childhood
 
-- **(a)** In this section:
-  - **(1)** The term “child sexual abuse material” has the meaning given the term “child pornography” in section 2256 of title 18 .
-  - **(2)** The term “child sexual exploitation offense” means—
+- **(a)** Definitions In this section:
+  - **(1)** Child sexual abuse material The term “child sexual abuse material” has the meaning given the term “child pornography” in section 2256 of title 18.
+  - **(2)** Child sexual exploitation offense The term “child sexual exploitation offense” means—
     - **(A)**
       - **(i)** an offense involving a minor under section 1591 or chapter 117 of title 18;
-      - **(ii)** an offense under subsection (a), (b), or (c) of section 2251 of title 18 ;
+      - **(ii)** an offense under subsection (a), (b), or (c) of section 2251 of title 18;
       - **(iii)** an offense under section 2251A or 2252A(g) of title 18; or
       - **(iv)** any attempt or conspiracy to commit an offense described in clause (i) or (ii); or
     - **(B)** an offense involving a minor under a State or Tribal statute that is similar to a provision described in subparagraph (A).
-  - **(3)** The term “circle of trust offender” means an offender who is related to, or in a position of trust, authority, or supervisory control with respect to, a child.
-  - **(4)** The term “computer” has the meaning given the term in section 1030 of title 18 .
-  - **(5)** The term “contact sexual offense” means—
+  - **(3)** Circle of trust offender The term “circle of trust offender” means an offender who is related to, or in a position of trust, authority, or supervisory control with respect to, a child.
+  - **(4)** Computer The term “computer” has the meaning given the term in section 1030 of title 18.
+  - **(5)** Contact sexual offense The term “contact sexual offense” means—
     - **(A)** an offense involving a minor under chapter 109A of title 18, or any attempt or conspiracy to commit such an offense; or
     - **(B)** an offense involving a minor under a State or Tribal statute that is similar to a provision described in subparagraph (A).
-  - **(6)** The term “dual offender” means—
+  - **(6)** Dual offender The term “dual offender” means—
     - **(A)** a person who commits—
       - **(i)** a technology-facilitated child sexual exploitation offense or an offense involving child sexual abuse material; and
       - **(ii)** a contact sexual offense; and
     - **(B)** without regard to whether the offenses described in clauses (i) and (ii) of subparagraph (A)—
       - **(i)** are committed as part of the same course of conduct; or
       - **(ii)** involve the same victim.
-  - **(7)** The term “facilitator” means an individual who facilitates the commission by another individual of—
+  - **(7)** Facilitator The term “facilitator” means an individual who facilitates the commission by another individual of—
     - **(A)** a technology-facilitated child sexual exploitation offense or an offense involving child sexual abuse material; or
     - **(B)** a contact sexual offense.
-  - **(8)** The term “ICAC affiliate partner” means a law enforcement agency that has entered into a formal operating agreement with the ICAC Task Force Program.
-  - **(9)** The term “ICAC task force” means a task force that is part of the ICAC Task Force Program.
-  - **(10)** The term “ICAC Task Force Program” means the National Internet Crimes Against Children Task Force Program established under section 21112 of this title .
-  - **(11)** The term “offense involving child sexual abuse material” means—
-    - **(A)** an offense under section 2251(d), section 2252, or paragraphs (1) through (6) of section 2252A(a) of title 18 , or any attempt or conspiracy to commit such an offense; or
+  - **(8)** ICAC affiliate partner The term “ICAC affiliate partner” means a law enforcement agency that has entered into a formal operating agreement with the ICAC Task Force Program.
+  - **(9)** ICAC task force The term “ICAC task force” means a task force that is part of the ICAC Task Force Program.
+  - **(10)** ICAC Task Force Program The term “ICAC Task Force Program” means the National Internet Crimes Against Children Task Force Program established under section 21112 of this title.
+  - **(11)** Offense involving child sexual abuse material The term “offense involving child sexual abuse material” means—
+    - **(A)** an offense under section 2251(d), section 2252, or paragraphs (1) through (6) of section 2252A(a) of title 18, or any attempt or conspiracy to commit such an offense; or
     - **(B)** an offense under a State or Tribal statute that is similar to a provision described in subparagraph (A).
-  - **(12)** The term “serious offender” means—
+  - **(12)** Serious offender The term “serious offender” means—
     - **(A)** an offender who has committed a contact sexual offense or child sexual exploitation offense;
     - **(B)** a dual offender, circle of trust offender, or facilitator; or
     - **(C)** an offender with a prior conviction for a contact sexual offense, a child sexual exploitation offense, or an offense involving child sexual abuse material.
-  - **(13)** The term “State” means a State of the United States, the District of Columbia, and any commonwealth, territory, or possession of the United States.
-  - **(14)** The term “technology-facilitated”, with respect to an offense, means an offense that is committed through the use of a computer, even if the use of a computer is not an element of the offense.
-- **(b)** The Attorney General shall create and maintain a nationwide initiative to align Federal, State, and local entities to combat the growing epidemic of online child sexual exploitation and abuse, to be known as the “Project Safe Childhood program”, in accordance with this section.
-- **(c)** The Attorney General, in coordination with the Child Exploitation and Obscenity Section of the Criminal Division of the Department of Justice and the Office of Juvenile Justice and Delinquency Prevention of the Department of Justice, and in consultation with training and technical assistance providers under the ICAC Task Force Program who are funded by the Attorney General and with appropriate nongovernmental organizations, shall—
+  - **(13)** State The term “State” means a State of the United States, the District of Columbia, and any commonwealth, territory, or possession of the United States.
+  - **(14)** Technology-facilitated The term “technology-facilitated”, with respect to an offense, means an offense that is committed through the use of a computer, even if the use of a computer is not an element of the offense.
+- **(b)** Establishment of program The Attorney General shall create and maintain a nationwide initiative to align Federal, State, and local entities to combat the growing epidemic of online child sexual exploitation and abuse, to be known as the “Project Safe Childhood program”, in accordance with this section.
+- **(c)** Best practices The Attorney General, in coordination with the Child Exploitation and Obscenity Section of the Criminal Division of the Department of Justice and the Office of Juvenile Justice and Delinquency Prevention of the Department of Justice, and in consultation with training and technical assistance providers under the ICAC Task Force Program who are funded by the Attorney General and with appropriate nongovernmental organizations, shall—
   - **(1)** develop best practices to adopt a balanced approach to the investigation of suspect leads involving contact sexual offenses, child sexual exploitation offenses, and offenses involving child sexual abuse material, and the prosecution of those offenses, prioritizing when feasible the identification of a child victim or a serious offender, which approach shall incorporate the use of—
     - **(A)** proactively generated leads, including leads generated by current and emerging technology;
     - **(B)** in-district investigative referrals; and
@@ -56,7 +56,7 @@ status: "active"
   - **(2)** develop best practices to be used by each United States Attorney and ICAC task force to assess the likelihood that an individual could be a serious offender or that a child victim may be identified;
   - **(3)** develop and implement a tracking and communication system for Federal, State, and local law enforcement agencies and prosecutor’s offices to report successful cases of victim identification and child rescue to the Department of Justice and the public; and
   - **(4)** encourage the submission of all lawfully seized visual depictions to the Child Victim Identification Program of the National Center for Missing and Exploited Children.
-- **(d)** Except as authorized under subsection (e), funds authorized under this section may only be used for the following 4 purposes:
+- **(d)** Implementation Except as authorized under subsection (e), funds authorized under this section may only be used for the following 4 purposes:
   - **(1)** Integrated Federal, State, and local efforts to investigate and prosecute contact sexual offenses, child sexual exploitation offenses, and offenses involving child sexual abuse material, including—
     - **(A)** the partnership by each United States Attorney with each Internet Crimes Against Children Task Force within the district of such attorney;
     - **(B)** training of Federal, State, and local law enforcement officers and prosecutors through—
@@ -121,18 +121,25 @@ status: "active"
       - **(iii)** any other program that—
         - **(I)** raises national awareness about the threat of technology-facilitated child sexual exploitation offenses or offenses involving child sexual abuse material; and
         - **(II)** provides information to parents and children seeking to report possible violations of technology-facilitated child sexual exploitation offenses or offenses involving child sexual abuse material.
-- **(e)** Notwithstanding subsection (d), funds authorized under this section may be also be 1 1 So in original. used for the following purposes:
-  - **(1)** The addition of not less than 20 Assistant United States Attorneys at the Department of Justice, relative to the number of such positions as of the day before December 23, 2024 , who shall be—
+- **(e)** Expansion of Project Safe Childhood Notwithstanding subsection (d), funds authorized under this section may be also be 1 1 So in original. used for the following purposes:
+  - **(1)** The addition of not less than 20 Assistant United States Attorneys at the Department of Justice, relative to the number of such positions as of the day before December 23, 2024, who shall be—
     - **(A)** dedicated to the prosecution of cases in connection with the Project Safe Childhood program set forth under subsection (b); and
     - **(B)** responsible for assisting and coordinating the plans and protocols of each district under subsection (d)(1)(C)(i)(II).
   - **(2)** Such other additional and related purposes as the Attorney General determines appropriate.
-- **(f)**
-  - **(1)** For the purpose of carrying out this section, there are authorized to be appropriated—
+- **(f)** Authorization of appropriations
+  - **(1)** In general For the purpose of carrying out this section, there are authorized to be appropriated—
     - **(A)** for the activities described under paragraphs (1), (2), and (3) of subsection (d), $28,550,000 for each of fiscal years 2023 through 2028;
     - **(B)** for the activities described under subsection (d)(4), $4,000,000 for each of fiscal years 2023 through 2028; and
     - **(C)** for the activities described under subsection (e), $29,100,000 for each of fiscal years 2023 through 2028.
-  - **(2)** Amounts made available to State and local agencies, programs, and services under this section shall supplement, and not supplant, other Federal, State, or local funds made available for those agencies, programs, and services.
+  - **(2)** Supplement, not supplant Amounts made available to State and local agencies, programs, and services under this section shall supplement, and not supplant, other Federal, State, or local funds made available for those agencies, programs, and services.
 
 ## Source Credit
 
 *([Pub. L. 109–248, title I, § 143](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 604](https://www.govinfo.gov/link/statute/120/604); [Pub. L. 118–159, div. E, title LII, § 5202](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2433](https://www.govinfo.gov/link/statute/138/2433).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Codification Section was formerly classified to section 16942 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2024—Pub. L. 118–159 amended section generally. Prior to amendment, section consisted of subsecs. (a) to (d) relating to establishment of Project Safe Childhood program, initial implementation, expansion of program, and authorization of appropriations for fiscal years 2007 through 2012, respectively.

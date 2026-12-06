@@ -3,9 +3,9 @@ title: "Section 2204 - Obligation of appropriations"
 usc_title: 10
 usc_section: "2204"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2204"
-generated_at: "2026-11-23T21:25:32.571Z"
+generated_at: "2026-12-06T16:15:51.035Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ To prevent overdrafts and deficiencies in the fiscal year for which appropriatio
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2204 | 5:172c. | July 26, 1947, ch. 343, § 404 ; added Aug. 10, 1949, ch. 412, § 11 (7th par.), 63 Stat. 587 . |
+| 2204 | 5:172c. | July 26, 1947, ch. 343, § 404; added Aug. 10, 1949, ch. 412, § 11 (7th par.), 63 Stat. 587. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Aug. 10, 1949, ch. 412, § 11
 ## Source Credit
 
 *(Added [Pub. L. 87–651, title II, § 207(a)](https://www.govinfo.gov/link/plaw/87/public/651), Sept. 7, 1962, [76 Stat. 520](https://www.govinfo.gov/link/statute/76/520).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2204 5:172c. July 26, 1947, ch. 343, § 404; added Aug. 10, 1949, ch. 412, § 11 (7th par.), 63 Stat. 587. The words “on and after the beginning of the next fiscal year following August 10, 1949,” are omitted as executed. The last sentence is substituted for the proviso in 5 U.S.C. 172c.

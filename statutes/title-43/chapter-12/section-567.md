@@ -3,9 +3,9 @@ title: "Section 567 - Water rights for towns and cities; charges"
 usc_title: 43
 usc_section: "567"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 567"
-generated_at: "2026-11-23T21:26:19.791Z"
+generated_at: "2026-12-06T16:16:34.923Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior shall, in accordance with the provisions of the re
 ## Source Credit
 
 *(Apr. 16, 1906, ch. 1631, § 4, [34 Stat. 116](https://www.govinfo.gov/link/statute/34/116).)*
+
+## Notes
+
+Editorial Notes
+References in Text The reclamation Act, referred to in text, is identified in section 561 of this title as act June 17, 1902, ch. 1093, 32 Stat. 388, popularly known as the Reclamation Act, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 371 of this title and Tables.

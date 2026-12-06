@@ -3,9 +3,9 @@ title: "Section 1423h - Regular and special sessions"
 usc_title: 48
 usc_section: "1423h"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1423h"
-generated_at: "2026-11-23T21:26:37.998Z"
+generated_at: "2026-12-06T16:16:48.553Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Regular sessions of the legislature shall be held annually, commencing on the se
 ## Source Credit
 
 *(Aug. 1, 1950, ch. 512, § 18, [64 Stat. 388](https://www.govinfo.gov/link/statute/64/388); [Pub. L. 90–497, § 6(a)](https://www.govinfo.gov/link/plaw/90/public/497), Sept. 11, 1968, [82 Stat. 846](https://www.govinfo.gov/link/statute/82/846).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Pub. L. 90–497 removed 60-day limitation on the length of regular sessions and 14-day limitation on the length of special sessions of the legislature.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Pub. L. 90–497, § 6(a), Sept. 11, 1968, 82 Stat. 846, provided that the amendment made by that section is effective on date of enactment of Pub. L. 90–497, which was approved Sept. 11, 1968.

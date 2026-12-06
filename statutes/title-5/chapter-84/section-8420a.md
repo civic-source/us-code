@@ -3,9 +3,9 @@ title: "Section 8420a - Alternative forms of annuities"
 usc_title: 5
 usc_section: "8420a"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8420a"
-generated_at: "2026-11-23T21:25:23.415Z"
+generated_at: "2026-12-06T16:15:41.403Z"
 status: "active"
 ---
 
@@ -30,3 +30,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 532](https://www.govinfo.gov/link/statute/100/532); amended [Pub. L. 101–508, title VII, § 7001(a)(1)](https://www.govinfo.gov/link/plaw/101/public/508), Nov. 5, 1990, [104 Stat. 1388–327](https://www.govinfo.gov/link/statute/104/1388); [Pub. L. 103–66, title XI, § 11002(a)](https://www.govinfo.gov/link/plaw/103/public/66), Aug. 10, 1993, [107 Stat. 409](https://www.govinfo.gov/link/statute/107/409).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsec. (a). Pub. L. 103–66, § 11002(a)(1), substituted “any employee or Member who has a life-threatening affliction or other critical medical condition” for “an employee or Member”. Subsec. (f). Pub. L. 103–66, § 11002(a)(2), struck out subsec. (f) which prohibited election of alternative form of annuity where commencement date would be after Dec. 1, 1990, with certain exceptions. 1990—Subsec. (f). Pub. L. 101–508 added subsec. (f).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–66 effective Oct. 1, 1994, and applicable with respect to any annuity commencing on or after that date, see section 11002(d) of Pub. L. 103–66, set out as a note under section 8343a of this title.
+Applicability of Sections 8343a(f) and 8420a(f) to Individuals Called to or Performing Duty in Connection With Operation Desert Shield For provisions relating to application of subsec. (f) of this section to certain members of Armed Forces who were called or ordered to active duty in connection with Operation Desert Shield and to certain employees of Department of Defense who are certified to have performed duties essential for support of Operation Desert Shield, see section 7001(a)(4) of Pub. L. 101–508, set out as a note under section 8343a of this title.
+Partial Deferred Payment of Lump-Sum Credit for Certain Individuals Electing Alternative Forms of Annuities For provisions relating to deferred payment of lump-sum credit for certain individuals electing alternative forms of annuities, see notes set out under section 8343a of this title.

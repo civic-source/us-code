@@ -3,9 +3,9 @@ title: "Section 802 - Forfeiture of pay during absence from duty due to disease 
 usc_title: 37
 usc_section: "802"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 802"
-generated_at: "2026-11-23T21:26:14.262Z"
+generated_at: "2026-12-06T16:16:29.364Z"
 status: "active"
 ---
 
@@ -28,3 +28,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 485](https://www.govinfo.gov/link/statute/76/485); [Pub. L. 116–283, div. A, title IX, § 925(i)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3828](https://www.govinfo.gov/link/statute/134/3828).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 802 10:3632. [None.] 10:6111. [None.] 10:8632. [None.] The words “Navy . . . or Marine Corps” are substituted for the words “naval service”, in section 6111 of title 10, to conform to the definition of that term in section 5001(a)(3) of title 10. The words “and conclusive” are omitted as surplusage.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “Marine Corps, or Space Force” for “or Marine Corps” and substituted “the member’s” for “his” wherever appearing.

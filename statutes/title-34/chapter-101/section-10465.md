@@ -3,9 +3,9 @@ title: "Section 10465 - Definitions and grant conditions"
 usc_title: 34
 usc_section: "10465"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10465"
-generated_at: "2026-11-23T21:26:09.667Z"
+generated_at: "2026-12-06T16:16:26.357Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ In this subchapter the definitions and grant conditions in section 12291 of this
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2106](https://www.govinfo.gov/link/plaw/90/public/351), formerly § 2105, as added [Pub. L. 103–322, title IV, § 40231(a)(3)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1933](https://www.govinfo.gov/link/statute/108/1933); amended [Pub. L. 106–386, div. B, title I, § 1109(a)(2)](https://www.govinfo.gov/link/plaw/106/public/386), Oct. 28, 2000, [114 Stat. 1503](https://www.govinfo.gov/link/statute/114/1503); [Pub. L. 109–162, § 3(c)(2)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 2972](https://www.govinfo.gov/link/statute/119/2972); renumbered § 2106, [Pub. L. 117–103, div. W, title XV, § 1506(1)](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 956](https://www.govinfo.gov/link/statute/136/956).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796hh–4 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 2106 of Pub. L. 90–351 was classified to section 3796hh–5 of Title 42, The Public Health and Welfare, prior to repeal by Pub. L. 109–271, § 2(f)(2), Aug. 12, 2006, 120 Stat. 752.
+Amendments 2006—Pub. L. 109–162 amended section generally. Prior to amendment, section consisted of pars. (1) to (3) defining for purposes of this subchapter “domestic violence”, “protection order”, and “dating violence”. 2000—Par. (3). Pub. L. 106–386 added par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Amendment by Pub. L. 117–103 not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as an Effective Date note under section 6851 of Title 15, Commerce and Trade.

@@ -3,30 +3,31 @@ title: "Section 1507 - Recommendation of status of death"
 usc_title: 10
 usc_section: "1507"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1507"
-generated_at: "2026-11-23T21:25:32.495Z"
+generated_at: "2026-12-06T16:15:50.919Z"
 status: "active"
 ---
 
 # § 1507. Recommendation of status of death
 
-- **(a)** A board appointed under section 1503, 1504, or 1505 of this title may not recommend that a person be declared dead unless—
+- **(a)** Requirements Relating to Recommendation.— A board appointed under section 1503, 1504, or 1505 of this title may not recommend that a person be declared dead unless—
   - **(1)** credible evidence exists to suggest that the person is dead;
   - **(2)** the United States possesses no credible evidence that suggests that the person is alive; and
   - **(3)** representatives of the United States—
     - **(A)** have made a complete search of the area where the person was last seen (unless, after making a good faith effort to obtain access to such area, such representatives are not granted such access); and
     - **(B)** have examined the records of the government or entity having control over the area where the person was last seen (unless, after making a good faith effort to obtain access to such records, such representatives are not granted such access).
-- **(b)** If a board appointed under section 1503, 1504, or 1505 of this title makes a recommendation that a missing person be declared dead, the board shall include in the report of the board with respect to the person under that section the following:
+- **(b)** Submittal of Information on Death.— If a board appointed under section 1503, 1504, or 1505 of this title makes a recommendation that a missing person be declared dead, the board shall include in the report of the board with respect to the person under that section the following:
   - **(1)** A detailed description of the location where the death occurred.
   - **(2)** A statement of the date on which the death occurred.
   - **(3)** A description of the location of the body, if recovered.
   - **(4)** If the body has been recovered and is not identifiable through visual means, a certification by a forensic pathologist that the body recovered is that of the missing person. In determining whether to make such a certification, the forensic pathologist shall consider, as determined necessary by the Secretary of the military department concerned, additional evidence and information provided by appropriate specialists in forensic medicine or other appropriate medical sciences.
 
-Requirements Relating to Recommendation
-
-Submittal of Information on Death
-
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. A, title V, § 569(b)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 347](https://www.govinfo.gov/link/statute/110/347); amended [Pub. L. 104–201, div. A, title V, § 578(e)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2537](https://www.govinfo.gov/link/statute/110/2537); [Pub. L. 105–85, div. A, title V, § 599(c)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1768](https://www.govinfo.gov/link/statute/111/1768).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1997—Subsec. (b)(3), (4). Pub. L. 105–85 added pars. (3) and (4). 1996—Subsec. (b)(3), (4). Pub. L. 104–201 struck out pars. (3) and (4) which read as follows: “(3) A description of the location of the body, if recovered. “(4) If the body has been recovered and is not identifiable through visual means, a certification by a practitioner of an appropriate forensic science that the body recovered is that of the missing person.”

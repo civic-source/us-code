@@ -3,9 +3,9 @@ title: "Section 205 - Codes and Supplement; where printed; form and style; ancil
 usc_title: 1
 usc_section: "205"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "1 U.S.C. § 205"
-generated_at: "2026-11-23T21:25:19.920Z"
+generated_at: "2026-12-06T16:15:38.591Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The publications provided for in sections 202, 203 of this title shall be printe
 ## Source Credit
 
 *(July 30, 1947, ch. 388, [61 Stat. 639](https://www.govinfo.gov/link/statute/61/639); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of Title 44, Public Printing and Documents.

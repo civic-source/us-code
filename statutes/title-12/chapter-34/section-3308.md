@@ -3,9 +3,9 @@ title: "Section 3308 - Access to books, accounts, records, etc., by Council"
 usc_title: 12
 usc_section: "3308"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3308"
-generated_at: "2026-11-23T21:25:37.129Z"
+generated_at: "2026-12-06T16:15:56.089Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of carrying out this chapter, the Council shall have access to a
 ## Source Credit
 
 *([Pub. L. 95–630, title X, § 1009](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3696](https://www.govinfo.gov/link/statute/92/3696).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of 120 days after Nov. 10, 1978, see section 2101 of Pub. L. 95–630, set out as a note under section 375b of this title.

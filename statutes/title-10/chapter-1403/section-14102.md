@@ -3,29 +3,29 @@ title: "Section 14102 - Selection boards: appointment and composition"
 usc_title: 10
 usc_section: "14102"
 chapter: 1403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 14102"
-generated_at: "2026-11-23T21:25:33.057Z"
+generated_at: "2026-12-06T16:15:51.911Z"
 status: "active"
 ---
 
 # § 14102. Selection boards: appointment and composition
 
-- **(a)** Members of selection boards convened under section 14101 of this title shall be appointed by the Secretary of the military department concerned in accordance with this section. Promotion boards and special selection boards shall consist of five or more officers. Selection boards convened under section 14101(b) of this title shall consist of three or more officers. All of the officers of any such selection board shall be of the same armed force as the officers under consideration by the board.
-- **(b)** At least one-half of the members of such a selection board shall be reserve officers, to include at least one reserve officer from each reserve component from which officers are to be considered by the board. Each member of a selection board must hold a permanent grade higher than the grade of the officers under consideration by the board, and no member of a board may hold a grade below major or lieutenant commander. The members of a selection board shall represent the diverse population of the armed force concerned to the extent practicable.
-- **(c)**
+- **(a)** Appointment.— Members of selection boards convened under section 14101 of this title shall be appointed by the Secretary of the military department concerned in accordance with this section. Promotion boards and special selection boards shall consist of five or more officers. Selection boards convened under section 14101(b) of this title shall consist of three or more officers. All of the officers of any such selection board shall be of the same armed force as the officers under consideration by the board.
+- **(b)** Composition.— At least one-half of the members of such a selection board shall be reserve officers, to include at least one reserve officer from each reserve component from which officers are to be considered by the board. Each member of a selection board must hold a permanent grade higher than the grade of the officers under consideration by the board, and no member of a board may hold a grade below major or lieutenant commander. The members of a selection board shall represent the diverse population of the armed force concerned to the extent practicable.
+- **(c)** Representation of Competitive Categories.—
   - **(1)** Except as provided in paragraph (2), a selection board shall include at least one officer from each competitive category of officers to be considered by the board.
   - **(2)** A selection board need not include an officer from a competitive category to be considered by the board if there is no officer of that competitive category on the reserve active-status list or the active-duty list in a permanent grade higher than the grade of the officers to be considered by the board and otherwise eligible to serve on the board. However, in such a case, the Secretary of the military department concerned, in his discretion, may appoint as a member of the board a retired officer of that competitive category who is in the same armed force as the officers under consideration by the board who holds a higher grade than the grade of the officers under consideration.
-- **(d)** No officer may be a member of two successive promotion boards convened under section 14101(a) of this title for the consideration of officers of the same competitive category and grade if the second of the two boards is to consider any officer who was considered and not recommended for promotion to the next higher grade by the first of the two boards.
-
-Appointment
-
-Composition
-
-Representation of Competitive Categories
-
-Prohibition of Service on Consecutive Promotion Boards
+- **(d)** Prohibition of Service on Consecutive Promotion Boards.— No officer may be a member of two successive promotion boards convened under section 14101(a) of this title for the consideration of officers of the same competitive category and grade if the second of the two boards is to consider any officer who was considered and not recommended for promotion to the next higher grade by the first of the two boards.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1611](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2924](https://www.govinfo.gov/link/statute/108/2924); amended [Pub. L. 108–136, div. A, title V, § 511(b)(2)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1459](https://www.govinfo.gov/link/statute/117/1459); [Pub. L. 116–283, div. A, title V, § 503(b)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3565](https://www.govinfo.gov/link/statute/134/3565).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in sections 3362(b), (c), 5893(a), (b), and 8362(b), (c) of this title, prior to repeal by Pub. L. 103–337, § 1629(a)(1), (b)(2), (c)(1).
+Amendments 2021—Subsec. (b). Pub. L. 116–283 inserted at end: “The members of a selection board shall represent the diverse population of the armed force concerned to the extent practicable.” 2003—Subsec. (a). Pub. L. 108–136 substituted “Selection boards convened under section 14101(b) of this title” for “Continuation boards”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1996, see section 1691(b)(1) of Pub. L. 103–337, set out as a note under section 10001 of this title.

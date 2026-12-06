@@ -3,9 +3,9 @@ title: "Section 2302 - Congressional findings"
 usc_title: 42
 usc_section: "2302"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2302"
-generated_at: "2026-11-23T21:26:32.411Z"
+generated_at: "2026-12-06T16:16:44.866Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ The Congress of the United States makes the following findings concerning the co
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 1, § 12, [69 Stat. 472](https://www.govinfo.gov/link/statute/69/472).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

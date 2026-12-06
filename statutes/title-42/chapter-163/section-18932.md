@@ -3,16 +3,16 @@ title: "Section 18932 - Greenhouse gas measurement research"
 usc_title: 42
 usc_section: "18932"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18932"
-generated_at: "2026-11-23T21:26:33.856Z"
+generated_at: "2026-12-06T16:16:46.089Z"
 status: "active"
 ---
 
 # § 18932. Greenhouse gas measurement research
 
-- **(a)** The Director, in consultation with the Administrator of the National Oceanic and Atmospheric Administration, the Administrator of the Environmental Protection Agency, the National Aeronautics and Space Administration, the Director of the National Science Foundation, the Secretary of Energy, and the heads of other Federal agencies, as appropriate, shall carry out a measurement research program to inform the development or improvement of best practices, benchmarks, methodologies, procedures, and technical standards for the measurement of greenhouse gas emissions and to assess and improve the performance of greenhouse gas emissions measurement systems placed in situ and on space-based platforms.
-- **(b)** In carrying out such a program, the Director may—
+- **(a)** In general The Director, in consultation with the Administrator of the National Oceanic and Atmospheric Administration, the Administrator of the Environmental Protection Agency, the National Aeronautics and Space Administration, the Director of the National Science Foundation, the Secretary of Energy, and the heads of other Federal agencies, as appropriate, shall carry out a measurement research program to inform the development or improvement of best practices, benchmarks, methodologies, procedures, and technical standards for the measurement of greenhouse gas emissions and to assess and improve the performance of greenhouse gas emissions measurement systems placed in situ and on space-based platforms.
+- **(b)** Activities In carrying out such a program, the Director may—
   - **(1)** conduct research and testing to improve the accuracy, efficacy, and reliability of the measurement of greenhouse gas emissions at a range of scales that covers direct measurement at the component or process level through atmospheric observations;
   - **(2)** conduct research to create novel measurement technologies and techniques for the measurement of greenhouse gas emissions;
   - **(3)** convene and engage with relevant Federal agencies and stakeholders to establish common definitions and characterizations for the measurement of greenhouse gas emissions, taking into account any existing United States and international technical standards and guidance;
@@ -22,11 +22,11 @@ status: "active"
   - **(5)** in coordination with the Administrator of the National Oceanic and Atmospheric Administration, the Administrator of the Environmental Protection Agency, and the Secretary of Energy, develop such standard reference materials as the Director determines is necessary to further the development of such technical standards, taking into account any existing United States or international standards;
   - **(6)** coordinate with the National Oceanic and Atmospheric Administration to ensure data are managed, stewarded, and archived at all levels and promote full and open exchange at Federal and State levels, and with academia, industry, and other users; and
   - **(7)** coordinate with international partners, including international standards organizations, to maintain global greenhouse gas measurement technical standards.
-- **(c)** In coordination with the private sector, institutions of higher education, State and local governments, the National Oceanic and Atmospheric Administration, the Environmental Protection Agency, the Department of Energy, and other Federal agencies, as appropriate, the Director may continue to develop and manage testbeds to advance research and standards development for greenhouse gas emissions measurements from in situ and space-based platforms.
-- **(d)**
-  - **(1)** The Director, in collaboration with the Administrator of the National Oceanic and Atmospheric Administration, the Administrator of the Environmental Protection Agency, and the heads of other Federal agencies, as appropriate, shall establish a Center for Greenhouse Gas Measurements, Standards, and Information (in this subsection referred to as the “Center”).
-  - **(2)** The Director shall require that the activities of the Center include collaboration among public and private organizations, including institutions of higher education, nonprofit organizations, private sector entities, and State, Tribal, territorial, and local officials.
-  - **(3)** The purpose of the Center shall be to—
+- **(c)** Testbeds In coordination with the private sector, institutions of higher education, State and local governments, the National Oceanic and Atmospheric Administration, the Environmental Protection Agency, the Department of Energy, and other Federal agencies, as appropriate, the Director may continue to develop and manage testbeds to advance research and standards development for greenhouse gas emissions measurements from in situ and space-based platforms.
+- **(d)** Center for Greenhouse Gas Measurements, Standards, and Information
+  - **(1)** In general The Director, in collaboration with the Administrator of the National Oceanic and Atmospheric Administration, the Administrator of the Environmental Protection Agency, and the heads of other Federal agencies, as appropriate, shall establish a Center for Greenhouse Gas Measurements, Standards, and Information (in this subsection referred to as the “Center”).
+  - **(2)** Collaborations The Director shall require that the activities of the Center include collaboration among public and private organizations, including institutions of higher education, nonprofit organizations, private sector entities, and State, Tribal, territorial, and local officials.
+  - **(3)** Purpose The purpose of the Center shall be to—
     - **(A)** advance measurement science, data analytics, and modeling at a range of scales that covers direct measurement and estimation at the component or process level through atmospheric observations and at the analysis level to improve the accuracy of spatially and temporally resolved greenhouse gas emissions measurement, validation, and attribution to specific underlying activities and processes;
     - **(B)** test and evaluate the performance of existing capabilities, and inform and improve best practices, benchmarks, methodologies, procedures, and technical standards, for the measurement and validation of greenhouse gas emissions at scales noted in subparagraph (A);
     - **(C)** educate and train students in measurement science, computational science, and systems engineering research relevant to greenhouse gas emissions measurements;

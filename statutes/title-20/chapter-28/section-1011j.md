@@ -3,25 +3,35 @@ title: "Section 1011j - Prior rights and obligations"
 usc_title: 20
 usc_section: "1011j"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1011j"
-generated_at: "2026-11-23T21:25:47.003Z"
+generated_at: "2026-12-06T16:16:03.429Z"
 status: "active"
 ---
 
 # § 1011j. Prior rights and obligations
 
-- **(a)**
-  - **(1)** There are authorized to be appropriated such sums as may be necessary for fiscal year 2009 and for each succeeding fiscal year to pay obligations incurred prior to 1987 under parts C and D of subchapter VII, as such parts were in effect before the effective date of the Higher Education Amendments of 1992.
-  - **(2)** There are authorized to be appropriated such sums as may be necessary for fiscal year 2009 and for each succeeding fiscal year to pay obligations incurred prior to October 7, 1998 , under part C of subchapter VII, as such part was in effect during the period—
+- **(a)** Authorization of appropriations
+  - **(1)** Pre-1987 parts C and D of subchapter VII There are authorized to be appropriated such sums as may be necessary for fiscal year 2009 and for each succeeding fiscal year to pay obligations incurred prior to 1987 under parts C and D of subchapter VII, as such parts were in effect before the effective date of the Higher Education Amendments of 1992.
+  - **(2)** Post-1992 and pre-1998 part C of subchapter VII There are authorized to be appropriated such sums as may be necessary for fiscal year 2009 and for each succeeding fiscal year to pay obligations incurred prior to October 7, 1998, under part C of subchapter VII, as such part was in effect during the period—
     - **(A)** after the effective date of the Higher Education Amendments of 1992; and
-    - **(B)** prior to October 7, 1998 .
-- **(b)**
-  - **(1)** All entities with continuing obligations incurred under parts A, B, C, and D of subchapter VII, as such parts were in effect before the effective date of the Higher Education Amendments of 1992, shall be subject to the requirements of such part as in effect before the effective date of the Higher Education Amendments of 1992.
-  - **(2)** All entities with continuing obligations incurred under part C of subchapter VII, as such part was in effect during the period—
+    - **(B)** prior to October 7, 1998.
+- **(b)** Legal responsibilities
+  - **(1)** Pre-1987 subchapter VII All entities with continuing obligations incurred under parts A, B, C, and D of subchapter VII, as such parts were in effect before the effective date of the Higher Education Amendments of 1992, shall be subject to the requirements of such part as in effect before the effective date of the Higher Education Amendments of 1992.
+  - **(2)** Post-1992 and pre-1998 part C of subchapter VII All entities with continuing obligations incurred under part C of subchapter VII, as such part was in effect during the period—
     - **(A)** after the effective date of the Higher Education Amendments of 1992; and
-    - **(B)** prior to October 7, 1998 ,
+    - **(B)** prior to October 7, 1998,
+
+    shall be subject to the requirements of such part as such part was in effect during such period.
+
 
 ## Source Credit
 
 *([Pub. L. 89–329, title I, § 121](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title I, § 101(a)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1601](https://www.govinfo.gov/link/statute/112/1601); amended [Pub. L. 110–315, title I, § 108](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3094](https://www.govinfo.gov/link/statute/122/3094).)*
+
+## Notes
+
+Editorial Notes
+References in Text Parts A, B, C, and D of subchapter VII, as such parts were in effect before the effective date of the Higher Education Amendments of 1992, referred to in subsecs. (a)(1) and (b)(1), means parts A (§ 1132b et seq.), B (§ 1132c et seq.), C (§ 1132d et seq.), and D (§ 1132e et seq.) of subchapter VII of this chapter, as in effect before the effective date of Pub. L. 102–325. For effective date of Pub. L. 102–325, see section 2 of Pub. L. 102–325, set out as an Effective Date of 1992 Amendment note under section 1001 of this title. Pub. L. 102–325, title VII, §§ 703–707(a), July 23, 1992, 106 Stat. 738–753, amended subchapter VII of this chapter effective Oct. 1, 1992, by amending parts A to C generally, repealing part D, and redesignating former part E as D. Part C of subchapter VII, as such part was in effect during the period after the effective date of the Higher Education Amendments of 1992 and prior to October 7, 1998, referred to in subsecs. (a)(2) and (b)(2), probably means part C (§ 1132d et seq.) of subchapter VII of this chapter, as in effect during the period after the effective date of Pub. L. 102–325 and before it was amended by Pub. L. 105–244. For effective date of Pub. L. 102–325, see section 2 of Pub. L. 102–325, set out as an Effective Date of 1992 Amendment note under section 1001 of this title. Pub. L. 105–244, title VII, § 701, Oct. 7, 1998, 112 Stat. 1786, amended subchapter VII of this chapter generally, effective Oct. 1, 1998, omitting part C which related to loans for construction, reconstruction, and renovation of academic housing, and other educational facilities and adding a new part C (§ 1139 et seq.) relating to urban community service.
+Prior Provisions Provisions similar to this section were contained in section 1132a–1 of this title prior to the general amendment of subchapter VII of this chapter by Pub. L. 105–244. A prior section 121 of Pub. L. 89–329, title I, as added Pub. L. 99–498, title I, § 101, Oct. 17, 1986, 100 Stat. 1285, related to adult learning research and was classified to section 1016 of this title, prior to the general amendment of this subchapter by Pub. L. 102–325.
+Amendments 2008—Subsec. (a). Pub. L. 110–315 substituted “2009 and for each succeeding fiscal year” for “1999 and for each of the 4 succeeding fiscal years” in pars. (1) and (2).

@@ -3,9 +3,9 @@ title: "Section 2009 - Military colleges: female students"
 usc_title: 10
 usc_section: "2009"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2009"
-generated_at: "2026-11-23T21:25:32.547Z"
+generated_at: "2026-12-06T16:15:50.997Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–525, title XIV, § 1401(g)(1)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2619](https://www.govinfo.gov/link/statute/98/2619).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in Pub. L. 95–485, title VIII, § 809, Oct. 20, 1978, 92 Stat. 1623, which was set out as a note under section 2102 of this title, prior to repeal by Pub. L. 98–525, §§ 1403(b), 1404.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1985, see section 1404 of Pub. L. 98–525, set out as a note under section 520b of this title.

@@ -3,22 +3,22 @@ title: "Section 19016 - Chief Diversity Officer of the NSF"
 usc_title: 42
 usc_section: "19016"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19016"
-generated_at: "2026-11-23T21:26:33.863Z"
+generated_at: "2026-12-06T16:16:46.097Z"
 status: "active"
 ---
 
 # § 19016. Chief Diversity Officer of the NSF
 
-- **(a)**
-  - **(1)** The Director shall appoint a senior agency official within the Office of the Director as a Chief Diversity Officer.
-  - **(2)** The Chief Diversity Officer shall have significant experience, within the Federal Government and the science community, with diversity- and inclusion-related matters, including—
+- **(a)** Chief Diversity Officer
+  - **(1)** Appointment The Director shall appoint a senior agency official within the Office of the Director as a Chief Diversity Officer.
+  - **(2)** Qualifications The Chief Diversity Officer shall have significant experience, within the Federal Government and the science community, with diversity- and inclusion-related matters, including—
     - **(A)** civil rights compliance;
     - **(B)** harassment policy, reviews, and investigations;
     - **(C)** equal employment opportunity; and
     - **(D)** disability policy.
-- **(b)** The Chief Diversity Officer is responsible for providing advice on policy, oversight, guidance, and coordination with respect to matters of the Foundation related to diversity and inclusion, including ensuring the geographic diversity of the Foundation programs. Other duties may include—
+- **(b)** Duties The Chief Diversity Officer is responsible for providing advice on policy, oversight, guidance, and coordination with respect to matters of the Foundation related to diversity and inclusion, including ensuring the geographic diversity of the Foundation programs. Other duties may include—
   - **(1)** establishing and maintaining a strategic plan that publicly states a diversity definition, vision, and goals for the Foundation;
   - **(2)** defining a set of strategic metrics that are—
     - **(A)** directly linked to key organizational priorities and goals;
@@ -29,8 +29,12 @@ status: "active"
   - **(5)** advising on a diversity and inclusion strategy for the Foundation’s portfolio of PreK–12 STEM education focused programs and activities, including goals for addressing barriers to participation;
   - **(6)** advising on the application of the Foundation’s broader impacts review criterion; and
   - **(7)** performing such additional duties and exercise such powers as the Director may prescribe.
-- **(c)** To carry out this section, there are authorized to be appropriated $5,000,000 for each of fiscal years 2023 through 2027.
+- **(c)** Authorization of appropriations To carry out this section, there are authorized to be appropriated $5,000,000 for each of fiscal years 2023 through 2027.
 
 ## Source Credit
 
 *([Pub. L. 117–167, div. B, title III, § 10327](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1544](https://www.govinfo.gov/link/statute/136/1544).)*
+
+## Notes
+
+1 So in original. The closing parenthesis probably should not appear.

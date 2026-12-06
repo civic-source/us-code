@@ -3,9 +3,9 @@ title: "Section 107 - Full and open competition"
 usc_title: 41
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 107"
-generated_at: "2026-11-23T21:26:18.771Z"
+generated_at: "2026-12-06T16:16:33.991Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ In this subtitle, the term “full and open competition”, when used with respe
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 107 | 41:259(c)(4). | June 30, 1949, ch. 288 , title III, § 309(c)(4), as added Pub. L. 98–369, title VII, § 2711(a)(3) , July 18, 1984 , 98 Stat. 1180 ; Pub. L. 98–577, title V, § 504(a)(4) , Oct. 30, 1984 , 98 Stat. 3086 ; Pub. L. 103–355, title I, § 1551 , Oct. 13, 1994 , 108 Stat. 3299 . |
-|  | 41:403(6). | Pub. L. 93–400, § 4(6) , formerly § 4(7), as added Pub. L. 98–369, title VII, § 2731(3) , July 18, 1984 , 98 Stat. 1195 ; Pub. L. 98–577, title I, § 102(1) , Oct. 30, 1984 , 98 Stat. 3067 ; redesignated as § 4(6), Pub. L. 100–679, § 3(c) , Nov. 17, 1988 , 102 Stat. 4056 ; Pub. L. 103–355, title VIII, § 8001(b)(1) –(3), Oct. 13, 1994 , 108 Stat. 3386 . |
+| 107 | 41:259(c)(4). | June 30, 1949, ch. 288, title III, § 309(c)(4), as added Pub. L. 98–369, title VII, § 2711(a)(3), July 18, 1984, 98 Stat. 1180; Pub. L. 98–577, title V, § 504(a)(4), Oct. 30, 1984, 98 Stat. 3086; Pub. L. 103–355, title I, § 1551, Oct. 13, 1994, 108 Stat. 3299. |
+|  | 41:403(6). | Pub. L. 93–400, § 4(6), formerly § 4(7), as added Pub. L. 98–369, title VII, § 2731(3), July 18, 1984, 98 Stat. 1195; Pub. L. 98–577, title I, § 102(1), Oct. 30, 1984, 98 Stat. 3067; redesignated as § 4(6), Pub. L. 100–679, § 3(c), Nov. 17, 1988, 102 Stat. 4056; Pub. L. 103–355, title VIII, § 8001(b)(1)–(3), Oct. 13, 1994, 108 Stat. 3386. |
 
 
 Historical and Revision Notes
@@ -73,3 +73,7 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3680](https://www.govinfo.gov/link/statute/124/3680).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 107 41:259(c)(4). June 30, 1949, ch. 288, title III, § 309(c)(4), as added Pub. L. 98–369, title VII, § 2711(a)(3), July 18, 1984, 98 Stat. 1180; Pub. L. 98–577, title V, § 504(a)(4), Oct. 30, 1984, 98 Stat. 3086; Pub. L. 103–355, title I, § 1551, Oct. 13, 1994, 108 Stat. 3299. 41:403(6). Pub. L. 93–400, § 4(6), formerly § 4(7), as added Pub. L. 98–369, title VII, § 2731(3), July 18, 1984, 98 Stat. 1195; Pub. L. 98–577, title I, § 102(1), Oct. 30, 1984, 98 Stat. 3067; redesignated as § 4(6), Pub. L. 100–679, § 3(c), Nov. 17, 1988, 102 Stat. 4056; Pub. L. 103–355, title VIII, § 8001(b)(1)–(3), Oct. 13, 1994, 108 Stat. 3386.

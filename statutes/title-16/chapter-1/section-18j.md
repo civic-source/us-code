@@ -1,13 +1,17 @@
 ---
-title: "Section 18j - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 18j - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "18j"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 18j"
-generated_at: "2026-11-23T21:25:51.365Z"
+generated_at: "2026-12-06T16:16:06.865Z"
 status: "repealed"
 ---
 
-# § 18j. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 18j. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, Pub. L. 91–357, § 4, July 29, 1970, 84 Stat. 472; Pub. L. 94–128, Nov. 13, 1975, 89 Stat. 682; Pub. L. 98–540, § 1(a), Oct. 24, 1984, 98 Stat. 2718; Pub. L. 104–333, div. I, title VIII, § 805, Nov. 12, 1996, 110 Stat. 4188; Pub. L. 113–235, div. F, title I, § 118, Dec. 16, 2014, 128 Stat. 2421, authorized appropriations. See section 102301(d) of Title 54, National Park Service and Related Programs.

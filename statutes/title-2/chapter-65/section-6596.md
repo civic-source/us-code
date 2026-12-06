@@ -3,9 +3,9 @@ title: "Section 6596 - Employment of personnel by Sergeant at Arms and Doorkeepe
 usc_title: 2
 usc_section: "6596"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6596"
-generated_at: "2026-11-23T21:25:21.364Z"
+generated_at: "2026-12-06T16:15:39.713Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Sergeant at Arms and Doorkeeper of the Senate, in carrying out the duties of
 ## Source Credit
 
 *([Pub. L. 98–367, title I, § 6](https://www.govinfo.gov/link/plaw/98/public/367), July 17, 1984, [98 Stat. 475](https://www.govinfo.gov/link/statute/98/475).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 61f–9 of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriation Act, 1985, which is title I of the Legislative Branch Appropriations Act, 1985.

@@ -1,13 +1,19 @@
 ---
-title: "Section 5125 - Repealed. Pub. L. 115–244, div. B, title I, § 118(a) , (b), Sept. 21, 2018 , 132 Stat. 2930"
+title: "Section 5125 - Repealed. Pub. L. 115–244, div. B, title I, § 118(a), (b), Sept. 21, 2018, 132 Stat. 2930"
 usc_title: 2
 usc_section: "5125"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5125"
-generated_at: "2026-11-23T21:25:21.324Z"
+generated_at: "2026-12-06T16:15:39.680Z"
 status: "repealed"
 ---
 
-# § 5125. Repealed. Pub. L. 115–244, div. B, title I, § 118(a) , (b), Sept. 21, 2018 , 132 Stat. 2930
+# § 5125. Repealed. Pub. L. 115–244, div. B, title I, § 118(a), (b), Sept. 21, 2018, 132 Stat. 2930
 
+
+## Notes
+
+Section, Pub. L. 91–665, ch. VIII, Jan. 8, 1971, 84 Stat. 1989; Pub. L. 93–532, § 1, Dec. 22, 1974, 88 Stat. 1723; Pub. L. 99–225, Dec. 28, 1985, 99 Stat. 1743, related to the right of every former Speaker to retain an office furnished and maintained by the Government in an appropriate condition.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 115–244, div. B, title I, § 118(c), Sept. 21, 2018, 132 Stat. 2930, provided that: “The amendments made by this section [repealing this section and sections 5126 to 5129 of this title] shall apply with respect to any individual who serves as a Representative in Congress during the One Hundred Fifteenth Congress or any succeeding Congress.”

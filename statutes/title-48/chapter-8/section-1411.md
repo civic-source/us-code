@@ -3,9 +3,9 @@ title: "Section 1411 - Guano districts; claim by United States"
 usc_title: 48
 usc_section: "1411"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1411"
-generated_at: "2026-11-23T21:26:37.991Z"
+generated_at: "2026-12-06T16:16:48.547Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever any citizen of the United States discovers a deposit of guano on any is
 ## Source Credit
 
 *(R.S. § 5570.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5570 derived from act Aug. 18, 1856, ch. 164, § 1, 11 Stat. 119.

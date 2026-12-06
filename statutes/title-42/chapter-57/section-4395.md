@@ -3,9 +3,9 @@ title: "Section 4395 - Authorization of appropriations"
 usc_title: 42
 usc_section: "4395"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4395"
-generated_at: "2026-11-23T21:26:32.673Z"
+generated_at: "2026-12-06T16:16:45.080Z"
 status: "active"
 ---
 

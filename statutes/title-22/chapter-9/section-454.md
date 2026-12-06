@@ -3,9 +3,9 @@ title: "Section 454 - Unlawful use of the American flag by vessel of foreign sta
 usc_title: 22
 usc_section: "454"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 454"
-generated_at: "2026-11-23T21:25:58.387Z"
+generated_at: "2026-12-06T16:16:13.755Z"
 status: "active"
 ---
 

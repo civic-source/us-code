@@ -3,9 +3,9 @@ title: "Section 2005 - Appraisal of goods taken on execution"
 usc_title: 28
 usc_section: "2005"
 chapter: 127
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2005"
-generated_at: "2026-11-23T21:26:01.117Z"
+generated_at: "2026-12-06T16:16:16.883Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whenever State law requires that goods taken on execution be appraised before sa
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 959](https://www.govinfo.gov/link/statute/62/959).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 846 (R.S. § 993). Words “shall be appraised in like manner” were substituted for “the appraisers appointed under the authority of the State may appraise goods taken in execution on a fieri facias issued out of any court of the United States”. The change precludes construction that the State appraisers only are available to appraise such goods in civil actions in the federal courts. Changes were made in phraseology.

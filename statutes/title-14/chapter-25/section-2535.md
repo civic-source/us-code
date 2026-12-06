@@ -3,37 +3,32 @@ title: "Section 2535 - Safe-to-Report policy for Coast Guard"
 usc_title: 14
 usc_section: "2535"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2535"
-generated_at: "2026-11-23T21:25:35.437Z"
+generated_at: "2026-12-06T16:15:53.715Z"
 status: "active"
 ---
 
 # § 2535. Safe-to-Report policy for Coast Guard
 
-- **(a)** Not later than 90 days after the date of enactment of the Coast Guard Authorization Act of 2025, the Commandant shall, in consultation with the Secretaries of the military departments, establish and maintain a detailed and publicly available safe-to-report policy described in subsection (b) that applies with respect to all members of the Coast Guard (including members of the reserve and auxiliary components of the Coast Guard), cadets at the Coast Guard Academy, and any other individual undergoing training at an accession point of the Coast Guard.
-- **(b)** The safe-to-report policy described in this subsection is a policy that—
+- **(a)** In General.— Not later than 90 days after the date of enactment of the Coast Guard Authorization Act of 2025, the Commandant shall, in consultation with the Secretaries of the military departments, establish and maintain a detailed and publicly available safe-to-report policy described in subsection (b) that applies with respect to all members of the Coast Guard (including members of the reserve and auxiliary components of the Coast Guard), cadets at the Coast Guard Academy, and any other individual undergoing training at an accession point of the Coast Guard.
+- **(b)** Safe-to-Report Policy.— The safe-to-report policy described in this subsection is a policy that—
   - **(1)** prescribes the handling of minor collateral misconduct, involving a member of the Coast Guard who is the alleged victim or reporting witness of a sexual assault; and
   - **(2)** applies to all such individuals, regardless of—
     - **(A)** to whom the victim makes the allegation or who receives the victim’s report of sexual assault; or
     - **(B)** whether the report, investigation, or prosecution is handled by military or civilian authorities.
-- **(c)** In issuing the policy under subsection (a), the Commandant shall specify mitigating circumstances that decrease the gravity of minor collateral misconduct or the impact of such misconduct on good order and discipline and aggravating circumstances that increase the gravity of minor collateral misconduct or the impact of such misconduct on good order and discipline for purposes of the safe-to-report policy.
-- **(d)** In conjunction with the issuance of the policy under subsection (a), the Commandant shall develop and implement a process to anonymously track incidents of minor collateral misconduct that are subject to the safe-to-report policy.
-- **(e)** In this section, the term “minor collateral misconduct” means any minor misconduct that is potentially punishable under chapter 47 of title 10 that—
+- **(c)** Mitigating and Aggravating Circumstances.— In issuing the policy under subsection (a), the Commandant shall specify mitigating circumstances that decrease the gravity of minor collateral misconduct or the impact of such misconduct on good order and discipline and aggravating circumstances that increase the gravity of minor collateral misconduct or the impact of such misconduct on good order and discipline for purposes of the safe-to-report policy.
+- **(d)** Tracking of Collateral Misconduct Incidents.— In conjunction with the issuance of the policy under subsection (a), the Commandant shall develop and implement a process to anonymously track incidents of minor collateral misconduct that are subject to the safe-to-report policy.
+- **(e)** Minor Collateral Misconduct Defined.— In this section, the term “minor collateral misconduct” means any minor misconduct that is potentially punishable under chapter 47 of title 10 that—
   - **(1)** is committed close in time to or during a sexual assault and directly related to the incident that formed the basis of the allegation of sexual assault allegation;
   - **(2)** is discovered as a direct result of the report of sexual assault or the ensuing investigation into such sexual assault; and
   - **(3)** does not involve aggravating circumstances (as specified in the policy issued under subsection (a)) that increase the gravity of the minor misconduct or the impact of such misconduct on good order and discipline.
 
-In General
-
-Safe-to-Report Policy
-
-Mitigating and Aggravating Circumstances
-
-Tracking of Collateral Misconduct Incidents
-
-Minor Collateral Misconduct Defined
-
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. G, title LXXV, § 7511(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1803](https://www.govinfo.gov/link/statute/139/1803).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the Coast Guard Authorization Act of 2025, referred to in subsec. (a), is the date of enactment of div. G of Pub. L. 119–60, which was approved Dec. 18, 2025.

@@ -3,15 +3,15 @@ title: "Section 777 - Economic analysis of proposed actions"
 usc_title: 15
 usc_section: "777"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 777"
-generated_at: "2026-11-23T21:25:39.762Z"
+generated_at: "2026-12-06T16:15:58.354Z"
 status: "active"
 ---
 
 # § 777. Economic analysis of proposed actions
 
-- **(a)** In carrying out the provisions of this chapter, the Administrator shall, to the greatest extent practicable, insure that the potential economic impacts of proposed regulatory and other actions are evaluated and considered, including but not limited to an analysis of the effect of such actions on—
+- **(a)** Scope of analysis In carrying out the provisions of this chapter, the Administrator shall, to the greatest extent practicable, insure that the potential economic impacts of proposed regulatory and other actions are evaluated and considered, including but not limited to an analysis of the effect of such actions on—
   - **(1)** the fiscal integrity of State and local governments;
   - **(2)** vital industrial sectors of the economy;
   - **(3)** employment, by industrial and trade sectors, as well as on a national, regional, State, and local basis;
@@ -21,11 +21,19 @@ status: "active"
   - **(7)** low and middle income families as defined by the Bureau of Labor Statistics;
   - **(8)** competition in all sectors of industry; and
   - **(9)** small business.
-- **(b)** The Administrator shall develop analyses of the economic impact of various conservation measures on States or significant sectors thereof, considering the impact on both energy for fuel and energy as feed stock for industry.
-- **(c)** Such analyses shall, wherever possible, be made explicit, and to the extent possible, other Federal agencies and agencies of State and local governments which have special knowledge and expertise relevant to the impact of proposed regulatory or other actions shall be consulted in making the analyses and all Federal agencies are authorized and directed to cooperate with the Administrator in preparing such analyses: Provided , That the Administrator’s actions pursuant to this section shall not create any right of review or cause of action except as would otherwise exist under other provisions of law.
-- **(d)** The Administrator, together with the Secretaries of Labor and Commerce, shall monitor the economic impact of any energy actions taken by the Administrator, and shall provide the Congress with an annual report on the impact of the energy shortage and the Administrator’s actions on employment and the economy. Such report shall contain recommendations as to whether additional Federal programs of employment and economic assistance should be put into effect to minimize the impact of the energy shortage and any actions taken.
-- **(e)** The Administrator shall formulate and implement regulatory and other actions in a manner (1) which does not unduly discriminate against any industry or any region of the United States; and (2) designed to insure that, to the greatest extent possible, the costs and burdens of meeting energy shortages shall be borne equally by every sector and segment of the country and of the economy.
+- **(b)** Conservation measures The Administrator shall develop analyses of the economic impact of various conservation measures on States or significant sectors thereof, considering the impact on both energy for fuel and energy as feed stock for industry.
+- **(c)** Explicit analyses; interagency cooperation; other review and cause of action provisions Such analyses shall, wherever possible, be made explicit, and to the extent possible, other Federal agencies and agencies of State and local governments which have special knowledge and expertise relevant to the impact of proposed regulatory or other actions shall be consulted in making the analyses and all Federal agencies are authorized and directed to cooperate with the Administrator in preparing such analyses: Provided, That the Administrator’s actions pursuant to this section shall not create any right of review or cause of action except as would otherwise exist under other provisions of law.
+- **(d)** Monitoring economic impact of energy actions; report and recommendations to Congress The Administrator, together with the Secretaries of Labor and Commerce, shall monitor the economic impact of any energy actions taken by the Administrator, and shall provide the Congress with an annual report on the impact of the energy shortage and the Administrator’s actions on employment and the economy. Such report shall contain recommendations as to whether additional Federal programs of employment and economic assistance should be put into effect to minimize the impact of the energy shortage and any actions taken.
+- **(e)** Industrial or regional discrimination; equal bearing of costs and burdens of meeting energy shortages The Administrator shall formulate and implement regulatory and other actions in a manner (1) which does not unduly discriminate against any industry or any region of the United States; and (2) designed to insure that, to the greatest extent possible, the costs and burdens of meeting energy shortages shall be borne equally by every sector and segment of the country and of the economy.
 
 ## Source Credit
 
 *([Pub. L. 93–275, § 18](https://www.govinfo.gov/link/plaw/93/public/275), May 7, 1974, [88 Stat. 110](https://www.govinfo.gov/link/statute/88/110); [Pub. L. 94–385, title I, § 109(d)](https://www.govinfo.gov/link/plaw/94/public/385), Aug. 14, 1976, [90 Stat. 1130](https://www.govinfo.gov/link/statute/90/1130).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Subsec. (d). Pub. L. 94–385 substituted “an annual report” for “a report every six months”.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in subsec. (d) of this section relating to providing an annual report to Congress on the impact of the energy shortage and the Administrator’s actions on employment and the economy, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 84 of House Document No. 103–7.
+Transfer of Functions Federal Energy Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of Title 42, The Public Health and Welfare.

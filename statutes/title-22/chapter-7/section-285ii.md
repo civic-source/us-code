@@ -3,16 +3,16 @@ title: "Section 285ii - Asian Development Fund thirteenth replenishment"
 usc_title: 22
 usc_section: "285ii"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 285ii"
-generated_at: "2026-11-23T21:25:58.360Z"
+generated_at: "2026-12-06T16:16:13.705Z"
 status: "active"
 ---
 
 # § 285ii. Asian Development Fund thirteenth replenishment
 
-- **(a)** The United States Governor of the Fund may contribute on behalf of the United States $174,440,000 to the thirteenth replenishment of the resources of the Fund, subject to obtaining the necessary appropriations.
-- **(b)** In order to pay for the United States contribution provided for in subsection (a), there are authorized to be appropriated, without fiscal year limitation, $174,440,000 for payment by the Secretary of the Treasury.
+- **(a)** In general The United States Governor of the Fund may contribute on behalf of the United States $174,440,000 to the thirteenth replenishment of the resources of the Fund, subject to obtaining the necessary appropriations.
+- **(b)** Authorization of appropriations In order to pay for the United States contribution provided for in subsection (a), there are authorized to be appropriated, without fiscal year limitation, $174,440,000 for payment by the Secretary of the Treasury.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 8912 - Jurisdiction of courts"
 usc_title: 5
 usc_section: "8912"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8912"
-generated_at: "2026-11-23T21:25:23.455Z"
+generated_at: "2026-12-06T16:15:41.465Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The district courts of the United States have original jurisdiction, concurrent 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 3014 . | Sept. 28, 1959 , Pub. L. 86–382, § 15 , 73 Stat. 716 . |
+|  | 5 U.S.C. 3014. | Sept. 28, 1959, Pub. L. 86–382, § 15, 73 Stat. 716. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,12 @@ Pub. L. 86–382, § 15
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 607](https://www.govinfo.gov/link/statute/80/607); [Pub. L. 97–164, title I, § 160(a)(3)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 48](https://www.govinfo.gov/link/statute/96/48); [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 3014. Sept. 28, 1959, Pub. L. 86–382, § 15, 73 Stat. 716. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1992—Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1982—Pub. L. 97–164 substituted “United States Claims Court” for “Court of Claims”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.

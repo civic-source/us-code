@@ -3,9 +3,9 @@ title: "Section 1353 - Acceptance of travel and related expenses from non-Federa
 usc_title: 31
 usc_section: "1353"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1353"
-generated_at: "2026-11-23T21:26:10.555Z"
+generated_at: "2026-12-06T16:16:25.626Z"
 status: "active"
 ---
 
@@ -16,10 +16,10 @@ status: "active"
   - **(1)** may be required, in addition to any penalty provided by law, to repay, for deposit in the general fund of the Treasury, an amount equal to the amount of the payment so accepted; and
   - **(2)** in the case of a repayment under paragraph (1), shall not be entitled to any payment from the Government for such expenses.
 - **(c)** As used in this section—
-  - **(1)** the term “executive branch” means all executive agencies (as such term is defined in section 105 of title 5 ); and
+  - **(1)** the term “executive branch” means all executive agencies (as such term is defined in section 105 of title 5); and
   - **(2)** the term “employee in the executive branch” means—
     - **(A)** an appointed officer or employee in the executive branch; and
-    - **(B)** an expert or consultant in the executive branch, under section 3109 of title 5 ; and
+    - **(B)** an expert or consultant in the executive branch, under section 3109 of title 5; and
   - **(3)** the term “payment” means a payment or reimbursement, in cash or in kind.
 - **(d)**
   - **(1)** The head of each agency of the executive branch shall, in the manner provided in paragraph (2), submit to the Director of the Office of Government Ethics reports of payments of more than $250 accepted under this section with respect to employees of the agency. The Director shall make such reports available for public inspection and copying.
@@ -31,3 +31,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–194, title III, § 302(a)](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1745](https://www.govinfo.gov/link/statute/103/1745), § 1352; renumbered § 1353 and amended [Pub. L. 101–280, § 4(b)(1)](https://www.govinfo.gov/link/plaw/101/public/280), (c), May 4, 1990, [104 Stat. 157](https://www.govinfo.gov/link/statute/104/157), 158.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–280, § 4(b)(1), renumbered section 1352 of this title as this section. Subsec. (a). Pub. L. 101–280, § 4(c)(1), substituted “in the executive branch (including an independent agency) may accept payment, or authorize an employee of such agency to accept payment on the agency’s behalf,” for “or employee in the executive branch may accept payment”. Subsec. (b). Pub. L. 101–280, § 4(c)(2)(A), inserted “or 7342” after “section 4111”. Subsec. (b)(2). Pub. L. 101–280, § 4(c)(2)(B), substituted “(1),” for “(1)”. Subsec. (c)(1). Pub. L. 101–280, § 4(c)(3), substituted “all executive agencies” for “any executive agency”.

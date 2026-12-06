@@ -3,9 +3,9 @@ title: "Section 483 - Special examination of member banks; information of condit
 usc_title: 12
 usc_section: "483"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 483"
-generated_at: "2026-11-23T21:25:36.797Z"
+generated_at: "2026-12-06T16:15:55.630Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ In addition to the examinations made and conducted by the Comptroller of the Cur
 ## Source Credit
 
 *(R.S. § 5240 (par.); Feb. 19, 1875, ch. 89, [18 Stat. 329](https://www.govinfo.gov/link/statute/18/329); Dec. 23, 1913, ch. 6, § 21, [38 Stat. 272](https://www.govinfo.gov/link/statute/38/272); June 26, 1930, ch. 611, § 2, [46 Stat. 814](https://www.govinfo.gov/link/statute/46/814); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5240 derived from act June 3, 1864, ch. 106, § 54, 13 Stat. 116, which was part of the National Bank Act. See section 38 of this title. Section is comprised of fifth par. of R.S. § 5240, as amended. See Codification note set out under section 481 of this title.
+Amendments 1930—Act June 26, 1930, substituted second sentence “The expense of such examinations may, in the discretion of the Federal Reserve Board, be assessed against the banks examined, and, when so assessed, shall be paid by the banks examined.” for “The expense of such examinations shall be borne by the bank examined.”
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

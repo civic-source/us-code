@@ -3,17 +3,25 @@ title: "Section 2157 - Transition regulations"
 usc_title: 50
 usc_section: "2157"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2157"
-generated_at: "2026-11-23T21:26:38.962Z"
+generated_at: "2026-12-06T16:16:50.834Z"
 status: "active"
 ---
 
 # § 2157. Transition regulations
 
-- **(a)** The Director shall prescribe regulations providing for the transition from the Central Intelligence Agency Retirement and Disability System to the Federal Employees’ Retirement System provided in chapter 84 of title 5 in a manner consistent with sections 301 through 304 of the Federal Employees’ Retirement System Act of 1986.
-- **(b)** The Director shall submit regulations prescribed under subsection (a) to the congressional intelligence committees before they take effect.
+- **(a)** Regulations The Director shall prescribe regulations providing for the transition from the Central Intelligence Agency Retirement and Disability System to the Federal Employees’ Retirement System provided in chapter 84 of title 5 in a manner consistent with sections 301 through 304 of the Federal Employees’ Retirement System Act of 1986.
+- **(b)** Congressional review The Director shall submit regulations prescribed under subsection (a) to the congressional intelligence committees before they take effect.
 
 ## Source Credit
 
 *([Pub. L. 88–643, title III, § 307](https://www.govinfo.gov/link/plaw/88/public/643), as added [Pub. L. 102–496, title VIII, § 802](https://www.govinfo.gov/link/plaw/102/public/496), Oct. 24, 1992, [106 Stat. 3251](https://www.govinfo.gov/link/statute/106/3251).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 301 through 304 of the Federal Employees’ Retirement System Act of 1986, referred to in subsec. (a), are sections 301 to 304 of Pub. L. 99–335, which amended section 3121 of Title 26, Internal Revenue Code, and section 410 of Title 42, The Public Health and Welfare, and enacted provisions set out as a note under section 8331 of Title 5, Government Organization and Employees.
+Prior Provisions A prior section 307 of Pub. L. 88–643, as added Pub. L. 99–335, title V, § 506, June 6, 1986, 100 Stat. 628, related to transition provisions and regulations and was set out as a note under section 403 of this title prior to the general amendment of Pub. L. 88–643 by section 802 of Pub. L. 102–496.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of fourth month beginning after Oct. 24, 1992, see section 805 of Pub. L. 102–496, set out as a note under section 2001 of this title.

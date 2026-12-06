@@ -3,31 +3,30 @@ title: "Section 4130 - Additional markets"
 usc_title: 18
 usc_section: "4130"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4130"
-generated_at: "2026-11-23T21:25:44.242Z"
+generated_at: "2026-12-06T16:16:04.995Z"
 status: "active"
 ---
 
 # § 4130. Additional markets
 
-- **(a)** Except as provided in subsection (b), notwithstanding any other provision of law, Federal Prison Industries may sell products to—
+- **(a)** In General.— Except as provided in subsection (b), notwithstanding any other provision of law, Federal Prison Industries may sell products to—
   - **(1)** public entities for use in penal or correctional institutions;
   - **(2)** public entities for use in disaster relief or emergency response;
   - **(3)** the government of the District of Columbia; and
   - **(4)** any organization described in subsection (c)(3), (c)(4), or (d) of section 501 of the Internal Revenue Code of 1986 that is exempt from taxation under section 501(a) of such Code.
-- **(b)** Federal Prison Industries may not sell office furniture to the organizations described in subsection (a)(4).
-- **(c)** In this section:
+- **(b)** Office Furniture.— Federal Prison Industries may not sell office furniture to the organizations described in subsection (a)(4).
+- **(c)** Definitions.— In this section:
   - **(1)** The term “office furniture” means any product or service offering intended to meet the furnishing needs of the workplace, including office, healthcare, educational, and hospitality environments.
   - **(2)** The term “public entity” means a State, a subdivision of a State, an Indian tribe, and an agency or governmental corporation or business of any of the foregoing.
   - **(3)** The term “State” means a State, the District of Columbia, the Commonwealth of Puerto Rico, Guam, American Samoa, the Northern Mariana Islands, and the United States Virgin Islands.
 
-In General
-
-Office Furniture
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 115–391, title VI, § 605(a)](https://www.govinfo.gov/link/plaw/115/public/391), Dec. 21, 2018, [132 Stat. 5242](https://www.govinfo.gov/link/statute/132/5242).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 501 of the Internal Revenue Code of 1986, referred to in subsec. (a)(4), is classified to section 501 of Title 26, Internal Revenue Code.

@@ -3,30 +3,36 @@ title: "Section 1632c - Acer access and development program"
 usc_title: 7
 usc_section: "1632c"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1632c"
-generated_at: "2026-11-23T21:25:28.136Z"
+generated_at: "2026-12-06T16:15:46.139Z"
 status: "active"
 ---
 
 # § 1632c. Acer access and development program
 
-- **(a)** The Secretary of Agriculture may make competitive grants to States, tribal governments, and research institutions to support the efforts of such States, tribal governments, and research institutions to promote the domestic maple syrup industry through the following activities:
+- **(a)** Grants authorized The Secretary of Agriculture may make competitive grants to States, tribal governments, and research institutions to support the efforts of such States, tribal governments, and research institutions to promote the domestic maple syrup industry through the following activities:
   - **(1)** Promotion of research and education related to maple syrup production.
   - **(2)** Promotion of natural resource sustainability in the maple syrup industry.
   - **(3)** Market promotion for maple syrup and maple-sap products.
   - **(4)** Encouragement of owners and operators of privately held land containing species of trees in the genus Acer—
     - **(A)** to initiate or expand maple-sugaring activities on the land; or
     - **(B)** to voluntarily make the land available, including by lease or other means, for access by the public for maple-sugaring activities.
-- **(b)** In submitting an application for a competitive grant under this section, a State, tribal government, or research institution shall include—
+- **(b)** Application In submitting an application for a competitive grant under this section, a State, tribal government, or research institution shall include—
   - **(1)** a description of the activities to be supported using the grant funds;
   - **(2)** a description of the benefits that the State, tribal government, or research institution intends to achieve as a result of engaging in such activities; and
   - **(3)** an estimate of the increase in maple-sugaring activities or maple syrup production that the State, tribal government, or research institution anticipates will occur as a result of engaging in such activities.
-- **(c)** Nothing in this section shall be construed so as to preempt a State or tribal government law, including a State or tribal government liability law.
-- **(d)** In this section, the term “maple-sugaring” means the collection of sap from any species of tree in the genus Acer for the purpose of boiling to produce food.
-- **(e)** The Secretary of Agriculture shall promulgate such regulations as are necessary to carry out this section.
-- **(f)** There are authorized to be appropriated to carry out this section $20,000,000 for each of fiscal years 2014 through 2023.
+- **(c)** Rule of construction Nothing in this section shall be construed so as to preempt a State or tribal government law, including a State or tribal government liability law.
+- **(d)** Definition of maple-sugaring In this section, the term “maple-sugaring” means the collection of sap from any species of tree in the genus Acer for the purpose of boiling to produce food.
+- **(e)** Regulations The Secretary of Agriculture shall promulgate such regulations as are necessary to carry out this section.
+- **(f)** Authorization of appropriations There are authorized to be appropriated to carry out this section $20,000,000 for each of fiscal years 2014 through 2023.
 
 ## Source Credit
 
 *([Pub. L. 113–79, title XII, § 12306](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 988](https://www.govinfo.gov/link/statute/128/988); [Pub. L. 115–334, title XII, § 12501](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4982](https://www.govinfo.gov/link/statute/132/4982).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Agricultural Act of 2014, and not as part of the Agricultural Marketing Act of 1946 which comprises this chapter.
+Amendments 2018—Subsec. (f). Pub. L. 115–334 substituted “2023” for “2018”.

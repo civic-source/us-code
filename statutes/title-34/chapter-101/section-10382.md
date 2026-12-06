@@ -3,17 +3,17 @@ title: "Section 10382 - Applications"
 usc_title: 34
 usc_section: "10382"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10382"
-generated_at: "2026-11-23T21:26:09.652Z"
+generated_at: "2026-12-06T16:16:26.340Z"
 status: "active"
 ---
 
 # § 10382. Applications
 
-- **(a)** No grant may be made under this subchapter unless an application has been submitted to, and approved by, the Attorney General.
-- **(b)** An application for a grant under this subchapter shall be submitted in such form, and contain such information, as the Attorney General may prescribe by regulation or guidelines.
-- **(c)** In accordance with the regulations or guidelines established by the Attorney General, each application for a grant under this subchapter shall—
+- **(a)** In general No grant may be made under this subchapter unless an application has been submitted to, and approved by, the Attorney General.
+- **(b)** Application An application for a grant under this subchapter shall be submitted in such form, and contain such information, as the Attorney General may prescribe by regulation or guidelines.
+- **(c)** Contents In accordance with the regulations or guidelines established by the Attorney General, each application for a grant under this subchapter shall—
   - **(1)** include a long-term strategy and detailed implementation plan that reflects consultation with community groups and appropriate private and public agencies;
   - **(2)** demonstrate a specific public safety need;
   - **(3)** explain the applicant’s inability to address the need without Federal assistance;
@@ -25,10 +25,18 @@ status: "active"
   - **(9)** assess the impact, if any, of the increase in police resources on other components of the criminal justice system;
   - **(10)** explain how the grant will be utilized to reorient the affected law enforcement agency’s mission toward community-oriented policing or enhance its involvement in or commitment to community-oriented policing; and
   - **(11)** provide assurances that the applicant will, to the extent practicable, seek, recruit, and hire members of racial and ethnic minority groups and women in order to increase their ranks within the sworn positions in the law enforcement agency.
-- **(d)**
-  - **(1)** Notwithstanding any other provision of this subchapter, in relation to applications under this subchapter of units of local government or law enforcement agencies having jurisdiction over areas with populations of less than 50,000, the Attorney General may waive 1 or more of the requirements of subsection (c) and may otherwise make special provisions to facilitate the expedited submission, processing, and approval of such applications.
-  - **(2)** Notwithstanding any other provision of this subchapter, in relation to applications under section 10381(b) of this title for grants of less than $1,000,000, the Attorney General may waive 1 or more of the requirements of subsection (c) and may otherwise make special provisions to facilitate the expedited submission, processing, and approval of such applications.
+- **(d)** Special provisions
+  - **(1)** Small jurisdictions Notwithstanding any other provision of this subchapter, in relation to applications under this subchapter of units of local government or law enforcement agencies having jurisdiction over areas with populations of less than 50,000, the Attorney General may waive 1 or more of the requirements of subsection (c) and may otherwise make special provisions to facilitate the expedited submission, processing, and approval of such applications.
+  - **(2)** Small grant amount Notwithstanding any other provision of this subchapter, in relation to applications under section 10381(b) of this title for grants of less than $1,000,000, the Attorney General may waive 1 or more of the requirements of subsection (c) and may otherwise make special provisions to facilitate the expedited submission, processing, and approval of such applications.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 1702](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 103–322, title I, § 10003(a)(3)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1811](https://www.govinfo.gov/link/statute/108/1811); amended [Pub. L. 109–162, title XI](https://www.govinfo.gov/link/plaw/109/public/162), §§ 1111(c)(2)(I), 1163(b), Jan. 5, 2006, [119 Stat. 3102](https://www.govinfo.gov/link/statute/119/3102), 3120.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796dd–1 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Some section numbers or references in amendment notes below reflect the classification of such sections or references prior to editorial reclassification.
+Amendments 2006—Subsec. (c)(1). Pub. L. 109–162, § 1111(c)(2)(I), struck out “and reflects consideration of the statewide strategy under section 3753(a)(1) of this title” before semicolon at end. Subsec. (d)(2). Pub. L. 109–162, § 1163(b), substituted “section 3796dd(b)” for “section 3796dd(d)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Amendment by section 1111(c)(2)(I) of Pub. L. 109–162 applicable with respect to the first fiscal year beginning after Jan. 5, 2006, and each fiscal year thereafter, see section 1111(d) of Pub. L. 109–162, set out as a note under section 10151 of this title.

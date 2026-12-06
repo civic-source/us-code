@@ -3,41 +3,33 @@ title: "Section 60142 - Archiving of data"
 usc_title: 51
 usc_section: "60142"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 60142"
-generated_at: "2026-11-23T21:26:42.558Z"
+generated_at: "2026-12-06T16:16:55.166Z"
 status: "active"
 ---
 
 # § 60142. Archiving of data
 
-- **(a)** It is in the public interest for the United States Government to—
+- **(a)** Public Interest.— It is in the public interest for the United States Government to—
   - **(1)** maintain an archive of land remote sensing data for historical, scientific, and technical purposes, including long-term global environmental monitoring;
   - **(2)** control the content and scope of the archive; and
   - **(3)** ensure the quality, integrity, and continuity of the archive.
-- **(b)** The Secretary of the Interior, in consultation with the Landsat Program Management, shall provide for long-term storage, maintenance, and upgrading of a basic, global, land remote sensing data set (hereafter in this section referred to as the “basic data set”) and shall follow reasonable archival practices to ensure proper storage and preservation of the basic data set and timely access for parties requesting data.
-- **(c)** In determining the initial content of, or in upgrading, the basic data set, the Secretary of the Interior shall—
-  - **(1)** use as a baseline the data archived on October 28, 1992 ;
+- **(b)** Archiving Practices.— The Secretary of the Interior, in consultation with the Landsat Program Management, shall provide for long-term storage, maintenance, and upgrading of a basic, global, land remote sensing data set (hereafter in this section referred to as the “basic data set”) and shall follow reasonable archival practices to ensure proper storage and preservation of the basic data set and timely access for parties requesting data.
+- **(c)** Determination of Content of Basic Data Set.— In determining the initial content of, or in upgrading, the basic data set, the Secretary of the Interior shall—
+  - **(1)** use as a baseline the data archived on October 28, 1992;
   - **(2)** take into account future technical and scientific developments and needs, paying particular attention to the anticipated data requirements of global environmental change research;
   - **(3)** consult with and seek the advice of users and producers of remote sensing data and data products;
   - **(4)** consider the need for data which may be duplicative in terms of geographical coverage but which differ in terms of season, spectral bands, resolution, or other relevant factors;
   - **(5)** include, as the Secretary of the Interior considers appropriate, unenhanced data generated either by the Landsat system, pursuant to subchapter II, or by licensees under subchapter III;
   - **(6)** include, as the Secretary of the Interior considers appropriate, data collected by foreign ground stations or by foreign remote sensing space systems; and
-  - **(7)** ensure that the content of the archive is developed in accordance with section 60146 of this title .
-- **(d)** After the expiration of any exclusive right to sell, or after relinquishment of such right, the data provided to the National Satellite Land Remote Sensing Data Archive shall be in the public domain and shall be made available to requesting parties by the Secretary of the Interior at the cost of fulfilling user requests.
+  - **(7)** ensure that the content of the archive is developed in accordance with section 60146 of this title.
+- **(d)** Public Domain.— After the expiration of any exclusive right to sell, or after relinquishment of such right, the data provided to the National Satellite Land Remote Sensing Data Archive shall be in the public domain and shall be made available to requesting parties by the Secretary of the Interior at the cost of fulfilling user requests.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60142 | 15 U.S.C. 5652 . | Pub. L. 102–555, title V, § 502 , Oct. 28, 1992 , 106 Stat. 4176 . |
+| 60142 | 15 U.S.C. 5652. | Pub. L. 102–555, title V, § 502, Oct. 28, 1992, 106 Stat. 4176. |
 
-
-Public Interest
-
-Archiving Practices
-
-Determination of Content of Basic Data Set
-
-Public Domain
 
 Historical and Revision Notes
 
@@ -54,3 +46,7 @@ Oct. 28, 1992
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3419](https://www.govinfo.gov/link/statute/124/3419).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60142 15 U.S.C. 5652. Pub. L. 102–555, title V, § 502, Oct. 28, 1992, 106 Stat. 4176. In subsection (b), the words “hereafter in this section” are substituted for “hereinafter” for clarity. In subsection (c), in the matter before paragraph (1), the words “of the Interior” are substituted for “of Interior” to correct an error in the law. In subsection (c)(1), the date “October 28, 1992” is substituted for “the date of enactment of this Act” to reflect the date of enactment of the Land Remote Sensing Policy Act of 1992 (Public Law 102–555, 106 Stat. 4163).

@@ -1,13 +1,17 @@
 ---
-title: "Section 579 - Repealed. Pub. L. 101–640, title I, § 119(b) , Nov. 28, 1990 , 104 Stat. 4630"
+title: "Section 579 - Repealed. Pub. L. 101–640, title I, § 119(b), Nov. 28, 1990, 104 Stat. 4630"
 usc_title: 33
 usc_section: "579"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 579"
-generated_at: "2026-11-23T21:26:11.318Z"
+generated_at: "2026-12-06T16:16:27.322Z"
 status: "repealed"
 ---
 
-# § 579. Repealed. Pub. L. 101–640, title I, § 119(b) , Nov. 28, 1990 , 104 Stat. 4630
+# § 579. Repealed. Pub. L. 101–640, title I, § 119(b), Nov. 28, 1990, 104 Stat. 4630
 
+
+## Notes
+
+Section, Pub. L. 93–251, title I, § 12, Mar. 7, 1974, 88 Stat. 16; H. Res. 988, Oct. 8, 1974; Pub. L. 94–587, § 157(a), Oct. 22, 1976, 90 Stat. 2933; S. Res. 4, Feb. 4, 1977, provided for deauthorization of projects of improvement of rivers and harbors and other waterways for navigation, beach erosion, flood control, and other purposes which the Secretary of the Army determined should no longer be authorized.

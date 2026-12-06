@@ -3,18 +3,18 @@ title: "Section 70205 - National multimodal cooperative freight research program
 usc_title: 49
 usc_section: "70205"
 chapter: 702
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 70205"
-generated_at: "2026-11-23T21:26:41.038Z"
+generated_at: "2026-12-06T16:16:53.556Z"
 status: "active"
 ---
 
 # § 70205. National multimodal cooperative freight research program
 
-- **(a)** Not later than 1 year after the date of enactment of this section, the Secretary of Transportation (referred to in this section as the “Secretary”) shall establish and support a national cooperative freight transportation research program.
-- **(b)**
-  - **(1)** The Secretary shall enter into an agreement with the National Academy of Sciences to support and carry out administrative and management activities under the program established under subsection (a).
-  - **(2)** To assist the National Academy of Sciences in carrying out this subsection, the National Academy shall establish an advisory committee, the members of which represent a cross-section of multimodal freight stakeholders, including—
+- **(a)** Establishment.— Not later than 1 year after the date of enactment of this section, the Secretary of Transportation (referred to in this section as the “Secretary”) shall establish and support a national cooperative freight transportation research program.
+- **(b)** Administration by National Academy of Sciences.—
+  - **(1)** In general.— The Secretary shall enter into an agreement with the National Academy of Sciences to support and carry out administrative and management activities under the program established under subsection (a).
+  - **(2)** Advisory committee.— To assist the National Academy of Sciences in carrying out this subsection, the National Academy shall establish an advisory committee, the members of which represent a cross-section of multimodal freight stakeholders, including—
     - **(A)** the Department of Transportation and other relevant Federal departments and agencies;
     - **(B)** State (including the District of Columbia) departments of transportation;
     - **(C)** units of local government, including public port authorities;
@@ -22,21 +22,21 @@ status: "active"
     - **(E)** institutions of higher education;
     - **(F)** labor organizations representing employees in freight industries; and
     - **(G)** private sector entities representing various transportation modes.
-- **(c)**
-  - **(1)**
-    - **(A)** The advisory committee established under subsection (b)(2), in consultation with interested parties, shall recommend a national research agenda for the program in accordance with subsection (d), which shall include a multiyear strategic plan.
-    - **(B)** For purposes of subparagraph (A), an interested party may—
+- **(c)** Activities.—
+  - **(1)** National research agenda.—
+    - **(A)** In general.— The advisory committee established under subsection (b)(2), in consultation with interested parties, shall recommend a national research agenda for the program in accordance with subsection (d), which shall include a multiyear strategic plan.
+    - **(B)** Action by interested parties.— For purposes of subparagraph (A), an interested party may—
       - **(i)** submit to the advisory committee research proposals;
       - **(ii)** participate in merit reviews of research proposals and peer reviews of research products; and
       - **(iii)** receive research results.
-  - **(2)**
-    - **(A)** The National Academy of Sciences may award research contracts and grants under the program established under subsection (a) through—
+  - **(2)** Research contracts and grants.—
+    - **(A)** In general.— The National Academy of Sciences may award research contracts and grants under the program established under subsection (a) through—
       - **(i)** open competition; and
       - **(ii)** merit review, conducted on a regular basis.
-    - **(B)**
-      - **(i)** A contract or grant for research under subparagraph (A) may allow peer review of the research results.
-      - **(ii)** The National Academy of Sciences may conduct periodic programmatic evaluations on a regular basis of a contract or grant for research under subparagraph (A).
-    - **(C)** The National Academy of Sciences shall disseminate the findings of any research conducted under this paragraph to relevant researchers, practitioners, and decisionmakers through—
+    - **(B)** Evaluation.—
+      - **(i)** Peer review.— A contract or grant for research under subparagraph (A) may allow peer review of the research results.
+      - **(ii)** Programmatic evaluations.— The National Academy of Sciences may conduct periodic programmatic evaluations on a regular basis of a contract or grant for research under subparagraph (A).
+    - **(C)** Dissemination of findings.— The National Academy of Sciences shall disseminate the findings of any research conducted under this paragraph to relevant researchers, practitioners, and decisionmakers through—
       - **(i)** conferences and seminars;
       - **(ii)** field demonstrations;
       - **(iii)** workshops;
@@ -46,8 +46,8 @@ status: "active"
       - **(vii)** publicly accessible websites;
       - **(viii)** publications for the general public; and
       - **(ix)** other appropriate means.
-  - **(3)** Not later than 1 year after the date of establishment of the program under subsection (a), and annually thereafter, the Secretary shall make available on a public website a report that describes the ongoing research and findings under the program.
-- **(d)** The national research agenda under subsection (c)(1) shall consider research in the following areas:
+  - **(3)** Report.— Not later than 1 year after the date of establishment of the program under subsection (a), and annually thereafter, the Secretary shall make available on a public website a report that describes the ongoing research and findings under the program.
+- **(d)** Areas for Research.— The national research agenda under subsection (c)(1) shall consider research in the following areas:
   - **(1)** Improving the efficiency and resiliency of freight movement, including—
     - **(A)** improving the connections between rural areas and domestic and foreign markets;
     - **(B)** maximizing infrastructure utility, including improving urban curb-use efficiency;
@@ -61,54 +61,17 @@ status: "active"
   - **(3)** Workforce considerations in freight, including—
     - **(A)** diversifying the freight transportation industry workforce; and
     - **(B)** creating and transitioning a workforce capable of designing, deploying, and operating emerging technologies.
-- **(e)**
-  - **(1)** The Federal share of the cost of an activity carried out under this section shall be up to 100 percent.
-  - **(2)** In addition to using funds made available to carry out this section, the National Academy of Sciences may seek and accept additional funding from public and private entities capable of accepting funding from the Department of Transportation, States, units of local government, nonprofit entities, and the private sector.
-- **(f)** There is authorized to be appropriated to the Secretary $3,750,000 for each fiscal year to carry out the program established under subsection (a), to remain available until expended.
-- **(g)** The program established under subsection (a) shall terminate 5 years after the date of enactment of this section.
-
-Establishment
-
-Administration by National Academy of Sciences.—
-
-In general
-
-Advisory committee
-
-Activities.—
-
-National research agenda.—
-
-In general
-
-Action by interested parties
-
-Research contracts and grants.—
-
-In general
-
-Evaluation.—
-
-Peer review
-
-Programmatic evaluations
-
-Dissemination of findings
-
-Report
-
-Areas for Research
-
-Federal Share.—
-
-In general
-
-Use of non-federal funds
-
-Authorization of Appropriations
-
-Sunset
+- **(e)** Federal Share.—
+  - **(1)** In general.— The Federal share of the cost of an activity carried out under this section shall be up to 100 percent.
+  - **(2)** Use of non-federal funds.— In addition to using funds made available to carry out this section, the National Academy of Sciences may seek and accept additional funding from public and private entities capable of accepting funding from the Department of Transportation, States, units of local government, nonprofit entities, and the private sector.
+- **(f)** Authorization of Appropriations.— There is authorized to be appropriated to the Secretary $3,750,000 for each fiscal year to carry out the program established under subsection (a), to remain available until expended.
+- **(g)** Sunset.— The program established under subsection (a) shall terminate 5 years after the date of enactment of this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–58, div. B, title I, § 21204(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 677](https://www.govinfo.gov/link/statute/135/677).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsecs. (a) and (g), is the date of enactment of Pub. L. 117–58, which was approved Nov. 15, 2021.

@@ -3,18 +3,28 @@ title: "Section 12651c - Chief Executive Officer"
 usc_title: 42
 usc_section: "12651c"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12651c"
-generated_at: "2026-11-23T21:26:33.519Z"
+generated_at: "2026-12-06T16:16:45.812Z"
 status: "active"
 ---
 
 # § 12651c. Chief Executive Officer
 
-- **(a)** The Corporation shall be headed by an individual who shall serve as Chief Executive Officer of the Corporation, and who shall be appointed by the President, by and with the advice and consent of the Senate.
-- **(b)** The Chief Executive Officer shall be compensated at the rate provided for level III of the Executive Schedule under section 5314 of title 5 , plus 3 percent.
-- **(c)** The Chief Executive Officer shall prescribe such rules and regulations as are necessary or appropriate to carry out the national service laws.
+- **(a)** Appointment The Corporation shall be headed by an individual who shall serve as Chief Executive Officer of the Corporation, and who shall be appointed by the President, by and with the advice and consent of the Senate.
+- **(b)** Compensation The Chief Executive Officer shall be compensated at the rate provided for level III of the Executive Schedule under section 5314 of title 5, plus 3 percent.
+- **(c)** Regulations The Chief Executive Officer shall prescribe such rules and regulations as are necessary or appropriate to carry out the national service laws.
 
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 193](https://www.govinfo.gov/link/plaw/101/public/610), as added and amended [Pub. L. 103–82, title II](https://www.govinfo.gov/link/plaw/103/public/82), §§ 202(a), 203(a)(1)(B), Sept. 21, 1993, [107 Stat. 877](https://www.govinfo.gov/link/statute/107/877), 891; [Pub. L. 111–13, title I, § 1703](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1545](https://www.govinfo.gov/link/statute/123/1545).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (b). Pub. L. 111–13 inserted “, plus 3 percent” before period at end. 1993—Subsec. (c). Pub. L. 103–82, § 203(a)(1)(B), which directed amendment of section 193(c) of subtitle I of the National and Community Service Act of 1990 by substituting “the national service laws” for “this chapter”, was executed to subsec. (c) of this section, which is section 193 of subtitle G of title I of the National Community Service Act of 1990, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–13 effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as a note under section 4950 of this title.
+Effective Date of 1993 Amendment Amendment by section 203(a)(1)(B) of Pub. L. 103–82 effective Apr. 4, 1994, see section 203(d) of Pub. L. 103–82, set out as a note under section 12651 of this title.
+Effective Date Section effective Sept. 21, 1993, see section 202(i)(2) of Pub. L. 103–82, set out as a note under section 12651 of this title.
+Regulations Pub. L. 111–13, title VI, § 6101(b), Apr. 21, 2009, 123 Stat. 1600, provided that: “Effective on the date of enactment of this Act [Apr. 21, 2009], the Chief Executive Officer of the Corporation for National and Community Service may issue such regulations as may be necessary to carry out this Act [see Short Title of 2009 Amendment note set out under section 12501 of this title] and the amendments made by this Act.”

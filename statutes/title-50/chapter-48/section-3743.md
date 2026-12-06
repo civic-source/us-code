@@ -3,17 +3,17 @@ title: "Section 3743 - Reports on activities and assistance under Department of 
 usc_title: 50
 usc_section: "3743"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3743"
-generated_at: "2026-11-23T21:26:39.067Z"
+generated_at: "2026-12-06T16:16:51.010Z"
 status: "active"
 ---
 
 # § 3743. Reports on activities and assistance under Department of Defense Cooperative Threat Reduction Program
 
-- **(a)** In any year in which the President submits to Congress, under section 1105 of title 31 , the budget for a fiscal year that requests funds for the Department of Defense for activities or assistance under the Program, the Secretary of Defense, after consultation with the Secretary of State, shall submit to the congressional defense committees, the Committee on Foreign Affairs of the House of Representatives, and the Committee on Foreign Relations of the Senate a report on the activities and assistance carried out under the Program.
-- **(b)** Each report under subsection (a) shall be submitted not later than the first Monday in February of a year.
-- **(c)** Each report under subsection (a) shall include the following:
+- **(a)** Annual report In any year in which the President submits to Congress, under section 1105 of title 31, the budget for a fiscal year that requests funds for the Department of Defense for activities or assistance under the Program, the Secretary of Defense, after consultation with the Secretary of State, shall submit to the congressional defense committees, the Committee on Foreign Affairs of the House of Representatives, and the Committee on Foreign Relations of the Senate a report on the activities and assistance carried out under the Program.
+- **(b)** Deadline Each report under subsection (a) shall be submitted not later than the first Monday in February of a year.
+- **(c)** Matters included Each report under subsection (a) shall include the following:
   - **(1)** An estimate of the total amount that will be required to be expended by the United States during the fiscal year covered by the budget described in subsection (a) in order to achieve the objectives of the Program.
   - **(2)** A five-year plan setting forth the amount of funds and other resources proposed to be provided by the United States for the Program during the period covered by the plan, including the purpose for which such funds and resources will be used.
   - **(3)** A description of the activities and assistance carried out under the Program during the fiscal year preceding the submission of the report, including—
@@ -34,8 +34,13 @@ status: "active"
     - **(D)** the success of each activity, including the goals and objectives achieved for each activity;
     - **(E)** a description of participation by private sector entities in the United States in carrying out such activities, and the participation of any other department or agency of the Federal Government in such activities; and
     - **(F)** any other information that the Secretary considers relevant to provide a complete description of the operation and success of activities carried out under the Program.
-- **(d)** The requirement to submit the report under subsection (a) shall terminate on January 1, 2030 .
+- **(d)** Termination date The requirement to submit the report under subsection (a) shall terminate on January 1, 2030.
 
 ## Source Credit
 
 *([Pub. L. 113–291, div. A, title XIII, § 1343](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3605](https://www.govinfo.gov/link/statute/128/3605); [Pub. L. 118–159, div. A, title XVI, § 1652(b)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2201](https://www.govinfo.gov/link/statute/138/2201).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (d). Pub. L. 118–159 added subsec. (d).

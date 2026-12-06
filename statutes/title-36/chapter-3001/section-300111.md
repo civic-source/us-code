@@ -3,9 +3,9 @@ title: "Section 300111 - Authority of the Comptroller General of the United Stat
 usc_title: 36
 usc_section: "300111"
 chapter: 3001
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 300111"
-generated_at: "2026-11-23T21:26:13.774Z"
+generated_at: "2026-12-06T16:16:30.113Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Comptroller General of the United States is authorized to review the corpora
 ## Source Credit
 
 *(Added [Pub. L. 110–26, § 11(a)](https://www.govinfo.gov/link/plaw/110/public/26), May 11, 2007, [121 Stat. 109](https://www.govinfo.gov/link/statute/121/109).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 300111 was renumbered section 300113 of this title.

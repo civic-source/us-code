@@ -3,9 +3,9 @@ title: "Section 20164 - International cooperation"
 usc_title: 51
 usc_section: "20164"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 20164"
-generated_at: "2026-11-23T21:26:42.531Z"
+generated_at: "2026-12-06T16:16:55.112Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In carrying out the provisions of this subchapter, the Administration, subject t
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20164 | 42 U.S.C. 2484 . | Pub. L. 85–568, title IV, § 404 , as added Pub. L. 94–39, § 8 , June 19, 1975 , 89 Stat. 223 . |
+| 20164 | 42 U.S.C. 2484. | Pub. L. 85–568, title IV, § 404, as added Pub. L. 94–39, § 8, June 19, 1975, 89 Stat. 223. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ June 19, 1975
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3355](https://www.govinfo.gov/link/statute/124/3355).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20164 42 U.S.C. 2484. Pub. L. 85–568, title IV, § 404, as added Pub. L. 94–39, § 8, June 19, 1975, 89 Stat. 223.

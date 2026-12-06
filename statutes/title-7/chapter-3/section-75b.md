@@ -3,11 +3,16 @@ title: "Section 75b - Omitted"
 usc_title: 7
 usc_section: "75b"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 75b"
-generated_at: "2026-11-23T21:25:27.872Z"
+generated_at: "2026-12-06T16:15:45.864Z"
 status: "omitted"
 ---
 
 # § 75b. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 101–624, title XX, § 2002, Nov. 28, 1990, 104 Stat. 3928, provided for establishment of Committee on Grain Quality and Grain Quality Coordinator, established duties of Coordinator with respect to grain quality and competitiveness, and provided for termination of section on Jan. 1, 2001.

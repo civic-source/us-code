@@ -3,9 +3,9 @@ title: "Section 288l - The Holy See"
 usc_title: 22
 usc_section: "288l"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 288l"
-generated_at: "2026-11-23T21:25:58.372Z"
+generated_at: "2026-12-06T16:16:13.734Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ George W. Bush.
 ## Source Credit
 
 *([Pub. L. 109–472, § 7(b)](https://www.govinfo.gov/link/plaw/109/public/472), Jan. 11, 2007, [120 Stat. 3556](https://www.govinfo.gov/link/statute/120/3556).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of State Authorities Act of 2006, and not as part of the International Organizations Immunities Act which comprises this subchapter.
+Executive Documents
+Ex. Ord. No. 13427. Extending Privileges and Immunities to the Permanent Observer Mission of the Holy See to the United Nations Ex. Ord. No. 13427, Mar. 7, 2007, 72 F.R. 10879, provided: By the authority vested in me as President by the Constitution and the laws of the United States of America, including section 7(b) of the Department of State Authorities Act of 2006 (22 U.S.C. 288l), I hereby extend to the Permanent Observer Mission of the Holy See to the United Nations in New York, and to its members, the privileges and immunities enjoyed by the diplomatic missions of member states to the United Nations, and members of such missions, subject to corresponding conditions and obligations. This extension of privileges and immunities is not intended to abridge in any respect privileges or immunities that the Permanent Observer Mission of the Holy See to the United Nations in New York and its members otherwise may have acquired or may acquire by law. George W. Bush.

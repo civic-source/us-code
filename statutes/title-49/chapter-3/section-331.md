@@ -3,9 +3,9 @@ title: "Section 331 - Service, supplies, and facilities at remote places"
 usc_title: 49
 usc_section: "331"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 331"
-generated_at: "2026-11-23T21:26:40.593Z"
+generated_at: "2026-12-06T16:16:52.785Z"
 status: "active"
 ---
 
@@ -23,9 +23,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 331(a) | 49:1657( l ) (less last sentence). | Oct. 15, 1966 , Pub. L. 89–670, § 9 ( l ), 80 Stat. 946 . |
-| 331(b) | 49:1657( l ) (last sentence). |  |
-| 331(c) | 49:1344(b). | Aug. 23, 1958 , Pub. L. 85–726, § 303(b) , 72 Stat. 748 . |
+| 331(a) | 49:1657(l) (less last sentence). | Oct. 15, 1966, Pub. L. 89–670, § 9(l), 80 Stat. 946. |
+| 331(b) | 49:1657(l) (last sentence). |  |
+| 331(c) | 49:1344(b). | Aug. 23, 1958, Pub. L. 85–726, § 303(b), 72 Stat. 748. |
 
 
 Historical and Revision Notes
@@ -53,3 +53,10 @@ Pub. L. 85–726, § 303(b)
 ## Source Credit
 
 *([Pub. L. 97–449, § 1(b)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2427](https://www.govinfo.gov/link/statute/96/2427); [Pub. L. 103–272, § 4(j)(8)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1367](https://www.govinfo.gov/link/statute/108/1367).)*
+
+## Notes
+
+Historical and Revision Notes Pub. L. 97–449 Revised Section Source (U.S. Code) Source (Statutes at Large) 331(a) 49:1657(l) (less last sentence). Oct. 15, 1966, Pub. L. 89–670, § 9(l), 80 Stat. 946. 331(b) 49:1657(l) (last sentence). 331(c) 49:1344(b). Aug. 23, 1958, Pub. L. 85–726, § 303(b), 72 Stat. 748. In subsection (a), the text of 49:1657(l) (words before 3d comma) is omitted as unnecessary. The words “of the Department of Transportation” are added for clarity. In clause (6), the words “individuals in distress” are substituted for “distressed persons” as being more precise. In subsection (b), the words “The Secretary shall prescribe reasonable charges” are substituted for “shall be at prices reflecting reasonable value as determined by the Secretary” for clarity and to eliminate surplus words. The words “services, supplies, and facilities provided under subsection (a)(1), (2), and (3) of this section” are substituted for “The furnishing of medical treatment under paragraph (1) and the furnishing of services and supplies under paragraphs (2) and (3) of this subsection” to eliminate surplus words. The words “Amounts received under this subsection” are substituted for “and the proceeds therefrom” for clarity. In subsection (c), the words “aviation duties and powers” are substituted for “the Administration” in 49:1344(b) because of the transfer of aviation functions to the Secretary of Transportation under 49:1655(c)(1). The words “before June 1” are substituted for “prior to the first day of March” in 49:1344(b) to conform to the change in the start of the fiscal year from July 1 to October 1 under 31:1020(a)(2). The words “and materials necessary” after “supplies” in 49:1344(b) are omitted as surplus. The words “to carry out those duties and powers” are substituted for “necessary to the proper execution of the Secretary of Transportation’s functions” in 49:1344(b) for clarity and consistency. The words “the 48 contiguous States and the District of Columbia” are substituted for “the continental United States” in 49:1344(b) for clarity. The words “including those in Alaska” before “in amounts” in 49:1344(b) are omitted as unnecessary because of the restatement of the section. The words “The amount obligated under this subsection in a fiscal year” in 49:1344(b) are added for clarity. The words “available for buying and transporting supplies to those installations” are substituted for “made available for such purposes” in 49:1344(b) for clarity. The word “succeeding” after “next” in 49:1344(b) is omitted as surplus.
+Pub. L. 103–272 Section 4(j)(8) amends 49:331(b) to follow more closely the language in former 49:1657(l) on which it was based.
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–272 substituted “medical treatment provided under subsection (a)(1) of this section and for supplies and services provided under subsection (a)(2) and (3) of this section” for “services, supplies, and facilities provided under subsection (a)(1), (2), and (3) of this section”.

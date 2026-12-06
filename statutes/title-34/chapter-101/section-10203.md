@@ -3,9 +3,9 @@ title: "Section 10203 - Reports"
 usc_title: 34
 usc_section: "10203"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10203"
-generated_at: "2026-11-23T21:26:09.627Z"
+generated_at: "2026-12-06T16:16:26.320Z"
 status: "active"
 ---
 
@@ -17,6 +17,9 @@ status: "active"
   - **(3)** the evaluation result of programs and projects;
   - **(4)** an explanation of how the Federal funds provided under this subchapter were coordinated with State agencies receiving Federal funds for drug abuse education, prevention, treatment, and research activities; and
   - **(5)** such other information as the Director may require by rule.
+
+  Such report shall be submitted in such form and by such time as the Director may require by rule.
+
 - **(b)** Not later than 180 days after the end of each fiscal year for which grants are made under this subchapter, the Director shall submit to the Speaker of the House of Representatives and the President pro tempore of the Senate a report that includes with respect to each State—
   - **(1)** the aggregate amount of grants made under part A and part B to such State for such fiscal year;
   - **(2)** the amount of such grants awarded for each of the purposes specified in part A;
@@ -27,3 +30,13 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 522](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 100–690, title VI, § 6091(a)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4337](https://www.govinfo.gov/link/statute/102/4337); amended [Pub. L. 109–162, title XI, § 1111(c)(2)(C)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3101](https://www.govinfo.gov/link/statute/119/3101).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3766b of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Some section numbers or references in amendment notes below reflect the classification of such sections or references prior to editorial reclassification.
+Prior Provisions A prior section 522 of Pub. L. 90–351, title I, June 19, 1968, 82 Stat. 208, amended section 3334 of Title 42, The Public Health and Welfare.
+Amendments 2006—Subsec. (a). Pub. L. 109–162 substituted “section 3755” for “section 3756” in introductory provisions and “an assessment of the impact of such activities on meeting the purposes of part A” for “an assessment of the impact of such activities on meeting the needs identified in the State strategy submitted under section 3753 of this title” in par. (1).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Amendment by Pub. L. 109–162 applicable with respect to the first fiscal year beginning after Jan. 5, 2006, and each fiscal year thereafter, see section 1111(d) of Pub. L. 109–162, set out as a note under section 10151 of this title.
+Transfer of Functions Effective Aug. 1, 2000, all functions of Director of Bureau of Justice Assistance, other than those enumerated in section 10142(3) to (6) of this title, transferred to Assistant Attorney General for Office of Justice Programs, see section 1000(a)(1) [title I, § 108(b)] of Pub. L. 106–113, set out as a note under section 10141 of this title.

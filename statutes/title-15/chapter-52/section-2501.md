@@ -3,9 +3,9 @@ title: "Section 2501 - Congressional findings and policy"
 usc_title: 15
 usc_section: "2501"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2501"
-generated_at: "2026-11-23T21:25:39.928Z"
+generated_at: "2026-12-06T16:15:58.551Z"
 status: "active"
 ---
 
@@ -34,3 +34,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–413, § 2](https://www.govinfo.gov/link/plaw/94/public/413), Sept. 17, 1976, [90 Stat. 1260](https://www.govinfo.gov/link/statute/90/1260).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 94–413, § 1, Sept. 17, 1976, 90 Stat. 1260, provided: “That this Act [enacting this chapter and amending sections 2451 and 2473 of Title 42, The Public Health and Welfare] may be cited as the ‘Electric and Hybrid Vehicle Research, Development, and Demonstration Act of 1976’.”

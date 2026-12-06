@@ -1,13 +1,17 @@
 ---
-title: "Section 657 - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632"
+title: "Section 657 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632"
 usc_title: 16
 usc_section: "657"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 657"
-generated_at: "2026-11-23T21:25:51.703Z"
+generated_at: "2026-12-06T16:16:07.266Z"
 status: "repealed"
 ---
 
-# § 657. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632
+# § 657. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632
 
+
+## Notes
+
+Section, R.S. § 1974; act June 10, 1921, ch. 18, § 304, 42 Stat. 204, related to traveling expenses for persons charged with management of seal fisheries in Alaska.

@@ -3,22 +3,18 @@ title: "Section 2615 - Military museums and military education programs: coopera
 usc_title: 10
 usc_section: "2615"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2615"
-generated_at: "2026-11-23T21:25:32.636Z"
+generated_at: "2026-12-06T16:15:51.154Z"
 status: "active"
 ---
 
 # § 2615. Military museums and military education programs: cooperative agreement authority
 
-- **(a)** The Secretary concerned may enter into a cooperative agreement with a nonprofit entity for purposes related to—
+- **(a)** Use Authorized.— The Secretary concerned may enter into a cooperative agreement with a nonprofit entity for purposes related to—
   - **(1)** a military museum program; or
   - **(2)** the support of a military educational institution program.
-- **(b)** For purposes of subsection (a), an authorized cooperative agreement is described in section 6305 of title 31 , except that the use of a cooperative agreement by the Secretary concerned is limited to nonprofit entities.
-
-Use Authorized
-
-Cooperative Agreement Described
+- **(b)** Cooperative Agreement Described.— For purposes of subsection (a), an authorized cooperative agreement is described in section 6305 of title 31, except that the use of a cooperative agreement by the Secretary concerned is limited to nonprofit entities.
 
 ## Source Credit
 

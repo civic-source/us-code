@@ -3,9 +3,9 @@ title: "Section 2203 - Nomination of association directors; representative selec
 usc_title: 12
 usc_section: "2203"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2203"
-generated_at: "2026-11-23T21:25:37.061Z"
+generated_at: "2026-12-06T16:15:56.031Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Each production credit association and each Federal land bank association shall 
 ## Source Credit
 
 *([Pub. L. 92–181, title IV, § 4](https://www.govinfo.gov/link/plaw/92/public/181).15, Dec. 10, 1971, [85 Stat. 613](https://www.govinfo.gov/link/statute/85/613); [Pub. L. 100–399, title IX, § 901(g)](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 1007](https://www.govinfo.gov/link/statute/102/1007).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–399 substituted “bank directors” for “district directors” and “bank board” for “district board”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–399 effective as if enacted immediately after enactment of Pub. L. 100–233, which was approved Jan. 6, 1988, see section 1001(a) of Pub. L. 100–399, set out as a note under section 2002 of this title.

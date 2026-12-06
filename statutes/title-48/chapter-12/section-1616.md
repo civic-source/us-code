@@ -3,9 +3,9 @@ title: "Section 1616 - Trial by jury"
 usc_title: 48
 usc_section: "1616"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1616"
-generated_at: "2026-11-23T21:26:38.016Z"
+generated_at: "2026-12-06T16:16:48.569Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All criminal cases originating in the district court shall be tried by jury upon
 ## Source Credit
 
 *(July 22, 1954, ch. 558, § 26, [68 Stat. 507](https://www.govinfo.gov/link/statute/68/507); [Pub. L. 85–851, § 8](https://www.govinfo.gov/link/plaw/85/public/851), Aug. 28, 1958, [72 Stat. 1095](https://www.govinfo.gov/link/statute/72/1095).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1958—Pub. L. 85–851 substituted requirement of jury trial upon demand by defendant or Government for prohibition against denial to any person on demand of either party.

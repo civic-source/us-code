@@ -3,9 +3,9 @@ title: "Section 389a - Conditions of transfer of dry land and irrigation field s
 usc_title: 7
 usc_section: "389a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 389a"
-generated_at: "2026-11-23T21:25:27.953Z"
+generated_at: "2026-12-06T16:15:45.945Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Conveyances or patents under this section and section 389 of this title shall be
 ## Source Credit
 
 *(Sept. 23, 1950, ch. 1005, § 2, [64 Stat. 982](https://www.govinfo.gov/link/statute/64/982).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

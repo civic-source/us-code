@@ -3,18 +3,22 @@ title: "Section 533 - Grant of easements for road rights-of-way; authority of Se
 usc_title: 16
 usc_section: "533"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 533"
-generated_at: "2026-11-23T21:25:51.655Z"
+generated_at: "2026-12-06T16:16:07.199Z"
 status: "active"
 ---
 
 # § 533. Grant of easements for road rights-of-way; authority of Secretary of Agriculture; regulations
 
-  - **(1)** over national forest lands and other lands administered by the Forest Service, and
-  - **(2)** over any other related lands with respect to which the Department of Agriculture has rights under the terms of the grant to it.
+The Secretary is authorized, under such regulations as he may prescribe, subject to the provisions of sections 532 to 538 of this title, to grant permanent or temporary easements for specified periods or otherwise for road rights-of-way (1) over national forest lands and other lands administered by the Forest Service, and (2) over any other related lands with respect to which the Department of Agriculture has rights under the terms of the grant to it.
 
 
 ## Source Credit
 
 *([Pub. L. 88–657, § 2](https://www.govinfo.gov/link/plaw/88/public/657), Oct. 13, 1964, [78 Stat. 1089](https://www.govinfo.gov/link/statute/78/1089).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Enforcement functions of Secretary or other official in Department of Agriculture, insofar as they involve lands and programs under jurisdiction of that Department, related to compliance with construction and utilization of national forest roads under sections 532 to 538 of this title with respect to pre-construction, construction, and initial operation of transportation system for Canadian and Alaskan natural gas transferred to Federal Inspector, Office of Federal Inspector for Alaska Natural Gas Transportation System, until first anniversary of date of initial operation of Alaska Natural Gas Transportation System, see Reorg. Plan No. 1 of 1979, §§ 102(f), 203(a), 44 F.R. 33663, 33666, 93 Stat. 1373, 1376, effective July 1, 1979, set out in the Appendix to Title 5, Government Organization and Employees. Office of Federal Inspector for the Alaska Natural Gas Transportation System abolished and functions and authority vested in Inspector transferred to Secretary of Energy by section 3012(b) of Pub. L. 102–486, set out as an Abolition of Office of Federal Inspector note under section 719e of Title 15, Commerce and Trade. Functions and authority vested in Secretary of Energy subsequently transferred to Federal Coordinator for Alaska Natural Gas Transportation Projects by section 720d(f) of Title 15.

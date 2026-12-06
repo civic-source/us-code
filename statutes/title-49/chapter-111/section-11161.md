@@ -3,9 +3,9 @@ title: "Section 11161 - Implementation of cost accounting principles"
 usc_title: 49
 usc_section: "11161"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11161"
-generated_at: "2026-11-23T21:26:40.678Z"
+generated_at: "2026-12-06T16:16:52.924Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Board shall periodically review its cost accounting rules and shall make suc
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 835](https://www.govinfo.gov/link/statute/109/835).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11163 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). A prior section 11161, added Pub. L. 96–448, title III, § 302(a), Oct. 14, 1980, 94 Stat. 1934, related to Railroad Accounting Principles Board, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

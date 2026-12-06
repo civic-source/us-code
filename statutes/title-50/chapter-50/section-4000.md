@@ -3,19 +3,27 @@ title: "Section 4000 - Income taxes"
 usc_title: 50
 usc_section: "4000"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4000"
-generated_at: "2026-11-23T21:26:39.083Z"
+generated_at: "2026-12-06T16:16:51.035Z"
 status: "active"
 ---
 
 # § 4000. Income taxes
 
-- **(a)** Upon notice to the Internal Revenue Service or the tax authority of a State or a political subdivision of a State, the collection of income tax on the income of a servicemember falling due before or during military service shall be deferred for a period not more than 180 days after termination of or release from military service, if a servicemember’s ability to pay such income tax is materially affected by military service.
-- **(b)** No interest or penalty shall accrue for the period of deferment by reason of nonpayment on any amount of tax deferred under this section.
-- **(c)** The running of a statute of limitations against the collection of tax deferred under this section, by seizure or otherwise, shall be suspended for the period of military service of the servicemember and for an additional period of 270 days thereafter.
-- **(d)** This section shall not apply to the tax imposed on employees by section 3101 of title 26 .
+- **(a)** Deferral of tax Upon notice to the Internal Revenue Service or the tax authority of a State or a political subdivision of a State, the collection of income tax on the income of a servicemember falling due before or during military service shall be deferred for a period not more than 180 days after termination of or release from military service, if a servicemember’s ability to pay such income tax is materially affected by military service.
+- **(b)** Accrual of interest or penalty No interest or penalty shall accrue for the period of deferment by reason of nonpayment on any amount of tax deferred under this section.
+- **(c)** Statute of limitations The running of a statute of limitations against the collection of tax deferred under this section, by seizure or otherwise, shall be suspended for the period of military service of the servicemember and for an additional period of 270 days thereafter.
+- **(d)** Application limitation This section shall not apply to the tax imposed on employees by section 3101 of title 26.
 
 ## Source Credit
 
 *(Oct. 17, 1940, ch. 888, title V, § 510, as added [Pub. L. 108–189, § 1](https://www.govinfo.gov/link/plaw/108/public/189), Dec. 19, 2003, [117 Stat. 2858](https://www.govinfo.gov/link/statute/117/2858).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 570 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 510 of act Oct. 17, 1940, ch. 888, art. V, 54 Stat. 1189; Pub. L. 102–12, § 9(23), Mar. 18, 1991, 105 Stat. 41, related to leave of absence for homestead entrymen to perform farm labor, prior to the general amendment of this Act by Pub. L. 108–189.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to any case not final before Dec. 19, 2003, see section 3 of Pub. L. 108–189, set out as a note under section 3901 of this title.

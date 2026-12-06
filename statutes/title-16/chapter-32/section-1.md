@@ -3,23 +3,29 @@ title: "Section 1 - Dr. Nancy Foster Scholarship Program"
 usc_title: 16
 usc_section: "1"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:51.883Z"
+generated_at: "2026-12-06T16:16:07.523Z"
 status: "active"
 ---
 
 # § 1445c–1. Dr. Nancy Foster Scholarship Program
 
-- **(a)** The Secretary of Commerce shall establish and administer through the National Ocean Service the Dr. Nancy Foster Scholarship Program. Under the program, the Secretary shall award graduate education scholarships in marine biology, oceanography, or maritime archaeology, including the curation, preservation, and display of maritime artifacts, to be known as “Dr. Nancy Foster Scholarships”.
-- **(b)** The purpose of the Dr. Nancy Foster Scholarship Program is to recognize outstanding scholarship in marine biology, oceanography, or maritime archaeology, particularly by women and members of minority groups, and encourage independent graduate level research in such fields of study.
-- **(c)** Each Dr. Nancy Foster Scholarship award—
+- **(a)** Establishment The Secretary of Commerce shall establish and administer through the National Ocean Service the Dr. Nancy Foster Scholarship Program. Under the program, the Secretary shall award graduate education scholarships in marine biology, oceanography, or maritime archaeology, including the curation, preservation, and display of maritime artifacts, to be known as “Dr. Nancy Foster Scholarships”.
+- **(b)** Purpose The purpose of the Dr. Nancy Foster Scholarship Program is to recognize outstanding scholarship in marine biology, oceanography, or maritime archaeology, particularly by women and members of minority groups, and encourage independent graduate level research in such fields of study.
+- **(c)** Award Each Dr. Nancy Foster Scholarship award—
   - **(1)** shall be used to support a candidate’s graduate studies in marine biology, oceanography, or maritime archaeology at a sponsoring institution; and
   - **(2)** shall be made available to individual candidates in accordance with guidelines issued by the Secretary.
-- **(d)** The amount of each Dr. Nancy Foster Scholarship shall be provided directly to each recipient selected by the Secretary upon receipt of certification that the recipient will adhere to a specific and detailed plan of study and research approved by the sponsoring institution.
-- **(e)** The Secretary shall make 1 percent of the amount appropriated each fiscal year to carry out the National Marine Sanctuaries Act [ 16 U.S.C. 1431 et seq.] available for Dr. Nancy Foster Scholarships.
-- **(f)** Repayment of the award shall be made to the Secretary in the case of fraud or noncompliance.
+- **(d)** Distribution of funds The amount of each Dr. Nancy Foster Scholarship shall be provided directly to each recipient selected by the Secretary upon receipt of certification that the recipient will adhere to a specific and detailed plan of study and research approved by the sponsoring institution.
+- **(e)** Funding The Secretary shall make 1 percent of the amount appropriated each fiscal year to carry out the National Marine Sanctuaries Act [16 U.S.C. 1431 et seq.] available for Dr. Nancy Foster Scholarships.
+- **(f)** Scholarship repayment requirement Repayment of the award shall be made to the Secretary in the case of fraud or noncompliance.
 
 ## Source Credit
 
-*([Pub. L. 106–553, § 1(a)(2) [title II, § 210]](https://www.govinfo.gov/link/plaw/106/public/553), Dec. 21, 2000, [114 Stat. 2762](https://www.govinfo.gov/link/statute/114/2762), 2762A–79.)*
+*([Pub. L. 106–553, § 1(a)(2) \[title II, § 210\]](https://www.govinfo.gov/link/plaw/106/public/553), Dec. 21, 2000, [114 Stat. 2762](https://www.govinfo.gov/link/statute/114/2762), 2762A–79.)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Marine Sanctuaries Act, referred to in subsec. (e), is title III of Pub. L. 92–532, Oct. 23, 1972, 86 Stat. 1061, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1431 of this title and Tables.
+Codification For similar provisions relating to the Dr. Nancy Foster Scholarship Program, see section 1445c of this title. Section was enacted as part of the Department of Commerce and Related Agencies Appropriations Act, 2001, and also as part of the Departments of Commerce, Justice, and State, the Judiciary, and Related Agencies Appropriations Act, 2001, and not as part of the National Marine Sanctuaries Act which comprises this chapter.

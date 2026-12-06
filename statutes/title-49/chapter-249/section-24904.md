@@ -3,17 +3,17 @@ title: "Section 24904 - Northeast Corridor planning"
 usc_title: 49
 usc_section: "24904"
 chapter: 249
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 24904"
-generated_at: "2026-11-23T21:26:40.747Z"
+generated_at: "2026-12-06T16:16:53.044Z"
 status: "active"
 ---
 
 # § 24904. Northeast Corridor planning
 
-- **(a)**
-  - **(1)** Not later than March 31, 2022 , the Northeast Corridor Commission established under section 24905 (referred to in this section as the “Commission”) shall submit a service development plan to Congress.
-  - **(2)** The plan required under paragraph (1) shall—
+- **(a)** Northeast Corridor Service Development Plan.—
+  - **(1)** In general.— Not later than March 31, 2022, the Northeast Corridor Commission established under section 24905 (referred to in this section as the “Commission”) shall submit a service development plan to Congress.
+  - **(2)** Contents.— The plan required under paragraph (1) shall—
     - **(A)** identify key state-of-good-repair, capacity expansion, and capital improvement projects planned for the Northeast Corridor;
     - **(B)** provide a coordinated and consensus-based plan covering a 15-year period;
     - **(C)** identify service objectives and the capital investments required to meet such objectives;
@@ -22,15 +22,15 @@ status: "active"
       - **(ii)** an evaluation of workforce needs; and
       - **(iii)** strategies for managing resources and mitigating construction impacts on operations; and
     - **(E)** include a financial strategy that identifies funding needs and potential funding sources.
-  - **(3)** The Commission shall update the service development plan not less frequently than once every 5 years.
-- **(b)**
-  - **(1)** Not later than November 1 of each year, the Commission shall—
+  - **(3)** Updates.— The Commission shall update the service development plan not less frequently than once every 5 years.
+- **(b)** Northeast Corridor Capital Investment Plan.—
+  - **(1)** In general.— Not later than November 1 of each year, the Commission shall—
     - **(A)** develop an annual capital investment plan for the Northeast Corridor; and
     - **(B)** submit the capital investment plan to—
       - **(i)** the Secretary of Transportation;
       - **(ii)** the Committee on Commerce, Science, and Transportation of the Senate; and
       - **(iii)** the Committee on Transportation and Infrastructure of the House of Representatives.
-  - **(2)** The plan required under paragraph (1) shall—
+  - **(2)** Contents.— The plan required under paragraph (1) shall—
     - **(A)** reflect coordination across the entire Northeast Corridor;
     - **(B)** integrate the individual capital plans developed by Amtrak, States, and commuter authorities in accordance with the cost allocation policy developed and approved under section 24905(c);
     - **(C)** cover a period of 5 fiscal years, beginning with the fiscal year during which the plan is submitted;
@@ -48,45 +48,27 @@ status: "active"
       - **(iv)** the eligible entity or entities that the Commission expects—
         - **(I)** to receive the Federal financial assistance referred to in clause (iii); and
         - **(II)** to implement each capital project.
-  - **(3)** The Commission shall require that the information described in paragraph (2) be submitted in a timely manner to allow for a reasonable period of review by, and coordination with, affected agencies before the Commission submits the capital investment plan pursuant to paragraph (1).
-- **(c)** If a capital investment plan has not been developed by the Commission for a given fiscal year, then the funds assigned to the Northeast Corridor account established under section 24317(b) for that fiscal year may be spent only on capital projects and programs contained in the Commission’s capital investment plan for the prior fiscal year.
-- **(d)**
-  - **(1)** Amtrak and other infrastructure owners that provide or support intercity rail passenger transportation along the Northeast Corridor shall develop an asset management system and use and update such system, as necessary, to develop submissions to the Northeast Corridor capital investment plan described in subsection (b).
-  - **(2)** The system required under paragraph (1) shall develop submissions that—
+  - **(3)** Review and coordination.— The Commission shall require that the information described in paragraph (2) be submitted in a timely manner to allow for a reasonable period of review by, and coordination with, affected agencies before the Commission submits the capital investment plan pursuant to paragraph (1).
+- **(c)** Failure To Develop a Capital Investment Plan.— If a capital investment plan has not been developed by the Commission for a given fiscal year, then the funds assigned to the Northeast Corridor account established under section 24317(b) for that fiscal year may be spent only on capital projects and programs contained in the Commission’s capital investment plan for the prior fiscal year.
+- **(d)** Northeast Corridor Capital Asset Management System.—
+  - **(1)** In general.— Amtrak and other infrastructure owners that provide or support intercity rail passenger transportation along the Northeast Corridor shall develop an asset management system and use and update such system, as necessary, to develop submissions to the Northeast Corridor capital investment plan described in subsection (b).
+  - **(2)** Features.— The system required under paragraph (1) shall develop submissions that—
     - **(A)** are consistent with the transit asset management system (as defined in section 5326(a)(3)); and
     - **(B)** include—
       - **(i)** an inventory of all capital assets owned by the developer of the plan;
       - **(ii)** an assessment of condition of such capital assets;
       - **(iii)** a description of the resources and processes that will be necessary to bring or to maintain such capital assets in a state of good repair; and
       - **(iv)** a description of changes in the condition of such capital assets since the submission of the prior version of the plan.
-- **(e)** In this section, the term “Northeast Corridor” means the main line between Boston, Massachusetts, and the District of Columbia, and the Northeast Corridor branch lines connecting to Harrisburg, Pennsylvania, Springfield, Massachusetts, and Spuyten Duyvil, New York, including the facilities and services used to operate and maintain those lines.
-
-Northeast Corridor Service Development Plan.—
-
-In general
-
-Contents
-
-Updates
-
-Northeast Corridor Capital Investment Plan.—
-
-In general
-
-Contents
-
-Review and coordination
-
-Failure To Develop a Capital Investment Plan
-
-Northeast Corridor Capital Asset Management System.—
-
-In general
-
-Features
-
-Definition of Northeast Corridor
+- **(e)** Definition of Northeast Corridor.— In this section, the term “Northeast Corridor” means the main line between Boston, Massachusetts, and the District of Columbia, and the Northeast Corridor branch lines connecting to Harrisburg, Pennsylvania, Springfield, Massachusetts, and Spuyten Duyvil, New York, including the facilities and services used to operate and maintain those lines.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–94, div. A, title XI, § 11306(a)(2)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1658](https://www.govinfo.gov/link/statute/129/1658); amended [Pub. L. 117–58, div. B, title II, § 22301](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 714](https://www.govinfo.gov/link/statute/135/714).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 24904 was renumbered section 24903 of this title.
+Amendments 2021—Subsec. (a). Pub. L. 117–58, § 22301(1), (3), added subsec. (a) and struck out former subsec. (a), which required Northeast Corridor Commission to develop Northeast Corridor capital investment and financial plans. Subsec. (b). Pub. L. 117–58, § 22301(3), added subsec. (b). Former subsec. (b) redesignated (c). Subsec. (c). Pub. L. 117–58, § 22301(2), (4), redesignated subsec. (b) as (c) and substituted “spent only on capital projects and programs contained in the Commission’s capital investment plan for the prior fiscal year.” for “spent only on— “(1) capital projects described in clause (i) or (iii) of subsection (a)(2)(E) of this section; or “(2) capital projects described in subsection (a)(2)(E)(iv) or (v) of this section that are for the sole benefit of Amtrak.” Former subsec. (c) redesignated (d). Subsec. (d). Pub. L. 117–58, § 22301(5), amended subsec. (d) generally. Prior to amendment, subsec. (d) related to development of Northeast Corridor asset management system and Northeast Corridor asset management plan for each service territory. Pub. L. 117–58, § 22301(1), (2), redesignated subsec. (c) as (d) and struck out former subsec. (d). Prior to amendment, text of subsec. (d) read as follows: “Not less frequently than once every 10 years, the Commission shall update the Northeast Corridor service development plan.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 3072 - Determination of entitlement; maximum amount; Presidentia
 usc_title: 18
 usc_section: "3072"
 chapter: 204
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3072"
-generated_at: "2026-11-23T21:25:44.177Z"
+generated_at: "2026-12-06T16:16:04.909Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Attorney General shall determine whether an individual furnishing informatio
 ## Source Credit
 
 *(Added [Pub. L. 98–533, title I, § 101(a)](https://www.govinfo.gov/link/plaw/98/public/533), Oct. 19, 1984, [98 Stat. 2707](https://www.govinfo.gov/link/statute/98/2707); amended [Pub. L. 107–273, div. A, title III, § 301(c)(2)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1781](https://www.govinfo.gov/link/statute/116/1781).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Pub. L. 107–273, which directed amendment of section 3072 of chapter 203, was executed to this section, which is in chapter 204, by striking out at end “A reward under this section may be in an amount not to exceed $500,000. A reward of $100,000 or more may not be made without the approval of the President or the Attorney General personally. A determination made by the Attorney General or the President under this chapter shall be final and conclusive, and no court shall have power or jurisdiction to review it.”

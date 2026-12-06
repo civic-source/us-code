@@ -3,9 +3,9 @@ title: "Section 900 - Art. 100. Subordinate compelling surrender"
 usc_title: 10
 usc_section: "900"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 900"
-generated_at: "2026-11-23T21:25:32.348Z"
+generated_at: "2026-12-06T16:15:50.642Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any person subject to this chapter who compels or attempts to compel the command
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 900 | 50:694. | May 5, 1950, ch. 169, § 1 (Art. 100), 64 Stat. 137 . |
+| 900 | 50:694. | May 5, 1950, ch. 169, § 1 (Art. 100), 64 Stat. 137. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 70.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 900 50:694. May 5, 1950, ch. 169, § 1 (Art. 100), 64 Stat. 137.

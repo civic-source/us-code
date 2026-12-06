@@ -3,9 +3,9 @@ title: "Section 5901 - Congressional statement of findings"
 usc_title: 42
 usc_section: "5901"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5901"
-generated_at: "2026-11-23T21:26:32.836Z"
+generated_at: "2026-12-06T16:16:45.240Z"
 status: "active"
 ---
 
@@ -19,8 +19,12 @@ The Congress hereby finds that—
 - **(d)** In undertaking such program, full advantage must be taken of the existing technical and managerial expertise in the various energy fields within Federal agencies and particularly in the private sector.
 - **(e)** The Nation’s future energy needs can be met if a national commitment is made now to dedicate the necessary financial resources, to enlist our scientific and technological capabilities, and to accord the proper priority to developing new nonnuclear energy options to serve national needs, conserve vital resources, and protect the environment.
 
-“In this Act [enacting this chapter]:
-
 ## Source Credit
 
 *([Pub. L. 93–577, § 2](https://www.govinfo.gov/link/plaw/93/public/577), Dec. 31, 1974, [88 Stat. 1879](https://www.govinfo.gov/link/statute/88/1879).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 93–577, § 1(a), as added Pub. L. 109–58, title X, § 1009(b)(1), Aug. 8, 2005, 119 Stat. 934, provided that: “This Act [enacting this chapter] may be cited as the ‘Federal Nonnuclear Energy Research and Development Act of 1974’.”
+Definitions Pub. L. 93–577, § 1(b), as added Pub. L. 109–58, title X, § 1009(b)(1), Aug. 8, 2005, 119 Stat. 934, provided that: “In this Act [enacting this chapter]: “(1) The term ‘Department’ means the Department of Energy. “(2) The term ‘Secretary’ means the Secretary of Energy.”

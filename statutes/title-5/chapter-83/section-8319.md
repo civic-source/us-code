@@ -3,9 +3,9 @@ title: "Section 8319 - Removal of members of the uniformed services from rolls; 
 usc_title: 5
 usc_section: "8319"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8319"
-generated_at: "2026-11-23T21:25:23.364Z"
+generated_at: "2026-12-06T16:15:41.316Z"
 status: "active"
 ---
 
@@ -13,13 +13,13 @@ status: "active"
 
 - **(a)** The President may drop from the rolls a member of a uniformed service who is deprived of retired pay under this subchapter.
 - **(b)** The President may restore—
-  - **(1)** military status to an individual dropped from the rolls to whom retired pay is restored under this subchapter or under section 2 of the Act of September 26, 1961 ( 75 Stat. 648 ); and
+  - **(1)** military status to an individual dropped from the rolls to whom retired pay is restored under this subchapter or under section 2 of the Act of September 26, 1961 (75 Stat. 648); and
   - **(2)** all rights and privileges to the individual and his beneficiaries of which he or they were deprived because his name was dropped from the rolls.
 - **(c)** If the individual restored was a commissioned officer, the President alone may reappoint him to the grade and position on the retired list held when his name was dropped from the rolls.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2287 . | Sept. 26, 1961 , Pub. L. 87–299, § 1 “Sec. 8”, 75 Stat. 646 . |
+|  | 5 U.S.C. 2287. | Sept. 26, 1961, Pub. L. 87–299, § 1 “Sec. 8”, 75 Stat. 646. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,9 @@ Pub. L. 87–299, § 1
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 564](https://www.govinfo.gov/link/statute/80/564).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2287. Sept. 26, 1961, Pub. L. 87–299, § 1 “Sec. 8”, 75 Stat. 646. The words “and section 3282 of Title 18” are omitted as unnecessary. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+References in Text Section 2 of the Act of September 26, 1961 (75 Stat. 648), referred to in subsec. (b)(1), is set out as a note under section 8322 of this title.

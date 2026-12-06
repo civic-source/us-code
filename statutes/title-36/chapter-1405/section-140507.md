@@ -3,9 +3,9 @@ title: "Section 140507 - Principal office"
 usc_title: 36
 usc_section: "140507"
 chapter: 1405
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 140507"
-generated_at: "2026-11-23T21:26:13.638Z"
+generated_at: "2026-12-06T16:16:30.012Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The principal office of the corporation shall be in the District of Columbia or 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 140507 | 36:825(a). | Aug. 26, 1958 , Pub. L. 85–761, § 5(a) , 72 Stat. 856 . |
+| 140507 | 36:825(a). | Aug. 26, 1958, Pub. L. 85–761, § 5(a), 72 Stat. 856. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 85–761, § 5(a)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1383](https://www.govinfo.gov/link/statute/112/1383).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 140507 36:825(a). Aug. 26, 1958, Pub. L. 85–761, § 5(a), 72 Stat. 856. The word “various” is omitted as unnecessary.

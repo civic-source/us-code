@@ -3,9 +3,9 @@ title: "Section 943b - Definitions"
 usc_title: 16
 usc_section: "943b"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 943b"
-generated_at: "2026-11-23T21:25:51.796Z"
+generated_at: "2026-12-06T16:16:07.406Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 In this chapter—
 
-  - **(1)** “Secretary” means the Secretary of the Interior, acting through the Director of the United States Fish and Wildlife Service.
-  - **(2)** “Great Lakes fish and wildlife” means fauna, fish, and invertebrates dependent on Great Lakes resources, and located within the Great Lakes Basin.
+- **(1)** “Secretary” means the Secretary of the Interior, acting through the Director of the United States Fish and Wildlife Service.
+- **(2)** “Great Lakes fish and wildlife” means fauna, fish, and invertebrates dependent on Great Lakes resources, and located within the Great Lakes Basin.
 
 ## Source Credit
 

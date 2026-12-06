@@ -3,9 +3,9 @@ title: "Section 1717 - Penalties for violations"
 usc_title: 15
 usc_section: "1717"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1717"
-generated_at: "2026-11-23T21:25:39.894Z"
+generated_at: "2026-12-06T16:15:58.501Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Any person who willfully violates any of the provisions of this chapter, or the 
 ## Source Credit
 
 *([Pub. L. 90–448, title XIV, § 1418](https://www.govinfo.gov/link/plaw/90/public/448), Aug. 1, 1968, [82 Stat. 598](https://www.govinfo.gov/link/statute/82/598); [Pub. L. 96–153, title IV, § 408](https://www.govinfo.gov/link/plaw/96/public/153), Dec. 21, 1979, [93 Stat. 1132](https://www.govinfo.gov/link/statute/93/1132).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1979—Pub. L. 96–153 substituted “$10,000” for “$5,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–153 effective on effective date of regulations implementing such amendment, but in no case later than six months following Dec. 21, 1979, see section 410 of Pub. L. 96–153, set out as a note under section 1701 of this title.
+Effective Date Section effective upon the expiration of two hundred and seventy days after Aug. 1, 1968, see section 1423 of Pub. L. 90–448, set out as a note under section 1701 of this title.

@@ -3,9 +3,9 @@ title: "Section 8908 - Coverage of restored employees and survivor or disability
 usc_title: 5
 usc_section: "8908"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8908"
-generated_at: "2026-11-23T21:25:23.454Z"
+generated_at: "2026-12-06T16:15:41.462Z"
 status: "active"
 ---
 
@@ -18,8 +18,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 3009(c) . | Sept. 28, 1959 , Pub. L. 86–382, § 10(c) , 73 Stat. 715 . |
-|  |  | Mar. 17, 1964 , Pub. L. 88–284, § 1 (less (1)–(13)), 78 Stat. 165 . |
+|  | 5 U.S.C. 3009(c). | Sept. 28, 1959, Pub. L. 86–382, § 10(c), 73 Stat. 715. |
+|  |  | Mar. 17, 1964, Pub. L. 88–284, § 1 (less (1)–(13)), 78 Stat. 165. |
 
 
 Historical and Revision Notes
@@ -40,4 +40,15 @@ Pub. L. 88–284, § 1
 
 ## Source Credit
 
-*([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 605](https://www.govinfo.gov/link/statute/80/605); [Pub. L. 94–342, § 1(a)](https://www.govinfo.gov/link/plaw/94/public/342), July 6, 1976, [90 Stat. 808](https://www.govinfo.gov/link/statute/90/808); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224); [Pub. L. 99–53](https://www.govinfo.gov/link/plaw/99/public/53), §§ 2(a), 3(a)(1), (2)(A), June 17, 1985, [99 Stat. 94](https://www.govinfo.gov/link/statute/99/94), 95; [Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 633(a)(3)]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–363.)*
+*([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 605](https://www.govinfo.gov/link/statute/80/605); [Pub. L. 94–342, § 1(a)](https://www.govinfo.gov/link/plaw/94/public/342), July 6, 1976, [90 Stat. 808](https://www.govinfo.gov/link/statute/90/808); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224); [Pub. L. 99–53](https://www.govinfo.gov/link/plaw/99/public/53), §§ 2(a), 3(a)(1), (2)(A), June 17, 1985, [99 Stat. 94](https://www.govinfo.gov/link/statute/99/94), 95; [Pub. L. 104–208, div. A, title I, § 101(f) \[title VI, § 633(a)(3)\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–363.)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 3009(c). Sept. 28, 1959, Pub. L. 86–382, § 10(c), 73 Stat. 715. Mar. 17, 1964, Pub. L. 88–284, § 1 (less (1)–(13)), 78 Stat. 165. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1996—Subsec. (d). Pub. L. 104–208 added subsec. (d). 1985—Pub. L. 99–53, § 3(a)(2)(A), inserted “or disability” after “and survivor” in section catchline. Subsec. (b). Pub. L. 99–53, § 2(a), inserted reference to section 8903a of this title. Subsec. (c). Pub. L. 99–53, § 3(a)(1), added subsec. (c). 1978—Subsec. (b). Pub. L. 95–454 substituted “Office of Personnel Management” for “Civil Service Commission”. 1976—Pub. L. 94–342 designated existing provisions as subsec. (a), added subsec. (b), and substituted “employees and survivor annuitants” for “employee” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–208 applicable with respect to termination of marriage taking effect before, on, or after Sept. 30, 1996, except that benefits are payable only with respect to amounts accruing for periods beginning on first day of month beginning after the later of termination of marriage or Sept. 30, 1996, see section 101(f) [title VI, § 633(b)] of Pub. L. 104–208, set out as a note under section 8341 of this title.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Effective Date of 1976 Amendment Pub. L. 94–342, § 2, July 6, 1976, 90 Stat. 808, provided that: “The amendments made by the first section of this Act [amending this section] shall take effect on October 1, 1976, or on the date of the enactment of this Act [July 6, 1976], whichever date is later. Such amendments shall apply with respect to individuals whose survivor annuities are restored before, on, or after such date.”
+Insurance Coverage for Restored Disability Annuitants For provisions directing that subsec. (c) of this section shall apply with respect to any individual whose disability annuity is or was restored under section 8337(e) of this title after December 31, 1983, directing that the Office of Personnel Management notify each individual of any rights which such individual may have under subsec. (c) of this section, including any procedures or deadlines which might apply with respect to the exercise of those rights, directing that such notification be provided to any individual who, as of the 90th day after June 17, 1985, is receiving a disability annuity which was restored to such individual under section 8337(e) of this title after December 31, 1983, directing that nothing in subsec. (c) of this section be construed to authorize coverage under this chapter in the case of any individual who becomes enrolled in a health benefits plan under subsec. (c) of this section for any period before the date as of which such individual becomes so enrolled, and directing that such rule of construction apply with respect to any individual receiving a disability annuity which is or was restored under section 8337(e) of this title after December 31, 1983, and before the expiration of the 90-day period beginning on June 17, 1985, see section 3(c) of Pub. L. 99–53, set out as a note under section 8706 of this title.

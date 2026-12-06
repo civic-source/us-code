@@ -3,9 +3,9 @@ title: "Section 712 - Foreign governments: detail to assist"
 usc_title: 10
 usc_section: "712"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 712"
-generated_at: "2026-11-23T21:25:32.315Z"
+generated_at: "2026-12-06T16:15:50.563Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 712(a) 712(b) | 10:540 (less provisos). 34:441a (less provisos). 10:540 (provisos). 34:441a (provisos). | May 19, 1926, ch. 334 , 44 Stat, 565; May 14, 1935, ch. 109 , 49 Stat. 218 ; Oct. 1, 1942, ch. 571 , 56 Stat. 763 . |
+| 712(a) 712(b) | 10:540 (less provisos). 34:441a (less provisos). 10:540 (provisos). 34:441a (provisos). | May 19, 1926, ch. 334, 44 Stat, 565; May 14, 1935, ch. 109, 49 Stat. 218; Oct. 1, 1942, ch. 571, 56 Stat. 763. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,11 @@ Oct. 1, 1942, ch. 571
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 32; [Pub. L. 85–477](https://www.govinfo.gov/link/plaw/85/public/477), ch. V, § 502(k), June 30, 1958, [72 Stat. 275](https://www.govinfo.gov/link/statute/72/275); [Pub. L. 116–283, div. A, title IX, § 924(b)(1)(E)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3820](https://www.govinfo.gov/link/statute/134/3820).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 712(a) 712(b) 10:540 (less provisos). 34:441a (less provisos). 10:540 (provisos). 34:441a (provisos). May 19, 1926, ch. 334, 44 Stat, 565; May 14, 1935, ch. 109, 49 Stat. 218; Oct. 1, 1942, ch. 571, 56 Stat. 763. In subsection (a), the words “and the Commonwealth of the Philippine Islands”, in the Act of May 19, 1926, ch. 334, added by the Act of May 14, 1935, ch. 109, 49 Stat. 218, are not contained in 10:540 or 34:441a. They are also omitted from the revised section, since Proclamation No. 2695, effective July 4, 1946, 60 Stat. 1352 (48 U.S.C. 1240 (note)), proclaimed the independence of the Philippine Islands. Similar provisions relating to the Philippines are now contained in section 5 of the Act of June 26, 1946, ch. 500, 60 Stat. 315. The word “members” is substituted for the words “officers and enlisted men”, in 10:540 and 34:441a. In subsection (b), the words “entitled to credit for all service” are substituted for the words “and shall be allowed the same credit for longevity, retirement, and for all other purposes”, in 10:540 and 34:441a.
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 116–283 substituted “Marine Corps, and Space Force” for “and Marine Corps” in introductory provisions. 1958—Subsec. (b). Pub. L. 85–477 struck out provisions which authorized members of the armed forces to accept compensation or emoluments from countries to which they are detailed, and inserted provisions permitting arrangements for reimbursement or other sharing of cost.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1958 Amendment Pub. L. 85–477, ch. V, § 502(k), June 30, 1958, 72 Stat. 275, provided that the amendment made by that section is effective nine months after June 30, 1958.

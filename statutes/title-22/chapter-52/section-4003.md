@@ -3,9 +3,9 @@ title: "Section 4003 - Recommendations and rankings"
 usc_title: 22
 usc_section: "4003"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4003"
-generated_at: "2026-11-23T21:25:58.608Z"
+generated_at: "2026-12-06T16:16:14.182Z"
 status: "active"
 ---
 
@@ -27,10 +27,14 @@ status: "active"
   - **(2)** Members of a selection board may not consider as negative the submission of a gap memo by a member described in paragraph (1) when evaluating the performance of such member.
   - **(3)** In this subsection, the term “gap memo” means a written record, submitted to a selection board in a standard format established by the Director General of the Foreign Service, which indicates and explains a gap in the record of a member of the Service or member of the Senior Foreign Service whose performance will be evaluated by such selection board, which gap is due to personal circumstances, including for health, family, or other reason as determined by the Director General in consultation with the Committee on Foreign Affairs of the House of Representatives and the Committee on Foreign Relations of the Senate.
 
-Consultation
-
-Definition
-
 ## Source Credit
 
 *([Pub. L. 96–465, title I, § 603](https://www.govinfo.gov/link/plaw/96/public/465), Oct. 17, 1980, [94 Stat. 2095](https://www.govinfo.gov/link/statute/94/2095); [Pub. L. 107–132, § 1(b)](https://www.govinfo.gov/link/plaw/107/public/132), Jan. 16, 2002, [115 Stat. 2412](https://www.govinfo.gov/link/statute/115/2412); [Pub. L. 108–458, title VII, § 7110(c)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3794](https://www.govinfo.gov/link/statute/118/3794); [Pub. L. 117–81, div. E, title LIII, § 5325(a)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2370](https://www.govinfo.gov/link/statute/135/2370); [Pub. L. 117–263, div. I, title XCIII, § 9302(k)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3889](https://www.govinfo.gov/link/statute/136/3889); [Pub. L. 118–31, div. F, title LXII, § 6201](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 971](https://www.govinfo.gov/link/statute/137/971).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (b)(2) to (9). Pub. L. 118–31 added pars. (2) to (6) and redesignated former pars. (2) to (4) as (7) to (9), respectively. 2022—Subsec. (b). Pub. L. 117–263, § 9302(k)(1), inserted “and when occupying positions for which the following is, to any degree, an element of the member’s duties,” after “as the case may be,” in introductory provisions. Subsec. (b)(1). Pub. L. 117–263, § 9302(k)(2), substituted semicolon at end for “when occupying positions for which such willingness and ability is, to any degree, an element of the member’s duties, or”. Subsec. (b)(2), (3). Pub. L. 117–263, § 9302(k)(3), (4), added pars. (2) and (3) and struck out former par. (2) which read as follows: “other experience in public diplomacy.” Subsec. (b)(4). Pub. L. 117–263, § 9302(k)(5), which directed that par. (4) be added after par. (3) “as redesignated”, was executed by adding par. (4) after par. (3) as added by Pub. L. 117–263, § 9302(k)(3), to reflect the probable intent of Congress. See above. 2021—Subsec. (c). Pub. L. 117–81 added subsec. (c). 2004—Subsec. (b). Pub. L. 108–458 inserted at end “The precepts for selection boards shall include, whether the member of the Service or the member of the Senior Foreign Service, as the case may be, has demonstrated—” and pars. (1) and (2). 2002—Subsec. (a). Pub. L. 107–132 substituted “George P. Shultz National Foreign Affairs Training Center” for “Foreign Service Institute”.
+Statutory Notes and Related Subsidiaries
+Change of Name References to Foreign Service Institute considered to refer to George P. Shultz National Foreign Affairs Training Center, see section 1(b) of Pub. L. 107–132, set out as a note under section 4021 of this title.
+Consultation and Guidance Pub. L. 117–81, div. E, title LIII, § 5325(b), Dec. 27, 2021, 135 Stat. 2370, provided that: “(1) Consultation.— Not later than 30 days after the date of the enactment of this Act [Dec. 27, 2021], the Director General of the Foreign Service shall consult with the Committee on Foreign Affairs of the House of Representatives and the Committee on Foreign Relations of the Senate regarding the development of the gap memo under subsection (c) of section 603 of the Foreign Service Act of 1980 (22 U.S.C. 4003), as added by subsection (a) of this section. “(2) Definition.— In this subsection, the term ‘gap memo’ has the meaning given such term in subsection (c) of section 603 of the Foreign Service Act of 1980 (22 U.S.C. 4003), as added by subsection (a) of this section.”

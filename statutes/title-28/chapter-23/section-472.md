@@ -3,20 +3,20 @@ title: "Section 472 - Development and implementation of a civil justice expense 
 usc_title: 28
 usc_section: "472"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 472"
-generated_at: "2026-11-23T21:26:01.043Z"
+generated_at: "2026-12-06T16:16:16.753Z"
 status: "active"
 ---
 
 # § 472. Development and implementation of a civil justice expense and delay reduction plan
 
-- **(a)** The civil justice expense and delay reduction plan implemented by a district court shall be developed or selected, as the case may be, after consideration of the recommendations of an advisory group appointed in accordance with section 478 of this title .
+- **(a)** The civil justice expense and delay reduction plan implemented by a district court shall be developed or selected, as the case may be, after consideration of the recommendations of an advisory group appointed in accordance with section 478 of this title.
 - **(b)** The advisory group of a United States district court shall submit to the court a report, which shall be made available to the public and which shall include—
   - **(1)** an assessment of the matters referred to in subsection (c)(1);
   - **(2)** the basis for its recommendation that the district court develop a plan or select a model plan;
   - **(3)** recommended measures, rules and programs; and
-  - **(4)** an explanation of the manner in which the recommended plan complies with section 473 of this title .
+  - **(4)** an explanation of the manner in which the recommended plan complies with section 473 of this title.
 - **(c)**
   - **(1)** In developing its recommendations, the advisory group of a district court shall promptly complete a thorough assessment of the state of the court’s civil and criminal dockets. In performing the assessment for a district court, the advisory group shall—
     - **(A)** determine the condition of the civil and criminal dockets;

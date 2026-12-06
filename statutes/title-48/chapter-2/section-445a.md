@@ -3,11 +3,16 @@ title: "Section 445a - Transferred"
 usc_title: 48
 usc_section: "445a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 445a"
-generated_at: "2026-11-23T21:26:37.967Z"
+generated_at: "2026-12-06T16:16:48.518Z"
 status: "transferred"
 ---
 
 # § 445a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act July 19, 1932, ch. 513, 47 Stat. 707, which permitted purchase of coal from two or more mines adjacent to the Alaska Railroad, was transferred to section 208a of Title 30, Mineral Lands and Mining, and subsequently repealed by Pub. L. 97–468, title VI, § 615(a)(3), Jan. 14, 1983, 96 Stat. 2578.

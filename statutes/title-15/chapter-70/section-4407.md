@@ -3,11 +3,16 @@ title: "Section 4407 - Omitted"
 usc_title: 15
 usc_section: "4407"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4407"
-generated_at: "2026-11-23T21:25:39.991Z"
+generated_at: "2026-12-06T16:15:58.634Z"
 status: "omitted"
 ---
 
 # § 4407. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 99–252, § 8, Feb. 27, 1986, 100 Stat. 34, which required the Secretary of Health and Human Services and the Federal Trade Commission to transmit biennial reports to Congress on smokeless tobacco products, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, pages 95 and 173 of House Document No. 103–7.

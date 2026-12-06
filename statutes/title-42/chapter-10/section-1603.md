@@ -3,11 +3,16 @@ title: "Section 1603 - Omitted"
 usc_title: 42
 usc_section: "1603"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1603"
-generated_at: "2026-11-23T21:26:32.107Z"
+generated_at: "2026-12-06T16:16:44.629Z"
 status: "omitted"
 ---
 
 # § 1603. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts July 13, 1943, ch. 221, title II, § 1, 57 Stat. 513; June 28, 1944, ch. 302, title II, § 1, 58 Stat. 566; July 3, 1945, ch. 263, title II, 59 Stat. 376; July 26, 1946, ch. 672, title II, § 201, 60 Stat. 697; July 8, 1947, ch. 210, title II, § 201, 61 Stat. 276, which authorized the Secretary of the Treasury to transfer to constituent organizations of the Federal Security Agency requested amounts from appropriations for traveling expenses and printing and binding, Federal Security Agency, and to retransfer to such appropriations, was not repeated in subsequent appropriation acts.

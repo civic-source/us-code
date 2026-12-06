@@ -3,9 +3,9 @@ title: "Section 1644a - Definitions"
 usc_title: 22
 usc_section: "1644a"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1644a"
-generated_at: "2026-11-23T21:25:58.410Z"
+generated_at: "2026-12-06T16:16:13.806Z"
 status: "active"
 ---
 
@@ -13,11 +13,11 @@ status: "active"
 
 As used in this subchapter—
 
-  - **(1)** The term “national of the United States” means—
-  - **(2)** The term “Commission” means the Foreign Claims Settlement Commission of the United States.
-  - **(3)** The term “property” means any property, right, or interest, including any leasehold interest, and debts owed by enterprises which have been nationalized, expropriated, or taken by the German Democratic Republic for which no restoration or no adequate compensation has been made to the former owners of such property.
-  - **(4)** The term “German Democratic Republic” includes the government of any political subdivision, agency, or instrumentality thereof or under its control.
-  - **(5)** The term “Claims Fund” is the special fund established in the Treasury of the United States composed of such sums as may be paid to the United States by the German Democratic Republic pursuant to the terms of any agreement settling such claims that may be entered into by the Governments of the United States and the German Democratic Republic.
+- **(1)** The term “national of the United States” means—
+- **(2)** The term “Commission” means the Foreign Claims Settlement Commission of the United States.
+- **(3)** The term “property” means any property, right, or interest, including any leasehold interest, and debts owed by enterprises which have been nationalized, expropriated, or taken by the German Democratic Republic for which no restoration or no adequate compensation has been made to the former owners of such property.
+- **(4)** The term “German Democratic Republic” includes the government of any political subdivision, agency, or instrumentality thereof or under its control.
+- **(5)** The term “Claims Fund” is the special fund established in the Treasury of the United States composed of such sums as may be paid to the United States by the German Democratic Republic pursuant to the terms of any agreement settling such claims that may be entered into by the Governments of the United States and the German Democratic Republic.
 
 (a) a natural person who is a citizen of the United States;
 
@@ -26,3 +26,8 @@ As used in this subchapter—
 ## Source Credit
 
 *(Mar. 10, 1950, ch. 54, title VI, § 601, as added [Pub. L. 94–542](https://www.govinfo.gov/link/plaw/94/public/542), Oct. 18, 1976, [90 Stat. 2509](https://www.govinfo.gov/link/statute/90/2509).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Foreign Claims Settlement Commission of the United States as Separate Agency Within Department of Justice For provisions transferring Foreign Claims Settlement Commission of the United States as a separate agency within the Department of Justice, see section 1622a et seq. of this title.

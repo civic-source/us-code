@@ -3,9 +3,9 @@ title: "Section 122a - Redeemed notes of unidentifiable issue; funds charged aga
 usc_title: 12
 usc_section: "122a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 122a"
-generated_at: "2026-11-23T21:25:36.770Z"
+generated_at: "2026-12-06T16:15:55.585Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Federal Reserve bank notes redeemed by the Treasurer of the United States under 
 ## Source Credit
 
 *(June 13, 1933, ch. 62, § 2, [48 Stat. 128](https://www.govinfo.gov/link/statute/48/128); [Pub. L. 89–427, § 4(b)](https://www.govinfo.gov/link/plaw/89/public/427), May 20, 1966, [80 Stat. 161](https://www.govinfo.gov/link/statute/80/161); [Pub. L. 103–325, title VI, § 602(g)(8)(B)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2294](https://www.govinfo.gov/link/statute/108/2294).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 122 of this title, referred to in text, was repealed by Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068. Section 445 of this title, referred to in text, was repealed by act June 12, 1945, ch. 186, § 3, 59 Stat. 238.
+Amendments 1994—Pub. L. 103–325 struck out “National-bank notes and” before “Federal Reserve bank notes redeemed” and “national-bank notes and” after “deposits for the retirement of”. 1966—Pub. L. 89–427 substituted provisions allowing the Board of Governors of the Federal Reserve System to determine the proper apportioning between the Federal Reserve banks of the charges for the redemption by the Treasurer of the United States of Federal Reserve notes that are unidentifiable as to bank of issue for provisions that set out the exact formula for determining the proper apportioning of charges using a proportion based upon the amount of Federal Reserve notes of each Federal Reserve bank in circulation in the 31st day of December of the year preceding the date of redemption, with the amount apportioned under the formula charged by the Treas­urer of the United States against deposit in the gold-redemption fund made by the bank or its Federal Reserve agent.
+Executive Documents
+Transfer of Functions For transfer of functions to Secretary of the Treasury, see note set out under section 55 of this title.

@@ -3,9 +3,9 @@ title: "Section 1352 - Definitions"
 usc_title: 15
 usc_section: "1352"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1352"
-generated_at: "2026-11-23T21:25:39.818Z"
+generated_at: "2026-12-06T16:15:58.412Z"
 status: "active"
 ---
 
@@ -27,3 +27,12 @@ For the purposes of this chapter—
 ## Source Credit
 
 *([Pub. L. 89–182, § 2](https://www.govinfo.gov/link/plaw/89/public/182), Sept. 14, 1965, [79 Stat. 679](https://www.govinfo.gov/link/statute/79/679); [Pub. L. 89–771](https://www.govinfo.gov/link/plaw/89/public/771), Nov. 6, 1966, [80 Stat. 1322](https://www.govinfo.gov/link/statute/80/1322); [Pub. L. 96–88, title III, § 301(a)(1)](https://www.govinfo.gov/link/plaw/96/public/88), title V, § 507, Oct. 17, 1979, [93 Stat. 677](https://www.govinfo.gov/link/statute/93/677), 692.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1966—Subsec. (f). Pub. L. 89–771 included Guam within definition of “State”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Secretary of Education” substituted for “United States Commissioner of Education” and “Commissioner” in subsec. (c) pursuant to sections 301(a)(1) and 507 of Pub. L. 96–88, which are classified to sections 3441(a)(1) and 3507 of Title 20, Education, and which transferred all functions of Commissioner of Education to Secretary of Education.
+Executive Documents
+Transfer of Functions Except as otherwise provided in Reorg. Plan No. 3 of 1967, eff. Aug. 11, 1967 (in part), 32 F.R. 11669, 81 Stat. 948, functions of Board of Commissioners of District of Columbia transferred to Commissioner of District of Columbia by section 401 of Reorg. Plan No. 3 of 1967. Office of Commissioner of District of Columbia, as established by Reorg. Plan No. 3 of 1967, abolished as of noon Jan. 2, 1975, by Pub. L. 93–198, title VII, § 711, Dec. 24, 1973, 87 Stat. 818, and replaced by office of Mayor of District of Columbia by section 421 of Pub. L. 93–198.

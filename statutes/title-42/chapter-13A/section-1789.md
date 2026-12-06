@@ -3,20 +3,28 @@ title: "Section 1789 - Department of Defense overseas dependents’ schools"
 usc_title: 42
 usc_section: "1789"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1789"
-generated_at: "2026-11-23T21:26:32.191Z"
+generated_at: "2026-12-06T16:16:44.698Z"
 status: "active"
 ---
 
 # § 1789. Department of Defense overseas dependents’ schools
 
-- **(a)** For the purpose of obtaining Federal payments and commodities in conjunction with the provision of breakfasts to students attending Department of Defense dependents’ schools which are located outside the United States, its territories or possessions, the Secretary of Agriculture shall make available to the Department of Defense, from funds appropriated for such purpose, the same payments and commodities as are provided to States for schools participating in the school breakfast program in the United States.
-- **(b)** The Secretary of Defense shall administer breakfast programs authorized by this section and shall determine eligibility for free and reduced-price breakfasts under the criteria published by the Secretary of Agriculture, except that the Secretary of Defense shall prescribe regulations governing computation of income eligibility standards for families of students participating in the school breakfast program under this section.
-- **(c)** The Secretary of Defense shall be required to offer meals meeting nutritional standards prescribed by the Secretary of Agriculture; however, the Secretary of Defense may authorize deviations from Department of Agriculture prescribed meal patterns and fluid milk requirements when local conditions preclude strict compliance or when such compliance is highly impracticable.
-- **(d)** Funds are hereby authorized to be appropriated for any fiscal year in such amounts as may be necessary for the administrative expenses of the Department of Defense under this section.
-- **(e)** The Secretary of Agriculture shall provide the Secretary of Defense with technical assistance in the administration of the school breakfast programs authorized by this section.
+- **(a)** Purpose of program; availability of payments and commodities For the purpose of obtaining Federal payments and commodities in conjunction with the provision of breakfasts to students attending Department of Defense dependents’ schools which are located outside the United States, its territories or possessions, the Secretary of Agriculture shall make available to the Department of Defense, from funds appropriated for such purpose, the same payments and commodities as are provided to States for schools participating in the school breakfast program in the United States.
+- **(b)** Administration of program; eligibility determinations and regulations The Secretary of Defense shall administer breakfast programs authorized by this section and shall determine eligibility for free and reduced-price breakfasts under the criteria published by the Secretary of Agriculture, except that the Secretary of Defense shall prescribe regulations governing computation of income eligibility standards for families of students participating in the school breakfast program under this section.
+- **(c)** Nutritional standards for meals; noncompliance with standards The Secretary of Defense shall be required to offer meals meeting nutritional standards prescribed by the Secretary of Agriculture; however, the Secretary of Defense may authorize deviations from Department of Agriculture prescribed meal patterns and fluid milk requirements when local conditions preclude strict compliance or when such compliance is highly impracticable.
+- **(d)** Authorization of appropriations Funds are hereby authorized to be appropriated for any fiscal year in such amounts as may be necessary for the administrative expenses of the Department of Defense under this section.
+- **(e)** Technical assistance for administration of program The Secretary of Agriculture shall provide the Secretary of Defense with technical assistance in the administration of the school breakfast programs authorized by this section.
 
 ## Source Credit
 
 *([Pub. L. 89–642, § 20](https://www.govinfo.gov/link/plaw/89/public/642), as added [Pub. L. 95–561, title XIV, § 1408(b)(2)](https://www.govinfo.gov/link/plaw/95/public/561), Nov. 1, 1978, [92 Stat. 2368](https://www.govinfo.gov/link/statute/92/2368); amended [Pub. L. 99–500, title III, § 328(b)](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–362](https://www.govinfo.gov/link/statute/100/1783), and [Pub. L. 99–591, title III, § 328(b)](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–365](https://www.govinfo.gov/link/statute/100/3341); [Pub. L. 99–661, div. D, title II, § 4208(b)](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 4073](https://www.govinfo.gov/link/statute/100/4073).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 99–591 is a corrected version of Pub. L. 99–500.
+Amendments 1986—Subsec. (d). Pub. L. 99–500, Pub. L. 99–591, and Pub. L. 99–661 amended subsec. (d) identically, striking out “and for payment of the difference between the value of commodities and payments received from the Secretary of Agriculture and (1) the full cost of each breakfast for each student eligible for a free breakfast, and (2) the full cost of each breakfast, less any amounts required by law or regulation to be paid by each student eligible for a reduced-price breakfast” after “this section”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1978, and no provisions to be construed to impair or to prevent the taking of effect of any other Act providing for the transfer of the described functions to an executive department having responsibility for education, see section 1415 of Pub. L. 95–561, set out as a note under section 921 of Title 20, Education.

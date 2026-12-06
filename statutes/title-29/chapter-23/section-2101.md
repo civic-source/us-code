@@ -3,15 +3,15 @@ title: "Section 2101 - Definitions; exclusions from definition of loss of employ
 usc_title: 29
 usc_section: "2101"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2101"
-generated_at: "2026-11-23T21:26:02.313Z"
+generated_at: "2026-12-06T16:16:17.853Z"
 status: "active"
 ---
 
 # § 2101. Definitions; exclusions from definition of loss of employment
 
-- **(a)** As used in this chapter—
+- **(a)** Definitions As used in this chapter—
   - **(1)** the term “employer” means any business enterprise that employs—
     - **(A)** 100 or more employees, excluding part-time employees; or
     - **(B)** 100 or more employees who in the aggregate work at least 4,000 hours per week (exclusive of hours of overtime);
@@ -23,13 +23,13 @@ status: "active"
         - **(I)** at least 33 percent of the employees (excluding any part-time employees); and
         - **(II)** at least 50 employees (excluding any part-time employees); or
       - **(ii)** at least 500 employees (excluding any part-time employees);
-  - **(4)** the term “representative” means an exclusive representative of employees within the meaning of section 159(a) or 158(f) of this title or section 152 of title 45 ;
+  - **(4)** the term “representative” means an exclusive representative of employees within the meaning of section 159(a) or 158(f) of this title or section 152 of title 45;
   - **(5)** the term “affected employees” means employees who may reasonably be expected to experience an employment loss as a consequence of a proposed plant closing or mass layoff by their employer;
   - **(6)** subject to subsection (b), the term “employment loss” means (A) an employment termination, other than a discharge for cause, voluntary departure, or retirement, (B) a layoff exceeding 6 months, or (C) a reduction in hours of work of more than 50 percent during each month of any 6-month period;
   - **(7)** the term “unit of local government” means any general purpose political subdivision of a State which has the power to levy taxes and spend funds, as well as general corporate and police powers; and
   - **(8)** the term “part-time employee” means an employee who is employed for an average of fewer than 20 hours per week or who has been employed for fewer than 6 of the 12 months preceding the date on which notice is required.
-- **(b)**
-  - **(1)** In the case of a sale of part or all of an employer’s business, the seller shall be responsible for providing notice for any plant closing or mass layoff in accordance with section 2102 of this title , up to and including the effective date of the sale. After the effective date of the sale of part or all of an employer’s business, the purchaser shall be responsible for providing notice for any plant closing or mass layoff in accordance with section 2102 of this title . Notwithstanding any other provision of this chapter, any person who is an employee of the seller (other than a part-time employee) as of the effective date of the sale shall be considered an employee of the purchaser immediately after the effective date of the sale.
+- **(b)** Exclusions from definition of employment loss
+  - **(1)** In the case of a sale of part or all of an employer’s business, the seller shall be responsible for providing notice for any plant closing or mass layoff in accordance with section 2102 of this title, up to and including the effective date of the sale. After the effective date of the sale of part or all of an employer’s business, the purchaser shall be responsible for providing notice for any plant closing or mass layoff in accordance with section 2102 of this title. Notwithstanding any other provision of this chapter, any person who is an employee of the seller (other than a part-time employee) as of the effective date of the sale shall be considered an employee of the purchaser immediately after the effective date of the sale.
   - **(2)** Notwithstanding subsection (a)(6), an employee may not be considered to have experienced an employment loss if the closing or layoff is the result of the relocation or consolidation of part or all of the employer’s business and, prior to the closing or layoff—
     - **(A)** the employer offers to transfer the employee to a different site of employment within a reasonable commuting distance with no more than a 6-month break in employment; or
     - **(B)** the employer offers to transfer the employee to any other site of employment regardless of distance with no more than a 6-month break in employment, and the employee accepts within 30 days of the offer or of the closing or layoff, whichever is later.
@@ -37,3 +37,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 100–379, § 2](https://www.govinfo.gov/link/plaw/100/public/379), Aug. 4, 1988, [102 Stat. 890](https://www.govinfo.gov/link/statute/102/890).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 100–379, § 11, Aug. 4, 1988, 102 Stat. 895, provided that: “This Act [enacting this chapter] shall take effect on the date which is 6 months after the date of enactment of this Act [Aug. 4, 1988], except that the authority of the Secretary of Labor under section 8 [section 2107 of this title] is effective upon enactment.”
+Short Title Pub. L. 100–379, § 1(a), Aug. 4, 1988, 102 Stat. 890, provided that: “This Act [enacting this chapter] may be cited as the ‘Worker Adjustment and Retraining Notification Act’.”

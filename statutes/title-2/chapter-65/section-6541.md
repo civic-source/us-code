@@ -3,17 +3,24 @@ title: "Section 6541 - Professional archivist; Secretary’s authority to obtain
 usc_title: 2
 usc_section: "6541"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6541"
-generated_at: "2026-11-23T21:25:21.360Z"
+generated_at: "2026-12-06T16:15:39.709Z"
 status: "active"
 ---
 
 # § 6541. Professional archivist; Secretary’s authority to obtain services from General Services Administration
 
-For each fiscal year (beginning with the fiscal year which ends September 30, 1982 ), the Secretary of the Senate is authorized to expend from the contingent fund of the Senate such amount as may be necessary to enable the Secretary to obtain from the General Services Administration the services of a professional archivist. Such services shall be obtained on a reimbursable basis and shall not be obtained except with the consent of the General Services Administration and the Committee on Rules and Administration.
+For each fiscal year (beginning with the fiscal year which ends September 30, 1982), the Secretary of the Senate is authorized to expend from the contingent fund of the Senate such amount as may be necessary to enable the Secretary to obtain from the General Services Administration the services of a professional archivist. Such services shall be obtained on a reimbursable basis and shall not be obtained except with the consent of the General Services Administration and the Committee on Rules and Administration.
 
 
 ## Source Credit
 
 *([Pub. L. 97–92, title I, § 125](https://www.govinfo.gov/link/plaw/97/public/92), Dec. 15, 1981, [95 Stat. 1198](https://www.govinfo.gov/link/statute/95/1198).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 61b–3 of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Reimbursement of Archivist of the United States for Expenditures for Project To Provide for Preservation of Records of Continuing Value of Senate; Payment, etc., of Amounts Pub. L. 97–257, title I, § 107, Sept. 10, 1982, 96 Stat. 850, provided that for the fiscal year ending Sept. 30, 1982, and for each of the next three succeeding fiscal years, the Secretary of the Senate was authorized to pay to the General Services Administration such amounts, not to exceed $300,000, needed to reimburse the Archivist of the United States for certain expenditures made to conduct a project to provide for the proper preservation of the Senate’s records of continuing value.

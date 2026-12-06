@@ -3,9 +3,9 @@ title: "Section 1301 - Agriculture, Department of: report of Secretary"
 usc_title: 44
 usc_section: "1301"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1301"
-generated_at: "2026-11-23T21:26:18.388Z"
+generated_at: "2026-12-06T16:16:34.297Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The annual report of the Secretary of Agriculture shall be submitted and printed
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1265](https://www.govinfo.gov/link/statute/82/1265); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 241 (Jan. 12, 1895, ch. 23, § 73, 28 Stat. 612).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” in last par.
+Statutory Notes and Related Subsidiaries
+Unavailability of Department Funds To Produce Part 2 of Annual Report Funds available to Department of Agriculture not to be used to produce part 2 of annual report of Secretary (known as the Yearbook of Agriculture), see title I of Pub. L. 103–111, 107 Stat. 1048, set out as a note under section 2207 of Title 7, Agriculture.

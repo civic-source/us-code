@@ -3,9 +3,9 @@ title: "Section 5031 - Definitions"
 usc_title: 18
 usc_section: "5031"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 5031"
-generated_at: "2026-11-23T21:25:44.247Z"
+generated_at: "2026-12-06T16:16:05.004Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ For the purposes of this chapter, a “juvenile” is a person who has not attai
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 857](https://www.govinfo.gov/link/statute/62/857); [Pub. L. 93–415, title V, § 501](https://www.govinfo.gov/link/plaw/93/public/415), Sept. 7, 1974, [88 Stat. 1133](https://www.govinfo.gov/link/statute/88/1133); [Pub. L. 103–322, title XI, § 110201(c)(1)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2012](https://www.govinfo.gov/link/statute/108/2012).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 921 (June 16, 1938, ch. 486, § 1, 52 Stat. 764). The phrase “who has not attained his eighteenth birthday” was substituted for “seventeen years of age or under” as more clearly reflecting congressional intent and administrative construction. The necessity of a definite fixing of the age of the juvenile was emphasized by Hon. Arthur J. Tuttle, United States district judge, Detroit, Mich., in a letter to the Committee on Revision of the Laws dated June 24, 1944. Words “an offense against the” was changed to “the violation of a” without change of substance. Minor change was made in translation of section references to “this chapter”.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 inserted before period at end “or a violation by such a person of section 922(x)”. 1974—Pub. L. 93–415 amended section generally, inserting “or for the purpose of proceedings and disposition under this chapter for an alleged act of juvenile delinquency, a person who has not attained his twenty-first birthday” after “eighteenth birthday,” and substituting “committed by a person prior to his eighteenth birthday which would have been a crime if committed by an adult”, for “committed by a juvenile and not punishable by death or life imprisonment.”
+Statutory Notes and Related Subsidiaries
+Repeals Pub. L. 93–415, title V, § 501, Sept. 7, 1974, 88 Stat. 1133, cited as a credit to this section, was repealed by Pub. L. 115–385, title III, § 307, Dec. 21, 2018, 132 Stat. 5152.

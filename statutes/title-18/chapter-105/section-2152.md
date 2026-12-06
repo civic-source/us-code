@@ -3,9 +3,9 @@ title: "Section 2152 - Fortifications, harbor defenses, or defensive sea areas"
 usc_title: 18
 usc_section: "2152"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2152"
-generated_at: "2026-11-23T21:25:44.115Z"
+generated_at: "2026-12-06T16:16:04.838Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever willfully trespasses upon, injures, or destroys any of the works or prop
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 799](https://www.govinfo.gov/link/statute/62/799); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 96 (Mar. 4, 1909, ch. 321, § 44, 35 Stat. 1097; Mar. 4, 1917, ch. 180, 39 Stat. 1194; May 22, 1917, ch. 20, § 19, 40 Stat. 89). Jurisdiction and venue provisions were omitted as unnecessary and inconsistent with Rule 18 of the Federal Rules of Criminal Procedure providing for prosecution where the offense is committed, and section 3238 of this title providing that trial of offenses committed outside any district shall be in the district where the offender is found, or into which he is first brought. Words “on conviction thereof” were omitted as surplusage as punishment cannot be imposed until conviction is had. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in last par.
+Executive Documents
+Executive Order No. 10361 Ex. Ord. No. 10361, June 12, 1952, 17 F.R. 5357, formerly set out under this section, which established the Whittier Defensive Sea Area, Alaska, was revoked by Ex. Ord. No. 11549, July 28, 1970, 35 F.R. 12191.

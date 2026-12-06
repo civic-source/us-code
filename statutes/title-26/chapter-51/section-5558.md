@@ -3,9 +3,9 @@ title: "Section 5558 - Authority of enforcement officers"
 usc_title: 26
 usc_section: "5558"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5558"
-generated_at: "2026-11-23T21:26:06.729Z"
+generated_at: "2026-12-06T16:16:23.058Z"
 status: "active"
 ---
 

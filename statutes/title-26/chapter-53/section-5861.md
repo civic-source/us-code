@@ -3,9 +3,9 @@ title: "Section 5861 - Prohibited acts"
 usc_title: 26
 usc_section: "5861"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5861"
-generated_at: "2026-11-23T21:26:06.748Z"
+generated_at: "2026-12-06T16:16:23.078Z"
 status: "active"
 ---
 
@@ -51,3 +51,10 @@ It shall be unlawful for any person—
 ## Source Credit
 
 *(Added [Pub. L. 90–618, title II, § 201](https://www.govinfo.gov/link/plaw/90/public/618), Oct. 22, 1968, [82 Stat. 1234](https://www.govinfo.gov/link/statute/82/1234).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5861, act Aug. 16, 1954, ch. 736, 68A Stat. 729, relating to penalties, was omitted in the general revision of this chapter by Pub. L. 90–618. Provisions similar to those comprising subsecs. (a), (b), (d), (g), (j), and (k) of this section were contained in prior sections of act Aug. 16, 1954, prior to the general revision of this chapter by Pub. L. 90–618, as follows: Present subsecs.: Prior sections (a) 5854. (b) 5851. (d) 5854. (g) 5852. (j) 5855. (k) 5853. The prior sections 5851 to 5853, act Aug. 16, 1954, ch. 736, are set out in 68A Stat. 728. The prior sections 5854 and 5855, Pub. L. 85–859, title II, § 203(i)(1), Sept. 2, 1958, are set out in 72 Stat. 1428. A prior section 5862, act Aug. 16, 1954, ch. 736, 68A Stat. 729, relating to the forfeiture and disposal of any firearm involved in any violation of the provisions of this chapter or any regulation promulgated thereunder, was omitted in the general revision of this chapter by Pub. L. 90–618. The provisions of prior section 5862 of this title are covered by section 5872 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of first month following October 1968, see section 207 of Pub. L. 90–618, set out as a note under section 5801 of this title.

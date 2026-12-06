@@ -3,9 +3,9 @@ title: "Section 10303 - Navy Reserve Policy Board"
 usc_title: 10
 usc_section: "10303"
 chapter: 1009
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10303"
-generated_at: "2026-11-23T21:25:33.026Z"
+generated_at: "2026-12-06T16:15:51.853Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ A Navy Reserve Policy Board shall be convened at least once annually at the seat
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(b)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2981](https://www.govinfo.gov/link/statute/108/2981); amended [Pub. L. 109–163, div. A, title V, § 515(b)(1)(DD)](https://www.govinfo.gov/link/plaw/109/public/163), (3)(H), Jan. 6, 2006, [119 Stat. 3233](https://www.govinfo.gov/link/statute/119/3233), 3234.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 5251(c) of this title, prior to repeal by Pub. L. 103–337, § 1661(a)(3)(A).
+Amendments 2006—Pub. L. 109–163, § 515(b)(3)(H), substituted “Navy Reserve” for “Naval Reserve” in section catchline. Pub. L. 109–163, § 515(b)(1)(DD), substituted “Navy Reserve” for “Naval Reserve” in two places in text.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

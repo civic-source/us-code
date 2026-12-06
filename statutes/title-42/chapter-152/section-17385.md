@@ -3,18 +3,18 @@ title: "Section 17385 - Smart grid interoperability framework"
 usc_title: 42
 usc_section: "17385"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17385"
-generated_at: "2026-11-23T21:26:33.793Z"
+generated_at: "2026-12-06T16:16:46.030Z"
 status: "active"
 ---
 
 # § 17385. Smart grid interoperability framework
 
-- **(a)** The Director of the National Institute of Standards and Technology shall have primary responsibility to coordinate the development of a framework that includes protocols and model standards for information management to achieve interoperability of smart grid devices and systems. Such protocols and standards shall further align policy, business, and technology approaches in a manner that would enable all electric resources, including demand-side resources, to contribute to an efficient, reliable electricity network. In developing such protocols and standards—
+- **(a)** Interoperability framework The Director of the National Institute of Standards and Technology shall have primary responsibility to coordinate the development of a framework that includes protocols and model standards for information management to achieve interoperability of smart grid devices and systems. Such protocols and standards shall further align policy, business, and technology approaches in a manner that would enable all electric resources, including demand-side resources, to contribute to an efficient, reliable electricity network. In developing such protocols and standards—
   - **(1)** the Director shall seek input and cooperation from the Commission, OEDER and its Smart Grid Task Force, the Smart Grid Advisory Committee, other relevant Federal and State agencies; and
   - **(2)** the Director shall also solicit input and cooperation from private entities interested in such protocols and standards, including but not limited to the Gridwise Architecture Council, the International Electrical and Electronics Engineers, the National Electric Reliability Organization recognized by the Federal Energy Regulatory Commission, and National Electrical Manufacturer’s Association.
-- **(b)** The framework developed under subsection (a) shall be flexible, uniform and technology neutral, including but not limited to technologies for managing smart grid information, and designed—
+- **(b)** Scope of framework The framework developed under subsection (a) shall be flexible, uniform and technology neutral, including but not limited to technologies for managing smart grid information, and designed—
   - **(1)** to accommodate traditional, centralized generation and transmission resources and consumer distributed resources, including distributed generation, renewable generation, energy storage, energy efficiency, and demand response and enabling devices and systems;
   - **(2)** to be flexible to incorporate—
     - **(A)** regional and organizational differences; and
@@ -23,11 +23,20 @@ status: "active"
     - **(A)** load reduction to reduce total electrical demand;
     - **(B)** adjustment of load to provide grid ancillary services; and
     - **(C)** in the event of a reliability crisis that threatens an outage, short-term load shedding to help preserve the stability of the grid; and
-  - **(4)** such voluntary standards should incorporate appropriate manufacturer lead time. 1 1 So in original. Does not fit with subsec. (b) introductory provisions.
-- **(c)** The Institute shall begin work pursuant to this section within 60 days of December 19, 2007 . The Institute shall provide and publish an initial report on progress toward recommended or consensus standards and protocols within 1 year after December 19, 2007 , further reports at such times as developments warrant in the judgment of the Institute, and a final report when the Institute determines that the work is completed or that a Federal role is no longer necessary.
-- **(d)** At any time after the Institute’s work has led to sufficient consensus in the Commission’s judgment, the Commission shall institute a rulemaking proceeding to adopt such standards and protocols as may be necessary to insure smart-grid functionality and interoperability in interstate transmission of electric power, and regional and wholesale electricity markets.
-- **(e)** There are authorized to be appropriated for the purposes of this section $5,000,000 to the Institute to support the activities required by this subsection 2 2 So in original. Probably should be “section”. for each of fiscal years 2008 through 2012.
+  - **(4)** such voluntary standards should incorporate appropriate manufacturer lead time.1 1 So in original. Does not fit with subsec. (b) introductory provisions.
+- **(c)** Timing of framework development The Institute shall begin work pursuant to this section within 60 days of December 19, 2007. The Institute shall provide and publish an initial report on progress toward recommended or consensus standards and protocols within 1 year after December 19, 2007, further reports at such times as developments warrant in the judgment of the Institute, and a final report when the Institute determines that the work is completed or that a Federal role is no longer necessary.
+- **(d)** Standards for interoperability in Federal jurisdiction At any time after the Institute’s work has led to sufficient consensus in the Commission’s judgment, the Commission shall institute a rulemaking proceeding to adopt such standards and protocols as may be necessary to insure smart-grid functionality and interoperability in interstate transmission of electric power, and regional and wholesale electricity markets.
+- **(e)** Authorization There are authorized to be appropriated for the purposes of this section $5,000,000 to the Institute to support the activities required by this subsection 2 2 So in original. Probably should be “section”. for each of fiscal years 2008 through 2012.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title XIII, § 1305](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1787](https://www.govinfo.gov/link/statute/121/1787).)*
+
+## Notes
+
+1 So in original. Does not fit with subsec. (b) introductory provisions.
+2 So in original. Probably should be “section”.
+Editorial Notes
+Codification December 19, 2007, referred to in subsec. (c), was in the original “enactment” and was translated as meaning the date of enactment of Pub. L. 110–140, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

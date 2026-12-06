@@ -3,18 +3,18 @@ title: "Section 3011 - Judicial enforcement"
 usc_title: 39
 usc_section: "3011"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3011"
-generated_at: "2026-11-23T21:26:12.780Z"
+generated_at: "2026-12-06T16:16:28.919Z"
 status: "active"
 ---
 
 # § 3011. Judicial enforcement
 
-- **(a)** Whenever the Postal Service believes that any person is mailing or causing to be mailed any sexually oriented advertisement in violation of section 3010 of this title , it may request the Attorney General to commence a civil action against such person in a district court of the United States. Upon a finding by the court of a violation of that section, the court may issue an order including one or more of the following provisions as the court deems just under the circumstances:
+- **(a)** Whenever the Postal Service believes that any person is mailing or causing to be mailed any sexually oriented advertisement in violation of section 3010 of this title, it may request the Attorney General to commence a civil action against such person in a district court of the United States. Upon a finding by the court of a violation of that section, the court may issue an order including one or more of the following provisions as the court deems just under the circumstances:
   - **(1)** a direction to the defendant to refrain from mailing any sexually oriented advertisement to a specific addressee, to any group of addressees, or to all persons;
   - **(2)** a direction to any postmaster to whom sexually oriented advertisements originating with such defendant are tendered for transmission through the mails to refuse to accept such advertisements for mailing; or
-  - **(3)** a direction to any postmaster at the office at which registered or certified letters or other letters or mail arrive, addressed to the defendant or his representative, to return the registered or certified letters or other letters or mail to the sender appropriately marked as being in response to mail in violation of section 3010 of this title , after the defendant, or his representative, has been notified and given reasonable opportunity to examine such letters or mail and to obtain delivery of mail which is clearly not connected with activity alleged to be in violation of section 3010 of this title .
+  - **(3)** a direction to any postmaster at the office at which registered or certified letters or other letters or mail arrive, addressed to the defendant or his representative, to return the registered or certified letters or other letters or mail to the sender appropriately marked as being in response to mail in violation of section 3010 of this title, after the defendant, or his representative, has been notified and given reasonable opportunity to examine such letters or mail and to obtain delivery of mail which is clearly not connected with activity alleged to be in violation of section 3010 of this title.
 - **(b)** The statement that remittances may be made to a person named in a sexually oriented advertisement is prima facie evidence that such named person is the principal, agent, or representative of the mailer for the receipt of remittances on his behalf. The court is not precluded from ascertaining the existence of the agency on the basis of any other evidence.
 - **(c)** In preparation for, or during the pendency of, a civil action under subsection (a) of this section, a district court of the United States, upon application therefor by the Attorney General and upon a showing of probable cause to believe the statute is being violated, may enter a temporary restraining order or preliminary injunction containing such terms as the court deems just, including, but not limited to, provisions enjoining the defendant from mailing any sexually oriented advertisement to any person or class of persons, directing any postmaster to refuse to accept such defendant’s sexually oriented advertisements for mailing, and directing the detention of the defendant’s incoming mail by any postmaster pending the conclusion of the judicial proceedings. Any action taken by a court under this subsection does not affect or determine any fact at issue in any other proceeding under this section.
 - **(d)** A civil action under this section may be brought in the judicial district in which the defendant resides, or has his principal place of business, or in any judicial district in which any sexually oriented advertisement mailed in violation of section 3010 has been delivered by mail according to the direction thereon.
@@ -23,3 +23,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 750](https://www.govinfo.gov/link/statute/84/750); [Pub. L. 106–168, title I, § 105(b)(2)(B)](https://www.govinfo.gov/link/plaw/106/public/168), Dec. 12, 1999, [113 Stat. 1811](https://www.govinfo.gov/link/statute/113/1811).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Subsec. (e). Pub. L. 106–168 substituted “3007” for “3006, 3007,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–168 effective 120 days after Dec. 12, 1999, see section 111 of Pub. L. 106–168, set out as a note under section 3001 of this title.
+Effective Date Section effective first day of sixth month which begins after Aug. 12, 1970, see section 15(b) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

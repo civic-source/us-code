@@ -3,9 +3,9 @@ title: "Section 1719 - Repair or replacement of certain prosthetic and other app
 usc_title: 38
 usc_section: "1719"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1719"
-generated_at: "2026-11-23T21:26:16.644Z"
+generated_at: "2026-12-06T16:16:31.479Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary may repair or replace any artificial limb, truss, brace, hearing a
 ## Source Credit
 
 *(Added [Pub. L. 87–850, § 1(a)](https://www.govinfo.gov/link/plaw/87/public/850), Oct. 23, 1962, [76 Stat. 1126](https://www.govinfo.gov/link/statute/76/1126), § 619; amended [Pub. L. 94–581, title II, § 210(a)(6)](https://www.govinfo.gov/link/plaw/94/public/581), Oct. 21, 1976, [90 Stat. 2862](https://www.govinfo.gov/link/statute/90/2862); renumbered § 1719 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 619 of this title as this section. Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. 1976—Pub. L. 94–581 substituted “belonging to such veteran” for “belonging to him”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–581 effective Oct. 21, 1976, see section 211 of Pub. L. 94–581, set out as a note under section 111 of this title.
+Effective Date Pub. L. 87–850, § 2, Oct. 23, 1962, 76 Stat. 1126, provided that: “The amendment made by this Act [enacting this section] shall apply only with respect to the repair or replacement of artificial limbs, trusses, braces, hearing aids, spectacles, and similar devices damaged or destroyed after the date of enactment of this Act [Oct. 23, 1962].”

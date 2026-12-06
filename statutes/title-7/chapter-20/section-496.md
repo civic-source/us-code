@@ -3,9 +3,9 @@ title: "Section 496 - Validity of other statutes dealing with same subject"
 usc_title: 7
 usc_section: "496"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 496"
-generated_at: "2026-11-23T21:25:27.962Z"
+generated_at: "2026-12-06T16:15:45.956Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This chapter shall not abrogate nor nullify any other statute, whether State or 
 ## Source Credit
 
 *(Mar. 3, 1927, ch. 309, § 3, [44 Stat. 1355](https://www.govinfo.gov/link/statute/44/1355).)*
+
+## Notes
+
+Editorial Notes
+Codification Section constitutes part of section 3 of act Mar. 3, 1927. Remainder of section 3 is classified to sections 494 and 495 of this title.

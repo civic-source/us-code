@@ -3,9 +3,9 @@ title: "Section 4991 - Congressional statement of purpose"
 usc_title: 42
 usc_section: "4991"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4991"
-generated_at: "2026-11-23T21:26:32.706Z"
+generated_at: "2026-12-06T16:16:45.109Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ This part provides for special emphasis and demonstration volunteer programs, to
 ## Source Credit
 
 *([Pub. L. 93–113, title I, § 121](https://www.govinfo.gov/link/plaw/93/public/113), Oct. 1, 1973, [87 Stat. 400](https://www.govinfo.gov/link/statute/87/400); [Pub. L. 98–288, § 11](https://www.govinfo.gov/link/plaw/98/public/288), May 21, 1984, [98 Stat. 191](https://www.govinfo.gov/link/statute/98/191); [Pub. L. 111–13, title II, § 2131](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1584](https://www.govinfo.gov/link/statute/123/1584).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Pub. L. 111–13 substituted “organizations” for “situations” in second sentence. 1984—Pub. L. 98–288 struck out “human, social, and environmental” after “broad range of”, and inserted at end “It is the further purpose of this part to provide technical and financial assistance to encourage voluntary organizations and volunteer efforts at the national, State, and local level.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–13 effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as a note under section 4950 of this title.

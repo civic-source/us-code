@@ -3,9 +3,9 @@ title: "Section 17703 - National defense considerations and qualification of tra
 usc_title: 40
 usc_section: "17703"
 chapter: 177
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 17703"
-generated_at: "2026-11-23T21:26:14.987Z"
+generated_at: "2026-12-06T16:16:32.352Z"
 status: "active"
 ---
 
@@ -13,14 +13,14 @@ status: "active"
 
 A transfer under this chapter shall not be made unless the Secretary of Defense determines that—
 
-  - **(1)** the Federal Government does not need to retain the property involved in the transfer for national defense purposes;
-  - **(2)** the transfer is in the public interest;
-  - **(3)** the person to whom the transfer is made is prepared and qualified to provide the communication service involved in the transfer without interruption; and
-  - **(4)** the long-lines communication facilities will not directly or indirectly be owned, operated, or controlled by a person that would legally be disqualified from holding a radio station license by section 310(a) of the Communications Act of 1934 ( 47 U.S.C. 310(a) ).
+- **(1)** the Federal Government does not need to retain the property involved in the transfer for national defense purposes;
+- **(2)** the transfer is in the public interest;
+- **(3)** the person to whom the transfer is made is prepared and qualified to provide the communication service involved in the transfer without interruption; and
+- **(4)** the long-lines communication facilities will not directly or indirectly be owned, operated, or controlled by a person that would legally be disqualified from holding a radio station license by section 310(a) of the Communications Act of 1934 (47 U.S.C. 310(a)).
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 17703 | 40:782. | Pub. L. 90–135, title I, § 202 , Nov. 14, 1967 , 81 Stat. 443 . |
+| 17703 | 40:782. | Pub. L. 90–135, title I, § 202, Nov. 14, 1967, 81 Stat. 443. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ Nov. 14, 1967
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1287](https://www.govinfo.gov/link/statute/116/1287).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 17703 40:782. Pub. L. 90–135, title I, § 202, Nov. 14, 1967, 81 Stat. 443.

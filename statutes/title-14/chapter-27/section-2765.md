@@ -3,9 +3,9 @@ title: "Section 2765 - Retroactive payment of pay and allowances delayed by admi
 usc_title: 14
 usc_section: "2765"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2765"
-generated_at: "2026-11-23T21:25:35.444Z"
+generated_at: "2026-12-06T16:15:53.720Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Under regulations prescribed by the Secretary, the Coast Guard may authorize ret
 ## Source Credit
 
 *(Added [Pub. L. 100–448, § 13(a)](https://www.govinfo.gov/link/plaw/100/public/448), Sept. 28, 1988, [102 Stat. 1844](https://www.govinfo.gov/link/statute/102/1844), § 513; renumbered § 2765, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 513 of this title as this section.

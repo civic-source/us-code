@@ -3,9 +3,9 @@ title: "Section 2246 - Evidence; depositions; affidavits"
 usc_title: 28
 usc_section: "2246"
 chapter: 153
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2246"
-generated_at: "2026-11-23T21:26:01.121Z"
+generated_at: "2026-12-06T16:16:16.893Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ On application for a writ of habeas corpus, evidence may be taken orally or by d
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 966](https://www.govinfo.gov/link/statute/62/966).)*
+
+## Notes
+
+Historical and Revision Notes This section is derived from H.R. 4232 introduced in the first session of the Seventy-ninth Congress by Chairman Sumners of the House Committee on the Judiciary. It clarifies existing practice without substantial change.

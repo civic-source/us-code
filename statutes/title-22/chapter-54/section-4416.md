@@ -3,9 +3,9 @@ title: "Section 4416 - Retention of interest"
 usc_title: 22
 usc_section: "4416"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4416"
-generated_at: "2026-11-23T21:25:58.645Z"
+generated_at: "2026-12-06T16:16:14.228Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, with the approval of the National En
 ## Source Credit
 
 *([Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. B, title XXIV, § 2411, Oct. 21, 1998, [112 Stat. 2681–831](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Foreign Relations Authorization Act, Fiscal Years 1998 and 1999, and also as part of the Foreign Affairs Reform and Restructuring Act of 1998 and the Omnibus Consolidated and Emergency Supplemental Appropriations Act, 1999, and not as part of the National Endowment for Democracy Act which comprises this subchapter.

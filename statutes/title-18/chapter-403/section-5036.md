@@ -3,9 +3,9 @@ title: "Section 5036 - Speedy trial"
 usc_title: 18
 usc_section: "5036"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 5036"
-generated_at: "2026-11-23T21:25:44.248Z"
+generated_at: "2026-12-06T16:16:05.005Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ If an alleged delinquent who is in detention pending trial is not brought to tri
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 858](https://www.govinfo.gov/link/statute/62/858); [Pub. L. 93–415, title V, § 506](https://www.govinfo.gov/link/plaw/93/public/415), Sept. 7, 1974, [88 Stat. 1136](https://www.govinfo.gov/link/statute/88/1136).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 926 (June 16, 1938, ch. 486, § 6, 52 Stat. 766). The words “foster homes” were inserted to remove any doubt as to the authority to commit to such foster homes in accordance with past and present administrative practice.
+Editorial Notes
+Amendments 1974—Pub. L. 93–415 amended section generally, substituting “Speedy trial” for “Contracts for support; payment” in section catchline, and substituting provisions relating to dismissal of information due to delay, for provisions relating to contracts with public or private agencies for custody and care of juvenile delinquents.
+Statutory Notes and Related Subsidiaries
+Repeals Pub. L. 93–415, title V, § 506, Sept. 7, 1974, 88 Stat. 1136, cited as a credit to this section, was repealed by Pub. L. 115–385, title III, § 307, Dec. 21, 2018, 132 Stat. 5152.

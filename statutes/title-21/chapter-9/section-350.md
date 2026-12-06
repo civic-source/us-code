@@ -3,15 +3,15 @@ title: "Section 350 - Vitamins and minerals"
 usc_title: 21
 usc_section: "350"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 350"
-generated_at: "2026-11-23T21:25:55.998Z"
+generated_at: "2026-12-06T16:16:11.157Z"
 status: "active"
 ---
 
 # § 350. Vitamins and minerals
 
-- **(a)**
+- **(a)** Authority and limitations of Secretary; applicability
   - **(1)** Except as provided in paragraph (2)—
     - **(A)** the Secretary may not establish, under section 321(n), 341, or 343 of this title, maximum limits on the potency of any synthetic or natural vitamin or mineral within a food to which this section applies;
     - **(B)** the Secretary may not classify any natural or synthetic vitamin or mineral (or combination thereof) as a drug solely because it exceeds the level of potency which the Secretary determines is nutritionally rational or useful;
@@ -19,11 +19,14 @@ status: "active"
       - **(i)** vitamin,
       - **(ii)** mineral, or
       - **(iii)** other ingredient of food,
-  - **(2)** Paragraph (1) shall not apply in the case of a vitamin, mineral, other ingredient of food, or food, which is represented for use by individuals in the treatment or management of specific diseases or disorders, by children, or by pregnant or lactating women. For purposes of this subparagraph, 1 1 So in original. Probably should be “paragraph”. the term “children” means individuals who are under the age of twelve years.
-- **(b)**
-  - **(1)** A food to which this section applies shall not be deemed under section 343 of this title to be misbranded solely because its label bears, in accordance with section 343(i)(2) of this title , all the ingredients in the food or its advertising contains references to ingredients in the food which are not vitamins or minerals.
-  - **(2)** The labeling for any food to which this section applies may not list its ingredients which are not dietary supplement ingredients described in section 321(ff) of this title (i) except as a part of a list of all the ingredients of such food, and (ii) unless such ingredients are listed in accordance with applicable regulations under section 343 of this title . To the extent that compliance with clause (i) of this subparagraph is impracticable or results in deception or unfair competition, exemptions shall be established by regulations promulgated by the Secretary.
-- **(c)**
+
+      within a food to which this section applies.
+
+  - **(2)** Paragraph (1) shall not apply in the case of a vitamin, mineral, other ingredient of food, or food, which is represented for use by individuals in the treatment or management of specific diseases or disorders, by children, or by pregnant or lactating women. For purposes of this subparagraph,1 1 So in original. Probably should be “paragraph”. the term “children” means individuals who are under the age of twelve years.
+- **(b)** Labeling and advertising requirements for foods
+  - **(1)** A food to which this section applies shall not be deemed under section 343 of this title to be misbranded solely because its label bears, in accordance with section 343(i)(2) of this title, all the ingredients in the food or its advertising contains references to ingredients in the food which are not vitamins or minerals.
+  - **(2)** The labeling for any food to which this section applies may not list its ingredients which are not dietary supplement ingredients described in section 321(ff) of this title (i) except as a part of a list of all the ingredients of such food, and (ii) unless such ingredients are listed in accordance with applicable regulations under section 343 of this title. To the extent that compliance with clause (i) of this subparagraph is impracticable or results in deception or unfair competition, exemptions shall be established by regulations promulgated by the Secretary.
+- **(c)** Definitions
   - **(1)** For purposes of this section, the term “food to which this section applies” means a food for humans which is a food for special dietary use—
     - **(A)** which is or contains any natural or synthetic vitamin or mineral, and
     - **(B)** which—
@@ -38,3 +41,12 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1938, ch. 675, § 411, as added [Pub. L. 94–278, title V, § 501(a)](https://www.govinfo.gov/link/plaw/94/public/278), Apr. 22, 1976, [90 Stat. 410](https://www.govinfo.gov/link/statute/90/410); amended [Pub. L. 103–417](https://www.govinfo.gov/link/plaw/103/public/417), §§ 3(c), 7(d), Oct. 25, 1994, [108 Stat. 4328](https://www.govinfo.gov/link/statute/108/4328), 4331.)*
+
+## Notes
+
+1 So in original. Probably should be “paragraph”.
+Editorial Notes
+Amendments 1994—Subsec. (b)(2). Pub. L. 103–417, § 7(d), redesignated subpar. (A) as par. (2), substituted “dietary supplement ingredients described in section 321(ff) of this title” for “vitamins or minerals”, and struck out former subpar. (B), which read as follows: “Notwithstanding the provisions of subparagraph (A), the labeling and advertising for any food to which this section applies may not give prominence to or emphasize ingredients which are not— “(i) vitamins, “(ii) minerals, or “(iii) represented as a source of vitamins or minerals.” Subsec. (c)(1)(B)(i). Pub. L. 103–417, § 3(c)(1), inserted “powder, softgel, gelcap,” after “capsule,”. Subsec. (c)(1)(B)(ii). Pub. L. 103–417, § 3(c)(2), struck out “does not simulate and” after “in such a form,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment For provision that dietary supplements may be labeled after Oct. 25, 1994, in accordance with amendments made by section 7(d) of Pub. L. 103–417, and shall be so labeled after Dec. 31, 1996, see section 7(e) of Pub. L. 103–417, set out as a note under section 343 of this title.
+Amendment of Inconsistent Regulations by Secretary Pub. L. 94–278, title V, § 501(b), Apr. 22, 1976, 90 Stat. 411, as amended by Pub. L. 96–88, title V, § 509(b), Oct. 17, 1979, 93 Stat. 695, provided that: “The Secretary of Health and Human Services shall amend any regulation promulgated under the Federal Food, Drug, and Cosmetic Act [this chapter] which is inconsistent with section 411 of such Act [section 350 of this title] (as added by subsection (a)) and such amendments shall be promulgated in accordance with section 553 of title 5, United States Code.”

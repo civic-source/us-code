@@ -3,9 +3,9 @@ title: "Section 286w - Denial of membership or other status in Fund for Palestin
 usc_title: 22
 usc_section: "286w"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286w"
-generated_at: "2026-11-23T21:25:58.364Z"
+generated_at: "2026-12-06T16:16:13.713Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is the policy of the United States that the Palestine Liberation Organization
 ## Source Credit
 
 *(July 31, 1945, ch. 339, § 37, as added [Pub. L. 96–389, § 7](https://www.govinfo.gov/link/plaw/96/public/389), Oct. 7, 1980, [94 Stat. 1554](https://www.govinfo.gov/link/statute/94/1554).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 7, 1980, see section 12 of Pub. L. 96–389, set out as a note under section 286s of this title.

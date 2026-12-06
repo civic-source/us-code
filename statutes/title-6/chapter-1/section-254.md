@@ -3,9 +3,9 @@ title: "Section 254 - Employee discipline"
 usc_title: 6
 usc_section: "254"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 254"
-generated_at: "2026-11-23T21:25:25.772Z"
+generated_at: "2026-12-06T16:15:43.197Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, the Secretary may impose disciplinar
 ## Source Credit
 
 *([Pub. L. 107–296, title IV, § 444](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2194](https://www.govinfo.gov/link/statute/116/2194); [Pub. L. 114–125, title VIII, § 802(g)(1)(B)(v)(III)](https://www.govinfo.gov/link/plaw/114/public/125), Feb. 24, 2016, [130 Stat. 212](https://www.govinfo.gov/link/statute/130/212).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Pub. L. 114–125 amended section generally. Prior to amendment, text read as follows: “The Under Secretary for Border and Transportation Security may, notwithstanding any other provision of law, impose disciplinary action, including termination of employment, pursuant to policies and procedures applicable to employees of the Federal Bureau of Investigation, on any employee of the Bureau of Border Security who willfully deceives the Congress or agency leadership on any matter.”

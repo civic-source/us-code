@@ -3,9 +3,9 @@ title: "Section 1505 - Payment of pension during confinement in penal institutio
 usc_title: 38
 usc_section: "1505"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1505"
-generated_at: "2026-11-23T21:26:16.603Z"
+generated_at: "2026-12-06T16:16:31.364Z"
 status: "active"
 ---
 
@@ -17,4 +17,12 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1134](https://www.govinfo.gov/link/statute/72/1134), § 505; [Pub. L. 94–169, title I, § 106(9)](https://www.govinfo.gov/link/plaw/94/public/169) –(11), Dec. 23, 1975, [89 Stat. 1017](https://www.govinfo.gov/link/statute/89/1017); renumbered § 1505 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(a)(1), (b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 403–406](https://www.govinfo.gov/link/statute/105/403); [Pub. L. 109–461, title X, § 1002(a)](https://www.govinfo.gov/link/plaw/109/public/461), Dec. 22, 2006, [120 Stat. 3464](https://www.govinfo.gov/link/statute/120/3464).)*
+*([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1134](https://www.govinfo.gov/link/statute/72/1134), § 505; [Pub. L. 94–169, title I, § 106(9)](https://www.govinfo.gov/link/plaw/94/public/169)–(11), Dec. 23, 1975, [89 Stat. 1017](https://www.govinfo.gov/link/statute/89/1017); renumbered § 1505 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(a)(1), (b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 403–406](https://www.govinfo.gov/link/statute/105/403); [Pub. L. 109–461, title X, § 1002(a)](https://www.govinfo.gov/link/plaw/109/public/461), Dec. 22, 2006, [120 Stat. 3464](https://www.govinfo.gov/link/statute/120/3464).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 1505 was renumbered section 3105 of this title. Another prior section 1505, Pub. L. 85–857, Sept. 2, 1958, 72 Stat. 1172; Pub. L. 94–502, title I, § 104(5), Oct. 15, 1976, 90 Stat. 2384, related to leaves of absence to veterans pursuing a course of vocational rehabilitation training under chapter 31 of this title, prior to the general revision of chapter 31 of this title by Pub. L. 96–466. Section 802(a)(3) of Pub. L. 96–466, set out as an Effective Date note under section 3100 of this title, provided that this prior section 1505 continue in effect until Mar. 31, 1981. See section 3110 of this title.
+Amendments 2006—Subsec. (a). Pub. L. 109–461 substituted “local, or other penal institution or correctional facility” for “or local penal institution”. 1991—Pub. L. 102–83, § 5(a), renumbered section 505 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(a)(1), substituted “administered by the Secretary” for “administered by the Veterans’ Administration”. Subsecs. (b), (c). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. 1975—Subsec. (a). Pub. L. 94–169, § 106(9), substituted “such individual’s” for “his” wherever appearing. Subsec. (b). Pub. L. 94–169, § 106(10), substituted “such veteran’s spouse” for “his wife”. Subsec. (c). Pub. L. 94–169, § 106(11), substituted “surviving spouse” for “widow” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1975 Amendment Pub. L. 94–169, title I, § 106, Dec. 23, 1975, 89 Stat. 1017, provided that the amendment made by that section is effective Jan. 1, 1976.

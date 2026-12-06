@@ -3,15 +3,15 @@ title: "Section 4402 - Smokeless tobacco warning"
 usc_title: 15
 usc_section: "4402"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4402"
-generated_at: "2026-11-23T21:25:39.990Z"
+generated_at: "2026-12-06T16:15:58.633Z"
 status: "active"
 ---
 
 # § 4402. Smokeless tobacco warning
 
-- **(a)**
+- **(a)** General rule
   - **(1)** It shall be unlawful for any person to manufacture, package, sell, offer to sell, distribute, or import for sale or distribution within the United States any smokeless tobacco product unless the product package bears, in accordance with the requirements of this chapter, one of the following labels: WARNING: This product can cause mouth cancer. WARNING: This product can cause gum disease and tooth loss. WARNING: This product is not a safe alternative to cigarettes. WARNING: Smokeless tobacco is addictive.
   - **(2)** Each label statement required by paragraph (1) shall be—
     - **(A)** located on the 2 principal display panels of the package, and each label statement shall comprise at least 30 percent of each such display panel; and
@@ -22,7 +22,7 @@ status: "active"
     - **(A)** contains a warning label;
     - **(B)** is supplied to the retailer by a license- or permit-holding tobacco product manufacturer, importer, or distributor; and
     - **(C)** is not altered by the retailer in a way that is material to the requirements of this subsection.
-- **(b)**
+- **(b)** Required labels
   - **(1)** It shall be unlawful for any tobacco product manufacturer, packager, importer, distributor, or retailer of smokeless tobacco products to advertise or cause to be advertised within the United States any smokeless tobacco product unless its advertising bears, in accordance with the requirements of this section, one of the labels specified in subsection (a).
   - **(2)**
     - **(A)** Each label statement required by subsection (a) in smokeless tobacco advertising shall comply with the standards set forth in this paragraph.
@@ -41,10 +41,19 @@ status: "active"
       - **(i)** will provide for the equal distribution and display on packaging and the rotation required in advertising under this subsection; and
       - **(ii)** assures that all of the labels required under this section will be displayed by the tobacco product manufacturer, importer, distributor, or retailer at the same time.
     - **(D)** This paragraph applies to a retailer only if that retailer is responsible for or directs the label statements under this section, unless the retailer displays, in a location open to the public, an advertisement that does not contain a warning label or has been altered by the retailer in a way that is material to the requirements of this subsection.
-  - **(4)** The Secretary may, through a rulemaking under section 553 of title 5 , adjust the format and type sizes for the label statements required by this section; the text, format, and type sizes of any required tar, nicotine yield, or other constituent disclosures; or the text, format, and type sizes for any other disclosures required under the Federal Food, Drug, and Cosmetic Act [ 21 U.S.C. 301 et seq.]. The text of any such label statements or disclosures shall be required to appear only within the 20 percent area of advertisements provided by paragraph (2). The Secretary shall promulgate regulations which provide for adjustments in the format and type sizes of any text required to appear in such area to ensure that the total text required to appear by law will fit within such area.
-- **(c)** It is unlawful to advertise smokeless tobacco on any medium of electronic communications subject to the jurisdiction of the Federal Communications Commission.
-- **(d)** The Secretary may, by a rulemaking conducted under section 553 of title 5 , adjust the format, type size, and text of any of the label requirements, require color graphics to accompany the text, increase the required label area from 30 percent up to 50 percent of the front and rear panels of the package, or establish the format, type size, and text of any other disclosures required under the Federal Food, Drug, and Cosmetic Act, if the Secretary finds that such a change would promote greater public understanding of the risks associated with the use of smokeless tobacco products.
+  - **(4)** The Secretary may, through a rulemaking under section 553 of title 5, adjust the format and type sizes for the label statements required by this section; the text, format, and type sizes of any required tar, nicotine yield, or other constituent disclosures; or the text, format, and type sizes for any other disclosures required under the Federal Food, Drug, and Cosmetic Act [21 U.S.C. 301 et seq.]. The text of any such label statements or disclosures shall be required to appear only within the 20 percent area of advertisements provided by paragraph (2). The Secretary shall promulgate regulations which provide for adjustments in the format and type sizes of any text required to appear in such area to ensure that the total text required to appear by law will fit within such area.
+- **(c)** Television and radio advertising It is unlawful to advertise smokeless tobacco on any medium of electronic communications subject to the jurisdiction of the Federal Communications Commission.
+- **(d)** Authority to revise warning label statements The Secretary may, by a rulemaking conducted under section 553 of title 5, adjust the format, type size, and text of any of the label requirements, require color graphics to accompany the text, increase the required label area from 30 percent up to 50 percent of the front and rear panels of the package, or establish the format, type size, and text of any other disclosures required under the Federal Food, Drug, and Cosmetic Act, if the Secretary finds that such a change would promote greater public understanding of the risks associated with the use of smokeless tobacco products.
 
 ## Source Credit
 
 *([Pub. L. 99–252, § 3](https://www.govinfo.gov/link/plaw/99/public/252), Feb. 27, 1986, [100 Stat. 30](https://www.govinfo.gov/link/statute/100/30); [Pub. L. 111–31, div. A, title II](https://www.govinfo.gov/link/plaw/111/public/31), §§ 204(a), 205(a), June 22, 2009, [123 Stat. 1846](https://www.govinfo.gov/link/statute/123/1846), 1848.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Food, Drug, and Cosmetic Act, referred to in subsecs. (b)(4) and (d), is act June 25, 1938, ch. 675, 52 Stat. 1040, which is classified generally to chapter 9 (§ 301 et seq.) of Title 21, Food and Drugs. For complete classification of this Act to the Code, see section 301 of Title 21 and Tables.
+Amendments 2009—Pub. L. 111–31, § 204(a), amended section generally. Prior to amendment, section consisted of subsecs. (a) to (f) relating to smokeless tobacco warning labels and television and radio advertising. Subsec. (d). Pub. L. 111–31, § 205(a), amended section as amended by Pub. L. 111–31, § 204, by adding subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Pub. L. 111–31, div. A, title II, § 204(b), June 22, 2009, 123 Stat. 1848, provided that: “The amendment made by subsection (a) [amending this section] shall take effect 12 months after the date of enactment of this Act [June 22, 2009]. Such effective date shall be with respect to the date of manufacture, provided that, in any case, beginning 30 days after such effective date, a manufacturer shall not introduce into the domestic commerce of the United States any product, irrespective of the date of manufacture, that is not in conformance with section 3 of the Comprehensive Smokeless Tobacco Health Education Act of 1986 (15 U.S.C. 4402), as amended by subsection (a).”
+Effective Date Subsec. (a) effective one year after Feb. 27, 1986, and subsecs. (b) to (e) effective Feb. 27, 1986, see section 11 of Pub. L. 99–252, set out as a note under section 4401 of this title.

@@ -3,17 +3,26 @@ title: "Section 3031 - Director of the National Counterintelligence and Security
 usc_title: 50
 usc_section: "3031"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3031"
-generated_at: "2026-11-23T21:26:38.995Z"
+generated_at: "2026-12-06T16:16:50.892Z"
 status: "active"
 ---
 
 # § 3031. Director of the National Counterintelligence and Security Center
 
-- **(a)** The Director of the National Counterintelligence and Security Center appointed under section 902 of the Counterintelligence Enhancement Act of 2002 ( 50 U.S.C. 3382 ) is a component of the Office of the Director of National Intelligence.
-- **(b)** The Director of the National Counterintelligence and Security Center shall perform the duties provided in the Counterintelligence Enhancement Act of 2002 and such other duties as may be prescribed by the Director of National Intelligence or specified by law.
+- **(a)** Director of the National Counterintelligence and Security Center The Director of the National Counterintelligence and Security Center appointed under section 902 of the Counterintelligence Enhancement Act of 2002 (50 U.S.C. 3382) is a component of the Office of the Director of National Intelligence.
+- **(b)** Duties The Director of the National Counterintelligence and Security Center shall perform the duties provided in the Counterintelligence Enhancement Act of 2002 and such other duties as may be prescribed by the Director of National Intelligence or specified by law.
 
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title I, § 103F, as added [Pub. L. 108–458, title I, § 1011(a)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3660](https://www.govinfo.gov/link/statute/118/3660); amended [Pub. L. 115–31, div. N, title IV, § 401(e)(1)](https://www.govinfo.gov/link/plaw/115/public/31), May 5, 2017, [131 Stat. 819](https://www.govinfo.gov/link/statute/131/819).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Counterintelligence Enhancement Act of 2002, referred to in subsec. (b), is title IX of Pub. L. 107–306, Nov. 27, 2002, 116 Stat. 2432. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 403–3f of this title prior to editorial reclassification and renumbering as this section.
+Amendments Pub. L. 115–31, § 401(e)(1)(A), substituted “Director of the National Counterintelligence and Security Center” for “National Counterintelligence Executive” in section catchline. Subsec. (a). Pub. L. 115–31, § 401(e)(1)(B), substituted “Director of the National Counterintelligence and Security Center” for “National Counterintelligence Executive” in heading and “Director of the National Counterintelligence and Security Center appointed under section 902 of the Counterintelligence Enhancement Act of 2002 (50 U.S.C. 3382)” for “National Counterintelligence Executive under section 902 of the Counterintelligence Enhancement Act of 2002” in text. Subsec. (b). Pub. L. 115–31, § 401(e)(1)(C), substituted “Director of the National Counterintelligence and Security Center” for “National Counterintelligence Executive”.
+Statutory Notes and Related Subsidiaries
+Effective Date For Determination by President that section take effect on Apr. 21, 2005, see Memorandum of President of the United States, Apr. 21, 2005, 70 F.R. 23925, set out as a note under section 3001 of this title. Section effective not later than six months after Dec. 17, 2004, except as otherwise expressly provided, see section 1097(a) of Pub. L. 108–458, set out in an Effective Date of 2004 Amendment; Transition Provisions note under section 3001 of this title.

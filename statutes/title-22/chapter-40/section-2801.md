@@ -3,9 +3,9 @@ title: "Section 2801 - Congressional findings"
 usc_title: 22
 usc_section: "2801"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2801"
-generated_at: "2026-11-23T21:25:58.573Z"
+generated_at: "2026-12-06T16:16:14.127Z"
 status: "active"
 ---
 

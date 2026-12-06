@@ -3,9 +3,9 @@ title: "Section 511k - Penalty for violations"
 usc_title: 7
 usc_section: "511k"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 511k"
-generated_at: "2026-11-23T21:25:27.971Z"
+generated_at: "2026-12-06T16:15:45.965Z"
 status: "active"
 ---
 

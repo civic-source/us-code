@@ -3,9 +3,9 @@ title: "Section 1902 - Humane methods"
 usc_title: 7
 usc_section: "1902"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1902"
-generated_at: "2026-11-23T21:25:28.187Z"
+generated_at: "2026-12-06T16:15:46.191Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ No method of slaughtering or handling in connection with slaughtering shall be d
 ## Source Credit
 
 *([Pub. L. 85–765, § 2](https://www.govinfo.gov/link/plaw/85/public/765), Aug. 27, 1958, [72 Stat. 862](https://www.govinfo.gov/link/statute/72/862); [Pub. L. 95–445, § 5(a)](https://www.govinfo.gov/link/plaw/95/public/445), Oct. 10, 1978, [92 Stat. 1069](https://www.govinfo.gov/link/statute/92/1069).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Par. (b). Pub. L. 95–445 inserted “and handling in connection with such slaughtering” at end.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–445 effective one year after Oct. 10, 1978, and nonapplicability during not to exceed additional 18 months in hardship cases, see sec. 7 of Pub. L. 95–445 set out as a note under section 603 of Title 21, Food and Drugs.

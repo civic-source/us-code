@@ -3,9 +3,9 @@ title: "Section 2612 - Definitions"
 usc_title: 7
 usc_section: "2612"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2612"
-generated_at: "2026-11-23T21:25:28.301Z"
+generated_at: "2026-12-06T16:15:46.355Z"
 status: "active"
 ---
 
@@ -24,3 +24,8 @@ As used in this chapter:
 ## Source Credit
 
 *([Pub. L. 91–670, title III, § 303](https://www.govinfo.gov/link/plaw/91/public/670), Jan. 11, 1971, [84 Stat. 2041](https://www.govinfo.gov/link/statute/84/2041); [Pub. L. 101–624, title XIX, § 1937](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3866](https://www.govinfo.gov/link/statute/104/3866).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Subsec. (c). Pub. L. 101–624, § 1937(1), substituted “50” for “forty-eight contiguous” and inserted before the period at the end “, and grown in foreign countries and imported into the United States”. Subsec. (g). Pub. L. 101–624, § 1937(2), added subsec. (g).

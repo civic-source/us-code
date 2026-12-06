@@ -3,9 +3,9 @@ title: "Section 57108 - Consideration of ballast and equipment in determining se
 usc_title: 46
 usc_section: "57108"
 chapter: 571
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 57108"
-generated_at: "2026-11-23T21:26:37.323Z"
+generated_at: "2026-12-06T16:16:49.607Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Maritime Administration may not sell a vessel until its ballast and equipmen
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 57108 | 46 App.:864b. | June 29, 1949, ch. 281, § 1 (proviso), 63 Stat. 349 ; Pub. L. 97–31, § 12(36) , Aug. 6, 1981 , 95 Stat. 156 . |
+| 57108 | 46 App.:864b. | June 29, 1949, ch. 281, § 1 (proviso), 63 Stat. 349; Pub. L. 97–31, § 12(36), Aug. 6, 1981, 95 Stat. 156. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ Aug. 6, 1981
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1661](https://www.govinfo.gov/link/statute/120/1661).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 57108 46 App.:864b. June 29, 1949, ch. 281, § 1 (proviso), 63 Stat. 349; Pub. L. 97–31, § 12(36), Aug. 6, 1981, 95 Stat. 156.

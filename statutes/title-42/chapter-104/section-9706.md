@@ -3,9 +3,9 @@ title: "Section 9706 - Dissemination of information"
 usc_title: 42
 usc_section: "9706"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9706"
-generated_at: "2026-11-23T21:26:33.276Z"
+generated_at: "2026-12-06T16:16:45.630Z"
 status: "active"
 ---
 

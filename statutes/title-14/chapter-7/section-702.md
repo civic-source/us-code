@@ -3,9 +3,9 @@ title: "Section 702 - State Department"
 usc_title: 14
 usc_section: "702"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 702"
-generated_at: "2026-11-23T21:25:35.380Z"
+generated_at: "2026-12-06T16:15:53.662Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Coast Guard, through the Secretary, may exchange information, through the Se
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 505](https://www.govinfo.gov/link/statute/63/505), § 142; renumbered § 702, [Pub. L. 115–282, title I, § 106(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4203](https://www.govinfo.gov/link/statute/132/4203).)*
+
+## Notes
+
+Historical and Revision Notes Because of the numerous situations in which it is necessary for the Coast Guard to deal with foreign governments, particularly in the field of safety of life and property at sea, the Coast Guard and the State Department agree that a provision such as this is desirable. The international character of many Coast Guard functions makes it more and more necessary for the Service to be an initiating or participating agency in international collaboration. Examples of international meetings concerned with matters affecting the Coast Guard include those which dealt with the International Rules of the Road, international load lines, the International Code of Signals, safety at sea, and international telecommunications. It is highly desirable that there be a clear-cut legislative expression of Coast Guard cooperation with the State Department on proposed international conferences dealing with various phases of Coast Guard activities, such as aids to navigation, life-saving equipment, navigation and communication equipment other than radio communication, regulation of dangerous cargoes, international rules of the road, safety requirements and equipment of transoceanic aircraft and vessels, and safe manning standards and efficiency of personnel employed on transoceanic aircraft and vessels. Provisions for similar relationship between the Civil Aeronautical Board and the State Department appear in the act of June 23, 1938, as amended, 52 Stat. 984 (title 49, U.S.C., 1946 ed., §§ 425(c), 602). 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 702 was renumbered section 3702 of this title.
+Amendments 2018—Pub. L. 115–282 renumbered section 142 of this title as this section.

@@ -3,9 +3,9 @@ title: "Section 206 - Standard gauge for sheet and plate iron and steel"
 usc_title: 15
 usc_section: "206"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 206"
-generated_at: "2026-11-23T21:25:39.612Z"
+generated_at: "2026-12-06T16:15:58.162Z"
 status: "active"
 ---
 
@@ -66,3 +66,8 @@ For the purpose of securing uniformity the following is established as the only 
 ## Source Credit
 
 *(Mar. 3, 1893, ch. 221, § 1, [27 Stat. 746](https://www.govinfo.gov/link/statute/27/746).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this act”, meaning act Mar. 3, 1893, ch. 221, 27 Stat. 746, which is classified to sections 206 to 208 of this title.

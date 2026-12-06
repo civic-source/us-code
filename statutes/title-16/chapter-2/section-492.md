@@ -3,9 +3,9 @@ title: "Section 492 - Earth, stone, and timber for Departments of the Army and N
 usc_title: 16
 usc_section: "492"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 492"
-generated_at: "2026-11-23T21:25:51.650Z"
+generated_at: "2026-12-06T16:16:07.189Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ On and after March 4, 1915 the Secretary of Agriculture, under regulations to be
 ## Source Credit
 
 *(Mar. 4, 1915, ch. 144, [38 Stat. 1100](https://www.govinfo.gov/link/statute/38/1100); Mar. 3, 1925, ch. 467, § 13, [43 Stat. 1197](https://www.govinfo.gov/link/statute/43/1197); May 29, 1928, ch. 901, § 1(98), [45 Stat. 993](https://www.govinfo.gov/link/statute/45/993); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+Codification The first sentence of this section is from act Mar. 4, 1915, and the last sentence is from act Mar. 3, 1925.
+Amendments 1928—Act May 29, 1928, struck out provision which required the Secretary of Agriculture to submit with his annual estimates a report of the quantity and market value of earth, stone, and timber furnished.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued military Department of the Army under administrative supervision of Secretary of the Army.

@@ -3,17 +3,23 @@ title: "Section 2706 - Effective date"
 usc_title: 19
 usc_section: "2706"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2706"
-generated_at: "2026-11-23T21:25:42.830Z"
+generated_at: "2026-12-06T16:16:01.713Z"
 status: "active"
 ---
 
 # § 2706. Effective date
 
-- **(a)** This chapter shall take effect on August 5, 1983 .
-- **(b)** Repealed. Pub. L. 101–382, title II, § 211 , Aug. 20, 1990 , 104 Stat. 655 .
+- **(a)** This chapter shall take effect on August 5, 1983.
+- **(b)** Repealed. Pub. L. 101–382, title II, § 211, Aug. 20, 1990, 104 Stat. 655.
 
 ## Source Credit
 
 *([Pub. L. 98–67, title II, § 218](https://www.govinfo.gov/link/plaw/98/public/67), Aug. 5, 1983, [97 Stat. 395](https://www.govinfo.gov/link/statute/97/395); [Pub. L. 101–382, title II, § 211](https://www.govinfo.gov/link/plaw/101/public/382), Aug. 20, 1990, [104 Stat. 655](https://www.govinfo.gov/link/statute/104/655).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this subtitle” meaning subtitle A (§§ 211–218) of title II of Pub. L. 98–67 which enacted this chapter, amended section 1202 of this title, repealed section 2582 of this title, and enacted provisions set out as notes under sections 1202, 1319, 2251, and 2703 of this title and section 1311 of Title 33, Navigation and Navigable Waters. For complete classification of subtitle A to the Code, see Tables.
+Amendments 1990—Subsec. (b). Pub. L. 101–382 struck out subsec. (b) which related to termination of duty-free treatment. Notwithstanding directory language repealing “section 218 of the Caribbean Basin Economic Recovery Act (19 U.S.C. 2706(b))”, amendment was executed by repealing subsec. (b) to reflect the probable intent of Congress in view of catchline for section 211 of Pub. L. 101–382 which read “Repeal of termination date on duty-free treatment under the Act”.

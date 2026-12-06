@@ -3,17 +3,22 @@ title: "Section 9689 - Reference"
 usc_title: 22
 usc_section: "9689"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9689"
-generated_at: "2026-11-23T21:25:58.786Z"
+generated_at: "2026-12-06T16:16:14.454Z"
 status: "active"
 ---
 
 # § 9689. Reference
 
-With respect to any function transferred under this subchapter (including under a reorganization plan under section 9682 of this title ) and exercised on or after October 5, 2018 , reference in any other Federal law to any department, commission, or agency or any officer or office the functions of which are so transferred shall be deemed to refer to the Corporation or official or component of the Corporation to which that function is so transferred.
+With respect to any function transferred under this subchapter (including under a reorganization plan under section 9682 of this title) and exercised on or after October 5, 2018, reference in any other Federal law to any department, commission, or agency or any officer or office the functions of which are so transferred shall be deemed to refer to the Corporation or official or component of the Corporation to which that function is so transferred.
 
 
 ## Source Credit
 
 *([Pub. L. 115–254, div. F, title VI, § 1469](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3515](https://www.govinfo.gov/link/statute/132/3515).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title VI (§§ 1461–1470) of div. F of Pub. L. 115–254, Oct. 5, 2018, 132 Stat. 3510, which is classified principally to this subchapter and which repealed title IV of chapter 2 of part I of the Foreign Assistance Act of 1961 (22 U.S.C. 2191 et seq.), other than subsections (g), (l), (m), and (n) of section 237 thereof (22 U.S.C. 2197(g), (l), (m), (n)), among other amendments. For complete classification of title VI to the Code, see Tables.

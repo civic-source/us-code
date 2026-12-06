@@ -3,18 +3,18 @@ title: "Section 15922 - Consultation regarding oil and gas leasing on public lan
 usc_title: 42
 usc_section: "15922"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15922"
-generated_at: "2026-11-23T21:26:33.685Z"
+generated_at: "2026-12-06T16:16:45.929Z"
 status: "active"
 ---
 
 # § 15922. Consultation regarding oil and gas leasing on public land
 
-- **(a)** Not later than 180 days after August 8, 2005 , the Secretary of the Interior and the Secretary of Agriculture shall enter into a memorandum of understanding regarding oil and gas leasing on—
+- **(a)** In general Not later than 180 days after August 8, 2005, the Secretary of the Interior and the Secretary of Agriculture shall enter into a memorandum of understanding regarding oil and gas leasing on—
   - **(1)** public land under the jurisdiction of the Secretary of the Interior; and
   - **(2)** National Forest System land under the jurisdiction of the Secretary of Agriculture.
-- **(b)** The memorandum of understanding shall include provisions that—
+- **(b)** Contents The memorandum of understanding shall include provisions that—
   - **(1)** establish administrative procedures and lines of authority that ensure timely processing of—
     - **(A)** oil and gas lease applications;
     - **(B)** surface use plans of operation, including steps for processing surface use plans; and

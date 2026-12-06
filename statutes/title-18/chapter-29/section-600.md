@@ -3,9 +3,9 @@ title: "Section 600 - Promise of employment or other benefit for political activ
 usc_title: 18
 usc_section: "600"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 600"
-generated_at: "2026-11-23T21:25:43.973Z"
+generated_at: "2026-12-06T16:16:04.703Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever, directly or indirectly, promises any employment, position, compensation
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 721](https://www.govinfo.gov/link/statute/62/721); [Pub. L. 92–225, title II, § 202](https://www.govinfo.gov/link/plaw/92/public/225), Feb. 7, 1972, [86 Stat. 9](https://www.govinfo.gov/link/statute/86/9); [Pub. L. 94–453, § 3](https://www.govinfo.gov/link/plaw/94/public/453), Oct. 2, 1976, [90 Stat. 1517](https://www.govinfo.gov/link/statute/90/1517); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 61b, 61g (Aug. 2, 1939, 11:50 a.m., E.S.T., ch. 410, §§ 3, 8, 53 Stat. 1147, 1148). This section consolidates sections 61b and 61g of title 18, U.S.C., 1940 ed. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”. 1976—Pub. L. 94–453 substituted $10,000 for $1,000 maximum allowable fine. 1972—Pub. L. 92–225 struck out “work,” after “position,”, inserted “contract, appointment,” after “compensation,” and “or any special consideration in obtaining any such benefit,” after “Act of Congress,”, and substituted “in connection with any general or special election to any political office, or in connection with any primary election or political convention or caucus held to select candidates for any political office” for “in any election”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–225 effective Dec. 31, 1971, or sixty days after date of enactment [Feb. 7, 1972], whichever is later, see section 408 of Pub. L. 92–225, set out as an Effective Date note under section 30101 of Title 52, Voting and Elections.

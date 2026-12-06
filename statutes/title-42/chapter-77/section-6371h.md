@@ -3,9 +3,9 @@ title: "Section 6371h - Administration; detailed description in annual report"
 usc_title: 42
 usc_section: "6371h"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6371h"
-generated_at: "2026-11-23T21:26:32.945Z"
+generated_at: "2026-12-06T16:16:45.324Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–163, title III, § 399](https://www.govinfo.gov/link/plaw/94/public/163), as added [Pub. L. 95–619, title III, § 302(a)](https://www.govinfo.gov/link/plaw/95/public/619), Nov. 9, 1978, [92 Stat. 3247](https://www.govinfo.gov/link/statute/92/3247); amended [Pub. L. 96–470, title II, § 203(b)](https://www.govinfo.gov/link/plaw/96/public/470), Oct. 19, 1980, [94 Stat. 2242](https://www.govinfo.gov/link/statute/94/2242).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Subsec. (b). Pub. L. 96–470 substituted “include in his annual report a detailed description” for “, within one year after November 9, 1978, and annually thereafter while funds are available under this part, submit to Congress a detailed report” and “Such description” for “Such report”.

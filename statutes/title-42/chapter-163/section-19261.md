@@ -3,21 +3,21 @@ title: "Section 19261 - Quantum networking and communications"
 usc_title: 42
 usc_section: "19261"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19261"
-generated_at: "2026-11-23T21:26:33.881Z"
+generated_at: "2026-12-06T16:16:46.111Z"
 status: "active"
 ---
 
 # § 19261. Quantum networking and communications
 
-- **(a)** In this section:
-  - **(1)** The term “Director” means the Director of the National Science Foundation.
-  - **(2)** The term “appropriate committees of Congress” has the meaning given such term in section 8801 of title 15 .
-  - **(3)** The term “Q2Work Program” means the Q2Work Program supported by the Foundation.
-- **(b)**
-- **(d)**
-  - **(1)** Not later than 180 days after August 9, 2022 , the Director shall enter into an agreement with the National Academies of Sciences, Engineering, and Medicine to conduct a study to evaluate and make recommendations for the quantum information science workforce. The study shall—
+- **(a)** Definitions In this section:
+  - **(1)** Director The term “Director” means the Director of the National Science Foundation.
+  - **(2)** Appropriate committees of Congress The term “appropriate committees of Congress” has the meaning given such term in section 8801 of title 15.
+  - **(3)** Q2work Program The term “Q2Work Program” means the Q2Work Program supported by the Foundation.
+- **(b)** , (c) Omitted
+- **(d)** Quantum information science workforce evaluation and acceleration
+  - **(1)** In general Not later than 180 days after August 9, 2022, the Director shall enter into an agreement with the National Academies of Sciences, Engineering, and Medicine to conduct a study to evaluate and make recommendations for the quantum information science workforce. The study shall—
     - **(A)** characterize the quantum information science workforce, including by—
       - **(i)** describing what constitutes a quantum information science qualified worker across sectors, including academia, the Federal Government, and industry; and
       - **(ii)** describing the size and makeup of the quantum information science workforce, including an assessment of current and future trends;
@@ -31,28 +31,35 @@ status: "active"
       - **(iii)** career pivot and skills training opportunities, including professional certificates and internships; and
       - **(iv)** higher education curricula, laboratory experiences in academia, the Federal Government, and industry settings, and cross-discipline degree programs aligned with workforce needs; and
     - **(D)** make recommendations for developing a diverse, flexible, and sustainable quantum information science workforce that meets the evolving needs of academia, the Federal Government, and industry.
-  - **(2)** Not later than two years after August 9, 2022 , the National Academies of Science, Engineering, and Medicine shall submit to Congress and the Director a report containing the results of the study conducted pursuant to paragraph (1).
-- **(e)**
-- **(f)**
-  - **(1)** Not later than one year after August 9, 2022 , the Director, building on the National Science Foundation’s role in the National Q–12 Education Partnership and programs such as Q2Work Program, shall make awards to institutions of higher education, non-profit organizations, or consortia thereof to carry out a pilot program, to be known as the “Next Generation Quantum Leaders Pilot Program” (in this subsection referred to as the “Program”), for the education and training of the next generation of students and teachers in the fundamental principles of quantum mechanics.
-  - **(2)**
-    - **(A)** In carrying out the Program, the Director shall—
-      - **(i)** encourage awardees to coordinate with educational service agencies (as such term “educational service agency” is defined in section 1401(5) of title 20 ), associations that support STEM educators or local educational agencies, and partnerships through the Q–12 Education Partnership, to encourage elementary schools, middle schools, and secondary schools, and State educational agencies to participate in the Program; 1 1 So in original. Probably should be followed by “and”.
+  - **(2)** Report Not later than two years after August 9, 2022, the National Academies of Science, Engineering, and Medicine shall submit to Congress and the Director a report containing the results of the study conducted pursuant to paragraph (1).
+- **(e)** Omitted
+- **(f)** Quantum Education Pilot Program
+  - **(1)** In general Not later than one year after August 9, 2022, the Director, building on the National Science Foundation’s role in the National Q–12 Education Partnership and programs such as Q2Work Program, shall make awards to institutions of higher education, non-profit organizations, or consortia thereof to carry out a pilot program, to be known as the “Next Generation Quantum Leaders Pilot Program” (in this subsection referred to as the “Program”), for the education and training of the next generation of students and teachers in the fundamental principles of quantum mechanics.
+  - **(2)** Requirements
+    - **(A)** In general In carrying out the Program, the Director shall—
+      - **(i)** encourage awardees to coordinate with educational service agencies (as such term “educational service agency” is defined in section 1401(5) of title 20), associations that support STEM educators or local educational agencies, and partnerships through the Q–12 Education Partnership, to encourage elementary schools, middle schools, and secondary schools, and State educational agencies to participate in the Program; 1 1 So in original. Probably should be followed by “and”.
       - **(ii)** require that awardees partner with elementary schools, middle schools, or secondary schools, or consortia thereof, and State educational agencies, to carry out activities under the Program; 2 2 So in original. The semicolon probably should be a period.
-    - **(B)** In carrying out the Program, the Director shall make competitive, merit-reviewed awards to—
-      - **(i)** support testing, evaluation, dissemination, and implementation of age-appropriate quantum information sciences curricula and resources, including the integration of quantum information science and engineering into the STEM curriculum pursuant to subsection (d) of section 8841 of title 15 , as added by subsection (e);
+    - **(B)** Use of funds In carrying out the Program, the Director shall make competitive, merit-reviewed awards to—
+      - **(i)** support testing, evaluation, dissemination, and implementation of age-appropriate quantum information sciences curricula and resources, including the integration of quantum information science and engineering into the STEM curriculum pursuant to subsection (d) of section 8841 of title 15, as added by subsection (e);
       - **(ii)** support opportunities for informal education on quantum concepts, including informal hands-on learning opportunities;
       - **(iii)** support opportunities for students to further explore quantum information science education and related careers;
       - **(iv)** develop and implement training, research, and professional development programs for teachers, including innovative pre-service and in-service programs, in quantum information science and related fields; and
       - **(v)** carry out such other activities as the Director determines appropriate.
-    - **(C)** In carrying out the Program and to the extent practicable, the Director shall ensure there is a wide, equitable distribution of Program participants across diverse geographic areas and that the Program includes a diverse representation of students, including students from groups historically underrepresented in STEM.
-  - **(3)** The Director shall carry out the Program in consultation with the QIS Workforce Working Group of the Subcommittee on Quantum Information Science of the National Science and Technology Council and the Advancing Informal STEM Learning Program.
-  - **(4)** Not later than four years after August 9, 2022 , the Director shall submit to Congress a report that includes the following:
+    - **(C)** Distribution In carrying out the Program and to the extent practicable, the Director shall ensure there is a wide, equitable distribution of Program participants across diverse geographic areas and that the Program includes a diverse representation of students, including students from groups historically underrepresented in STEM.
+  - **(3)** Consultation The Director shall carry out the Program in consultation with the QIS Workforce Working Group of the Subcommittee on Quantum Information Science of the National Science and Technology Council and the Advancing Informal STEM Learning Program.
+  - **(4)** Reporting Not later than four years after August 9, 2022, the Director shall submit to Congress a report that includes the following:
     - **(A)** An assessment, that includes feedback from a wide range of stakeholders in academia, K-12 education, and the private sector, of the effectiveness of the Program in scaling up implementation of effective quantum education and training innovations.
     - **(B)** If determined to be effective, a plan for integrating the Program into existing programs, including the feasibility and advisability of expanding the scope of the Program to include additional technology areas, grade levels, and educational institutions beyond those originally selected to participate in the Program.
-  - **(5)** There are authorized to be appropriated to the Director $8,000,000 for each of fiscal years 2023 through 2026 to carry out this section.
-  - **(6)** This subsection shall terminate on the date that is four years after August 9, 2022 .
+  - **(5)** Authorization of appropriations There are authorized to be appropriated to the Director $8,000,000 for each of fiscal years 2023 through 2026 to carry out this section.
+  - **(6)** Termination This subsection shall terminate on the date that is four years after August 9, 2022.
 
 ## Source Credit
 
 *([Pub. L. 117–167, div. B, title VI, § 10661](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1683](https://www.govinfo.gov/link/statute/136/1683).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “and”.
+2 So in original. The semicolon probably should be a period.
+Editorial Notes
+Codification Section is comprised of section 10661 of Pub. L. 117–167. Subsecs. (b), (c), and (e) of section 10661 of Pub. L. 117–167 amended sections 8813, 8831, and 8841, respectively, of Title 15, Commerce and Trade.

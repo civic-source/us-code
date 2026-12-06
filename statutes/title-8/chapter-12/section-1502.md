@@ -3,9 +3,9 @@ title: "Section 1502 - Certificate of nationality issued by Secretary of State f
 usc_title: 8
 usc_section: "1502"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1502"
-generated_at: "2026-11-23T21:25:25.199Z"
+generated_at: "2026-12-06T16:15:43.997Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State is authorized to issue, in his discretion and in accordan
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title III, ch. 4, § 359, [66 Stat. 273](https://www.govinfo.gov/link/statute/66/273).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 101 of this title.

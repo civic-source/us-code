@@ -3,9 +3,9 @@ title: "Section 2106 - Reports to Congress"
 usc_title: 44
 usc_section: "2106"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2106"
-generated_at: "2026-11-23T21:26:18.402Z"
+generated_at: "2026-12-06T16:16:34.308Z"
 status: "active"
 ---
 
@@ -13,11 +13,19 @@ status: "active"
 
 The Archivist shall submit to the Congress, in January of each year and at such other times as the Archivist finds appropriate, a report concerning the administration of functions of the Archivist, the Administration, the National Historical Publications and Records Commission, and the National Archives Trust Fund. Such report shall describe—
 
-  - **(1)** program administration and expenditures of funds, both appropriated and nonappropriated, by the Administration, the Commission, and the Trust Fund Board;
-  - **(2)** research projects and publications undertaken by Commission grantees, and by Trust Fund grantees, including detailed information concerning the receipt and use of all appropriated and nonappropriated funds;
-  - **(3)** by account, the moneys, securities, and other personal property received and held by the National Archives Trust Fund Board, and of its operations, including a listing of the purposes for which funds are transferred to the National Archives and Records Administration for expenditure to other Federal agencies; and
-  - **(4)** the matters specified in section 2904(c)(8) of this title .
+- **(1)** program administration and expenditures of funds, both appropriated and nonappropriated, by the Administration, the Commission, and the Trust Fund Board;
+- **(2)** research projects and publications undertaken by Commission grantees, and by Trust Fund grantees, including detailed information concerning the receipt and use of all appropriated and nonappropriated funds;
+- **(3)** by account, the moneys, securities, and other personal property received and held by the National Archives Trust Fund Board, and of its operations, including a listing of the purposes for which funds are transferred to the National Archives and Records Administration for expenditure to other Federal agencies; and
+- **(4)** the matters specified in section 2904(c)(8) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 98–497, title I, § 102(a)(2)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2282](https://www.govinfo.gov/link/statute/98/2282).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2106 was renumbered section 2110 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as an Effective Date of 1984 Amendment note under section 2102 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section relating to the requirement that the Archivist submit a report to Congress in January of each year, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and the last item on page 179 of House Document No. 103–7.

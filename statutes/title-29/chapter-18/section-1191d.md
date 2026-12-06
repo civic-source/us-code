@@ -3,20 +3,20 @@ title: "Section 1191d - Standardized reporting format"
 usc_title: 29
 usc_section: "1191d"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1191d"
-generated_at: "2026-11-23T21:26:02.278Z"
+generated_at: "2026-12-06T16:16:17.803Z"
 status: "active"
 ---
 
 # § 1191d. Standardized reporting format
 
-- **(a)** Not later than 1 year after December 27, 2020 , the Secretary shall establish (and periodically update) a standardized reporting format for the voluntary reporting, by group health plans to State All Payer Claims Databases, of medical claims, pharmacy claims, dental claims, and eligibility and provider files that are collected from private and public payers, and shall provide guidance to States on the process by which States may collect such data from such plans in the standardized reporting format.
-- **(b)**
-  - **(1)** Not later than 90 days after December 27, 2020 , the Secretary shall convene an Advisory Committee (referred to in this section as the “Committee”), consisting of 15 members to advise the Secretary regarding the format and guidance described in paragraph (1). 1 1 So in original. Probably should be “subsection (a).”
-  - **(2)**
-    - **(A)** In accordance with subparagraph (B), not later than 90 days after December 27, 2020 , the Secretary, in coordination with the Secretary of Health and Human Services, shall appoint under subparagraph (B)(iii), and the Comptroller General of the United States shall appoint under subparagraph (B)(iv), members who have distinguished themselves in the fields of health services research, health economics, health informatics, data privacy and security, or the governance of State All Payer Claims Databases, or who represent organizations likely to submit data to or use the database, including patients, employers, or employee organizations that sponsor group health plans, health care providers, health insurance issuers, or third-party administrators of group health plans. Such members shall serve 3-year terms on a staggered basis. Vacancies on the Committee shall be filled by appointment consistent with this paragraph not later than 3 months after the vacancy arises.
-    - **(B)** The Committee shall be comprised of—
+- **(a)** In general Not later than 1 year after December 27, 2020, the Secretary shall establish (and periodically update) a standardized reporting format for the voluntary reporting, by group health plans to State All Payer Claims Databases, of medical claims, pharmacy claims, dental claims, and eligibility and provider files that are collected from private and public payers, and shall provide guidance to States on the process by which States may collect such data from such plans in the standardized reporting format.
+- **(b)** Consultation
+  - **(1)** Advisory Committee Not later than 90 days after December 27, 2020, the Secretary shall convene an Advisory Committee (referred to in this section as the “Committee”), consisting of 15 members to advise the Secretary regarding the format and guidance described in paragraph (1).1 1 So in original. Probably should be “subsection (a).”
+  - **(2)** Membership
+    - **(A)** Appointment In accordance with subparagraph (B), not later than 90 days after December 27, 2020, the Secretary, in coordination with the Secretary of Health and Human Services, shall appoint under subparagraph (B)(iii), and the Comptroller General of the United States shall appoint under subparagraph (B)(iv), members who have distinguished themselves in the fields of health services research, health economics, health informatics, data privacy and security, or the governance of State All Payer Claims Databases, or who represent organizations likely to submit data to or use the database, including patients, employers, or employee organizations that sponsor group health plans, health care providers, health insurance issuers, or third-party administrators of group health plans. Such members shall serve 3-year terms on a staggered basis. Vacancies on the Committee shall be filled by appointment consistent with this paragraph not later than 3 months after the vacancy arises.
+    - **(B)** Composition The Committee shall be comprised of—
       - **(i)** the Assistant Secretary of Employee Benefits and Security Administration of the Department of Labor, or a designee of such Assistant Secretary;
       - **(ii)** the Assistant Secretary for Planning and Evaluation of the Department of Health and Human Services, or a designee of such Assistant Secretary;
       - **(iii)** members appointed by the Secretary, in coordination with the Secretary of Health and Human Services, including—
@@ -33,11 +33,18 @@ status: "active"
         - **(III)** 1 academic researcher with expertise in health economics or health services research;
         - **(IV)** 1 consumer advocate; and
         - **(V)** 2 additional members.
-  - **(3)** Not later than 180 days after December 27, 2020 , the Committee shall report to the Secretary, the Committee on Health, Education, Labor, and Pensions of the Senate, and the Committee on Energy and Commerce and the Committee on Education and Labor of the House of Representatives. Such report shall include recommendations on the establishment of the format and guidance described in subsection (a).
-- **(c)** In this section, the term “State All Payer Claims Database” means, with respect to a State, a database that may include medical claims, pharmacy claims, dental claims, and eligibility and provider files, which are collected from private and public payers.
-- **(d)** To carry out this section, there are authorized to be appropriated $5,000,000 for fiscal year 2021, to remain available until expended or, if sooner, until the date described in subsection (e).
-- **(e)** Beginning on the date on which the report is submitted under subsection (b)(3), subsection (b) shall have no force or effect.
+  - **(3)** Report Not later than 180 days after December 27, 2020, the Committee shall report to the Secretary, the Committee on Health, Education, Labor, and Pensions of the Senate, and the Committee on Energy and Commerce and the Committee on Education and Labor of the House of Representatives. Such report shall include recommendations on the establishment of the format and guidance described in subsection (a).
+- **(c)** State All Payer Claims Database In this section, the term “State All Payer Claims Database” means, with respect to a State, a database that may include medical claims, pharmacy claims, dental claims, and eligibility and provider files, which are collected from private and public payers.
+- **(d)** Authorization of appropriations To carry out this section, there are authorized to be appropriated $5,000,000 for fiscal year 2021, to remain available until expended or, if sooner, until the date described in subsection (e).
+- **(e)** Sunset Beginning on the date on which the report is submitted under subsection (b)(3), subsection (b) shall have no force or effect.
 
 ## Source Credit
 
 *([Pub. L. 93–406, title I, § 735](https://www.govinfo.gov/link/plaw/93/public/406), as added [Pub. L. 116–260, div. BB, title I, § 115(b)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2877](https://www.govinfo.gov/link/statute/134/2877).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection (a).”
+2 So in original. Definition in subsec. (c) does not contain hyphen in “All Payer”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Education and Labor of House of Representatives changed to Committee on Education and the Workforce of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

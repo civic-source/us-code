@@ -3,9 +3,9 @@ title: "Section 902 - Pay of crews of wrecked or lost naval vessels"
 usc_title: 37
 usc_section: "902"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 902"
-generated_at: "2026-11-23T21:26:14.262Z"
+generated_at: "2026-12-06T16:16:29.364Z"
 status: "active"
 ---
 
@@ -31,3 +31,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 486](https://www.govinfo.gov/link/statute/76/486); [Pub. L. 104–316, title I, § 118](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3836](https://www.govinfo.gov/link/statute/110/3836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 902(a) 902(b) 902(c) 10:6144. 10:6145. 37:243. [None.] [None.] R.S. 1574. In subsections (a) and (c), the words “naval vessel” are substituted for the words “any vessel of the United States”, in section 243 of existing title 37, and the words “vessel in the employ of the United States”, in section 6144 of title 10, for clarity and to conform to subsection (b). In subsection (c), the word “continues” is substituted for the words “go on”. The words “whichever is earlier” are inserted for clarity. The words “or the findings of a” are inserted since a court of inquiry cannot impose a sentence.
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–316 substituted “the Secretary of the Navy may” for “the General Accounting Office, under the direction of the Secretary of the Navy, may”.

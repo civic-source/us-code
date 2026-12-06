@@ -3,9 +3,9 @@ title: "Section 551 - Donations to American Red Cross"
 usc_title: 40
 usc_section: "551"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 551"
-generated_at: "2026-11-23T21:26:14.813Z"
+generated_at: "2026-12-06T16:16:32.223Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator of General Services, in the Administrator’s discretion and u
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 551 | 40:484( l ). | June 30, 1949, ch. 288 , title II, § 203( l ), as added Aug. 1, 1955, ch. 442 , 69 Stat. 430 . |
+| 551 | 40:484(l). | June 30, 1949, ch. 288, title II, § 203(l), as added Aug. 1, 1955, ch. 442, 69 Stat. 430. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Aug. 1, 1955, ch. 442
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1099](https://www.govinfo.gov/link/statute/116/1099).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 551 40:484(l). June 30, 1949, ch. 288, title II, § 203(l), as added Aug. 1, 1955, ch. 442, 69 Stat. 430.

@@ -3,9 +3,9 @@ title: "Section 1312 - Medical care guides and reports for public assistance and
 usc_title: 42
 usc_section: "1312"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1312"
-generated_at: "2026-11-23T21:26:31.236Z"
+generated_at: "2026-12-06T16:16:43.834Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to assist the States to extend the scope and content, and improve the q
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title XI, § 1112, as added [Pub. L. 86–778, title VII, § 705](https://www.govinfo.gov/link/plaw/86/public/778), Sept. 13, 1960, [74 Stat. 995](https://www.govinfo.gov/link/statute/74/995); amended [Pub. L. 89–97, title IV, § 408(c)](https://www.govinfo.gov/link/plaw/89/public/97), July 30, 1965, [79 Stat. 422](https://www.govinfo.gov/link/statute/79/422).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1965—Pub. L. 89–97 struck out “for the aged” after “medical assistance”.

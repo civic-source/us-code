@@ -3,9 +3,9 @@ title: "Section 460ooo - Definitions"
 usc_title: 16
 usc_section: "460ooo"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 460ooo"
-generated_at: "2026-11-23T21:25:51.626Z"
+generated_at: "2026-12-06T16:16:07.158Z"
 status: "active"
 ---
 
@@ -13,11 +13,11 @@ status: "active"
 
 For the purposes of this subchapter, the following definitions apply:
 
-  - **(1)** The term “Conservation Area” means the Las Cienegas National Conservation Area established by section 460 ooo –3(a) of this title.
-  - **(2)** The term “Acquisition Planning District” means the Sonoita Valley Acquisition Planning District established by section 460 ooo –1(a) of this title.
-  - **(3)** The term “management plan” means the management plan for the Conservation Area.
-  - **(4)** The term “public lands” has the meaning given the term in section 1702(e) of title 43 , except that such term shall not include interest in lands not owned by the United States.
-  - **(5)** The term “Secretary” means the Secretary of the Interior.
+- **(1)** Conservation Area The term “Conservation Area” means the Las Cienegas National Conservation Area established by section 460ooo–3(a) of this title.
+- **(2)** Acquisition Planning District The term “Acquisition Planning District” means the Sonoita Valley Acquisition Planning District established by section 460ooo–1(a) of this title.
+- **(3)** Management plan The term “management plan” means the management plan for the Conservation Area.
+- **(4)** Public lands The term “public lands” has the meaning given the term in section 1702(e) of title 43, except that such term shall not include interest in lands not owned by the United States.
+- **(5)** Secretary The term “Secretary” means the Secretary of the Interior.
 
 ## Source Credit
 

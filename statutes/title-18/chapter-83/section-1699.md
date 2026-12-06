@@ -3,9 +3,9 @@ title: "Section 1699 - Certification of delivery from vessel"
 usc_title: 18
 usc_section: "1699"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1699"
-generated_at: "2026-11-23T21:25:44.084Z"
+generated_at: "2026-12-06T16:16:04.806Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ No vessel arriving within a port or collection district of the United States sha
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 777](https://www.govinfo.gov/link/statute/62/777); July 3, 1952, ch. 553, [66 Stat. 325](https://www.govinfo.gov/link/statute/66/325); [Pub. L. 91–375, § 6(j)(15)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 778](https://www.govinfo.gov/link/statute/84/778); [Pub. L. 103–322, title XXXIII, § 330016(1)(B)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2146](https://www.govinfo.gov/link/statute/108/2146).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 327 (Mar. 4, 1909, ch. 321, § 204, 35 Stat. 1127). Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $100” in last par. 1970—Pub. L. 91–375 substituted “Postal Service” for “Postmaster General” in two places. 1952—Act July 3, 1952, provided for only the unloading of mail from a vessel as can be expedited by discharge at such port.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.
+Executive Documents
+Transfer of Functions Offices of collector of customs, comptroller of customs, surveyor of customs, and appraiser of merchandise in Bureau of Customs of Department of the Treasury to which appointments were required to be made by President with advice and consent of Senate were ordered abolished, with such offices to be terminated not later than Dec. 31, 1966, by Reorg. Plan No. 1 of 1965, eff. May 25, 1965, 30 F.R. 7035, 79 Stat. 1317, set out in the Appendix to Title 5, Government Organization and Employees. Functions of offices eliminated were already vested in Secretary of the Treasury by Reorg. Plan No. 26 of 1950, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, set out in the Appendix to Title 5.

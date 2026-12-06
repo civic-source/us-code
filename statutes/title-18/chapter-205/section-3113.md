@@ -3,9 +3,9 @@ title: "Section 3113 - Liquor violations in Indian country"
 usc_title: 18
 usc_section: "3113"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3113"
-generated_at: "2026-11-23T21:25:44.178Z"
+generated_at: "2026-12-06T16:16:04.911Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If any superintendent of Indian affairs, or commanding officer of a military pos
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 820](https://www.govinfo.gov/link/statute/62/820); Oct. 31, 1951, ch. 655, § 30, [65 Stat. 721](https://www.govinfo.gov/link/statute/65/721); [Pub. L. 103–322, title XXXIII, § 330004(15)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2142](https://www.govinfo.gov/link/statute/108/2142).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 246, 248, 252 of title 25, U.S.C., 1940 ed., Indians (R.S. § 2140; Mar. 1, 1907, ch. 2285, 34 Stat. 1017; May 18, 1916, ch. 125, § 1, 39 Stat. 124). Said sections 246, 248, and 252 were consolidated. References to Indian agent and subagent were deleted since those positions no longer exist. See section 64 of title 25, U.S.C., 1940 ed., Indians, and notes thereunder. Words “except such as are kept or used for scientific, sacramental, medicinal or mechanical purposes” were inserted. See reviser’s note under section 1154 of this title. Words “conveyances and packages” were substituted for the enumeration, “boats, teams, wagons and sleds * * * and goods, packages and peltries.” Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 struck out last par. which read as follows: “In all cases arising under this section and sections 1154 and 1156 of this title, Indians shall be competent witnesses.” 1951—Act Oct. 31, 1951, substituted “Department of the Army” for “War Department” in second par.

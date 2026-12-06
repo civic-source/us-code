@@ -3,17 +3,17 @@ title: "Section 17014 - Research and development into integrating electric vehic
 usc_title: 42
 usc_section: "17014"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17014"
-generated_at: "2026-11-23T21:26:33.757Z"
+generated_at: "2026-12-06T16:16:45.997Z"
 status: "active"
 ---
 
 # § 17014. Research and development into integrating electric vehicles onto the electric grid
 
-- **(a)** The Secretary shall establish a research, development, and demonstration program to advance the integration of electric vehicles, including plug-in hybrid electric vehicles, onto the electric grid.
-- **(b)** Not later than 1 year after December 27, 2020 , the Secretary shall submit to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a report on the results of a study that examines the research, development, and demonstration opportunities, challenges, and standards needed for integrating electric vehicles onto the electric grid.
-  - **(1)** The report shall include—
+- **(a)** In general The Secretary shall establish a research, development, and demonstration program to advance the integration of electric vehicles, including plug-in hybrid electric vehicles, onto the electric grid.
+- **(b)** Vehicles-to-grid integration assessment report Not later than 1 year after December 27, 2020, the Secretary shall submit to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate a report on the results of a study that examines the research, development, and demonstration opportunities, challenges, and standards needed for integrating electric vehicles onto the electric grid.
+  - **(1)** Report requirements The report shall include—
     - **(A)** an evaluation of the use of electric vehicles to maintain the reliability of the electric grid, including—
       - **(i)** the use of electric vehicles for demand response, load shaping, emergency power, and frequency regulation; and
       - **(ii)** the potential for the reuse of spent electric vehicle batteries for stationary grid storage;
@@ -31,8 +31,8 @@ status: "active"
     - **(D)** research on the standards needed to integrate electric vehicles with the grid, including communications systems, protocols, and charging stations, in collaboration with the National Institute for Standards and Technology;
     - **(E)** the cybersecurity challenges and needs associated with electrifying the transportation sector; and
     - **(F)** an assessment of the feasibility of adopting technologies developed under the program established under subsection (a) at Department facilities.
-  - **(2)** As part of the Vehicles-to-Grid Integration Assessment Report, the Secretary shall develop a 10-year roadmap to guide the research, development, and demonstration program to integrate electric vehicles onto the electric grid.
-  - **(3)** In developing this report, the Secretary shall consult with relevant stakeholders, including—
+  - **(2)** Recommendations As part of the Vehicles-to-Grid Integration Assessment Report, the Secretary shall develop a 10-year roadmap to guide the research, development, and demonstration program to integrate electric vehicles onto the electric grid.
+  - **(3)** Consultation In developing this report, the Secretary shall consult with relevant stakeholders, including—
     - **(A)** electric vehicle manufacturers;
     - **(B)** electric utilities;
     - **(C)** public utility commissions;
@@ -41,12 +41,17 @@ status: "active"
     - **(F)** charging infrastructure manufacturers;
     - **(G)** the National Laboratories; and
     - **(H)** other Federal agencies, as the Secretary determines appropriate.
-  - **(4)** The Secretary shall update the report required under this section every 3 years for the duration of the program under section 1 1 So in original. Probably should be “subsection”. (a) and shall submit the updated report to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate.
-- **(c)** In carrying out the research, development, demonstration, and commercial application aims of section, 2 2 So in original. Probably should be “of this section,”. the Secretary shall—
+  - **(4)** Updates The Secretary shall update the report required under this section every 3 years for the duration of the program under section 1 1 So in original. Probably should be “subsection”. (a) and shall submit the updated report to the Committee on Science, Space, and Technology of the House of Representatives and the Committee on Energy and Natural Resources of the Senate.
+- **(c)** Program implementation In carrying out the research, development, demonstration, and commercial application aims of section,2 2 So in original. Probably should be “of this section,”. the Secretary shall—
   - **(1)** implement the recommendations set forth in the report in subsection (b); and
   - **(2)** coordinate across all relevant program offices at the Department to achieve the goals established in this section, including the Office of Electricity.
-- **(d)** The Secretary shall coordinate with the National Laboratories to develop testing capabilities for the evaluation, rapid prototyping, and optimization of technologies enabling integration of electric vehicles onto the electric grid.
+- **(d)** Testing capabilities The Secretary shall coordinate with the National Laboratories to develop testing capabilities for the evaluation, rapid prototyping, and optimization of technologies enabling integration of electric vehicles onto the electric grid.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title I, § 137](https://www.govinfo.gov/link/plaw/110/public/140), as added [Pub. L. 116–260, div. Z, title VIII, § 8004(c)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2584](https://www.govinfo.gov/link/statute/134/2584).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection”.
+2 So in original. Probably should be “of this section,”.

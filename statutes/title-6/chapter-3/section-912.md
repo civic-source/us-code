@@ -3,16 +3,16 @@ title: "Section 912 - Port Security Exercise Program"
 usc_title: 6
 usc_section: "912"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 912"
-generated_at: "2026-11-23T21:25:25.853Z"
+generated_at: "2026-12-06T16:15:43.289Z"
 status: "active"
 ---
 
 # § 912. Port Security Exercise Program
 
-- **(a)** The Secretary, acting through the Under Secretary for Preparedness and in coordination with the Commandant of the Coast Guard, shall establish a Port Security Exercise Program (referred to in this section as the “Exercise Program”) for the purpose of testing and evaluating the capabilities of Federal, State, local, and foreign governments, commercial seaport personnel and management, governmental and nongovernmental emergency response providers, the private sector, or any other organization or entity, as the Secretary determines to be appropriate, to prevent, prepare for, mitigate against, respond to, and recover from acts of terrorism, natural disasters, and other emergencies at facilities required to submit a plan under section 70103(c) of title 46 .
-- **(b)** The Secretary shall ensure that the Exercise Program—
+- **(a)** In general The Secretary, acting through the Under Secretary for Preparedness and in coordination with the Commandant of the Coast Guard, shall establish a Port Security Exercise Program (referred to in this section as the “Exercise Program”) for the purpose of testing and evaluating the capabilities of Federal, State, local, and foreign governments, commercial seaport personnel and management, governmental and nongovernmental emergency response providers, the private sector, or any other organization or entity, as the Secretary determines to be appropriate, to prevent, prepare for, mitigate against, respond to, and recover from acts of terrorism, natural disasters, and other emergencies at facilities required to submit a plan under section 70103(c) of title 46.
+- **(b)** Requirements The Secretary shall ensure that the Exercise Program—
   - **(1)** conducts, on a periodic basis, port security exercises at such facilities that are—
     - **(A)** scaled and tailored to the needs of each facility;
     - **(B)** live, in the case of the most at-risk facilities;
@@ -24,7 +24,7 @@ status: "active"
   - **(2)** assists State and local governments and facilities in designing, implementing, and evaluating exercises that—
     - **(A)** conform to the requirements of paragraph (1); and
     - **(B)** are consistent with any applicable Area Maritime Transportation Security Plan and State or Urban Area Homeland Security Plan.
-- **(c)** The Secretary shall establish a port security exercise improvement plan process to—
+- **(c)** Improvement plan The Secretary shall establish a port security exercise improvement plan process to—
   - **(1)** identify and analyze each port security exercise for lessons learned and best practices;
   - **(2)** disseminate lessons learned and best practices to participants in the Exercise Program;
   - **(3)** monitor the implementation of lessons learned and best practices by participants in the Exercise Program; and

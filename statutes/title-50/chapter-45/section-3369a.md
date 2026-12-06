@@ -3,19 +3,19 @@ title: "Section 3369a - Report on deepfake technology, foreign weaponization of 
 usc_title: 50
 usc_section: "3369a"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3369a"
-generated_at: "2026-11-23T21:26:39.046Z"
+generated_at: "2026-12-06T16:16:50.977Z"
 status: "active"
 ---
 
 # § 3369a. Report on deepfake technology, foreign weaponization of deepfakes, and related notifications
 
-- **(a)**
-  - **(1)** Not later than 180 days after December 20, 2019 , the Director of National Intelligence, in consultation with the heads of the elements of the intelligence community determined appropriate by the Director, shall submit to the congressional intelligence committees a report on—
+- **(a)** Report on foreign weaponization of deepfakes and deepfake technology
+  - **(1)** Report required Not later than 180 days after December 20, 2019, the Director of National Intelligence, in consultation with the heads of the elements of the intelligence community determined appropriate by the Director, shall submit to the congressional intelligence committees a report on—
     - **(A)** the potential national security impacts of machine-manipulated media (commonly known as “deepfakes”); and
     - **(B)** the actual or potential use of machine-manipulated media by foreign governments to spread disinformation or engage in other malign activities.
-  - **(2)** The report under subsection (a) shall include the following:
+  - **(2)** Matters to be included The report under subsection (a) shall include the following:
     - **(A)** An assessment of the technical capabilities of foreign governments, including foreign intelligence services, foreign government-affiliated entities, and foreign individuals, with respect to machine-manipulated media, machine-generated text, generative adversarial networks, and related machine-learning technologies, including—
       - **(i)** an assessment of the technical capabilities of the People’s Republic of China and the Russian Federation with respect to the production and detection of machine-manipulated media; and
       - **(ii)** an annex describing those governmental elements within China and Russia known to have supported or facilitated machine-manipulated media research, development, or dissemination, as well as any civil-military fusion, private-sector, academic, or nongovernmental entities which have meaningfully participated in such activities.
@@ -31,14 +31,23 @@ status: "active"
     - **(E)** A description of any research and development activities carried out or under consideration to be carried out by the intelligence community, including the Intelligence Advanced Research Projects Activity, relevant to machine-manipulated media and machine-generated text detection technologies.
     - **(F)** Updated recommendations regarding whether the intelligence community requires additional legal authorities, financial resources, or specialized personnel to address the national security threat posed by machine-manipulated media and machine-generated text.
     - **(G)** Other additional information the Director determines appropriate.
-- **(b)** The report under subsection (a) shall be submitted in unclassified form, but may include a classified annex.
-- **(c)** The Director of National Intelligence, in cooperation with the heads of any other relevant departments or agencies of the Federal Government, shall notify the congressional intelligence committees each time the Director of National Intelligence determines—
+- **(b)** Form The report under subsection (a) shall be submitted in unclassified form, but may include a classified annex.
+- **(c)** Requirement for notification The Director of National Intelligence, in cooperation with the heads of any other relevant departments or agencies of the Federal Government, shall notify the congressional intelligence committees each time the Director of National Intelligence determines—
   - **(1)** there is credible information or intelligence that a foreign entity has attempted, is attempting, or will attempt to deploy machine-manipulated media or machine-generated text aimed at the elections or domestic political processes of the United States; and
   - **(2)** that such intrusion or campaign can be attributed to a foreign government, a foreign government-affiliated entity, or a foreign individual.
-- **(d)**
-  - **(1)** The term “machine-generated text” means text generated using machine-learning techniques in order to resemble writing in natural language.
-  - **(2)** The term “machine-manipulated media” has the meaning given that term in section 5724. 1 1 See References in Text note below.
+- **(d)** Definitions
+  - **(1)** Machine-generated text The term “machine-generated text” means text generated using machine-learning techniques in order to resemble writing in natural language.
+  - **(2)** Machine-manipulated media The term “machine-manipulated media” has the meaning given that term in section 5724.1 1 See References in Text note below.
 
 ## Source Credit
 
 *([Pub. L. 116–92, div. E, title LVII, § 5709](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2168](https://www.govinfo.gov/link/statute/133/2168); [Pub. L. 117–263, div. F, title LXVIII, § 6811(b)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3600](https://www.govinfo.gov/link/statute/136/3600).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 5724, referred to in subsec. (d)(2), means section 5724 of Pub. L. 116–92, which is set out as a note under section 3024 of this title.
+Amendments 2022—Subsecs. (d), (e). Pub. L. 117–263 redesignated subsec. (e) as (d) and struck out former subsec. (d). Prior to amendment, text of subsec. (d) read as follows: “Upon submission of the report in subsection (a), on an annual basis, the Director of National Intelligence, in consultation with the heads of the elements of the intelligence community determined appropriate by the Director, shall submit to the congressional intelligence committees any significant updates with respect to the matters described in subsection (a).”
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of “intelligence community” and “congressional intelligence committees” as used in this section, see section 5003 of div. E of Pub. L. 116–92, set out as a note under section 3003 of this title.

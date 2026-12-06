@@ -3,17 +3,17 @@ title: "Section 8277 - Advisory committee"
 usc_title: 42
 usc_section: "8277"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8277"
-generated_at: "2026-11-23T21:26:33.193Z"
+generated_at: "2026-12-06T16:16:45.558Z"
 status: "active"
 ---
 
 # § 8277. Advisory committee
 
-- **(a)** There is hereby established an advisory committee to assist the Secretary in the establishment and conduct of the programs established under this part.
-- **(b)** Such committee shall be composed of the Secretary of Defense, the Secretary of Housing and Urban Development, the Administrator of the National Aeronautics and Space Administration, the Administrator of the General Services Administration, the Secretary of Transportation, the Administrator of the Small Business Administration, the chairman of the Federal Trade Commission, the Postmaster General, and such other persons as the Secretary deems necessary. The Secretary shall appoint such other nongovernmental persons to the extent necessary to assure that the membership of the committee will be fairly balanced in terms of the point of view represented and the functions to be performed by the committee.
-- **(c)** The advisory committee shall terminate October 1, 1981 .
+- **(a)** Establishment There is hereby established an advisory committee to assist the Secretary in the establishment and conduct of the programs established under this part.
+- **(b)** Membership Such committee shall be composed of the Secretary of Defense, the Secretary of Housing and Urban Development, the Administrator of the National Aeronautics and Space Administration, the Administrator of the General Services Administration, the Secretary of Transportation, the Administrator of the Small Business Administration, the chairman of the Federal Trade Commission, the Postmaster General, and such other persons as the Secretary deems necessary. The Secretary shall appoint such other nongovernmental persons to the extent necessary to assure that the membership of the committee will be fairly balanced in terms of the point of view represented and the functions to be performed by the committee.
+- **(c)** Termination The advisory committee shall terminate October 1, 1981.
 
 ## Source Credit
 

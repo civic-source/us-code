@@ -3,25 +3,30 @@ title: "Section 2093 - Domestic distribution of source material"
 usc_title: 42
 usc_section: "2093"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2093"
-generated_at: "2026-11-23T21:26:32.333Z"
+generated_at: "2026-12-06T16:16:44.809Z"
 status: "active"
 ---
 
 # § 2093. Domestic distribution of source material
 
-- **(a)** The Commission is authorized to issue licenses for and to distribute source material within the United States to qualified applicants requesting such material—
-  - **(1)** for the conduct of research and development activities of the types specified in section 2051 of this title ;
-  - **(2)** for use in the conduct of research and development activities or in medical therapy under a license issued pursuant to section 2134 of this title ;
-  - **(3)** for use under a license issued pursuant to section 2133 of this title ; or
+- **(a)** License The Commission is authorized to issue licenses for and to distribute source material within the United States to qualified applicants requesting such material—
+  - **(1)** for the conduct of research and development activities of the types specified in section 2051 of this title;
+  - **(2)** for use in the conduct of research and development activities or in medical therapy under a license issued pursuant to section 2134 of this title;
+  - **(3)** for use under a license issued pursuant to section 2133 of this title; or
   - **(4)** for any other use approved by the Commission as an aid to science or industry.
-- **(b)** The Commission shall establish, by rule, minimum criteria for the issuance of specific or general licenses for the distribution of source material depending upon the degree of importance to the common defense and security or to the health and safety of the public of—
+- **(b)** Minimum criteria for licenses The Commission shall establish, by rule, minimum criteria for the issuance of specific or general licenses for the distribution of source material depending upon the degree of importance to the common defense and security or to the health and safety of the public of—
   - **(1)** the physical characteristics of the source material to be distributed;
   - **(2)** the quantities of source material to be distributed; and
   - **(3)** the intended use of the source material to be distributed.
-- **(c)** The Commission may make a reasonable charge determined pursuant to section 2201(m) of this title for the source material licensed and distributed under subsection (a)(1), (a)(2), or (a)(4) and shall make a reasonable charge determined pursuant to section 2201(m) of this title , for the source material licensed and distributed under subsection (a)(3). The Commission shall establish criteria in writing for the determination of whether a charge will be made for the source material licensed and distributed under subsection (a)(1), (a)(2), or (a)(4), considering, among other things, whether the licensee is a nonprofit or eleemosynary institution and the purposes for which the source material will be used.
+- **(c)** Determination of charges The Commission may make a reasonable charge determined pursuant to section 2201(m) of this title for the source material licensed and distributed under subsection (a)(1), (a)(2), or (a)(4) and shall make a reasonable charge determined pursuant to section 2201(m) of this title, for the source material licensed and distributed under subsection (a)(3). The Commission shall establish criteria in writing for the determination of whether a charge will be made for the source material licensed and distributed under subsection (a)(1), (a)(2), or (a)(4), considering, among other things, whether the licensee is a nonprofit or eleemosynary institution and the purposes for which the source material will be used.
 
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 63, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 933](https://www.govinfo.gov/link/statute/68/933); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1805(b)(3) of this title, prior to the general amendment and renumbering of act Aug. 1, 1946, by act Aug. 30, 1954.

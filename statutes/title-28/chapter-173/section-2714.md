@@ -3,9 +3,9 @@ title: "Section 2714 - Investment of proceeds of attached property"
 usc_title: 28
 usc_section: "2714"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2714"
-generated_at: "2026-11-23T21:26:01.140Z"
+generated_at: "2026-12-06T16:16:16.928Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ When the property attached is sold on an interlocutory order or is producing rev
 ## Source Credit
 
 *(Added [Pub. L. 86–682, § 9](https://www.govinfo.gov/link/plaw/86/public/682), Sept. 2, 1960, [74 Stat. 707](https://www.govinfo.gov/link/statute/74/707).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was derived from R.S. § 928, which was originally classified to section 741 of former Title 28. Following the general revision and enactment of Title 28 by act June 25, 1948, R.S. § 928 was reclassified to section 841 of Title 39. R.S. § 928 was repealed by section 12(c) of Pub. L. 86–682 (section 1 of which revised and enacted Title 39), and reenacted by section 9 thereof as section 2714 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Sept. 1, 1960, see section 11 of Pub. L. 86–682, 74 Stat. 708.

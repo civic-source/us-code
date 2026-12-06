@@ -1,13 +1,18 @@
 ---
-title: "Section 179 - Repealed. Aug. 7, 1946, ch. 770, § 1(59) , 60 Stat. 871"
+title: "Section 179 - Repealed. Aug. 7, 1946, ch. 770, § 1(59), 60 Stat. 871"
 usc_title: 24
 usc_section: "179"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 179"
-generated_at: "2026-11-23T21:25:53.407Z"
+generated_at: "2026-12-06T16:16:09.162Z"
 status: "repealed"
 ---
 
-# § 179. Repealed. Aug. 7, 1946, ch. 770, § 1(59) , 60 Stat. 871
+# § 179. Repealed. Aug. 7, 1946, ch. 770, § 1(59), 60 Stat. 871
 
+
+## Notes
+
+Section, acts June 4, 1880, ch. 121, 21 Stat. 156; July 1, 1916, ch. 209, 39 Stat. 309, related to annual report of Superintendent to Congress.
+Prior to this repeal, 1940 Reorg. Plan No. IV, § 11(a), eff. June 30, 1940, 5 F.R. 2422, 54 Stat. 1236, set out in the Appendix to Title 5, Government Organization and Employees, directed that the annual report required by this section be submitted through the Federal Security Administrator.

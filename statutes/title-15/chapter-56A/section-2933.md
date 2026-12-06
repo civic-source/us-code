@@ -3,15 +3,15 @@ title: "Section 2933 - United States Global Change Research Program"
 usc_title: 15
 usc_section: "2933"
 chapter: 56
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2933"
-generated_at: "2026-11-23T21:25:39.958Z"
+generated_at: "2026-12-06T16:15:58.586Z"
 status: "active"
 ---
 
 # § 2933. United States Global Change Research Program
 
-The President shall establish an interagency United States Global Change Research Program to improve understanding of global change. The Program shall be implemented by the Plan developed under section 2934 of this title .
+The President shall establish an interagency United States Global Change Research Program to improve understanding of global change. The Program shall be implemented by the Plan developed under section 2934 of this title.
 
 
 ## Source Credit

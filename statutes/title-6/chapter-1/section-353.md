@@ -3,17 +3,17 @@ title: "Section 353 - Acquisition professional career program"
 usc_title: 6
 usc_section: "353"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 353"
-generated_at: "2026-11-23T21:25:25.786Z"
+generated_at: "2026-12-06T16:15:43.218Z"
 status: "active"
 ---
 
 # § 353. Acquisition professional career program
 
-- **(a)** There is established in the Department an acquisition professional career program to develop a cadre of acquisition professionals within the Department.
-- **(b)** The Under Secretary for Management shall administer the acquisition professional career program established pursuant to subsection (a).
-- **(c)** The Under Secretary for Management shall carry out the following with respect to the acquisition professional career program. 1 1 So in original. Probably should be a colon.
+- **(a)** Establishment There is established in the Department an acquisition professional career program to develop a cadre of acquisition professionals within the Department.
+- **(b)** Administration The Under Secretary for Management shall administer the acquisition professional career program established pursuant to subsection (a).
+- **(c)** Program requirements The Under Secretary for Management shall carry out the following with respect to the acquisition professional career program.1 1 So in original. Probably should be a colon.
   - **(1)** Designate the occupational series, grades, and number of acquisition positions throughout the Department to be included in the program and manage centrally such positions.
   - **(2)** Establish and publish on the Department’s website eligibility criteria for candidates to participate in the program.
   - **(3)** Carry out recruitment efforts to attract candidates—
@@ -23,7 +23,7 @@ status: "active"
   - **(4)** Hire eligible candidates for designated positions under the program.
   - **(5)** Develop a structured program comprised of acquisition training, on-the-job experience, Department-wide rotations, mentorship, shadowing, and other career development opportunities for program participants.
   - **(6)** Provide, beyond required training established for program participants, additional specialized acquisition training, including small business contracting and innovative acquisition techniques training.
-- **(d)** Not later than one year after December 27, 2021 , and annually thereafter through 2027, the Secretary shall submit to the Committee on Homeland Security of the House of Representatives and the Committee on Homeland Security and Governmental Affairs of the Senate a report on the acquisition professional career program. Each such report shall include the following information:
+- **(d)** Reports Not later than one year after December 27, 2021, and annually thereafter through 2027, the Secretary shall submit to the Committee on Homeland Security of the House of Representatives and the Committee on Homeland Security and Governmental Affairs of the Senate a report on the acquisition professional career program. Each such report shall include the following information:
   - **(1)** The number of candidates approved for the program.
   - **(2)** The number of candidates who commenced participation in the program, including generalized information on such candidates’ backgrounds with respect to education and prior work experience, but not including personally identifiable information.
   - **(3)** A breakdown of the number of participants hired under the program by type of acquisition position.
@@ -31,11 +31,15 @@ status: "active"
   - **(5)** Program attrition rates and post-program graduation retention data, including information on how such data compare to the prior year’s data, as available.
   - **(6)** The Department’s recruiting efforts for the program.
   - **(7)** The Department’s efforts to promote retention of program participants.
-- **(e)** In this section:
-  - **(1)** The term “Hispanic-serving institution” has the meaning given such term in section 1101a of title 20 .
-  - **(2)** The term “historically Black colleges and universities” has the meaning given the term “part B institution” in section 1061(2) of title 20 .
-  - **(3)** The term “institution of higher education” has the meaning given such term in section 1001 of title 20 .
+- **(e)** Definitions In this section:
+  - **(1)** Hispanic-serving institution The term “Hispanic-serving institution” has the meaning given such term in section 1101a of title 20.
+  - **(2)** Historically Black colleges and universities The term “historically Black colleges and universities” has the meaning given the term “part B institution” in section 1061(2) of title 20.
+  - **(3)** Institution of higher education The term “institution of higher education” has the meaning given such term in section 1001 of title 20.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title VII, § 713](https://www.govinfo.gov/link/plaw/107/public/296), as added [Pub. L. 117–81, div. F, title LXIV, § 6405(a)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2401](https://www.govinfo.gov/link/statute/135/2401).)*
+
+## Notes
+
+1 So in original. Probably should be a colon.

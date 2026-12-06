@@ -3,19 +3,19 @@ title: "Section 5207 - Department of Defense"
 usc_title: 15
 usc_section: "5207"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5207"
-generated_at: "2026-11-23T21:25:40.010Z"
+generated_at: "2026-12-06T16:15:58.655Z"
 status: "active"
 ---
 
 # § 5207. Department of Defense
 
-- **(a)** In conformance with the Superconductivity Action Plan, the Secretary of Defense, in the superconductivity research and development activities of the Department of Defense, shall give emphasis to fundamental research, materials processing, and applications of new superconducting materials.
-- **(b)** In conducting research under subsection (a), the Secretary of Defense shall—
+- **(a)** Focus of research In conformance with the Superconductivity Action Plan, the Secretary of Defense, in the superconductivity research and development activities of the Department of Defense, shall give emphasis to fundamental research, materials processing, and applications of new superconducting materials.
+- **(b)** Additional activities In conducting research under subsection (a), the Secretary of Defense shall—
   - **(1)** systematically define the engineering parameters for high-temperature superconducting materials; and
   - **(2)** conduct the necessary development, engineering, and operational prototype testing considered appropriate to the overall mission of the Department of Defense. Such operational prototype testing shall, where appropriate, utilize criteria developed by the Defense Advanced Research Projects Agency.
-- **(c)** The Director of the Defense Advanced Research Projects Agency shall, in conformance with the Superconductivity Action Plan, conduct activities to—
+- **(c)** Defense Advanced Research Projects Agency The Director of the Defense Advanced Research Projects Agency shall, in conformance with the Superconductivity Action Plan, conduct activities to—
   - **(1)** augment, as appropriate, basic and applied superconductivity research conducted in other Federal agencies and industry; and
   - **(2)** develop criteria for operational prototype testing within the Department of Defense.
 

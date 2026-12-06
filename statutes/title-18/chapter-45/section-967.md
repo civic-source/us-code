@@ -3,9 +3,9 @@ title: "Section 967 - Departure of vessel forbidden in aid of neutrality"
 usc_title: 18
 usc_section: "967"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 967"
-generated_at: "2026-11-23T21:25:44.021Z"
+generated_at: "2026-12-06T16:16:04.750Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 748](https://www.govinfo.gov/link/statute/62/748); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 31, 36 (June 15, 1917, ch. 30, title V, §§ 1, 6, 40 Stat. 221, 222; Mar. 28, 1940, ch. 72, § 5, 54 Stat. 79). Section consolidates said sections of title 18, U.S.C., 1940 ed., with minor changes in translations and phraseology. Mandatory punishment provision was rephrased in the alternative. The conspiracy provision of said section 36 was omitted as covered by section 371 of this title. See reviser’s note under that section. Changes in phraseology were also made.
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.
+Executive Documents
+Delegation of Functions For delegation to Secretary of Homeland Security of authority vested in President by this section, see section 1(m) of Ex. Ord. No. 10637, Sept. 16, 1955, 20 F.R. 7025, as amended, set out as a note under section 301 of Title 3, The President.

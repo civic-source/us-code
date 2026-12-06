@@ -3,18 +3,23 @@ title: "Section 316l - Stock driveways and free grazing"
 usc_title: 43
 usc_section: "316l"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 316l"
-generated_at: "2026-11-23T21:26:19.753Z"
+generated_at: "2026-12-06T16:16:34.874Z"
 status: "active"
 ---
 
 # § 316l. Stock driveways and free grazing
 
-- **(a)** The Secretary may establish and maintain, and regulate the use of, stock driveways in districts and may charge a fee for or permit the free use of such driveways.
-- **(b)** The Secretary may permit any person, including prospectors and miners, to graze free of charge a small number of livestock upon any land included within any grazing district.
-- **(c)** The Secretary may in his discretion grant a permit or lease for a grazing allotment without charge on unallotted public lands to any Eskimo or other native or half-breed. Whenever such native or half-breed grazes his livestock through cooperative agreement on allotment held by other lessee or permittee, any grazing fees charged for said allotment shall be reduced in proportion to the relative number of such native owned livestock to the total number on said allotment.
+- **(a)** Establishment, maintenance and regulation The Secretary may establish and maintain, and regulate the use of, stock driveways in districts and may charge a fee for or permit the free use of such driveways.
+- **(b)** Grazing of livestock free of charge The Secretary may permit any person, including prospectors and miners, to graze free of charge a small number of livestock upon any land included within any grazing district.
+- **(c)** Grazing allotments to Eskimos or other native or half-breed The Secretary may in his discretion grant a permit or lease for a grazing allotment without charge on unallotted public lands to any Eskimo or other native or half-breed. Whenever such native or half-breed grazes his livestock through cooperative agreement on allotment held by other lessee or permittee, any grazing fees charged for said allotment shall be reduced in proportion to the relative number of such native owned livestock to the total number on said allotment.
 
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 513, § 13, [44 Stat. 1454](https://www.govinfo.gov/link/statute/44/1454).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 471l of Title 48, Territories and Insular Possessions.

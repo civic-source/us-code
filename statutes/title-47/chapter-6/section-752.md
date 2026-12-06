@@ -3,11 +3,16 @@ title: "Section 752 - Omitted"
 usc_title: 47
 usc_section: "752"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 752"
-generated_at: "2026-11-23T21:26:36.065Z"
+generated_at: "2026-12-06T16:16:48.167Z"
 status: "omitted"
 ---
 
 # §§ 751, 752. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections ceased to be effective Mar. 17, 2000, pursuant to section 765d(1) of this title. Section 751, Pub. L. 87–624, title V, § 502, as added Pub. L. 95–564, Nov. 1, 1978, 92 Stat. 2392; amended Pub. L. 103–414, title III, § 303(b)(4), Oct. 25, 1994, 108 Stat. 4296, related to congressional declaration of policy and purpose of this subchapter. Section 752, Pub. L. 87–624, title V, § 503, as added Pub. L. 95–564, Nov. 1, 1978, 92 Stat. 2392; amended Pub. L. 103–414, title III, §§ 303(b)(4), 304(b)(5), Oct. 25, 1994, 108 Stat. 4296, 4297, related to the corporation’s status as the sole designated operating entity of the United States.

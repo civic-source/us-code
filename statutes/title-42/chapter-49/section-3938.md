@@ -3,9 +3,9 @@ title: "Section 3938 - Annual report of corporation; audit of accounts"
 usc_title: 42
 usc_section: "3938"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3938"
-generated_at: "2026-11-23T21:26:32.606Z"
+generated_at: "2026-12-06T16:16:45.024Z"
 status: "active"
 ---
 
@@ -13,9 +13,16 @@ status: "active"
 
 - **(a)**
   - **(1)** The corporation shall submit an annual report to the President for transmittal to the Congress within six months after the end of its fiscal year. The report shall include a comprehensive and detailed report of the operations, activities, and financial condition of the corporation and the partnership under this chapter.
-  - **(2)** The report shall contain a description of the activities undertaken under section 3936(a)(4) of this title , and shall specify, as a percentage of equity and in dollars, the extent of the corporation’s and the partnership’s investment in housing for the benefit of families and individuals of low or moderate income, the extent of the corporation’s and the partnership’s investment in other housing, and the extent of the corporation’s and the partnership’s activities which are undertaken under section 3936(a)(4) of this title .
+  - **(2)** The report shall contain a description of the activities undertaken under section 3936(a)(4) of this title, and shall specify, as a percentage of equity and in dollars, the extent of the corporation’s and the partnership’s investment in housing for the benefit of families and individuals of low or moderate income, the extent of the corporation’s and the partnership’s investment in other housing, and the extent of the corporation’s and the partnership’s activities which are undertaken under section 3936(a)(4) of this title.
 - **(b)** The accounts of the corporation and of the partnership shall be audited annually in accordance with generally accepted auditing standards by independent certified public accountants or independent licensed public accountants certified or licensed by a regulatory authority of a State or other political subdivision of the United States.
 
 ## Source Credit
 
 *([Pub. L. 90–448, title IX, § 908](https://www.govinfo.gov/link/plaw/90/public/448), Aug. 1, 1968, [82 Stat. 550](https://www.govinfo.gov/link/statute/82/550); [Pub. L. 98–479, title I, § 104(c)(3)](https://www.govinfo.gov/link/plaw/98/public/479), Oct. 17, 1984, [98 Stat. 2225](https://www.govinfo.gov/link/statute/98/2225).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (a). Pub. L. 98–479 designated existing provisions as par. (1) and added par. (2).
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in subsec. (a) of this section relating to transmittal of annual report to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and item 2 on page 182 of House Document No. 103–7.

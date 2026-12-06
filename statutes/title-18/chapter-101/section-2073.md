@@ -3,9 +3,9 @@ title: "Section 2073 - False entries and reports of moneys or securities"
 usc_title: 18
 usc_section: "2073"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2073"
-generated_at: "2026-11-23T21:25:44.113Z"
+generated_at: "2026-12-06T16:16:04.835Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being an officer, clerk, agent, or other employee of the United States 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 795](https://www.govinfo.gov/link/statute/62/795); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 189 (Mar. 4, 1911, ch. 270, 36 Stat. 1355). Words “or any of its agencies” were inserted after “United States” so as to eliminate any possible ambiguity as to scope of section. (See definitive section 6 of this title.) References to persons aiding and abetting were omitted. Such persons are principals under section 2 of this title. Minor verbal changes were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in last par.

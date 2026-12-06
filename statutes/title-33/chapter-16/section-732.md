@@ -1,13 +1,20 @@
 ---
-title: "Section 732 - Repealed. Aug. 4, 1949, ch. 393, § 20 , 63 Stat. 561"
+title: "Section 732 - Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561"
 usc_title: 33
 usc_section: "732"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 732"
-generated_at: "2026-11-23T21:26:11.340Z"
+generated_at: "2026-12-06T16:16:27.358Z"
 status: "repealed"
 ---
 
-# §§ 731, 732. Repealed. Aug. 4, 1949, ch. 393, § 20 , 63 Stat. 561
+# §§ 731, 732. Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561
 
+
+## Notes
+
+Section 731, acts Mar. 4, 1909, ch. 299, § 1, 35 Stat. 972; June 17, 1910, ch. 301, § 6, 36 Stat. 538, related to lease of sites for temporary lights. See section 501 of Title 14, Coast Guard.
+Section 732, acts Aug. 28, 1916, ch. 414, § 2, 39 Stat. 538; July 11, 1941, ch. 290, § 1, 55 Stat. 584, related to exchange of right-of-way pertaining to Coast Guard. See section 501 of Title 14.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective first day of third month after approval by President [Aug. 4, 1949], see section 19 of act Aug. 4, 1949, set out as an Effective Date note preceding chapter 1 of Title 14, Coast Guard.

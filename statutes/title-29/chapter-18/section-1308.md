@@ -3,9 +3,9 @@ title: "Section 1308 - Annual report by the corporation"
 usc_title: 29
 usc_section: "1308"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1308"
-generated_at: "2026-11-23T21:26:02.285Z"
+generated_at: "2026-12-06T16:16:17.816Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–406, title IV, § 4008](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 1014](https://www.govinfo.gov/link/statute/88/1014); [Pub. L. 109–280, title IV, § 412](https://www.govinfo.gov/link/plaw/109/public/280), Aug. 17, 2006, [120 Stat. 936](https://www.govinfo.gov/link/statute/120/936).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Pub. L. 109–280 designated existing provisions as subsec. (a) and added subsec. (b).

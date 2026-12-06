@@ -3,9 +3,9 @@ title: "Section 9 - Regulations by President"
 usc_title: 25
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:54.531Z"
+generated_at: "2026-12-06T16:16:09.983Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President may prescribe such regulations as he may think fit for carrying in
 ## Source Credit
 
 *(R.S. § 465.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 465 derived from act June 30, 1834, ch. 162, § 17, 4 Stat. 738.

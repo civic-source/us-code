@@ -3,9 +3,9 @@ title: "Section 273 - Holders of life or terminable interest"
 usc_title: 26
 usc_section: "273"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 273"
-generated_at: "2026-11-23T21:26:06.118Z"
+generated_at: "2026-12-06T16:16:22.267Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Amounts paid under the laws of a State, the District of Columbia, a possession o
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 83; [Pub. L. 94–455, title XIX, § 1901(c)(2)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1803](https://www.govinfo.gov/link/statute/90/1803).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 struck out reference to amounts paid under laws of a Territory.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–455 effective for taxable years beginning after Dec. 31, 1976, see section 1901(d) of Pub. L. 94–455, set out as a note under section 2 of this title.

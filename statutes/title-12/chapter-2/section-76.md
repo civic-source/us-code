@@ -3,9 +3,9 @@ title: "Section 76 - President of bank as member of board; chairman of board"
 usc_title: 12
 usc_section: "76"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 76"
-generated_at: "2026-11-23T21:25:36.768Z"
+generated_at: "2026-12-06T16:15:55.579Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The president of the bank shall be a member of the board and shall be the chairm
 ## Source Credit
 
 *(R.S. § 5150; Feb. 25, 1927, ch. 191, § 6, [44 Stat. 1228](https://www.govinfo.gov/link/statute/44/1228).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5150 derived from act June 3, 1864, ch. 106, § 9, 13 Stat. 102, which was the National Bank Act. See section 38 of this title.
+Amendments 1927—Act Feb. 25, 1927, amended section generally. Prior to amendment, section read as follows: “One of the directors, to be chosen by the board, shall be president of the board.”

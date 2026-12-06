@@ -3,9 +3,9 @@ title: "Section 903 - Establishment of agency Deputy Chief Financial Officers"
 usc_title: 31
 usc_section: "903"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 903"
-generated_at: "2026-11-23T21:26:10.536Z"
+generated_at: "2026-12-06T16:16:25.591Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–576, title II, § 205(a)](https://www.govinfo.gov/link/plaw/101/public/576), Nov. 15, 1990, [104 Stat. 2845](https://www.govinfo.gov/link/statute/104/2845).)*
+
+## Notes
+
+Editorial Notes
+References in Text Senior Executive Service, referred to in subsec. (a), see section 5382 of Title 5, Government Organization and Employees.

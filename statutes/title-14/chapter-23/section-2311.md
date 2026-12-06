@@ -3,9 +3,9 @@ title: "Section 2311 - Retirement in cases where higher grade or rating has been
 usc_title: 14
 usc_section: "2311"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2311"
-generated_at: "2026-11-23T21:25:35.427Z"
+generated_at: "2026-12-06T16:15:53.707Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any enlisted member who is retired under any provision of section 2304, 2305, 23
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 522](https://www.govinfo.gov/link/statute/63/522), § 362; Aug. 3, 1950, ch. 536, § 21, [64 Stat. 407](https://www.govinfo.gov/link/statute/64/407); [Pub. L. 97–295, § 2(9)](https://www.govinfo.gov/link/plaw/97/public/295), Oct. 12, 1982, [96 Stat. 1302](https://www.govinfo.gov/link/statute/96/1302); [Pub. L. 98–557, § 15(a)(3)(A)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2865](https://www.govinfo.gov/link/statute/98/2865); [Pub. L. 99–348, title II, § 205(b)(8)](https://www.govinfo.gov/link/plaw/99/public/348), July 1, 1986, [100 Stat. 700](https://www.govinfo.gov/link/statute/100/700); renumbered § 2311 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 113(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4221](https://www.govinfo.gov/link/statute/132/4221), 4240.)*
+
+## Notes
+
+Historical and Revision Notes Based on title 34, U.S.C., 1946 ed., § 3501(e) (July 24, 1941, ch. 320, § 10, 55 Stat. 605; Feb. 21, 1946, ch. 34, § 8(a), 60 Stat. 28). The requirement that the higher grade or rating be held prior to June 30, 1946, has been eliminated; this seems to be in line with the intent of Congress as expressed in section 303 of the act of June 29, 1948, ch. 708, 62 Stat. 1081. The act of July 24, 1941, 55 Stat. 605, was enacted primarily for application to Navy personnel but it is made applicable to Coast Guard personnel by its own terms (see title 34, U.S.C., 1946 ed., § 350j(b)). 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 123(b)(2), substituted “section 2304, 2305, 2306, or 2307” for “section 353, 354, 355, or 357”. Pub. L. 115–282, § 113(b), renumbered section 362 of this title as this section. 1986—Pub. L. 99–348 struck out “, with retired pay of the grade or rating with which retired” after “permanent grade or rating”. 1984—Pub. L. 98–557 substituted reference to enlisted member for reference to enlisted man. 1982—Pub. L. 97–295 substituted “of this title” for “of this chapter” after “357”. 1950—Act Aug. 3, 1950, struck out reference to section 356.

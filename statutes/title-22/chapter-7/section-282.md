@@ -3,9 +3,9 @@ title: "Section 282 - Acceptance of membership by United States in International
 usc_title: 22
 usc_section: "282"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 282"
-generated_at: "2026-11-23T21:25:58.351Z"
+generated_at: "2026-12-06T16:16:13.694Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is hereby authorized to accept membership for the United States in
 ## Source Credit
 
 *(Aug. 11, 1955, ch. 788, § 2, [69 Stat. 669](https://www.govinfo.gov/link/statute/69/669).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act Aug. 11, 1955, ch. 788, § 1, 69 Stat. 669, provided that: “This Act [enacting this subchapter] may be cited as the ‘International Finance Corporation Act’.”

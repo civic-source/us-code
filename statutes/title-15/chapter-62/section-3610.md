@@ -3,15 +3,15 @@ title: "Section 3610 - Relationship of statutory provisions to State and local l
 usc_title: 15
 usc_section: "3610"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3610"
-generated_at: "2026-11-23T21:25:39.972Z"
+generated_at: "2026-12-06T16:15:58.604Z"
 status: "active"
 ---
 
 # § 3610. Relationship of statutory provisions to State and local laws
 
-Nothing in this chapter may be construed to prevent or limit the authority of any State or local government to enact and enforce any law, ordinance, or code with regard to any condominium, cooperative, or conversion project, if such law, ordinance, or code does not abridge, deny, or contravene any standard for consumer protection established under this chapter. Notwithstanding the preceding sentence, the provisions of this chapter, except for the application of section 3608 of this title and the prohibition included in section 3609 of this title as it relates to a lease with respect to which a cause of action may be established under section 3608 of this title , shall not apply in the case of any State or local government which has the authority to enact and enforce such a law, ordinance, or code, if, during the three-year period following October 8, 1980 , such State or local government enacts a law, ordinance, or code, or amendments thereto, stating in substance that such provisions of this chapter shall not apply in that State or local government jurisdiction.
+Nothing in this chapter may be construed to prevent or limit the authority of any State or local government to enact and enforce any law, ordinance, or code with regard to any condominium, cooperative, or conversion project, if such law, ordinance, or code does not abridge, deny, or contravene any standard for consumer protection established under this chapter. Notwithstanding the preceding sentence, the provisions of this chapter, except for the application of section 3608 of this title and the prohibition included in section 3609 of this title as it relates to a lease with respect to which a cause of action may be established under section 3608 of this title, shall not apply in the case of any State or local government which has the authority to enact and enforce such a law, ordinance, or code, if, during the three-year period following October 8, 1980, such State or local government enacts a law, ordinance, or code, or amendments thereto, stating in substance that such provisions of this chapter shall not apply in that State or local government jurisdiction.
 
 
 ## Source Credit

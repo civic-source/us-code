@@ -3,9 +3,9 @@ title: "Section 122 - Limitation on application of tribal funds"
 usc_title: 25
 usc_section: "122"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 122"
-generated_at: "2026-11-23T21:25:54.537Z"
+generated_at: "2026-12-06T16:16:09.993Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No funds belonging to any Indian tribe with which treaty relations exist shall b
 ## Source Credit
 
 *(R.S. § 2097.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2097 derived from act July 26, 1866, ch. 266, § 2, 14 Stat. 280.

@@ -3,9 +3,9 @@ title: "Section 220512 - Complete teams"
 usc_title: 36
 usc_section: "220512"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220512"
-generated_at: "2026-11-23T21:26:13.749Z"
+generated_at: "2026-12-06T16:16:30.090Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In obtaining representation for the United States in each competition and event 
 ## Source Credit
 
 *(Added [Pub. L. 105–277, div. C, title I, § 142(k)(1)](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–606](https://www.govinfo.gov/link/statute/112/2681); amended [Pub. L. 109–284, § 5(19)](https://www.govinfo.gov/link/plaw/109/public/284), Sept. 27, 2006, [120 Stat. 1212](https://www.govinfo.gov/link/statute/120/1212); [Pub. L. 116–189](https://www.govinfo.gov/link/plaw/116/public/189), §§ 4(a)(8), 7(a)(2)(A)(ii), Oct. 30, 2020, [134 Stat. 945](https://www.govinfo.gov/link/statute/134/945), 956.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Pub. L. 116–189 substituted “Pan-American Games, and Parapan American Games” for “and Pan-American Games” and struck out “or paralympic sports organization” after “appropriate national governing body”. 2006—Pub. L. 109–284 substituted “and the corporation” for “and the Corporation”.

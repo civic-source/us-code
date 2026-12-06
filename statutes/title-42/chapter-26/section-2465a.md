@@ -1,13 +1,17 @@
 ---
-title: "Section 2465a - Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444"
+title: "Section 2465a - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444"
 usc_title: 42
 usc_section: "2465a"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2465a"
-generated_at: "2026-11-23T21:26:32.423Z"
+generated_at: "2026-12-06T16:16:44.877Z"
 status: "repealed"
 ---
 
-# § 2465a. Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444
+# § 2465a. Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444
 
+
+## Notes
+
+Section, Pub. L. 101–611, title I, § 112, Nov. 16, 1990, 104 Stat. 3198, related to Space Shuttle use policy. Subsecs. (a), (c), and (d) were repealed and reenacted as subsecs. (a), (b), and (c), respectively, of section 70102 of Title 51, National and Commercial Space Programs. Subsec. (b), requiring Administrator to submit implementation plan in report to Congress within six months after Nov. 16, 1990, was repealed as obsolete.

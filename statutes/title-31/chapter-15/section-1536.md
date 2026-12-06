@@ -3,9 +3,9 @@ title: "Section 1536 - Crediting payments from purchases between executive agenc
 usc_title: 31
 usc_section: "1536"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1536"
-generated_at: "2026-11-23T21:26:10.558Z"
+generated_at: "2026-12-06T16:16:25.632Z"
 status: "active"
 ---
 
@@ -19,9 +19,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1536(a) | 31:686(b)(1st, 2d sentences). | May 21, 1920, ch. 194, § 7(b) , 41 Stat. 613 ; restated June 30, 1932, ch. 314, § 601 , 47 Stat. 418 . |
+| 1536(a) | 31:686(b)(1st, 2d sentences). | May 21, 1920, ch. 194, § 7(b), 41 Stat. 613; restated June 30, 1932, ch. 314, § 601, 47 Stat. 418. |
 | 1536(b) | 31:686(b)(3d, last sentences). |  |
-| 1536(c) | 31:686b(c)(related to 31:686). | June 30, 1932, ch. 314, § 602(c) (related to § 601), 47 Stat. 418 . |
+| 1536(c) | 31:686b(c)(related to 31:686). | June 30, 1932, ch. 314, § 602(c)(related to § 601), 47 Stat. 418. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,7 @@ June 30, 1932, ch. 314, § 602(c)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 934](https://www.govinfo.gov/link/statute/96/934).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1536(a) 31:686(b)(1st, 2d sentences). May 21, 1920, ch. 194, § 7(b), 41 Stat. 613; restated June 30, 1932, ch. 314, § 601, 47 Stat. 418. 1536(b) 31:686(b)(3d, last sentences). 1536(c) 31:686b(c)(related to 31:686). June 30, 1932, ch. 314, § 602(c)(related to § 601), 47 Stat. 418. In subsection (b), the words “providing goods or services” are substituted for “furnishing the materials, supplies, or equipment, or in performing the work or services” to eliminate unnecessary words.

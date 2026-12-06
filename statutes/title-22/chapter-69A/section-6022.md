@@ -3,9 +3,9 @@ title: "Section 6022 - Purposes"
 usc_title: 22
 usc_section: "6022"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6022"
-generated_at: "2026-11-23T21:25:58.674Z"
+generated_at: "2026-12-06T16:16:14.281Z"
 status: "active"
 ---
 
@@ -13,13 +13,18 @@ status: "active"
 
 The purposes of this chapter are—
 
-  - **(1)** to assist the Cuban people in regaining their freedom and prosperity, as well as in joining the community of democratic countries that are flourishing in the Western Hemisphere;
-  - **(2)** to strengthen international sanctions against the Castro government;
-  - **(3)** to provide for the continued national security of the United States in the face of continuing threats from the Castro government of terrorism, theft of property from United States nationals by the Castro government, and the political manipulation by the Castro government of the desire of Cubans to escape that results in mass migration to the United States;
-  - **(4)** to encourage the holding of free and fair democratic elections in Cuba, conducted under the supervision of internationally recognized observers;
-  - **(5)** to provide a policy framework for United States support to the Cuban people in response to the formation of a transition government or a democratically elected government in Cuba; and
-  - **(6)** to protect United States nationals against confiscatory takings and the wrongful trafficking in property confiscated by the Castro regime.
+- **(1)** to assist the Cuban people in regaining their freedom and prosperity, as well as in joining the community of democratic countries that are flourishing in the Western Hemisphere;
+- **(2)** to strengthen international sanctions against the Castro government;
+- **(3)** to provide for the continued national security of the United States in the face of continuing threats from the Castro government of terrorism, theft of property from United States nationals by the Castro government, and the political manipulation by the Castro government of the desire of Cubans to escape that results in mass migration to the United States;
+- **(4)** to encourage the holding of free and fair democratic elections in Cuba, conducted under the supervision of internationally recognized observers;
+- **(5)** to provide a policy framework for United States support to the Cuban people in response to the formation of a transition government or a democratically elected government in Cuba; and
+- **(6)** to protect United States nationals against confiscatory takings and the wrongful trafficking in property confiscated by the Castro regime.
 
 ## Source Credit
 
 *([Pub. L. 104–114, § 3](https://www.govinfo.gov/link/plaw/104/public/114), Mar. 12, 1996, [110 Stat. 788](https://www.govinfo.gov/link/statute/110/788).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 104–114, Mar. 12, 1996, 110 Stat. 785, known as the Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 6021 of this title and Tables.

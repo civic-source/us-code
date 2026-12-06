@@ -3,11 +3,16 @@ title: "Section 1a - Transferred"
 usc_title: 42
 usc_section: "1a"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1a"
-generated_at: "2026-11-23T21:26:32.267Z"
+generated_at: "2026-12-06T16:16:44.752Z"
 status: "transferred"
 ---
 
 # § 1973aa–1a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1973aa–1a was editorially reclassified as section 10503 of Title 52, Voting and Elections.

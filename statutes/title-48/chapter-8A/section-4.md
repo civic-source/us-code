@@ -3,9 +3,9 @@ title: "Section 4 - Criminal offenses; procedure; definitions"
 usc_title: 48
 usc_section: "4"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 4"
-generated_at: "2026-11-23T21:26:38.000Z"
+generated_at: "2026-12-06T16:16:48.555Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Where appropriate, the provisions of part II of title 18 and of title 28, United
 ## Source Credit
 
 *(Aug. 1, 1950, ch. 512, § 22D, as added [Pub. L. 98–454, title VIII, § 801](https://www.govinfo.gov/link/plaw/98/public/454), Oct. 5, 1984, [98 Stat. 1743](https://www.govinfo.gov/link/statute/98/1743).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Criminal Procedure, referred to in text, are set out in the Appendix to Title 18, Crimes and Criminal Procedure.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on ninetieth day following Oct. 5, 1984, see section 1005 of Pub. L. 98–454, set out as an Effective Date of 1984 Amendment note under section 1424 of this title.

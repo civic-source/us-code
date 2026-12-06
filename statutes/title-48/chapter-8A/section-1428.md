@@ -3,9 +3,9 @@ title: "Section 1428 - Authorization of appropriations"
 usc_title: 48
 usc_section: "1428"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1428"
-generated_at: "2026-11-23T21:26:38.001Z"
+generated_at: "2026-12-06T16:16:48.556Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–601, § 2](https://www.govinfo.gov/link/plaw/90/public/601), Oct. 17, 1968, [82 Stat. 1172](https://www.govinfo.gov/link/statute/82/1172); [Pub. L. 95–134, title II, § 202](https://www.govinfo.gov/link/plaw/95/public/134), Oct. 15, 1977, [91 Stat. 1161](https://www.govinfo.gov/link/statute/91/1161).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Organic Act of Guam which comprises this chapter.
+Amendments 1977—Pub. L. 95–134 designated existing provisions as subsec. (a) and added subsec. (b).

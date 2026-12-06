@@ -3,21 +3,21 @@ title: "Section 2411 - Director for Cost Estimating and Program Evaluation"
 usc_title: 50
 usc_section: "2411"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2411"
-generated_at: "2026-11-23T21:26:38.974Z"
+generated_at: "2026-12-06T16:16:50.846Z"
 status: "active"
 ---
 
 # § 2411. Director for Cost Estimating and Program Evaluation
 
-- **(a)**
+- **(a)** Establishment
   - **(1)** There is in the Administration a Director for Cost Estimating and Program Evaluation (in this section referred to as the “Director”).
-  - **(2)** The position of the Director shall be a Senior Executive Service position (as defined in section 3132(a) of title 5 ).
-- **(b)**
+  - **(2)** The position of the Director shall be a Senior Executive Service position (as defined in section 3132(a) of title 5).
+- **(b)** Duties
   - **(1)** The Director shall be the principal advisor to the Administrator, the Deputy Secretary of Energy, and the Secretary of Energy with respect to cost estimation and program evaluation for the Administration. The Director shall report directly to the Administrator.
   - **(2)** The Administrator may not delegate responsibility for receiving or acting on communications from the Director with respect to cost estimation and program evaluation for the Administration.
-- **(c)**
+- **(c)** Activities for cost estimation
   - **(1)** The Director shall be the responsible for the following activities relating to cost estimation:
     - **(A)** Advising the Administrator on policies and procedures for cost analysis and estimation by the Administration, including the determination of confidence levels with respect to cost estimates.
     - **(B)** Reviewing cost estimates and evaluating the performance baseline for each major atomic energy defense acquisition program.
@@ -28,7 +28,7 @@ status: "active"
   - **(3)** The Director shall submit in writing to the Administrator the following:
     - **(A)** The certification of the Director with respect to each review, evaluation, and cost estimate conducted under subparagraph (B), (D), or (E) of paragraph (1).
     - **(B)** A statement of the confidence level of the Director with respect to each such review, evaluation, and cost estimate, including an identification of areas of uncertainty, risk, and opportunity discovered in conducting each such review, evaluation, and cost estimate.
-- **(d)**
+- **(d)** Activities for program evaluation
   - **(1)** The Director shall be responsible for the following activities relating to program evaluation:
     - **(A)** Reviewing and commenting on policies and procedures for setting requirements for the future-years nuclear security program under section 2453 of this title and for prioritizing and estimating the funding required by the Administration for that program.
     - **(B)** Reviewing the future-years nuclear security program on an annual basis to ensure that the program is accurate and thorough.
@@ -38,19 +38,28 @@ status: "active"
     - **(F)** Reviewing cost and schedule baselines for projects under section 2753 of this title and managing notifications to the congressional defense committees of cost overruns under that section.
   - **(2)** A review conducted under paragraph (1)(B) shall be considered an inherently governmental function, but the Director may use data collected by a national security laboratory or a management and operating contractor of the Administration in conducting such a review.
   - **(3)** The Director shall submit to Congress a report on any major programmatic deviations from the future-years nuclear security program discovered in conducting a review under paragraph (1)(B) at or about the time the budget of the President is submitted to Congress under section 1105(a) of title 31 for the next fiscal year.
-- **(e)** The Administrator, acting through the Director, shall, as appropriate, seek to use procedures, processes, and policies for collecting cost data and making that data accessible that are similar to the procedures, processes, and policies used by the Defense Cost Analysis Resource Center of the Office of Cost Assessment and Program Evaluation of the Department of Defense for those purposes.
-- **(f)** The Administrator shall ensure that the Director has sufficient numbers of personnel who have competence in technical matters, budgetary matters, cost estimation, technology readiness analysis, and other appropriate matters to carry out the functions required by this section.
-- **(g)** The Director shall submit to Congress at or about the time that the budget of the President is submitted to Congress pursuant to section 1105(a) of title 31 for each of fiscal years 2015 through 2018, a report that includes the following:
+- **(e)** Data collection and accessibility The Administrator, acting through the Director, shall, as appropriate, seek to use procedures, processes, and policies for collecting cost data and making that data accessible that are similar to the procedures, processes, and policies used by the Defense Cost Analysis Resource Center of the Office of Cost Assessment and Program Evaluation of the Department of Defense for those purposes.
+- **(f)** Staff The Administrator shall ensure that the Director has sufficient numbers of personnel who have competence in technical matters, budgetary matters, cost estimation, technology readiness analysis, and other appropriate matters to carry out the functions required by this section.
+- **(g)** Reports by Director The Director shall submit to Congress at or about the time that the budget of the President is submitted to Congress pursuant to section 1105(a) of title 31 for each of fiscal years 2015 through 2018, a report that includes the following:
   - **(1)** A description of activities conducted by the Director during the calendar year preceding the submission of the report that are related to the duties and activities described in this section.
   - **(2)** A list of all major atomic energy defense acquisition programs and a concise description of the status of each such program and project in meeting cost and critical schedule milestones.
-- **(h)** Nothing in this section shall be construed to require duplicate reviews or cost estimates for major atomic energy defense acquisition programs by the Administration or other elements of the Department of Energy.
-- **(i)** In this section:
-  - **(1)** The term “Administration”, with respect to any authority, duty, or responsibility provided by this section, does not include the Office of Naval Reactors.
-  - **(2)** The term “major atomic energy defense acquisition program” means an atomic energy defense acquisition program of the Administration—
+- **(h)** Rule of Construction Nothing in this section shall be construed to require duplicate reviews or cost estimates for major atomic energy defense acquisition programs by the Administration or other elements of the Department of Energy.
+- **(i)** Definitions In this section:
+  - **(1)** Administration The term “Administration”, with respect to any authority, duty, or responsibility provided by this section, does not include the Office of Naval Reactors.
+  - **(2)** Major atomic energy defense acquisition program The term “major atomic energy defense acquisition program” means an atomic energy defense acquisition program of the Administration—
     - **(A)** the total project cost of which is more than $500,000,000; or
     - **(B)** the total lifetime cost of which is more than $1,000,000,000.
-  - **(3)** The term “performance baseline”, with respect to a major atomic energy defense acquisition program, means the key parameters with respect to performance, scope, cost, and schedule for the project budget of the program.
+  - **(3)** Performance baseline The term “performance baseline”, with respect to a major atomic energy defense acquisition program, means the key parameters with respect to performance, scope, cost, and schedule for the project budget of the program.
 
 ## Source Credit
 
 *([Pub. L. 106–65, div. C, title XXXII, § 3221](https://www.govinfo.gov/link/plaw/106/public/65), as added [Pub. L. 113–66, div. C, title XXXI, § 3112(a)(1)](https://www.govinfo.gov/link/plaw/113/public/66), Dec. 26, 2013, [127 Stat. 1050](https://www.govinfo.gov/link/statute/127/1050); amended [Pub. L. 113–291, div. C, title XXXI, § 3117](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3889](https://www.govinfo.gov/link/statute/128/3889); [Pub. L. 115–232, div. C, title XXXI, § 3113(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2290](https://www.govinfo.gov/link/statute/132/2290); [Pub. L. 116–92, div. C, title XXXI, § 3113(a)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1950](https://www.govinfo.gov/link/statute/133/1950).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 2537 of this title, referred to in subsec. (d)(1)(E), was repealed and restated as section 6125 of Title 10, Armed Forces, Pub. L. 119–60, div. C, title XXXI, § 3111(a), (b)(1), Dec. 18, 2025, 139 Stat. 1360, 1458.
+Amendments 2019—Subsec. (b)(1). Pub. L. 116–92 inserted “The Director shall report directly to the Administrator.” at end. 2018—Subsecs. (h), (i). Pub. L. 115–232, § 3113(a)(1), (2), added subsec. (h) and redesignated former subsec. (h) as (i). Subsec. (i)(2). Pub. L. 115–232, § 3113(a)(3), struck out subpar. (A) designation and heading “In general”, substituted “The term” for “Except as provided in subparagraph (B), the term”, redesignated cls. (i) and (ii) as subpars. (A) and (B), respectively, realigned margins, and struck out former subpar. (B). Prior to amendment, text of subpar. (B) read as follows: “The term ‘major atomic energy defense acquisition program’ does not include a project covered by Department of Energy Order 413.3 (or a successor order) for the acquisition of capital assets for atomic energy defense activities.” 2014—Subsec. (h)(1) to (3). Pub. L. 113–291 added par. (1) and redesignated former pars. (1) and (2) as (2) and (3), respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Pub. L. 115–232, div. C, title XXXI, § 3113(b), Aug. 13, 2018, 132 Stat. 2290, provided that: “The amendments made by subsection (a) [amending this section] shall take effect on the date that is 18 months after the date of the enactment of this Act [Aug. 13, 2018].”

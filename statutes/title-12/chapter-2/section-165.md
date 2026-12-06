@@ -3,11 +3,16 @@ title: "Section 165 - Omitted"
 usc_title: 12
 usc_section: "165"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 165"
-generated_at: "2026-11-23T21:25:36.772Z"
+generated_at: "2026-12-06T16:15:55.587Z"
 status: "omitted"
 ---
 
 # § 165. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, R.S. § 5241, related to limitation of visitorial powers. See section 484 of this title.

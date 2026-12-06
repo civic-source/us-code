@@ -1,13 +1,19 @@
 ---
-title: "Section 9835a - Repealed. Pub. L. 103–252, title I, § 106 , May 18, 1994 , 108 Stat. 629"
+title: "Section 9835a - Repealed. Pub. L. 103–252, title I, § 106, May 18, 1994, 108 Stat. 629"
 usc_title: 42
 usc_section: "9835a"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9835a"
-generated_at: "2026-11-23T21:26:33.285Z"
+generated_at: "2026-12-06T16:16:45.640Z"
 status: "repealed"
 ---
 
-# § 9835a. Repealed. Pub. L. 103–252, title I, § 106 , May 18, 1994 , 108 Stat. 629
+# § 9835a. Repealed. Pub. L. 103–252, title I, § 106, May 18, 1994, 108 Stat. 629
 
+
+## Notes
+
+Section, Pub. L. 97–35, title VI, § 640A, as added Pub. L. 101–501, title I, § 106, Nov. 3, 1990, 104 Stat. 1229; amended Pub. L. 102–401, § 2(k)(2), Oct. 7, 1992, 106 Stat. 1958, directed Secretary to prepare both interim and final comprehensive reports to Congress on administration, funding, and demographics of Head Start programs.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective May 18, 1994, but not applicable to Head Start agencies and other recipients of financial assistance under the Head Start Act (42 U.S.C. 9831 et seq.) until Oct. 1, 1994, see section 127 of Pub. L. 103–252, set out as an Effective Date of 1994 Amendment note under section 9832 of this title.

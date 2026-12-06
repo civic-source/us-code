@@ -3,18 +3,21 @@ title: "Section 931a - Art. 131a. Subornation of perjury"
 usc_title: 10
 usc_section: "931a"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 931a"
-generated_at: "2026-11-23T21:25:32.354Z"
+generated_at: "2026-12-06T16:15:50.657Z"
 status: "active"
 ---
 
 # § 931a. Art. 131a. Subornation of perjury
 
-- **(a)** Any person subject to this chapter who induces and procures another person—
+- **(a)** In General.— Any person subject to this chapter who induces and procures another person—
   - **(1)** to take an oath; and
   - **(2)** to falsely testify, depose, or state upon such oath;
-- **(b)** The conditions referred to in subsection (a) are the following:
+
+  shall, if the conditions specified in subsection (b) are satisfied, be punished as a court-martial may direct.
+
+- **(b)** Conditions.— The conditions referred to in subsection (a) are the following:
   - **(1)** The oath is administered with respect to a matter for which such oath is required or authorized by law.
   - **(2)** The oath is administered by a person having authority to do so.
   - **(3)** Upon the oath, the other person willfully makes or subscribes a statement.
@@ -22,10 +25,11 @@ status: "active"
   - **(5)** The statement is false.
   - **(6)** When the statement is made or subscribed, the person subject to this chapter and the other person do not believe that the statement is true.
 
-In General
-
-Conditions
-
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. E, title LX, § 5444](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2956](https://www.govinfo.gov/link/statute/130/2956).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

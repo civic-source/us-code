@@ -3,9 +3,9 @@ title: "Section 7020 - Inspector General"
 usc_title: 10
 usc_section: "7020"
 chapter: 703
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7020"
-generated_at: "2026-11-23T21:25:32.834Z"
+generated_at: "2026-12-06T16:15:51.526Z"
 status: "active"
 ---
 
@@ -22,3 +22,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–433, title V, § 501(a)(7)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1038](https://www.govinfo.gov/link/statute/100/1038), § 3020; renumbered § 7020, [Pub. L. 115–232, div. A, title VIII, § 808(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838); amended [Pub. L. 117–286, § 4(b)(30)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4346](https://www.govinfo.gov/link/statute/136/4346).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 3039 of this title prior to enactment of Pub. L. 99–433.
+Amendments 2022—Subsec. (d). Pub. L. 117–286 substituted “chapter 4 of title 5” for “the Inspector General Act of 1978 (5 U.S.C. App. 3)”. 2018—Pub. L. 115–232 renumbered section 3020 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

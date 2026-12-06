@@ -3,9 +3,9 @@ title: "Section 203 - March-in rights"
 usc_title: 35
 usc_section: "203"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 203"
-generated_at: "2026-11-23T21:26:08.617Z"
+generated_at: "2026-12-06T16:16:24.952Z"
 status: "active"
 ---
 
@@ -21,3 +21,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–517, § 6(a)](https://www.govinfo.gov/link/plaw/96/public/517), Dec. 12, 1980, [94 Stat. 3022](https://www.govinfo.gov/link/statute/94/3022); amended [Pub. L. 98–620, title V, § 501(9)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3367](https://www.govinfo.gov/link/statute/98/3367); [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516); [Pub. L. 107–273, div. C, title III, § 13206(a)(14)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1905](https://www.govinfo.gov/link/statute/116/1905); [Pub. L. 111–350, § 5(i)(2)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3850](https://www.govinfo.gov/link/statute/124/3850).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 202(b)(4), referred to in subsec. (b), was redesignated section 202(b)(3) of this title by Pub. L. 111–8, div. G, title I, § 1301(h), Mar. 11, 2009, 123 Stat. 829.
+Amendments 2011—Subsec. (b). Pub. L. 111–350 substituted “chapter 71 of title 41” for “the Contract Disputes Act (41 U.S.C. § 601 et seq.)”. 2002—Pub. L. 107–273 redesignated par. (1) as subsec. (a) and former subpars. (a) to (d) as pars. (1) to (4), respectively, redesignated former par. (2) as subsec. (b), struck out quotation marks and comma before “as appropriate”, and substituted “paragraphs (1) and (3) of subsection (a)” for “paragraphs (a) and (c)”. 1992—Par. (2). Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1984—Pub. L. 98–620 designated existing provisions as par. (1) and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.
+Effective Date Section effective July 1, 1981, but implementing regulations authorized to be issued earlier, see section 8(f) of Pub. L. 96–517, set out as an Effective Date of 1980 Amendment note under section 41 of this title.

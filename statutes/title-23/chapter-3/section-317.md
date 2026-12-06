@@ -3,9 +3,9 @@ title: "Section 317 - Appropriation for highway purposes of lands or interests i
 usc_title: 23
 usc_section: "317"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 317"
-generated_at: "2026-11-23T21:25:53.920Z"
+generated_at: "2026-12-06T16:16:11.939Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–767](https://www.govinfo.gov/link/plaw/85/public/767), Aug. 27, 1958, [72 Stat. 916](https://www.govinfo.gov/link/statute/72/916); [Pub. L. 105–178, title I, § 1212(a)(2)(A)(i)](https://www.govinfo.gov/link/plaw/105/public/178), June 9, 1998, [112 Stat. 193](https://www.govinfo.gov/link/statute/112/193); [Pub. L. 112–141, div. A, title I, § 1104(c)(6)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 427](https://www.govinfo.gov/link/statute/126/427).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Subsec. (d). Pub. L. 112–141 substituted “highway” for “system”. 1998—Subsecs. (b), (c). Pub. L. 105–178 substituted “State transportation department” for “State highway department”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of this title.

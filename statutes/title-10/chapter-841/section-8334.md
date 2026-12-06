@@ -3,15 +3,15 @@ title: "Section 8334 - Higher grade after 30 years of service: warrant officers 
 usc_title: 10
 usc_section: "8334"
 chapter: 841
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8334"
-generated_at: "2026-11-23T21:25:32.909Z"
+generated_at: "2026-12-06T16:15:51.673Z"
 status: "active"
 ---
 
 # § 8334. Higher grade after 30 years of service: warrant officers and enlisted members
 
-- **(a)** Each member of the naval service covered by subsection (b) who, after December 4, 1987 , is retired with less than 30 years of active service or is transferred to the Fleet Reserve or Fleet Marine Corps Reserve is entitled, when his active service plus his service on the retired list or his service in the Fleet Reserve or the Fleet Marine Corps Reserve totals 30 years, to be advanced on the retired list to the highest grade in which he served on active duty satisfactorily, as determined by the Secretary of the Navy.
+- **(a)** Each member of the naval service covered by subsection (b) who, after December 4, 1987, is retired with less than 30 years of active service or is transferred to the Fleet Reserve or Fleet Marine Corps Reserve is entitled, when his active service plus his service on the retired list or his service in the Fleet Reserve or the Fleet Marine Corps Reserve totals 30 years, to be advanced on the retired list to the highest grade in which he served on active duty satisfactorily, as determined by the Secretary of the Navy.
 - **(b)** This section applies to—
   - **(1)** warrant officers of the naval service;
   - **(2)** enlisted members of the Regular Navy and Regular Marine Corps; and
@@ -20,11 +20,11 @@ status: "active"
 
 | Formula | Column 1 Take | Column 2 Multiply by |
 | --- | --- | --- |
-| A | Retired pay base as computed under section 1406(d) or 1407 of this title | The retired pay multiplier prescribed in section 1409 of this title for the number of years creditable for his retainer or retired pay at the time of retirement. 1 |
-| B | Retired pay base as computed under section 1406(d) of this title | The retired pay multiplier prescribed in section 1409 of this title for the number of years credited to him under section 1405 of this title . |
+| A | Retired pay base as computed under section 1406(d) or 1407 of this title | The retired pay multiplier prescribed in section 1409 of this title for the number of years creditable for his retainer or retired pay at the time of retirement.1 |
+| B | Retired pay base as computed under section 1406(d) of this title | The retired pay multiplier prescribed in section 1409 of this title for the number of years credited to him under section 1405 of this title. |
 
 
-1 In determining the retired pay multiplier, credit each full month of service that is in addition to the number of full years of service creditable to the member as 1 ⁄ 12 of a year and disregard any remaining fractional part of a month.
+1 In determining the retired pay multiplier, credit each full month of service that is in addition to the number of full years of service creditable to the member as 1⁄12 of a year and disregard any remaining fractional part of a month.
 
 section 1409 of this title
 
@@ -39,3 +39,10 @@ section 1405 of this title
 ## Source Credit
 
 *(Added [Pub. L. 100–180, div. A, title V, § 512(b)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1089](https://www.govinfo.gov/link/statute/101/1089), § 6334; amended [Pub. L. 101–189, div. A, title XVI, § 1622(g)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1605](https://www.govinfo.gov/link/statute/103/1605); renumbered § 8334, [Pub. L. 115–232, div. A, title VIII, § 807(b)(15)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6334 of this title as this section. 1989—Subsec. (a). Pub. L. 101–189 substituted “December 4, 1987” for “the date of the enactment of this section”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

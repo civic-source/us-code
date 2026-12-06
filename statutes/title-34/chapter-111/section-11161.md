@@ -3,15 +3,15 @@ title: "Section 11161 - Research and evaluation; statistical analyses; informati
 usc_title: 34
 usc_section: "11161"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 11161"
-generated_at: "2026-11-23T21:26:09.701Z"
+generated_at: "2026-12-06T16:16:26.388Z"
 status: "active"
 ---
 
 # § 11161. Research and evaluation; statistical analyses; information dissemination
 
-- **(a)**
+- **(a)** Research and evaluation
   - **(1)** The Administrator shall—
     - **(A)** annually publish a plan to identify the purposes and goals of all agreements carried out with funds provided under this subsection; and
     - **(B)** conduct research or evaluation in juvenile justice matters, for the purpose of providing research and evaluation relating to—
@@ -36,7 +36,7 @@ status: "active"
       - **(xviii)** other purposes consistent with the purposes of this subchapter and subchapter I.
   - **(2)** The Administrator shall ensure that an equitable amount of funds available to carry out paragraph (1)(B) is used for research and evaluation relating to the prevention of juvenile delinquency.
   - **(3)** Nothing in this subsection shall be construed to permit the development of a national database of personally identifiable information on individuals involved in studies, or in data-collection efforts, carried out under paragraph (1)(B)(x).
-  - **(4)** Not later than 1 year after December 21, 2018 , the Administrator shall conduct a study with respect to juveniles who, prior to placement in the juvenile justice system, were under the care or custody of the State child welfare system, and to juveniles who are unable to return to their family after completing their disposition in the juvenile justice system and who remain wards of the State in accordance with applicable confidentiality requirements. Such study shall include—
+  - **(4)** Not later than 1 year after December 21, 2018, the Administrator shall conduct a study with respect to juveniles who, prior to placement in the juvenile justice system, were under the care or custody of the State child welfare system, and to juveniles who are unable to return to their family after completing their disposition in the juvenile justice system and who remain wards of the State in accordance with applicable confidentiality requirements. Such study shall include—
     - **(A)** the number of juveniles in each category;
     - **(B)** the extent to which State juvenile justice systems and child welfare systems are coordinating services and treatment for such juveniles;
     - **(C)** the Federal and local sources of funds used for placements and post-placement services;
@@ -46,16 +46,16 @@ status: "active"
     - **(G)** the extent to which case plans identify and address permanency and placement barriers and treatment plans;
     - **(H)** a description of the best practices in discharge planning; and
     - **(I)** an assessment of living arrangements for juveniles who, upon release from confinement in a State correctional facility, cannot return to the residence they occupied prior to such confinement.
-- **(b)** The Administrator shall—
+- **(b)** Statistical analyses The Administrator shall—
   - **(1)** plan and identify the purposes and goals of all agreements carried out with funds provided under this subsection; and
   - **(2)** undertake statistical work in juvenile justice matters, for the purpose of providing for the collection, analysis, and dissemination of statistical data and information relating to juvenile delinquency and serious crimes committed by juveniles, to the juvenile justice system, to juvenile violence, and to other purposes consistent with the purposes of this subchapter and subchapter I.
-- **(c)** The Administrator may make grants and enter into contracts with public or private agencies, organizations, or individuals and shall use a competitive process, established by rule by the Administrator, to carry out subsections (a) and (b).
-- **(d)** A Federal agency that makes an agreement under subsections (a)(1)(B) and (b)(2) with the Administrator may carry out such agreement directly or by making grants to or contracts with public and private agencies, institutions, and organizations.
-- **(e)** The Administrator may—
+- **(c)** Grant authority and competitive selection process The Administrator may make grants and enter into contracts with public or private agencies, organizations, or individuals and shall use a competitive process, established by rule by the Administrator, to carry out subsections (a) and (b).
+- **(d)** Implementation of agreements A Federal agency that makes an agreement under subsections (a)(1)(B) and (b)(2) with the Administrator may carry out such agreement directly or by making grants to or contracts with public and private agencies, institutions, and organizations.
+- **(e)** Information dissemination The Administrator may—
   - **(1)** review reports and data relating to the juvenile justice system in the United States and in foreign nations (as appropriate), collect data and information from studies and research into all aspects of juvenile delinquency (including the causes, prevention, and treatment of juvenile delinquency) and serious crimes committed by juveniles;
   - **(2)** establish and operate, directly or by contract, a clearinghouse and information center for the preparation, publication, and dissemination of information relating to juvenile delinquency, including State and local prevention and treatment programs, plans, resources, and training and technical assistance programs; and
   - **(3)** make grants and contracts with public and private agencies, institutions, and organizations, for the purpose of disseminating information to representatives and personnel of public and private agencies, including practitioners in juvenile justice, law enforcement, the courts, corrections, schools, and related services, in the establishment, implementation, and operation of projects and activities for which financial assistance is provided under this subchapter.
-- **(f)** The Administrator, in accordance with applicable confidentiality requirements and in consultation with experts in the field of juvenile justice research, recidivism, and data collection, shall—
+- **(f)** National recidivism measure The Administrator, in accordance with applicable confidentiality requirements and in consultation with experts in the field of juvenile justice research, recidivism, and data collection, shall—
   - **(1)** establish a uniform method of data collection and technology that States may use to evaluate data on juvenile recidivism on an annual basis;
   - **(2)** establish a common national juvenile recidivism measurement system; and
   - **(3)** make cumulative juvenile recidivism data that is collected from States available to the public.
@@ -69,3 +69,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–415, title II, § 251](https://www.govinfo.gov/link/plaw/93/public/415), as added [Pub. L. 107–273, div. C, title II, § 12211](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1888](https://www.govinfo.gov/link/statute/116/1888); amended [Pub. L. 115–385, title II, § 207](https://www.govinfo.gov/link/plaw/115/public/385), Dec. 21, 2018, [132 Stat. 5140](https://www.govinfo.gov/link/statute/132/5140).)*
+
+## Notes
+
+1 So in original. There is no cl. (xv).
+2 So in original. Probably should be “States”.
+Editorial Notes
+Codification Section was formerly classified to section 5661 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2018—Subsec. (a)(1). Pub. L. 115–385, § 207(1)(A)(i), substituted “shall” for “may” in introductory provisions. Subsec. (a)(1)(A). Pub. L. 115–385, § 207(1)(A)(ii), substituted “annually publish a plan to identify” for “plan and identify”. Subsec. (a)(1)(B)(iii). Pub. L. 115–385, § 207(1)(A)(iii)(I), added cl. (iii) and struck out former cl. (iii) which read as follows: “successful efforts to prevent first-time minor offenders from committing subsequent involvement in serious crime;”. Subsec. (a)(1)(B)(vii). Pub. L. 115–385, § 207(1)(A)(iii)(II), added cl. (vii) and struck out former cl. (vii) which read as follows: “appropriate mental health services for juveniles and youth at risk of participating in delinquent activities;”. Subsec. (a)(1)(B)(ix) to (xviii). Pub. L. 115–385, § 207(1)(A)(iii)(III), (IV), added cls. (ix) to (xiv) and redesignated former cls. (ix) to (xi) as (xvi) to (xviii), respectively. Subsec. (a)(4). Pub. L. 115–385, § 207(1)(B)(i), in introductory provisions, substituted “December 21, 2018” for “November 2, 2002” and inserted “in accordance with applicable confidentiality requirements” after “wards of the State”. Subsec. (a)(4)(D). Pub. L. 115–385, § 207(1)(B)(ii), inserted “and Indian Tribes” after “State”. Subsec. (a)(4)(H), (I). Pub. L. 115–385, § 207(1)(B)(iii)–(v), added subpars. (H) and (I). Subsec. (b). Pub. L. 115–385, § 207(2), substituted “shall” for “may” in introductory provisions. Subsec. (f). Pub. L. 115–385, § 207(3), added subsec. (f).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–385 not applicable with respect to funds appropriated for any fiscal year that begins before Dec. 21, 2018, see section 3 of Pub. L. 115–385, set out as a note under section 11102 of this title.
+Effective Date Part effective on the first day of the first fiscal year that begins after Nov. 2, 2002, and applicable only with respect to fiscal years beginning on or after the first day of the first fiscal year that begins after Nov. 2, 2002, see section 12223 of Pub. L. 107–273, set out as an Effective Date of 2002 Amendment note under section 11101 of this title.

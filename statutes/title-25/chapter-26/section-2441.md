@@ -3,19 +3,27 @@ title: "Section 2441 - Review of programs"
 usc_title: 25
 usc_section: "2441"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2441"
-generated_at: "2026-11-23T21:25:54.669Z"
+generated_at: "2026-12-06T16:16:10.316Z"
 status: "active"
 ---
 
 # § 2441. Review of programs
 
-- **(a)** In the development of the Memorandum of Agreement required by section 2411 of this title , the Secretary of the Interior, the Attorney General, and the Secretary of Health and Human Services, in cooperation with the Attorney General of the United States, shall review and consider—
+- **(a)** Law enforcement and judicial services In the development of the Memorandum of Agreement required by section 2411 of this title, the Secretary of the Interior, the Attorney General, and the Secretary of Health and Human Services, in cooperation with the Attorney General of the United States, shall review and consider—
   - **(1)** the various programs established by Federal law providing law enforcement or judicial services for Indian tribes, and
   - **(2)** tribal and State and local law enforcement and judicial programs and systems
-- **(b)** The results of the review conducted pursuant to subsection (a) shall be made available to every Indian tribe as soon as possible for their consideration and use in the development and modification of a Tribal Action Plan.
+
+  to determine their applicability and relevance in carrying out the purposes of this chapter.
+
+- **(b)** Dissemination of review The results of the review conducted pursuant to subsection (a) shall be made available to every Indian tribe as soon as possible for their consideration and use in the development and modification of a Tribal Action Plan.
 
 ## Source Credit
 
 *([Pub. L. 99–570, title IV, § 4215](https://www.govinfo.gov/link/plaw/99/public/570), Oct. 27, 1986, [100 Stat. 3207–145](https://www.govinfo.gov/link/statute/100/3207); [Pub. L. 111–211, title II, § 241(d)](https://www.govinfo.gov/link/plaw/111/public/211), July 29, 2010, [124 Stat. 2290](https://www.govinfo.gov/link/statute/124/2290).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (a). Pub. L. 111–211 inserted “, the Attorney General,” after “the Secretary of the Interior” in introductory provisions.

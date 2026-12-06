@@ -3,9 +3,9 @@ title: "Section 1301 - Definitions"
 usc_title: 38
 usc_section: "1301"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1301"
-generated_at: "2026-11-23T21:26:16.592Z"
+generated_at: "2026-12-06T16:16:31.348Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ As used in this chapter— The term “veteran” includes a person who died in 
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1126](https://www.govinfo.gov/link/statute/72/1126), § 401; [Pub. L. 91–24, § 4(a)](https://www.govinfo.gov/link/plaw/91/public/24), June 11, 1969, [83 Stat. 33](https://www.govinfo.gov/link/statute/83/33); [Pub. L. 91–96, § 5](https://www.govinfo.gov/link/plaw/91/public/96), Oct. 27, 1969, [83 Stat. 145](https://www.govinfo.gov/link/statute/83/145); renumbered § 1301, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 116–283, div. A, title IX, § 926(a)(16)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3830](https://www.govinfo.gov/link/statute/134/3830).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “air, or space service” for “or air service”. 1991—Pub. L. 102–83 renumbered section 401 of this title as this section. 1969—Pub. L. 91–96 struck out par. (1) which defined “basic pay”. Par. (1). Pub. L. 91–24 substituted “sections 201, 202, 203, 204, 205, or 207 of title 37” for “sections 232(a), 232(e), or 308 of Title 37”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1969 Amendment Amendment by Pub. L. 91–96 effective first day of second calendar month which begins after Oct. 27, 1969, see section 8 of Pub. L. 91–96, set out as a note under section 1302 of this title.
+Cost-of-Living Increases in Compensation Rates For limitation on increases in dependency and indemnity compensation payable under this chapter, see section 8005 of Pub. L. 101–508, set out as a note under section 1101 of this title.

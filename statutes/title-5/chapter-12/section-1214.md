@@ -3,9 +3,9 @@ title: "Section 1214 - Investigation of prohibited personnel practices; correcti
 usc_title: 5
 usc_section: "1214"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1214"
-generated_at: "2026-11-23T21:25:23.109Z"
+generated_at: "2026-12-06T16:15:40.974Z"
 status: "active"
 ---
 
@@ -99,3 +99,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–12, § 3(a)(13)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 23](https://www.govinfo.gov/link/statute/103/23); amended [Pub. L. 103–424](https://www.govinfo.gov/link/plaw/103/public/424), §§ 3(c), (d), 8(a), Oct. 29, 1994, [108 Stat. 4362](https://www.govinfo.gov/link/statute/108/4362), 4364; [Pub. L. 112–199, title I](https://www.govinfo.gov/link/plaw/112/public/199), §§ 101(b)(1)(A), (2)(A), 104(c)(1), 107(b), 114(a), Nov. 27, 2012, [126 Stat. 1465](https://www.govinfo.gov/link/statute/126/1465), 1468, 1469, 1472; [Pub. L. 115–42, § 1](https://www.govinfo.gov/link/plaw/115/public/42), June 27, 2017, [131 Stat. 883](https://www.govinfo.gov/link/statute/131/883); [Pub. L. 115–73, title I, § 102(a)](https://www.govinfo.gov/link/plaw/115/public/73), Oct. 26, 2017, [131 Stat. 1236](https://www.govinfo.gov/link/statute/131/1236); [Pub. L. 115–91, div. A, title X, § 1097(c)(3)(A)](https://www.govinfo.gov/link/plaw/115/public/91), (4), (f), (j), Dec. 12, 2017, [131 Stat. 1619](https://www.govinfo.gov/link/statute/131/1619), 1622, 1625.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (a)(6). Pub. L. 115–91, § 1097(f), added par. (6). Subsec. (b)(1)(B). Pub. L. 115–42 designated existing provisions as cl. (i) and added cl. (ii). Subsec. (b)(1)(B)(ii). Pub. L. 115–91, § 1097(j), struck out “who was appointed, by and with the advice and consent of the Senate,” after “member of the Board”. Subsec. (b)(1)(E). Pub. L. 115–91, § 1097(c)(3)(A), added subpar. (E) and struck out former subpar. (E) which read as follows: “If the Merit Systems Protection Board grants a stay under this subsection, the head of the agency employing the employee shall give priority to a request for a transfer submitted by the employee.” Pub. L. 115–73 added subpar. (E). Subsec. (i). Pub. L. 115–91, § 1097(c)(4), added subsec. (i). 2012—Subsecs. (a)(3), (b)(4)(A). Pub. L. 112–199, § 101(b)(1)(A), inserted “or section 2302(b)(9)(A)(i), (B), (C), or (D)” after “section 2302(b)(8)”. Subsec. (b)(4)(B)(i). Pub. L. 112–199, § 101(b)(1)(A), (2)(A), inserted “or section 2302(b)(9)(A)(i), (B), (C), or (D)” after “section 2302(b)(8)” in two places and inserted “or protected activity” after “disclosure”. Subsec. (b)(4)(B)(ii). Pub. L. 112–199, § 114(a), inserted “, after a finding that a protected disclosure was a contributing factor,” after “ordered if”. Subsec. (g)(2). Pub. L. 112–199, § 107(b), substituted “any other reasonable and foreseeable consequential damages, and compensatory damages (including interest, reasonable expert witness fees, and costs).” for “and any other reasonable and foreseeable consequential damages.” Subsec. (h). Pub. L. 112–199, § 104(c)(1), added subsec. (h). 1994—Subsec. (a)(1)(D). Pub. L. 103–424, § 3(c)(1), added subpar. (D). Subsec. (a)(2)(A)(iv). Pub. L. 103–424, § 3(c)(2), added cl. (iv). Subsec. (b)(2). Pub. L. 103–424, § 3(d), added subpars. (A) and (E) and redesignated former subpars. (A) to (C) as (B) to (D), respectively. Subsec. (g). Pub. L. 103–424, § 8(a), added subsec. (g).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–199 effective 30 days after Nov. 27, 2012, see section 202 of Pub. L. 112–199, set out as a note under section 1204 of this title.
+Termination Statement Pub. L. 103–424, § 12(b), Oct. 29, 1994, 108 Stat. 4367, provided that: “The Special Counsel shall include in any letter terminating an investigation under section 1214(a)(2) of title 5, United States Code, the name and telephone number of an employee of the Special Counsel who is available to respond to reasonable questions from the person regarding the investigation or review conducted by the Special Counsel, the relevant facts ascertained by the Special Counsel, and the law applicable to the person’s allegations.”

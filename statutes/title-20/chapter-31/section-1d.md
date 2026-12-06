@@ -3,9 +3,9 @@ title: "Section 1d - Use of Council staff and facilities"
 usc_title: 20
 usc_section: "1d"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1d"
-generated_at: "2026-11-23T21:25:47.292Z"
+generated_at: "2026-12-06T16:16:03.654Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The National Advisory Council on Educational Research and Improvement, the Advis
 ## Source Credit
 
 *([Pub. L. 99–498, title XIV, § 1403](https://www.govinfo.gov/link/plaw/99/public/498), Oct. 17, 1986, [100 Stat. 1599](https://www.govinfo.gov/link/statute/100/1599).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Higher Education Amendments of 1986, and not as part of the General Education Provisions Act which comprises this chapter.

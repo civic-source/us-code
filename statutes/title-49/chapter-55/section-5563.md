@@ -3,15 +3,15 @@ title: "Section 5563 - Conversion of certain rail passenger terminals"
 usc_title: 49
 usc_section: "5563"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 5563"
-generated_at: "2026-11-23T21:26:40.665Z"
+generated_at: "2026-12-06T16:16:52.897Z"
 status: "active"
 ---
 
 # § 5563. Conversion of certain rail passenger terminals
 
-- **(a)** The Secretary of Transportation may provide financial assistance to convert a rail passenger terminal to an intermodal transportation terminal under section 5562(a)(1) of this title only if—
+- **(a)** Authority To Provide Assistance.— The Secretary of Transportation may provide financial assistance to convert a rail passenger terminal to an intermodal transportation terminal under section 5562(a)(1) of this title only if—
   - **(1)** the terminal can be converted to accommodate other modes of transportation the Secretary of Transportation decides are appropriate, including—
     - **(A)** motorbus transportation;
     - **(B)** mass transit (rail or rubber tire); and
@@ -23,20 +23,14 @@ status: "active"
     - **(B)** the Chairman of the National Endowment for the Arts; or
     - **(C)** consultants retained under subsection (b) of this section; and
   - **(5)** the terminal and the conversion project meet other criteria prescribed by the Secretary of Transportation after consultation with the Council and Chairman.
-- **(b)** The Secretary of Transportation must employ consultants on whether the architectural integrity of the rail passenger terminal will be preserved under subsection (a)(3) of this section. The Secretary may decide that the architectural integrity will be preserved only if the consultants concur. The Council and Chairman shall recommend consultants to be employed by the Secretary. The consultants also may make recommendations referred to in subsection (a)(4) of this section.
-- **(c)** The Secretary of Transportation may not make a grant under this section for more than 80 percent of the total cost of converting a rail passenger terminal into an intermodal transportation terminal.
+- **(b)** Architectural Integrity.— The Secretary of Transportation must employ consultants on whether the architectural integrity of the rail passenger terminal will be preserved under subsection (a)(3) of this section. The Secretary may decide that the architectural integrity will be preserved only if the consultants concur. The Council and Chairman shall recommend consultants to be employed by the Secretary. The consultants also may make recommendations referred to in subsection (a)(4) of this section.
+- **(c)** Government’s Share of Costs.— The Secretary of Transportation may not make a grant under this section for more than 80 percent of the total cost of converting a rail passenger terminal into an intermodal transportation terminal.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5563(a), (b) | 49 App.:1653(i)(2) (1st sentence). | Oct. 15, 1966 , Pub. L. 89–670 , 80 Stat. 931 , § 4(i)(2); added Oct. 28, 1974 , Pub. L. 93–496 , §§ 6, 15, 88 Stat. 1528 , 1533; May 26, 1975 , Pub. L. 94–25, § 13 , 89 Stat. 93 ; Oct. 5, 1978 , Pub. L. 95–421, § 14 , 92 Stat. 929 . |
+| 5563(a), (b) | 49 App.:1653(i)(2) (1st sentence). | Oct. 15, 1966, Pub. L. 89–670, 80 Stat. 931, § 4(i)(2); added Oct. 28, 1974, Pub. L. 93–496, §§ 6, 15, 88 Stat. 1528, 1533; May 26, 1975, Pub. L. 94–25, § 13, 89 Stat. 93; Oct. 5, 1978, Pub. L. 95–421, § 14, 92 Stat. 929. |
 | 5563(c) | 49 App.:1653(i)(2) (last sentence). |  |
 
-
-Authority To Provide Assistance
-
-Architectural Integrity
-
-Government’s Share of Costs
 
 Historical and Revision Notes
 
@@ -71,3 +65,7 @@ Pub. L. 95–421, § 14
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(d)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 851](https://www.govinfo.gov/link/statute/108/851).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5563(a), (b) 49 App.:1653(i)(2) (1st sentence). Oct. 15, 1966, Pub. L. 89–670, 80 Stat. 931, § 4(i)(2); added Oct. 28, 1974, Pub. L. 93–496, §§ 6, 15, 88 Stat. 1528, 1533; May 26, 1975, Pub. L. 94–25, § 13, 89 Stat. 93; Oct. 5, 1978, Pub. L. 95–421, § 14, 92 Stat. 929. 5563(c) 49 App.:1653(i)(2) (last sentence). In subsection (a), before clause (1), the words “to convert a rail passenger terminal to an intermodal transportation terminal under section 5562(a)(1) of this title” are substituted for “for the purpose set forth in paragraph (1)(A) of this subsection” for clarity and because of the restatement. In clause (5), the word “prescribed” is substituted for “develop and promulgate” for consistency in the revised title and with other titles of the United States Code. Subsection (b) is substituted for “and such judgment is concurred in by consultants recommended by the Chairman of the National Endowment of [sic] the Arts and the Advisory Council on Historic Preservation and retained for this purpose by the Secretary” for clarity and consistency in the revised title.

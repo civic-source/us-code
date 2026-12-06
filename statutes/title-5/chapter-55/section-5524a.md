@@ -3,9 +3,9 @@ title: "Section 5524a - Advance payments for new appointees and employees reloca
 usc_title: 5
 usc_section: "5524a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5524a"
-generated_at: "2026-11-23T21:25:23.270Z"
+generated_at: "2026-12-06T16:15:41.174Z"
 status: "active"
 ---
 
@@ -25,6 +25,16 @@ status: "active"
   - **(1)** setoff against accrued pay, amount of retirement credit, or other amount due to the employee from the Government of the United States or the government of the District of Columbia; and
   - **(2)** such other method as is provided by law.
 
+  The head of the agency concerned may waive in whole or in part a right of recovery of an advance payment under this section if it is shown that the recovery would be against equity and good conscience or against the public interest.
+
+
 ## Source Credit
 
-*(Added [Pub. L. 101–509, title V, § 529 [title I, § 107(a)]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1449; amended [Pub. L. 114–328, div. A, title XI, § 1134(a)](https://www.govinfo.gov/link/plaw/114/public/328) –(c)(1), Dec. 23, 2016, [130 Stat. 2459](https://www.govinfo.gov/link/statute/130/2459).)*
+*(Added [Pub. L. 101–509, title V, § 529 \[title I, § 107(a)\]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1449; amended [Pub. L. 114–328, div. A, title XI, § 1134(a)](https://www.govinfo.gov/link/plaw/114/public/328)–(c)(1), Dec. 23, 2016, [130 Stat. 2459](https://www.govinfo.gov/link/statute/130/2459).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Pub. L. 114–328, § 1134(c)(1), inserted “and employees relocating within the United States and its territories” after “appointees” in section catchline. Subsec. (a). Pub. L. 114–328, § 1134(a), designated existing provisions as par. (1) and added par. (2). Subsec. (b)(1). Pub. L. 114–328, § 1134(b)(1), inserted “or assigned” after “appointed”. Subsec. (b)(2)(B). Pub. L. 114–328, § 1134(b)(2), inserted “or assignment” after “appointment” and “or assigned” after “appointed”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on such date as the President shall determine, but not earlier than 90 days, and not later than 180 days, after Nov. 5, 1990, see section 529 [title III, § 305] of Pub. L. 101–509, set out as an Effective Date of 1990 Amendment note under section 5301 of this title.

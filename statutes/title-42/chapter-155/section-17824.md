@@ -1,13 +1,19 @@
 ---
-title: "Section 17824 - Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444"
+title: "Section 17824 - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444"
 usc_title: 42
 usc_section: "17824"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17824"
-generated_at: "2026-11-23T21:26:33.797Z"
+generated_at: "2026-12-06T16:16:46.034Z"
 status: "repealed"
 ---
 
-# §§ 17822 to 17824. Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444
+# §§ 17822 to 17824. Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444
 
+
+## Notes
+
+Section 17822, Pub. L. 110–422, title XI, § 1103, Oct. 15, 2008, 122 Stat. 4808, related to astronaut health care. See section 31302 of Title 51, National and Commercial Space Programs.
+Section 17823, Pub. L. 110–422, title XI, § 1104, Oct. 15, 2008, 122 Stat. 4809, related to National Academies decadal surveys. See section 20305 of Title 51.
+Section 17824, Pub. L. 110–422, title XI, § 1107, Oct. 15, 2008, 122 Stat. 4810, related to NASA outreach program to promote business competitiveness through space and aeronautics technologies. See section 30305 of Title 51.

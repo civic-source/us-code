@@ -3,9 +3,9 @@ title: "Section 8877 - Accounts of clerks of district courts"
 usc_title: 10
 usc_section: "8877"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8877"
-generated_at: "2026-11-23T21:25:32.965Z"
+generated_at: "2026-12-06T16:15:51.755Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7677 | 34 U.S.C. 1152 . | R.S. 4644. |
+| 7677 | 34 U.S.C. 1152. | R.S. 4644. |
 
 
 Historical and Revision Notes
@@ -33,3 +33,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 482, § 7677; renumbered § 8877, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7677 34 U.S.C. 1152. R.S. 4644. 34 U.S.C. 1152 and this section reflect modifications of R.S. 4644 effected by— (1) Act of May 28, 1896, ch. 252, § 6, 29 Stat. 179, which provided for fixed annual salaries for United States attorneys and marshals; (2) Act of March 3, 1899, ch. 413, § 13, 30 Stat. 1007, which repealed all laws authorizing distribution of prize proceeds to captors; (3) Act of February 26, 1919, ch. 49, § 1, 40 Stat. 1182, which provided that clerks of United States district courts should receive fixed annual salaries; and (4) Act of May 29, 1920, ch. 214, 41 Stat. 654, which abolished the offices of assistant treasurers and distributed their functions.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7677 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

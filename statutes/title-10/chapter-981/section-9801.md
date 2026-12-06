@@ -3,9 +3,9 @@ title: "Section 9801 - Definition"
 usc_title: 10
 usc_section: "9801"
 chapter: 981
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9801"
-generated_at: "2026-11-23T21:25:33.018Z"
+generated_at: "2026-12-06T16:15:51.838Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 591; [Pub. L. 100–180, div. A, title XII, § 1231(19)(B)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1161](https://www.govinfo.gov/link/statute/101/1161).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9801 [No source]. [No source]. The revised section is inserted for clarity, and is based on usage in the source laws for this revised chapter.
+Editorial Notes
+Amendments 1987—Pub. L. 100–180 inserted “the term” after “In this chapter,”.

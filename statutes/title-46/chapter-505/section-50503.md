@@ -3,20 +3,20 @@ title: "Section 50503 - Oceanographic research vessels"
 usc_title: 46
 usc_section: "50503"
 chapter: 505
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 50503"
-generated_at: "2026-11-23T21:26:37.222Z"
+generated_at: "2026-12-06T16:16:49.527Z"
 status: "active"
 ---
 
 # § 50503. Oceanographic research vessels
 
-An oceanographic research vessel (as defined in section 2101 of this title ) is deemed not to be engaged in trade or commerce.
+An oceanographic research vessel (as defined in section 2101 of this title) is deemed not to be engaged in trade or commerce.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 50503 | 46 App.:441. | Pub. L. 89–99 , §§ 1, 3, 4, July 30, 1965 , 79 Stat. 424 . |
+| 50503 | 46 App.:441. | Pub. L. 89–99, §§ 1, 3, 4, July 30, 1965, 79 Stat. 424. |
 |  | 46 App.:443. |  |
 |  | 46 App.:444. |  |
 
@@ -34,3 +34,7 @@ July 30, 1965
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1567](https://www.govinfo.gov/link/statute/120/1567).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 50503 46 App.:441. Pub. L. 89–99, §§ 1, 3, 4, July 30, 1965, 79 Stat. 424. 46 App.:443. 46 App.:444. The definitions of “oceanographic research vessel” and “scientific personnel” in 46 App. U.S.C. 441 are omitted because substantially the same definitions are already in 46 U.S.C. 2101. The text of 46 App. U.S.C. 444 is omitted because section 10101(3) of title 46, which defines “seaman” for purposes of part G of subtitle II of title 46, already contains an exception for scientific personnel. Title 53 of the Revised Statutes, referred to [in] 46 App. U.S.C. 444, was previously codified principally in part G of subtitle II of title 46.

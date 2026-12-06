@@ -3,15 +3,15 @@ title: "Section 2219 - Grants for improvement of Navy ship repair or alterations
 usc_title: 10
 usc_section: "2219"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2219"
-generated_at: "2026-11-23T21:25:32.575Z"
+generated_at: "2026-12-06T16:15:51.042Z"
 status: "active"
 ---
 
 # § 2219. Grants for improvement of Navy ship repair or alterations capability
 
-- **(a)**
+- **(a)** Assistance Authorized.—
   - **(1)** Subject to the availability of appropriations, the Secretary of the Navy may make grants to an eligible entity for the purpose of carrying out—
     - **(A)** a capital improvement project; or
     - **(B)** a maritime training program designed to foster technical skills and operational productivity.
@@ -23,7 +23,7 @@ status: "active"
     - **(C)** the project or program would improve—
       - **(i)** efficiency, competitive operations, capability, or quality of United States Navy ship repair or alterations; or
       - **(ii)** employee, or potential employee, skills and enhanced productivity related to United States Navy ship repair or alterations.
-- **(b)** To be eligible for a grant under this section, an entity shall—
+- **(b)** Eligibility.— To be eligible for a grant under this section, an entity shall—
   - **(1)** be a shipyard or other entity that provides ship repair or alteration for non-nuclear ships;
   - **(2)** submit an application, at such time, in such form, and containing such information and assurances as the Secretary may require, including a comprehensive description of—
     - **(A)** the need for the project or program proposed to be funded under the grant;
@@ -38,28 +38,26 @@ status: "active"
     - **(D)** not to purchase any product or material for the project or program using grant funds, including any commercially available off-the-shelf item, unless such product or material is—
       - **(i)** an unmanufactured article, material, or supply that has been mined or produced in the United States; or
       - **(ii)** a manufactured article, material, or supply that has been manufactured in the United States substantially all from articles, materials, or supplies mined, produced, or manufactured in the United States.
-- **(c)** The Secretary shall issue guidelines to establish appropriate accounting, reporting, and review procedures to ensure that—
+- **(c)** Guidelines.— The Secretary shall issue guidelines to establish appropriate accounting, reporting, and review procedures to ensure that—
   - **(1)** amounts awarded as grants under this section are used for the purposes for which such amounts were made available; and
   - **(2)** an entity that receives a grant under this section complies with the terms of the agreement such entity enters into with the Secretary pursuant to subsection (b)(3).
-- **(d)** In this section:
+- **(d)** Definitions.— In this section:
   - **(1)** The term “commercially available off-the-shelf item”—
     - **(A)** means any item of supply (including construction material) that is—
       - **(i)** a commercial item, as defined by section 2.101 of title 48, Code of Federal Regulations (as in effect on the date of the enactment of the National Defense Authorization Act for Fiscal Year 2024); and
       - **(ii)** sold in substantial quantities in the commercial marketplace; and
-    - **(B)** does not include bulk cargo, as defined in section 40102(4) of title 46 , such as agricultural products and petroleum products.
+    - **(B)** does not include bulk cargo, as defined in section 40102(4) of title 46, such as agricultural products and petroleum products.
   - **(2)** The term “product or material”, with respect to a project or program—
     - **(A)** means an article, material, or supply brought to the site where the project or program is being carried out for incorporation into the project or program; and
     - **(B)** includes an item brought to the site preassembled from articles, materials, or supplies.
   - **(3)** The term “United States” includes the District of Columbia, the Commonwealth of Puerto Rico, the Northern Mariana Islands, Guam, American Samoa, and the Virgin Islands.
 
-Assistance Authorized
-
-Eligibility
-
-Guidelines
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 118–31, div. A, title X, § 1017](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 382](https://www.govinfo.gov/link/statute/137/382).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the National Defense Authorization Act for Fiscal Year 2024, referred to in subsec. (d)(1)(A)(i), is the date of enactment of Pub. L. 118–31, which was approved Dec. 22, 2023.
+Prior Provisions A prior section 2219 was renumbered section 2491c of this title.

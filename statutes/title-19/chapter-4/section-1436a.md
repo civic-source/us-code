@@ -3,16 +3,16 @@ title: "Section 1436a - Report on violations of arrival, reporting, entry, and c
 usc_title: 19
 usc_section: "1436a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1436a"
-generated_at: "2026-11-23T21:25:42.704Z"
+generated_at: "2026-12-06T16:16:01.485Z"
 status: "active"
 ---
 
 # § 1436a. Report on violations of arrival, reporting, entry, and clearance requirements and falsity or lack of manifest
 
-- **(a)** The Commissioner of U.S. Customs and Border Protection shall submit to the appropriate congressional committees an annual report that contains the information described in subsection (b) with respect to each violation of section 1436 of this title , as amended by section 8007, and section 1584 of this title that occurred during the previous year.
-- **(b)** The information described in this subsection is the following:
+- **(a)** In general The Commissioner of U.S. Customs and Border Protection shall submit to the appropriate congressional committees an annual report that contains the information described in subsection (b) with respect to each violation of section 1436 of this title, as amended by section 8007, and section 1584 of this title that occurred during the previous year.
+- **(b)** Information described The information described in this subsection is the following:
   - **(1)** The name and address of the violator.
   - **(2)** The specific violation that was committed.
   - **(3)** The location or port of entry through which the items were transported.
@@ -22,10 +22,18 @@ status: "active"
   - **(7)** The amount of penalties assessed by U.S. Customs and Border Protection, organized by name of the violator and location or port of entry.
   - **(8)** The amount of penalties that U.S. Customs and Border Protection could have levied, organized by name of the violator and location or port of entry.
   - **(9)** The rationale for negotiating lower penalties, organized by name of the violator and location or port of entry.
-- **(c)** In this section, the term “appropriate congressional committees” means—
+- **(c)** Appropriate congressional committees defined In this section, the term “appropriate congressional committees” means—
   - **(1)** the Committee on Finance and the Committee on Homeland Security and Governmental Affairs of the Senate; and
   - **(2)** the Committee on Ways and Means, the Committee on Oversight and Government Reform, and the Committee on Homeland Security of the House of Representatives.
 
 ## Source Credit
 
 *([Pub. L. 115–271, title VIII, § 8008](https://www.govinfo.gov/link/plaw/115/public/271), Oct. 24, 2018, [132 Stat. 4081](https://www.govinfo.gov/link/statute/132/4081).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 1436 of this title, as amended by section 8007, referred to in subsec. (a), is section 1436 of this title as amended by section 8007 of Pub. L. 115–271.
+Codification Section was enacted as part of the Synthetics Trafficking and Overdose Prevention Act of 2018, also known as the STOP Act of 2018, and also as part of the Substance Use–Disorder Prevention that Promotes Opioid Recovery and Treatment for Patients and Communities Act, also known as the SUPPORT for Patients and Communities Act, and not as part of the Tariff Act of 1930 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

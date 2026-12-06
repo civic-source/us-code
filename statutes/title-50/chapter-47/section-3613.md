@@ -3,9 +3,9 @@ title: "Section 3613 - Misuse of Agency name, initials, or seal"
 usc_title: 50
 usc_section: "3613"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3613"
-generated_at: "2026-11-23T21:26:39.064Z"
+generated_at: "2026-12-06T16:16:51.007Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 86–36, § 15](https://www.govinfo.gov/link/plaw/86/public/36), as added [Pub. L. 97–89, title VI, § 603](https://www.govinfo.gov/link/plaw/97/public/89), Dec. 4, 1981, [95 Stat. 1158](https://www.govinfo.gov/link/statute/95/1158).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified in a note under section 402 of this title prior to editorial reclassification as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1981, see section 806 of Pub. L. 97–89, set out as a note under section 1621 of Title 10, Armed Forces.

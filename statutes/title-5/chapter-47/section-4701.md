@@ -3,9 +3,9 @@ title: "Section 4701 - Definitions"
 usc_title: 5
 usc_section: "4701"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4701"
-generated_at: "2026-11-23T21:25:23.195Z"
+generated_at: "2026-12-06T16:15:41.090Z"
 status: "active"
 ---
 
@@ -20,10 +20,19 @@ status: "active"
   - **(3)** “eligible” means an individual who has qualified for appointment in an agency and whose name has been entered on the appropriate register or list of eligibles;
   - **(4)** “demonstration project” means a proj­ect conducted by the Office of Personnel Management, or under its supervision, to determine whether a specified change in personnel management policies or procedures would result in improved Federal personnel management; and
   - **(5)** “research program” means a planned study of the manner in which public management policies and systems are operating, the effects of those policies and systems, the possibilities for change, and comparisons among policies and systems.
-- **(b)** This chapter shall not apply to any position in the Drug Enforcement Administration which is excluded from the competitive service under section 201 of the Crime Control Act of 1976 ( 28 U.S.C. 509 note; 90 Stat. 2425 ).
-
-“A pay-for-performance system may not be initiated under chapter 47 of title 5, United States Code, after the date of the enactment of this Act [ Nov. 24, 2003 ], unless it incorporates the following elements:
+- **(b)** This chapter shall not apply to any position in the Drug Enforcement Administration which is excluded from the competitive service under section 201 of the Crime Control Act of 1976 (28 U.S.C. 509 note; 90 Stat. 2425).
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1185](https://www.govinfo.gov/link/statute/92/1185); amended [Pub. L. 96–54, § 2(a)(21)](https://www.govinfo.gov/link/plaw/96/public/54), Aug. 14, 1979, [93 Stat. 382](https://www.govinfo.gov/link/statute/93/382); [Pub. L. 101–474, § 5(g)](https://www.govinfo.gov/link/plaw/101/public/474), Oct. 30, 1990, [104 Stat. 1100](https://www.govinfo.gov/link/statute/104/1100); [Pub. L. 103–359, title V, § 501(f)](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3429](https://www.govinfo.gov/link/statute/108/3429); [Pub. L. 104–201, div. A, title XI, § 1122(a)(1)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2687](https://www.govinfo.gov/link/statute/110/2687); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814); [Pub. L. 110–417](https://www.govinfo.gov/link/plaw/110/public/417), [div. A], title IX, § 931(a)(1), Oct. 14, 2008, [122 Stat. 4575](https://www.govinfo.gov/link/statute/122/4575); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (a)(1)(B). Pub. L. 110–417 substituted “National Geospatial-Intelligence Agency” for “National Imagery and Mapping Agency”. 2004—Subsec. (a)(1)(C). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 1996—Subsec. (a)(1)(B). Pub. L. 104–201 substituted “National Imagery and Mapping Agency” for “Central Imagery Office”. 1994—Subsec. (a)(1)(B). Pub. L. 103–359 inserted “the Central Imagery Office,” after “Defense Intelligence Agency,”. 1990—Subsec. (a)(1). Pub. L. 101–474 struck out “, the Administrative Office of the United States Courts,” after “means an Executive agency”. 1979—Subsec. (b). Pub. L. 96–54 substituted “chapter” for “subchapter” and “28 U.S.C. 509” for “5 U.S.C. 5108”.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in subsec. (a)(1) on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of Title 44, Public Printing and Documents.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–201 effective Oct. 1, 1996, see section 1124 of Pub. L. 104–201, set out as a note under section 193 of Title 10, Armed Forces.
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–54 effective July 12, 1979, see section 2(b) of Pub. L. 96–54, set out as a note under section 305 of this title.
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.
+Design Elements of Pay-for-Performance Systems in Demonstration Projects Pub. L. 108–136, div. A, title XI, § 1126, Nov. 24, 2003, 117 Stat. 1640, provided that: “A pay-for-performance system may not be initiated under chapter 47 of title 5, United States Code, after the date of the enactment of this Act [Nov. 24, 2003], unless it incorporates the following elements: “(1) Adherence to merit principles set forth in section 2301 of such title. “(2) A fair, credible, and transparent employee performance appraisal system. “(3) A link between elements of the pay-for-performance system, the employee performance appraisal system, and the agency’s strategic plan. “(4) A means for ensuring employee involvement in the design and implementation of the system. “(5) Adequate training and retraining for supervisors, managers, and employees in the implementation and operation of the pay-for-performance system. “(6) A process for ensuring ongoing performance feedback and dialogue between supervisors, managers, and employees throughout the appraisal period, and setting timetables for review. “(7) Effective safeguards to ensure that the management of the system is fair and equitable and based on employee performance. “(8) A means for ensuring that adequate agency resources are allocated for the design, implementation, and administration of the pay-for-performance system.”

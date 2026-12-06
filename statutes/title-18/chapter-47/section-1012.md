@@ -3,9 +3,9 @@ title: "Section 1012 - Department of Housing and Urban Development transactions"
 usc_title: 18
 usc_section: "1012"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1012"
-generated_at: "2026-11-23T21:25:44.030Z"
+generated_at: "2026-12-06T16:16:04.759Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, with intent to defraud, makes any false entry in any book of the Depart
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 752](https://www.govinfo.gov/link/statute/62/752); Oct. 31, 1951, ch. 655, § 26, [65 Stat. 720](https://www.govinfo.gov/link/statute/65/720); [Pub. L. 90–19, § 24(d)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 28](https://www.govinfo.gov/link/statute/81/28); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 1423–1425 of title 42, U.S.C., 1940 ed., The Public Health and Welfare (Sept. 1, 1937, ch. 896, §§ 23–25, 50 Stat. 899). Three sections were consolidated with changes of phraseology and arrangement necessary to effect consolidation. Words “upon conviction thereof”, in each section were omitted as surplusage since punishment cannot be imposed until after conviction. The provisions of section 1424 of title 42, U.S.C., 1940 ed., The Public Health and Welfare, relating to conspiracy were omitted as inconsistent with the general conspiracy statute, section 371 of this title, both as to punishment and allegation and proof of an overt act. (See reviser’s note under section 493 of this title.)
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000” in last par. 1967—Pub. L. 90–19 substituted “Department of Housing and Urban Development” for “Public Housing Administration” in section catchline and text, and “Department” for “Administration” wherever appearing in text. 1951—Act Oct. 31, 1951, substituted “Public Housing Administration” for “United States Housing Authority” in section catchline and text, and “Administration” for “Authority”, wherever appearing in text.

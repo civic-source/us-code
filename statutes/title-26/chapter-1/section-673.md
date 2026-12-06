@@ -3,25 +3,33 @@ title: "Section 673 - Reversionary interests"
 usc_title: 26
 usc_section: "673"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 673"
-generated_at: "2026-11-23T21:26:06.362Z"
+generated_at: "2026-12-06T16:16:22.529Z"
 status: "active"
 ---
 
 # § 673. Reversionary interests
 
-- **(a)** The grantor shall be treated as the owner of any portion of a trust in which he has a reversionary interest in either the corpus or the income therefrom, if, as of the inception of that portion of the trust, the value of such interest exceeds 5 percent of the value of such portion.
-- **(b)** In the case of any beneficiary who—
+- **(a)** General rule The grantor shall be treated as the owner of any portion of a trust in which he has a reversionary interest in either the corpus or the income therefrom, if, as of the inception of that portion of the trust, the value of such interest exceeds 5 percent of the value of such portion.
+- **(b)** Reversionary interest taking effect at death of minor lineal descendant beneficiary In the case of any beneficiary who—
   - **(1)** is a lineal descendant of the grantor, and
   - **(2)** holds all of the present interests in any portion of a trust,
-- **(c)** For purposes of subsection (a), the value of the grantor’s reversionary interest shall be determined by assuming the maximum exercise of discretion in favor of the grantor.
-- **(d)** Any postponement of the date specified for the reacquisition of possession or enjoyment of the reversionary interest shall be treated as a new transfer in trust commencing with the date on which the postponement is effective and terminating with the date prescribed by the postponement. However, income for any period shall not be included in the income of the grantor by reason of the preceding sentence if such income would not be so includible in the absence of such postponement.
 
-In general
+  the grantor shall not be treated under subsection (a) as the owner of such portion solely by reason of a reversionary interest in such portion which takes effect upon the death of such beneficiary before such beneficiary attains age 21.
 
-Transfers pursuant to property settlement agreement
+- **(c)** Special rule for determining value of reversionary interest For purposes of subsection (a), the value of the grantor’s reversionary interest shall be determined by assuming the maximum exercise of discretion in favor of the grantor.
+- **(d)** Postponement of date specified for reacquisition Any postponement of the date specified for the reacquisition of possession or enjoyment of the reversionary interest shall be treated as a new transfer in trust commencing with the date on which the postponement is effective and terminating with the date prescribed by the postponement. However, income for any period shall not be included in the income of the grantor by reason of the preceding sentence if such income would not be so includible in the absence of such postponement.
 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 227; [Pub. L. 91–172, title II, § 201(c)](https://www.govinfo.gov/link/plaw/91/public/172), Dec. 30, 1969, [83 Stat. 560](https://www.govinfo.gov/link/statute/83/560); [Pub. L. 99–514, title XIV, § 1402(a)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2711](https://www.govinfo.gov/link/statute/100/2711); [Pub. L. 100–647, title I, § 1014(b)](https://www.govinfo.gov/link/plaw/100/public/647), Nov. 10, 1988, [102 Stat. 3559](https://www.govinfo.gov/link/statute/102/3559).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsecs. (c), (d). Pub. L. 100–647 added subsecs. (c) and (d). 1986—Pub. L. 99–514 amended section generally, substituting “the value of such interest exceeds 5 percent of the value of such portion” for “the interest will or may reasonably be expected to take effect in possession or enjoyment within 10 years commencing with the date of the transfer of that portion of the trust” in subsec. (a), adding subsec. (b), striking out subsec. (c) which provided that the grantor not be treated under subsec. (a) as the owner of any portion of a trust where his reversionary interest in such portion was not to take effect in possession or enjoyment until the death of the persons to whom the income therefrom was payable, and subsec. (d) which provided that any postponement of the date specified for the reacquisition of possession or enjoyment of the reversionary interest be treated as a new transfer in trust commencing with the date on which the postponement was effected and terminating with the date prescribed by the postponement. 1969—Subsec. (b). Pub. L. 91–172 struck out provisions relating to trusts where the income was payable to a charitable beneficiary for at least a two-year period.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–647 effective, except as otherwise provided, as if included in the provision of the Tax Reform Act of 1986, Pub. L. 99–514, to which such amendment relates, see section 1019(a) of Pub. L. 100–647, set out as a note under section 1 of this title.
+Effective Date of 1986 Amendment Pub. L. 99–514, title XIV, § 1402(c), Oct. 22, 1986, 100 Stat. 2712, provided that: “(1) In general.— Except as provided in paragraph (2), the amendments made by this section [amending this section and sections 674, 676, and 677 of this title] shall apply with respect to transfers in trust made after March 1, 1986. “(2) Transfers pursuant to property settlement agreement.— The amendments made by this section shall not apply to any transfer in trust made after March 1, 1986, pursuant to a binding property settlement agreement entered into on or before March 1, 1986, which required the taxpayer to establish a grantor trust and for the transfer of a specified sum of money or property to the trust by the taxpayer. This paragraph shall apply only to the extent of the amount required to be transferred under the agreement described in the preceding sentence.”
+Effective Date of 1969 Amendment Amendment by Pub. L. 91–172 applicable to transfers in trust made after April 22, 1969, see section 201(g)(3) of Pub. L. 91–172, set out as a note under section 170 of this title.

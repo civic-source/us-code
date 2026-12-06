@@ -3,9 +3,9 @@ title: "Section 13 - Papers filed with order on motions; judgment; docketing; fo
 usc_title: 9
 usc_section: "13"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 13"
-generated_at: "2026-11-23T21:25:24.636Z"
+generated_at: "2026-12-06T16:15:42.602Z"
 status: "active"
 ---
 
@@ -20,3 +20,7 @@ The party moving for an order confirming, modifying, or correcting an award shal
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 673](https://www.govinfo.gov/link/statute/61/673).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 13, 43 Stat. 886.

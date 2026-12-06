@@ -3,19 +3,19 @@ title: "Section 6395 - Enforcement"
 usc_title: 42
 usc_section: "6395"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6395"
-generated_at: "2026-11-23T21:26:32.955Z"
+generated_at: "2026-12-06T16:16:45.329Z"
 status: "active"
 ---
 
 # § 6395. Enforcement
 
-- **(a)** Whoever violates section 6394 of this title shall be subject to a civil penalty of not more than $5,000 for each violation.
-- **(b)** Whoever willfully violates section 6394 of this title shall be fined not more than $10,000 for each violation.
-- **(c)** Any person who knowingly and willfully violates section 6394 of this title with respect to the sale, offer of sale, or distribution in commerce of a product or commodity after having been subjected to a civil penalty for a prior violation of section 6394 of this title with respect to the sale, offer of sale, or distribution in commerce of such product or commodity shall be fined not more than $50,000 or imprisoned not more than 6 months, or both.
-- **(d)** Whenever it appears to any officer or agency of the United States in whom is vested, or to whom is delegated, authority under this chapter that any person has engaged, is engaged, or is about to engage in acts or practices constituting a violation of section 6394 of this title , such officer or agency may request the Attorney General to bring an action in an appropriate district court of the United States to enjoin such acts or practices, and upon a proper showing a temporary restraining order or a preliminary or permanent injunction shall be granted without bond. Any such court may also issue mandatory injunctions commanding any person to comply with any rule, regulation, or order described in section 6394 of this title .
-- **(e)**
+- **(a)** Civil penalty Whoever violates section 6394 of this title shall be subject to a civil penalty of not more than $5,000 for each violation.
+- **(b)** Penalty for willful violation Whoever willfully violates section 6394 of this title shall be fined not more than $10,000 for each violation.
+- **(c)** Penalty for violation after having been subjected to civil penalty for prior violation Any person who knowingly and willfully violates section 6394 of this title with respect to the sale, offer of sale, or distribution in commerce of a product or commodity after having been subjected to a civil penalty for a prior violation of section 6394 of this title with respect to the sale, offer of sale, or distribution in commerce of such product or commodity shall be fined not more than $50,000 or imprisoned not more than 6 months, or both.
+- **(d)** Injunction action by Attorney General Whenever it appears to any officer or agency of the United States in whom is vested, or to whom is delegated, authority under this chapter that any person has engaged, is engaged, or is about to engage in acts or practices constituting a violation of section 6394 of this title, such officer or agency may request the Attorney General to bring an action in an appropriate district court of the United States to enjoin such acts or practices, and upon a proper showing a temporary restraining order or a preliminary or permanent injunction shall be granted without bond. Any such court may also issue mandatory injunctions commanding any person to comply with any rule, regulation, or order described in section 6394 of this title.
+- **(e)** Private right of action
   - **(1)** Any person suffering legal wrong because of any act or practice arising out of any violation of any provision of this chapter described in paragraph (2), may bring an action in an appropriate district court of the United States without regard to the amount in controversy, for appropriate relief, including an action for a declaratory judgment or writ of injunction. Nothing in this subsection shall authorize any person to recover damages.
   - **(2)** The provisions of this chapter referred to in paragraph (1) are as follows:
     - **(A)** Section 6262 1 1 See References in Text note below. of this title (relating to energy conservation plans).
@@ -28,3 +28,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–163, title V, § 525](https://www.govinfo.gov/link/plaw/94/public/163), Dec. 22, 1975, [89 Stat. 963](https://www.govinfo.gov/link/statute/89/963).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (d) and (e), was in the original “this Act”, meaning Pub. L. 94–163, Dec. 22, 1975, 89 Stat. 871, known as the Energy Policy and Conservation Act. For complete classification of this Act to the Code, see Short Title note set out under section 6201 of this title and Tables. Section 6262 of this title, referred to in subsec. (e)(2)(A), was repealed by Pub. L. 106–469, title I, § 104(1), Nov. 9, 2000, 114 Stat. 2033.

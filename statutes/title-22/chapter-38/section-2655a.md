@@ -3,9 +3,9 @@ title: "Section 2655a - Bureau of Oceans and International Environmental and Sci
 usc_title: 22
 usc_section: "2655a"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2655a"
-generated_at: "2026-11-23T21:25:58.518Z"
+generated_at: "2026-12-06T16:16:14.045Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ There is established within the Department of State a Bureau of Oceans and Inter
 ## Source Credit
 
 *([Pub. L. 93–126, § 9(a)](https://www.govinfo.gov/link/plaw/93/public/126), formerly § 9, Oct. 18, 1973, [87 Stat. 453](https://www.govinfo.gov/link/statute/87/453), renumbered [Pub. L. 93–312, § 9](https://www.govinfo.gov/link/plaw/93/public/312), June 8, 1974, [88 Stat. 238](https://www.govinfo.gov/link/statute/88/238); [Pub. L. 103–236, title I, § 162(q)(1)](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 410](https://www.govinfo.gov/link/statute/108/410); [Pub. L. 103–415, § 1(f)(4)(B)](https://www.govinfo.gov/link/plaw/103/public/415), Oct. 25, 1994, [108 Stat. 4300](https://www.govinfo.gov/link/statute/108/4300).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–236, as amended by Pub. L. 103–415, substituted “There shall” for “In addition to the positions provided under section 2652 of this title, there shall” and inserted before period at end “and for such other related duties as the Secretary may from time to time designate”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–236 applicable with respect to officials, offices, and bureaus of Department of State when executive orders, regulations, or departmental directives implementing the amendments by sections 161 and 162 of Pub. L. 103–236 become effective, or 90 days after Apr. 30, 1994, whichever comes earlier, see section 161(b) of Pub. L. 103–236, as amended, set out as a note under section 2651a of this title.
+Authority of Secretary of State Except as otherwise provided, Secretary of State to have and exercise any authority vested by law in any official or office of Department of State and references to such officials or offices deemed to refer to Secretary of State or Department of State, as appropriate, see section 2651a of this title and section 161(d) of Pub. L. 103–236, set out as a note under section 2651a of this title.

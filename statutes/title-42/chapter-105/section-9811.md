@@ -3,9 +3,9 @@ title: "Section 9811 - Limitation on assistance"
 usc_title: 42
 usc_section: "9811"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9811"
-generated_at: "2026-11-23T21:26:33.278Z"
+generated_at: "2026-12-06T16:16:45.632Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 No financial assistance shall be provided under this part unless the Secretary determines that—
 
-  - **(1)** any cooperative association receiving assistance has a minimum of fifteen active members, a majority of which are low-income rural persons;
-  - **(2)** adequate technical assistance is made available and committed to the programs being supported;
-  - **(3)** such financial assistance will materially further the purposes of this part; and
-  - **(4)** the applicant is fulfilling or will fulfill a need for services, supplies, or facilities which is otherwise not being met.
+- **(1)** any cooperative association receiving assistance has a minimum of fifteen active members, a majority of which are low-income rural persons;
+- **(2)** adequate technical assistance is made available and committed to the programs being supported;
+- **(3)** such financial assistance will materially further the purposes of this part; and
+- **(4)** the applicant is fulfilling or will fulfill a need for services, supplies, or facilities which is otherwise not being met.
 
 ## Source Credit
 

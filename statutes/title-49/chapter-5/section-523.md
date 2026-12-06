@@ -3,9 +3,9 @@ title: "Section 523 - Unlawful disclosure of information"
 usc_title: 49
 usc_section: "523"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 523"
-generated_at: "2026-11-23T21:26:40.597Z"
+generated_at: "2026-12-06T16:16:52.794Z"
 status: "active"
 ---
 
@@ -20,9 +20,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 523 | 49:1655(f)(2). | Oct. 15, 1966 , Pub. L. 89–670, § 6(f)(2) , 80 Stat. 940 . |
-| 523(b) | 49:304(a)(3) (last sentence) (related to “Sec. 322(f)”). | Feb. 4, 1887, ch. 104 , 24 Stat. 379 , § 204(a)(3) (last sentence) (related to “Sec. 222(d), (f)”); added Aug. 9, 1935, ch. 498 , 49 Stat. 546 . |
-|  | 49:304(a)(3a) (last sentence) (related to “Sec. 322(f)”). | Feb. 4, 1887, ch. 104 , 24 Stat. 379 , § 204(a)(3a) (last sentence) (related to “Sec. 222(d), (f)”); added Aug. 3, 1956, ch. 905, § 2 , 70 Stat. 958 . |
+| 523 | 49:1655(f)(2). | Oct. 15, 1966, Pub. L. 89–670, § 6(f)(2), 80 Stat. 940. |
+| 523(b) | 49:304(a)(3) (last sentence) (related to “Sec. 322(f)”). | Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3) (last sentence) (related to “Sec. 222(d), (f)”); added Aug. 9, 1935, ch. 498, 49 Stat. 546. |
+|  | 49:304(a)(3a) (last sentence) (related to “Sec. 322(f)”). | Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3a) (last sentence) (related to “Sec. 222(d), (f)”); added Aug. 3, 1956, ch. 905, § 2, 70 Stat. 958. |
 | 523(c) | 49:304(a)(3) (last sentence) (related to “Sec. 322(d)”). |  |
 |  | 49:304(a)(3a) (last sentence) (related to “Sec. 322(d)”). |  |
 
@@ -73,3 +73,8 @@ Aug. 3, 1956, ch. 905, § 2
 ## Source Credit
 
 *([Pub. L. 97–449, § 1(b)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2436](https://www.govinfo.gov/link/statute/96/2436).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 523 49:1655(f)(2). Oct. 15, 1966, Pub. L. 89–670, § 6(f)(2), 80 Stat. 940. 523(b) 49:304(a)(3) (last sentence) (related to “Sec. 322(f)”). Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3) (last sentence) (related to “Sec. 222(d), (f)”); added Aug. 9, 1935, ch. 498, 49 Stat. 546. 49:304(a)(3a) (last sentence) (related to “Sec. 322(f)”). Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3a) (last sentence) (related to “Sec. 222(d), (f)”); added Aug. 3, 1956, ch. 905, § 2, 70 Stat. 958. 523(c) 49:304(a)(3) (last sentence) (related to “Sec. 322(d)”). 49:304(a)(3a) (last sentence) (related to “Sec. 322(d)”). The section is included because 49:1655(f)(2) gave the same administrative powers exercised by the Interstate Commerce Commission under certain sections of title 49 to the Secretary of Transportation to carry out duties transferred to the Secretary by 49:1655(e). See the revision notes for section 501 of the revised title for an explanation of the transfer under 49:1655(f)(2). The powers of the Commission have been codified in subtitle IV of the revised title. The comparable provisions of title 49 that are represented by the section may be found as follows:
+Section 523 49 U.S. Code Revised Section (a) 322(e). 11910 (b) 322(f). 11910 (c) 20(7)(f). 11910 322(d). 11910 See the revision notes for the revised section for an explanation of changes made in the text. Changes not accounted for in those revision notes are as follows: Subsection (a) does not apply to motor carriers of migrant workers and motor private carriers because 49:322(e) only applies to motor carriers and 49:304(a)(3) and (3a) do not apply 49:322(e) to motor carriers of migrant workers and motor private carriers. The words “engaged in interstate or foreign commerce” are omitted as unnecessary because of the restatement of the chapter. In subsections (b) and (c), the text of 49:304(a)(3) (last sentence 1st–7th words) and (3a) (last sentence 1st–5th words) is omitted as executed.

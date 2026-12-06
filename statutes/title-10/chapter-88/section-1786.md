@@ -3,9 +3,9 @@ title: "Section 1786 - Dependent student travel within the United States"
 usc_title: 10
 usc_section: "1786"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1786"
-generated_at: "2026-11-23T21:25:32.541Z"
+generated_at: "2026-12-06T16:15:50.986Z"
 status: "active"
 ---
 

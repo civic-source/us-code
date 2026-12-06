@@ -3,17 +3,17 @@ title: "Section 15098 - Technical assistance"
 usc_title: 42
 usc_section: "15098"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15098"
-generated_at: "2026-11-23T21:26:33.664Z"
+generated_at: "2026-12-06T16:16:45.911Z"
 status: "active"
 ---
 
 # § 15098. Technical assistance
 
-- **(a)** The Secretary shall enter into contracts or cooperative agreements with appropriate public or private agencies and organizations, including institutions of higher education, with documented experience, expertise, and capacity, for the purpose of providing technical assistance and information with respect to the development and implementation, or expansion and enhancement, of a statewide system of family support services for families of children with disabilities.
-- **(b)** An agency or organization that provides technical assistance and information under this section in a State that receives a grant under this subchapter shall provide the technical assistance and information to the lead entity of the State, family members of children with disabilities, organizations, service providers, and policymakers involved with children with disabilities and their families. Such an agency or organization may also provide technical assistance and information to a State that does not receive a grant under this subchapter.
-- **(c)** An entity providing technical assistance and information under this section shall prepare and submit to the Secretary periodic reports regarding Federal policies and procedures identified within the States that facilitate or impede the delivery of family support services to families of children with disabilities. The report shall include recommendations to the Secretary regarding the delivery of services, coordination with other programs, and integration of the policies described in section 15091 of this title in Federal law, other than this subchapter.
+- **(a)** In general The Secretary shall enter into contracts or cooperative agreements with appropriate public or private agencies and organizations, including institutions of higher education, with documented experience, expertise, and capacity, for the purpose of providing technical assistance and information with respect to the development and implementation, or expansion and enhancement, of a statewide system of family support services for families of children with disabilities.
+- **(b)** Purpose An agency or organization that provides technical assistance and information under this section in a State that receives a grant under this subchapter shall provide the technical assistance and information to the lead entity of the State, family members of children with disabilities, organizations, service providers, and policymakers involved with children with disabilities and their families. Such an agency or organization may also provide technical assistance and information to a State that does not receive a grant under this subchapter.
+- **(c)** Reports to the Secretary An entity providing technical assistance and information under this section shall prepare and submit to the Secretary periodic reports regarding Federal policies and procedures identified within the States that facilitate or impede the delivery of family support services to families of children with disabilities. The report shall include recommendations to the Secretary regarding the delivery of services, coordination with other programs, and integration of the policies described in section 15091 of this title in Federal law, other than this subchapter.
 
 ## Source Credit
 

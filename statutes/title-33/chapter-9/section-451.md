@@ -3,9 +3,9 @@ title: "Section 451 - Supervisor of harbor; appointment and duties"
 usc_title: 33
 usc_section: "451"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 451"
-generated_at: "2026-11-23T21:26:11.304Z"
+generated_at: "2026-12-06T16:16:27.295Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ An officer of the Corps of Engineers shall, for each harbor subject to this subc
 ## Source Credit
 
 *(June 29, 1888, ch. 496, § 5, [25 Stat. 210](https://www.govinfo.gov/link/statute/25/210); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501); June 29, 1949, ch. 278, [63 Stat. 300](https://www.govinfo.gov/link/statute/63/300); July 12, 1952, ch. 707, [66 Stat. 596](https://www.govinfo.gov/link/statute/66/596); [Pub. L. 85–802, § 1(6)](https://www.govinfo.gov/link/plaw/85/public/802), Aug. 28, 1958, [72 Stat. 970](https://www.govinfo.gov/link/statute/72/970).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1958—Pub. L. 85–802 inserted “for each harbor subject to this subchapter,” and substituted “Each such officer” for “This officer”. 1952—Act July 12, 1952, transferred enforcement responsibilities of this section from a Naval officer to the Army district engineer at New York. 1949—Act June 29, 1949, struck out “shall receive the sea-pay of his grade and” after “this officer”.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–802 effective on sixtieth day after Aug. 28, 1958, see section 2 of Pub. L. 85–802, set out as a note under section 441 of this title.

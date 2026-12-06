@@ -3,9 +3,9 @@ title: "Section 1946 - Credit for service as member of civilian teaching staff"
 usc_title: 14
 usc_section: "1946"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1946"
-generated_at: "2026-11-23T21:25:35.409Z"
+generated_at: "2026-12-06T16:15:53.688Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Service as a member of the civilian teaching staff at the Academy in addition to
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 510](https://www.govinfo.gov/link/statute/63/510), § 191; [Pub. L. 86–474, § 1(14)](https://www.govinfo.gov/link/plaw/86/public/474), May 14, 1960, [74 Stat. 146](https://www.govinfo.gov/link/statute/74/146); renumbered § 1946, [Pub. L. 115–282, title I, § 110(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4212](https://www.govinfo.gov/link/statute/132/4212).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 15e (Apr. 16, 1937, ch. 107, § 4, 50 Stat. 67). Changes in phraseology were made in order to adapt the section to the new structure of the permanent commissioned teaching staff. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 191 of this title as this section. 1960—Pub. L. 86–474 substituted “member of civilian teaching staff” for “civilian instructor” in section catchline, and “member of the civilian teaching staff” for “civilian instructor or civilian librarian” in text, and struck out “commissioned” before “instructor” in two places.

@@ -3,9 +3,9 @@ title: "Section 1207 - Disability from intentional misconduct or willful neglect
 usc_title: 10
 usc_section: "1207"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1207"
-generated_at: "2026-11-23T21:25:32.449Z"
+generated_at: "2026-12-06T16:15:50.853Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Each member of the armed forces who incurs a physical disability that, in the de
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1207 | 37:278. | Oct. 12, 1949, ch. 681, § 408 , 63 Stat. 823 . |
+| 1207 | 37:278. | Oct. 12, 1949, ch. 681, § 408, 63 Stat. 823. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Oct. 12, 1949, ch. 681, § 408
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 94.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1207 37:278. Oct. 12, 1949, ch. 681, § 408, 63 Stat. 823. The words “Each member * * * who” are substituted for the words “When a member * * * such member”. The words “is determined to have” are omitted as surplusage.

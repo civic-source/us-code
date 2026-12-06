@@ -3,28 +3,31 @@ title: "Section 8683 - Ship overhaul work: availability of appropriations for un
 usc_title: 10
 usc_section: "8683"
 chapter: 863
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8683"
-generated_at: "2026-11-23T21:25:32.941Z"
+generated_at: "2026-12-06T16:15:51.719Z"
 status: "active"
 ---
 
 # § 8683. Ship overhaul work: availability of appropriations for unusual cost overruns and for changes in scope of work
 
-- **(a)**
+- **(a)** Unusual Cost Overruns.—
   - **(1)** Appropriations available to the Department of Defense for a fiscal year may be used for payment of unusual cost overruns incident to ship overhaul, maintenance, and repair for a vessel inducted into an industrial-fund activity or contracted for during a prior fiscal year.
   - **(2)** The Secretary of Defense shall notify Congress promptly before an obligation is incurred for any payment under paragraph (1).
-- **(b)** An appropriation available to the Department of Defense for a fiscal year may be used after the otherwise-applicable expiration of the availability for obligation of that appropriation—
+- **(b)** Changes in Scope of Work.— An appropriation available to the Department of Defense for a fiscal year may be used after the otherwise-applicable expiration of the availability for obligation of that appropriation—
   - **(1)** for payments to an industrial-fund activity for amounts required because of changes in the scope of work for ship overhaul, maintenance, and repair, in the case of work inducted into the industrial-fund activity during the fiscal year; and
   - **(2)** for payments under a contract for amounts required because of changes in the scope of work, in the case of a contract entered into during the fiscal year for ship overhaul, maintenance, and repair.
-- **(c)** In the application of section 1553(c) of title 31 to funds appropriated in the Operation and Maintenance, Navy account that are available for ship overhaul, the Secretary of the Navy may treat the limitation specified in paragraph (1) of such section to be “$10,000,000” rather than “$4,000,000”.
-
-Unusual Cost Overruns
-
-Changes in Scope of Work
-
-Treatment of Amounts Appropriated After End of Period of Obligation
+- **(c)** Treatment of Amounts Appropriated After End of Period of Obligation.— In the application of section 1553(c) of title 31 to funds appropriated in the Operation and Maintenance, Navy account that are available for ship overhaul, the Secretary of the Navy may treat the limitation specified in paragraph (1) of such section to be “$10,000,000” rather than “$4,000,000”.
 
 ## Source Credit
 
 *(Added [Pub. L. 100–370, § 1(n)(1)](https://www.govinfo.gov/link/plaw/100/public/370), July 19, 1988, [102 Stat. 850](https://www.govinfo.gov/link/statute/102/850), § 7313; renumbered § 8683, [Pub. L. 115–232, div. A, title VIII, § 807(d)(2)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836); amended [Pub. L. 116–283, div. A, title III, § 367](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3551](https://www.govinfo.gov/link/statute/134/3551).)*
+
+## Notes
+
+Historical and Revision Notes Section is based on Pub. L. 99–190, § 101(b) [title VIII, § 8005(j), (k)], Dec. 19, 1985, 99 Stat. 1185, 1203. In two instances, the source law to be codified by the bill includes provisions that on their face require that the Department of Defense notify Congress of certain actions. These notification requirements were terminated by section 602 of the Goldwater-Nichols Department of Defense Reorganization Act of 1986 (Public Law 99–433), which terminated all recurring reporting requirements applicable to the Department of Defense except for those requirements that were specifically exempted in that section. The source law sections are sections 8009(c) and 8005(j) (proviso) of the FY86 defense appropriations Act (Public Law 99–190), enacted December 19, 1985, which would be codified as section 2201 of title 10 (by section 1(d) of the bill) and section 7313(a) of title 10 (by section 1(n) of the bill). In codifying the authorities provided the Department of Defense by these two provisions of law, the committee believes that it is appropriate to reinstate the congressional notification requirements that go with those authorities. These sections were recurring annual appropriation provisions for many years and were made permanent only months before the enactment of the 1986 Reorganization Act. It is the committee’s belief that the failure to exempt these provisions from the general reports termination provision was inadvertent and notes that the notification provisions had in fact previously applied to the Department of Defense for many years. The action of the committee restores the status quo as it existed before the Reorganization Act.
+Editorial Notes
+Prior Provisions A prior section 8683, acts Aug. 10, 1956, ch. 1041, 70A Stat. 535; Sept. 2, 1958, Pub. L. 85–861, § 1(156), 72 Stat. 1513; Aug. 25, 1959, Pub. L. 86–197, § 1(7), 73 Stat. 426, related to service credit for certain service as a nurse, woman medical specialist, or civilian employee of Army Medical Department, prior to repeal by Pub. L. 99–145, title XIII, § 1301(d)(1)(A), Nov. 8, 1985, 99 Stat. 736.
+Amendments 2021—Subsec. (c). Pub. L. 116–283 added subsec. (c). 2018—Pub. L. 115–232 renumbered section 7313 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

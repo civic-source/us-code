@@ -3,9 +3,9 @@ title: "Section 3222 - Uranium enrichment capacity"
 usc_title: 22
 usc_section: "3222"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3222"
-generated_at: "2026-11-23T21:25:58.578Z"
+generated_at: "2026-12-06T16:16:14.135Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Secretary of Energy is directed to initiate construction planning and design
 ## Source Credit
 
 *([Pub. L. 95–242, title I, § 102](https://www.govinfo.gov/link/plaw/95/public/242), Mar. 10, 1978, [92 Stat. 122](https://www.govinfo.gov/link/statute/92/122); [Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XII, § 1225(e)(2), Oct. 21, 1998, [112 Stat. 2681–775](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 95–242, Mar. 10, 1978, 92 Stat. 120, known as the Nuclear Non-Proliferation Act of 1978. For complete classification of this Act to the Code, see Short Title note set out under section 3201 of this title and Tables.
+Amendments 1998—Pub. L. 105–277 substituted “and the Secretary of State” for “, the Secretary of State, and the Director of the Arms Control and Disarmament Agency”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–277 effective Apr. 1, 1999, see section 1201 of Pub. L. 105–277, set out as an Effective Date note under section 6511 of this title.
+Effective Date Section effective Mar. 10, 1978, except as otherwise provided and regardless of any requirements for the promulgation of implementing regulations, see section 603(c) of Pub. L. 95–242, set out as a note under section 3201 of this title.

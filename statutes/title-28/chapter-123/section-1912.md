@@ -3,9 +3,9 @@ title: "Section 1912 - Damages and costs on affirmance"
 usc_title: 28
 usc_section: "1912"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1912"
-generated_at: "2026-11-23T21:26:01.112Z"
+generated_at: "2026-12-06T16:16:16.876Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Where a judgment is affirmed by the Supreme Court or a court of appeals, the cou
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 954](https://www.govinfo.gov/link/statute/62/954).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 878, and section 1141(c)(4) of title 26 U.S.C., 1940 ed., Internal Revenue Code (R.S. § 1010; Mar. 3, 1911, ch. 231, §§ 117, 289, 36 Stat. 1131, 1167; Feb. 10, 1939, ch. 2, § 1141(c)(4), 53 Stat. 165). Section consolidates section 878 of title 28 with section 1141(c)(4) of title 26, both U.S.C., 1940 ed., with changes in phraseology necessary to effect consolidation. Words “prevailing party” were substituted for “the respondents in error,” contained in said section 878 of title 28, since writs of error have been abolished.
+Senate Revision Amendment By Senate amendment, all provisions relating to the Tax Court were eliminated. Therefore, section 1141(c)(4) of Title 26, U.S.C., Internal Revenue Code, was not one of the sources of this section as finally enacted. However, no change in the text of this section was necessary. See 80th Congress Senate Report No. 1559.

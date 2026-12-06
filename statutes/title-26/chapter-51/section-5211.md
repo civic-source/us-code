@@ -3,9 +3,9 @@ title: "Section 5211 - Production and entry of distilled spirits"
 usc_title: 26
 usc_section: "5211"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5211"
-generated_at: "2026-11-23T21:26:06.708Z"
+generated_at: "2026-12-06T16:16:23.039Z"
 status: "active"
 ---
 
@@ -13,11 +13,20 @@ status: "active"
 
 Distilled spirits in the process of production in a distilled spirits plant may be held prior to the production gauge only for so long as is reasonably necessary to complete the process of production. Under such regulations as the Secretary shall prescribe, all distilled spirits produced in a distilled spirits plant shall be gauged and a record made of such gauge within a reasonable time after the production thereof has been completed. The proprietor shall, pursuant to such production gauge and in accordance with such regulations as the Secretary shall prescribe, make appropriate entry for—
 
-  - **(1)** deposit of such spirits on bonded premises for storage or processing;
-  - **(2)** withdrawal upon determination of tax as authorized by law;
-  - **(3)** withdrawal under the provisions of section 5214; and
-  - **(4)** transfer for redistillation under the provisions of section 5223.
+- **(1)** deposit of such spirits on bonded premises for storage or processing;
+- **(2)** withdrawal upon determination of tax as authorized by law;
+- **(3)** withdrawal under the provisions of section 5214; and
+- **(4)** transfer for redistillation under the provisions of section 5223.
 
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1362](https://www.govinfo.gov/link/statute/72/1362); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 96–39, title VIII, § 807(a)(26)](https://www.govinfo.gov/link/plaw/96/public/39), July 26, 1979, [93 Stat. 284](https://www.govinfo.gov/link/statute/93/284).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5211, act Aug. 16, 1954, ch. 736, 68A Stat. 638, related to detention of casks, packages, or containers on suspicion, prior to the general revision of this chapter by Pub. L. 85–859. See section 5311 of this title. Provisions similar to those comprising this section were contained in prior sections 5193(a), 5194(a), (e) to (g), 5242(a), 5305, act Aug. 16, 1954, ch. 736, 68A Stat. 633 to 636, 645, 657, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1979—Pars. (1), (5). Pub. L. 96–39 substituted in par. (1) “on bonded premises for storage or processing” for “in storage on bonded premises” and struck out par. (5) which related to an appropriate entry by the proprietor for immediate denaturation. 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–39 effective Jan. 1, 1980, see section 810 of Pub. L. 96–39, set out as a note under section 5001 of this title.
+Effective Date Section effective July 1, 1959, see section 210(a)(1) of Pub. L. 85–859, set out as a note under section 5001 of this title.

@@ -3,9 +3,9 @@ title: "Section 7307 - Able seamen—unlimited"
 usc_title: 46
 usc_section: "7307"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7307"
-generated_at: "2026-11-23T21:26:37.080Z"
+generated_at: "2026-12-06T16:16:49.395Z"
 status: "active"
 ---
 
@@ -23,8 +23,16 @@ Historical and Revision Notes
 
 7307
 
-“For the 3-year period beginning on the date of enactment of this Act [ Dec. 22, 2023 ]—
-
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 543](https://www.govinfo.gov/link/statute/97/543); [Pub. L. 119–60, div. G, title LXXIII, § 7301(d)(2)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1753](https://www.govinfo.gov/link/statute/139/1753).)*
+
+## Notes
+
+1 So in original. Probably should be “18 months’ ”.
+Historical and Revision Notes Revised section Source section (U.S. Code) 7307 46:672(b)(1) Section 7307 requires individuals to have at least 3 years service on deck on vessels operating at sea or on the Great Lakes before their merchant mariner’s documents can be endorsed as able seamen—unlimited.
+Editorial Notes
+Amendments 2025—Pub. L. 119–60, which directed amendment of this section by substituting “18 months” for “3 years”, was executed by making the substitution for “3 years’ ” to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Temporary Reduction of Lengths of Certain Periods of Service Pub. L. 118–31, div. C, title XXXV, § 3534(j), Dec. 22, 2023, 137 Stat. 833, provided that: “For the 3-year period beginning on the date of enactment of this Act [Dec. 22, 2023]— “(1) section 7307 of title 46, United States Code, shall be applied by substituting ‘18 months’ for ‘3 years’; “(2) section 7308 of such title shall be applied by substituting ‘12 months’ for ‘18 months’; and “(3) section 7309 of such title shall be applied by substituting ‘6 months’ for ‘12 months’.”
+Acceptance of Certain Services Toward Endorsement as Able Seaman Service used to qualify for endorsement as able seaman—fishing industry to be accepted as qualifying service toward an endorsement under this section, see section 602(e)(3) of Pub. L. 101–595, set out as a note under section 7306 of this title.

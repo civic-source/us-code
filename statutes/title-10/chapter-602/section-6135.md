@@ -3,15 +3,15 @@ title: "Section 6135 - W93 nuclear warhead acquisition process"
 usc_title: 10
 usc_section: "6135"
 chapter: 602
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6135"
-generated_at: "2026-11-23T21:25:32.816Z"
+generated_at: "2026-12-06T16:15:51.497Z"
 status: "active"
 ---
 
 # § 6135. W93 nuclear warhead acquisition process
 
-- **(a)**
+- **(a)** Reporting Requirements.—
   - **(1)** Upon receiving a concept definition study under phase 1 of the joint nuclear weapons life cycle for the W93 nuclear weapon, the Nuclear Weapons Council shall submit to the congressional defense committees a report that includes the following:
     - **(A)** A description of the potential military characteristics of the weapon.
     - **(B)** A description of the stockpile-to-target sequence requirements of the weapon.
@@ -34,30 +34,20 @@ status: "active"
         - **(I)** all relevant capabilities of the Federal Government, the defense industrial base, and institutions of higher education; and
         - **(II)** other capabilities that the Administrator determines necessary; and
       - **(ii)** informs the entire development life cycle of the W93 nuclear weapon.
-- **(b)** Not later than 15 days after the date on which the Nuclear Weapons Council approves phase 3 of the joint nuclear weapons life cycle for the W93 nuclear weapon—
+- **(b)** Certifications and Reports at Phase 3.— Not later than 15 days after the date on which the Nuclear Weapons Council approves phase 3 of the joint nuclear weapons life cycle for the W93 nuclear weapon—
   - **(1)** the administrator shall provide to the congressional defense committees a briefing that includes certifications that—
     - **(A)** phases 1 through 5 of the joint nuclear weapons life cycle for the weapon will employ, at a minimum, the same best practices and will provide Congress with the same level of programmatic insight as exists under the phase 6.X process for life extension programs; and
     - **(B)** the proposed design for the weapon can be carried out within estimated schedule and cost objectives; and
   - **(2)** the Commander of the United States Strategic Command shall submit to the congressional defense committees a report containing, or provide to such committees a briefing on, the requirements for weapon quantity and composition by type for the sub-surface ballistic nuclear (SSBN) force, including such requirements planned for the 15-year period following the date of the report or briefing, as the case may be, including any planned life extensions, retirements, or alterations.
-- **(c)** Subsections (a) and (b) may be waived during a period of war declared by Congress after January 1, 2021 .
-- **(d)** In this section, the term “joint nuclear weapons life cycle” has the meaning given that term in section 6131.
-
-Reporting Requirements
-
-Certifications and Reports at Phase
-
-Waivers
-
-Joint Nuclear Weapons Life Cycle Defined
-
-Phase
-
-Phase
-
-In general
-
-Requirements for process
+- **(c)** Waivers.— Subsections (a) and (b) may be waived during a period of war declared by Congress after January 1, 2021.
+- **(d)** Joint Nuclear Weapons Life Cycle Defined.— In this section, the term “joint nuclear weapons life cycle” has the meaning given that term in section 6131.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2), Dec. 18, 2025, [139 Stat. 1370](https://www.govinfo.gov/link/statute/139/1370), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2538e of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins. Subsec. (a)(1). Pub. L. 119–60, § 3111(d)(2)(A), struck out par. (1) heading which read as follows: “Phase 1”. Subsec. (a)(2). Pub. L. 119–60, § 3111(d)(2)(A), struck out headings for par. (2) “Phase 2” and subpars. (A) and (B) “In general” and “Requirements for process”, respectively.

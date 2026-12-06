@@ -3,16 +3,16 @@ title: "Section 12353 - Establishment of National Center on Family Resource and 
 usc_title: 42
 usc_section: "12353"
 chapter: 127
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12353"
-generated_at: "2026-11-23T21:26:33.473Z"
+generated_at: "2026-12-06T16:16:45.777Z"
 status: "active"
 ---
 
 # § 12353. Establishment of National Center on Family Resource and Support Programs
 
-- **(a)** The Commissioner shall establish, through grant or contract, a national center for the collection and provision of programmatic information and technical assistance that relates to all types of family resource and support programs, to be known as the “National Center on Family Resource and Support Programs”.
-- **(b)** The national center established under subsection (a) shall serve as a national information and data clearinghouse, training, technical assistance, and material development source for family resource and support programs. Such center shall—
+- **(a)** Establishment The Commissioner shall establish, through grant or contract, a national center for the collection and provision of programmatic information and technical assistance that relates to all types of family resource and support programs, to be known as the “National Center on Family Resource and Support Programs”.
+- **(b)** Functions The national center established under subsection (a) shall serve as a national information and data clearinghouse, training, technical assistance, and material development source for family resource and support programs. Such center shall—
   - **(1)** develop and maintain a system for disseminating information on all types of family resource and support programs and on the state of family resource and support program development, including information concerning the most effective model programs;
   - **(2)** develop and sponsor a variety of training institutes and curricula for family resource and support program staff;
   - **(3)** identify several programs representing the various types of family resource and support programs to develop technical assistance materials and activities to assist other agencies in establishing family resource and support programs; and
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–501, title IX, § 958](https://www.govinfo.gov/link/plaw/101/public/501), Nov. 3, 1990, [104 Stat. 1279](https://www.govinfo.gov/link/statute/104/1279); [Pub. L. 103–252, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/103/public/252), May 18, 1994, [108 Stat. 673](https://www.govinfo.gov/link/statute/108/673).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (b)(3). Pub. L. 103–252 substituted “several programs” for “several model programs”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1990, see section 1001(a) of Pub. L. 101–501, set out as an Effective Date of 1990 Amendment note under section 8621 of this title.

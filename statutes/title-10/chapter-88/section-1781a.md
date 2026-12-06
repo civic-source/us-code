@@ -3,16 +3,16 @@ title: "Section 1781a - Department of Defense Military Family Readiness Council"
 usc_title: 10
 usc_section: "1781a"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1781a"
-generated_at: "2026-11-23T21:25:32.538Z"
+generated_at: "2026-12-06T16:15:50.981Z"
 status: "active"
 ---
 
 # § 1781a. Department of Defense Military Family Readiness Council
 
-- **(a)** There is in the Department of Defense the Department of Defense Military Family Readiness Council (in this section referred to as the “Council”).
-- **(b)**
+- **(a)** In General.— There is in the Department of Defense the Department of Defense Military Family Readiness Council (in this section referred to as the “Council”).
+- **(b)** Members.—
   - **(1)** The Council shall consist of the following members:
     - **(A)** The Under Secretary of Defense for Personnel and Readiness, who shall serve as chair of the Council and who may designate a representative to chair the council in the Under Secretary’s absence.
     - **(B)** The following persons, who shall be appointed or designated by the Secretary of Defense:
@@ -25,13 +25,13 @@ status: "active"
   - **(2)**
     - **(A)** The term on the Council of the members appointed or designated under subparagraph (B) of paragraph (1) shall be two years and may be renewed by the Secretary of Defense.
     - **(B)** The term on the Council of the members appointed under subparagraph (C) of paragraph (1) shall be two years.
-- **(c)** The Council shall meet not less often than twice each year.
-- **(d)** The duties of the Council shall include the following:
-  - **(1)** To review and make recommendations to the Secretary of Defense regarding the policy and plans required under section 1781b of this title .
+- **(c)** Meetings.— The Council shall meet not less often than twice each year.
+- **(d)** Duties.— The duties of the Council shall include the following:
+  - **(1)** To review and make recommendations to the Secretary of Defense regarding the policy and plans required under section 1781b of this title.
   - **(2)** To monitor requirements for the support of military family readiness programs and activities of the Department of Defense.
   - **(3)** To evaluate and assess the effectiveness of the military family readiness programs and activities of the Department of Defense.
   - **(4)** To make recommendations to the Secretary of Defense to improve collaboration, awareness, and promotion of accurate and timely military family readiness information and support services by policy makers, service providers, and targeted beneficiaries.
-- **(e)**
+- **(e)** Military Family Readiness Working Group for Military Housing.—
   - **(1)** There is in the Council the Military Family Readiness Working Group for Military Housing (in this section referred to as the “Housing Working Group”).
   - **(2)**
     - **(A)** The Housing Working Group shall be composed of the following members:
@@ -52,23 +52,16 @@ status: "active"
       - **(i)** awareness and promotion of accurate and timely information about covered military housing, accommodations available through the Exceptional Family Member Program of the Department, and other support services; and
       - **(ii)** collaboration among policymakers, providers of such accommodations and other support services, and targeted beneficiaries of such accommodations and other support services.
   - **(5)** In this subsection:
-    - **(A)** The term “landlord” has the meaning given that term in section 2871 of this title .
+    - **(A)** The term “landlord” has the meaning given that term in section 2871 of this title.
     - **(B)** The term “covered military housing” means housing acquired or constructed pursuant to subchapter IV of chapter 169 of this title that is owned by an entity other than the Federal Government.
-
-In General
-
-Members
-
-Meetings
-
-Duties
-
-Military Family Readiness Working Group for Military Housing.—
-
-In general
-
-Applicability of membership and term amendments
 
 ## Source Credit
 
-*(Added [Pub. L. 110–181, div. A, title V, § 581(a)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 120](https://www.govinfo.gov/link/statute/122/120); amended [Pub. L. 111–84, div. A, title V, § 562](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2303](https://www.govinfo.gov/link/statute/123/2303); [Pub. L. 111–383, div. A, title V, § 581](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4226](https://www.govinfo.gov/link/statute/124/4226); [Pub. L. 112–81, div. A, title V, § 574](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1427](https://www.govinfo.gov/link/statute/125/1427); [Pub. L. 114–328, div. A, title IX, § 933(a)(2)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2364](https://www.govinfo.gov/link/statute/130/2364); [Pub. L. 115–232, div. A, title V, § 571(a)](https://www.govinfo.gov/link/plaw/115/public/232) –(c), Aug. 13, 2018, [132 Stat. 1777](https://www.govinfo.gov/link/statute/132/1777), 1778; [Pub. L. 116–283, div. A, title IX, § 924(b)(29)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3825](https://www.govinfo.gov/link/statute/134/3825); [Pub. L. 118–31, div. A, title XVII, § 1722(k)(1)](https://www.govinfo.gov/link/plaw/118/public/31), div. B, title XXVIII, § 2821(a), Dec. 22, 2023, [137 Stat. 673](https://www.govinfo.gov/link/statute/137/673), 749.)*
+*(Added [Pub. L. 110–181, div. A, title V, § 581(a)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 120](https://www.govinfo.gov/link/statute/122/120); amended [Pub. L. 111–84, div. A, title V, § 562](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2303](https://www.govinfo.gov/link/statute/123/2303); [Pub. L. 111–383, div. A, title V, § 581](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4226](https://www.govinfo.gov/link/statute/124/4226); [Pub. L. 112–81, div. A, title V, § 574](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1427](https://www.govinfo.gov/link/statute/125/1427); [Pub. L. 114–328, div. A, title IX, § 933(a)(2)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2364](https://www.govinfo.gov/link/statute/130/2364); [Pub. L. 115–232, div. A, title V, § 571(a)](https://www.govinfo.gov/link/plaw/115/public/232)–(c), Aug. 13, 2018, [132 Stat. 1777](https://www.govinfo.gov/link/statute/132/1777), 1778; [Pub. L. 116–283, div. A, title IX, § 924(b)(29)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3825](https://www.govinfo.gov/link/statute/134/3825); [Pub. L. 118–31, div. A, title XVII, § 1722(k)(1)](https://www.govinfo.gov/link/plaw/118/public/31), div. B, title XXVIII, § 2821(a), Dec. 22, 2023, [137 Stat. 673](https://www.govinfo.gov/link/statute/137/673), 749.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (b)(1)(B)(iii). Pub. L. 118–31, § 1722(k)(1), substituted “active component member,” for “active component member and” and inserted “, and one of whom shall be the spouse or parent of a member of the Space Force” after “parent of a reserve component member”. Subsec. (e). Pub. L. 118–31, § 2821(a), amended subsec. (e) generally. Prior to amendment, subsec. (e) related to annual reports on military family readiness. 2021—Subsec. (b)(1). Pub. L. 116–283 substituted “Air Force, Marine Corps, and Space Force” for “Marine Corps, and Air Force” wherever appearing. 2018—Subsec. (b)(1)(B)(i). Pub. L. 115–232, § 571(a)(1)(A), substituted “a member or civilian employee of the armed force to be represented” for “a member of the armed force to be represented”. Subsec. (b)(1)(B)(ii). Pub. L. 115–232, § 571(a)(1)(B), added cl. (ii) and struck out former cl. (ii) which read as follows: “One representative of the Army National Guard or the Air National Guard, who may be a member of the National Guard.” Subsec. (b)(2)(A). Pub. L. 115–232, § 571(a)(2)(A), struck out “clauses (i) and (iii) of” before “subparagraph (B)” and “Representation on the Council under clause (ii) of that subparagraph shall rotate between the Army National Guard and Air National Guard every two years on a calendar year basis.” after “Secretary of Defense.” Subsec. (b)(2)(B). Pub. L. 115–232, § 571(a)(2)(B), substituted “two years” for “three years”. Subsec. (d)(2). Pub. L. 115–232, § 571(b)(1), substituted “military family readiness programs and activities of the Department of Defense” for “military family readiness by the Department of Defense”. Subsec. (d)(4). Pub. L. 115–232, § 571(b)(2), added par. (4). Subsec. (e)(1). Pub. L. 115–232, § 571(c), substituted “July 1” for “February 1”. 2016—Subsec. (b)(1)(E). Pub. L. 114–328 substituted “Office of Military Family Readiness Policy” for “Office of Community Support for Military Families with Special Needs”. 2011—Subsec. (b). Pub. L. 112–81 amended subsec. (b) generally. Prior to amendment, subsec. (b) related to members. Subsec. (b)(1)(B). Pub. L. 111–383, § 581(d)(1)(A), struck out “, who shall be appointed by the Secretary of Defense” after “Air Force”. Subsec. (b)(1)(C). Pub. L. 111–383, § 581(d)(1)(B), struck out “, who shall be appointed by the Secretary of Defense” after “Air National Guard” in cl. (i) and after “Air Force Reserve” in cl. (ii). Subsec. (b)(1)(D). Pub. L. 111–383, § 581(d)(1)(C), struck out “by the Secretary of Defense” after “appointed”. Subsec. (b)(1)(E). Pub. L. 111–383, § 581(a)(1)(B), added subpar. (E). Former subpar. (E) redesignated (F). Subsec. (b)(1)(F). Pub. L. 111–383, § 581(c), amended subpar. (F) generally. Prior to amendment, subpar. (F) read as follows: “In addition to the representatives appointed under subparagraphs (B) and (C), the senior enlisted advisors of the Army, Navy, Marine Corps, and Air Force, or the spouse of a senior enlisted member from each of the Army, Navy, Marine Corps, and Air Force.” Pub. L. 111–383, § 581(a)(1)(A), redesignated subpar. (E) as (F). Subsec. (b)(1)(G). Pub. L. 111–383, § 581(b), added subpar. (G). Subsec. (b)(2). Pub. L. 111–383, § 581(a)(2), substituted “subparagraphs (C), (D), and (E)” for “subparagraphs (C) and (D)”. Subsec. (b)(3). Pub. L. 111–383, § 581(d)(2), added par. (3). 2009—Subsec. (b)(1)(C) to (E). Pub. L. 111–84, § 562(a), added subpar. (C), redesignated former subpars. (C) and (D) as (D) and (E), respectively, and substituted “subparagraphs (B) and (C)” for “subparagraph (B)” in subpar. (E). Subsec. (b)(2). Pub. L. 111–84, § 562(b), substituted “subparagraphs (C) and (D) of paragraph (1)” for “paragraph (1)(C)” and inserted at end “Representation on the Council required by clause (i) of paragraph (1)(C) shall rotate between the Army National Guard and Air National Guard. Representation required by clause (ii) of such paragraph shall rotate among the reserve components specified in such clause.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Pub. L. 115–232, div. A, title V, § 571(d), Aug. 13, 2018, 132 Stat. 1778, provided that: “(1) In general.— The amendments made by this section [amending this section] shall take effect on the date of the enactment of this Act [Aug. 13, 2018]. “(2) Applicability of membership and term amendments.— The amendments made by subsection (a) shall apply to members of the Department of Defense Military Family Readiness Council appointed after the date of the enactment of this Act.”

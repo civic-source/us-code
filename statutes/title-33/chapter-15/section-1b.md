@@ -3,9 +3,9 @@ title: "Section 1b - Further modification; adoption"
 usc_title: 33
 usc_section: "1b"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1b"
-generated_at: "2026-11-23T21:26:11.333Z"
+generated_at: "2026-12-06T16:16:27.348Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The project for flood control of the Lower Mississippi River adopted by sections
 ## Source Credit
 
 *(Aug. 18, 1941, ch. 377, § 3, [55 Stat. 642](https://www.govinfo.gov/link/statute/55/642).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 702a–1¾ of this title.

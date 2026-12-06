@@ -3,9 +3,9 @@ title: "Section 21707 - Service of process"
 usc_title: 36
 usc_section: "21707"
 chapter: 217
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 21707"
-generated_at: "2026-11-23T21:26:13.528Z"
+generated_at: "2026-12-06T16:16:29.929Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ As a condition to the exercise of any power or privilege granted by this chapter
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 21707 | 36:50. | Sept. 16, 1919, ch. 59, § 9 1/2, 41 Stat. 285 . |
+| 21707 | 36:50. | Sept. 16, 1919, ch. 59, § 9 1/2, 41 Stat. 285. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Sept. 16, 1919, ch. 59, § 9
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1298](https://www.govinfo.gov/link/statute/112/1298).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 21707 36:50. Sept. 16, 1919, ch. 59, § 9 1/2, 41 Stat. 285. The word “precedent” is omitted as unnecessary. The words “with the secretary of state or other designated official” are substituted for “in the office of the secretary of state” for consistency in the revised title. The words “post-office” and “authorized” are omitted as unnecessary.

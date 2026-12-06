@@ -1,13 +1,17 @@
 ---
-title: "Section 498a - Repealed. Pub. L. 100–17, title I, § 135(b) , Apr. 2, 1987 , 101 Stat. 174"
+title: "Section 498a - Repealed. Pub. L. 100–17, title I, § 135(b), Apr. 2, 1987, 101 Stat. 174"
 usc_title: 33
 usc_section: "498a"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 498a"
-generated_at: "2026-11-23T21:26:11.309Z"
+generated_at: "2026-12-06T16:16:27.309Z"
 status: "repealed"
 ---
 
-# § 498a. Repealed. Pub. L. 100–17, title I, § 135(b) , Apr. 2, 1987 , 101 Stat. 174
+# § 498a. Repealed. Pub. L. 100–17, title I, § 135(b), Apr. 2, 1987, 101 Stat. 174
 
+
+## Notes
+
+Section, act June 10, 1930, ch. 441, § 17, 46 Stat. 552, provided that, in the case of bridges authorized prior to June 10, 1930, by Acts of Congress, where Congress has specifically reserved the right to regulate tolls, such bridges, with respect to regulation of all tolls, be subject to sections 491 to 494 and 495 to 498 of this title.

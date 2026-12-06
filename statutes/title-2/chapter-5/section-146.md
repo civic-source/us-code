@@ -3,9 +3,9 @@ title: "Section 146 - Deposit of Journals of Senate and House"
 usc_title: 2
 usc_section: "146"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 146"
-generated_at: "2026-11-23T21:25:21.137Z"
+generated_at: "2026-12-06T16:15:39.467Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Twenty-five copies of the public Journals of the Senate, and of the House of Rep
 ## Source Credit
 
 *(R.S. § 98.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 98 derived from Res. Dec. 27, 1813, No. 1, 3 Stat. 140; Res. July 20, 1840, No. 5, 5 Stat. 409.

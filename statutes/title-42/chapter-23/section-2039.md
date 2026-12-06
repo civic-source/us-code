@@ -3,9 +3,9 @@ title: "Section 2039 - Advisory Committee on Reactor Safeguards; composition; te
 usc_title: 42
 usc_section: "2039"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2039"
-generated_at: "2026-11-23T21:26:32.325Z"
+generated_at: "2026-12-06T16:16:44.803Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is established an Advisory Committee on Reactor Safeguards consisting of a
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 29, as added [Pub. L. 85–256, § 5](https://www.govinfo.gov/link/plaw/85/public/256), Sept. 2, 1957, [71 Stat. 579](https://www.govinfo.gov/link/statute/71/579); amended [Pub. L. 95–209, § 5](https://www.govinfo.gov/link/plaw/95/public/209), Dec. 13, 1977, [91 Stat. 1483](https://www.govinfo.gov/link/statute/91/1483); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944); [Pub. L. 105–362, title XII, § 1201(a)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3292](https://www.govinfo.gov/link/statute/112/3292).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Pub. L. 105–362 struck out at end “In addition to its other duties under this section, the committee, making use of all available sources, shall undertake a study of reactor safety research and prepare and submit annually to the Congress a report containing the results of such study. The first such report shall be submitted to the Congress not later than December 31, 1977.” 1977—Pub. L. 95–209 inserted provisions which called for a study of reactor safety research and an annual report on results of study.
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Committees Advisory committees in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.

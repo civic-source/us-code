@@ -3,9 +3,9 @@ title: "Section 4533 - Single per annum gross rates of pay for employees"
 usc_title: 2
 usc_section: "4533"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4533"
-generated_at: "2026-11-23T21:25:21.305Z"
+generated_at: "2026-12-06T16:15:39.657Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever the rate of pay of an employee whose pay is disbursed by the Chief Admi
 ## Source Credit
 
 *([Pub. L. 91–510, title IV, § 471](https://www.govinfo.gov/link/plaw/91/public/510), Oct. 26, 1970, [84 Stat. 1193](https://www.govinfo.gov/link/statute/84/1193); [Pub. L. 104–186, title II, § 210(1)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1743](https://www.govinfo.gov/link/statute/110/1743).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 331 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer” for “Clerk”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective immediately prior to noon on Jan. 3, 1971, see section 601(1) of Pub. L. 91–510, set out as an Effective Date of 1970 Amendment note under section 4301 of this title.
+Inconsistent Provisions Pub. L. 91–510, title IV, § 477(b), Oct. 26, 1970, 84 Stat. 1195, provided that: “All provisions of law inconsistent with any provision of this Part [Part 7 of title IV of Pub. L. 91–510, see Tables for classification] are hereby superseded to the extent of the inconsistency.” [Pub. L. 91–510, title IV, § 477(b), set out above, effective immediately prior to noon on Jan. 3, 1971, see section 601(1) of Pub. L. 91–510, set out as an Effective Date of 1970 Amendment note under section 4301 of this title.]

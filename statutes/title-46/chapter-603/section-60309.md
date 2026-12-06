@@ -3,9 +3,9 @@ title: "Section 60309 - Passenger vessels making trips between ports of the Unit
 usc_title: 46
 usc_section: "60309"
 chapter: 603
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 60309"
-generated_at: "2026-11-23T21:26:37.337Z"
+generated_at: "2026-12-06T16:16:49.622Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A passenger vessel making at least 3 trips per week between a port of the United
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60309 | 46 App.:124. | R.S. § 2792; May 28, 1908, ch. 212, § 1 , 35 Stat. 424 . |
+| 60309 | 46 App.:124. | R.S. § 2792; May 28, 1908, ch. 212, § 1, 35 Stat. 424. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 28, 1908, ch. 212, § 1
 ## Source Credit
 
 *([Pub. L. 109–304, § 9(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1679](https://www.govinfo.gov/link/statute/120/1679).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60309 46 App.:124. R.S. § 2792; May 28, 1908, ch. 212, § 1, 35 Stat. 424. The words “at least 3 trips per week” are substituted for “triweekly or oftener” for clarity. The words “and light money” are added for clarity and consistency. See 19 C.F.R. § 4.21 (2003). The words “while such service triweekly or oftener is maintained” are omitted as unnecessary.

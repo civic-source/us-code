@@ -3,9 +3,9 @@ title: "Section 1531 - Buying Power Maintenance accounts for International Trade
 usc_title: 15
 usc_section: "1531"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1531"
-generated_at: "2026-11-23T21:25:39.830Z"
+generated_at: "2026-12-06T16:15:58.429Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ In order to maintain overseas program activity for the Department of Commerce pr
 
 ## Source Credit
 
-*([Pub. L. 100–202, § 101(a) [title I, § 108]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329](https://www.govinfo.gov/link/statute/101/1329), 1329–7.)*
+*([Pub. L. 100–202, § 101(a) \[title I, § 108\]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329](https://www.govinfo.gov/link/statute/101/1329), 1329–7.)*

@@ -3,9 +3,9 @@ title: "Section 7320 - Centers for mental illness research, education, and clini
 usc_title: 38
 usc_section: "7320"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7320"
-generated_at: "2026-11-23T21:26:16.854Z"
+generated_at: "2026-12-06T16:16:31.768Z"
 status: "active"
 ---
 
@@ -59,3 +59,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–262, title III, § 334(a)(1)](https://www.govinfo.gov/link/plaw/104/public/262), Oct. 9, 1996, [110 Stat. 3200](https://www.govinfo.gov/link/statute/110/3200); amended [Pub. L. 110–387, title IX, § 901(a)(8)](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4142](https://www.govinfo.gov/link/statute/122/4142); [Pub. L. 117–286, § 4(a)(220)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4330](https://www.govinfo.gov/link/statute/136/4330).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (e)(4). Pub. L. 117–286 substituted “chapter 10 of title 5.” for “the Federal Advisory Committee Act (5 U.S.C. App.).” 2008—Subsec. (j)(2). Pub. L. 110–387 substituted “medical services account” for “medical care account”.
+Statutory Notes and Related Subsidiaries
+Annual Reports On and Designation of Centers Pub. L. 104–262, title III, § 334(b), (c), Oct. 9, 1996, 110 Stat. 3203, 3204, required the Secretary of Veterans Affairs, by Feb. 1 of each of the years 1999 to 2002, to submit to Congress a report on the status and activities during the previous fiscal year of the centers for mental illness research, education, and clinical activities established pursuant to this section, with each report to include descriptions of activities and advances at each center and actions taken under subsec. (h) of this section, and also required the Secretary to designate at least one center under this section by Jan. 1, 1998.

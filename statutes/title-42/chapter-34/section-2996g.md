@@ -3,20 +3,28 @@ title: "Section 2996g - Records and reports"
 usc_title: 42
 usc_section: "2996g"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2996g"
-generated_at: "2026-11-23T21:26:32.454Z"
+generated_at: "2026-12-06T16:16:44.903Z"
 status: "active"
 ---
 
 # § 2996g. Records and reports
 
-- **(a)** The Corporation is authorized to require such reports as it deems necessary from any grantee, contractor, or person or entity receiving financial assistance under this subchapter regarding activities carried out pursuant to this subchapter.
-- **(b)** The Corporation is authorized to prescribe the keeping of records with respect to funds provided by grant or contract and shall have access to such records at all reasonable times for the purpose of insuring compliance with the grant or contract or the terms and conditions upon which financial assistance was provided.
-- **(c)** The Corporation shall publish an annual report which shall be filed by the Corporation with the President and the Congress. Such report shall include a description of services provided pursuant to section 2996f(a)(2)(C)(i) and (ii) of this title.
-- **(d)** Copies of all reports pertinent to the evaluation, inspection, or monitoring of any grantee, contractor, or person or entity receiving financial assistance under this subchapter shall be submitted on a timely basis to such grantee, contractor, or person or entity, and shall be maintained in the principal office of the Corporation for a period of at least five years subsequent to such evaluation, inspection, or monitoring. Such reports shall be available for public inspection during regular business hours, and copies shall be furnished, upon request, to interested parties upon payment of such reasonable fees as the Corporation may establish.
-- **(e)** The Corporation shall afford notice and reasonable opportunity for comment to interested parties prior to issuing rules, regulations, and guidelines, and it shall publish in the Federal Register at least 30 days prior to their effective date all its rules, regulations, guidelines, and instructions.
+- **(a)** Authority to require reports The Corporation is authorized to require such reports as it deems necessary from any grantee, contractor, or person or entity receiving financial assistance under this subchapter regarding activities carried out pursuant to this subchapter.
+- **(b)** Authority to require recordkeeping; access to records The Corporation is authorized to prescribe the keeping of records with respect to funds provided by grant or contract and shall have access to such records at all reasonable times for the purpose of insuring compliance with the grant or contract or the terms and conditions upon which financial assistance was provided.
+- **(c)** Annual report to President and Congress; contents The Corporation shall publish an annual report which shall be filed by the Corporation with the President and the Congress. Such report shall include a description of services provided pursuant to section 2996f(a)(2)(C)(i) and (ii) of this title.
+- **(d)** Copies and retention of reports Copies of all reports pertinent to the evaluation, inspection, or monitoring of any grantee, contractor, or person or entity receiving financial assistance under this subchapter shall be submitted on a timely basis to such grantee, contractor, or person or entity, and shall be maintained in the principal office of the Corporation for a period of at least five years subsequent to such evaluation, inspection, or monitoring. Such reports shall be available for public inspection during regular business hours, and copies shall be furnished, upon request, to interested parties upon payment of such reasonable fees as the Corporation may establish.
+- **(e)** Publication in Federal Register of rules, regulations, guidelines and instructions The Corporation shall afford notice and reasonable opportunity for comment to interested parties prior to issuing rules, regulations, and guidelines, and it shall publish in the Federal Register at least 30 days prior to their effective date all its rules, regulations, guidelines, and instructions.
 
 ## Source Credit
 
 *([Pub. L. 88–452, title X, § 1008](https://www.govinfo.gov/link/plaw/88/public/452), as added [Pub. L. 93–355, § 2](https://www.govinfo.gov/link/plaw/93/public/355), July 25, 1974, [88 Stat. 386](https://www.govinfo.gov/link/statute/88/386); amended [Pub. L. 95–222, § 9(b)(2)](https://www.govinfo.gov/link/plaw/95/public/222), Dec. 28, 1977, [91 Stat. 1621](https://www.govinfo.gov/link/statute/91/1621).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1977—Subsec. (c). Pub. L. 95–222 inserted provisions setting forth required contents of annual report.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1977 Amendment Amendment by Pub. L. 95–222 effective Dec. 28, 1977, see section 17(b) of Pub. L. 95–222, set out as a note under section 2996 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in subsec. (c) of this section relating to filing annual report with Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and item 2 on page 202 of House Document No. 103–7.

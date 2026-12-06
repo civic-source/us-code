@@ -3,9 +3,9 @@ title: "Section 262 - Duty to observe standard time of zones"
 usc_title: 15
 usc_section: "262"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 262"
-generated_at: "2026-11-23T21:25:39.615Z"
+generated_at: "2026-12-06T16:15:58.166Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Within the respective zones created under the authority of sections 261 to 264 o
 ## Source Credit
 
 *(Mar. 19, 1918, ch. 24, § 2, [40 Stat. 451](https://www.govinfo.gov/link/statute/40/451); [Pub. L. 89–387, § 4(b)](https://www.govinfo.gov/link/plaw/89/public/387), Apr. 13, 1966, [80 Stat. 108](https://www.govinfo.gov/link/statute/80/108); [Pub. L. 97–449, § 2(c)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2439](https://www.govinfo.gov/link/statute/96/2439).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1983—Pub. L. 97–449 substituted “Secretary of Transportation” for “Interstate Commerce Commission”. 1966—Pub. L. 89–387 inserted “insofar as practicable (as determined by the Interstate Commerce Commission)” in two places and substituted “engaged in interstate or foreign commerce” for “engaged in commerce between the several States or between a State and any one of the Territories of the United States, or between a State or the Territory of Alaska and any one of the insular possessions of the United States or any foreign country”.

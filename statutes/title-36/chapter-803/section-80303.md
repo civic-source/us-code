@@ -3,30 +3,30 @@ title: "Section 80303 - Governing body"
 usc_title: 36
 usc_section: "80303"
 chapter: 803
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 80303"
-generated_at: "2026-11-23T21:26:13.601Z"
+generated_at: "2026-12-06T16:16:29.987Z"
 status: "active"
 ---
 
 # § 80303. Governing body
 
-- **(a)**
+- **(a)** National Council.—
   - **(1)** There shall be a National Council of Girl Scouts. The number, qualifications, and term of office of members of the Council are as provided in the constitution of the corporation, except that members of the Council must be citizens of the United States.
   - **(2)** The Council may adopt and amend a constitution and bylaws and elect a board of directors, officers, and agents.
   - **(3)** The constitution may prescribe the number of members of the Council necessary for a quorum. That number may be less than a majority of the entire Council.
   - **(4)** Meetings of the Council shall be held as provided in the constitution to hold elections and receive reports of the officers and board of directors. Special meetings may be called as provided in the constitution.
-- **(b)**
+- **(b)** Board of Directors.—
   - **(1)** To the extent provided in the constitution and bylaws, the board of directors shall have the powers of the Council and manage the activities of the corporation between meetings of the Council. The number, qualifications, and term of office of directors are as provided in the constitution.
   - **(2)** The constitution may prescribe the number of directors necessary for a quorum. That number shall be at least 20 or two-fifths of the entire board.
-- **(c)** The bylaws may provide for—
+- **(c)** Executive and Other Committees.— The bylaws may provide for—
   - **(1)** an executive committee to carry out the powers of the board of directors between meetings of the board; and
   - **(2)** other committees to operate under the general supervision of the board of directors.
-- **(d)** The Council and the board of directors may hold meetings and keep the seal and records of the corporation in or outside the District of Columbia.
+- **(d)** Location of Meetings and Records.— The Council and the board of directors may hold meetings and keep the seal and records of the corporation in or outside the District of Columbia.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 80303(a)(1) | 36:34 (1st sentence words before 1st comma, 2d sentence). | Mar. 16, 1950, ch. 62 , §§ 4 (1st–7th sentences), 5, 64 Stat. 23 , 24; Aug. 14, 1953, ch. 486, § 1 , 67 Stat. 582 . |
+| 80303(a)(1) | 36:34 (1st sentence words before 1st comma, 2d sentence). | Mar. 16, 1950, ch. 62, §§ 4 (1st–7th sentences), 5, 64 Stat. 23, 24; Aug. 14, 1953, ch. 486, § 1, 67 Stat. 582. |
 | 80303(a)(2) | 36:34 (1st sentence words after 1st comma). |  |
 | 80303(a)(3) | 36:34 (3d sentence). |  |
 | 80303(a)(4) | 36:35 (1st, 2d sentences). |  |
@@ -35,14 +35,6 @@ status: "active"
 | 80303(c) | 36:34 (4th sentence words after 1st comma). |  |
 | 80303(d) | 36:35 (last sentence). |  |
 
-
-National Council
-
-Board of Directors
-
-Executive and Other Committees
-
-Location of Meetings and Records
 
 Historical and Revision Notes
 
@@ -73,3 +65,7 @@ Aug. 14, 1953, ch. 486, § 1
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1361](https://www.govinfo.gov/link/statute/112/1361).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 80303(a)(1) 36:34 (1st sentence words before 1st comma, 2d sentence). Mar. 16, 1950, ch. 62, §§ 4 (1st–7th sentences), 5, 64 Stat. 23, 24; Aug. 14, 1953, ch. 486, § 1, 67 Stat. 582. 80303(a)(2) 36:34 (1st sentence words after 1st comma). 80303(a)(3) 36:34 (3d sentence). 80303(a)(4) 36:35 (1st, 2d sentences). 80303(b)(1) 36:34 (4th sentence words before 1st comma, 5th, 7th sentences). 80303(b)(2) 36:34 (6th sentence). 80303(c) 36:34 (4th sentence words after 1st comma). 80303(d) 36:35 (last sentence). In subsection (a)(1), the words “(hereinafter referred to as the ‘national council’)” are omitted as unnecessary. In subsection (a)(3), the words “entire Council” are substituted for “whole number” for clarity. In subsection (b)(1), the first sentence is substituted for “The affairs of the corporation between meetings of the national council shall be managed by a board of directors” and “The board of directors, to the extent provided in the constitution and bylaws, shall have the powers of the national council, in the interim between its meetings” to eliminate unnecessary words.

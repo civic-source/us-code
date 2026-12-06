@@ -3,17 +3,23 @@ title: "Section 3873 - Exemption from Metric Conversion Act of 1975"
 usc_title: 22
 usc_section: "3873"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3873"
-generated_at: "2026-11-23T21:25:58.599Z"
+generated_at: "2026-12-06T16:16:14.168Z"
 status: "active"
 ---
 
 # § 3873. Exemption from Metric Conversion Act of 1975
 
-The Commission is exempt from the provisions of the Metric Conversion Act of 1975 ( 15 U.S.C. 205a et seq.).
+The Commission is exempt from the provisions of the Metric Conversion Act of 1975 (15 U.S.C. 205a et seq.).
 
 
 ## Source Credit
 
 *([Pub. L. 96–70, title III, § 3302](https://www.govinfo.gov/link/plaw/96/public/70), as added [Pub. L. 104–201, div. C, title XXXV, § 3547](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2868](https://www.govinfo.gov/link/statute/110/2868).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Metric Conversion Act of 1975, referred to in section catchline and text, is Pub. L. 94–168, Dec. 23, 1975, 89 Stat. 1007, which is classified generally to subchapter II (§ 205a et seq.) of chapter 6 of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 205a of Title 15 and Tables.
+Prior Provisions A prior section 3302 of Pub. L. 96–70, title III, Sept. 27, 1979, 93 Stat. 498, amended sections 305, 5102, 5316, 5342, 5343, 5348, 5373, 5504, 5533, 5541, 5583, 6301, 6323, 8146, and 8335 of Title 5, Government Organization and Employees, and sections 191, 195, and 196 of Title 50, War and National Defense, prior to general amendment by Pub. L. 104–201, div. C, title XXXV, § 3547, Sept. 23, 1996, 110 Stat. 2868.

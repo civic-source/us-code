@@ -1,13 +1,19 @@
 ---
-title: "Section 3224 - Repealed. Pub. L. 104–127, title VIII, § 873 , Apr. 4, 1996 , 110 Stat. 1175 ; Pub. L. 105–185, title VI, § 606(g) , June 23, 1998 , 112 Stat. 604"
+title: "Section 3224 - Repealed. Pub. L. 104–127, title VIII, § 873, Apr. 4, 1996, 110 Stat. 1175; Pub. L. 105–185, title VI, § 606(g), June 23, 1998, 112 Stat. 604"
 usc_title: 7
 usc_section: "3224"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3224"
-generated_at: "2026-11-23T21:25:28.327Z"
+generated_at: "2026-12-06T16:15:46.393Z"
 status: "repealed"
 ---
 
-# § 3224. Repealed. Pub. L. 104–127, title VIII, § 873 , Apr. 4, 1996 , 110 Stat. 1175 ; Pub. L. 105–185, title VI, § 606(g) , June 23, 1998 , 112 Stat. 604
+# § 3224. Repealed. Pub. L. 104–127, title VIII, § 873, Apr. 4, 1996, 110 Stat. 1175; Pub. L. 105–185, title VI, § 606(g), June 23, 1998, 112 Stat. 604
 
+
+## Notes
+
+Section, Pub. L. 99–198, title XIV, § 1416, Dec. 23, 1985, 99 Stat. 1549; Pub. L. 101–624, title XVI, § 1601(d)(1), Nov. 28, 1990, 104 Stat. 3704, provided for grants to upgrade 1890 land-grant college extension facilities.
+Editorial Notes
+Codification Pub. L. 105–185, title VI, § 606(g), June 23, 1998, 112 Stat. 604, provided that the technical amendment made by section 606(g) to section 873 of Pub. L. 104–127, which repealed this section, is effective Apr. 6, 1996.

@@ -3,9 +3,9 @@ title: "Section 7543 - Cause and procedure"
 usc_title: 5
 usc_section: "7543"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7543"
-generated_at: "2026-11-23T21:25:23.343Z"
+generated_at: "2026-12-06T16:15:41.287Z"
 status: "active"
 ---
 
@@ -18,9 +18,18 @@ status: "active"
   - **(3)** be represented by an attorney or other representative; and
   - **(4)** a written decision and specific reasons therefor at the earliest practicable date.
 - **(c)** An agency may provide, by regulation, for a hearing which may be in lieu of or in addition to the opportunity to answer provided under subsection (b)(2) of this section.
-- **(d)** An employee against whom an action is taken under this section is entitled to appeal to the Merit Systems Protection Board under section 7701 of this title .
+- **(d)** An employee against whom an action is taken under this section is entitled to appeal to the Merit Systems Protection Board under section 7701 of this title.
 - **(e)** Copies of the notice of proposed action, the answer of the employee when written, and a summary thereof when made orally, the notice of decision and reasons therefor, and any order effecting an action covered by this subchapter, together with any supporting material, shall be maintained by the agency and shall be furnished to the Merit Systems Protection Board upon its request and to the employee affected upon the employee’s request.
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title IV, § 411(2)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1174](https://www.govinfo.gov/link/statute/92/1174); amended [Pub. L. 97–35, title XVII, § 1704(d)(2)](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 758](https://www.govinfo.gov/link/statute/95/758); [Pub. L. 98–615, title III, § 304(c)](https://www.govinfo.gov/link/plaw/98/public/615), Nov. 8, 1984, [98 Stat. 3219](https://www.govinfo.gov/link/statute/98/3219).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (a). Pub. L. 98–615 inserted reference to failure to accept a directed reassignment or to accompany a position in a transfer of function. 1981—Subsec. (a). Pub. L. 97–35 substituted “misconduct, neglect of duty, or malfeasance” for “such cause as will promote the efficiency of the service”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–615 effective Nov. 8, 1984, see section 307 of Pub. L. 98–615, set out as a note under section 3393 of this title.
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–35 effective June 1, 1981, with certain exceptions and conditions, see section 1704(e) of Pub. L. 97–35, set out as an Effective Date note under section 3595 of this title.
+Effective Date Section effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of Pub. L. 95–454, see section 415 of Pub. L. 95–454, set out as a note under section 3131 of this title.

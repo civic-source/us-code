@@ -3,15 +3,15 @@ title: "Section 935 - Utilization of services of State and local agencies"
 usc_title: 30
 usc_section: "935"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 935"
-generated_at: "2026-11-23T21:26:00.407Z"
+generated_at: "2026-12-06T16:16:16.115Z"
 status: "active"
 ---
 
 # § 935. Utilization of services of State and local agencies
 
-With the consent and cooperation of State agencies charged with administration of State workmen’s compensation laws, the Secretary may, for the purpose of carrying out his functions and duties under section 932 of this title , utilize the services of State and local agencies and their employees and, notwithstanding any other provision of law, may advance funds to or reimburse such State and local agencies and their employees for services rendered for such purposes.
+With the consent and cooperation of State agencies charged with administration of State workmen’s compensation laws, the Secretary may, for the purpose of carrying out his functions and duties under section 932 of this title, utilize the services of State and local agencies and their employees and, notwithstanding any other provision of law, may advance funds to or reimburse such State and local agencies and their employees for services rendered for such purposes.
 
 
 ## Source Credit

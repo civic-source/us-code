@@ -3,23 +3,30 @@ title: "Section 7300 - Report to Congress; effect on personnel"
 usc_title: 42
 usc_section: "7300"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7300"
-generated_at: "2026-11-23T21:26:33.062Z"
+generated_at: "2026-12-06T16:16:45.419Z"
 status: "active"
 ---
 
 # § 7300. Report to Congress; effect on personnel
 
-The Civil Service Commission shall, as soon as practicable but not later than one year after October 1, 1977 , prepare and transmit to the Congress a report on the effects on employees of the reorganization under this chapter which shall include—
+The Civil Service Commission shall, as soon as practicable but not later than one year after October 1, 1977, prepare and transmit to the Congress a report on the effects on employees of the reorganization under this chapter which shall include—
 
-  - **(1)** an identification of any position within the Department or elsewhere in the executive branch, which it considers unnecessary due to consolidation of functions under this chapter;
-  - **(2)** a statement of the number of employees entitled to pay savings by reason of the reorganization under this chapter;
-  - **(3)** a statement of the number of employees who are voluntarily or involuntarily separated by reason of such reorganization;
-  - **(4)** an estimate of the personnel costs associated with such reorganization;
-  - **(5)** the effects of such reorganization on labor management relations; and
-  - **(6)** such legislative and administrative recommendations for improvements in personnel management within the Department as the Commission considers necessary.
+- **(1)** an identification of any position within the Department or elsewhere in the executive branch, which it considers unnecessary due to consolidation of functions under this chapter;
+- **(2)** a statement of the number of employees entitled to pay savings by reason of the reorganization under this chapter;
+- **(3)** a statement of the number of employees who are voluntarily or involuntarily separated by reason of such reorganization;
+- **(4)** an estimate of the personnel costs associated with such reorganization;
+- **(5)** the effects of such reorganization on labor management relations; and
+- **(6)** such legislative and administrative recommendations for improvements in personnel management within the Department as the Commission considers necessary.
 
 ## Source Credit
 
 *([Pub. L. 95–91, title VII, § 712](https://www.govinfo.gov/link/plaw/95/public/91), Aug. 4, 1977, [91 Stat. 609](https://www.govinfo.gov/link/statute/91/609).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in introductory provisions and pars. (1) and (2), was in the original “this Act”, meaning Pub. L. 95–91, Aug. 4, 1977, 91 Stat. 565, known as the Department of Energy Organization Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7101 of this title and Tables.
+Executive Documents
+Transfer of Functions Functions vested by statute in United States Civil Service Commission transferred to Director of Office of Personnel Management (except as otherwise specified) by Reorg. Plan No. 2 of 1978, § 102, 43 F.R. 36037, 92 Stat. 3783, set out under section 1101 of Title 5, Government Organization and Employees, effective Jan. 1, 1979, as provided by section 1–102 of Ex. Ord. No. 12107, Dec. 28, 1978, 44 F.R. 1055, set out under section 1101 of Title 5.

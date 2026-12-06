@@ -3,9 +3,9 @@ title: "Section 7652 - Rifles and ammunition for target practice: educational in
 usc_title: 10
 usc_section: "7652"
 chapter: 771
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7652"
-generated_at: "2026-11-23T21:25:32.873Z"
+generated_at: "2026-12-06T16:15:51.608Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4652(a) 4652(b) 4652(c) | 10:1185 (1st par.). 10:1185 (last par., less 1st 22, and last 19, words). 10:1185 (1st 22, and last 19, words of last par.). | Apr. 27, 1914, ch. 72 (last proviso and last par. under “Manufacture of Arms”), 38 Stat. 370 . |
+| 4652(a) 4652(b) 4652(c) | 10:1185 (1st par.). 10:1185 (last par., less 1st 22, and last 19, words). 10:1185 (1st 22, and last 19, words of last par.). | Apr. 27, 1914, ch. 72 (last proviso and last par. under “Manufacture of Arms”), 38 Stat. 370. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,12 @@ Apr. 27, 1914, ch. 72
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 260, § 4652; renumbered § 7652, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4652(a) 4652(b) 4652(c) 10:1185 (1st par.). 10:1185 (last par., less 1st 22, and last 19, words). 10:1185 (1st 22, and last 19, words of last par.). Apr. 27, 1914, ch. 72 (last proviso and last par. under “Manufacture of Arms”), 38 Stat. 370. In subsection (a), the words “and carrying on military training” and “the maintenance of” are omitted as surplusage. In clause (2), the words “suitable to said arm” are omitted as surplusage. In subsection (b), the words “shall use it for target practice” are substituted for the words “insuring the designed use of the property issued”. The words “take proper care of it” are substituted for the words “providing against loss to the United States through lack of proper care”.
+Editorial Notes
+Prior Provisions Prior sections 7651 and 7652 were renumbered sections 8851 and 8852 of this title, respectively.
+Amendments 2018—Pub. L. 115–232 renumbered section 4652 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

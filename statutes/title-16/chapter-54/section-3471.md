@@ -3,9 +3,9 @@ title: "Section 3471 - Payments for land removed from production for conservatio
 usc_title: 16
 usc_section: "3471"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3471"
-generated_at: "2026-11-23T21:25:51.975Z"
+generated_at: "2026-12-06T16:16:07.659Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–98, title XV, § 1552](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1344](https://www.govinfo.gov/link/statute/95/1344).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsec. (a), was in the original “this subtitle”, meaning subtitle J (§§ 1550–1554) of title XV of Pub. L. 97–98, Dec. 22, 1981, 95 Stat. 1344, which enacted this subchapter and section 2273 of Title 7, Agriculture, and amended section 1236 of Title 30, Mineral Lands and Mining. For complete classification of subtitle J to the Code, see Tables.

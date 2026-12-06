@@ -3,9 +3,9 @@ title: "Section 1173 - Enlisted members: discharge for hardship"
 usc_title: 10
 usc_section: "1173"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1173"
-generated_at: "2026-11-23T21:25:32.440Z"
+generated_at: "2026-12-06T16:15:50.843Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Under regulations prescribed by the Secretary concerned, a regular enlisted memb
 ## Source Credit
 
 *(Added [Pub. L. 93–64, title I, § 102](https://www.govinfo.gov/link/plaw/93/public/64), July 9, 1973, [87 Stat. 147](https://www.govinfo.gov/link/statute/87/147).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1973, see section 206 of Pub. L. 93–64, set out as a note under section 401 of Title 37, Pay and Allowances of the Uniformed Services.

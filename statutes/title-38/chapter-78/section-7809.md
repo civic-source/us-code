@@ -3,16 +3,16 @@ title: "Section 7809 - Child-care centers"
 usc_title: 38
 usc_section: "7809"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7809"
-generated_at: "2026-11-23T21:26:16.895Z"
+generated_at: "2026-12-06T16:16:31.808Z"
 status: "active"
 ---
 
 # § 7809. Child-care centers
 
 - **(a)**
-  - **(1)** The Secretary, through the Service, shall provide for the operation of child-care centers at Department facilities in accordance with this section. The operation of such centers shall be carried out to the extent that the Secretary determines, based on the demand for the care involved, that such operation is in the best interest of the Department and that is practicable to do so. The centers shall be available for the children of Department employees and, to the extent space is available, the children of other employees of the Federal Government and the children of employees of affiliated schools and corporations created under section 7361 of this title .
+  - **(1)** The Secretary, through the Service, shall provide for the operation of child-care centers at Department facilities in accordance with this section. The operation of such centers shall be carried out to the extent that the Secretary determines, based on the demand for the care involved, that such operation is in the best interest of the Department and that is practicable to do so. The centers shall be available for the children of Department employees and, to the extent space is available, the children of other employees of the Federal Government and the children of employees of affiliated schools and corporations created under section 7361 of this title.
   - **(2)** There shall be in the Service an official who is responsible for all matters relating to the provision of child-care services under the authority of this section.
 - **(b)** The Service shall establish reasonable charges for child-care services provided at each child-care center operated under this section. The charges shall be subject to the approval of the Secretary. In the case of a center operated directly by the Service, the charges with respect to the center shall be sufficient to provide for the operating expenses of the center, including the expenses of personnel assigned to the center. In the case of a center operated by a contractor which is a for-profit entity, the charges shall be established by taking into consideration the value of the space and services furnished with respect to the center under subsection (c)(1) of this section.
 - **(c)** In connection with the establishment and operation of any child-care center under this section, the Secretary—
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–322, title IV, § 412(a)](https://www.govinfo.gov/link/plaw/100/public/322), May 20, 1988, [102 Stat. 547](https://www.govinfo.gov/link/statute/102/547), § 4209; renumbered § 7809 and amended [Pub. L. 102–40, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/102/public/40), (b)(1), (d)(1), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238), 239; [Pub. L. 102–54, § 14(e)(8)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 287](https://www.govinfo.gov/link/statute/105/287); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40, § 402(a), (b)(1), renumbered section 4209 of this title as this section. Subsec. (a)(1). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in two places. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration” wherever appearing. Pub. L. 102–54 amended subsec. (a)(1) as in effect immediately before the enactment of Pub. L. 102–40 by substituting “child-care” for “child care”. Pub. L. 102–40, § 402(d)(1), substituted “7361” for “4161”. Subsec. (a)(2). Pub. L. 102–54 amended subsec. (a)(2) as in effect immediately before the enactment of Pub. L. 102–40 by substituting “child-care” for “child care”. Subsec. (b). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. Subsec. (c). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in introductory provisions and in pars. (1) and (2). Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration” in par. (1). Pub. L. 102–54 amended subsec. (c) as in effect before the enactment of Pub. L. 102–40 by substituting “child-care” for “child care” in introductory provisions and in par. (2). Subsec. (d). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. Subsec. (e). Pub. L. 102–54 amended subsec. (e) as in effect immediately before the enactment of Pub. L. 102–40 by substituting “child-care” for “child care”.

@@ -3,9 +3,9 @@ title: "Section 208 - Variations"
 usc_title: 15
 usc_section: "208"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 208"
-generated_at: "2026-11-23T21:25:39.613Z"
+generated_at: "2026-12-06T16:15:58.163Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In the practical use and application of the standard gauge esablished 1 1 So in 
 ## Source Credit
 
 *(Mar. 3, 1893, ch. 221, § 3, [27 Stat. 746](https://www.govinfo.gov/link/statute/27/746).)*
+
+## Notes
+
+1 So in original. Probably should be “established”.

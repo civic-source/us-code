@@ -1,13 +1,24 @@
 ---
-title: "Section 1364 - Repealed. Pub. L. 94–579, title VII, § 705(a) , Oct. 21, 1976 , 90 Stat. 2792"
+title: "Section 1364 - Repealed. Pub. L. 94–579, title VII, § 705(a), Oct. 21, 1976, 90 Stat. 2792"
 usc_title: 43
 usc_section: "1364"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1364"
-generated_at: "2026-11-23T21:26:19.836Z"
+generated_at: "2026-12-06T16:16:34.986Z"
 status: "repealed"
 ---
 
-# §§ 1361 to 1364. Repealed. Pub. L. 94–579, title VII, § 705(a) , Oct. 21, 1976 , 90 Stat. 2792
+# §§ 1361 to 1364. Repealed. Pub. L. 94–579, title VII, § 705(a), Oct. 21, 1976, 90 Stat. 2792
 
+
+## Notes
+
+Section 1361, Pub. L. 86–649, § 2, July 14, 1960, 74 Stat. 506, defined “public lands”.
+Section 1362, Pub. L. 86–649, title I, § 101, July 14, 1960, 74 Stat. 506, authorized the Secretary of the Interior to conduct investigations, etc., for improvement, management, use, and protection of public lands and resources.
+Section 1362a, Pub. L. 91–429, Sept. 26, 1970, 84 Stat. 885, authorized contracts for use of aircraft, services, and supplies for protection from fire of public lands administered by the Secretary of the Interior.
+Section 1363, Pub. L. 86–649, title I, § 102, July 14, 1960, 74 Stat. 506, authorized cooperative agreements by Secretary of the Interior with respect to improvement, etc., of public lands and resources.
+Section 1364, Pub. L. 86–649, title I, § 103, July 14, 1960, 74 Stat. 506, authorized acceptance of contributions by Secretary of the Interior with respect to improvements, etc., of public lands and resources.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 94–579, title VII, § 705(a), Oct. 21, 1976, 90 Stat. 2792, provided that the repeal made by section 705(a) is effective on and after Oct. 21, 1976.
+Savings Provision Repeal by Pub. L. 94–579 not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701 of Pub. L. 94–579, set out as a note under section 1701 of this title.

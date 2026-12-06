@@ -1,13 +1,17 @@
 ---
-title: "Section 571 - Repealed. Apr. 24, 1950, ch. 97, § 17(a) , 64 Stat. 87"
+title: "Section 571 - Repealed. Apr. 24, 1950, ch. 97, § 17(a), 64 Stat. 87"
 usc_title: 16
 usc_section: "571"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 571"
-generated_at: "2026-11-23T21:25:51.677Z"
+generated_at: "2026-12-06T16:16:07.234Z"
 status: "repealed"
 ---
 
-# § 571. Repealed. Apr. 24, 1950, ch. 97, § 17(a) , 64 Stat. 87
+# § 571. Repealed. Apr. 24, 1950, ch. 97, § 17(a), 64 Stat. 87
 
+
+## Notes
+
+Section, act Mar. 3, 1925, ch. 457, § 2, 43 Stat. 1132, related to construction of buildings for national forest purposes.

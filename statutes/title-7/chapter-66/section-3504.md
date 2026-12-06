@@ -1,13 +1,17 @@
 ---
-title: "Section 3504 - Repealed. Pub. L. 105–362, title I, § 101(f) , Nov. 10, 1998 , 112 Stat. 3281"
+title: "Section 3504 - Repealed. Pub. L. 105–362, title I, § 101(f), Nov. 10, 1998, 112 Stat. 3281"
 usc_title: 7
 usc_section: "3504"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3504"
-generated_at: "2026-11-23T21:25:28.338Z"
+generated_at: "2026-12-06T16:15:46.407Z"
 status: "repealed"
 ---
 
-# § 3504. Repealed. Pub. L. 105–362, title I, § 101(f) , Nov. 10, 1998 , 112 Stat. 3281
+# § 3504. Repealed. Pub. L. 105–362, title I, § 101(f), Nov. 10, 1998, 112 Stat. 3281
 
+
+## Notes
+
+Section, Pub. L. 95–460, § 5, Oct. 14, 1978, 92 Stat. 1265; Pub. L. 104–66, title I, § 1012(g), Dec. 21, 1995, 109 Stat. 712, provided for reports to Congress and the President.

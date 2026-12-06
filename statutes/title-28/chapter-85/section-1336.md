@@ -3,9 +3,9 @@ title: "Section 1336 - Surface Transportation Board’s orders"
 usc_title: 28
 usc_section: "1336"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1336"
-generated_at: "2026-11-23T21:26:01.084Z"
+generated_at: "2026-12-06T16:16:16.834Z"
 status: "active"
 ---
 
@@ -18,3 +18,14 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 931](https://www.govinfo.gov/link/statute/62/931); [Pub. L. 88–513, § 1](https://www.govinfo.gov/link/plaw/88/public/513), Aug. 30, 1964, [78 Stat. 695](https://www.govinfo.gov/link/statute/78/695); [Pub. L. 93–584, § 1](https://www.govinfo.gov/link/plaw/93/public/584), Jan. 2, 1975, [88 Stat. 1917](https://www.govinfo.gov/link/statute/88/1917); [Pub. L. 97–164, title I, § 128](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 39](https://www.govinfo.gov/link/statute/96/39); [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516); [Pub. L. 104–88, title III, § 305(a)(1)](https://www.govinfo.gov/link/plaw/104/public/88), (2), Dec. 29, 1995, [109 Stat. 944](https://www.govinfo.gov/link/statute/109/944).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 41(27), (28) (Mar. 3, 1911, ch. 231, §§ 24(27), (28), 207, 36 Stat. 1091, 1148; Oct. 22, 1913, ch. 32, 38 Stat. 219). Words “Except as otherwise provided by enactment of Congress” were inserted because of certain similar cases of which the courts of appeals are given jurisdiction. (See, for example, section 21 of title 15, U.S.C., 1940 ed., Commerce and Trade.) Words “any civil action” were substituted for “all cases” and “cases” in view of Rule 2 of the Federal Rules of Civil Procedure. Changes were made in phraseology.
+Editorial Notes
+Amendments 1995—Pub. L. 104–88 substituted “Surface Transportation Board’s” for “Interstate Commerce Commission’s” in section catchline and “Surface Transportation Board” for “Interstate Commerce Commission” wherever appearing in text. 1992—Subsec. (b). Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1982—Subsec. (b). Pub. L. 97–164 substituted “United States Claims Court” for “Court of Claims”. 1975—Subsec. (a). Pub. L. 93–584 substituted provisions that the district courts shall have jurisdiction of civil actions to enforce, in whole or in part, orders of the Interstate Commerce Commission, and to enjoin or suspend, in whole or in part, any order of the Interstate Commerce Commission for the payment of money or the collection of fines, penalties, and forfeitures, for provisions that the district courts shall have jurisdiction of civil actions to enforce, enjoin, set aside, annul or suspend, in whole or in part, any order of the Interstate Commerce Commission. 1964—Pub. L. 88–513 designated existing provisions as subsec. (a) and added subsecs. (b) and (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1995 Amendment Amendment by Pub. L. 104–88 effective Jan. 1, 1996, see section 2 of Pub. L. 104–88, set out as an Effective Date note under section 1301 of Title 49, Transportation.
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of this title.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of this title.
+Effective Date of 1975 Amendment Amendment by Pub. L. 93–584 not applicable to actions commenced on or before last day of first month beginning after Jan. 2, 1975, and actions to enjoin or suspend orders of Interstate Commerce Commission which are pending when this amendment becomes effective shall not be affected thereby, but shall proceed to final disposition under the law existing on the date they were commenced, see section 10 of Pub. L. 93–584, set out as a note under section 2321 of this title.

@@ -3,24 +3,32 @@ title: "Section 2241a - Exchange or sale authority"
 usc_title: 7
 usc_section: "2241a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2241a"
-generated_at: "2026-11-23T21:25:28.287Z"
+generated_at: "2026-12-06T16:15:46.334Z"
 status: "active"
 ---
 
 # § 2241a. Exchange or sale authority
 
-- **(a)** In this section, the term “qualified item of personal property” means—
+- **(a)** Definition of qualified item of personal property In this section, the term “qualified item of personal property” means—
   - **(1)** an animal;
   - **(2)** an animal product;
   - **(3)** a plant; or
   - **(4)** a plant product.
-- **(b)** Except as provided in subsection (c), notwithstanding chapter 5 of subtitle I of title 40, the Secretary, acting through the Under Secretary for Research, Education, and Economics, in managing personal property for the purpose of carrying out the research functions of the Department, may exchange, sell, or otherwise dispose of any qualified item of personal property, including by way of public auction, and may retain and apply the sale or other proceeds, without further appropriation and without fiscal year limitation, in whole or in partial payment—
+- **(b)** General authority Except as provided in subsection (c), notwithstanding chapter 5 of subtitle I of title 40, the Secretary, acting through the Under Secretary for Research, Education, and Economics, in managing personal property for the purpose of carrying out the research functions of the Department, may exchange, sell, or otherwise dispose of any qualified item of personal property, including by way of public auction, and may retain and apply the sale or other proceeds, without further appropriation and without fiscal year limitation, in whole or in partial payment—
   - **(1)** to acquire any qualified item of personal property; or
   - **(2)** to offset costs related to the maintenance, care, or feeding of any qualified item of personal property.
-- **(c)** Subsection (b) does not apply to the free dissemination of new varieties of seeds and germplasm in accordance with section 2201 of this title .
+- **(c)** Exception Subsection (b) does not apply to the free dissemination of new varieties of seeds and germplasm in accordance with section 2201 of this title.
 
 ## Source Credit
 
 *([Pub. L. 103–354, title III, § 307](https://www.govinfo.gov/link/plaw/103/public/354), as added [Pub. L. 110–234, title VII, § 7408](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1252](https://www.govinfo.gov/link/statute/122/1252), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VII, § 7408, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2013; amended [Pub. L. 113–79, title VII, § 7605](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 912](https://www.govinfo.gov/link/statute/128/912).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2014—Pub. L. 113–79 made technical amendment to directory language of Pub. L. 110–246, § 7408, which enacted this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of this title.

@@ -3,9 +3,9 @@ title: "Section 720 - Agency reports"
 usc_title: 31
 usc_section: "720"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 720"
-generated_at: "2026-11-23T21:26:10.529Z"
+generated_at: "2026-12-06T16:16:25.579Z"
 status: "active"
 ---
 
@@ -18,7 +18,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 720(a) | 31:1157. | Oct. 26, 1970 , Pub. L. 91–510 , §§ 207, 236, 84 Stat. 1168 , 1171. |
+| 720(a) | 31:1157. | Oct. 26, 1970, Pub. L. 91–510, §§ 207, 236, 84 Stat. 1168, 1171. |
 | 720(b) | 31:1176. |  |
 
 
@@ -37,3 +37,11 @@ Pub. L. 91–510
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 896](https://www.govinfo.gov/link/statute/96/896); [Pub. L. 115–3, § 2(b)](https://www.govinfo.gov/link/plaw/115/public/3), Jan. 31, 2017, [131 Stat. 7](https://www.govinfo.gov/link/statute/131/7); [Pub. L. 115–414, § 3](https://www.govinfo.gov/link/plaw/115/public/414), Jan. 3, 2019, [132 Stat. 5431](https://www.govinfo.gov/link/statute/132/5431).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 720(a) 31:1157. Oct. 26, 1970, Pub. L. 91–510, §§ 207, 236, 84 Stat. 1168, 1171. 720(b) 31:1176. In subsection (a), the words “As used . . . the term”, “Federal”, and “establishment” are omitted as surplus. The words in parentheses are included for consistency with section 101 of the revised title. In subsection (b), before clause (1), the words “Comptroller General” are substituted for “General Accounting Office”, and the words “head of the” are added, for consistency. The word “written” is omitted as surplus. In clause (1), the words “Governmental Affairs of the Senate” are substituted for “Government Operations of the . . . Senate” because of Rule 25.1(k) of the Standing Rules of the Senate (S. Doc. 96–1, 96th Cong., 1st Sess.). In clause (2), the words “both Houses of Congress” are substituted for “the House of Representatives and the Senate” for consistency. The words “connection with”, “for that agency”, and “to the Congress” are omitted as surplus.
+Editorial Notes
+Amendments 2019—Subsec. (b)(1). Pub. L. 115–414, § 3(1), substituted “181st” for “61st”. Subsec. (b)(2). Pub. L. 115–414, § 3(2), substituted “180” for “60”. 2017—Subsec. (b). Pub. L. 115–3, § 2(b)(1), inserted “or planned” after “action taken” in introductory provisions. Subsec. (b)(1). Pub. L. 115–3, § 2(b)(2), added par. (1) and struck out former par. (1) which read as follows: “the Committee on Governmental Affairs of the Senate and the Committee on Government Operations of the House of Representatives before the 61st day after the date of the report; and”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

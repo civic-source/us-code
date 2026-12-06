@@ -3,15 +3,15 @@ title: "Section 5201 - Findings and purposes"
 usc_title: 15
 usc_section: "5201"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5201"
-generated_at: "2026-11-23T21:25:40.009Z"
+generated_at: "2026-12-06T16:15:58.654Z"
 status: "active"
 ---
 
 # § 5201. Findings and purposes
 
-- **(a)** The Congress finds that—
+- **(a)** Findings The Congress finds that—
   - **(1)** recent discoveries of high-temperature superconducting materials could result in significant new applications of these materials in such areas as microelectronics, computers, power systems, transportation, medical imaging, and nuclear fusion, yet most potential applications may well lie beyond our ability to predict them;
   - **(2)** full application of the new superconductors is expected to require 10 to 20 years, thus calling for long-term commitments by the public and private sector to appropriate research and development programs;
   - **(3)** the Nation’s economic competitiveness and strategic well-being depend greatly on the development and application of critical advanced technologies such as those anticipated to evolve from the new superconducting materials;
@@ -22,10 +22,16 @@ status: "active"
   - **(8)** successful development and application of the new superconducting materials will require close collaboration between the Federal Government and the industrial and academic components of the private sector, as well as coordinating among the Federal departments and agencies involved in research and development on superconductors;
   - **(9)** a committed Federal program effort with appropriate long-term goals, priorities, and adequate resources is necessary for the rapid development and application of the new superconducting materials; and
   - **(10)** a national program should serve as a test of new agency authorities directed at technological competitiveness such as those provided to the Department of Energy.
-- **(b)** The purposes of this chapter are—
+- **(b)** Purposes The purposes of this chapter are—
   - **(1)** to establish a 5-year national action plan to research and develop new high-temperature superconducting materials with appropriate goals and priorities; 1 1 So in original. Probably should be followed by “and”.
   - **(2)** to designate the appropriate roles, mechanisms, and responsibilities of various Federal departments and agencies in implementing such a national research and development action plan.
 
 ## Source Credit
 
 *([Pub. L. 100–697, § 2](https://www.govinfo.gov/link/plaw/100/public/697), Nov. 19, 1988, [102 Stat. 4613](https://www.govinfo.gov/link/statute/102/4613).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “and”.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 100–697, § 1, Nov. 19, 1988, 102 Stat. 4613, provided that: “This Act [enacting this chapter] may be cited as the ‘National Superconductivity and Competitiveness Act of 1988’.”

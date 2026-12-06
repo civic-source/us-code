@@ -3,9 +3,9 @@ title: "Section 1962 - Lien"
 usc_title: 28
 usc_section: "1962"
 chapter: 125
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1962"
-generated_at: "2026-11-23T21:26:01.116Z"
+generated_at: "2026-12-06T16:16:16.882Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Every judgment rendered by a district court within a State shall be a lien on th
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 958](https://www.govinfo.gov/link/statute/62/958); [Pub. L. 101–647, title XXXVI, § 3627](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4965](https://www.govinfo.gov/link/statute/104/4965).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 812 and 814 (R.S. § 967; Aug. 1, 1888, ch. 729, § 1, 25 Stat. 357; Mar. 3, 1911, ch. 231, § 291, 36 Stat. 1167; Aug. 17, 1912, ch. 300, 37 Stat. 311). Section consolidates sections 812 and 814 of title 28, U.S.C., 1940 ed., with changes in phraseology necessary to effect consolidation and to clarify the meaning of such sections. Omitted words “or decree” after “judgments” as unnecessary inasmuch as Rule 54(a) of the Federal Rules of Civil Procedure by definition of judgment includes a decree. Words “in the State of Louisiana” after “or parish” were omitted as unnecessary. A reference to section 813 of title 28, U.S.C., 1940 ed., was omitted, since such section is omitted from this revision as covered by Rule 79(c) of the Federal Rules of Civil Procedure.
+Editorial Notes
+Amendments 1990—Pub. L. 101–647 inserted after first sentence “This section does not apply to judgments entered in favor of the United States.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–647 effective 180 days after Nov. 29, 1990, see section 3631 of Pub. L. 101–647, set out as an Effective Date note under section 3001 of this title.

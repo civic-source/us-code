@@ -3,9 +3,9 @@ title: "Section 805 - Judicial review"
 usc_title: 5
 usc_section: "805"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 805"
-generated_at: "2026-11-23T21:25:23.087Z"
+generated_at: "2026-12-06T16:15:40.953Z"
 status: "active"
 ---
 

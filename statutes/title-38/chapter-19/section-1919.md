@@ -3,9 +3,9 @@ title: "Section 1919 - National Service Life Insurance appropriation"
 usc_title: 38
 usc_section: "1919"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1919"
-generated_at: "2026-11-23T21:26:16.672Z"
+generated_at: "2026-12-06T16:16:31.517Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1154](https://www.govinfo.gov/link/statute/72/1154), § 719; [Pub. L. 98–160, title VII, § 702(5)](https://www.govinfo.gov/link/plaw/98/public/160), Nov. 21, 1983, [97 Stat. 1009](https://www.govinfo.gov/link/statute/97/1009); renumbered § 1919 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404); [Pub. L. 105–368, title III, § 304(a)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3334](https://www.govinfo.gov/link/statute/112/3334).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Service Life Insurance Act of 1940, referred to in subsec. (a), is act Oct. 8, 1940, ch. 757, title VI, part I, 54 Stat. 1008, which was classified generally to chapter 13 (§ 801 et seq.) of former Title 38, Pensions, Bonuses, and Veterans’ Relief, and which was repealed and the provisions thereof reenacted as this subchapter by Pub. L. 85–857, Sept. 2, 1958, 72 Stat. 1105. Section 602(v)(i) of the National Service Life Insurance Act of 1940, referred to in subsec. (b), is section 602(v)(1) of act Oct. 8, 1940, ch. 757, title VI, pt. I, 54 Stat. 1009, which enacted section 802(v)(1) of former Title 38, Pensions, Bonuses, and Veterans’ Relief, and which was repealed and the provisions thereof reenacted as section 715 [now 1915] of this title by Pub. L. 85–857, Sept. 2, 1958, 72 Stat. 1105.
+Amendments 1998—Subsec. (b). Pub. L. 105–368 substituted “section 602(v)(1)” for “sections 602(c)(2) and 602(v)(1)” and “under such section” for “under such sections”. 1991—Pub. L. 102–83 renumbered section 719 of this title as this section and substituted “Secretary” for “Administrator” in subsec. (a). 1983—Subsec. (b). Pub. L. 98–160 substituted “sections” for “subsections” after “issued or reinstated under” and after “waived under such”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Pub. L. 105–368, title III, § 304(b), Nov. 11, 1998, 112 Stat. 3334, provided that: “The amendments made by this section [amending this section] shall take effect at the end of the 90-day period beginning on the date of the enactment of this Act [Nov. 11, 1998].”

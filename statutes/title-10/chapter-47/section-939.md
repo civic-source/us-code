@@ -3,9 +3,9 @@ title: "Section 939 - Art. 139. Redress of injuries to property"
 usc_title: 10
 usc_section: "939"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 939"
-generated_at: "2026-11-23T21:25:32.356Z"
+generated_at: "2026-12-06T16:15:50.661Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 939(a) 939(b) | 50:735(a). 50:735(b). | May 5, 1950, ch. 169, § 1 (Art. 139), 64 Stat. 144 . |
+| 939(a) 939(b) | 50:735(a). 50:735(b). | May 5, 1950, ch. 169, § 1 (Art. 139), 64 Stat. 144. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 78.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 939(a) 939(b) 50:735(a). 50:735(b). May 5, 1950, ch. 169, § 1 (Art. 139), 64 Stat. 144. In subsection (a), the words “Secretary concerned” are substituted for the words “Secretary of the Department”. The word “under” is substituted for the words “subject to”. The words “or affirmation” are omitted as covered by the definition of the word “oath” in section 1 of title 1. The words “it has” are substituted for the words “shall have” in the second sentence. The word “is” is substituted for the words “shall be” before the words “subject” and “conclusive”. The word “commissioned” is inserted for clarity. In subsection (b), the word “If” is substituted for the word “Where”. The word “considered” is substituted for the word “deemed”.

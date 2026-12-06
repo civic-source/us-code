@@ -3,9 +3,9 @@ title: "Section 204 - Execution of transfers of copyright ownership"
 usc_title: 17
 usc_section: "204"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 204"
-generated_at: "2026-11-23T21:25:41.709Z"
+generated_at: "2026-12-06T16:16:00.394Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–553, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2570](https://www.govinfo.gov/link/statute/90/2570).)*
+
+## Notes
+
+Historical and Revision Notes
+house report no. 94–1476 Section 204 is a somewhat broadened and liberalized counterpart of sections 28 and 29 of the present statute [sections 28 and 29 of former title 17]. Under subsection (a), a transfer of copyright ownership (other than one brought about by operation of law) is valid only if there exists an instrument of conveyance, or alternatively a “note or memorandum of the transfer,” which is in writing and signed by the copyright owner “or such owner’s duly authorized agent.” Subsection (b) makes clear that a notarial or consular acknowledgment is not essential to the validity of any transfer, whether executed in the United States or abroad. However, the subsection would liberalize the conditions under which certificates of acknowledgment of documents executed abroad are to be accorded prima facie weight, and would give the same weight to domestic acknowledgments under appropriate circumstances.

@@ -3,15 +3,15 @@ title: "Section 50312 - Nominations"
 usc_title: 34
 usc_section: "50312"
 chapter: 503
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 50312"
-generated_at: "2026-11-23T21:26:09.852Z"
+generated_at: "2026-12-06T16:16:26.516Z"
 status: "active"
 ---
 
 # § 50312. Nominations
 
-- **(a)** A Federal agency head may nominate for a Federal Law Enforcement Badge an individual—
+- **(a)** In general A Federal agency head may nominate for a Federal Law Enforcement Badge an individual—
   - **(1)** who is a Federal law enforcement officer working within the agency of the Federal agency head making the nomination; and
   - **(2)** who—
     - **(A)**
@@ -20,7 +20,7 @@ status: "active"
         - **(II)** performing an act characterized as bravery by the Federal agency head making the nomination; and
       - **(ii)** put the individual at personal risk when the injury described in clause (i) occurred; or
     - **(B)** while not injured, performed an act characterized as bravery by the Federal agency head making the nomination that placed the individual at risk of serious physical injury or death.
-- **(b)** A nomination under subsection (a) shall include—
+- **(b)** Contents A nomination under subsection (a) shall include—
   - **(1)** a written narrative, of not more than 2 pages, describing the circumstances under which the nominee performed the act of bravery described in subsection (a) and how the circumstances meet the criteria described in such subsection;
   - **(2)** the full name of the nominee;
   - **(3)** the home mailing address of the nominee;
@@ -28,8 +28,13 @@ status: "active"
   - **(5)** the occupational title and grade or rank of the nominee;
   - **(6)** the field office address of the nominee on the date when such nominee performed the act of bravery described in subsection (a); and
   - **(7)** the number of years of Government service by the nominee as of the date when such nominee performed the act of bravery described in subsection (a).
-- **(c)** A Federal agency head shall submit each nomination under subsection (a) to the Office not later than February 15 of the year following the date on which the nominee performed the act of bravery described in subsection (a).
+- **(c)** Submission deadline A Federal agency head shall submit each nomination under subsection (a) to the Office not later than February 15 of the year following the date on which the nominee performed the act of bravery described in subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 110–298, title I, § 102](https://www.govinfo.gov/link/plaw/110/public/298), July 31, 2008, [122 Stat. 2986](https://www.govinfo.gov/link/statute/122/2986).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15242 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

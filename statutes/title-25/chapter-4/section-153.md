@@ -3,9 +3,9 @@ title: "Section 153 - Appropriation to carry out treaties"
 usc_title: 25
 usc_section: "153"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 153"
-generated_at: "2026-11-23T21:25:54.544Z"
+generated_at: "2026-12-06T16:16:09.995Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All sums that are or may be required to be paid, and all moneys that are or may 
 ## Source Credit
 
 *(R.S. § 2094.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2094 derived from act Jan. 9, 1837, ch. 1, § 2, 5 Stat. 135.

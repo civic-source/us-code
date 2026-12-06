@@ -3,15 +3,15 @@ title: "Section 20164 - Development and use of rail safety technology"
 usc_title: 49
 usc_section: "20164"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20164"
-generated_at: "2026-11-23T21:26:40.711Z"
+generated_at: "2026-12-06T16:16:52.981Z"
 status: "active"
 ---
 
 # § 20164. Development and use of rail safety technology
 
-- **(a)** Not later than 1 year after the date of enactment of the Rail Safety Improvement Act of 2008, the Secretary of Transportation shall prescribe standards, guidance, regulations, or orders governing the development, use, and implementation of rail safety technology in dark territory, in arrangements not defined in section 20501 or otherwise not covered by Federal standards, guidance, regulations, or orders that ensure the safe operation of such technology, such as—
+- **(a)** In General.— Not later than 1 year after the date of enactment of the Rail Safety Improvement Act of 2008, the Secretary of Transportation shall prescribe standards, guidance, regulations, or orders governing the development, use, and implementation of rail safety technology in dark territory, in arrangements not defined in section 20501 or otherwise not covered by Federal standards, guidance, regulations, or orders that ensure the safe operation of such technology, such as—
   - **(1)** switch position monitoring devices or indicators;
   - **(2)** radio, remote control, or other power-assisted switches;
   - **(3)** hot box, high water, or earthquake detectors;
@@ -20,12 +20,16 @@ status: "active"
   - **(6)** grade crossing video monitors;
   - **(7)** track integrity warning systems; or
   - **(8)** other similar rail safety technologies, as determined by the Secretary.
-- **(b)** In this section, the term “dark territory” means any territory in a railroad system that does not have a signal or train control system installed or operational.
-
-In General
-
-Dark Territory Defined
+- **(b)** Dark Territory Defined.— In this section, the term “dark territory” means any territory in a railroad system that does not have a signal or train control system installed or operational.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–432, div. A, title IV, § 406(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4886](https://www.govinfo.gov/link/statute/122/4886); amended [Pub. L. 114–94, div. A, title XI, § 11316(i)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1677](https://www.govinfo.gov/link/statute/129/1677).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the Rail Safety Improvement Act of 2008, referred to in subsec. (a), is the date of enactment of div. A of Pub. L. 110–432, which was approved Oct. 16, 2008.
+Amendments 2015—Subsec. (a). Pub. L. 114–94 substituted “after the date of enactment of the Rail Safety Improvement Act of 2008” for “after enactment of the Railroad Safety Enhancement Act of 2008” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.

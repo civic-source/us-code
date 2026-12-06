@@ -3,24 +3,27 @@ title: "Section 5101 - Transmission of annual Coast Guard authorization request"
 usc_title: 14
 usc_section: "5101"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 5101"
-generated_at: "2026-11-23T21:25:35.462Z"
+generated_at: "2026-12-06T16:15:53.739Z"
 status: "active"
 ---
 
 # § 5101. Transmission of annual Coast Guard authorization request
 
-- **(a)** Not later than 30 days after the date on which the President submits to Congress a budget for a fiscal year pursuant to section 1105 of title 31 , the Secretary shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a Coast Guard authorization request with respect to such fiscal year.
-- **(b)** In this section, the term “Coast Guard authorization request” means a proposal for legislation that, with respect to the Coast Guard for the relevant fiscal year—
+- **(a)** In General.— Not later than 30 days after the date on which the President submits to Congress a budget for a fiscal year pursuant to section 1105 of title 31, the Secretary shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a Coast Guard authorization request with respect to such fiscal year.
+- **(b)** Coast Guard Authorization Request Defined.— In this section, the term “Coast Guard authorization request” means a proposal for legislation that, with respect to the Coast Guard for the relevant fiscal year—
   - **(1)** recommends end strengths for personnel for that fiscal year, as described in section 4903;
   - **(2)** recommends authorizations of appropriations for that fiscal year, including with respect to matters described in section 4901; and
   - **(3)** addresses any other matter that the Secretary determines is appropriate for inclusion in a Coast Guard authorization bill.
 
-In General
-
-Coast Guard Authorization Request Defined
-
 ## Source Credit
 
 *(Added [Pub. L. 113–281, title II, § 216(a)](https://www.govinfo.gov/link/plaw/113/public/281), Dec. 18, 2014, [128 Stat. 3035](https://www.govinfo.gov/link/statute/128/3035), § 662a; renumbered § 2901 and amended [Pub. L. 114–120, title I, § 101(d)(1)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 31](https://www.govinfo.gov/link/statute/130/31); renumbered § 5101 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 122(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4239](https://www.govinfo.gov/link/statute/132/4239), 4240.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 122(b), renumbered section 2901 of this title as this section. Subsec. (b)(1). Pub. L. 115–282, § 123(b)(2), substituted “section 4903” for “section 2703”. Subsec. (b)(2). Pub. L. 115–282, § 123(b)(2), substituted “section 4901” for “section 2701”. 2016—Pub. L. 114–120, § 101(d)(1)(A), (B), renumbered section 662a of this title as this section. Subsec. (b)(1). Pub. L. 114–120, § 101(d)(1)(C)(i), substituted “described in section 2703” for “described in section 661”. Subsec. (b)(2). Pub. L. 114–120, § 101(d)(1)(C)(ii), substituted “described in section 2701” for “described in section 662”.
+Statutory Notes and Related Subsidiaries
+Oversight of Funds Pub. L. 119–60, div. G, title LXXI, § 7116, Dec. 18, 2025, 139 Stat. 1669, provided that: “Not later than 90 days after the date of enactment of this Act [Dec. 18, 2025], and annually thereafter, the Commandant [of the Coast Guard] shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a detailed expenditure plan, including projected project timelines for each acquisition and procurement appropriated under section 1181 of title 14, United States Code, and a list of project locations to be funded under such section.”

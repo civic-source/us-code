@@ -3,15 +3,15 @@ title: "Section 608 - Prioritization"
 usc_title: 6
 usc_section: "608"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 608"
-generated_at: "2026-11-23T21:25:25.812Z"
+generated_at: "2026-12-06T16:15:43.252Z"
 status: "active"
 ---
 
 # § 608. Prioritization
 
-- **(a)** In allocating funds among States and high-risk urban areas applying for grants under section 604 or 605 of this title, the Administrator shall consider, for each State or high-risk urban area—
+- **(a)** In general In allocating funds among States and high-risk urban areas applying for grants under section 604 or 605 of this title, the Administrator shall consider, for each State or high-risk urban area—
   - **(1)** its relative threat, vulnerability, and consequences from acts of terrorism, including consideration of—
     - **(A)** its population, including appropriate consideration of military, tourist, and commuter populations;
     - **(B)** its population density;
@@ -27,7 +27,7 @@ status: "active"
       - **(ii)** other local and tribal governments in the surrounding area that are likely to be called upon to respond to acts of terrorism within the high-risk urban area; and
     - **(K)** such other factors as are specified in writing by the Administrator; and
   - **(2)** the anticipated effectiveness of the proposed use of the grant by the State or high-risk urban area in increasing the ability of that State or high-risk urban area to prevent, prepare for, protect against, and respond to acts of terrorism, to meet its target capabilities, and to otherwise reduce the overall risk to the high-risk urban area, the State, or the Nation.
-- **(b)** In assessing threat under this section, the Administrator shall consider the following types of threat to critical infrastructure sectors and to populations in all areas of the United States, urban and rural:
+- **(b)** Types of threat In assessing threat under this section, the Administrator shall consider the following types of threat to critical infrastructure sectors and to populations in all areas of the United States, urban and rural:
   - **(1)** Biological.
   - **(2)** Chemical.
   - **(3)** Cyber.

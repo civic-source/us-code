@@ -3,9 +3,9 @@ title: "Section 5548 - Regulations"
 usc_title: 5
 usc_section: "5548"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5548"
-generated_at: "2026-11-23T21:25:23.283Z"
+generated_at: "2026-12-06T16:15:41.192Z"
 status: "active"
 ---
 
@@ -16,12 +16,12 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 945 . | June 30, 1945, ch. 212, § 605 , 59 Stat. 304 . |
+|  | 5 U.S.C. 945. | June 30, 1945, ch. 212, § 605, 59 Stat. 304. |
 
 | 1967 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5548(b) | 5 App.: 1072 (as applicable to 5 App.: 1134.) | Oct. 28, 1949, ch. 782, § 1101 (as applicable to § 804, added July 19, 1966 , Pub. L. 89–512, § 1 , 80 Stat. 318 ), 63 Stat. 971 . |
-|  | 5 App.: 1134(4) (6th through 9th words). | July 19, 1966 , Pub. L. 89–512, § 1 “Sec. 804(4) (6th through 9th words)”, 80 Stat. 318 . |
+| 5548(b) | 5 App.: 1072 (as applicable to 5 App.: 1134.) | Oct. 28, 1949, ch. 782, § 1101 (as applicable to § 804, added July 19, 1966, Pub. L. 89–512, § 1, 80 Stat. 318), 63 Stat. 971. |
+|  | 5 App.: 1134(4) (6th through 9th words). | July 19, 1966, Pub. L. 89–512, § 1 “Sec. 804(4) (6th through 9th words)”, 80 Stat. 318. |
 
 
 Historical and Revision Notes
@@ -57,3 +57,15 @@ Pub. L. 89–512, § 1
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 488](https://www.govinfo.gov/link/statute/80/488); [Pub. L. 90–83, § 1(32)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 201](https://www.govinfo.gov/link/statute/81/201); [Pub. L. 92–392, § 12](https://www.govinfo.gov/link/plaw/92/public/392), Aug. 19, 1972, [86 Stat. 575](https://www.govinfo.gov/link/statute/86/575); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), (3), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224); [Pub. L. 102–378, § 2(44)(C)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1352](https://www.govinfo.gov/link/statute/106/1352).)*
+
+## Notes
+
+Historical and Revision Notes 1966 Act Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 945. June 30, 1945, ch. 212, § 605, 59 Stat. 304. The words “an Executive agency” are substituted for “the executive branch of the Government” to conform to the definition in section 105. Applicability of this section to employees of the General Accounting Office is based on former section 933a. The remainder of the authority is covered by sections 5504 and 6101. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+1967 Act Section of title 5 Source (U.S. Code) Source (Statutes at Large) 5548(b) 5 App.: 1072 (as applicable to 5 App.: 1134.) Oct. 28, 1949, ch. 782, § 1101 (as applicable to § 804, added July 19, 1966, Pub. L. 89–512, § 1, 80 Stat. 318), 63 Stat. 971. 5 App.: 1134(4) (6th through 9th words). July 19, 1966, Pub. L. 89–512, § 1 “Sec. 804(4) (6th through 9th words)”, 80 Stat. 318. This section consolidates into 5 U.S.C. 5548(b) general regulatory authority granted to the Civil Service Commission by section 1101 of the Classification Act of 1949 (as applicable to sec. 804 of that act, added by Public Law 89–512) and the specific requirement in section 804(4) of that act that the Commission prescribe regulations.
+Editorial Notes
+Amendments 1992—Subsec. (b). Pub. L. 102–378 substituted “section 5545(d)” for “sections 5545(d) and 5550 of this title”. 1978—Subsecs. (a), (b). Pub. L. 95–454 substituted “Office of Personnel Management” for “Civil Service Commission” and “Office” for “Commission”. 1972—Subsec. (a). Pub. L. 92–392, § 12(a), struck out reference to section 5544 of this title. Subsec. (b). Pub. L. 92–392, § 12(b), inserted reference to section 5550 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–392 effective on first day of first applicable pay period beginning on or after 90th day after Aug. 19, 1972, see section 15(a) of Pub. L. 92–392, set out as an Effective Date note under section 5341 of this title.
+Executive Documents
+Delegation of Functions Function vested in Office of Personnel Management under this section to be performed without approval of President, see section 1(1) of Ex. Ord. No. 11228, June 14, 1965, 30 F.R. 7739, set out as a note under section 301 of Title 3, The President.

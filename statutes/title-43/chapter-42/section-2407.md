@@ -3,9 +3,9 @@ title: "Section 2407 - Reports"
 usc_title: 43
 usc_section: "2407"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2407"
-generated_at: "2026-11-23T21:26:19.895Z"
+generated_at: "2026-12-06T16:16:35.074Z"
 status: "active"
 ---
 

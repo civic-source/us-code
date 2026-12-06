@@ -3,16 +3,16 @@ title: "Section 500 - Administrative practice; general provisions"
 usc_title: 5
 usc_section: "500"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 500"
-generated_at: "2026-11-23T21:25:23.053Z"
+generated_at: "2026-12-06T16:15:40.901Z"
 status: "active"
 ---
 
 # § 500. Administrative practice; general provisions
 
 - **(a)** For the purpose of this section—
-  - **(1)** “agency” has the meaning given it by section 551 of this title ; and
+  - **(1)** “agency” has the meaning given it by section 551 of this title; and
   - **(2)** “State” means a State, a territory or possession of the United States including a Commonwealth, or the District of Columbia.
 - **(b)** An individual who is a member in good standing of the bar of the highest court of a State may represent a person before an agency on filing with the agency a written declaration that he is currently qualified as provided by this subsection and is authorized to represent the particular person in whose behalf he acts.
 - **(c)** An individual who is duly qualified to practice as a certified public accountant in a State may represent a person before the Internal Revenue Service of the Treasury Department on filing with that agency a written declaration that he is currently qualified as provided by this subsection and is authorized to represent the particular person in whose behalf he acts.
@@ -26,9 +26,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 500(a) | 5 App.: 1014. | Nov. 8, 1965 , Pub. L. 89–332, § 3 , 79 Stat. 1281 . |
-| 500(b)–(e) | 5 App.: 1012. | Nov. 8, 1965 , Pub. L. 89–332, § 1 , 79 Stat. 1281 . |
-| 500(f) | 5 App.: 1013. | Nov. 8, 1965 , Pub. L. 89–332, § 2 , 79 Stat. 1281 . |
+| 500(a) | 5 App.: 1014. | Nov. 8, 1965, Pub. L. 89–332, § 3, 79 Stat. 1281. |
+| 500(b)–(e) | 5 App.: 1012. | Nov. 8, 1965, Pub. L. 89–332, § 1, 79 Stat. 1281. |
+| 500(f) | 5 App.: 1013. | Nov. 8, 1965, Pub. L. 89–332, § 2, 79 Stat. 1281. |
 
 
 Historical and Revision Notes
@@ -59,4 +59,12 @@ Pub. L. 89–332, § 2
 
 ## Source Credit
 
-*(Added [Pub. L. 90–83, § 1(1)(A)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 195](https://www.govinfo.gov/link/statute/81/195); amended [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(b)(2)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–583.)*
+*(Added [Pub. L. 90–83, § 1(1)(A)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 195](https://www.govinfo.gov/link/statute/81/195); amended [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(b)(2)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–583.)*
+
+## Notes
+
+Historical and Revision Notes Section of title 5 Source (U.S. Code) Source (Revised Statutes at Large) 500(a) 5 App.: 1014. Nov. 8, 1965, Pub. L. 89–332, § 3, 79 Stat. 1281. 500(b)–(e) 5 App.: 1012. Nov. 8, 1965, Pub. L. 89–332, § 1, 79 Stat. 1281. 500(f) 5 App.: 1013. Nov. 8, 1965, Pub. L. 89–332, § 2, 79 Stat. 1281. The definition of “State” in subsection (a)(2) is supplied for convenience and is based on the words “State, possession, territory, Commonwealth, or District of Columbia” in subsections (a) and (b) of 5 App. U.S.C. 1012. In subsection (d), the words “This section does not” are substituted for “nothing herein shall be construed”. In subsection (d)(3), the word “employee” is substituted for “officer or employee” to conform to the definition of “employee” in 5 U.S.C. 2105.
+Editorial Notes
+Amendments 1999—Subsec. (e). Pub. L. 106–113 substituted “United States Patent and Trademark Office” for “Patent Office”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of Title 35, Patents.

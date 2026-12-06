@@ -3,23 +3,23 @@ title: "Section 15883 - Maintaining and enhancing hydroelectricity incentives"
 usc_title: 42
 usc_section: "15883"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15883"
-generated_at: "2026-11-23T21:26:33.679Z"
+generated_at: "2026-12-06T16:16:45.924Z"
 status: "active"
 ---
 
 # § 15883. Maintaining and enhancing hydroelectricity incentives
 
-- **(a)** In this section, the term “qualified hydroelectric facility” means a hydroelectric project that—
+- **(a)** Definition of qualified hydroelectric facility In this section, the term “qualified hydroelectric facility” means a hydroelectric project that—
   - **(1)**
     - **(A)** is licensed by the Federal Energy Regulatory Commission; or
-    - **(B)** is a hydroelectric project constructed, operated, or maintained pursuant to a permit or valid existing right-of-way granted prior to June 10, 1920 , or a license granted pursuant to the Federal Power Act ( 16 U.S.C. 791a et seq.);
-  - **(2)** is placed into service before November 15, 2021 ; and
+    - **(B)** is a hydroelectric project constructed, operated, or maintained pursuant to a permit or valid existing right-of-way granted prior to June 10, 1920, or a license granted pursuant to the Federal Power Act (16 U.S.C. 791a et seq.);
+  - **(2)** is placed into service before November 15, 2021; and
   - **(3)**
     - **(A)** is in compliance with all applicable Federal, Tribal, and State requirements; or
     - **(B)** would be brought into compliance with the requirements described in subparagraph (A) as a result of the capital improvements carried out using an incentive payment under this section.
-- **(b)** The Secretary shall make incentive payments to the owners or operators of qualified hydroelectric facilities for capital improvements directly related to—
+- **(b)** Incentive payments The Secretary shall make incentive payments to the owners or operators of qualified hydroelectric facilities for capital improvements directly related to—
   - **(1)** improving grid resiliency, including—
     - **(A)** adapting more quickly to changing grid conditions;
     - **(B)** providing ancillary services (including black start capabilities, voltage support, and spinning reserves);
@@ -34,11 +34,18 @@ status: "active"
     - **(B)** improving the quality of the water retained or released by a qualified hydroelectric facility;
     - **(C)** promoting downstream sediment transport processes and habitat maintenance; and
     - **(D)** improving recreational access to the project vicinity, including roads, trails, boat ingress and egress, flows to improve recreation, and infrastructure that improves river recreation opportunity.
-- **(c)**
-  - **(1)** Incentive payments under this section shall not exceed 30 percent of the costs of the applicable capital improvement.
-  - **(2)** Not more than 1 incentive payment may be made under this section with respect to capital improvements at a single qualified hydroelectric facility in any 1 fiscal year, the amount of which shall not exceed $5,000,000.
-- **(d)** There is authorized to be appropriated to the Secretary to carry out this section $553,600,000 for fiscal year 2022, to remain available until expended.
+- **(c)** Limitations
+  - **(1)** Costs Incentive payments under this section shall not exceed 30 percent of the costs of the applicable capital improvement.
+  - **(2)** Maximum amount Not more than 1 incentive payment may be made under this section with respect to capital improvements at a single qualified hydroelectric facility in any 1 fiscal year, the amount of which shall not exceed $5,000,000.
+- **(d)** Authorization of appropriations There is authorized to be appropriated to the Secretary to carry out this section $553,600,000 for fiscal year 2022, to remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title II, § 247](https://www.govinfo.gov/link/plaw/109/public/58), as added [Pub. L. 117–58, div. D, title III, § 40333(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1023](https://www.govinfo.gov/link/statute/135/1023).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Power Act, referred to in subsec. (a)(1)(B), is act June 10, 1920, ch. 285, 41 Stat. 1063, which is classified generally to chapter 12 (§ 791a et seq.) of Title 16, Conservation. For complete classification of this Act to the Code, see section 791a of Title 16 and Tables.
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

@@ -3,23 +3,28 @@ title: "Section 3361 - Declaration of emergency"
 usc_title: 15
 usc_section: "3361"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3361"
-generated_at: "2026-11-23T21:25:39.967Z"
+generated_at: "2026-12-06T16:15:58.596Z"
 status: "active"
 ---
 
 # § 3361. Declaration of emergency
 
-- **(a)** The President may declare a natural gas supply emergency (or extend a previously declared emergency) if he finds that—
+- **(a)** Presidential declaration The President may declare a natural gas supply emergency (or extend a previously declared emergency) if he finds that—
   - **(1)** a severe natural gas shortage, endangering the supply of natural gas for high-priority uses, exists or is imminent in the United States or in any region thereof; and
   - **(2)** the exercise of authorities under section 3362 or section 3363 of this title is reasonably necessary, having exhausted other alternatives to the maximum extent practicable, to assist in meeting natural gas requirements for such high-priority uses.
-- **(b)**
-  - **(1)** Any declaration of a natural gas supply emergency (or extension thereof) under subsection (a), shall terminate at the earlier of—
+- **(b)** Limitation
+  - **(1)** Expiration Any declaration of a natural gas supply emergency (or extension thereof) under subsection (a), shall terminate at the earlier of—
     - **(A)** the date on which the President finds that any shortage described in subsection (a) does not exist or is not imminent; or
     - **(B)** 120 days after the date of such declaration of emergency (or extension thereof).
-  - **(2)** Nothing in this subsection shall prohibit the President from extending, under subsection (a), any emergency (or extension thereof), previously declared under subsection (a), upon the expiration of such declaration of emergency (or extension thereof) under paragraph (1)(B).
+  - **(2)** Extensions Nothing in this subsection shall prohibit the President from extending, under subsection (a), any emergency (or extension thereof), previously declared under subsection (a), upon the expiration of such declaration of emergency (or extension thereof) under paragraph (1)(B).
 
 ## Source Credit
 
 *([Pub. L. 95–621, title III, § 301](https://www.govinfo.gov/link/plaw/95/public/621), Nov. 9, 1978, [92 Stat. 3381](https://www.govinfo.gov/link/statute/92/3381).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions Functions of President under this subchapter, except for authority to declare, extend, and terminate a national gas supply emergency pursuant to this section, delegated to Secretary of Energy, see section 1–101 of Ex. Ord. No. 12235, Sept. 3, 1980, 45 F.R. 58803, set out as a note under section 3364 of this title.

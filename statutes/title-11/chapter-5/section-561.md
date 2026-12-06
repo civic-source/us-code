@@ -3,9 +3,9 @@ title: "Section 561 - Contractual right to terminate, liquidate, accelerate, or 
 usc_title: 11
 usc_section: "561"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 561"
-generated_at: "2026-11-23T21:25:34.932Z"
+generated_at: "2026-12-06T16:15:54.093Z"
 status: "active"
 ---
 
@@ -18,6 +18,9 @@ status: "active"
   - **(4)** repurchase agreements;
   - **(5)** swap agreements; or
   - **(6)** master netting agreements,
+
+  shall not be stayed, avoided, or otherwise limited by operation of any provision of this title or by any order of a court or administrative agency in any proceeding under this title.
+
 - **(b)**
   - **(1)** A party may exercise a contractual right described in subsection (a) to terminate, liquidate, or accelerate only to the extent that such party could exercise such a right under section 555, 556, 559, or 560 for each individual contract covered by the master netting agreement in issue.
   - **(2)** If a debtor is a commodity broker subject to subchapter IV of chapter 7—
@@ -32,3 +35,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title IX, § 907(k)(1)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 179](https://www.govinfo.gov/link/statute/119/179).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Commodity Exchange Act, referred to in subsecs. (b)(2) and (c), is act Sept. 21, 1922, ch. 369, 42 Stat. 998, which is classified generally to chapter 1 (§ 1 et seq.) of Title 7, Agriculture. Section 5c(c) of the Act is classified to section 7a–2(c) of Title 7. For complete classification of this Act to the Code, see section 1 of Title 7 and Tables. The Federal Deposit Insurance Corporation Improvement Act of 1991, referred to in subsec. (c), is Pub. L. 102–242, Dec. 19, 1991, 105 Stat. 2236. For complete classification of this Act to the Code, see Short Title of 1991 Amendment note set out under section 1811 of Title 12, Banks and Banking, and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

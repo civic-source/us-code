@@ -3,9 +3,9 @@ title: "Section 3322 - Voluntary separation before resolution of personnel inves
 usc_title: 5
 usc_section: "3322"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3322"
-generated_at: "2026-11-23T21:25:23.151Z"
+generated_at: "2026-12-06T16:15:41.048Z"
 status: "active"
 ---
 
@@ -28,3 +28,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. A, title XI, § 1140(a)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2470](https://www.govinfo.gov/link/statute/130/2470).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3322, Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 422, related to temporary appointments after age 70 in the competitive service, prior to repeal by Pub. L. 95–256, § 5(b)(1), Apr. 6, 1978, 92 Stat. 191, effective Sept. 30, 1978.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 114–328, div. A, title XI, § 1140(b), Dec. 23, 2016, 130 Stat. 2471, provided that: “The amendment made by subsection (a) [enacting this section] shall apply to any employee described in section 3322 of title 5, United States Code, (as added by such subsection) who leaves the service after the date of enactment of this Act [Dec. 23, 2016].”

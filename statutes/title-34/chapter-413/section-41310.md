@@ -3,20 +3,20 @@ title: "Section 41310 - Report on theft of trade secrets occurring abroad"
 usc_title: 34
 usc_section: "41310"
 chapter: 413
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 41310"
-generated_at: "2026-11-23T21:26:09.848Z"
+generated_at: "2026-12-06T16:16:26.512Z"
 status: "active"
 ---
 
 # § 41310. Report on theft of trade secrets occurring abroad
 
-- **(a)** In this section:
-  - **(1)** The term “Director” means the Under Secretary of Commerce for Intellectual Property and Director of the United States Patent and Trademark Office.
-  - **(2)** The terms “foreign instrumentality”, “foreign agent”, and “trade secret” have the meanings given those terms in section 1839 of title 18 .
-  - **(3)** The term “State” includes the District of Columbia and any commonwealth, territory, or possession of the United States.
-  - **(4)** The term “United States company” means an organization organized under the laws of the United States or a State or political subdivision thereof.
-- **(b)** Not later than 1 year after May 11, 2016 , and biannually thereafter, the Attorney General, in consultation with the Intellectual Property Enforcement Coordinator, the Director, and the heads of other appropriate agencies, shall submit to the Committees on the Judiciary of the House of Representatives and the Senate, and make publicly available on the Web site of the Department of Justice and disseminate to the public through such other means as the Attorney General may identify, a report on the following:
+- **(a)** Definitions In this section:
+  - **(1)** Director The term “Director” means the Under Secretary of Commerce for Intellectual Property and Director of the United States Patent and Trademark Office.
+  - **(2)** Foreign instrumentality, etc. The terms “foreign instrumentality”, “foreign agent”, and “trade secret” have the meanings given those terms in section 1839 of title 18.
+  - **(3)** State The term “State” includes the District of Columbia and any commonwealth, territory, or possession of the United States.
+  - **(4)** United States company The term “United States company” means an organization organized under the laws of the United States or a State or political subdivision thereof.
+- **(b)** Reports Not later than 1 year after May 11, 2016, and biannually thereafter, the Attorney General, in consultation with the Intellectual Property Enforcement Coordinator, the Director, and the heads of other appropriate agencies, shall submit to the Committees on the Judiciary of the House of Representatives and the Senate, and make publicly available on the Web site of the Department of Justice and disseminate to the public through such other means as the Attorney General may identify, a report on the following:
   - **(1)** The scope and breadth of the theft of the trade secrets of United States companies occurring outside of the United States.
   - **(2)** The extent to which theft of trade secrets occurring outside of the United States is sponsored by foreign governments, foreign instrumentalities, or foreign agents.
   - **(3)** The threat posed by theft of trade secrets occurring outside of the United States.
@@ -33,3 +33,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 114–153, § 4](https://www.govinfo.gov/link/plaw/114/public/153), May 11, 2016, [130 Stat. 382](https://www.govinfo.gov/link/statute/130/382).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified as a note under section 1832 of Title 18, Crimes and Criminal Procedure, prior to editorial reclassification and renumbering as this section.

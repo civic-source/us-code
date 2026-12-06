@@ -3,9 +3,9 @@ title: "Section 462 - Compelling foreign vessels to depart"
 usc_title: 22
 usc_section: "462"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 462"
-generated_at: "2026-11-23T21:25:58.387Z"
+generated_at: "2026-12-06T16:16:13.756Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ It shall be lawful for the President to employ such part of the land or naval fo
 ## Source Credit
 
 *(Mar. 4, 1909, ch. 321, § 15, [35 Stat. 1091](https://www.govinfo.gov/link/statute/35/1091); June 15, 1917, ch. 30, title V, § 10, [40 Stat. 223](https://www.govinfo.gov/link/statute/40/223).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 27 of title 18 prior to the general revision and enactment of Title 18, Crimes and Criminal Procedure, by act June 25, 1948, ch. 645, § 1, 62 Stat. 683. Act June 15, 1917, inserted provisions relating to detention of vessels.
+Prior Provisions Section was derived from R.S. § 5288 (act Apr. 20, 1818, ch. 88, § 9, 3 Stat. 449), which was repealed by act Mar. 4, 1909, ch. 321, § 341, 35 Stat. 1153.

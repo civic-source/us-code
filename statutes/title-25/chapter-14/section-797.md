@@ -1,13 +1,17 @@
 ---
-title: "Section 797 - Repealed. Pub. L. 95–281, § 1(b)(1) , May 15, 1978 , 92 Stat. 246"
+title: "Section 797 - Repealed. Pub. L. 95–281, § 1(b)(1), May 15, 1978, 92 Stat. 246"
 usc_title: 25
 usc_section: "797"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 797"
-generated_at: "2026-11-23T21:25:54.591Z"
+generated_at: "2026-12-06T16:16:10.070Z"
 status: "repealed"
 ---
 
-# § 797. Repealed. Pub. L. 95–281, § 1(b)(1) , May 15, 1978 , 92 Stat. 246
+# § 797. Repealed. Pub. L. 95–281, § 1(b)(1), May 15, 1978, 92 Stat. 246
 
+
+## Notes
+
+Section, act Aug. 1, 1956, ch. 843, § 7, 70 Stat. 894, provided for applicability of probate laws to property of deceased members.

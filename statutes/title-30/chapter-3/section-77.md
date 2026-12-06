@@ -3,15 +3,15 @@ title: "Section 77 - Alabama coal lands; agricultural entry"
 usc_title: 30
 usc_section: "77"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 77"
-generated_at: "2026-11-23T21:26:00.365Z"
+generated_at: "2026-12-06T16:16:16.062Z"
 status: "active"
 ---
 
 # § 77. Alabama coal lands; agricultural entry
 
-Unreserved public lands containing coal deposits in the State of Alabama which on April 23, 1912 , were being withheld from homestead entry under the provisions of section 171 of this title , may be entered under the homestead laws of the United States subject to the provisions, terms, conditions, and limitations prescribed in sections 83 to 85 of this title.
+Unreserved public lands containing coal deposits in the State of Alabama which on April 23, 1912, were being withheld from homestead entry under the provisions of section 171 of this title, may be entered under the homestead laws of the United States subject to the provisions, terms, conditions, and limitations prescribed in sections 83 to 85 of this title.
 
 
 ## Source Credit

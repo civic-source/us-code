@@ -3,15 +3,15 @@ title: "Section 2405 - Feasibility studies"
 usc_title: 43
 usc_section: "2405"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2405"
-generated_at: "2026-11-23T21:26:19.895Z"
+generated_at: "2026-12-06T16:16:35.073Z"
 status: "active"
 ---
 
 # § 2405. Feasibility studies
 
-- **(a)** On completion of an appraisal report under section 2404(c) of this title that recommends undertaking a feasibility study and subject to the availability of appropriations, the Secretary shall—
+- **(a)** In general On completion of an appraisal report under section 2404(c) of this title that recommends undertaking a feasibility study and subject to the availability of appropriations, the Secretary shall—
   - **(1)** in cooperation with a non-Federal project entity, carry out a study to determine the feasibility of the proposed rural water supply project;
   - **(2)** receive and review a feasibility study that is—
     - **(A)** developed by the non-Federal project entity, with or without support from the Secretary; and
@@ -21,12 +21,12 @@ status: "active"
       - **(i)** the non-Federal entity is qualified to complete the feasibility study in accordance with the criteria promulgated under subsection (d); and
       - **(ii)** using the non-Federal project entity to conduct the feasibility study is a cost-effective alternative for completing the appraisal investigation; or
     - **(B)** if the Secretary determines not to provide a grant to, or enter into a cooperative agreement with, a non-Federal project entity under subparagraph (A), provide to the non-Federal project entity notice of the determination, including an explanation of the reason for the determination.
-- **(b)**
-  - **(1)** In conducting a review of a feasibility study submitted under paragraph (2) or (3) of subsection (a), the Secretary shall—
+- **(b)** Review of non-Federal feasibility studies
+  - **(1)** In general In conducting a review of a feasibility study submitted under paragraph (2) or (3) of subsection (a), the Secretary shall—
     - **(A)** in accordance with the feasibility factors described in subsection (c) and the criteria promulgated under subsection (d), assess the completeness of the feasibility study; and
     - **(B)** if the Secretary determines that a feasibility study is not complete, notify the non-Federal entity of the determination.
-  - **(2)** If the Secretary determines under paragraph (1)(B) that a feasibility study is not complete, the non-Federal entity shall pay any costs associated with revising the feasibility study.
-- **(c)** Feasibility studies authorized or reviewed under this subchapter shall include an assessment of—
+  - **(2)** Revisions If the Secretary determines under paragraph (1)(B) that a feasibility study is not complete, the non-Federal entity shall pay any costs associated with revising the feasibility study.
+- **(c)** Feasibility factors Feasibility studies authorized or reviewed under this subchapter shall include an assessment of—
   - **(1)** near- and long-term water demand in the area to be served by the rural water supply project;
   - **(2)** advancement of public health and safety of any existing rural water supply project and other benefits of the proposed rural water supply project;
   - **(3)** alternative new water supplies in the study area, including any opportunities to treat and use low-quality water, nonpotable water, water reuse-based supplies, and brackish and saline waters through innovative and economically viable treatment technologies;
@@ -48,11 +48,11 @@ status: "active"
   - **(13)** the engineering, environmental, and economic activities to be undertaken to carry out the proposed rural water supply project;
   - **(14)** the extent to which the project involves partnerships with other State, local, or tribal governments or Federal entities; and
   - **(15)** in the case of a project intended for Indian tribes and tribal organizations, the extent to which the project addresses the goal of economic self-sufficiency.
-- **(d)**
-  - **(1)** Not later than 18 months after December 22, 2006 , the Secretary shall promulgate criteria (including the feasibility factors listed under subsection (c)) under which the feasibility studies shall be assessed for completeness and appropriateness.
-  - **(2)** The Secretary shall include in the criteria promulgated under paragraph (1) methods to scale the level of effort needed to complete the feasibility assessment relative to the total size and cost of the proposed rural water supply project and reduce total costs to non-Federal entities.
-- **(e)**
-  - **(1)** After completion of appropriate feasibility studies for rural water supply projects that address the factors described in subsection (c) and the criteria promulgated under subsection (d), the Secretary shall—
+- **(d)** Feasibility study criteria
+  - **(1)** In general Not later than 18 months after December 22, 2006, the Secretary shall promulgate criteria (including the feasibility factors listed under subsection (c)) under which the feasibility studies shall be assessed for completeness and appropriateness.
+  - **(2)** Inclusions The Secretary shall include in the criteria promulgated under paragraph (1) methods to scale the level of effort needed to complete the feasibility assessment relative to the total size and cost of the proposed rural water supply project and reduce total costs to non-Federal entities.
+- **(e)** Feasibility report
+  - **(1)** 1 1 So in original. No par. (2) has been enacted. In general After completion of appropriate feasibility studies for rural water supply projects that address the factors described in subsection (c) and the criteria promulgated under subsection (d), the Secretary shall—
     - **(A)** develop a feasibility report that includes—
       - **(i)** a recommendation of the Secretary on—
         - **(I)** whether the rural water supply project should be authorized for construction; and
@@ -64,26 +64,26 @@ status: "active"
     - **(B)** submit the report to the Committee on Energy and Natural Resources of the Senate and the Committee on Resources of the House of Representatives;
     - **(C)** make the report publicly available, along with associated study documents; and
     - **(D)** publish in the Federal Register a notice of the availability of the results.
-- **(f)**
-  - **(1)** In evaluating a proposed rural water supply project under this section, the Secretary shall—
+- **(f)** Capability-to-pay
+  - **(1)** In general In evaluating a proposed rural water supply project under this section, the Secretary shall—
     - **(A)** consider the financial capability of any non-Federal project entities participating in the rural water supply project to pay 25 percent or more of the capital construction costs of the rural water supply project; and
     - **(B)** recommend an appropriate Federal share and non-Federal share of the capital construction costs, as determined by the Secretary.
-  - **(2)** In determining the financial capability of non-Federal project entities to pay for a rural water supply project under paragraph (1), the Secretary shall evaluate factors for the project area, relative to the State average, including—
+  - **(2)** Factors In determining the financial capability of non-Federal project entities to pay for a rural water supply project under paragraph (1), the Secretary shall evaluate factors for the project area, relative to the State average, including—
     - **(A)** per capita income;
     - **(B)** median household income;
     - **(C)** the poverty rate;
     - **(D)** the ability of the non-Federal project entity to raise tax revenues or assess fees;
     - **(E)** the strength of the balance sheet of the non-Federal project entity; and
     - **(F)** the existing cost of water in the region.
-  - **(3)** In determining the capability-to-pay of Indian tribe project beneficiaries, the Secretary may consider deferring the collection of all or part of the non-Federal construction costs apportioned to Indian tribe project beneficiaries unless or until the Secretary determines that the Indian tribe project beneficiaries should pay—
+  - **(3)** Indian tribes In determining the capability-to-pay of Indian tribe project beneficiaries, the Secretary may consider deferring the collection of all or part of the non-Federal construction costs apportioned to Indian tribe project beneficiaries unless or until the Secretary determines that the Indian tribe project beneficiaries should pay—
     - **(A)** the costs allocated to the beneficiaries; or
     - **(B)** an appropriate portion of the costs.
-- **(g)**
-  - **(1)** Except as otherwise provided in this subsection, the Federal share of the cost of a feasibility study carried out under this section shall not exceed 50 percent of the study costs.
-  - **(2)** The non-Federal share under paragraph (1) may be in the form of any in-kind services that the Secretary determines would contribute substantially toward the conduct and completion of the study.
-  - **(3)** The Secretary may increase the Federal share of the costs of a feasibility study if the Secretary determines, based on a demonstration of financial hardship, that the non-Federal participant is unable to contribute at least 50 percent of the costs of the study.
-  - **(4)** In conducting a feasibility study of a rural water supply system that includes a community with a population in excess of 50,000 inhabitants, the Secretary may require the non-Federal project entity to pay more than 50 percent of the costs of the study.
-- **(h)** In addition to the non-Federal project entity, the Secretary shall consult and cooperate with appropriate Federal, State, tribal, regional, and local authorities during the conduct of each feasibility assessment and development of the feasibility report conducted under this subchapter.
+- **(g)** Cost-sharing requirement
+  - **(1)** In general Except as otherwise provided in this subsection, the Federal share of the cost of a feasibility study carried out under this section shall not exceed 50 percent of the study costs.
+  - **(2)** Form The non-Federal share under paragraph (1) may be in the form of any in-kind services that the Secretary determines would contribute substantially toward the conduct and completion of the study.
+  - **(3)** Financial hardship The Secretary may increase the Federal share of the costs of a feasibility study if the Secretary determines, based on a demonstration of financial hardship, that the non-Federal participant is unable to contribute at least 50 percent of the costs of the study.
+  - **(4)** Larger communities In conducting a feasibility study of a rural water supply system that includes a community with a population in excess of 50,000 inhabitants, the Secretary may require the non-Federal project entity to pay more than 50 percent of the costs of the study.
+- **(h)** Consultation and cooperation In addition to the non-Federal project entity, the Secretary shall consult and cooperate with appropriate Federal, State, tribal, regional, and local authorities during the conduct of each feasibility assessment and development of the feasibility report conducted under this subchapter.
 
 (aa) at least 25 percent of the total construction costs; and
 
@@ -92,3 +92,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–451, title I, § 106](https://www.govinfo.gov/link/plaw/109/public/451), Dec. 22, 2006, [120 Stat. 3351](https://www.govinfo.gov/link/statute/120/3351).)*
+
+## Notes
+
+1 So in original. No par. (2) has been enacted.

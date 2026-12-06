@@ -3,16 +3,14 @@ title: "Section 3434 - Presence of defendant—(Rule)"
 usc_title: 18
 usc_section: "3434"
 chapter: 221
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3434"
-generated_at: "2026-11-23T21:25:44.200Z"
+generated_at: "2026-12-06T16:16:04.940Z"
 status: "active"
 ---
 
 # § 3434. Presence of defendant—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 

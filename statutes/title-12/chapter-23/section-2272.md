@@ -3,9 +3,9 @@ title: "Section 2272 - Notice of service"
 usc_title: 12
 usc_section: "2272"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2272"
-generated_at: "2026-11-23T21:25:37.073Z"
+generated_at: "2026-12-06T16:15:56.041Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any service required or authorized to be made by the Farm Credit Administration 
 ## Source Credit
 
 *([Pub. L. 92–181, title V, § 5](https://www.govinfo.gov/link/plaw/92/public/181).36, as added [Pub. L. 99–205, title II, § 204](https://www.govinfo.gov/link/plaw/99/public/205), Dec. 23, 1985, [99 Stat. 1702](https://www.govinfo.gov/link/statute/99/1702).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective thirty days after Dec. 23, 1985, see section 401 of Pub. L. 99–205, set out as an Effective Date of 1985 Amendment note under section 2001 of this title.

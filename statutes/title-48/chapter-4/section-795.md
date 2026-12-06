@@ -3,9 +3,9 @@ title: "Section 795 - Government expenses payable out of revenues"
 usc_title: 48
 usc_section: "795"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 795"
-generated_at: "2026-11-23T21:26:37.974Z"
+generated_at: "2026-12-06T16:16:48.528Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All expenses that may be incurred on account of the government of Puerto Rico fo
 ## Source Credit
 
 *(Mar. 2, 1917, ch. 145, § 6, [39 Stat. 953](https://www.govinfo.gov/link/statute/39/953); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Apr. 12, 1900, ch. 191, § 12, 31 Stat. 80, with the exception of the words “except as otherwise specifically provided by the Congress”.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.

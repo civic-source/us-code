@@ -3,9 +3,9 @@ title: "Section 360 - Effect of recommendations on existing law and prior recomm
 usc_title: 2
 usc_section: "360"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 360"
-generated_at: "2026-11-23T21:25:21.160Z"
+generated_at: "2026-12-06T16:15:39.496Z"
 status: "active"
 ---
 
@@ -13,9 +13,16 @@ status: "active"
 
 The recommendations of the President taking effect as provided in section 359 of this title shall be held and considered to modify, supersede, or render inapplicable, as the case may be, to the extent inconsistent therewith—
 
-    - **(A)** all provisions of law enacted prior to the effective date or dates of all or part (as the case may be) of such recommendations (other than any provision of law enacted with respect to such recommendations in the period beginning on the date the President transmits his recommendations to the Congress under section 358 of this title and ending on the date of their approval under section 359(2) of this title ), and
-    - **(B)** any prior recommendations of the President which take effect under this chapter.
+- **(A)** all provisions of law enacted prior to the effective date or dates of all or part (as the case may be) of such recommendations (other than any provision of law enacted with respect to such recommendations in the period beginning on the date the President transmits his recommendations to the Congress under section 358 of this title and ending on the date of their approval under section 359(2) of this title), and
+- **(B)** any prior recommendations of the President which take effect under this chapter.
 
 ## Source Credit
 
 *([Pub. L. 90–206, title II, § 225(j)](https://www.govinfo.gov/link/plaw/90/public/206), Dec. 16, 1967, [81 Stat. 644](https://www.govinfo.gov/link/statute/81/644); [Pub. L. 95–19, title IV, § 401(b)](https://www.govinfo.gov/link/plaw/95/public/19), Apr. 12, 1977, [91 Stat. 46](https://www.govinfo.gov/link/statute/91/46); [Pub. L. 99–190, § 135(f)](https://www.govinfo.gov/link/plaw/99/public/190), Dec. 19, 1985, [99 Stat. 1322](https://www.govinfo.gov/link/statute/99/1322); [Pub. L. 101–194, title VII, § 701(h)](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1766](https://www.govinfo.gov/link/statute/103/1766).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Cl. (A). Pub. L. 101–194 substituted “(other than any provision of law enacted with respect to such recommendations in the period beginning on the date the President transmits his recommendations to the Congress under section 358 of this title and ending on the date of their approval under section 359(2) of this title), and” for “(other than any provision of law enacted in the period specified section 359 of this title with respect to such recommendations), and”. 1985—Pub. L. 99–190 substituted “taking effect as provided in section 359 of this title shall” for “transmitted to the Congress immediately following a review conducted by the Commission in one of the fiscal years referred to in section 352(2) and (3) of this title shall, if approved by the Congress as provided in section 359 of this title,”, and in cl. (A) struck out “in paragraph (1) of” before “section 359 of this title”. 1977—Pub. L. 95–19 inserted “, if approved by the Congress as provided in section 359 of this title,”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 16, 1967, see section 220(a)(1) of Pub. L. 90–206, set out as a note under section 3110 of Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 1959 - Violent crimes in aid of racketeering activity"
 usc_title: 18
 usc_section: "1959"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1959"
-generated_at: "2026-11-23T21:25:44.109Z"
+generated_at: "2026-12-06T16:16:04.829Z"
 status: "active"
 ---
 
@@ -19,9 +19,15 @@ status: "active"
   - **(5)** for attempting or conspiring to commit murder or kidnapping, by imprisonment for not more than ten years or a fine under this title, or both; and
   - **(6)** for attempting or conspiring to commit a crime involving maiming, assault with a dangerous weapon, or assault resulting in serious bodily injury, by imprisonment for not more than three years or a fine of 1 1 So in original. The word “of” probably should not appear. under this title, or both.
 - **(b)** As used in this section—
-  - **(1)** “racketeering activity” has the meaning set forth in section 1961 of this title ; and
+  - **(1)** “racketeering activity” has the meaning set forth in section 1961 of this title; and
   - **(2)** “enterprise” includes any partnership, corporation, association, or other legal entity, and any union or group of individuals associated in fact although not a legal entity, which is engaged in, or the activities of which affect, interstate or foreign commerce.
 
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 1002(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2137](https://www.govinfo.gov/link/statute/98/2137), § 1952B; renumbered § 1959, [Pub. L. 100–690, title VII, § 7053(b)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4402](https://www.govinfo.gov/link/statute/102/4402); [Pub. L. 103–322, title VI, § 60003(a)(12)](https://www.govinfo.gov/link/plaw/103/public/322), title XXXIII, §§ 330016(1)(J), (2)(C), 330021(1), Sept. 13, 1994, [108 Stat. 1969](https://www.govinfo.gov/link/statute/108/1969), 2147, 2148, 2150.)*
+
+## Notes
+
+1 So in original. The word “of” probably should not appear.
+Editorial Notes
+Amendments 1994—Subsec. (a)(1). Pub. L. 103–322, § 330016(2)(C), substituted “fine under this title” for “fine of not more than $250,000” in two places. Pub. L. 103–322, § 60003(a)(12), amended par. (1) generally. Prior to amendment, par. (1) read as follows: “(1) for murder or kidnaping, by imprisonment for any term of years or for life or a fine of not more than $50,000, or both;”. Subsec. (a)(2) to (4). Pub. L. 103–322, § 330016(2)(C), substituted “fine under this title” for “fine of not more than $30,000” in par. (2), “fine of not more than $20,000” in par. (3), and “fine of not more than $5,000” in par. (4). Subsec. (a)(5). Pub. L. 103–322, § 330021(1), substituted “kidnapping” for “kidnaping”. Pub. L. 103–322, § 330016(2)(C), substituted “fine under this title” for “fine of not more than $10,000”. Subsec. (a)(6). Pub. L. 103–322, § 330016(1)(J), substituted “under this title” for “not more than $3,000” after “fine of”. 1988—Pub. L. 100–690 renumbered section 1952B of this title as this section.

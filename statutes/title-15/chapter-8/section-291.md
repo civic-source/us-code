@@ -3,9 +3,9 @@ title: "Section 291 - Stamping with words “United States assay”, etc., unlaw
 usc_title: 15
 usc_section: "291"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 291"
-generated_at: "2026-11-23T21:25:39.627Z"
+generated_at: "2026-12-06T16:15:58.184Z"
 status: "active"
 ---
 

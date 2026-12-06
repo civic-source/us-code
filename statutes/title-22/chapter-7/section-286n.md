@@ -3,20 +3,24 @@ title: "Section 286n - Special Drawing Rights"
 usc_title: 22
 usc_section: "286n"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286n"
-generated_at: "2026-11-23T21:25:58.363Z"
+generated_at: "2026-12-06T16:16:13.711Z"
 status: "active"
 ---
 
 # § 286n. Special Drawing Rights
 
-- **(a)** to accept the amendment to the articles of agreement of the International Monetary Fund (hereinafter referred to as the “Fund”), attached to the April 1968 report by the Executive Directors to the Board of Governors of the Fund, for the purpose of
-      - **(i)** establishing a facility based on Special Drawing Rights in the Fund and
-      - **(ii)** giving effect to certain modifications in the present rules and practices of the Fund, and
-- **(b)** to participate in the special drawing account established by the amendment.
+The President is hereby authorized (a) to accept the amendment to the articles of agreement of the International Monetary Fund (hereinafter referred to as the “Fund”), attached to the April 1968 report by the Executive Directors to the Board of Governors of the Fund, for the purpose of (i) establishing a facility based on Special Drawing Rights in the Fund and (ii) giving effect to certain modifications in the present rules and practices of the Fund, and (b) to participate in the special drawing account established by the amendment.
 
 
 ## Source Credit
 
 *([Pub. L. 90–349, § 2](https://www.govinfo.gov/link/plaw/90/public/349), June 19, 1968, [82 Stat. 188](https://www.govinfo.gov/link/statute/82/188).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act July 31, 1945, ch. 339, 59 Stat. 512, known as the Bretton Woods Agreement Act, which comprises this subchapter.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 90–349, § 1, June 19, 1968, 82 Stat. 188, provided: “That this Act [enacting this section and sections 286o to 286r of this title and amending sections 412, 415, 417, and 467 of Title 12, Banks and Banking] may be cited as the ‘Special Drawing Rights Act’.”

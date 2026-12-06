@@ -3,9 +3,9 @@ title: "Section 8986 - Election of coverage"
 usc_title: 5
 usc_section: "8986"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8986"
-generated_at: "2026-11-23T21:25:23.458Z"
+generated_at: "2026-12-06T16:15:41.469Z"
 status: "active"
 ---
 
@@ -25,3 +25,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–496, § 3](https://www.govinfo.gov/link/plaw/108/public/496), Dec. 23, 2004, [118 Stat. 4008](https://www.govinfo.gov/link/statute/118/4008); amended [Pub. L. 116–92, div. A, title XI, § 1111(a)(2)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1601](https://www.govinfo.gov/link/statute/133/1601).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Subsec. (d). Pub. L. 116–92 added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2019 Amendment Amendment by Pub. L. 116–92 applicable to any contract for supplemental vision insurance under this chapter entered into before, on, or after Dec. 20, 2019, see section 1111(c) of Pub. L. 116–92, set out as a note under section 8956 of this title.
+Effective Date Section effective Dec. 23, 2004, and applicable to contracts that take effect with respect to the calendar year 2006, see section 7 of Pub. L. 108–496, set out as a note under section 8951 of this title.

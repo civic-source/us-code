@@ -3,11 +3,16 @@ title: "Section 493a - Omitted"
 usc_title: 43
 usc_section: "493a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 493a"
-generated_at: "2026-11-23T21:26:19.786Z"
+generated_at: "2026-12-06T16:16:34.913Z"
 status: "omitted"
 ---
 
 # § 493a. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act May 10, 1926, ch. 277, 44 Stat. 479, authorized Secretary of the Interior, until June 30, 1927, to extend time for payment of charges for period not exceeding 5 years.

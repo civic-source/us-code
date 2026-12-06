@@ -3,9 +3,9 @@ title: "Section 914 - Creditors of the United States"
 usc_title: 18
 usc_section: "914"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 914"
-generated_at: "2026-11-23T21:25:44.002Z"
+generated_at: "2026-12-06T16:16:04.728Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever falsely personates any true and lawful holder of any share or sum in the
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 742](https://www.govinfo.gov/link/statute/62/742); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 78 (Mar. 4, 1909, ch. 321, § 33, 35 Stat. 1095). Words “prize money” after “pension” were deleted as repealed by act Mar. 3, 1899, ch. 413, 30 Stat. 1007, repealing all laws authorizing prize money distribution. Mandatory punishment was rephrased in the alternative. In the punishment provision the words “five years” were substituted for “ten years” to harmonize it with the punishment provisions in sections 287 and 1001 of this title, covering similar offenses. (See reviser’s note under section 287 of this title.)
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

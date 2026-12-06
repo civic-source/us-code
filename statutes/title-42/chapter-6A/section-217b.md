@@ -3,9 +3,9 @@ title: "Section 217b - Volunteer services"
 usc_title: 42
 usc_section: "217b"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 217b"
-generated_at: "2026-11-23T21:26:30.225Z"
+generated_at: "2026-12-06T16:16:42.340Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Subject to regulations, volunteer and uncompensated services may be accepted by 
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title II, § 223, as added [Pub. L. 90–174, § 6](https://www.govinfo.gov/link/plaw/90/public/174), Dec. 5, 1967, [81 Stat. 539](https://www.govinfo.gov/link/statute/81/539); amended [Pub. L. 103–43, title XX, § 2008(h)](https://www.govinfo.gov/link/plaw/103/public/43), June 10, 1993, [107 Stat. 212](https://www.govinfo.gov/link/statute/107/212).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–43 substituted “Health and Human Services” for “Health, Education, and Welfare”.

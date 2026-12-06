@@ -3,15 +3,15 @@ title: "Section 1309 - Certification and training of blasters"
 usc_title: 30
 usc_section: "1309"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1309"
-generated_at: "2026-11-23T21:26:00.433Z"
+generated_at: "2026-12-06T16:16:16.151Z"
 status: "active"
 ---
 
 # § 1309. Certification and training of blasters
 
-In accordance with this chapter, the Secretary of the Interior (or the approved State regulatory authority as provided for in section 1253 of this title ) shall promulgate regulations requiring the training, examination, and certification of persons engaging in or directly responsible for blasting or use of explosives in surface coal mining operations.
+In accordance with this chapter, the Secretary of the Interior (or the approved State regulatory authority as provided for in section 1253 of this title) shall promulgate regulations requiring the training, examination, and certification of persons engaging in or directly responsible for blasting or use of explosives in surface coal mining operations.
 
 
 ## Source Credit

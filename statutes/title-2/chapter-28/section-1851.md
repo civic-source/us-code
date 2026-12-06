@@ -3,9 +3,9 @@ title: "Section 1851 - Gratuities for survivors of deceased employees"
 usc_title: 2
 usc_section: "1851"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1851"
-generated_at: "2026-11-23T21:25:21.248Z"
+generated_at: "2026-12-06T16:15:39.607Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Until otherwise provided by law, there is authorized to be paid out of the appli
 ## Source Credit
 
 *([Pub. L. 88–454, § 103](https://www.govinfo.gov/link/plaw/88/public/454), Aug. 20, 1964, [78 Stat. 550](https://www.govinfo.gov/link/statute/78/550); [Pub. L. 104–186, title II, § 221(1)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1748](https://www.govinfo.gov/link/statute/110/1748).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 166b–4 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. Section is based on House Resolution No. 291, June 18, 1963, which was enacted into permanent law by Pub. L. 88–454.
+Amendments 1996—Pub. L. 104–186 substituted “applicable accounts” for “contingent fund” and substituted “House Oversight” for “House Administration” in two places.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999.

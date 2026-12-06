@@ -3,9 +3,9 @@ title: "Section 3537 - Separability"
 usc_title: 42
 usc_section: "3537"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3537"
-generated_at: "2026-11-23T21:26:32.575Z"
+generated_at: "2026-12-06T16:16:44.997Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Notwithstanding any other evidence of the intent of Congress, it is hereby decla
 ## Source Credit
 
 *([Pub. L. 89–174, § 10](https://www.govinfo.gov/link/plaw/89/public/174), Sept. 9, 1965, [79 Stat. 671](https://www.govinfo.gov/link/statute/79/671).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 89–174, Sept. 9, 1965, 79 Stat. 667, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 3531 of this title and Tables.
+Codification Section was formerly classified to section 624f of former Title 5, Executive Departments and Government Officers and Employees, prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 1, 1966, 80 Stat. 378.

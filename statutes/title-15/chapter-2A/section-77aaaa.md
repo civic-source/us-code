@@ -3,9 +3,9 @@ title: "Section 77aaaa - Contrary stipulations void"
 usc_title: 15
 usc_section: "77aaaa"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 77aaaa"
-generated_at: "2026-11-23T21:25:39.517Z"
+generated_at: "2026-12-06T16:15:58.036Z"
 status: "active"
 ---
 

@@ -3,20 +3,16 @@ title: "Section 1785 - Youth sponsorship program"
 usc_title: 10
 usc_section: "1785"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1785"
-generated_at: "2026-11-23T21:25:32.541Z"
+generated_at: "2026-12-06T16:15:50.986Z"
 status: "active"
 ---
 
 # § 1785. Youth sponsorship program
 
-- **(a)** The Secretary of Defense shall require that there be at each military installation a youth sponsorship program to facilitate the integration of dependent children of members of the armed forces into new surroundings when moving to that military installation as a result of a parent’s permanent change of station.
-- **(b)** The program at each installation shall provide for involvement of dependent children of members presently stationed at the military installation and shall be directed primarily toward children in their preteen and teenage years.
-
-Requirement
-
-Description of Programs
+- **(a)** Requirement.— The Secretary of Defense shall require that there be at each military installation a youth sponsorship program to facilitate the integration of dependent children of members of the armed forces into new surroundings when moving to that military installation as a result of a parent’s permanent change of station.
+- **(b)** Description of Programs.— The program at each installation shall provide for involvement of dependent children of members presently stationed at the military installation and shall be directed primarily toward children in their preteen and teenage years.
 
 ## Source Credit
 

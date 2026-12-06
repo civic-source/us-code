@@ -3,9 +3,9 @@ title: "Section 3421 - Congressional declaration of policy"
 usc_title: 22
 usc_section: "3421"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3421"
-generated_at: "2026-11-23T21:25:58.587Z"
+generated_at: "2026-12-06T16:16:14.149Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Congress considers the establishment of the Multinational Force and Observer
 ## Source Credit
 
 *([Pub. L. 97–132, § 2](https://www.govinfo.gov/link/plaw/97/public/132), Dec. 29, 1981, [95 Stat. 1693](https://www.govinfo.gov/link/statute/95/1693).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title For short title of Pub. L. 97–132, which enacted this subchapter, as the Multinational Force and Observers Participation Resolution, see section 1 of Pub. L. 97–132, set out as a note under section 3401 of this title.

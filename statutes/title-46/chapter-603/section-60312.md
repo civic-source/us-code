@@ -3,9 +3,9 @@ title: "Section 60312 - Rights under treaties preserved"
 usc_title: 46
 usc_section: "60312"
 chapter: 603
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 60312"
-generated_at: "2026-11-23T21:26:37.338Z"
+generated_at: "2026-12-06T16:16:49.622Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ This chapter and chapter 605 of this title do not affect a right or privilege of
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60312 | 46 App.:121 (last sentence words before semicolon). | R.S. § 4219 (last sentence words between 1st and last semicolons); Feb. 27, 1877, ch. 69, § 1 , 19 Stat. 250 . |
+| 60312 | 46 App.:121 (last sentence words before semicolon). | R.S. § 4219 (last sentence words between 1st and last semicolons); Feb. 27, 1877, ch. 69, § 1, 19 Stat. 250. |
 |  | 46 App.:135. | R.S. § 4227. |
 
 
@@ -31,3 +31,7 @@ Feb. 27, 1877, ch. 69, § 1
 ## Source Credit
 
 *([Pub. L. 109–304, § 9(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1679](https://www.govinfo.gov/link/statute/120/1679).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60312 46 App.:121 (last sentence words before semicolon). R.S. § 4219 (last sentence words between 1st and last semicolons); Feb. 27, 1877, ch. 69, § 1, 19 Stat. 250. 46 App.:135. R.S. § 4227. The words “This chapter and chapter 605 of this title” are substituted for “title 48 of the Revised Statutes” in 46 App. U.S.C. 135 because the provisions of title 48 of the Revised Statutes which are still alive and relate to tonnage or other duties on vessels are restated in these two chapters. Although these two chapters restate other provisions which are not from title 48 of the Revised Statutes, expansion of the reference to include those provisions is done for consistency.

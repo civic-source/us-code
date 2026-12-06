@@ -3,9 +3,9 @@ title: "Section 18084 - Premium tax credit and cost-sharing reduction payments d
 usc_title: 42
 usc_section: "18084"
 chapter: 157
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18084"
-generated_at: "2026-11-23T21:26:33.816Z"
+generated_at: "2026-12-06T16:16:46.055Z"
 status: "active"
 ---
 
@@ -13,9 +13,15 @@ status: "active"
 
 For purposes of determining the eligibility of any individual for benefits or assistance, or the amount or extent of benefits or assistance, under any Federal program or under any State or local program financed in whole or in part with Federal funds—
 
-  - **(1)** any credit or refund allowed or made to any individual by reason of section 36B of title 26 (as added by section 1401) 1 1 See References in Text note below. shall not be taken into account as income and shall not be taken into account as resources for the month of receipt and the following 2 months; and
-  - **(2)** any cost-sharing reduction payment or advance payment of the credit allowed under such section 36B that is made under section 18071 or 18082 of this title shall be treated as made to the qualified health plan in which an individual is enrolled and not to that individual.
+- **(1)** any credit or refund allowed or made to any individual by reason of section 36B of title 26 (as added by section 1401) 1 1 See References in Text note below. shall not be taken into account as income and shall not be taken into account as resources for the month of receipt and the following 2 months; and
+- **(2)** any cost-sharing reduction payment or advance payment of the credit allowed under such section 36B that is made under section 18071 or 18082 of this title shall be treated as made to the qualified health plan in which an individual is enrolled and not to that individual.
 
 ## Source Credit
 
 *([Pub. L. 111–148, title I, § 1415](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 237](https://www.govinfo.gov/link/statute/124/237).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1401, referred to in par. (1), means section 1401 of Pub. L. 111–148.

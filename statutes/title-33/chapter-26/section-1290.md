@@ -3,17 +3,24 @@ title: "Section 1290 - Annual survey"
 usc_title: 33
 usc_section: "1290"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1290"
-generated_at: "2026-11-23T21:26:11.372Z"
+generated_at: "2026-12-06T16:16:27.429Z"
 status: "active"
 ---
 
 # § 1290. Annual survey
 
-The Administrator shall annually make a survey to determine the efficiency of the operation and maintenance of treatment works constructed with grants made under this chapter, as compared to the efficiency planned at the time the grant was made. The results of such annual survey shall be included in the report required under section 1375(a) of this title .
+The Administrator shall annually make a survey to determine the efficiency of the operation and maintenance of treatment works constructed with grants made under this chapter, as compared to the efficiency planned at the time the grant was made. The results of such annual survey shall be included in the report required under section 1375(a) of this title.
 
 
 ## Source Credit
 
 *(June 30, 1948, ch. 758, title II, § 210, as added [Pub. L. 92–500, § 2](https://www.govinfo.gov/link/plaw/92/public/500), Oct. 18, 1972, [86 Stat. 843](https://www.govinfo.gov/link/statute/86/843); amended [Pub. L. 105–362, title V, § 501(d)(2)(D)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3284](https://www.govinfo.gov/link/statute/112/3284); [Pub. L. 107–303, title III, § 302(b)(1)](https://www.govinfo.gov/link/plaw/107/public/303), Nov. 27, 2002, [116 Stat. 2361](https://www.govinfo.gov/link/statute/116/2361).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Pub. L. 107–303 repealed Pub. L. 105–362, § 501(d)(2)(D). See 1998 Amendment note below. 1998—Pub. L. 105–362, § 501(d)(2)(D), which directed the substitution of “shall be reported to Congress not later than 90 days after the date of convening of each session of Congress” for “shall be included in the report required under section 1375(a) of this title”, was repealed by Pub. L. 107–303. See Effective Date of 2002 Amendment note below.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–303 effective Nov. 10, 1998, and Federal Water Pollution Act (33 U.S.C. 1251 et seq.) to be applied and administered on and after Nov. 27, 2002, as if amendments made by section 501(a)–(d) of Pub. L. 105–362 had not been enacted, see section 302(b) of Pub. L. 107–303, set out as a note under section 1254 of this title.

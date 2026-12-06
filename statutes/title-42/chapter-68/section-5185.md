@@ -3,9 +3,9 @@ title: "Section 5185 - Emergency communications"
 usc_title: 42
 usc_section: "5185"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5185"
-generated_at: "2026-11-23T21:26:32.764Z"
+generated_at: "2026-12-06T16:16:45.160Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is authorized during, or in anticipation of, an emergency or major
 ## Source Credit
 
 *([Pub. L. 93–288, title IV, § 418](https://www.govinfo.gov/link/plaw/93/public/288), formerly § 415, May 22, 1974, [88 Stat. 158](https://www.govinfo.gov/link/statute/88/158); renumbered § 418, [Pub. L. 100–707, title I, § 106(j)](https://www.govinfo.gov/link/plaw/100/public/707), Nov. 23, 1988, [102 Stat. 4705](https://www.govinfo.gov/link/statute/102/4705).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 418 of Pub. L. 93–288 was renumbered section 421 by Pub. L. 100–707 and is classified to section 5188 of this title.

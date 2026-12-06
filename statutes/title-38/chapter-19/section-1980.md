@@ -3,9 +3,9 @@ title: "Section 1980 - Option to receive accelerated death benefit"
 usc_title: 38
 usc_section: "1980"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1980"
-generated_at: "2026-11-23T21:26:16.684Z"
+generated_at: "2026-12-06T16:16:31.531Z"
 status: "active"
 ---
 
@@ -24,9 +24,17 @@ status: "active"
 - **(f)**
   - **(1)** An election to receive a benefit under this section shall be irrevocable.
   - **(2)** A person may not make more than one election under this section, even if the election of the person is to receive less than the maximum amount of the benefit available to the person under this section.
-- **(g)** If a person insured under Servicemembers’ Group Life Insurance elects to receive a benefit under this section and the person’s Servicemembers’ Group Life Insurance is thereafter converted to Veterans’ Group Life Insurance as provided in section 1968(b) of this title , the amount of the benefit paid under this section shall reduce the amount of Veterans’ Group Life Insurance available to the person under section 1977(a) of this title .
+- **(g)** If a person insured under Servicemembers’ Group Life Insurance elects to receive a benefit under this section and the person’s Servicemembers’ Group Life Insurance is thereafter converted to Veterans’ Group Life Insurance as provided in section 1968(b) of this title, the amount of the benefit paid under this section shall reduce the amount of Veterans’ Group Life Insurance available to the person under section 1977(a) of this title.
 - **(h)** Notwithstanding any other provision of law, the amount of the accelerated death benefit received by a person under this section shall not be considered income or resources for purposes of determining eligibility for or the amount of benefits under any Federal or federally-assisted program or for any other purpose.
 
 ## Source Credit
 
 *(Added [Pub. L. 105–368, title III, § 302(a)(1)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3332](https://www.govinfo.gov/link/statute/112/3332); amended [Pub. L. 111–275, title IV, § 405(a)](https://www.govinfo.gov/link/plaw/111/public/275), Oct. 13, 2010, [124 Stat. 2880](https://www.govinfo.gov/link/statute/124/2880).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (b)(1). Pub. L. 111–275 struck out “reduced by an amount necessary to assure that there is no increase in the actuarial value of the benefit paid, as determined by the Secretary” after “death benefit”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Pub. L. 111–275, title IV, § 405(b), Oct. 13, 2010, 124 Stat. 2880, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to a payment of an accelerated death benefit under section 1980 of title 38, United States Code, made on or after the date of the enactment of this Act [Oct. 13, 2010].”
+Effective Date Section effective 90 days after Nov. 11, 1998, see section 302(c) of Pub. L. 105–368, set out as an Effective Date of 1998 Amendment note under section 1970 of this title.

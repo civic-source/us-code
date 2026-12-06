@@ -3,9 +3,9 @@ title: "Section 202 - Ownership of copyright as distinct from ownership of mater
 usc_title: 17
 usc_section: "202"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 202"
-generated_at: "2026-11-23T21:25:41.709Z"
+generated_at: "2026-12-06T16:16:00.394Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Ownership of a copyright, or of any of the exclusive rights under a copyright, i
 ## Source Credit
 
 *([Pub. L. 94–553, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/553), Oct. 19, 1976, [90 Stat. 2568](https://www.govinfo.gov/link/statute/90/2568).)*
+
+## Notes
+
+Historical and Revision Notes
+house report no. 94–1476 The principle restated in section 202 is a fundamental and important one: that copyright ownership and ownership of a material object in which the copyrighted work is embodied are entirely separate things. Thus, transfer of a material object does not of itself carry any rights under the copyright, and this includes transfer of the copy or phonorecord—the original manuscript, the photographic negative, the unique painting or statue, the master tape recording, etc.—in which the work was first fixed. Conversely, transfer of a copyright does not necessarily require the conveyance of any material object. As a result of the interaction of this section and the provisions of section 204(a) and 301, the bill would change a common law doctrine exemplified by the decision in Pushman v. New York Graphic Society, Inc., 287 N.Y. 302, 39 N.E.2d 249 (1942). Under that doctrine, authors or artists are generally presumed to transfer common law literary property rights when they sell their manuscript or work of art, unless those rights are specifically reserved. This presumption would be reversed under the bill, since a specific written conveyance of rights would be required in order for a sale of any material object to carry with it a transfer of copyright.

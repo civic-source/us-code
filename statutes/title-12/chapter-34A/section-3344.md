@@ -3,15 +3,15 @@ title: "Section 3344 - Time for proposal and adoption of rules"
 usc_title: 12
 usc_section: "3344"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3344"
-generated_at: "2026-11-23T21:25:37.132Z"
+generated_at: "2026-12-06T16:15:56.091Z"
 status: "active"
 ---
 
 # § 3344. Time for proposal and adoption of rules
 
-As appropriate, rules issued under sections 3342 and 3343 of this title shall be proposed not later than 6 months and shall be effective upon adoption in final form not later than 12 months after August 9, 1989 .
+As appropriate, rules issued under sections 3342 and 3343 of this title shall be proposed not later than 6 months and shall be effective upon adoption in final form not later than 12 months after August 9, 1989.
 
 
 ## Source Credit

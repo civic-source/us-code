@@ -3,9 +3,9 @@ title: "Section 599 - Termination of effect of chapter"
 usc_title: 28
 usc_section: "599"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 599"
-generated_at: "2026-11-23T21:26:01.063Z"
+generated_at: "2026-12-06T16:16:16.796Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ This chapter shall cease to be effective five years after the date of the enactm
 ## Source Credit
 
 *(Added [Pub. L. 100–191, § 2](https://www.govinfo.gov/link/plaw/100/public/191), Dec. 15, 1987, [101 Stat. 1306](https://www.govinfo.gov/link/statute/101/1306); amended [Pub. L. 103–270, § 2](https://www.govinfo.gov/link/plaw/103/public/270), June 30, 1994, [108 Stat. 732](https://www.govinfo.gov/link/statute/108/732).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the Independent Counsel Reauthorization Act of 1994, referred to in text, is the date of enactment of Pub. L. 103–270, which was approved June 30, 1994.
+Amendments 1994—Pub. L. 103–270 substituted “1994” for “1987”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–270 applicable with respect to independent counsels appointed before, on, or after June 30, 1994, see section 7(a) of Pub. L. 103–270, set out as an Effective Date of 1994 Amendment; Transition Provisions note under section 591 of this title.
+Effective Date Section effective Dec. 15, 1987, see section 6 of Pub. L. 100–191, set out as a note under section 591 of this title.

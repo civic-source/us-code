@@ -3,9 +3,9 @@ title: "Section 7521 - Actions against administrative law judges"
 usc_title: 5
 usc_section: "7521"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7521"
-generated_at: "2026-11-23T21:25:23.342Z"
+generated_at: "2026-12-06T16:15:41.286Z"
 status: "active"
 ---
 
@@ -18,10 +18,22 @@ status: "active"
   - **(3)** a reduction in grade;
   - **(4)** a reduction in pay; and
   - **(5)** a furlough of 30 days or less;
-    - **(A)** a suspension or removal under section 7532 of this title ;
-    - **(B)** a reduction-in-force action under section 3502 of this title ; or
-    - **(C)** any action initiated under section 1215 of this title .
+
+  but do not include—
+
+  - **(A)** a suspension or removal under section 7532 of this title;
+  - **(B)** a reduction-in-force action under section 3502 of this title; or
+  - **(C)** any action initiated under section 1215 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title II, § 204(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1137](https://www.govinfo.gov/link/statute/92/1137); amended [Pub. L. 101–12, § 9(a)(2)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 35](https://www.govinfo.gov/link/statute/103/35).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7521, Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 528; Pub. L. 95–251, § 2(a)(1), Mar. 27, 1978, 92 Stat. 183, related to removal of an administrative law judge appointed under section 3105 of this title, prior to repeal by Pub. L. 95–454, § 204(a).
+Amendments 1989—Subsec. (b)(C). Pub. L. 101–12 substituted “1215” for “1206”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Amendment by Pub. L. 101–12 effective 90 days following Apr. 10, 1989, see section 11 of Pub. L. 101–12, set out as a note under section 1201 of this title.
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.

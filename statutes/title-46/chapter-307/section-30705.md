@@ -3,27 +3,23 @@ title: "Section 30705 - Seaworthiness"
 usc_title: 46
 usc_section: "30705"
 chapter: 307
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30705"
-generated_at: "2026-11-23T21:26:37.162Z"
+generated_at: "2026-12-06T16:16:49.465Z"
 status: "active"
 ---
 
 # § 30705. Seaworthiness
 
-- **(a)** A carrier may not insert in a bill of lading or shipping document a provision lessening or avoiding its obligation to exercise due diligence to—
+- **(a)** Prohibition.— A carrier may not insert in a bill of lading or shipping document a provision lessening or avoiding its obligation to exercise due diligence to—
   - **(1)** make the vessel seaworthy; and
   - **(2)** properly man, equip, and supply the vessel.
-- **(b)** A provision described in subsection (a) is void.
+- **(b)** Voidness.— A provision described in subsection (a) is void.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30705 | 46 App.:191. | Feb. 13, 1893, ch. 105, § 2 , 27 Stat. 445 . |
+| 30705 | 46 App.:191. | Feb. 13, 1893, ch. 105, § 2, 27 Stat. 445. |
 
-
-Prohibition
-
-Voidness
 
 Historical and Revision Notes
 
@@ -36,3 +32,7 @@ Feb. 13, 1893, ch. 105, § 2
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1516](https://www.govinfo.gov/link/statute/120/1516).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30705 46 App.:191. Feb. 13, 1893, ch. 105, § 2, 27 Stat. 445. In subsection (a), before paragraph (1), the words “transporting merchandise or property from or between ports of the United States of America and foreign ports” are omitted because of section 30702(a) of the revised title. The words “may not” are substituted for “It shall not be lawful . . . to”, the word “provision” is substituted for “covenant or agreement”, and the words “lessening or avoiding its obligation” are substituted for “whereby the obligations . . . shall in any wise be lessened, weakened, or avoided”, to eliminate unnecessary words. In paragraph (1), the words “and capable of performing her intended voyage” are omitted as unnecessary. In paragraph (2), the word “supply” is substituted for “provision, and outfit” to eliminate unnecessary words. The words “or whereby the obligations of the master, officers, agents, or servants to carefully handle and stow her cargo and to care for and properly deliver same” are omitted as covered by section 30704 of the revised title. Subsection (b) is added for clarity and for consistency with section 30704 of the revised title.

@@ -3,9 +3,9 @@ title: "Section 1386 - Definitions"
 usc_title: 22
 usc_section: "1386"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1386"
-generated_at: "2026-11-23T21:25:58.394Z"
+generated_at: "2026-12-06T16:16:13.776Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purposes of this subchapter the term “Philippine Government” shall m
 ## Source Credit
 
 *(July 3, 1946, ch. 536, § 7, [60 Stat. 420](https://www.govinfo.gov/link/statute/60/420).)*
+
+## Notes
+
+Editorial Notes
+References in Text Date of independence, referred to in text, was July 4, 1946 as recognized by 1946 Proc. No. 2695, eff. July 4, 1946, set out as a note under section 1394 of this title.

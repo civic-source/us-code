@@ -3,9 +3,9 @@ title: "Section 1140a - Purpose"
 usc_title: 20
 usc_section: "1140a"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1140a"
-generated_at: "2026-11-23T21:25:47.255Z"
+generated_at: "2026-12-06T16:16:03.631Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is the purpose of this subpart to support model demonstration projects to pro
 ## Source Credit
 
 *([Pub. L. 89–329, title VII, § 761](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title VII, § 709(2)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3362](https://www.govinfo.gov/link/statute/122/3362).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1140a, Pub. L. 89–329, title VII, § 762, as added Pub. L. 105–244, title VII, § 701, Oct. 7, 1998, 112 Stat. 1801, related to authorization of competitive grants, prior to repeal by Pub. L. 110–315, title VII, § 709(2), Aug. 14, 2008, 122 Stat. 3361. A prior section 761 of Pub. L. 89–329 was classified to section 1140 of this title, prior to repeal by Pub. L. 110–315. Another prior section 761 of Pub. L. 89–329 was classified to section 1132g of this title, prior to repeal by Pub. L. 102–325. Another prior section 761 of Pub. L. 89–329 was classified to section 1132d of this title, prior to the general amendment of this subchapter by Pub. L. 96–374.

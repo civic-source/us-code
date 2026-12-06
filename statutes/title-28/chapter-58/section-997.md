@@ -3,9 +3,9 @@ title: "Section 997 - Annual report"
 usc_title: 28
 usc_section: "997"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 997"
-generated_at: "2026-11-23T21:26:01.080Z"
+generated_at: "2026-12-06T16:16:16.826Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Commission shall report annually to the Judicial Conference of the United St
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 217(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2026](https://www.govinfo.gov/link/statute/98/2026).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 12, 1984, see section 235(a)(1)(B)(i) of Pub. L. 98–473, set out as an Effective Date; Savings Provision note under section 3551 of Title 18, Crimes and Criminal Procedure.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section relating to requirement to report annually to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 13 of House Document No. 103–7.

@@ -3,9 +3,9 @@ title: "Section 391 - Federal reserve banks as Government depositaries and fisca
 usc_title: 12
 usc_section: "391"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 391"
-generated_at: "2026-11-23T21:25:36.793Z"
+generated_at: "2026-12-06T16:15:55.624Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The moneys held in the general fund of the Treasury, except the 5 per centum fun
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 15 (par.), [38 Stat. 265](https://www.govinfo.gov/link/statute/38/265); [Pub. L. 90–269, § 2](https://www.govinfo.gov/link/plaw/90/public/269), Mar. 18, 1968, [82 Stat. 50](https://www.govinfo.gov/link/statute/82/50).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of first par. of section 15 of act Dec. 23, 1913. Par. 2 of section 15 and par. 3 of section 15, as added Mar. 4, 1923, ch. 252, title IV, § 406, 42 Stat. 1480, are classified to sections 392 and 393, respectively, of this title.
+Amendments 1968—Pub. L. 90–269 struck out provision which excepted funds provided in this chapter for the redemption of Federal Reserve notes from deposit in Federal reserve banks.

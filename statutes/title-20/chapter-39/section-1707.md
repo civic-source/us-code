@@ -3,9 +3,9 @@ title: "Section 1707 - Population changes without effect, per se, on school popu
 usc_title: 20
 usc_section: "1707"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1707"
-generated_at: "2026-11-23T21:25:47.360Z"
+generated_at: "2026-12-06T16:16:03.701Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When a court of competent jurisdiction determines that a school system is desegr
 ## Source Credit
 
 *([Pub. L. 93–380, title II, § 208](https://www.govinfo.gov/link/plaw/93/public/380), Aug. 21, 1974, [88 Stat. 516](https://www.govinfo.gov/link/statute/88/516).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on and after sixtieth day after Aug. 21, 1974, see section 2(c) of Pub. L. 93–380, set out as a note under section 1221–1 of this title.

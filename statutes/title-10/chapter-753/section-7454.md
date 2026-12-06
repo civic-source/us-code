@@ -3,9 +3,9 @@ title: "Section 7454 - Buildings and grounds: memorial hall; buildings for relig
 usc_title: 10
 usc_section: "7454"
 chapter: 753
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7454"
-generated_at: "2026-11-23T21:25:32.861Z"
+generated_at: "2026-12-06T16:15:51.594Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4354(a) 4354(b) | 10:1125. 10:1126. | July 23, 1892, ch. 237, § 6 , 27 Stat. 263 . |
-|  |  | July 8, 1898, ch. 636 , 30 Stat. 722 . |
+| 4354(a) 4354(b) | 10:1125. 10:1126. | July 23, 1892, ch. 237, § 6, 27 Stat. 263. |
+|  |  | July 8, 1898, ch. 636, 30 Stat. 722. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,11 @@ July 8, 1898, ch. 636
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 245, § 4354; renumbered § 7454, [Pub. L. 115–232, div. A, title VIII, § 808(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4354(a) 4354(b) 10:1125. 10:1126. July 23, 1892, ch. 237, § 6, 27 Stat. 263. July 8, 1898, ch. 636, 30 Stat. 722. In subsection (a), the words “and to prevent the introduction of unworthy subjects into this hall” and “entire” are omitted as surplusage. In subsection (b), the words “in his discretion” and “Government of” are omitted as surplusage. The words “United States” are substituted for the word “Government”.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4354 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

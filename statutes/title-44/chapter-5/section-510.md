@@ -3,9 +3,9 @@ title: "Section 510 - Specifications in advertisements for paper"
 usc_title: 44
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 510"
-generated_at: "2026-11-23T21:26:18.379Z"
+generated_at: "2026-12-06T16:16:34.288Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The advertisements for proposals shall specify the minimum portion of each quali
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1244](https://www.govinfo.gov/link/statute/82/1244).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1954 ed., § 6 (Jan. 12, 1895, ch. 23, § 4, 28 Stat. 601).

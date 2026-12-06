@@ -3,15 +3,15 @@ title: "Section 1403a - Expenditure of bond proceeds for public improvements"
 usc_title: 48
 usc_section: "1403a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1403a"
-generated_at: "2026-11-23T21:26:37.988Z"
+generated_at: "2026-12-06T16:16:48.544Z"
 status: "active"
 ---
 
 # § 1403a. Expenditure of bond proceeds for public improvements
 
-The proceeds of the bond issues or other obligations herein authorized shall be expended only for the public improvements set forth in section 1403 of this title , or for the reduction of the debt created by such bond issue or obligation, unless otherwise authorized by the Congress.
+The proceeds of the bond issues or other obligations herein authorized shall be expended only for the public improvements set forth in section 1403 of this title, or for the reduction of the debt created by such bond issue or obligation, unless otherwise authorized by the Congress.
 
 
 ## Source Credit

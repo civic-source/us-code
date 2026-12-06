@@ -3,9 +3,9 @@ title: "Section 1795 - Congressional findings"
 usc_title: 12
 usc_section: "1795"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1795"
-generated_at: "2026-11-23T21:25:36.960Z"
+generated_at: "2026-12-06T16:15:55.912Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Congress finds that the establishment of a National Credit Union Central Liq
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title III, formerly subch. III, § 301, as added [Pub. L. 95–630, title XVIII, § 1802](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3719](https://www.govinfo.gov/link/statute/92/3719); amended [Pub. L. 96–221, title III, § 309(b)(1)](https://www.govinfo.gov/link/plaw/96/public/221), Mar. 31, 1980, [94 Stat. 149](https://www.govinfo.gov/link/statute/94/149).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 309(b)(1) of Pub. L. 96–221 redesignated subch. III as title III of act June 26, 1934, ch. 750, cited as a credit to this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 95–630, title XVIII, § 1806, Nov. 10, 1978, 92 Stat. 3724, provided that: “This title [enacting this subchapter and amending section 1757 of this title, section 709 of Title 18, Crimes and Criminal Procedure, and section 856 of former Title 31, Money and Finance] shall take effect on October 1, 1979.”
+Short Title For short title of title XVIII of Pub. L. 95–630, Nov. 10, 1978, 92 Stat. 3719, as the “National Credit Union Central Liquidity Facility Act”, see section 1801 of Pub. L. 95–630, set out as a Short Title of 1978 Amendment note under section 1751 of this title.

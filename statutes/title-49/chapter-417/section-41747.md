@@ -1,13 +1,17 @@
 ---
-title: "Section 41747 - Repealed. Pub. L. 112–95, title IV, § 430 , Feb. 14, 2012 , 126 Stat. 100 ]"
+title: "Section 41747 - Repealed. Pub. L. 112–95, title IV, § 430, Feb. 14, 2012, 126 Stat. 100]"
 usc_title: 49
 usc_section: "41747"
 chapter: 417
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41747"
-generated_at: "2026-11-23T21:26:40.867Z"
+generated_at: "2026-12-06T16:16:53.278Z"
 status: "repealed"
 ---
 
-# [§ 41747. Repealed. Pub. L. 112–95, title IV, § 430 , Feb. 14, 2012 , 126 Stat. 100 ]
+# [§ 41747. Repealed. Pub. L. 112–95, title IV, § 430, Feb. 14, 2012, 126 Stat. 100]
 
+
+## Notes
+
+Section, added Pub. L. 108–176, title IV, § 408(a), Dec. 12, 2003, 117 Stat. 2546, related to the EAS local participation program.

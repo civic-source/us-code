@@ -3,9 +3,9 @@ title: "Section 3707 - Adjustable rate mortgages"
 usc_title: 38
 usc_section: "3707"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3707"
-generated_at: "2026-11-23T21:26:16.773Z"
+generated_at: "2026-12-06T16:16:31.659Z"
 status: "active"
 ---
 
@@ -24,8 +24,15 @@ status: "active"
   - **(4)** such other factors as the Secretary finds appropriate.
 - **(d)** The Secretary shall require that the mortgagee make available to the mortgagor, at the time of loan application, a written explanation of the features of the adjustable rate mortgage, including a hypothetical payment schedule that displays the maximum potential increases in monthly payments to the mortgagor over the first five years of the mortgage term.
 
-“Not less frequently than once each year, the Secretary of Veterans Affairs shall issue a publicly available report that—
-
 ## Source Credit
 
 *(Added [Pub. L. 102–547, § 3(a)(1)](https://www.govinfo.gov/link/plaw/102/public/547), Oct. 28, 1992, [106 Stat. 3634](https://www.govinfo.gov/link/statute/106/3634); amended [Pub. L. 103–78, § 7](https://www.govinfo.gov/link/plaw/103/public/78), Aug. 13, 1993, [107 Stat. 769](https://www.govinfo.gov/link/statute/107/769); [Pub. L. 108–454, title IV, § 404](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3616](https://www.govinfo.gov/link/statute/118/3616); [Pub. L. 110–389, title V, § 505(a)](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4176](https://www.govinfo.gov/link/statute/122/4176); [Pub. L. 112–154, title II, § 208](https://www.govinfo.gov/link/plaw/112/public/154), Aug. 6, 2012, [126 Stat. 1179](https://www.govinfo.gov/link/statute/126/1179).)*
+
+## Notes
+
+Editorial Notes
+References in Text The National Housing Act, referred to in subsecs. (a) and (c)(3), is act June 27, 1934, ch. 847, 48 Stat. 1246. Title II of the Act is classified generally to subchapter II (§ 1707 et seq.) of chapter 13 of Title 12, Banks and Banking. Section 251 of the Act is classified to section 1715z–16 of Title 12. For complete classification of this Act to the Code, see section 1701 of Title 12 and Tables.
+Amendments 2012—Subsec. (a). Pub. L. 112–154 substituted “project under this section” for “demonstration project under this section during fiscal years 1993 through 2012”. 2008—Subsec. (a). Pub. L. 110–389 substituted “2012” for “2008”. 2004—Subsec. (a). Pub. L. 108–454 substituted “during fiscal years 1993 through 2008” for “during fiscal years 1993, 1994, and 1995”. 1993—Subsec. (b)(2). Pub. L. 103–78 struck out before semicolon at end “on the anniversary of the date on which the loan was closed”.
+Statutory Notes and Related Subsidiaries
+Annual Report on Document Disclosure and Consumer Education Pub. L. 115–174, title III, § 309(d), May 24, 2018, 132 Stat. 1351, provided that: “Not less frequently than once each year, the Secretary of Veterans Affairs shall issue a publicly available report that— “(1) examines, with respect to loans provided to veterans under chapter 37 of title 38, United States Code— “(A) the refinancing of fixed-rate mortgage loans to adjustable rate mortgage loans; “(B) whether veterans are informed of the risks and disclosures associated with that refinancing; and “(C) whether advertising materials for that refinancing are clear and do not contain misleading statements or assertions; and “(2) includes findings based on any complaints received by veterans and on an ongoing assessment of the refinancing market by the Secretary.”
+Annual Reports on Adjustable Rate Mortgages Guaranteed Under This Section Pub. L. 102–547, § 3(b), Oct. 28, 1992, 106 Stat. 3635, directed Secretary of Veterans Affairs to transmit adjustable rate mortgage report to Committees on Veterans’ Affairs of Senate and House of Representatives no later than Dec. 31, 1993, containing description of project carried out under this section and thereafter to transmit annual reports to such committees with respect to default rates and other information concerning loans guaranteed under this section prior to repeal by Pub. L. 104–110, title II, § 201(b), Feb. 13, 1996, 110 Stat. 770.

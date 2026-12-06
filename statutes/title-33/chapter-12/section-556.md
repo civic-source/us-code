@@ -3,9 +3,9 @@ title: "Section 556 - Printing reports generally"
 usc_title: 33
 usc_section: "556"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 556"
-generated_at: "2026-11-23T21:26:11.315Z"
+generated_at: "2026-12-06T16:16:27.317Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of the Army shall cause the manuscript of the annual report of the
 ## Source Credit
 
 *(Aug. 11, 1888, ch. 860, § 8, [25 Stat. 424](https://www.govinfo.gov/link/statute/25/424); June 13, 1902, ch. 1079, § 1, [32 Stat. 367](https://www.govinfo.gov/link/statute/32/367); Mar. 4, 1913, ch. 144, § 3, [37 Stat. 826](https://www.govinfo.gov/link/statute/37/826); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501); [Pub. L. 113–235, div. H, title I, § 1301(d)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Editorial Notes
+Codification The first paragraph of this section is from act Aug. 11, 1888, popularly known as the “Rivers and Harbors Appropriation Act”. The Mississippi River Commission was created by act June 28, 1879, set out as sections 641, 642, 644, 646, and 647 of this title. The words “and Missouri” which appeared in the original text after “Mississippi” were superseded by the abolition of the Missouri River Commission by act June 13, 1902, ch. 1079, § 1, 32 Stat. 367. The second paragraph of this section is from the last paragraph of section 3 of act Mar. 4, 1913, which superseded a similar provision of act July 25, 1912, ch. 253, 37 Stat. 231. Other parts of said section 3 are set out in section 545 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name “Director of the Government Publishing Office” substituted for “Public Printer” in text on authority of section 1301(d) of Pub. L. 113–235, set out as a note under section 301 of Title 44, Public Printing and Documents. Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Compilation and Printing of Laws Act June 5, 1920, ch. 252, § 6, 41 Stat. 1014, as amended by act Mar. 3, 1925, ch. 467, § 4, 43 Stat. 1190, provided for compilation and printing of laws relating to improvement of rivers and harbors, passed between Mar. 4, 1913, until and including laws of second session of Sixty-eighth Congress.

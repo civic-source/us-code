@@ -1,13 +1,17 @@
 ---
-title: "Section 18388 - Repealed. Pub. L. 116–181, § 2(c)(2) , Oct. 21, 2020 , 134 Stat. 892"
+title: "Section 18388 - Repealed. Pub. L. 116–181, § 2(c)(2), Oct. 21, 2020, 134 Stat. 892"
 usc_title: 42
 usc_section: "18388"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18388"
-generated_at: "2026-11-23T21:26:33.823Z"
+generated_at: "2026-12-06T16:16:46.062Z"
 status: "repealed"
 ---
 
-# § 18388. Repealed. Pub. L. 116–181, § 2(c)(2) , Oct. 21, 2020 , 134 Stat. 892
+# § 18388. Repealed. Pub. L. 116–181, § 2(c)(2), Oct. 21, 2020, 134 Stat. 892
 
+
+## Notes
+
+Section, Pub. L. 111–267, title VIII, § 809, Oct. 11, 2010, 124 Stat. 2834, related to space weather. See chapter 606 of Title 51, National and Commercial Space Programs.

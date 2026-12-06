@@ -3,20 +3,20 @@ title: "Section 8123 - Record of transfer of jurisdiction between Director of Na
 usc_title: 40
 usc_section: "8123"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 8123"
-generated_at: "2026-11-23T21:26:14.911Z"
+generated_at: "2026-12-06T16:16:32.298Z"
 status: "active"
 ---
 
 # § 8123. Record of transfer of jurisdiction between Director of National Park Service and Mayor of District of Columbia
 
-When in accordance with law or mutual legal agreement, spaces or portions of public land are transferred between the jurisdiction of the Director of the National Park Service, as established by the Act of July 1, 1898 (ch. 543, 30 Stat. 570 ), and the Mayor of the District of Columbia, the letters of transfer and acceptance exchanged between them are sufficient authority for the necessary change in the official maps and for record when necessary.
+When in accordance with law or mutual legal agreement, spaces or portions of public land are transferred between the jurisdiction of the Director of the National Park Service, as established by the Act of July 1, 1898 (ch. 543, 30 Stat. 570), and the Mayor of the District of Columbia, the letters of transfer and acceptance exchanged between them are sufficient authority for the necessary change in the official maps and for record when necessary.
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8123 | 40:79. | July 1, 1898, ch. 543, § 5 , 30 Stat. 570 . |
+| 8123 | 40:79. | July 1, 1898, ch. 543, § 5, 30 Stat. 570. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ July 1, 1898, ch. 543, § 5
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1207](https://www.govinfo.gov/link/statute/116/1207).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 8123 40:79. July 1, 1898, ch. 543, § 5, 30 Stat. 570. For transfer of functions from the Chief of Engineers to the Director of the National Park Service, see the revision note under section 8102 of this title. The word “Mayor” is substituted for “Commissioners” [meaning the Board of Commissioners of the District of Columbia] [which subsequently should have been changed to “Commissioner” (meaning the Commissioner of the District of Columbia) rather than “District of Columbia Council” because of section 401 of Reorganization Plan No. 3 of 1967 (eff. Nov. 3, 1967, 81 Stat. 951)] because of section 421 of the District of Columbia Home Rule Act (Public Law 93–198, 87 Stat. 789).
+Editorial Notes
+References in Text The Act of July 1, 1898, referred to in text, is act July 1, 1898, ch. 543, 30 Stat. 570, which enacted sections 60, 75, 78, 79, and 80 of former Title 40, Public Buildings, Property, and Works, and amended section 67 of former Title 40. Sections 60, 67, 75, 78, and 80 of former Title 40 have been omitted from the Code. Section 79 of former Title 40 was repealed and reenacted as this section by Pub. L. 107–217, §§ 1, 6(b), Aug. 21, 2002, 116 Stat. 1062, 1304. For complete classification of this Act to the Code, see Tables.

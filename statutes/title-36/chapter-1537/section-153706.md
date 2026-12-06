@@ -3,9 +3,9 @@ title: "Section 153706 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "153706"
 chapter: 1537
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 153706"
-generated_at: "2026-11-23T21:26:13.697Z"
+generated_at: "2026-12-06T16:16:30.051Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation and its subordinate corps have the exclusive right to use the na
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 153706 | 36:1017. | Sept. 7, 1962 , Pub. L. 87–650, § 17 , 76 Stat. 505 . |
+| 153706 | 36:1017. | Sept. 7, 1962, Pub. L. 87–650, § 17, 76 Stat. 505. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 87–650, § 17
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1429](https://www.govinfo.gov/link/statute/112/1429).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 153706 36:1017. Sept. 7, 1962, Pub. L. 87–650, § 17, 76 Stat. 505. The word “sole” is omitted as included in “exclusive”. The words “the corporation adopts” are substituted for “as have heretofore been used by the Illinois corporation described in section 1018 of this title” for consistency in the revised title. The words “and the right to which may be lawfully transferred to the corporation” are omitted as executed.

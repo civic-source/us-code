@@ -3,15 +3,15 @@ title: "Section 12725 - Notice"
 usc_title: 42
 usc_section: "12725"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12725"
-generated_at: "2026-11-23T21:26:33.545Z"
+generated_at: "2026-12-06T16:16:45.834Z"
 status: "active"
 ---
 
 # § 12725. Notice
 
-The Secretary shall issue regulations to implement the provisions of this subchapter after notice and an opportunity for comment pursuant to section 553 of title 5 . Such regulations shall become effective not later than 180 days after November 28, 1990 .
+The Secretary shall issue regulations to implement the provisions of this subchapter after notice and an opportunity for comment pursuant to section 553 of title 5. Such regulations shall become effective not later than 180 days after November 28, 1990.
 
 
 ## Source Credit

@@ -3,9 +3,9 @@ title: "Section 9204 - Generative adversarial network defined"
 usc_title: 15
 usc_section: "9204"
 chapter: 117
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9204"
-generated_at: "2026-11-23T21:25:40.139Z"
+generated_at: "2026-12-06T16:15:58.771Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In this chapter, the term “generative adversarial network” means, with respe
 ## Source Credit
 
 *([Pub. L. 116–258, § 6](https://www.govinfo.gov/link/plaw/116/public/258), Dec. 23, 2020, [134 Stat. 1152](https://www.govinfo.gov/link/statute/134/1152).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a closing parenthesis.
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 116–258, Dec. 23, 2020, 134 Stat. 1150, known as the Identifying Outputs of Generative Adversarial Networks Act and also as the IOGAN Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 9201 of this title and Tables. This section, referred to in text, was in the original “this paragraph”, and was translated as reading “this section”, meaning section 6 of Pub. L. 116–258, to reflect the probable intent of Congress.

@@ -1,13 +1,19 @@
 ---
-title: "Section 1475 - Repealed. Pub. L. 97–35, title XII, § 1205(c) , Aug. 13, 1981 , 95 Stat. 716"
+title: "Section 1475 - Repealed. Pub. L. 97–35, title XII, § 1205(c), Aug. 13, 1981, 95 Stat. 716"
 usc_title: 15
 usc_section: "1475"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1475"
-generated_at: "2026-11-23T21:25:39.823Z"
+generated_at: "2026-12-06T16:15:58.418Z"
 status: "repealed"
 ---
 
-# § 1475. Repealed. Pub. L. 97–35, title XII, § 1205(c) , Aug. 13, 1981 , 95 Stat. 716
+# § 1475. Repealed. Pub. L. 97–35, title XII, § 1205(c), Aug. 13, 1981, 95 Stat. 716
 
+
+## Notes
+
+Section, Pub. L. 91–601, § 6, Dec. 30, 1970, 84 Stat. 1672, provided for appointment of a technical advisory committee to assist the Secretary in carrying out the purposes of the Poison Prevention Packaging Act of 1970.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Aug. 13, 1981, see section 1215 of Pub. L. 97–35, set out as an Effective Date of 1981 Amendment note under section 2052 of this title.

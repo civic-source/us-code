@@ -3,9 +3,9 @@ title: "Section 402 - Definitions"
 usc_title: 29
 usc_section: "402"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 402"
-generated_at: "2026-11-23T21:26:02.180Z"
+generated_at: "2026-12-06T16:16:17.637Z"
 status: "active"
 ---
 
@@ -14,8 +14,8 @@ status: "active"
 For the purposes of this chapter—
 
 - **(a)** “Commerce” means trade, traffic, commerce, transportation, transmission, or communication among the several States or between any State and any place outside thereof.
-- **(b)** “State” includes any State of the United States, the District of Columbia, Puerto Rico, the Virgin Islands, American Samoa, Guam, Wake Island, the Canal Zone, and Outer Continental Shelf lands defined in the Outer Continental Shelf Lands Act [ 43 U.S.C. 1331 et seq.].
-- **(c)** “Industry affecting commerce” means any activity, business, or industry in commerce or in which a labor dispute would hinder or obstruct commerce or the free flow of commerce and includes any activity or industry “affecting commerce” within the meaning of the Labor Management Relations Act, 1947, as amended [ 29 U.S.C. 141 et seq.], or the Railway Labor Act, as amended [ 45 U.S.C. 151 et seq.].
+- **(b)** “State” includes any State of the United States, the District of Columbia, Puerto Rico, the Virgin Islands, American Samoa, Guam, Wake Island, the Canal Zone, and Outer Continental Shelf lands defined in the Outer Continental Shelf Lands Act [43 U.S.C. 1331 et seq.].
+- **(c)** “Industry affecting commerce” means any activity, business, or industry in commerce or in which a labor dispute would hinder or obstruct commerce or the free flow of commerce and includes any activity or industry “affecting commerce” within the meaning of the Labor Management Relations Act, 1947, as amended [29 U.S.C. 141 et seq.], or the Railway Labor Act, as amended [45 U.S.C. 151 et seq.].
 - **(d)** “Person” includes one or more individuals, labor organizations, partnerships, associations, corporations, legal representatives, mutual companies, joint-stock companies, trusts, unincorporated organizations, trustees, trustees in cases under title 11, or receivers.
 - **(e)** “Employer” means any employer or any group or association of employers engaged in an industry affecting commerce (1) which is, with respect to employees engaged in an industry affecting commerce, an employer within the meaning of any law of the United States relating to the employment of any employees or (2) which may deal with any labor organization concerning grievances, labor disputes, wages, rates of pay, hours of employment, or conditions of work, and includes any person acting directly or indirectly as an employer or as an agent of an employer in relation to an employee but does not include the United States or any corporation wholly owned by the Government of the United States or any State or political subdivision thereof.
 - **(f)** “Employee” means any individual employed by an employer, and includes any individual whose work has ceased as a consequence of, or in connection with, any current labor dispute or because of any unfair labor practice or because of exclusion or expulsion from a labor organization in any manner or for any reason inconsistent with the requirements of this chapter.
@@ -23,7 +23,7 @@ For the purposes of this chapter—
 - **(h)** “Trusteeship” means any receivership, trusteeship, or other method of supervision or control whereby a labor organization suspends the autonomy otherwise available to a subordinate body under its constitution or bylaws.
 - **(i)** “Labor organization” means a labor organization engaged in an industry affecting commerce and includes any organization of any kind, any agency, or employee representation committee, group, association, or plan so engaged in which employees participate and which exists for the purpose, in whole or in part, of dealing with employers concerning grievances, labor disputes, wages, rates of pay, hours, or other terms or conditions of employment, and any conference, general committee, joint or system board, or joint council so engaged which is subordinate to a national or international labor organization, other than a State or local central body.
 - **(j)** A labor organization shall be deemed to be engaged in an industry affecting commerce if it—
-  - **(1)** is the certified representative of employees under the provisions of the National Labor Relations Act, as amended [ 29 U.S.C. 151 et seq.], or the Railway Labor Act, as amended [ 45 U.S.C. 151 et seq.]; or
+  - **(1)** is the certified representative of employees under the provisions of the National Labor Relations Act, as amended [29 U.S.C. 151 et seq.], or the Railway Labor Act, as amended [45 U.S.C. 151 et seq.]; or
   - **(2)** although not certified, is a national or international labor organization or a local labor organization recognized or acting as the representative of employees of an employer or employers engaged in an industry affecting commerce; or
   - **(3)** has chartered a local labor organization or subsidiary body which is representing or actively seeking to represent employees of employers within the meaning of paragraph (1) or (2); or
   - **(4)** has been chartered by a labor organization representing or actively seeking to represent employees within the meaning of paragraph (1) or (2) as the local or subordinate body through which such employees may enjoy membership or become affiliated with such labor organization; or
@@ -40,3 +40,11 @@ For the purposes of this chapter—
 ## Source Credit
 
 *([Pub. L. 86–257, § 3](https://www.govinfo.gov/link/plaw/86/public/257), Sept. 14, 1959, [73 Stat. 520](https://www.govinfo.gov/link/statute/73/520); [Pub. L. 95–598, title III, § 320](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2678](https://www.govinfo.gov/link/statute/92/2678).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in the opening phrase, was in the original “titles I, II, III, IV, V (except section 505), and VI of this Act”, which reference includes those sections of the Act which are classified principally to this chapter. For complete classification of such titles to the Code, see Tables. For definition of Canal Zone, referred to in subsec. (b), see section 3602(b) of Title 22, Foreign Relations and Intercourse. The Outer Continental Shelf Lands Act, referred to in subsec. (b), is act Aug. 7, 1953, ch. 345, 67 Stat. 462, which is classified generally to subchapter III (§ 1331 et seq.) of chapter 29 of Title 43, Public Lands. For complete classification of this Act to the Code, see Short Title note set out under section 1301 of Title 43 and Tables. The Labor Management Relations Act, 1947, referred to in subsec. (c), is act June 23, 1947, ch. 120, 61 Stat. 136, which is classified principally to chapter 7 (§ 141 et seq.) of this title. For complete classification of this Act to the Code, see section 141 of this title and Tables. This chapter, referred to in subsec. (f), was in the original “this Act”, meaning Pub. L. 86–257, Sept. 14, 1959, 73 Stat. 519, known as the Labor-Management Reporting and Disclosure Act of 1959, which enacted this chapter, amended sections 153, 158, 159, 160, 164, 186, and 187 of this title, and enacted provisions set out as notes under sections 153, 158, and 481 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 401 of this title and Tables. The Railway Labor Act, referred to in subsecs. (c) and (j)(1), is act May 20, 1926, ch. 347, 44 Stat. 577, which is classified principally to chapter 8 (§ 151 et seq.) of Title 45, Railroads. For complete classification of this Act to the Code, see section 151 of Title 45 and Tables. The National Labor Relations Act, referred to in subsec. (j)(1), is act July 5, 1935, ch. 372, 49 Stat. 452, which is classified generally to subchapter II (§ 151 et seq.) of chapter 7 of this title. For complete classification of this Act to the Code, see section 167 of this title and Tables.
+Amendments 1978—Subsec. (d). Pub. L. 95–598 substituted “cases under title 11” for “bankruptcy”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–598 effective Oct. 1, 1979, see section 402(a) of Pub. L. 95–598, set out as an Effective Date note preceding section 101 of Title 11, Bankruptcy.

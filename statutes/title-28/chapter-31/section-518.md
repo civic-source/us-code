@@ -3,9 +3,9 @@ title: "Section 518 - Conduct and argument of cases"
 usc_title: 28
 usc_section: "518"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 518"
-generated_at: "2026-11-23T21:26:01.048Z"
+generated_at: "2026-12-06T16:16:16.767Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 309 . | R.S. § 359. |
+|  | 5 U.S.C. 309. | R.S. § 359. |
 
 
 Historical and Revision Notes
@@ -26,3 +26,13 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 613](https://www.govinfo.gov/link/statute/80/613); amended [Pub. L. 96–417, title V, § 503](https://www.govinfo.gov/link/plaw/96/public/417), Oct. 10, 1980, [94 Stat. 1743](https://www.govinfo.gov/link/statute/94/1743); [Pub. L. 97–164, title I, § 117](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 32](https://www.govinfo.gov/link/statute/96/32); [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 309. R.S. § 359. The words “and writs of error” are omitted on authority of the Act of Jan. 31, 1928, ch. 14, § 1, 45 Stat. 54. The word “considers” is substituted for “deems”.
+Editorial Notes
+Amendments 1992—Subsec. (a). Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1982—Subsec. (a). Pub. L. 97–164 substituted “United States Claims Court or in the United States Court of Appeals for the Federal Circuit” for “Court of Claims”. 1980—Subsec. (a). Pub. L. 96–417 required the Attorney General and the Solicitor General to conduct and argue suits in the Court of International Trade.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of this title.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–417 effective Nov. 1, 1980, and applicable with respect to civil actions pending on or commenced on or after such date, see section 701(a) of Pub. L. 96–417, set out as a note under section 251 of this title.

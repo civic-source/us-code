@@ -3,9 +3,9 @@ title: "Section 501 - Rules and regulations"
 usc_title: 38
 usc_section: "501"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 501"
-generated_at: "2026-11-23T21:26:16.555Z"
+generated_at: "2026-12-06T16:16:31.295Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 386](https://www.govinfo.gov/link/statute/105/386).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 501 was renumbered section 1501 of this title. Provisions similar to those in this section were contained in sections 210(c)(1) and 223(a), (b) of this title prior to repeal by Pub. L. 102–83, § 2(a).

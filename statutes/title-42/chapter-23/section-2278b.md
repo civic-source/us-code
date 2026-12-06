@@ -3,9 +3,9 @@ title: "Section 2278b - Photographing, etc., of Commission installations; penalt
 usc_title: 42
 usc_section: "2278b"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2278b"
-generated_at: "2026-11-23T21:26:32.388Z"
+generated_at: "2026-12-06T16:16:44.852Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 It shall be an offense, punishable by a fine of not more than $1,000 or imprisonment for not more than one year, or both—
 
-  - **(1)** to make any photograph, sketch, picture, drawing, map or graphical representation, while present on property subject to the jurisdiction, administration or in the custody of the Commission, of any installations or equipment designated by the President as requiring protection against the general dissemination of information relative thereto, in the interest of the common defense and security, without first obtaining the permission of the Commission, and promptly submitting the product obtained to the Commission for inspection or such other action as may be deemed necessary; or
-  - **(2)** to use or permit the use of an aircraft or any contrivance used, or designed for navigation or flight in air, for the purpose of making a photograph, sketch, picture, drawing, map or graphical representation of any installation or equipment designated by the President as provided in the preceding paragraph, unless authorized by the Commission.
+- **(1)** to make any photograph, sketch, picture, drawing, map or graphical representation, while present on property subject to the jurisdiction, administration or in the custody of the Commission, of any installations or equipment designated by the President as requiring protection against the general dissemination of information relative thereto, in the interest of the common defense and security, without first obtaining the permission of the Commission, and promptly submitting the product obtained to the Commission for inspection or such other action as may be deemed necessary; or
+- **(2)** to use or permit the use of an aircraft or any contrivance used, or designed for navigation or flight in air, for the purpose of making a photograph, sketch, picture, drawing, map or graphical representation of any installation or equipment designated by the President as provided in the preceding paragraph, unless authorized by the Commission.
 
 ## Source Credit
 

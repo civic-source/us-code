@@ -3,15 +3,15 @@ title: "Section 1213 - Authorization of appropriations"
 usc_title: 16
 usc_section: "1213"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1213"
-generated_at: "2026-11-23T21:25:51.837Z"
+generated_at: "2026-12-06T16:16:07.454Z"
 status: "active"
 ---
 
 # § 1213. Authorization of appropriations
 
-For the purpose of carrying out the provisions of this chapter, there is authorized to be appropriated for the period commencing on September 26, 1970 , and ending June 30, 1975 , not to exceed $4,500,000.
+For the purpose of carrying out the provisions of this chapter, there is authorized to be appropriated for the period commencing on September 26, 1970, and ending June 30, 1975, not to exceed $4,500,000.
 
 
 ## Source Credit

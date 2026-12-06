@@ -3,9 +3,9 @@ title: "Section 162a - Gross salary of Library of Congress employees"
 usc_title: 2
 usc_section: "162a"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 162a"
-generated_at: "2026-11-23T21:25:21.139Z"
+generated_at: "2026-12-06T16:15:39.470Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Hereafter the gross salary of any position in the Library which is augmented by 
 ## Source Credit
 
 *(June 22, 1949, ch. 235, § 101, [63 Stat. 226](https://www.govinfo.gov/link/statute/63/226); Oct. 28, 1949, ch. 782, title XI, § 1106(a), [63 Stat. 972](https://www.govinfo.gov/link/statute/63/972).)*
+
+## Notes
+
+Editorial Notes
+Codification “Chapter 51 and subchapter III of chapter 53 of title 5” substituted in text for “the Classification Act of 1949” on authority of section 7(b) of Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 631, section 1 of which enacted Title 5, Government Organization and Employees.
+Amendments 1949—Act Oct. 28, 1949, substituted “Classification Act of 1949” for “Classification Act of 1923”.
+Statutory Notes and Related Subsidiaries
+Repeals Act Oct. 28, 1949, ch. 782, cited as a credit to this section, was repealed (subject to a savings clause) by Pub. L. 89–554, Sept. 6, 1966, § 8, 80 Stat. 632, 655.

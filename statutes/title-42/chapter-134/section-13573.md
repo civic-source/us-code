@@ -3,19 +3,19 @@ title: "Section 13573 - Generation projects"
 usc_title: 42
 usc_section: "13573"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13573"
-generated_at: "2026-11-23T21:26:33.619Z"
+generated_at: "2026-12-06T16:16:45.882Z"
 status: "active"
 ---
 
 # § 13573. Generation projects
 
-- **(a)** Projects supported under section 13572(a)(1) of this title may include—
+- **(a)** Eligible projects Projects supported under section 13572(a)(1) of this title may include—
   - **(1)** equipment or processes previously supported by a Department of Energy program;
   - **(2)** advanced combustion equipment and processes that the Secretary determines will be cost-effective and could substantially contribute to meeting environmental or energy needs, including gasification, gasification fuel cells, gasification coproduction, oxidation combustion techniques, ultra-supercritical boilers, and chemical looping; and
   - **(3)** hybrid gasification/combustion systems, including systems integrating fuel cells with gasification or combustion units.
-- **(b)** The Secretary shall establish criteria for the selection of generation projects under section 13572(a)(1) of this title . The Secretary may modify the criteria as appropriate to reflect improvements in equipment, except that the criteria shall not be modified to be less stringent. The selection criteria shall include—
+- **(b)** Criteria The Secretary shall establish criteria for the selection of generation projects under section 13572(a)(1) of this title. The Secretary may modify the criteria as appropriate to reflect improvements in equipment, except that the criteria shall not be modified to be less stringent. The selection criteria shall include—
   - **(1)** prioritization of projects whose installation is likely to result in significant air quality improvements in nonattainment air quality areas;
   - **(2)** prioritization of projects whose installation is likely to result in lower emission rates of pollution;
   - **(3)** prioritization of projects that result in the repowering or replacement of older, less efficient units;
@@ -24,20 +24,30 @@ status: "active"
     - **(A)** 40 percent for coal of more than 9,000 Btu per pound based on higher heating values;
     - **(B)** 38 percent for coal of 7,000 to 9,000 Btu per pound passed on higher heating values; and
     - **(C)** 36 percent for coal of less than 7,000 Btu per pound based on higher heating values;
+
+    except that energy used for coproduction or cogeneration shall not be counted in calculating the thermal efficiency under this paragraph; and
+
   - **(6)** equipment and processes beginning in 2012 and 2013 that are projected to achieve a thermal efficiency of—
     - **(A)** 45 percent for coal of more than 9,000 Btu per pound based on higher heating values;
     - **(B)** 44 percent for coal of 7,000 to 9,000 Btu per pound passed on higher heating values; and
     - **(C)** 40 percent for coal of less than 7,000 Btu per pound based on higher heating values;
-- **(c)** In carrying out the program under section 13572(a)(1) of this title , the Secretary shall ensure, to the extent practicable, that—
+
+    except that energy used for coproduction or cogeneration shall not be counted in calculating the thermal efficiency under this paragraph.
+
+- **(c)** Program balance and priority In carrying out the program under section 13572(a)(1) of this title, the Secretary shall ensure, to the extent practicable, that—
   - **(1)** between 25 percent and 75 percent of the projects supported are for the sole purpose of electrical generation; and
   - **(2)** priority is given to projects that use electrical generation equipment and processes that have been developed and demonstrated and applied in actual production of electricity, but are not yet cost-competitive, and that achieve greater efficiency and environmental performance.
-- **(d)** There are authorized to be appropriated to the Secretary to carry out section 13572(a)(1) of this title —
+- **(d)** Authorization of appropriations There are authorized to be appropriated to the Secretary to carry out section 13572(a)(1) of this title—
   - **(1)** $250,000,000 for fiscal year 2007;
   - **(2)** $350,000,000 for fiscal year 2008;
   - **(3)** $400,000,000 for each of fiscal years 2009 through 2012; and
   - **(4)** $300,000,000 for fiscal year 2013.
-- **(e)** No technology, or level of emission reduction, shall be treated as adequately demonstrated for purpose 1 1 So in original. Probably should be “purposes”. of section 7411 of this title , achievable for purposes of section 7479 of this title , or achievable in practice for purposes of section 7501 of this title solely by reason of the use of such technology, or the achievement of such emission reduction, by one or more facilities receiving assistance under section 13572(a)(1) of this title .
+- **(e)** Applicability No technology, or level of emission reduction, shall be treated as adequately demonstrated for purpose 1 1 So in original. Probably should be “purposes”. of section 7411 of this title, achievable for purposes of section 7479 of this title, or achievable in practice for purposes of section 7501 of this title solely by reason of the use of such technology, or the achievement of such emission reduction, by one or more facilities receiving assistance under section 13572(a)(1) of this title.
 
 ## Source Credit
 
 *([Pub. L. 102–486, title XXXI, § 3103](https://www.govinfo.gov/link/plaw/102/public/486), as added [Pub. L. 109–58, title IV, § 421(a)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 758](https://www.govinfo.gov/link/statute/119/758).)*
+
+## Notes
+
+1 So in original. Probably should be “purposes”.

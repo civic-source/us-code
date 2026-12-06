@@ -3,9 +3,9 @@ title: "Section 1320 - Geological Survey: distribution of publications to public
 usc_title: 44
 usc_section: "1320"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1320"
-generated_at: "2026-11-23T21:26:18.390Z"
+generated_at: "2026-12-06T16:16:34.299Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Director of the Geological Survey shall distribute to public libraries that 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1269](https://www.govinfo.gov/link/statute/82/1269).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 262 (Mar. 3, 1903, ch. 1007, § 1, 32 Stat. 1146).
+Statutory Notes and Related Subsidiaries
+Change of Name Geological Survey redesignated United States Geological Survey by provision of title I of Pub. L. 102–154, set out as a note under section 31 of Title 43, Public Lands.

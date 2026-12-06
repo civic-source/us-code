@@ -3,9 +3,9 @@ title: "Section 2502 - Purposes"
 usc_title: 19
 usc_section: "2502"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2502"
-generated_at: "2026-11-23T21:25:42.813Z"
+generated_at: "2026-12-06T16:16:01.684Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 The purposes of this Act are—
 
-  - **(1)** to approve and implement the trade agreements negotiated under the Trade Act of 1974 [ 19 U.S.C. 2101 et seq.];
-  - **(2)** to foster the growth and maintenance of an open world trading system;
-  - **(3)** to expand opportunities for the commerce of the United States in international trade; and
-  - **(4)** to improve the rules of international trade and to provide for the enforcement of such rules, and for other purposes.
+- **(1)** to approve and implement the trade agreements negotiated under the Trade Act of 1974 [19 U.S.C. 2101 et seq.];
+- **(2)** to foster the growth and maintenance of an open world trading system;
+- **(3)** to expand opportunities for the commerce of the United States in international trade; and
+- **(4)** to improve the rules of international trade and to provide for the enforcement of such rules, and for other purposes.
 
 ## Source Credit
 
 *([Pub. L. 96–39, § 1(c)](https://www.govinfo.gov/link/plaw/96/public/39), July 26, 1979, [93 Stat. 146](https://www.govinfo.gov/link/statute/93/146).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in provision preceding par. (1), is Pub. L. 96–39, July 26, 1979, 93 Stat. 144, known as the Trade Agreements Act of 1979. For complete classification of this Act to the Code, see References in Text note set out under section 2501 of this title and Tables. The Trade Act of 1974, referred to in par. (1), is Pub. L. 93–618, Jan. 3, 1975, 88 Stat. 1978, which is classified principally to chapter 12 (§ 2101 et seq.) of this title. For complete classification of this Act to the Code, see References in Text note set out under section 2101 of this title and Tables.

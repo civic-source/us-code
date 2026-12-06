@@ -3,9 +3,9 @@ title: "Section 221 - Establishment; boundaries"
 usc_title: 16
 usc_section: "221"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 221"
-generated_at: "2026-11-23T21:25:51.392Z"
+generated_at: "2026-12-06T16:16:06.897Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There is reserved and withdrawn from settlement, occupancy, or disposal under th
 ## Source Credit
 
 *(Feb. 26, 1919, ch. 44, § 1, [40 Stat. 1175](https://www.govinfo.gov/link/statute/40/1175).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 93–620, § 1, Jan. 3, 1975, 88 Stat. 2089, provided that: “This act [enacting sections 228a to 228j of this title, amending section 227 of this title, and repealing section 223 of this title] may be cited as the ‘Grand Canyon National Park Enlargement Act’.”
+Study of Air Traffic Over Grand Canyon Pub. L. 102–581, title I, § 134, Oct. 31, 1992, 106 Stat. 4887, provided that the Administrator of the Federal Aviation Administration, in consultation with the Director of the National Park Service, the State of Arizona, the State of Nevada, the Clark County Department of Aviation, affected Indian tribes, and the general public, would conduct a study and submit a management plan on increased air traffic over Grand Canyon National Park.

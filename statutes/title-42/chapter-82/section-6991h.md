@@ -3,20 +3,20 @@ title: "Section 6991h - Study of underground storage tanks"
 usc_title: 42
 usc_section: "6991h"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6991h"
-generated_at: "2026-11-23T21:26:33.039Z"
+generated_at: "2026-12-06T16:16:45.394Z"
 status: "active"
 ---
 
 # § 6991h. Study of underground storage tanks
 
-- **(a)** Not later than twelve months after November 8, 1984 , the Administrator shall complete a study of underground storage tanks used for the storage of regulated substances defined in section 6991(7)(B) of this title .
-- **(b)** Not later than thirty-six months after November 8, 1984 , the Administrator shall complete a study of all other underground storage tanks.
-- **(c)** The studies under subsections (a) and (b) shall include an assessment of the ages, types (including methods of manufacture, coatings, protection systems, the compatibility of the construction materials and the installation methods) and locations (including the climate of the locations) of such tanks; soil conditions, water tables, and the hydrogeology of tank locations; the relationship between the foregoing factors and the likelihood of releases from underground storage tanks; the effectiveness and costs of inventory systems, tank testing, and leak detection systems; and such other factors as the Administrator deems appropriate.
-- **(d)** Not later than thirty-six months after November 8, 1984 , the Administrator shall conduct a study regarding the tanks referred to in subparagraphs (A) and (B) of section 6991(10) of this title . Such study shall include estimates of the number and location of such tanks and an analysis of the extent to which there may be releases or threatened releases from such tanks into the environment.
-- **(e)** Upon completion of the studies authorized by this section, the Administrator shall submit reports to the President and to the Congress containing the results of the studies and recommendations respecting whether or not such tanks should be subject to the preceding provisions of this subchapter.
-- **(f)**
+- **(a)** Petroleum tanks Not later than twelve months after November 8, 1984, the Administrator shall complete a study of underground storage tanks used for the storage of regulated substances defined in section 6991(7)(B) of this title.
+- **(b)** Other tanks Not later than thirty-six months after November 8, 1984, the Administrator shall complete a study of all other underground storage tanks.
+- **(c)** Elements of studies The studies under subsections (a) and (b) shall include an assessment of the ages, types (including methods of manufacture, coatings, protection systems, the compatibility of the construction materials and the installation methods) and locations (including the climate of the locations) of such tanks; soil conditions, water tables, and the hydrogeology of tank locations; the relationship between the foregoing factors and the likelihood of releases from underground storage tanks; the effectiveness and costs of inventory systems, tank testing, and leak detection systems; and such other factors as the Administrator deems appropriate.
+- **(d)** Farm and heating oil tanks Not later than thirty-six months after November 8, 1984, the Administrator shall conduct a study regarding the tanks referred to in subparagraphs (A) and (B) of section 6991(10) of this title. Such study shall include estimates of the number and location of such tanks and an analysis of the extent to which there may be releases or threatened releases from such tanks into the environment.
+- **(e)** Reports Upon completion of the studies authorized by this section, the Administrator shall submit reports to the President and to the Congress containing the results of the studies and recommendations respecting whether or not such tanks should be subject to the preceding provisions of this subchapter.
+- **(f)** Reimbursement
   - **(1)** If any owner or operator (excepting an agency, department, or instrumentality of the United States Government, a State or a political subdivision thereof) shall incur costs, including the loss of business opportunity, due to the closure or interruption of operation of an underground storage tank solely for the purpose of conducting studies authorized by this section, the Administrator shall provide such person fair and equitable reimbursement for such costs.
   - **(2)** All claims for reimbursement shall be filed with the Administrator not later than ninety days after the closure or interruption which gives rise to the claim.
   - **(3)** Reimbursements made under this section shall be from funds appropriated by the Congress pursuant to the authorization contained in section 6916(g) 1 1 See References in Text note below. of this title.
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 9009](https://www.govinfo.gov/link/plaw/89/public/272), as added [Pub. L. 98–616, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/98/public/616), Nov. 8, 1984, [98 Stat. 3287](https://www.govinfo.gov/link/statute/98/3287); amended [Pub. L. 109–58, title XV, § 1532(b)(3)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 1105](https://www.govinfo.gov/link/statute/119/1105).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 6916(g) of this title, referred to in subsec. (f)(3), probably means section 6916(f) of this title which authorizes appropriations for this subchapter. There is no subsec. (g) of section 6916.
+Amendments 2005—Subsec. (a). Pub. L. 109–58, § 1532(b)(3)(A), substituted “6991(7)(B)” for “6991(2)(B)”. Subsec. (d). Pub. L. 109–58, § 1532(b)(3)(B), substituted “subparagraphs (A) and (B) of section 6991(10)” for “section 6991(1)(A) and (B)”.

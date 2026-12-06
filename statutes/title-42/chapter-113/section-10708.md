@@ -3,9 +3,9 @@ title: "Section 10708 - Administrative provisions"
 usc_title: 42
 usc_section: "10708"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10708"
-generated_at: "2026-11-23T21:26:33.383Z"
+generated_at: "2026-12-06T16:16:45.710Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–620, title II, § 209](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3344](https://www.govinfo.gov/link/statute/98/3344); [Pub. L. 100–702, title VI, § 606](https://www.govinfo.gov/link/plaw/100/public/702), Nov. 19, 1988, [102 Stat. 4653](https://www.govinfo.gov/link/statute/102/4653).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title II of Pub. L. 98–620, Nov. 8, 1984, 98 Stat. 3336, known as the State Justice Institute Act of 1984, which is classified principally to this chapter. For complete classification of title II to the Code, see Short Title note set out under section 10701 of this title and Tables.
+Amendments 1988—Pub. L. 100–702 substituted “Administrative provisions” for “Special procedures” in section catchline, and amended text generally, changing structure of section from a single unlettered paragraph to one consisting of subsecs. (a) and (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1985, see section 216 of Pub. L. 98–620, set out as a note under section 10701 of this title.

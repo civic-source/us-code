@@ -3,15 +3,15 @@ title: "Section 2902 - Property management"
 usc_title: 39
 usc_section: "2902"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2902"
-generated_at: "2026-11-23T21:26:12.778Z"
+generated_at: "2026-12-06T16:16:28.915Z"
 status: "active"
 ---
 
 # § 2902. Property management
 
-- **(a)** The Postal Service—
+- **(a)** In General.— The Postal Service—
   - **(1)** shall maintain adequate inventory controls and accountability systems for postal property;
   - **(2)** shall develop current and future workforce projections so as to have the capacity to assess the needs of the Postal Service workforce regarding the use of property;
   - **(3)** may develop a 5-year management template that—
@@ -32,12 +32,13 @@ status: "active"
       - **(vii)** the number of postal employees, contractor employees, and functions housed at the property;
       - **(viii)** the extent to which the mission of the Postal Service is dependent on the property; and
       - **(ix)** the estimated amount of capital expenditures projected to maintain and operate the property over each of the next 5 years after the date of enactment of this chapter.
-- **(b)** Nothing in subsection (a)(4)(B) shall be construed to require the Postal Service to obtain an appraisal of postal property.
-
-In General
-
-Rule of Construction
+- **(b)** Rule of Construction.— Nothing in subsection (a)(4)(B) shall be construed to require the Postal Service to obtain an appraisal of postal property.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–318, § 4(a)](https://www.govinfo.gov/link/plaw/114/public/318), Dec. 16, 2016, [130 Stat. 1613](https://www.govinfo.gov/link/statute/130/1613).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this chapter, referred to in subsec. (a)(4)(B)(ix), is the date of enactment of Pub. L. 114–318, which was approved Dec. 16, 2016.

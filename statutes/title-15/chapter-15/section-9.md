@@ -3,9 +3,9 @@ title: "Section 9 - Reimbursement of corporation from funds of Government agenci
 usc_title: 15
 usc_section: "9"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:39.735Z"
+generated_at: "2026-12-06T16:15:58.328Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Full reimbursement shall be made to the Commodity Credit Corporation for service
 ## Source Credit
 
 *(July 16, 1943, ch. 241, § 4, [57 Stat. 566](https://www.govinfo.gov/link/statute/57/566).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Lend-Lease Administration and Board of Economic Warfare, referred to in text, consolidated with Foreign Economic Administration by Ex. Ord. No. 9380, Sept. 25, 1943. Foreign Economic Administration subsequently terminated and functions of Lend-Lease Administration and Board of Economic Warfare transferred to Department of State pursuant to Ex. Ord. No. 9630, Sept. 27, 1945, 10 F.R. 12245, as amended by Ex. Ord. No. 9730, May 27, 1946, 11 F.R. 5777.
+Exceptions From Transfer of Functions For exception of functions of corporations of Department of Agriculture from transfer of functions to Secretary of Agriculture by Reorg. Plan No. 2 of 1953, see Exceptions From Transfer of Functions note set out under section 712a of this title.
+Abolition of Reconstruction Finance Corporation Section 6(a) of Reorg. Plan No. 1 of 1957, eff. June 30, 1957, 22 F.R. 4633, 71 Stat. 647, set out as a note under section 601 of this title, abolished Reconstruction Finance Corporation.

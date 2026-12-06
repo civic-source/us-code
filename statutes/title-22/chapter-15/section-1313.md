@@ -3,11 +3,16 @@ title: "Section 1313 - Omitted"
 usc_title: 22
 usc_section: "1313"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1313"
-generated_at: "2026-11-23T21:25:58.393Z"
+generated_at: "2026-12-06T16:16:13.773Z"
 status: "omitted"
 ---
 
 # §§ 1311 to 1313. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1311, act Apr. 30, 1946, ch. 244, title III, § 321, 60 Stat. 150, which related to equality in internal taxes for United States products coming into the Philippines, was omitted on authority of section 1291(b)(1) of this title which provided that this subchapter be effective until the expiration of the revised agreement between the United States and the Republic of the Philippines which occurred on July 4, 1974. Section 1312, act Apr. 30, 1946, ch. 244, title III, § 322, 60 Stat. 150, prohibited export taxes by the Philippines on articles exported to the United States. See note above for section 1311 of this title. Section 1313, act Apr. 30, 1946, ch. 244, title III, § 323, 60 Stat. 150, provided an exemption from taxes for articles for official use of the United States Government. See note above for section 1311 of this title.

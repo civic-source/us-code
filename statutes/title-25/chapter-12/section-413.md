@@ -3,17 +3,22 @@ title: "Section 413 - Fees to cover cost of work performed for Indians"
 usc_title: 25
 usc_section: "413"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 413"
-generated_at: "2026-11-23T21:25:54.576Z"
+generated_at: "2026-12-06T16:16:10.032Z"
 status: "active"
 ---
 
 # § 413. Fees to cover cost of work performed for Indians
 
-The Secretary of the Interior is hereby authorized, in his discretion, and under such rules and regulations as he may prescribe, to collect reasonable fees to cover the cost of any and all work performed for Indian tribes or for individual Indians, to be paid by vendees, lessees, or assignees, or deducted from the proceeds of sale, leases, or other sources of revenue: Provided , That the amounts so collected shall be covered into the Treasury as miscellaneous receipts, except when the expenses of the work are paid from Indian tribal funds, in which event they shall be credited to such funds.
+The Secretary of the Interior is hereby authorized, in his discretion, and under such rules and regulations as he may prescribe, to collect reasonable fees to cover the cost of any and all work performed for Indian tribes or for individual Indians, to be paid by vendees, lessees, or assignees, or deducted from the proceeds of sale, leases, or other sources of revenue: Provided, That the amounts so collected shall be covered into the Treasury as miscellaneous receipts, except when the expenses of the work are paid from Indian tribal funds, in which event they shall be credited to such funds.
 
 
 ## Source Credit
 
 *(Feb. 14, 1920, ch. 75, § 1, [41 Stat. 415](https://www.govinfo.gov/link/statute/41/415); Mar. 1, 1933, ch. 158, [47 Stat. 1417](https://www.govinfo.gov/link/statute/47/1417).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1933—Act Mar. 1, 1933, substituted “to collect reasonable fees to cover the cost of any and all work performed for Indian tribes or individual Indians” for “to charge a reasonable fee for the work incident to the sale, leasing, or assigning of such lands, or in the sale of the timber, or in the administration of Indian forests” and “deducted from the proceeds of sale, leases, or other sources of revenue” for “from the proceeds of sales”, struck out introductory text “In the sale of all Indian allotments, or in leases, or assignment of leases covering, tribal or allotted lands for mineral, farming, grazing, business or other purposes, or in the sale of timber thereon” and provided for the use of discretion and the crediting of Indian tribal funds.

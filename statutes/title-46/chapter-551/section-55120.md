@@ -3,9 +3,9 @@ title: "Section 55120 - Transshipment of imported merchandise intended for immed
 usc_title: 46
 usc_section: "55120"
 chapter: 551
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 55120"
-generated_at: "2026-11-23T21:26:37.305Z"
+generated_at: "2026-12-06T16:16:49.593Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of Homeland Security may prescribe regulations for the transshipme
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 55120 | 46 App.:291. | Feb. 17, 1898, ch. 26, § 3 , 30 Stat. 248 . |
+| 55120 | 46 App.:291. | Feb. 17, 1898, ch. 26, § 3, 30 Stat. 248. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Feb. 17, 1898, ch. 26, § 3
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1641](https://www.govinfo.gov/link/statute/120/1641).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 55120 46 App.:291. Feb. 17, 1898, ch. 26, § 3, 30 Stat. 248.

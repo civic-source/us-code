@@ -3,9 +3,9 @@ title: "Section 2991h - Appeals, notice, and hearing"
 usc_title: 42
 usc_section: "2991h"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2991h"
-generated_at: "2026-11-23T21:26:32.443Z"
+generated_at: "2026-12-06T16:16:44.898Z"
 status: "active"
 ---
 
@@ -19,3 +19,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 88–452, title VIII, § 810](https://www.govinfo.gov/link/plaw/88/public/452), formerly § 809, as added [Pub. L. 93–644, § 11](https://www.govinfo.gov/link/plaw/93/public/644), Jan. 4, 1975, [88 Stat. 2326](https://www.govinfo.gov/link/statute/88/2326); renumbered § 810, [Pub. L. 100–175, title V, § 502(3)](https://www.govinfo.gov/link/plaw/100/public/175), Nov. 29, 1987, [101 Stat. 973](https://www.govinfo.gov/link/statute/101/973); amended [Pub. L. 102–375, title VIII, § 822(10)](https://www.govinfo.gov/link/plaw/102/public/375), Sept. 30, 1992, [106 Stat. 1298](https://www.govinfo.gov/link/statute/106/1298).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 810 of Pub. L. 88–452 was renumbered section 811 and is classified to section 2992 of this title. Another prior section 810 of Pub. L. 88–452, title VIII, as added Pub. L. 90–222, title I, § 110, Dec. 23, 1967, 81 Stat. 722, related to authority to establish full-time programs and was classified to section 2992 of this title, prior to repeal by Pub. L. 93–113, title VI, § 603, Oct. 1, 1973, 87 Stat. 417.
+Amendments 1992—Pub. L. 102–375 substituted “Commissioner” for “Secretary”, designated existing provisions as subsec. (a), and added subsec. (b).

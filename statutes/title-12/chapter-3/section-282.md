@@ -3,9 +3,9 @@ title: "Section 282 - Subscription to capital stock by national banking associat
 usc_title: 12
 usc_section: "282"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 282"
-generated_at: "2026-11-23T21:25:36.781Z"
+generated_at: "2026-12-06T16:15:55.605Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Every national banking association within each Federal reserve district shall be
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 2 (part), [38 Stat. 252](https://www.govinfo.gov/link/statute/38/252); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on part of the third par. of section 2 of act Dec. 23, 1913. The rest of the third par. was not included in the Code. For classification of other pars. of section 2 of this Act, see Codification note set out under section 222 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

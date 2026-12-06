@@ -3,49 +3,49 @@ title: "Section 1603 - Secure and Trusted Communications Networks Reimbursement 
 usc_title: 47
 usc_section: "1603"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1603"
-generated_at: "2026-11-23T21:26:36.110Z"
+generated_at: "2026-12-06T16:16:48.201Z"
 status: "active"
 ---
 
 # § 1603. Secure and Trusted Communications Networks Reimbursement Program
 
-- **(a)** The Commission shall establish a reimbursement program, to be known as the “Secure and Trusted Communications Networks Reimbursement Program”, to make reimbursements to providers of advanced communications service to replace covered communications equipment or services.
-- **(b)** The Commission may not make a reimbursement under the Program to a provider of advanced communications service unless the provider—
+- **(a)** In general The Commission shall establish a reimbursement program, to be known as the “Secure and Trusted Communications Networks Reimbursement Program”, to make reimbursements to providers of advanced communications service to replace covered communications equipment or services.
+- **(b)** Eligibility The Commission may not make a reimbursement under the Program to a provider of advanced communications service unless the provider—
   - **(1)** has 10,000,000 or fewer customers; and
   - **(2)** makes all of the certifications required by subsection (d)(4).
-- **(c)**
-  - **(1)** A recipient of a reimbursement under the Program shall use reimbursement funds solely for the purposes of—
+- **(c)** Use of funds
+  - **(1)** In general A recipient of a reimbursement under the Program shall use reimbursement funds solely for the purposes of—
     - **(A)** permanently removing covered communications equipment or services purchased, rented, leased, or otherwise obtained—
-      - **(i)** as defined in the Report and Order of the Commission in the matter of Protecting Against National Security Threats to the Communications Supply Chain Through FCC Programs (FCC 19–121; WC Docket No. 18–89; adopted November 22, 2019 ) (in this section referred to as the “Report and Order”); or
-      - **(ii)** as determined to be covered by both the process of the Report and Order and the Designation Orders of the Commission on June 30, 2020 (DA 20–690; PS Docket No. 19–351; adopted June 30, 2020 ) (DA 20–691; PS Docket No. 19–352; adopted June 30, 2020 ) (in this section collectively referred to as the “Designation Orders”);
+      - **(i)** as defined in the Report and Order of the Commission in the matter of Protecting Against National Security Threats to the Communications Supply Chain Through FCC Programs (FCC 19–121; WC Docket No. 18–89; adopted November 22, 2019) (in this section referred to as the “Report and Order”); or
+      - **(ii)** as determined to be covered by both the process of the Report and Order and the Designation Orders of the Commission on June 30, 2020 (DA 20–690; PS Docket No. 19–351; adopted June 30, 2020) (DA 20–691; PS Docket No. 19–352; adopted June 30, 2020) (in this section collectively referred to as the “Designation Orders”);
     - **(B)** replacing the covered communications equipment or services removed as described in subparagraph (A) with communications equipment or services that are not covered communications equipment or services; and
     - **(C)** disposing of the covered communications equipment or services removed as described in subparagraph (A) in accordance with the requirements under subsection (d)(7).
-  - **(2)** A recipient of a reimbursement under the Program may not—
+  - **(2)** Limitations A recipient of a reimbursement under the Program may not—
     - **(A)** use reimbursement funds to remove, replace, or dispose of any covered communications equipment or service purchased, rented, leased, or otherwise obtained on or after—
       - **(i)** publication of the Report and Order; or
-      - **(ii)** in the case of covered communications equipment that only became covered pursuant to the Designation Orders, June 30, 2020 ; or
+      - **(ii)** in the case of covered communications equipment that only became covered pursuant to the Designation Orders, June 30, 2020; or
     - **(B)** purchase, rent, lease, or otherwise obtain any covered communications equipment or service, using reimbursement funds or any other funds (including funds derived from private sources).
-- **(d)**
-  - **(1)**
-    - **(A)** The Commission shall develop a list of suggested replacements of both physical and virtual communications equipment, application and management software, and services or categories of replacements of both physical and virtual communications equipment, application and management software and services.
-    - **(B)** The list developed under subparagraph (A) shall be technology neutral and may not advantage the use of reimbursement funds for capital expenditures over operational expenditures, to the extent that the Commission determines that communications services can serve as an adequate substitute for the installation of communications equipment.
-  - **(2)**
-    - **(A)** The Commission shall develop an application process and related forms and materials for the Program.
-    - **(B)**
-      - **(i)** The Commission shall require an applicant to provide an initial reimbursement cost estimate at the time of application, with supporting materials substantiating the costs.
-      - **(ii)** During and after the application review process, the Commission may require an applicant to—
+- **(d)** Implementation
+  - **(1)** Suggested replacements
+    - **(A)** Development of list The Commission shall develop a list of suggested replacements of both physical and virtual communications equipment, application and management software, and services or categories of replacements of both physical and virtual communications equipment, application and management software and services.
+    - **(B)** Neutrality The list developed under subparagraph (A) shall be technology neutral and may not advantage the use of reimbursement funds for capital expenditures over operational expenditures, to the extent that the Commission determines that communications services can serve as an adequate substitute for the installation of communications equipment.
+  - **(2)** Application process
+    - **(A)** In general The Commission shall develop an application process and related forms and materials for the Program.
+    - **(B)** Cost estimate
+      - **(i)** Initial estimate The Commission shall require an applicant to provide an initial reimbursement cost estimate at the time of application, with supporting materials substantiating the costs.
+      - **(ii)** Updates During and after the application review process, the Commission may require an applicant to—
         - **(I)** update the initial reimbursement cost estimate submitted under clause (i); and
         - **(II)** submit additional supporting materials substantiating an updated cost estimate submitted under subclause (I).
-    - **(C)** In developing the application process under this paragraph, the Commission shall take reasonable steps to mitigate the administrative burdens and costs associated with the application process, while taking into account the need to avoid waste, fraud, and abuse in the Program.
-  - **(3)**
-    - **(A)**
-      - **(i)** Except as provided in clause (ii) and subparagraph (B), the Commission shall approve or deny an application for a reimbursement under the Program not later than 90 days after the date of the submission of the application.
-      - **(ii)** If the Commission determines that, because an excessive number of applications have been filed at one time, the Commission needs additional time for employees of the Commission to process the applications, the Commission may extend the deadline described in clause (i) for not more than 45 days.
-    - **(B)** If the Commission determines that an application is materially deficient (including by lacking an adequate cost estimate or adequate supporting materials), the Commission shall provide the applicant a 15-day period to cure the defect before denying the application. If such period would extend beyond the deadline under subparagraph (A) for approving or denying the application, such deadline shall be extended through the end of such period.
-    - **(C)** Denial of an application for a reimbursement under the Program shall not preclude the applicant from resubmitting the application or submitting a new application for a reimbursement under the Program at a later date.
-  - **(4)** An applicant for a reimbursement under the Program shall, in the application of the applicant, certify to the Commission that—
+    - **(C)** Mitigation of burden In developing the application process under this paragraph, the Commission shall take reasonable steps to mitigate the administrative burdens and costs associated with the application process, while taking into account the need to avoid waste, fraud, and abuse in the Program.
+  - **(3)** Application review process
+    - **(A)** Deadline
+      - **(i)** In general Except as provided in clause (ii) and subparagraph (B), the Commission shall approve or deny an application for a reimbursement under the Program not later than 90 days after the date of the submission of the application.
+      - **(ii)** Additional time needed by Commission If the Commission determines that, because an excessive number of applications have been filed at one time, the Commission needs additional time for employees of the Commission to process the applications, the Commission may extend the deadline described in clause (i) for not more than 45 days.
+    - **(B)** Opportunity for applicant to cure deficiency If the Commission determines that an application is materially deficient (including by lacking an adequate cost estimate or adequate supporting materials), the Commission shall provide the applicant a 15-day period to cure the defect before denying the application. If such period would extend beyond the deadline under subparagraph (A) for approving or denying the application, such deadline shall be extended through the end of such period.
+    - **(C)** Effect of denial Denial of an application for a reimbursement under the Program shall not preclude the applicant from resubmitting the application or submitting a new application for a reimbursement under the Program at a later date.
+  - **(4)** Certifications An applicant for a reimbursement under the Program shall, in the application of the applicant, certify to the Commission that—
     - **(A)** as of the date of the submission of the application, the applicant—
       - **(i)** has developed a plan for—
         - **(I)** the permanent removal and replacement of any covered communications equipment or services that are in the communications network of the applicant as of such date; and
@@ -54,60 +54,65 @@ status: "active"
     - **(B)** beginning on the date of the approval of the application, the applicant—
       - **(i)** will not purchase, rent, lease, or otherwise obtain covered communications equipment or services, using reimbursement funds or any other funds (including funds derived from private sources); and
       - **(ii)** in developing and tailoring the risk management practices of the applicant, will consult and consider the standards, guidelines, and best practices set forth in the cybersecurity framework developed by the National Institute of Standards and Technology.
-  - **(5)**
-    - **(A)** Subject to subparagraph (C), the Commission shall make reasonable efforts to ensure that reimbursement funds are distributed equitably among all applicants for reimbursements under the Program according to the needs of the applicants, as identified by the applications of the applicants.
-    - **(B)** If, at any time during the implementation of the Program, the Commission determines that $1,000,000,000 will not be sufficient to fully fund all approved applications for reimbursements under the Program, the Commission shall immediately notify—
+  - **(5)** Distribution of reimbursement funds
+    - **(A)** In general Subject to subparagraph (C), the Commission shall make reasonable efforts to ensure that reimbursement funds are distributed equitably among all applicants for reimbursements under the Program according to the needs of the applicants, as identified by the applications of the applicants.
+    - **(B)** Notification If, at any time during the implementation of the Program, the Commission determines that $1,000,000,000 will not be sufficient to fully fund all approved applications for reimbursements under the Program, the Commission shall immediately notify—
       - **(i)** the Committee on Energy and Commerce and the Committee on Appropriations of the House of Representatives; and
       - **(ii)** the Committee on Commerce, Science, and Transportation and the Committee on Appropriations of the Senate.
-    - **(C)** On and after December 27, 2020 , the Commission shall allocate sufficient reimbursement funds—
+    - **(C)** Priority for allocation On and after December 27, 2020, the Commission shall allocate sufficient reimbursement funds—
       - **(i)** first, to approved applicants that have 2,000,000 or fewer customers, for removal and replacement of covered communications equipment, as defined in section 1608 of this title or as designated by the process set forth in the Report and Order;
       - **(ii)** after funds have been allocated to all applicants described in clause (i), to approved applicants that are accredited public or private non-commercial educational institutions providing their own facilities-based educational broadband service, as defined in section 27.4 of title 47, Code of Federal Regulations, or any successor regulation, for removal and replacement of covered communications equipment, as defined in section 1608 of this title or as designated by the process set forth in the Report and Order; and
       - **(iii)** after funds have been allocated to all applicants described in clause (ii), to any remaining approved applicants determined to be eligible for reimbursement under the Program.
-  - **(6)**
-    - **(A)** Except as provided in subparagraphs (B) and (C), the permanent removal, replacement, and disposal of any covered communications equipment or services identified under paragraph (4)(A)(i) shall be completed not later than 1 year after the date on which the Commission distributes reimbursement funds to the recipient.
-    - **(B)** The Commission may grant an extension of the deadline described in subparagraph (A) for 6 months to all recipients of reimbursements under the Program if the Commission—
+  - **(6)** Removal, replacement, and disposal term
+    - **(A)** Deadline Except as provided in subparagraphs (B) and (C), the permanent removal, replacement, and disposal of any covered communications equipment or services identified under paragraph (4)(A)(i) shall be completed not later than 1 year after the date on which the Commission distributes reimbursement funds to the recipient.
+    - **(B)** General extension The Commission may grant an extension of the deadline described in subparagraph (A) for 6 months to all recipients of reimbursements under the Program if the Commission—
       - **(i)** finds that the supply of replacement communications equipment or services needed by the recipients to achieve the purposes of the Program is inadequate to meet the needs of the recipients; and
       - **(ii)** provides notice and a detailed justification for granting the extension to—
         - **(I)** the Committee on Energy and Commerce of the House of Representatives; and
         - **(II)** the Committee on Commerce, Science, and Transportation of the Senate.
-    - **(C)**
-      - **(i)** A recipient of a reimbursement under the Program may petition the Commission for an extension for such recipient of the deadline described in subparagraph (A) or, if the Commission has granted an extension of such deadline under subparagraph (B), such deadline as so extended.
-      - **(ii)** The Commission may grant a petition filed under clause (i) by extending, for the recipient that filed the petition, the deadline described in subparagraph (A) or, if the Commission has granted an extension of such deadline under subparagraph (B), such deadline as so extended, for a period of not more than 6 months if the Commission finds that, due to no fault of such recipient, such recipient is unable to complete the permanent removal, replacement, and disposal described in subparagraph (A).
-  - **(7)** The Commission shall include in the regulations promulgated under subsection (g) requirements for the disposal by a recipient of a reimbursement under the Program of covered communications equipment or services identified under paragraph (4)(A)(i) and removed from the network of the recipient in order to prevent such equipment or services from being used in the networks of providers of advanced communications service.
-  - **(8)**
-    - **(A)** Not less frequently than once every 90 days beginning on the date on which the Commission approves an application for a reimbursement under the Program, the recipient of the reimbursement shall submit to the Commission a status update on the work of the recipient to permanently remove, replace, and dispose of the covered communications equipment or services identified under paragraph (4)(A)(i).
-    - **(B)** Not earlier than 30 days after the date on which the Commission receives a status update under subparagraph (A), the Commission shall make such status update public on the website of the Commission.
-    - **(C)** Not less frequently than once every 180 days beginning on the date on which the Commission first makes funds available to a recipient of a reimbursement under the Program, the Commission shall prepare and submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a report on—
+    - **(C)** Individual extension
+      - **(i)** Petition A recipient of a reimbursement under the Program may petition the Commission for an extension for such recipient of the deadline described in subparagraph (A) or, if the Commission has granted an extension of such deadline under subparagraph (B), such deadline as so extended.
+      - **(ii)** Grant The Commission may grant a petition filed under clause (i) by extending, for the recipient that filed the petition, the deadline described in subparagraph (A) or, if the Commission has granted an extension of such deadline under subparagraph (B), such deadline as so extended, for a period of not more than 6 months if the Commission finds that, due to no fault of such recipient, such recipient is unable to complete the permanent removal, replacement, and disposal described in subparagraph (A).
+  - **(7)** Disposal of covered communications equipment or services The Commission shall include in the regulations promulgated under subsection (g) requirements for the disposal by a recipient of a reimbursement under the Program of covered communications equipment or services identified under paragraph (4)(A)(i) and removed from the network of the recipient in order to prevent such equipment or services from being used in the networks of providers of advanced communications service.
+  - **(8)** Status updates
+    - **(A)** In general Not less frequently than once every 90 days beginning on the date on which the Commission approves an application for a reimbursement under the Program, the recipient of the reimbursement shall submit to the Commission a status update on the work of the recipient to permanently remove, replace, and dispose of the covered communications equipment or services identified under paragraph (4)(A)(i).
+    - **(B)** Public posting Not earlier than 30 days after the date on which the Commission receives a status update under subparagraph (A), the Commission shall make such status update public on the website of the Commission.
+    - **(C)** Reports to Congress Not less frequently than once every 180 days beginning on the date on which the Commission first makes funds available to a recipient of a reimbursement under the Program, the Commission shall prepare and submit to the Committee on Energy and Commerce of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a report on—
       - **(i)** the implementation of the Program by the Commission; and
       - **(ii)** the work by recipients of reimbursements under the Program to permanently remove, replace, and dispose of covered communications equipment or services identified under paragraph (4)(A)(i).
-- **(e)**
-  - **(1)** The Commission shall take all necessary steps to avoid waste, fraud, and abuse with respect to the Program.
-  - **(2)** The Commission shall require recipients of reimbursements under the Program to submit to the Commission on a regular basis reports regarding how reimbursement funds have been spent, including detailed accounting of the covered communications equipment or services permanently removed and disposed of, and the replacement equipment or services purchased, rented, leased, or otherwise obtained, using reimbursement funds.
-  - **(3)** The Commission shall conduct—
+- **(e)** Measures to avoid waste, fraud, and abuse
+  - **(1)** In general The Commission shall take all necessary steps to avoid waste, fraud, and abuse with respect to the Program.
+  - **(2)** Spending reports The Commission shall require recipients of reimbursements under the Program to submit to the Commission on a regular basis reports regarding how reimbursement funds have been spent, including detailed accounting of the covered communications equipment or services permanently removed and disposed of, and the replacement equipment or services purchased, rented, leased, or otherwise obtained, using reimbursement funds.
+  - **(3)** Audits, reviews, and field investigations The Commission shall conduct—
     - **(A)** regular audits and reviews of reimbursements under the Program to confirm that recipients of such reimbursements are complying with this chapter; and
     - **(B)** random field investigations to ensure that recipients of reimbursements under the Program are performing the work such recipients are required to perform under the commitments made in the applications of such recipients for reimbursements under the Program, including the permanent removal, replacement, and disposal of the covered communications equipment or services identified under subsection (d)(4)(A)(i).
-  - **(4)**
-    - **(A)** The Commission shall require a recipient of a reimbursement under the Program to submit to the Commission, in a form and at an appropriate time to be determined by the Commission, a certification stating that the recipient—
+  - **(4)** Final certification
+    - **(A)** In general The Commission shall require a recipient of a reimbursement under the Program to submit to the Commission, in a form and at an appropriate time to be determined by the Commission, a certification stating that the recipient—
       - **(i)** has fully complied with (or is in the process of complying with) all terms and conditions of the Program;
       - **(ii)** has fully complied with (or is in the process of complying with) the commitments made in the application of the recipient for the reimbursement;
       - **(iii)** has permanently removed from the communications network of the recipient, replaced, and disposed of (or is in the process of permanently removing, replacing, and disposing of) all covered communications equipment or services that were in the network of the recipient as of the date of the submission of the application of the recipient for the reimbursement; and
       - **(iv)** has fully complied with (or is in the process of complying with) the timeline submitted by the recipient under subparagraph (A)(ii) of paragraph (4) of subsection (d) and the other requirements of such paragraph.
-    - **(B)** If, at the time when a recipient of a reimbursement under the Program submits a certification under subparagraph (A), the recipient has not fully complied as described in clause (i), (ii), or (iv) of such subparagraph or has not completed the permanent removal, replacement, and disposal described in clause (iii) of such subparagraph, the Commission shall require the recipient to file an updated certification when the recipient has fully complied as described in such clause (i), (ii), or (iv) or completed such permanent removal, replacement, and disposal.
-- **(f)**
-  - **(1)** If, after the date on which a recipient of a reimbursement under the Program submits the application for the reimbursement, any covered communications equipment or service that is in the network of the recipient as of such date is removed from the list published under section 1601(a) of this title , the recipient may—
+    - **(B)** Updated certification If, at the time when a recipient of a reimbursement under the Program submits a certification under subparagraph (A), the recipient has not fully complied as described in clause (i), (ii), or (iv) of such subparagraph or has not completed the permanent removal, replacement, and disposal described in clause (iii) of such subparagraph, the Commission shall require the recipient to file an updated certification when the recipient has fully complied as described in such clause (i), (ii), or (iv) or completed such permanent removal, replacement, and disposal.
+- **(f)** Effect of removal of equipment or service from list
+  - **(1)** In general If, after the date on which a recipient of a reimbursement under the Program submits the application for the reimbursement, any covered communications equipment or service that is in the network of the recipient as of such date is removed from the list published under section 1601(a) of this title, the recipient may—
     - **(A)** return to the Commission any reimbursement funds received for the removal, replacement, and disposal of such equipment or service and be released from any requirement under this section to remove, replace, or dispose of such equipment or service; or
-    - **(B)** retain any reimbursement funds received for the removal, replacement, and disposal of such equipment or service and remain subject to the requirements of this section to remove, replace, and dispose of such equipment or service as if such equipment or service continued to be on the list published under section 1601(a) of this title .
-  - **(2)** In the case of an assurance relating to the removal, replacement, or disposal of any equipment or service with respect to which the recipient returns to the Commission reimbursement funds under paragraph (1)(A), such assurance may be satisfied by making an assurance that such funds have been returned.
-- **(g)**
-  - **(1)** Not later than 90 days after March 12, 2020 , the Commission shall commence a rulemaking to implement this section.
-  - **(2)** The Commission shall complete the rulemaking under paragraph (1) not later than 1 year after March 12, 2020 .
-- **(h)** Nothing in this section shall be construed to prohibit the Commission from making a reimbursement under the Program to a provider of advanced communications service before the provider incurs the cost of the permanent removal, replacement, and disposal of the covered communications equipment or service for which the application of the provider has been approved under this section.
-- **(i)** The Commission shall engage in education efforts with providers of advanced communications service to—
+    - **(B)** retain any reimbursement funds received for the removal, replacement, and disposal of such equipment or service and remain subject to the requirements of this section to remove, replace, and dispose of such equipment or service as if such equipment or service continued to be on the list published under section 1601(a) of this title.
+  - **(2)** Assurances In the case of an assurance relating to the removal, replacement, or disposal of any equipment or service with respect to which the recipient returns to the Commission reimbursement funds under paragraph (1)(A), such assurance may be satisfied by making an assurance that such funds have been returned.
+- **(g)** Rulemaking
+  - **(1)** Commencement Not later than 90 days after March 12, 2020, the Commission shall commence a rulemaking to implement this section.
+  - **(2)** Completion The Commission shall complete the rulemaking under paragraph (1) not later than 1 year after March 12, 2020.
+- **(h)** Rule of construction regarding timing of reimbursement Nothing in this section shall be construed to prohibit the Commission from making a reimbursement under the Program to a provider of advanced communications service before the provider incurs the cost of the permanent removal, replacement, and disposal of the covered communications equipment or service for which the application of the provider has been approved under this section.
+- **(i)** Education efforts The Commission shall engage in education efforts with providers of advanced communications service to—
   - **(1)** encourage such providers to participate in the Program; and
   - **(2)** assist such providers in submitting applications for the Program.
-- **(j)** The Program shall be separate from any Federal universal service program established under section 254 of this title .
-- **(k)** In carrying out this section, the Commission may not expend more than $4,980,000,000.
+- **(j)** Separate from Federal universal service programs The Program shall be separate from any Federal universal service program established under section 254 of this title.
+- **(k)** Limitation In carrying out this section, the Commission may not expend more than $4,980,000,000.
 
 ## Source Credit
 
 *([Pub. L. 116–124, § 4](https://www.govinfo.gov/link/plaw/116/public/124), Mar. 12, 2020, [134 Stat. 160](https://www.govinfo.gov/link/statute/134/160); [Pub. L. 116–260, div. N, title IX, § 901(1)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2120](https://www.govinfo.gov/link/statute/134/2120); [Pub. L. 118–159, div. E, title LIV, § 5405](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2451](https://www.govinfo.gov/link/statute/138/2451).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (k). Pub. L. 118–159 substituted “$4,980,000,000” for “$1,900,000,000”. 2020—Subsec. (b)(1). Pub. L. 116–260, § 901(1)(A), substituted “10,000,000” for “2,000,000”. Subsec. (c)(1)(A). Pub. L. 116–260, § 901(1)(B)(i)(I), struck out “before” after “otherwise obtained” in introductory provisions. Subsec. (c)(1)(A)(i). Pub. L. 116–260, § 901(1)(B)(i)(II), amended cl. (i) generally. Prior to amendment, cl. (i) read as follows: “in the case of any covered communications equipment or services that are on the initial list published under section 1601(a) of this title, August 14, 2018; or”. Subsec. (c)(1)(A)(ii). Pub. L. 116–260, § 901(1)(B)(i)(III), amended cl. (ii) generally. Prior to amendment, cl. (ii) read as follows: “in the case of any covered communications equipment or services that are not on the initial list published under section 1601(a) of this title, the date that is 60 days after the date on which the Commission places such equipment or services on the list required by such section;”. Subsec. (c)(2)(A)(i), (ii). Pub. L. 116–260, § 901(1)(B)(ii), amended cls. (i) and (ii) generally. Prior to amendment, cls. (i) and (ii) read as follows: “(i) in the case of any covered communications equipment or service that is on the initial list published under section 1601(a) of this title, August 14, 2018; or “(ii) in the case of any covered communications equipment or service that is not on the initial list published under section 1601(a) of this title, the date that is 60 days after the date on which the Commission places such equipment or service on the list required by such section; or”. Subsec. (d)(5)(A). Pub. L. 116–260, § 901(1)(C)(i), substituted “Subject to subparagraph (C), the Commission” for “The Commission”. Subsec. (d)(5)(C). Pub. L. 116–260, § 901(1)(C)(ii), added subpar. (C). Subsec. (k). Pub. L. 116–260, § 901(1)(D), added subsec. (k).

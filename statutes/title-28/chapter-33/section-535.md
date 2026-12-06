@@ -3,9 +3,9 @@ title: "Section 535 - Investigation of crimes involving Government officers and 
 usc_title: 28
 usc_section: "535"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 535"
-generated_at: "2026-11-23T21:26:01.054Z"
+generated_at: "2026-12-06T16:16:16.780Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 311a . | Aug. 31, 1954, ch. 1143, § 1 , 68 Stat. 998 . |
+|  | 5 U.S.C. 311a. | Aug. 31, 1954, ch. 1143, § 1, 68 Stat. 998. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,11 @@ Aug. 31, 1954, ch. 1143, § 1
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 616](https://www.govinfo.gov/link/statute/80/616); amended [Pub. L. 107–273, div. A, title II, § 206](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1779](https://www.govinfo.gov/link/statute/116/1779).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 311a. Aug. 31, 1954, ch. 1143, § 1, 68 Stat. 998. The section is reorganized for clarity and continuity. In subsection (a), the word “may” is substituted for “shall have authority”. The word “is” is substituted for “may have been or may hereafter be”. In subsection (c), the words “This section does not limit” are substituted for “that the provisions of this section shall not limit, in any way”. The words “(chapter 47 of title 10)” are added after “Uniform Code of Military Justice” to reflect the codification of that Code in title 10, United States Code.
+Editorial Notes
+Amendments 2002—Subsec. (a). Pub. L. 107–273 substituted “Federal criminal law” for “title 18” in introductory provisions. Subsec. (b). Pub. L. 107–273, in introductory provisions, substituted “matter, or complaint witnessed, discovered, or” for “or complaint” and “Federal criminal law” for “title 18” and inserted “or the witness, discoverer, or recipient, as appropriate,” after “agency,”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Office of Postmaster General of Post Office Department abolished and all functions, powers, and duties of Postmaster General transferred to United States Postal Service by Pub. L. 91–375, § 4(a), Aug. 12, 1970, 84 Stat. 773, set out as a note under section 201 of Title 39, Postal Service.

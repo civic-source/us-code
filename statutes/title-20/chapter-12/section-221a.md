@@ -3,17 +3,22 @@ title: "Section 221a - Instructions of citizens from American republics; United 
 usc_title: 20
 usc_section: "221a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 221a"
-generated_at: "2026-11-23T21:25:46.956Z"
+generated_at: "2026-12-06T16:16:03.380Z"
 status: "active"
 ---
 
 # § 221a. Instructions of citizens from American republics; United States Military Academy; restrictions; saving provision
 
-After June 26, 1946 , no person shall have authority to permit citizens of the American Republics to receive instruction at the United States Military Academy under the provisions of section 221 of this title . Any person who is receiving instruction at the United States Military Academy on June 26, 1946 , under authority of section 221 of this title , may, in the discretion of the President, be permitted to continue to receive such instruction and, if so permitted, shall thereafter be deemed to be receiving instruction under the provisions of section 347 of title 10 .
+After June 26, 1946, no person shall have authority to permit citizens of the American Republics to receive instruction at the United States Military Academy under the provisions of section 221 of this title. Any person who is receiving instruction at the United States Military Academy on June 26, 1946, under authority of section 221 of this title, may, in the discretion of the President, be permitted to continue to receive such instruction and, if so permitted, shall thereafter be deemed to be receiving instruction under the provisions of section 347 of title 10.
 
 
 ## Source Credit
 
 *(June 26, 1946, ch. 493, § 2, [60 Stat. 312](https://www.govinfo.gov/link/statute/60/312).)*
+
+## Notes
+
+Editorial Notes
+Codification Words “section 347 of title 10” substituted in text for “sections 4344 and 9344 of title 10” in view of repeal of sections 4344 and 9344 of title 10 by Pub. L. 114–328, div. A, title XII, § 1248(b)(1), Dec. 23, 2016, 130 Stat. 2525 and enactment of section 347 of title 10 by Pub. L. 114–328, div. A, title XII, § 1248(a), Dec. 23, 2016, 130 Stat. 2522. Words “sections 4344 and 9344 of title 10” substituted in text for “section 1 of this Act”, meaning section 1 of act June 27, 1946, ch. 493, 60 Stat. 311, on authority of act Aug. 10, 1956, § 49(b), ch. 1041, 70A Stat. 640, the first section of which enacted Title 10, Armed Forces.

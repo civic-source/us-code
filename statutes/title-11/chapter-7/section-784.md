@@ -3,9 +3,9 @@ title: "Section 784 - Right to be heard"
 usc_title: 11
 usc_section: "784"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 784"
-generated_at: "2026-11-23T21:25:34.943Z"
+generated_at: "2026-12-06T16:15:54.106Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ The Board or a Federal reserve bank (in the case of a clearing bank that is a me
 
 ## Source Credit
 
-*(Added [Pub. L. 106–554, § 1(a)(5) [title I, § 112(c)(5)(B)]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–395.)*
+*(Added [Pub. L. 106–554, § 1(a)(5) \[title I, § 112(c)(5)(B)\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–395.)*

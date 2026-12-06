@@ -3,27 +3,26 @@ title: "Section 896 - Art. 96. Release of prisoner without authority; drinking w
 usc_title: 10
 usc_section: "896"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 896"
-generated_at: "2026-11-23T21:25:32.347Z"
+generated_at: "2026-12-06T16:15:50.641Z"
 status: "active"
 ---
 
 # § 896. Art. 96. Release of prisoner without authority; drinking with prisoner
 
-- **(a)** Any person subject to this chapter—
+- **(a)** Release of Prisoner Without Authority.— Any person subject to this chapter—
   - **(1)** who, without authority to do so, releases a prisoner; or
   - **(2)** who, through neglect or design, allows a prisoner to escape;
-- **(b)** Any person subject to this chapter who unlawfully drinks any alcoholic beverage with a prisoner shall be punished as a court-martial may direct.
+
+  shall be punished as a court-martial may direct, whether or not the prisoner was committed in strict compliance with the law.
+
+- **(b)** Drinking With Prisoner.— Any person subject to this chapter who unlawfully drinks any alcoholic beverage with a prisoner shall be punished as a court-martial may direct.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 896 | 50:690. | May 5, 1950, ch. 169, § 1 (Art. 96), 64 Stat. 136 . |
+| 896 | 50:690. | May 5, 1950, ch. 169, § 1 (Art. 96), 64 Stat. 136. |
 
-
-Release of Prisoner Without Authority
-
-Drinking With Prisoner
 
 Historical and Revision Notes
 
@@ -36,3 +35,11 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 69; [Pub. L. 114–328, div. E, title LX, § 5413](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2944](https://www.govinfo.gov/link/statute/130/2944).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 896 50:690. May 5, 1950, ch. 169, § 1 (Art. 96), 64 Stat. 136. The words “whether or not the prisoner was committed in strict compliance with law” are substituted for the word “duly”, to reflect the long standing construction expressed in the Manual for Courts-Martial, United States, 1951, par. 175a.
+Editorial Notes
+Amendments 2016—Pub. L. 114–328 amended section generally. Prior to amendment, text read as follows: “Any person subject to this chapter who, without proper authority, releases any prisoner committed to his charge, or who through neglect or design suffers any such prisoner to escape, shall be punished as a court-martial may direct, whether or not the prisoner was committed in strict compliance with law.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

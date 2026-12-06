@@ -3,16 +3,16 @@ title: "Section 744 - Establishment of national preparedness system"
 usc_title: 6
 usc_section: "744"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 744"
-generated_at: "2026-11-23T21:25:25.843Z"
+generated_at: "2026-12-06T16:15:43.282Z"
 status: "active"
 ---
 
 # § 744. Establishment of national preparedness system
 
-- **(a)** The President, acting through the Administrator, shall develop a national preparedness system to enable the Nation to meet the national preparedness goal.
-- **(b)** The national preparedness system shall include the following components:
+- **(a)** Establishment The President, acting through the Administrator, shall develop a national preparedness system to enable the Nation to meet the national preparedness goal.
+- **(b)** Components The national preparedness system shall include the following components:
   - **(1)** Target capabilities and preparedness priorities.
   - **(2)** Equipment and training standards.
   - **(3)** Training and exercises.
@@ -21,7 +21,7 @@ status: "active"
   - **(6)** Federal response capability inventory.
   - **(7)** Reporting requirements.
   - **(8)** Federal preparedness.
-- **(c)** The national preparedness system may include national planning scenarios.
+- **(c)** National planning scenarios The national preparedness system may include national planning scenarios.
 
 ## Source Credit
 

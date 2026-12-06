@@ -3,16 +3,16 @@ title: "Section 8235d - Rules and regulations"
 usc_title: 42
 usc_section: "8235d"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8235d"
-generated_at: "2026-11-23T21:26:33.185Z"
+generated_at: "2026-12-06T16:16:45.549Z"
 status: "active"
 ---
 
 # § 8235d. Rules and regulations
 
-- **(a)** The Secretary shall issue proposed rules and regulations to carry out this part not later than 120 days after June 30, 1980 .
-- **(b)** The Secretary shall issue final rules and regulations to carry out this part not later than 90 days after the issuance of proposed rules and regulations under subsection (a).
+- **(a)** Proposed rules and regulations The Secretary shall issue proposed rules and regulations to carry out this part not later than 120 days after June 30, 1980.
+- **(b)** Final rules and regulations The Secretary shall issue final rules and regulations to carry out this part not later than 90 days after the issuance of proposed rules and regulations under subsection (a).
 
 ## Source Credit
 

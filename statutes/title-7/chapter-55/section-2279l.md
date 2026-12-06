@@ -3,16 +3,16 @@ title: "Section 2279l - National Detector Dog Training Center"
 usc_title: 7
 usc_section: "2279l"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2279l"
-generated_at: "2026-11-23T21:25:28.295Z"
+generated_at: "2026-12-06T16:15:46.346Z"
 status: "active"
 ---
 
 # § 2279l. National Detector Dog Training Center
 
-- **(a)** There is established a National Detector Dog Training Center (referred to in this section as the “Center”).
-- **(b)** The Center shall have the following duties:
+- **(a)** In general There is established a National Detector Dog Training Center (referred to in this section as the “Center”).
+- **(b)** Duties The Center shall have the following duties:
   - **(1)** Training dogs for the purpose of safeguarding domestic agricultural and natural resources from foreign and invasive pests and diseases.
   - **(2)** Training human handlers to successfully select and train dogs for the purpose described in paragraph (1).
   - **(3)** Collaborating with relevant Federal agencies, including U.S. Customs and Border Protection, to safeguard domestic agricultural and natural resources.
@@ -24,3 +24,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 118–191, § 2](https://www.govinfo.gov/link/plaw/118/public/191), Dec. 23, 2024, [138 Stat. 2658](https://www.govinfo.gov/link/statute/138/2658).)*
+
+## Notes
+
+Editorial Notes
+References in Text This section, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 118–191, Dec. 23, 2024, 138 Stat. 2658, which enacted this section, provisions set out as a note under section 2201 of this title, and provisions relating to reporting requirements that are not set out in the Code. For complete classification of this Act to the Code, see Short Title of 2024 note set out under section 2201 of this title and Tables.

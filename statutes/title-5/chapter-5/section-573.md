@@ -3,9 +3,9 @@ title: "Section 573 - Neutrals"
 usc_title: 5
 usc_section: "573"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 573"
-generated_at: "2026-11-23T21:25:23.073Z"
+generated_at: "2026-12-06T16:15:40.927Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–552, § 4(b)](https://www.govinfo.gov/link/plaw/101/public/552), Nov. 15, 1990, [104 Stat. 2739](https://www.govinfo.gov/link/statute/104/2739), § 583; renumbered § 573, [Pub. L. 102–354, § 3(b)(2)](https://www.govinfo.gov/link/plaw/102/public/354), Aug. 26, 1992, [106 Stat. 944](https://www.govinfo.gov/link/statute/106/944); amended [Pub. L. 104–320, § 7(b)](https://www.govinfo.gov/link/plaw/104/public/320), Oct. 19, 1996, [110 Stat. 3872](https://www.govinfo.gov/link/statute/110/3872).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 573 of former Title 5, Executive Departments and Government Officers and Employees, was transferred to section 2258 of Title 7, Agriculture.
+Prior Provisions A prior section 573 was renumbered section 593 of this title.
+Amendments 1996—Subsec. (c). Pub. L. 104–320, § 7(b)(1), added subsec. (c) and struck out former subsec. (c) which related to power of Administrative Conference of the United States to establish and utilize standards for neutrals and to enter into contracts for services of neutrals. Subsec. (e). Pub. L. 104–320, § 7(b)(2), struck out “on a roster established under subsection (c)(2) or a roster maintained by other public or private organizations, or individual” after “contract with any person”. 1992—Pub. L. 102–354 renumbered section 583 of this title as this section.

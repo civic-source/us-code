@@ -3,9 +3,9 @@ title: "Section 57302 - Authority to acquire vessels"
 usc_title: 46
 usc_section: "57302"
 chapter: 573
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 57302"
-generated_at: "2026-11-23T21:26:37.324Z"
+generated_at: "2026-12-06T16:16:49.608Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ To promote the construction of new, safe, and efficient vessels to carry the dom
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 57302 | 46 App.:1160(b) (1st, last sentences). | June 29, 1936, ch. 858 , title V, § 510(b) (1st, last sentences), as added Aug. 4, 1939, ch. 417, § 7 , 53 Stat. 1184 ; Pub. L. 87–401 , subdiv. (1), Oct. 5, 1961 , 75 Stat. 833 ; Pub. L. 91–469, § 35(a) , Oct. 21, 1970 , 84 Stat. 1035 ; Pub. L. 97–31, § 12(91) , Aug. 6, 1981 , 95 Stat. 161 . |
+| 57302 | 46 App.:1160(b) (1st, last sentences). | June 29, 1936, ch. 858, title V, § 510(b) (1st, last sentences), as added Aug. 4, 1939, ch. 417, § 7, 53 Stat. 1184; Pub. L. 87–401, subdiv. (1), Oct. 5, 1961, 75 Stat. 833; Pub. L. 91–469, § 35(a), Oct. 21, 1970, 84 Stat. 1035; Pub. L. 97–31, § 12(91), Aug. 6, 1981, 95 Stat. 161. |
 
 
 Historical and Revision Notes
@@ -50,3 +50,7 @@ Aug. 6, 1981
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1662](https://www.govinfo.gov/link/statute/120/1662).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 57302 46 App.:1160(b) (1st, last sentences). June 29, 1936, ch. 858, title V, § 510(b) (1st, last sentences), as added Aug. 4, 1939, ch. 417, § 7, 53 Stat. 1184; Pub. L. 87–401, subdiv. (1), Oct. 5, 1961, 75 Stat. 833; Pub. L. 91–469, § 35(a), Oct. 21, 1970, 84 Stat. 1035; Pub. L. 97–31, § 12(91), Aug. 6, 1981, 95 Stat. 161. The words “toward the cost of construction or purchase of a new vessel” are added for clarity. The text of 46 App. U.S.C. 1160(b) (last sentence) is omitted as obsolete.

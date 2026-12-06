@@ -3,9 +3,9 @@ title: "Section 12502 - Identification numbers, signal letters, and markings"
 usc_title: 46
 usc_section: "12502"
 chapter: 125
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12502"
-generated_at: "2026-11-23T21:26:37.142Z"
+generated_at: "2026-12-06T16:16:49.443Z"
 status: "active"
 ---
 
@@ -21,8 +21,13 @@ status: "active"
 - **(d)** Once a documented vessel’s name is established, the name may not be changed without the approval of the Secretary.
 - **(e)** A person may not tamper with or falsify a number or other marking required under this section.
 
-“ Section 12502(a)(1) of title 46 , United States Code (as enacted by section 101 of this Act), applies to a vessel of the United States that does not have a unique number as prescribed by the Secretary of Transportation under that section until the earlier of the following:
-
 ## Source Credit
 
 *(Added [Pub. L. 100–710, title I, § 101(a)](https://www.govinfo.gov/link/plaw/100/public/710), Nov. 23, 1988, [102 Stat. 4736](https://www.govinfo.gov/link/statute/102/4736).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 12502 Subsection (a) of this section requires the Secretary to maintain a unique numbering system for vessels of the United States. The Secretary may use existing vessel numbering systems such as the hull identification number for this purpose, but must ensure that no two existing vessels of the United States have the same number. The Secretary should consider and propose the use of a 17-digit number to implement this requirement. This subsection also requires the Secretary to maintain a system of signal letters and to record vessel names for documented vessels. The Secretary is authorized to establish other vessel identification markings for vessels of the United States, such as hailing ports. Subsections (b), (c), (d), and (e) contain other requirements and restrictions concerning vessel identification markings. This section consolidates the requirements of sections 12114, 12115, 12116, and 12118 of title 46. For this reason, section 106 of this bill repeals those sections.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1989, with certain exceptions and qualifications, see section 107 of Pub. L. 100–710, set out as a note under section 31301 of this title.
+Vessels Not Having Unique Number; Applicability of Provisions for Number Assignment Pub. L. 100–710, title I, § 104(f), Nov. 23, 1988, 102 Stat. 4751, provided that: “Section 12502(a)(1) of title 46, United States Code (as enacted by section 101 of this Act), applies to a vessel of the United States that does not have a unique number as prescribed by the Secretary of Transportation under that section until the earlier of the following: “(1) the next time the vessel is documented, numbered, or titled. “(2) January 1, 1995.”

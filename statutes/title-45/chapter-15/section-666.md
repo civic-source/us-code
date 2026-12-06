@@ -3,9 +3,9 @@ title: "Section 666 - Court supervision of expenditures; findings; report to Sec
 usc_title: 45
 usc_section: "666"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 666"
-generated_at: "2026-11-23T21:26:19.215Z"
+generated_at: "2026-12-06T16:16:35.373Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In addition to other duties prescribed by section 77 of the Bankruptcy Act, the 
 ## Source Credit
 
 *([Pub. L. 91–663, § 7](https://www.govinfo.gov/link/plaw/91/public/663), Jan. 8, 1971, [84 Stat. 1977](https://www.govinfo.gov/link/statute/84/1977).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 77 of the Bankruptcy Act, referred to in text, was classified to section 205 of former Title 11, Bankruptcy. The Bankruptcy Act (act July 1, 1898, ch. 541, 30 Stat. 544) was repealed effective Oct. 1, 1979, by Pub. L. 95–598, §§ 401(a), 402(a), Nov. 6, 1978, 92 Stat. 2682, section 101 of which enacted revised Title 11. For current provisions relating to railroad reorganization, see subchapter IV (§ 1161 et seq.) of chapter 11 of Title 11.

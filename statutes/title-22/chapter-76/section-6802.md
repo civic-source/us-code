@@ -3,15 +3,15 @@ title: "Section 6802 - Findings and purposes"
 usc_title: 22
 usc_section: "6802"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6802"
-generated_at: "2026-11-23T21:25:58.697Z"
+generated_at: "2026-12-06T16:16:14.318Z"
 status: "active"
 ---
 
 # § 6802. Findings and purposes
 
-- **(a)** Congress makes the following findings:
+- **(a)** Findings Congress makes the following findings:
   - **(1)** According to the Surgeon General of the United States, the epidemic of human immunodeficiency virus/acquired immune deficiency syndrome (HIV/AIDS) will soon become the worst epidemic of infectious disease in recorded history, eclipsing both the bubonic plague of the 1300’s and the influenza epidemic of 1918–1919 which killed more than 20,000,000 people worldwide.
   - **(2)** According to the Joint United Nations Programme on HIV/AIDS (UNAIDS), more than 34,300,000 people in the world today are living with HIV/AIDS, of which approximately 95 percent live in the developing world.
   - **(3)** UNAIDS data shows that among children age 14 and under worldwide, more than 3,800,000 have died from AIDS, more than 1,300,000 are living with the disease; and in 1 year alone—1999—an estimated 620,000 became infected, of which over 90 percent were babies born to HIV-positive women.
@@ -32,7 +32,7 @@ status: "active"
   - **(18)** Despite the discouraging statistics on the spread of HIV/AIDS, some developing nations—such as Uganda, Senegal, and Thailand—have implemented prevention programs that have substantially curbed the rate of HIV infection.
   - **(19)** AIDS, like all diseases, knows no national boundaries, and there is no certitude that the scale of the problem in one continent can be contained within that region.
   - **(20)** Accordingly, United States financial support for medical research, education, and disease containment as a global strategy has beneficial ramifications for millions of Americans and their families who are affected by this disease, and the entire population which is potentially susceptible.
-- **(b)** The purposes of this chapter are to—
+- **(b)** Purposes The purposes of this chapter are to—
   - **(1)** help prevent human suffering through the prevention, diagnosis, and treatment of HIV/AIDS; and
   - **(2)** help ensure the viability of economic development, stability, and national security in the developing world by advancing research to—
     - **(A)** understand the causes associated with HIV/AIDS in developing countries; and

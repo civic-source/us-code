@@ -3,9 +3,9 @@ title: "Section 2666 - Definitions"
 usc_title: 7
 usc_section: "2666"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2666"
-generated_at: "2026-11-23T21:25:28.304Z"
+generated_at: "2026-12-06T16:15:46.360Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ For the purposes of this subchapter—
 ## Source Credit
 
 *([Pub. L. 92–419, title V, § 506](https://www.govinfo.gov/link/plaw/92/public/419), as added [Pub. L. 97–98, title XIV, § 1444(a)](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1326](https://www.govinfo.gov/link/statute/95/1326).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2666, Pub. L. 92–419, title V, § 506, Aug. 30, 1972, 86 Stat. 674, related to withholding of funds, the keeping of a separate account in the Treasury, appeal by a State to Congress, covering of moneys into the Treasury, and State money replacement, prior to repeal by Pub. L. 97–98, title XIV, § 1444(a), Dec. 22, 1981, 95 Stat. 1326. Provisions similar to those comprising this section were contained in former section 2667 of this title, prior to repeal by Pub. L. 97–98.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 22, 1981, see section 1801 of Pub. L. 97–98, set out as a note under section 4301 of this title.

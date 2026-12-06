@@ -3,9 +3,9 @@ title: "Section 717t - General penalties"
 usc_title: 15
 usc_section: "717t"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 717t"
-generated_at: "2026-11-23T21:25:39.749Z"
+generated_at: "2026-12-06T16:15:58.342Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(June 21, 1938, ch. 556, § 21, [52 Stat. 833](https://www.govinfo.gov/link/statute/52/833); [Pub. L. 109–58, title III, § 314(a)(1)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 690](https://www.govinfo.gov/link/statute/119/690).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Subsec. (a). Pub. L. 109–58, § 314(a)(1)(A), substituted “$1,000,000” for “$5,000” and “5 years” for “two years”. Subsec. (b). Pub. L. 109–58, § 314(a)(1)(B), substituted “$50,000” for “$500”.

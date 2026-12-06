@@ -3,30 +3,24 @@ title: "Section 53514 - Relationship of old fund to new fund"
 usc_title: 46
 usc_section: "53514"
 chapter: 535
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 53514"
-generated_at: "2026-11-23T21:26:37.268Z"
+generated_at: "2026-12-06T16:16:49.568Z"
 status: "active"
 ---
 
 # § 53514. Relationship of old fund to new fund
 
-- **(a)** In this section, the term “old fund” means a capital construction fund maintained before October 21, 1970 .
-- **(b)** A person maintaining an old fund may elect to continue the old fund, but may not—
-  - **(1)** hold amounts in the old fund beyond the expiration date provided in the agreement under which the old fund is maintained (determined without regard to an extension or renewal made after April 14, 1970 ); or
+- **(a)** Definition.— In this section, the term “old fund” means a capital construction fund maintained before October 21, 1970.
+- **(b)** Election To Maintain Old Fund.— A person maintaining an old fund may elect to continue the old fund, but may not—
+  - **(1)** hold amounts in the old fund beyond the expiration date provided in the agreement under which the old fund is maintained (determined without regard to an extension or renewal made after April 14, 1970); or
   - **(2)** maintain simultaneously the old fund and a new fund established under this chapter.
-- **(c)** If a person makes an agreement under this chapter to establish a new fund, the person may agree to extend the agreement to some or all of the amounts in an old fund. Each item in the old fund to be transferred shall be transferred in a nontaxable transaction to the appropriate account in the new fund. For purposes of section 53511(c)(3) of this title , the date of the deposit of an item so transferred shall be July 1, 1971 , or the date of the deposit in the old fund, whichever is later.
+- **(c)** Application of New Fund Agreement to Old Fund Amounts.— If a person makes an agreement under this chapter to establish a new fund, the person may agree to extend the agreement to some or all of the amounts in an old fund. Each item in the old fund to be transferred shall be transferred in a nontaxable transaction to the appropriate account in the new fund. For purposes of section 53511(c)(3) of this title, the date of the deposit of an item so transferred shall be July 1, 1971, or the date of the deposit in the old fund, whichever is later.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 53514 | 46 App.:1177(j). | June 29, 1936, ch. 858 , title VI, § 607(j), 49 Stat. 2005 ; June 23, 1938, ch. 600 , §§ 23–28, 52 Stat. 960 ; Aug. 4, 1939, ch. 417, § 10 , 53 Stat. 1185 ; July 17, 1952, ch. 939 , §§ 17–19, 66 Stat. 764 ; Pub. L. 85–637 , Aug. 14, 1958 , 72 Stat. 216 ; Pub. L. 86–518, § 1 , June 12, 1960 , 74 Stat. 216 ; Pub. L. 87–45, § 6 , May 27, 1961 , 75 Stat. 91 ; Pub. L. 87–271 , Sept. 21, 1961 , 75 Stat. 570 ; restated Pub. L. 91–469, § 21(a) , Oct. 21, 1970 , 84 Stat. 1031 . |
+| 53514 | 46 App.:1177(j). | June 29, 1936, ch. 858, title VI, § 607(j), 49 Stat. 2005; June 23, 1938, ch. 600, §§ 23–28, 52 Stat. 960; Aug. 4, 1939, ch. 417, § 10, 53 Stat. 1185; July 17, 1952, ch. 939, §§ 17–19, 66 Stat. 764; Pub. L. 85–637, Aug. 14, 1958, 72 Stat. 216; Pub. L. 86–518, § 1, June 12, 1960, 74 Stat. 216; Pub. L. 87–45, § 6, May 27, 1961, 75 Stat. 91; Pub. L. 87–271, Sept. 21, 1961, 75 Stat. 570; restated Pub. L. 91–469, § 21(a), Oct. 21, 1970, 84 Stat. 1031. |
 
-
-Definition
-
-Election To Maintain Old Fund
-
-Application of New Fund Agreement to Old Fund Amounts
 
 Historical and Revision Notes
 
@@ -81,3 +75,7 @@ Oct. 21, 1970
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1599](https://www.govinfo.gov/link/statute/120/1599).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 53514 46 App.:1177(j). June 29, 1936, ch. 858, title VI, § 607(j), 49 Stat. 2005; June 23, 1938, ch. 600, §§ 23–28, 52 Stat. 960; Aug. 4, 1939, ch. 417, § 10, 53 Stat. 1185; July 17, 1952, ch. 939, §§ 17–19, 66 Stat. 764; Pub. L. 85–637, Aug. 14, 1958, 72 Stat. 216; Pub. L. 86–518, § 1, June 12, 1960, 74 Stat. 216; Pub. L. 87–45, § 6, May 27, 1961, 75 Stat. 91; Pub. L. 87–271, Sept. 21, 1961, 75 Stat. 570; restated Pub. L. 91–469, § 21(a), Oct. 21, 1970, 84 Stat. 1031.

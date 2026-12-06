@@ -3,28 +3,27 @@ title: "Section 2641a - Transportation of American Samoa veterans on Department 
 usc_title: 10
 usc_section: "2641a"
 chapter: 157
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2641a"
-generated_at: "2026-11-23T21:25:32.639Z"
+generated_at: "2026-12-06T16:15:51.159Z"
 status: "active"
 ---
 
 # § 2641a. Transportation of American Samoa veterans on Department of Defense aircraft for certain medical care in Hawaii
 
-- **(a)** The Secretary of Defense may provide transportation on Department of Defense aircraft for the purpose of transporting any veteran specified in subsection (b) between American Samoa and the State of Hawaii if such transportation is required in order to provide hospital care to such veteran as described in that subsection.
-- **(b)** A veteran eligible for transport under subsection (a) is any veteran who—
+- **(a)** Transportation Authorized.— The Secretary of Defense may provide transportation on Department of Defense aircraft for the purpose of transporting any veteran specified in subsection (b) between American Samoa and the State of Hawaii if such transportation is required in order to provide hospital care to such veteran as described in that subsection.
+- **(b)** Veterans Eligible for Transport.— A veteran eligible for transport under subsection (a) is any veteran who—
   - **(1)** resides in and is located in American Samoa; and
   - **(2)** as determined by an official of the Department of Veterans Affairs designated for that purpose by the Secretary of Veterans Affairs, must be transported to the State of Hawaii in order to receive hospital care to which such veteran is entitled under chapter 17 of title 38 in facilities of such Department in the State of Hawaii.
-- **(c)**
+- **(c)** Administration.—
   - **(1)** Transportation may be provided to veterans under this section only on a space-available basis.
   - **(2)** A charge may not be imposed on a veteran for transportation provided to the veteran under this section.
-
-Transportation Authorized
-
-Veterans Eligible for Transport
-
-Administration
 
 ## Source Credit
 
 *(Added [Pub. L. 105–262, title VIII, § 8121(a)](https://www.govinfo.gov/link/plaw/105/public/262), Oct. 17, 1998, [112 Stat. 2332](https://www.govinfo.gov/link/statute/112/2332); amended [Pub. L. 106–65, div. A, title X, § 1066(a)(24)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 771](https://www.govinfo.gov/link/statute/113/771).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Subsec. (b)(2). Pub. L. 106–65, § 1066(a)(24)(A), struck out “, United States Code,” after “title 38”. Subsec. (d). Pub. L. 106–65, § 1066(a)(24)(B), struck out heading and text of subsec. (d). Text read as follows: “In this section: “(1) The term ‘veteran’ has the meaning given that term in section 101(2) of title 38, United States Code. “(2) The term ‘hospital care’ has the meaning given that term in section 1701(5) of title 38, United States Code.”

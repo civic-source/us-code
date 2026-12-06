@@ -3,9 +3,9 @@ title: "Section 726 - Acts prohibited in refuge; commercial fishing"
 usc_title: 16
 usc_section: "726"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 726"
-generated_at: "2026-11-23T21:25:51.738Z"
+generated_at: "2026-12-06T16:16:07.318Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ No person shall, except in accordance with regulations prescribed by the Secreta
 ## Source Credit
 
 *(June 7, 1924, ch. 346, §§ 6, 7, [43 Stat. 651](https://www.govinfo.gov/link/statute/43/651); 1939 Reorg. Plan No. II, § 4(e), (f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is a combination of sections 6 and 7 of act June 7, 1924, the last sentence only being from section 7.
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Secretary or other official in Department of the Interior under this chapter to Federal Inspector, Office of Federal Inspector for the Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see Transfer of Functions note set out under section 725 of this title. Transfer of functions of Secretary of Agriculture and Secretary of Commerce to Secretary of the Interior by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 723 of this title.

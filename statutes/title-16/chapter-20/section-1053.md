@@ -3,9 +3,9 @@ title: "Section 1053 - Delegation of responsibility for operation"
 usc_title: 16
 usc_section: "1053"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1053"
-generated_at: "2026-11-23T21:25:51.806Z"
+generated_at: "2026-12-06T16:16:07.421Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall assign the responsibility for the operation of the National 
 ## Source Credit
 
 *([Pub. L. 87–758, § 3](https://www.govinfo.gov/link/plaw/87/public/758), Oct. 9, 1962, [76 Stat. 753](https://www.govinfo.gov/link/statute/76/753); [Pub. L. 93–271, § 1(3)](https://www.govinfo.gov/link/plaw/93/public/271), Apr. 22, 1974, [88 Stat. 92](https://www.govinfo.gov/link/statute/88/92).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Fish and Wildlife Service” substituted in text for “Bureau of Sport Fisheries and Wildlife” on authority of Pub. L. 93–271, § 1(3), which is classified to section 742b(c) of this title.

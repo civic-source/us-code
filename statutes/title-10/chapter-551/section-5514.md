@@ -3,15 +3,15 @@ title: "Section 5514 - Acquisition accountability on the missile defense system"
 usc_title: 10
 usc_section: "5514"
 chapter: 551
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 5514"
-generated_at: "2026-11-23T21:25:32.807Z"
+generated_at: "2026-12-06T16:15:51.485Z"
 status: "active"
 ---
 
 # § 5514. Acquisition accountability on the missile defense system
 
-- **(a)**
+- **(a)** Baselines Required.—
   - **(1)** In accordance with paragraph (2), the Director of the Missile Defense Agency shall establish and maintain an acquisition baseline for—
     - **(A)** each program element of the missile defense system, as specified in section 223 1 1 See References in Text note below. of this title; and
     - **(B)** each designated major subprogram of such program elements.
@@ -19,7 +19,7 @@ status: "active"
     - **(A)** engineering and manufacturing development (or its equivalent); and
     - **(B)** production and deployment.
   - **(3)** Except as provided by subsection (c), the Director may not adjust or revise an acquisition baseline established under this section.
-- **(b)** Each acquisition baseline required by subsection (a) for a program element or major subprogram shall include the following:
+- **(b)** Elements of Baselines.— Each acquisition baseline required by subsection (a) for a program element or major subprogram shall include the following:
   - **(1)** A comprehensive schedule, including—
     - **(A)** research and development milestones;
     - **(B)** acquisition milestones, including design reviews and key decision points;
@@ -42,11 +42,11 @@ status: "active"
     - **(D)** an identification of when the document regarding the program joint cost analysis requirements description is scheduled to be approved; and
     - **(E)** an explanation for why a program joint cost analysis requirements description has not been prepared and approved, and, if a program joint cost analysis requirements description is not applicable, the rationale for such inapplicability.
   - **(4)** A test baseline summarizing the comprehensive test program for the program element or major subprogram outlined in the integrated master test plan.
-- **(c)** The Director may adjust or revise an acquisition baseline established under this section if the Director submits to the congressional defense committees notification of—
+- **(c)** Exception to Limitation on Revision.— The Director may adjust or revise an acquisition baseline established under this section if the Director submits to the congressional defense committees notification of—
   - **(1)** a justification for such adjustment or revision;
   - **(2)** the specific adjustments or revisions made to the acquisition baseline, including to the elements described in subsection (b); and
   - **(3)** the effective date of the adjusted or revised acquisition baseline.
-- **(d)** The Director shall ensure that each life-cycle cost estimate included in an acquisition baseline pursuant to subsection (b)(3)(A) includes—
+- **(d)** Operations and Sustainment Cost Estimates.— The Director shall ensure that each life-cycle cost estimate included in an acquisition baseline pursuant to subsection (b)(3)(A) includes—
   - **(1)** all of the operations and sustainment costs for which the Director is responsible;
   - **(2)** a description of the operations and sustainment functions and costs for which a military department is responsible;
   - **(3)** the amount of operations and sustainment costs (dollar value and base year) for which the military department or other element of the Department of Defense is responsible; and
@@ -55,14 +55,16 @@ status: "active"
     - **(B)** the date the source was prepared; and
     - **(C)** if and when the source was independently verified by the Office for Cost Assessment and Program Evaluation.
 
-Baselines Required
-
-Elements of Baselines
-
-Exception to Limitation on Revision
-
-Operations and Sustainment Cost Estimates
-
 ## Source Credit
 
 *(Added [Pub. L. 118–159, div. A, title XVI, § 1649(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2191](https://www.govinfo.gov/link/statute/138/2191); amended [Pub. L. 119–60, div. A, title XVIII, § 1811(g)(5)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1243](https://www.govinfo.gov/link/statute/139/1243).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 223 of this title, referred to in subsec. (a)(1)(A), was repealed by Pub. L. 118–159, div. A, title XVI, § 1649(b)(1), Dec. 23, 2024, 138 Stat. 2199. See section 5511 of this title.
+Prior Provisions Provisions similar to those in this section were contained in section 225 of this title prior to repeal by Pub. L. 118–159, div. A, title XVI, § 1649(b)(1), Dec. 23, 2024, 138 Stat. 2199.
+Amendments 2025—Subsec. (b)(2)(C)(ii). Pub. L. 119–60 substituted “reviewed” for “approved”.
+Statutory Notes and Related Subsidiaries
+Improvement to Operations and Sustainment Cost Estimates Pub. L. 113–66, div. A, title II, § 231(a), Dec. 26, 2013, 127 Stat. 710, provided that: “In preparing the acquisition accountability reports on the ballistic missile defense system required by [former] section 225 of title 10, United States Code, the Director of the Missile Defense Agency shall improve the quality of cost estimates relating to operations and sustainment that are included in such reports under subsection (b)(3)(A) of such section, including with respect to the confidence levels of such cost estimates.”

@@ -3,9 +3,9 @@ title: "Section 8150 - Effect on other statutes"
 usc_title: 5
 usc_section: "8150"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8150"
-generated_at: "2026-11-23T21:25:23.361Z"
+generated_at: "2026-12-06T16:15:41.312Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| (a) | 5 U.S.C. 791–4(b) . | Oct. 14, 1949, ch. 691, § 305(b) , 63 Stat. 868 . |
-| (b) | 5 U.S.C. 803a . | Aug. 3, 1956, ch. 926, § 1 “Sec. 4”, 70 Stat. 981 . |
+| (a) | 5 U.S.C. 791–4(b). | Oct. 14, 1949, ch. 691, § 305(b), 63 Stat. 868. |
+| (b) | 5 U.S.C. 803a. | Aug. 3, 1956, ch. 926, § 1 “Sec. 4”, 70 Stat. 981. |
 
 
 Historical and Revision Notes
@@ -41,3 +41,11 @@ Aug. 3, 1956, ch. 926, § 1
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 555](https://www.govinfo.gov/link/statute/80/555); [Pub. L. 115–232, div. A, title VIII, § 809(c)(4)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1841](https://www.govinfo.gov/link/statute/132/1841).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large (a) 5 U.S.C. 791–4(b). Oct. 14, 1949, ch. 691, § 305(b), 63 Stat. 868. (b) 5 U.S.C. 803a. Aug. 3, 1956, ch. 926, § 1 “Sec. 4”, 70 Stat. 981. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2018—Subsec. (b). Pub. L. 115–232 substituted “section 9491 of title 10” for “section 9441 of title 10”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of Title 10, Armed Forces.

@@ -3,20 +3,20 @@ title: "Section 13 - Payments to States and counties"
 usc_title: 16
 usc_section: "13"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 13"
-generated_at: "2026-11-23T21:25:51.618Z"
+generated_at: "2026-12-06T16:16:07.149Z"
 status: "active"
 ---
 
 # § 460lll–13. Payments to States and counties
 
-- **(a)** Land within the Recreation Area shall be subject to the provisions for payments in lieu of taxes under chapter 69 of title 31.
-- **(b)** All amounts received from charges, use fees, and natural resource utilization, including timber and agricultural receipts, shall not be subject to distribution to States under section 500 of this title .
-- **(c)** After the transfer of administrative jurisdiction is made under section 460 lll –41 of this title—
-  - **(1)** the Tennessee Valley Authority shall continue to calculate the amount of payments to be made to States and counties under section 831 l of this title; and
+- **(a)** Payments in lieu of taxes Land within the Recreation Area shall be subject to the provisions for payments in lieu of taxes under chapter 69 of title 31.
+- **(b)** Distribution All amounts received from charges, use fees, and natural resource utilization, including timber and agricultural receipts, shall not be subject to distribution to States under section 500 of this title.
+- **(c)** Payments by the Tennessee Valley Authority After the transfer of administrative jurisdiction is made under section 460lll–41 of this title—
+  - **(1)** the Tennessee Valley Authority shall continue to calculate the amount of payments to be made to States and counties under section 831l of this title; and
   - **(2)** each State (including, for the purposes of this subsection, the State of Kentucky, the State of Tennessee, and any other State) that receives a payment under that section shall continue to calculate the amounts to be distributed to the State and local governments, as though the transfer had not been made.
 
 ## Source Credit
 
-*([Pub. L. 105–277, div. A, § 101(e) [title V, § 513]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–313.)*
+*([Pub. L. 105–277, div. A, § 101(e) \[title V, § 513\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–313.)*

@@ -3,9 +3,9 @@ title: "Section 5922 - Quarterly reports on programs"
 usc_title: 22
 usc_section: "5922"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5922"
-generated_at: "2026-11-23T21:25:58.672Z"
+generated_at: "2026-12-06T16:16:14.276Z"
 status: "active"
 ---
 
@@ -13,12 +13,17 @@ status: "active"
 
 Not later than 30 days after the end of the last fiscal year quarter of fiscal year 1992 and not later than 30 days after the end of each fiscal year quarter of fiscal year 1993, the President shall transmit to the Congress a report on the activities carried out under this chapter. Each such report shall set forth, for the preceding fiscal year quarter and cumulatively, the following:
 
-  - **(1)** The amounts expended for such activities and the purposes for which they were expended.
-  - **(2)** The source of the funds obligated for such activities, specified by program.
-  - **(3)** A description of the participation of all United States Government departments and agencies and the United States private sector in such activities.
-  - **(4)** A description of the activities carried out under this chapter and the forms of assistance provided under this chapter, including, with respect to proposed industrial demilitarization projects, additional information on the progress toward demilitarization of facilities and the conversion of the demilitarized facilities to civilian activities.
-  - **(5)** Such other information as the President considers appropriate to fully inform the Congress concerning the operation of the programs authorized under this chapter.
+- **(1)** The amounts expended for such activities and the purposes for which they were expended.
+- **(2)** The source of the funds obligated for such activities, specified by program.
+- **(3)** A description of the participation of all United States Government departments and agencies and the United States private sector in such activities.
+- **(4)** A description of the activities carried out under this chapter and the forms of assistance provided under this chapter, including, with respect to proposed industrial demilitarization projects, additional information on the progress toward demilitarization of facilities and the conversion of the demilitarized facilities to civilian activities.
+- **(5)** Such other information as the President considers appropriate to fully inform the Congress concerning the operation of the programs authorized under this chapter.
 
 ## Source Credit
 
 *([Pub. L. 102–484, div. A, title XIV, § 1432](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2566](https://www.govinfo.gov/link/statute/106/2566).)*
+
+## Notes
+
+Executive Documents
+Delegation of Authority Authority of President under this section delegated to Secretary of Defense by section 2 of Memorandum of President of the United States, Dec. 30, 1992, 58 F.R. 3193, set out as a note under section 5852 of this title.

@@ -3,9 +3,9 @@ title: "Section 20943 - Federal assistance in identification and location of sex
 usc_title: 34
 usc_section: "20943"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20943"
-generated_at: "2026-11-23T21:26:09.803Z"
+generated_at: "2026-12-06T16:16:26.474Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Attorney General shall provide assistance to jurisdictions in the identifica
 ## Source Credit
 
 *([Pub. L. 109–248, title I, § 144](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 606](https://www.govinfo.gov/link/statute/120/606).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 16943 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

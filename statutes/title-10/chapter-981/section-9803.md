@@ -3,9 +3,9 @@ title: "Section 9803 - Admiralty claims by United States"
 usc_title: 10
 usc_section: "9803"
 chapter: 981
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9803"
-generated_at: "2026-11-23T21:25:33.018Z"
+generated_at: "2026-12-06T16:15:51.838Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9803(a) 9803(b) | 10:1862 (1st sentence; 2d sentence, less last 32 words; and provisos of last sentence). 10:1862 (3d sentence; and last sentence, less provisos). | Oct. 20, 1951, ch. 524 , §§ 2 (less last 32 words of 2d sentence), 6 (less applicability to § 1), 65 Stat. 572 , 573. |
+| 9803(a) 9803(b) | 10:1862 (1st sentence; 2d sentence, less last 32 words; and provisos of last sentence). 10:1862 (3d sentence; and last sentence, less provisos). | Oct. 20, 1951, ch. 524, §§ 2 (less last 32 words of 2d sentence), 6 (less applicability to § 1), 65 Stat. 572, 573. |
 | 9803(c) | 10:1866 (less applicability to 10:1861). |  |
 
 
@@ -40,3 +40,9 @@ Oct. 20, 1951, ch. 524
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 592; [Pub. L. 89–67](https://www.govinfo.gov/link/plaw/89/public/67), July 7, 1965, [79 Stat. 212](https://www.govinfo.gov/link/statute/79/212); [Pub. L. 101–189, div. A, title XVI, § 1633](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1608](https://www.govinfo.gov/link/statute/103/1608).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9803(a) 9803(b) 10:1862 (1st sentence; 2d sentence, less last 32 words; and provisos of last sentence). 10:1862 (3d sentence; and last sentence, less provisos). Oct. 20, 1951, ch. 524, §§ 2 (less last 32 words of 2d sentence), 6 (less applicability to § 1), 65 Stat. 572, 573. 9803(c) 10:1866 (less applicability to 10:1861). In subsection (a), the words “consider, ascertain, adjust, determine” are omitted as covered by the word “settle”, as defined in section 9801 of this title. The words “receive payment” are substituted for 10:1862 (2d sentence, less last 32 words). The words “of a kind that is within the admiralty jurisdiction” are substituted for the words “cognizable in admiralty”. Clause (2) is substituted for 10:1862 (last proviso of last sentence). 10:1862 (1st proviso of last sentence) is omitted as unnecessary, since other applicable claims laws are restated in this title. The words “by contract or otherwise” are omitted as surplusage. In subsection (b), the words “of the United States as miscellaneous receipts” and “to deliver” are omitted as surplusage.
+Editorial Notes
+Amendments 1989—Subsec. (c). Pub. L. 101–189 substituted “$100,000” for “$10,000”. 1965—Subsec. (c). Pub. L. 89–67 substituted “$10,000” for “$1,000”.

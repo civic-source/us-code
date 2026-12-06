@@ -3,9 +3,9 @@ title: "Section 272 - Disposal of coal or domestic iron ore"
 usc_title: 26
 usc_section: "272"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 272"
-generated_at: "2026-11-23T21:26:06.118Z"
+generated_at: "2026-12-06T16:16:22.266Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Where the disposal of coal or iron ore is covered by section 631, no deduction s
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 82; [Pub. L. 88–272, title II, § 227(a)(3)](https://www.govinfo.gov/link/plaw/88/public/272), (b)(3), Feb. 26, 1964, [78 Stat. 98](https://www.govinfo.gov/link/statute/78/98).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1964—Pub. L. 88–272 inserted “or domestic iron ore” in section catchline, and “or iron ore” wherever appearing in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1964 Amendment Pub. L. 88–272, title II, § 227(c), Feb. 26, 1964, 78 Stat. 98, provided that: “The amendments made by this section [amending this section and sections 631, 1016, 1231, and 1402 and section 411 of Title 42, The Public Health and Welfare] shall apply with respect to amounts received or accrued in taxable years beginning after December 31, 1963, attributable to iron ore mined in such taxable years.”

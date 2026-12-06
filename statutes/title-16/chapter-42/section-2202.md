@@ -3,9 +3,9 @@ title: "Section 2202 - Payments to agricultural producers for carrying out water
 usc_title: 16
 usc_section: "2202"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2202"
-generated_at: "2026-11-23T21:25:51.945Z"
+generated_at: "2026-12-06T16:16:07.619Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary is authorized to make payments to agricultural producers who carry
 ## Source Credit
 
 *([Pub. L. 95–334, title IV, § 402](https://www.govinfo.gov/link/plaw/95/public/334), Aug. 4, 1978, [92 Stat. 434](https://www.govinfo.gov/link/statute/92/434); [Pub. L. 101–82, title V, § 502](https://www.govinfo.gov/link/plaw/101/public/82), Aug. 14, 1989, [103 Stat. 586](https://www.govinfo.gov/link/statute/103/586); [Pub. L. 115–334, title II, § 2403(a)(2)(A)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4571](https://www.govinfo.gov/link/statute/132/4571).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–334 substituted “The Secretary is” for “The Secretary of Agriculture is”. 1989—Pub. L. 101–82, § 502(1), inserted “(including measures carried out to assist confined livestock)”. Pub. L. 101–82, § 502(2), temporarily substituted “any fiscal year in which there is a period of severe drought” for “periods of severe drought”. See Effective and Termination Dates of 1989 Amendment note below.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates of 1989 Amendment Pub. L. 101–82, title V, § 502(2), Aug. 14, 1989, 103 Stat. 586, provided in part that amendment by section 502(2) of Pub. L. 101–82 is effective only for fiscal year 1989.
+Effective Date Section effective Oct. 1, 1978, see section 406 of Pub. L. 95–334, set out as a note under section 2201 of this title.

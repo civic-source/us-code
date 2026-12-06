@@ -1,13 +1,20 @@
 ---
-title: "Section 2399a - Repealed. Pub. L. 90–629 , ch. 4, § 45(a), Oct. 22, 1968 , 82 Stat. 1327"
+title: "Section 2399a - Repealed. Pub. L. 90–629, ch. 4, § 45(a), Oct. 22, 1968, 82 Stat. 1327"
 usc_title: 22
 usc_section: "2399a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2399a"
-generated_at: "2026-11-23T21:25:58.489Z"
+generated_at: "2026-12-06T16:16:13.987Z"
 status: "repealed"
 ---
 
-# § 2399a. Repealed. Pub. L. 90–629 , ch. 4, § 45(a), Oct. 22, 1968 , 82 Stat. 1327
+# § 2399a. Repealed. Pub. L. 90–629, ch. 4, § 45(a), Oct. 22, 1968, 82 Stat. 1327
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. III, § 640, as added Pub. L. 89–171, pt. III, § 302(k), Sept. 6, 1965, 79 Stat. 661; amended Pub. L. 90–137, pt. III, § 302(q), Nov. 14, 1967, 81 Stat. 462, related to military sales. See section 2753(a)(1) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective July 1, 1968, see section 41 of Pub. L. 90–629, set out as an Effective Date note under section 2751 of this title.
+Savings Provision Determinations, authorizations, regulations, orders, contracts, agreements, and other actions issued, undertaken, or entered into under authority of any provision of former section 2399a of this title as continuing in full force and effect until modified by appropriate authority, see section 46 of Pub. L. 90–629, set out as a note under section 2341 of this title.

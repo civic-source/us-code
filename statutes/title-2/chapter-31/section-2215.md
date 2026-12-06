@@ -3,16 +3,16 @@ title: "Section 2215 - Gift Shop"
 usc_title: 2
 usc_section: "2215"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2215"
-generated_at: "2026-11-23T21:25:21.290Z"
+generated_at: "2026-12-06T16:15:39.643Z"
 status: "active"
 ---
 
 # § 2215. Gift Shop
 
-- **(a)** The Architect of the Capitol, acting through the Chief Executive Officer, shall establish a Capitol Visitor Center Gift Shop within the Capitol Visitor Center for the purpose of providing for the sale of gift items. All moneys received from sales and other services by the Capitol Visitor Center Gift Shop shall be deposited in the Capitol Visitor Center Revolving Fund established under section 2231 of this title and shall be available for purposes of this section.
-- **(b)** Section 5104(c) of title 40 shall not apply to any activity carried out under this section.
+- **(a)** Establishment The Architect of the Capitol, acting through the Chief Executive Officer, shall establish a Capitol Visitor Center Gift Shop within the Capitol Visitor Center for the purpose of providing for the sale of gift items. All moneys received from sales and other services by the Capitol Visitor Center Gift Shop shall be deposited in the Capitol Visitor Center Revolving Fund established under section 2231 of this title and shall be available for purposes of this section.
+- **(b)** Exception to prohibition of sale or solicitation on Capitol grounds Section 5104(c) of title 40 shall not apply to any activity carried out under this section.
 
 ## Source Credit
 

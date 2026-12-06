@@ -3,17 +3,22 @@ title: "Section 2019 - Applicability of Federal Power Act"
 usc_title: 42
 usc_section: "2019"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2019"
-generated_at: "2026-11-23T21:26:32.316Z"
+generated_at: "2026-12-06T16:16:44.796Z"
 status: "active"
 ---
 
 # § 2019. Applicability of Federal Power Act
 
-Every licensee under this chapter who holds a license from the Commission for a utilization or production facility for the generation of commercial electric energy under section 2133 of this title and who transmits such electric energy in interstate commerce or sells it at wholesale in interstate commerce shall be subject to the regulatory provisions of the Federal Power Act [ 16 U.S.C. 791a et seq.].
+Every licensee under this chapter who holds a license from the Commission for a utilization or production facility for the generation of commercial electric energy under section 2133 of this title and who transmits such electric energy in interstate commerce or sells it at wholesale in interstate commerce shall be subject to the regulatory provisions of the Federal Power Act [16 U.S.C. 791a et seq.].
 
 
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 272, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 960](https://www.govinfo.gov/link/statute/68/960); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, known as the Atomic Energy Act of 1954, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of this title and Tables. The Federal Power Act, referred to in text, is act June 10, 1920, ch. 285, 41 Stat. 1063, which is classified generally to chapter 12 (§ 791a et seq.) of Title 16, Conservation. For complete classification of this Act to the Code, see section 791a of Title 16 and Tables.

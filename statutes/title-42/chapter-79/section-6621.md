@@ -3,16 +3,16 @@ title: "Section 6621 - Coordination of Federal STEM education"
 usc_title: 42
 usc_section: "6621"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6621"
-generated_at: "2026-11-23T21:26:32.967Z"
+generated_at: "2026-12-06T16:16:45.344Z"
 status: "active"
 ---
 
 # § 6621. Coordination of Federal STEM education
 
-- **(a)** The Director shall establish a committee under the National Science and Technology Council, including the Office of Management and Budget, with the responsibility to coordinate Federal programs and activities in support of STEM education, including at the National Science Foundation, the Department of Energy, the National Aeronautics and Space Administration, the National Oceanic and Atmospheric Administration, the Department of Education, and all other Federal agencies that have programs and activities in support of STEM education.
-- **(b)** The committee established under subsection (a) shall—
+- **(a)** Establishment The Director shall establish a committee under the National Science and Technology Council, including the Office of Management and Budget, with the responsibility to coordinate Federal programs and activities in support of STEM education, including at the National Science Foundation, the Department of Energy, the National Aeronautics and Space Administration, the National Oceanic and Atmospheric Administration, the Department of Education, and all other Federal agencies that have programs and activities in support of STEM education.
+- **(b)** Responsibilities The committee established under subsection (a) shall—
   - **(1)** coordinate the STEM education activities and programs of the Federal agencies;
   - **(2)** coordinate STEM education activities and programs with the Office of Management and Budget;
   - **(3)** encourage the teaching of innovation and entrepreneurship as part of STEM education activities;
@@ -27,25 +27,30 @@ status: "active"
   - **(8)** review the measures used by a Federal agency to evaluate its STEM education activities and programs;
   - **(9)** request and review feedback from States on how the States are utilizing Federal STEM education programs and activities; and
   - **(10)** recommend the reform, termination, or consolidation of Federal STEM education activities and programs, taking into consideration the recommendations of the STEM Education Advisory Panel.
-- **(c)** The Director shall encourage and monitor the efforts of the participating agencies to ensure that the strategic plan under subsection (b)(5) is developed and executed effectively and that the objectives of the strategic plan are met.
-- **(d)** The Director shall transmit a report annually to Congress at the time of the President’s budget request describing the plan required under subsection (b)(5). The annual report shall include—
+- **(c)** Responsibilities of OSTP The Director shall encourage and monitor the efforts of the participating agencies to ensure that the strategic plan under subsection (b)(5) is developed and executed effectively and that the objectives of the strategic plan are met.
+- **(d)** Reports The Director shall transmit a report annually to Congress at the time of the President’s budget request describing the plan required under subsection (b)(5). The annual report shall include—
   - **(1)** a description of the STEM education programs and activities for the previous and current fiscal years, and the proposed programs and activities under the President’s budget request, of each participating Federal agency;
   - **(2)** the levels of funding for each participating Federal agency for the programs and activities described under paragraph (1) for the previous fiscal year and under the President’s budget request;
   - **(3)** an evaluation of the levels of duplication and fragmentation of the programs and activities described under paragraph (1);
   - **(4)** except for the initial annual report, a description of the progress made in carrying out the implementation plan, including a description of the outcome of any program assessments completed in the previous year, and any changes made to that plan since the previous annual report;
-  - **(5)** a description of how the participating Federal agencies will disseminate information about federally supported resources for STEM education practitioners, including teacher professional development programs, to States and to STEM education practitioners, including to teachers and administrators in schools that meet the criteria described in subsection (c)(1)(A) and (B) of section 7381j of this title ;
+  - **(5)** a description of how the participating Federal agencies will disseminate information about federally supported resources for STEM education practitioners, including teacher professional development programs, to States and to STEM education practitioners, including to teachers and administrators in schools that meet the criteria described in subsection (c)(1)(A) and (B) of section 7381j of this title;
   - **(6)** a description of all consolidations and terminations of Federal STEM education programs and activities implemented in the previous fiscal year, including an explanation for the consolidations and terminations;
   - **(7)** recommendations for reforms, consolidations, and terminations of STEM education programs or activities in the upcoming fiscal year;
   - **(8)** a description of any significant new STEM education public-private partnerships 1 1 So in original. Probably should be followed by a semicolon.
   - **(9)** an account of Federal research agency investments in HBCUs, TCUs, and MSIs, including, to the degree practicable, data on the level of participation of HBCUs, TCUs, and MSIs as prime recipients, contractors, subrecipients, or subcontractors of an award, or reasonable estimates thereof; and
   - **(10)** a description of material changes to the implementation of section 10522 of the Research and Development, Competition, and Innovation Act.
 
-“In this Act [see Tables for classification]:
-
-Director
-
-STEM
-
 ## Source Credit
 
 *([Pub. L. 111–358, title I, § 101](https://www.govinfo.gov/link/plaw/111/public/358), Jan. 4, 2011, [124 Stat. 3984](https://www.govinfo.gov/link/statute/124/3984); [Pub. L. 114–329, title III, § 304](https://www.govinfo.gov/link/plaw/114/public/329), Jan. 6, 2017, [130 Stat. 3006](https://www.govinfo.gov/link/statute/130/3006); [Pub. L. 117–167, div. B, title V, § 10522(e)](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1621](https://www.govinfo.gov/link/statute/136/1621).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a semicolon.
+Editorial Notes
+References in Text Section 303 of the American Innovation and Competitiveness Act, referred to in subsec. (b)(7), is section 303 of Pub. L. 114–329, which is set out as a note under this section. Section 10522 of the Research and Development, Competition, and Innovation Act, referred to in subsec. (d)(10), is section 10522 of div. B of Pub. L. 117–167, which enacted section 19181 of this title and amended this section.
+Codification Section was enacted as part of the America COMPETES Reauthorization Act of 2010, also known as the America Creating Opportunities to Meaningfully Promote Excellence in Technology, Education, and Science Reauthorization Act of 2010, and not as part of the National Science and Technology Policy, Organization, and Priorities Act of 1976 which comprises this chapter.
+Amendments 2022—Subsec. (d)(9), (10). Pub. L. 117–167 added pars. (9) and (10). 2017—Subsec. (b)(7) to (10). Pub. L. 114–329, § 304(a), added pars. (7) to (10). Subsec. (c). Pub. L. 114–329, § 304(b)(2), redesignated subsec. (b) relating to responsibilities of OSTP as (c). Former subsec. (c) redesignated (d). Subsec. (d). Pub. L. 114–329, § 304(b)(1), redesignated subsec. (c) as (d) and substituted “Reports” for “Report” in heading. Subsec. (d)(6) to (8). Pub. L. 114–329, § 304(b)(3), added pars. (6) to (8).
+Statutory Notes and Related Subsidiaries
+STEM Education Advisory Panel Pub. L. 114–329, title III, § 303, Jan. 6, 2017, 130 Stat. 3004, authorized, not later than 180 days after Jan. 6, 2017, the Director of the National Science Foundation, Secretary of Education, Administrator of the National Aeronautics and Space Administration, and Administrator of the National Oceanic and Atmospheric Administration to jointly establish the STEM Education Advisory Panel to advise the Committee on STEM Education of the National Science and Technology Council on matters relating to STEM education, and provided that the Panel would terminate on the date that was 5 years after the date that it had been established (Oct. 18, 2017).
+Definitions Pub. L. 114–59, § 2, Oct. 7, 2015, 129 Stat. 540, provided that: “For purposes of carrying out STEM education activities at the National Science Foundation, the Department of Energy, the National Aeronautics and Space Administration, the National Oceanic and Atmospheric Administration, the National Institute of Standards and Technology, and the Environmental Protection Agency, the term ‘STEM education’ means education in the subjects of science, technology, engineering, and mathematics, including computer science.” Pub. L. 111–358, § 2, Jan. 4, 2011, 124 Stat. 3984, provided that: “In this Act [see Tables for classification]: “(1) Director.— In title I [enacting this section, sections 6622 to 6624 of this title, and section 3719 of Title 15, Commerce and Trade, and amending section 20144 of Title 51, National and Commercial Space Programs], the term ‘Director’ means the Director of the Office of Science and Technology Policy. “(2) STEM.— The term ‘STEM’ means the academic and professional disciplines of science, technology, engineering, and mathematics.”

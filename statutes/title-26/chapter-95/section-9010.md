@@ -3,19 +3,27 @@ title: "Section 9010 - Participation by Commission in judicial proceedings"
 usc_title: 26
 usc_section: "9010"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 9010"
-generated_at: "2026-11-23T21:26:07.029Z"
+generated_at: "2026-12-06T16:16:23.373Z"
 status: "active"
 ---
 
 # § 9010. Participation by Commission in judicial proceedings
 
-- **(a)** The Commission is authorized to appear in and defend against any action filed under section 9011, either by attorneys employed in its office or by counsel whom it may appoint without regard to the provisions of title 5, United States Code, governing appointments in the competitive service, and whose compensation it may fix without regard to the provisions of chapter 51 and subchapter III of chapter 53 of such title.
-- **(b)** The Commission is authorized through attorneys and counsel described in subsection (a) to appear in the district courts of the United States to seek recovery of any amounts determined to be payable to the Secretary of the Treasury as a result of examination and audit made pursuant to section 9007.
-- **(c)** The Commission is authorized through attorneys and counsel described in subsection (a) to petition the courts of the United States for declaratory or injunctive relief concerning any civil matter covered by the provisions of this subtitle or section 6096. Upon application of the Commission an action brought pursuant to this subsection shall be heard and determined by a court of three judges in accordance with the provisions of section 2284 of title 28 , United States Code, and any appeal shall lie to the Supreme Court.
-- **(d)** The Commission is authorized on behalf of the United States to appeal from, and to petition the Supreme Court for certiorari to review, judgments or decrees entered with respect to actions in which it appears pursuant to the authority provided in this section.
+- **(a)** Appearance by counsel The Commission is authorized to appear in and defend against any action filed under section 9011, either by attorneys employed in its office or by counsel whom it may appoint without regard to the provisions of title 5, United States Code, governing appointments in the competitive service, and whose compensation it may fix without regard to the provisions of chapter 51 and subchapter III of chapter 53 of such title.
+- **(b)** Recovery of certain payments The Commission is authorized through attorneys and counsel described in subsection (a) to appear in the district courts of the United States to seek recovery of any amounts determined to be payable to the Secretary of the Treasury as a result of examination and audit made pursuant to section 9007.
+- **(c)** Declaratory and injunctive relief The Commission is authorized through attorneys and counsel described in subsection (a) to petition the courts of the United States for declaratory or injunctive relief concerning any civil matter covered by the provisions of this subtitle or section 6096. Upon application of the Commission an action brought pursuant to this subsection shall be heard and determined by a court of three judges in accordance with the provisions of section 2284 of title 28, United States Code, and any appeal shall lie to the Supreme Court.
+- **(d)** Appeal The Commission is authorized on behalf of the United States to appeal from, and to petition the Supreme Court for certiorari to review, judgments or decrees entered with respect to actions in which it appears pursuant to the authority provided in this section.
 
 ## Source Credit
 
-*(Added [Pub. L. 92–178, title VIII, § 801](https://www.govinfo.gov/link/plaw/92/public/178), Dec. 10, 1971, [85 Stat. 569](https://www.govinfo.gov/link/statute/85/569); amended [Pub. L. 93–443, title IV, § 404(c)(14)](https://www.govinfo.gov/link/plaw/93/public/443) –(18), Oct. 15, 1974, [88 Stat. 1293](https://www.govinfo.gov/link/statute/88/1293); [Pub. L. 94–455, title XIX, § 1906(b)(13)(C)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 98–620, title IV, § 402(28)(E)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3359](https://www.govinfo.gov/link/statute/98/3359).)*
+*(Added [Pub. L. 92–178, title VIII, § 801](https://www.govinfo.gov/link/plaw/92/public/178), Dec. 10, 1971, [85 Stat. 569](https://www.govinfo.gov/link/statute/85/569); amended [Pub. L. 93–443, title IV, § 404(c)(14)](https://www.govinfo.gov/link/plaw/93/public/443)–(18), Oct. 15, 1974, [88 Stat. 1293](https://www.govinfo.gov/link/statute/88/1293); [Pub. L. 94–455, title XIX, § 1906(b)(13)(C)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 98–620, title IV, § 402(28)(E)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3359](https://www.govinfo.gov/link/statute/98/3359).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (c). Pub. L. 98–620 struck out provision requiring the judges designated to hear the case to assign the case for hearing at the earliest practicable date, to participate in the hearing and determination thereof, and to cause the case to be in every way expedited. 1976—Subsec. (b). Pub. L. 94–455 substituted “to the Secretary of the Treasury” for “to the Secretary”. 1974—Pub. L. 93–443, § 404(c)(14), substituted “Commission” for “Comptroller General” in section catchline. Subsec. (a). Pub. L. 93–443, § 404(c)(15), substituted “Commission” for “Comptroller General”, “its” for “his”, and “it” for “he” wherever appearing. Subsecs. (b), (c). Pub. L. 93–443, § 404(c)(16), (17), substituted “Commission” for “Comptroller General” wherever appearing. Subsec. (d). Pub. L. 93–443, § 404(c)(18), substituted “Commission” and “it” for “Comptroller General” and “he”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–620 not applicable to cases pending on Nov. 8, 1984, see section 403 of Pub. L. 98–620, set out as an Effective Date note under section 1657 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1974 Amendment Amendment by Pub. L. 93–443 applicable with respect to taxable years beginning after Dec. 31, 1974, see section 410(c)(1) of Pub. L. 93–443, set out as a note under section 30101 of Title 52, Voting and Elections.

@@ -3,9 +3,9 @@ title: "Section 1473 - Consultations and determinations respecting creation of h
 usc_title: 33
 usc_section: "1473"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1473"
-generated_at: "2026-11-23T21:26:11.406Z"
+generated_at: "2026-12-06T16:16:27.483Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–248, § 4](https://www.govinfo.gov/link/plaw/93/public/248), Feb. 5, 1974, [88 Stat. 9](https://www.govinfo.gov/link/statute/88/9); [Pub. L. 95–302, § 1(3)](https://www.govinfo.gov/link/plaw/95/public/302), June 26, 1978, [92 Stat. 344](https://www.govinfo.gov/link/statute/92/344).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Pub. L. 95–302 added subsec. (a), designated existing provisions as subsec. (b), and inserted “human health,” before “fish”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment For effective date of amendment by Pub. L. 95–302, see section 2 of Pub. L. 95–302, set out as a note under section 1487 of this title.

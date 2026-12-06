@@ -3,9 +3,9 @@ title: "Section 3 - Protective orders"
 usc_title: 10
 usc_section: "3"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:32.362Z"
+generated_at: "2026-12-06T16:15:50.672Z"
 status: "active"
 ---
 

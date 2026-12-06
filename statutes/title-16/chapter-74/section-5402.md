@@ -1,13 +1,17 @@
 ---
-title: "Section 5402 - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 5402 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "5402"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 5402"
-generated_at: "2026-11-23T21:25:52.030Z"
+generated_at: "2026-12-06T16:16:07.743Z"
 status: "repealed"
 ---
 
-# § 5402. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 5402. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, Pub. L. 103–451, § 3, Nov. 2, 1994, 108 Stat. 4770, related to national maritime heritage policy. See section 308701 of Title 54, National Park Service and Related Programs.

@@ -1,13 +1,17 @@
 ---
-title: "Section 13973 - Repealed. Pub. L. 113–4, title V, § 501(b)(1) , Mar. 7, 2013 , 127 Stat. 101"
+title: "Section 13973 - Repealed. Pub. L. 113–4, title V, § 501(b)(1), Mar. 7, 2013, 127 Stat. 101"
 usc_title: 42
 usc_section: "13973"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13973"
-generated_at: "2026-11-23T21:26:33.629Z"
+generated_at: "2026-12-06T16:16:45.888Z"
 status: "repealed"
 ---
 
-# § 13973. Repealed. Pub. L. 113–4, title V, § 501(b)(1) , Mar. 7, 2013 , 127 Stat. 101
+# § 13973. Repealed. Pub. L. 113–4, title V, § 501(b)(1), Mar. 7, 2013, 127 Stat. 101
 
+
+## Notes
+
+Section, Pub. L. 103–322, title IV, § 40297, as added Pub. L. 109–162, title V, § 505, Jan. 5, 2006, 119 Stat. 3029, related to research on effective interventions in the health care setting.

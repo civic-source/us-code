@@ -3,9 +3,9 @@ title: "Section 140509 - Liability for acts of officers and agents"
 usc_title: 36
 usc_section: "140509"
 chapter: 1405
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 140509"
-generated_at: "2026-11-23T21:26:13.639Z"
+generated_at: "2026-12-06T16:16:30.012Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation is liable for the acts of its officers and agents acting within 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 140509 | 36:831. | Aug. 26, 1958 , Pub. L. 85–761, § 11 , 72 Stat. 858 . |
+| 140509 | 36:831. | Aug. 26, 1958, Pub. L. 85–761, § 11, 72 Stat. 858. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 85–761, § 11
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1383](https://www.govinfo.gov/link/statute/112/1383).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 140509 36:831. Aug. 26, 1958, Pub. L. 85–761, § 11, 72 Stat. 858.

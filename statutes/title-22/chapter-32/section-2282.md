@@ -3,9 +3,9 @@ title: "Section 2282 - Assistance for commercial debt exchanges"
 usc_title: 22
 usc_section: "2282"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2282"
-generated_at: "2026-11-23T21:25:58.453Z"
+generated_at: "2026-12-06T16:16:13.911Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 462 [472], as added [Pub. L. 101–240, title VII, § 711](https://www.govinfo.gov/link/plaw/101/public/240), Dec. 19, 1989, [103 Stat. 2521](https://www.govinfo.gov/link/statute/103/2521).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 462 of Pub. L. 87–195 is classified to section 2272 of this title.

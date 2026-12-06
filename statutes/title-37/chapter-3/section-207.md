@@ -3,9 +3,9 @@ title: "Section 207 - Band leaders"
 usc_title: 37
 usc_section: "207"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 207"
-generated_at: "2026-11-23T21:26:14.172Z"
+generated_at: "2026-12-06T16:16:29.250Z"
 status: "active"
 ---
 
@@ -41,3 +41,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 460](https://www.govinfo.gov/link/statute/76/460); [Pub. L. 89–189, § 2](https://www.govinfo.gov/link/plaw/89/public/189), Sept. 17, 1965, [79 Stat. 820](https://www.govinfo.gov/link/statute/79/820); [Pub. L. 95–551, § 3(b)(1)](https://www.govinfo.gov/link/plaw/95/public/551), Oct. 30, 1978, [92 Stat. 2069](https://www.govinfo.gov/link/statute/92/2069); [Pub. L. 115–232, div. A, title VIII, § 809(m)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1843](https://www.govinfo.gov/link/statute/132/1843).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 207(a) 10:3536(b) (as applicable to basic pay). [None.] 207(b) 10:4338(a) (as applicable to basic pay). [None.] 207(c) 10:6221(b) (as applicable to basic pay). [None.] 207(d) 10:6222(e) (as applicable to basic pay). [None.] 207(e) 10:6969(b) (less last sentence, as applicable to basic pay). [None.] In subsection (a), the last 22 words of section 3536(b) of title 10 are omitted as covered by section 205 of this revised title. In subsection (b), the last sentence of section 4338(a) of title 10 is omitted as covered by section 205 of this revised title. In subsection (c), the last 22 words of section 6221(b) of title 10 are omitted as covered by section 205 of this revised title. In subsection (e), the 2d sentence of section 6969(b) of title 10 is omitted as covered by section 205 of this revised title.
+Editorial Notes
+Amendments 2018—Subsec. (c). Pub. L. 115–232 substituted “section 8287 of title 10” for “section 6222 of title 10”. 1978—Subsec. (b). Pub. L. 95–551 redesignated former subsec. (c) as (b). Former subsec. (b), which provided that the director of music at the United States Military Academy be entitled to the basic pay of a commissioned officer of the rank prescribed for the director by the Secretary of the Army, was struck out. Subsecs. (c) to (e). Pub. L. 95–551 redesignated former subsecs. (d) to (f) as (c) to (e), respectively. Subsec. (f). Pub. L. 95–551 redesignated former subsec. (f) as (e). 1965—Subsec. (f). Pub. L. 89–189 added subsec. (f).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of Title 10, Armed Forces.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

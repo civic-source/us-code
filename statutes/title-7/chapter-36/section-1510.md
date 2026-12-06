@@ -3,9 +3,9 @@ title: "Section 1510 - Deposit and investment of funds; Federal Reserve banks as
 usc_title: 7
 usc_section: "1510"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1510"
-generated_at: "2026-11-23T21:25:28.106Z"
+generated_at: "2026-12-06T16:15:46.113Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ All money of the Corporation not otherwise employed may be deposited with the Tr
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title V, § 510, [52 Stat. 75](https://www.govinfo.gov/link/statute/52/75); [Pub. L. 110–234, title XII, § 12033(c)(2)(B)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1405](https://www.govinfo.gov/link/statute/122/1405); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title XII, § 12033(c)(2)(B), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2167.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2008—Pub. L. 110–246, § 12033(c)(2)(B), substituted “this subchapter” for “this chapter”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.
+Executive Documents
+Transfer of Functions Administration of program of Federal Crop Insurance Corporation transferred to Secretary of Agriculture by 1946 Reorg. Plan No. 3, § 501, eff. July 16, 1946, 11 F.R. 7877, 60 Stat. 1100. See note set out under section 1503 of this title. Wartime consolidation of Federal Crop Insurance Corporation into Agricultural Conservation and Adjustment Administration, see note set out under section 1503 of this title.

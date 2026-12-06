@@ -3,16 +3,16 @@ title: "Section 7914 - Shooting ranges"
 usc_title: 16
 usc_section: "7914"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7914"
-generated_at: "2026-11-23T21:25:52.071Z"
+generated_at: "2026-12-06T16:16:07.803Z"
 status: "active"
 ---
 
 # § 7914. Shooting ranges
 
-- **(a)** Except as provided in subsection (b), the Secretary concerned may, in accordance with this section and other applicable law, lease or permit the use of Federal land for a shooting range.
-- **(b)** The Secretary concerned shall not lease or permit the use of Federal land for a shooting range within—
+- **(a)** In general Except as provided in subsection (b), the Secretary concerned may, in accordance with this section and other applicable law, lease or permit the use of Federal land for a shooting range.
+- **(b)** Exception The Secretary concerned shall not lease or permit the use of Federal land for a shooting range within—
   - **(1)** a component of the National Landscape Conservation System;
   - **(2)** a component of the National Wilderness Preservation System;
   - **(3)** any area that is—

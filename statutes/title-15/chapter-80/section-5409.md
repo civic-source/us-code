@@ -3,9 +3,9 @@ title: "Section 5409 - Recordkeeping requirements"
 usc_title: 15
 usc_section: "5409"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5409"
-generated_at: "2026-11-23T21:25:40.011Z"
+generated_at: "2026-12-06T16:15:58.657Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Manufacturers and importers shall retain the record of conformance for fasteners
 ## Source Credit
 
 *([Pub. L. 101–592, § 7](https://www.govinfo.gov/link/plaw/101/public/592), formerly § 10, Nov. 16, 1990, [104 Stat. 2951](https://www.govinfo.gov/link/statute/104/2951); [Pub. L. 104–113, § 11(h)](https://www.govinfo.gov/link/plaw/104/public/113), Mar. 7, 1996, [110 Stat. 782](https://www.govinfo.gov/link/statute/110/782); renumbered § 7 and amended [Pub. L. 106–34, § 7](https://www.govinfo.gov/link/plaw/106/public/34), June 8, 1999, [113 Stat. 123](https://www.govinfo.gov/link/statute/113/123).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7 of Pub. L. 101–592 was classified to section 5406 of this title, prior to repeal by Pub. L. 106–34.
+Amendments 1999—Pub. L. 106–34 substituted present provisions for former provisions which consisted of subsecs. (a) and (b) relating to retention and availability of records concerning inspections, testing, and certifications of fasteners under section 5404 of this title by laboratories, manufacturers, importers, private label distributors and persons who make significant alterations. 1996—Subsec. (a). Pub. L. 104–113, § 11(h)(1), substituted “5 years” for “10 years”. Subsec. (b). Pub. L. 104–113, § 11(h), substituted “5 years” for “10 years” and “the subsequent purchaser” for “any subsequent purchaser”.

@@ -3,9 +3,9 @@ title: "Section 10704 - Duties of consular officers"
 usc_title: 46
 usc_section: "10704"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10704"
-generated_at: "2026-11-23T21:26:37.117Z"
+generated_at: "2026-12-06T16:16:49.425Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 573](https://www.govinfo.gov/link/statute/97/573).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10704 46:624 Section 10704 requires consular officers to take charge of the property (not left on board a vessel) of deceased seamen who have died outside the United States.

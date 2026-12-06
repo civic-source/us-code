@@ -3,9 +3,9 @@ title: "Section 842 - Art. 42. Oaths"
 usc_title: 10
 usc_section: "842"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 842"
-generated_at: "2026-11-23T21:25:32.335Z"
+generated_at: "2026-12-06T16:15:50.609Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 842(a) 842(b) | 50:617(a). 50:617(b). | May 5, 1950, ch. 169, § 1 (Art. 42), 64 Stat. 121 . |
+| 842(a) 842(b) | 50:617(a). 50:617(b). | May 5, 1950, ch. 169, § 1 (Art. 42), 64 Stat. 121. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,12 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 51; [Pub. L. 90–632, § 2(18)](https://www.govinfo.gov/link/plaw/90/public/632), Oct. 24, 1968, [82 Stat. 1339](https://www.govinfo.gov/link/statute/82/1339); [Pub. L. 98–209](https://www.govinfo.gov/link/plaw/98/public/209), §§ 2(e), 3(f), Dec. 6, 1983, [97 Stat. 1393](https://www.govinfo.gov/link/statute/97/1393), 1395.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 842(a) 842(b) 50:617(a). 50:617(b). May 5, 1950, ch. 169, § 1 (Art. 42), 64 Stat. 121. In subsection (a), the word “all” and the word “the” before the words “members”, “trial”, “defense”, and “reporter” are omitted as surplusage. In subsections (a) and (b), the words “or affirmation” are omitted as covered by the definition of the word “oath” in section 1 of Title 1. In subsection (b), the words “Each witness” are substituted for the words “All witnesses”.
+Editorial Notes
+Amendments 1983—Subsec. (a). Pub. L. 98–209 struck out “, law specialist,” after “judge advocate” in two places, substituted “assistant or associate defense counsel” for “assistant defense counsel”. 1968—Subsec. (a). Pub. L. 90–632 struck out requirement that the oath given to court-martial personnel be taken in the presence of the accused and provided that the form of the oath, the time and place of its taking, the manner of recording thereof, and whether the oath shall be taken for all cases or for a particular case shall be as prescribed by regulations of the Secretary concerned and contemplated secretarial regulations allowing the administration of an oath to certified legal personnel on a one-time basis.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1983 Amendment Amendment by Pub. L. 98–209 effective first day of eighth calendar month beginning after Dec. 6, 1983, see section 12(a)(1) of Pub. L. 98–209, set out as a note under section 801 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–632 effective first day of tenth month following October 1968, see section 4 of Pub. L. 90–632, set out as a note under section 801 of this title.

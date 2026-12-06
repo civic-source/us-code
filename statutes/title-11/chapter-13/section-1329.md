@@ -3,9 +3,9 @@ title: "Section 1329 - Modification of plan after confirmation"
 usc_title: 11
 usc_section: "1329"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1329"
-generated_at: "2026-11-23T21:25:34.975Z"
+generated_at: "2026-12-06T16:15:54.143Z"
 status: "active"
 ---
 
@@ -20,7 +20,10 @@ status: "active"
     - **(B)**
       - **(i)** if the debtor previously paid for health insurance, the amount is not materially larger than the cost the debtor previously paid or the cost necessary to maintain the lapsed policy; or
       - **(ii)** if the debtor did not have health insurance, the amount is not materially larger than the reasonable cost that would be incurred by a debtor who purchases health insurance, who has similar income, expenses, age, and health status, and who lives in the same geographical location with the same number of dependents who do not otherwise have health insurance coverage; and
-    - **(C)** the amount is not otherwise allowed for purposes of determining disposable income under section 1325(b) of this title ;
+    - **(C)** the amount is not otherwise allowed for purposes of determining disposable income under section 1325(b) of this title;
+
+    and upon request of any party in interest, files proof that a health insurance policy was purchased.
+
 - **(b)**
   - **(1)** Sections 1322(a), 1322(b), and 1323(c) of this title and the requirements of section 1325(a) of this title apply to any modification under subsection (a) of this section.
   - **(2)** The plan as modified becomes the plan unless, after notice and a hearing, such modification is disapproved.
@@ -29,3 +32,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2651](https://www.govinfo.gov/link/statute/92/2651); [Pub. L. 98–353, title III](https://www.govinfo.gov/link/plaw/98/public/353), §§ 319, 533, July 10, 1984, [98 Stat. 357](https://www.govinfo.gov/link/statute/98/357), 389; [Pub. L. 109–8, title I, § 102(i)](https://www.govinfo.gov/link/plaw/109/public/8), title III, § 318(4), Apr. 20, 2005, [119 Stat. 34](https://www.govinfo.gov/link/statute/119/34), 94; [Pub. L. 116–136, div. A, title I, § 1113(b)(1)(C)](https://www.govinfo.gov/link/plaw/116/public/136), (2)(A)(iii), Mar. 27, 2020, [134 Stat. 311](https://www.govinfo.gov/link/statute/134/311), 312; [Pub. L. 116–260, div. FF, title X, § 1001(e)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 3218](https://www.govinfo.gov/link/statute/134/3218); [Pub. L. 117–5, § 2(b)(1)](https://www.govinfo.gov/link/plaw/117/public/5), Mar. 27, 2021, [135 Stat. 249](https://www.govinfo.gov/link/statute/135/249).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 At any time prior to the completion of payments under a confirmed plan, the plan may be modified, after notice and hearing, to change the amount of payments to creditors or a particular class of creditors and to extend or reduce the payment period. A modified plan may not contain any provision which could not be included in an original plan as prescribed by section 1322. A modified plan may not call for payments to be made beyond four years as measured from the date of the commencement of payments under the original plan.
+Editorial Notes
+Amendments 2021—Subsec. (d)(1). Pub. L. 117–5 substituted “the COVID–19 Bankruptcy Relief Extension Act of 2021” for “this subsection” in introductory provisions. 2020—Subsec. (d). Pub. L. 116–136, § 1113(b)(2)(A)(ii), struck out subsec. (d) which related to modification of plan confirmed before Mar. 27, 2020, where debtor experienced material financial hardship due to coronavirus disease 2019 (COVID–19) pandemic. Pub. L. 116–136, § 1113(b)(1)(C), added subsec. (d). Subsec. (e). Pub. L. 116–260, § 1001(e)(2), struck out subsec. (e) which related to debtor of case for which creditor files proof of claim under section 501(f) of this title. Pub. L. 116–260, § 1001(e)(1), added subsec. (e). 2005—Subsec. (a)(4). Pub. L. 109–8, § 102(i), added par. (4). Subsec. (c). Pub. L. 109–8, § 318(4), substituted “the applicable commitment period under section 1325(b)(1)(B)” for “three years”. 1984—Subsec. (a). Pub. L. 98–353, §§ 319, 533(1), (2), inserted “of the plan” after “confirmation”, substituted “such plan” for “a plan”, and inserted provisions respecting requests by the debtor, the trustee, or the holder of an allowed unsecured claim for modification. Subsec. (a)(3). Pub. L. 98–353, § 533(3), substituted “plan to” for “plan, to”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2020 Amendment Pub. L. 116–260, div. FF, title X, § 1001(e)(2), Dec. 27, 2020, 134 Stat. 3219, provided that the amendment made by section 1001(e)(2) is effective on the date that is 1 year after Dec. 27, 2020. Pub. L. 116–136, div. A, title I, § 1113(b)(1)(D)(ii), Mar. 27, 2020, 134 Stat. 312, as amended by Pub. L. 117–5, § 2(b)(2), Mar. 27, 2021, 135 Stat. 249, provided that: “The amendment made by subparagraph (C) [amending this section] shall apply to any case for which a plan has been confirmed under section 1325 of title 11, United States Code, before the date of enactment of the COVID–19 Bankruptcy Relief Extension Act of 2021 [Pub. L. 117–5, approved Mar. 27, 2021].” Amendment by section 1113(b)(2)(A)(iii) of Pub. L. 116–136, effective 2 years after Mar. 27, 2020, see section 1113(b)(2)(B) of Pub. L. 116–136, set out as a note under section 101 of this title.
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

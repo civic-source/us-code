@@ -3,9 +3,9 @@ title: "Section 1433 - Public record; examination of records by Comptroller Gene
 usc_title: 50
 usc_section: "1433"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1433"
-generated_at: "2026-11-23T21:26:38.911Z"
+generated_at: "2026-12-06T16:16:50.733Z"
 status: "active"
 ---
 
@@ -16,6 +16,19 @@ status: "active"
   - **(1)** where the contractor or subcontractor is a foreign government or agency thereof or is precluded by the laws of the country involved from making its books, documents, papers, or records available for examination; and
   - **(2)** where the agency head determines, after taking into account the price and availability of the property or services from United States sources, that the public interest would be best served by the omission of the clause.
 
+  If the clause is omitted based on a determination under clause (2), a written report shall be furnished to the Congress.
+
+
 ## Source Credit
 
 *([Pub. L. 85–804, § 3](https://www.govinfo.gov/link/plaw/85/public/804), Aug. 28, 1958, [72 Stat. 972](https://www.govinfo.gov/link/statute/72/972); [Pub. L. 89–607, § 3](https://www.govinfo.gov/link/plaw/89/public/607), Sept. 27, 1966, [80 Stat. 851](https://www.govinfo.gov/link/statute/80/851).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1966—Subsec. (b). Pub. L. 89–607 provided for exemption of certain contracts with foreign contractors from the requirement for an examination-of-records clause, such determination to be reported to Congress.
+Statutory Notes and Related Subsidiaries
+Nonapplicability of the National Emergencies Act The provisions of the National Emergencies Act [see Short Title note set out under section 1601 of this title] shall not apply to the powers and authorities conferred by this section and actions taken hereunder, see section 1651(a)(4) of this title.
+Executive Documents
+Exemption of Functions Functions with respect to purchases authorized to be made outside the limits of the United States or the District of Columbia under the Foreign Assistance Act of 1961, as amended [see Short Title note set out under section 2151 of Title 22, Foreign Relations and Intercourse], as exempt, see Ex. Ord. No. 11223, eff. May 12, 1965, 30 F.R. 6635, set out under section 2393 of Title 22.
+Foreign Contractors Secretaries of Defense, Army, Navy, or Air Force, or their designees, to determine, prior to exercising the authority provided in the amendment by Pub. L. 89–607 to exempt certain contracts with foreign contractors from the requirement of an examination-of-records clause, that all reasonable efforts have been made to include such examination-of-records clause, as required by par. 11 of Part I of Ex. Ord. No. 10789, and that alternate sources of supply are not reasonably available, see par. 11 of Part I of Ex. Ord. No. 10789, eff. Nov. 14, 1958, 23 F.R. 8897, as amended, set out under section 1431 of this title.

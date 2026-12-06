@@ -3,9 +3,9 @@ title: "Section 1582 - Vessels for slave trade"
 usc_title: 18
 usc_section: "1582"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1582"
-generated_at: "2026-11-23T21:25:44.078Z"
+generated_at: "2026-12-06T16:16:04.800Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, whether as master, factor, or owner, builds, fits out, equips, loads, o
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 772](https://www.govinfo.gov/link/statute/62/772); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 424 (Mar. 4, 1909, ch. 321, § 249, 35 Stat. 1139). Words “within the United States” were substituted for “within the jurisdiction of the United States”. See section 5 of this title defining “United States”. Provision for division of the fine and its recovery by private person was omitted. (See reviser’s note under section 1585 of this title.) Mandatory-punishment provisions were rephrased in the alternative. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

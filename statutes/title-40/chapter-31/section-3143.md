@@ -3,9 +3,9 @@ title: "Section 3143 - Termination of work on failure to pay agreed wages"
 usc_title: 40
 usc_section: "3143"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 3143"
-generated_at: "2026-11-23T21:26:14.855Z"
+generated_at: "2026-12-06T16:16:32.253Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Every contract within the scope of this subchapter shall contain a provision tha
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3143 | 40:276a–1. | Mar. 3, 1931, ch. 411, § 2 , 46 Stat. 1494 ; Aug. 30, 1935, ch. 825 , 49 Stat. 1012 . |
+| 3143 | 40:276a–1. | Mar. 3, 1931, ch. 411, § 2, 46 Stat. 1494; Aug. 30, 1935, ch. 825, 49 Stat. 1012. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Aug. 30, 1935, ch. 825
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1151](https://www.govinfo.gov/link/statute/116/1151).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3143 40:276a–1. Mar. 3, 1931, ch. 411, § 2, 46 Stat. 1494; Aug. 30, 1935, ch. 825, 49 Stat. 1012. The words “The Government may have the work completed” are substituted for “and to prosecute the work to completion . . . thereby” for clarity.

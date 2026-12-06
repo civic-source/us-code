@@ -3,17 +3,23 @@ title: "Section 1823 - Waiver of limitation on decrease in duty and negotiation 
 usc_title: 19
 usc_section: "1823"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1823"
-generated_at: "2026-11-23T21:25:42.762Z"
+generated_at: "2026-12-06T16:16:01.579Z"
 status: "active"
 ---
 
 # § 1823. Waiver of limitation on decrease in duty and negotiation and staging requirements for dicyandiamide and limestone
 
-For purposes of the Trade Expansion Act of 1962 [ 19 U.S.C. 1801 et seq.], section 201(b)(1) [ 19 U.S.C. 1821(b)(1) ] (relating to limit on decrease in duty), sections 221, 223, and 224 [ 19 U.S.C. 1841 , 1843, 1844] (relating to certain requirements concerning negotiations), and section 253 [ 19 U.S.C. 1883 ] (relating to staging requirements) of such Act shall not apply with respect to dicyandiamide provided for in item 425.40 of the Tariff Schedules of the United States, and shall not apply with respect to limestone, when imported to be used in the manufacture of cement, provided for in item 513.34 of such Schedules.
+For purposes of the Trade Expansion Act of 1962 [19 U.S.C. 1801 et seq.], section 201(b)(1) [19 U.S.C. 1821(b)(1)] (relating to limit on decrease in duty), sections 221, 223, and 224 [19 U.S.C. 1841, 1843, 1844] (relating to certain requirements concerning negotiations), and section 253 [19 U.S.C. 1883] (relating to staging requirements) of such Act shall not apply with respect to dicyandiamide provided for in item 425.40 of the Tariff Schedules of the United States, and shall not apply with respect to limestone, when imported to be used in the manufacture of cement, provided for in item 513.34 of such Schedules.
 
 
 ## Source Credit
 
 *([Pub. L. 90–14](https://www.govinfo.gov/link/plaw/90/public/14), May 5, 1967, [81 Stat. 14](https://www.govinfo.gov/link/statute/81/14).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Trade Expansion Act of 1962, referred to in text, is Pub. L. 87–794, Oct. 11, 1962, 76 Stat. 872, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1801 of this title and Tables. Sections 221, 223, 224 and 253 of the Trade Expansion Act of 1962, referred to in text, were repealed by Pub. L. 93–618, title VI, § 602(d), Jan. 3, 1975, 88 Stat. 2072. The Tariff Schedules of the United States, referred to in text, to be treated as a reference to the Harmonized Tariff Schedule pursuant to section 3012 of this title. The Harmonized Tariff Schedule is not set out in the Code. See Publication of Harmonized Tariff Schedule note set out under section 1202 of this title.
+Codification Section was not enacted as part of the Trade Expansion Act of 1962 which is classified principally to this chapter.

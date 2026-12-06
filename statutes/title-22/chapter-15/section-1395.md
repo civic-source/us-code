@@ -3,9 +3,9 @@ title: "Section 1395 - Definitions"
 usc_title: 22
 usc_section: "1395"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1395"
-generated_at: "2026-11-23T21:25:58.395Z"
+generated_at: "2026-12-06T16:16:13.777Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** As used in sections 1393 and 1394 of this title—
   - **(1)** The term “United States”, when used in a geographical sense, but not the term “continental United States”, includes all Territories and possessions of the United States, other than the Philippines.
-  - **(2)** The term “cordage” includes yarns, twines (including binding twine described in paragraph 1622 1 1 See References in Text note below. of section 1201 of title 19 ), cords, cordage, rope and cable, tarred or untarred, wholly or in chief value of manila (abaca) or other hard fiber.
+  - **(2)** The term “cordage” includes yarns, twines (including binding twine described in paragraph 1622 1 1 See References in Text note below. of section 1201 of title 19), cords, cordage, rope and cable, tarred or untarred, wholly or in chief value of manila (abaca) or other hard fiber.
   - **(3)** The term “Philippine Government” means the Government of the Commonwealth of the Philippines.
   - **(4)** The term “United States duty”, when used in connection with the computation of export taxes, means the lowest rate of ordinary customs duty in effect at the time of the shipment of the article concerned from the Philippines and applicable to like articles imported into the continental United States from any foreign country, except Cuba, or when more than one rate of ordinary customs duty is applicable to such like articles, the aggregate of such rates.
   - **(5)** The term “refined sugars” possesses the same meaning as the term “direct-consumption sugar” as defined in section 1101 1 of title 7.
@@ -27,3 +27,11 @@ status: "active"
 ## Source Credit
 
 *(Mar. 24, 1934, ch. 84, § 18, as added Aug. 7, 1939, ch. 502, § 5, [53 Stat. 1231](https://www.govinfo.gov/link/statute/53/1231).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Paragraph 1622 of section 1201 of title 19, referred to in subsec. (a)(2), was repealed by act May 24, 1962, Pub. L. 87–456, title I, § 101(a), 76 Stat. 72. Since their independence, the Philippine Islands have been a republic, and are no longer designated as a “Commonwealth” as referred to in par. (3) of subsec. (a) of this section. See note below. Section 1101 of title 7, referred to in subsec. (a)(5), was omitted from the Code.
+Executive Documents
+Philippine Independence Philippine Islands granted independence by Proc. No. 2695, set out as a note under section 1394 of this title.

@@ -3,21 +3,26 @@ title: "Section 21101 - Adoption of voluntary guidance by Commission"
 usc_title: 52
 usc_section: "21101"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 21101"
-generated_at: "2026-11-23T21:26:42.338Z"
+generated_at: "2026-12-06T16:16:54.907Z"
 status: "active"
 ---
 
 # § 21101. Adoption of voluntary guidance by Commission
 
-- **(a)** To assist States in meeting the requirements of part A of this subchapter, the Commission shall adopt voluntary guidance consistent with such requirements in accordance with the procedures described in section 21102 of this title .
-- **(b)** The Commission shall adopt the recommendations under this section not later than—
-  - **(1)** in the case of the recommendations with respect to section 21081 of this title , January 1, 2004 ;
-  - **(2)** in the case of the recommendations with respect to section 21082 of this title , October 1, 2003 ; and
-  - **(3)** in the case of the recommendations with respect to section 21083 of this title , October 1, 2003 .
-- **(c)** The Commission shall review and update recommendations adopted with respect to section 21081 of this title no less frequently than once every 4 years.
+- **(a)** In general To assist States in meeting the requirements of part A of this subchapter, the Commission shall adopt voluntary guidance consistent with such requirements in accordance with the procedures described in section 21102 of this title.
+- **(b)** Deadlines The Commission shall adopt the recommendations under this section not later than—
+  - **(1)** in the case of the recommendations with respect to section 21081 of this title, January 1, 2004;
+  - **(2)** in the case of the recommendations with respect to section 21082 of this title, October 1, 2003; and
+  - **(3)** in the case of the recommendations with respect to section 21083 of this title, October 1, 2003.
+- **(c)** Quadrennial update The Commission shall review and update recommendations adopted with respect to section 21081 of this title no less frequently than once every 4 years.
 
 ## Source Credit
 
 *([Pub. L. 107–252, title III, § 311](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1715](https://www.govinfo.gov/link/statute/116/1715).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15501 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,17 +3,24 @@ title: "Section 2014 - Farm Credit Bank capitalization"
 usc_title: 12
 usc_section: "2014"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2014"
-generated_at: "2026-11-23T21:25:37.050Z"
+generated_at: "2026-12-06T16:15:56.012Z"
 status: "active"
 ---
 
 # § 2014. Farm Credit Bank capitalization
 
-In accordance with section 2154a of this title , the Farm Credit Banks shall provide, through bylaws and subject to Farm Credit Administration regulations, for the capitalization of the bank and the manner in which bank stock shall be issued, held, transferred, and retired and bank earnings distributed.
+In accordance with section 2154a of this title, the Farm Credit Banks shall provide, through bylaws and subject to Farm Credit Administration regulations, for the capitalization of the bank and the manner in which bank stock shall be issued, held, transferred, and retired and bank earnings distributed.
 
 
 ## Source Credit
 
 *([Pub. L. 92–181, title I, § 1](https://www.govinfo.gov/link/plaw/92/public/181).6, as added [Pub. L. 100–233, title IV, § 401](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1624](https://www.govinfo.gov/link/statute/101/1624).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2014, Pub. L. 92–181, title I, § 1.6, Dec. 10, 1971, 85 Stat. 585; Pub. L. 96–592, title I, § 103, Dec. 24, 1980, 94 Stat. 3438, related to real estate mortgage loans, prior to the general amendment of this subchapter by Pub. L. 100–233, § 401.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 100–233, title IV, § 401, Jan. 6, 1988, 101 Stat. 1622, provided that this section is effective 6 months after Jan. 6, 1988.

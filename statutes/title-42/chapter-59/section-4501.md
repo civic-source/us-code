@@ -3,9 +3,9 @@ title: "Section 4501 - Congressional statement of purpose"
 usc_title: 42
 usc_section: "4501"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4501"
-generated_at: "2026-11-23T21:26:32.674Z"
+generated_at: "2026-12-06T16:16:45.081Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ It is the policy of the Congress and the purpose of this chapter to provide for 
 
 ## Source Credit
 
-*([Pub. L. 91–609, title VII, § 701(b)](https://www.govinfo.gov/link/plaw/91/public/609), Dec. 31, 1970, [84 Stat. 1791](https://www.govinfo.gov/link/statute/84/1791); [Pub. L. 95–128, title VI, § 601(a)(2)](https://www.govinfo.gov/link/plaw/95/public/128) –(5), Oct. 12, 1977, [91 Stat. 1143](https://www.govinfo.gov/link/statute/91/1143).)*
+*([Pub. L. 91–609, title VII, § 701(b)](https://www.govinfo.gov/link/plaw/91/public/609), Dec. 31, 1970, [84 Stat. 1791](https://www.govinfo.gov/link/statute/84/1791); [Pub. L. 95–128, title VI, § 601(a)(2)](https://www.govinfo.gov/link/plaw/95/public/128)–(5), Oct. 12, 1977, [91 Stat. 1143](https://www.govinfo.gov/link/statute/91/1143).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title VII of Pub. L. 91–609, Dec. 31, 1970, 84 Stat. 1791, known as the Urban Growth and New Community Development Act of 1970, which enacted this chapter, amended sections 1453, 1460, and 1492 of this title, sections 371 and 1464 of Title 12, Banks and Banking, and section 461 of former Title 40, Public Buildings, Property, and Works, and enacted provisions set out as notes under sections 1453 and 4501 of this title. For complete classification of title VII to the Code, see Short Title note set out below and Tables.
+Amendments 1977—Pub. L. 95–128 substituted “national urban policy” for “national urban growth policy”, encouraged prudent use and conservation of energy, and provided for the assurance of the residents of the communities, and of good housing.
+Statutory Notes and Related Subsidiaries
+Short Title Section 701(a) of title VII of Pub. L. 91–609, as amended by Pub. L. 95–128, title VI, § 601(a)(1), Oct. 12, 1977, 91 Stat. 1142, provided that: “This title [enacting this chapter, amending sections 1453, 1460, and 1492, of this title, sections 371 and 1464 of Title 12, Banks and Banking, and section 461 of former Title 40, Public Buildings, Property, and Works, and enacting provisions set out as notes under section 1453 of this title] may be cited as the ‘National Urban Policy and New Community Development Act of 1970’.”

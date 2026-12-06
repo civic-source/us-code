@@ -3,9 +3,9 @@ title: "Section 1810 - Civil liability"
 usc_title: 50
 usc_section: "1810"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1810"
-generated_at: "2026-11-23T21:26:38.937Z"
+generated_at: "2026-12-06T16:16:50.796Z"
 status: "active"
 ---
 
@@ -22,3 +22,8 @@ An aggrieved person, other than a foreign power or an agent of a foreign power, 
 ## Source Credit
 
 *([Pub. L. 95–511, title I, § 110](https://www.govinfo.gov/link/plaw/95/public/511), Oct. 25, 1978, [92 Stat. 1796](https://www.govinfo.gov/link/statute/92/1796); [Pub. L. 118–49, § 15(a)](https://www.govinfo.gov/link/plaw/118/public/49), Apr. 20, 2024, [138 Stat. 882](https://www.govinfo.gov/link/statute/138/882).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a). Pub. L. 118–49 amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “actual damages, but not less than liquidated damages of $1,000 or $100 per day for each day of violation, whichever is greater;”.

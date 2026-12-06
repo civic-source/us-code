@@ -3,16 +3,16 @@ title: "Section 300103 - Membership and chapters"
 usc_title: 36
 usc_section: "300103"
 chapter: 3001
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 300103"
-generated_at: "2026-11-23T21:26:13.771Z"
+generated_at: "2026-12-06T16:16:30.106Z"
 status: "active"
 ---
 
 # § 300103. Membership and chapters
 
-- **(a)** Membership in the corporation is open to all the people of the United States and its territories and possessions, on payment of an amount specified, or as otherwise provided, in the bylaws.
-- **(b)**
+- **(a)** Membership.— Membership in the corporation is open to all the people of the United States and its territories and possessions, on payment of an amount specified, or as otherwise provided, in the bylaws.
+- **(b)** Chapters.—
   - **(1)** The chapters of the corporation are the local units of the corporation. The corporation shall prescribe policies and regulations related to—
     - **(A)** granting charters to the chapters and revoking those charters;
     - **(B)** the territorial jurisdiction of the chapters;
@@ -22,13 +22,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 300103(a) | 36:4a (1st par.). | Jan. 5, 1905, ch. 23, § 4a , as added May 8, 1947, ch. 50, § 5 , 61 Stat. 81 . |
+| 300103(a) | 36:4a (1st par.). | Jan. 5, 1905, ch. 23, § 4a, as added May 8, 1947, ch. 50, § 5, 61 Stat. 81. |
 | 300103(b) | 36:4a (last par.). |  |
 
-
-Membership
-
-Chapters
 
 Historical and Revision Notes
 
@@ -45,3 +41,9 @@ May 8, 1947, ch. 50, § 5
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1491](https://www.govinfo.gov/link/statute/112/1491); [Pub. L. 110–26, § 5](https://www.govinfo.gov/link/plaw/110/public/26), May 11, 2007, [121 Stat. 106](https://www.govinfo.gov/link/statute/121/106).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 300103(a) 36:4a (1st par.). Jan. 5, 1905, ch. 23, § 4a, as added May 8, 1947, ch. 50, § 5, 61 Stat. 81. 300103(b) 36:4a (last par.). In subsection (a), the word “possessions” is substituted for “dependencies” for clarity and consistency in the revised title. The words “from time to time” are omitted as unnecessary. In subsection (b)(1), before clause (A), the words “within the States and Territories of the United States” are omitted as unnecessary. The words “The board of governors shall prescribe regulations related to” are substituted for “The regulations with respect to . . . shall be as determined from time to time by the Board of Governors” for consistency in the revised title. In clause (D), the word “regulations” is substituted for “rules” for clarity and consistency in the revised title and with other titles of the United States Code.
+Editorial Notes
+Amendments 2007—Subsec. (a). Pub. L. 110–26, § 5(1), inserted “, or as otherwise provided,” before “in the bylaws”. Subsec. (b)(1). Pub. L. 110–26, § 5(2), in introductory provisions, substituted “corporation shall” for “board of governors shall” and inserted “policies and” before “regulations related”. Subsec. (b)(2). Pub. L. 110–26, § 5(3), inserted “policies and” before “regulations shall require” and substituted “annual meeting” for “national convention”.

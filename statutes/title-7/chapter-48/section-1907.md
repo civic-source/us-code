@@ -3,22 +3,28 @@ title: "Section 1907 - Practices involving nonambulatory livestock"
 usc_title: 7
 usc_section: "1907"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1907"
-generated_at: "2026-11-23T21:25:28.188Z"
+generated_at: "2026-12-06T16:15:46.191Z"
 status: "active"
 ---
 
 # § 1907. Practices involving nonambulatory livestock
 
-- **(a)** The Secretary of Agriculture shall investigate and submit to Congress a report on—
+- **(a)** Report The Secretary of Agriculture shall investigate and submit to Congress a report on—
   - **(1)** the scope of nonambulatory livestock;
   - **(2)** the causes that render livestock nonambulatory;
   - **(3)** the humane treatment of nonambulatory livestock; and
   - **(4)** the extent to which nonambulatory livestock may present handling and disposition problems for stockyards, market agencies, and dealers.
-- **(b)** Based on the findings of the report, if the Secretary determines it necessary, the Secretary shall promulgate regulations to provide for the humane treatment, handling, and disposition of nonambulatory livestock by stockyards, market agencies, and dealers.
-- **(c)** For the purpose of administering and enforcing any regulations promulgated under subsection (b), the authorities provided under sections 10414 [ 7 U.S.C. 8313 ] and 10415 [ 7 U.S.C. 8314 ] shall apply to the regulations in a similar manner as those sections apply to the Animal Health Protection Act [ 7 U.S.C. 8301 et seq.]. Any person that violates regulations promulgated under subsection (b) shall be subject to penalties provided in section 10414.
+- **(b)** Authority Based on the findings of the report, if the Secretary determines it necessary, the Secretary shall promulgate regulations to provide for the humane treatment, handling, and disposition of nonambulatory livestock by stockyards, market agencies, and dealers.
+- **(c)** Administration and enforcement For the purpose of administering and enforcing any regulations promulgated under subsection (b), the authorities provided under sections 10414 [7 U.S.C. 8313] and 10415 [7 U.S.C. 8314] shall apply to the regulations in a similar manner as those sections apply to the Animal Health Protection Act [7 U.S.C. 8301 et seq.]. Any person that violates regulations promulgated under subsection (b) shall be subject to penalties provided in section 10414.
 
 ## Source Credit
 
 *([Pub. L. 107–171, title X, § 10815](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 532](https://www.govinfo.gov/link/statute/116/532).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Animal Health Protection Act, referred to in subsec. (c), is subtitle E (§§ 10401–10418) of title X of Pub. L. 107–171, May 13, 2002, 116 Stat. 494, which is classified principally to chapter 109 (§ 8301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 8301 of this title and Tables.
+Codification Section was enacted as part of the Farm Security and Rural Investment Act of 2002 and not as part of Pub. L. 85–765, which comprises this chapter.

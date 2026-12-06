@@ -3,27 +3,27 @@ title: "Section 1134a - Medal of honor: Army, Navy, Air Force, and Coast Guard M
 usc_title: 10
 usc_section: "1134a"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1134a"
-generated_at: "2026-11-23T21:25:32.429Z"
+generated_at: "2026-12-06T16:15:50.822Z"
 status: "active"
 ---
 
 # § 1134a. Medal of honor: Army, Navy, Air Force, and Coast Guard Medal of Honor Roll
 
-- **(a)** There shall be in the Department of the Army, the Department of the Navy, the Department of the Air Force, and the Department in which the Coast Guard is operating a roll designated as the “Army, Navy, Air Force, and Coast Guard Medal of Honor Roll”.
-- **(b)** The Secretary concerned shall enter and record on the Army, Navy, Air Force, and Coast Guard Medal of Honor Roll the name of each person who has served on active duty in the armed forces and who has been awarded a medal of honor pursuant to section 7271, 8291, or 9271 of this title or section 2732 of title 14 .
-- **(c)** Each living person whose name is entered on the Army, Navy, Air Force, and Coast Guard Medal of Honor Roll shall be issued a certificate of enrollment on the roll.
-- **(d)** The Secretary concerned shall deliver to the Secretary of Veterans Affairs a certified copy of each certificate of enrollment issued under subsection (c). The copy of the certificate shall authorize the Secretary of Veterans Affairs to pay the special pension provided by section 1562 of title 38 to the person named in the certificate.
-
-Establishment
-
-Enrollment
-
-Issuance of Enrollment Certificate
-
-Entitlement to Special Pension; Notice to Secretary of Veterans Affairs
+- **(a)** Establishment.— There shall be in the Department of the Army, the Department of the Navy, the Department of the Air Force, and the Department in which the Coast Guard is operating a roll designated as the “Army, Navy, Air Force, and Coast Guard Medal of Honor Roll”.
+- **(b)** Enrollment.— The Secretary concerned shall enter and record on the Army, Navy, Air Force, and Coast Guard Medal of Honor Roll the name of each person who has served on active duty in the armed forces and who has been awarded a medal of honor pursuant to section 7271, 8291, or 9271 of this title or section 2732 of title 14.
+- **(c)** Issuance of Enrollment Certificate.— Each living person whose name is entered on the Army, Navy, Air Force, and Coast Guard Medal of Honor Roll shall be issued a certificate of enrollment on the roll.
+- **(d)** Entitlement to Special Pension; Notice to Secretary of Veterans Affairs.— The Secretary concerned shall deliver to the Secretary of Veterans Affairs a certified copy of each certificate of enrollment issued under subsection (c). The copy of the certificate shall authorize the Secretary of Veterans Affairs to pay the special pension provided by section 1562 of title 38 to the person named in the certificate.
 
 ## Source Credit
 
 *(Added [Pub. L. 113–66, div. A, title V, § 563(a)(1)](https://www.govinfo.gov/link/plaw/113/public/66), Dec. 26, 2013, [127 Stat. 767](https://www.govinfo.gov/link/statute/127/767); amended [Pub. L. 115–232, div. A, title VIII, § 809(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1840](https://www.govinfo.gov/link/statute/132/1840); [Pub. L. 118–31, div. A, title XVIII, § 1801(a)(15)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 684](https://www.govinfo.gov/link/statute/137/684).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (b). Pub. L. 118–31 substituted “section 2732 of title 14” for “section 491 of title 14”. 2018—Subsec. (b). Pub. L. 115–232 substituted “section 7271, 8291, or 9271” for “section 3741, 6241, or 8741”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date Pub. L. 113–66, div. A, title V, § 563(d), Dec. 26, 2013, 127 Stat. 768, provided that: “The amendments made by this section [enacting this section, amending section 1562 of Title 38, Veterans’ Benefits, and repealing sections 1560 and 1561 of Title 38] shall apply with respect to Medals of Honor awarded on or after the date of the enactment of this Act [Dec. 26, 2013].”

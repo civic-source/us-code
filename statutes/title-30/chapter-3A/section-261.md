@@ -3,17 +3,22 @@ title: "Section 261 - Prospecting permits; lands included; acreage"
 usc_title: 30
 usc_section: "261"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 261"
-generated_at: "2026-11-23T21:26:00.378Z"
+generated_at: "2026-12-06T16:16:16.081Z"
 status: "active"
 ---
 
 # § 261. Prospecting permits; lands included; acreage
 
-The Secretary of the Interior is hereby authorized, under such rules and regulations as he may prescribe, to grant to any qualified applicant a prospecting permit which shall give the exclusive right to prospect for chlorides, sulphates, carbonates, borates, silicates, or nitrates of sodium, in lands belonging to the United States for a period of not exceeding two years: Provided , That the area to be included in such a permit shall not exceed two thousand five hundred and sixty acres of land in reasonably compact form.
+The Secretary of the Interior is hereby authorized, under such rules and regulations as he may prescribe, to grant to any qualified applicant a prospecting permit which shall give the exclusive right to prospect for chlorides, sulphates, carbonates, borates, silicates, or nitrates of sodium, in lands belonging to the United States for a period of not exceeding two years: Provided, That the area to be included in such a permit shall not exceed two thousand five hundred and sixty acres of land in reasonably compact form.
 
 
 ## Source Credit
 
 *(Feb. 25, 1920, ch. 85, § 23, [41 Stat. 447](https://www.govinfo.gov/link/statute/41/447); Dec. 11, 1928, ch. 19, [45 Stat. 1019](https://www.govinfo.gov/link/statute/45/1019).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1928—Act Dec. 11, 1928, struck out “and directed” after “authorized”, “dissolved in and soluble in water, and accumulated by concentration, in lands belonging to the United States for a period not exceeding two years,” after “nitrates of sodium”, and last proviso which read “Provided further, That the provisions of this section shall not apply to lands in San Bernardino County, California.”

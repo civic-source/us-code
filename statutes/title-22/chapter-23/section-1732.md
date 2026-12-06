@@ -3,9 +3,9 @@ title: "Section 1732 - Release of citizens imprisoned by foreign governments"
 usc_title: 22
 usc_section: "1732"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1732"
-generated_at: "2026-11-23T21:25:58.412Z"
+generated_at: "2026-12-06T16:16:13.810Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever it is made known to the President that any citizen of the United States
 ## Source Credit
 
 *(R.S. § 2001; [Pub. L. 101–222, § 9](https://www.govinfo.gov/link/plaw/101/public/222), Dec. 12, 1989, [103 Stat. 1900](https://www.govinfo.gov/link/statute/103/1900).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2001 derived from act July 27, 1868, ch. 249, § 3, 15 Stat. 224. Section was formerly classified to section 903b of Title 8, Aliens and Nationality.
+Amendments 1989—Pub. L. 101–222 inserted “and not otherwise prohibited by law” after “acts of war”.
+Executive Documents
+Release of American Hostages in Iran For Executive Order provisions relating to the release of the American hostages in Iran, see Ex. Ord. Nos. 12276 to 12285, Jan. 19, 1981, 46 F.R. 7913 to 7932, listed in a table under section 1701 of Title 50, War and National Defense.

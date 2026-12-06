@@ -3,22 +3,29 @@ title: "Section 14911 - Designation of central authority"
 usc_title: 42
 usc_section: "14911"
 chapter: 143
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14911"
-generated_at: "2026-11-23T21:26:33.643Z"
+generated_at: "2026-12-06T16:16:45.899Z"
 status: "active"
 ---
 
 # § 14911. Designation of central authority
 
-- **(a)** For purposes of the Convention and this chapter—
+- **(a)** In general For purposes of the Convention and this chapter—
   - **(1)** the Department of State shall serve as the central authority of the United States; and
   - **(2)** the Secretary shall serve as the head of the central authority of the United States.
-- **(b)**
+- **(b)** Performance of central authority functions
   - **(1)** Except as otherwise provided in this chapter, the Secretary shall be responsible for the performance of all central authority functions for the United States under the Convention and this chapter.
   - **(2)** All personnel of the Department of State performing core central authority functions in a professional capacity in the Office of Children’s Issues shall have a strong background in consular affairs, personal experience in international adoptions, or professional experience in international adoptions or child services.
-- **(c)** Except as otherwise provided in this chapter, the Secretary may prescribe such regulations as may be necessary to carry out central authority functions on behalf of the United States.
+- **(c)** Authority to issue regulations Except as otherwise provided in this chapter, the Secretary may prescribe such regulations as may be necessary to carry out central authority functions on behalf of the United States.
 
 ## Source Credit
 
 *([Pub. L. 106–279, title I, § 101](https://www.govinfo.gov/link/plaw/106/public/279), Oct. 6, 2000, [114 Stat. 827](https://www.govinfo.gov/link/statute/114/827).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a), (b)(1), and (c), was in the original “this Act”, meaning Pub. L. 106–279, Oct. 6, 2000, 114 Stat. 825, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 14901 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 6, 2000, with transition rule, see section 505(a)(1), (b) of Pub. L. 106–279, set out as an Effective Dates; Transition Rule note under section 14901 of this title.

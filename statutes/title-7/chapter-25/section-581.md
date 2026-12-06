@@ -3,9 +3,9 @@ title: "Section 581 - Standards of export; establishment; shipping without certi
 usc_title: 7
 usc_section: "581"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 581"
-generated_at: "2026-11-23T21:25:27.975Z"
+generated_at: "2026-12-06T16:15:45.969Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It shall be unlawful for any person to ship or offer for shipment or for any car
 ## Source Credit
 
 *(June 10, 1933, ch. 59, § 1, [48 Stat. 123](https://www.govinfo.gov/link/statute/48/123); [Pub. L. 106–96, § 1(c)](https://www.govinfo.gov/link/plaw/106/public/96), Nov. 12, 1999, [113 Stat. 1321](https://www.govinfo.gov/link/statute/113/1321).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Pub. L. 106–96 struck out “and/or pears” after “any apples” and “or pears” after “such apples”.
+Statutory Notes and Related Subsidiaries
+Short Title Act June 10, 1933, ch. 59, § 11, as added by Pub. L. 106–96, § 1(a), Nov. 12, 1999, 113 Stat. 1321, provided that: “This Act [enacting this chapter] may be cited as the ‘Export Apple Act’.”.

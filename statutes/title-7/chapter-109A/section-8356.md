@@ -3,30 +3,35 @@ title: "Section 8356 - Depredation permits for black vultures and common ravens;
 usc_title: 7
 usc_section: "8356"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8356"
-generated_at: "2026-11-23T21:25:28.475Z"
+generated_at: "2026-12-06T16:15:46.598Z"
 status: "active"
 ---
 
 # § 8356. Depredation permits for black vultures and common ravens; black vulture livestock protection program
 
-- **(a)**
-  - **(1)** The Secretary of the Interior, acting through the Director of the United States Fish and Wildlife Service (referred to in this section as the “Secretary”), may issue depredation permits to livestock producers authorizing takings of black vultures or common ravens otherwise prohibited by Federal law to prevent those vultures or common ravens from taking livestock during the calving season or lambing season.
-  - **(2)** The Secretary may issue permits under paragraph (1) only to livestock producers in States and regions in which livestock producers are affected or have been affected in the previous year by black vultures or common ravens, as determined by Secretary.
-  - **(3)** The Secretary shall require, as a condition of a permit under paragraph (1), that the permit holder shall report to the appropriate enforcement agencies the takings of black vultures or common ravens pursuant to the permit.
-- **(b)**
-  - **(1)** The Secretary, in coordination with States, shall carry out, through fiscal year 2030, a black vulture livestock protection program (referred to in this subsection as the “program”) that allows 1 public entity or Farm Bureau organization per State to hold a statewide depredation permit to protect commercial agriculture livestock from black vulture predation.
-  - **(2)** Each public entity or Farm Bureau organization that holds a depredation permit under the program—
+- **(a)** Depredation permits for black vultures and common ravens
+  - **(1)** In general The Secretary of the Interior, acting through the Director of the United States Fish and Wildlife Service (referred to in this section as the “Secretary”), may issue depredation permits to livestock producers authorizing takings of black vultures or common ravens otherwise prohibited by Federal law to prevent those vultures or common ravens from taking livestock during the calving season or lambing season.
+  - **(2)** Limited to affected States or regions The Secretary may issue permits under paragraph (1) only to livestock producers in States and regions in which livestock producers are affected or have been affected in the previous year by black vultures or common ravens, as determined by Secretary.
+  - **(3)** Reporting The Secretary shall require, as a condition of a permit under paragraph (1), that the permit holder shall report to the appropriate enforcement agencies the takings of black vultures or common ravens pursuant to the permit.
+- **(b)** Black vulture livestock protection program
+  - **(1)** In general The Secretary, in coordination with States, shall carry out, through fiscal year 2030, a black vulture livestock protection program (referred to in this subsection as the “program”) that allows 1 public entity or Farm Bureau organization per State to hold a statewide depredation permit to protect commercial agriculture livestock from black vulture predation.
+  - **(2)** Requirements Each public entity or Farm Bureau organization that holds a depredation permit under the program—
     - **(A)** shall—
       - **(i)** demonstrate sufficient experience and capacity to provide government regulated services to the public, as determined by the Secretary;
       - **(ii)** submit a complete depredation permit application, as determined by the Secretary, for review and approval according to procedures of the United States Fish and Wildlife Service;
       - **(iii)** be responsible for complying with, and ensuring subpermittee compliance with, as applicable, all permit conditions; and
       - **(iv)** be responsible for collecting, managing, and reporting required information under the permit; and
     - **(B)** may subpermit to livestock producers to take black vultures for the purposes of livestock protection.
-  - **(3)** The Secretary, in consultation with the Secretary of Agriculture, acting through the Administrator of the Animal and Plant Health Inspection Service, shall carry out a study on whether prescribed take levels of black vultures may be increased for subpermittees within a biologically sustainable take level for the population.
-  - **(4)** Not later than 1 year after December 23, 2024 , the Secretary, in consultation with the Secretary of Agriculture, acting through the Administrator of the Animal and Plant Health Inspection Service, shall submit to the Chair and Ranking Member of the Committee on Environment and Public Works of the Senate and the Chair and Ranking Member of the Committee on Natural Resources of the House of Representatives a report on the status of the program, including the results of the study required under paragraph (3).
+  - **(3)** Study The Secretary, in consultation with the Secretary of Agriculture, acting through the Administrator of the Animal and Plant Health Inspection Service, shall carry out a study on whether prescribed take levels of black vultures may be increased for subpermittees within a biologically sustainable take level for the population.
+  - **(4)** Report Not later than 1 year after December 23, 2024, the Secretary, in consultation with the Secretary of Agriculture, acting through the Administrator of the Animal and Plant Health Inspection Service, shall submit to the Chair and Ranking Member of the Committee on Environment and Public Works of the Senate and the Chair and Ranking Member of the Committee on Natural Resources of the House of Representatives a report on the status of the program, including the results of the study required under paragraph (3).
 
 ## Source Credit
 
 *([Pub. L. 116–188, title I, § 103](https://www.govinfo.gov/link/plaw/116/public/188), Oct. 30, 2020, [134 Stat. 911](https://www.govinfo.gov/link/statute/134/911); [Pub. L. 118–198, title I, § 102](https://www.govinfo.gov/link/plaw/118/public/198), Dec. 23, 2024, [138 Stat. 2678](https://www.govinfo.gov/link/statute/138/2678).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Pub. L. 118–198, § 102(2), (4), (5), designated existing provisions as subsec. (a) and inserted heading, redesignated former subsecs. (a) to (c) as pars. (1) to (3), respectively, of subsec. (a) and realigned margins, and added subsec. (b). Pub. L. 118–198, § 102(1), inserted “; black vulture livestock protection program” after “common ravens” in section catchline. Subsec. (a)(2), (3). Pub. L. 118–198, § 102(3), substituted “paragraph (1)” for “subsection (a)”. Subsecs. (b), (c). Pub. L. 118–198, § 102(2), (5), added subsec. (b) and redesignated former subsecs. (b) and (c) as pars. (2) and (3), respectively, of subsec. (a).

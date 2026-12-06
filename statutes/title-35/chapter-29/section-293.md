@@ -3,9 +3,9 @@ title: "Section 293 - Nonresident patentee; service and notice"
 usc_title: 35
 usc_section: "293"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 293"
-generated_at: "2026-11-23T21:26:08.626Z"
+generated_at: "2026-12-06T16:16:24.960Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Every patentee not residing in the United States may file in the Patent and Trad
 ## Source Credit
 
 *(July 19, 1952, ch. 950, [66 Stat. 814](https://www.govinfo.gov/link/statute/66/814); [Pub. L. 93–596, § 1](https://www.govinfo.gov/link/plaw/93/public/596), Jan. 2, 1975, [88 Stat. 1949](https://www.govinfo.gov/link/statute/88/1949); [Pub. L. 112–29, § 9(a)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 316](https://www.govinfo.gov/link/statute/125/316).)*
+
+## Notes
+
+Historical and Revision Notes This section provides for service on non-resident patentees.
+Editorial Notes
+Amendments 2011—Pub. L. 112–29 substituted “United States District Court for the Eastern District of Virginia” for “United States District Court for the District of Columbia”. 1975—Pub. L. 93–596 substituted “Patent and Trademark Office” for “Patent Office”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–29 effective Sept. 16, 2011, and applicable to any civil action commenced on or after that date, see section 9(b) of Pub. L. 112–29, set out as a note under section 1071 of Title 15, Commerce and Trade.
+Effective Date of 1975 Amendment Amendment by Pub. L. 93–596 effective Jan. 2, 1975, see section 4 of Pub. L. 93–596, set out as a note under section 1111 of Title 15, Commerce and Trade.

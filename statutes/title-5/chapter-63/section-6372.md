@@ -3,17 +3,17 @@ title: "Section 6372 - Additional leave bank programs"
 usc_title: 5
 usc_section: "6372"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6372"
-generated_at: "2026-11-23T21:25:23.330Z"
+generated_at: "2026-12-06T16:15:41.257Z"
 status: "active"
 ---
 
 # § 6372. Additional leave bank programs
 
 - **(a)** For the purpose of this section—
-  - **(1)** the term “excepted agency” has the same meaning as such term is defined under section 6339(a)(1) of this title ; and
-  - **(2)** the term “head of an excepted agency” has the same meaning as such term is defined under section 6339(a)(2) of this title .
+  - **(1)** the term “excepted agency” has the same meaning as such term is defined under section 6339(a)(1) of this title; and
+  - **(2)** the term “head of an excepted agency” has the same meaning as such term is defined under section 6339(a)(2) of this title.
 - **(b)**
   - **(1)** Except as provided in paragraph (2) and notwithstanding any other provision of this subchapter, neither an excepted agency nor any individual employed in or under an excepted agency may be included in a leave bank program established under any of the preceding provisions of this subchapter.
   - **(2)** Notwithstanding any other provision of law, the Director of the Federal Bureau of Investigation may authorize an individual employed by the Bureau to participate in a leave bank program administered by the Department of Justice under this subchapter if in the Director’s judgment such participation will not adversely affect the protection of intelligence sources and methods.
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–566, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/566), Oct. 31, 1988, [102 Stat. 2843](https://www.govinfo.gov/link/statute/102/2843); amended [Pub. L. 112–87, title IV, § 432](https://www.govinfo.gov/link/plaw/112/public/87), Jan. 3, 2012, [125 Stat. 1894](https://www.govinfo.gov/link/statute/125/1894).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Subsec. (b). Pub. L. 112–87 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “Notwithstanding any other provision of this subchapter, neither an excepted agency nor any individual employed in or under an excepted agency may be included in a leave bank program established under any of the preceding provisions of this subchapter.”

@@ -3,17 +3,22 @@ title: "Section 4407 - National emergencies"
 usc_title: 12
 usc_section: "4407"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4407"
-generated_at: "2026-11-23T21:25:37.178Z"
+generated_at: "2026-12-06T16:15:56.127Z"
 status: "active"
 ---
 
 # § 4407. National emergencies
 
-The provisions of this chapter may not be construed to limit the authority of the President under the Trading With the Enemy Act (50 U.S.C. App. 1 et seq.) [now 50 U.S.C. 4301 et seq.] or the International Emergency Economic Powers Act ( 50 U.S.C. 1701 et seq.).
+The provisions of this chapter may not be construed to limit the authority of the President under the Trading With the Enemy Act (50 U.S.C. App. 1 et seq.) [now 50 U.S.C. 4301 et seq.] or the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.).
 
 
 ## Source Credit
 
 *([Pub. L. 102–242, title IV, § 407A](https://www.govinfo.gov/link/plaw/102/public/242), formerly § 407, Dec. 19, 1991, [105 Stat. 2375](https://www.govinfo.gov/link/statute/105/2375); renumbered § 407A, [Pub. L. 109–8, title IX, § 906(d)(1)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 169](https://www.govinfo.gov/link/statute/119/169).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Trading With the Enemy Act, referred to in text, is act Oct. 6, 1917, ch. 106, 40 Stat. 411, which was classified to sections 1 to 6, 7 to 39 and 41 to 44 of the former Appendix to Title 50, War and National Defense, prior to editorial reclassification and renumbering as chapter 53 (§ 4301 et seq.) of Title 50. For complete classification of this Act to the Code, see Tables. The International Emergency Economic Powers Act, referred to in text, is Pub. L. 95–223, title II, Dec. 28, 1977, 91 Stat. 1626, which is classified generally to chapter 35 (§ 1701 et seq.) of Title 50, War and National Defense. For complete classification of this Act to the Code, see Short Title note set out under section 1701 of Title 50 and Tables.

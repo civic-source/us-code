@@ -3,11 +3,16 @@ title: "Section 457 - Transferred"
 usc_title: 2
 usc_section: "457"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 457"
-generated_at: "2026-11-23T21:25:21.163Z"
+generated_at: "2026-12-06T16:15:39.502Z"
 status: "transferred"
 ---
 
 # § 457. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 457 was editorially reclassified as section 30146 of Title 52, Voting and Elections.

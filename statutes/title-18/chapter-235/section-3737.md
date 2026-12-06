@@ -3,16 +3,14 @@ title: "Section 3737 - Record—(Rule)"
 usc_title: 18
 usc_section: "3737"
 chapter: 235
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3737"
-generated_at: "2026-11-23T21:25:44.228Z"
+generated_at: "2026-12-06T16:16:04.980Z"
 status: "active"
 ---
 
 # § 3737. Record—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,5 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Preparation, form; typewritten record, Rule 39(b). Exceptions abolished, Rule 51. Bill of exceptions unnecessary, Rule 37(a)(1).
+Editorial Notes
+References in Text Rules 37 and 39 of the Federal Rules of Criminal Procedure were abrogated Dec. 4, 1967, eff. July 1, 1968, and are covered by Rule 10, Federal Rules of Appellate Procedure, set out in the Appendix to Title 28, Judiciary and Judicial Procedure.

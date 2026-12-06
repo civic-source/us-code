@@ -3,9 +3,9 @@ title: "Section 486 - Exchange of lands in national forests; reservations of tim
 usc_title: 16
 usc_section: "486"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 486"
-generated_at: "2026-11-23T21:25:51.649Z"
+generated_at: "2026-12-06T16:16:07.187Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Either party to an exchange may make reservations of timber, minerals, or easeme
 ## Source Credit
 
 *(Mar. 20, 1922, ch. 105, § 2, as added Feb. 28, 1925, ch. 375, [43 Stat. 1090](https://www.govinfo.gov/link/statute/43/1090).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of the Interior under this section and section 485 of this title, with respect to exchanges of non-Federal lands for national forest lands or timber, transferred to Secretary of Agriculture, see Pub. L. 86–509, June 11, 1960, 74 Stat. 205, set out as a note under section 2201 of Title 7, Agriculture.
+Application Extended Act June 25, 1935, ch. 308, 49 Stat. 422, provided that this section should be extended and made applicable to exchanges of lands under acts Feb. 14, 1923, ch. 75, 42 Stat. 1245, and Feb. 7, 1929, ch. 160, 45 Stat. 1154, which authorize the United States to acquire privately owned lands situated within certain townships in the Lincoln National Forest in the State of New Mexico, by exchanging therefor an equal value of unreserved and unappropriated public lands within said State.

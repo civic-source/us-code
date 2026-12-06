@@ -1,13 +1,19 @@
 ---
-title: "Section 3195 - Repealed. Pub. L. 108–373, title V, § 502(a) , Oct. 27, 2004 , 118 Stat. 1768"
+title: "Section 3195 - Repealed. Pub. L. 108–373, title V, § 502(a), Oct. 27, 2004, 118 Stat. 1768"
 usc_title: 42
 usc_section: "3195"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3195"
-generated_at: "2026-11-23T21:26:32.544Z"
+generated_at: "2026-12-06T16:16:44.975Z"
 status: "repealed"
 ---
 
-# § 3195. Repealed. Pub. L. 108–373, title V, § 502(a) , Oct. 27, 2004 , 118 Stat. 1768
+# § 3195. Repealed. Pub. L. 108–373, title V, § 502(a), Oct. 27, 2004, 118 Stat. 1768
 
+
+## Notes
+
+Section, Pub. L. 89–136, title V, § 505, as added Pub. L. 105–393, title I, § 102(a), Nov. 13, 1998, 112 Stat. 3610, related to businesses desiring Federal contracts.
+A prior section 3195, Pub. L. 89–136, title V, § 516, as added Pub. L. 94–188, title II, § 205, Dec. 31, 1975, 89 Stat. 1088, related to health and nutrition demonstration projects, prior to repeal by Pub. L. 97–35, title XVIII, § 1821(a)(8), Aug. 13, 1981, 95 Stat. 766, effective Sept. 30, 1981.
+A prior section 505 of Pub. L. 89–136 was classified to section 3185 of this title prior to repeal by Pub. L. 97–35, § 1821(a)(8).

@@ -3,16 +3,16 @@ title: "Section 1988 - Appropriations"
 usc_title: 7
 usc_section: "1988"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1988"
-generated_at: "2026-11-23T21:25:28.217Z"
+generated_at: "2026-12-06T16:15:46.223Z"
 status: "active"
 ---
 
 # § 1988. Appropriations
 
-- **(a)** There is authorized to be appropriated to the Secretary such sums as the Congress may from time to time determine to be necessary to enable the Secretary to carry out the purposes of this chapter and for the administration of assets transferred to the Farmers Home Administration or the Rural Development Administration.
-- **(b)**
+- **(a)** Authorization There is authorized to be appropriated to the Secretary such sums as the Congress may from time to time determine to be necessary to enable the Secretary to carry out the purposes of this chapter and for the administration of assets transferred to the Farmers Home Administration or the Rural Development Administration.
+- **(b)** Sale by lender and any holder of guaranteed portion of loan pursuant to regulations governing such sales; limitations; issuance of pool certificates representing ownership of guaranteed portion of guaranteed loan; terms and conditions, etc.; reporting requirements
   - **(1)**
     - **(A)** The guaranteed portion of any loan made under this chapter may be sold by the lender, and by any subsequent holder, in accordance with regulations governing such sales as the Secretary shall establish, subject to the following limitations:
       - **(i)** All fees due the Secretary with respect to a guaranteed loan are to be paid in full before any sale.
@@ -45,3 +45,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–128, title III, § 338](https://www.govinfo.gov/link/plaw/87/public/128), Aug. 8, 1961, [75 Stat. 316](https://www.govinfo.gov/link/statute/75/316); [Pub. L. 89–429, § 5](https://www.govinfo.gov/link/plaw/89/public/429), May 24, 1966, [80 Stat. 167](https://www.govinfo.gov/link/statute/80/167); [Pub. L. 100–233, title VII, § 711(a)](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1707](https://www.govinfo.gov/link/statute/101/1707); [Pub. L. 100–399, title VI, § 605](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 1006](https://www.govinfo.gov/link/statute/102/1006); [Pub. L. 101–624, title XXIII, § 2303(d)](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3981](https://www.govinfo.gov/link/statute/104/3981); [Pub. L. 104–127, title VII, § 749(a)](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1129](https://www.govinfo.gov/link/statute/110/1129); [Pub. L. 105–362, title I, § 101(a)](https://www.govinfo.gov/link/plaw/105/public/362), Nov. 10, 1998, [112 Stat. 3281](https://www.govinfo.gov/link/statute/112/3281).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title III of Pub. L. 87–128, Aug. 8, 1961, 75 Stat. 307, known as the Consolidated Farm and Rural Development Act, which is classified principally to this chapter. For complete classification of title III to the Code, see Short Title note set out under section 1921 of this title and Tables.
+Amendments 1998—Subsec. (b)(4), (5). Pub. L. 105–362 redesignated par. (5) as (4) and struck out former par. (4) which provided that not later than March 31 of each year, Secretary was to transmit to Congress a report on secondary market operations under subsec. (b) during preceding calendar year, and described contents of reports. 1996—Subsecs. (b) to (f). Pub. L. 104–127 redesignated subsec. (f) as (b) and struck out former subsecs. (b) to (e) which provided for: in subsec. (b), form and denomination of notes to obtain funds for making direct loans under this chapter as well as maturities, terms and conditions, interest rate, purchase by Treasury, and public debt transaction; in subsec. (c), establishment of Farmers Home Administration direct loan account as well as deposits into account, liabilities, obligations, expenditures, and net expenditure basis of budgeting; in subsec. (d), sale of notes and mortgages; and in subsec. (e), distribution of real estate loans among States. 1990—Subsec. (a). Pub. L. 101–624 inserted “or the Rural Development Administration” after “Farmers Home Administration”. 1988—Subsec. (f)(5). Pub. L. 100–399 added par. (5). Subsec. (f). Pub. L. 100–233 added subsec. (f). 1966—Subsec. (c). Pub. L. 89–429 inserted references to section 8 of the Watershed Protection and Flood Prevention Act, as amended, and section 32(e) of the Bankhead-Jones Farm Tenant Act, as amended.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–399 effective as if enacted immediately after enactment of Pub. L. 100–233, which was approved Jan. 6, 1988, see section 1001(a) of Pub. L. 100–399, set out as a note under section 2002 of Title 12, Banks and Banking.
+Regulations Pub. L. 100–233, title VII, § 711(b), Jan. 6, 1988, 101 Stat. 1709, provided that: “Within 180 days after the date of the enactment of this Act [Jan. 6, 1988], the Secretary shall develop and promulgate final regulations to implement this section and the amendment made by this section [amending this section and enacting provisions set out below].”
+Pool Certificates Not To Be Issued Until Final Regulations Take Effect Pub. L. 100–233, title VII, § 711(c), Jan. 6, 1988, 101 Stat. 1709, provided that: “The Secretary of Agriculture shall not implement paragraph (2) of section 338(f) [now 338(b)] of the Consolidated Farm and Rural Development Act [7 U.S.C. 1988(f) [now 1988(b)]], as added by subsection (a), until the final regulations governing the administration of such paragraph take effect.”
+Loans to Indians Authority of the Secretary of Agriculture to make loans to Indian tribes and tribal corporations to acquire land within reservations, see sections 5136 to 5143 of Title 25, Indians.

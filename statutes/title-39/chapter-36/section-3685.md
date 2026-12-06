@@ -3,9 +3,9 @@ title: "Section 3685 - Filing of information relating to periodical publications
 usc_title: 39
 usc_section: "3685"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3685"
-generated_at: "2026-11-23T21:26:12.796Z"
+generated_at: "2026-12-06T16:16:28.932Z"
 status: "active"
 ---
 
@@ -17,9 +17,17 @@ status: "active"
   - **(3)** the identity of known bondholders, mortgagees, and other security holders;
   - **(4)** the extent and nature of the circulation of the publication, including, but not limited to, the number of copies distributed, the methods of distribution, and the extent to which such circulation is paid in whole or in part; and
   - **(5)** such other information as the Postal Service may deem necessary to determine whether the publication meets the standards for periodical publication mail privileges.
+
+  The Postal Service shall not require the names of persons owning less than 1 percent of the total amount of stocks, bonds, mortgages, or other securities.
+
 - **(b)** Each publication having such mail privileges shall furnish to the Postal Service information in such form and detail, and at such times, as the Postal Service requires to determine whether the publication continues to qualify for such privileges.
 - **(c)** The Postal Service shall make appropriate rules and regulations to carry out the purposes of this section, including provision for suspension or revocation of periodical publication mail privileges for failure to furnish the required information.
 
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 765](https://www.govinfo.gov/link/statute/84/765).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 20, 1971, pursuant to Resolution No. 71–10 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

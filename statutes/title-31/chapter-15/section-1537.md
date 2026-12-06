@@ -3,9 +3,9 @@ title: "Section 1537 - Services between the United States Government and the Dis
 usc_title: 31
 usc_section: "1537"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1537"
-generated_at: "2026-11-23T21:26:10.558Z"
+generated_at: "2026-12-06T16:16:25.632Z"
 status: "active"
 ---
 
@@ -29,7 +29,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1537(a) | 31:685a(a)(1st sentence). | Dec. 24, 1973 , Pub. L. 93–198, § 731 , 87 Stat. 822 . |
+| 1537(a) | 31:685a(a)(1st sentence). | Dec. 24, 1973, Pub. L. 93–198, § 731, 87 Stat. 822. |
 | 1537(b) | 31:685a(a)(2d, last sentences), (b). |  |
 | 1537(c) | 31:685a(c)(less last sentence words after last comma). |  |
 | 1537(d) | 31:685a(c)(last sentence words after last comma). |  |
@@ -54,3 +54,11 @@ Pub. L. 93–198, § 731
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 934](https://www.govinfo.gov/link/statute/96/934); [Pub. L. 109–177, title VI, § 605(d)(1)](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 255](https://www.govinfo.gov/link/statute/120/255).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1537(a) 31:685a(a)(1st sentence). Dec. 24, 1973, Pub. L. 93–198, § 731, 87 Stat. 822. 1537(b) 31:685a(a)(2d, last sentences), (b). 1537(c) 31:685a(c)(less last sentence words after last comma). 1537(d) 31:685a(c)(last sentence words after last comma). In the section, the words “District of Columbia” are substituted for “District” for clarity and consistency. In subsection (a), the word “duplication” is substituted for “duplication of effort” to eliminate unnecessary words. The words “officer or employee of the United States Government” are substituted for “any Federal officer or agency”, and the words “officer or employee of the District of Columbia government” are substituted for “any District officer or agency”, for consistency. In subsection (b)(1), before clause (A), the words “Except where the terms and conditions governing the furnishing of such services are prescribed by other provisions of law” are omitted as surplus. In clause (A), the words “officers and employees of the 2 governments” are substituted for “Federal and District authorities” for consistency. In clause (B), the words “of the District of Columbia” are added for clarity. In subsection (b)(3), before clause (A), the words “duties and powers” are substituted for “functions” for consistency in the revised title and with other titles of the United States Code. The text of 31:685a(b)(last sentence) is omitted as surplus. In subsection (c)(1), the words “United States Government” are substituted for “each Federal officer and agency” for clarity. In subsection (c)(2), the words “District of Columbia government” are substituted for “each District officer and agency” for consistency.
+Editorial Notes
+Amendments 2006—Subsec. (d). Pub. L. 109–177 substituted “and the Secret Service Uniformed Division” for “and the Executive Protective Service” and “their protective duties under sections 3056 and 3056A of title 18” for “their protective duties under section 302 of title 3 and section 3056 of title 18”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of the functions, personnel, assets, and obligations of the United States Secret Service, including the functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 381, 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

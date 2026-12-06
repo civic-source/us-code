@@ -3,24 +3,20 @@ title: "Section 657 - Prohibition on service in the armed forces by individuals 
 usc_title: 10
 usc_section: "657"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 657"
-generated_at: "2026-11-23T21:25:32.308Z"
+generated_at: "2026-12-06T16:15:50.540Z"
 status: "active"
 ---
 
 # § 657. Prohibition on service in the armed forces by individuals convicted of certain sexual offenses
 
-- **(a)** A person who has been convicted of an offense specified in subsection (b) under Federal or State law may not be processed for commissioning or permitted to enlist in the armed forces.
-- **(b)** An offense specified in this subsection is any felony offense as follows:
+- **(a)** Prohibition on Commissioning or Enlistment.— A person who has been convicted of an offense specified in subsection (b) under Federal or State law may not be processed for commissioning or permitted to enlist in the armed forces.
+- **(b)** Covered Offenses.— An offense specified in this subsection is any felony offense as follows:
   - **(1)** Rape or sexual assault.
   - **(2)** Forcible sodomy.
   - **(3)** Incest.
   - **(4)** An attempt to commit an offense specified in paragraph (1) through (3), as punishable under applicable Federal or State law.
-
-Prohibition on Commissioning or Enlistment
-
-Covered Offenses
 
 ## Source Credit
 

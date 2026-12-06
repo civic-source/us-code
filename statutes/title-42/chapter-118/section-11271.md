@@ -3,24 +3,30 @@ title: "Section 11271 - Research program and plan"
 usc_title: 42
 usc_section: "11271"
 chapter: 118
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11271"
-generated_at: "2026-11-23T21:26:33.404Z"
+generated_at: "2026-12-06T16:16:45.724Z"
 status: "active"
 ---
 
 # § 11271. Research program and plan
 
-- **(a)** The Administrator of the Centers for Medicare & Medicaid Services shall conduct, or make grants for the conduct of, research relevant to appropriate services for individuals with Alzheimer’s disease and related dementias and their families.
-- **(b)**
-  - **(1)** Within 6 months after November 14, 1986 , the Administrator of the Centers for Medicare & Medicaid Services shall prepare and transmit to the Chairman of the Council a plan for research to be conducted under (a). 1 1 So in original. Probably should be preceded by “subsection”. The plan shall—
+- **(a)** Grants for research The Administrator of the Centers for Medicare & Medicaid Services shall conduct, or make grants for the conduct of, research relevant to appropriate services for individuals with Alzheimer’s disease and related dementias and their families.
+- **(b)** Preparation of plan; contents; revision
+  - **(1)** Within 6 months after November 14, 1986, the Administrator of the Centers for Medicare & Medicaid Services shall prepare and transmit to the Chairman of the Council a plan for research to be conducted under (a).1 1 So in original. Probably should be preceded by “subsection”. The plan shall—
     - **(A)** provide for a determination of the types of services required by individuals with Alzheimer’s disease and related dementias and their families to allow such individuals to remain living at home or in a community-based setting;
     - **(B)** provide for a determination of the costs of providing needed services to individuals with Alzheimer’s disease and related dementias and their families, including the expenditures for institutional, home, and community-based services and the source of payment for such expenditures;
     - **(C)** provide for an assessment of the adequacy of benefits provided through the Medicare and Medicaid programs and through private health insurance for needed services for individuals with Alzheimer’s disease and related dementias and their families; and
     - **(D)** provide for a determination of the costs to the Medicare and Medicaid programs and to private health insurers (if available) of providing covered benefits to individuals with Alzheimer’s disease and related dementias and their families.
   - **(2)** Within one year after transmitting the plan required under paragraph (1), and annually thereafter, the Administrator of the Centers for Medicare & Medicaid Services shall prepare and transmit to the Chairman of the Council such revisions of such plan as the Administrator considers appropriate.
-- **(c)** In preparing and revising the plan required by subsection (b), the Administrator of the Centers for Medicare & Medicaid Services shall consult with the Chairman of the Council and the heads of agencies within the Department.
+- **(c)** Consultation for preparation and revision of plan In preparing and revising the plan required by subsection (b), the Administrator of the Centers for Medicare & Medicaid Services shall consult with the Chairman of the Council and the heads of agencies within the Department.
 
 ## Source Credit
 
 *([Pub. L. 99–660, title IX, § 937](https://www.govinfo.gov/link/plaw/99/public/660), formerly § 949A, Nov. 14, 1986, [100 Stat. 3812](https://www.govinfo.gov/link/statute/100/3812); renumbered § 937, [Pub. L. 100–607, title I, § 142(c)(2)(B)](https://www.govinfo.gov/link/plaw/100/public/607), Nov. 4, 1988, [102 Stat. 3057](https://www.govinfo.gov/link/statute/102/3057); amended [Pub. L. 108–173, title IX, § 900(e)(5)(B)](https://www.govinfo.gov/link/plaw/108/public/173), Dec. 8, 2003, [117 Stat. 2373](https://www.govinfo.gov/link/statute/117/2373).)*
+
+## Notes
+
+1 So in original. Probably should be preceded by “subsection”.
+Editorial Notes
+Amendments 2003—Subsec. (a). Pub. L. 108–173, § 900(e)(5)(B)(i), substituted “Centers for Medicare & Medicaid Services” for “National Health Care Financing Administration”. Subsec. (b)(1). Pub. L. 108–173, § 900(e)(5)(B)(ii), substituted “Centers for Medicare & Medicaid Services” for “Health Care Financing Administration” in introductory provisions. Subsecs. (b)(2), (c). Pub. L. 108–173, § 900(e)(5)(B)(iii), (iv), substituted “Centers for Medicare & Medicaid Services” for “Health Care Financing Administration”.

@@ -3,9 +3,9 @@ title: "Section 1592k - Determination of fair rentals and classes of occupants b
 usc_title: 42
 usc_section: "1592k"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1592k"
-generated_at: "2026-11-23T21:26:32.103Z"
+generated_at: "2026-12-06T16:16:44.625Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Housing and Urban Development shall fix fair rentals based on t
 ## Source Credit
 
 *(Sept. 1, 1951, ch. 378, title III, § 312, [65 Stat. 308](https://www.govinfo.gov/link/statute/65/308); [Pub. L. 89–174, § 5(a)](https://www.govinfo.gov/link/plaw/89/public/174), Sept. 9, 1965, [79 Stat. 669](https://www.govinfo.gov/link/statute/79/669).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions to Secretary of Housing and Urban Development, see note set out under section 1581 of this title.

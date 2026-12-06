@@ -3,31 +3,31 @@ title: "Section 1574 - Reports to Congress"
 usc_title: 8
 usc_section: "1574"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1574"
-generated_at: "2026-11-23T21:25:25.208Z"
+generated_at: "2026-12-06T16:15:44.008Z"
 status: "active"
 ---
 
 # § 1574. Reports to Congress
 
-- **(a)**
-  - **(1)** Not later than 90 days after October 17, 2000 , the Attorney General shall submit a report to the Committees on the Judiciary and Appropriations of the Senate and the House of Representatives concerning—
-    - **(A)** the backlogs in immigration benefit applications in existence as of October 17, 2000 ; and
+- **(a)** Backlog elimination plan
+  - **(1)** Report required Not later than 90 days after October 17, 2000, the Attorney General shall submit a report to the Committees on the Judiciary and Appropriations of the Senate and the House of Representatives concerning—
+    - **(A)** the backlogs in immigration benefit applications in existence as of October 17, 2000; and
     - **(B)** the Attorney General’s plan for eliminating such backlogs.
-  - **(2)** The report shall include—
+  - **(2)** Report elements The report shall include—
     - **(A)** an assessment of the data systems used in adjudicating and reporting on the status of immigration benefit applications, including—
       - **(i)** a description of the adequacy of existing computer hardware, computer software, and other mechanisms to comply with the adjudications and reporting requirements of this subchapter; and
-      - **(ii)** a plan for implementing improvements to existing data systems to accomplish the purpose of this subchapter, as described in section 1571(a) of this title ;
+      - **(ii)** a plan for implementing improvements to existing data systems to accomplish the purpose of this subchapter, as described in section 1571(a) of this title;
     - **(B)** a description of the quality controls to be put into force to ensure timely, fair, accurate, and complete processing and adjudication of such applications;
     - **(C)** the elements specified in subsection (b)(2);
     - **(D)** an estimate of the amount of appropriated funds that would be necessary in order to eliminate the backlogs in each category of immigration benefit applications described in subsection (b)(2); and
     - **(E)** a detailed plan on how the Attorney General will use any funds in the Immigration Services and Infrastructure Improvements Account to comply with the purposes of this subchapter.
-- **(b)**
-  - **(1)** Beginning 90 days after the end of the first fiscal year for which any appropriation authorized by section 1573(b) of this title is made, and 90 days after the end of each fiscal year thereafter, the Attorney General shall submit a report to the Committees on the Judiciary and Appropriations of the Senate and the House of Representatives concerning the status of—
+- **(b)** Annual reports
+  - **(1)** In general Beginning 90 days after the end of the first fiscal year for which any appropriation authorized by section 1573(b) of this title is made, and 90 days after the end of each fiscal year thereafter, the Attorney General shall submit a report to the Committees on the Judiciary and Appropriations of the Senate and the House of Representatives concerning the status of—
     - **(A)** the Immigration Services and Infrastructure Improvements Account including any unobligated balances of appropriations in the Account; and
     - **(B)** the Attorney General’s efforts to eliminate backlogs in any immigration benefit application described in paragraph (2).
-  - **(2)** The report shall include—
+  - **(2)** Report elements The report shall include—
     - **(A)** State-by-State data on—
       - **(i)** the number of naturalization cases adjudicated in each quarter of each fiscal year;
       - **(ii)** the average processing time for naturalization applications;
@@ -44,13 +44,20 @@ status: "active"
       - **(vi)** a description of the additional resources and process changes needed to eliminate the backlog for such processing and adjudications; and
     - **(C)** a status report on—
       - **(i)** applications for adjustments of status to that of an alien lawfully admitted for permanent residence;
-      - **(ii)** petitions for nonimmigrant visas under section 1184 of this title ;
-      - **(iii)** petitions filed under section 1154 of this title to classify aliens as immediate relatives or preference immigrants under section 1153 of this title ;
-      - **(iv)** applications for asylum under section 1158 of this title ;
-      - **(v)** registrations for Temporary Protected Status under section 1254a of this title ; and
+      - **(ii)** petitions for nonimmigrant visas under section 1184 of this title;
+      - **(iii)** petitions filed under section 1154 of this title to classify aliens as immediate relatives or preference immigrants under section 1153 of this title;
+      - **(iv)** applications for asylum under section 1158 of this title;
+      - **(v)** registrations for Temporary Protected Status under section 1254a of this title; and
       - **(vi)** a description of the additional resources and process changes needed to eliminate the backlog for such processing and adjudications.
-  - **(3)** In the event that no funds are appropriated subject to section 1573(b) of this title in the fiscal year in which this Act is enacted, the Attorney General shall submit a report to Congress not later than 90 days after the end of such fiscal year, and each fiscal year thereafter, containing the elements described in paragraph (2).
+  - **(3)** Absence of appropriated funds In the event that no funds are appropriated subject to section 1573(b) of this title in the fiscal year in which this Act is enacted, the Attorney General shall submit a report to Congress not later than 90 days after the end of such fiscal year, and each fiscal year thereafter, containing the elements described in paragraph (2).
 
 ## Source Credit
 
 *([Pub. L. 106–313, title II, § 205](https://www.govinfo.gov/link/plaw/106/public/313), Oct. 17, 2000, [114 Stat. 1263](https://www.govinfo.gov/link/statute/114/1263).)*
+
+## Notes
+
+Editorial Notes
+References in Text The fiscal year in which this Act is enacted, referred to in subsec. (b)(3), is the fiscal year in which Pub. L. 106–313, which was approved Oct. 17, 2000, was enacted.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

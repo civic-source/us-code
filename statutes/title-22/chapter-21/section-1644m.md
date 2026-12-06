@@ -3,16 +3,15 @@ title: "Section 1644m - Applicability of administrative provisions of subchapter
 usc_title: 22
 usc_section: "1644m"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1644m"
-generated_at: "2026-11-23T21:25:58.411Z"
+generated_at: "2026-12-06T16:16:13.807Z"
 status: "active"
 ---
 
 # § 1644m. Applicability of administrative provisions of subchapter I
 
-- **(j)** of section 1623 of this title ; subsections (c), (d), (e), and
-- **(f)** of section 1626 of this title .
+To the extent they are not inconsistent with the provisions of this subchapter, the following provisions of subchapter I of this chapter shall be applicable to this subchapter: subsections (b), (c), (d), (e), (h), and (j) of section 1623 of this title; subsections (c), (d), (e), and (f) of section 1626 of this title.
 
 
 ## Source Credit

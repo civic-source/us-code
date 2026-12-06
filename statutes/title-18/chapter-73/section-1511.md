@@ -3,9 +3,9 @@ title: "Section 1511 - Obstruction of State or local law enforcement"
 usc_title: 18
 usc_section: "1511"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1511"
-generated_at: "2026-11-23T21:25:44.071Z"
+generated_at: "2026-12-06T16:16:04.794Z"
 status: "active"
 ---
 
@@ -17,9 +17,9 @@ status: "active"
   - **(3)** one or more of such persons conducts, finances, manages, supervises, directs, or owns all or part of an illegal gambling business.
 - **(b)** As used in this section—
   - **(1)** “illegal gambling business” means a gambling business which—
-      - **(i)** is a violation of the law of a State or political subdivision in which it is conducted;
-      - **(ii)** involves five or more persons who conduct, finance, manage, supervise, direct, or own all or part of such business; and
-      - **(iii)** has been or remains in substantially continuous operation for a period in excess of thirty days or has a gross revenue of $2,000 in any single day.
+    - **(i)** is a violation of the law of a State or political subdivision in which it is conducted;
+    - **(ii)** involves five or more persons who conduct, finance, manage, supervise, direct, or own all or part of such business; and
+    - **(iii)** has been or remains in substantially continuous operation for a period in excess of thirty days or has a gross revenue of $2,000 in any single day.
   - **(2)** “gambling” includes but is not limited to pool-selling, bookmaking, maintaining slot machines, roulette wheels, or dice tables, and conducting lotteries, policy, bolita or numbers games, or selling chances therein.
   - **(3)** “State” means any State of the United States, the District of Columbia, the Commonwealth of Puerto Rico, and any territory or possession of the United States.
 - **(c)** This section shall not apply to any bingo game, lottery, or similar game of chance conducted by an organization exempt from tax under paragraph (3) of subsection (c) of section 501 of the Internal Revenue Code of 1986, as amended, if no part of the gross receipts derived from such activity inures to the benefit of any private shareholder, member, or employee of such organization, except as compensation for actual expenses incurred by him in the conduct of such activity.
@@ -28,3 +28,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 91–452, title VIII, § 802(a)](https://www.govinfo.gov/link/plaw/91/public/452), Oct. 15, 1970, [84 Stat. 936](https://www.govinfo.gov/link/statute/84/936); amended [Pub. L. 99–514, § 2](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2095](https://www.govinfo.gov/link/statute/100/2095); [Pub. L. 103–322, title XXXIII, § 330016(2)(C)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2148](https://www.govinfo.gov/link/statute/108/2148).)*
+
+## Notes
+
+Editorial Notes
+References in Text Paragraph (3) of subsection (c) of section 501 of the Internal Revenue Code of 1986, referred to in subsec. (c), is classified to section 501(c)(3) of Title 26, Internal Revenue Code.
+Amendments 1994—Subsec. (d). Pub. L. 103–322 substituted “fine under this title” for “fine of not more than $20,000”. 1986—Subsec. (c). Pub. L. 99–514 substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954”.
+Statutory Notes and Related Subsidiaries
+Congressional Statement of Findings Pub. L. 91–452, title VIII, § 801, Oct. 15, 1970, 84 Stat. 936, provided that: “The Congress finds that illegal gambling involves widespread use of, and has an effect upon, interstate commerce and the facilities thereof.”
+Priority of State Laws Pub. L. 91–452, title VIII, § 811, Oct. 15, 1970, 84 Stat. 940, provided that: “No provision of this title [enacting this section and section 1955 of this title, amending section 2516 of this title, and enacting provisions set out as notes under this section and section 1955 of this title] indicates an intent on the part of the Congress to occupy the field in which such provision operates to the exclusion of the law of a state or possession, or a political subdivision of a State or possession, on the same subject matter, or to relieve any person of any obligation imposed by any law of any State or possession, or political subdivision of a State or possession.”

@@ -3,9 +3,9 @@ title: "Section 31112 - Lien not recognized or created"
 usc_title: 46
 usc_section: "31112"
 chapter: 311
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 31112"
-generated_at: "2026-11-23T21:26:37.170Z"
+generated_at: "2026-12-06T16:16:49.470Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ This chapter shall not be construed as recognizing the existence of or as creati
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31112 | 46 App.:788. | Mar. 3, 1925, ch. 428, § 8 , 43 Stat. 1113 . |
+| 31112 | 46 App.:788. | Mar. 3, 1925, ch. 428, § 8, 43 Stat. 1113. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Mar. 3, 1925, ch. 428, § 8
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1522](https://www.govinfo.gov/link/statute/120/1522).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31112 46 App.:788. Mar. 3, 1925, ch. 428, § 8, 43 Stat. 1113.

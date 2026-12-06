@@ -3,19 +3,19 @@ title: "Section 8413 - Auditing"
 usc_title: 22
 usc_section: "8413"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8413"
-generated_at: "2026-11-23T21:25:58.738Z"
+generated_at: "2026-12-06T16:16:14.381Z"
 status: "active"
 ---
 
 # § 8413. Auditing
 
-- **(a)** The Inspector General of the Department of State, the Inspector General of the United States Agency for International Development, and the inspectors general of other Federal departments and agencies (other than the Inspector General of the Department of Defense) carrying out programs, projects, and activities using amounts appropriated to carry out this subchapter shall audit, investigate, and oversee the obligation and expenditure of such amounts.
-- **(b)** The Inspector General of the Department of State and the Inspector General of the United States Agency for International Development, after consultation with the Secretary of State and the Administrator of the United States Agency for International Development, are authorized to establish field offices in Pakistan with sufficient staff from each of the Offices of the Inspector General, respectively, to carry out subsection (a).
-- **(c)**
-  - **(1)** Of the amounts authorized to be appropriated under section 8412 of this title for each of the fiscal years 2010 through 2014, up to $30,000,000 for each fiscal year is authorized to be made available to carry out this section.
-  - **(2)** Amounts made available under paragraph (1) are in addition to amounts otherwise available for such purposes.
+- **(a)** Assistance authorized The Inspector General of the Department of State, the Inspector General of the United States Agency for International Development, and the inspectors general of other Federal departments and agencies (other than the Inspector General of the Department of Defense) carrying out programs, projects, and activities using amounts appropriated to carry out this subchapter shall audit, investigate, and oversee the obligation and expenditure of such amounts.
+- **(b)** Authorization for in-country presence The Inspector General of the Department of State and the Inspector General of the United States Agency for International Development, after consultation with the Secretary of State and the Administrator of the United States Agency for International Development, are authorized to establish field offices in Pakistan with sufficient staff from each of the Offices of the Inspector General, respectively, to carry out subsection (a).
+- **(c)** Authorization of appropriations
+  - **(1)** In general Of the amounts authorized to be appropriated under section 8412 of this title for each of the fiscal years 2010 through 2014, up to $30,000,000 for each fiscal year is authorized to be made available to carry out this section.
+  - **(2)** Relation to other available funds Amounts made available under paragraph (1) are in addition to amounts otherwise available for such purposes.
 
 ## Source Credit
 

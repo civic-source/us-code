@@ -3,9 +3,9 @@ title: "Section 2249 - Certified copies of indictment, plea and judgment; duty o
 usc_title: 28
 usc_section: "2249"
 chapter: 153
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2249"
-generated_at: "2026-11-23T21:26:01.121Z"
+generated_at: "2026-12-06T16:16:16.893Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ On application for a writ of habeas corpus to inquire into the detention of any 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 966](https://www.govinfo.gov/link/statute/62/966).)*
+
+## Notes
+
+Historical and Revision Notes Derived from H.R. 4232, Seventy-ninth Congress, first session. It conforms to the prevailing practice in habeas corpus proceedings.

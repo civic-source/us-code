@@ -3,16 +3,16 @@ title: "Section 2326f - Maintenance dredging data"
 usc_title: 33
 usc_section: "2326f"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2326f"
-generated_at: "2026-11-23T21:26:11.447Z"
+generated_at: "2026-12-06T16:16:27.556Z"
 status: "active"
 ---
 
 # § 2326f. Maintenance dredging data
 
-- **(a)** The Secretary shall establish, maintain, and make publicly available a database on maintenance dredging carried out by the Secretary, which shall include information on maintenance dredging carried out by Federal and non-Federal vessels.
-- **(b)** The Secretary shall include in the database maintained under subsection (a), for each maintenance dredging project and contract, estimated and actual data on—
+- **(a)** In general The Secretary shall establish, maintain, and make publicly available a database on maintenance dredging carried out by the Secretary, which shall include information on maintenance dredging carried out by Federal and non-Federal vessels.
+- **(b)** Scope The Secretary shall include in the database maintained under subsection (a), for each maintenance dredging project and contract, estimated and actual data on—
   - **(1)** the volume of dredged material removed;
   - **(2)** the initial cost estimate of the Corps of Engineers;
   - **(3)** the total cost, including a separate line item for all Federal costs associated with the disposal of dredged material;
@@ -22,3 +22,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 114–322, title I, § 1133](https://www.govinfo.gov/link/plaw/114/public/322), Dec. 16, 2016, [130 Stat. 1654](https://www.govinfo.gov/link/statute/130/1654); [Pub. L. 117–263, div. H, title LXXXI, § 8207](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3756](https://www.govinfo.gov/link/statute/136/3756).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 2016, and also as part of the Water Infrastructure Improvements for the Nation Act, also known as the WIIN Act, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Amendments 2022—Subsec. (b)(3). Pub. L. 117–263 inserted “, including a separate line item for all Federal costs associated with the disposal of dredged material” before semicolon at end.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 1002 of Pub. L. 114–322, set out as a note under section 2201 of this title.

@@ -3,9 +3,9 @@ title: "Section 1652 - Separability"
 usc_title: 19
 usc_section: "1652"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1652"
-generated_at: "2026-11-23T21:25:42.739Z"
+generated_at: "2026-12-06T16:16:01.547Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ If any provision of this chapter, or the application thereof to any person or ci
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 652, [46 Stat. 763](https://www.govinfo.gov/link/statute/46/763).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Sept. 21, 1922, ch. 356, title IV, § 645, 42 Stat. 990. That section was superseded by section 652 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.
+Statutory Notes and Related Subsidiaries
+Customs Procedural Reform and Simplification Act of 1978 Pub. L. 95–410, title IV, § 401, Oct. 3, 1978, 92 Stat. 905, provided that: “If any provision of this Act [see Short Title of 1978 Amendment note set out under section 1654 of this title], or the application thereof to any person or circumstances, is held invalid, the remainder of the provisions of this Act and the application of such provisions to other persons or circumstances shall not be affected thereby.”

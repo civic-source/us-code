@@ -3,9 +3,9 @@ title: "Section 7254 - Organization"
 usc_title: 38
 usc_section: "7254"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7254"
-generated_at: "2026-11-23T21:26:16.837Z"
+generated_at: "2026-12-06T16:16:31.753Z"
 status: "active"
 ---
 
@@ -16,11 +16,17 @@ status: "active"
 - **(c)**
   - **(1)** A majority of the judges of the Court shall constitute a quorum for the transaction of the business of the Court. A vacancy in the Court shall not impair the powers or affect the duties of the Court or of the remaining judges of the Court.
   - **(2)** A majority of the judges of a panel of the Court shall constitute a quorum for the transaction of the business of the panel. A vacancy in a panel of the Court shall not impair the powers or affect the duties of the panel or of the remaining judges of the panel.
-- **(d)** The chief judge of the Court shall have precedence and preside at any session that the chief judge attends. The other judges shall have precedence and preside according to the seniority of their original commissions. Judges whose commissions bear the same date shall have precedence according to seniority in age.
+- **(d)** Precedence of Judges.— The chief judge of the Court shall have precedence and preside at any session that the chief judge attends. The other judges shall have precedence and preside according to the seniority of their original commissions. Judges whose commissions bear the same date shall have precedence according to seniority in age.
 - **(e)** Judges of the Court shall have the authority to administer oaths.
-
-Precedence of Judges
 
 ## Source Credit
 
 *(Added [Pub. L. 100–687, div. A, title III, § 301(a)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4114](https://www.govinfo.gov/link/statute/102/4114), § 4054; amended [Pub. L. 101–94, title IV, § 402](https://www.govinfo.gov/link/plaw/101/public/94), Aug. 16, 1989, [103 Stat. 628](https://www.govinfo.gov/link/statute/103/628); [Pub. L. 101–237, title VI, § 602(b)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2095](https://www.govinfo.gov/link/statute/103/2095); renumbered § 7254, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–54, § 14(e)(4)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 287](https://www.govinfo.gov/link/statute/105/287); [Pub. L. 102–82, § 8(3)](https://www.govinfo.gov/link/plaw/102/public/82), Aug. 6, 1991, [105 Stat. 377](https://www.govinfo.gov/link/statute/105/377); [Pub. L. 105–368, title V, § 512(a)(1)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3341](https://www.govinfo.gov/link/statute/112/3341); [Pub. L. 106–117, title X, § 1034](https://www.govinfo.gov/link/plaw/106/public/117), Nov. 30, 1999, [113 Stat. 1595](https://www.govinfo.gov/link/statute/113/1595).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Subsec. (d). Pub. L. 106–117 inserted heading and amended text of subsec. (d) generally. Prior to amendment, text read as follows: “In the event of a vacancy in the position of chief judge of the Court, the associate judge senior in service on the Court shall serve as acting chief judge unless the President designates one of the other associate judges to serve as acting chief judge, in which case the judge so designated shall serve as acting chief judge.” 1998—Subsec. (a). Pub. L. 105–368 substituted “Court of Appeals for Veterans Claims” for “Court of Veterans Appeals”. 1991—Pub. L. 102–40 renumbered section 4054 of this title as this section. Subsecs. (d), (e). Pub. L. 102–54 amended section as in effect immediately before the enactment of Pub. L. 102–40, and Pub. L. 102–82 amended section, identically, by redesignating the second subsec. (d), relating to authority to administer oaths as, (e). 1989—Subsec. (d). Pub. L. 101–237 added subsec. (d) relating to authority to administer oaths. Pub. L. 101–94 added subsec. (d) relating to acting chief judge in event of vacancy.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–117 effective Nov. 30, 1999, with savings provision for incumbent chief judge, see section 1036 of Pub. L. 106–117, set out as a note under section 7253 of this title.
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–368 effective on first day of first month beginning more than 90 days after Nov. 11, 1998, see section 513 of Pub. L. 105–368, set out as a note under section 7251 of this title.

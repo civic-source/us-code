@@ -3,9 +3,9 @@ title: "Section 10283 - National programs for families of public safety officers
 usc_title: 34
 usc_section: "10283"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10283"
-generated_at: "2026-11-23T21:26:09.638Z"
+generated_at: "2026-12-06T16:16:26.331Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The Director is authorized to use no less than $150,000 of the funds appropriate
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 1203](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 100–690, title VI, § 6106(a)(2)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4341](https://www.govinfo.gov/link/statute/102/4341); amended [Pub. L. 105–180, § 2(a)](https://www.govinfo.gov/link/plaw/105/public/180), June 16, 1998, [112 Stat. 511](https://www.govinfo.gov/link/statute/112/511); [Pub. L. 112–239, div. A, title X, § 1086(b)(1)(D)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1966](https://www.govinfo.gov/link/statute/126/1966).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796a–1 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 1203 of Pub. L. 90–351 was renumbered section 1204 and is classified to section 10284 of this title. Another prior section 1203 of Pub. L. 90–351, title VII, June 19, 1968, 82 Stat. 237, was set out in the Appendix to Title 18, Crimes and Criminal Procedure, prior to repeal by Pub. L. 99–308, § 104(b), May 19, 1986, 100 Stat. 459.
+Amendments 2013—Pub. L. 112–239 substituted “who have sustained fatal or catastrophic injury in the line of duty” for “who have died in the line of duty” in section catchline and text. 1998—Pub. L. 105–180 amended text generally. Prior to amendment, text read as follows: “The Director is authorized and directed to use up to $150,000 of the funds appropriated for this subchapter to establish national programs to assist the families of public safety officers who have died in the line of duty.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2013 Amendment Amendment by Pub. L. 112–239 effective Jan. 2, 2013, and applicable to matters pending on Jan. 2, 2013, or filed or accruing after that date, with certain exceptions, see section 1086(d) of Pub. L. 112–239, set out as a note under section 10251 of this title.
+Transfer of Functions Effective Aug. 1, 2000, all functions of Director of Bureau of Justice Assistance, other than those enumerated in section 10142(3) to (6) of this title, transferred to Assistant Attorney General for Office of Justice Programs, see section 1000(a)(1) [title I, § 108(b)] of Pub. L. 106–113, set out as a note under section 10141 of this title.

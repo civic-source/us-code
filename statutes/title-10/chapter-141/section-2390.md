@@ -3,9 +3,9 @@ title: "Section 2390 - Prohibition on the sale of certain defense articles from 
 usc_title: 10
 usc_section: "2390"
 chapter: 141
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2390"
-generated_at: "2026-11-23T21:25:32.607Z"
+generated_at: "2026-12-06T16:15:51.107Z"
 status: "active"
 ---
 
@@ -24,3 +24,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–485, title VIII, § 815(a)](https://www.govinfo.gov/link/plaw/95/public/485), Oct. 20, 1978, [92 Stat. 1625](https://www.govinfo.gov/link/statute/92/1625), § 975; amended [Pub. L. 100–26, § 7(k)(3)](https://www.govinfo.gov/link/plaw/100/public/26), Apr. 21, 1987, [101 Stat. 284](https://www.govinfo.gov/link/statute/101/284); renumbered § 2390, [Pub. L. 101–189, div. A, title XVI, § 1622(b)(1)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1604](https://www.govinfo.gov/link/statute/103/1604).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2390, added Pub. L. 95–79, title VIII, § 815(a), July 30, 1977, 91 Stat. 337; amended Pub. L. 96–470, title I, § 104(a), Oct. 19, 1980, 94 Stat. 2238; Pub. L. 96–513, title V, § 511(80), Dec. 12, 1980, 94 Stat. 2927, directed Secretary of Defense to request each commissioned officer, and each civilian employee above grade GS–12, who was scheduled for retirement and who was or had been at any time within one year prior to such scheduled retirement, assigned to, or employed in, military procurement to submit suggestions for methods to improve procurement policies, prior to repeal by Pub. L. 98–94, title XII, § 1259(a), Sept. 24, 1983, 97 Stat. 703.
+Amendments 1989—Pub. L. 101–189 renumbered section 975 of this title as this section. 1987—Subsec. (a)(2). Pub. L. 100–26 inserted “the term” after “In this section,”.

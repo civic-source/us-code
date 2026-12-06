@@ -3,20 +3,16 @@ title: "Section 792 - Account"
 usc_title: 31
 usc_section: "792"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 792"
-generated_at: "2026-11-23T21:26:10.535Z"
+generated_at: "2026-12-06T16:16:25.590Z"
 status: "active"
 ---
 
 # § 792. Account
 
-- **(a)** There is established in the Treasury as a separate account for the Government Accountability Office the “Center for Audit Excellence Account”, which shall consist of the fees deposited by the Comptroller General under section 791(c) and such other amounts as may be appropriated under law.
-- **(b)** Amounts in the Center for Audit Excellence Account shall be available to the Comptroller General, in amounts specified in appropriations Acts and without fiscal year limitation, to carry out this subchapter.
-
-Establishment of Separate Account
-
-Use of Account
+- **(a)** Establishment of Separate Account.— There is established in the Treasury as a separate account for the Government Accountability Office the “Center for Audit Excellence Account”, which shall consist of the fees deposited by the Comptroller General under section 791(c) and such other amounts as may be appropriated under law.
+- **(b)** Use of Account.— Amounts in the Center for Audit Excellence Account shall be available to the Comptroller General, in amounts specified in appropriations Acts and without fiscal year limitation, to carry out this subchapter.
 
 ## Source Credit
 

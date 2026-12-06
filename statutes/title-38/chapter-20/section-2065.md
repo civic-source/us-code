@@ -3,16 +3,16 @@ title: "Section 2065 - Annual report on assistance to homeless veterans"
 usc_title: 38
 usc_section: "2065"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2065"
-generated_at: "2026-11-23T21:26:16.693Z"
+generated_at: "2026-12-06T16:16:31.548Z"
 status: "active"
 ---
 
 # § 2065. Annual report on assistance to homeless veterans
 
-- **(a)** Not later than June 15 of each year, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a report on the activities of the Department during the calendar year preceding the report under programs of the Department under this chapter and other programs of the Department for the provision of assistance to homeless veterans.
-- **(b)** Each report under subsection (a) shall include the following:
+- **(a)** Annual Report.— Not later than June 15 of each year, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a report on the activities of the Department during the calendar year preceding the report under programs of the Department under this chapter and other programs of the Department for the provision of assistance to homeless veterans.
+- **(b)** General Contents of Report.— Each report under subsection (a) shall include the following:
   - **(1)** The number of homeless veterans provided assistance under the programs referred to in subsection (a).
   - **(2)** The cost to the Department of providing such assistance under those programs.
   - **(3)** The Secretary’s evaluation of the effectiveness of the programs of the Department in providing assistance to homeless veterans, including—
@@ -30,28 +30,25 @@ status: "active"
     - **(G)** the Social Security Administration; and
     - **(H)** any other Federal department or agency with which the Secretary coordinates the delivery of housing and services to homeless veterans.
   - **(6)** Any other information on those programs and on the provision of such assistance that the Secretary considers appropriate.
-- **(c)** Each report under subsection (a) shall include, with respect to programs of the Department addressing health care needs of homeless veterans, the following:
+- **(c)** Health Care Contents of Report.— Each report under subsection (a) shall include, with respect to programs of the Department addressing health care needs of homeless veterans, the following:
   - **(1)** Information about expenditures, costs, and workload under the program of the Department known as the Health Care for Homeless Veterans program (HCHV).
   - **(2)** Information about the veterans contacted through that program.
   - **(3)** Information about program treatment outcomes under that program.
   - **(4)** Information about supported housing programs.
   - **(5)** Information about the Department’s grant and per diem provider program under subchapter II of this chapter.
-  - **(6)** The findings and conclusions of the assessments of the medical needs of homeless veterans conducted under section 2034(b) of this title .
+  - **(6)** The findings and conclusions of the assessments of the medical needs of homeless veterans conducted under section 2034(b) of this title.
   - **(7)** Other information the Secretary considers relevant in assessing those programs.
-- **(d)** Each report under subsection (a) shall include, with respect to programs and activities of the Veterans Benefits Administration in processing of claims for benefits of homeless veterans during the preceding year, the following:
+- **(d)** Benefits Content of Report.— Each report under subsection (a) shall include, with respect to programs and activities of the Veterans Benefits Administration in processing of claims for benefits of homeless veterans during the preceding year, the following:
   - **(1)** Information on costs, expenditures, and workload of Veterans Benefits Administration claims evaluators in processing claims for benefits of homeless veterans.
   - **(2)** Information on the filing of claims for benefits by homeless veterans.
   - **(3)** Information on efforts undertaken to expedite the processing of claims for benefits of homeless veterans.
   - **(4)** Other information that the Secretary considers relevant in assessing the programs and activities.
 
-Annual Report
-
-General Contents of Report
-
-Health Care Contents of Report
-
-Benefits Content of Report
-
 ## Source Credit
 
 *(Added [Pub. L. 107–95, § 5(a)(1)](https://www.govinfo.gov/link/plaw/107/public/95), Dec. 21, 2001, [115 Stat. 914](https://www.govinfo.gov/link/statute/115/914); amended [Pub. L. 108–170, title IV, § 405(b)](https://www.govinfo.gov/link/plaw/108/public/170), Dec. 6, 2003, [117 Stat. 2063](https://www.govinfo.gov/link/statute/117/2063); [Pub. L. 109–461, title VII, § 708](https://www.govinfo.gov/link/plaw/109/public/461), Dec. 22, 2006, [120 Stat. 3440](https://www.govinfo.gov/link/statute/120/3440); [Pub. L. 110–387, title IX, § 901(a)(2)](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4142](https://www.govinfo.gov/link/statute/122/4142).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (b)(3)(C). Pub. L. 110–387 struck out closing parenthesis after “disabilities”. 2006—Subsec. (b)(5), (6). Pub. L. 109–461 added par. (5) and redesignated former par. (5) as (6). 2003—Subsec. (a). Pub. L. 108–170 substituted “June 15 of each year” for “April 15 of each year”.

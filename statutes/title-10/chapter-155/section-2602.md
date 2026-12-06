@@ -3,9 +3,9 @@ title: "Section 2602 - American National Red Cross: cooperation and assistance"
 usc_title: 10
 usc_section: "2602"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2602"
-generated_at: "2026-11-23T21:25:32.634Z"
+generated_at: "2026-12-06T16:15:51.151Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2602(a) 2602(b) 2602(c) | 36:17. 36:17a (less provisos). 36:17a (1st proviso). | July 17, 1953, ch. 222 , §§ 1, 2, 7, 67 Stat. 178 , 179. |
+| 2602(a) 2602(b) 2602(c) | 36:17. 36:17a (less provisos). 36:17a (1st proviso). | July 17, 1953, ch. 222, §§ 1, 2, 7, 67 Stat. 178, 179. |
 | 2602(d) | 36:17a (last proviso). |  |
 | 2602(e) | 36:17b. |  |
 
@@ -46,3 +46,9 @@ July 17, 1953, ch. 222
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 145.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2602(a) 2602(b) 2602(c) 36:17. 36:17a (less provisos). 36:17a (1st proviso). July 17, 1953, ch. 222, §§ 1, 2, 7, 67 Stat. 178, 179. 2602(d) 36:17a (last proviso). 2602(e) 36:17b. In subsection (a), the words “finds it necessary” are substituted for the words “shall find the * * * to be necessary”. The words “cooperation and assistance” are substituted for the words “cooperation and use * * * assistance * * * the same”. The words “under regulations to be prescribed by the Secretary of Defense” are substituted for 36:17 (last sentence). The words “tendered by the said Red Cross” are omitted as surplusage. In subsection (b), the introductory clause is substituted for 36:17a (1st 33 words). In clause (1), the word “expense” is substituted for the words “cost and charge”. The words “traveling to and from, and while performing, those duties” are substituted for the words “proceeding to their place of duty, while serving thereat, and while returning therefrom”. In clause (2), the words “at their expense or at the expense of” are substituted for the words “providing the cost thereof is borne by such personnel or by”. The words “quartered without charge” are substituted for the words “furnished quarters on the same basis without cost”. In clause (3), the words “when such facilities are” are omitted as surplusage. In subsection (c), the words “for travel outside the United States to assume or perform” are substituted for the words “so serving or proceeding abroad to enter upon such service”. In subsection (d), the word “equipment” is omitted as covered by the word “supplies”. The words “gifts for the use of” are substituted for the words “Red Cross supplies that may be tendered as a gift and accepted for use by”. The word “expense” is substituted for the words “cost and charge”. The words “rules and” are omitted as surplusage. In subsection (e), the words “Federal Government of” are omitted as surplusage.
+Statutory Notes and Related Subsidiaries
+Report on Assistance to Red Cross for Emergency Communications Services for Members of Armed Forces and Families Pub. L. 103–337, div. A, title III, § 383(b), Oct. 5, 1994, 108 Stat. 2740, provided that, not later than Nov. 30 in each of 1994, 1995, and 1996, the Secretary of Defense was to submit to Congress a report on whether it was necessary for the Department of Defense to support the emergency communications services of the American National Red Cross in order to provide such services for members of the Armed Forces and their families.

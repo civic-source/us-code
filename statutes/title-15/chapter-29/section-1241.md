@@ -3,9 +3,9 @@ title: "Section 1241 - Definitions"
 usc_title: 15
 usc_section: "1241"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1241"
-generated_at: "2026-11-23T21:25:39.804Z"
+generated_at: "2026-12-06T16:15:58.400Z"
 status: "active"
 ---
 
@@ -21,3 +21,12 @@ As used in this chapter—
 ## Source Credit
 
 *([Pub. L. 85–623, § 1](https://www.govinfo.gov/link/plaw/85/public/623), Aug. 12, 1958, [72 Stat. 562](https://www.govinfo.gov/link/statute/72/562).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 85–623, which enacted sections 1241 to 1244 of this title and amended section 1716 of Title 18, Crimes and Criminal Procedure.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 85–623, § 6, Aug. 12, 1958, 72 Stat. 563, provided that: “This Act [enacting this chapter and amending section 1716 of Title 18, Crimes and Criminal Procedure] shall take effect on the sixtieth day after the date of its enactment [Aug. 12, 1958].”
+Short Title of 1986 Amendment Pub. L. 99–570, title X, § 10001, Oct. 27, 1986, 100 Stat. 3207–166, provided that: “This title [enacting section 1245 of this title, amending section 1716 of Title 18, Crimes and Criminal Procedure, and enacting provisions set out as a note under section 1245 of this title] may be cited as the ‘Ballistic Knife Prohibition Act of 1986’.”
+Short Title Pub. L. 85–623, Aug. 12, 1958, 72 Stat. 562, which enacted this chapter, is popularly known as the “Federal Switchblade Act”.

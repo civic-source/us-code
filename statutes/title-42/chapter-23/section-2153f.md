@@ -3,9 +3,9 @@ title: "Section 2153f - Savings clause; Nuclear Non-Proliferation Act of 1978"
 usc_title: 42
 usc_section: "2153f"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2153f"
-generated_at: "2026-11-23T21:26:32.344Z"
+generated_at: "2026-12-06T16:16:44.819Z"
 status: "active"
 ---
 
@@ -14,8 +14,21 @@ status: "active"
 - **(a)** All orders, determinations, rules, regulations, permits, contracts, agreements, certificates, licenses, and privileges—
   - **(1)** which have been issued, made, granted, or allowed to become effective in the exercise of functions which are the subject of this Act, by (i) any agency or officer, or part thereof, in exercising the functions which are affected by this Act, or (ii) any court of competent jurisdiction, and
   - **(2)** which are in effect at the time this Act takes effect,
-- **(b)** Nothing in this Act shall affect the procedures or requirements applicable to agreements for cooperation entered into pursuant to sections 2121(c), 2164(b), or 2164(c) of this title or arrangements pursuant thereto as it was in effect immediately prior to March 10, 1978 .
+
+  shall continue in effect according to their terms until modified, terminated, superseded, set aside, or repealed as the case may be, by the parties thereto or by any court of competent jurisdiction.
+
+- **(b)** Nothing in this Act shall affect the procedures or requirements applicable to agreements for cooperation entered into pursuant to sections 2121(c), 2164(b), or 2164(c) of this title or arrangements pursuant thereto as it was in effect immediately prior to March 10, 1978.
 
 ## Source Credit
 
 *([Pub. L. 95–242, title VI, § 603(a)](https://www.govinfo.gov/link/plaw/95/public/242), (b), Mar. 10, 1978, [92 Stat. 152](https://www.govinfo.gov/link/statute/92/152).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means the Nuclear Non-Proliferation Act of 1978, Pub. L. 95–242, Mar. 10, 1978, 92 Stat. 120, which is classified principally to chapter 47 (§ 3201 et seq.) of Title 22, Foreign Relations and Intercourse. For complete classification of this Act to the Code, see Short Title note set out under section 3201 of Title 22 and Tables.
+Codification Section was enacted as part of the Nuclear Non-Proliferation Act of 1978, and not as part of the Atomic Energy Act of 1954 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 10, 1978, except as otherwise provided and regardless of any requirements for the promulgation of implementing regulations, see section 603(c) of Pub. L. 95–242, set out as a note under section 3201 of Title 22, Foreign Relations and Intercourse.
+Executive Documents
+Performance of Functions Pending Development of Procedures The performance of functions the Nuclear Non-Proliferation Act of 1978, Pub. L. 95–242, Mar. 10, 1978, 92 Stat. 120, not to be delayed pending development of procedures even though as many as 120 days [after Mar. 10, 1978] are allowed for establishing those procedures, see section 5(b) of Ex. Ord. No. 12058, May 11, 1978, 43 F.R. 20947, set out under section 3201 of Title 22, Foreign Relations and Intercourse.
