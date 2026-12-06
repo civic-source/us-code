@@ -1,13 +1,17 @@
 ---
-title: "Section 429 - Repealed. Pub. L. 107–171, title X, § 10418(a)(2) , May 13, 2002 , 116 Stat. 507"
+title: "Section 429 - Repealed. Pub. L. 107–171, title X, § 10418(a)(2), May 13, 2002, 116 Stat. 507"
 usc_title: 7
 usc_section: "429"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 429"
-generated_at: "2026-11-23T21:25:27.958Z"
+generated_at: "2026-12-06T16:15:45.951Z"
 status: "repealed"
 ---
 
-# § 429. Repealed. Pub. L. 107–171, title X, § 10418(a)(2) , May 13, 2002 , 116 Stat. 507
+# § 429. Repealed. Pub. L. 107–171, title X, § 10418(a)(2), May 13, 2002, 116 Stat. 507
 
+
+## Notes
+
+Section, act Sept. 21, 1944, ch. 412, title I, § 101(b), 58 Stat. 734; Aug. 4, 1950, ch. 579, 64 Stat. 413, related to improvement of poultry, poultry products, and hatcheries.

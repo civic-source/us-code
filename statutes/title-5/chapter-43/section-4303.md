@@ -3,9 +3,9 @@ title: "Section 4303 - Actions based on unacceptable performance"
 usc_title: 5
 usc_section: "4303"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4303"
-generated_at: "2026-11-23T21:25:23.189Z"
+generated_at: "2026-12-06T16:15:41.084Z"
 status: "active"
 ---
 
@@ -33,15 +33,18 @@ status: "active"
   - **(1)** a preference eligible;
   - **(2)** in the competitive service; or
   - **(3)** in the excepted service and covered by subchapter II of chapter 75,
+
+  and who has been reduced in grade or removed under this section is entitled to appeal the action to the Merit Systems Protection Board under section 7701.
+
 - **(f)** This section does not apply to—
-  - **(1)** the reduction to the grade previously held of a supervisor or manager who has not completed the probationary period under section 3321(a)(2) of this title ,
+  - **(1)** the reduction to the grade previously held of a supervisor or manager who has not completed the probationary period under section 3321(a)(2) of this title,
   - **(2)** the reduction in grade or removal of an employee in the competitive service who is serving a probationary or trial period under an initial appointment or who has not completed 1 year of current continuous employment under other than a temporary appointment limited to 1 year or less,
   - **(3)** the reduction in grade or removal of an employee in the excepted service who has not completed 1 year of current continuous employment in the same or similar positions, or
-  - **(4)** any removal or demotion under section 714 of title 38 .
+  - **(4)** any removal or demotion under section 714 of title 38.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2004 . | Sept. 30, 1950, ch. 1123, § 5 , 64 Stat. 1098 . |
+|  | 5 U.S.C. 2004. | Sept. 30, 1950, ch. 1123, § 5, 64 Stat. 1098. |
 
 
 Historical and Revision Notes
@@ -55,3 +58,12 @@ Sept. 30, 1950, ch. 1123, § 5
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 440](https://www.govinfo.gov/link/statute/80/440); [Pub. L. 95–454, title II, § 203(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1133](https://www.govinfo.gov/link/statute/92/1133); [Pub. L. 101–376, § 2(b)](https://www.govinfo.gov/link/plaw/101/public/376), Aug. 17, 1990, [104 Stat. 462](https://www.govinfo.gov/link/statute/104/462); [Pub. L. 115–41, title II, § 202(b)(2)](https://www.govinfo.gov/link/plaw/115/public/41), June 23, 2017, [131 Stat. 873](https://www.govinfo.gov/link/statute/131/873).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2004. Sept. 30, 1950, ch. 1123, § 5, 64 Stat. 1098. The words “required by this chapter” are omitted as unnecessary. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2017—Subsec. (f)(4). Pub. L. 115–41 added par. (4). 1990—Subsec. (e). Pub. L. 101–376 amended subsec. (e) generally. Prior to amendment, subsec. (e) read as follows: “Any employee who is a preference eligible or is in the competitive service and who has been reduced in grade or removed under this section is entitled to appeal the action to the Merit Systems Protection Board under section 7701 of this title.” 1978—Pub. L. 95–454 substituted “Actions based on unacceptable performance” for “Performance-rating plans; requirements for” in section catchline and in text substituted provisions relating to actions based on unacceptable performance, for provisions relating to requirements for performance-rating plans.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–376, § 2(c), Aug. 17, 1990, 104 Stat. 462, provided that: “The amendments made by this section [amending this section and section 7511 of this title] shall apply with respect to any personnel action taking effect on or after the effective date of this Act [see below].” Pub. L. 101–376, § 4, Aug. 17, 1990, 104 Stat. 463, provided that: “This Act and the amendments made by this Act [amending this section, sections 7511 and 7701 of this title, and enacting provisions set out as notes under this section and section 7501 of this title] shall become effective on the date of the enactment of this Act [Aug. 17, 1990], and, except as provided in section 2(c) [set out above], shall apply with respect to any appeal or other proceeding brought on or after such date.”
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

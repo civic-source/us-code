@@ -3,9 +3,9 @@ title: "Section 2 - Establishment of fish hatchery in Montana"
 usc_title: 16
 usc_section: "2"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:51.747Z"
+generated_at: "2026-12-06T16:16:07.334Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Interior is authorized to establish, construct, equip, oper
 ## Source Credit
 
 *(June 4, 1956, ch. 366, § 1, [70 Stat. 247](https://www.govinfo.gov/link/statute/70/247).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Miles City National Fish Hatchery Pub. L. 99–432, § 7, Oct. 1, 1986, 100 Stat. 990, provided that: “Notwithstanding any other law, the Secretary of the Interior shall convey to the State of Montana, without reimbursement to the United States and no later than thirty days following enactment of this legislation [Oct. 1, 1986], all of the rights (including all water rights), title, and interest of the United States in and to the fish hatchery property located south of Miles City, Montana, and known as the Miles City National Fish Hatchery, consisting of 168.22 acres, more or less, of land, together with any improvements and related personal property thereon. The property conveyed shall be used by the Montana Department of Fish, Wildlife and Parks as part of the Montana fishery resources management program. If the property conveyed is ever used for other than these purposes, title to such property shall revert to the United States.” Similar provisions were contained in Pub. L. 99–500, § 101(h) [title I, § 112], Oct. 18, 1986, 100 Stat. 1783–242, 1783–262, and Pub. L. 99–591, § 101(h) [title I, § 112], Oct. 30, 1986, 100 Stat. 3341–242, 3341–262.
+Appropriations Section 2 of act June 4, 1956, authorized an appropriation of $465,000 to carry out this section.

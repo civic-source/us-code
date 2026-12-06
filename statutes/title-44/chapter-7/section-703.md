@@ -3,9 +3,9 @@ title: "Section 703 - Printing extra copies"
 usc_title: 44
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 703"
-generated_at: "2026-11-23T21:26:18.380Z"
+generated_at: "2026-12-06T16:16:34.289Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Orders for printing copies in addition to the “usual number”, otherwise than
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1247](https://www.govinfo.gov/link/statute/82/1247); [Pub. L. 104–186, title II, § 223(2)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1751](https://www.govinfo.gov/link/statute/110/1751); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 133 (Jan. 12, 1895, ch. 23, § 2, 28 Stat. 601; Mar. 1, 1907, ch. 2284, § 1, 34 Stat. 1013; Apr. 19, 1949, ch. 72, 63 Stat. 48).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer”. 1996—Pub. L. 104–186 substituted “House Oversight” for “House Administration”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999.

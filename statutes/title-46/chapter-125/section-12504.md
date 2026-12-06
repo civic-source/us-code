@@ -3,9 +3,9 @@ title: "Section 12504 - Information available from the system"
 usc_title: 46
 usc_section: "12504"
 chapter: 125
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12504"
-generated_at: "2026-11-23T21:26:37.143Z"
+generated_at: "2026-12-06T16:16:49.444Z"
 status: "active"
 ---
 
@@ -13,9 +13,17 @@ status: "active"
 
 For law enforcement or other purposes and under conditions prescribed by the Secretary of Transportation, the Secretary—
 
-  - **(1)** shall make available information in the vessel identification system to a State making information available under section 12503(a) of this title ; and
-  - **(2)** may make available information in the vessel identification system to others.
+- **(1)** shall make available information in the vessel identification system to a State making information available under section 12503(a) of this title; and
+- **(2)** may make available information in the vessel identification system to others.
 
 ## Source Credit
 
 *(Added [Pub. L. 100–710, title I, § 101(a)](https://www.govinfo.gov/link/plaw/100/public/710), Nov. 23, 1988, [102 Stat. 4736](https://www.govinfo.gov/link/statute/102/4736); amended [Pub. L. 101–225, title III, § 302(3)](https://www.govinfo.gov/link/plaw/101/public/225), Dec. 12, 1989, [103 Stat. 1923](https://www.govinfo.gov/link/statute/103/1923).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 12504 This section requires that the Secretary make available information maintained in the vessel identification system to a State participating in the system for law enforcement or other purposes. The Secretary may make available information in the system to others, under conditions the Secretary may prescribe. At first, the Secretary may elect to deal only with the States. However, the Committee firmly expects that information will be made available through computer terminals in satellite offices or direct computer access by modem. In this manner, boating organizations or financial or documentation services could retrieve data without paper transactions for a fee.
+Editorial Notes
+Amendments 1989—Pub. L. 101–225 substituted “Secretary of Transportation, the Secretary” for “Secretary, the Secretary of Transportation”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1989, with certain exceptions and qualifications, see section 107 of Pub. L. 100–710, set out as a note under section 31301 of this title.

@@ -3,34 +3,34 @@ title: "Section 17082 - Zero Net Energy Commercial Buildings Initiative"
 usc_title: 42
 usc_section: "17082"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17082"
-generated_at: "2026-11-23T21:26:33.761Z"
+generated_at: "2026-12-06T16:16:46.001Z"
 status: "active"
 ---
 
 # § 17082. Zero Net Energy Commercial Buildings Initiative
 
-- **(a)** In this section:
-  - **(1)** The term “consortium” means a High-Performance Green Building Consortium selected by the Commercial Director.
-  - **(2)** The term “initiative” means the Zero-Net-Energy Commercial Buildings Initiative established under subsection (b)(1).
-  - **(3)** The term “zero-net-energy commercial building” means a high-performance commercial building that is designed, constructed, and operated—
+- **(a)** Definitions In this section:
+  - **(1)** Consortium The term “consortium” means a High-Performance Green Building Consortium selected by the Commercial Director.
+  - **(2)** Initiative The term “initiative” means the Zero-Net-Energy Commercial Buildings Initiative established under subsection (b)(1).
+  - **(3)** Zero-net-energy commercial building The term “zero-net-energy commercial building” means a high-performance commercial building that is designed, constructed, and operated—
     - **(A)** to require a greatly reduced quantity of energy to operate;
     - **(B)** to meet the balance of energy needs from sources of energy that do not produce greenhouse gases;
     - **(C)** in a manner that will result in no net emissions of greenhouse gases; and
     - **(D)** to be economically viable.
-- **(b)**
-  - **(1)** The Commercial Director shall establish an initiative, to be known as the “Zero-Net-Energy Commercial Buildings Initiative”—
+- **(b)** Establishment
+  - **(1)** In general The Commercial Director shall establish an initiative, to be known as the “Zero-Net-Energy Commercial Buildings Initiative”—
     - **(A)** to reduce the quantity of energy consumed by commercial buildings located in the United States; and
     - **(B)** to achieve the development of zero net energy commercial buildings in the United States.
-  - **(2)**
-    - **(A)** Not later than 180 days after December 19, 2007 , the Commercial Director shall competitively select, and enter into an agreement with, a consortium to develop and carry out the initiative.
-    - **(B)** In entering into an agreement with a consortium under subparagraph (A), the Commercial Director shall use the authority described in section 7256(g) of this title , to the maximum extent practicable.
-- **(c)** The goal of the initiative shall be to develop and disseminate technologies, practices, and policies for the development and establishment of zero net energy commercial buildings for—
+  - **(2)** Consortium
+    - **(A)** In general Not later than 180 days after December 19, 2007, the Commercial Director shall competitively select, and enter into an agreement with, a consortium to develop and carry out the initiative.
+    - **(B)** Agreements In entering into an agreement with a consortium under subparagraph (A), the Commercial Director shall use the authority described in section 7256(g) of this title, to the maximum extent practicable.
+- **(c)** Goal of initiative The goal of the initiative shall be to develop and disseminate technologies, practices, and policies for the development and establishment of zero net energy commercial buildings for—
   - **(1)** any commercial building newly constructed in the United States by 2030;
   - **(2)** 50 percent of the commercial building stock of the United States by 2040; and
   - **(3)** all commercial buildings in the United States by 2050.
-- **(d)** In carrying out the initiative, the Commercial Director, in consultation with the consortium, may—
+- **(d)** Components In carrying out the initiative, the Commercial Director, in consultation with the consortium, may—
   - **(1)** conduct research and development on building science, design, materials, components, equipment and controls, operation and other practices, integration, energy use measurement, and benchmarking;
   - **(2)** conduct pilot programs and demonstration projects to evaluate replicable approaches to achieving energy efficient commercial buildings for a variety of building types in a variety of climate zones;
   - **(3)** conduct deployment, dissemination, and technical assistance activities to encourage widespread adoption of technologies, practices, and policies (including demand-response technologies, practices, and policies) to achieve energy efficient commercial buildings;
@@ -40,8 +40,8 @@ status: "active"
   - **(7)** support code-setting organizations and State and local governments in developing minimum performance standards in building codes that recognize the ready availability of many technologies utilized in high-performance energy efficient buildings;
   - **(8)** develop strategies for overcoming the split incentives between builders and purchasers, and landlords and tenants, to ensure that energy efficiency and high-performance investments are made that are cost-effective on a lifecycle basis; and
   - **(9)** develop improved means of measurement and verification of energy savings and performance for public dissemination.
-- **(e)** In carrying out this section, the Commercial Director shall require cost sharing in accordance with section 16352 of this title .
-- **(f)** There are authorized to be appropriated to carry out this section—
+- **(e)** Cost sharing In carrying out this section, the Commercial Director shall require cost sharing in accordance with section 16352 of this title.
+- **(f)** Authorization of appropriations There are authorized to be appropriated to carry out this section—
   - **(1)** $20,000,000 for fiscal year 2008;
   - **(2)** $50,000,000 for each of fiscal years 2009 and 2010;
   - **(3)** $100,000,000 for each of fiscal years 2011 and 2012; and
@@ -50,3 +50,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 110–140, title IV, § 422](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1604](https://www.govinfo.gov/link/statute/121/1604); [Pub. L. 117–58, div. D, title I, § 40104(d)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 933](https://www.govinfo.gov/link/statute/135/933).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (d)(3). Pub. L. 117–58 inserted “(including demand-response technologies, practices, and policies)” after “policies”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

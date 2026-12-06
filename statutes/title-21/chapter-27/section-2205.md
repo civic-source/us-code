@@ -3,32 +3,32 @@ title: "Section 2205 - Food allergy and anaphylaxis management"
 usc_title: 21
 usc_section: "2205"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2205"
-generated_at: "2026-11-23T21:25:56.300Z"
+generated_at: "2026-12-06T16:16:11.433Z"
 status: "active"
 ---
 
 # § 2205. Food allergy and anaphylaxis management
 
-- **(a)** In this section:
-  - **(1)** The term “early childhood education program” means—
-    - **(A)** a Head Start program or an Early Head Start program carried out under the Head Start Act ( 42 U.S.C. 9831 et seq.);
+- **(a)** Definitions In this section:
+  - **(1)** Early childhood education program The term “early childhood education program” means—
+    - **(A)** a Head Start program or an Early Head Start program carried out under the Head Start Act (42 U.S.C. 9831 et seq.);
     - **(B)** a State licensed or regulated child care program or school; or
     - **(C)** a State prekindergarten program that serves children from birth through kindergarten.
-  - **(2)** The terms “local educational agency”, “secondary school”, “elementary school”, and “parent” have the meanings given the terms in section 7801 of title 20 .
-  - **(3)** The term “school” includes public—
+  - **(2)** ESEA definitions The terms “local educational agency”, “secondary school”, “elementary school”, and “parent” have the meanings given the terms in section 7801 of title 20.
+  - **(3)** School The term “school” includes public—
     - **(A)** kindergartens;
     - **(B)** elementary schools; and
     - **(C)** secondary schools.
-  - **(4)** The term “Secretary” means the Secretary of Health and Human Services.
-- **(b)**
-  - **(1)**
-    - **(A)** Not later than 1 year after January 4, 2011 , the Secretary, in consultation with the Secretary of Education, shall—
+  - **(4)** Secretary The term “Secretary” means the Secretary of Health and Human Services.
+- **(b)** Establishment of voluntary food allergy and anaphylaxis management guidelines
+  - **(1)** Establishment
+    - **(A)** In general Not later than 1 year after January 4, 2011, the Secretary, in consultation with the Secretary of Education, shall—
       - **(i)** develop guidelines to be used on a voluntary basis to develop plans for individuals to manage the risk of food allergy and anaphylaxis in schools and early childhood education programs; and
       - **(ii)** make such guidelines available to local educational agencies, schools, early childhood education programs, and other interested entities and individuals to be implemented on a voluntary basis only.
-    - **(B)** Each plan described in subparagraph (A) that is developed for an individual shall be considered an education record for the purpose of section 1232g of title 20 (commonly referred to as the “Family Educational Rights and Privacy Act of 1974”).
-  - **(2)** The voluntary guidelines developed by the Secretary under paragraph (1) shall address each of the following and may be updated as the Secretary determines necessary:
+    - **(B)** Applicability of FERPA Each plan described in subparagraph (A) that is developed for an individual shall be considered an education record for the purpose of section 1232g of title 20 (commonly referred to as the “Family Educational Rights and Privacy Act of 1974”).
+  - **(2)** Contents The voluntary guidelines developed by the Secretary under paragraph (1) shall address each of the following and may be updated as the Secretary determines necessary:
     - **(A)** Parental obligation to provide the school or early childhood education program, prior to the start of every school year, with—
       - **(i)** documentation from their child’s physician or nurse—
         - **(I)** supporting a diagnosis of food allergy, and any risk of anaphylaxis, if applicable;
@@ -48,15 +48,15 @@ status: "active"
     - **(F)** Food allergy management training of school or early childhood education program personnel who regularly come into contact with children with life-threatening food allergies.
     - **(G)** The authorization and training of school or early childhood education program personnel to administer epinephrine when the nurse is not immediately available.
     - **(H)** The timely accessibility of epinephrine by school or early childhood education program personnel when the nurse is not immediately available.
-    - **(I)** The creation of a plan contained in each individual plan for food allergy management that addresses the appropriate response to an incident of anaphylaxis of a child while such child is engaged in extracurricular programs of a school or early childhood education program, such as non-academic outings and field trips, before- and after-school programs or before- and after-early child education program programs, 1 1 So in original. and school-sponsored or early childhood education program-sponsored programs held on weekends.
+    - **(I)** The creation of a plan contained in each individual plan for food allergy management that addresses the appropriate response to an incident of anaphylaxis of a child while such child is engaged in extracurricular programs of a school or early childhood education program, such as non-academic outings and field trips, before- and after-school programs or before- and after-early child education program programs,1 1 So in original. and school-sponsored or early childhood education program-sponsored programs held on weekends.
     - **(J)** Maintenance of information for each administration of epinephrine to a child at risk for anaphylaxis and prompt notification to parents.
     - **(K)** Other elements the Secretary determines necessary for the management of food allergies and anaphylaxis in schools and early childhood education programs.
-  - **(3)** Nothing in this section or the guidelines developed by the Secretary under paragraph (1) shall be construed to preempt State law, including any State law regarding whether students at risk for anaphylaxis may self-administer medication.
-- **(c)**
-  - **(1)** The Secretary may award grants to local educational agencies to assist such agencies with implementing voluntary food allergy and anaphylaxis management guidelines described in subsection (b).
-  - **(2)**
-    - **(A)** To be eligible to receive a grant under this subsection, a local educational agency shall submit an application to the Secretary at such time, in such manner, and including such information as the Secretary may reasonably require.
-    - **(B)** Each application submitted under subparagraph (A) shall include—
+  - **(3)** Relation to State law Nothing in this section or the guidelines developed by the Secretary under paragraph (1) shall be construed to preempt State law, including any State law regarding whether students at risk for anaphylaxis may self-administer medication.
+- **(c)** School-based food allergy management grants
+  - **(1)** In general The Secretary may award grants to local educational agencies to assist such agencies with implementing voluntary food allergy and anaphylaxis management guidelines described in subsection (b).
+  - **(2)** Application
+    - **(A)** In general To be eligible to receive a grant under this subsection, a local educational agency shall submit an application to the Secretary at such time, in such manner, and including such information as the Secretary may reasonably require.
+    - **(B)** Contents Each application submitted under subparagraph (A) shall include—
       - **(i)** an assurance that the local educational agency has developed plans in accordance with the food allergy and anaphylaxis management guidelines described in subsection (b);
       - **(ii)** a description of the activities to be funded by the grant in carrying out the food allergy and anaphylaxis management guidelines, including—
         - **(I)** how the guidelines will be carried out at individual schools served by the local educational agency;
@@ -66,27 +66,36 @@ status: "active"
       - **(iii)** an itemization of how grant funds received under this subsection will be expended;
       - **(iv)** a description of how adoption of the guidelines and implementation of grant activities will be monitored; and
       - **(v)** an agreement by the local educational agency to report information required by the Secretary to conduct evaluations under this subsection.
-  - **(3)** Each local educational agency that receives a grant under this subsection may use the grant funds for the following:
+  - **(3)** Use of funds Each local educational agency that receives a grant under this subsection may use the grant funds for the following:
     - **(A)** Purchase of materials and supplies, including limited medical supplies such as epinephrine and disposable wet wipes, to support carrying out the food allergy and anaphylaxis management guidelines described in subsection (b).
     - **(B)** In partnership with local health departments, school nurse, teacher, and personnel training for food allergy management.
     - **(C)** Programs that educate students as to the presence of, and policies and procedures in place related to, food allergies and anaphylactic shock.
     - **(D)** Outreach to parents.
     - **(E)** Any other activities consistent with the guidelines described in subsection (b).
-  - **(4)** The Secretary may award grants under this subsection for a period of not more than 2 years. In the event the Secretary conducts a program evaluation under this subsection, funding in the second year of the grant, where applicable, shall be contingent on a successful program evaluation by the Secretary after the first year.
-  - **(5)** The Secretary may not provide grant funding to a local educational agency under this subsection after such local educational agency has received 2 years of grant funding under this subsection.
-  - **(6)** A grant awarded under this subsection may not be made in an amount that is more than $50,000 annually.
-  - **(7)** In awarding grants under this subsection, the Secretary shall give priority to local educational agencies with the highest percentages of children who are counted under section 6333(c) of title 20 .
-  - **(8)**
-    - **(A)** The Secretary may not award a grant under this subsection unless the local educational agency agrees that, with respect to the costs to be incurred by such local educational agency in carrying out the grant activities, the local educational agency shall make available (directly or through donations from public or private entities) non-Federal funds toward such costs in an amount equal to not less than 25 percent of the amount of the grant.
-    - **(B)** Non-Federal funds required under subparagraph (A) may be cash or in kind, including plant, equipment, or services. Amounts provided by the Federal Government, and any portion of any service subsidized by the Federal Government, may not be included in determining the amount of such non-Federal funds.
-  - **(9)** A local educational agency that receives a grant under this subsection may use not more than 2 percent of the grant amount for administrative costs related to carrying out this subsection.
-  - **(10)** At the completion of the grant period referred to in paragraph (4), a local educational agency shall provide the Secretary with information on how grant funds were spent and the status of implementation of the food allergy and anaphylaxis management guidelines described in subsection (b).
-  - **(11)** Grant funds received under this subsection shall be used to supplement, and not supplant, non-Federal funds and any other Federal funds available to carry out the activities described in this subsection.
-  - **(12)** There is authorized to be appropriated to carry out this subsection $30,000,000 for fiscal year 2011 and such sums as may be necessary for each of the 4 succeeding fiscal years.
-- **(d)**
-  - **(1)** The food allergy and anaphylaxis management guidelines developed by the Secretary under subsection (b) are voluntary. Nothing in this section or the guidelines developed by the Secretary under subsection (b) shall be construed to require a local educational agency to implement such guidelines.
-  - **(2)** Notwithstanding paragraph (1), the Secretary may enforce an agreement by a local educational agency to implement food allergy and anaphylaxis management guidelines as a condition of the receipt of a grant under subsection (c).
+  - **(4)** Duration of awards The Secretary may award grants under this subsection for a period of not more than 2 years. In the event the Secretary conducts a program evaluation under this subsection, funding in the second year of the grant, where applicable, shall be contingent on a successful program evaluation by the Secretary after the first year.
+  - **(5)** Limitation on grant funding The Secretary may not provide grant funding to a local educational agency under this subsection after such local educational agency has received 2 years of grant funding under this subsection.
+  - **(6)** Maximum amount of annual awards A grant awarded under this subsection may not be made in an amount that is more than $50,000 annually.
+  - **(7)** Priority In awarding grants under this subsection, the Secretary shall give priority to local educational agencies with the highest percentages of children who are counted under section 6333(c) of title 20.
+  - **(8)** Matching funds
+    - **(A)** In general The Secretary may not award a grant under this subsection unless the local educational agency agrees that, with respect to the costs to be incurred by such local educational agency in carrying out the grant activities, the local educational agency shall make available (directly or through donations from public or private entities) non-Federal funds toward such costs in an amount equal to not less than 25 percent of the amount of the grant.
+    - **(B)** Determination of amount of non-Federal contribution Non-Federal funds required under subparagraph (A) may be cash or in kind, including plant, equipment, or services. Amounts provided by the Federal Government, and any portion of any service subsidized by the Federal Government, may not be included in determining the amount of such non-Federal funds.
+  - **(9)** Administrative funds A local educational agency that receives a grant under this subsection may use not more than 2 percent of the grant amount for administrative costs related to carrying out this subsection.
+  - **(10)** Progress and evaluations At the completion of the grant period referred to in paragraph (4), a local educational agency shall provide the Secretary with information on how grant funds were spent and the status of implementation of the food allergy and anaphylaxis management guidelines described in subsection (b).
+  - **(11)** Supplement, not supplant Grant funds received under this subsection shall be used to supplement, and not supplant, non-Federal funds and any other Federal funds available to carry out the activities described in this subsection.
+  - **(12)** Authorization of appropriations There is authorized to be appropriated to carry out this subsection $30,000,000 for fiscal year 2011 and such sums as may be necessary for each of the 4 succeeding fiscal years.
+- **(d)** Voluntary nature of guidelines
+  - **(1)** In general The food allergy and anaphylaxis management guidelines developed by the Secretary under subsection (b) are voluntary. Nothing in this section or the guidelines developed by the Secretary under subsection (b) shall be construed to require a local educational agency to implement such guidelines.
+  - **(2)** Exception Notwithstanding paragraph (1), the Secretary may enforce an agreement by a local educational agency to implement food allergy and anaphylaxis management guidelines as a condition of the receipt of a grant under subsection (c).
 
 ## Source Credit
 
 *([Pub. L. 111–353, title I, § 112](https://www.govinfo.gov/link/plaw/111/public/353), Jan. 4, 2011, [124 Stat. 3916](https://www.govinfo.gov/link/statute/124/3916); [Pub. L. 114–95, title IX, § 9215(jj)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2175](https://www.govinfo.gov/link/statute/129/2175).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+References in Text The Head Start Act, referred to in subsec. (a)(1)(A), is subchapter B (§ 635 et seq.) of chapter 8 of subtitle A of title VI of Pub. L. 97–35, Aug. 13, 1981, 95 Stat. 499, which is classified generally to subchapter II (§ 9831 et seq.) of chapter 105 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 9801 of Title 42 and Tables.
+Amendments 2015—Subsec. (a)(2). Pub. L. 114–95 made technical amendment to reference in original act which appears in text as reference to section 7801 of title 20.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of Title 20, Education.

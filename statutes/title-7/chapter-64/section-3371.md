@@ -1,13 +1,19 @@
 ---
-title: "Section 3371 - Repealed. Pub. L. 115–334, title VII, § 7614(a) , Dec. 20, 2018 , 132 Stat. 4833"
+title: "Section 3371 - Repealed. Pub. L. 115–334, title VII, § 7614(a), Dec. 20, 2018, 132 Stat. 4833"
 usc_title: 7
 usc_section: "3371"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3371"
-generated_at: "2026-11-23T21:25:28.336Z"
+generated_at: "2026-12-06T16:15:46.405Z"
 status: "repealed"
 ---
 
-# § 3371. Repealed. Pub. L. 115–334, title VII, § 7614(a) , Dec. 20, 2018 , 132 Stat. 4833
+# § 3371. Repealed. Pub. L. 115–334, title VII, § 7614(a), Dec. 20, 2018, 132 Stat. 4833
 
+
+## Notes
+
+Section, Pub. L. 95–113, title XIV, § 1492, as added Pub. L. 113–79, title VII, § 7128(a), Feb. 7, 2014, 128 Stat. 877, related to matching funds requirement.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal of section by Pub. L. 115–334 applicable to grants, cooperative agreements, or other awards described in Pub. L. 115–334, § 7614(b) (amending sections 3157, 3322, 3333, 5813, 5924, 5925, 5925b, 7626, 7632, and 8114 of this title) that are made after Dec. 20, 2018, with matching funds requirement in effect on Dec. 20, 2018, to continue to apply to such grant, cooperative agreement, or other award, see section 7614(c) of Pub. L. 115–334, set out as an Effective Date of 2018 Amendment note under section 3151 of this title.

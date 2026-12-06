@@ -3,9 +3,9 @@ title: "Section 731 - Allotments of public documents printed after expiration of
 usc_title: 44
 usc_section: "731"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 731"
-generated_at: "2026-11-23T21:26:18.382Z"
+generated_at: "2026-12-06T16:16:34.292Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Congressional allotment of public documents, other than the Congressional Re
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1253](https://www.govinfo.gov/link/statute/82/1253).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 158 (Jan. 12, 1895, ch. 23, § 72, 28 Stat. 612; Mar. 18, 1924, ch. 60, 43 Stat. 24; June 18, 1934, ch. 606, § 1, 48 Stat. 1017). Words “or her” deleted by authority of Title 1, sec. 1—“words importing masculine gender may be applied to females”.

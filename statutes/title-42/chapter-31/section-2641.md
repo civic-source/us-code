@@ -3,9 +3,9 @@ title: "Section 2641 - Congressional declaration of purpose"
 usc_title: 42
 usc_section: "2641"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2641"
-generated_at: "2026-11-23T21:26:32.427Z"
+generated_at: "2026-12-06T16:16:44.881Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–658, § 2](https://www.govinfo.gov/link/plaw/87/public/658), Sept. 14, 1962, [76 Stat. 542](https://www.govinfo.gov/link/statute/76/542).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 87–658, § 1, Sept. 14, 1962, 76 Stat. 541, provided: “That this Act [enacting this chapter and amending section 462 of former Title 40, Public Buildings, Property, and Works, and section 1492 of this title] may be cited as the ‘Public Works Acceleration Act’.”

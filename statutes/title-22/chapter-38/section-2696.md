@@ -3,16 +3,16 @@ title: "Section 2696 - Nondiscretionary personnel costs, currency fluctuations, 
 usc_title: 22
 usc_section: "2696"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2696"
-generated_at: "2026-11-23T21:25:58.530Z"
+generated_at: "2026-12-06T16:16:14.066Z"
 status: "active"
 ---
 
 # § 2696. Nondiscretionary personnel costs, currency fluctuations, and other contingencies
 
-- **(a)** There are authorized to be appropriated for the Department of State, in addition to amounts otherwise authorized to be appropriated for the Department, such sums as may be necessary for any fiscal year for increases in salary, pay, retirement, and other employee benefits authorized by law.
-- **(b)**
+- **(a)** Additional appropriations There are authorized to be appropriated for the Department of State, in addition to amounts otherwise authorized to be appropriated for the Department, such sums as may be necessary for any fiscal year for increases in salary, pay, retirement, and other employee benefits authorized by law.
+- **(b)** Appropriations authorization based on currency fluctuations
   - **(1)** In order to maintain the levels of program activity for the Department of State provided for each fiscal year by the annual authorizing legislation, there are authorized to be appropriated for the Department of State such sums as may be necessary to offset adverse fluctuations in foreign currency exchange rates, or overseas wage and price changes, which occur after November 30 of the earlier of—
     - **(A)** the calendar year which ended during the fiscal year preceding such fiscal year, or
     - **(B)** the calendar year which preceded the calendar year during which the authorization of appropriations for such fiscal year was enacted.
@@ -26,13 +26,21 @@ status: "active"
     - **(B)** The balance of the Buying Power Maintenance account may not exceed $100,000,000 as a result of any transfer under this paragraph.
     - **(C)** Any transfer pursuant to this paragraph shall be treated as a reprogramming of funds under section 2706 of this title and shall be available for obligation or expenditure only in accordance with the procedures under such section.
     - **(D)** The authorities contained in this paragraph may be exercised only with respect to funds appropriated or otherwise made available after fiscal year 2008.
-- **(c)** Amounts authorized to be appropriated for a fiscal year for the Department of State or to the Secretary of State are authorized to be made available until expended.
-- **(d)**
+- **(c)** Availability of appropriations until expended Amounts authorized to be appropriated for a fiscal year for the Department of State or to the Secretary of State are authorized to be made available until expended.
+- **(d)** Accounts subject to percentage limitation
   - **(1)** Subject to paragraphs (2) and (3), funds authorized to be appropriated for any account of the Department of State in the Department of State Appropriations Act, for either fiscal year of any two-year authorization cycle may be appropriated for such fiscal year for any other account of the Department of State.
   - **(2)** Amounts appropriated for the “Diplomatic and Consular Programs” account may not exceed by more than 5 percent the amount specifically authorized to be appropriated for such account for a fiscal year. No other appropriations account may exceed by more than 10 percent the amount specifically authorized to be appropriated for such account for a fiscal year.
   - **(3)** The requirements and limitations of section 2680 of this title shall not apply to the appropriation of funds pursuant to this subsection.
-- **(e)** Amounts authorized to be appropriated for a fiscal year for the Department of State or to the Secretary of State are authorized to be obligated for twelve-month contracts which are to be performed in two fiscal years, if the total amount for such contracts is obligated in the earlier fiscal year.
+- **(e)** Availability of funds for twelve-month contracts to be performed in two fiscal years Amounts authorized to be appropriated for a fiscal year for the Department of State or to the Secretary of State are authorized to be obligated for twelve-month contracts which are to be performed in two fiscal years, if the total amount for such contracts is obligated in the earlier fiscal year.
 
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 841, title I, § 24, as added [Pub. L. 96–60, title I, § 105(a)](https://www.govinfo.gov/link/plaw/96/public/60), Aug. 15, 1979, [93 Stat. 396](https://www.govinfo.gov/link/statute/93/396); renumbered title I and amended [Pub. L. 97–241, title I, § 112(a)](https://www.govinfo.gov/link/plaw/97/public/241), title II, § 202(a), Aug. 24, 1982, [96 Stat. 277](https://www.govinfo.gov/link/statute/96/277), 282; [Pub. L. 101–246, title I, § 107](https://www.govinfo.gov/link/plaw/101/public/246), Feb. 16, 1990, [104 Stat. 21](https://www.govinfo.gov/link/statute/104/21); [Pub. L. 102–138, title I, § 117(a)](https://www.govinfo.gov/link/plaw/102/public/138), (c), Oct. 28, 1991, [105 Stat. 656](https://www.govinfo.gov/link/statute/105/656), 657; [Pub. L. 103–236, title I, § 122(a)](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 392](https://www.govinfo.gov/link/statute/108/392); [Pub. L. 110–252, title I, § 1408(b)](https://www.govinfo.gov/link/plaw/110/public/252), June 30, 2008, [122 Stat. 2342](https://www.govinfo.gov/link/statute/122/2342).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (b)(7)(D). Pub. L. 110–252 amended subpar. (D) generally. Prior to amendment, subpar. (D) read as follows: “The authorities contained in this section may only be exercised to such an extent and in such amounts as specifically provided for in advance in appropriations Acts.” 1994—Subsec. (b)(7)(E). Pub. L. 103–236, § 122(a)(1), struck out subpar. (E) which read as follows: “This paragraph shall cease to have effect after September 30, 1993.” Subsec. (d)(1). Pub. L. 103–236, § 122(a)(2), substituted “either fiscal year” for “the second fiscal year” and “such fiscal year” for “such second fiscal year”. Subsec. (d)(2). Pub. L. 103–236, § 122(a)(3), amended first sentence generally. Prior to amendment, first sentence read as follows: “Amounts appropriated for the ‘Salaries and Expenses’ and ‘Acquisition and Maintenance of Buildings Abroad’ accounts may not exceed by more than 5 percent the amounts specifically authorized to be appropriated for each such account for a fiscal year.” Subsec. (d)(4). Pub. L. 103–236, § 122(a)(4), struck out par. (4) which read as follows: “This subsection shall cease to have effect after September 30, 1993.” 1991—Subsec. (b)(7). Pub. L. 102–138, § 117(a), added par. (7). Subsec. (d). Pub. L. 102–138, § 117(c), amended subsec. (d) generally. Prior to amendment, subsec. (d) read as follows: “Amounts authorized to be appropriated for the Department of State for a fiscal year for the ‘Administration of Foreign Affairs’ account, the ‘International Organizations and Conferences’ account, the ‘International Commissions’ account, or the ‘Migration and Refugee Assistance’ account may be appropriated for that fiscal year for any other such account, except that the total amount appropriated for a fiscal year for any such account may not exceed by more than 10 percent the amount specifically authorized to be appropriated for that account for that fiscal year.” 1990—Subsec. (e). Pub. L. 101–246 added subsec. (e). 1982—Subsec. (b). Pub. L. 97–241, § 112(a), designated existing provision as par. (1), substituted provision authorizing appropriations to offset adverse fluctuations in foreign currency exchange rates and overseas wage and price changes which occur after Nov. 30 of the earlier of the calendar year which ended during the fiscal year preceding such fiscal year or the calendar year which preceded the calendar year during which the authorization of appropriations for such fiscal year was enacted, for provision authorizing appropriations to offset adverse fluctuations in foreign currency exchange rates occurring after Nov. 30 of the preceding fiscal year, and added pars. (2) to (6).
+Statutory Notes and Related Subsidiaries
+References to Diplomatic and Consular Programs Account References to the Diplomatic and Consular Programs account to be construed to include the Diplomatic Programs account in fiscal year 2020 and each fiscal year thereafter. See par. (7) of title I of div. G of Pub. L. 116–94, set out as a note under section 2651 of this title.
+Effective Date Pub. L. 96–60, title I, § 105(b), Aug. 15, 1979, 93 Stat. 396, provided that: “The amendment made by subsection (a) [enacting this section] shall take effect on October 1, 1979.”

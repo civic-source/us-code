@@ -3,9 +3,9 @@ title: "Section 1902 - Congressional declaration of policy"
 usc_title: 25
 usc_section: "1902"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1902"
-generated_at: "2026-11-23T21:25:54.645Z"
+generated_at: "2026-12-06T16:16:10.284Z"
 status: "active"
 ---
 

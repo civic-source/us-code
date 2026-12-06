@@ -3,17 +3,25 @@ title: "Section 9161 - Services for Native Americans"
 usc_title: 20
 usc_section: "9161"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9161"
-generated_at: "2026-11-23T21:25:47.648Z"
+generated_at: "2026-12-06T16:16:03.932Z"
 status: "active"
 ---
 
 # § 9161. Services for Native Americans
 
-From amounts reserved under section 9131(a)(1)(A) of this title for any fiscal year the Director shall award grants to Indian tribes and to organizations that primarily serve and represent Native Hawaiians (as the term is defined in section 7517 of this title ) to enable such tribes and organizations to carry out the activities described in section 9141 of this title .
+From amounts reserved under section 9131(a)(1)(A) of this title for any fiscal year the Director shall award grants to Indian tribes and to organizations that primarily serve and represent Native Hawaiians (as the term is defined in section 7517 of this title) to enable such tribes and organizations to carry out the activities described in section 9141 of this title.
 
 
 ## Source Credit
 
-*([Pub. L. 94–462, title II, § 261](https://www.govinfo.gov/link/plaw/94/public/462), as added [Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 702]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–233](https://www.govinfo.gov/link/statute/110/3009), 3009–302; amended [Pub. L. 105–128, § 6](https://www.govinfo.gov/link/plaw/105/public/128), Dec. 1, 1997, [111 Stat. 2549](https://www.govinfo.gov/link/statute/111/2549); [Pub. L. 107–110, title VII, § 702(d)](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1947](https://www.govinfo.gov/link/statute/115/1947); [Pub. L. 114–95, title IX, § 9215(aaa)(3)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2184](https://www.govinfo.gov/link/statute/129/2184).)*
+*([Pub. L. 94–462, title II, § 261](https://www.govinfo.gov/link/plaw/94/public/462), as added [Pub. L. 104–208, div. A, title I, § 101(e) \[title VII, § 702\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–233](https://www.govinfo.gov/link/statute/110/3009), 3009–302; amended [Pub. L. 105–128, § 6](https://www.govinfo.gov/link/plaw/105/public/128), Dec. 1, 1997, [111 Stat. 2549](https://www.govinfo.gov/link/statute/111/2549); [Pub. L. 107–110, title VII, § 702(d)](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1947](https://www.govinfo.gov/link/statute/115/1947); [Pub. L. 114–95, title IX, § 9215(aaa)(3)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2184](https://www.govinfo.gov/link/statute/129/2184).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Pub. L. 114–95 substituted “represent Native Hawaiians (as the term is defined in section 7517 of this title)” for “represent Native Hawaiians (as the term is defined in section 7517 of this title”. 2002—Pub. L. 107–110 substituted “7517” for “7912”. 1997—Pub. L. 105–128 substituted “Native Americans” for “Indian tribes” in section catchline and in text substituted “to Indian tribes and to organizations that primarily serve and represent Native Hawaiians (as the term is defined in section 7912 of this title to enable such tribes and organizations” for “to organizations primarily serving and representing Indian tribes to enable such organizations”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–110 effective Jan. 8, 2002, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 107–110, set out as an Effective Date note under section 6301 of this title.

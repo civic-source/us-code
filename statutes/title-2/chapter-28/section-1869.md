@@ -3,9 +3,9 @@ title: "Section 1869 - Advance payments"
 usc_title: 2
 usc_section: "1869"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1869"
-generated_at: "2026-11-23T21:25:21.250Z"
+generated_at: "2026-12-06T16:15:39.609Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ During fiscal year 2008 and each succeeding fiscal year, following notification 
 ## Source Credit
 
 *([Pub. L. 110–161, div. H, title I, § 1304](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 2242](https://www.govinfo.gov/link/statute/121/2242).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Legislative Branch Appropriations Act, 2008, which is div. H of the Consolidated Appropriations Act, 2008.

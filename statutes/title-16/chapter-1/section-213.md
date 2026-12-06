@@ -3,9 +3,9 @@ title: "Section 213 - Execution of instruments necessary to carry out purposes o
 usc_title: 16
 usc_section: "213"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 213"
-generated_at: "2026-11-23T21:25:51.391Z"
+generated_at: "2026-12-06T16:16:06.896Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President of the United States of America and the Secretary of War are autho
 ## Source Credit
 
 *(July 17, 1916, ch. 247, § 3, [39 Stat. 386](https://www.govinfo.gov/link/statute/39/386); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued military Department of the Army under administrative supervision of a Secretary of the Army.

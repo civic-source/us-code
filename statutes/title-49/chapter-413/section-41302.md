@@ -3,9 +3,9 @@ title: "Section 41302 - Permits of foreign air carriers"
 usc_title: 49
 usc_section: "41302"
 chapter: 413
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41302"
-generated_at: "2026-11-23T21:26:40.851Z"
+generated_at: "2026-12-06T16:16:53.249Z"
 status: "active"
 ---
 
@@ -13,15 +13,15 @@ status: "active"
 
 The Secretary of Transportation may issue a permit to a person (except a citizen of the United States) authorizing the person to provide foreign air transportation as a foreign air carrier if the Secretary finds that—
 
-  - **(1)** the person is fit, willing, and able to provide the foreign air transportation to be authorized by the permit and to comply with this part and regulations of the Secretary; and
-  - **(2)**
-    - **(A)** the person is qualified, and has been designated by the government of its country, to provide the foreign air transportation under an agreement with the United States Government; or
-    - **(B)** the foreign air transportation to be provided under the permit will be in the public interest.
+- **(1)** the person is fit, willing, and able to provide the foreign air transportation to be authorized by the permit and to comply with this part and regulations of the Secretary; and
+- **(2)**
+  - **(A)** the person is qualified, and has been designated by the government of its country, to provide the foreign air transportation under an agreement with the United States Government; or
+  - **(B)** the foreign air transportation to be provided under the permit will be in the public interest.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 41302 | 49 App.:1372(b). | Aug. 23, 1958 , Pub. L. 85–726, § 402(b) , 72 Stat. 758 ; restated Feb. 15, 1980 , Pub. L. 96–192, § 7 , 94 Stat. 38 . |
-|  | 49 App.:1551(b)(1)(E). | Aug. 23, 1958 , Pub. L. 85–726 , 72 Stat. 731 , § 1601(b)(1)(E); added Oct. 4, 1984 , Pub. L. 98–443, § 3(e) , 98 Stat. 1704 . |
+| 41302 | 49 App.:1372(b). | Aug. 23, 1958, Pub. L. 85–726, § 402(b), 72 Stat. 758; restated Feb. 15, 1980, Pub. L. 96–192, § 7, 94 Stat. 38. |
+|  | 49 App.:1551(b)(1)(E). | Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 1601(b)(1)(E); added Oct. 4, 1984, Pub. L. 98–443, § 3(e), 98 Stat. 1704. |
 
 
 Historical and Revision Notes
@@ -55,3 +55,7 @@ Pub. L. 98–443, § 3(e)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1126](https://www.govinfo.gov/link/statute/108/1126).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 41302 49 App.:1372(b). Aug. 23, 1958, Pub. L. 85–726, § 402(b), 72 Stat. 758; restated Feb. 15, 1980, Pub. L. 96–192, § 7, 94 Stat. 38. 49 App.:1551(b)(1)(E). Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 1601(b)(1)(E); added Oct. 4, 1984, Pub. L. 98–443, § 3(e), 98 Stat. 1704. In this section, before clause (1), the words “person (except a citizen of the United States)” and “person” are substituted for “applicant” for clarity and consistency because only a person other than a United States citizen may be a “foreign air carrier” as defined in section 40102(a) of the revised title. In clauses (1) and (2), the word “provide” is substituted for “perform” for consistency in the revised title. In clause (1), the word “properly” is omitted as surplus. The word “comply” is substituted for “conform” for consistency in the revised title. The word “rules” is omitted as being synonymous with “regulations”. The word “requirements” is omitted as surplus. In clause (2)(A), the words “government of its country” are substituted for “its government” for consistency in the revised title and with other titles of the United States Code.

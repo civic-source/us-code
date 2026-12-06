@@ -3,9 +3,9 @@ title: "Section 3312 - Photographs or microphotographs of records considered as 
 usc_title: 44
 usc_section: "3312"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3312"
-generated_at: "2026-11-23T21:26:18.421Z"
+generated_at: "2026-12-06T16:16:34.335Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Photographs, microphotographs of records, or digitized records made in complianc
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1302](https://www.govinfo.gov/link/statute/82/1302); [Pub. L. 113–187, § 5(e)](https://www.govinfo.gov/link/plaw/113/public/187), Nov. 26, 2014, [128 Stat. 2010](https://www.govinfo.gov/link/statute/128/2010).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 378 (July 7, 1943, ch. 192, § 13, 57 Stat. 382).
+Editorial Notes
+Amendments 2014—Pub. L. 113–187 substituted “Photographs, microphotographs of records, or digitized records” for “Photographs or microphotographs of records” and substituted “photographs, microphotographs, or digitized records” for “photographs or microphotographs” in two places.

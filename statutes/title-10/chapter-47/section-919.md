@@ -3,9 +3,9 @@ title: "Section 919 - Art. 119. Manslaughter"
 usc_title: 10
 usc_section: "919"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 919"
-generated_at: "2026-11-23T21:25:32.351Z"
+generated_at: "2026-12-06T16:15:50.649Z"
 status: "active"
 ---
 
@@ -16,9 +16,12 @@ status: "active"
   - **(1)** by culpable negligence; or
   - **(2)** while perpetrating or attempting to perpetrate an offense, other than those named in clause (4) of section 918 of this title (article 118), directly affecting the person;
 
+  is guilty of involuntary manslaughter and shall be punished as a court-martial may direct.
+
+
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 919(a) 919(b) | 50:713(a). 50:713(b). | May 5, 1950, ch. 169, § 1 (Art. 119), 64 Stat. 140 . |
+| 919(a) 919(b) | 50:713(a). 50:713(b). | May 5, 1950, ch. 169, § 1 (Art. 119), 64 Stat. 140. |
 
 
 Historical and Revision Notes
@@ -34,3 +37,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 73.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 919(a) 919(b) 50:713(a). 50:713(b). May 5, 1950, ch. 169, § 1 (Art. 119), 64 Stat. 140. The word “named” is substituted for the word “specified”.

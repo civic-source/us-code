@@ -3,28 +3,28 @@ title: "Section 6314 - Port performance freight statistics program"
 usc_title: 49
 usc_section: "6314"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 6314"
-generated_at: "2026-11-23T21:26:40.670Z"
+generated_at: "2026-12-06T16:16:52.909Z"
 status: "active"
 ---
 
 # § 6314. Port performance freight statistics program
 
-- **(a)** The Director shall establish, on behalf of the Secretary, a port performance statistics program to provide nationally consistent measures of performance of, at a minimum—
+- **(a)** In General.— The Director shall establish, on behalf of the Secretary, a port performance statistics program to provide nationally consistent measures of performance of, at a minimum—
   - **(1)** the Nation’s top 25 ports by tonnage;
   - **(2)** the Nation’s top 25 ports by 20-foot equivalent unit; and
   - **(3)** the Nation’s top 25 ports by dry bulk.
-- **(b)**
-  - **(1)** Not later than January 15 of each year, the Director shall submit an annual report to Congress that includes statistics on capacity and throughput at the ports described in subsection (a).
-  - **(2)** The Director shall collect port performance measures for each of the United States ports referred to in subsection (a) that—
+- **(b)** Reports.—
+  - **(1)** Port capacity and throughput.— Not later than January 15 of each year, the Director shall submit an annual report to Congress that includes statistics on capacity and throughput at the ports described in subsection (a).
+  - **(2)** Port performance measures.— The Director shall collect port performance measures for each of the United States ports referred to in subsection (a) that—
     - **(A)** receives Federal assistance; or
     - **(B)** is subject to Federal regulation to submit necessary information to the Bureau that includes statistics on capacity and throughput as applicable to the specific configuration of the port.
-- **(c)**
-  - **(1)** The Director shall obtain recommendations for—
+- **(c)** Recommendations.—
+  - **(1)** In general.— The Director shall obtain recommendations for—
     - **(A)** port performance measures, including specifications and data measurements to be used in the program established under subsection (a); and
     - **(B)** a process for the Department to collect timely and consistent data, including identifying safeguards to protect proprietary information described in subsection (b)(2).
-  - **(2)** Not later than 60 days after the date of the enactment of the Transportation for Tomorrow Act of 2015, the Director shall commission a working group composed of—
+  - **(2)** Working group.— Not later than 60 days after the date of the enactment of the Transportation for Tomorrow Act of 2015, the Director shall commission a working group composed of—
     - **(A)** operating administrations of the Department;
     - **(B)** the Coast Guard;
     - **(C)** the Federal Maritime Commission;
@@ -45,31 +45,23 @@ status: "active"
     - **(R)** 1 representative from a terminal operator;
     - **(S)** representatives of the National Freight Advisory Committee of the Department; and
     - **(T)** representatives of the Transportation Research Board of the National Academies of Sciences, Engineering, and Medicine.
-  - **(3)** Not later than 1 year after the date of the enactment of the Transportation for Tomorrow Act of 2015, the working group commissioned under paragraph (2) shall submit its recommendations to the Director.
-- **(d)** The Director shall ensure that—
+  - **(3)** Recommendations.— Not later than 1 year after the date of the enactment of the Transportation for Tomorrow Act of 2015, the working group commissioned under paragraph (2) shall submit its recommendations to the Director.
+- **(d)** Access to Data.— The Director shall ensure that—
   - **(1)** the statistics compiled under this section—
     - **(A)** are readily accessible to the public; and
     - **(B)** are consistent with applicable security constraints and confidentiality interests; and
-  - **(2)** the data acquired, regardless of source, shall be protected in accordance with section 3572 of title 44 .
-
-In General
-
-Reports.—
-
-Port capacity and throughput
-
-Port performance measures
-
-Recommendations.—
-
-In general
-
-Working group
-
-Recommendations
-
-Access to Data
+  - **(2)** the data acquired, regardless of source, shall be protected in accordance with section 3572 of title 44.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–94, div. A, title VI, § 6018(a)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1576](https://www.govinfo.gov/link/statute/129/1576); amended [Pub. L. 115–435, title III, § 302(c)(3)(B)](https://www.govinfo.gov/link/plaw/115/public/435), Jan. 14, 2019, [132 Stat. 5553](https://www.govinfo.gov/link/statute/132/5553); [Pub. L. 116–260, div. AA, title V, § 512(c)(7)(A)(ii)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2757](https://www.govinfo.gov/link/statute/134/2757).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the Transportation for Tomorrow Act of 2015, referred to in subsec. (c)(2), (3), is the date of enactment of title VI of div. A of Pub. L. 114–94, which was approved Dec. 4, 2015.
+Amendments 2020—Subsec. (c)(2)(G). Pub. L. 116–260 substituted “Great Lakes St. Lawrence Seaway Development Corporation” for “Saint Lawrence Seaway Development Corporation”. 2019—Subsec. (d)(2). Pub. L. 115–435 substituted “section 3572 of title 44.” for “the Confidential Information Protection and Statistical Efficiency Act of 2002 (44 U.S.C. 3501 note; Public Law 107–347).”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2019 Amendment Amendment by Pub. L. 115–435 effective 180 days after Jan. 14, 2019, see section 403 of Pub. L. 115–435, set out as a note under section 306 of Title 5, Government Organization and Employees.
+Effective Date Section effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.
+Transitional and Savings Provisions For transitional and savings provisions related to the amendment of this section and other provisions of law by title III of Pub. L. 115–435, see section 302(d) of Pub. L. 115–435, set out as a note under section 3561 of Title 44, Public Printing and Documents.

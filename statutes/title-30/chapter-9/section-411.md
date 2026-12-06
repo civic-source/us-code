@@ -3,9 +3,9 @@ title: "Section 411 - Establishment and operation of experimental plant"
 usc_title: 30
 usc_section: "411"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 411"
-generated_at: "2026-11-23T21:26:00.381Z"
+generated_at: "2026-12-06T16:16:16.085Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Interior, acting through the United States Bureau of Mines,
 ## Source Credit
 
 *(June 21, 1950, ch. 338, § 1, [64 Stat. 248](https://www.govinfo.gov/link/statute/64/248); [Pub. L. 102–285, § 10(b)](https://www.govinfo.gov/link/plaw/102/public/285), May 18, 1992, [106 Stat. 172](https://www.govinfo.gov/link/statute/106/172).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Bureau of Mines” substituted in text for “Bureau of Mines” pursuant to section 10(b) of Pub. L. 102–285, set out as a note under section 1 of this title. For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see Transfer of Functions note set out under section 1 of this title.
+Appropriations Act June 21, 1950, ch. 338, § 3, 64 Stat. 248, provided that: “In order to carry out the purposes of this Act [enacting this chapter] there is hereby authorized to be appropriated, out of any money in the Treasury not otherwise appropriated, the sum of (a) $750,000 for the erection and equipment of a building or buildings, including plumbing, lighting, heating, ventilation, general service, experimental equipment and apparatus, the necessary roads, walks, and ground improvements; and (b) $250,000 annually for the maintenance and operation of the experiment station, including personal services, supplies, equipment, and expenses of travel and subsistence.”

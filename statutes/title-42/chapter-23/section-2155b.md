@@ -3,16 +3,16 @@ title: "Section 2155b - International nuclear export and innovation activities"
 usc_title: 42
 usc_section: "2155b"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2155b"
-generated_at: "2026-11-23T21:26:32.346Z"
+generated_at: "2026-12-06T16:16:44.821Z"
 status: "active"
 ---
 
 # § 2155b. International nuclear export and innovation activities
 
-- **(a)**
-  - **(1)** The Commission shall—
+- **(a)** Commission coordination
+  - **(1)** In general The Commission shall—
     - **(A)** coordinate all work of the Commission relating to—
       - **(i)** import and export licensing for nuclear reactors and radioactive materials; and
       - **(ii)** international regulatory cooperation and assistance relating to nuclear reactors and radioactive materials, including with countries that are members of—
@@ -22,17 +22,24 @@ status: "active"
       - **(i)** the consideration of international technical standards to establish the licensing and regulatory basis to assist the design, construction, and operation of nuclear reactors and use of radioactive materials;
       - **(ii)** efforts to help build competent nuclear regulatory organizations and legal frameworks in foreign countries that are seeking to develop civil nuclear industries; and
       - **(iii)** exchange programs and training provided, in coordination with the Secretary of State, to foreign countries relating to civil nuclear licensing and oversight to improve the regulation of nuclear reactors and radioactive materials, in accordance with paragraph (2).
-  - **(2)** With respect to the exchange programs and training described in paragraph (1)(B)(iii), the Commission shall coordinate, as applicable, with—
+  - **(2)** Exchange programs and training With respect to the exchange programs and training described in paragraph (1)(B)(iii), the Commission shall coordinate, as applicable, with—
     - **(A)** the Secretary of Energy;
     - **(B)** the Secretary of State;
     - **(C)** the National Laboratories;
     - **(D)** the private sector; and
     - **(E)** institutions of higher education.
-- **(b)** The Commission may establish within the Office of International Programs a branch, to be known as the “International Nuclear Export and Innovation Branch”, to carry out the international nuclear export and innovation activities described in subsection (a) as the Commission determines to be appropriate and within the mission of the Commission.
-- **(c)**
-- **(d)** The Commission shall coordinate all international activities under this section with the Secretary of State, the Secretary of Energy, and other applicable agencies, as appropriate.
-- **(e)** Nothing in this section alters the authority of the Commission to license and regulate the civilian use of radioactive materials.
+- **(b)** Authority to establish branch The Commission may establish within the Office of International Programs a branch, to be known as the “International Nuclear Export and Innovation Branch”, to carry out the international nuclear export and innovation activities described in subsection (a) as the Commission determines to be appropriate and within the mission of the Commission.
+- **(c)** Omitted
+- **(d)** Interagency coordination The Commission shall coordinate all international activities under this section with the Secretary of State, the Secretary of Energy, and other applicable agencies, as appropriate.
+- **(e)** Savings clause Nothing in this section alters the authority of the Commission to license and regulate the civilian use of radioactive materials.
 
 ## Source Credit
 
 *([Pub. L. 118–67, div. B, title I, § 101](https://www.govinfo.gov/link/plaw/118/public/67), July 9, 2024, [138 Stat. 1450](https://www.govinfo.gov/link/statute/138/1450).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Accelerating Deployment of Versatile, Advanced Nuclear for Clean Energy Act of 2024, also known as the ADVANCE Act of 2024, and not as part of the Atomic Energy Act of 1954 which comprises this chapter. Section is comprised of section 101 of div. B of Pub. L. 118–67. Subsec. (c) of section 101 of div. B of Pub. L. 118–67 amended section 2215 of this title and enacted provisions set out as a note under section 2215 of this title.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of terms used in this section, see section 2 of div. B of Pub. L. 118–67, set out as a note under section 2011 of this title.

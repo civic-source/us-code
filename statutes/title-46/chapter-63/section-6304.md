@@ -3,9 +3,9 @@ title: "Section 6304 - Subpoena authority"
 usc_title: 46
 usc_section: "6304"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 6304"
-generated_at: "2026-11-23T21:26:37.074Z"
+generated_at: "2026-12-06T16:16:49.390Z"
 status: "active"
 ---
 
@@ -28,3 +28,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 538](https://www.govinfo.gov/link/statute/97/538); [Pub. L. 117–263, div. K, title CXVIII, § 11807(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4165](https://www.govinfo.gov/link/statute/136/4165).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 6304 46:239(e) 46:239(f) Section 6304 provides an officer investigating a marine casualty with the necessary subpena authority to require the attendance and testimony of witnesses and the production of evidence. It also authorizes a district court of the United States to direct compliance with a subpena.
+Editorial Notes
+Amendments 2022—Pub. L. 117–263 substituted “subpoena” for “subpena” wherever appearing in text, “subpoenas” for “subpenas” in subsec. (d), and, to reflect the probable intent of Congress, “Subpoena” for “Subpena” in section catchline.

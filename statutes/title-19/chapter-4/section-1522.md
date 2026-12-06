@@ -3,11 +3,16 @@ title: "Section 1522 - Omitted"
 usc_title: 19
 usc_section: "1522"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1522"
-generated_at: "2026-11-23T21:25:42.724Z"
+generated_at: "2026-12-06T16:16:01.518Z"
 status: "omitted"
 ---
 
 # § 1522. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act June 17, 1930, ch. 497, title IV, § 522, 46 Stat. 739, amended section 372 of former Title 31. See section 5151 of Title 31, Money and Finance.

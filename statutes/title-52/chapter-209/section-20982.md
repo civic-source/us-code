@@ -3,17 +3,17 @@ title: "Section 20982 - Study, report, and recommendations on best practices for
 usc_title: 52
 usc_section: "20982"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20982"
-generated_at: "2026-11-23T21:26:42.333Z"
+generated_at: "2026-12-06T16:16:54.901Z"
 status: "active"
 ---
 
 # § 20982. Study, report, and recommendations on best practices for facilitating military and overseas voting
 
-- **(a)**
-  - **(1)** The Commission, in consultation with the Secretary of Defense, shall conduct a study on the best practices for facilitating voting by absent uniformed services voters (as defined in section 20310(1) of this title ) and overseas voters (as defined in section 20310(5) of this title ).
-  - **(2)** In conducting the study under paragraph (1) the Commission shall consider the following issues:
+- **(a)** Study
+  - **(1)** In general The Commission, in consultation with the Secretary of Defense, shall conduct a study on the best practices for facilitating voting by absent uniformed services voters (as defined in section 20310(1) of this title) and overseas voters (as defined in section 20310(5) of this title).
+  - **(2)** Issues considered In conducting the study under paragraph (1) the Commission shall consider the following issues:
     - **(A)** The rights of residence of uniformed services voters absent due to military orders.
     - **(B)** The rights of absent uniformed services voters and overseas voters to register to vote and cast absentee ballots, including the right of such voters to cast a secret ballot.
     - **(C)** The rights of absent uniformed services voters and overseas voters to submit absentee ballot applications early during an election year.
@@ -25,8 +25,13 @@ status: "active"
     - **(I)** The use of a single application for voter registration and absentee ballots by absent uniformed services voters and overseas voters.
     - **(J)** The use of facsimile machines and electronic means of transmission of absentee ballot applications and absentee ballots to absent uniformed services voters and overseas voters.
     - **(K)** Other issues related to the rights of absent uniformed services voters and overseas voters to participate in elections.
-- **(b)** Not later than the date that is 18 months after October 29, 2002 , the Commission shall submit to the President and Congress a report on the study conducted under subsection (a)(1) together with recommendations identifying the best practices used with respect to the issues considered under subsection (a)(2).
+- **(b)** Report and recommendations Not later than the date that is 18 months after October 29, 2002, the Commission shall submit to the President and Congress a report on the study conducted under subsection (a)(1) together with recommendations identifying the best practices used with respect to the issues considered under subsection (a)(2).
 
 ## Source Credit
 
 *([Pub. L. 107–252, title II, § 242](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1688](https://www.govinfo.gov/link/statute/116/1688).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15382 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

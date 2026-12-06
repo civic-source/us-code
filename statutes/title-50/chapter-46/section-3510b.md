@@ -3,17 +3,24 @@ title: "Section 3510b - Acquisition of critical skills"
 usc_title: 50
 usc_section: "3510b"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3510b"
-generated_at: "2026-11-23T21:26:39.053Z"
+generated_at: "2026-12-06T16:16:50.991Z"
 status: "active"
 ---
 
 # § 3510b. Acquisition of critical skills
 
-Pursuant to the authority granted in section 3510 of this title , the Director of Central Intelligence shall establish an undergraduate training program with respect to civilian employees of the Central Intelligence Agency similar in purpose, conditions, content, and administration to the program which the Secretary of Defense is authorized to establish under section 3614 of this title for civilian employees of the National Security Agency.
+Pursuant to the authority granted in section 3510 of this title, the Director of Central Intelligence shall establish an undergraduate training program with respect to civilian employees of the Central Intelligence Agency similar in purpose, conditions, content, and administration to the program which the Secretary of Defense is authorized to establish under section 3614 of this title for civilian employees of the National Security Agency.
 
 
 ## Source Credit
 
 *([Pub. L. 99–569, title V, § 506](https://www.govinfo.gov/link/plaw/99/public/569), Oct. 27, 1986, [100 Stat. 3202](https://www.govinfo.gov/link/statute/100/3202).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified as a note under section 403j of this title prior to editorial reclassification as this section. Section was enacted as part of the Intelligence Authorization Act for Fiscal Year 1987, and not as part of the Central Intelligence Agency Act of 1949 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the intelligence community deemed to be a reference to the Director of National Intelligence, and reference to the Director of Central Intelligence or the Director of the Central Intelligence Agency in the Director’s capacity as the head of the Central Intelligence Agency deemed to be a reference to the Director of the Central Intelligence Agency, see section 1081(a), (b) of Pub. L. 108–458, set out as a note under section 3001 of this title.

@@ -3,17 +3,22 @@ title: "Section 33 - Destruction and falsification of reports and records"
 usc_title: 15
 usc_section: "33"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 33"
-generated_at: "2026-11-23T21:25:39.593Z"
+generated_at: "2026-12-06T16:15:58.134Z"
 status: "active"
 ---
 
 # § 80a–33. Destruction and falsification of reports and records
 
-- **(a)** It shall be unlawful for any person, except as permitted by rule, regulation, or order of the Commission, willfully to destroy, mutilate, or alter any account, book, or other document the preservation of which has been required pursuant to section 80a–30(a) or 80a–31(c) of this title.
-- **(b)** It shall be unlawful for any person to make any untrue statement of a material fact in any registration statement, application, report, account, record, or other document filed or transmitted pursuant to this subchapter or the keeping of which is required pursuant to section 80a–30 (a) of this title. It shall be unlawful for any person so filing, transmitting, or keeping any such document to omit to state therein any fact necessary in order to prevent the statements made therein, in the light of the circumstances under which they were made, from being materially misleading. For the purposes of this subsection, any part of any such document which is signed or certified by an accountant or auditor in his capacity as such shall be deemed to be made, filed, transmitted, or kept by such accountant or auditor, as well as by the person filing, transmitting, or keeping the complete document.
+- **(a)** Willful destruction It shall be unlawful for any person, except as permitted by rule, regulation, or order of the Commission, willfully to destroy, mutilate, or alter any account, book, or other document the preservation of which has been required pursuant to section 80a–30(a) or 80a–31(c) of this title.
+- **(b)** Untrue statements or omissions It shall be unlawful for any person to make any untrue statement of a material fact in any registration statement, application, report, account, record, or other document filed or transmitted pursuant to this subchapter or the keeping of which is required pursuant to section 80a–30 (a) of this title. It shall be unlawful for any person so filing, transmitting, or keeping any such document to omit to state therein any fact necessary in order to prevent the statements made therein, in the light of the circumstances under which they were made, from being materially misleading. For the purposes of this subsection, any part of any such document which is signed or certified by an accountant or auditor in his capacity as such shall be deemed to be made, filed, transmitted, or kept by such accountant or auditor, as well as by the person filing, transmitting, or keeping the complete document.
 
 ## Source Credit
 
 *(Aug. 22, 1940, ch. 686, title I, § 34, [54 Stat. 840](https://www.govinfo.gov/link/statute/54/840).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of Securities and Exchange Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 10 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1265, set out under section 78d of this title.

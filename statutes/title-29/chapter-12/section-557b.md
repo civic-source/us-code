@@ -3,9 +3,9 @@ title: "Section 557b - Office of disability employment policy"
 usc_title: 29
 usc_section: "557b"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 557b"
-generated_at: "2026-11-23T21:26:02.184Z"
+generated_at: "2026-12-06T16:16:17.643Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ Beginning in fiscal year 2001, there is established in the Department of Labor a
 
 ## Source Credit
 
-*([Pub. L. 106–554, § 1(a)(1) [title I]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–10.)*
+*([Pub. L. 106–554, § 1(a)(1) \[title I\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–10.)*

@@ -3,9 +3,9 @@ title: "Section 5316 - Authority to sue to collect certain debts"
 usc_title: 38
 usc_section: "5316"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5316"
-generated_at: "2026-11-23T21:26:16.821Z"
+generated_at: "2026-12-06T16:16:31.728Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–466, title VI, § 605(a)(1)](https://www.govinfo.gov/link/plaw/96/public/466), Oct. 17, 1980, [94 Stat. 2211](https://www.govinfo.gov/link/statute/94/2211), § 3116; renumbered § 5316, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); amended [Pub. L. 102–54, § 14(d)(3)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 285](https://www.govinfo.gov/link/statute/105/285); [Pub. L. 102–83, § 4(a)(1)](https://www.govinfo.gov/link/plaw/102/public/83), (3), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 403–405](https://www.govinfo.gov/link/statute/105/403).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 3116 of this title as this section. Subsec. (a)(1). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration”. Pub. L. 102–83, § 4(a)(1), substituted “administered by the Secretary” for “administered by the Veterans’ Administration”. Pub. L. 102–54, § 14(d)(3)(A), amended subsec. (a)(1) as in effect immediately before the enactment of Pub. L. 102–40 by substituting “The” for “Within ninety days after the date of the enactment of this section, the”. Subsec. (a)(2). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in two places. Subsec. (a)(3). Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration”. Subsecs. (b), (c). Pub. L. 102–54, § 14(d)(3)(B), amended section as in effect immediately before the enactment of Pub. L. 102–40 by redesignating subsec. (c) as (b) and striking out former subsec. (b) which read as follows: “Not later than ninety days after the date of the enactment of this section, the Administrator and the Attorney General of the United States shall submit to the appropriate committees of the Congress a joint report that describes and explains the actions taken by the Administrator and the Attorney General to implement subsection (a) of this section.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1980, except as otherwise specifically provided, see section 802(f) of Pub. L. 96–466, set out as a note under section 5314 of this title.

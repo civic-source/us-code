@@ -1,13 +1,20 @@
 ---
-title: "Section 888 - Repealed. Pub. L. 106–185, § 2(c)(3) , Apr. 25, 2000 , 114 Stat. 210"
+title: "Section 888 - Repealed. Pub. L. 106–185, § 2(c)(3), Apr. 25, 2000, 114 Stat. 210"
 usc_title: 21
 usc_section: "888"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 888"
-generated_at: "2026-11-23T21:25:56.257Z"
+generated_at: "2026-12-06T16:16:11.389Z"
 status: "repealed"
 ---
 
-# § 888. Repealed. Pub. L. 106–185, § 2(c)(3) , Apr. 25, 2000 , 114 Stat. 210
+# § 888. Repealed. Pub. L. 106–185, § 2(c)(3), Apr. 25, 2000, 114 Stat. 210
 
+
+## Notes
+
+Section, Pub. L. 91–513, title II, § 518, formerly § 511A, as added Pub. L. 100–690, title VI, § 6080(a), Nov. 18, 1988, 102 Stat. 4326; renumbered § 518, Pub. L. 101–647, title X, § 1002(h)(1), Nov. 29, 1990, 104 Stat. 4828, related to expedited procedures for seized conveyances.
+Section was classified to section 881–1 of this title prior to renumbering by Pub. L. 101–647.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal applicable to any forfeiture proceeding commenced on or after the date that is 120 days after Apr. 25, 2000, see section 21 of Pub. L. 106–185, set out as an Effective Date of 2000 Amendment note under section 1324 of Title 8, Aliens and Nationality.

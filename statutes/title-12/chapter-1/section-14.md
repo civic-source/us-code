@@ -3,9 +3,9 @@ title: "Section 14 - Report of Comptroller"
 usc_title: 12
 usc_section: "14"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 14"
-generated_at: "2026-11-23T21:25:36.760Z"
+generated_at: "2026-12-06T16:15:55.568Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The Comptroller of the Currency shall make an annual report to Congress. The rep
 ## Source Credit
 
 *(R.S. § 333; Feb. 18, 1875, ch. 80, § 1, [18 Stat. 317](https://www.govinfo.gov/link/statute/18/317); Aug. 7, 1946, ch. 770, § 1(39), [60 Stat. 869](https://www.govinfo.gov/link/statute/60/869); [Pub. L. 106–569, title XI, § 1103(c)](https://www.govinfo.gov/link/plaw/106/public/569), Dec. 27, 2000, [114 Stat. 3031](https://www.govinfo.gov/link/statute/114/3031).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 57a(f)(7) of title 15, referred to in text, was repealed by Pub. L. 111–203, title X, § 1092(3), July 21, 2010, 124 Stat. 2095.
+Codification R.S. § 333 derived from acts June 3, 1864, ch. 106, § 61, 13 Stat. 117, and Feb. 19, 1873, ch. 166, 17 Stat. 466. Act June 3, 1864, was the National Bank Act. See section 38 of this title.
+Amendments 2000—Pub. L. 106–569 inserted at end “The report required under this section shall include the report required under section 57a(f)(7) of title 15.” 1946—Act Aug. 7, 1946, repealed in the opening clause, the requirement that the report to Congress shall be submitted at the commencement of its session, and repealed all provisions prescribing contents of the exhibits in the report.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

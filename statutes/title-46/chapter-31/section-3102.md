@@ -3,9 +3,9 @@ title: "Section 3102 - Immersion suits"
 usc_title: 46
 usc_section: "3102"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3102"
-generated_at: "2026-11-23T21:26:37.036Z"
+generated_at: "2026-12-06T16:16:49.355Z"
 status: "active"
 ---
 
@@ -20,3 +20,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–557, § 22(a)(1)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2871](https://www.govinfo.gov/link/statute/98/2871); amended [Pub. L. 98–623, title VII, § 701(a)(1)](https://www.govinfo.gov/link/plaw/98/public/623), Nov. 8, 1984, [98 Stat. 3413](https://www.govinfo.gov/link/statute/98/3413); [Pub. L. 99–36, § 2](https://www.govinfo.gov/link/plaw/99/public/36), May 15, 1985, [99 Stat. 68](https://www.govinfo.gov/link/statute/99/68); [Pub. L. 100–424, § 8(a)(1)](https://www.govinfo.gov/link/plaw/100/public/424), (2), Sept. 9, 1988, [102 Stat. 1592](https://www.govinfo.gov/link/statute/102/1592), 1593.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 98–557 and Pub. L. 98–623 enacted identical section 3102 of this title. Section 22 of Pub. L. 98–557, which enacted first identical section 3102 of this title, was repealed by section 2 of Pub. L. 99–36, set out below as a Repeal of Duplicate Section note.
+Amendments 1988—Pub. L. 100–424 substituted “Immersion” for “Exposure” in section catchline, and “immersion” for “exposure” in subsecs. (a) and (b).
+Statutory Notes and Related Subsidiaries
+Repeal of Duplicate Section 3102; References Thereto and Regulations and Actions Thereunder Pub. L. 99–36, § 2, May 15, 1985, 99 Stat. 68, provided that: “Section 22 of the Coast Guard Authorization Act of 1984 (Public Law 98–557; 98 Stat. 2871), and the amendments made by such section [enacting first identical section 3102 of this title and provisions set out as a note under this section and amending the analysis of chapter 31 of this title], are repealed as of November 8, 1984. Regulations prescribed and actions taken under, and references to, such section and the amendments made by such section are deemed to be regulations prescribed and actions taken under, and references to, section 701 of the Act of November 8, 1984 (Public Law 98–623; 98 Stat. 3413), and the amendments made by such section 701 [enacting second identical section 3102 of this title and provisions set out as a note under this section and amending the analysis of chapter 31 of this title].”
+Regulations Pub. L. 98–623, title VII, § 701(b), (c), Nov. 8, 1984, 98 Stat. 3413, provided: “(b) Section 3102 of title 46, United States Code (as added by subsection (a) of this section), does not limit the authority of the Secretary of the department in which the Coast Guard is operating to prescribe regulations requiring exposure suits on vessels not required by section 3102 to have exposure suits. “(c) The regulations prescribed under section 3102 of title 46, United States Code (as added by subsection (a) of this section), shall be effective not later than 60 days after the date of enactment of this title [Nov. 8, 1984].” [Regulations effective Dec. 30, 1984, see 49 F.R. 50722, Dec. 31, 1984.] [For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.] Similar provisions were contained in section 22(b), (c) of Pub. L. 98–557, which was repealed by section 2 of Pub. L. 99–36, set out above as a Repeal of Duplicate Section note.

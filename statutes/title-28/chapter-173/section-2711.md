@@ -3,9 +3,9 @@ title: "Section 2711 - Application for warrant"
 usc_title: 28
 usc_section: "2711"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2711"
-generated_at: "2026-11-23T21:26:01.140Z"
+generated_at: "2026-12-06T16:16:16.928Z"
 status: "active"
 ---
 
@@ -13,9 +13,19 @@ status: "active"
 
 A United States attorney or assistant United States attorney or a person authorized by the Attorney General—
 
-  - **(1)** upon his own affidavit or that of another credible person, stating the existence of either of the grounds of attachments enumerated in section 2710 of this title and
-  - **(2)** upon production of legal evidence of the debt
+- **(1)** upon his own affidavit or that of another credible person, stating the existence of either of the grounds of attachments enumerated in section 2710 of this title and
+- **(2)** upon production of legal evidence of the debt
+
+may apply for a warrant of attachment to a judge, or, in his absence, to the clerk of any court of the United States having original jurisdiction of the cause of action.
+
 
 ## Source Credit
 
 *(Added [Pub. L. 86–682, § 9](https://www.govinfo.gov/link/plaw/86/public/682), Sept. 2, 1960, [74 Stat. 707](https://www.govinfo.gov/link/statute/74/707).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was derived from R.S. § 925, which was originally classified to section 738 of former Title 28. Following the general revision and enactment of Title 28 by act June 25, 1948, R.S. § 925 was reclassified to section 838 of Title 39. R.S. § 925 was repealed by section 12(c) of Pub. L. 86–682 (section 1 of which revised and enacted Title 39), and reenacted by section 9 thereof as section 2711 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Sept. 1, 1960, see section 11 of Pub. L. 86–682, 74 Stat. 708.

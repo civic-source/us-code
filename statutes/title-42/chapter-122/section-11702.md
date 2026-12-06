@@ -3,18 +3,18 @@ title: "Section 11702 - Declaration of policy"
 usc_title: 42
 usc_section: "11702"
 chapter: 122
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11702"
-generated_at: "2026-11-23T21:26:33.435Z"
+generated_at: "2026-12-06T16:16:45.751Z"
 status: "active"
 ---
 
 # § 11702. Declaration of policy
 
-- **(a)** The Congress hereby declares that it is the policy of the United States in fulfillment of its special responsibilities and legal obligations to the indigenous people of Hawaii resulting from the unique and historical relationship between the United States and the Government of the indigenous people of Hawaii—
+- **(a)** Congress The Congress hereby declares that it is the policy of the United States in fulfillment of its special responsibilities and legal obligations to the indigenous people of Hawaii resulting from the unique and historical relationship between the United States and the Government of the indigenous people of Hawaii—
   - **(1)** to raise the health status of Native Hawaiians to the highest possible health level; and
   - **(2)** to provide existing Native Hawaiian health care programs with all resources necessary to effectuate this policy.
-- **(b)** It is the intent of the Congress that the Nation meet the following health objectives with respect to Native Hawaiians by the year 2000:
+- **(b)** Intent of Congress It is the intent of the Congress that the Nation meet the following health objectives with respect to Native Hawaiians by the year 2000:
   - **(1)** Reduce coronary heart disease deaths to no more than 100 per 100,000.
   - **(2)** Reduce stroke deaths to no more than 20 per 100,000.
   - **(3)** Increase control of high blood pressure to at least 50 percent of people with high blood pressure.
@@ -68,8 +68,17 @@ status: "active"
     - **(G)** Mumps to 500; and
     - **(H)** Pertussis to 1,000; and 3 3 So in original. The “; and” probably should be a period.
   - **(40)** Reduce significant visual impairment to a prevalence of no more than 30 per 1,000.
-- **(c)** The Secretary shall submit to the President, for inclusion in each report required to be transmitted to the Congress under section 11710 of this title , a report on the progress made in each area toward meeting each of the objectives described in subsection (b).
+- **(c)** Report The Secretary shall submit to the President, for inclusion in each report required to be transmitted to the Congress under section 11710 of this title, a report on the progress made in each area toward meeting each of the objectives described in subsection (b).
 
 ## Source Credit
 
 *([Pub. L. 100–579, § 3](https://www.govinfo.gov/link/plaw/100/public/579), Oct. 31, 1988, [102 Stat. 2916](https://www.govinfo.gov/link/statute/102/2916); [Pub. L. 100–690, title II, § 2303](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4223](https://www.govinfo.gov/link/statute/102/4223); [Pub. L. 102–396, title IX, § 9168](https://www.govinfo.gov/link/plaw/102/public/396), Oct. 6, 1992, [106 Stat. 1948](https://www.govinfo.gov/link/statute/106/1948).)*
+
+## Notes
+
+1 So in original. Probably should be “age”.
+2 So in original. Probably should be “prevalence”.
+3 So in original. The “; and” probably should be a period.
+Editorial Notes
+Codification The 1992 amendment is based on section 1 of S. 2681, One Hundred Second Congress, as passed by the Senate on Aug. 7, 1992, and enacted into law by section 9168 of Pub. L. 102–396. Section 9168, which referred to S. 2681, as passed by the Senate on “September 12, 1992”, has been treated as referring to S. 2681, as passed by the Senate on Aug. 7, 1992, to reflect the probable intent of Congress. Pub. L. 100–579 and Pub. L. 100–690 enacted identical sections. The text of this section is based on section 3 of Pub. L. 100–579, as subsequently amended.
+Amendments 1992—Pub. L. 102–396 amended section generally. Prior to amendment, section related to comprehensive health care master plan for Native Hawaiians.

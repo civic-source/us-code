@@ -3,9 +3,9 @@ title: "Section 1532 - Withdrawal and credit"
 usc_title: 31
 usc_section: "1532"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1532"
-generated_at: "2026-11-23T21:26:10.557Z"
+generated_at: "2026-12-06T16:16:25.630Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ An amount available under law may be withdrawn from one appropriation account an
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1532 | 31:628–1. | Sept. 6, 1950, ch. 896, § 1210 (less last proviso), 64 Stat. 765 . |
+| 1532 | 31:628–1. | Sept. 6, 1950, ch. 896, § 1210(less last proviso), 64 Stat. 765. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Sept. 6, 1950, ch. 896, § 1210
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 933](https://www.govinfo.gov/link/statute/96/933).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1532 31:628–1. Sept. 6, 1950, ch. 896, § 1210(less last proviso), 64 Stat. 765. The word “limitations” is substituted for “limitations, conditions, and restrictions” to eliminate un­necessary words.

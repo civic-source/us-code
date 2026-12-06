@@ -3,28 +3,33 @@ title: "Section 3148 - Investment priorities"
 usc_title: 42
 usc_section: "3148"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3148"
-generated_at: "2026-11-23T21:26:32.537Z"
+generated_at: "2026-12-06T16:16:44.970Z"
 status: "active"
 ---
 
 # § 3148. Investment priorities
 
-- **(a)** Subject to subsection (b), for a project to be eligible for assistance under this subchapter, the project shall be consistent with 1 or more of the following investment priorities:
-  - **(1)** Economic development planning or implementation projects that support development of public facilities, including basic public infrastructure, transportation infrastructure, or telecommunications infrastructure.
-  - **(2)** Economic development planning or implementation projects that—
+- **(a)** In general Subject to subsection (b), for a project to be eligible for assistance under this subchapter, the project shall be consistent with 1 or more of the following investment priorities:
+  - **(1)** Critical infrastructure Economic development planning or implementation projects that support development of public facilities, including basic public infrastructure, transportation infrastructure, or telecommunications infrastructure.
+  - **(2)** Workforce Economic development planning or implementation projects that—
     - **(A)** support job skills training to meet the hiring needs of the area in which the project is to be carried out and that result in well-paying jobs; or
     - **(B)** otherwise promote labor force participation.
-  - **(3)** Economic development planning or implementation projects that—
+  - **(3)** Innovation and entrepreneurship Economic development planning or implementation projects that—
     - **(A)** support the development of innovation and entrepreneurship-related infrastructure;
     - **(B)** promote business development and lending; or
     - **(C)** foster the commercialization of new technologies that are creating technology-driven businesses and high-skilled, well-paying jobs of the future.
-  - **(4)** Economic development planning or implementation projects that enhance the ability of an area to withstand and recover from adverse short-term or long-term changes in economic conditions, including effects from industry contractions or economic impacts from natural disasters.
-  - **(5)** Economic development planning or implementation projects that encourage job creation, business expansion, technology and capital upgrades, and productivity growth in manufacturing, including efforts that contribute to the competitiveness and growth of domestic suppliers or the domestic production of innovative, high-value products and production technologies.
-- **(b)** If the Secretary plans to use an investment priority that is not described in subsection (a), the Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a written notification that explains the basis for using that investment priority.
-- **(c)** Nothing in this section waives any other requirement of this chapter.
+  - **(4)** Economic recovery resilience Economic development planning or implementation projects that enhance the ability of an area to withstand and recover from adverse short-term or long-term changes in economic conditions, including effects from industry contractions or economic impacts from natural disasters.
+  - **(5)** Manufacturing Economic development planning or implementation projects that encourage job creation, business expansion, technology and capital upgrades, and productivity growth in manufacturing, including efforts that contribute to the competitiveness and growth of domestic suppliers or the domestic production of innovative, high-value products and production technologies.
+- **(b)** Conditions If the Secretary plans to use an investment priority that is not described in subsection (a), the Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a written notification that explains the basis for using that investment priority.
+- **(c)** Savings clause Nothing in this section waives any other requirement of this chapter.
 
 ## Source Credit
 
 *([Pub. L. 89–136, title II, § 208](https://www.govinfo.gov/link/plaw/89/public/136), as added [Pub. L. 118–272, div. B, title II, § 2218](https://www.govinfo.gov/link/plaw/118/public/272), Jan. 4, 2025, [138 Stat. 3182](https://www.govinfo.gov/link/statute/138/3182).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3148, Pub. L. 89–136, title II, § 208, as added Pub. L. 105–393, title I, § 102(a), Nov. 13, 1998, 112 Stat. 3605, related to prevention of unfair competition, prior to repeal by Pub. L. 108–373, title II, § 206(a), Oct. 27, 2004, 118 Stat. 1761.

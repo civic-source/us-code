@@ -3,9 +3,9 @@ title: "Section 2665 - Withholding funds"
 usc_title: 7
 usc_section: "2665"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2665"
-generated_at: "2026-11-23T21:25:28.304Z"
+generated_at: "2026-12-06T16:15:46.360Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ If the Secretary determines that a State is not eligible to receive part or all 
 ## Source Credit
 
 *([Pub. L. 92–419, title V, § 505](https://www.govinfo.gov/link/plaw/92/public/419), as added [Pub. L. 97–98, title XIV, § 1444(a)](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1326](https://www.govinfo.gov/link/statute/95/1326); amended [Pub. L. 115–334, title VI, § 6101(a)(3)(B)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4727](https://www.govinfo.gov/link/statute/132/4727).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2665, Pub. L. 92–419, title V, § 505, Aug. 30, 1972, 86 Stat. 673, related to agreements and plans, prior to repeal by Pub. L. 97–98, title XIV, § 1444(a), Dec. 22, 1981, 95 Stat. 1326. Provisions similar to those comprising this section were contained in former section 2666 of this title, prior to its repeal by Pub. L. 97–98.
+Amendments 2018—Pub. L. 115–334 substituted “If the Secretary” for “If the Secretary of Agriculture”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 22, 1981, see section 1801 of Pub. L. 97–98, set out as a note under section 4301 of this title.

@@ -3,9 +3,9 @@ title: "Section 3321 - Competitive service; probationary period"
 usc_title: 5
 usc_section: "3321"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3321"
-generated_at: "2026-11-23T21:25:23.151Z"
+generated_at: "2026-12-06T16:15:41.047Z"
 status: "active"
 ---
 
@@ -17,11 +17,14 @@ status: "active"
 - **(b)** An individual—
   - **(1)** who has been transferred, assigned, or promoted from a position to a supervisory or managerial position, and
   - **(2)** who does not satisfactorily complete the probationary period under subsection (a)(2) of this section,
+
+  shall be returned to a position of no lower grade and pay than the position from which the individual was transferred, assigned, or promoted. Nothing in this section prohibits an agency from taking an action against an individual serving a probationary period under subsection (a)(2) of this section for cause unrelated to supervisory or managerial performance.
+
 - **(c)** Subsections (a) and (b) of this section shall not apply with respect to appointments in the Senior Executive Service or the Federal Bureau of Investigation and Drug Enforcement Administration Senior Executive Service.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 633(2) 4. | Jan. 16, 1883, ch. 27 . § 2(2)4, 22 Stat. 404 . |
+|  | 5 U.S.C. 633(2)4. | Jan. 16, 1883, ch. 27. § 2(2)4, 22 Stat. 404. |
 
 
 Historical and Revision Notes
@@ -35,3 +38,12 @@ Jan. 16, 1883, ch. 27
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 422](https://www.govinfo.gov/link/statute/80/422); [Pub. L. 95–454, title III, § 303(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1146](https://www.govinfo.gov/link/statute/92/1146); [Pub. L. 100–325, § 2(d)](https://www.govinfo.gov/link/plaw/100/public/325), May 30, 1988, [102 Stat. 581](https://www.govinfo.gov/link/statute/102/581); [Pub. L. 114–92, div. A, title XI, § 1105(c)(1)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 1024](https://www.govinfo.gov/link/statute/129/1024); [Pub. L. 117–81, div. A, title XI, § 1106(b)(2)(A)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1950](https://www.govinfo.gov/link/statute/135/1950).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 633(2)4. Jan. 16, 1883, ch. 27. § 2(2)4, 22 Stat. 404. The authority of the President to prescribe rules is added on authority of former section 633(1), which is carried into section 3302. Wording is changed because in practice an appointment is not made after probation. The words “or employment” are omitted as included within “appointment”. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2021—Subsec. (c). Pub. L. 117–81 struck out “, or any individual covered by section 1599e of title 10” before period at end. 2015—Subsec. (c). Pub. L. 114–92 inserted “, or any individual covered by section 1599e of title 10” before period at end. 1988—Subsec. (c). Pub. L. 100–325 inserted reference to Federal Bureau of Investigation and Drug Enforcement Administration Senior Executive Service. 1978—Pub. L. 95–454 substituted “probationary period” for “probation; period of” in section catchline, designated existing provisions as subsec. (a), substituted provisions authorizing the President to take necessary action, for provisions authorizing the President to prescribe rules, and added subsecs. (b) and (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 applied as if effective Dec. 31, 2022, to correspond to the effective date of the repeal of section 1599e of Title 10, Armed Forces, to reflect the probable intent of Congress. See Effective Date of Repeal note under section 1599e of Title 10.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

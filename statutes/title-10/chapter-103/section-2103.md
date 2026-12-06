@@ -3,9 +3,9 @@ title: "Section 2103 - Eligibility for membership"
 usc_title: 10
 usc_section: "2103"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2103"
-generated_at: "2026-11-23T21:25:32.552Z"
+generated_at: "2026-12-06T16:15:51.004Z"
 status: "active"
 ---
 
@@ -15,8 +15,13 @@ status: "active"
 - **(b)** Persons from foreign countries may be enrolled as members of the program when their enrollment is approved by the Secretary of the military department concerned under criteria approved by the Secretary of State.
 - **(c)** A medical, dental, pharmacy, veterinary, or sciences allied to medicine, student may be admitted to a unit of the program for a course of training consisting of 90 hours of instruction a year for four academic years.
 - **(d)** Under such conditions as the Secretary of the military department concerned may prescribe, a medical, dental, pharmacy, veterinary, or sciences allied to medicine, student who is a commissioned officer of a reserve component of an armed force may be admitted to and trained in a unit of the program.
-- **(e)** An educational institution at which a unit of the program has been established shall give priority for enrollment in the program to students who are eligible for advanced training under section 2104 of this title .
+- **(e)** An educational institution at which a unit of the program has been established shall give priority for enrollment in the program to students who are eligible for advanced training under section 2104 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 88–647, title II, § 201(1)](https://www.govinfo.gov/link/plaw/88/public/647), Oct. 13, 1964, [78 Stat. 1065](https://www.govinfo.gov/link/statute/78/1065); amended [Pub. L. 104–201, div. A, title V, § 551(a)(1)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2525](https://www.govinfo.gov/link/statute/110/2525).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (e). Pub. L. 104–201 added subsec. (e).

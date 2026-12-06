@@ -3,9 +3,9 @@ title: "Section 663 - Restriction of sites to inclusion of necessary lands"
 usc_title: 43
 usc_section: "663"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 663"
-generated_at: "2026-11-23T21:26:19.805Z"
+generated_at: "2026-12-06T16:16:34.943Z"
 status: "active"
 ---
 

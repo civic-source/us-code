@@ -1,13 +1,17 @@
 ---
-title: "Section 3407 - Repealed. Pub. L. 97–113, title VII, § 734(a)(4) , Dec. 29, 1981 , 95 Stat. 1560"
+title: "Section 3407 - Repealed. Pub. L. 97–113, title VII, § 734(a)(4), Dec. 29, 1981, 95 Stat. 1560"
 usc_title: 22
 usc_section: "3407"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3407"
-generated_at: "2026-11-23T21:25:58.587Z"
+generated_at: "2026-12-06T16:16:14.148Z"
 status: "repealed"
 ---
 
-# § 3407. Repealed. Pub. L. 97–113, title VII, § 734(a)(4) , Dec. 29, 1981 , 95 Stat. 1560
+# § 3407. Repealed. Pub. L. 97–113, title VII, § 734(a)(4), Dec. 29, 1981, 95 Stat. 1560
 
+
+## Notes
+
+Section, Pub. L. 96–35, § 9, July 20, 1979, 93 Stat. 92, required submission of a Presidential report to Congress ninety days after July 20, 1979, respecting costs of implementation of the peace treaty between Egypt and Israel.

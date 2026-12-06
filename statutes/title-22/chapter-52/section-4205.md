@@ -3,9 +3,9 @@ title: "Section 4205 - Retention of papers of American vessels until payment of 
 usc_title: 22
 usc_section: "4205"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4205"
-generated_at: "2026-11-23T21:25:58.636Z"
+generated_at: "2026-12-06T16:16:14.218Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All consular officers are authorized and required to retain in their possession 
 ## Source Credit
 
 *(R.S. § 1718.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1718 derived from act Aug. 18, 1856, ch. 127, § 28, 11 Stat. 63. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1185 of this title, and prior thereto to section 88 of this title.

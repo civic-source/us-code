@@ -3,9 +3,9 @@ title: "Section 4703 - Demonstration projects"
 usc_title: 5
 usc_section: "4703"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4703"
-generated_at: "2026-11-23T21:25:23.195Z"
+generated_at: "2026-12-06T16:15:41.094Z"
 status: "active"
 ---
 
@@ -42,7 +42,7 @@ status: "active"
 - **(c)** No demonstration project under this section may provide for a waiver of—
   - **(1)** any provision of chapter 63 or subpart G of this title;
   - **(2)**
-    - **(A)** any provision of law referred to in section 2302(b)(1) of this title ; or
+    - **(A)** any provision of law referred to in section 2302(b)(1) of this title; or
     - **(B)** any provision of law implementing any provision of law referred to in section 2302(b)(1) of this title by—
       - **(i)** providing for equal employment opportunity through affirmative action; or
       - **(ii)** providing any right or remedy available to any employee or applicant for employment in the civil service;
@@ -58,16 +58,25 @@ status: "active"
     - **(B)** Any demonstration project authorized under this section that is active for a period greater than 10 years shall not count for purposes of applying the limitation in subparagraph (A).
 - **(e)** Subject to the terms of any written agreement or contract between the Office and an agency, a demonstration project involving the agency may be terminated by the Office, or the agency, if either determines that the project creates a substantial hardship on, or is not in the best interests of, the public, the Federal Government, employees, or eligibles.
 - **(f)** Employees within a unit with respect to which a labor organization is accorded exclusive recognition under chapter 71 of this title shall not be included within any project under subsection (a) of this section—
-  - **(1)** if the project would violate a collective bargaining agreement (as defined in section 7103(8) of this title ) between the agency and the labor organization, unless there is another written agreement with respect to the project between the agency and the organization permitting the inclusion; or
+  - **(1)** if the project would violate a collective bargaining agreement (as defined in section 7103(8) of this title) between the agency and the labor organization, unless there is another written agreement with respect to the project between the agency and the organization permitting the inclusion; or
   - **(2)** if the project is not covered by such a collective bargaining agreement, until there has been consultation or negotiation, as appropriate, by the agency with the labor organization.
 - **(g)** Employees within any unit with respect to which a labor organization has not been accorded exclusive recognition under chapter 71 of this title shall not be included within any proj­ect under subsection (a) of this section unless there has been agency consultation regarding the project with the employees in the unit.
 - **(h)** The Office shall provide for an evaluation of the results of each demonstration project and its impact on improving public management.
 - **(i)** Upon request of the Director of the Office of Personnel Management, agencies shall cooperate with and assist the Office, to the extent practicable, in any evaluation undertaken under subsection (h) of this section and provide the Office with requested information and reports relating to the conducting of demonstration projects in their respective agencies.
 - **(j)** Each agency at which a demonstration project authorized by this section is ongoing shall submit an annual report to the Office of Personnel Management, the Office and 1 1 So in original. Probably should be “of”. Management and Budget, the Committee on Homeland Security and Governmental Affairs of the United States Senate, and the Committee on Oversight and Government Reform of the United States House of Representatives that includes—
   - **(1)** the aggregate performance appraisal ratings and compensation costs for employees under a demonstration project;
-  - **(2)** an assessment of the results of the demonstration project, including its impact on mission goals, employee recruitment, retention, and satisfaction, and which may include the results of the survey authorized under section 1128 of the National Defense Authorization Act for Fiscal Year 2004 ( Public Law 108–136 ; 5 U.S.C. 7101 note), commonly referred to as the Federal Employee Viewpoint Survey, and performance management for employees; and
+  - **(2)** an assessment of the results of the demonstration project, including its impact on mission goals, employee recruitment, retention, and satisfaction, and which may include the results of the survey authorized under section 1128 of the National Defense Authorization Act for Fiscal Year 2004 (Public Law 108–136; 5 U.S.C. 7101 note), commonly referred to as the Federal Employee Viewpoint Survey, and performance management for employees; and
   - **(3)** a comparison of the items listed in (1) and (2) with employees not covered by the demonstration project.
 
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1186](https://www.govinfo.gov/link/statute/92/1186); amended [Pub. L. 115–232, div. A, title XI, § 1106](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2001](https://www.govinfo.gov/link/statute/132/2001).)*
+
+## Notes
+
+1 So in original. Probably should be “of”.
+Editorial Notes
+Amendments 2018—Subsec. (d)(2). Pub. L. 115–232, § 1106(1), added par. (2) and struck out former par. (2) which read as follows: “Not more than 10 active demonstration projects may be in effect at any time.” Subsec. (j). Pub. L. 115–232, § 1106(2), added subsec. (j).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.
+Authority of Export-Import Bank To Conduct Demonstration Program Pub. L. 104–97, § 2, Jan. 11, 1996, 109 Stat. 984, provided that: “Notwithstanding section 4701(a)(1)(A) of title 5, United States Code, the Export-Import Bank of the United States may conduct a demonstration project in accordance with section 4703 of such title.”

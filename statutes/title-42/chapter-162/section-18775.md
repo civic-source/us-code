@@ -3,25 +3,25 @@ title: "Section 18775 - Plan for the modeling and forecasting of demand for mine
 usc_title: 42
 usc_section: "18775"
 chapter: 162
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18775"
-generated_at: "2026-11-23T21:26:33.845Z"
+generated_at: "2026-12-06T16:16:46.081Z"
 status: "active"
 ---
 
 # § 18775. Plan for the modeling and forecasting of demand for minerals used in the energy sector
 
-- **(a)**
-  - **(1)** Not later than 180 days after November 15, 2021 , the Administrator, in coordination with the Director of the United States Geological Survey, shall develop a plan for the modeling and forecasting of demand for energy technologies, including for energy production, transmission, or storage purposes, that use minerals that are or could be designated as critical minerals.
-  - **(2)** The plan developed under paragraph (1) shall identify—
+- **(a)** Plan
+  - **(1)** In general Not later than 180 days after November 15, 2021, the Administrator, in coordination with the Director of the United States Geological Survey, shall develop a plan for the modeling and forecasting of demand for energy technologies, including for energy production, transmission, or storage purposes, that use minerals that are or could be designated as critical minerals.
+  - **(2)** Inclusions The plan developed under paragraph (1) shall identify—
     - **(A)** the type and quantity of minerals consumed, delineated by energy technology;
     - **(B)** existing markets for manufactured energy-producing, energy-transmission, and energy-storing equipment; and
     - **(C)** emerging or potential markets for new energy-producing, energy-transmission, and energy-storing technologies entering commercialization.
-- **(b)** The plan developed under subsection (a)(1) shall produce forecasts of energy technology demand—
+- **(b)** Metrics The plan developed under subsection (a)(1) shall produce forecasts of energy technology demand—
   - **(1)** over the 1-year, 5-year, and 10-year periods beginning on the date on which development of the plan is completed;
   - **(2)** by economic sector; and
   - **(3)** according to any other parameters that the Administrator, in collaboration with the Secretary of the Interior, acting through the Director of the United States Geological Survey, determines are needed for the Annual Critical Minerals Outlook.
-- **(c)** The Administrator shall develop the plan under subsection (a)(1) in consultation with—
+- **(c)** Collaboration The Administrator shall develop the plan under subsection (a)(1) in consultation with—
   - **(1)** the Secretary with respect to the possible trajectories of emerging energy-producing and energy-storing technologies; and
   - **(2)** the Secretary of the Interior, acting through the Director of the United States Geological Survey—
     - **(A)** to ensure coordination;
@@ -31,3 +31,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title IV, § 40415](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1044](https://www.govinfo.gov/link/statute/135/1044).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

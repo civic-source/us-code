@@ -3,9 +3,9 @@ title: "Section 2307 - Trust fund account; disbursements; sales of publications 
 usc_title: 44
 usc_section: "2307"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2307"
-generated_at: "2026-11-23T21:26:18.413Z"
+generated_at: "2026-12-06T16:16:34.323Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The income from trust funds held by the Board and the proceeds from the sale of 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1293](https://www.govinfo.gov/link/statute/82/1293); [Pub. L. 98–497, title II, § 202(b)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2294](https://www.govinfo.gov/link/statute/98/2294).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 300ee (July 9, 1941, ch. 284, § 5, 55 Stat. 581).
+Editorial Notes
+Amendments 1984—Pub. L. 98–497 substituted “on the basis of certified vouchers of the Archivist of the United States (or his designee) for activities approved by the Board and in the interest of the national archival and records activities administered by the National Archives and Records Administration” for “by the Division of Disbursement, Treasury Department, on the basis of certified vouchers of the Chairman or his authorized agent, unless otherwise restricted by the instrument of gift or bequest, for and in the interest of the national archival and records activities administered by the General Services Administration” and “Archivist” for “Chairman” in second sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.
+Executive Documents
+Transfer of Functions Division of Disbursement of Treasury Department consolidated into Fiscal Service of Treasury Department by section 1(a)(1) of Reorg. Plan No. III of 1940, eff. June 30, 1940, 5 F.R. 2107, 54 Stat. 1231, set out in the Appendix to Title 5, Government Organization and Employees. See section 306 of Title 31, Money and Finance.

@@ -3,9 +3,9 @@ title: "Section 3509 - Designation of central collection agency"
 usc_title: 44
 usc_section: "3509"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3509"
-generated_at: "2026-11-23T21:26:18.431Z"
+generated_at: "2026-12-06T16:16:34.348Z"
 status: "active"
 ---
 
@@ -16,4 +16,13 @@ The Director may designate a central collection agency to obtain information for
 
 ## Source Credit
 
-*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 180](https://www.govinfo.gov/link/statute/109/180); amended [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 180](https://www.govinfo.gov/link/statute/109/180); amended [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3509, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2821, related to designation of central collection agency prior to the general amendment of this chapter by Pub. L. 104–13. Another prior section 3509, Pub. L. 90–620, Oct. 22, 1968, 82 Stat. 1304, related to plans or forms for collecting information, submission to Director, and his approval, prior to the general amendment of this chapter by Pub. L. 96–511.
+Amendments 2000—Pub. L. 106–398 substituted “subchapter” for “chapter”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–398 effective 30 days after Oct. 30, 2000, see section 1 [[div. A], title X, § 1065] of Pub. L. 106–398, Oct. 30, 2000, 114 Stat. 1654, formerly set out as an Effective Date note under former section 3531 of this title.
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.

@@ -3,9 +3,9 @@ title: "Section 5727 - Authorization of appropriations"
 usc_title: 16
 usc_section: "5727"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 5727"
-generated_at: "2026-11-23T21:25:52.034Z"
+generated_at: "2026-12-06T16:16:07.748Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 There are authorized to be appropriated to the Secretary of the Interior to carry out this subchapter $4,000,000 for each of fiscal years 2007 through 2011 of which—
 
-  - **(1)** such sums as are necessary shall be available each fiscal year for travel expenses of Panel members, alternate Panel members, United States members of the Joint Technical Committee established by paragraph C.2 of the memorandum of understanding concerning the Pacific Salmon Treaty between the Government of the United States and the Government of Canada (recorded January 28, 1985 ), and members of an advisory committee established and appointed under section 5722 of this title , in accordance with Federal Travel Regulations and sections 5701, 5702, 5704 through 5708, and 5731 of title 5;
-  - **(2)** such sums as are necessary shall be available for the United States share of expenses incurred by the Joint Technical Committee and any panel established by any agreement between the Government of the United States and the Government of Canada for restoration and enhancement of salmon originating in Canada;
-  - **(3)** up to $3,000,000 shall be available each fiscal year for activities by the Department of the Interior and the Department of Commerce for survey, restoration, and enhancement activities related to salmon stocks originating from the Yukon River in Canada, of which up to $1,200,000 shall be available each fiscal year for Yukon River salmon stock restoration and enhancement projects under section 5726(b) of this title ; and
-  - **(4)** $600,000 shall be available each fiscal year for cooperative salmon research and management projects in the portion of the Yukon River drainage located in the United States that are recommended by the Panel.
+- **(1)** such sums as are necessary shall be available each fiscal year for travel expenses of Panel members, alternate Panel members, United States members of the Joint Technical Committee established by paragraph C.2 of the memorandum of understanding concerning the Pacific Salmon Treaty between the Government of the United States and the Government of Canada (recorded January 28, 1985), and members of an advisory committee established and appointed under section 5722 of this title, in accordance with Federal Travel Regulations and sections 5701, 5702, 5704 through 5708, and 5731 of title 5;
+- **(2)** such sums as are necessary shall be available for the United States share of expenses incurred by the Joint Technical Committee and any panel established by any agreement between the Government of the United States and the Government of Canada for restoration and enhancement of salmon originating in Canada;
+- **(3)** up to $3,000,000 shall be available each fiscal year for activities by the Department of the Interior and the Department of Commerce for survey, restoration, and enhancement activities related to salmon stocks originating from the Yukon River in Canada, of which up to $1,200,000 shall be available each fiscal year for Yukon River salmon stock restoration and enhancement projects under section 5726(b) of this title; and
+- **(4)** $600,000 shall be available each fiscal year for cooperative salmon research and management projects in the portion of the Yukon River drainage located in the United States that are recommended by the Panel.
 
 ## Source Credit
 
 *([Pub. L. 106–450, title II, § 208](https://www.govinfo.gov/link/plaw/106/public/450), Nov. 7, 2000, [114 Stat. 1944](https://www.govinfo.gov/link/statute/114/1944); [Pub. L. 108–219, title III, § 303](https://www.govinfo.gov/link/plaw/108/public/219), Apr. 13, 2004, [118 Stat. 616](https://www.govinfo.gov/link/statute/118/616); [Pub. L. 109–479, title III, § 302(b)](https://www.govinfo.gov/link/plaw/109/public/479), Jan. 12, 2007, [120 Stat. 3623](https://www.govinfo.gov/link/statute/120/3623).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2007—Pub. L. 109–479 substituted “$4,000,000 for each of fiscal years 2007 through 2011” for “$4,000,000 for each of fiscal years 2004 through 2008,”. 2004—Pub. L. 108–219 substituted “2004 through 2008” for “2000, 2001, 2002, and 2003” in introductory provisions.

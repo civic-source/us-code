@@ -3,19 +3,26 @@ title: "Section 12574 - Types of program assistance"
 usc_title: 42
 usc_section: "12574"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12574"
-generated_at: "2026-11-23T21:26:33.491Z"
+generated_at: "2026-12-06T16:16:45.791Z"
 status: "active"
 ---
 
 # § 12574. Types of program assistance
 
-- **(a)** The Corporation may provide assistance under section 12571 of this title to a qualified applicant that submits an application under section 12582 of this title for the planning of a national service program. Assistance provided in accordance with this subsection may cover a period of not more than 1 year.
-- **(b)** The Corporation may provide assistance under section 12571 of this title to a qualified applicant that submits an application under section 12582 of this title for the establishment, operation, or expansion of a national service program. Assistance provided in accordance with this subsection may cover a period of not more than 3 years, but may be renewed by the Corporation upon consideration of a new application under section 12582 of this title .
-- **(c)** The Corporation may provide assistance under section 12571 of this title to a qualified applicant that submits an application under section 12582 of this title for the expansion of a proven national service program to another geographical location. Assistance provided in accordance with this subsection may cover a period of not more than 3 years, but may be renewed by the Corporation upon consideration of a new application under section 12582 of this title .
-- **(d)** The requirements of this section shall apply to any State or other applicant receiving assistance under section 12571 of this title that proposes to conduct a grant program using the assistance to support other national service programs.
+- **(a)** Planning assistance The Corporation may provide assistance under section 12571 of this title to a qualified applicant that submits an application under section 12582 of this title for the planning of a national service program. Assistance provided in accordance with this subsection may cover a period of not more than 1 year.
+- **(b)** Operational assistance The Corporation may provide assistance under section 12571 of this title to a qualified applicant that submits an application under section 12582 of this title for the establishment, operation, or expansion of a national service program. Assistance provided in accordance with this subsection may cover a period of not more than 3 years, but may be renewed by the Corporation upon consideration of a new application under section 12582 of this title.
+- **(c)** Replication assistance The Corporation may provide assistance under section 12571 of this title to a qualified applicant that submits an application under section 12582 of this title for the expansion of a proven national service program to another geographical location. Assistance provided in accordance with this subsection may cover a period of not more than 3 years, but may be renewed by the Corporation upon consideration of a new application under section 12582 of this title.
+- **(d)** Application to subgrants The requirements of this section shall apply to any State or other applicant receiving assistance under section 12571 of this title that proposes to conduct a grant program using the assistance to support other national service programs.
 
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 124](https://www.govinfo.gov/link/plaw/101/public/610), as added [Pub. L. 103–82, title I, § 101(b)](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 794](https://www.govinfo.gov/link/statute/107/794).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 12574, Pub. L. 101–610, title I, § 144, Nov. 16, 1990, 104 Stat. 3152, related to terms of service for national and community service, prior to the general amendment of subtitle D of title I of Pub. L. 101–610 [former part D of this subchapter] by Pub. L. 103–82, § 102(a). A prior section 124 of Pub. L. 101–610 was renumbered section 199D, and is classified to section 12655c of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1993, see section 123 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 1701 of Title 16, Conservation.

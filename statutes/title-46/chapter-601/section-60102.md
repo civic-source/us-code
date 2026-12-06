@@ -3,9 +3,9 @@ title: "Section 60102 - Production of certificate on entry"
 usc_title: 46
 usc_section: "60102"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 60102"
-generated_at: "2026-11-23T21:26:37.333Z"
+generated_at: "2026-12-06T16:16:49.619Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 109–304, § 9(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1674](https://www.govinfo.gov/link/statute/120/1674).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60102 46 App.:57. R.S. § 4184. The words “vessel documented under chapter 121 of this title” are substituted for “vessel, recorded in pursuance of title 48 of the Revised Statutes”, and the words “certificate of documentation” are substituted for “certificate of such record”, for consistency with chapter 121 of title 46. The words “in charge” are substituted for “having the command or charge” to eliminate unnecessary words. The words “customs officer” are substituted for “collector of the district” because the office of collector of customs was abolished by Reorganization Plan No. 1 of 1965. For additional requirements relating to entry of vessels, see 19 U.S.C. 1434.

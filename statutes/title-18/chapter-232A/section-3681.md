@@ -3,9 +3,9 @@ title: "Section 3681 - Order of special forfeiture"
 usc_title: 18
 usc_section: "3681"
 chapter: 232
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3681"
-generated_at: "2026-11-23T21:25:44.226Z"
+generated_at: "2026-12-06T16:16:04.978Z"
 status: "active"
 ---
 
@@ -27,3 +27,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 1406(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2175](https://www.govinfo.gov/link/statute/98/2175), § 3671; amended [Pub. L. 99–399, title XIII, § 1306(c)](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 899](https://www.govinfo.gov/link/statute/100/899); renumbered § 3681 and amended [Pub. L. 99–646](https://www.govinfo.gov/link/plaw/99/public/646), §§ 40, 41(a), Nov. 10, 1986, [100 Stat. 3600](https://www.govinfo.gov/link/statute/100/3600).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Subsec. (a). Pub. L. 99–646, § 40, struck out “chapter 227 or 231 of” after “restitution under”. Pub. L. 99–399 inserted “an offense under section 794 of this title or for”.
+Statutory Notes and Related Subsidiaries
+Effective Date Chapter effective 30 days after Oct. 12, 1984, see section 1409(a) of Pub. L. 98–473, set out as a note under section 20101 of Title 34, Crime Control and Law Enforcement.

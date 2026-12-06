@@ -3,9 +3,9 @@ title: "Section 20505 - Annual meeting"
 usc_title: 36
 usc_section: "20505"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20505"
-generated_at: "2026-11-23T21:26:13.506Z"
+generated_at: "2026-12-06T16:16:29.917Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall hold an annual meeting at a place in the United States as 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20505 | 36:3203 (last sentence). | Aug. 25, 1937, ch. 762, § 3 (last sentence), 50 Stat. 799 . |
+| 20505 | 36:3203 (last sentence). | Aug. 25, 1937, ch. 762, § 3 (last sentence), 50 Stat. 799. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 25, 1937, ch. 762, § 3
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1288](https://www.govinfo.gov/link/statute/112/1288).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20505 36:3203 (last sentence). Aug. 25, 1937, ch. 762, § 3 (last sentence), 50 Stat. 799.

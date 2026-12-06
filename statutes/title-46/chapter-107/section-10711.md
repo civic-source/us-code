@@ -3,9 +3,9 @@ title: "Section 10711 - Penalties"
 usc_title: 46
 usc_section: "10711"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10711"
-generated_at: "2026-11-23T21:26:37.118Z"
+generated_at: "2026-12-06T16:16:49.426Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 574](https://www.govinfo.gov/link/statute/97/574).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10711 46:623 Section 10711 provides penalties for masters and owners violating this chapter.

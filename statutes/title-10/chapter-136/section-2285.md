@@ -3,42 +3,29 @@ title: "Section 2285 - Department of Defense Climate Resilience Infrastructure I
 usc_title: 10
 usc_section: "2285"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2285"
-generated_at: "2026-11-23T21:25:32.595Z"
+generated_at: "2026-12-06T16:15:51.088Z"
 status: "active"
 ---
 
 # § 2285. Department of Defense Climate Resilience Infrastructure Initiative
 
-- **(a)** The programs, practices, and activities carried out pursuant to this section shall be known collectively as the “Climate Resilience Infrastructure Initiative of the Department of Defense”.
-- **(b)** In carrying out military installation resilience plans pursuant to section 2864 of this title , the Secretary of Defense shall ensure that the development by the Department of Defense of requirements for backup utilities, communications, and transportation to ensure that the critical infrastructure of Department facilities is hardened, developed, and constructed for quick recovery from natural disasters and the impacts of extreme weather.
-- **(c)** The Secretary shall develop sustainment and modernization requirements for facilities of the Department in connection with climate resilience.
-- **(d)** The Secretary shall develop, within existing frameworks for collaborative activities between military installations and State and local communities, and in addition to the requirements of section 2864(c) of this title , a framework that authorizes and directs installation commanders to engage with State, regional, and local agencies, and with local communities, on planning for climate resilience, to enhance efficient response to impacts of extreme weather and secure collaborative investment in infrastructure that is resilient to the current and projected impacts of extreme weather.
-- **(e)**
-  - **(1)** The Secretary shall develop and implement practices to sustain the lands of the military testing and training ranges of the Department, and the lands of testing and training ranges on State-owned National Guard installations, through the adaptation and resilience of such lands to the current and projected impacts of extreme weather to ensure the ongoing availability of such lands to military personnel, weapon systems, and equipment for testing and training purposes.
-  - **(2)** The Secretary shall develop a program of training and education for members of the Armed Forces (including the reserve components) on the importance of the sustainment of the lands of the military testing and training ranges as described in paragraph (1).
-  - **(3)** The Secretary shall use existing programs of the Department, including the Readiness and Environmental Protection Integration Program of the Department (or such successor program), to provide for investments determined appropriate by the Secretary in the lands of the military testing and training ranges, to increase the resilience and adaptation of such lands to the current and projected impacts of extreme weather for testing and training purposes in connection with current and projected testing and training requirements in the short- and long-term.
-- **(f)** The Secretary shall take appropriate actions to increase the use of low emission, emission-free, and net-zero-emission energy technologies in the operations, programs, projects, and activities of the Department, provided the use is cost effective over the life-cycle of the investment.
-
-Designation
-
-Hardening and Quick Recovery
-
-Sustainment and Modernization
-
-Collaboration in Planning With Local Communities
-
-Testing and Training Range Lands.—
-
-Practices for sustainment of lands
-
-Training and education on sustainment of lands
-
-Investment in resilience of lands
-
-Use of Certain Technologies
+- **(a)** Designation.— The programs, practices, and activities carried out pursuant to this section shall be known collectively as the “Climate Resilience Infrastructure Initiative of the Department of Defense”.
+- **(b)** Hardening and Quick Recovery.— In carrying out military installation resilience plans pursuant to section 2864 of this title, the Secretary of Defense shall ensure that the development by the Department of Defense of requirements for backup utilities, communications, and transportation to ensure that the critical infrastructure of Department facilities is hardened, developed, and constructed for quick recovery from natural disasters and the impacts of extreme weather.
+- **(c)** Sustainment and Modernization.— The Secretary shall develop sustainment and modernization requirements for facilities of the Department in connection with climate resilience.
+- **(d)** Collaboration in Planning With Local Communities.— The Secretary shall develop, within existing frameworks for collaborative activities between military installations and State and local communities, and in addition to the requirements of section 2864(c) of this title, a framework that authorizes and directs installation commanders to engage with State, regional, and local agencies, and with local communities, on planning for climate resilience, to enhance efficient response to impacts of extreme weather and secure collaborative investment in infrastructure that is resilient to the current and projected impacts of extreme weather.
+- **(e)** Testing and Training Range Lands.—
+  - **(1)** Practices for sustainment of lands.— The Secretary shall develop and implement practices to sustain the lands of the military testing and training ranges of the Department, and the lands of testing and training ranges on State-owned National Guard installations, through the adaptation and resilience of such lands to the current and projected impacts of extreme weather to ensure the ongoing availability of such lands to military personnel, weapon systems, and equipment for testing and training purposes.
+  - **(2)** Training and education on sustainment of lands.— The Secretary shall develop a program of training and education for members of the Armed Forces (including the reserve components) on the importance of the sustainment of the lands of the military testing and training ranges as described in paragraph (1).
+  - **(3)** Investment in resilience of lands.— The Secretary shall use existing programs of the Department, including the Readiness and Environmental Protection Integration Program of the Department (or such successor program), to provide for investments determined appropriate by the Secretary in the lands of the military testing and training ranges, to increase the resilience and adaptation of such lands to the current and projected impacts of extreme weather for testing and training purposes in connection with current and projected testing and training requirements in the short- and long-term.
+- **(f)** Use of Certain Technologies.— The Secretary shall take appropriate actions to increase the use of low emission, emission-free, and net-zero-emission energy technologies in the operations, programs, projects, and activities of the Department, provided the use is cost effective over the life-cycle of the investment.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–81, div. A, title III, § 332(a)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1637](https://www.govinfo.gov/link/statute/135/1637); amended [Pub. L. 118–159, div. A, title XVII, § 1701(a)(28)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2204](https://www.govinfo.gov/link/statute/138/2204).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsecs. (b) to (f). Pub. L. 118–159 redesignated subsecs. (d) to (f) as (c) to (e), respectively, and the second subsec. (b), relating to use of certain technologies, as (f).

@@ -3,17 +3,24 @@ title: "Section 1592o - Powers of Surgeon General of Public Health Service"
 usc_title: 42
 usc_section: "1592o"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1592o"
-generated_at: "2026-11-23T21:26:32.104Z"
+generated_at: "2026-12-06T16:16:44.626Z"
 status: "active"
 ---
 
 # § 1592o. Powers of Surgeon General of Public Health Service
 
-Notwithstanding any other provision of this subchapter, all functions, powers, and duties under this subchapter and section 1591b of this title with respect to health, refuse disposal, sewage treatment, and water purification shall be exercised by and vested in the Surgeon General of the Public Health Service: Provided , That the Surgeon General shall have power to delegate to any other Federal agency functions, powers, and duties with respect to construction.
+Notwithstanding any other provision of this subchapter, all functions, powers, and duties under this subchapter and section 1591b of this title with respect to health, refuse disposal, sewage treatment, and water purification shall be exercised by and vested in the Surgeon General of the Public Health Service: Provided, That the Surgeon General shall have power to delegate to any other Federal agency functions, powers, and duties with respect to construction.
 
 
 ## Source Credit
 
 *(Sept. 1, 1951, ch. 378, title III, § 316, [65 Stat. 310](https://www.govinfo.gov/link/statute/65/310).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Executive Documents
+Transfer of Functions Office of Surgeon General abolished by section 3 of 1966 Reorg. Plan No. 3 eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, and functions thereof transferred to Secretary of Health, Education, and Welfare by section 1 of 1966 Reorg. Plan. No. 3, set out as a note under section 202 of this title. Office of Surgeon General reestablished within the Office of the Assistant Secretary for Health, see Notice of Department of Health and Human Services, Office of the Assistant Secretary for Health, Mar. 30, 1987, 52 F.R. 11754.

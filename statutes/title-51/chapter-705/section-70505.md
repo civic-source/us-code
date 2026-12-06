@@ -3,26 +3,22 @@ title: "Section 70505 - Lunar outpost"
 usc_title: 51
 usc_section: "70505"
 chapter: 705
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 70505"
-generated_at: "2026-11-23T21:26:42.567Z"
+generated_at: "2026-12-06T16:16:55.178Z"
 status: "active"
 ---
 
 # § 70505. Lunar outpost
 
-- **(a)** As the Administration works toward the establishment of a lunar outpost, the Administration shall make no plans that would require a lunar outpost to be occupied to maintain its viability. Any such outpost shall be operable as a human-tended facility capable of remote or autonomous operation for extended periods.
-- **(b)** The United States portion of the first human-tended outpost established on the surface of the Moon shall be designated the “Neil A. Armstrong Lunar Outpost”.
+- **(a)** Establishment.— As the Administration works toward the establishment of a lunar outpost, the Administration shall make no plans that would require a lunar outpost to be occupied to maintain its viability. Any such outpost shall be operable as a human-tended facility capable of remote or autonomous operation for extended periods.
+- **(b)** Designation.— The United States portion of the first human-tended outpost established on the surface of the Moon shall be designated the “Neil A. Armstrong Lunar Outpost”.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70505(a) | 42 U.S.C. 17732(a) . | Pub. L. 110–422, title IV, § 404(a) , (b), Oct. 15, 2008 , 122 Stat. 4789 . |
-| 70505(b) | 42 U.S.C. 17732(b) . |  |
+| 70505(a) | 42 U.S.C. 17732(a). | Pub. L. 110–422, title IV, § 404(a), (b), Oct. 15, 2008, 122 Stat. 4789. |
+| 70505(b) | 42 U.S.C. 17732(b). |  |
 
-
-Establishment
-
-Designation
 
 Historical and Revision Notes
 
@@ -43,3 +39,7 @@ Oct. 15, 2008
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3431](https://www.govinfo.gov/link/statute/124/3431).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70505(a) 42 U.S.C. 17732(a). Pub. L. 110–422, title IV, § 404(a), (b), Oct. 15, 2008, 122 Stat. 4789. 70505(b) 42 U.S.C. 17732(b).

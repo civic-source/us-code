@@ -3,9 +3,9 @@ title: "Section 928 - Post petition effect of security interest"
 usc_title: 11
 usc_section: "928"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 928"
-generated_at: "2026-11-23T21:25:34.945Z"
+generated_at: "2026-12-06T16:15:54.109Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–597, § 8](https://www.govinfo.gov/link/plaw/100/public/597), Nov. 3, 1988, [102 Stat. 3029](https://www.govinfo.gov/link/statute/102/3029).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 3, 1988, but not applicable to any case commenced under this title before that date, see section 12 of Pub. L. 100–597, set out as an Effective Date of 1988 Amendment note under section 101 of this title.

@@ -3,9 +3,9 @@ title: "Section 183 - Cancellation of prospecting permits"
 usc_title: 30
 usc_section: "183"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 183"
-generated_at: "2026-11-23T21:26:00.367Z"
+generated_at: "2026-12-06T16:16:16.065Z"
 status: "active"
 ---
 

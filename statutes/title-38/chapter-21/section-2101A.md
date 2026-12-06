@@ -3,33 +3,30 @@ title: "Section 2101A - Eligibility for benefits and assistance: members of the 
 usc_title: 38
 usc_section: "2101A"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2101A"
-generated_at: "2026-11-23T21:26:16.694Z"
+generated_at: "2026-12-06T16:16:31.551Z"
 status: "active"
 ---
 
 # § 2101A. Eligibility for benefits and assistance: members of the Armed Forces with service-connected disabilities; individuals residing outside the United States
 
-- **(a)**
+- **(a)** Members With Service-Connected Disabilities.—
   - **(1)** The Secretary may provide assistance under this chapter to a member of the Armed Forces serving on active duty who is suffering from a disability that meets applicable criteria for benefits under this chapter if the disability is incurred or aggravated in line of duty in the active military, naval, air, or space service. Such assistance shall be provided to the same extent as assistance is provided under this chapter to veterans eligible for assistance under this chapter and subject to the same requirements as veterans under this chapter.
   - **(2)** For purposes of this chapter, any reference to a veteran or eligible individual shall be treated as a reference to a member of the Armed Forces described in subsection (a) who is similarly situated to the veteran or other eligible individual so referred to.
-- **(b)**
-  - **(1)** Subject to paragraph (2), the Secretary may, at the Secretary’s discretion, provide benefits and assistance under this chapter (other than benefits under section 2106 of this title ) to any individual otherwise eligible for such benefits and assistance who resides outside the United States.
+- **(b)** Benefits and Assistance for Individuals Residing Outside the United States.—
+  - **(1)** Subject to paragraph (2), the Secretary may, at the Secretary’s discretion, provide benefits and assistance under this chapter (other than benefits under section 2106 of this title) to any individual otherwise eligible for such benefits and assistance who resides outside the United States.
   - **(2)** The Secretary may provide benefits and assistance to an individual under paragraph (1) only if—
     - **(A)** the country or political subdivision in which the housing or residence involved is or will be located permits the individual to have or acquire a beneficial property interest (as determined by the Secretary) in such housing or residence; and
     - **(B)** the individual has or will acquire a beneficial property interest (as so determined) in such housing or residence.
-- **(c)** Notwithstanding subsections (a) and (b), this section shall not apply to the provision of assistance under section 2102B of this title .
-- **(d)** Benefits and assistance under this chapter by reason of this section shall be provided in accordance with such regulations as the Secretary may prescribe.
-
-Members With Service-Connected Disabilities
-
-Benefits and Assistance for Individuals Residing Outside the United States
-
-Limitation
-
-Regulations
+- **(c)** Limitation.— Notwithstanding subsections (a) and (b), this section shall not apply to the provision of assistance under section 2102B of this title.
+- **(d)** Regulations.— Benefits and assistance under this chapter by reason of this section shall be provided in accordance with such regulations as the Secretary may prescribe.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–289, div. B, title VI, § 2602(a)](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2858](https://www.govinfo.gov/link/statute/122/2858); amended [Pub. L. 115–177, § 1(c)(2)](https://www.govinfo.gov/link/plaw/115/public/177), June 1, 2018, [132 Stat. 1377](https://www.govinfo.gov/link/statute/132/1377); [Pub. L. 116–283, div. A, title IX, § 926(a)(34)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3830](https://www.govinfo.gov/link/statute/134/3830).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a)(1). Pub. L. 116–283 substituted “air, or space service” for “or air service”. 2018—Subsecs. (c), (d). Pub. L. 115–177 added subsec. (c) and redesignated former subsec. (c) as (d).

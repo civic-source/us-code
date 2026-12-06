@@ -3,9 +3,9 @@ title: "Section 107 - Same; exception of United States, its instrumentalities, a
 usc_title: 4
 usc_section: "107"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 107"
-generated_at: "2026-11-23T21:25:19.973Z"
+generated_at: "2026-12-06T16:15:38.670Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(July 30, 1947, ch. 389, [61 Stat. 645](https://www.govinfo.gov/link/statute/61/645); Sept. 3, 1954, ch. 1263, § 4, [68 Stat. 1227](https://www.govinfo.gov/link/statute/68/1227).)*
+
+## Notes
+
+1 So in original. Probably should be “purchasers”.
+Editorial Notes
+Amendments 1954—Subsec. (b). Act Sept. 3, 1954, substituted “personnel of any branch of the Armed Forces of the United States” for “Army or Navy personnel”.

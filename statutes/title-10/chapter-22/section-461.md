@@ -3,26 +3,27 @@ title: "Section 461 - Management rights"
 usc_title: 10
 usc_section: "461"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 461"
-generated_at: "2026-11-23T21:25:32.270Z"
+generated_at: "2026-12-06T16:15:50.459Z"
 status: "active"
 ---
 
 # § 461. Management rights
 
-- **(a)** If there is no obligation under the provisions of chapter 71 of title 5 for the head of an agency of the United States to consult or negotiate with a labor organization on a particular matter by reason of that matter being covered by a provision of law or a Governmentwide regulation, the Director of the National Geospatial-Intelligence Agency is not obligated to consult or negotiate with a labor organization on that matter even if that provision of law or regulation is inapplicable to the National Geospatial-Intelligence Agency.
-- **(b)** The Director of the National Geospatial-Intelligence Agency shall accord exclusive recognition to a labor organization under section 7111 of title 5 only for a bargaining unit that was recognized as appropriate for the Defense Mapping Agency on September 30, 1996 .
-- **(c)**
+- **(a)** Scope.— If there is no obligation under the provisions of chapter 71 of title 5 for the head of an agency of the United States to consult or negotiate with a labor organization on a particular matter by reason of that matter being covered by a provision of law or a Governmentwide regulation, the Director of the National Geospatial-Intelligence Agency is not obligated to consult or negotiate with a labor organization on that matter even if that provision of law or regulation is inapplicable to the National Geospatial-Intelligence Agency.
+- **(b)** Bargaining Units.— The Director of the National Geospatial-Intelligence Agency shall accord exclusive recognition to a labor organization under section 7111 of title 5 only for a bargaining unit that was recognized as appropriate for the Defense Mapping Agency on September 30, 1996.
+- **(c)** Termination of Bargaining Unit Coverage of Position Modified To Affect National Security Directly.—
   - **(1)** If the Director of the National Geospatial-Intelligence Agency determines that the responsibilities of a position within a collective bargaining unit should be modified to include intelligence, counterintelligence, investigative, or security duties not previously assigned to that position and that the performance of the newly assigned duties directly affects the national security of the United States, then, upon such a modification of the responsibilities of that position, the position shall cease to be covered by the collective bargaining unit and the employee in that position shall cease to be entitled to representation by a labor organization accorded exclusive recognition for that collective bargaining unit.
   - **(2)** A determination described in paragraph (1) that is made by the Director of the National Geospatial-Intelligence Agency may not be reviewed by the Federal Labor Relations Authority or any court of the United States.
-
-Scope
-
-Bargaining Units
-
-Termination of Bargaining Unit Coverage of Position Modified To Affect National Security Directly
 
 ## Source Credit
 
 *(Added [Pub. L. 104–201, div. A, title XI, § 1112(a)(2)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2681](https://www.govinfo.gov/link/statute/110/2681); amended [Pub. L. 108–136, div. A, title IX, § 921(d)(2)(A)](https://www.govinfo.gov/link/plaw/108/public/136), (C), Nov. 24, 2003, [117 Stat. 1568](https://www.govinfo.gov/link/statute/117/1568).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2003—Subsec. (a). Pub. L. 108–136, § 921(d)(2)(A), substituted “National Geospatial-Intelligence Agency” for “National Imagery and Mapping Agency” in two places. Subsec. (b). Pub. L. 108–136, § 921(d)(2)(C), substituted “The Director of the National Geospatial-Intelligence Agency” for “The National Imagery and Mapping Agency” and “on September 30, 1996” for “on the day before the date on which employees and positions of the Defense Mapping Agency in that bargaining unit became employees and positions of the National Imagery and Mapping Agency under the National Imagery and Mapping Agency Act of 1996 (title XI of the National Defense Authorization Act for Fiscal Year 1997)”. Subsec. (c). Pub. L. 108–136, § 921(d)(2)(A), substituted “National Geospatial-Intelligence Agency” for “National Imagery and Mapping Agency” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1996, see section 1124 of Pub. L. 104–201, set out as an Effective Date of 1996 Amendment note under section 193 of this title.

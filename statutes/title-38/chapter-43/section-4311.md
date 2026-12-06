@@ -3,9 +3,9 @@ title: "Section 4311 - Discrimination against persons who serve in the uniformed
 usc_title: 38
 usc_section: "4311"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4311"
-generated_at: "2026-11-23T21:26:16.801Z"
+generated_at: "2026-12-06T16:16:31.701Z"
 status: "active"
 ---
 
@@ -16,8 +16,17 @@ status: "active"
 - **(c)** An employer shall be considered to have engaged in actions prohibited—
   - **(1)** under subsection (a), if the person’s membership, application for membership, service, application for service, or obligation for service in the uniformed services is a motivating factor in the employer’s action, unless the employer can prove that the action would have been taken in the absence of such membership, application for membership, service, application for service, or obligation for service; or
   - **(2)** under subsection (b), if the person’s (A) action to enforce a protection afforded any person under this chapter, (B) testimony or making of a statement in or in connection with any proceeding under this chapter, (C) assistance or other participation in an investigation under this chapter, or (D) exercise of a right provided for in this chapter, is a motivating factor in the employer’s action, unless the employer can prove that the action would have been taken in the absence of such person’s enforcement action, testimony, statement, assistance, participation, or exercise of a right.
-- **(d)** The prohibitions in subsections (a) and (b) shall apply to any position of employment, including a position that is described in section 4312(d)(1)(C) of this title .
+- **(d)** The prohibitions in subsections (a) and (b) shall apply to any position of employment, including a position that is described in section 4312(d)(1)(C) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3153](https://www.govinfo.gov/link/statute/108/3153); amended [Pub. L. 104–275, title III, § 311(3)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3334](https://www.govinfo.gov/link/statute/110/3334); [Pub. L. 118–210, title II, § 221(b)](https://www.govinfo.gov/link/plaw/118/public/210), Jan. 2, 2025, [138 Stat. 2778](https://www.govinfo.gov/link/statute/138/2778).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 4311 was renumbered section 7611 of this title.
+Amendments 2025—Subsec. (b). Pub. L. 118–210 inserted “or other retaliatory action” after “employment action”. 1996—Subsec. (b). Pub. L. 104–275 added subsec. (b) and struck out former subsec. (b) which read as follows: “An employer shall be considered to have denied a person initial employment, reemployment, retention in employment, promotion, or a benefit of employment in violation of this section if the person’s membership, application for membership, service, application for service, or obligation for service in the uniformed services is a motivating factor in the employer’s action, unless the employer can prove that the action would have been taken in the absence of such membership, application for membership, performance of service, application for service, or obligation.” Subsecs. (c), (d). Pub. L. 104–275 added subsecs. (c) and (d) and struck out former subsec. (c) which read as follows: “(c)(1) An employer may not discriminate in employment against or take any adverse employment action against any person because such person has taken an action to enforce a protection afforded any person under this chapter, has testified or otherwise made a statement in or in connection with any proceeding under this chapter, has assisted or otherwise participated in an investigation under this chapter, or has exercised a right provided for in this chapter. “(2) The prohibition in paragraph (1) shall apply with respect to a person regardless of whether that person has performed service in the uniformed services and shall apply to any position of employment, including a position that is described in section 4312(d)(1)(C).”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–275 effective Oct. 13, 1994, see section 313 of Pub. L. 104–275, set out as a note under section 4301 of this title.
+Effective Date Section effective Oct. 13, 1994, except as otherwise provided, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

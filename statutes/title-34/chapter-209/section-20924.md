@@ -3,9 +3,9 @@ title: "Section 20924 - Actions to be taken when sex offender fails to comply"
 usc_title: 34
 usc_section: "20924"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20924"
-generated_at: "2026-11-23T21:26:09.798Z"
+generated_at: "2026-12-06T16:16:26.472Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ An appropriate official shall notify the Attorney General and appropriate law en
 ## Source Credit
 
 *([Pub. L. 109–248, title I, § 122](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 597](https://www.govinfo.gov/link/statute/120/597).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 16922 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,9 +3,9 @@ title: "Section 42501 - Definitions"
 usc_title: 46
 usc_section: "42501"
 chapter: 425
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 42501"
-generated_at: "2026-11-23T21:26:37.204Z"
+generated_at: "2026-12-06T16:16:49.493Z"
 status: "active"
 ---
 
@@ -13,12 +13,8 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “Commission” means the Federal Maritime Commission.
-  - **(2)** The term “Committee” means the National Shipper Advisory Committee established under section 42502.
-
-Commission
-
-Committee
+- **(1)** Commission.— The term “Commission” means the Federal Maritime Commission.
+- **(2)** Committee.— The term “Committee” means the National Shipper Advisory Committee established under section 42502.
 
 ## Source Credit
 

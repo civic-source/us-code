@@ -3,9 +3,9 @@ title: "Section 616 - Exportation of timber cut on national forest or public lan
 usc_title: 16
 usc_section: "616"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 616"
-generated_at: "2026-11-23T21:25:51.698Z"
+generated_at: "2026-12-06T16:16:07.261Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Timber lawfully cut on any national forest, or on the public lands in Alaska, ma
 ## Source Credit
 
 *(Apr. 12, 1926, § 1, ch. 117, [44 Stat. 242](https://www.govinfo.gov/link/statute/44/242).)*
+
+## Notes
+
+Executive Documents
+Admission of Alaska as State Admission of Alaska into the Union was accomplished Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, as required by sections 1 and 8(c) of Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as notes preceding section 21 of Title 48, Territories and Insular Possessions.

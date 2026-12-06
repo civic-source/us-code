@@ -3,9 +3,9 @@ title: "Section 2252B - Misleading domain names on the Internet"
 usc_title: 18
 usc_section: "2252B"
 chapter: 110
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2252B"
-generated_at: "2026-11-23T21:25:44.124Z"
+generated_at: "2026-12-06T16:16:04.848Z"
 status: "active"
 ---
 
@@ -23,3 +23,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–21, title V, § 521(a)](https://www.govinfo.gov/link/plaw/108/public/21), Apr. 30, 2003, [117 Stat. 686](https://www.govinfo.gov/link/statute/117/686); amended [Pub. L. 109–248, title II, § 206(b)(4)](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 614](https://www.govinfo.gov/link/statute/120/614).)*
+
+## Notes
+
+1 So in original. Probably should be “physical”.
+Editorial Notes
+Amendments 2006—Subsec. (b). Pub. L. 109–248 substituted “10 years” for “4 years”.

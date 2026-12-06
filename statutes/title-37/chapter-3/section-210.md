@@ -3,9 +3,9 @@ title: "Section 210 - Pay of senior enlisted members during terminal leave and w
 usc_title: 37
 usc_section: "210"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 210"
-generated_at: "2026-11-23T21:26:14.173Z"
+generated_at: "2026-12-06T16:16:29.251Z"
 status: "active"
 ---
 
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title VI, § 606(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1374](https://www.govinfo.gov/link/statute/105/1374); amended [Pub. L. 104–201, div. A, title VI, § 603(a)](https://www.govinfo.gov/link/plaw/104/public/201), (b)(1), Sept. 23, 1996, [110 Stat. 2540](https://www.govinfo.gov/link/statute/110/2540); [Pub. L. 109–163, div. A, title VI, § 685(b)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3325](https://www.govinfo.gov/link/statute/119/3325); [Pub. L. 109–364, div. A, title X, § 1071(c)(1)](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2400](https://www.govinfo.gov/link/statute/120/2400); [Pub. L. 113–291, div. A, title VI, § 603(b)](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3398](https://www.govinfo.gov/link/statute/128/3398); [Pub. L. 116–283, div. A, title IX, § 925(d)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3827](https://www.govinfo.gov/link/statute/134/3827); [Pub. L. 118–159, div. A, title V, § 521(g)(2)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1881](https://www.govinfo.gov/link/statute/138/1881).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (c)(5). Pub. L. 118–159 substituted “The Chief Master Sergeant of the Space Force” for “The senior enlisted advisor of the Space Force”. 2021—Subsec. (c)(5), (6). Pub. L. 116–283 added par. (5) and redesignated former par. (5) as (6). 2014—Subsec. (a). Pub. L. 113–291, § 603(b)(1), inserted “or the senior enlisted advisor to the Chairman of the Joint Chiefs of Staff or the Chief of the National Guard Bureau” after “that armed force” the first place appearing. Subsec. (c)(6). Pub. L. 113–291, § 603(b)(2), struck out par. (6) which read as follows: “The Senior Enlisted Advisor to the Chairman of the Joint Chiefs of Staff.” 2006—Subsec. (c)(6). Pub. L. 109–364 substituted “Advisor to” for “Advisor for”. Pub. L. 109–163 added par. (6). 1996—Pub. L. 104–201, § 603(b)(1), substituted “Pay of senior enlisted members during terminal leave and while hospitalized” for “Pay of the senior noncommissioned officer of an armed force during terminal leave” in section catchline. Subsecs. (b), (c). Pub. L. 104–201, § 603(a), added subsec. (b) and redesignated former subsec. (b) as (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2014 Amendment Amendment by Pub. L. 113–291 effective on Dec. 19, 2014 and applicable with respect to months of service that begin on or after that date, see section 603(e) of Pub. L. 113–291, set out as a note under section 1406 of Title 10, Armed Forces.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

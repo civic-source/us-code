@@ -1,13 +1,19 @@
 ---
-title: "Section 1781 - Repealed. Pub. L. 105–220, title I, § 199(b)(2) , Aug. 7, 1998 , 112 Stat. 1059"
+title: "Section 1781 - Repealed. Pub. L. 105–220, title I, § 199(b)(2), Aug. 7, 1998, 112 Stat. 1059"
 usc_title: 29
 usc_section: "1781"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1781"
-generated_at: "2026-11-23T21:26:02.307Z"
+generated_at: "2026-12-06T16:16:17.845Z"
 status: "repealed"
 ---
 
-# § 1781. Repealed. Pub. L. 105–220, title I, § 199(b)(2) , Aug. 7, 1998 , 112 Stat. 1059
+# § 1781. Repealed. Pub. L. 105–220, title I, § 199(b)(2), Aug. 7, 1998, 112 Stat. 1059
 
+
+## Notes
+
+Section, Pub. L. 97–300, title IV, § 481, Oct. 13, 1982, 96 Stat. 1390; Pub. L. 102–367, title VII, § 702(a)(19), Sept. 7, 1992, 106 Stat. 1112, related to training to fulfill affirmative action obligations.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective July 1, 2000, see section 199(c)(2)(B) of Pub. L. 105–220, set out as a note under section 1501 of this title.

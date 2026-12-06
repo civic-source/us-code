@@ -3,16 +3,16 @@ title: "Section 2013 - Effective date of proclamations"
 usc_title: 19
 usc_section: "2013"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2013"
-generated_at: "2026-11-23T21:25:42.764Z"
+generated_at: "2026-12-06T16:16:01.587Z"
 status: "active"
 ---
 
 # § 2013. Effective date of proclamations
 
-- **(a)** Subject to subsection (b), the President is authorized, notwithstanding section 1514 of this title or any other provision of law, to give retroactive effect to any proclamation issued pursuant to section 2011 of this title as of the earliest date after January 17, 1965 , which he determines to be practicable.
-- **(b)** In the case of liquidated customs entries, the retroactive effect pursuant to subsection (a) of any proclamation shall apply only upon request therefor filed with the customs officer concerned on or before the 90th day after the date of such proclamation and subject to such other conditions as the President may specify.
+- **(a)** Retroactive effect; authority of President Subject to subsection (b), the President is authorized, notwithstanding section 1514 of this title or any other provision of law, to give retroactive effect to any proclamation issued pursuant to section 2011 of this title as of the earliest date after January 17, 1965, which he determines to be practicable.
+- **(b)** Filing of request with customs officer In the case of liquidated customs entries, the retroactive effect pursuant to subsection (a) of any proclamation shall apply only upon request therefor filed with the customs officer concerned on or before the 90th day after the date of such proclamation and subject to such other conditions as the President may specify.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 1450 - Attachment or sequestration; securities"
 usc_title: 28
 usc_section: "1450"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1450"
-generated_at: "2026-11-23T21:26:01.091Z"
+generated_at: "2026-12-06T16:16:16.849Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whenever any action is removed from a State court to a district court of the Uni
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 940](https://www.govinfo.gov/link/statute/62/940).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 79 (Mar. 3, 1911, ch. 231, § 36, 36 Stat. 1098). Changes were made in phraseology.

@@ -3,21 +3,21 @@ title: "Section 8003 - Waiver authority and congressional approval"
 usc_title: 22
 usc_section: "8003"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8003"
-generated_at: "2026-11-23T21:25:58.731Z"
+generated_at: "2026-12-06T16:16:14.371Z"
 status: "active"
 ---
 
 # § 8003. Waiver authority and congressional approval
 
-- **(a)** If the President makes the determination described in subsection (b), the President may—
+- **(a)** In general If the President makes the determination described in subsection (b), the President may—
   - **(1)** exempt a proposed agreement for cooperation with India arranged pursuant to section 2153 of title 42 from the requirement of subsection (a)(2) of such section;
   - **(2)** waive the application of section 2157 of title 42 with respect to exports to India; and
   - **(3)** waive with respect to India the application of—
-    - **(A)** section 2158(a)(1)(D) of title 42 ; and
-    - **(B)** section 2158 of title 42 regarding any actions that occurred before July 18, 2005 .
-- **(b)** The determination referred to in subsection (a) is a determination by the President that the following actions have occurred:
+    - **(A)** section 2158(a)(1)(D) of title 42; and
+    - **(B)** section 2158 of title 42 regarding any actions that occurred before July 18, 2005.
+- **(b)** Determination by the President The determination referred to in subsection (a) is a determination by the President that the following actions have occurred:
   - **(1)** India has provided the United States and the IAEA with a credible plan to separate civil and military nuclear facilities, materials, and programs, and has filed a declaration regarding its civil facilities and materials with the IAEA.
   - **(2)** India and the IAEA have concluded all legal steps required prior to signature by the parties of an agreement requiring the application of IAEA safeguards in perpetuity in accordance with IAEA standards, principles, and practices (including IAEA Board of Governors Document GOV/1621 (1973)) to India’s civil nuclear facilities, materials, and programs as declared in the plan described in paragraph (1), including materials used in or produced through the use of India’s civil nuclear facilities.
   - **(3)** India and the IAEA are making substantial progress toward concluding an Additional Protocol consistent with IAEA principles, practices, and policies that would apply to India’s civil nuclear program.
@@ -28,9 +28,9 @@ status: "active"
     - **(B)** harmonization of its export control laws, regulations, policies, and practices with the guidelines and practices of the Missile Technology Control Regime (MTCR) and the NSG; and
     - **(C)** adherence to the MTCR and the NSG in accordance with the procedures of those regimes for unilateral adherence.
   - **(7)** The NSG has decided by consensus to permit supply to India of nuclear items covered by the guidelines of the NSG.
-- **(c)**
-  - **(1)** The President shall submit to the appropriate congressional committees the determination made pursuant to subsection (b), together with a report detailing the basis for the determination.
-  - **(2)** To the fullest extent available to the United States, the report referred to in paragraph (1) shall include the following information:
+- **(c)** Submission to Congress
+  - **(1)** In general The President shall submit to the appropriate congressional committees the determination made pursuant to subsection (b), together with a report detailing the basis for the determination.
+  - **(2)** Information to be included To the fullest extent available to the United States, the report referred to in paragraph (1) shall include the following information:
     - **(A)** A summary of the plan provided by India to the United States and the IAEA to separate India’s civil and military nuclear facilities, materials, and programs, and the declaration made by India to the IAEA identifying India’s civil facilities to be placed under IAEA safeguards, including an analysis of the credibility of such plan and declaration, together with copies of the plan and declaration.
     - **(B)** A summary of the agreement that has been entered into between India and the IAEA requiring the application of safeguards in accordance with IAEA practices to India’s civil nuclear facilities as declared in the plan described in subparagraph (A), together with a copy of the agreement, and a description of the progress toward its full implementation.
     - **(C)** A summary of the progress made toward conclusion and implementation of an Additional Protocol between India and the IAEA, including a description of the scope of such Additional Protocol.
@@ -41,60 +41,63 @@ status: "active"
     - **(H)** A description of the decision of the NSG relating to nuclear cooperation with India, including whether nuclear cooperation by the United States under an agreement for cooperation arranged pursuant to section 2153 of title 42 is consistent with the decision, practices, and policies of the NSG.
     - **(I)** A description of the scope of peaceful cooperation envisioned by the United States and India that will be implemented under the agreement for nuclear cooperation, including whether such cooperation will include the provision of enrichment and reprocessing technology.
     - **(J)** A description of the steps taken to ensure that proposed United States civil nuclear cooperation with India will not in any way assist India’s nuclear weapons program.
-- **(d)**
-  - **(1)** Pursuant to the obligations of the United States under Article I of the NPT, nothing in this chapter constitutes authority to carry out any civil nuclear cooperation between the United States and a country that is not a nuclear-weapon State Party to the NPT that would in any way assist, encourage, or induce that country to manufacture or otherwise acquire nuclear weapons or nuclear explosive devices.
-  - **(2)** Notwithstanding the entry into force of an agreement for cooperation with India arranged pursuant to section 2153 of title 42 and pursuant to this chapter, no item subject to such agreement or subject to the transfer guidelines of the NSG, or to NSG decisions related thereto, may be transferred to India if such transfer would be inconsistent with the transfer guidelines of the NSG in effect on the date of the transfer.
-  - **(3)**
-    - **(A)** Notwithstanding the entry into force of an agreement for cooperation with India arranged pursuant to section 2153 of title 42 and pursuant to this chapter, and except as provided under subparagraph (B), exports of nuclear and nuclear-related material, equipment, or technology to India shall be terminated if there is any materially significant transfer by an Indian person of—
+- **(d)** Restrictions on nuclear transfers
+  - **(1)** In general Pursuant to the obligations of the United States under Article I of the NPT, nothing in this chapter constitutes authority to carry out any civil nuclear cooperation between the United States and a country that is not a nuclear-weapon State Party to the NPT that would in any way assist, encourage, or induce that country to manufacture or otherwise acquire nuclear weapons or nuclear explosive devices.
+  - **(2)** NSG transfer guidelines Notwithstanding the entry into force of an agreement for cooperation with India arranged pursuant to section 2153 of title 42 and pursuant to this chapter, no item subject to such agreement or subject to the transfer guidelines of the NSG, or to NSG decisions related thereto, may be transferred to India if such transfer would be inconsistent with the transfer guidelines of the NSG in effect on the date of the transfer.
+  - **(3)** Termination of nuclear transfers to India
+    - **(A)** In general Notwithstanding the entry into force of an agreement for cooperation with India arranged pursuant to section 2153 of title 42 and pursuant to this chapter, and except as provided under subparagraph (B), exports of nuclear and nuclear-related material, equipment, or technology to India shall be terminated if there is any materially significant transfer by an Indian person of—
       - **(i)** nuclear or nuclear-related material, equipment, or technology that is not consistent with NSG guidelines or decisions, or
       - **(ii)** ballistic missiles or missile-related equipment or technology that is not consistent with MTCR guidelines,
-    - **(B)** The President may choose not to terminate exports of nuclear and nuclear-related material, equipment, and technology to India under subparagraph (A) if—
+
+      unless the President determines that cessation of such exports would be seriously prejudicial to the achievement of United States nonproliferation objectives or otherwise jeopardize the common defense and security.
+
+    - **(B)** Exception The President may choose not to terminate exports of nuclear and nuclear-related material, equipment, and technology to India under subparagraph (A) if—
       - **(i)** the transfer covered under such subparagraph was made without the knowledge of the Government of India;
-      - **(ii)** at the time of the transfer, either the Government of India did not own, control, or direct the Indian person that made the transfer or the Indian person that made the transfer is a natural person who acted without the knowledge of any entity described in subparagraph (B) or (C) of section 8008(5) of this title ; and
+      - **(ii)** at the time of the transfer, either the Government of India did not own, control, or direct the Indian person that made the transfer or the Indian person that made the transfer is a natural person who acted without the knowledge of any entity described in subparagraph (B) or (C) of section 8008(5) of this title; and
       - **(iii)** the President certifies to the appropriate congressional committees that the Government of India has taken or is taking appropriate judicial or other enforcement actions against the Indian person with respect to such transfer.
-  - **(4)**
-    - **(A)**
-      - **(i)** The Nuclear Regulatory Commission may only issue licenses for the export or reexport to India of any equipment, components, or materials related to the enrichment of uranium, the reprocessing of spent nuclear fuel, or the production of heavy water if the requirements of subparagraph (B) are met.
-      - **(ii)** The Secretary of Energy may only issue authorizations for the transfer or retransfer to India of any equipment, materials, or technology related to the enrichment of uranium, the reprocessing of spent nuclear fuel, or the production of heavy water (including under the terms of a subsequent arrangement under section 2160 of title 42 ) if the requirements of subparagraph (B) are met.
-    - **(B)** Exports, reexports, transfers, and retransfers referred to in subparagraph (A) may only be approved if—
+  - **(4)** Exports, reexports, transfers, and retransfers to India related to enrichment, reprocessing, and heavy water production
+    - **(A)** In general
+      - **(i)** Nuclear Regulatory Commission The Nuclear Regulatory Commission may only issue licenses for the export or reexport to India of any equipment, components, or materials related to the enrichment of uranium, the reprocessing of spent nuclear fuel, or the production of heavy water if the requirements of subparagraph (B) are met.
+      - **(ii)** Secretary of Energy The Secretary of Energy may only issue authorizations for the transfer or retransfer to India of any equipment, materials, or technology related to the enrichment of uranium, the reprocessing of spent nuclear fuel, or the production of heavy water (including under the terms of a subsequent arrangement under section 2160 of title 42) if the requirements of subparagraph (B) are met.
+    - **(B)** Requirements for approvals Exports, reexports, transfers, and retransfers referred to in subparagraph (A) may only be approved if—
       - **(i)** the end user—
         - **(I)** is a multinational facility participating in an IAEA-approved program to provide alternatives to national fuel cycle capabilities; or
         - **(II)** is a facility participating in, and the export, reexport, transfer, or retransfer is associated with, a bilateral or multinational program to develop a proliferation-resistant fuel cycle;
-      - **(ii)** appropriate measures are in place at any facility referred to in clause (i) to ensure that no sensitive nuclear technology, as defined in section 3203(5) of this title , will be diverted to any person, site, facility, location, or program not under IAEA safeguards; and
+      - **(ii)** appropriate measures are in place at any facility referred to in clause (i) to ensure that no sensitive nuclear technology, as defined in section 3203(5) of this title, will be diverted to any person, site, facility, location, or program not under IAEA safeguards; and
       - **(iii)** the President determines that the export, reexport, transfer, or retransfer will not assist in the manufacture or acquisition of nuclear explosive devices or the production of fissile material for military purposes.
-  - **(5)**
-    - **(A)** The President shall ensure that all appropriate measures are taken to maintain accountability with respect to nuclear materials, equipment, and technology sold, leased, exported, or reexported to India so as to ensure—
-      - **(i)** full implementation of the protections required under section 2153(a)(1) of title 42 ; and
+  - **(5)** Nuclear export accountability program
+    - **(A)** In general The President shall ensure that all appropriate measures are taken to maintain accountability with respect to nuclear materials, equipment, and technology sold, leased, exported, or reexported to India so as to ensure—
+      - **(i)** full implementation of the protections required under section 2153(a)(1) of title 42; and
       - **(ii)** United States compliance with Article I of the NPT.
-    - **(B)** The measures taken pursuant to subparagraph (A) shall include the following:
+    - **(B)** Measures The measures taken pursuant to subparagraph (A) shall include the following:
       - **(i)** Obtaining and implementing assurances and conditions pursuant to the export licensing authorities of the Nuclear Regulatory Commission and the Department of Commerce and the authorizing authorities of the Department of Energy, including, as appropriate, conditions regarding end-use monitoring.
-      - **(ii)** A detailed system of reporting and accounting for technology transfers, including any retransfers in India, authorized by the Department of Energy pursuant to section 2077(b) of title 42 . Such system shall be capable of providing assurances that—
+      - **(ii)** A detailed system of reporting and accounting for technology transfers, including any retransfers in India, authorized by the Department of Energy pursuant to section 2077(b) of title 42. Such system shall be capable of providing assurances that—
         - **(I)** the identified recipients of the nuclear technology are authorized to receive the nuclear technology;
         - **(II)** the nuclear technology identified for transfer will be used only for peaceful safeguarded nuclear activities and will not be used for any military or nuclear explosive purpose; and
         - **(III)** the nuclear technology identified for transfer will not be retransferred without the prior consent of the United States, and facilities, equipment, or materials derived through the use of transferred technology will not be transferred without the prior consent of the United States.
-      - **(iii)** In the event the IAEA is unable to implement safeguards as required by an agreement for cooperation arranged pursuant to section 2153 of title 42 , appropriate assurance that arrangements will be put in place expeditiously that are consistent with the requirements of section 2153(a)(1) of title 42 regarding the maintenance of safeguards as set forth in the agreement regardless of whether the agreement is terminated or suspended for any reason.
-    - **(C)** The measures described in subparagraph (B) shall be implemented to provide reasonable assurances that the recipient is complying with the relevant requirements, terms, and conditions of any licenses issued by the United States regarding such exports, including those relating to the use, retransfer, safe handling, secure transit, and storage of such exports.
-- **(e)**
-- **(f)** The authority provided under subsection (a)(1) to exempt an agreement shall terminate upon October 8, 2008 .
-- **(g)**
-  - **(1)** The President shall keep the appropriate congressional committees fully and currently informed of the facts and implications of any significant nuclear activities of India, including—
+      - **(iii)** In the event the IAEA is unable to implement safeguards as required by an agreement for cooperation arranged pursuant to section 2153 of title 42, appropriate assurance that arrangements will be put in place expeditiously that are consistent with the requirements of section 2153(a)(1) of title 42 regarding the maintenance of safeguards as set forth in the agreement regardless of whether the agreement is terminated or suspended for any reason.
+    - **(C)** Implementation The measures described in subparagraph (B) shall be implemented to provide reasonable assurances that the recipient is complying with the relevant requirements, terms, and conditions of any licenses issued by the United States regarding such exports, including those relating to the use, retransfer, safe handling, secure transit, and storage of such exports.
+- **(e)** Omitted
+- **(f)** Sunset The authority provided under subsection (a)(1) to exempt an agreement shall terminate upon October 8, 2008.
+- **(g)** Reporting to Congress
+  - **(1)** Information on nuclear activities of India The President shall keep the appropriate congressional committees fully and currently informed of the facts and implications of any significant nuclear activities of India, including—
     - **(A)** any material noncompliance on the part of the Government of India with—
-      - **(i)** the nonproliferation commitments undertaken in the Joint Statement of July 18, 2005 , between the President of the United States and the Prime Minister of India;
-      - **(ii)** the separation plan presented in the national parliament of India on March 7, 2006 , and in greater detail on May 11, 2006 ;
+      - **(i)** the nonproliferation commitments undertaken in the Joint Statement of July 18, 2005, between the President of the United States and the Prime Minister of India;
+      - **(ii)** the separation plan presented in the national parliament of India on March 7, 2006, and in greater detail on May 11, 2006;
       - **(iii)** a safeguards agreement between the Government of India and the IAEA;
       - **(iv)** an Additional Protocol between the Government of India and the IAEA;
-      - **(v)** an agreement for cooperation between the Government of India and the United States Government arranged pursuant to section 2153 of title 42 or any subsequent arrangement under section 2160 of title 42 ;
+      - **(v)** an agreement for cooperation between the Government of India and the United States Government arranged pursuant to section 2153 of title 42 or any subsequent arrangement under section 2160 of title 42;
       - **(vi)** the terms and conditions of any approved licenses regarding the export or reexport of nuclear material or dual-use material, equipment, or technology; and
       - **(vii)** United States laws and regulations regarding such licenses;
-    - **(B)** any material inconsistencies between the content or timeliness of notifications by the Government of India pursuant to paragraph 14(a) of the Safeguards Agreement and the facilities and schedule described in paragraph (14) of the separation plan presented in the national parliament of India on May 11, 2006 , taking into account the later initiation of safeguards than was anticipated in the separation plan;
-    - **(C)** the construction of a nuclear facility in India after December 18, 2006 ;
+    - **(B)** any material inconsistencies between the content or timeliness of notifications by the Government of India pursuant to paragraph 14(a) of the Safeguards Agreement and the facilities and schedule described in paragraph (14) of the separation plan presented in the national parliament of India on May 11, 2006, taking into account the later initiation of safeguards than was anticipated in the separation plan;
+    - **(C)** the construction of a nuclear facility in India after December 18, 2006;
     - **(D)** significant changes in the production by India of nuclear weapons or in the types or amounts of fissile material produced; and
     - **(E)** changes in the purpose or operational status of any unsafeguarded nuclear fuel cycle activities in India.
-  - **(2)** Not later than 180 days after the date on which an agreement for cooperation with India arranged pursuant to section 2153 of title 42 enters into force, and annually thereafter, the President shall submit to the appropriate congressional committees a report including—
+  - **(2)** Implementation and compliance report Not later than 180 days after the date on which an agreement for cooperation with India arranged pursuant to section 2153 of title 42 enters into force, and annually thereafter, the President shall submit to the appropriate congressional committees a report including—
     - **(A)** a description of any additional nuclear facilities and nuclear materials that the Government of India has placed or intends to place under IAEA safeguards;
     - **(B)** a comprehensive listing of—
       - **(i)** all licenses that have been approved by the Nuclear Regulatory Commission and the Secretary of Energy for exports and reexports to India under parts 110 and 810 of title 10, Code of Federal Regulations;
-      - **(ii)** any licenses approved by the Department of Commerce for the export or reexport to India of commodities, related technology, and software which are controlled for nuclear nonproliferation reasons on the Nuclear Referral List of the Commerce Control List maintained under part 774 of title 15, Code of Federal Regulation, 1 1 So in original. Probably should be “Regulations,”. or any successor regulation;
+      - **(ii)** any licenses approved by the Department of Commerce for the export or reexport to India of commodities, related technology, and software which are controlled for nuclear nonproliferation reasons on the Nuclear Referral List of the Commerce Control List maintained under part 774 of title 15, Code of Federal Regulation,1 1 So in original. Probably should be “Regulations,”. or any successor regulation;
       - **(iii)** any other United States authorizations for the export or reexport to India of nuclear materials and equipment; and
       - **(iv)** with respect to each such license or other form of authorization described in clauses (i), (ii), and (iii)—
         - **(I)** the number or other identifying information of each license or authorization;
@@ -159,10 +162,10 @@ status: "active"
       - **(iv)** a statement as to whether—
         - **(I)** any consultations are expected to occur under Article 16(5) of the Agreement; and
         - **(II)** any enrichment is being carried out pursuant to Article 6 of the Agreement.
-  - **(3)**
-    - **(A)** Each annual report submitted under paragraph (2) after the initial report may be submitted together with the annual report on proliferation prevention required under section 3281(a) of this title .
-    - **(B)** The information required to be submitted under paragraph (2)(F) after the initial report may be submitted together with the annual report on progress toward regional nonproliferation required under section 2376(c) 2 2 See References in Text note below. of this title.
-  - **(4)** Each report submitted under this subsection shall be submitted in unclassified form, but may contain a classified annex.
+  - **(3)** Submittal with other annual reports
+    - **(A)** Report on proliferation prevention Each annual report submitted under paragraph (2) after the initial report may be submitted together with the annual report on proliferation prevention required under section 3281(a) of this title.
+    - **(B)** Report on progress toward regional nonproliferation The information required to be submitted under paragraph (2)(F) after the initial report may be submitted together with the annual report on progress toward regional nonproliferation required under section 2376(c) 2 2 See References in Text note below. of this title.
+  - **(4)** Form Each report submitted under this subsection shall be submitted in unclassified form, but may contain a classified annex.
 
 George W. Bush.
 
@@ -171,3 +174,15 @@ Barack Obama.
 ## Source Credit
 
 *([Pub. L. 109–401, title I, § 104](https://www.govinfo.gov/link/plaw/109/public/401), Dec. 18, 2006, [120 Stat. 2729](https://www.govinfo.gov/link/statute/120/2729); [Pub. L. 110–369, title I](https://www.govinfo.gov/link/plaw/110/public/369), §§ 101(c), 105, Oct. 8, 2008, [122 Stat. 4029](https://www.govinfo.gov/link/statute/122/4029), 4030.)*
+
+## Notes
+
+1 So in original. Probably should be “Regulations,”.
+2 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in subsec. (d)(1), (2), (3)(A), was in the original “this title”, meaning title I of Pub. L. 109–401, Dec. 18, 2006, 120 Stat. 2726, which is classified principally to this chapter. For complete classification of title I to the Code, see Short Title note set out under section 8001 of this title and Tables. Section 101(a) of the United States-India Nuclear Cooperation Approval and Nonproliferation Enhancement Act, referred to in subsec. (g)(2)(M), is section 101(a) of Pub. L. 110–369, which is set out in a note under section 8001 of this title. Section 2376(c) of this title, referred to in subsec. (g)(3)(B), was repealed by Pub. L. 113–188, title XIV, § 1401, Nov. 26, 2014, 128 Stat. 2023.
+Codification Section is comprised of section 104 of Pub. L. 109–401. Subsec. (e) of section 104 of Pub. L. 109–401 amended section 2153(d) of Title 42, The Public Health and Welfare.
+Amendments 2008—Subsec. (f). Pub. L. 110–369, § 101(c), substituted “October 8, 2008” for “the enactment of a joint resolution under section 2153(d) of title 42 approving such an agreement”. Subsec. (g)(1)(B) to (E). Pub. L. 110–369, § 105(a), added subpar. (B) and redesignated former subpars. (B) to (D) as (C) to (E), respectively. Subsec. (g)(2)(M). Pub. L. 110–369, § 105(b), added subpar. (M).
+Executive Documents
+Proposed Agreement for Cooperation Between the Government of the United States of America and the Government of India Concerning Peaceful Uses of Nuclear Energy Determination of President of the United States, No. 2008–26, Sept. 10, 2008, 73 F.R. 54287, provided: Memorandum for the Secretary of State [and] the Secretary of Energy I have considered the Proposed Agreement for Cooperation Between the Government of the United States of America and the Government of India Concerning Peaceful Uses of Nuclear Energy, along with the views, recommendations, and statements of interested agencies. I have determined that the performance of the Agreement will promote, and will not constitute an unreasonable risk to, the common defense and security. Pursuant to section 123 b. of the Atomic Energy Act of 1954, as amended (42 U.S.C. 2153(B) [sic]), I hereby approve the proposed agreement and authorize the Secretary of State to arrange for its execution. In addition, pursuant to the authority vested in me by the Constitution and the laws of the United States of America, including the Henry J. Hyde United States-India Peaceful Atomic Energy Cooperation Act of 2006 (Public Law 109–401), I hereby determine that: 1. India has provided the United States and the IAEA with a credible plan to separate civil and military nuclear facilities, materials, and programs, and has filed a declaration regarding its civil facilities and materials with the IAEA; 2. India and the IAEA have concluded all legal steps required prior to signature by the parties of an agreement requiring the application of IAEA safeguards in perpetuity in accordance with IAEA standards, principles, and practices (including IAEA Board of Governors Document GOV/1621 (1973)) to India’s civil nuclear facilities, materials, and programs as declared in the plan described in paragraph (1), including materials used in or produced through the use of India’s civil nuclear facilities; 3. India and the IAEA are making substantial progress toward concluding an Additional Protocol consistent with IAEA principles, practices, and policies that would apply to India’s civil nuclear program; 4. India is working actively with the United States for the early conclusion of a multilateral treaty on the cessation of the production of fissile materials for use in nuclear weapons or other nuclear explosive devices; 5. India is working with and supporting United States and international efforts to prevent the spread of enrichment and reprocessing technology to any state that does not already possess full-scale, functioning enrichment or reprocessing plants; 6. India is taking the necessary steps to secure nuclear and other sensitive materials and technology, including through (A) the enactment and effective enforcement of comprehensive export control legislation and regulations; (B) harmonization of its export control laws, regulations, policies, and practices with the guidelines and practices of the Missile Technology Control Regime (MTCR) and the Nuclear Suppliers Group (NSG); and (C) adherence to the MTCR and the NSG in accordance with the procedures of those regimes for unilateral adherence; and 7. The NSG has decided by consensus to permit supply to India of nuclear items covered by the guidelines of the NSG. I therefore hereby (1) exempt the proposed Agreement for Cooperation Between the Government of the United States of America and the Government of India Concerning Peaceful Uses of Nuclear Energy arranged pursuant to section 123 of the Atomic Energy Act of 1954 (42 U.S.C. 2153) from the requirement of subsection 123 a.(2) of such section; (2) waive the application of section 128 of the Atomic Energy Act of 1954 (42 U.S.C. 2157) with respect to exports to India; and (3) waive with respect to India the application of: (A) subsection 129 a.(1)(D) of the Atomic Energy Act of 1954 (42 U.S.C. 2158(a)(1)(D)); and (B) section 129 of the Atomic Energy Act of 1954 (42 U.S.C. 2158) regarding any actions that occurred before July 18, 2005. The Secretary of State is authorized and directed to publish this determination in the Federal Register. George W. Bush.
+Delegation of Certain Functions Under Section 104(g) of the United States-India Peaceful Atomic Energy Cooperation Act of 2006, as Amended by Public Law 110–369 Memorandum of President of the United States, Apr. 27, 2010, 75 F.R. 23563, provided: Memorandum for the Secretary of State By the authority vested in me as President by the Constitution and the laws of the United States, including section 301 of title 3, United States Code, I hereby delegate to you the functions and authority conferred upon the President by section 104(g) of the [Henry J. Hyde] United States-India Peaceful Atomic Energy Cooperation Act of 2006 (Public Law 109–401), as amended by section 105 of Public Law 110–369, to make the specified report to the Congress. You are authorized and directed to publish this memorandum in the Federal Register. Barack Obama.

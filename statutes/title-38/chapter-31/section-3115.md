@@ -3,9 +3,9 @@ title: "Section 3115 - Rehabilitation resources"
 usc_title: 38
 usc_section: "3115"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3115"
-generated_at: "2026-11-23T21:26:16.728Z"
+generated_at: "2026-12-06T16:16:31.590Z"
 status: "active"
 ---
 
@@ -26,3 +26,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–466, title I, § 101(a)](https://www.govinfo.gov/link/plaw/96/public/466), Oct. 17, 1980, [94 Stat. 2182](https://www.govinfo.gov/link/statute/94/2182), § 1515; amended [Pub. L. 100–689, title II, § 201](https://www.govinfo.gov/link/plaw/100/public/689), Nov. 18, 1988, [102 Stat. 4175](https://www.govinfo.gov/link/statute/102/4175); [Pub. L. 101–237, title IV, § 423(b)(1)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); renumbered § 3115, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 103–446, title VI, § 602(a)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4671](https://www.govinfo.gov/link/statute/108/4671).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Alaska Native Claims Settlement Act, referred to in subsec. (c), is Pub. L. 92–203, Dec. 18, 1971, 85 Stat. 688, which is classified generally to chapter 33 (§ 1601 et seq.) of Title 43, Public Lands. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of Title 43 and Tables.
+Prior Provisions Prior section 3115 was renumbered section 5315 of this title. Provisions similar to those comprising this section were contained in former section 1511 of this title prior to the general revision of this chapter by Pub. L. 96–466.
+Amendments 1994—Subsec. (a)(1). Pub. L. 103–446, § 602(a)(1)(A), struck out “or” after “(including the Department of Veterans Affairs),” and inserted “or of any federally recognized Indian tribe,” after “financial assistance,”. Subsec. (a)(4). Pub. L. 103–446, § 602(a)(1)(B), inserted “any federally recognized Indian tribe,” after “contributions,”. Subsec. (c). Pub. L. 103–446, § 602(a)(2), added subsec. (c). 1991—Pub. L. 102–83 renumbered section 1515 of this title as this section. 1989—Subsecs. (a), (b)(2), (4). Pub. L. 101–237 substituted “Secretary” and “Department of Veterans Affairs” for “Administrator” and “Veterans’ Administration”, respectively, wherever appearing. 1988—Subsec. (a)(1). Pub. L. 100–689, § 201(1), inserted “, or of any State or local government agency receiving Federal financial assistance,” after “Administration)”. Subsec. (b)(1). Pub. L. 100–689, § 201(2)(A), inserted “at a Federal agency” after “section”. Subsec. (b)(3), (4). Pub. L. 100–689, § 201(2)(B), added pars. (3) and (4) and struck out former par. (3) which read as follows: “Use of facilities and services under clause (4) of subsection (a) of this section, shall be procured through contract, agreement, or other cooperative arrangement.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Apr. 1, 1981, see section 802(a)(1) of Pub. L. 96–466, set out as a note under section 3100 of this title.

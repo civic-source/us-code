@@ -3,20 +3,20 @@ title: "Section 2905 - Estuary habitat restoration strategy"
 usc_title: 33
 usc_section: "2905"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2905"
-generated_at: "2026-11-23T21:26:11.473Z"
+generated_at: "2026-12-06T16:16:27.589Z"
 status: "active"
 ---
 
 # § 2905. Estuary habitat restoration strategy
 
-- **(a)** Not later than 1 year after November 7, 2000 , the Council, 1 1 So in original. The comma probably should not appear. shall develop an estuary habitat restoration strategy designed to ensure a comprehensive approach to maximize benefits derived from estuary habitat restoration projects and to foster the coordination of Federal and non-Federal activities related to restoration of estuary habitat.
-- **(b)** The goal of the strategy shall be the restoration of 1,000,000 acres of estuary habitat by the year 2010.
-- **(c)** In developing the estuary habitat restoration strategy, the Council shall—
+- **(a)** In general Not later than 1 year after November 7, 2000, the Council, 1 1 So in original. The comma probably should not appear. shall develop an estuary habitat restoration strategy designed to ensure a comprehensive approach to maximize benefits derived from estuary habitat restoration projects and to foster the coordination of Federal and non-Federal activities related to restoration of estuary habitat.
+- **(b)** Goal The goal of the strategy shall be the restoration of 1,000,000 acres of estuary habitat by the year 2010.
+- **(c)** Integration of estuary habitat restoration plans, programs, and partnerships In developing the estuary habitat restoration strategy, the Council shall—
   - **(1)** conduct a review of estuary management or habitat restoration plans and Federal programs established under other laws that authorize funding for estuary habitat restoration activities; and
   - **(2)** ensure that the estuary habitat restoration strategy is developed in a manner that is consistent with the estuary management or habitat restoration plans.
-- **(d)** The estuary habitat restoration strategy shall include proposals, methods, and guidance on—
+- **(d)** Elements of the strategy The estuary habitat restoration strategy shall include proposals, methods, and guidance on—
   - **(1)** maximizing the incentives for the creation of new public-private partnerships to carry out estuary habitat restoration projects and the use of Federal resources to encourage increased private sector involvement in estuary habitat restoration activities;
   - **(2)** ensuring that the estuary habitat restoration strategy will be implemented in a manner that is consistent with the estuary management or habitat restoration plans;
   - **(3)** promoting estuary habitat restoration projects to—
@@ -30,9 +30,13 @@ status: "active"
   - **(5)** measuring the rate of change for each type of estuary habitat;
   - **(6)** selecting a balance of smaller and larger estuary habitat restoration projects; and
   - **(7)** ensuring equitable geographic distribution of projects funded under this chapter.
-- **(e)** Before the Council adopts a final or revised estuary habitat restoration strategy, the Secretary shall publish in the Federal Register a draft of the estuary habitat restoration strategy and provide an opportunity for public review and comment.
-- **(f)** Using data and information developed through project monitoring and management, and other relevant information, the Council may periodically review and update, as necessary, the estuary habitat restoration strategy.
+- **(e)** Public review and comment Before the Council adopts a final or revised estuary habitat restoration strategy, the Secretary shall publish in the Federal Register a draft of the estuary habitat restoration strategy and provide an opportunity for public review and comment.
+- **(f)** Periodic revision Using data and information developed through project monitoring and management, and other relevant information, the Council may periodically review and update, as necessary, the estuary habitat restoration strategy.
 
 ## Source Credit
 
 *([Pub. L. 106–457, title I, § 106](https://www.govinfo.gov/link/plaw/106/public/457), Nov. 7, 2000, [114 Stat. 1963](https://www.govinfo.gov/link/statute/114/1963).)*
+
+## Notes
+
+1 So in original. The comma probably should not appear.

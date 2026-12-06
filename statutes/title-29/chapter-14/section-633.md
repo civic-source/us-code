@@ -3,17 +3,22 @@ title: "Section 633 - Federal-State relationship"
 usc_title: 29
 usc_section: "633"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 633"
-generated_at: "2026-11-23T21:26:02.189Z"
+generated_at: "2026-12-06T16:16:17.650Z"
 status: "active"
 ---
 
 # § 633. Federal-State relationship
 
-- **(a)** Nothing in this chapter shall affect the jurisdiction of any agency of any State performing like functions with regard to discriminatory employment practices on account of age except that upon commencement of action under this chapter such action shall supersede any State action.
-- **(b)** In the case of an alleged unlawful practice occurring in a State which has a law prohibiting discrimination in employment because of age and establishing or authorizing a State authority to grant or seek relief from such discriminatory practice, no suit may be brought under section 626 of this title before the expiration of sixty days after proceedings have been commenced under the State law, unless such proceedings have been earlier terminated: Provided , That such sixty-day period shall be extended to one hundred and twenty days during the first year after the effective date of such State law. If any requirement for the commencement of such proceedings is imposed by a State authority other than a requirement of the filing of a written and signed statement of the facts upon which the proceeding is based, the proceeding shall be deemed to have been commenced for the purposes of this subsection at the time such statement is sent by registered mail to the appropriate State authority.
+- **(a)** Federal action superseding State action Nothing in this chapter shall affect the jurisdiction of any agency of any State performing like functions with regard to discriminatory employment practices on account of age except that upon commencement of action under this chapter such action shall supersede any State action.
+- **(b)** Limitation of Federal action upon commencement of State proceedings In the case of an alleged unlawful practice occurring in a State which has a law prohibiting discrimination in employment because of age and establishing or authorizing a State authority to grant or seek relief from such discriminatory practice, no suit may be brought under section 626 of this title before the expiration of sixty days after proceedings have been commenced under the State law, unless such proceedings have been earlier terminated: Provided, That such sixty-day period shall be extended to one hundred and twenty days during the first year after the effective date of such State law. If any requirement for the commencement of such proceedings is imposed by a State authority other than a requirement of the filing of a written and signed statement of the facts upon which the proceeding is based, the proceeding shall be deemed to have been commenced for the purposes of this subsection at the time such statement is sent by registered mail to the appropriate State authority.
 
 ## Source Credit
 
 *([Pub. L. 90–202, § 14](https://www.govinfo.gov/link/plaw/90/public/202), Dec. 15, 1967, [81 Stat. 607](https://www.govinfo.gov/link/statute/81/607).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Functions vested by this section in Secretary of Labor or Civil Service Commission transferred to Equal Employment Opportunity Commission by Reorg. Plan No. 1 of 1978, § 2, 43 F.R. 19807, 92 Stat. 3781, set out in the Appendix to Title 5, Government Organization and Employees, effective Jan. 1, 1979, as provided by section 1–101 of Ex. Ord. No. 12106, Dec. 28, 1978, 44 F.R. 1053.

@@ -3,9 +3,9 @@ title: "Section 102 - Assessment work on contiguous oil lands, located as claims
 usc_title: 30
 usc_section: "102"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 102"
-generated_at: "2026-11-23T21:26:00.365Z"
+generated_at: "2026-12-06T16:16:16.063Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Where oil lands are located under the provisions of sections 21, 22 to 24, 26 to
 ## Source Credit
 
 *(Feb. 12, 1903, ch. 548, [32 Stat. 825](https://www.govinfo.gov/link/statute/32/825).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 21, 22 to 24, 26 to 28, 29, 30, 33 to 48, 50 to 52, 71 to 76 of this title and section 661 of title 43, referred to in text, were in the original “title thirty-two, chapter six, Revised Statutes of the United States”, consisting of R.S. §§ 2318 to 2352.

@@ -3,34 +3,28 @@ title: "Section 9102 - Duties"
 usc_title: 40
 usc_section: "9102"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 9102"
-generated_at: "2026-11-23T21:26:14.932Z"
+generated_at: "2026-12-06T16:16:32.316Z"
 status: "active"
 ---
 
 # § 9102. Duties
 
-- **(a)** The Commission of Fine Arts shall advise on—
+- **(a)** In General.— The Commission of Fine Arts shall advise on—
   - **(1)** the location of statues, fountains, and monuments in the public squares, streets, and parks in the District of Columbia;
   - **(2)** the selection of models for statues, fountains, and monuments erected under the authority of the Federal Government;
   - **(3)** the selection of artists to carry out clause (2); and
   - **(4)** questions of art generally when required to do so by the President or a committee of Congress.
-- **(b)** The officers required to decide the questions described in subsection (a)(1)–(3) shall request the Commission to provide the advice.
-- **(c)** This section does not apply to the Capitol Building and the Library of Congress buildings.
+- **(b)** Duty To Request Advice.— The officers required to decide the questions described in subsection (a)(1)–(3) shall request the Commission to provide the advice.
+- **(c)** Nonapplication.— This section does not apply to the Capitol Building and the Library of Congress buildings.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9102(a) | 40:104 (3d, 6th sentences). | May 17, 1910, ch. 243, § 1 (3d–6th sentences), 36 Stat. 371 . |
+| 9102(a) | 40:104 (3d, 6th sentences). | May 17, 1910, ch. 243, § 1 (3d–6th sentences), 36 Stat. 371. |
 | 9102(b) | 40:104 (4th sentence). |  |
 | 9102(c) | 40:104 (5th sentence). |  |
 
-
-In General
-
-Duty To Request Advice
-
-Nonapplication
 
 Historical and Revision Notes
 
@@ -47,3 +41,7 @@ May 17, 1910, ch. 243, § 1
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1232](https://www.govinfo.gov/link/statute/116/1232).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 9102(a) 40:104 (3d, 6th sentences). May 17, 1910, ch. 243, § 1 (3d–6th sentences), 36 Stat. 371. 9102(b) 40:104 (4th sentence). 9102(c) 40:104 (5th sentence). In subsection (b), the words “in each case” are omitted as unnecessary. The words “request the Commission to provide” are substituted for “call for” for clarity. In subsection (c), the words “buildings of the Library of Congress” are substituted for “building of the Library of Congress” for clarity because the Library of Congress comprises more than one building.

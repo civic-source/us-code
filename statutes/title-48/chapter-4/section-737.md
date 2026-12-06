@@ -3,9 +3,9 @@ title: "Section 737 - Privileges and immunities"
 usc_title: 48
 usc_section: "737"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 737"
-generated_at: "2026-11-23T21:26:37.971Z"
+generated_at: "2026-12-06T16:16:48.525Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The rights, privileges, and immunities of citizens of the United States shall be
 ## Source Credit
 
 *(Mar. 2, 1917, ch. 145, § 2, [39 Stat. 951](https://www.govinfo.gov/link/statute/39/951); Feb. 3, 1921, ch. 34, § 1, [41 Stat. 1096](https://www.govinfo.gov/link/statute/41/1096); Mar. 2, 1934, ch. 37, § 1, [48 Stat. 361](https://www.govinfo.gov/link/statute/48/361); Aug. 5, 1947, ch. 490, § 7, [61 Stat. 772](https://www.govinfo.gov/link/statute/61/772); July 3, 1950, ch. 446, § 5(1), [64 Stat. 320](https://www.govinfo.gov/link/statute/64/320).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1950—Act July 3, 1950, repealed all of section relating to bill of rights and restrictions except last paragraph. 1947—Act Aug. 5, 1947, inserted privileges and immunities provisions. 1934—Act Mar. 2, 1934, repealed so much of former provisions of twentieth paragraph of this section making it unlawful to import, manufacture, sell or give away, or to expose for sale or gift any intoxicating liquors. The penalty formerly contained in such paragraph, related only to violation of such provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1950 Amendment Amendment by act July 3, 1950, effective July 25, 1952, the date the Constitution of Puerto Rico became effective, see Effective Date of Repeal note set out under section 732 of this title.

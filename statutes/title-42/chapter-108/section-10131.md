@@ -3,9 +3,9 @@ title: "Section 10131 - Findings and purposes"
 usc_title: 42
 usc_section: "10131"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10131"
-generated_at: "2026-11-23T21:26:33.335Z"
+generated_at: "2026-12-06T16:16:45.677Z"
 status: "active"
 ---
 

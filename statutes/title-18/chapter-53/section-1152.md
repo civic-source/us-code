@@ -3,9 +3,9 @@ title: "Section 1152 - Laws governing"
 usc_title: 18
 usc_section: "1152"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1152"
-generated_at: "2026-11-23T21:25:44.047Z"
+generated_at: "2026-12-06T16:16:04.773Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Except as otherwise expressly provided by law, the general laws of the United St
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 757](https://www.govinfo.gov/link/statute/62/757).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 215, 217, 218 of title 25, U.S.C., 1940 ed., Indians (R.S. 2144, 2145, 2146; Feb. 18, 1875, ch. 80, §§ 1, 18 Stat. 318). Section consolidates said sections 217 and 218 of title 25, U.S.C., 1940 ed., Indians, and omits section 215 of said title as covered by the consolidation. See reviser’s note under section 1153 of this title as to effect of consolidation of sections 548 and 549 of title 18, U.S.C., 1940 ed. Minor changes were made in translations and phraseology.

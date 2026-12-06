@@ -3,9 +3,9 @@ title: "Section 1111 - Murder"
 usc_title: 18
 usc_section: "1111"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1111"
-generated_at: "2026-11-23T21:25:44.043Z"
+generated_at: "2026-12-06T16:16:04.770Z"
 status: "active"
 ---
 
@@ -26,3 +26,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 756](https://www.govinfo.gov/link/statute/62/756); [Pub. L. 98–473, title II, § 1004](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2138](https://www.govinfo.gov/link/statute/98/2138); [Pub. L. 99–646, § 87(c)(4)](https://www.govinfo.gov/link/plaw/99/public/646), Nov. 10, 1986, [100 Stat. 3623](https://www.govinfo.gov/link/statute/100/3623); [Pub. L. 99–654, § 3(a)(4)](https://www.govinfo.gov/link/plaw/99/public/654), Nov. 14, 1986, [100 Stat. 3663](https://www.govinfo.gov/link/statute/100/3663); [Pub. L. 100–690, title VII, § 7025](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4397](https://www.govinfo.gov/link/statute/102/4397); [Pub. L. 103–322, title VI, § 60003(a)(4)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1969](https://www.govinfo.gov/link/statute/108/1969); [Pub. L. 108–21, title I, § 102](https://www.govinfo.gov/link/plaw/108/public/21), Apr. 30, 2003, [117 Stat. 652](https://www.govinfo.gov/link/statute/117/652).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 452, 454, 567 (Mar. 4, 1909, ch. 321, §§ 273, 275, 330, 35 Stat. 1143, 1152). Section consolidates the punishment provision of sections 454 and 567 of title 18, U.S.C., 1940 ed., with section 452 of title 18, U.S.C., 1940 ed. The provision of said section 454 for the death penalty for first degree murder was consolidated with section 567 of said title 18, by adding the words “unless the jury qualifies its verdict by adding thereto ‘without capital punishment’ in which event he shall be sentenced to imprisonment for life”. The punishment for second degree murder was changed and the phrase “for any term of years or for life” was substituted for the words “not less than ten years and may be imprisoned for life”. This change conforms to a uniform policy of omitting the minimum punishment. Said section 567 was not included in section 2031 of this title since the rewritten punishment provision for rape removes the necessity for a qualified verdict. The special maritime and territorial jurisdiction provision was added in view of definitive section 7 of this title.
+Editorial Notes
+Amendments 2003—Subsec. (a). Pub. L. 108–21, § 102(1), inserted “child abuse,” after “or sexual abuse,” and “or perpetrated as part of a pattern or practice of assault or torture against a child or children;” after “robbery;”. Subsec. (c). Pub. L. 108–21, § 102(2), added subsec. (c). 1994—Subsec. (b). Pub. L. 103–322 amended second par. generally. Prior to amendment, second par. read as follows: “Whoever is guilty of murder in the first degree, shall suffer death unless the jury qualifies its verdict by adding thereto ‘without capital punishment’, in which event he shall be sentenced to imprisonment for life;”. 1988—Subsec. (a). Pub. L. 100–690 inserted a comma after “arson”. 1986—Subsec. (a). Pub. L. 99–646 and Pub. L. 99–654 amended subsec. (a) identically, substituting “aggravated sexual abuse or sexual abuse” for “, rape”. 1984—Subsec. (a). Pub. L. 98–473 inserted “escape, murder, kidnapping, treason, espionage, sabotage,” after “arson”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendments Amendments by Pub. L. 99–646 and Pub. L. 99–654 effective respectively 30 days after Nov. 10, 1986, and 30 days after Nov. 14, 1986, see section 87(e) of Pub. L. 99–646 and section 4 of Pub. L. 99–654, set out as an Effective Date note under section 2241 of this title.

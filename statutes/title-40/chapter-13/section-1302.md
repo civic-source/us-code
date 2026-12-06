@@ -3,9 +3,9 @@ title: "Section 1302 - Lease of buildings"
 usc_title: 40
 usc_section: "1302"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 1302"
-generated_at: "2026-11-23T21:26:14.839Z"
+generated_at: "2026-12-06T16:16:32.241Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Except as otherwise specifically provided by law, the leasing of buildings and p
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1302 | 40:303b. | June 30, 1932, ch. 314, § 321 , 47 Stat. 412 . |
+| 1302 | 40:303b. | June 30, 1932, ch. 314, § 321, 47 Stat. 412. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ June 30, 1932, ch. 314, § 321
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1131](https://www.govinfo.gov/link/statute/116/1131).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1302 40:303b. June 30, 1932, ch. 314, § 321, 47 Stat. 412. The words “On and after June 30, 1932” are omitted as obsolete.

@@ -3,17 +3,24 @@ title: "Section 7572 - Enforcement of standards"
 usc_title: 42
 usc_section: "7572"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7572"
-generated_at: "2026-11-23T21:26:33.126Z"
+generated_at: "2026-12-06T16:16:45.495Z"
 status: "active"
 ---
 
 # § 7572. Enforcement of standards
 
-- **(a)** The Secretary of Transportation, after consultation with the Administrator, shall prescribe regulations to insure compliance with all standards prescribed under section 7571 of this title by the Administrator. The regulations of the Secretary of Transportation shall include provisions making such standards applicable in the issuance, amendment, modification, suspension, or revocation of any certificate authorized by part A of subtitle VII of title 49 or the Department of Transportation Act. Such Secretary shall insure that all necessary inspections are accomplished, and, 1 1 So in original. The comma probably should not appear. may execute any power or duty vested in him by any other provision of law in the execution of all powers and duties vested in him under this section.
-- **(b)** In any action to amend, modify, suspend, or revoke a certificate in which violation of an emission standard prescribed under section 7571 of this title or of a regulation prescribed under subsection (a) is at issue, the certificate holder shall have the same notice and appeal rights as are prescribed for such holders in part A of subtitle VII of title 49 or the Department of Transportation Act, except that in any appeal to the National Transportation Safety Board, the Board may amend, modify, or revoke the order of the Secretary of Transportation only if it finds no violation of such standard or regulation and that such amendment, modification, or revocation is consistent with safety in air transportation.
+- **(a)** Regulations to insure compliance with standards The Secretary of Transportation, after consultation with the Administrator, shall prescribe regulations to insure compliance with all standards prescribed under section 7571 of this title by the Administrator. The regulations of the Secretary of Transportation shall include provisions making such standards applicable in the issuance, amendment, modification, suspension, or revocation of any certificate authorized by part A of subtitle VII of title 49 or the Department of Transportation Act. Such Secretary shall insure that all necessary inspections are accomplished, and,1 1 So in original. The comma probably should not appear. may execute any power or duty vested in him by any other provision of law in the execution of all powers and duties vested in him under this section.
+- **(b)** Notice and appeal rights In any action to amend, modify, suspend, or revoke a certificate in which violation of an emission standard prescribed under section 7571 of this title or of a regulation prescribed under subsection (a) is at issue, the certificate holder shall have the same notice and appeal rights as are prescribed for such holders in part A of subtitle VII of title 49 or the Department of Transportation Act, except that in any appeal to the National Transportation Safety Board, the Board may amend, modify, or revoke the order of the Secretary of Transportation only if it finds no violation of such standard or regulation and that such amendment, modification, or revocation is consistent with safety in air transportation.
 
 ## Source Credit
 
 *(July 14, 1955, ch. 360, title II, § 232, as added [Pub. L. 91–604, § 11(a)(1)](https://www.govinfo.gov/link/plaw/91/public/604), Dec. 31, 1970, [84 Stat. 1704](https://www.govinfo.gov/link/statute/84/1704).)*
+
+## Notes
+
+1 So in original. The comma probably should not appear.
+Editorial Notes
+References in Text The Department of Transportation Act, referred to in subsecs. (a) and (b), is Pub. L. 89–670, Oct. 15, 1966, 80 Stat. 931, which was classified principally to sections 1651 to 1660 of former Title 49, Transportation. The Act was repealed and the provisions thereof reenacted in Title 49, Transportation, by Pub. L. 97–449, Jan. 12, 1983, 96 Stat. 2413, and Pub. L. 103–272, July 5, 1994, 108 Stat. 745. The Act was also repealed by Pub. L. 104–287, § 7(5), Oct. 11, 1996, 110 Stat. 3400. For disposition of sections of former Title 49, see Table at the beginning of Title 49.
+Codification In subsecs. (a) and (b), “part A of subtitle VII of title 49” substituted for “the Federal Aviation Act [49 App. U.S.C. 1301 et seq.]” and “the Federal Aviation Act of 1958 [49 App. U.S.C. 1301 et seq.]” on authority of Pub. L. 103–272, § 6(b), July 5, 1994, 108 Stat. 1378, the first section of which enacted subtitles II, III, and V to X of Title 49, Transportation. Section was formerly classified to section 1857f–10 of this title.

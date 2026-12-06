@@ -3,9 +3,9 @@ title: "Section 5611 - Release of distillery before judgment"
 usc_title: 26
 usc_section: "5611"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5611"
-generated_at: "2026-11-23T21:26:06.732Z"
+generated_at: "2026-12-06T16:16:23.061Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any distillery or distilling apparatus seized on any premises qualified under th
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1404](https://www.govinfo.gov/link/statute/72/1404).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5611, act Aug. 16, 1954, ch. 736, 68A Stat. 685, related to penalty for using false weights and measures, prior to the general revision of this chapter by Pub. L. 85–859. See section 5603 of this title. Provisions similar to those comprising this section were contained in prior section 5624, act Aug. 16, 1954, ch. 736, 68A Stat. 688, prior to the general revision of this chapter by Pub. L. 85–859.

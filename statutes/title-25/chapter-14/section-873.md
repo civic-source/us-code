@@ -3,11 +3,16 @@ title: "Section 873 - Omitted"
 usc_title: 25
 usc_section: "873"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 873"
-generated_at: "2026-11-23T21:25:54.592Z"
+generated_at: "2026-12-06T16:16:10.072Z"
 status: "omitted"
 ---
 
 # § 873. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 85–395, § 3, May 9, 1958, 72 Stat. 106; Pub. L. 86–540, June 29, 1960, 74 Stat. 252, which related to payments to next of kin or legatees, minors, and persons under legal disability, was omitted from the Code as being of special and not general application.

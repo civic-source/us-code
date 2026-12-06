@@ -3,9 +3,9 @@ title: "Section 562 - Channel depths and dimensions defined"
 usc_title: 33
 usc_section: "562"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 562"
-generated_at: "2026-11-23T21:26:11.315Z"
+generated_at: "2026-12-06T16:16:27.318Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In the preparation of projects under this and subsequent river and harbor acts a
 ## Source Credit
 
 *(Mar. 4, 1915, ch. 142, § 5, [38 Stat. 1053](https://www.govinfo.gov/link/statute/38/1053); [Pub. L. 102–580, title II, § 224](https://www.govinfo.gov/link/plaw/102/public/580), Oct. 31, 1992, [106 Stat. 4837](https://www.govinfo.gov/link/statute/106/4837).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Codification Section is from act Mar. 4, 1915, popularly known as the “Rivers and Harbors Appropriation Act of 1915”.
+Prior Provisions Section superseded act Mar. 4, 1913, ch. 144, § 9, 37 Stat. 827, which read as follows: “In the preparation of projects under this and subsequent river and harbor acts, unless otherwise expressed, the channel depths referred to shall be understood to signify the depth at mean lower low water in tidal waters, and the mean depth during the month of lowest water in the navigation season in rivers and nontidal channels, and the channel dimensions specified shall be understood to admit of such increase at the entrances, bends, sidings, and turning places as may be necessary to allow of the free movement of boats.”
+Amendments 1992—Pub. L. 102–580 inserted “and after the project becomes operational” after “harbor acts”, “lower” after “depth at mean”, “, as defined by the Department of Commerce for nautical charts and tidal predictions,” after “water” wherever appearing, and “and after the project becomes operational” before “the channel dimensions”.

@@ -3,15 +3,15 @@ title: "Section 15301 - General pipeline jurisdiction"
 usc_title: 49
 usc_section: "15301"
 chapter: 153
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 15301"
-generated_at: "2026-11-23T21:26:40.697Z"
+generated_at: "2026-12-06T16:16:52.957Z"
 status: "active"
 ---
 
 # § 15301. General pipeline jurisdiction
 
-- **(a)** The Board has jurisdiction over transportation by pipeline, or by pipeline and railroad or water, when transporting a commodity other than water, gas, or oil. Jurisdiction under this subsection applies only to transportation in the United States between a place in—
+- **(a)** In General.— The Board has jurisdiction over transportation by pipeline, or by pipeline and railroad or water, when transporting a commodity other than water, gas, or oil. Jurisdiction under this subsection applies only to transportation in the United States between a place in—
   - **(1)** a State and a place in another State;
   - **(2)** the District of Columbia and another place in the District of Columbia;
   - **(3)** a State and a place in a territory or possession of the United States;
@@ -19,15 +19,16 @@ status: "active"
   - **(5)** a territory or possession of the United States and another place in the same territory or possession;
   - **(6)** the United States and another place in the United States through a foreign country; or
   - **(7)** the United States and a place in a foreign country.
-- **(b)** The Board does not have jurisdiction under subsection (a) over the transportation of property, or the receipt, delivery, storage, or handling of property, entirely in a State (other than the District of Columbia) and not transported between a place in the United States and a place in a foreign country except as otherwise provided in this part.
-- **(c)** This part does not affect the power of a State, in exercising its police power, to require reasonable intrastate transportation by carriers providing transportation subject to the jurisdiction of the Board under this chapter unless the State requirement is inconsistent with an order of the Board issued under this part or is prohibited under this part.
-
-In General
-
-No Jurisdiction Over Intrastate Transportation
-
-Protection of States Powers
+- **(b)** No Jurisdiction Over Intrastate Transportation.— The Board does not have jurisdiction under subsection (a) over the transportation of property, or the receipt, delivery, storage, or handling of property, entirely in a State (other than the District of Columbia) and not transported between a place in the United States and a place in a foreign country except as otherwise provided in this part.
+- **(c)** Protection of States Powers.— This part does not affect the power of a State, in exercising its police power, to require reasonable intrastate transportation by carriers providing transportation subject to the jurisdiction of the Board under this chapter unless the State requirement is inconsistent with an order of the Board issued under this part or is prohibited under this part.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 106(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 922](https://www.govinfo.gov/link/statute/109/922).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 10501 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

@@ -3,15 +3,15 @@ title: "Section 2402 - Membership of Commission"
 usc_title: 12
 usc_section: "2402"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2402"
-generated_at: "2026-11-23T21:25:37.100Z"
+generated_at: "2026-12-06T16:15:56.061Z"
 status: "active"
 ---
 
 # § 2402. Membership of Commission
 
-- **(a)** The Commission shall be composed of twenty-six members as follows:
+- **(a)** Composition The Commission shall be composed of twenty-six members as follows:
   - **(1)** the Chairman of the Board of Governors of the Federal Reserve System or his delegate;
   - **(2)** the Attorney General or his delegate;
   - **(3)** the Comptroller of the Currency or his delegate;
@@ -27,9 +27,14 @@ status: "active"
   - **(13)** five individuals, appointed by the President, from private life who are not affiliated with, do not represent and have no substantial interest in any banking, thrift, or other financial institution, including but not limited to credit unions, retailers, and insurance companies;
   - **(14)** the Comptroller General of the United States or his delegate; and
   - **(15)** the Director of the Office of Technology Assessment.
-- **(b)** The Chairperson shall be designated by the President at the time of his appointment from among the members of the Commission and such selection shall be by and with the advice and consent of the Senate unless the appointee holds an office to which he was appointed by and with the advice and consent of the Senate.
-- **(c)** A vacancy in the Commission shall be filled in the manner in which the original appointment was made.
+- **(b)** Designation of Chairperson The Chairperson shall be designated by the President at the time of his appointment from among the members of the Commission and such selection shall be by and with the advice and consent of the Senate unless the appointee holds an office to which he was appointed by and with the advice and consent of the Senate.
+- **(c)** Vacancies A vacancy in the Commission shall be filled in the manner in which the original appointment was made.
 
 ## Source Credit
 
 *([Pub. L. 93–495, title II, § 202](https://www.govinfo.gov/link/plaw/93/public/495), Oct. 28, 1974, [88 Stat. 1508](https://www.govinfo.gov/link/statute/88/1508).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions vested in Administrator of National Credit Union Administration transferred and vested in National Credit Union Administration Board pursuant to section 1752a of this title. Federal Home Loan Bank Board abolished and functions transferred, see sections 401 to 406 of Pub. L. 101–73, set out as a note under section 1437 of this title.

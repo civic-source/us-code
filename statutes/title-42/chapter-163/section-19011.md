@@ -3,16 +3,16 @@ title: "Section 19011 - Robert Noyce Teacher Scholarship program update"
 usc_title: 42
 usc_section: "19011"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19011"
-generated_at: "2026-11-23T21:26:33.862Z"
+generated_at: "2026-12-06T16:16:46.096Z"
 status: "active"
 ---
 
 # § 19011. Robert Noyce Teacher Scholarship program update
 
-- **(a)** It is the sense of Congress that over the next five years the Foundation should increase the number of scholarships awarded under the Robert Noyce Teacher Scholarship program established under section 1862n–1 of this title by 50 percent.
-- **(b)** To increase the diversity of participants, the Director shall support symposia, forums, conferences, and other activities to expand and enhance outreach to—
+- **(a)** Sense of Congress It is the sense of Congress that over the next five years the Foundation should increase the number of scholarships awarded under the Robert Noyce Teacher Scholarship program established under section 1862n–1 of this title by 50 percent.
+- **(b)** Outreach To increase the diversity of participants, the Director shall support symposia, forums, conferences, and other activities to expand and enhance outreach to—
   - **(1)** historically Black colleges and universities;
   - **(2)** Tribal Colleges or Universities;
   - **(3)** minority-serving institutions;

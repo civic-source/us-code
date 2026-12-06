@@ -3,9 +3,9 @@ title: "Section 426o - Great Lakes material disposal"
 usc_title: 33
 usc_section: "426o"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 426o"
-generated_at: "2026-11-23T21:26:11.303Z"
+generated_at: "2026-12-06T16:16:27.293Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In planning and implementing any navigation project (including maintenance there
 ## Source Credit
 
 *([Pub. L. 99–662, title XI, § 1154](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4256](https://www.govinfo.gov/link/statute/100/4256).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2201 of this title.

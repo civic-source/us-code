@@ -3,9 +3,9 @@ title: "Section 1208 - Conversion or dismissal"
 usc_title: 11
 usc_section: "1208"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1208"
-generated_at: "2026-11-23T21:25:34.965Z"
+generated_at: "2026-12-06T16:15:54.133Z"
 status: "active"
 ---
 
@@ -16,11 +16,11 @@ status: "active"
 - **(c)** On request of a party in interest, and after notice and a hearing, the court may dismiss a case under this chapter for cause, including—
   - **(1)** unreasonable delay, or gross mismanagement, by the debtor that is prejudicial to creditors;
   - **(2)** nonpayment of any fees and charges required under chapter 123 of title 28;
-  - **(3)** failure to file a plan timely under section 1221 of this title ;
+  - **(3)** failure to file a plan timely under section 1221 of this title;
   - **(4)** failure to commence making timely payments required by a confirmed plan;
   - **(5)** denial of confirmation of a plan under section 1225 of this title and denial of a request made for additional time for filing another plan or a modification of a plan;
   - **(6)** material default by the debtor with respect to a term of a confirmed plan;
-  - **(7)** revocation of the order of confirmation under section 1230 of this title , and denial of confirmation of a modified plan under section 1229 of this title ;
+  - **(7)** revocation of the order of confirmation under section 1230 of this title, and denial of confirmation of a modified plan under section 1229 of this title;
   - **(8)** termination of a confirmed plan by reason of the occurrence of a condition specified in the plan;
   - **(9)** continuing loss to or diminution of the estate and absence of a reasonable likelihood of rehabilitation; and
   - **(10)** failure of the debtor to pay any domestic support obligation that first becomes payable after the date of the filing of the petition.
@@ -30,3 +30,12 @@ status: "active"
 ## Source Credit
 
 *(Added and amended [Pub. L. 99–554, title II, § 255](https://www.govinfo.gov/link/plaw/99/public/554), title III, § 302(f), Oct. 27, 1986, [100 Stat. 3108](https://www.govinfo.gov/link/statute/100/3108), 3124; [Pub. L. 103–65, § 1](https://www.govinfo.gov/link/plaw/103/public/65), Aug. 6, 1993, [107 Stat. 311](https://www.govinfo.gov/link/statute/107/311); [Pub. L. 105–277, div. C, title I, § 149(a)](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–610](https://www.govinfo.gov/link/statute/112/2681); [Pub. L. 106–5, § 1(1)](https://www.govinfo.gov/link/plaw/106/public/5), (2), Mar. 30, 1999, [113 Stat. 9](https://www.govinfo.gov/link/statute/113/9); [Pub. L. 106–70, § 1](https://www.govinfo.gov/link/plaw/106/public/70), Oct. 9, 1999, [113 Stat. 1031](https://www.govinfo.gov/link/statute/113/1031); [Pub. L. 107–8, § 1](https://www.govinfo.gov/link/plaw/107/public/8), May 11, 2001, [115 Stat. 10](https://www.govinfo.gov/link/statute/115/10); [Pub. L. 107–17, § 1](https://www.govinfo.gov/link/plaw/107/public/17), June 26, 2001, [115 Stat. 151](https://www.govinfo.gov/link/statute/115/151); [Pub. L. 107–170, § 1](https://www.govinfo.gov/link/plaw/107/public/170), May 7, 2002, [116 Stat. 133](https://www.govinfo.gov/link/statute/116/133); [Pub. L. 107–171, title X, § 10814(a)](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 532](https://www.govinfo.gov/link/statute/116/532); [Pub. L. 107–377, § 2(a)](https://www.govinfo.gov/link/plaw/107/public/377), Dec. 19, 2002, [116 Stat. 3115](https://www.govinfo.gov/link/statute/116/3115); [Pub. L. 108–73, § 2(a)](https://www.govinfo.gov/link/plaw/108/public/73), Aug. 15, 2003, [117 Stat. 891](https://www.govinfo.gov/link/statute/117/891); [Pub. L. 108–369, § 2(a)](https://www.govinfo.gov/link/plaw/108/public/369), Oct. 25, 2004, [118 Stat. 1749](https://www.govinfo.gov/link/statute/118/1749); [Pub. L. 109–8, title II, § 213(2)](https://www.govinfo.gov/link/plaw/109/public/8), title X, § 1001(a)(1), (c), Apr. 20, 2005, [119 Stat. 52](https://www.govinfo.gov/link/statute/119/52), 185, 186.)*
+
+## Notes
+
+Editorial Notes
+Codification For repeal of section effective Oct. 1, 1998, and subsequent reenactment of section, see note set out preceding section 1201 of this title.
+Amendments 2005—Subsec. (c)(10). Pub. L. 109–8, § 213(2), added par. (10).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by section 213(2) of Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.
+Effective Dates Permanent reenactment of section effective July 1, 2005, see section 1001(a)(2) of Pub. L. 109–8, set out as a Repeal, Reenactment, and Termination of Chapter note under section 1201 of this title. For effective dates of section and amendments extending periods for which section was reenacted prior to permanent reenactment, see Effective Date and Effective Date of 1999, 2001, 2002, 2003, and 2004 Amendment notes set out under section 1201 of this title.

@@ -3,17 +3,22 @@ title: "Section 3206 - Statewide cultural assistance program"
 usc_title: 16
 usc_section: "3206"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3206"
-generated_at: "2026-11-23T21:25:51.965Z"
+generated_at: "2026-12-06T16:16:07.649Z"
 status: "active"
 ---
 
 # § 3206. Statewide cultural assistance program
 
-In furtherance of the national policy set forth in section 320101 of title 54 , and in furtherance of the need to protect and interpret for the public benefit cultural and archeological resources and objects of national significance relating to prehistoric and historic human use and occupation of lands and waters in Alaska, the Secretary may, upon the application of a Native Corporation or Native Group, provide advice, assistance, and technical expertise to the applicant in the preservation, display, and interpretation of cultural resources, without regard as to whether title to such resources is in the United States. Such assistance may include making available personnel to assist in the planning, design, and operation of buildings, facilities, and interpretive displays for the public and personnel to train individuals in the identification, recovery, preservation, demonstration, and management of cultural resources.
+In furtherance of the national policy set forth in section 320101 of title 54, and in furtherance of the need to protect and interpret for the public benefit cultural and archeological resources and objects of national significance relating to prehistoric and historic human use and occupation of lands and waters in Alaska, the Secretary may, upon the application of a Native Corporation or Native Group, provide advice, assistance, and technical expertise to the applicant in the preservation, display, and interpretation of cultural resources, without regard as to whether title to such resources is in the United States. Such assistance may include making available personnel to assist in the planning, design, and operation of buildings, facilities, and interpretive displays for the public and personnel to train individuals in the identification, recovery, preservation, demonstration, and management of cultural resources.
 
 
 ## Source Credit
 
 *([Pub. L. 96–487, title XIII, § 1318](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2486](https://www.govinfo.gov/link/statute/94/2486).)*
+
+## Notes
+
+Editorial Notes
+Codification In text, “section 320101 of title 54” substituted for “the first section of the Act entitled ‘An Act to provide for the preservation of historic American sites, buildings, objects, and antiquities of national significance, and for other purposes’, approved August 21, 1935 (49 Stat. 666)” on authority of Pub. L. 113–287, § 6(e), Dec. 19, 2014, 128 Stat. 3272, which Act enacted Title 54, National Park Service and Related Programs.

@@ -3,9 +3,9 @@ title: "Section 12318 - Reserves on active duty: duties; funding"
 usc_title: 10
 usc_section: "12318"
 chapter: 1209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12318"
-generated_at: "2026-11-23T21:25:33.045Z"
+generated_at: "2026-12-06T16:15:51.888Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–661, div. A, title IV, § 412(b)(1)](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 3861](https://www.govinfo.gov/link/statute/100/3861), § 686; renumbered § 12318 and amended [Pub. L. 103–337, div. A, title XVI](https://www.govinfo.gov/link/plaw/103/public/337), §§ 1662(e)(2), 1675(c)(9), Oct. 5, 1994, [108 Stat. 2992](https://www.govinfo.gov/link/statute/108/2992), 3017.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–337, § 1662(e)(2), renumbered section 686 of this title as this section. Pub. L. 103–337, § 1675(c)(9), substituted “12302 or 12304” for “673 or 673b” in subsecs. (a) and (b) and “12310” for “678” in subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

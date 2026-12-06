@@ -3,17 +3,25 @@ title: "Section 2484 - Applicability of preexisting laws and regulations"
 usc_title: 50
 usc_section: "2484"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2484"
-generated_at: "2026-11-23T21:26:38.979Z"
+generated_at: "2026-12-06T16:16:50.854Z"
 status: "active"
 ---
 
 # § 2484. Applicability of preexisting laws and regulations
 
-With respect to any facility, mission, or function of the Department of Energy that the Secretary of Energy transfers to the Administrator under section 2481 of this title , unless otherwise provided in this chapter, all provisions of law and regulations in effect immediately before the date of the transfer that are applicable to such facility, mission, or function shall continue to apply to the corresponding functions of the Administration.
+With respect to any facility, mission, or function of the Department of Energy that the Secretary of Energy transfers to the Administrator under section 2481 of this title, unless otherwise provided in this chapter, all provisions of law and regulations in effect immediately before the date of the transfer that are applicable to such facility, mission, or function shall continue to apply to the corresponding functions of the Administration.
 
 
 ## Source Credit
 
 *([Pub. L. 106–65, div. C, title XXXII, § 3296](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 971](https://www.govinfo.gov/link/statute/113/971); [Pub. L. 112–239, div. C, title XXXI, § 3132(b)(2)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2186](https://www.govinfo.gov/link/statute/126/2186).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title XXXII of div. C of Pub. L. 106–65, Oct. 5, 1999, 113 Stat. 953, which is classified principally to this chapter. For effective date of this chapter, see section 3299 of Pub. L. 106–65, set out as an Effective Date note under section 2401 of this title. For complete classification of title XXXII to the Code, see Short Title note set out under section 2401 of this title and Tables.
+Amendments 2013—Pub. L. 112–239 amended section generally. Prior to amendment, text read as follows: “Unless otherwise provided in this chapter, all provisions of law and regulations in effect immediately before the effective date of this chapter that are applicable to functions of the Department of Energy specified in section 2481 of this title shall continue to apply to the corresponding functions of the Administration.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 1, 2000, see section 3299 of Pub. L. 106–65, set out as a note under section 2401 of this title.

@@ -3,9 +3,9 @@ title: "Section 3691 - Change of program"
 usc_title: 38
 usc_section: "3691"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3691"
-generated_at: "2026-11-23T21:26:16.765Z"
+generated_at: "2026-12-06T16:16:31.647Z"
 status: "active"
 ---
 
@@ -28,3 +28,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 92–540, title III, § 316(2)](https://www.govinfo.gov/link/plaw/92/public/540), Oct. 24, 1972, [86 Stat. 1089](https://www.govinfo.gov/link/statute/86/1089), § 1791; amended [Pub. L. 94–502, title V, § 513(a)(20)](https://www.govinfo.gov/link/plaw/94/public/502), Oct. 15, 1976, [90 Stat. 2403](https://www.govinfo.gov/link/statute/90/2403); [Pub. L. 101–237, title IV, § 423(b)(1)(A)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); [Pub. L. 101–366, title II, § 208(a)](https://www.govinfo.gov/link/plaw/101/public/366), Aug. 15, 1990, [104 Stat. 443](https://www.govinfo.gov/link/statute/104/443); renumbered § 3691, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 102–568, title III, § 317](https://www.govinfo.gov/link/plaw/102/public/568), Oct. 29, 1992, [106 Stat. 4334](https://www.govinfo.gov/link/statute/106/4334); [Pub. L. 110–389, title III, § 324](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4168](https://www.govinfo.gov/link/statute/122/4168).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those comprising this section were contained in former section 1672, as added by Pub. L. 89–358, § 2, Mar. 3, 1966, 80 Stat. 15; and former section 1722, Pub. L. 85–857, Sept. 2, 1958, 72 Stat. 1196, prior to repeal by sections 401(6) and 402(2) of Pub. L. 92–540, respectively.
+Amendments 2008—Subsec. (d). Pub. L. 110–389 designated existing provisions as par. (1), redesignated former pars. (1) to (4) as subpars. (A) to (D) of par. (1), respectively, and added subpar. (E) of par. (1) and par. (2). 1992—Subsec. (d). Pub. L. 102–568 amended subsec. (d) generally. Prior to amendment, subsec. (d) read as follows: “As used in this section the term ‘change of program of education’ shall not be deemed to include a change from the pursuit of one program to pursuit of another where the first program is prerequisite to, or generally required for, entrance into pursuit of the second.” 1991—Pub. L. 102–83 renumbered section 1791 of this title as this section. 1990—Subsec. (b). Pub. L. 101–366 substituted “The Secretary, in accordance with procedures that the Secretary may establish, may approve a change other than a change under subsection (a) of this section” for “The Secretary may approve one additional change”. 1989—Subsecs. (b), (c). Pub. L. 101–237 substituted “Secretary” for “Administrator” wherever appearing. 1976—Subsec. (a). Pub. L. 94–502 substituted “the veteran’s or person’s” for “his” in three places. Subsec. (b). Pub. L. 94–502 substituted “if the Administrator finds” for “if he finds” and “the veteran’s or person’s” for “his” wherever appearing. Subsec. (c). Pub. L. 94–502 substituted “if the Administrator finds” for “if he finds”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–366, title II, § 208(b), Aug. 15, 1990, 104 Stat. 443, provided that: “The amendment made by subsection (a) [amending this section] shall take effect on June 1, 1991.”
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–502 effective Oct. 15, 1976, see section 703(b) of Pub. L. 94–502, set out as an Effective Date note under section 3693 of this title.

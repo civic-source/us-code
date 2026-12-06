@@ -3,35 +3,35 @@ title: "Section 5388 - Designation of wines"
 usc_title: 26
 usc_section: "5388"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5388"
-generated_at: "2026-11-23T21:26:06.723Z"
+generated_at: "2026-12-06T16:16:23.053Z"
 status: "active"
 ---
 
 # § 5388. Designation of wines
 
-- **(a)** Standard wines may be removed from premises subject to the provisions of this subchapter and be marked, transported, and sold under their proper designation as to kind and origin, or, if there is no such designation known to the trade or consumers, then under a truthful and adequate statement of composition.
-- **(b)** Wines other than standard wines may be removed for consumption or sale and be marked, transported, or sold only under such designation as to kind and origin as adequately describes the true composition of such products and as adequately distinguish them from standard wines, as regulations prescribed by the Secretary shall provide.
-- **(c)**
-  - **(1)** Semi-generic designations may be used to designate wines of an origin other than that indicated by such name only if—
+- **(a)** Standard wines Standard wines may be removed from premises subject to the provisions of this subchapter and be marked, transported, and sold under their proper designation as to kind and origin, or, if there is no such designation known to the trade or consumers, then under a truthful and adequate statement of composition.
+- **(b)** Other wines Wines other than standard wines may be removed for consumption or sale and be marked, transported, or sold only under such designation as to kind and origin as adequately describes the true composition of such products and as adequately distinguish them from standard wines, as regulations prescribed by the Secretary shall provide.
+- **(c)** Use of semi-generic designations
+  - **(1)** In general Semi-generic designations may be used to designate wines of an origin other than that indicated by such name only if—
     - **(A)** there appears in direct conjunction therewith an appropriate appellation of origin disclosing the true place of origin of the wine, and
     - **(B)** the wine so designated conforms to the standard of identity, if any, for such wine contained in the regulations under this section or, if there is no such standard, to the trade understanding of such class or type.
-  - **(2)**
-    - **(A)** Except as provided in subparagraph (B), a name of geographic significance, which is also the designation of a class or type of wine, shall be deemed to have become semi-generic only if so found by the Secretary.
-    - **(B)** The following names shall be treated as semi-generic: Angelica, Burgundy, Claret, Chablis, Champagne, Chianti, Malaga, Marsala, Madeira, Moselle, Port, Rhine Wine or Hock, Sauterne, Haut Sauterne, Sherry, Tokay.
-  - **(3)**
-    - **(A)** In the case of any wine to which this paragraph applies—
+  - **(2)** Determination of whether name is semi-­generic
+    - **(A)** In general Except as provided in subparagraph (B), a name of geographic significance, which is also the designation of a class or type of wine, shall be deemed to have become semi-generic only if so found by the Secretary.
+    - **(B)** Certain names treated as semi-generic The following names shall be treated as semi-generic: Angelica, Burgundy, Claret, Chablis, Champagne, Chianti, Malaga, Marsala, Madeira, Moselle, Port, Rhine Wine or Hock, Sauterne, Haut Sauterne, Sherry, Tokay.
+  - **(3)** Special rule for use of certain semi-generic designations
+    - **(A)** In general In the case of any wine to which this paragraph applies—
       - **(i)** paragraph (1) shall not apply,
       - **(ii)** in the case of wine of the European Community, designations referred to in subparagraph (C)(i) may be used for such wine only if the requirement of subparagraph (B)(ii) is met, and
       - **(iii)** in the case any other wine bearing a brand name, or brand name and fanciful name, semi-generic designations may be used for such wine only if the requirements of clauses (i), (ii), and (iii) of subparagraph (B) are met.
-    - **(B)**
+    - **(B)** Requirements
       - **(i)** The requirement of this clause is met if there appears in direct conjunction with the semi-generic designation an appropriate appellation of origin disclosing the origin of the wine.
       - **(ii)** The requirement of this clause is met if the wine conforms to the standard of identity, if any, for such wine contained in the regulations under this section or, if there is no such standard, to the trade understanding of such class or type.
-      - **(iii)** The requirement of this clause is met if the person, or its successor in interest, using the semi-generic designation held a Certificate of Label Approval or Certificate of Exemption from Label Approval issued by the Secretary for a wine label bearing such brand name, or brand name and fanciful name, before March 10, 2006 , on which such semi-generic designation appeared.
-    - **(C)**
-      - **(i)** Except as provided in clause (ii), this paragraph shall apply to any grape wine which is designated as Burgundy, Claret, Chablis, Champagne, Chianti, Malaga, Marsala, Madeira, Moselle, Port, Retsina, Rhine Wine or Hock, Sauterne, Haut Sauterne, Sherry, or Tokay.
-      - **(ii)** This paragraph shall not apply to wine which—
+      - **(iii)** The requirement of this clause is met if the person, or its successor in interest, using the semi-generic designation held a Certificate of Label Approval or Certificate of Exemption from Label Approval issued by the Secretary for a wine label bearing such brand name, or brand name and fanciful name, before March 10, 2006, on which such semi-generic designation appeared.
+    - **(C)** Wines to which paragraph applies
+      - **(i)** In general Except as provided in clause (ii), this paragraph shall apply to any grape wine which is designated as Burgundy, Claret, Chablis, Champagne, Chianti, Malaga, Marsala, Madeira, Moselle, Port, Retsina, Rhine Wine or Hock, Sauterne, Haut Sauterne, Sherry, or Tokay.
+      - **(ii)** Exception This paragraph shall not apply to wine which—
         - **(I)** contains less than 7 percent or more than 24 percent alcohol by volume,
         - **(II)** is intended for sale outside the United States, or
         - **(III)** does not bear a brand name.
@@ -39,3 +39,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1387](https://www.govinfo.gov/link/statute/72/1387); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 105–34, title IX, § 910(a)](https://www.govinfo.gov/link/plaw/105/public/34), Aug. 5, 1997, [111 Stat. 877](https://www.govinfo.gov/link/statute/111/877); [Pub. L. 109–432, div. A, title IV, § 422(a)](https://www.govinfo.gov/link/plaw/109/public/432), Dec. 20, 2006, [120 Stat. 2972](https://www.govinfo.gov/link/statute/120/2972).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5388, act Aug. 16, 1954, ch. 736, 68A Stat. 672, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 2006—Subsec. (c)(3). Pub. L. 109–432 added par. (3). 1997—Subsec. (c). Pub. L. 105–34 added subsec. (c). 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Pub. L. 109–432, div. A, title IV, § 422(b), Dec. 20, 2006, 120 Stat. 2973, provided that: “The amendments made by this section [amending this section] shall apply to wine imported or bottled in the United States on or after the date of enactment of this Act [Dec. 20, 2006].”
+Effective Date of 1997 Amendment Pub. L. 105–34, title IX, § 910(b), Aug. 5, 1997, 111 Stat. 877, provided that: “The amendment made by this section [amending this section] shall take effect on the date of the enactment of this Act [Aug. 5, 1997].”

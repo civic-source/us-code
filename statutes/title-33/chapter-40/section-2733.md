@@ -3,15 +3,15 @@ title: "Section 2733 - Bligh Reef light"
 usc_title: 33
 usc_section: "2733"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2733"
-generated_at: "2026-11-23T21:26:11.467Z"
+generated_at: "2026-12-06T16:16:27.583Z"
 status: "active"
 ---
 
 # § 2733. Bligh Reef light
 
-The Secretary of Transportation shall within one year after August 18, 1990 , install and ensure operation of an automated navigation light on or adjacent to Bligh Reef in Prince William Sound, Alaska, of sufficient power and height to provide long-range warning of the location of Bligh Reef.
+The Secretary of Transportation shall within one year after August 18, 1990, install and ensure operation of an automated navigation light on or adjacent to Bligh Reef in Prince William Sound, Alaska, of sufficient power and height to provide long-range warning of the location of Bligh Reef.
 
 
 ## Source Credit

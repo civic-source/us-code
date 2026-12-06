@@ -3,17 +3,24 @@ title: "Section 18726 - Savings provision"
 usc_title: 42
 usc_section: "18726"
 chapter: 162
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18726"
-generated_at: "2026-11-23T21:26:33.839Z"
+generated_at: "2026-12-06T16:16:46.076Z"
 status: "active"
 ---
 
 # § 18726. Savings provision
 
-Nothing in this part affects the authority, existing on the day before November 15, 2021 , of any other Federal department or agency, including the authority provided to the Secretary of Homeland Security and the Director of the Cybersecurity and Infrastructure Security Agency in title XXII of the Homeland Security Act of 2002 ( 6 U.S.C. 651 et seq.).
+Nothing in this part affects the authority, existing on the day before November 15, 2021, of any other Federal department or agency, including the authority provided to the Secretary of Homeland Security and the Director of the Cybersecurity and Infrastructure Security Agency in title XXII of the Homeland Security Act of 2002 (6 U.S.C. 651 et seq.).
 
 
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title I, § 40127](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 957](https://www.govinfo.gov/link/statute/135/957).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Homeland Security Act of 2002, referred to in text, is Pub. L. 107–296, Nov. 25, 2002, 116 Stat. 2135. Title XXII of the Act is classified generally to subchapter XVIII (§651 et seq.) of chapter 1 of Title 6, Domestic Security. For complete classification of this Act to the Code, see Short Title note set out under section 101 of Title 6 and Tables.
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

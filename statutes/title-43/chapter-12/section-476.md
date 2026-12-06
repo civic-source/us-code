@@ -1,13 +1,17 @@
 ---
-title: "Section 476 - Repealed. Dec. 16, 1930, ch. 14, § 1 , 46 Stat. 1029"
+title: "Section 476 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1029"
 usc_title: 43
 usc_section: "476"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 476"
-generated_at: "2026-11-23T21:26:19.783Z"
+generated_at: "2026-12-06T16:16:34.909Z"
 status: "repealed"
 ---
 
-# § 476. Repealed. Dec. 16, 1930, ch. 14, § 1 , 46 Stat. 1029
+# § 476. Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1029
 
+
+## Notes
+
+Section, act June 17, 1902, ch. 1093, § 5, 32 Stat. 389, provided for payment of construction charges to register and receiver of local land office.

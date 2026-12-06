@@ -3,9 +3,9 @@ title: "Section 2054 - Audit"
 usc_title: 38
 usc_section: "2054"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2054"
-generated_at: "2026-11-23T21:26:16.692Z"
+generated_at: "2026-12-06T16:16:31.547Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–368, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3345](https://www.govinfo.gov/link/statute/112/3345), § 3775; amended [Pub. L. 106–117, title VII, § 712](https://www.govinfo.gov/link/plaw/106/public/117), Nov. 30, 1999, [113 Stat. 1584](https://www.govinfo.gov/link/statute/113/1584); renumbered § 2054, [Pub. L. 107–95, § 5(d)(1)](https://www.govinfo.gov/link/plaw/107/public/95), Dec. 21, 2001, [115 Stat. 918](https://www.govinfo.gov/link/statute/115/918).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2001—Pub. L. 107–95 renumbered section 3775 of this title as this section. 1999—Pub. L. 106–117 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1998, see section 602(f) of Pub. L. 105–368, set out as an Effective Date of 1998 Amendment note under section 2106 of this title.

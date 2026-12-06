@@ -3,9 +3,9 @@ title: "Section 12741 - Authority"
 usc_title: 42
 usc_section: "12741"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12741"
-generated_at: "2026-11-23T21:26:33.545Z"
+generated_at: "2026-12-06T16:16:45.834Z"
 status: "active"
 ---
 

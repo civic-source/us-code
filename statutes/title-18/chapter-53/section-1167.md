@@ -3,9 +3,9 @@ title: "Section 1167 - Theft from gaming establishments on Indian lands"
 usc_title: 18
 usc_section: "1167"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1167"
-generated_at: "2026-11-23T21:25:44.050Z"
+generated_at: "2026-12-06T16:16:04.776Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–497, § 23](https://www.govinfo.gov/link/plaw/100/public/497), Oct. 17, 1988, [102 Stat. 2487](https://www.govinfo.gov/link/statute/102/2487); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(S)](https://www.govinfo.gov/link/plaw/103/public/322), (U), Sept. 13, 1994, [108 Stat. 2148](https://www.govinfo.gov/link/statute/108/2148).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322, § 330016(1)(S), substituted “fined under this title” for “fined not more than $100,000”. Subsec. (b). Pub. L. 103–322, § 330016(1)(U), substituted “fined under this title” for “fined not more than $250,000”.

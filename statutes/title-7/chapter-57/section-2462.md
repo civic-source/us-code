@@ -3,9 +3,9 @@ title: "Section 2462 - Civil action against Secretary"
 usc_title: 7
 usc_section: "2462"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2462"
-generated_at: "2026-11-23T21:25:28.299Z"
+generated_at: "2026-12-06T16:15:46.351Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ An applicant dissatisfied with a decision under section 2443 or 2501 of this tit
 ## Source Credit
 
 *([Pub. L. 91–577, title II, § 72](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1550](https://www.govinfo.gov/link/statute/84/1550); [Pub. L. 103–349, § 13(k)](https://www.govinfo.gov/link/plaw/103/public/349), Oct. 6, 1994, [108 Stat. 3143](https://www.govinfo.gov/link/statute/108/3143).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–349, which directed that the second sentence be amended by substituting “the variety as specified in the application” for “his variety as specified in his application”, was executed by making the substitution in the third sentence, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

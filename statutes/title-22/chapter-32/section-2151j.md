@@ -1,13 +1,17 @@
 ---
-title: "Section 2151j - Repealed. Pub. L. 93–559, § 30(b) , Dec. 30, 1974 , 88 Stat. 1804"
+title: "Section 2151j - Repealed. Pub. L. 93–559, § 30(b), Dec. 30, 1974, 88 Stat. 1804"
 usc_title: 22
 usc_section: "2151j"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2151j"
-generated_at: "2026-11-23T21:25:58.436Z"
+generated_at: "2026-12-06T16:16:13.873Z"
 status: "repealed"
 ---
 
-# § 2151j. Repealed. Pub. L. 93–559, § 30(b) , Dec. 30, 1974 , 88 Stat. 1804
+# § 2151j. Repealed. Pub. L. 93–559, § 30(b), Dec. 30, 1974, 88 Stat. 1804
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. I, § 112, as added Pub. L. 93–189, § 2(3), Dec. 17, 1973, 87 Stat. 716, related to police training prohibition. See section 2420 of this title.

@@ -3,9 +3,9 @@ title: "Section 2252 - Notice"
 usc_title: 28
 usc_section: "2252"
 chapter: 153
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2252"
-generated_at: "2026-11-23T21:26:01.121Z"
+generated_at: "2026-12-06T16:16:16.894Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Prior to the hearing of a habeas corpus proceeding in behalf of a person in cust
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 967](https://www.govinfo.gov/link/statute/62/967).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 462 (R.S. § 762). Section 462 of title 28, U.S.C., 1940 ed., was limited to alien prisoners described in section 453 of title 28, U.S.C., 1940 ed. The revised section extends to all cases of all prisoners under State custody or authority, leaving it to the justice or judge to prescribe the notice to State officers, to specify the officer served, and to satisfy himself that such notice has been given. Provision for making due proof of such service was omitted as unnecessary. The sheriff’s or marshal’s return is sufficient. Changes were made in phraseology.

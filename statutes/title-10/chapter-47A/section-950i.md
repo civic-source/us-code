@@ -3,17 +3,17 @@ title: "Section 950i - Execution of sentence; suspension of sentence"
 usc_title: 10
 usc_section: "950i"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 950i"
-generated_at: "2026-11-23T21:25:32.364Z"
+generated_at: "2026-12-06T16:15:50.676Z"
 status: "active"
 ---
 
 # § 950i. Execution of sentence; suspension of sentence
 
-- **(a)** The Secretary of Defense is authorized to carry out a sentence imposed by a military commission under this chapter in accordance with such procedures as the Secretary may prescribe.
-- **(b)** If the sentence of a military commission under this chapter extends to death, that part of the sentence providing for death may not be executed until approved by the President. In such a case, the President may commute, remit, or suspend the sentence, or any part thereof, as he sees fit.
-- **(c)**
+- **(a)** In General.— The Secretary of Defense is authorized to carry out a sentence imposed by a military commission under this chapter in accordance with such procedures as the Secretary may prescribe.
+- **(b)** Execution of Sentence of Death Only Upon Approval by the President.— If the sentence of a military commission under this chapter extends to death, that part of the sentence providing for death may not be executed until approved by the President. In such a case, the President may commute, remit, or suspend the sentence, or any part thereof, as he sees fit.
+- **(c)** Execution of Sentence of Death Only Upon Final Judgment of Legality of Proceedings.—
   - **(1)** If the sentence of a military commission under this chapter extends to death, the sentence may not be executed until there is a final judgment as to the legality of the proceedings (and with respect to death, approval under subsection (b)).
   - **(2)** A judgment as to legality of proceedings is final for purposes of paragraph (1) when review is completed in accordance with the judgment of the United States Court of Military Commission Review and—
     - **(A)** the time for the accused to file a petition for review by the United States Court of Appeals for the District of Columbia Circuit has expired, the accused has not filed a timely petition for such review, and the case is not otherwise under review by the Court of Appeals; or
@@ -21,16 +21,13 @@ status: "active"
       - **(i)** a petition for a writ of certiorari is not timely filed;
       - **(ii)** such a petition is denied by the Supreme Court; or
       - **(iii)** review is otherwise completed in accordance with the judgment of the Supreme Court.
-- **(d)** The Secretary of the Defense, or the convening authority acting on the case (if other than the Secretary), may suspend the execution of any sentence or part thereof in the case, except a sentence of death.
-
-In General
-
-Execution of Sentence of Death Only Upon Approval by the President
-
-Execution of Sentence of Death Only Upon Final Judgment of Legality of Proceedings
-
-Suspension of Sentence
+- **(d)** Suspension of Sentence.— The Secretary of the Defense, or the convening authority acting on the case (if other than the Secretary), may suspend the execution of any sentence or part thereof in the case, except a sentence of death.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–84, div. A, title XVIII, § 1802](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2605](https://www.govinfo.gov/link/statute/123/2605).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 950i, added Pub. L. 109–366, § 3(a)(1), Oct. 17, 2006, 120 Stat. 2623, related to execution of sentence, procedures for execution of sentence of death, and suspension of sentence prior to the general amendment of this chapter by Pub. L. 111–84.

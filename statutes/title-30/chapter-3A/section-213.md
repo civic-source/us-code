@@ -3,9 +3,9 @@ title: "Section 213 - Royalties for use of deposits of silica, limestone, or oth
 usc_title: 30
 usc_section: "213"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 213"
-generated_at: "2026-11-23T21:26:00.374Z"
+generated_at: "2026-12-06T16:16:16.076Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any lease to develop and extract phosphates, phosphate rock, and associated or r
 ## Source Credit
 
 *(Feb. 25, 1920, ch. 85, § 11, [41 Stat. 440](https://www.govinfo.gov/link/statute/41/440); June 3, 1948, ch. 379, § 4, [62 Stat. 291](https://www.govinfo.gov/link/statute/62/291).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1948—Act June 3, 1948, amended section generally, omitting provision relating to royalties and annual rents, and inserting provisions relating to use of deposits of silica, limestone or other rock embraced in the lease upon the payment of a suitable royalty.

@@ -3,35 +3,25 @@ title: "Section 1713 - Procurement data"
 usc_title: 41
 usc_section: "1713"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 1713"
-generated_at: "2026-11-23T21:26:18.793Z"
+generated_at: "2026-12-06T16:16:34.038Z"
 status: "active"
 ---
 
 # § 1713. Procurement data
 
-- **(a)** In this section:
-  - **(1)** The term “qualified HUBZone small business concern” has the meaning given that term in section 31(b) of the Small Business Act.
-  - **(2)** The term “small business concern owned and controlled by socially and economically disadvantaged individuals” has the meaning given that term in section 8(d) of the Small Business Act ( 15 U.S.C. 637(d) ).
-  - **(3)** The term “small business concern owned and controlled by women” has the meaning given that term in section 8(d) of the Small Business Act ( 15 U.S.C. 637(d) ) and section 204 of the Women’s Business Ownership Act of 1988 ( Public Law 100–533 , 102 Stat. 2692 ).
-- **(b)** Each Federal agency shall report to the Office of Federal Procurement Policy the number of qualified HUBZone small business concerns, the number of small businesses owned and controlled by women, and the number of small business concerns owned and controlled by socially and economically disadvantaged individuals, by gender, that are first time recipients of contracts from the agency. The Office shall take appropriate action to ascertain, for each fiscal year, the number of those small businesses that have newly entered the Federal market.
+- **(a)** Definitions.— In this section:
+  - **(1)** Qualified hubzone small business concern.— The term “qualified HUBZone small business concern” has the meaning given that term in section 31(b) of the Small Business Act.
+  - **(2)** Small business concern owned and controlled by socially and economically disadvantaged individuals.— The term “small business concern owned and controlled by socially and economically disadvantaged individuals” has the meaning given that term in section 8(d) of the Small Business Act (15 U.S.C. 637(d)).
+  - **(3)** Small business concern owned and controlled by women.— The term “small business concern owned and controlled by women” has the meaning given that term in section 8(d) of the Small Business Act (15 U.S.C. 637(d)) and section 204 of the Women’s Business Ownership Act of 1988 (Public Law 100–533, 102 Stat. 2692).
+- **(b)** Reporting.— Each Federal agency shall report to the Office of Federal Procurement Policy the number of qualified HUBZone small business concerns, the number of small businesses owned and controlled by women, and the number of small business concerns owned and controlled by socially and economically disadvantaged individuals, by gender, that are first time recipients of contracts from the agency. The Office shall take appropriate action to ascertain, for each fiscal year, the number of those small businesses that have newly entered the Federal market.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1713(a) | 41:417a(b). | Pub. L. 100–533, title V, § 502 , Oct. 25, 1988 , 102 Stat. 2697 ; Pub. L. 105–135, title VI, § 604(f)(2) , Dec. 2, 1997 , 111 Stat. 2634 . |
+| 1713(a) | 41:417a(b). | Pub. L. 100–533, title V, § 502, Oct. 25, 1988, 102 Stat. 2697; Pub. L. 105–135, title VI, § 604(f)(2), Dec. 2, 1997, 111 Stat. 2634. |
 | 1713(b) | 41:417a(a). |  |
 
-
-Definitions
-
-Qualified hubzone small business concern
-
-Small business concern owned and controlled by socially and economically disadvantaged individuals
-
-Small business concern owned and controlled by women
-
-Reporting
 
 Historical and Revision Notes
 
@@ -54,3 +44,12 @@ Dec. 2, 1997
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3719](https://www.govinfo.gov/link/statute/124/3719); [Pub. L. 115–91, div. A, title XVII, § 1701(a)(4)(F)(ii)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1796](https://www.govinfo.gov/link/statute/131/1796).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1713(a) 41:417a(b). Pub. L. 100–533, title V, § 502, Oct. 25, 1988, 102 Stat. 2697; Pub. L. 105–135, title VI, § 604(f)(2), Dec. 2, 1997, 111 Stat. 2634. 1713(b) 41:417a(a). In subsection (b), the words “socially and economically disadvantaged individuals” are substituted for “socially and economically disadvantaged businesses” for consistency with the term set out in subsection (a).
+Editorial Notes
+References in Text Section 31(b) of the Small Business Act, referred to in subsec. (a)(1), is classified to section 657a(b) of Title 15, Commerce and Trade. Section 204 of the Women’s Business Ownership Act of 1988, referred to in subsec. (a)(3), is section 204 of Pub. L. 100–533, which is set out as a note under section 637 of Title 15, Commerce and Trade.
+Amendments 2017—Subsec. (a). Pub. L. 115–91 substituted “section 31(b) of the Small Business Act” for “section 3(p) of the Small Business Act (15 U.S.C. 632(p))”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–91 effective Jan. 1, 2020, see section 1701(j) of Pub. L. 115–91, set out as a note under section 657a of Title 15, Commerce and Trade.

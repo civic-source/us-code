@@ -3,30 +3,26 @@ title: "Section 44943 - Performance management system"
 usc_title: 49
 usc_section: "44943"
 chapter: 449
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44943"
-generated_at: "2026-11-23T21:26:40.936Z"
+generated_at: "2026-12-06T16:16:53.418Z"
 status: "active"
 ---
 
 # § 44943. Performance management system
 
-- **(a)** The Administrator of the Transportation Security Administration shall establish a performance management system which strengthens the organization’s effectiveness by providing for the establishment of goals and objectives for managers, employees, and organizational performance consistent with the performance plan.
-- **(b)**
-  - **(1)** Each year, the Secretary of Homeland Security and Administrator of the Transportation Security Administration shall enter into an annual performance agreement that shall set forth organizational and individual performance goals for the Administrator of the Transportation Security Administration.
-  - **(2)** Each year, the Administrator of the Transportation Security Administration and each senior manager who reports to the Administrator shall enter into an annual performance agreement that sets forth organization and individual goals for those managers. All other employees hired under the authority of the Administrator shall enter into an annual performance agreement that sets forth organization and individual goals for those employees.
-- **(c)** To the extent contracts, if any, are used to implement the Aviation and Transportation Security Act ( Public Law 107–71 ; 115 Stat. 597 ), the Administrator of the Transportation Security Administration shall, to the extent practical, maximize the use of performance-based service contracts. These contracts should be consistent with guidelines published by the Office of Federal Procurement Policy.
-
-Establishing a Fair and Equitable System for Measuring Staff Performance
-
-Establishing Management Accountability for Meeting Performance Goals.—
-
-In general
-
-Goals
-
-Performance-Based Service Contracting
+- **(a)** Establishing a Fair and Equitable System for Measuring Staff Performance.— The Administrator of the Transportation Security Administration shall establish a performance management system which strengthens the organization’s effectiveness by providing for the establishment of goals and objectives for managers, employees, and organizational performance consistent with the performance plan.
+- **(b)** Establishing Management Accountability for Meeting Performance Goals.—
+  - **(1)** In general.— Each year, the Secretary of Homeland Security and Administrator of the Transportation Security Administration shall enter into an annual performance agreement that shall set forth organizational and individual performance goals for the Administrator of the Transportation Security Administration.
+  - **(2)** Goals.— Each year, the Administrator of the Transportation Security Administration and each senior manager who reports to the Administrator shall enter into an annual performance agreement that sets forth organization and individual goals for those managers. All other employees hired under the authority of the Administrator shall enter into an annual performance agreement that sets forth organization and individual goals for those employees.
+- **(c)** Performance-Based Service Contracting.— To the extent contracts, if any, are used to implement the Aviation and Transportation Security Act (Public Law 107–71; 115 Stat. 597), the Administrator of the Transportation Security Administration shall, to the extent practical, maximize the use of performance-based service contracts. These contracts should be consistent with guidelines published by the Office of Federal Procurement Policy.
 
 ## Source Credit
 
 *(Added [Pub. L. 107–71, title I, § 130](https://www.govinfo.gov/link/plaw/107/public/71), Nov. 19, 2001, [115 Stat. 634](https://www.govinfo.gov/link/statute/115/634); amended [Pub. L. 115–254, div. K, title I, § 1991(d)(34)](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3640](https://www.govinfo.gov/link/statute/132/3640).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Aviation and Transportation Security Act, referred to in subsec. (c), is Pub. L. 107–71, Nov. 19, 2001, 115 Stat. 597. For complete classification of this Act to the Code, see Short Title of 2001 Amendment note set out under section 40101 of this title and Tables.
+Amendments 2018—Subsec. (a). Pub. L. 115–254, § 1991(d)(34)(A), substituted “Administrator of the Transportation Security Administration” for “Under Secretary for Transportation Security”. Subsec. (b)(1). Pub. L. 115–254, § 1991(d)(34)(B)(i), substituted “Secretary of Homeland Security and Administrator of the Transportation Security Administration” for “Secretary and Under Secretary of Transportation for Security” and “for the Administrator of the Transportation Security Administration” for “for the Under Secretary”. Subsec. (b)(2). Pub. L. 115–254, § 1991(d)(34)(B)(ii), substituted “Administrator of the Transportation Security Administration and” for “Under Secretary and” and, in two places, substituted “Administrator shall” for “Under Secretary shall”. Subsec. (c). Pub. L. 115–254, § 1991(d)(34)(C), substituted “Aviation and Transportation Security Act (Public Law 107–71; 115 Stat. 597), the Administrator of the Transportation Security Administration” for “Aviation Security Act, the Under Secretary for Transportation Security”.

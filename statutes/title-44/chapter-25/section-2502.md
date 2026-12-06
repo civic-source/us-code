@@ -3,9 +3,9 @@ title: "Section 2502 - Vacancies"
 usc_title: 44
 usc_section: "2502"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2502"
-generated_at: "2026-11-23T21:26:18.414Z"
+generated_at: "2026-12-06T16:16:34.324Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ A person appointed to fill a vacancy in the membership of the Commission shall b
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1294](https://www.govinfo.gov/link/statute/82/1294).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 393(b) (June 30, 1949, ch. 288, title V, § 503(b), as added Sept. 5, 1950, ch. 849, § 6(d), 64 Stat. 583).

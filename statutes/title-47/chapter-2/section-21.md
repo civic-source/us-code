@@ -3,9 +3,9 @@ title: "Section 21 - Submarine cables; willful injury to; punishment"
 usc_title: 47
 usc_section: "21"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 21"
-generated_at: "2026-11-23T21:26:35.924Z"
+generated_at: "2026-12-06T16:16:48.051Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any person who shall willfully and wrongfully break or injure, or attempt to bre
 ## Source Credit
 
 *(Feb. 29, 1888, ch. 17, § 1, [25 Stat. 41](https://www.govinfo.gov/link/statute/25/41).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act Feb. 29, 1888, ch. 17, 25 Stat. 41, which enacted sections 21 to 33 of this title, is popularly known as the “Submarine Cable Act”.
+International Convention The protection of submarine cables was made the subject of an international convention between the United States and Germany, Argentine Confederation, Austria-Hungary, Belgium, Brazil, Costa Rica, Denmark, Dominican Republic, Spain, United States of Columbia, France, Great Britain, Guatemala, Greece, Italy, Turkey, Netherlands, Persia, Portugal, Roumania, Russia, Salvador, Servia, Sweden and Norway, Uruguay, and the British Colonies. It was concluded Mar. 14, 1884, ratified Jan. 26, 1885, ratifications exchanged Apr. 16, 1885, proclaimed May 22, 1885, and entered into force for the United States May 1, 1888. Its provisions were set forth in 24 Stat. 989 to 1000.

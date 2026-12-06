@@ -3,9 +3,9 @@ title: "Section 38 - Association of marine insurance companies; application of a
 usc_title: 15
 usc_section: "38"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 38"
-generated_at: "2026-11-23T21:25:39.476Z"
+generated_at: "2026-12-06T16:15:57.988Z"
 status: "active"
 ---
 
@@ -14,8 +14,13 @@ status: "active"
 - **(a)** Whenever used in this section—
   - **(1)** The term “association” means any association, exchange, pool, combination, or other arrangement for concerted action; and
   - **(2)** The term “marine insurance companies” means any persons, companies, or associations, authorized to write marine insurance or reinsurance under the laws of the United States or of a State, Territory, District, or possession thereof.
-- **(b)** Nothing contained in the “antitrust laws” as designated in section 12 of this title , shall be construed as declaring illegal an association entered into by marine insurance companies for the following purposes: To transact a marine insurance and reinsurance business in the United States and in foreign countries and to reinsure or otherwise apportion among its membership the risks undertaken by such association or any of the component members.
+- **(b)** Nothing contained in the “antitrust laws” as designated in section 12 of this title, shall be construed as declaring illegal an association entered into by marine insurance companies for the following purposes: To transact a marine insurance and reinsurance business in the United States and in foreign countries and to reinsure or otherwise apportion among its membership the risks undertaken by such association or any of the component members.
 
 ## Source Credit
 
 *(June 5, 1920, ch. 250, § 29, [41 Stat. 1000](https://www.govinfo.gov/link/statute/41/1000).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 885 of the former Appendix to Title 46, prior to the completion of the enactment of Title 46, Shipping, by Pub. L. 109–304, Oct. 6, 2006, 120 Stat. 1485.

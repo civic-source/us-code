@@ -1,13 +1,19 @@
 ---
-title: "Section 1070h - Repealed. Pub. L. 117–103, div. R, § 103(c)(2) , Mar. 15, 2022 , 136 Stat. 821"
+title: "Section 1070h - Repealed. Pub. L. 117–103, div. R, § 103(c)(2), Mar. 15, 2022, 136 Stat. 821"
 usc_title: 20
 usc_section: "1070h"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1070h"
-generated_at: "2026-11-23T21:25:47.081Z"
+generated_at: "2026-12-06T16:16:03.489Z"
 status: "repealed"
 ---
 
-# § 1070h. Repealed. Pub. L. 117–103, div. R, § 103(c)(2) , Mar. 15, 2022 , 136 Stat. 821
+# § 1070h. Repealed. Pub. L. 117–103, div. R, § 103(c)(2), Mar. 15, 2022, 136 Stat. 821
 
+
+## Notes
+
+Section, Pub. L. 89–329, title IV, § 420R, as added Pub. L. 111–39, title IV, § 401(a)(9), July 1, 2009, 123 Stat. 1939, related to grants for veteran’s dependents, known as Iraq and Afghanistan Service Grants.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective as if included in title VII of div. FF of Pub. L. 116–260 and subject to the effective date of section 701(b) of title VII (July 1, 2024), see section 103(d) of div. R of Pub. L. 117–103, set out as an Effective Date of 2022 Amendment note under section 1070a of this title.

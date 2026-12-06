@@ -3,15 +3,15 @@ title: "Section 8756 - Secretary of State assistance for prisoners in Islamic Re
 usc_title: 22
 usc_section: "8756"
 chapter: 94
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8756"
-generated_at: "2026-11-23T21:25:58.753Z"
+generated_at: "2026-12-06T16:16:14.403Z"
 status: "active"
 ---
 
 # § 8756. Secretary of State assistance for prisoners in Islamic Republic of Iran
 
-- **(a)** It is the policy of the United States that—
+- **(a)** Statement of policy It is the policy of the United States that—
   - **(1)** the Islamic Republic of Iran should allow the United Nations Special Rapporteur on the Situation of Human Rights in the Islamic Republic of Iran unimpeded access to facilitate the full implementation of the mandate of the United Nations Special Rapporteur, including—
     - **(A)** investigating alleged violations of human rights that are occurring or have occurred both within prisons and elsewhere;
     - **(B)** transmitting urgent appeals and letters to the Islamic Republic of Iran regarding alleged violations of human rights; and
@@ -22,14 +22,14 @@ status: "active"
     - **(C)** denial of a fair trial;
   - **(3)** all prisoners of conscience and political prisoners in the Islamic Republic of Iran should be unconditionally and immediately released;
   - **(4)** all diplomatic tools of the United States should be invoked to ensure that all prisoners of conscience and political prisoners in the Islamic Republic of Iran are released, including raising individual cases of particular concern; and
-  - **(5)** all officials of the government of the Islamic Republic of Iran who are responsible for human rights abuses in the form of politically motivated imprisonment should be held to account, including through the imposition of sanctions pursuant to the Global Magnitsky Human Rights Accountability Act ( 22 U.S.C. 10101 et seq.) and other applicable statutory authorities of the United States.
-- **(b)** The Secretary of State is authorized to continue to provide assistance to civil society organizations that support prisoners of conscience and political prisoners in the Islamic Republic of Iran, including organizations that—
+  - **(5)** all officials of the government of the Islamic Republic of Iran who are responsible for human rights abuses in the form of politically motivated imprisonment should be held to account, including through the imposition of sanctions pursuant to the Global Magnitsky Human Rights Accountability Act (22 U.S.C. 10101 et seq.) and other applicable statutory authorities of the United States.
+- **(b)** Assistance for prisoners The Secretary of State is authorized to continue to provide assistance to civil society organizations that support prisoners of conscience and political prisoners in the Islamic Republic of Iran, including organizations that—
   - **(1)** work to secure the release of such prisoners;
   - **(2)** document violations of human rights with respect to such prisoners;
   - **(3)** support international advocacy to raise awareness of issues relating to such prisoners;
   - **(4)** support the health, including mental health, of such prisoners; and
   - **(5)** provide post-incarceration assistance to enable such prisoners to resume normal lives, including access to education, employment, or other forms of reparation.
-- **(c)** In this section:
+- **(c)** Definitions In this section:
   - **(1)** The term “political prisoner” means a person who has been detained or imprisoned on politically motivated grounds.
   - **(2)** The term “prisoner of conscience” means a person who—
     - **(A)** is imprisoned or otherwise physically restricted solely in response to the peaceful exercise of the human rights of such person; and
@@ -38,3 +38,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–263, div. E, title LV, § 5592](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3384](https://www.govinfo.gov/link/statute/136/3384).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Global Magnitsky Human Rights Accountability Act, referred to in subsec. (a)(5), is subtitle F (§§ 1261–1264) of title XII of div. A of Pub. L. 114–328, Dec. 23, 2016, 130 Stat. 2533, which is classified generally to chapter 108 (§ 10101 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 10101 of this title and Tables.
+Codification Section was enacted as part of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023, and not as part of the Iran Threat Reduction and Syria Human Rights Act of 2012 which comprises this chapter.

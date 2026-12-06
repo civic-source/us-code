@@ -3,15 +3,15 @@ title: "Section 4911 - Collection of data"
 usc_title: 15
 usc_section: "4911"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4911"
-generated_at: "2026-11-23T21:25:40.008Z"
+generated_at: "2026-12-06T16:15:58.653Z"
 status: "active"
 ---
 
 # § 4911. Collection of data
 
-Except as provided in section 4908 of this title , nothing in this chapter shall be considered to grant independent authority to the Federal Government to collect any data or information from individuals or entities outside of the Federal Government.
+Except as provided in section 4908 of this title, nothing in this chapter shall be considered to grant independent authority to the Federal Government to collect any data or information from individuals or entities outside of the Federal Government.
 
 
 ## Source Credit

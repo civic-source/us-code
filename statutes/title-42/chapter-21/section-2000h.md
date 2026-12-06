@@ -3,9 +3,9 @@ title: "Section 2000h - Criminal contempt proceedings: trial by jury, criminal p
 usc_title: 42
 usc_section: "2000h"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2000h"
-generated_at: "2026-11-23T21:26:32.294Z"
+generated_at: "2026-12-06T16:16:44.776Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In any proceeding for criminal contempt arising under title II, III, IV, V, VI, 
 ## Source Credit
 
 *([Pub. L. 88–352, title XI, § 1101](https://www.govinfo.gov/link/plaw/88/public/352), July 2, 1964, [78 Stat. 268](https://www.govinfo.gov/link/statute/78/268).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title II, III, IV, V, VI, or VII of this Act, referred to in text, mean title II, III, IV, V, VI, or VII of Pub. L. 88–352, July 2, 1964, 78 Stat. 243. Titles II, III, and IV are classified generally to subchapters II (§ 2000a et seq.), III (§ 2000b et seq.), and IV (§ 2000c et seq.) of this chapter. Title V amended sections 1975a to 1975d of this title. Title VI enacted sections 2000d to 2000d–4 of this title. Title VII enacted sections 2000e to 2000e–15 of this title, amended sections 2204 and 2205 of former Title 5, Executive Departments and Government Officers and Employees, and enacted provisions set out as a note under section 2000e of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2000a of this title and Tables.

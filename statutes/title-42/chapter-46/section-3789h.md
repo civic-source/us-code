@@ -1,13 +1,19 @@
 ---
-title: "Section 3789h - Repealed. Pub. L. 98–473, title II, § 609B(e) , (l), Oct. 12, 1984 , 98 Stat. 2093 , 2096"
+title: "Section 3789h - Repealed. Pub. L. 98–473, title II, § 609B(e), (l), Oct. 12, 1984, 98 Stat. 2093, 2096"
 usc_title: 42
 usc_section: "3789h"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3789h"
-generated_at: "2026-11-23T21:26:32.595Z"
+generated_at: "2026-12-06T16:16:45.014Z"
 status: "repealed"
 ---
 
-# § 3789h. Repealed. Pub. L. 98–473, title II, § 609B(e) , (l), Oct. 12, 1984 , 98 Stat. 2093 , 2096
+# § 3789h. Repealed. Pub. L. 98–473, title II, § 609B(e), (l), Oct. 12, 1984, 98 Stat. 2093, 2096
 
+
+## Notes
+
+Section, Pub. L. 90–351, title I, § 819, as added Pub. L. 96–157, § 2, Dec. 27, 1979, 93 Stat. 1213, authorized acceptance of voluntary services. See section 10226(g) of Title 34, Crime Control and Law Enforcement.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 12, 1984, see section 609AA(a) of Pub. L. 98–473, set out as an Effective Date note under section 10101 of Title 34, Crime Control and Law Enforcement.

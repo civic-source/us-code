@@ -3,28 +3,28 @@ title: "Section 328 - Active Guard and Reserve duty: Governor’s authority"
 usc_title: 32
 usc_section: "328"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 328"
-generated_at: "2026-11-23T21:26:08.291Z"
+generated_at: "2026-12-06T16:16:24.790Z"
 status: "active"
 ---
 
 # § 328. Active Guard and Reserve duty: Governor’s authority
 
-- **(a)** The Governor of a State or the Commonwealth of Puerto Rico, Guam, or the Virgin Islands, or the commanding general of the District of Columbia National Guard, as the case may be, with the consent of the Secretary concerned, may order a member of the National Guard to perform Active Guard and Reserve duty, as defined by section 101(d)(6) of title 10 , pursuant to section 502(f) of this title .
-- **(b)** A member of the National Guard performing duty under subsection (a) may perform the additional duties specified in section 502(f)(2) of this title to the extent that the performance of those duties does not interfere with the performance of the member’s primary Active Guard and Reserve duties of organizing, administering, recruiting, instructing, and training the reserve components.
-- **(c)**
+- **(a)** Authority.— The Governor of a State or the Commonwealth of Puerto Rico, Guam, or the Virgin Islands, or the commanding general of the District of Columbia National Guard, as the case may be, with the consent of the Secretary concerned, may order a member of the National Guard to perform Active Guard and Reserve duty, as defined by section 101(d)(6) of title 10, pursuant to section 502(f) of this title.
+- **(b)** Duties.— A member of the National Guard performing duty under subsection (a) may perform the additional duties specified in section 502(f)(2) of this title to the extent that the performance of those duties does not interfere with the performance of the member’s primary Active Guard and Reserve duties of organizing, administering, recruiting, instructing, and training the reserve components.
+- **(c)** Waiver Authority.—
   - **(1)** Notwithstanding section 101(d)(6)(A) of title 10 and subsection (b) of this section, the Governor of a State or the Commonwealth of Puerto Rico, Guam, or the Virgin Islands, or the commanding general of the District of Columbia National Guard, as the case may be, may, at the request of the Secretary concerned, order a member of the National Guard to perform Active Guard and Reserve duty for purposes of performing training of the regular components of the armed forces as the primary duty.
-  - **(2)** Training performed under paragraph (1) must be in compliance with the requirements of section 502(f)(2)(B)(i) of this title .
+  - **(2)** Training performed under paragraph (1) must be in compliance with the requirements of section 502(f)(2)(B)(i) of this title.
   - **(3)** No more than 100 personnel may be granted a waiver by a Secretary concerned under paragraph (1) at a time.
-  - **(4)** The authority under paragraph (1) shall terminate on October 1, 2024 .
-
-Authority
-
-Duties
-
-Waiver Authority
+  - **(4)** The authority under paragraph (1) shall terminate on October 1, 2024.
 
 ## Source Credit
 
 *(Added [Pub. L. 109–364, div. A, title V, § 526(a)](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2196](https://www.govinfo.gov/link/statute/120/2196); amended [Pub. L. 117–263, div. A, title V, § 515(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2566](https://www.govinfo.gov/link/statute/136/2566).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 328, act Aug. 10, 1956, ch. 1041, 70A Stat. 608, related to special courts-martial of the National Guard not in Federal service, prior to repeal by Pub. L. 107–314, div. A, title V, § 512(c), Dec. 2, 2002, 116 Stat. 2537, applicable with respect to courts-martial convened after Dec. 2, 2002.
+Amendments 2022—Subsec. (c). Pub. L. 117–263 added subsec. (c).

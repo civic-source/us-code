@@ -3,9 +3,9 @@ title: "Section 2425 - Benefit of earlier filing date"
 usc_title: 7
 usc_section: "2425"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2425"
-generated_at: "2026-11-23T21:25:28.298Z"
+generated_at: "2026-12-06T16:15:46.350Z"
 status: "active"
 ---
 
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–577, title II, § 55](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1548](https://www.govinfo.gov/link/statute/84/1548); [Pub. L. 103–349](https://www.govinfo.gov/link/plaw/103/public/349), §§ 5, 13(i), Oct. 6, 1994, [108 Stat. 3139](https://www.govinfo.gov/link/statute/108/3139), 3143.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–349, § 5(1), designated first sentence as par. (1) and second sentence as par. (2). Subsec. (a)(1). Pub. L. 103–349, § 5(2), inserted before period at end “, not including the date on which the application is filed in the foreign country”. Subsec. (a)(2). Pub. L. 103–349, § 13(i)(1), substituted “in the application filed in the United States” for “in his application”. Subsec. (a)(3). Pub. L. 103–349, § 5(3), added par. (3). Subsec. (b). Pub. L. 103–349, § 13(i)(2), substituted “the predecessor in title of the person” for “his predecessor in title”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

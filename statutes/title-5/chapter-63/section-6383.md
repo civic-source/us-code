@@ -3,9 +3,9 @@ title: "Section 6383 - Certification"
 usc_title: 5
 usc_section: "6383"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6383"
-generated_at: "2026-11-23T21:25:23.331Z"
+generated_at: "2026-12-06T16:15:41.259Z"
 status: "active"
 ---
 
@@ -32,3 +32,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–3, title II, § 201(a)(1)](https://www.govinfo.gov/link/plaw/103/public/3), Feb. 5, 1993, [107 Stat. 21](https://www.govinfo.gov/link/statute/107/21); amended [Pub. L. 110–181, div. A, title V, § 585(b)(3)(D)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 132](https://www.govinfo.gov/link/statute/122/132); [Pub. L. 111–84, div. A, title V, § 565(b)(1)(C)](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2311](https://www.govinfo.gov/link/statute/123/2311).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (f). Pub. L. 111–84 substituted “paragraph (1)(E) or (3) of section 6382(a)” for “section 6382(a)(3)”. 2008—Subsec. (f). Pub. L. 110–181 added subsec. (f).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 6 months after Feb. 5, 1993, see section 405(b)(1) of Pub. L. 103–3, set out as a note under section 2601 of Title 29, Labor.

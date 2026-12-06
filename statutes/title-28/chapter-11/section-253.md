@@ -3,9 +3,9 @@ title: "Section 253 - Duties of chief judge"
 usc_title: 28
 usc_section: "253"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 253"
-generated_at: "2026-11-23T21:26:01.033Z"
+generated_at: "2026-12-06T16:16:16.732Z"
 status: "active"
 ---
 
@@ -18,3 +18,14 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 900](https://www.govinfo.gov/link/statute/62/900); [Pub. L. 86–243, § 3](https://www.govinfo.gov/link/plaw/86/public/243), Sept. 9, 1959, [73 Stat. 474](https://www.govinfo.gov/link/statute/73/474); [Pub. L. 91–271, title I, § 105](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 276](https://www.govinfo.gov/link/statute/84/276); [Pub. L. 96–417, title V, § 501(3)](https://www.govinfo.gov/link/plaw/96/public/417), Oct. 10, 1980, [94 Stat. 1742](https://www.govinfo.gov/link/statute/94/1742); [Pub. L. 104–317, title V, § 501(b)(2)](https://www.govinfo.gov/link/plaw/104/public/317), Oct. 19, 1996, [110 Stat. 3856](https://www.govinfo.gov/link/statute/110/3856).)*
+
+## Notes
+
+1 So in original. The semicolon probably should be a period.
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 296 (Mar. 3, 1911, ch. 231, § 187(a), as added Oct. 10, 1940, ch. 843, § 1, 54 Stat. 1101). This section contains a part of section 296 of title 28, U.S.C., 1940 ed. Other provisions of such section are incorporated in sections 251, 252, 254, 456, 1581, 2071, 2639, and 2640 of this title. Provision respecting recommendations for appointment, promotions, or otherwise affecting such clerical force, was omitted as unnecessary in view of section 871 of this title. The second paragraph is partly new and conforms with similar provisions of section 136(e) of this title, relating to the chief judges of district courts. The term “chief judge” was substituted for “presiding judge.” (See Reviser’s Note under section 136 of this title.) Changes were made in phraseology and arrangement.
+Editorial Notes
+Amendments 1996—Pub. L. 104–317 struck out “; precedence of judges” after “chief judge” in section catchline and struck out subsecs. (d) and (e) which read as follows: “(d) Whenever the chief judge is unable to perform the duties of his office or the office is vacant, his powers and duties shall devolve upon the judge next in precedence who is able to act, until such disability is removed or another chief judge is appointed and duly qualified. “(e) The chief judge shall have precedence and shall preside at any session which he attends. Other judges shall have precedence and shall preside according to the seniority of their commissions. Judges whose commissions bear the same date shall have precedence according to seniority in age.” 1980—Subsec. (a). Pub. L. 96–417 redesignated the Customs Court as the Court of International Trade. 1970—Pub. L. 91–271 reorganized existing provisions into lettered subsecs. (a) to (e) and made minor changes in phraseology. 1959—Pub. L. 86–243 required the chief judge to supervise the fiscal affairs and clerical force of the court, with the approval of the court.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–417 effective Nov. 1, 1980, and applicable with respect to civil actions pending on or commenced on or after such date, see section 701(a) of Pub. L. 96–417, set out as a note under section 251 of this title.
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–271 effective Oct. 1, 1970, see section 122 of Pub. L. 91–271, set out as a note under section 256 of this title.
+Savings Provision Amendment by Pub. L. 86–243 not to deprive Customs Court [now Court of International Trade] officers or employees of any rights, privileges, or civil service status, see section 4 of Pub. L. 86–243, set out as a note under section 871 of this title.

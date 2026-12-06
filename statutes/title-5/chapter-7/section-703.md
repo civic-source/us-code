@@ -3,9 +3,9 @@ title: "Section 703 - Form and venue of proceeding"
 usc_title: 5
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 703"
-generated_at: "2026-11-23T21:25:23.084Z"
+generated_at: "2026-12-06T16:15:40.951Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The form of proceeding for judicial review is the special statutory review proce
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1009(b) . | June 11, 1946, ch. 324, § 10(b) , 60 Stat. 243 . |
+|  | 5 U.S.C. 1009(b). | June 11, 1946, ch. 324, § 10(b), 60 Stat. 243. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ June 11, 1946, ch. 324, § 10(b)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 392](https://www.govinfo.gov/link/statute/80/392); [Pub. L. 94–574, § 1](https://www.govinfo.gov/link/plaw/94/public/574), Oct. 21, 1976, [90 Stat. 2721](https://www.govinfo.gov/link/statute/90/2721).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1009(b). June 11, 1946, ch. 324, § 10(b), 60 Stat. 243. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1976—Pub. L. 94–574 provided that if no special statutory review proceeding is applicable, the action for judicial review may be brought against the United States, the agency by its official title, or the appropriate officer as defendant.

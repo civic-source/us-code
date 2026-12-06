@@ -3,9 +3,9 @@ title: "Section 3901 - Congressional declaration of policy"
 usc_title: 12
 usc_section: "3901"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3901"
-generated_at: "2026-11-23T21:25:37.153Z"
+generated_at: "2026-12-06T16:15:56.106Z"
 status: "active"
 ---
 
@@ -16,20 +16,13 @@ status: "active"
   - **(2)** This shall be achieved by strengthening the bank regulatory framework to encourage prudent private decisionmaking and by enhancing international coordination among bank regulatory authorities.
 - **(b)** The Federal banking agencies shall consult with the banking supervisory authorities of other countries to reach understandings aimed at achieving the adoption of effective and consistent supervisory policies and practices with respect to international lending.
 
-Statement of Policy
-
-Notification Relating to Local Currency Repayment Through Debt-for-Development Swaps
-
-Definitions
-
-Appropriate federal banking agency
-
-Banking institution
-
-Debt-for-development swap
-
-Highly indebted country
-
 ## Source Credit
 
 *([Pub. L. 98–181, title I](https://www.govinfo.gov/link/plaw/98/public/181) [title IX, § 902], Nov. 30, 1983, [97 Stat. 1278](https://www.govinfo.gov/link/statute/97/1278).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 1989 Amendment Pub. L. 101–240, title IV, § 401, Dec. 19, 1989, 103 Stat. 2501, provided that: “This title [enacting section 3904a of this title and enacting provisions set out as notes under section 3904a of this title and section 2291 of Title 22, Foreign Relations and Intercourse] may be cited as the ‘Foreign Debt Reserving Act of 1989’.”
+Short Title Pub. L. 98–181, title I [title IX, § 901], Nov. 30, 1983, 97 Stat. 1278, provided that: “This title [enacting this chapter] may be cited as the ‘International Lending Supervision Act of 1983’.”
+Encouragement of Debt-for-Development Swaps Through Local Currency Repayment Pub. L. 101–240, title V, § 531, Dec. 19, 1989, 103 Stat. 2513, provided that: “(a) Statement of Policy.— It is the sense of the Congress that— “(1) debt-for-development swaps, where payment is made in local currency at the free market rate, serve a useful purpose by providing banking institutions with constructive opportunities for the reduction of the external debt of highly indebted developing countries in a process that involves the participation of private, nonprofit groups in providing a stimulus to the economic and social development of such developing countries; “(2) debt-for-development swaps provide highly indebted developing countries with a creative method of reducing external debt burdens, while promoting their economic growth and restructuring objectives; “(3) banking institutions should give careful consideration to engaging in such swaps as one means of strengthening overall loan portfolios through the reduction of high external debt burdens while expanding economic opportunities through private sector initiatives; and “(4) in order to avoid any bias against such swaps in the regulatory framework applicable to the financial reporting of banking institutions, where payment is made in local currency at the free market rate, appropriate recognition of the fair market exchange value of the currency so received should be made. “(b) Notification Relating to Local Currency Repayment Through Debt-for-Development Swaps.— Before the end of the 6-month period beginning on the date of the enactment of this section [Dec. 19, 1989], each appropriate Federal banking agency shall adopt uniform guidelines that will effectuate the policy set forth in subsection (a) concerning the regulatory framework and accounting treatment of debt-for-development swaps involving repayment in local currency at the free market rate. For the purpose of such guidelines, the impact of such swaps on reported loan loss reserves shall be determined by valuing currency received in such swaps at fair market exchange value. “(c) Definitions.— As used in this section: “(1) Appropriate federal banking agency.— The term ‘appropriate Federal banking agency’ has the meaning given such term in section 903(1) of the International Lending Supervision Act of 1983 [12 U.S.C. 3902(1)]. “(2) Banking institution.— The term ‘banking institution’ has the meaning given such term in section 903(2) of the International Lending Supervision Act of 1983. “(3) Debt-for-development swap.— The term ‘debt-for-development swap’ has the meaning given such term in section 1608(b)(2) of the International Financial Institutions Act [22 U.S.C. 262p–4c(b)(2)]. “(4) Highly indebted country.— The term ‘highly indebted country’ means any country designated as a ‘Highly Indebted Country’ in the annual World Debt Tables most recently published by the International Bank for Reconstruction and Development before the date of the enactment of this section [Dec. 19, 1989].”

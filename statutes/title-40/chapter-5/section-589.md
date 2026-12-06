@@ -3,39 +3,29 @@ title: "Section 589 - Installation, repair, and replacement of sidewalks"
 usc_title: 40
 usc_section: "589"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 589"
-generated_at: "2026-11-23T21:26:14.825Z"
+generated_at: "2026-12-06T16:16:32.232Z"
 status: "active"
 ---
 
 # § 589. Installation, repair, and replacement of sidewalks
 
-- **(a)** An executive agency may install, repair, and replace sidewalks around buildings, installations, property, or grounds that are—
+- **(a)** In General.— An executive agency may install, repair, and replace sidewalks around buildings, installations, property, or grounds that are—
   - **(1)** under the agency’s control;
   - **(2)** owned by the Federal Government; and
   - **(3)** located in a State, the District of Columbia, Puerto Rico, or a territory or possession of the United States.
-- **(b)** Subsection (a) may be carried out by—
+- **(b)** Reimbursement.— Subsection (a) may be carried out by—
   - **(1)** reimbursement to a State or political subdivision of a State, the District of Columbia, Puerto Rico, or a territory or possession of the United States; or
   - **(2)** a means other than reimbursement.
-- **(c)** Subsection (a) shall be carried out in accordance with regulations the Administrator of General Services prescribes with the approval of the Director of the Office of Management and Budget.
-- **(d)** Amounts appropriated to an executive agency for installation, repair, and maintenance, generally, are available to carry out this section.
-- **(e)** This section does not increase or enlarge the tort liability of the Government for injuries to individuals or damages to property.
+- **(c)** Regulations.— Subsection (a) shall be carried out in accordance with regulations the Administrator of General Services prescribes with the approval of the Director of the Office of Management and Budget.
+- **(d)** Use of Amounts.— Amounts appropriated to an executive agency for installation, repair, and maintenance, generally, are available to carry out this section.
+- **(e)** Liability.— This section does not increase or enlarge the tort liability of the Government for injuries to individuals or damages to property.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 589 | 40:490(i). | June 30, 1949, ch. 288 , title II, § 210(i), as added Pub. L. 89–344 , Nov. 8, 1965 , 79 Stat. 1304 . |
+| 589 | 40:490(i). | June 30, 1949, ch. 288, title II, § 210(i), as added Pub. L. 89–344, Nov. 8, 1965, 79 Stat. 1304. |
 
-
-In General
-
-Reimbursement
-
-Regulations
-
-Use of Amounts
-
-Liability
 
 Historical and Revision Notes
 
@@ -52,3 +42,7 @@ Nov. 8, 1965
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1116](https://www.govinfo.gov/link/statute/116/1116).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 589 40:490(i). June 30, 1949, ch. 288, title II, § 210(i), as added Pub. L. 89–344, Nov. 8, 1965, 79 Stat. 1304. In subsections (a) and (b), the words “territory or” are added for consistency in the revised title and with other titles of the United States Code. In subsection (c), the words “Director of the Office of Management and Budget” are substituted for “Director of the Bureau of the Budget” in section 210(i) of the Federal Property and Administrative Services Act of 1949 because the office of Director of the Bureau of the Budget was redesignated the Director of the Office of Management and Budget by section 102(b) of Reorganization Plan No. 2 of 1970 (eff. July 1, 1970, 84 Stat. 2085). Section 102 of Reorganization Plan No. 2 of 1970, was repealed by section 5(b) of the Act of September 13, 1982 (Public Law 97–258, 96 Stat. 1085), the first section of which enacted Title 31, United States Code, but the successor provision, 31:502, continued the designation as Director of the Office of Management and Budget. In subsection (e), the words “beyond such liability presently existing by virtue of any other law” are omitted as unnecessary.

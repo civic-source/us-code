@@ -3,9 +3,9 @@ title: "Section 2508 - Counterclaim or set-off; registration of judgment"
 usc_title: 28
 usc_section: "2508"
 chapter: 165
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2508"
-generated_at: "2026-11-23T21:26:01.134Z"
+generated_at: "2026-12-06T16:16:16.918Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Upon the trial of any suit in the United States Court of Federal Claims in which
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 977](https://www.govinfo.gov/link/statute/62/977); July 28, 1953, ch. 253, § 10, [67 Stat. 227](https://www.govinfo.gov/link/statute/67/227); Sept. 3, 1954, ch. 1263, § 47(a), [68 Stat. 1243](https://www.govinfo.gov/link/statute/68/1243); [Pub. L. 97–164, title I, § 139(g)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 42](https://www.govinfo.gov/link/statute/96/42); [Pub. L. 102–572, title IX, § 902(a)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 252 (Mar. 3, 1911, ch. 231, § 146, 36 Stat. 1137). Changes were made in phraseology.
+Editorial Notes
+Amendments 1992—Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1982—Pub. L. 97–164 substituted “United States Claims Court” for “Court of Claims”. 1954—Act Sept. 3, 1954, struck out “United States” from name of Court of Claims in first par. 1953—Act July 28, 1953, substituted “United States Court of Claims” for “Court of Claims” in first par., and substituted “shall be enforceable as other judgments” for “be a judgment of such district court and enforceable as such” in third par.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of this title.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of this title.

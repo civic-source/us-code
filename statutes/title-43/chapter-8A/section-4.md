@@ -3,9 +3,9 @@ title: "Section 4 - Disposition of receipts; availability for leasing of land"
 usc_title: 43
 usc_section: "4"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 4"
-generated_at: "2026-11-23T21:26:19.752Z"
+generated_at: "2026-12-06T16:16:34.873Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All moneys received by the Secretary of the Interior in the administration of le
 ## Source Credit
 
 *(June 23, 1938, ch. 603, § 4, [52 Stat. 1033](https://www.govinfo.gov/link/statute/52/1033).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as a part of act June 28, 1934, known as the Taylor Grazing Act, which comprises this subchapter.

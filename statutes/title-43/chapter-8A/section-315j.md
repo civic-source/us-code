@@ -3,9 +3,9 @@ title: "Section 315j - Appropriation of moneys received; application of public-l
 usc_title: 43
 usc_section: "315j"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 315j"
-generated_at: "2026-11-23T21:26:19.752Z"
+generated_at: "2026-12-06T16:16:34.872Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When appropriated by Congress, 33⅓ per centum of all grazing fees received fro
 ## Source Credit
 
 *(June 28, 1934, ch. 865, § 11, [48 Stat. 1273](https://www.govinfo.gov/link/statute/48/1273); Aug. 6, 1947, ch. 507, § 3, [61 Stat. 791](https://www.govinfo.gov/link/statute/61/791).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1947—Act Aug. 6, 1947, provided that 33⅓ per centum of grazing fees on certain Indian lands be paid to the States and the remaining 66⅔ per centum of such fees be credited to the Indians.

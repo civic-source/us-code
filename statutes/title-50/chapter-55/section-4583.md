@@ -3,15 +3,15 @@ title: "Section 4583 - Report"
 usc_title: 50
 usc_section: "4583"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4583"
-generated_at: "2026-11-23T21:26:39.114Z"
+generated_at: "2026-12-06T16:16:51.090Z"
 status: "active"
 ---
 
 # § 4583. Report
 
-- **(a)** Not later than 18 months after December 18, 2025 , and not less frequently than annually thereafter, the Secretary, in consultation with the Secretary of Commerce and, as appropriate, the heads of other relevant Federal departments and agencies, shall submit to the appropriate congressional committees a report, subject to appropriate confidentiality and classification requirements, that—
+- **(a)** In general Not later than 18 months after December 18, 2025, and not less frequently than annually thereafter, the Secretary, in consultation with the Secretary of Commerce and, as appropriate, the heads of other relevant Federal departments and agencies, shall submit to the appropriate congressional committees a report, subject to appropriate confidentiality and classification requirements, that—
   - **(1)** lists all enforcement actions taken subject to the existing regulations and regulations issued under section 1 1 So in original. Probably should be “sections”. 4581(e) and 4582(b) of this title during the year preceding submission of the report, which includes, with respect to each such action, a description of—
     - **(A)** the prohibited technology or notifiable technology;
     - **(B)** the covered national security transaction;
@@ -30,22 +30,29 @@ status: "active"
     - **(A)** expanding existing Federal programs to support the production or supply of prohibited technologies or notifiable technologies in the United States, including the potential of existing authorities to address any related national security concerns;
     - **(B)** investments needed to enhance prohibited technologies or notifiable technologies and reduce United States dependence on countries of concern regarding those technologies; and
     - **(C)** the continuation, expansion, or modification of the implementation and administration of this subchapter.
-- **(b)** In preparing the report pursuant to subsection (a), the Secretary—
+- **(b)** Consideration of certain information In preparing the report pursuant to subsection (a), the Secretary—
   - **(1)** shall consider information provided jointly by the chairperson and ranking member of any of the appropriate congressional committees;
   - **(2)** may consider credible information obtained by other countries and nongovernmental organizations that monitor the military, surveillance, intelligence, or technology capabilities of a country of concern; and
   - **(3)** may consider any other information that the Secretary deems relevant.
-- **(c)** Each report required by this section shall be submitted in unclassified form, but may include a classified annex.
-- **(d)** Not later than one year after December 18, 2025 , and annually thereafter for five years, the Secretary and the Secretary of Commerce, or their designee, shall each provide to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committees on Foreign Affairs and Financial Services of the House of Representatives testimony with respect to the national security threats relating to investments by United States persons in countries of concern and broader international capital flows.
-- **(e)**
-  - **(1)** After receiving a request that meets the requirements of paragraph (2) with respect to whether a technology should be included in the amendments 4 4 So in original. Probably should be “assessments”. as described in subsection (a)(2), the Secretary shall, in preparing the report pursuant to subsection (a)—
+- **(c)** Form of report Each report required by this section shall be submitted in unclassified form, but may include a classified annex.
+- **(d)** Testimony required Not later than one year after December 18, 2025, and annually thereafter for five years, the Secretary and the Secretary of Commerce, or their designee, shall each provide to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committees on Foreign Affairs and Financial Services of the House of Representatives testimony with respect to the national security threats relating to investments by United States persons in countries of concern and broader international capital flows.
+- **(e)** Requests by appropriate congressional committees
+  - **(1)** In general After receiving a request that meets the requirements of paragraph (2) with respect to whether a technology should be included in the amendments 4 4 So in original. Probably should be “assessments”. as described in subsection (a)(2), the Secretary shall, in preparing the report pursuant to subsection (a)—
     - **(A)** determine if that technology may pose an acute threat to the national security of the United States if developed or acquired by a country of concern; and
     - **(B)** include in the report pursuant to subsection (a) an explanation with respect to that determination that includes—
       - **(i)** a statement of whether or not the technology, as determined by the Secretary, may pose an acute threat to the national security of the United States if developed or acquired by a country of concern; and
       - **(ii)** if the Secretary determines that—
         - **(I)** the technology may pose an acute threat to the national security of the United States if developed or acquired by a country of concern, an explanation for such determination and a recommendation whether that technology should be named a prohibited technology or a notifiable technology; and
         - **(II)** the technology would not pose an acute threat to the national security of the United States if developed or acquired by a country of concern, an explanation for such determination.
-  - **(2)** A request under paragraph (1) with respect to whether a technology may pose an acute threat to the national security of the United States if developed or acquired by a country of concern shall be submitted to the Secretary in writing jointly by the chairperson and ranking member of 1 or more of the appropriate congressional committees.
+  - **(2)** Requirements A request under paragraph (1) with respect to whether a technology may pose an acute threat to the national security of the United States if developed or acquired by a country of concern shall be submitted to the Secretary in writing jointly by the chairperson and ranking member of 1 or more of the appropriate congressional committees.
 
 ## Source Credit
 
 *(Sept. 8, 1950, ch. 932, title VIII, § 803, as added [Pub. L. 119–60, div. H, title LXXXV, § 8521](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1926](https://www.govinfo.gov/link/statute/139/1926).)*
+
+## Notes
+
+1 So in original. Probably should be “sections”.
+2 So in original. Probably should be preceded by “section”.
+3 So in original. Probably should be preceded by “under”.
+4 So in original. Probably should be “assessments”.

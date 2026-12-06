@@ -3,9 +3,9 @@ title: "Section 10302 - Shipping articles agreements"
 usc_title: 46
 usc_section: "10302"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10302"
-generated_at: "2026-11-23T21:26:37.108Z"
+generated_at: "2026-12-06T16:16:49.419Z"
 status: "active"
 ---
 
@@ -36,3 +36,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 561](https://www.govinfo.gov/link/statute/97/561); [Pub. L. 103–206, title IV, § 401](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2435](https://www.govinfo.gov/link/statute/107/2435).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10302 46:564 Section 10302 requires the master to make a shipping agreement with each crew member and lists the information that must be included in the agreement.
+Editorial Notes
+Amendments 1993—Subsec. (a). Pub. L. 103–206, § 401(1), amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “Before proceeding on a voyage, the master of a vessel to which this chapter applies shall make a shipping articles agreement in writing with each seaman in the crew.” Subsecs. (c), (d). Pub. L. 103–206, § 401(2), added subsecs. (c) and (d).

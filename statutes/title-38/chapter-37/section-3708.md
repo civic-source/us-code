@@ -3,17 +3,17 @@ title: "Section 3708 - Authority to buy down interest rates: pilot program"
 usc_title: 38
 usc_section: "3708"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3708"
-generated_at: "2026-11-23T21:26:16.773Z"
+generated_at: "2026-12-06T16:16:31.659Z"
 status: "active"
 ---
 
 # § 3708. Authority to buy down interest rates: pilot program
 
-- **(a)** In order to enable the purchase of housing in areas where the supply of suitable military housing is inadequate, the Secretary may conduct a pilot program under which the Secretary may make periodic or lump sum assistance payments on behalf of an eligible veteran for the purpose of buying down the interest rate on a loan to that veteran that is guaranteed under this chapter for a purpose described in paragraph (1), (6), or (10) of section 3710(a) of this title .
+- **(a)** In order to enable the purchase of housing in areas where the supply of suitable military housing is inadequate, the Secretary may conduct a pilot program under which the Secretary may make periodic or lump sum assistance payments on behalf of an eligible veteran for the purpose of buying down the interest rate on a loan to that veteran that is guaranteed under this chapter for a purpose described in paragraph (1), (6), or (10) of section 3710(a) of this title.
 - **(b)** An individual is an eligible veteran for the purposes of this section if—
-  - **(1)** the individual is a veteran, as defined in section 3701(b)(4) of this title ;
+  - **(1)** the individual is a veteran, as defined in section 3701(b)(4) of this title;
   - **(2)** the individual submits an application for a loan guaranteed under this chapter within one year of an assignment of the individual to duty at a military installation in the United States designated by the Secretary of Defense as a housing shortage area;
   - **(3)** at the time the loan referred to in subsection (a) is made, the individual is an enlisted member, warrant officer, or an officer (other than a warrant officer) at a pay grade of O–3 or below;
   - **(4)** the individual has not previously used any of the individual’s entitlement to housing loan benefits under this chapter; and
@@ -25,8 +25,13 @@ status: "active"
 - **(d)** The Secretary shall promulgate underwriting standards for loans for which the interest rate assistance payments may be made under subsection (a). Such standards shall be based on the interest rate for the second year of the loan.
 - **(e)** The Secretary or lender shall provide comprehensive prepurchase counseling to eligible veterans explaining the features of interest rate buy downs under subsection (a), including a hypothetical payment schedule that displays the increases in monthly payments to the mortgagor over the first five years of the mortgage term. For the purposes of this subsection, the Secretary may assign personnel to military installations referred to in subsection (b)(2).
 - **(f)** There is authorized to be appropriated $3,000,000 annually to carry out this section.
-- **(g)** The Secretary may not guarantee a loan under this chapter after September 30, 1998 , on which the Secretary is obligated to make payments under this section.
+- **(g)** The Secretary may not guarantee a loan under this chapter after September 30, 1998, on which the Secretary is obligated to make payments under this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. B, title XXVIII, § 2822(b)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 556](https://www.govinfo.gov/link/statute/110/556).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Authority of Secretary of Defense Pub. L. 104–106, div. B, title XXVIII, § 2822(c), Feb. 10, 1996, 110 Stat. 557, directed the Secretary of Defense to reimburse the Secretary of Veterans Affairs for interest rate buy down costs paid to mortgagees under this section and authorized the Secretary of Defense to designate housing shortage areas with respect to housing loans guaranteed on or before Sept. 30, 1998.

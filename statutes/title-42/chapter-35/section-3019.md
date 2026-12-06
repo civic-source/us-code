@@ -3,9 +3,9 @@ title: "Section 3019 - Joint funding of projects"
 usc_title: 42
 usc_section: "3019"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3019"
-generated_at: "2026-11-23T21:26:32.471Z"
+generated_at: "2026-12-06T16:16:44.917Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Pursuant to regulations prescribed by the President, and to the extent consisten
 ## Source Credit
 
 *([Pub. L. 89–73, title II, § 208](https://www.govinfo.gov/link/plaw/89/public/73), formerly § 209, as added [Pub. L. 93–29, title II, § 201(c)](https://www.govinfo.gov/link/plaw/93/public/29), May 3, 1973, [87 Stat. 35](https://www.govinfo.gov/link/statute/87/35); renumbered § 208, [Pub. L. 97–115, § 2(e)(2)](https://www.govinfo.gov/link/plaw/97/public/115), Dec. 29, 1981, [95 Stat. 1596](https://www.govinfo.gov/link/statute/95/1596).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 208 of Pub. L. 89–73 was renumbered section 207 and is classified to section 3018 of this title. Provisions similar to those comprising this section were contained in Pub. L. 89–73, title VIII, § 805, formerly title VII, § 705, as added Pub. L. 91–69, § 13, Sept. 17, 1969, 83 Stat. 114; renumbered title VIII, § 805, Pub. L. 92–258, § 1, Mar. 22, 1972, 86 Stat. 88, which was classified to section 3055 of this title, prior to repeal by Pub. L. 93–29, § 202.

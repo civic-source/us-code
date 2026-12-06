@@ -3,21 +3,22 @@ title: "Section 15 - Presidential conferences; acquaintance of leadership with p
 usc_title: 42
 usc_section: "15"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15"
-generated_at: "2026-11-23T21:26:32.291Z"
+generated_at: "2026-12-06T16:16:44.774Z"
 status: "active"
 ---
 
 # § 2000e–15. Presidential conferences; acquaintance of leadership with provisions for employment rights and obligations; plans for fair administration; membership
 
-  - **(1)** the members of the President’s Committee on Equal Employment Opportunity,
-  - **(2)** the members of the Commission on Civil Rights,
-  - **(3)** representatives of State and local agencies engaged in furthering equal employment opportunity,
-  - **(4)** representatives of private agencies engaged in furthering equal employment opportunity, and
-  - **(5)** representatives of employers, labor organizations, and employment agencies who will be subject to this subchapter.
+The President shall, as soon as feasible after July 2, 1964, convene one or more conferences for the purpose of enabling the leaders of groups whose members will be affected by this subchapter to become familiar with the rights afforded and obligations imposed by its provisions, and for the purpose of making plans which will result in the fair and effective administration of this subchapter when all of its provisions become effective. The President shall invite the participation in such conference or conferences of (1) the members of the President’s Committee on Equal Employment Opportunity, (2) the members of the Commission on Civil Rights, (3) representatives of State and local agencies engaged in furthering equal employment opportunity, (4) representatives of private agencies engaged in furthering equal employment opportunity, and (5) representatives of employers, labor organizations, and employment agencies who will be subject to this subchapter.
 
 
 ## Source Credit
 
 *([Pub. L. 88–352, title VII, § 716(c)](https://www.govinfo.gov/link/plaw/88/public/352), July 2, 1964, [78 Stat. 266](https://www.govinfo.gov/link/statute/78/266).)*
+
+## Notes
+
+Executive Documents
+Executive Order No. 11197 Ex. Ord. No. 11197, eff. Feb. 5, 1965, 30 F.R. 1721, which established the President’s Council on Equal Opportunity, was revoked by Ex. Ord. No. 11247, eff. Sept. 24, 1965, 30 F.R. 12327, formerly set out as a note under section 2000d–1 of this title.

@@ -3,15 +3,15 @@ title: "Section 4012 - Certificates of service; persons reported missing"
 usc_title: 50
 usc_section: "4012"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4012"
-generated_at: "2026-11-23T21:26:39.083Z"
+generated_at: "2026-12-06T16:16:51.036Z"
 status: "active"
 ---
 
 # § 4012. Certificates of service; persons reported missing
 
-- **(a)** In any proceeding under this chapter, a certificate signed by the Secretary concerned is prima facie evidence as to any of the following facts stated in the certificate:
+- **(a)** Prima facie evidence In any proceeding under this chapter, a certificate signed by the Secretary concerned is prima facie evidence as to any of the following facts stated in the certificate:
   - **(1)** That a person named is, is not, has been, or has not been in military service.
   - **(2)** The time and the place the person entered military service.
   - **(3)** The person’s residence at the time the person entered military service.
@@ -19,9 +19,17 @@ status: "active"
   - **(5)** The inclusive dates of the person’s military service.
   - **(6)** The monthly pay received by the person at the date of the certificate’s issuance.
   - **(7)** The time and place of the person’s termination of or release from military service, or the person’s death during military service.
-- **(b)** The Secretary concerned shall furnish a certificate under subsection (a) upon receipt of an application for such a certificate. A certificate appearing to be signed by the Secretary concerned is prima facie evidence of its contents and of the signer’s authority to issue it.
-- **(c)** A servicemember who has been reported missing is presumed to continue in service until accounted for. A requirement under this chapter that begins or ends with the death of a servicemember does not begin or end until the servicemember’s death is reported to, or determined by, the Secretary concerned or by a court of competent jurisdiction.
+- **(b)** Certificates The Secretary concerned shall furnish a certificate under subsection (a) upon receipt of an application for such a certificate. A certificate appearing to be signed by the Secretary concerned is prima facie evidence of its contents and of the signer’s authority to issue it.
+- **(c)** Treatment of servicemembers in missing status A servicemember who has been reported missing is presumed to continue in service until accounted for. A requirement under this chapter that begins or ends with the death of a servicemember does not begin or end until the servicemember’s death is reported to, or determined by, the Secretary concerned or by a court of competent jurisdiction.
 
 ## Source Credit
 
 *(Oct. 17, 1940, ch. 888, title VI, § 602, as added [Pub. L. 108–189, § 1](https://www.govinfo.gov/link/plaw/108/public/189), Dec. 19, 2003, [117 Stat. 2859](https://www.govinfo.gov/link/statute/117/2859).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 582 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 602 of act Oct. 17, 1940, ch. 888, art. VI, 54 Stat. 1191, related to revocation of interlocutory orders, prior to the general amendment of this Act by Pub. L. 108–189. See section 4013 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to any case not final before Dec. 19, 2003, see section 3 of Pub. L. 108–189, set out as a note under section 3901 of this title.

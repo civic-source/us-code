@@ -3,9 +3,9 @@ title: "Section 614 - Notice of convening of selection boards"
 usc_title: 10
 usc_section: "614"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 614"
-generated_at: "2026-11-23T21:25:32.299Z"
+generated_at: "2026-12-06T16:15:50.518Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–513, title I, § 105](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2852](https://www.govinfo.gov/link/statute/94/2852); amended [Pub. L. 97–22, § 4(b)](https://www.govinfo.gov/link/plaw/97/public/22), July 10, 1981, [95 Stat. 126](https://www.govinfo.gov/link/statute/95/126); [Pub. L. 102–190, div. A, title V, § 504(a)(2)(A)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1357](https://www.govinfo.gov/link/statute/105/1357); [Pub. L. 109–163, div. A, title V, § 505(a)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3227](https://www.govinfo.gov/link/statute/119/3227); [Pub. L. 115–91, div. A, title V, § 501(a)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1373](https://www.govinfo.gov/link/statute/131/1373).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (b). Pub. L. 115–91 substituted “10 calendar days before” for “the day before” in first sentence. 2006—Subsec. (b). Pub. L. 109–163 inserted “the day before” after “not later than” in first sentence. 1991—Pub. L. 102–190 struck out “; communications with boards” after “selection boards” in section catchline. 1981—Subsec. (a). Pub. L. 97–22 substituted “which shall include the convening date of the board” for “, the names of the officers eligible for consideration by the board as of the date of the notification, the convening date of the board,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Pub. L. 115–91, div. A, title V, § 501(c), Dec. 12, 2017, 131 Stat. 1373, provided that: “The amendments made by this section [amending this section and section 14106 of this title] shall apply with respect to promotion selection boards convened on or after the date of the enactment of this Act [Dec. 12, 2017].”
+Effective Date of 2006 Amendment Pub. L. 109–163, div. A, title V, § 505(c), Jan. 6, 2006, 119 Stat. 3227, provided that: “The amendments made by this section [amending this section and section 14106 of this title] shall take effect on March 1, 2006, and shall apply with respect to selection boards convened on or after that date.”
+Effective Date of 1991 Amendment Amendment by Pub. L. 102–190 applicable to selection boards convened under section 611(a) of this title after end of 60-day period beginning Dec. 5, 1991, see section 504(e) of Pub. L. 102–190, set out as a note under section 615 of this title.
+Effective Date Section effective Sept. 15, 1981, but the authority to prescribe regulations under this section effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as an Effective Date of 1980 Amendment note under section 101 of this title.

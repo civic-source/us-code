@@ -3,9 +3,9 @@ title: "Section 832j - Deposit of receipts; authorization of appropriations"
 usc_title: 16
 usc_section: "832j"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 832j"
-generated_at: "2026-11-23T21:25:51.778Z"
+generated_at: "2026-12-06T16:16:07.383Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All receipts from transmission and sale of electric energy generated at the Bonn
 ## Source Credit
 
 *(Aug. 20, 1937, ch. 720, § 11, [50 Stat. 736](https://www.govinfo.gov/link/statute/50/736).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of the Interior with respect to Bonneville Power Administration transferred to Secretary of Energy by section 7152(a)(1)(D), (2) of Title 42, The Public Health and Welfare, with Bonneville Power Administration to be preserved as a distinct organizational entity within Department of Energy and headed by an Administrator. The Federal Power Commission was terminated, and its functions, personnel, property, funds, etc., were transferred to Secretary of Energy (except for certain functions transferred to the Federal Energy Regulatory Commission) by sections 7151(b), 7171(a), 7172(a), 7291, and 7193 of Title 42.

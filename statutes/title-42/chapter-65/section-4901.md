@@ -3,9 +3,9 @@ title: "Section 4901 - Congressional findings and statement of policy"
 usc_title: 42
 usc_section: "4901"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4901"
-generated_at: "2026-11-23T21:26:32.697Z"
+generated_at: "2026-12-06T16:16:45.102Z"
 status: "active"
 ---
 
@@ -20,3 +20,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–574, § 2](https://www.govinfo.gov/link/plaw/92/public/574), Oct. 27, 1972, [86 Stat. 1234](https://www.govinfo.gov/link/statute/86/1234).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 1978 Amendment Pub. L. 95–609, § 1, Nov. 8, 1978, 92 Stat. 3079, provided: “That this Act [amending sections 4905, 4910, 4913, 4918, 6901, 6903, 6907, 6913, 6922, 6923, 6925, to 6928, 6947, 6961, 6962, 6964, 6972, 6973, 6977, and 6981 to 6984 of this title and section 1431 of former Title 49, Transportation, and enacting provision set out as a note under section 1431 of former Title 49] may be cited as the ‘Quiet Communities Act of 1978’.”
+Short Title Pub. L. 92–574, § 1, Oct. 27, 1972, 86 Stat. 1234, provided that: “This Act [enacting this chapter, amending section 1431 of former Title 49, Transportation, and enacting provisions set out as notes under this section and section 1431 of former Title 49] may be cited as the ‘Noise Control Act of 1972’.”
+Executive Documents
+Federal Compliance With Pollution Control Standards For provisions relating to the responsibility of the head of each Executive agency for compliance with applicable pollution control standards, see Ex. Ord. No. 12088, Oct. 13, 1978, 43 F.R. 47707, set out as a note under section 4321 of this title.

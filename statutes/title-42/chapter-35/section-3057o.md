@@ -3,9 +3,9 @@ title: "Section 3057o - Funding set aside"
 usc_title: 42
 usc_section: "3057o"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3057o"
-generated_at: "2026-11-23T21:26:32.522Z"
+generated_at: "2026-12-06T16:16:44.955Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Of the funds appropriated under section 3057n(1) for a fiscal year, not more than 5 percent shall be made available to carry out part D for such fiscal year, provided that for such fiscal year—
 
-  - **(1)** the funds appropriated for parts A and B are greater than the funds appropriated for fiscal year 2019; and
-  - **(2)** the Assistant Secretary makes available for parts A and B no less than the amount of resources made available for fiscal year 2019.
+- **(1)** the funds appropriated for parts A and B are greater than the funds appropriated for fiscal year 2019; and
+- **(2)** the Assistant Secretary makes available for parts A and B no less than the amount of resources made available for fiscal year 2019.
 
 ## Source Credit
 

@@ -3,19 +3,29 @@ title: "Section 4309 - Application to public international organizations and off
 usc_title: 22
 usc_section: "4309"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4309"
-generated_at: "2026-11-23T21:25:58.642Z"
+generated_at: "2026-12-06T16:16:14.223Z"
 status: "active"
 ---
 
 # § 4309. Application to public international organizations and official missions to such organizations
 
-- **(a)** The Secretary may make section 4306 of this title , or any other provision of this chapter, applicable with respect to an international organization to the same extent that it is applicable with respect to a foreign mission if the Secretary determines that such application is necessary to carry out the policy set forth in section 4301(b) of this title and to further the objectives set forth in section 4304(b) of this title .
-- **(b)** For purposes of this section, “international organization” means—
-  - **(1)** a public international organization designated as such pursuant to the International Organizations Immunities Act ( 22 U.S.C. 288 —288f–2) or a public international organization created pursuant to a treaty or other international agreement as an instrument through or by which two or more foreign governments engage in some aspect of their conduct of international affairs; and
+- **(a)** Determination by Secretary The Secretary may make section 4306 of this title, or any other provision of this chapter, applicable with respect to an international organization to the same extent that it is applicable with respect to a foreign mission if the Secretary determines that such application is necessary to carry out the policy set forth in section 4301(b) of this title and to further the objectives set forth in section 4304(b) of this title.
+- **(b)** “International organization” defined For purposes of this section, “international organization” means—
+  - **(1)** a public international organization designated as such pursuant to the International Organizations Immunities Act (22 U.S.C. 288—288f–2) or a public international organization created pursuant to a treaty or other international agreement as an instrument through or by which two or more foreign governments engage in some aspect of their conduct of international affairs; and
   - **(2)** an official mission (other than a United States mission) to such a public international organization,
+
+  including any real property of such an organization or mission and including the personnel of such an organization or mission.
+
 
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 841, title II, § 209, as added [Pub. L. 97–241, title II, § 202(b)](https://www.govinfo.gov/link/plaw/97/public/241), Aug. 24, 1982, [96 Stat. 289](https://www.govinfo.gov/link/statute/96/289).)*
+
+## Notes
+
+Editorial Notes
+References in Text The International Organizations Immunities Act, referred to in subsec. (b)(1), is act Dec. 29, 1945, ch. 652, title I, 59 Stat. 669, which is classified principally to subchapter XVIII (§ 288 et seq.) of chapter 7 of this title. For complete classification of that Act to the Code, see Short Title note set out under section 288 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1982, see section 204 of Pub. L. 97–241, set out as a note under section 4301 of this title.

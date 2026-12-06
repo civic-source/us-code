@@ -3,9 +3,9 @@ title: "Section 60106 - State inspection laws"
 usc_title: 46
 usc_section: "60106"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 60106"
-generated_at: "2026-11-23T21:26:37.334Z"
+generated_at: "2026-12-06T16:16:49.620Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 109–304, § 9(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1676](https://www.govinfo.gov/link/statute/120/1676).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60106 46 App.:97. R.S. § 4202. This section is substituted for the source provision to eliminate unnecessary words.

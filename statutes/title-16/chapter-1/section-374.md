@@ -3,9 +3,9 @@ title: "Section 374 - Taking or use of or bathing in water in violation of rules
 usc_title: 16
 usc_section: "374"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 374"
-generated_at: "2026-11-23T21:25:51.417Z"
+generated_at: "2026-12-06T16:16:06.923Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person who shall, except in compliance with such rules and regulations as th
 ## Source Credit
 
 *(Apr. 20, 1904, ch. 1400, § 4, [33 Stat. 188](https://www.govinfo.gov/link/statute/33/188); Mar. 4, 1921, ch. 161, § 1, [41 Stat. 1407](https://www.govinfo.gov/link/statute/41/1407).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Hot Springs National Park” substituted in text for “Hot Springs Reservation” pursuant to act Mar. 4, 1921.

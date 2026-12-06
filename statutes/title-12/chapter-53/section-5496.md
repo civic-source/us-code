@@ -3,17 +3,17 @@ title: "Section 5496 - Appearances before and reports to Congress"
 usc_title: 12
 usc_section: "5496"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5496"
-generated_at: "2026-11-23T21:25:37.276Z"
+generated_at: "2026-12-06T16:15:56.215Z"
 status: "active"
 ---
 
 # § 5496. Appearances before and reports to Congress
 
-- **(a)** The Director of the Bureau shall appear before the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services and the Committee on Energy and Commerce of the House of Representatives at semi-annual hearings regarding the reports required under subsection (b).
-- **(b)** The Bureau shall, concurrent with each semi-annual hearing referred to in subsection (a), prepare and submit to the President and to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services and the Committee on Energy and Commerce of the House of Representatives, a report, beginning with the session following the designated transfer date. The Bureau may also submit such report to the Committee on Commerce, Science, and Transportation of the Senate.
-- **(c)** The reports required by subsection (b) shall include—
+- **(a)** Appearances before Congress The Director of the Bureau shall appear before the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services and the Committee on Energy and Commerce of the House of Representatives at semi-annual hearings regarding the reports required under subsection (b).
+- **(b)** Reports required The Bureau shall, concurrent with each semi-annual hearing referred to in subsection (a), prepare and submit to the President and to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services and the Committee on Energy and Commerce of the House of Representatives, a report, beginning with the session following the designated transfer date. The Bureau may also submit such report to the Committee on Commerce, Science, and Transportation of the Senate.
+- **(c)** Contents The reports required by subsection (b) shall include—
   - **(1)** a discussion of the significant problems faced by consumers in shopping for or obtaining consumer financial products or services;
   - **(2)** a justification of the budget request of the previous year;
   - **(3)** a list of the significant rules and orders adopted by the Bureau, as well as other significant initiatives conducted by the Bureau, during the preceding year and the plan of the Bureau for rules, orders, or other initiatives to be undertaken during the upcoming period;

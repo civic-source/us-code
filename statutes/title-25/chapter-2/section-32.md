@@ -3,11 +3,16 @@ title: "Section 32 - Omitted"
 usc_title: 25
 usc_section: "32"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 32"
-generated_at: "2026-11-23T21:25:54.533Z"
+generated_at: "2026-12-06T16:16:09.986Z"
 status: "omitted"
 ---
 
 # § 32. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act July 1, 1898, ch. 545, § 1, 30 Stat. 595, required Indian agents to account for funds received and to be responsible for such funds under their official bonds. The services of Indian agents have been dispensed with since 1908. See section 64 of this title and note set out thereunder.

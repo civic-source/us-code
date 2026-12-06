@@ -3,15 +3,15 @@ title: "Section 641b - Filing of application for quitclaim deeds"
 usc_title: 43
 usc_section: "641b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 641b"
-generated_at: "2026-11-23T21:26:19.804Z"
+generated_at: "2026-12-06T16:16:34.942Z"
 status: "active"
 ---
 
 # § 641b. Filing of application for quitclaim deeds
 
-The Secretary shall not issue such quitclaim deeds or patents to any State, however, unless that State files a proper application for the transfer of these lands within three years after August 13, 1954 .
+The Secretary shall not issue such quitclaim deeds or patents to any State, however, unless that State files a proper application for the transfer of these lands within three years after August 13, 1954.
 
 
 ## Source Credit

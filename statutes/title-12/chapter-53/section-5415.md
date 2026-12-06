@@ -3,9 +3,9 @@ title: "Section 5415 - References in Federal law to Federal banking agencies"
 usc_title: 12
 usc_section: "5415"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5415"
-generated_at: "2026-11-23T21:25:37.263Z"
+generated_at: "2026-12-06T16:15:56.207Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ On and after the transfer date, any reference in Federal law to the Director of 
 ## Source Credit
 
 *([Pub. L. 111–203, title III, § 317](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1526](https://www.govinfo.gov/link/statute/124/1526).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subtitle, referred to in text, is subtitle A (§§ 311–319) of title III of Pub. L. 111–203, July 21, 2010, 124 Stat. 1520, which enacted this part and sections 4b and 16 of this title, amended sections 1, 11, 248, 481, 482, 1813, and 1820 of this title and section 3502 of Title 44, Public Printing and Documents, and enacted provisions set out as notes under sections 1 and 16 of this title. For complete classification of subtitle A to the Code, see Tables. Subtitle E, referred to in text, is subtitle E (§ 351–378) of title III of Pub. L. 111–203, July 21, 2010, 124 Stat. 1546. For complete classification of subtitle E to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.

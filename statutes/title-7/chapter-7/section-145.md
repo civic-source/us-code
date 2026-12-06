@@ -1,13 +1,17 @@
 ---
-title: "Section 145 - Repealed. Pub. L. 94–231, § 2 , Mar. 15, 1976 , 90 Stat. 216"
+title: "Section 145 - Repealed. Pub. L. 94–231, § 2, Mar. 15, 1976, 90 Stat. 216"
 usc_title: 7
 usc_section: "145"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 145"
-generated_at: "2026-11-23T21:25:27.921Z"
+generated_at: "2026-12-06T16:15:45.916Z"
 status: "repealed"
 ---
 
-# § 145. Repealed. Pub. L. 94–231, § 2 , Mar. 15, 1976 , 90 Stat. 216
+# § 145. Repealed. Pub. L. 94–231, § 2, Mar. 15, 1976, 90 Stat. 216
 
+
+## Notes
+
+Section, act Oct. 6, 1917, ch. 79, § 1, 40 Stat. 374, provided for cooperation with Mexico and adjacent States in extermination of pink bollworm infestations in Mexico and related operations.

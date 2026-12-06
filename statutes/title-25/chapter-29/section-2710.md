@@ -3,21 +3,24 @@ title: "Section 2710 - Tribal gaming ordinances"
 usc_title: 25
 usc_section: "2710"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2710"
-generated_at: "2026-11-23T21:25:54.674Z"
+generated_at: "2026-12-06T16:16:10.323Z"
 status: "active"
 ---
 
 # § 2710. Tribal gaming ordinances
 
-- **(a)**
+- **(a)** Jurisdiction over class I and class II gaming activity
   - **(1)** Class I gaming on Indian lands is within the exclusive jurisdiction of the Indian tribes and shall not be subject to the provisions of this chapter.
   - **(2)** Any class II gaming on Indian lands shall continue to be within the jurisdiction of the Indian tribes, but shall be subject to the provisions of this chapter.
-- **(b)**
+- **(b)** Regulation of class II gaming activity; net revenue allocation; audits; contracts
   - **(1)** An Indian tribe may engage in, or license and regulate, class II gaming on Indian lands within such tribe’s jurisdiction, if—
     - **(A)** such Indian gaming is located within a State that permits such gaming for any purpose by any person, organization or entity (and such gaming is not otherwise specifically prohibited on Indian lands by Federal law), and
     - **(B)** the governing body of the Indian tribe adopts an ordinance or resolution which is approved by the Chairman.
+
+    A separate license issued by the Indian tribe shall be required for each place, facility, or location on Indian lands at which class II gaming is conducted.
+
   - **(2)** The Chairman shall approve any tribal ordinance or resolution concerning the conduct, or regulation of class II gaming on the Indian lands within the tribe’s jurisdiction if such ordinance or resolution provides that—
     - **(A)** except as provided in paragraph (4), the Indian tribe will have the sole proprietary interest and responsibility for the conduct of any gaming activity;
     - **(B)** net revenues from any tribal gaming are not to be used for purposes other than—
@@ -43,19 +46,22 @@ status: "active"
   - **(4)**
     - **(A)** A tribal ordinance or resolution may provide for the licensing or regulation of class II gaming activities owned by any person or entity other than the Indian tribe and conducted on Indian lands, only if the tribal licensing requirements include the requirements described in the subclauses of subparagraph (B)(i) and are at least as restrictive as those established by State law governing similar gaming within the jurisdiction of the State within which such Indian lands are located. No person or entity, other than the Indian tribe, shall be eligible to receive a tribal license to own a class II gaming activity conducted on Indian lands within the jurisdiction of the Indian tribe if such person or entity would not be eligible to receive a State license to conduct the same activity within the jurisdiction of the State.
     - **(B)**
-      - **(i)** The provisions of subparagraph (A) of this paragraph and the provisions of subparagraphs (A) and (B) of paragraph (2) shall not bar the continued operation of an individually owned class II gaming operation that was operating on September 1, 1986 , if—
-        - **(I)** such gaming operation is licensed and regulated by an Indian tribe pursuant to an ordinance reviewed and approved by the Commission in accordance with section 2712 of this title ,
+      - **(i)** The provisions of subparagraph (A) of this paragraph and the provisions of subparagraphs (A) and (B) of paragraph (2) shall not bar the continued operation of an individually owned class II gaming operation that was operating on September 1, 1986, if—
+        - **(I)** such gaming operation is licensed and regulated by an Indian tribe pursuant to an ordinance reviewed and approved by the Commission in accordance with section 2712 of this title,
         - **(II)** income to the Indian tribe from such gaming is used only for the purposes described in paragraph (2)(B) of this subsection,
         - **(III)** not less than 60 percent of the net revenues is income to the Indian tribe, and
         - **(IV)** the owner of such gaming operation pays an appropriate assessment to the National Indian Gaming Commission under section 2717(a)(1) of this title for regulation of such gaming.
-      - **(ii)** The exemption from the application of this subsection provided under this subparagraph may not be transferred to any person or entity and shall remain in effect only so long as the gaming activity remains within the same nature and scope as operated on October 17, 1988 .
-      - **(iii)** Within sixty days of October 17, 1988 , the Secretary shall prepare a list of each individually owned gaming operation to which clause (i) applies and shall publish such list in the Federal Register.
-- **(c)**
+      - **(ii)** The exemption from the application of this subsection provided under this subparagraph may not be transferred to any person or entity and shall remain in effect only so long as the gaming activity remains within the same nature and scope as operated on October 17, 1988.
+      - **(iii)** Within sixty days of October 17, 1988, the Secretary shall prepare a list of each individually owned gaming operation to which clause (i) applies and shall publish such list in the Federal Register.
+- **(c)** Issuance of gaming license; certificate of self-regulation
   - **(1)** The Commission may consult with appropriate law enforcement officials concerning gaming licenses issued by an Indian tribe and shall have thirty days to notify the Indian tribe of any objections to issuance of such license.
   - **(2)** If, after the issuance of a gaming license by an Indian tribe, reliable information is received from the Commission indicating that a primary management official or key employee does not meet the standard established under subsection (b)(2)(F)(ii)(II), the Indian tribe shall suspend such license and, after notice and hearing, may revoke such license.
   - **(3)** Any Indian tribe which operates a class II gaming activity and which—
-    - **(A)** has continuously conducted such activity for a period of not less than three years, including at least one year after October 17, 1988 ; and
+    - **(A)** has continuously conducted such activity for a period of not less than three years, including at least one year after October 17, 1988; and
     - **(B)** has otherwise complied with the provisions of this section 1 1 So in original. Probably should be followed by a comma.
+
+    may petition the Commission for a certificate of self-regulation.
+
   - **(4)** The Commission shall issue a certificate of self-regulation if it determines from available information, and after a hearing if requested by the tribe, that the tribe has—
     - **(A)** conducted its gaming activity in a manner which—
       - **(i)** has resulted in an effective and honest accounting of all revenues;
@@ -67,11 +73,11 @@ status: "active"
       - **(iii)** investigation, enforcement and prosecution of violations of its gaming ordinance and regulations; and
     - **(C)** conducted the operation on a fiscally and economically sound basis.
   - **(5)** During any year in which a tribe has a certificate for self-regulation—
-    - **(A)** the tribe shall not be subject to the provisions of paragraphs (1), (2), (3), and (4) of section 2706(b) of this title ;
+    - **(A)** the tribe shall not be subject to the provisions of paragraphs (1), (2), (3), and (4) of section 2706(b) of this title;
     - **(B)** the tribe shall continue to submit an annual independent audit as required by subsection (b)(2)(C) and shall submit to the Commission a complete resume on all employees hired and licensed by the tribe subsequent to the issuance of a certificate of self-regulation; and
     - **(C)** the Commission may not assess a fee on such activity pursuant to section 2717 of this title in excess of one quarter of 1 per centum of the gross revenue.
   - **(6)** The Commission may, for just cause and after an opportunity for a hearing, remove a certificate of self-regulation by majority vote of its members.
-- **(d)**
+- **(d)** Class III gaming activities; authorization; revocation; Tribal-State compact
   - **(1)** Class III gaming activities shall be lawful on Indian lands only if such activities are—
     - **(A)** authorized by an ordinance or resolution that—
       - **(i)** is adopted by the governing body of the Indian tribe having jurisdiction over such lands,
@@ -83,7 +89,10 @@ status: "active"
     - **(A)** If any Indian tribe proposes to engage in, or to authorize any person or entity to engage in, a class III gaming activity on Indian lands of the Indian tribe, the governing body of the Indian tribe shall adopt and submit to the Chairman an ordinance or resolution that meets the requirements of subsection (b).
     - **(B)** The Chairman shall approve any ordinance or resolution described in subparagraph (A), unless the Chairman specifically determines that—
       - **(i)** the ordinance or resolution was not adopted in compliance with the governing documents of the Indian tribe, or
-      - **(ii)** the tribal governing body was significantly and unduly influenced in the adoption of such ordinance or resolution by any person identified in section 2711(e)(1)(D) of this title .
+      - **(ii)** the tribal governing body was significantly and unduly influenced in the adoption of such ordinance or resolution by any person identified in section 2711(e)(1)(D) of this title.
+
+      Upon the approval of such an ordinance or resolution, the Chairman shall publish in the Federal Register such ordinance or resolution and the order of approval.
+
     - **(C)** Effective with the publication under subparagraph (B) of an ordinance or resolution adopted by the governing body of an Indian tribe that has been approved by the Chairman under subparagraph (B), class III gaming activity on the Indian lands of the Indian tribe shall be fully subject to the terms and conditions of the Tribal-State compact entered into under paragraph (3) by the Indian tribe that is in effect.
     - **(D)**
       - **(i)** The governing body of an Indian tribe, in its sole discretion and without the approval of the Chairman, may adopt an ordinance or resolution revoking any prior ordinance or resolution that authorized class III gaming on the Indian lands of the Indian tribe. Such revocation shall render class III gaming illegal on the Indian lands of such Indian tribe.
@@ -117,6 +126,9 @@ status: "active"
       - **(ii)** In any action described in subparagraph (A)(i), upon the introduction of evidence by an Indian tribe that—
         - **(I)** a Tribal-State compact has not been entered into under paragraph (3), and
         - **(II)** the State did not respond to the request of the Indian tribe to negotiate such a compact or did not respond to such request in good faith,
+
+        the burden of proof shall be upon the State to prove that the State has negotiated with the Indian tribe in good faith to conclude a Tribal-State compact governing the conduct of gaming activities.
+
       - **(iii)** If, in any action described in subparagraph (A)(i), the court finds that the State has failed to negotiate in good faith with the Indian tribe to conclude a Tribal-State compact governing the conduct of gaming activities, the court shall order the State and the Indian Tribe 2 2 So in original. Probably should not be capitalized. to conclude such a compact within a 60-day period. In determining in such an action whether a State has negotiated in good faith, the court—
         - **(I)** may take into account the public interest, public safety, criminality, financial integrity, and adverse economic impacts on existing gaming activities, and
         - **(II)** shall consider any demand by the State for direct taxation of the Indian tribe or of any Indian lands as evidence that the State has not negotiated in good faith.
@@ -134,9 +146,17 @@ status: "active"
       - **(iii)** the trust obligations of the United States to Indians.
     - **(C)** If the Secretary does not approve or disapprove a compact described in subparagraph (A) before the date that is 45 days after the date on which the compact is submitted to the Secretary for approval, the compact shall be considered to have been approved by the Secretary, but only to the extent the compact is consistent with the provisions of this chapter.
     - **(D)** The Secretary shall publish in the Federal Register notice of any Tribal-State compact that is approved, or considered to have been approved, under this paragraph.
-  - **(9)** An Indian tribe may enter into a management contract for the operation of a class III gaming activity if such contract has been submitted to, and approved by, the Chairman. The Chairman’s review and approval of such contract shall be governed by the provisions of subsections (b), (c), (d), (f), (g), and (h) of section 2711 of this title .
-- **(e)** For purposes of this section, by not later than the date that is 90 days after the date on which any tribal gaming ordinance or resolution is submitted to the Chairman, the Chairman shall approve such ordinance or resolution if it meets the requirements of this section. Any such ordinance or resolution not acted upon at the end of that 90-day period shall be considered to have been approved by the Chairman, but only to the extent such ordinance or resolution is consistent with the provisions of this chapter.
+  - **(9)** An Indian tribe may enter into a management contract for the operation of a class III gaming activity if such contract has been submitted to, and approved by, the Chairman. The Chairman’s review and approval of such contract shall be governed by the provisions of subsections (b), (c), (d), (f), (g), and (h) of section 2711 of this title.
+- **(e)** Approval of ordinances For purposes of this section, by not later than the date that is 90 days after the date on which any tribal gaming ordinance or resolution is submitted to the Chairman, the Chairman shall approve such ordinance or resolution if it meets the requirements of this section. Any such ordinance or resolution not acted upon at the end of that 90-day period shall be considered to have been approved by the Chairman, but only to the extent such ordinance or resolution is consistent with the provisions of this chapter.
 
 ## Source Credit
 
 *([Pub. L. 100–497, § 11](https://www.govinfo.gov/link/plaw/100/public/497), Oct. 17, 1988, [102 Stat. 2472](https://www.govinfo.gov/link/statute/102/2472).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a comma.
+2 So in original. Probably should not be capitalized.
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a), (d)(7)(B)(iv), (vii)(I), (8)(B)(i), (C), and (e), was in the original “this Act”, meaning Pub. L. 100–497, Oct. 17, 1988, 102 Stat. 2467, known as the Indian Gaming Regulatory Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2701 of this title and Tables.
+Constitutionality For information regarding the constitutionality of certain provisions of this section, see the Table of Laws Held Unconstitutional in Whole or in Part by the Supreme Court on the Constitution Annotated website, constitution.congress.gov.

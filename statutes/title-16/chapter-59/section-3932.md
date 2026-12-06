@@ -3,18 +3,18 @@ title: "Section 3932 - Reports to Congress"
 usc_title: 16
 usc_section: "3932"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3932"
-generated_at: "2026-11-23T21:25:52.006Z"
+generated_at: "2026-12-06T16:16:07.709Z"
 status: "active"
 ---
 
 # § 3932. Reports to Congress
 
-- **(a)** The Secretary, in consultation and cooperation with the Secretary of Agriculture, shall prepare and submit to the committees—
-  - **(1)** by March 30, 1987 , a report regarding the status, condition, and trends of wetlands in the lower Mississippi alluvial plain and the prairie pothole regions of the United States; and
-  - **(2)** by September 30, 1987 , a report regarding trends of wetlands in all other areas of the United States.
-- **(b)** The reports required under subsection (a) shall contain—
+- **(a)** In general The Secretary, in consultation and cooperation with the Secretary of Agriculture, shall prepare and submit to the committees—
+  - **(1)** by March 30, 1987, a report regarding the status, condition, and trends of wetlands in the lower Mississippi alluvial plain and the prairie pothole regions of the United States; and
+  - **(2)** by September 30, 1987, a report regarding trends of wetlands in all other areas of the United States.
+- **(b)** Contents of reports The reports required under subsection (a) shall contain—
   - **(1)** an analysis of the factors responsible for wetlands destruction, degradation, protection and enhancement;
   - **(2)** a compilation and analysis of Federal statutory and regulatory mechanisms, including expenditures, financial assistance, and tax provisions which—
     - **(A)** induce wetlands destruction or degradation; or

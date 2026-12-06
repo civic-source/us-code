@@ -3,9 +3,9 @@ title: "Section 580 - Use of Forest Service appropriations for repair, etc. of e
 usc_title: 16
 usc_section: "580"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 580"
-generated_at: "2026-11-23T21:25:51.679Z"
+generated_at: "2026-12-06T16:16:07.237Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Appropriations for the work of the Forest Service available for the operation, r
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title II, § 204, [58 Stat. 736](https://www.govinfo.gov/link/statute/58/736).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as a part of the Department of Agriculture Organic Act of 1944.
+Prior Provisions Provisions similar to those in this section were contained in the following Department of Agriculture Appropriation Acts: June 28, 1944, ch. 296, 58 Stat. 443. July 12, 1943, ch. 215, 57 Stat. 411. July 22, 1942, ch. 516, 56 Stat. 679. July 1, 1941, ch. 267, 55 Stat. 421.

@@ -3,9 +3,9 @@ title: "Section 7 - Effect on State laws"
 usc_title: 42
 usc_section: "7"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7"
-generated_at: "2026-11-23T21:26:32.290Z"
+generated_at: "2026-12-06T16:16:44.773Z"
 status: "active"
 ---
 

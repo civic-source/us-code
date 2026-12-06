@@ -3,9 +3,9 @@ title: "Section 562a - Forest experiment station in Ohio and Mississippi Valleys
 usc_title: 16
 usc_section: "562a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 562a"
-generated_at: "2026-11-23T21:25:51.676Z"
+generated_at: "2026-12-06T16:16:07.232Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized to establish and maintain a forest ex
 ## Source Credit
 
 *(July 3, 1926, ch. 767, §§ 1, 2, [44 Stat. 838](https://www.govinfo.gov/link/statute/44/838).)*
+
+## Notes
+
+Editorial Notes
+Codification A provision authorizing an appropriation of $30,000 for fiscal year ending June 30, 1927, for establishment of the forest experiment station referred to in this section was omitted as executed.

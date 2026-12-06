@@ -3,17 +3,25 @@ title: "Section 1032 - Exchange of stock for property"
 usc_title: 26
 usc_section: "1032"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1032"
-generated_at: "2026-11-23T21:26:06.457Z"
+generated_at: "2026-12-06T16:16:22.675Z"
 status: "active"
 ---
 
 # § 1032. Exchange of stock for property
 
-- **(a)** No gain or loss shall be recognized to a corporation on the receipt of money or other property in exchange for stock (including treasury stock) of such corporation. No gain or loss shall be recognized by a corporation with respect to any lapse or acquisition of an option, or with respect to a securities futures contract (as defined in section 1234B), to buy or sell its stock (including treasury stock).
-- **(b)** For basis of property acquired by a corporation in certain exchanges for its stock, see section 362.
+- **(a)** Nonrecognition of gain or loss No gain or loss shall be recognized to a corporation on the receipt of money or other property in exchange for stock (including treasury stock) of such corporation. No gain or loss shall be recognized by a corporation with respect to any lapse or acquisition of an option, or with respect to a securities futures contract (as defined in section 1234B), to buy or sell its stock (including treasury stock).
+- **(b)** Basis For basis of property acquired by a corporation in certain exchanges for its stock, see section 362.
 
 ## Source Credit
 
-*(Aug. 16, 1954, ch. 736, 68A Stat. 303; [Pub. L. 98–369, div. A, title I, § 57(a)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 574](https://www.govinfo.gov/link/statute/98/574); [Pub. L. 106–554, § 1(a)(7) [title IV, § 401(c)]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–649.)*
+*(Aug. 16, 1954, ch. 736, 68A Stat. 303; [Pub. L. 98–369, div. A, title I, § 57(a)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 574](https://www.govinfo.gov/link/statute/98/574); [Pub. L. 106–554, § 1(a)(7) \[title IV, § 401(c)\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–649.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Subsec. (a). Pub. L. 106–554 inserted “, or with respect to a securities futures contract (as defined in section 1234B),” after “an option” in second sentence. 1984—Subsec. (a). Pub. L. 98–369 inserted provision that no gain or loss shall be recognized by a corporation with respect to any lapse or acquisition of an option to buy or sell its stock (including treasury stock).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Pub. L. 106–554, § 1(a)(7) [title IV, § 401(j)], Dec. 21, 2000, 114 Stat. 2763, 2763A–651, provided that: “The amendments made by this section [enacting section 1234B of this title and amending this section and sections 1091, 1092, 1223, 1233, 1234A, 1256 and 7701 of this title] shall take effect on the date of the enactment of this Act [Dec. 21, 2000].”
+Effective Date of 1984 Amendment Pub. L. 98–369, div. A, title I, § 57(b), July 18, 1984, 1984, 98 Stat. 574, provided that: “The amendment made by subsection (a) [amending this section] shall apply to options acquired or lapsed after the date of the enactment of this Act [July 18, 1984] in taxable years ending after such date.”

@@ -3,9 +3,9 @@ title: "Section 11121 - Criteria"
 usc_title: 49
 usc_section: "11121"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11121"
-generated_at: "2026-11-23T21:26:40.677Z"
+generated_at: "2026-12-06T16:16:52.922Z"
 status: "active"
 ---
 
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 832](https://www.govinfo.gov/link/statute/109/832).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 11121, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1421; Pub. L. 96–258, § 1(11), June 3, 1980, 94 Stat. 426, related to criteria of rail carriers to furnish safe and adequate car service, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

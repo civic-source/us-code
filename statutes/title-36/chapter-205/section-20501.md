@@ -3,9 +3,9 @@ title: "Section 20501 - Organization"
 usc_title: 36
 usc_section: "20501"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20501"
-generated_at: "2026-11-23T21:26:13.505Z"
+generated_at: "2026-12-06T16:16:29.916Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ American Chemical Society (in this chapter, the “corporation”) is a federall
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20501 | 36:3201. | Aug. 25, 1937, ch. 762 , §§ 1, 7, 50 Stat. 798 , 799. |
+| 20501 | 36:3201. | Aug. 25, 1937, ch. 762, §§ 1, 7, 50 Stat. 798, 799. |
 |  | 36:3207. |  |
 
 
@@ -31,3 +31,7 @@ Aug. 25, 1937, ch. 762
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1287](https://www.govinfo.gov/link/statute/112/1287).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20501 36:3201. Aug. 25, 1937, ch. 762, §§ 1, 7, 50 Stat. 798, 799. 36:3207. This section is substituted for the source provision for consistency in the revised title and to eliminate executed and unnecessary words. The text of 36:3207 is omitted as executed and obsolete.

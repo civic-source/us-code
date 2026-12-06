@@ -3,9 +3,9 @@ title: "Section 287g - Authorization of appropriations for loan to United Nation
 usc_title: 22
 usc_section: "287g"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 287g"
-generated_at: "2026-11-23T21:25:58.370Z"
+generated_at: "2026-12-06T16:16:13.729Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There is hereby authorized to be appropriated to the President, without fiscal-y
 ## Source Credit
 
 *([Pub. L. 87–731, § 1](https://www.govinfo.gov/link/plaw/87/public/731), Oct. 2, 1962, [76 Stat. 695](https://www.govinfo.gov/link/statute/76/695).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Dec. 20, 1945, ch. 583, 59 Stat. 619, known as the United Nations Participation Act of 1945, which comprises this subchapter.

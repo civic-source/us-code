@@ -3,21 +3,25 @@ title: "Section 4306 - Prohibited acts and criminal penalties"
 usc_title: 16
 usc_section: "4306"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4306"
-generated_at: "2026-11-23T21:25:52.014Z"
+generated_at: "2026-12-06T16:16:07.719Z"
 status: "active"
 ---
 
 # § 4306. Prohibited acts and criminal penalties
 
-- **(a)**
+- **(a)** Prohibited acts
   - **(1)** Any person who, without prior authorization from the Secretary knowingly destroys, disturbs, defaces, mars, alters, removes or harms any significant cave or alters the free movement of any animal or plant life into or out of any significant cave located on Federal lands, or enters a significant cave with the intention of committing any act described in this paragraph shall be punished in accordance with subsection (b).
   - **(2)** Any person who possesses, consumes, sells, barters or exchanges, or offers for sale, barter or exchange, any cave resource from a significant cave with knowledge or reason to know that such resource was removed from a significant cave located on Federal lands shall be punished in accordance with subsection (b).
   - **(3)** Any person who counsels, procures, solicits, or employs any other person to violate any provisions of this subsection shall be punished in accordance with section 1 1 So in original. Probably should be “subsection”. (b).
-  - **(4)** Nothing in this section shall be deemed applicable to any person who was in lawful possession of a cave resource from a significant cave prior to November 18, 1988 .
-- **(b)** The punishment for violating any provision of subsection (a) shall be imprisonment of not more than one year or a fine in accordance with the applicable provisions of title 18, or both. In the case of a second or subsequent violation, the punishment shall be imprisonment of not more than 3 years or a fine in accordance with the applicable provisions of title 18, or both.
+  - **(4)** Nothing in this section shall be deemed applicable to any person who was in lawful possession of a cave resource from a significant cave prior to November 18, 1988.
+- **(b)** Punishment The punishment for violating any provision of subsection (a) shall be imprisonment of not more than one year or a fine in accordance with the applicable provisions of title 18, or both. In the case of a second or subsequent violation, the punishment shall be imprisonment of not more than 3 years or a fine in accordance with the applicable provisions of title 18, or both.
 
 ## Source Credit
 
 *([Pub. L. 100–691, § 7](https://www.govinfo.gov/link/plaw/100/public/691), Nov. 18, 1988, [102 Stat. 4549](https://www.govinfo.gov/link/statute/102/4549).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection”.

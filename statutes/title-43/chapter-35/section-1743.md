@@ -3,25 +3,35 @@ title: "Section 1743 - Disclosure of financial interests by officers or employee
 usc_title: 43
 usc_section: "1743"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1743"
-generated_at: "2026-11-23T21:26:19.877Z"
+generated_at: "2026-12-06T16:16:35.046Z"
 status: "active"
 ---
 
 # § 1743. Disclosure of financial interests by officers or employees
 
-- **(a)** Each officer or employee of the Secretary and the Bureau who—
+- **(a)** Annual written statement; availability to public Each officer or employee of the Secretary and the Bureau who—
   - **(1)** performs any function or duty under this Act; and
   - **(2)** has any known financial interest in any person who (A) applies for or receives any permit, lease, or right-of-way under, or (B) applies for or acquires any land or interests therein under, or (C) is otherwise subject to the provisions of, this Act,
-- **(b)** The Secretary shall—
-  - **(1)** act within ninety days after October 21, 1976 —
+
+  shall, beginning on February 1, 1977, annually file with the Secretary a written statement concerning all such interests held by such officer or employee during the preceding calendar year. Such statement shall be available to the public.
+
+- **(b)** Implementation of requirements The Secretary shall—
+  - **(1)** act within ninety days after October 21, 1976—
     - **(A)** to define the term “known financial interests” for the purposes of subsection (a) of this section; and
     - **(B)** to establish the methods by which the requirement to file written statements specified in subsection (a) of this section will be monitored and enforced, including appropriate provisions for the filing by such officers and employees of such statements and the review by the Secretary of such statements; and
   - **(2)** report to the Congress on June 1 of each calendar year with respect to such disclosures and the actions taken in regard thereto during the preceding calendar year.
-- **(c)** In the rules prescribed in subsection (b) of this section, the Secretary may identify specific positions within the Department of the Interior which are of a nonregulatory or nonpolicymaking nature and provide that officers or employees occupying such positions shall be exempt from the requirements of this section.
-- **(d)** Any officer or employee who is subject to, and knowingly violates, this section, shall be fined not more than $2,500 or imprisoned not more than one year, or both.
+- **(c)** Exempted personnel In the rules prescribed in subsection (b) of this section, the Secretary may identify specific positions within the Department of the Interior which are of a nonregulatory or nonpolicymaking nature and provide that officers or employees occupying such positions shall be exempt from the requirements of this section.
+- **(d)** Violations; criminal penalties Any officer or employee who is subject to, and knowingly violates, this section, shall be fined not more than $2,500 or imprisoned not more than one year, or both.
 
 ## Source Credit
 
 *([Pub. L. 94–579, title III, § 313](https://www.govinfo.gov/link/plaw/94/public/579), Oct. 21, 1976, [90 Stat. 2768](https://www.govinfo.gov/link/statute/90/2768).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (a)(1), (2), is Pub. L. 94–579, Oct. 21, 1976, 90 Stat. 2743, known as the Federal Land Policy and Management Act of 1976. For complete classification of this Act to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in subsec. (b) of this section relating to the requirement that the Secretary report to Congress on June 1 of each calendar year, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and the 2nd item on page 108 of House Document No. 103–7.

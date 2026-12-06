@@ -3,9 +3,9 @@ title: "Section 1942 - Plans of insurance"
 usc_title: 38
 usc_section: "1942"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1942"
-generated_at: "2026-11-23T21:26:16.676Z"
+generated_at: "2026-12-06T16:16:31.521Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1158](https://www.govinfo.gov/link/statute/72/1158), § 742; [Pub. L. 87–549](https://www.govinfo.gov/link/plaw/87/public/549), July 25, 1962, [76 Stat. 219](https://www.govinfo.gov/link/statute/76/219); [Pub. L. 99–576, title VII, § 701(29)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3292](https://www.govinfo.gov/link/statute/100/3292); renumbered § 1942 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(a)(2)(C)(iii), (b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 742 of this title as this section. Subsecs. (a), (b). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. Subsec. (c). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. Pub. L. 102–83, § 4(a)(2)(C)(iii), substituted “by the Secretary” for “in the Veterans’ Administration”. 1986—Subsec. (b). Pub. L. 99–576, § 701(29)(A), substituted “the insured’s” for “his” and “the insured” for “he”. Subsec. (c). Pub. L. 99–576, § 701(29)(B), substituted “the insured” for “he”, “the term” for “his term”, and “the insured’s control” for “his control”, and struck out “his failure” before “to submit”. 1962—Pub. L. 87–549 designated existing provisions as subsec. (a) and added subsecs. (b) and (c).

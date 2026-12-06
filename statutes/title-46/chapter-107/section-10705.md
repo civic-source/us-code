@@ -3,9 +3,9 @@ title: "Section 10705 - Disposition of money, property, and wages by consular of
 usc_title: 46
 usc_section: "10705"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10705"
-generated_at: "2026-11-23T21:26:37.117Z"
+generated_at: "2026-12-06T16:16:49.426Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 When money, property, or wages of a deceased seaman comes into possession of a consular officer, the officer may—
 
-  - **(1)** sell the property and remit the proceeds and other money or wages of the seaman the officer has received, to the district court of the United States for the district in which the voyage begins or ends; or
-  - **(2)** deliver the money, property, and wages to the district court.
+- **(1)** sell the property and remit the proceeds and other money or wages of the seaman the officer has received, to the district court of the United States for the district in which the voyage begins or ends; or
+- **(2)** deliver the money, property, and wages to the district court.
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
@@ -28,3 +28,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 573](https://www.govinfo.gov/link/statute/97/573).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10705 46:624 Section 10705 instructs consular officers on the disposal of the property and wages of deceased seamen who have died outside the United States.

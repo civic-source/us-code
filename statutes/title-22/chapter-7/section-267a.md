@@ -3,9 +3,9 @@ title: "Section 267a - Appointment of delegates; compensation"
 usc_title: 22
 usc_section: "267a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 267a"
-generated_at: "2026-11-23T21:25:58.331Z"
+generated_at: "2026-12-06T16:16:13.677Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is authorized to appoint delegates, who shall be officers of the N
 ## Source Credit
 
 *(July 23, 1894, No. 37, [28 Stat. 587](https://www.govinfo.gov/link/statute/28/587).)*
+
+## Notes
+
+Executive Documents
+Change of Name Coast and Geodetic Survey consolidated with National Weather Bureau in 1965 to form Environmental Science Services Administration by Reorg. Plan No. 2 of 1965, eff. July 13, 1965, 30 F.R. 8819, 79 Stat. 1318. Environmental Science Services Administration abolished in 1970 and its personnel, property, records, etc., transferred to National Oceanic and Atmospheric Administration by Reorg. Plan No. 4 of 1970, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090. By order of Acting Associate Administrator of National Oceanic and Atmospheric Administration, 35 F.R. 19249, Dec. 19, 1970, Coast and Geodetic Survey redesignated National Ocean Survey. See notes set out under section 311 of Title 15, Commerce and Trade.

@@ -1,13 +1,17 @@
 ---
-title: "Section 2321f - Repealed. Pub. L. 97–113, title VII, § 734(a)(1) , Dec. 29, 1981 , 95 Stat. 1560"
+title: "Section 2321f - Repealed. Pub. L. 97–113, title VII, § 734(a)(1), Dec. 29, 1981, 95 Stat. 1560"
 usc_title: 22
 usc_section: "2321f"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2321f"
-generated_at: "2026-11-23T21:25:58.466Z"
+generated_at: "2026-12-06T16:16:13.936Z"
 status: "repealed"
 ---
 
-# § 2321f. Repealed. Pub. L. 97–113, title VII, § 734(a)(1) , Dec. 29, 1981 , 95 Stat. 1560
+# § 2321f. Repealed. Pub. L. 97–113, title VII, § 734(a)(1), Dec. 29, 1981, 95 Stat. 1560
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. II, § 513, as added Pub. L. 92–226, pt. II, § 201(f), Feb. 7, 1972, 86 Stat. 25; amended Pub. L. 93–189, § 12(b)(6), Dec. 17, 1973, 87 Stat. 722; Pub. L. 93–559, § 12, Dec. 30, 1974, 88 Stat. 1798, prohibited military assistance to Thailand, Laos, and South Vietnam after June 30, 1972, 1974, and 1976, respectively, without prior authorization.

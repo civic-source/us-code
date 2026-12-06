@@ -3,9 +3,9 @@ title: "Section 2215 - Reports to Congress and President"
 usc_title: 15
 usc_section: "2215"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2215"
-generated_at: "2026-11-23T21:25:39.918Z"
+generated_at: "2026-12-06T16:15:58.539Z"
 status: "active"
 ---
 
@@ -30,3 +30,13 @@ The Administrator of FEMA shall report to the Congress and the President not lat
 ## Source Credit
 
 *([Pub. L. 93–498, § 16](https://www.govinfo.gov/link/plaw/93/public/498), Oct. 29, 1974, [88 Stat. 1545](https://www.govinfo.gov/link/statute/88/1545); [Pub. L. 96–472, title II, § 202](https://www.govinfo.gov/link/plaw/96/public/472), Oct. 19, 1980, [94 Stat. 2260](https://www.govinfo.gov/link/statute/94/2260); [Pub. L. 106–503, title I, § 110(a)(2)(B)(vi)](https://www.govinfo.gov/link/plaw/106/public/503), Nov. 13, 2000, [114 Stat. 2302](https://www.govinfo.gov/link/statute/114/2302); [Pub. L. 112–239, div. A, title XVIII, § 1802(b)(1)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 2100](https://www.govinfo.gov/link/statute/126/2100).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–498, Oct. 29, 1974, 88 Stat. 1535, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2201 of this title and Tables.
+Amendments 2013—Pub. L. 112–239 substituted “Administrator of FEMA” for “Director” in introductory provisions. 2000—Pub. L. 106–503 substituted “Director” for “Secretary” in introductory provisions. 1980—Pub. L. 96–472 substituted “ninety calendar days following the year ending September 30, 1980 and similarly each year thereafter” for “June 30 of the year following October 29, 1974, and each year thereafter”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security. For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Director of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.
+Executive Documents
+Transfer of Functions Functions of National Fire Prevention and Control Administration [now United States Fire Administration] and National Academy for Fire Prevention and Control generally transferred to Federal Emergency Management Agency. For further details see Transfer of Functions note set out under section 2202 of this title.

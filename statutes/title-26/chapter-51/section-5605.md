@@ -3,9 +3,9 @@ title: "Section 5605 - Penalty relating to return of materials used in the manuf
 usc_title: 26
 usc_section: "5605"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5605"
-generated_at: "2026-11-23T21:26:06.731Z"
+generated_at: "2026-12-06T16:16:23.060Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person who willfully violates any provision of section 5291(a), or of any re
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1402](https://www.govinfo.gov/link/statute/72/1402).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5605, act Aug. 16, 1954, ch. 736, 68A Stat. 684, related to penalty for improper approval of distiller’s bond, prior to the general revision of this chapter by Pub. L. 85–859. See section 7214 of this title. Provisions similar to those comprising this section were contained in prior section 5609, act Aug. 16, 1954, ch. 736, 68A Stat. 685, prior to the general revision of this chapter by Pub. L. 85–859.

@@ -3,9 +3,9 @@ title: "Section 3542 - Public notice and comment regarding demonstration program
 usc_title: 42
 usc_section: "3542"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3542"
-generated_at: "2026-11-23T21:26:32.577Z"
+generated_at: "2026-12-06T16:16:44.999Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–181, title I](https://www.govinfo.gov/link/plaw/98/public/181) [title IV, § 470], Nov. 30, 1983, [97 Stat. 1237](https://www.govinfo.gov/link/statute/97/1237).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Supplemental Appropriations Act, 1984, and not as part of the Department of Housing and Urban Development Act which comprises this chapter.

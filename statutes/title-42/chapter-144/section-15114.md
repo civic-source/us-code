@@ -3,20 +3,20 @@ title: "Section 15114 - Staff development curriculum authorization"
 usc_title: 42
 usc_section: "15114"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15114"
-generated_at: "2026-11-23T21:26:33.665Z"
+generated_at: "2026-12-06T16:16:45.912Z"
 status: "active"
 ---
 
 # § 15114. Staff development curriculum authorization
 
-- **(a)**
-  - **(1)** The Secretary shall award funding, on a competitive basis, through a grant, cooperative agreement, or contract, to a public or private entity or a combination of such entities, for the development, evaluation, and dissemination of a staff development curriculum, and related guidelines, for computer-assisted, competency-based, multimedia, interactive instruction, relating to service as a direct support worker.
-  - **(2)** The curriculum shall be developed for individuals who—
+- **(a)** Funding
+  - **(1)** In general The Secretary shall award funding, on a competitive basis, through a grant, cooperative agreement, or contract, to a public or private entity or a combination of such entities, for the development, evaluation, and dissemination of a staff development curriculum, and related guidelines, for computer-assisted, competency-based, multimedia, interactive instruction, relating to service as a direct support worker.
+  - **(2)** Participants The curriculum shall be developed for individuals who—
     - **(A)** seek to become direct support workers who assist individuals with developmental disabilities or are such direct support workers; and
     - **(B)** seek to upgrade their skills and competencies related to being a direct support worker.
-- **(b)** To be eligible to receive an award under this section, an entity shall submit to the Secretary an application at such time, in such manner, and containing such information as the Secretary may require, including—
+- **(b)** Application requirements To be eligible to receive an award under this section, an entity shall submit to the Secretary an application at such time, in such manner, and containing such information as the Secretary may require, including—
   - **(1)** a comprehensive analysis of the content of direct support roles;
   - **(2)** information identifying an advisory group that—
     - **(A)** is comprised of individuals with experience and expertise with regard to the support provided by direct support workers, and effective ways to provide the support, for individuals with developmental disabilities in diverse settings; and
@@ -26,7 +26,7 @@ status: "active"
       - **(i)** relates to the appropriate reading level for direct service workers who assist individuals with disabilities;
       - **(ii)** allows for multiple levels of instruction;
       - **(iii)** provides instruction appropriate for direct support workers who work in diverse settings; and
-      - **(iv)** is consistent with subsections (b) and (c) of section 15001 of this title and section 15009 of this title ;
+      - **(iv)** is consistent with subsections (b) and (c) of section 15001 of this title and section 15009 of this title;
     - **(B)** develop, field test, and validate guidelines for the organizations that use the curriculum that provide for—
       - **(i)** providing necessary technical and instructional support to trainers and mentors for the participants;
       - **(ii)** ensuring easy access to and use of such curriculum by workers that choose to participate in using, and agencies that choose to use, the curriculum;
@@ -36,7 +36,7 @@ status: "active"
       - **(vi)** addressing the satisfaction of participants, individuals with developmental disabilities and their families, providers of services for such individuals and families, and other relevant entities with the curriculum; and
       - **(vii)** developing methods to maintain a record of the instruction completed, and the content mastered, by each participant under the curriculum; and
     - **(C)** nationally disseminate the curriculum and guidelines, including dissemination through—
-      - **(i)** parent training and information centers funded under part D of the Individuals with Disabilities Education Act ( 20 U.S.C. 1451 et seq.);
+      - **(i)** parent training and information centers funded under part D of the Individuals with Disabilities Education Act (20 U.S.C. 1451 et seq.);
       - **(ii)** community-based organizations of and for individuals with developmental disabilities and their families;
       - **(iii)** entities funded under subchapter I;
       - **(iv)** centers for independent living;
@@ -49,3 +49,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–402, title III, § 304](https://www.govinfo.gov/link/plaw/106/public/402), Oct. 30, 2000, [114 Stat. 1735](https://www.govinfo.gov/link/statute/114/1735).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Individuals with Disabilities Education Act, referred to in subsec. (b)(3)(C)(i), is title VI of Pub. L. 91–230, Apr. 13, 1970, 84 Stat. 175. Part D of the Act is classified generally to subchapter IV (§ 1450 et seq.) of chapter 33 of Title 20, Education. For complete classification of this Act to the Code, see section 1400 of Title 20 and Tables.

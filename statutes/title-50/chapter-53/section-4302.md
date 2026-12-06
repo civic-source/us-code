@@ -3,9 +3,9 @@ title: "Section 4302 - Definitions"
 usc_title: 50
 usc_section: "4302"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4302"
-generated_at: "2026-11-23T21:26:39.092Z"
+generated_at: "2026-12-06T16:16:51.049Z"
 status: "active"
 ---
 
@@ -28,3 +28,11 @@ The word “enemy,” as used herein, shall be deemed to mean, for the purposes 
 ## Source Credit
 
 *(Oct. 6, 1917, ch. 106, § 2, [40 Stat. 411](https://www.govinfo.gov/link/statute/40/411).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Oct. 6, 1917, ch. 106, 40 Stat. 411, known as the Trading with the enemy Act, also known as the Trading with the Enemy Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 4301 of this title and Tables.
+Codification Section was formerly classified to section 2 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Executive Documents
+World War I Proclamations Enumerating Enemies The following Presidential Proclamations issued during World War I declared the partnerships and persons enumerated therein to be “enemies”: Proc. Feb. 5, 1918, 40 Stat. 1745. Proc. May 31, 1918, 40 Stat. 1786. Proc. Aug. 10, 1918, 40 Stat. 1833. Proc. Aug. 14, 1918, 40 Stat. 1837. Proc. Nov. 29, 1918, 40 Stat. 1899.

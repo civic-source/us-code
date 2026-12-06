@@ -1,13 +1,17 @@
 ---
-title: "Section 17l - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 17l - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "17l"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 17l"
-generated_at: "2026-11-23T21:25:51.364Z"
+generated_at: "2026-12-06T16:16:06.865Z"
 status: "repealed"
 ---
 
-# § 17l. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 17l. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, act June 23, 1936, ch. 735, § 2, 49 Stat. 1894, related to coordination; planning by States with aid of National Park Service. See section 100504(a)(4) of Title 54, National Park Service and Related Programs.

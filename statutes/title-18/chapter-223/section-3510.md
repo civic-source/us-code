@@ -3,24 +3,25 @@ title: "Section 3510 - Rights of victims to attend and observe trial"
 usc_title: 18
 usc_section: "3510"
 chapter: 223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3510"
-generated_at: "2026-11-23T21:25:44.204Z"
+generated_at: "2026-12-06T16:16:04.945Z"
 status: "active"
 ---
 
 # § 3510. Rights of victims to attend and observe trial
 
-- **(a)** Notwithstanding any statute, rule, or other provision of law, a United States district court shall not order any victim of an offense excluded from the trial of a defendant accused of that offense because such victim may, during the sentencing hearing, make a statement or present any information in relation to the sentence.
-- **(b)** Notwithstanding any statute, rule, or other provision of law, a United States district court shall not order any victim of an offense excluded from the trial of a defendant accused of that offense because such victim may, during the sentencing hearing, testify as to the effect of the offense on the victim and the victim’s family or as to any other factor for which notice is required under section 3593(a).
-- **(c)** As used in this section, the term “victim” includes all persons defined as victims in section 503(e)(2) of the Victims’ Rights and Restitution Act of 1990.
-
-Non-Capital Cases
-
-Capital Cases
-
-Definition
+- **(a)** Non-Capital Cases.— Notwithstanding any statute, rule, or other provision of law, a United States district court shall not order any victim of an offense excluded from the trial of a defendant accused of that offense because such victim may, during the sentencing hearing, make a statement or present any information in relation to the sentence.
+- **(b)** Capital Cases.— Notwithstanding any statute, rule, or other provision of law, a United States district court shall not order any victim of an offense excluded from the trial of a defendant accused of that offense because such victim may, during the sentencing hearing, testify as to the effect of the offense on the victim and the victim’s family or as to any other factor for which notice is required under section 3593(a).
+- **(c)** Definition.— As used in this section, the term “victim” includes all persons defined as victims in section 503(e)(2) of the Victims’ Rights and Restitution Act of 1990.
 
 ## Source Credit
 
 *(Added [Pub. L. 105–6, § 2(a)](https://www.govinfo.gov/link/plaw/105/public/6), Mar. 19, 1997, [111 Stat. 12](https://www.govinfo.gov/link/statute/111/12).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 503(e)(2) of the Victims’ Rights and Restitution Act of 1990, referred to in subsec. (c), is classified to section 20141(e)(2) of Title 34, Crime Control and Law Enforcement.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 105–6, § 2(d), Mar. 19, 1997, 111 Stat. 13, provided that: “The amendments made by this section [enacting this section and amending section 3593 of this title] shall apply in cases pending on the date of the enactment of this Act [Mar. 19, 1997].”

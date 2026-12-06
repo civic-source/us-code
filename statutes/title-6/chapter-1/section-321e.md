@@ -1,13 +1,17 @@
 ---
-title: "Section 321e - Repealed. Pub. L. 115–387, § 2(c)(1) , Dec. 21, 2018 , 132 Stat. 5166"
+title: "Section 321e - Repealed. Pub. L. 115–387, § 2(c)(1), Dec. 21, 2018, 132 Stat. 5166"
 usc_title: 6
 usc_section: "321e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 321e"
-generated_at: "2026-11-23T21:25:25.779Z"
+generated_at: "2026-12-06T16:15:43.208Z"
 status: "repealed"
 ---
 
-# § 321e. Repealed. Pub. L. 115–387, § 2(c)(1) , Dec. 21, 2018 , 132 Stat. 5166
+# § 321e. Repealed. Pub. L. 115–387, § 2(c)(1), Dec. 21, 2018, 132 Stat. 5166
 
+
+## Notes
+
+Section, Pub. L. 107–296, title V, § 516, as added Pub. L. 109–295, title VI, § 611(13), Oct. 4, 2006, 120 Stat. 1409; amended Pub. L. 112–166, § 2(f)(4), Aug. 10, 2012, 126 Stat. 1285, related to establishment, qualifications, and responsibilities of Chief Medical Officer. See section 597 of this title.

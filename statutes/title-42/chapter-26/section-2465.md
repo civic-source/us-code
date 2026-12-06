@@ -1,13 +1,17 @@
 ---
-title: "Section 2465 - Repealed. Pub. L. 105–362, title XI, § 1101(f) , Nov. 10, 1998 , 112 Stat. 3292"
+title: "Section 2465 - Repealed. Pub. L. 105–362, title XI, § 1101(f), Nov. 10, 1998, 112 Stat. 3292"
 usc_title: 42
 usc_section: "2465"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2465"
-generated_at: "2026-11-23T21:26:32.423Z"
+generated_at: "2026-12-06T16:16:44.877Z"
 status: "repealed"
 ---
 
-# § 2465. Repealed. Pub. L. 105–362, title XI, § 1101(f) , Nov. 10, 1998 , 112 Stat. 3292
+# § 2465. Repealed. Pub. L. 105–362, title XI, § 1101(f), Nov. 10, 1998, 112 Stat. 3292
 
+
+## Notes
+
+Section, Pub. L. 98–52, title I, § 110, July 15, 1983, 97 Stat. 285; Pub. L. 103–437, § 15(c)(4), Nov. 2, 1994, 108 Stat. 4592, related to commercialization of expendable launch vehicle technologies, facilities and equipment and congressional review of such action.

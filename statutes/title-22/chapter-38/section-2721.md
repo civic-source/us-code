@@ -3,9 +3,9 @@ title: "Section 2721 - Impermissible basis for denial of passports"
 usc_title: 22
 usc_section: "2721"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2721"
-generated_at: "2026-11-23T21:25:58.537Z"
+generated_at: "2026-12-06T16:16:14.079Z"
 status: "active"
 ---
 

@@ -1,13 +1,17 @@
 ---
-title: "Section 5103 - Repealed. Pub. L. 104–235, title I, § 103 , Oct. 3, 1996 , 110 Stat. 3066"
+title: "Section 5103 - Repealed. Pub. L. 104–235, title I, § 103, Oct. 3, 1996, 110 Stat. 3066"
 usc_title: 42
 usc_section: "5103"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5103"
-generated_at: "2026-11-23T21:26:32.720Z"
+generated_at: "2026-12-06T16:16:45.122Z"
 status: "repealed"
 ---
 
-# § 5103. Repealed. Pub. L. 104–235, title I, § 103 , Oct. 3, 1996 , 110 Stat. 3066
+# § 5103. Repealed. Pub. L. 104–235, title I, § 103, Oct. 3, 1996, 110 Stat. 3066
 
+
+## Notes
+
+Section, Pub. L. 93–247, title I, § 103, formerly § 4, Jan. 31, 1974, 88 Stat. 5; Pub. L. 93–644, § 8(d)(2), Jan. 4, 1975, 88 Stat. 2310; Pub. L. 95–266, title I, § 103, Apr. 24, 1978, 92 Stat. 206; Pub. L. 98–457, title I, §§ 103, 122, 123, Oct. 9, 1984, 98 Stat. 1750, 1752, 1753; Pub. L. 99–401, title I, § 102(a), Aug. 27, 1986, 100 Stat. 903; Pub. L. 100–117, § 1, Sept. 28, 1987, 101 Stat. 751; Pub. L. 100–294, title I, § 101, Apr. 25, 1988, 102 Stat. 105; renumbered title I, § 103, Pub. L. 101–126, § 3(a)(1), (2), Oct. 25, 1989, 103 Stat. 764, related to the Inter-Agency Task Force on Child Abuse and Neglect.

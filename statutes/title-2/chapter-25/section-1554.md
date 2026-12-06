@@ -3,17 +3,22 @@ title: "Section 1554 - Annual report to Congress regarding Federal court rulings
 usc_title: 2
 usc_section: "1554"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1554"
-generated_at: "2026-11-23T21:25:21.235Z"
+generated_at: "2026-12-06T16:15:39.593Z"
 status: "active"
 ---
 
 # § 1554. Annual report to Congress regarding Federal court rulings
 
-No later than 4 months after March 22, 1995 , and no later than March 15 of each year thereafter, the Advisory Commission on Intergovernmental Relations shall submit to the Congress, including the Committee on Government Reform and Oversight of the House of Representatives and the Committee on Governmental Affairs of the Senate, and to the President a report describing any Federal court case to which a State, local, or tribal government was a party in the preceding calendar year that required such State, local, or tribal government to undertake responsibilities or activities, beyond those such government would otherwise have undertaken, to comply with Federal statutes and regulations.
+No later than 4 months after March 22, 1995, and no later than March 15 of each year thereafter, the Advisory Commission on Intergovernmental Relations shall submit to the Congress, including the Committee on Government Reform and Oversight of the House of Representatives and the Committee on Governmental Affairs of the Senate, and to the President a report describing any Federal court case to which a State, local, or tribal government was a party in the preceding calendar year that required such State, local, or tribal government to undertake responsibilities or activities, beyond those such government would otherwise have undertaken, to comply with Federal statutes and regulations.
 
 
 ## Source Credit
 
 *([Pub. L. 104–4, title III, § 304](https://www.govinfo.gov/link/plaw/104/public/4), Mar. 22, 1995, [109 Stat. 70](https://www.govinfo.gov/link/statute/109/70).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004. Committee on Government Reform and Oversight of House of Representatives changed to Committee on Government Reform of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999. Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

@@ -3,9 +3,9 @@ title: "Section 2351 - Durability, sustainability, and resilience"
 usc_title: 33
 usc_section: "2351"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2351"
-generated_at: "2026-11-23T21:26:11.455Z"
+generated_at: "2026-12-06T16:16:27.568Z"
 status: "active"
 ---
 
@@ -13,12 +13,19 @@ status: "active"
 
 In carrying out the activities of the Corps of Engineers, the Secretary, to the maximum extent practicable, shall encourage the use of durable and sustainable materials and resilient construction techniques that—
 
-  - **(1)** allow a water resources infrastructure project—
-    - **(A)** to resist hazards due to a major disaster; and
-    - **(B)** to continue to serve the primary function of the water resources infrastructure project following a major disaster;
-  - **(2)** reduce the magnitude or duration of a disruptive event to a water resources infrastructure project; and
-  - **(3)** have the absorptive capacity, adaptive capacity, and recoverability to withstand a potentially disruptive event.
+- **(1)** allow a water resources infrastructure project—
+  - **(A)** to resist hazards due to a major disaster; and
+  - **(B)** to continue to serve the primary function of the water resources infrastructure project following a major disaster;
+- **(2)** reduce the magnitude or duration of a disruptive event to a water resources infrastructure project; and
+- **(3)** have the absorptive capacity, adaptive capacity, and recoverability to withstand a potentially disruptive event.
 
 ## Source Credit
 
 *([Pub. L. 113–121, title III, § 3022](https://www.govinfo.gov/link/plaw/113/public/121), June 10, 2014, [128 Stat. 1301](https://www.govinfo.gov/link/statute/128/1301).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Reform and Development Act of 2014, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of Pub. L. 113–121, set out as a note under section 2201 of this title.

@@ -3,9 +3,9 @@ title: "Section 927 - Powers of deputy commissioners or Board"
 usc_title: 33
 usc_section: "927"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 927"
-generated_at: "2026-11-23T21:26:11.351Z"
+generated_at: "2026-12-06T16:16:27.384Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 509, § 27, [44 Stat. 1438](https://www.govinfo.gov/link/statute/44/1438); June 25, 1936, ch. 804, [49 Stat. 1921](https://www.govinfo.gov/link/statute/49/1921); June 25, 1948, ch. 646, § 32(b), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107); [Pub. L. 92–576, § 15(e)](https://www.govinfo.gov/link/plaw/92/public/576), Oct. 27, 1972, [86 Stat. 1262](https://www.govinfo.gov/link/statute/86/1262).)*
+
+## Notes
+
+1 So in original. Probably should be “effectively”.
+Editorial Notes
+Codification As originally enacted, subsec. (b) contained a reference to the Supreme Court of the District of Columbia. Act June 25, 1936, substituted “the district court of the United States for the District of Columbia” for “the Supreme Court of the District of Columbia”, and act June 25, 1948, as amended by act May 24, 1949, substituted “United States District Court for the District of Columbia” for “district court of the United States for the District of Columbia”.
+Amendments 1972—Subsecs. (a), (b). Pub. L. 92–576 inserted references to the Board.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–576 effective 30 days after Oct. 27, 1972, see section 22 of Pub. L. 92–576, set out as a note under section 902 of this title.

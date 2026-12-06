@@ -3,9 +3,9 @@ title: "Section 2148 - Separation for failure of selection for promotion or cont
 usc_title: 14
 usc_section: "2148"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2148"
-generated_at: "2026-11-23T21:25:35.420Z"
+generated_at: "2026-12-06T16:15:53.701Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ If, under section 2142, 2143, 2144, 2145, 2150, or 2151 of this title, the disch
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 185](https://www.govinfo.gov/link/statute/77/185), § 287; amended [Pub. L. 92–451, § 1(6)](https://www.govinfo.gov/link/plaw/92/public/451), Oct. 2, 1972, [86 Stat. 755](https://www.govinfo.gov/link/statute/86/755); renumbered § 2148 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 112(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216), 4240.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 123(b)(2), substituted “section 2142, 2143, 2144, 2145, 2150, or 2151” for “section 282, 283, 284, 285, 289, or 290”. Pub. L. 115–282, § 112(b), renumbered section 287 of this title as this section. 1972—Pub. L. 92–451 inserted reference to section 290.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–451 effective Oct. 2, 1972, except that continuation boards may not be held until one year thereafter, see section 3 of Pub. L. 92–451, set out as a note under section 2151 of this title.

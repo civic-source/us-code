@@ -3,9 +3,9 @@ title: "Section 59g - Steele and Washington Bayous, and Lake Washington, Mississ
 usc_title: 33
 usc_section: "59g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 59g"
-generated_at: "2026-11-23T21:26:11.283Z"
+generated_at: "2026-12-06T16:16:27.272Z"
 status: "active"
 ---
 

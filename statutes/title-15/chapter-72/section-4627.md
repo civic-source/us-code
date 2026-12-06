@@ -3,16 +3,16 @@ title: "Section 4627 - Cost-sharing agreements"
 usc_title: 15
 usc_section: "4627"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4627"
-generated_at: "2026-11-23T21:25:39.998Z"
+generated_at: "2026-12-06T16:15:58.637Z"
 status: "active"
 ---
 
 # § 4627. Cost-sharing agreements
 
-- **(a)** The director of each national laboratory of the Department of Energy that is participating in the Initiative or the contractor operating any such national laboratory, in carrying out programs under a contract with the Department of Energy, may include in any research and development agreement entered into with a domestic firm in connection with such Initiative a cooperative provision for the domestic firm to pay a portion of the cost of the research and development activities.
-- **(b)**
+- **(a)** Permitted provisions The director of each national laboratory of the Department of Energy that is participating in the Initiative or the contractor operating any such national laboratory, in carrying out programs under a contract with the Department of Energy, may include in any research and development agreement entered into with a domestic firm in connection with such Initiative a cooperative provision for the domestic firm to pay a portion of the cost of the research and development activities.
+- **(b)** Limitations
   - **(1)** Not more than an amount equal to 1 percent of any national laboratory’s annual budget shall be received from nonappropriated funds derived from contracts entered into under the Initiative in any fiscal year, except to the extent approved in advance by the Secretary of Energy.
   - **(2)** No Department of Energy national laboratory may receive more than $10,000,000 of nonappropriated funds under any cooperative research and development agreement entered into under this subsection in connection with the Initiative, except to the extent approved in advance by the Secretary of Energy.
 

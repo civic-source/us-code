@@ -3,9 +3,9 @@ title: "Section 430tt - Authorization of appropriation"
 usc_title: 16
 usc_section: "430tt"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 430tt"
-generated_at: "2026-11-23T21:25:51.524Z"
+generated_at: "2026-12-06T16:16:07.042Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated such sums, but not more than $722,000, a
 ## Source Credit
 
 *([Pub. L. 87–134, § 5](https://www.govinfo.gov/link/plaw/87/public/134), Aug. 10, 1961, [75 Stat. 336](https://www.govinfo.gov/link/statute/75/336); [Pub. L. 93–477, title I, § 101(4)](https://www.govinfo.gov/link/plaw/93/public/477), Oct. 26, 1974, [88 Stat. 1445](https://www.govinfo.gov/link/statute/88/1445).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1974—Pub. L. 93–477 substituted “$722,000” for “$115,000”.

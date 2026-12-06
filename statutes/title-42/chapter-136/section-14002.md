@@ -3,11 +3,16 @@ title: "Section 14002 - Omitted"
 usc_title: 42
 usc_section: "14002"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14002"
-generated_at: "2026-11-23T21:26:33.629Z"
+generated_at: "2026-12-06T16:16:45.888Z"
 status: "omitted"
 ---
 
 # § 14002. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 103–322, title IV, § 40422, Sept. 13, 1994, 108 Stat. 1945; Pub. L. 106–386, div. B, title IV, § 1406(b)(2), Oct. 28, 2000, 114 Stat. 1516, which authorized appropriations for fiscal years 1996 and 2001 to 2005, was omitted as obsolete.

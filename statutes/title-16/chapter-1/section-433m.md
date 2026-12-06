@@ -3,15 +3,15 @@ title: "Section 433m - Authorization of appropriation"
 usc_title: 16
 usc_section: "433m"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 433m"
-generated_at: "2026-11-23T21:25:51.526Z"
+generated_at: "2026-12-06T16:16:07.046Z"
 status: "active"
 ---
 
 # § 433m. Authorization of appropriation
 
-There are authorized to be appropriated such sums as may be necessary to carry out the provisions of sections 433k and 433 l of this title.
+There are authorized to be appropriated such sums as may be necessary to carry out the provisions of sections 433k and 433l of this title.
 
 
 ## Source Credit

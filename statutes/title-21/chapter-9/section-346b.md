@@ -3,9 +3,9 @@ title: "Section 346b - Authorization of appropriations"
 usc_title: 21
 usc_section: "346b"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 346b"
-generated_at: "2026-11-23T21:25:55.995Z"
+generated_at: "2026-12-06T16:16:11.155Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated, out of any moneys in the Treasury not o
 ## Source Credit
 
 *(July 22, 1954, ch. 559, § 4, [68 Stat. 517](https://www.govinfo.gov/link/statute/68/517).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Federal Food, Drug, and Cosmetic Act which comprises this chapter.

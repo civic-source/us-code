@@ -3,9 +3,9 @@ title: "Section 3722 - Claims of officers and employees at Government penal and 
 usc_title: 31
 usc_section: "3722"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3722"
-generated_at: "2026-11-23T21:26:10.590Z"
+generated_at: "2026-12-06T16:16:25.694Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3722(a) | 31:238(1st sentence). | June 10, 1949, ch. 187 , 63 Stat. 167 . |
+| 3722(a) | 31:238(1st sentence). | June 10, 1949, ch. 187, 63 Stat. 167. |
 | 3722(b) | 31:238(2d sentence last 25 words before last semicolon). |  |
 | 3722(c) | 31:238(2d sentence less last 25 words before last semicolon). |  |
 | 3722(d) | 31:238(last sentence). |  |
@@ -48,3 +48,7 @@ June 10, 1949, ch. 187
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 974](https://www.govinfo.gov/link/statute/96/974).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3722(a) 31:238(1st sentence). June 10, 1949, ch. 187, 63 Stat. 167. 3722(b) 31:238(2d sentence last 25 words before last semicolon). 3722(c) 31:238(2d sentence less last 25 words before last semicolon). 3722(d) 31:238(last sentence). 3722(e) 31:238(note). In subsection (a), the words “and such other officer or officers as he may designate for such purpose” are omitted as unnecessary because of 28:509. The word “settle” is substituted for “consider, determine, adjust” for consistency. The words “the sum of” are omitted as surplus. The words “officer or employee” are substituted for “persons employed” for consistency in the revised title and with other titles of the United States Code. The words “or destruction” are omitted as surplus. In subsection (b), the words “assigned to him . . . otherwise” are omitted as surplus. In subsection (c)(1), the words “no part” are substituted for “not . . . in whole or in part” because of the restatement. In subsection (c)(2), the words “the Attorney General decides that possession of” are substituted for “is determined” for clarity. The words “claimed to be damaged, lost, or destroyed” and “necessary, or proper . . . attendant” are omitted as surplus. In subsection (c)(3), the word “accrues” is substituted for “the occurrence of the accident or incident out of which such claim arises” to eliminate unnecessary words. In subsection (d), the words “A claim may be paid under this section” are added for clarity. The words “the amount of the settlement” are substituted for “an award hereunder” for consistency. The words “in complete satisfaction of the claim” are substituted for “shall release the United States, its agents or employees, from any further claim by such claimant arising out of the same incident” to eliminate unnecessary words.

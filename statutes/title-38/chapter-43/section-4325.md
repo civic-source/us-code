@@ -3,9 +3,9 @@ title: "Section 4325 - Enforcement of rights with respect to certain Federal age
 usc_title: 38
 usc_section: "4325"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4325"
-generated_at: "2026-11-23T21:26:16.809Z"
+generated_at: "2026-12-06T16:16:31.708Z"
 status: "active"
 ---
 
@@ -23,3 +23,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3167](https://www.govinfo.gov/link/statute/108/3167); amended [Pub. L. 104–275, title III, § 311(12)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3336](https://www.govinfo.gov/link/statute/110/3336).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 4325 was renumbered section 7625 of this title.
+Amendments 1996—Subsec. (d)(1). Pub. L. 104–275 struck out “, alternative employment in the Federal Government under this chapter,” before “or information relating to the rights and obligations” and substituted “employees and” for “employee and”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–275 effective Oct. 13, 1994, see section 313 of Pub. L. 104–275, set out as a note under section 4301 of this title.
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, except that provisions necessary for implementation of section 4311 of this title are effective Oct. 13, 1994, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

@@ -3,9 +3,9 @@ title: "Section 3607 - Religious organization or private club exemption"
 usc_title: 42
 usc_section: "3607"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3607"
-generated_at: "2026-11-23T21:26:32.583Z"
+generated_at: "2026-12-06T16:16:45.003Z"
 status: "active"
 ---
 
@@ -24,9 +24,9 @@ status: "active"
         - **(I)** provide for verification by reliable surveys and affidavits; and
         - **(II)** include examples of the types of policies and procedures relevant to a determination of compliance with the requirement of clause (ii). Such surveys and affidavits shall be admissible in administrative and judicial proceedings for the purposes of such verification.
   - **(3)** Housing shall not fail to meet the requirements for housing for older persons by reason of:
-    - **(A)** persons residing in such housing as of September 13, 1988 , who do not meet the age requirements of subsections 1 1 So in original. Probably should be “paragraph”. (2)(B) or (C): Provided , That new occupants of such housing meet the age requirements of subsections 1 (2)(B) or (C); or
-    - **(B)** unoccupied units: Provided , That such units are reserved for occupancy by persons who meet the age requirements of subsections 1 (2)(B) or (C).
-  - **(4)** Nothing in this subchapter prohibits conduct against a person because such person has been convicted by any court of competent jurisdiction of the illegal manufacture or distribution of a controlled substance as defined in section 802 of title 21 .
+    - **(A)** persons residing in such housing as of September 13, 1988, who do not meet the age requirements of subsections 1 1 So in original. Probably should be “paragraph”. (2)(B) or (C): Provided, That new occupants of such housing meet the age requirements of subsections 1 (2)(B) or (C); or
+    - **(B)** unoccupied units: Provided, That such units are reserved for occupancy by persons who meet the age requirements of subsections 1 (2)(B) or (C).
+  - **(4)** Nothing in this subchapter prohibits conduct against a person because such person has been convicted by any court of competent jurisdiction of the illegal manufacture or distribution of a controlled substance as defined in section 802 of title 21.
   - **(5)**
     - **(A)** A person shall not be held personally liable for monetary damages for a violation of this subchapter if such person reasonably relied, in good faith, on the application of the exemption under this subsection relating to housing for older persons.
     - **(B)** For the purposes of this paragraph, a person may only show good faith reliance on the application of the exemption by showing that—
@@ -36,3 +36,13 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–284, title VIII, § 807](https://www.govinfo.gov/link/plaw/90/public/284), Apr. 11, 1968, [82 Stat. 84](https://www.govinfo.gov/link/statute/82/84); [Pub. L. 100–430, § 6(d)](https://www.govinfo.gov/link/plaw/100/public/430), Sept. 13, 1988, [102 Stat. 1622](https://www.govinfo.gov/link/statute/102/1622); [Pub. L. 104–76](https://www.govinfo.gov/link/plaw/104/public/76), §§ 2, 3, Dec. 28, 1995, [109 Stat. 787](https://www.govinfo.gov/link/statute/109/787).)*
+
+## Notes
+
+1 So in original. Probably should be “paragraph”.
+Editorial Notes
+Codification September 13, 1988, referred to in subsec. (b)(3)(A), was in the original “the date of enactment of this Act”, which was translated as meaning the date of enactment of Pub. L. 100–430, which enacted subsec. (b) of this section, to reflect the probable intent of Congress.
+Amendments 1995—Subsec. (b)(2)(C). Pub. L. 104–76, § 2, amended subpar. (C) generally. Prior to amendment, subpar. (C) read as follows: “intended and operated for occupancy by at least one person 55 years of age or older per unit. In determining whether housing qualifies as housing for older persons under this subsection, the Secretary shall develop regulations which require at least the following factors: “(i) the existence of significant facilities and services specifically designed to meet the physical or social needs of older persons, or if the provision of such facilities and services is not practicable, that such housing is necessary to provide important housing opportunities for older persons; and “(ii) that at least 80 percent of the units are occupied by at least one person 55 years of age or older per unit; and “(iii) the publication of, and adherence to, policies and procedures which demonstrate an intent by the owner or manager to provide housing for persons 55 years of age or older.” Subsec. (b)(5). Pub. L. 104–76, § 3, added par. (5). 1988—Pub. L. 100–430 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–430 effective on 180th day beginning after Sept. 13, 1988, see section 13(a) of Pub. L. 100–430, set out as a note under section 3601 of this title.
+Regulations Pub. L. 102–550, title IX, § 919, Oct. 28, 1992, 106 Stat. 3883, provided that: “The Secretary of Housing and Urban Development shall, not later than 180 days after the date of the enactment of this Act [Oct. 28, 1992], make rules defining what are ‘significant facilities and services especially designed to meet the physical or social needs of older persons’ required under section 807(b)(2) of the Fair Housing Act [42 U.S.C. 3607(b)(2)] to meet the definition of the term ‘housing for older persons’ in such section.”

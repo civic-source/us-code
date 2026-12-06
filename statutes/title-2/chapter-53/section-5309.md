@@ -3,9 +3,9 @@ title: "Section 5309 - Disbursement of compensation of House Members by Chief Ad
 usc_title: 2
 usc_section: "5309"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5309"
-generated_at: "2026-11-23T21:25:21.326Z"
+generated_at: "2026-12-06T16:15:39.683Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The moneys which have been, or may be, appropriated for the compensation and mil
 ## Source Credit
 
 *(Oct. 1, 1890, ch. 1256, § 3, [26 Stat. 645](https://www.govinfo.gov/link/statute/26/645); [Pub. L. 104–186, title II, § 204(25)(B)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1734](https://www.govinfo.gov/link/statute/110/1734).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 80 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer” for “Sergeant-at-Arms”.

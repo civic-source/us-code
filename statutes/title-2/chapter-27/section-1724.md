@@ -3,18 +3,18 @@ title: "Section 1724 - Responsibilities of Board"
 usc_title: 2
 usc_section: "1724"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1724"
-generated_at: "2026-11-23T21:25:21.240Z"
+generated_at: "2026-12-06T16:15:39.598Z"
 status: "active"
 ---
 
 # § 1724. Responsibilities of Board
 
-- **(a)**
-  - **(1)** The Board shall review nominations of sound recordings submitted to it for inclusion in the National Recording Registry and advise the Librarian, as provided in subchapter I, with respect to the inclusion of such recordings in the Registry and the preservation of these and other sound recordings that are culturally, historically, or aesthetically significant.
-  - **(2)** The Board shall consider for inclusion in the National Recording Registry nominations submitted by the general public as well as representatives of sound recording archives and the sound recording industry (such as the guilds and societies representing sound recording artists) and other creative artists.
-- **(b)** The Board shall conduct a study and issue a report on the following issues:
+- **(a)** Review and recommendation of nominations for National Recording Registry
+  - **(1)** In general The Board shall review nominations of sound recordings submitted to it for inclusion in the National Recording Registry and advise the Librarian, as provided in subchapter I, with respect to the inclusion of such recordings in the Registry and the preservation of these and other sound recordings that are culturally, historically, or aesthetically significant.
+  - **(2)** Source of nominations The Board shall consider for inclusion in the National Recording Registry nominations submitted by the general public as well as representatives of sound recording archives and the sound recording industry (such as the guilds and societies representing sound recording artists) and other creative artists.
+- **(b)** Study and report on sound recording preservation and restoration The Board shall conduct a study and issue a report on the following issues:
   - **(1)** The current state of sound recording archiving, preservation and restoration activities.
   - **(2)** Taking into account the research and other activities carried out by or on behalf of the National Audio-Visual Conservation Center at Culpeper, Virginia—
     - **(A)** the methodology and standards needed to make the transition from analog “open reel” preservation of sound recordings to digital preservation of sound recordings; and

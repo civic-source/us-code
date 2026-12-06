@@ -3,9 +3,9 @@ title: "Section 182d - Audits by Comptroller General"
 usc_title: 2
 usc_section: "182d"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 182d"
-generated_at: "2026-11-23T21:25:21.147Z"
+generated_at: "2026-12-06T16:15:39.479Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each of the revolving funds established under sections 182a to 182d of this titl
 ## Source Credit
 
 *([Pub. L. 106–481, title I, § 104](https://www.govinfo.gov/link/plaw/106/public/481), Nov. 9, 2000, [114 Stat. 2190](https://www.govinfo.gov/link/statute/114/2190).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to fiscal year 2002 and each succeeding fiscal year, see section 105 of Pub. L. 106–481, set out as a note under section 182a of this title.

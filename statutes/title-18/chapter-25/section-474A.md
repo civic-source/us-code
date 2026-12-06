@@ -3,9 +3,9 @@ title: "Section 474A - Deterrents to counterfeiting of obligations and securitie
 usc_title: 18
 usc_section: "474A"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 474A"
-generated_at: "2026-11-23T21:25:43.964Z"
+generated_at: "2026-12-06T16:16:04.692Z"
 status: "active"
 ---
 
@@ -21,4 +21,11 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 102–550, title XV, § 1553(a)](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 4070](https://www.govinfo.gov/link/statute/106/4070); amended [Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 648(a)]](https://www.govinfo.gov/link/plaw/104/public/208), title II, § 2603(a), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–367, 3009–470.)*
+*(Added [Pub. L. 102–550, title XV, § 1553(a)](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 4070](https://www.govinfo.gov/link/statute/106/4070); amended [Pub. L. 104–208, div. A, title I, § 101(f) \[title VI, § 648(a)\]](https://www.govinfo.gov/link/plaw/104/public/208), title II, § 2603(a), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–367, 3009–470.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsecs. (a), (b). Pub. L. 104–208, §§ 101(f) [title VI, § 648(a)] and 2603(a), amended section identically, substituting “class B felony” for “class C felony”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–208 effective Sept. 30, 1996, and to remain in effect for each fiscal year following Sept. 30, 1996, see section 101(f) [title VI, § 648(c)] of Pub. L. 104–208, set out as a note under section 474 of this title.

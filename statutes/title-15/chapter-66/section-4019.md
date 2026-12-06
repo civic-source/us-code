@@ -3,16 +3,16 @@ title: "Section 4019 - Disclosure of information"
 usc_title: 15
 usc_section: "4019"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4019"
-generated_at: "2026-11-23T21:25:39.987Z"
+generated_at: "2026-12-06T16:15:58.626Z"
 status: "active"
 ---
 
 # § 4019. Disclosure of information
 
-- **(a)** Information submitted by any person in connection with the issuance, amendment, or revocation of a certificate of review shall be exempt from disclosure under section 552 of title 5 .
-- **(b)**
+- **(a)** Exemption Information submitted by any person in connection with the issuance, amendment, or revocation of a certificate of review shall be exempt from disclosure under section 552 of title 5.
+- **(b)** Protection of potentially harmful confidential information; exceptions: Congress; judicial or administrative proceedings; consent; necessity for determination; Federal law; regulations
   - **(1)** Except as provided in paragraph (2), no officer or employee of the United States shall disclose commercial or financial information submitted in connection with the issuance, amendment, or revocation of a certificate of review if the information is privileged or confidential and if disclosure of the information would cause harm to the person who submitted the information.
   - **(2)** Paragraph (1) shall not apply with respect to information disclosed—
     - **(A)** upon a request made by the Congress or any committee of the Congress,
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–290, title III, § 309](https://www.govinfo.gov/link/plaw/97/public/290), Oct. 8, 1982, [96 Stat. 1244](https://www.govinfo.gov/link/statute/96/1244).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 8, 1982, see section 312 of Pub. L. 97–290, set out as a note under section 4011 of this title.

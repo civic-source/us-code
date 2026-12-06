@@ -3,9 +3,9 @@ title: "Section 334 - Institutes and joint councils on sentencing"
 usc_title: 28
 usc_section: "334"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 334"
-generated_at: "2026-11-23T21:26:01.035Z"
+generated_at: "2026-12-06T16:16:16.737Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 85–752, § 1](https://www.govinfo.gov/link/plaw/85/public/752), Aug. 25, 1958, [72 Stat. 845](https://www.govinfo.gov/link/statute/72/845).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Sentencing Procedures Pub. L. 85–752, § 7, Aug. 25, 1958, 72 Stat. 847, provided that: “This Act [enacting this section, sections 4208 and 4209 of Title 18, Crimes and Criminal Procedure, and provisions set out as a note under section 4208 of Title 18] does not apply to any offense for which there is provided a mandatory penalty.”

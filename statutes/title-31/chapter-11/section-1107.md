@@ -3,9 +3,9 @@ title: "Section 1107 - Deficiency and supplemental appropriations"
 usc_title: 31
 usc_section: "1107"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1107"
-generated_at: "2026-11-23T21:26:10.539Z"
+generated_at: "2026-12-06T16:16:25.603Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The President may submit to Congress proposed deficiency and supplemental approp
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1107 | 31:14. | June 10, 1921, ch. 18, § 203 , 42 Stat. 21 ; restated Sept. 12, 1950, ch. 946, § 102(b) , 64 Stat. 833 . |
+| 1107 | 31:14. | June 10, 1921, ch. 18, § 203, 42 Stat. 21; restated Sept. 12, 1950, ch. 946, § 102(b), 64 Stat. 833. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,9 @@ Sept. 12, 1950, ch. 946, § 102(b)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 911](https://www.govinfo.gov/link/statute/96/911); [Pub. L. 112–74, div. C, title VI, § 619](https://www.govinfo.gov/link/plaw/112/public/74), Dec. 23, 2011, [125 Stat. 926](https://www.govinfo.gov/link/statute/125/926).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1107 31:14. June 10, 1921, ch. 18, § 203, 42 Stat. 21; restated Sept. 12, 1950, ch. 946, § 102(b), 64 Stat. 833. In the section, the words “reach an aggregate which” are omitted as surplus.
+Editorial Notes
+Amendments 2011—Pub. L. 112–74 inserted at end “The President shall transmit promptly to Congress without change, proposed deficiency and supplemental appropriations submitted to the President by the legislative branch and the judicial branch.”

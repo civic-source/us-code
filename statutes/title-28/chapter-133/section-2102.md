@@ -3,9 +3,9 @@ title: "Section 2102 - Priority of criminal case on appeal from State court"
 usc_title: 28
 usc_section: "2102"
 chapter: 133
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2102"
-generated_at: "2026-11-23T21:26:01.119Z"
+generated_at: "2026-12-06T16:16:16.887Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Criminal cases on review from State courts shall have priority, on the docket of
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 962](https://www.govinfo.gov/link/statute/62/962).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 351 (Mar. 3, 1911, ch. 231, § 253, 36 Stat. 1160; Jan. 31, 1928, ch. 14, § 1, 45 Stat. 54). Changes were made in phraseology.

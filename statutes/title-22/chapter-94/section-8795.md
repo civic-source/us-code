@@ -3,20 +3,20 @@ title: "Section 8795 - Termination"
 usc_title: 22
 usc_section: "8795"
 chapter: 94
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8795"
-generated_at: "2026-11-23T21:25:58.755Z"
+generated_at: "2026-12-06T16:16:14.406Z"
 status: "active"
 ---
 
 # § 8795. Termination
 
-- **(a)** The provisions of this subchapter and any sanctions imposed pursuant to this subchapter shall terminate on the date on which the President submits to the appropriate congressional committees—
+- **(a)** In general The provisions of this subchapter and any sanctions imposed pursuant to this subchapter shall terminate on the date on which the President submits to the appropriate congressional committees—
   - **(1)** the certification described in subsection (b); and
   - **(2)** a certification that—
     - **(A)** the Government of Syria is democratically elected and representative of the people of Syria; or
     - **(B)** a legitimate transitional government of Syria is in place.
-- **(b)** A certification described in this subsection is a certification by the President that the Government of Syria—
+- **(b)** Certification described A certification described in this subsection is a certification by the President that the Government of Syria—
   - **(1)** has unconditionally released all political prisoners;
   - **(2)** has ceased its practices of violence, unlawful detention, torture, and abuse of citizens of Syria engaged in peaceful political activity;
   - **(3)** has ceased its practice of procuring sensitive technology designed to restrict the free flow of unbiased information in Syria, or to disrupt, monitor, or otherwise restrict the right of citizens of Syria to freedom of expression;
@@ -24,8 +24,13 @@ status: "active"
   - **(5)** has ceased the development and deployment of medium- and long-range surface-to-surface ballistic missiles;
   - **(6)** is not pursuing or engaged in the research, development, acquisition, production, transfer, or deployment of biological, chemical, or nuclear weapons, and has provided credible assurances that it will not engage in such activities in the future; and
   - **(7)** has agreed to allow the United Nations and other international observers to verify that the Government of Syria is not engaging in such activities and to assess the credibility of the assurances provided by that Government.
-- **(c)** If the President submits to the appropriate congressional committees the certification described in subsection (a)(2), the President may suspend the provisions of this subchapter and any sanctions imposed under this subchapter for not more than 180 days to allow time for a certification described in subsection (b) to be submitted.
+- **(c)** Suspension of sanctions after election of democratic government If the President submits to the appropriate congressional committees the certification described in subsection (a)(2), the President may suspend the provisions of this subchapter and any sanctions imposed under this subchapter for not more than 180 days to allow time for a certification described in subsection (b) to be submitted.
 
 ## Source Credit
 
 *([Pub. L. 112–158, title VII, § 706](https://www.govinfo.gov/link/plaw/112/public/158), Aug. 10, 2012, [126 Stat. 1268](https://www.govinfo.gov/link/statute/126/1268).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsecs. (a) and (c), was in the original a reference to title VII of Pub. L. 112–158, which enacted this subchapter and provisions set out as a note under section 8701 of this title.

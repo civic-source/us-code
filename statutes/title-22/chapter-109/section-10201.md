@@ -3,9 +3,9 @@ title: "Section 10201 - Definitions"
 usc_title: 22
 usc_section: "10201"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10201"
-generated_at: "2026-11-23T21:25:58.794Z"
+generated_at: "2026-12-06T16:16:14.465Z"
 status: "active"
 ---
 
@@ -13,13 +13,20 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “Burmese military”—
-    - **(A)** means the Armed Forces of Burma, including the army, navy, and air force; and
-    - **(B)** includes security services under the control of the Armed Forces of Burma, such as the police and border guards.
-  - **(2)** The term “Executive Order 14014” means Executive Order 14014 (86 Fed. Reg. 9429; relating to blocking property with respect to the situation in Burma).
-  - **(3)** The term “genocide” means any offense described in section 1091(a) of title 18 .
-  - **(4)** The term “war crime” has the meaning given the term in section 2441(c) of title 18 .
+- **(1)** Burmese military The term “Burmese military”—
+  - **(A)** means the Armed Forces of Burma, including the army, navy, and air force; and
+  - **(B)** includes security services under the control of the Armed Forces of Burma, such as the police and border guards.
+- **(2)** Executive Order 14014 The term “Executive Order 14014” means Executive Order 14014 (86 Fed. Reg. 9429; relating to blocking property with respect to the situation in Burma).
+- **(3)** Genocide The term “genocide” means any offense described in section 1091(a) of title 18.
+- **(4)** War crime The term “war crime” has the meaning given the term in section 2441(c) of title 18.
 
 ## Source Credit
 
 *([Pub. L. 117–263, div. E, title LV, § 5568](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3361](https://www.govinfo.gov/link/statute/136/3361).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Order 14014, referred to in par. (2), is Ex. Ord. No. 14014, Feb. 10, 2021, 86 F.R. 9429, which is listed in a table under section 1701 of Title 50, War and National Defense.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 117–263, div. E, title LV, § 5567, Dec. 23, 2022, 136 Stat. 3361, provided that: “This subtitle [subtitle E (§§ 5567–5579) of title LV of div. E of Pub. L. 117–263, enacting this chapter] may be cited as the ‘Burma Unified through Rigorous Military Accountability Act of 2022’ or the ‘BURMA Act of 2022’.”

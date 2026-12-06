@@ -3,24 +3,25 @@ title: "Section 5121A - Substitution in case of death of claimant"
 usc_title: 38
 usc_section: "5121A"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5121A"
-generated_at: "2026-11-23T21:26:16.817Z"
+generated_at: "2026-12-06T16:16:31.720Z"
 status: "active"
 ---
 
 # § 5121A. Substitution in case of death of claimant
 
-- **(a)**
+- **(a)** Substitution.—
   - **(1)** If a claimant dies while a claim for any benefit under a law administered by the Secretary, or an appeal of a decision with respect to such a claim, is pending, a living person who would be eligible to receive accrued benefits due to the claimant under section 5121(a) of this title may, not later than one year after the date of the death of such claimant, file a request to be substituted as the claimant for the purposes of processing the claim to completion.
   - **(2)** Any person seeking to be substituted for the claimant shall present evidence of the right to claim such status within such time as prescribed by the Secretary in regulations.
   - **(3)** Substitution under this subsection shall be in accordance with such regulations as the Secretary may prescribe.
-- **(b)** Those who are eligible to make a claim under this section shall be determined in accordance with section 5121 of this title .
-
-Substitution
-
-Limitation
+- **(b)** Limitation.— Those who are eligible to make a claim under this section shall be determined in accordance with section 5121 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 110–389, title II, § 212(a)](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4151](https://www.govinfo.gov/link/statute/122/4151).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 110–389, title II, § 212(c), Oct. 10, 2008, 122 Stat. 4151, provided that: “Section 5121A of title 38, United States Code, as added by subsection (a), shall apply with respect to the claim of any claimant who dies on or after the date of the enactment of this Act [Oct. 10, 2008].”

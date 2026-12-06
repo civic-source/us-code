@@ -3,9 +3,9 @@ title: "Section 6133 - Regulations; technical assistance; program review"
 usc_title: 5
 usc_section: "6133"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6133"
-generated_at: "2026-11-23T21:25:23.316Z"
+generated_at: "2026-12-06T16:15:41.243Z"
 status: "active"
 ---
 
@@ -29,3 +29,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–221, § 2(a)(2)](https://www.govinfo.gov/link/plaw/97/public/221), July 23, 1982, [96 Stat. 233](https://www.govinfo.gov/link/statute/96/233); amended [Pub. L. 101–163, title III, § 312](https://www.govinfo.gov/link/plaw/101/public/163), Nov. 21, 1989, [103 Stat. 1065](https://www.govinfo.gov/link/statute/103/1065); [Pub. L. 111–68, div. A, title I, § 1302(2)](https://www.govinfo.gov/link/plaw/111/public/68), Oct. 1, 2009, [123 Stat. 2034](https://www.govinfo.gov/link/statute/123/2034); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (d), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (c)(3). Pub. L. 111–68 added par. (3). 1989—Subsec. (c). Pub. L. 101–163 designated existing provisions as par. (1) and added par. (2).
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in subsec. (c)(2) on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of Title 44, Public Printing and Documents. “Director of the Government Publishing Office” substituted for “Public Printer” in subsec. (c)(2) on authority of section 1301(d) of Pub. L. 113–235, set out as a note under section 301 of Title 44, Public Printing and Documents.

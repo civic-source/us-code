@@ -3,9 +3,9 @@ title: "Section 17510 - Cooperation"
 usc_title: 40
 usc_section: "17510"
 chapter: 175
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 17510"
-generated_at: "2026-11-23T21:26:14.986Z"
+generated_at: "2026-12-06T16:16:32.351Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Director of the Office of Management and Budget and the Administrator of Gen
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 17510 | 40:911. | Pub. L. 99–272, title XV, § 15311 , Apr. 7, 1986 , 100 Stat. 338 . |
+| 17510 | 40:911. | Pub. L. 99–272, title XV, § 15311, Apr. 7, 1986, 100 Stat. 338. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Apr. 7, 1986
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1286](https://www.govinfo.gov/link/statute/116/1286).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 17510 40:911. Pub. L. 99–272, title XV, § 15311, Apr. 7, 1986, 100 Stat. 338.

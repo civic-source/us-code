@@ -3,26 +3,24 @@ title: "Section 849 - Transportation safety offenses"
 usc_title: 21
 usc_section: "849"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 849"
-generated_at: "2026-11-23T21:25:56.246Z"
+generated_at: "2026-12-06T16:16:11.378Z"
 status: "active"
 ---
 
 # § 849. Transportation safety offenses
 
-- **(a)** Definitions In this section— “safety rest area” means a roadside facility with parking facilities for the rest or other needs of motorists. “truck stop” means a facility (including any parking lot appurtenant thereto) that—
-    - **(A)** has the capacity to provide fuel or service, or both, to any commercial motor vehicle (as defined in section 31301 of title 49 ), operating in commerce (as defined in that section); and
-    - **(B)** is located within 2,500 feet of the National System of Interstate and Defense Highways or the Federal-Aid Primary System.
-- **(b)** First offense A person who violates section 841(a)(1) of this title or section 856 of this title by distributing or possessing with intent to distribute a controlled substance in or on, or within 1,000 feet of, a truck stop or safety rest area is (except as provided in subsection (b)) 1 1 So in original. Probably should refer to subsection (c). subject to—
-  - **(1)** twice the maximum punishment authorized by section 841(b) of this title ; and
-  - **(2)** twice any term of supervised release authorized by section 841(b) of this title for a first offense.
-- **(c)** Subsequent offense A person who violates section 841(a)(1) of this title or section 856 of this title by distributing or possessing with intent to distribute a controlled substance in or on, or within 1,000 feet of, a truck stop or a safety rest area after a prior conviction or convictions under subsection
-- **(a)** 2 2 So in original. Probably should refer to subsection (b). have become final is subject to—
-  - **(1)** 3 times the maximum punishment authorized by section 841(b) of this title ; and
-  - **(2)** 3 times any term of supervised release authorized by section 841(b) of this title for a first offense.
+(a) Definitions In this section— “safety rest area” means a roadside facility with parking facilities for the rest or other needs of motorists. “truck stop” means a facility (including any parking lot appurtenant thereto) that— (A) has the capacity to provide fuel or service, or both, to any commercial motor vehicle (as defined in section 31301 of title 49), operating in commerce (as defined in that section); and (B) is located within 2,500 feet of the National System of Interstate and Defense Highways or the Federal-Aid Primary System. (b) First offense A person who violates section 841(a)(1) of this title or section 856 of this title by distributing or possessing with intent to distribute a controlled substance in or on, or within 1,000 feet of, a truck stop or safety rest area is (except as provided in subsection (b)) 1 1 So in original. Probably should refer to subsection (c). subject to— (1) twice the maximum punishment authorized by section 841(b) of this title; and (2) twice any term of supervised release authorized by section 841(b) of this title for a first offense. (c) Subsequent offense A person who violates section 841(a)(1) of this title or section 856 of this title by distributing or possessing with intent to distribute a controlled substance in or on, or within 1,000 feet of, a truck stop or a safety rest area after a prior conviction or convictions under subsection (a) 2 2 So in original. Probably should refer to subsection (b). have become final is subject to— (1) 3 times the maximum punishment authorized by section 841(b) of this title; and (2) 3 times any term of supervised release authorized by section 841(b) of this title for a first offense.
 
 
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 409](https://www.govinfo.gov/link/plaw/91/public/513), as added [Pub. L. 103–322, title XVIII, § 180201(b)(1)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2046](https://www.govinfo.gov/link/statute/108/2046).)*
+
+## Notes
+
+1 So in original. Probably should refer to subsection (c).
+2 So in original. Probably should refer to subsection (b).
+Editorial Notes
+Prior Provisions A prior section 849, Pub. L. 91–513, title II, § 409, Oct. 27, 1970, 84 Stat. 1266; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095, related to dangerous special drug offender sentencing, prior to repeal by Pub. L. 98–473, title II, §§ 219(a), 235(a)(1), Oct. 12, 1984, 98 Stat. 2027, 2031, eff. Nov. 1, 1987, and applicable only to offenses committed after the taking effect of such repeal.

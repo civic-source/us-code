@@ -3,9 +3,9 @@ title: "Section 150 - Sale of copies of card indexes and other publications"
 usc_title: 2
 usc_section: "150"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 150"
-generated_at: "2026-11-23T21:25:21.137Z"
+generated_at: "2026-12-06T16:15:39.468Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Librarian of Congress is authorized to furnish to such institutions or indiv
 ## Source Credit
 
 *(June 28, 1902, ch. 1301, § 1, [32 Stat. 480](https://www.govinfo.gov/link/statute/32/480); [Pub. L. 95–94, title IV, § 405(a)](https://www.govinfo.gov/link/plaw/95/public/94), Aug. 5, 1977, [91 Stat. 682](https://www.govinfo.gov/link/statute/91/682).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1977—Pub. L. 95–94 inserted provisions relating to crediting of the moneys deposited in the Treasury.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1977 Amendment Pub. L. 95–94, title IV, § 405(b), Aug. 5, 1977, 91 Stat. 682, provided that: “The amendment made by subsection (a) [amending this section] shall take effect on October 1, 1977.”

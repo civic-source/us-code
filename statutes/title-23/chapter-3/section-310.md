@@ -3,9 +3,9 @@ title: "Section 310 - Civil defense"
 usc_title: 23
 usc_section: "310"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 310"
-generated_at: "2026-11-23T21:25:53.919Z"
+generated_at: "2026-12-06T16:16:11.937Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In order to assure that adequate consideration is given to civil defense aspects
 ## Source Credit
 
 *([Pub. L. 85–767](https://www.govinfo.gov/link/plaw/85/public/767), Aug. 27, 1958, [72 Stat. 914](https://www.govinfo.gov/link/statute/72/914); [Pub. L. 93–87, title I, § 152(3)](https://www.govinfo.gov/link/plaw/93/public/87), Aug. 13, 1973, [87 Stat. 276](https://www.govinfo.gov/link/statute/87/276).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1973—Pub. L. 93–87 substituted “Secretary of Transportation” for “Secretary of Commerce”.
+Executive Documents
+Transfer of Functions Office of Federal Civil Defense Administrator, referred to in text, abolished and functions thereof transferred to President by Reorg. Plan No. 1 of 1958, set out as a note under section 5195 of Title 42, The Public Health and Welfare. The Plan also established a new agency in the Executive Office of the President, known as the Office of Defense and Civilian Mobilization to be headed by a Director. Office redesignated as the Office of Civil and Defense Mobilization by act Aug. 26, 1958 (72 Stat. 861; 42 U.S.C. 5195 note). Civil defense functions transferred to Secretary of Defense by Executive Order No. 10952 of July 20, 1961, formerly set out as a note under section 2271 of the former Appendix to Title 50, War and National Defense, and remaining functions redesignated Office of Emergency Planning by act Sept. 22, 1961 (75 Stat. 630; 42 U.S.C. 5195 note). Office redesignated Office of Emergency Preparedness by act Oct. 21, 1968 (82 Stat. 1194; 42 U.S.C. 5195 note). Office of Emergency Preparedness including office of Director abolished and functions thereof transferred to President by Reorg. Plan No. 1 of 1973, set out as a note under section 5195 of Title 42.

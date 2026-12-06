@@ -3,9 +3,9 @@ title: "Section 8714d - Option to receive “living benefits”"
 usc_title: 5
 usc_section: "8714d"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8714d"
-generated_at: "2026-11-23T21:25:23.446Z"
+generated_at: "2026-12-06T16:15:41.445Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(1)** the full amount of insurance under section 8704(a) (or portion thereof designated for this purpose under subsection (d)(4)) which would otherwise be payable under this chapter (on the establishment of a valid claim)—
     - **(A)** computed based on a date determined under regulations of the Office (but not later than 30 days after the date on which the individual’s application for benefits under this section is approved or deemed approved under subsection (d)(3)); and
     - **(B)** assuming continued coverage under this chapter at that time;
+
+    reduced by
+
   - **(2)** an amount necessary to assure that there is no increase in the actuarial value of the benefit paid (as determined under regulations of the Office).
 - **(c)**
   - **(1)** If a lump-sum payment is taken under this section—
@@ -39,3 +42,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–409, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/409), Oct. 25, 1994, [108 Stat. 4230](https://www.govinfo.gov/link/statute/108/4230).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Pub. L. 103–409, § 3(a), Oct. 25, 1994, 108 Stat. 4232, provided that: “The amendments made by section 2 [enacting this section] shall take effect 9 months after the date of the enactment of this Act [Oct. 25, 1994].”

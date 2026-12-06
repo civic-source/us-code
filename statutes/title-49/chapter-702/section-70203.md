@@ -3,15 +3,15 @@ title: "Section 70203 - Transportation investment data and planning tools"
 usc_title: 49
 usc_section: "70203"
 chapter: 702
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 70203"
-generated_at: "2026-11-23T21:26:41.038Z"
+generated_at: "2026-12-06T16:16:53.556Z"
 status: "active"
 ---
 
 # § 70203. Transportation investment data and planning tools
 
-- **(a)** Not later than 1 year after the date of enactment of this section, the Secretary of Transportation shall—
+- **(a)** In General.— Not later than 1 year after the date of enactment of this section, the Secretary of Transportation shall—
   - **(1)** begin development of new tools and improvement of existing tools to support an outcome-oriented, performance-based approach to evaluate proposed freight-related and other transportation projects, including—
     - **(A)** methodologies for systematic analysis of benefits and costs on a national or regional basis;
     - **(B)** tools for ensuring that the evaluation of freight-related and other transportation projects could consider safety, economic competitiveness, urban and rural access, environmental sustainability, and system condition in the project selection process;
@@ -20,12 +20,15 @@ status: "active"
     - **(E)** other tools to assist in effective transportation planning;
   - **(2)** identify transportation-related model data elements to support a broad range of evaluation methods and techniques to assist in making transportation investment decisions; and
   - **(3)** at a minimum, in consultation with other relevant Federal agencies, consider any improvements to existing freight flow data collection efforts that could reduce identified freight data gaps and deficiencies and help improve forecasts of freight transportation demand.
-- **(b)** The Secretary shall consult with Federal, State, and other stakeholders to develop, improve, and implement the tools and collect the data described in subsection (a).
-
-In General
-
-Consultation
+- **(b)** Consultation.— The Secretary shall consult with Federal, State, and other stakeholders to develop, improve, and implement the tools and collect the data described in subsection (a).
 
 ## Source Credit
 
 *(Added [Pub. L. 114–94, div. A, title VIII, § 8001(a)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1611](https://www.govinfo.gov/link/statute/129/1611).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (a), is the date of enactment of Pub. L. 114–94, which was approved Dec. 4, 2015.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.

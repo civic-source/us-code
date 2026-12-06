@@ -3,9 +3,9 @@ title: "Section 3330b - Preference eligibles; judicial redress"
 usc_title: 5
 usc_section: "3330b"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3330b"
-generated_at: "2026-11-23T21:25:23.155Z"
+generated_at: "2026-12-06T16:15:41.051Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–339, § 3(a)](https://www.govinfo.gov/link/plaw/105/public/339), Oct. 31, 1998, [112 Stat. 3184](https://www.govinfo.gov/link/statute/112/3184); amended [Pub. L. 108–454, title VIII, § 804(b)](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3626](https://www.govinfo.gov/link/statute/118/3626).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Subsec. (a). Pub. L. 108–454, which directed insertion of “, or a veteran described by section 3330a(a)(1)(B) with respect to a violation described by such section,” after “a preference eligible” in subsec. (a) of section 3330b, without specifying the Code title to be amended, was executed by making the insertion in subsec. (a) of this section, to reflect the probable intent of Congress.

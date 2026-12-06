@@ -3,9 +3,9 @@ title: "Section 903 - Regulations"
 usc_title: 32
 usc_section: "903"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 903"
-generated_at: "2026-11-23T21:26:08.304Z"
+generated_at: "2026-12-06T16:16:24.804Z"
 status: "active"
 ---
 

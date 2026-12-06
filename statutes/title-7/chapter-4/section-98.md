@@ -3,9 +3,9 @@ title: "Section 98 - Fees and charges for naval stores inspection and related se
 usc_title: 7
 usc_section: "98"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 98"
-generated_at: "2026-11-23T21:25:27.883Z"
+generated_at: "2026-12-06T16:15:45.876Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Mar. 3, 1923, ch. 217, § 8, [42 Stat. 1436](https://www.govinfo.gov/link/statute/42/1436); [Pub. L. 97–35, title I, § 159(a)(2)](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 376](https://www.govinfo.gov/link/statute/95/376).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1981—Pub. L. 97–35 added subsec. (a). Former unlettered provisions were designated subsec. (b) and, as so designated, struck out authorization of the Secretary to employ personnel and make administrative expenditures.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–35 effective Oct. 1, 1981, see section 159(b) of Pub. L. 97–35, set out as a note under section 94 of this title.

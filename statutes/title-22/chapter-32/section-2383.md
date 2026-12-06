@@ -3,9 +3,9 @@ title: "Section 2383 - Responsibilities of the Secretary of Defense; priorities 
 usc_title: 22
 usc_section: "2383"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2383"
-generated_at: "2026-11-23T21:25:58.483Z"
+generated_at: "2026-12-06T16:16:13.974Z"
 status: "active"
 ---
 
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. III, § 623, Sept. 4, 1961, [75 Stat. 446](https://www.govinfo.gov/link/statute/75/446); [Pub. L. 94–329, title I, § 106(b)(3)](https://www.govinfo.gov/link/plaw/94/public/329), June 30, 1976, [90 Stat. 733](https://www.govinfo.gov/link/statute/90/733).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Subsec. (a)(4). Pub. L. 94–329, § 106(b)(3)(A), inserted “and related civilian” after “military”. Subsec. (a)(6). Pub. L. 94–329, § 106(b)(3)(B), inserted “education and training” after “assistance”.
+Statutory Notes and Related Subsidiaries
+References to Subchapter II Deemed To Exclude Certain Parts of Subchapter II References to subchapter II of this chapter are deemed to exclude parts IV (§ 2346 et seq.), VI (§ 2348 et seq.), and VIII (§ 2349aa et seq.) of subchapter II, and references to subchapter I of this chapter are deemed to include such parts. See section 202(b) of Pub. L. 92–226, set out as a note under section 2346 of this title, and sections 2348c and 2349aa–5 of this title.

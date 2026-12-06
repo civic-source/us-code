@@ -3,9 +3,9 @@ title: "Section 1875a - National Science Foundation Nonrecurring Expenses Fund"
 usc_title: 42
 usc_section: "1875a"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1875a"
-generated_at: "2026-11-23T21:26:32.234Z"
+generated_at: "2026-12-06T16:16:44.731Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There is hereby established in the Treasury of the United States a fund to be kn
 ## Source Credit
 
 *([Pub. L. 117–328, div. B, title III](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 4551](https://www.govinfo.gov/link/statute/136/4551).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Science Appropriations Act, 2023, and also as part of the Commerce, Justice, Science, and Related Agencies Appropriations Act, 2023, and the Consolidated Appropriations Act, 2023, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.

@@ -3,9 +3,9 @@ title: "Section 2074 - False weather reports"
 usc_title: 18
 usc_section: "2074"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2074"
-generated_at: "2026-11-23T21:25:44.113Z"
+generated_at: "2026-12-06T16:16:04.835Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whoever knowingly issues or publishes any counterfeit weather forecast or warnin
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 795](https://www.govinfo.gov/link/statute/62/795); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 117 (Mar. 4, 1909, ch. 321, § 61, 35 Stat. 1100). Minor verbal changes were made.
+Editorial Notes
+References in Text The United States Signal Service, referred to in text, is now the Signal Corps which is a branch of the Army, see section 3063 of Title 10, Armed Forces.
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.
+Executive Documents
+Transfer of Functions Weather Bureau of Department of Commerce consolidated with Coast and Geodetic Survey to form a new agency in Department of Commerce to be known as Environmental Science Services Administration by Reorg. Plan No. 2 of 1965, eff. July 13, 1965, 30 F.R. 8819, 79 Stat. 1318, set out in the Appendix to Title 5, Government Organization and Employees. All functions of Bureau transferred to Secretary of Commerce by the Plan. Environmental Science Services Administration abolished by Reorg. Plan No. 4 of 1970, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090, set out in the Appendix to Title 5, Government Organization and Employees, which created National Oceanic and Atmospheric Administration in Department of Commerce. By Department Organization Order 25–5A, republished 39 F.R. 27486, Secretary of Commerce delegated to NOAA his functions relating to Weather Bureau. By order of Acting Associate Administrator of NOAA, the organization name of Weather Bureau was changed to National Weather Service. For further details, see Codification note under section 311 of Title 15, Commerce and Trade.

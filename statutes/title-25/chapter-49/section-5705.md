@@ -3,15 +3,15 @@ title: "Section 5705 - Annual reporting requirements"
 usc_title: 25
 usc_section: "5705"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5705"
-generated_at: "2026-11-23T21:25:54.739Z"
+generated_at: "2026-12-06T16:16:10.436Z"
 status: "active"
 ---
 
 # § 5705. Annual reporting requirements
 
-- **(a)** Beginning in the first fiscal year after October 10, 2020 , the Attorney General shall include in its annual Indian Country Investigations and Prosecutions report to Congress information that—
+- **(a)** Annual reporting Beginning in the first fiscal year after October 10, 2020, the Attorney General shall include in its annual Indian Country Investigations and Prosecutions report to Congress information that—
   - **(1)** includes known statistics on missing Indians in the United States, available to the Department of Justice, including—
     - **(A)** age;
     - **(B)** gender;
@@ -30,10 +30,10 @@ status: "active"
   - **(4)** includes—
     - **(A)** an explanation of why the statistics described in paragraph (1) may not be comprehensive; and
     - **(B)** recommendations on how data collection on missing or murdered Indians may be improved.
-- **(b)**
-  - **(1)** Beginning in the first fiscal year after October 10, 2020 , and annually thereafter, for the purpose of compiling accurate data for the annual report required under subsection (a), the Attorney General shall request all Tribal, State, and local law enforcement agencies to submit to the Department of Justice, to the fullest extent possible, all relevant information pertaining to missing or murdered Indians collected by the Tribal, State, and local law enforcement agency, and in a format provided by the Department of Justice that ensures the streamlining of data reporting.
-  - **(2)** The Attorney General shall disclose and publish annually, including on the website of the Department of Justice, the name of each Tribal, State, or local law enforcement agency that the Attorney General has determined has submitted the information requested under paragraph (1) for the fiscal year in which the report was published.
-- **(c)** Beginning in the first calendar year after October 10, 2020 , and annually thereafter, the Federal Bureau of Investigation shall include gender in its annual statistics on missing and unidentified persons published on its public website.
+- **(b)** Compliance
+  - **(1)** In general Beginning in the first fiscal year after October 10, 2020, and annually thereafter, for the purpose of compiling accurate data for the annual report required under subsection (a), the Attorney General shall request all Tribal, State, and local law enforcement agencies to submit to the Department of Justice, to the fullest extent possible, all relevant information pertaining to missing or murdered Indians collected by the Tribal, State, and local law enforcement agency, and in a format provided by the Department of Justice that ensures the streamlining of data reporting.
+  - **(2)** Disclosure The Attorney General shall disclose and publish annually, including on the website of the Department of Justice, the name of each Tribal, State, or local law enforcement agency that the Attorney General has determined has submitted the information requested under paragraph (1) for the fiscal year in which the report was published.
+- **(c)** Inclusion of gender in missing and unidentified persons statistics Beginning in the first calendar year after October 10, 2020, and annually thereafter, the Federal Bureau of Investigation shall include gender in its annual statistics on missing and unidentified persons published on its public website.
 
 ## Source Credit
 

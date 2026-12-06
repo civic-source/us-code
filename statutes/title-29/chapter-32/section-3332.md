@@ -3,21 +3,21 @@ title: "Section 3332 - National leadership activities"
 usc_title: 29
 usc_section: "3332"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 3332"
-generated_at: "2026-11-23T21:26:02.354Z"
+generated_at: "2026-12-06T16:16:17.912Z"
 status: "active"
 ---
 
 # § 3332. National leadership activities
 
-- **(a)** The Secretary shall establish and carry out a program of national leadership activities to enhance the quality and outcomes of adult education and literacy activities and programs nationwide.
-- **(b)** The national leadership activities described in subsection (a) shall include technical assistance, including—
-  - **(1)** assistance to help States meet the requirements of section 3141 of this title ;
-  - **(2)** upon request by a State, assistance provided to eligible providers in using performance accountability measures based on indicators described in section 3141 of this title , and data systems for the improvement of adult education and literacy activities;
+- **(a)** In general The Secretary shall establish and carry out a program of national leadership activities to enhance the quality and outcomes of adult education and literacy activities and programs nationwide.
+- **(b)** Required activities The national leadership activities described in subsection (a) shall include technical assistance, including—
+  - **(1)** assistance to help States meet the requirements of section 3141 of this title;
+  - **(2)** upon request by a State, assistance provided to eligible providers in using performance accountability measures based on indicators described in section 3141 of this title, and data systems for the improvement of adult education and literacy activities;
   - **(3)** carrying out rigorous research and evaluation on effective adult education and literacy activities, as well as estimating the number of adults functioning at the lowest levels of literacy proficiency, which shall be coordinated across relevant Federal agencies, including the Institute of Education Sciences; and
-  - **(4)** carrying out an independent evaluation at least once every 4 years of the programs and activities under this subchapter, taking into consideration the evaluation subjects referred to in section 3224(a)(2) of this title .
-- **(c)** The national leadership activities described in subsection (a) may include the following:
+  - **(4)** carrying out an independent evaluation at least once every 4 years of the programs and activities under this subchapter, taking into consideration the evaluation subjects referred to in section 3224(a)(2) of this title.
+- **(c)** Allowable activities The national leadership activities described in subsection (a) may include the following:
   - **(1)** Technical assistance, including—
     - **(A)** assistance related to professional development activities, and assistance for the purposes of developing, improving, identifying, and disseminating the most successful methods and techniques for providing adult education and literacy activities, based on scientifically valid research where available;
     - **(B)** assistance in distance education and promoting and improving the use of technology in the classroom, including instruction in English language acquisition for English language learners;
@@ -50,3 +50,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 113–128, title II, § 242](https://www.govinfo.gov/link/plaw/113/public/128), July 22, 2014, [128 Stat. 1621](https://www.govinfo.gov/link/statute/128/1621).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see section 506 of Pub. L. 113–128, set out as a note under section 3101 of this title.

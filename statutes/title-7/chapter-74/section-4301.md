@@ -3,9 +3,9 @@ title: "Section 4301 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "4301"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4301"
-generated_at: "2026-11-23T21:25:28.343Z"
+generated_at: "2026-12-06T16:15:46.416Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Flowers and plants are an integral part of American life, contributing a natural
 ## Source Credit
 
 *([Pub. L. 97–98, title XVII, § 1702](https://www.govinfo.gov/link/plaw/97/public/98), Dec. 22, 1981, [95 Stat. 1348](https://www.govinfo.gov/link/statute/95/1348).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 97–98, title XVII, § 1701, Dec. 22, 1981, 95 Stat. 1348, provided that: “This title [enacting this chapter] may be cited as the ‘Floral Research and Consumer Information Act’.”
+Effective Date Pub. L. 97–98, title XVIII, § 1801, Dec. 22, 1981, 95 Stat. 1358, provided that: “Except as otherwise provided herein, the provisions of this Act [see Tables for classification] shall become effective on enactment [Dec. 22, 1981].”

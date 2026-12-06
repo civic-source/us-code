@@ -3,19 +3,24 @@ title: "Section 6503 - National organic production program"
 usc_title: 7
 usc_section: "6503"
 chapter: 94
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6503"
-generated_at: "2026-11-23T21:25:28.390Z"
+generated_at: "2026-12-06T16:15:46.487Z"
 status: "active"
 ---
 
 # § 6503. National organic production program
 
-- **(a)** The Secretary shall establish an organic certification program for producers and handlers of agricultural products that have been produced using organic methods as provided for in this chapter.
-- **(b)** In establishing the program under subsection (a), the Secretary shall permit each State to implement a State organic certification program for producers and handlers of agricultural products that have been produced using organic methods as provided for in this chapter.
-- **(c)** In developing the program under subsection (a), and the National List under section 6517 of this title , the Secretary shall consult with the National Organic Standards Board established under section 6518 of this title .
-- **(d)** The Secretary shall implement the program established under subsection (a) through certifying agents. Such certifying agents may certify a farm or handling operation that meets the requirements of this chapter and the requirements of the organic certification program of the State (if applicable) as an organically certified farm or handling operation.
+- **(a)** In general The Secretary shall establish an organic certification program for producers and handlers of agricultural products that have been produced using organic methods as provided for in this chapter.
+- **(b)** State program In establishing the program under subsection (a), the Secretary shall permit each State to implement a State organic certification program for producers and handlers of agricultural products that have been produced using organic methods as provided for in this chapter.
+- **(c)** Consultation In developing the program under subsection (a), and the National List under section 6517 of this title, the Secretary shall consult with the National Organic Standards Board established under section 6518 of this title.
+- **(d)** Certification The Secretary shall implement the program established under subsection (a) through certifying agents. Such certifying agents may certify a farm or handling operation that meets the requirements of this chapter and the requirements of the organic certification program of the State (if applicable) as an organically certified farm or handling operation.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XXI, § 2104](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3937](https://www.govinfo.gov/link/statute/104/3937).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Exclusions From Organic Certification Pub. L. 115–334, title X, § 10104(a), Dec. 20, 2018, 132 Stat. 4899, provided that: “Not later than 1 year after the date of enactment of this Act [Dec. 20, 2018], the Secretary [of Agriculture] shall issue regulations to limit the type of organic operations that are excluded from certification under section 205.101 of title 7, Code of Federal Regulations, and from certification under any other related sections under part 205 of title 7, Code of Federal Regulations.”

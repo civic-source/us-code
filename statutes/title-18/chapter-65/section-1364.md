@@ -3,9 +3,9 @@ title: "Section 1364 - Interference with foreign commerce by violence"
 usc_title: 18
 usc_section: "1364"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1364"
-generated_at: "2026-11-23T21:25:44.058Z"
+generated_at: "2026-12-06T16:16:04.786Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, with intent to prevent, interfere with, or obstruct or attempt to preve
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 764](https://www.govinfo.gov/link/statute/62/764); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 381 (June 15, 1917, ch. 30, titles IV, XIII, § 1, 40 Stat. 221, 231; Mar. 28, 1940, ch. 72, § 4, 54 Stat. 79). Mandatory punishment provisions were rephrased in the alternative. Definition of the term “United States” was omitted and incorporated in section 5 of this title. Minor verbal changes were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.

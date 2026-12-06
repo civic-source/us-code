@@ -3,20 +3,26 @@ title: "Section 10309 - Termination of assignment of observers"
 usc_title: 52
 usc_section: "10309"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 10309"
-generated_at: "2026-11-23T21:26:42.321Z"
+generated_at: "2026-12-06T16:16:54.887Z"
 status: "active"
 ---
 
 # § 10309. Termination of assignment of observers
 
-- **(a)** The assignment of observers shall terminate in any political subdivision of any State—
-  - **(1)** with respect to observers appointed pursuant to section 10305 of this title or with respect to examiners certified under chapters 103 to 107 of this title before July 27, 2006 , whenever the Attorney General notifies the Director of the Office of Personnel Management, or whenever the District Court for the District of Columbia determines in an action for declaratory judgment brought by any political subdivision described in subsection (b), that there is no longer reasonable cause to believe that persons will be deprived of or denied the right to vote on account of race or color, or in contravention of the guarantees set forth in section 10303(f)(2) of this title in such subdivision; and
-  - **(2)** with respect to observers appointed pursuant to section 10302(a) of this title , upon order of the authorizing court.
-- **(b)** A political subdivision referred to in subsection (a)(1) is one with respect to which the Director of the Census has determined that more than 50 per centum of the nonwhite persons of voting age residing therein are registered to vote.
-- **(c)** A political subdivision may petition the Attorney General for a termination under subsection (a)(1).
+- **(a)** In general The assignment of observers shall terminate in any political subdivision of any State—
+  - **(1)** with respect to observers appointed pursuant to section 10305 of this title or with respect to examiners certified under chapters 103 to 107 of this title before July 27, 2006, whenever the Attorney General notifies the Director of the Office of Personnel Management, or whenever the District Court for the District of Columbia determines in an action for declaratory judgment brought by any political subdivision described in subsection (b), that there is no longer reasonable cause to believe that persons will be deprived of or denied the right to vote on account of race or color, or in contravention of the guarantees set forth in section 10303(f)(2) of this title in such subdivision; and
+  - **(2)** with respect to observers appointed pursuant to section 10302(a) of this title, upon order of the authorizing court.
+- **(b)** Political subdivision with majority of nonwhite persons registered A political subdivision referred to in subsection (a)(1) is one with respect to which the Director of the Census has determined that more than 50 per centum of the nonwhite persons of voting age residing therein are registered to vote.
+- **(c)** Petition for termination A political subdivision may petition the Attorney General for a termination under subsection (a)(1).
 
 ## Source Credit
 
 *([Pub. L. 89–110, title I, § 13](https://www.govinfo.gov/link/plaw/89/public/110), Aug. 6, 1965, [79 Stat. 444](https://www.govinfo.gov/link/statute/79/444); renumbered title I, [Pub. L. 91–285, § 2](https://www.govinfo.gov/link/plaw/91/public/285), June 22, 1970, [84 Stat. 314](https://www.govinfo.gov/link/statute/84/314); amended [Pub. L. 94–73, title II, § 206](https://www.govinfo.gov/link/plaw/94/public/73), Aug. 6, 1975, [89 Stat. 402](https://www.govinfo.gov/link/statute/89/402); [Pub. L. 109–246, § 3(b)](https://www.govinfo.gov/link/plaw/109/public/246), July 27, 2006, [120 Stat. 579](https://www.govinfo.gov/link/statute/120/579); [Pub. L. 110–258, § 2](https://www.govinfo.gov/link/plaw/110/public/258), July 1, 2008, [122 Stat. 2428](https://www.govinfo.gov/link/statute/122/2428).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1973k of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Some section numbers referenced in amendment notes below reflect the classification of such sections prior to their editorial reclassification to this title.
+Amendments 2008—Subsec. (a)(1). Pub. L. 110–258 made technical amendment to reference in original act which appears in text as reference to July 27, 2006. 2006—Pub. L. 109–246 amended section generally. Prior to amendment, section related to termination of listing procedures, basis for termination, and survey or census by the Director of the Census. 1975—Pub. L. 94–73 substituted “on account of race or color, or in contravention of the guarantees set forth in section 1973b(f)(2) of this title” for “on account of race or color”.

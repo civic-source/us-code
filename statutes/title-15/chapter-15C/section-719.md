@@ -3,9 +3,9 @@ title: "Section 719 - Congressional findings"
 usc_title: 15
 usc_section: "719"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 719"
-generated_at: "2026-11-23T21:25:39.752Z"
+generated_at: "2026-12-06T16:15:58.344Z"
 status: "active"
 ---
 
@@ -13,11 +13,18 @@ status: "active"
 
 The Congress finds and declares that—
 
-  - **(1)** a natural gas supply shortage exists in the contiguous States of the United States;
-  - **(2)** large reserves of natural gas in the State of Alaska could help significantly to alleviate this supply shortage;
-  - **(3)** the expeditious construction of a viable natural gas transportation system for delivery of Alaska natural gas to United States markets is in the national interest; and
-  - **(4)** the determinations whether to authorize a transportation system for delivery of Alaska natural gas to the contiguous States and, if so, which system to select, involve questions of the utmost importance respecting national energy policy, international relations, national security, and economic and environmental impact, and therefore should appropriately be addressed by the Congress and the President in addition to those Federal officers and agencies assigned functions under law pertaining to the selection, construction, and initial operation of such a system.
+- **(1)** a natural gas supply shortage exists in the contiguous States of the United States;
+- **(2)** large reserves of natural gas in the State of Alaska could help significantly to alleviate this supply shortage;
+- **(3)** the expeditious construction of a viable natural gas transportation system for delivery of Alaska natural gas to United States markets is in the national interest; and
+- **(4)** the determinations whether to authorize a transportation system for delivery of Alaska natural gas to the contiguous States and, if so, which system to select, involve questions of the utmost importance respecting national energy policy, international relations, national security, and economic and environmental impact, and therefore should appropriately be addressed by the Congress and the President in addition to those Federal officers and agencies assigned functions under law pertaining to the selection, construction, and initial operation of such a system.
 
 ## Source Credit
 
 *([Pub. L. 94–586, § 2](https://www.govinfo.gov/link/plaw/94/public/586), Oct. 22, 1976, [90 Stat. 2903](https://www.govinfo.gov/link/statute/90/2903).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Expiration Date Pub. L. 94–586, § 20, Oct. 22, 1976, 90 Stat. 2916, provided that: “This Act [this chapter] shall terminate in the event that no decision of the President takes effect under section 8 of this Act [section 719f of this title], such termination to occur at the end of the last day on which a decision could be, but is not, approved under such section.”
+Short Title Pub. L. 94–586, § 1, Oct. 22, 1976, 90 Stat. 2903, provided that: “This Act [enacting this chapter and provisions set out as notes under this section and section 1651 of Title 43, Public Lands] may be cited as the ‘Alaska Natural Gas Transportation Act of 1976’.”
+Antitrust Study Pub. L. 94–586, § 19, Oct. 22, 1976, 90 Stat. 2916, directed Attorney General of United States to conduct a thorough study of antitrust issues and problems relating to production and transportation of Alaska natural gas and, not later than six months after Oct. 22, 1976, to complete such study and submit to Congress a report containing his findings and recommendations with respect thereto.

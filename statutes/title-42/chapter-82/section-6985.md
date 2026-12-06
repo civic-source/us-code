@@ -3,15 +3,15 @@ title: "Section 6985 - Special study and demonstration projects on recovery of u
 usc_title: 42
 usc_section: "6985"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6985"
-generated_at: "2026-11-23T21:26:33.028Z"
+generated_at: "2026-12-06T16:16:45.389Z"
 status: "active"
 ---
 
 # § 6985. Special study and demonstration projects on recovery of useful energy and materials
 
-- **(a)** The Administrator shall conduct studies and develop recommendations for administrative or legislative action on—
+- **(a)** Studies The Administrator shall conduct studies and develop recommendations for administrative or legislative action on—
   - **(1)** means of recovering materials and energy from solid waste, recommended uses of such materials and energy for national or international welfare, including identification of potential markets for such recovered resources, the impact of distribution of such resources on existing markets, and potentials for energy conservation through resource conservation and resource recovery;
   - **(2)** actions to reduce waste generation which have been taken voluntarily or in response to governmental action, and those which practically could be taken in the future, and the economic, social, and environmental consequences of such actions;
   - **(3)** methods of collection, separation, and containerization which will encourage efficient utilization of facilities and contribute to more effective programs of reduction, reuse, or disposal of wastes;
@@ -22,9 +22,16 @@ status: "active"
   - **(8)** the legal constraints and institutional barriers to the acquisition of land needed for solid waste management, including land for facilities and disposal sites;
   - **(9)** in consultation with the Secretary of Agriculture, agricultural waste management problems and practices, the extent of reuse and recovery of resources in such wastes, the prospects for improvement, Federal, State, and local regulations governing such practices, and the economic, social, and environmental consequences of such practices; and
   - **(10)** in consultation with the Secretary of the Interior, mining waste management problems, and practices, including an assessment of existing authorities, technologies, and economics, and the environmental and public health consequences of such practices.
-- **(b)** The Administrator is also authorized to carry out demonstration projects to test and demonstrate methods and techniques developed pursuant to subsection (a).
-- **(c)** Section 6981(b) and (c) of this title shall be applicable to investigations, studies, and projects carried out under this section.
+- **(b)** Demonstration The Administrator is also authorized to carry out demonstration projects to test and demonstrate methods and techniques developed pursuant to subsection (a).
+- **(c)** Application of other sections Section 6981(b) and (c) of this title shall be applicable to investigations, studies, and projects carried out under this section.
 
 ## Source Credit
 
 *([Pub. L. 89–272, title II, § 8005](https://www.govinfo.gov/link/plaw/89/public/272), as added [Pub. L. 94–580, § 2](https://www.govinfo.gov/link/plaw/94/public/580), Oct. 21, 1976, [90 Stat. 2837](https://www.govinfo.gov/link/statute/90/2837).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 3253a of this title, prior to the general amendment of the Solid Waste Disposal Act by Pub. L. 94–580.
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Administrator or other official of Environmental Protection Agency under this chapter to Federal Inspector, Office of Federal Inspector for the Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see note set out under section 6903 of this title.

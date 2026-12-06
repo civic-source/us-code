@@ -1,13 +1,17 @@
 ---
-title: "Section 7252 - Repealed. Pub. L. 107–76, title VII, § 772(b) , Nov. 28, 2001 , 115 Stat. 745"
+title: "Section 7252 - Repealed. Pub. L. 107–76, title VII, § 772(b), Nov. 28, 2001, 115 Stat. 745"
 usc_title: 7
 usc_section: "7252"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7252"
-generated_at: "2026-11-23T21:25:28.419Z"
+generated_at: "2026-12-06T16:15:46.524Z"
 status: "repealed"
 ---
 
-# § 7252. Repealed. Pub. L. 107–76, title VII, § 772(b) , Nov. 28, 2001 , 115 Stat. 745
+# § 7252. Repealed. Pub. L. 107–76, title VII, § 772(b), Nov. 28, 2001, 115 Stat. 745
 
+
+## Notes
+
+Section, Pub. L. 104–127, title I, § 142, Apr. 4, 1996, 110 Stat. 915; Pub. L. 106–78, title VIII, § 807(b), Oct. 22, 1999, 113 Stat. 1181; Pub. L. 106–387, § 1(a) [title VII, § 742(b)], Oct. 28, 2000, 114 Stat. 1549, 1549A–35, related to recourse loan program for commercial processors of dairy products.

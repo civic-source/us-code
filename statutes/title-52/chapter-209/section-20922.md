@@ -3,9 +3,9 @@ title: "Section 20922 - Duties"
 usc_title: 52
 usc_section: "20922"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20922"
-generated_at: "2026-11-23T21:26:42.330Z"
+generated_at: "2026-12-06T16:16:54.898Z"
 status: "active"
 ---
 
@@ -13,13 +13,18 @@ status: "active"
 
 The Commission shall serve as a national clearinghouse and resource for the compilation of information and review of procedures with respect to the administration of Federal elections by—
 
-  - **(1)** carrying out the duties described in subpart 3 of this part (relating to the adoption of voluntary voting system guidelines), including the maintenance of a clearinghouse of information on the experiences of State and local governments in implementing the guidelines and in operating voting systems in general;
-  - **(2)** carrying out the duties described in part B of this subchapter (relating to the testing, certification, decertification, and recertification of voting system hardware and software);
-  - **(3)** carrying out the duties described in part C of this subchapter (relating to conducting studies and carrying out other activities to promote the effective administration of Federal elections);
-  - **(4)** carrying out the duties described in part D of this subchapter (relating to election assistance), and providing information and training on the management of the payments and grants provided under such part;
-  - **(5)** carrying out the duties described in part B of subchapter III (relating to the adoption of voluntary guidance); and
-  - **(6)** developing and carrying out the Help America Vote College Program under subchapter V.
+- **(1)** carrying out the duties described in subpart 3 of this part (relating to the adoption of voluntary voting system guidelines), including the maintenance of a clearinghouse of information on the experiences of State and local governments in implementing the guidelines and in operating voting systems in general;
+- **(2)** carrying out the duties described in part B of this subchapter (relating to the testing, certification, decertification, and recertification of voting system hardware and software);
+- **(3)** carrying out the duties described in part C of this subchapter (relating to conducting studies and carrying out other activities to promote the effective administration of Federal elections);
+- **(4)** carrying out the duties described in part D of this subchapter (relating to election assistance), and providing information and training on the management of the payments and grants provided under such part;
+- **(5)** carrying out the duties described in part B of subchapter III (relating to the adoption of voluntary guidance); and
+- **(6)** developing and carrying out the Help America Vote College Program under subchapter V.
 
 ## Source Credit
 
 *([Pub. L. 107–252, title II, § 202](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1673](https://www.govinfo.gov/link/statute/116/1673).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15322 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

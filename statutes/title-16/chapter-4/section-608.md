@@ -3,9 +3,9 @@ title: "Section 608 - Permits to cut and remove timber; citizens of Malheur Coun
 usc_title: 16
 usc_section: "608"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 608"
-generated_at: "2026-11-23T21:25:51.697Z"
+generated_at: "2026-12-06T16:16:07.260Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be lawful for the Secretary of the Interior to grant permits under the 
 ## Source Credit
 
 *(Mar. 3, 1891, ch. 561, § 8 (part), as added Mar. 3, 1919, ch. 111, [40 Stat. 1321](https://www.govinfo.gov/link/statute/40/1321).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is derived from act Mar. 3, 1919, which recites that it amends section 8 of act Mar. 3, 1891, which is the source of section 607 of this title, by adding this section thereto. Section 8 of act Mar. 3, 1891, is classified to sections 607, 608 to 611a of this title.

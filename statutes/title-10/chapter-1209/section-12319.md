@@ -3,9 +3,9 @@ title: "Section 12319 - Ready Reserve: muster duty"
 usc_title: 10
 usc_section: "12319"
 chapter: 1209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12319"
-generated_at: "2026-11-23T21:25:33.045Z"
+generated_at: "2026-12-06T16:15:51.888Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–189, div. A, title V, § 502(a)(1)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1436](https://www.govinfo.gov/link/statute/103/1436), § 687; renumbered § 12319 and amended [Pub. L. 103–337, div. A, title XVI](https://www.govinfo.gov/link/plaw/103/public/337), §§ 1662(e)(2), 1675(c)(10), Oct. 5, 1994, [108 Stat. 2992](https://www.govinfo.gov/link/statute/108/2992), 3018.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–337, § 1662(e)(2), renumbered section 687 of this title as this section. Subsec. (d). Pub. L. 103–337, § 1675(c)(10), substituted “1223” for “67”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

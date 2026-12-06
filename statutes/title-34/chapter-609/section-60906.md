@@ -3,16 +3,16 @@ title: "Section 60906 - Data collection"
 usc_title: 34
 usc_section: "60906"
 chapter: 609
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 60906"
-generated_at: "2026-11-23T21:26:09.865Z"
+generated_at: "2026-12-06T16:16:26.525Z"
 status: "active"
 ---
 
 # § 60906. Data collection
 
-- **(a)** Beginning on the date that is three years after August 3, 2022 , and annually thereafter, the Director of the National Institute of Justice shall publish statistics on the number of cold case murders.
-- **(b)** The statistics published pursuant to subsection (a) shall, at a minimum, be disaggregated by the circumstances of the cold case murder, including the classification of the offense, and by agency.
+- **(a)** In general Beginning on the date that is three years after August 3, 2022, and annually thereafter, the Director of the National Institute of Justice shall publish statistics on the number of cold case murders.
+- **(b)** Manner of publication The statistics published pursuant to subsection (a) shall, at a minimum, be disaggregated by the circumstances of the cold case murder, including the classification of the offense, and by agency.
 
 ## Source Credit
 

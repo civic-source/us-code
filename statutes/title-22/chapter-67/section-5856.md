@@ -3,17 +3,23 @@ title: "Section 5856 - Soviet weapons destruction"
 usc_title: 22
 usc_section: "5856"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5856"
-generated_at: "2026-11-23T21:25:58.670Z"
+generated_at: "2026-12-06T16:16:14.273Z"
 status: "active"
 ---
 
 # § 5856. Soviet weapons destruction
 
-- **(a)**
-- **(c)** The amendments made by this section shall not be effective if the National Defense Authorization Act for Fiscal Year 1993 enacts an amendment to section 221(a) of the Soviet Nuclear Threat Reduction Act of 1991 that authorizes the transfer of an amount that is the same or greater than the amount that is authorized by the amendment made by subsection (a)(1) of this section and enacts amendments identical to those in subsections (a)(2) and (b) of this section. If that Act enacts such amendments, sections 5853 and 5858 of this title shall be deemed to apply with respect to the funds made available under such amendments.
+- **(a)** , (b) Omitted
+- **(c)** Avoidance of duplicative amendments The amendments made by this section shall not be effective if the National Defense Authorization Act for Fiscal Year 1993 enacts an amendment to section 221(a) of the Soviet Nuclear Threat Reduction Act of 1991 that authorizes the transfer of an amount that is the same or greater than the amount that is authorized by the amendment made by subsection (a)(1) of this section and enacts amendments identical to those in subsections (a)(2) and (b) of this section. If that Act enacts such amendments, sections 5853 and 5858 of this title shall be deemed to apply with respect to the funds made available under such amendments.
 
 ## Source Credit
 
 *([Pub. L. 102–511, title V, § 506](https://www.govinfo.gov/link/plaw/102/public/511), Oct. 24, 1992, [106 Stat. 3341](https://www.govinfo.gov/link/statute/106/3341).)*
+
+## Notes
+
+Editorial Notes
+References in Text For the amendments made by this section, referred to in subsec. (c), see Codification note below. The National Defense Authorization Act for Fiscal Year 1993, referred to in subsec. (c), is Pub. L. 102–484, Oct. 23, 1992, 106 Stat. 2315. For complete classification of this Act to the Code, see Tables. See, also, Codification note below. Section 221(a) of the Soviet Nuclear Threat Reduction Act of 1991, referred to in subsec. (c), was section 221(a) of Pub. L. 102–228, which was set out in a note under section 2551 of this title prior to repeal by Pub. L. 113–291, div. A, title XIII, § 1351(1), Dec. 19, 2014, 128 Stat. 3606. See Codification note below.
+Codification Section is comprised of section 506 of Pub. L. 102–511. Subsec. (a) of this section directed the amendment of section 221 of Pub. L. 102–228, which was set out in a note under section 2551 of this title and was repealed by Pub. L. 113–291, div. A, title XIII, § 1351(1), Dec. 19, 2014, 128 Stat. 3606. Subsec. (b) of this section directed the amendment of sections 108 and 109 of Pub. L. 102–229, which are not classified to the Code. Because of amendments by section 1421(a)(2)(B), (3) and (b) of Pub. L. 102–484, div. A, title XIV, Oct. 23, 1992, 106 Stat. 2565, to section 221 of Pub. L. 102–228 and sections 108 and 109 of Pub. L. 102–229, the amendments directed by subsecs. (a) and (b) of this section did not take effect pursuant to subsec. (c) of this section.

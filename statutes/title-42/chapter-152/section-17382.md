@@ -3,17 +3,24 @@ title: "Section 17382 - Smart grid system report"
 usc_title: 42
 usc_section: "17382"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17382"
-generated_at: "2026-11-23T21:26:33.792Z"
+generated_at: "2026-12-06T16:16:46.029Z"
 status: "active"
 ---
 
 # § 17382. Smart grid system report
 
-The Secretary, acting through the Assistant Secretary of the Office of Electricity Delivery and Energy Reliability (referred to in this section as the “OEDER”) and through the Smart Grid Task Force established in section 17383 of this title , shall, after consulting with any interested individual or entity as appropriate, no later than 1 year after December 19, 2007 , and every 2 years thereafter, report to Congress concerning the status of smart grid deployments nationwide and any regulatory or government barriers to continued deployment. The report shall provide the current status and prospects of smart grid development, including information on technology penetration, communications network capabilities, costs, and obstacles. It may include recommendations for State and Federal policies or actions helpful to facilitate the transition to a smart grid. To the extent appropriate, it should take a regional perspective. In preparing this report, the Secretary shall solicit advice and contributions from the Smart Grid Advisory Committee created in section 17383 of this title ; from other involved Federal agencies including but not limited to the Federal Energy Regulatory Commission (“Commission”), the National Institute of Standards and Technology (“Institute”), and the Department of Homeland Security; and from other stakeholder groups not already represented on the Smart Grid Advisory Committee.
+The Secretary, acting through the Assistant Secretary of the Office of Electricity Delivery and Energy Reliability (referred to in this section as the “OEDER”) and through the Smart Grid Task Force established in section 17383 of this title, shall, after consulting with any interested individual or entity as appropriate, no later than 1 year after December 19, 2007, and every 2 years thereafter, report to Congress concerning the status of smart grid deployments nationwide and any regulatory or government barriers to continued deployment. The report shall provide the current status and prospects of smart grid development, including information on technology penetration, communications network capabilities, costs, and obstacles. It may include recommendations for State and Federal policies or actions helpful to facilitate the transition to a smart grid. To the extent appropriate, it should take a regional perspective. In preparing this report, the Secretary shall solicit advice and contributions from the Smart Grid Advisory Committee created in section 17383 of this title; from other involved Federal agencies including but not limited to the Federal Energy Regulatory Commission (“Commission”), the National Institute of Standards and Technology (“Institute”), and the Department of Homeland Security; and from other stakeholder groups not already represented on the Smart Grid Advisory Committee.
 
 
 ## Source Credit
 
 *([Pub. L. 110–140, title XIII, § 1302](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1784](https://www.govinfo.gov/link/statute/121/1784).)*
+
+## Notes
+
+Editorial Notes
+Codification December 19, 2007, referred to in text, was in the original “enactment” and was translated as meaning the date of enactment of Pub. L. 110–140 to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

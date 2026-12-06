@@ -3,9 +3,9 @@ title: "Section 9301 - Definitions"
 usc_title: 46
 usc_section: "9301"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 9301"
-generated_at: "2026-11-23T21:26:37.103Z"
+generated_at: "2026-12-06T16:16:49.416Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 In this chapter—
 
-  - **(1)** “Canadian registered pilot” means an individual (except a regular crewmember of a vessel) who is registered by Canada on the same basis as an individual registered under section 9303 of this title .
-  - **(2)** “Great Lakes” means Lakes Superior, Michigan, Huron, Erie, and Ontario, their connecting and tributary waters, the Saint Lawrence River as far east as Saint Regis, and adjacent port areas.
-  - **(3)** “United States registered pilot” means an individual (except a regular crewmember of a vessel) who is registered under section 9303 of this title .
+- **(1)** “Canadian registered pilot” means an individual (except a regular crewmember of a vessel) who is registered by Canada on the same basis as an individual registered under section 9303 of this title.
+- **(2)** “Great Lakes” means Lakes Superior, Michigan, Huron, Erie, and Ontario, their connecting and tributary waters, the Saint Lawrence River as far east as Saint Regis, and adjacent port areas.
+- **(3)** “United States registered pilot” means an individual (except a regular crewmember of a vessel) who is registered under section 9303 of this title.
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
@@ -35,3 +35,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 557](https://www.govinfo.gov/link/statute/97/557).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 9301(1) 46:216(d) 9301(2) 46:216(a) 9301(3) 46:216(c) Section 9301 contains definitions which pertain to this chapter only. Clause (1) defines “Canadian registered pilot” as an individual registered as a pilot in Canada on the same basis as the United States. Clause (2) defines “Great Lakes” as the five lakes plus their connecting and tributary waters, a certain part of the Saint Lawrence River, and adjacent ports. Clause (3) defines “United States registered pilot” as an individual registered under regulations for competency under section 9303.

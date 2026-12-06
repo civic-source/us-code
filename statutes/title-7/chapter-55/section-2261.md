@@ -3,9 +3,9 @@ title: "Section 2261 - Credit of donations and proceeds from exhibitions to appr
 usc_title: 7
 usc_section: "2261"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2261"
-generated_at: "2026-11-23T21:25:28.289Z"
+generated_at: "2026-12-06T16:15:46.337Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In the conduct of foreign market development programs, the Secretary of Agricult
 ## Source Credit
 
 *([Pub. L. 87–128, title II, § 203](https://www.govinfo.gov/link/plaw/87/public/128), Aug. 8, 1961, [75 Stat. 307](https://www.govinfo.gov/link/statute/75/307).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 577 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

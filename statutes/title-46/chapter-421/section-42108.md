@@ -3,9 +3,9 @@ title: "Section 42108 - Penalty for operating under suspended tariff or service 
 usc_title: 46
 usc_section: "42108"
 chapter: 421
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 42108"
-generated_at: "2026-11-23T21:26:37.202Z"
+generated_at: "2026-12-06T16:16:49.491Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A common carrier that accepts or handles cargo for carriage under a tariff or se
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 42108 | 46 App.:876(k). | June 5, 1920, ch. 250, § 19(k) ; as added Pub. L. 101–595, title I, § 103(2) , Nov. 16, 1990 , 104 Stat. 2979 ; Pub. L. 105–258, title III, § 301 , Oct. 14, 1998 , 112 Stat. 1915 . |
+| 42108 | 46 App.:876(k). | June 5, 1920, ch. 250, § 19(k); as added Pub. L. 101–595, title I, § 103(2), Nov. 16, 1990, 104 Stat. 2979; Pub. L. 105–258, title III, § 301, Oct. 14, 1998, 112 Stat. 1915. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,7 @@ Oct. 14, 1998
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1551](https://www.govinfo.gov/link/statute/120/1551).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 42108 46 App.:876(k). June 5, 1920, ch. 250, § 19(k); as added Pub. L. 101–595, title I, § 103(2), Nov. 16, 1990, 104 Stat. 2979; Pub. L. 105–258, title III, § 301, Oct. 14, 1998, 112 Stat. 1915.

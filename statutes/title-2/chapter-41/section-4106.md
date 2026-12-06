@@ -3,9 +3,9 @@ title: "Section 4106 - Stationery rooms of House and Senate; specification of cl
 usc_title: 2
 usc_section: "4106"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4106"
-generated_at: "2026-11-23T21:25:21.294Z"
+generated_at: "2026-12-06T16:15:39.645Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Committee on House Oversight of the House of Representatives and the Committ
 ## Source Credit
 
 *(May 13, 1926, ch. 294, § 2, [44 Stat. 552](https://www.govinfo.gov/link/statute/44/552); Aug. 2, 1946, ch. 753, title I, § 102, [60 Stat. 814](https://www.govinfo.gov/link/statute/60/814); [Pub. L. 104–186, title II, § 204(65)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1739](https://www.govinfo.gov/link/statute/110/1739).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 119 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1996—Pub. L. 104–186 substituted “Committee on House Oversight” for “Committee on Accounts”. 1946—Act Aug. 2, 1946, substituted “Committee on Rules and Administration” for “Committee to Audit and Control the Contingent Expenses”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999. Stationery room of House of Representatives redesignated Office Supply Service.
+Effective Date of 1946 Amendment Act Aug. 2, 1946, ch. 753, title I, § 142, 60 Stat. 834, provided that the amendment made by that act is effective Jan. 2, 1947.

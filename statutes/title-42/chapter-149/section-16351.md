@@ -3,9 +3,9 @@ title: "Section 16351 - Availability of funds"
 usc_title: 42
 usc_section: "16351"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16351"
-generated_at: "2026-11-23T21:26:33.735Z"
+generated_at: "2026-12-06T16:16:45.973Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Funds authorized to be appropriated to the Department under this Act or an amend
 ## Source Credit
 
 *([Pub. L. 109–58, title IX, § 987](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 910](https://www.govinfo.gov/link/statute/119/910).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 109–58, Aug. 8, 2005, 119 Stat. 594, known as the Energy Policy Act of 2005, which enacted this chapter and enacted, amended, and repealed numerous other sections and notes in the Code. For complete classification of this Act to the Code, see Short Title note set out under section 15801 of this title and Tables.

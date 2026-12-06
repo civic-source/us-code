@@ -3,18 +3,28 @@ title: "Section 1661 - Islands of eastern Samoa"
 usc_title: 48
 usc_section: "1661"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1661"
-generated_at: "2026-11-23T21:26:38.017Z"
+generated_at: "2026-12-06T16:16:48.570Z"
 status: "active"
 ---
 
 # § 1661. Islands of eastern Samoa
 
-- **(a)** The cessions by certain chiefs of the islands of Tutuila and Manua and certain other islands of the Samoan group lying between the thirteenth and fifteenth degrees of latitude south of the Equator and between the one hundred and sixty-seventh and one hundred and seventy-first degrees of longitude west of Greenwich, herein referred to as the islands of eastern Samoa, are accepted, ratified, and confirmed, as of April 10, 1900 , and July 16, 1904 , respectively.
-- **(b)** The existing laws of the United States relative to public lands shall not apply to such lands in the said islands of eastern Samoa; but the Congress of the United States shall enact special laws for their management and disposition: Provided , That all revenue from or proceeds of the same, except as regards such part thereof as may be used or occupied for the civil, military, or naval purposes of the United States or may be assigned for the use of the local government, shall be used solely for the benefit of the inhabitants of the said islands of eastern Samoa for educational and other public purposes.
-- **(c)** Until Congress shall provide for the government of such islands, all civil, judicial, and military powers shall be vested in such person or persons and shall be exercised in such manner as the President of the United States shall direct; and the President shall have power to remove said officers and fill the vacancies so occasioned.
+- **(a)** Ceded to and accepted by United States The cessions by certain chiefs of the islands of Tutuila and Manua and certain other islands of the Samoan group lying between the thirteenth and fifteenth degrees of latitude south of the Equator and between the one hundred and sixty-seventh and one hundred and seventy-first degrees of longitude west of Greenwich, herein referred to as the islands of eastern Samoa, are accepted, ratified, and confirmed, as of April 10, 1900, and July 16, 1904, respectively.
+- **(b)** Public land laws; revenue The existing laws of the United States relative to public lands shall not apply to such lands in the said islands of eastern Samoa; but the Congress of the United States shall enact special laws for their management and disposition: Provided, That all revenue from or proceeds of the same, except as regards such part thereof as may be used or occupied for the civil, military, or naval purposes of the United States or may be assigned for the use of the local government, shall be used solely for the benefit of the inhabitants of the said islands of eastern Samoa for educational and other public purposes.
+- **(c)** Government Until Congress shall provide for the government of such islands, all civil, judicial, and military powers shall be vested in such person or persons and shall be exercised in such manner as the President of the United States shall direct; and the President shall have power to remove said officers and fill the vacancies so occasioned.
 
 ## Source Credit
 
 *(Feb. 20, 1929, ch. 281, [45 Stat. 1253](https://www.govinfo.gov/link/statute/45/1253); May 22, 1929, ch. 6, [46 Stat. 4](https://www.govinfo.gov/link/statute/46/4).)*
+
+## Notes
+
+Editorial Notes
+References in Text The existing laws of the United States relative to public lands, referred to in subsec. (b), are classified generally to Title 43, Public Lands.
+Codification Subsec. (d) of this section, which provided for recommendation of legislation concerning the islands of eastern Samoa by seven commissioners as soon as reasonably practicable, was omitted from the Code. Section was formerly classified to section 1431a of this title.
+Amendments 1929—Subsec. (d). Act May 22, 1929, substituted “seven” and “three” for “six” and “two”, respectively, and inserted “or high chiefs” after “chiefs”.
+Statutory Notes and Related Subsidiaries
+Authority of Guam, American Samoa, and the Northern Mariana Islands To Enact Revenue Laws See section 1271 of Pub. L. 99–514, set out as a note under section 931 of Title 26, Internal Revenue Code.
+Submerged Lands, Conveyance to Territory Conveyance of submerged lands to the government of American Samoa, see section 1701 et seq. of this title.

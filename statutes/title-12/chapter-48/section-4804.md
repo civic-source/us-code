@@ -3,9 +3,9 @@ title: "Section 4804 - Elimination of duplicative filings"
 usc_title: 12
 usc_section: "4804"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4804"
-generated_at: "2026-11-23T21:25:37.221Z"
+generated_at: "2026-12-06T16:15:56.164Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The Federal banking agencies shall work jointly—
 
-  - **(1)** to eliminate, to the extent practicable, duplicative or otherwise unnecessary requests for information in connection with applications or notices to the agencies; and
-  - **(2)** to harmonize, to the extent practicable, any inconsistent publication and public notice requirements.
+- **(1)** to eliminate, to the extent practicable, duplicative or otherwise unnecessary requests for information in connection with applications or notices to the agencies; and
+- **(2)** to harmonize, to the extent practicable, any inconsistent publication and public notice requirements.
 
 ## Source Credit
 

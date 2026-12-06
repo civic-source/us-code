@@ -3,9 +3,9 @@ title: "Section 122 - Shipments into States for possession or sale in violation 
 usc_title: 27
 usc_section: "122"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "27 U.S.C. § 122"
-generated_at: "2026-11-23T21:26:00.002Z"
+generated_at: "2026-12-06T16:16:15.765Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The shipment or transportation, in any manner or by any means whatsoever, of any
 ## Source Credit
 
 *(Aug. 27, 1935, ch. 740, § 202(b), [49 Stat. 877](https://www.govinfo.gov/link/statute/49/877).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in the act of Mar. 1, 1913, ch. 90, § 1, 37 Stat. 699.
+Statutory Notes and Related Subsidiaries
+Short Title Act Mar. 1, 1913, is popularly known as the “Webb-Kenyon Act”.

@@ -3,9 +3,9 @@ title: "Section 1112 - Fiscal, budget, and program information"
 usc_title: 31
 usc_section: "1112"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1112"
-generated_at: "2026-11-23T21:26:10.540Z"
+generated_at: "2026-12-06T16:16:25.605Z"
 status: "active"
 ---
 
@@ -26,11 +26,11 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1112(a) | 31:1157. | Oct. 26, 1970 , Pub. L. 91–510, § 207 , 84 Stat. 1168 . |
-| 1112(b) | 31:1151. | Oct. 26, 1970 , Pub. L. 91–510 , §§ 201, 202(a), (b), 203(d), 84 Stat. 1167 , 1168; restated July 12, 1974 , Pub. L. 93–344, § 801(a) , 88 Stat. 327 , 328, 329. |
+| 1112(a) | 31:1157. | Oct. 26, 1970, Pub. L. 91–510, § 207, 84 Stat. 1168. |
+| 1112(b) | 31:1151. | Oct. 26, 1970, Pub. L. 91–510, §§ 201, 202(a), (b), 203(d), 84 Stat. 1167, 1168; restated July 12, 1974, Pub. L. 93–344, § 801(a), 88 Stat. 327, 328, 329. |
 | 1112(c) | 31:1152(a)(1)(1st, 2d sentences), (2), (b). |  |
 | 1112(d) | 31:1152(a)(1)(last sentence). |  |
-| 1112(e) | 31:18c. | Sept. 12, 1950, ch. 946 , 64 Stat. 832 , § 106; added Aug. 1, 1956, ch. 814, § 2(a) , 70 Stat. 782 ; Reorg. Plan No. 2 of 1970, eff. July 1, 1970 , § 102(a), 84 Stat. 2085 . |
+| 1112(e) | 31:18c. | Sept. 12, 1950, ch. 946, 64 Stat. 832, § 106; added Aug. 1, 1956, ch. 814, § 2(a), 70 Stat. 782; Reorg. Plan No. 2 of 1970, eff. July 1, 1970, § 102(a), 84 Stat. 2085. |
 | 1112(f) | 31:1153(d). |  |
 
 
@@ -81,3 +81,7 @@ July 1, 1970
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 913](https://www.govinfo.gov/link/statute/96/913).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1112(a) 31:1157. Oct. 26, 1970, Pub. L. 91–510, § 207, 84 Stat. 1168. 1112(b) 31:1151. Oct. 26, 1970, Pub. L. 91–510, §§ 201, 202(a), (b), 203(d), 84 Stat. 1167, 1168; restated July 12, 1974, Pub. L. 93–344, § 801(a), 88 Stat. 327, 328, 329. 1112(c) 31:1152(a)(1)(1st, 2d sentences), (2), (b). 1112(d) 31:1152(a)(1)(last sentence). 1112(e) 31:18c. Sept. 12, 1950, ch. 946, 64 Stat. 832, § 106; added Aug. 1, 1956, ch. 814, § 2(a), 70 Stat. 782; Reorg. Plan No. 2 of 1970, eff. July 1, 1970, § 102(a), 84 Stat. 2085. 1112(f) 31:1153(d). In the section, the words “program information” are substituted for “program-related data and information” to eliminate unnecessary words. In subsection (a), the words “ ‘agency’ . . . of the United States Government except a mixed-ownership Government corporation” are substituted for “ ‘Federal agency’ . . . wholly owned Government corporation” for clarity and consistency in the revised title and with other titles of the United States Code. The word “establishment” is omitted as surplus. The words “government of the District of Columbia” are omitted as superseded by sections 441–455, 501, and 736 of the District of Columbia Self-Government and Governmental Reorganization Act (Pub. L. 93–198, 87 Stat. 798, 812, 823). In subsections (b) and (c)(1), the word “develop” is omitted as being included in “establish”. In subsection (b), the words “The development, establishment, and maintenance of such systems shall be carried out so as” are omitted as unnecessary because of the restatement. In subsection (c)(1) and (2), the words “terms and classifications” are substituted for “terminology, definitions, classifications, and codes” to eliminate unnecessary words. In clause (1), the words “The authority contained in this section shall include, but not be limited to” are omitted as surplus. In clause (2), the words “After June 30, 1975” are omitted as executed. The word “additional” is omitted as surplus. The words “establishment, maintenance, and use of” are substituted for “development, establishment, and maintenance, modification . . . implementation” to eliminate unnecessary words and for consistency in the revised section. The words “by the executive branch of the Government” are substituted for “executive” for clarity. The text of 31:1152(a)(2)(1st sentence) is omitted as executed. In clause (3), the words “this subsection” are substituted for “this responsibility” because of the restatement. In subsection (c)(1), the word “revenues” is omitted as being included in “receipts”. The word “spending” is substituted for “expenditures” for consistency in the revised title. In subsection (e), the word “President” is substituted for “Director of the Office of Management and Budget” because sections 101 and 102(a) of Reorganization Plan No. 2 of 1970 (eff. July 1, 1970, 84 Stat. 2085) designated the Bureau of the Budget as the Office of Management and Budget and transferred all functions of the Bureau to the President.

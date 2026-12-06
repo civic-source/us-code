@@ -3,9 +3,9 @@ title: "Section 100732 - Preservation and management of System units by Secretar
 usc_title: 54
 usc_section: "100732"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100732"
-generated_at: "2026-11-23T21:26:42.758Z"
+generated_at: "2026-12-06T16:16:55.401Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ To preserve for the benefit of present and future generations the pristine beaut
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 100732 | 16 U.S.C. 1902 . | Pub. L. 94–429, § 2 , Sept. 28, 1976 , 90 Stat. 1342 . |
+| 100732 | 16 U.S.C. 1902. | Pub. L. 94–429, § 2, Sept. 28, 1976, 90 Stat. 1342. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Sept. 28, 1976
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3109](https://www.govinfo.gov/link/statute/128/3109).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 100732 16 U.S.C. 1902. Pub. L. 94–429, § 2, Sept. 28, 1976, 90 Stat. 1342. The word “valid” is omitted for clarity because regulations apply to the exercise of mining claim rights before they are determined to be valid. The word “existing” is omitted as obsolete.

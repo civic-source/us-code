@@ -3,9 +3,9 @@ title: "Section 372 - Conspiracy to impede or injure officer"
 usc_title: 18
 usc_section: "372"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 372"
-generated_at: "2026-11-23T21:25:43.961Z"
+generated_at: "2026-12-06T16:16:04.685Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If two or more persons in any State, Territory, Possession, or District conspire
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 701](https://www.govinfo.gov/link/statute/62/701); [Pub. L. 107–273, div. B, title IV, § 4002(d)(1)(D)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1809](https://www.govinfo.gov/link/statute/116/1809).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 54 (Mar. 4, 1909, ch. 321, § 21, 35 Stat. 1092). Scope of section was enlarged to cover all possessions of the United States. When the section was first enacted in 1861 there were no possessions, and hence the use of the words “State or Territory” was sufficient to describe the area then subject to the jurisdiction of the United States. The word “District” was inserted by the codifiers of the 1909 Criminal Code.
+Editorial Notes
+Amendments 2002—Pub. L. 107–273 substituted “under this title” for “not more than $5,000”.

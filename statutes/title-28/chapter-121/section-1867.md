@@ -3,9 +3,9 @@ title: "Section 1867 - Challenging compliance with selection procedures"
 usc_title: 28
 usc_section: "1867"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1867"
-generated_at: "2026-11-23T21:26:01.109Z"
+generated_at: "2026-12-06T16:16:16.873Z"
 status: "active"
 ---
 
@@ -21,3 +21,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 953](https://www.govinfo.gov/link/statute/62/953); [Pub. L. 85–259](https://www.govinfo.gov/link/plaw/85/public/259), Sept. 2, 1957, [71 Stat. 583](https://www.govinfo.gov/link/statute/71/583); [Pub. L. 90–274, § 101](https://www.govinfo.gov/link/plaw/90/public/274), Mar. 27, 1968, [82 Stat. 59](https://www.govinfo.gov/link/statute/82/59).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 416 (Mar. 3, 1911, ch. 231, § 279, 36 Stat. 1165; Jan. 31, 1929, ch. 126, 45 Stat. 1145). Provisions for service by a disinterested person when marshal or his deputy is disqualified is incorporated in section 1868 of this title. Provision for payment and reimbursement of postage and registry fee were omitted as covered by section 560 of this title. Word “summons” was substituted for “writ of venire facias” in harmony with the Federal Rules of Civil Procedure which abolished unnecessary forms. See Rule 81(b) thereof, and Rule 12 of the Federal Rules of Criminal Procedure. Provision of section 416 of title 28, U.S.C., 1940 ed., that the receipt of the person so addressed by registered mail should be regarded as personal service, was omitted. Such omission is consistent with Rule 5(b) of the Federal Rules of Civil Procedure providing that service by mail is complete upon mailing. Provision for attachment to the return of the addressee’s receipt for the summons, was inserted to cover its disposition. Provision that no mileage shall be allowed for service by mail was omitted as unnecessary. Changes were made in phraseology.
+Editorial Notes
+Amendments 1968—Pub. L. 90–274 substituted provisions by which a defendant may assert noncompliance with the selection procedures of the jury for provisions covering the issuance of summonses for jurors and service thereof upon jurors. 1957—Pub. L. 85–259 inserted “or certified” in second and third sentences.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–274 effective 270 days after Mar. 27, 1968, except as to cases in which an indictment has been returned or a petit jury empaneled prior to such effective date, see section 104 of Pub. L. 90–274, set out as a note under section 1861 of this title.

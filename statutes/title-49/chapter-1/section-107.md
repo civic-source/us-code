@@ -3,9 +3,9 @@ title: "Section 107 - Federal Transit Administration"
 usc_title: 49
 usc_section: "107"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 107"
-generated_at: "2026-11-23T21:26:40.579Z"
+generated_at: "2026-12-06T16:16:52.738Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 107 | 49:1608 (note). | Reorg. Plan No. 2 of 1968, eff. July 1, 1968 , § 3, 82 Stat. 1369 . |
+| 107 | 49:1608 (note). | Reorg. Plan No. 2 of 1968, eff. July 1, 1968, § 3, 82 Stat. 1369. |
 
 
 Historical and Revision Notes
@@ -28,10 +28,14 @@ July 1, 1968
 
 82 Stat. 1369
 
-Redesignation of UMTA
-
-References
-
 ## Source Credit
 
 *([Pub. L. 97–449, § 1(b)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2417](https://www.govinfo.gov/link/statute/96/2417); [Pub. L. 102–240, title III, § 3004(c)(1)](https://www.govinfo.gov/link/plaw/102/public/240), (2), Dec. 18, 1991, [105 Stat. 2088](https://www.govinfo.gov/link/statute/105/2088).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 107 49:1608 (note). Reorg. Plan No. 2 of 1968, eff. July 1, 1968, § 3, 82 Stat. 1369. In subsection (b), the words “and shall be compensated at the rate now or hereafter provided for Level III of the Executive Schedule Pay Rates (5 U.S.C. 5314)” are omitted as surplus because of 5:5314.
+Editorial Notes
+Amendments 1991—Pub. L. 102–240 substituted “Federal Transit Administration” for “Urban Mass Transportation Administration” in section catchline and subsec. (a).
+Statutory Notes and Related Subsidiaries
+Change of Name Pub. L. 102–240, title III, § 3004(a), (b), Dec. 18, 1991, 105 Stat. 2088, provided that: “(a) Redesignation of UMTA.— The Urban Mass Transportation Administration of the Department of Transportation shall be known and designated as the ‘Federal Transit Administration’. “(b) References.— Any reference in a law, map, regulation, document, paper, or other record of the United States to the Urban Mass Transportation Administration shall be deemed to be a reference to the ‘Federal Transit Administration’.”

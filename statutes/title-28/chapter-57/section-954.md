@@ -3,9 +3,9 @@ title: "Section 954 - Vacancy in clerk position; absence of clerk"
 usc_title: 28
 usc_section: "954"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 954"
-generated_at: "2026-11-23T21:26:01.077Z"
+generated_at: "2026-12-06T16:16:16.821Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ When the office of clerk is vacant, the deputy clerks shall perform the duties o
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 926](https://www.govinfo.gov/link/statute/62/926); [Pub. L. 92–310, title II, § 206(f)](https://www.govinfo.gov/link/plaw/92/public/310), June 6, 1972, [86 Stat. 203](https://www.govinfo.gov/link/statute/86/203); [Pub. L. 104–317, title II, § 204(a)](https://www.govinfo.gov/link/plaw/104/public/317), Oct. 19, 1996, [110 Stat. 3850](https://www.govinfo.gov/link/statute/110/3850).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 8, 222 and 327 (Mar. 3, 1911, ch. 231, §§ 4, 125, 221, 36 Stat. 1087, 1132, 1153). Section consolidates parts of sections 8, 222 and 327 of title 28, U.S.C., 1940 ed. Sections 8, 222 and 327 of title 28, U.S.C., 1940 ed., related only to district courts, courts of appeals and the Supreme Court, respectively. This section applies to all Federal courts and is in conformity with section 548 [546] of this title relating to death of a United States marshal. The provision for continuance of the salary of the clerk of the Supreme Court until his successor is appointed and qualifies was inserted to preserve existing law as declared in the unpublished opinion of Chief Justice Taft, March 23, 1932 (filed in the Department of Justice), with respect to a deceased clerk of the Supreme Court. Other provisions of sections 8, 222 and 327 of title 28, U.S.C., 1940 ed., are incorporated in sections 671, 711, and 751 of this title.
+Editorial Notes
+Amendments 1996—Pub. L. 104–317 substituted “Vacancy in clerk position; absence of clerk” for “Death of clerk; duties of deputies” in section catchline and amended text generally. Prior to amendment, text read as follows: “Upon the death of any clerk of court, his deputy or deputies shall execute the duties of the deceased clerk in his name until his successor is appointed and qualifies. “The compensation of a deceased clerk of the Supreme Court may be paid to his personal representatives until his successor is appointed and qualifies.” 1972—Pub. L. 92–310 struck out “and remedies against” before “deputies” in section catchline and repealed provisions which related to the default or misfeasance of a deputy in connection with the bond of a deceased clerk of a Federal court.

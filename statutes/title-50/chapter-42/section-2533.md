@@ -1,13 +1,20 @@
 ---
-title: "Section 2533 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458"
+title: "Section 2533 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458"
 usc_title: 50
 usc_section: "2533"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2533"
-generated_at: "2026-11-23T21:26:38.980Z"
+generated_at: "2026-12-06T16:16:50.856Z"
 status: "repealed"
 ---
 
-# §§ 2532, 2533. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458
+# §§ 2532, 2533. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458
 
+
+## Notes
+
+Section 2532, Pub. L. 107–314, div. D, title XLII, § 4212, formerly Pub. L. 104–106, div. C, title XXXI, § 3137, Feb. 10, 1996, 110 Stat. 620; Pub. L. 104–201, div. C, title XXXI, § 3132(a), (b), Sept. 23, 1996, 110 Stat. 2829; renumbered Pub. L. 107–314, div. D, title XLII, § 4212, and amended Pub. L. 108–136, div. C, title XXXI, § 3141(e)(13), Nov. 24, 2003, 117 Stat. 1760; Pub. L. 112–239, div. C, title XXXI, § 3131(e), Jan. 2, 2013, 126 Stat. 2181; Pub. L. 113–66, div. C, title XXXI, § 3146(c)(6), Dec. 26, 2013, 127 Stat. 1074; Pub. L. 116–92, div. C, title XXXI, § 3139(b)(3), Dec. 20, 2019, 133 Stat. 1962; Pub. L. 118–159, div. C, title XXXI, § 3111(c)(4), Dec. 23, 2024, 138 Stat. 2295, related to program establishing a manufacturing infrastructure for refabrication and certification of the nuclear weapons stockpile. See section 6122 of Title 10, Armed Forces.
+Section 2533, Pub. L. 107–314, div. D, title XLII, § 4213, formerly Pub. L. 104–201, div. C, title XXXI, § 3159, Sept. 23, 1996, 110 Stat. 2842, § 4218(b), (c), formerly Pub. L. 105–85, div. A, title XIII, § 1305(c), (d), Nov. 18, 1997, 111 Stat. 1954; Pub. L. 106–65, div. C, title XXXI, § 3163(f), Oct. 5, 1999, 113 Stat. 946; renumbered Pub. L. 107–314, div. D, title XLII, § 4213, by Pub. L. 108–136, div. C, title XXXI, § 3141(e)(14), Nov. 24, 2003, 117 Stat. 1760; renumbered Pub. L. 107–314, div. D, title XLII, § 4218(c), (d), and amended Pub. L. 112–239, div. C, title XXXI, §§ 3131(f)(1), 3164(a)(3), Jan. 2, 2013, 126 Stat. 2181, 2206; renumbered Pub. L. 107–314, div. D, title XLII, § 4218(b), (c), and amended Pub. L. 113–66, div. C, title XXXI, § 3146(c)(7), (10)(B), Dec. 26, 2013, 127 Stat. 1074, 1075, required submission of reports on critical difficulties at national security laboratories and nuclear weapons production facilities. See section 6124 of Title 10, Armed Forces.
+Statutory Notes and Related Subsidiaries
+Acceleration of Depleted Uranium Manufacturing Processes Pub. L. 117–263, div. C, title XXXI, § 3121, Dec. 23, 2022, 136 Stat. 3056, as amended by Pub. L. 119–60, div. C, title XXXI, § 3111(c)(2)(J), Dec. 18, 2025, 139 Stat. 1461, which required the nuclear security enterprise to accelerate the modernization of manufacturing processes for depleted uranium by 2030, was repealed by Pub. L. 119–60, div. C, title XXXI, § 3111(b)(11), Dec. 18, 2025, 139 Stat. 1459. See section 6123 of Title 10, Armed Forces.

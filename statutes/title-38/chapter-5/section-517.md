@@ -3,16 +3,16 @@ title: "Section 517 - Quarterly reports to Congress on conferences sponsored by 
 usc_title: 38
 usc_section: "517"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 517"
-generated_at: "2026-11-23T21:26:16.556Z"
+generated_at: "2026-12-06T16:16:31.298Z"
 status: "active"
 ---
 
 # § 517. Quarterly reports to Congress on conferences sponsored by the Department
 
-- **(a)** Not later than 30 days after the end of each fiscal quarter, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on covered conferences.
-- **(b)** Each report under subsection (a) shall include the following:
+- **(a)** Quarterly Reports Required.— Not later than 30 days after the end of each fiscal quarter, the Secretary shall submit to the Committee on Veterans’ Affairs of the Senate and the Committee on Veterans’ Affairs of the House of Representatives a report on covered conferences.
+- **(b)** Matters Included.— Each report under subsection (a) shall include the following:
   - **(1)** An accounting of the final costs to the Department of each covered conference occurring during the fiscal quarter preceding the date on which the report is submitted, including the costs related to—
     - **(A)** transportation and parking;
     - **(B)** per diem payments;
@@ -24,16 +24,15 @@ status: "active"
     - **(H)** contractors; and
     - **(I)** brochures or other printed media.
   - **(2)** The total estimated costs to the Department for covered conferences occurring during the fiscal quarter in which the report is submitted.
-- **(c)** In this section, the term “covered conference” means a conference, meeting, or other similar forum that is sponsored or co-sponsored by the Department and is—
+- **(c)** Covered Conference Defined.— In this section, the term “covered conference” means a conference, meeting, or other similar forum that is sponsored or co-sponsored by the Department and is—
   - **(1)** attended by 50 or more individuals, including one or more employees of the Department; or
   - **(2)** estimated to cost the Department at least $20,000.
-
-Quarterly Reports Required
-
-Matters Included
-
-Covered Conference Defined
 
 ## Source Credit
 
 *(Added [Pub. L. 112–154, title VII, § 707(a)](https://www.govinfo.gov/link/plaw/112/public/154), Aug. 6, 2012, 126 Stat.1206.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 112–154, title VII, § 707(c), Aug. 6, 2012, 126 Stat. 1207, provided that: “Section 517 of title 38, United States Code, as added by subsection (a), shall take effect on October 1, 2012, and shall apply with respect to the first quarter of fiscal year 2013 and each quarter thereafter.”

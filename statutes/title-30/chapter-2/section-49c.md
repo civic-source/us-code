@@ -3,9 +3,9 @@ title: "Section 49c - Recording notices of location of Alaskan mining claims"
 usc_title: 30
 usc_section: "49c"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 49c"
-generated_at: "2026-11-23T21:26:00.364Z"
+generated_at: "2026-12-06T16:16:16.060Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notices of location of mining claims shall be filed for record within ninety day
 ## Source Credit
 
 *(June 6, 1900, ch. 786, title I, § 15, [31 Stat. 327](https://www.govinfo.gov/link/statute/31/327).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the proviso of section 15 of act June 6, 1900, which was formerly classified to section 382 of Title 48, Territories and Insular Possessions. The remainder of section 15, which was formerly classified to section 119 of Title 48, was omitted from the Code.

@@ -3,9 +3,9 @@ title: "Section 202 - Congressional finding and declaration of policy"
 usc_title: 29
 usc_section: "202"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 202"
-generated_at: "2026-11-23T21:26:02.171Z"
+generated_at: "2026-12-06T16:16:17.615Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1938, ch. 676, § 2, [52 Stat. 1060](https://www.govinfo.gov/link/statute/52/1060); Oct. 26, 1949, ch. 736, § 2, [63 Stat. 910](https://www.govinfo.gov/link/statute/63/910); [Pub. L. 93–259, § 7(a)](https://www.govinfo.gov/link/plaw/93/public/259), Apr. 8, 1974, [88 Stat. 62](https://www.govinfo.gov/link/statute/88/62).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1974—Subsec. (a). Pub. L. 93–259 inserted finding of Congress that employment of persons in domestic service in households affects commerce. 1949—Subsec. (b). Act Oct. 26, 1949, inserted reference to regulation of commerce with foreign nations.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1974 Amendment Pub. L. 93–259, § 29(a), Apr. 8, 1974, 88 Stat. 76, provided that: “Except as otherwise specifically provided, the amendments made by this Act [see Short Title of 1974 Amendment note set out under section 201 of this title] shall take effect on May 1, 1974.”
+Effective Date of 1949 Amendment Act Oct. 26, 1949, ch. 736, § 16(a), 63 Stat. 919, provided that: “The amendments made by this Act [enacting section 216b of this title, amending this section and sections 203 to 208, 211 to 216, and 217 of this title, and repealing section 216a of this title] shall take effect upon the expiration of ninety days from the date of its enactment [Oct. 26, 1947]; except that the amendment made by section 4 [amending section 204 of this title] shall take effect on the date of its enactment [Oct. 26, 1949].”
+Rules, Regulations, and Orders With Regard to Fair Labor Standards Amendments of 1974 Pub. L. 93–259, § 29(b), Apr. 8, 1974, 88 Stat. 76, provided that: “Notwithstanding subsection (a) [set out as an Effective Date of 1974 Amendment note above], on and after the date of the enactment of this Act [Apr. 8, 1974] the Secretary of Labor is authorized to prescribe necessary rules, regulations, and orders with regard to the amendments made by this Act [see Short Title of 1974 Amendment note set out under section 201 of this title].”

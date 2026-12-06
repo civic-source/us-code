@@ -3,37 +3,27 @@ title: "Section 60133 - Technology demonstration program"
 usc_title: 51
 usc_section: "60133"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 60133"
-generated_at: "2026-11-23T21:26:42.558Z"
+generated_at: "2026-12-06T16:16:55.165Z"
 status: "active"
 ---
 
 # § 60133. Technology demonstration program
 
-- **(a)** As a fundamental component of a national land remote sensing strategy, the President shall establish, through appropriate United States Government agencies, a technology demonstration program. The goals of the program shall be to—
-  - **(1)** seek to launch advanced land remote sensing system components within 5 years after October 28, 1992 ;
+- **(a)** Establishment.— As a fundamental component of a national land remote sensing strategy, the President shall establish, through appropriate United States Government agencies, a technology demonstration program. The goals of the program shall be to—
+  - **(1)** seek to launch advanced land remote sensing system components within 5 years after October 28, 1992;
   - **(2)** demonstrate within such 5-year period advanced sensor capabilities suitable for use in the anticipated land remote sensing program; and
   - **(3)** demonstrate within such 5-year period an advanced land remote sensing system design that could be less expensive to procure and operate than the Landsat system projected to be in operation through the year 2000, and that therefore holds greater potential for private sector investment and control.
-- **(b)** In executing the technology demonstration program, the President shall seek to apply technologies associated with United States National Technical Means of intelligence gathering, to the extent that such technologies are appropriate for the technology demonstration and can be declassified for such purposes without causing adverse harm to United States national security interests.
-- **(c)** To the greatest extent practicable, the technology demonstration program established under subsection (a) shall be designed to be responsive to the broad civilian, national security, commercial, and foreign policy needs of the United States.
-- **(d)** The technology demonstration program under this section may be carried out in part with private sector funding.
-- **(e)** The Landsat Program Management shall have a coordinating role in the technology demonstration program carried out under this section.
+- **(b)** Execution of Program.— In executing the technology demonstration program, the President shall seek to apply technologies associated with United States National Technical Means of intelligence gathering, to the extent that such technologies are appropriate for the technology demonstration and can be declassified for such purposes without causing adverse harm to United States national security interests.
+- **(c)** Broad Application.— To the greatest extent practicable, the technology demonstration program established under subsection (a) shall be designed to be responsive to the broad civilian, national security, commercial, and foreign policy needs of the United States.
+- **(d)** Private Sector Funding.— The technology demonstration program under this section may be carried out in part with private sector funding.
+- **(e)** Landsat Program Management Coordination.— The Landsat Program Management shall have a coordinating role in the technology demonstration program carried out under this section.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60133 | 15 U.S.C. 5633(a) –(e). | Pub. L. 102–555, title III, § 303(a) –(e), Oct. 28, 1992 , 106 Stat. 4174 . |
+| 60133 | 15 U.S.C. 5633(a)–(e). | Pub. L. 102–555, title III, § 303(a)–(e), Oct. 28, 1992, 106 Stat. 4174. |
 
-
-Establishment
-
-Execution of Program
-
-Broad Application
-
-Private Sector Funding
-
-Landsat Program Management Coordination
 
 Historical and Revision Notes
 
@@ -50,3 +40,7 @@ Oct. 28, 1992
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3418](https://www.govinfo.gov/link/statute/124/3418).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60133 15 U.S.C. 5633(a)–(e). Pub. L. 102–555, title III, § 303(a)–(e), Oct. 28, 1992, 106 Stat. 4174. In subsection (a)(1), the date “October 28, 1992” is substituted for “the date of the enactment of this Act” to reflect the date of enactment of the Land Remote Sensing Policy Act of 1992 (Public Law 102–555, 106 Stat. 4163). At the end of paragraph (1), a semicolon is substituted for the period to correct an error in the law.

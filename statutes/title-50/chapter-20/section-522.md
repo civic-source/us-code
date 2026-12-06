@@ -3,9 +3,9 @@ title: "Section 522 - Acquisition of lands; advance payments for construction"
 usc_title: 50
 usc_section: "522"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 522"
-generated_at: "2026-11-23T21:26:38.906Z"
+generated_at: "2026-12-06T16:16:50.721Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ To accomplish the purposes of this subchapter, the Secretary of the Air Force is
 ## Source Credit
 
 *(Oct. 27, 1949, ch. 766, title II, § 202, [63 Stat. 937](https://www.govinfo.gov/link/statute/63/937).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 3324(a) and (b) of title 31” substituted in text for “section 3648, Revised Statutes, as amended [31 U.S.C. 529]” on authority of Pub. L. 97–258, § 4(b), Sept. 13, 1982, 96 Stat. 1067, the first section of which enacted Title 31, Money and Finance.

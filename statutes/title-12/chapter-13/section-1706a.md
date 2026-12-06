@@ -1,13 +1,19 @@
 ---
-title: "Section 1706a - Repealed. June 3, 1939, ch. 175, § 3 , 53 Stat. 805"
+title: "Section 1706a - Repealed. June 3, 1939, ch. 175, § 3, 53 Stat. 805"
 usc_title: 12
 usc_section: "1706a"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1706a"
-generated_at: "2026-11-23T21:25:36.868Z"
+generated_at: "2026-12-06T16:15:55.779Z"
 status: "repealed"
 ---
 
-# § 1706a. Repealed. June 3, 1939, ch. 175, § 3 , 53 Stat. 805
+# § 1706a. Repealed. June 3, 1939, ch. 175, § 3, 53 Stat. 805
 
+
+## Notes
+
+Section, act June 27, 1934, ch. 847, title I, § 6, as added act Apr. 17, 1936, ch. 234, § 3, 49 Stat. 1233; amended act Apr. 22, 1937, ch. 121, § 1, 50 Stat. 70, related to insurance of financial institutions financing rehabilitation of property damaged by fires, floods, storms, etc.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective July 1, 1939, see section 4 of act June 3, 1939, set out as an Effective Date of 1939 Amendment note under section 1703 of this title.

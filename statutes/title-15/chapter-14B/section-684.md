@@ -3,21 +3,28 @@ title: "Section 684 - Equity capital for small-business concerns"
 usc_title: 15
 usc_section: "684"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 684"
-generated_at: "2026-11-23T21:25:39.712Z"
+generated_at: "2026-12-06T16:15:58.308Z"
 status: "active"
 ---
 
 # § 684. Equity capital for small-business concerns
 
-- **(a)** It shall be a function of each small business investment company to provide a source of equity capital for incorporated and unincorporated small-business concerns, in such manner and under such terms as the small business investment company may fix in accordance with the regulations of the Administration.
-- **(b)** Before any capital is provided to a small-business concern under this section—
+- **(a)** Function of investment companies It shall be a function of each small business investment company to provide a source of equity capital for incorporated and unincorporated small-business concerns, in such manner and under such terms as the small business investment company may fix in accordance with the regulations of the Administration.
+- **(b)** Conditions Before any capital is provided to a small-business concern under this section—
   - **(1)** the company may require such concern to refinance any or all of its outstanding indebtedness so that the company is the only holder of any evidence of indebtedness of such concern; and
   - **(2)** except as provided in regulations issued by the Administration, such concern shall agree that it will not thereafter incur any indebtedness without first securing the approval of the company and giving the company the first opportunity to finance such indebtedness.
-- **(c)**
-- **(d)** Equity capital provided to incorporated small business concerns under this section may be provided directly or in cooperation with other investors, incorporated or unincorporated, through agreements to participate on an immediate basis.
+- **(c)** Repealed. Pub. L. 90–104, title II, § 206, Oct. 11, 1967, 81 Stat. 271
+- **(d)** Direct or cooperative provision of capital Equity capital provided to incorporated small business concerns under this section may be provided directly or in cooperation with other investors, incorporated or unincorporated, through agreements to participate on an immediate basis.
 
 ## Source Credit
 
 *([Pub. L. 85–699, title III, § 304](https://www.govinfo.gov/link/plaw/85/public/699), Aug. 21, 1958, [72 Stat. 693](https://www.govinfo.gov/link/statute/72/693); [Pub. L. 86–502, § 6](https://www.govinfo.gov/link/plaw/86/public/502), June 11, 1960, [74 Stat. 196](https://www.govinfo.gov/link/statute/74/196); [Pub. L. 87–341, § 5](https://www.govinfo.gov/link/plaw/87/public/341), Oct. 3, 1961, [75 Stat. 752](https://www.govinfo.gov/link/statute/75/752); [Pub. L. 90–104, title II, § 206](https://www.govinfo.gov/link/plaw/90/public/104), Oct. 11, 1967, [81 Stat. 271](https://www.govinfo.gov/link/statute/81/271); [Pub. L. 92–595, § 2(e)](https://www.govinfo.gov/link/plaw/92/public/595), Oct. 27, 1972, [86 Stat. 1316](https://www.govinfo.gov/link/statute/86/1316).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1972—Subsec. (a). Pub. L. 92–595 extended the function of small business investment companies to provide a source of equity capital to unincorporated business concerns. 1967—Subsec. (c). Pub. L. 90–104 repealed subsec. (c) which authorized purchase of stock of investment companies by small-business concerns in an amount equal to 5 per centum of capital provided. 1961—Subsec. (d). Pub. L. 87–341 added subsec. (d). 1960—Subsec. (a). Pub. L. 86–502 struck out “primary” before “function”, and substituted “a source of equity capital for incorporated small-business concerns, in such manner and under such terms as the small business investment company may fix in accordance with the regulations of the Administration” for “a source of needed equity capital for small-business concerns in the manner and subject to the conditions described in this section”. Subsec. (b). Pub. L. 86–502 redesignated subsec. (c) as (b), and repealed former subsec. (b) which required capital to be secured only through the purchase of debenture bonds. Subsecs. (c), (d). Pub. L. 86–502 redesignated subsec. (d) as (c), and substituted “such concern shall have the right, exercisable in whole or in such part as such concern may elect, to become a stockholder-proprietor by investing in the capital stock of the company 5 per centum” for “such concern shall be required to become a stockholder-proprietor of the company by investing in the capital stock of the company, in an amount equal to not less than 2 percent nor more than 5 percent”. Former subsec. (c) redesignated (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1967 Amendment Amendment by Pub. L. 90–104 effective 90 days after Oct. 11, 1967, see section 211 of Pub. L. 90–104, set out as a note under section 681 of this title.

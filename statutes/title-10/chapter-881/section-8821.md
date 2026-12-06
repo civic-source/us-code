@@ -3,9 +3,9 @@ title: "Section 8821 - Definitions"
 usc_title: 10
 usc_section: "8821"
 chapter: 881
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8821"
-generated_at: "2026-11-23T21:25:32.957Z"
+generated_at: "2026-12-06T16:15:51.747Z"
 status: "active"
 ---
 
@@ -18,7 +18,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7621 | 46 U.S.C. 793 . | July 3, 1944, ch. 399, § 3 , 58 Stat. 724 . |
+| 7621 | 46 U.S.C. 793. | July 3, 1944, ch. 399, § 3, 58 Stat. 724. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,12 @@ July 3, 1944, ch. 399, § 3
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 472, § 7621; renumbered § 8821, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7621 46 U.S.C. 793. July 3, 1944, ch. 399, § 3, 58 Stat. 724. In subsection (a) the words “vessel in the naval service” are substituted for the words “vessels of the Navy or in the naval service”. The defined term is used throughout the chapter, and by definition includes vessels of the Navy. The words “when the Coast Guard is operating as a service in the Navy” are substituted for the words “the Coast Guard when operating as a part of the Navy” to conform to the terminology of 14 U.S.C. 3. Subsection (b) is inserted for clarity, and is based on the source laws for this revised chapter.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7621 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

@@ -3,9 +3,9 @@ title: "Section 17307 - Purchase of insurance"
 usc_title: 40
 usc_section: "17307"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 17307"
-generated_at: "2026-11-23T21:26:14.982Z"
+generated_at: "2026-12-06T16:16:32.349Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ An executive department, independent establishment, agency, wholly owned Governm
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 17307 | 40:726. | July 8, 1937, ch. 444, § 4 , 50 Stat. 480 . |
+| 17307 | 40:726. | July 8, 1937, ch. 444, § 4, 50 Stat. 480. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ July 8, 1937, ch. 444, § 4
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1282](https://www.govinfo.gov/link/statute/116/1282).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 17307 40:726. July 8, 1937, ch. 444, § 4, 50 Stat. 480. The words “On and after the effective date of the regulations prescribed under section 721 of this title” are omitted as obsolete. The words “the circumstances are such that” are omitted as unnecessary.

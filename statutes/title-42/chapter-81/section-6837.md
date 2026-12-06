@@ -3,11 +3,16 @@ title: "Section 6837 - Omitted"
 usc_title: 42
 usc_section: "6837"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6837"
-generated_at: "2026-11-23T21:26:32.982Z"
+generated_at: "2026-12-06T16:16:45.355Z"
 status: "omitted"
 ---
 
 # § 6837. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 94–385, title III, § 308, as added Pub. L. 102–486, title I, § 101(a)(2), Oct. 24, 1992, 106 Stat. 2786, which required the Secretary to report annually to Congress on activities conducted pursuant to this subchapter, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, the 4th item on page 88 of House Document No. 103–7. A prior section 6837, Pub. L. 94–385, title III, § 308, Aug. 14, 1976, 90 Stat. 1149; Pub. L. 97–35, title X, § 1041(e), Aug. 13, 1981, 95 Stat. 621, related to technical assistance to States, etc., prior to repeal by Pub. L. 102–486, § 101(a)(2).

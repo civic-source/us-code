@@ -3,9 +3,9 @@ title: "Section 9010 - Interagency coordinating group"
 usc_title: 22
 usc_section: "9010"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9010"
-generated_at: "2026-11-23T21:25:58.762Z"
+generated_at: "2026-12-06T16:16:14.417Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State, the Secretary of Health and Human Services, and the Atto
 ## Source Credit
 
 *([Pub. L. 100–300, § 10](https://www.govinfo.gov/link/plaw/100/public/300), Apr. 29, 1988, [102 Stat. 441](https://www.govinfo.gov/link/statute/102/441).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 11609 of Title 42, The Public Health and Welfare.

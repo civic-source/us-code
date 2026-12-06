@@ -3,16 +3,16 @@ title: "Section 5701 - Short title; findings"
 usc_title: 15
 usc_section: "5701"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5701"
-generated_at: "2026-11-23T21:25:40.014Z"
+generated_at: "2026-12-06T16:15:58.663Z"
 status: "active"
 ---
 
 # § 5701. Short title; findings
 
-- **(a)** This chapter may be cited as the “Telephone Disclosure and Dispute Resolution Act”.
-- **(b)** The Congress finds the following:
+- **(a)** Short title This chapter may be cited as the “Telephone Disclosure and Dispute Resolution Act”.
+- **(b)** Findings The Congress finds the following:
   - **(1)** The use of pay-per-call services, most commonly through the use of 900 telephone numbers, has grown exponentially in the past few years into a national, billion-dollar industry as a result of recent technological innovations. Such services are convenient to consumers, cost-effective to vendors, and profitable to communications common carriers.
   - **(2)** Many pay-per-call businesses provide valuable information, increase consumer choices, and stimulate innovative and responsive services that benefit the public.
   - **(3)** The interstate nature of the pay-per-call industry means that its activities are beyond the reach of individual States and therefore requires Federal regulatory treatment to protect the public interest.
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–556, § 1](https://www.govinfo.gov/link/plaw/102/public/556), Oct. 28, 1992, [106 Stat. 4181](https://www.govinfo.gov/link/statute/106/4181).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 102–556, Oct. 28, 1992, 106 Stat. 4181, which enacted this chapter and section 228 of Title 47, Telecommunications, amended sections 227 and 302a of Title 47, enacted provisions set out as a note under section 302a of Title 47, and amended provisions set out as a note under section 227 of Title 47. For complete classification of this Act to the Code, see Tables.

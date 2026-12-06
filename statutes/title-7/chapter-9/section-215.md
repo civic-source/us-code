@@ -3,9 +3,9 @@ title: "Section 215 - Failure to obey orders; punishment"
 usc_title: 7
 usc_section: "215"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 215"
-generated_at: "2026-11-23T21:25:27.932Z"
+generated_at: "2026-12-06T16:15:45.926Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title III, § 314, [42 Stat. 167](https://www.govinfo.gov/link/statute/42/167); June 25, 1948, ch. 646, § 1, [62 Stat. 909](https://www.govinfo.gov/link/statute/62/909).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, substituted “United States attorneys” for “district attorneys” in subsec. (a). See section 541 of Title 28, Judiciary and Judicial Procedure, and Historical and Revision Notes thereunder.

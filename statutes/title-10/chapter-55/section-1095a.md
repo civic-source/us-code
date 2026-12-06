@@ -3,9 +3,9 @@ title: "Section 1095a - Medical care: members held as captives and their depende
 usc_title: 10
 usc_section: "1095a"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1095a"
-generated_at: "2026-11-23T21:25:32.419Z"
+generated_at: "2026-12-06T16:15:50.801Z"
 status: "active"
 ---
 
@@ -18,9 +18,18 @@ status: "active"
     - **(B)** by insurance.
 - **(b)** In the case of any person who is eligible for medical care under section 1074 or 1076 of this title, such regulations shall require that, whenever practicable, such care be provided in a facility of the uniformed services.
 - **(c)** In this section:
-  - **(1)** The terms “captive status” and “former captive” have the meanings given those terms in section 559 of title 37 .
+  - **(1)** The terms “captive status” and “former captive” have the meanings given those terms in section 559 of title 37.
   - **(2)** The term “dependent” has the meaning given that term in section 551 of that title.
 
 ## Source Credit
 
 *(Added [Pub. L. 99–399, title VIII, § 806(c)(1)](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 886](https://www.govinfo.gov/link/statute/100/886), § 1095; renumbered § 1095a, [Pub. L. 100–26, § 7(e)(2)](https://www.govinfo.gov/link/plaw/100/public/26), Apr. 21, 1987, [101 Stat. 281](https://www.govinfo.gov/link/statute/101/281); amended [Pub. L. 100–526, title I, § 106(b)(1)](https://www.govinfo.gov/link/plaw/100/public/526), Oct. 24, 1988, [102 Stat. 2625](https://www.govinfo.gov/link/statute/102/2625).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (c). Pub. L. 100–526 substituted “The terms ‘captive status’ ” for “ ‘Captive status’ ” in par. (1), and “The term ‘dependent’ ” for “ ‘Dependent’ ” in par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date; Regulations Pub. L. 99–399, title VIII, § 806(c)(3), Aug. 27, 1986, 100 Stat. 886, provided that: “(A) Section 1095 [now 1095a] of title 10, United States Code, as added by paragraph (1), shall apply with respect to any person whose captive status begins after January 21, 1981. “(B) The President shall prescribe specific regulations regarding the carrying out of such section with respect to persons whose captive status begins during the period beginning on January 21, 1981, and ending on the effective date of that section [Aug. 27, 1986].”
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to Secretary of Defense, see section 3 of Ex. Ord. No. 12598, June 17, 1987, 52 F.R. 23421, set out as a note under section 5569 of Title 5, Government Organization and Employees.

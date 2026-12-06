@@ -3,16 +3,16 @@ title: "Section 10102a - Deployment prioritization and readiness of Army compone
 usc_title: 10
 usc_section: "10102a"
 chapter: 1003
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10102a"
-generated_at: "2026-11-23T21:25:33.020Z"
+generated_at: "2026-12-06T16:15:51.843Z"
 status: "active"
 ---
 
 # § 10102a. Deployment prioritization and readiness of Army components
 
-- **(a)** The Secretary of the Army shall maintain a system for identifying the priority of deployment for units of all components of the Army.
-- **(b)** The Secretary of the Army shall maintain a readiness rating system for units of all components of the Army that provides an accurate assessment of the deployability of a unit and those shortfalls of a unit that require the provision of additional resources. The system shall ensure—
+- **(a)** Deployment Prioritization.— The Secretary of the Army shall maintain a system for identifying the priority of deployment for units of all components of the Army.
+- **(b)** Deployability Readiness Rating.— The Secretary of the Army shall maintain a readiness rating system for units of all components of the Army that provides an accurate assessment of the deployability of a unit and those shortfalls of a unit that require the provision of additional resources. The system shall ensure—
   - **(1)** that the personnel readiness rating of a unit reflects—
     - **(A)** both the percentage of the overall personnel requirement of the unit that is manned and deployable and the fill and deployability rate for critical occupational specialties necessary for the unit to carry out its basic mission requirements; and
     - **(B)** the number of personnel in the unit who are qualified in their primary military occupational specialty; and
@@ -21,10 +21,6 @@ status: "active"
     - **(B)** reflects only that equipment that is directly possessed by the unit;
     - **(C)** specifies the effect of substitute items; and
     - **(D)** assesses the effect of missing components and sets on the readiness of major equipment items.
-
-Deployment Prioritization
-
-Deployability Readiness Rating
 
 ## Source Credit
 

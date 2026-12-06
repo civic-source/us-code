@@ -3,9 +3,9 @@ title: "Section 16 - Same; seats for officers and Members of two Houses in joint
 usc_title: 3
 usc_section: "16"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 16"
-generated_at: "2026-11-23T21:25:20.079Z"
+generated_at: "2026-12-06T16:15:38.786Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ At such joint session of the two Houses seats shall be provided as follows: For 
 ## Source Credit
 
 *(June 25, 1948, ch. 644, [62 Stat. 676](https://www.govinfo.gov/link/statute/62/676); [Pub. L. 117–328, div. P, title I, § 110(c)(1)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5240](https://www.govinfo.gov/link/statute/136/5240).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–328 substituted “session” for “meeting” in section catchline and wherever appearing in text.

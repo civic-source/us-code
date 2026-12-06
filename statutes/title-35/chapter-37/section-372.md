@@ -3,9 +3,9 @@ title: "Section 372 - National stage: Requirements and procedure"
 usc_title: 35
 usc_section: "372"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 372"
-generated_at: "2026-11-23T21:26:08.635Z"
+generated_at: "2026-12-06T16:16:24.970Z"
 status: "active"
 ---
 
@@ -19,4 +19,14 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 94–131, § 1](https://www.govinfo.gov/link/plaw/94/public/131), Nov. 14, 1975, [89 Stat. 689](https://www.govinfo.gov/link/statute/89/689); amended [Pub. L. 98–622, title IV](https://www.govinfo.gov/link/plaw/98/public/622), §§ 402(e), (f), 403(a), Nov. 8, 1984, [98 Stat. 3392](https://www.govinfo.gov/link/statute/98/3392); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(a)(10)(A)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(b)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1906](https://www.govinfo.gov/link/statute/116/1906); [Pub. L. 112–29, § 20(j)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 335](https://www.govinfo.gov/link/statute/125/335).)*
+*(Added [Pub. L. 94–131, § 1](https://www.govinfo.gov/link/plaw/94/public/131), Nov. 14, 1975, [89 Stat. 689](https://www.govinfo.gov/link/statute/89/689); amended [Pub. L. 98–622, title IV](https://www.govinfo.gov/link/plaw/98/public/622), §§ 402(e), (f), 403(a), Nov. 8, 1984, [98 Stat. 3392](https://www.govinfo.gov/link/statute/98/3392); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(a)(10)(A)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(b)(1)(B)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1906](https://www.govinfo.gov/link/statute/116/1906); [Pub. L. 112–29, § 20(j)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 335](https://www.govinfo.gov/link/statute/125/335).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Subsec. (b)(2). Pub. L. 112–29 struck out “of this title” after “121”. 2002—Subsec. (b). Pub. L. 107–273 made technical correction to directory language of Pub. L. 106–113. See 1999 Amendment note below. 1999—Subsec. (b). Pub. L. 106–113, as amended by Pub. L. 107–273, substituted “Director” for “Commissioner” wherever appearing. 1984—Subsec. (a). Pub. L. 98–622, § 403(a), substituted “Patent and Trademark Office” for “Patent Office”. Subsec. (b)(3). Pub. L. 98–622, § 402(e), added par. (3). Subsec. (c). Pub. L. 98–622, § 402(f), struck out subsec. (c) which related to cancellation of claims and payment of special fees.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to proceedings commenced on or after that effective date, see section 20(l) of Pub. L. 112–29, set out as a note under section 2 of this title.
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of this title.
+Effective Date of 1984 Amendment Amendment by section 402(e), (f) of Pub. L. 98–622 effective six months after Nov. 8, 1984, see section 406(b) of Pub. L. 98–622, set out as a note under section 3 of this title. Amendment by section 403(a) of Pub. L. 98–622 effective Nov. 8, 1984, see section 406(a) of Pub. L. 98–622, set out as a note under section 351 of this title.
+Effective Date Section effective Jan. 24, 1978, and applicable to international and national applications filed, on and after that date, see section 11 of Pub. L. 94–131, set out as a note under section 351 of this title.

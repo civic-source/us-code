@@ -3,9 +3,9 @@ title: "Section 432 - Officer or employee contracting with Member of Congress"
 usc_title: 18
 usc_section: "432"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 432"
-generated_at: "2026-11-23T21:25:43.962Z"
+generated_at: "2026-12-06T16:16:04.686Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being an officer or employee of the United States, on behalf of the Uni
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 702](https://www.govinfo.gov/link/statute/62/702); [Pub. L. 103–322, title XXXIII, § 330016(1)(J)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 205 (Mar. 4, 1909, ch. 321, § 115, 35 Stat. 1109). Words “agency” and “employee” were inserted to eliminate any ambiguity as to scope of section. (See definition of agency under section 6 of this title.) Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $3,000”.

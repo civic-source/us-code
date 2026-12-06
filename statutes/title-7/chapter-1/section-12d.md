@@ -3,9 +3,9 @@ title: "Section 12d - Commission action for noncompliance with export sales repo
 usc_title: 7
 usc_section: "12d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 12d"
-generated_at: "2026-11-23T21:25:27.860Z"
+generated_at: "2026-12-06T16:15:45.845Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Commission may, in accordance with the procedures provided for in this chapt
 ## Source Credit
 
 *(Sept. 21, 1922, ch. 369, § 8d, as added [Pub. L. 97–444, title II, § 226](https://www.govinfo.gov/link/plaw/97/public/444), Jan. 11, 1983, [96 Stat. 2316](https://www.govinfo.gov/link/statute/96/2316).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 612c–3 of this title, referred to in text, was repealed by Pub. L. 101–624, title XV, § 1578, Nov. 28, 1990, 104 Stat. 3702.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 11, 1983, see section 239 of Pub. L. 97–444, set out as an Effective Date of 1983 Amendment note under section 2 of this title.

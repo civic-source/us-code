@@ -3,9 +3,9 @@ title: "Section 1319 - Duty on coffee imported into Puerto Rico"
 usc_title: 19
 usc_section: "1319"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1319"
-generated_at: "2026-11-23T21:25:42.693Z"
+generated_at: "2026-12-06T16:16:01.465Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Legislature of Puerto Rico is empowered to impose tariff duties upon coffee 
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title III, § 319, [46 Stat. 696](https://www.govinfo.gov/link/statute/46/696); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of Title 48, Territories and Insular Possessions.
+Actions Under Caribbean Basin Economic Recovery Program Not To Affect Puerto Rican Duties on Imported Coffee Pub. L. 98–67, title II, § 214(e), Aug. 5, 1983, 97 Stat. 393, provided that: “No action pursuant to this title [19 U.S.C. 2701 et seq.] may affect any tariff duty imposed by the Legislature of Puerto Rico pursuant to section 319 of the Tariff Act of 1930 (19 U.S.C. 1319) on coffee imported into Puerto Rico.”

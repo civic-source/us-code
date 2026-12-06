@@ -3,9 +3,9 @@ title: "Section 18341 - Commercial Cargo Development program"
 usc_title: 42
 usc_section: "18341"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18341"
-generated_at: "2026-11-23T21:26:33.820Z"
+generated_at: "2026-12-06T16:16:46.060Z"
 status: "active"
 ---
 
@@ -13,10 +13,15 @@ status: "active"
 
 The Administrator shall continue to support the existing Commercial Resupply Services program, aimed at enabling the commercial space industry in support of NASA to develop reliable means of launching cargo and supplies to the ISS throughout the duration of the facility’s operation. The Administrator may apply funds towards the reduction of risk to the timely start of these services, specifically—
 
-  - **(1)** efforts to conduct a flight test;
-  - **(2)** accelerate development; and
-  - **(3)** develop the ground infrastructure needed for commercial cargo capability.
+- **(1)** efforts to conduct a flight test;
+- **(2)** accelerate development; and
+- **(3)** develop the ground infrastructure needed for commercial cargo capability.
 
 ## Source Credit
 
 *([Pub. L. 111–267, title IV, § 401](https://www.govinfo.gov/link/plaw/111/public/267), Oct. 11, 2010, [124 Stat. 2820](https://www.govinfo.gov/link/statute/124/2820); [Pub. L. 115–10, title III, § 302(f)](https://www.govinfo.gov/link/plaw/115/public/10), Mar. 21, 2017, [131 Stat. 26](https://www.govinfo.gov/link/statute/131/26).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Pub. L. 115–10 substituted “Commercial Resupply Services” for “Commercial Orbital Transportation Services” in introductory provisions.

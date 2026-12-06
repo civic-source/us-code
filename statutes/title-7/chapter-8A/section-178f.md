@@ -3,9 +3,9 @@ title: "Section 178f - Assistance from States and public agencies; contracts and
 usc_title: 7
 usc_section: "178f"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 178f"
-generated_at: "2026-11-23T21:25:27.923Z"
+generated_at: "2026-12-06T16:15:45.919Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretaries are authorized to accept financial or other assistance from any 
 ## Source Credit
 
 *([Pub. L. 95–592, § 8](https://www.govinfo.gov/link/plaw/95/public/592), Nov. 4, 1978, [92 Stat. 2532](https://www.govinfo.gov/link/statute/92/2532); [Pub. L. 98–284, § 8](https://www.govinfo.gov/link/plaw/98/public/284), May 16, 1984, [98 Stat. 183](https://www.govinfo.gov/link/statute/98/183).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–284 inserted “or to other critical agricultural materials”.

@@ -3,9 +3,9 @@ title: "Section 5 - Minimum requirements for training of maintenance applicators
 usc_title: 7
 usc_section: "5"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5"
-generated_at: "2026-11-23T21:25:27.899Z"
+generated_at: "2026-12-06T16:15:45.896Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each State may establish minimum requirements for training of maintenance applic
 ## Source Credit
 
 *(June 25, 1947, ch. 125, § 30, as added [Pub. L. 104–170, title I, § 121(2)](https://www.govinfo.gov/link/plaw/104/public/170), Aug. 3, 1996, [110 Stat. 1492](https://www.govinfo.gov/link/statute/110/1492).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 30 of act June 25, 1947, ch. 125, was renumbered section 34 and is classified to section 136x of this title.

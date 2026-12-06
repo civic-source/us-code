@@ -3,9 +3,9 @@ title: "Section 4011 - Disposition of cash collections for meals, laundry, etc."
 usc_title: 18
 usc_section: "4011"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4011"
-generated_at: "2026-11-23T21:25:44.232Z"
+generated_at: "2026-12-06T16:16:04.985Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Collections in cash for meals, laundry, barber service, uniform equipment, and o
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 341g . | July 28, 1950, ch. 503, § 8 , 64 Stat. 381 . |
+|  | 5 U.S.C. 341g. | July 28, 1950, ch. 503, § 8, 64 Stat. 381. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ July 28, 1950, ch. 503, § 8
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 3(f)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 610](https://www.govinfo.gov/link/statute/80/610).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 341g. July 28, 1950, ch. 503, § 8, 64 Stat. 381.

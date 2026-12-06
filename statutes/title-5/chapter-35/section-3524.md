@@ -3,9 +3,9 @@ title: "Section 3524 - Effect of subsequent employment with the Government"
 usc_title: 5
 usc_section: "3524"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3524"
-generated_at: "2026-11-23T21:25:23.172Z"
+generated_at: "2026-12-06T16:15:41.070Z"
 status: "active"
 ---
 
@@ -27,3 +27,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–296, title XIII, § 1313(a)(1)(A)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2293](https://www.govinfo.gov/link/statute/116/2293); amended [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814); [Pub. L. 109–435, title VI, § 604(f)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3242](https://www.govinfo.gov/link/statute/120/3242).)*
+
+## Notes
+
+1 So in original. Probably should be “within”.
+2 So in original.
+Editorial Notes
+Amendments 2006—Subsec. (c)(1). Pub. L. 109–435 substituted “Postal Regulatory Commission” for “Postal Rate Commission” in introductory provisions. 2004—Subsec. (c)(1). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 60 days after Nov. 25, 2002, see section 1313(a)(4) of Pub. L. 107–296, set out as a note under section 3521 of this title.

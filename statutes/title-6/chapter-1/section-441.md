@@ -3,16 +3,16 @@ title: "Section 441 - Administration"
 usc_title: 6
 usc_section: "441"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 441"
-generated_at: "2026-11-23T21:25:25.790Z"
+generated_at: "2026-12-06T16:15:43.223Z"
 status: "active"
 ---
 
 # § 441. Administration
 
-- **(a)** The Secretary shall be responsible for the administration of this part.
-- **(b)** The Secretary may designate anti-terrorism technologies that qualify for protection under the system of risk management set forth in this part in accordance with criteria that shall include, but not be limited to, the following:
+- **(a)** In general The Secretary shall be responsible for the administration of this part.
+- **(b)** Designation of qualified anti-terrorism technologies The Secretary may designate anti-terrorism technologies that qualify for protection under the system of risk management set forth in this part in accordance with criteria that shall include, but not be limited to, the following:
   - **(1)** Prior United States Government use or demonstrated substantial utility and effectiveness.
   - **(2)** Availability of the technology for immediate deployment in public and private settings.
   - **(3)** Existence of extraordinarily large or extraordinarily unquantifiable potential third party liability risk exposure to the Seller or other provider of such anti-terrorism technology.
@@ -20,8 +20,13 @@ status: "active"
   - **(5)** Magnitude of risk exposure to the public if such anti-terrorism technology is not deployed.
   - **(6)** Evaluation of all scientific studies that can be feasibly conducted in order to assess the capability of the technology to substantially reduce risks of harm.
   - **(7)** Anti-terrorism technology that would be effective in facilitating the defense against acts of terrorism, including technologies that prevent, defeat or respond to such acts.
-- **(c)** The Secretary may issue such regulations, after notice and comment in accordance with section 553 of title 5 , as may be necessary to carry out this part.
+- **(c)** Regulations The Secretary may issue such regulations, after notice and comment in accordance with section 553 of title 5, as may be necessary to carry out this part.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title VIII, § 862](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2238](https://www.govinfo.gov/link/statute/116/2238).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title For short title of this part as the “Support Anti-terrorism by Fostering Effective Technologies Act of 2002” or the “SAFETY Act”, see section 861 of Pub. L. 107–296, set out as a Short Title note under section 101 of this title.

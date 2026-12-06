@@ -3,9 +3,9 @@ title: "Section 1379a - Legislative findings"
 usc_title: 7
 usc_section: "1379a"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1379a"
-generated_at: "2026-11-23T21:25:28.055Z"
+generated_at: "2026-12-06T16:15:46.057Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Wheat, in addition to being a basic food, is one of the great export crops of Am
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 379a, as added [Pub. L. 87–703, title III, § 324(2)](https://www.govinfo.gov/link/plaw/87/public/703), Sept. 27, 1962, [76 Stat. 626](https://www.govinfo.gov/link/statute/76/626).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Inapplicability of Section Section inapplicable to 2014 through 2018 crops of covered commodities, cotton, and sugar and inapplicable to milk during period beginning Feb. 7, 2014, through Dec. 31, 2018, see section 9092(a)(3) of this title. Section inapplicable to 2008 through 2012 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning June 18, 2008, through Dec. 31, 2012, see section 8782(a)(3) of this title. Section inapplicable to 2002 through 2007 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning May 13, 2002, through Dec. 31, 2007, see section 7992(a)(3) of this title. Section inapplicable to 1996 through 2001 crops of loan commodities, peanuts, and sugar and inapplicable to milk during period beginning Apr. 4, 1996, and ending Dec. 31, 2002, see section 7301(a)(1)(H) of this title.

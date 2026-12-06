@@ -3,9 +3,9 @@ title: "Section 1110 - Appropriations"
 usc_title: 2
 usc_section: "1110"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1110"
-generated_at: "2026-11-23T21:25:21.213Z"
+generated_at: "2026-12-06T16:15:39.572Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 315h - Cooperation with associations, land officials, and agenci
 usc_title: 43
 usc_section: "315h"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 315h"
-generated_at: "2026-11-23T21:26:19.751Z"
+generated_at: "2026-12-06T16:16:34.872Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior shall provide, by suitable rules and regulations, 
 ## Source Credit
 
 *(June 28, 1934, ch. 865, § 9, [48 Stat. 1273](https://www.govinfo.gov/link/statute/48/1273); June 19, 1948, ch. 548, § 2, [62 Stat. 533](https://www.govinfo.gov/link/statute/62/533).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1948—Act June 19, 1948, substituted “lands within or without the external boundaries of a grazing district” for “the district” in third sentence, in order to permit acceptance of lands without boundaries of grazing district.

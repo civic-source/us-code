@@ -3,9 +3,9 @@ title: "Section 1171 - Definitions"
 usc_title: 15
 usc_section: "1171"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1171"
-generated_at: "2026-11-23T21:25:39.796Z"
+generated_at: "2026-12-06T16:15:58.393Z"
 status: "active"
 ---
 
@@ -21,8 +21,19 @@ As used in this chapter—
 - **(c)** The term “possession of the United States” means any possession of the United States which is not named in paragraph 1 1 So in original. Probably should be “subsection”. (b) of this section.
 - **(d)** The term “interstate or foreign commerce” means commerce (1) between any State or possession of the United States and any place outside of such State or possession, or (2) between points in the same State or possession of the United States but through any place outside thereof.
 - **(e)** The term “intrastate commerce” means commerce wholly within one State or possession of the United States.
-- **(f)** The term “boundaries” has the same meaning given that term in section 1301 of title 43 .
+- **(f)** The term “boundaries” has the same meaning given that term in section 1301 of title 43.
 
 ## Source Credit
 
 *(Jan. 2, 1951, ch. 1194, § 1, [64 Stat. 1134](https://www.govinfo.gov/link/statute/64/1134); [Pub. L. 87–840](https://www.govinfo.gov/link/plaw/87/public/840), §§ 2, 3, Oct. 18, 1962, [76 Stat. 1075](https://www.govinfo.gov/link/statute/76/1075); [Pub. L. 102–251, title II, § 202(c)](https://www.govinfo.gov/link/plaw/102/public/251), Mar. 9, 1992, [106 Stat. 62](https://www.govinfo.gov/link/statute/106/62).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection”.
+Editorial Notes
+Amendments 1992—Subsec. (f). Pub. L. 102–251 added subsec. (f). 1962—Subsec. (a)(2), (3). Pub. L. 87–840, § 2, substituted provisions including machines and mechanical devices designed and manufactured primarily for gambling by the operation of which a person may become entitled to receive, as the result of chance, any money or property, for provisions which included machines or mechanical devices designed and manufactured to operate by inserting a coin, token, or similar object, in par. (2), and inserted “, but which is not attached to any such machine or mechanical device as a constituent part”, in par. (3). Subsec. (b). Pub. L. 87–840, § 3, substituted “the District of Columbia” for “Alaska, Hawaii”. Subsecs. (d), (e). Pub. L. 87–840, § 3, added subsecs. (d) and (e).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1962 Amendment Pub. L. 87–840, § 7, Oct. 18, 1962, 76 Stat. 1077, provided that: “The amendments made by this Act [enacting section 1178 of this title and amending this section and sections 1172 and 1173 of this title] shall take effect on the sixtieth day after the date of its enactment [Oct. 18, 1962].”
+Short Title of 1962 Amendment Pub. L. 87–840, § 1, Oct. 18, 1962, 76 Stat. 1075, provided: “That this Act [enacting section 1178 of this title and amending this section and sections 1172 and 1173 of this title] may be cited as the ‘Gambling Devices Act of 1962’.”
+Short Title Act Jan. 2, 1951, which enacted this chapter and a note set out under this section, is popularly known as the “Gambling Devices Transportation Act”.
+Separability Act Jan. 2, 1951, ch. 1194, § 8, 64 Stat. 1136, provided that: “If any provision of this Act [this chapter] or the application thereof to any person or circumstance is held invalid, such invalidity shall not affect other provisions or applications of the Act [this chapter] which can be given effect without the invalid provision or application, and to this end the provisions of this Act [this chapter] are declared to be severable.”

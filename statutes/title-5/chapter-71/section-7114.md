@@ -3,9 +3,9 @@ title: "Section 7114 - Representation rights and duties"
 usc_title: 5
 usc_section: "7114"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7114"
-generated_at: "2026-11-23T21:25:23.334Z"
+generated_at: "2026-12-06T16:15:41.268Z"
 status: "active"
 ---
 
@@ -19,10 +19,13 @@ status: "active"
       - **(i)** the employee reasonably believes that the examination may result in disciplinary action against the employee; and
       - **(ii)** the employee requests representation.
   - **(3)** Each agency shall annually inform its employees of their rights under paragraph (2)(B) of this subsection.
-  - **(4)** Any agency and any exclusive representative in any appropriate unit in the agency, through appropriate representatives, shall meet and negotiate in good faith for the purposes of arriving at a collective bargaining agreement. In addition, the agency and the exclusive representative may determine appropriate techniques, consistent with the provisions of section 7119 of this title , to assist in any negotiation.
+  - **(4)** Any agency and any exclusive representative in any appropriate unit in the agency, through appropriate representatives, shall meet and negotiate in good faith for the purposes of arriving at a collective bargaining agreement. In addition, the agency and the exclusive representative may determine appropriate techniques, consistent with the provisions of section 7119 of this title, to assist in any negotiation.
   - **(5)** The rights of an exclusive representative under the provisions of this subsection shall not be construed to preclude an employee from—
     - **(A)** being represented by an attorney or other representative, other than the exclusive representative, of the employee’s own choosing in any grievance or appeal action; or
     - **(B)** exercising grievance or appellate rights established by law, rule, or regulation;
+
+    except in the case of grievance or appeal procedures negotiated under this chapter.
+
 - **(b)** The duty of an agency and an exclusive representative to negotiate in good faith under subsection (a) of this section shall include the obligation—
   - **(1)** to approach the negotiations with a sincere resolve to reach a collective bargaining agreement;
   - **(2)** to be represented at the negotiations by duly authorized representatives prepared to discuss and negotiate on any condition of employment;
@@ -41,3 +44,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1202](https://www.govinfo.gov/link/statute/92/1202).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.
+Partial Suspension of Federal Service Labor-Management Relations Subsec. (a)(1) and (4) of this section suspended with respect to any matter proposed for bargaining which would substantially impair the implementation by the United States Forces of any treaty or agreement, including any minutes or understandings thereto, between the United States and the Government of the host nation, see section 1(b) of Ex. Ord. No. 12391, Nov. 4, 1982, 47 F.R. 50457, set out as a note under section 7103 of this title.

@@ -3,22 +3,22 @@ title: "Section 514 - Goals and purposes"
 usc_title: 23
 usc_section: "514"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 514"
-generated_at: "2026-11-23T21:25:53.939Z"
+generated_at: "2026-12-06T16:16:11.978Z"
 status: "active"
 ---
 
 # § 514. Goals and purposes
 
-- **(a)** The goals of the intelligent transportation system program include—
+- **(a)** Goals.— The goals of the intelligent transportation system program include—
   - **(1)** enhancement of surface transportation efficiency and facilitation of intermodalism and international trade to enable existing facilities to meet a significant portion of future transportation needs, including public access to employment, goods, and services and to reduce regulatory, financial, and other transaction costs to public agencies and system users;
   - **(2)** achievement of national transportation safety goals, including enhancement of safe operation of motor vehicles and nonmotorized vehicles and improved emergency response to collisions, with particular emphasis on decreasing the number and severity of collisions;
   - **(3)** protection and enhancement of the natural environment and communities affected by surface transportation, with particular emphasis on assisting State and local governments to achieve national environmental goals;
   - **(4)** accommodation of the needs of all users of surface transportation systems, including operators of commercial motor vehicles, passenger motor vehicles, motorcycles, bicycles, and pedestrians (including individuals with disabilities);
   - **(5)** enhancement of national defense mobility and improvement of the ability of the United States to respond to security-related or other manmade emergencies and natural disasters; and
   - **(6)** enhancement of the national freight system and support to national freight policy goals.
-- **(b)** The Secretary shall implement activities under the intelligent transportation system program, at a minimum—
+- **(b)** Purposes.— The Secretary shall implement activities under the intelligent transportation system program, at a minimum—
   - **(1)** to expedite, in both metropolitan and rural areas, deployment and integration of intelligent transportation systems for consumers of passenger and freight transportation;
   - **(2)** to ensure that Federal, State, and local transportation officials have adequate knowledge of intelligent transportation systems for consideration in the transportation planning process;
   - **(3)** to improve regional cooperation and operations planning for effective intelligent transportation system deployment;
@@ -30,10 +30,14 @@ status: "active"
   - **(9)** to ensure a systems approach that includes cooperation among vehicles, infrastructure, and users; and
   - **(10)** to assist in the development of cybersecurity research in cooperation with relevant modal administrations of the Department of Transportation and other Federal agencies to help prevent hacking, spoofing, and disruption of connected and automated transportation vehicles.
 
-Goals
-
-Purposes
-
 ## Source Credit
 
 *(Added [Pub. L. 112–141, div. E, title III, § 53002(a)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 898](https://www.govinfo.gov/link/statute/126/898); amended [Pub. L. 114–94, div. A, title VI](https://www.govinfo.gov/link/plaw/114/public/94), §§ 6005, 6006, Dec. 4, 2015, [129 Stat. 1567](https://www.govinfo.gov/link/statute/129/1567).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Subsec. (a)(6). Pub. L. 114–94, § 6005, added par. (6). Subsec. (b)(10). Pub. L. 114–94, § 6006, added par. (10).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.
+Effective Date Section effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of this title.

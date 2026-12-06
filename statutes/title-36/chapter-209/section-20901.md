@@ -3,9 +3,9 @@ title: "Section 20901 - Definition"
 usc_title: 36
 usc_section: "20901"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20901"
-generated_at: "2026-11-23T21:26:13.509Z"
+generated_at: "2026-12-06T16:16:29.919Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ For purposes of this chapter, “State” includes the District of Columbia and 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20901 | 36:2113. | Aug. 10, 1982 , Pub. L. 97–234, § 14 , 96 Stat. 263 . |
+| 20901 | 36:2113. | Aug. 10, 1982, Pub. L. 97–234, § 14, 96 Stat. 263. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 97–234, § 14
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1290](https://www.govinfo.gov/link/statute/112/1290).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20901 36:2113. Aug. 10, 1982, Pub. L. 97–234, § 14, 96 Stat. 263. The words “the Commonwealth of Puerto Rico” are omitted as included in “the territories and possessions of the United States”.

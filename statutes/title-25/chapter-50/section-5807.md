@@ -3,9 +3,9 @@ title: "Section 5807 - Authorizations of appropriations"
 usc_title: 25
 usc_section: "5807"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5807"
-generated_at: "2026-11-23T21:25:54.741Z"
+generated_at: "2026-12-06T16:16:10.438Z"
 status: "active"
 ---
 

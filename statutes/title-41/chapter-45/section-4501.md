@@ -3,9 +3,9 @@ title: "Section 4501 - Authority of executive agency"
 usc_title: 41
 usc_section: "4501"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 4501"
-generated_at: "2026-11-23T21:26:18.816Z"
+generated_at: "2026-12-06T16:16:34.076Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 An executive agency may—
 
-  - **(1)** make advance, partial, progress or other payments under contracts for property or services made by the agency; and
-  - **(2)** insert in solicitations for procurement of property or services a provision limiting to small business concerns advance or progress payments.
+- **(1)** make advance, partial, progress or other payments under contracts for property or services made by the agency; and
+- **(2)** insert in solicitations for procurement of property or services a provision limiting to small business concerns advance or progress payments.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4501 | 41:255(a). | June 30, 1949, ch. 288 , title III, § 305(a), 63 Stat. 396 ; July 12, 1952, ch. 703, § 1(m) , 66 Stat. 594 ; Pub. L. 85–800, § 4 , Aug. 28, 1958 , 72 Stat. 966 ; Pub. L. 103–355, title II, § 2051(a)(2) , (c), Oct. 13, 1994 , 108 Stat. 3304 . |
+| 4501 | 41:255(a). | June 30, 1949, ch. 288, title III, § 305(a), 63 Stat. 396; July 12, 1952, ch. 703, § 1(m), 66 Stat. 594; Pub. L. 85–800, § 4, Aug. 28, 1958, 72 Stat. 966; Pub. L. 103–355, title II, § 2051(a)(2), (c), Oct. 13, 1994, 108 Stat. 3304. |
 
 
 Historical and Revision Notes
@@ -48,3 +48,9 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3790](https://www.govinfo.gov/link/statute/124/3790).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 4501 41:255(a). June 30, 1949, ch. 288, title III, § 305(a), 63 Stat. 396; July 12, 1952, ch. 703, § 1(m), 66 Stat. 594; Pub. L. 85–800, § 4, Aug. 28, 1958, 72 Stat. 966; Pub. L. 103–355, title II, § 2051(a)(2), (c), Oct. 13, 1994, 108 Stat. 3304.
+Statutory Notes and Related Subsidiaries
+Relationship to Prompt Payment Requirements Pub. L. 103–355, title II, § 2051(f), Oct. 13, 1994, 108 Stat. 3306, provided that: “The amendments made by this section [see Tables for classification] are not intended to impair or modify procedures required by the provisions of chapter 39 of title 31, United States Code, and the regulations issued pursuant to such provisions of law (as such procedures are in effect on the date of the enactment of this Act [Oct. 13, 1994]), except that the Government may accept payment terms offered by a contractor offering a commercial item.”

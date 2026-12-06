@@ -3,25 +3,22 @@ title: "Section 2773b - Parking of funds: prohibition; penalties"
 usc_title: 10
 usc_section: "2773b"
 chapter: 165
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2773b"
-generated_at: "2026-11-23T21:25:32.669Z"
+generated_at: "2026-12-06T16:15:51.225Z"
 status: "active"
 ---
 
 # § 2773b. Parking of funds: prohibition; penalties
 
-- **(a)** An officer or employee of the Department of Defense may not direct the designation of funds for a particular purpose in the budget of the President, as submitted to Congress pursuant to section 1105 of title 31 , or the supporting documents of the Department of Defense component of such budget, with the knowledge or intent that such funds, if made available to the Department, will not be used for the purpose for which they are designated.
-- **(b)** The direction of the designation of funds in violation of the prohibition in subsection (a) shall be treated for purposes of chapter 13 of title 31 as a violation of section 1341(a)(1)(A) of such title.
-
-Prohibition
-
-Penalties
-
-In general
-
-Modification of certain policies and regulations
+- **(a)** Prohibition.— An officer or employee of the Department of Defense may not direct the designation of funds for a particular purpose in the budget of the President, as submitted to Congress pursuant to section 1105 of title 31, or the supporting documents of the Department of Defense component of such budget, with the knowledge or intent that such funds, if made available to the Department, will not be used for the purpose for which they are designated.
+- **(b)** Penalties.— The direction of the designation of funds in violation of the prohibition in subsection (a) shall be treated for purposes of chapter 13 of title 31 as a violation of section 1341(a)(1)(A) of such title.
 
 ## Source Credit
 
 *(Added [Pub. L. 109–364, div. A, title X, § 1053(a)(1)](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2396](https://www.govinfo.gov/link/statute/120/2396).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 109–364, div. A, title X, § 1053(b), Oct. 17, 2006, 120 Stat. 2396, provided that: “(1) In general.— The amendments made by subsection (a) [enacting this section] shall take effect on the date that is 31 days after the date of the enactment of this Act [Oct. 17, 2006]. “(2) Modification of certain policies and regulations.— Not later than 30 days after the date of the enactment of this Act [Oct. 17, 2006], the Secretary of Defense shall modify the policies and regulations of the Department of Defense regarding the preparation and submittal to Congress of budget materials for the Department of Defense to take into account section 2773b of title 10, United States Code, as added by subsection (a).”

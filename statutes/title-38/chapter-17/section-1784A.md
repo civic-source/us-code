@@ -3,22 +3,22 @@ title: "Section 1784A - Examination and treatment for emergency medical conditio
 usc_title: 38
 usc_section: "1784A"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1784A"
-generated_at: "2026-11-23T21:26:16.666Z"
+generated_at: "2026-12-06T16:16:31.509Z"
 status: "active"
 ---
 
 # § 1784A. Examination and treatment for emergency medical conditions and women in labor
 
-- **(a)** In the case of a hospital of the Department that has an emergency department, if any individual comes to the hospital or the campus of the hospital and a request is made on behalf of the individual for examination or treatment for a medical condition, the hospital must provide for an appropriate medical screening examination within the capability of the emergency department, including ancillary services routinely available to the emergency department, to determine whether or not an emergency medical condition exists.
-- **(b)**
+- **(a)** In General.— In the case of a hospital of the Department that has an emergency department, if any individual comes to the hospital or the campus of the hospital and a request is made on behalf of the individual for examination or treatment for a medical condition, the hospital must provide for an appropriate medical screening examination within the capability of the emergency department, including ancillary services routinely available to the emergency department, to determine whether or not an emergency medical condition exists.
+- **(b)** Necessary Stabilizing Treatment for Emergency Medical Conditions and Labor.—
   - **(1)** If any individual comes to a hospital of the Department that has an emergency department or the campus of such a hospital and the hospital determines that the individual has an emergency medical condition, the hospital must provide either—
     - **(A)** within the staff and facilities available at the hospital, for such further medical examination and such treatment as may be required to stabilize the medical condition; or
     - **(B)** for transfer of the individual to another medical facility in accordance with subsection (c).
   - **(2)** A hospital is deemed to meet the requirement of paragraph (1)(A) with respect to an individual if the hospital offers the individual the further medical examination and treatment described in that paragraph and informs the individual (or a person acting on behalf of the individual) of the risks and benefits to the individual of such examination and treatment, but the individual (or a person acting on behalf of the individual) refuses to consent to the examination and treatment. The hospital shall take all reasonable steps to secure the written informed consent of the individual (or person) to refuse such examination and treatment.
   - **(3)** A hospital is deemed to meet the requirement of paragraph (1)(B) with respect to an individual if the hospital offers to transfer the individual to another medical facility in accordance with subsection (c) and informs the individual (or a person acting on behalf of the individual) of the risks and benefits to the individual of such transfer, but the individual (or a person acting on behalf of the individual) refuses to consent to the transfer. The hospital shall take all reasonable steps to secure the written informed consent of the individual (or person) to refuse such transfer.
-- **(c)**
+- **(c)** Restricting Transfers Until Individual Stabilized.—
   - **(1)** If an individual at a hospital of the Department has an emergency medical condition that has not been stabilized, the hospital may not transfer the individual unless—
     - **(A)**
       - **(i)** the individual (or a legally responsible person acting on behalf of the individual), after being informed of the obligations of the hospital under this section and of the risk of transfer, requests, in writing, transfer to another medical facility;
@@ -39,8 +39,8 @@ status: "active"
       - **(v)** the informed written request or certification (or copy thereof) provided under paragraph (1)(A);
     - **(D)** in which the transfer is effected through qualified personnel and transportation equipment, including the use of necessary and medically appropriate life support measures during the transfer; and
     - **(E)** that meets such other requirements as the Secretary considers necessary in the interest of the health and safety of the individual or individuals transferred.
-- **(d)** The Secretary shall charge for any care or services provided under this section in accordance with billing and reimbursement authorities available to the Secretary under other provisions of law.
-- **(e)** In this section:
+- **(d)** Payment to the Department.— The Secretary shall charge for any care or services provided under this section in accordance with billing and reimbursement authorities available to the Secretary under other provisions of law.
+- **(e)** Definitions.— In this section:
   - **(1)** The term “campus” means, with respect to a hospital of the Department—
     - **(A)** the physical area immediately adjacent to the main buildings of the hospital;
     - **(B)** other areas and structures that are not strictly contiguous to the main buildings but are located not more than 250 yards from the main buildings; and
@@ -63,16 +63,6 @@ status: "active"
   - **(4)** The term “transfer” means the movement (including the discharge) of an individual outside the facilities of a hospital of the Department at the direction of any person employed by (or affiliated or associated, directly or indirectly, with) the hospital, but does not include such a movement of an individual who—
     - **(A)** has been declared dead; or
     - **(B)** leaves the facility without the permission of any such person.
-
-In General
-
-Necessary Stabilizing Treatment for Emergency Medical Conditions and Labor
-
-Restricting Transfers Until Individual Stabilized
-
-Payment to the Department
-
-Definitions
 
 ## Source Credit
 

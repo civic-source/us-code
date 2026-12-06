@@ -3,9 +3,9 @@ title: "Section 597 - Expenditures to influence voting"
 usc_title: 18
 usc_section: "597"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 597"
-generated_at: "2026-11-23T21:25:43.973Z"
+generated_at: "2026-12-06T16:16:04.703Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever makes or offers to make an expenditure to any person, either to vote or 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 721](https://www.govinfo.gov/link/statute/62/721); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI, § 601(a)(12)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 250, 252, of title 2, U.S.C., 1940 ed., The Congress (Feb. 28, 1925, ch. 368, title III, §§ 311, 314, 43 Stat. 1073, 1074). This section consolidates the provisions of sections 250 and 252 of title 2, U.S.C., 1940 ed., The Congress. Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. The punishment provisions of section 252 of title 2, U.S.C., 1940 ed., The Congress, were incorporated at end of section upon authority of reference in such section making them applicable to this section. Words “or both” were added to conform to the almost universal formula of the punishment provisions of this title. Changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “shall be fined under this title” for “shall be fined not more than $10,000” in last par. 1994—Pub. L. 103–322 substituted “shall be fined under this title” for “shall be fined not more than $1,000” in last par.

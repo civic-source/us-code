@@ -3,11 +3,16 @@ title: "Section 421a - Omitted"
 usc_title: 7
 usc_section: "421a"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 421a"
-generated_at: "2026-11-23T21:25:27.957Z"
+generated_at: "2026-12-06T16:15:45.950Z"
 status: "omitted"
 ---
 
 # § 421a. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act July 3, 1926, ch. 769, § 2, 44 Stat. 840, appropriated $25,000 to effectuate the purposes of former section 421 of this title, and was omitted from the Code as obsolete.

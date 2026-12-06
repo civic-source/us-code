@@ -3,9 +3,9 @@ title: "Section 612 - Notification"
 usc_title: 21
 usc_section: "612"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 612"
-generated_at: "2026-11-23T21:25:56.210Z"
+generated_at: "2026-12-06T16:16:11.341Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Any establishment subject to inspection under this chapter that believes, or has
 ## Source Credit
 
 *(Mar. 4, 1907, ch. 2907, title I, § 12, as added [Pub. L. 110–234, title XI, § 11017(a)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1370](https://www.govinfo.gov/link/statute/122/1370), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title XI, § 11017(a), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2132.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 enacted identical sections. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246.
+Prior Provisions A prior section 612, acts Mar. 4, 1907, ch. 2907, title I, § 12, formerly 10th par., 34 Stat. 1263; renumbered § 12 and amended Pub. L. 90–201, §§ 1, 3(b), 12(a), Dec. 15, 1967, 81 Stat. 584, 588, 592, related to inspection of animals for export, prior to repeal by Pub. L. 107–171, title X, § 10418(a)(19), May 13, 2002, 116 Stat. 508. Section was formerly classified to section 80 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Enactment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as a note under section 8701 of Title 7, Agriculture.

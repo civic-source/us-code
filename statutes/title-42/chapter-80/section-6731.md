@@ -3,9 +3,9 @@ title: "Section 6731 - Economization by State and local governments; statement o
 usc_title: 42
 usc_section: "6731"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6731"
-generated_at: "2026-11-23T21:26:32.977Z"
+generated_at: "2026-12-06T16:16:45.351Z"
 status: "active"
 ---
 

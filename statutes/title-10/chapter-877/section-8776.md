@@ -3,9 +3,9 @@ title: "Section 8776 - Quarters: extension telephones"
 usc_title: 10
 usc_section: "8776"
 chapter: 877
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8776"
-generated_at: "2026-11-23T21:25:32.955Z"
+generated_at: "2026-12-06T16:15:51.744Z"
 status: "active"
 ---
 
@@ -19,9 +19,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7576 | 34 U.S.C. 915a . | Aug. 2, 1946, ch. 756, § 4 , 60 Stat. 853 . |
-|  | 5 U.S.C. 412a . | Aug. 2, 1946, ch. 756, § 39 , 60 Stat. 858 . |
-|  | 5 U.S.C. 421g(d) . | Aug. 2, 1946, ch. 756, § 40(d) , 60 Stat. 858 . |
+| 7576 | 34 U.S.C. 915a. | Aug. 2, 1946, ch. 756, § 4, 60 Stat. 853. |
+|  | 5 U.S.C. 412a. | Aug. 2, 1946, ch. 756, § 39, 60 Stat. 858. |
+|  | 5 U.S.C. 421g(d). | Aug. 2, 1946, ch. 756, § 40(d), 60 Stat. 858. |
 
 
 Historical and Revision Notes
@@ -49,3 +49,14 @@ Aug. 2, 1946, ch. 756, § 40(d)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 469, § 7576; [Pub. L. 89–718, § 8(a)](https://www.govinfo.gov/link/plaw/89/public/718), Nov. 2, 1966, [80 Stat. 1117](https://www.govinfo.gov/link/statute/80/1117); [Pub. L. 96–513, title V, § 513(41)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2935](https://www.govinfo.gov/link/statute/94/2935); renumbered § 8776, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7576 34 U.S.C. 915a. Aug. 2, 1946, ch. 756, § 4, 60 Stat. 853. 5 U.S.C. 412a. Aug. 2, 1946, ch. 756, § 39, 60 Stat. 858. 5 U.S.C. 421g(d). Aug. 2, 1946, ch. 756, § 40(d), 60 Stat. 858. In subsection (a) the words “appropriated funds” are substituted for the words “naval appropriations”, and the definition of “naval personnel” in 5 U.S.C. 421g, which is applicable to this section, is executed. In executing this definition the words “while on active duty” are omitted as unnecessary, since a member not on active duty would not have an official station within the meaning of this section.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7576 of this title as this section. 1980—Subsec. (a)(3). Pub. L. 96–513 substituted “National Oceanic and Atmospheric Administration” for “Environmental Science Services Administration”. 1966—Subsec. (a)(3). Pub. L. 89–718 substituted “Environmental Science Services Administration” for “Coast and Geodetic Survey”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Repeals The directory language of, but not the amendment made by, Pub. L. 89–718, § 8(a), Nov. 2, 1966, 80 Stat. 1117, cited as a credit to this section, was repealed by Pub. L. 97–295, § 6(b), Oct. 12, 1982, 96 Stat. 1314.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

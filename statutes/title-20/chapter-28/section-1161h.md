@@ -3,15 +3,15 @@ title: "Section 1161h - Improving college enrollment by secondary schools"
 usc_title: 20
 usc_section: "1161h"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1161h"
-generated_at: "2026-11-23T21:25:47.273Z"
+generated_at: "2026-12-06T16:16:03.641Z"
 status: "active"
 ---
 
 # § 1161h. Improving college enrollment by secondary schools
 
-- **(a)** From the amounts appropriated under subsection (c), the Secretary shall award a grant to one nonprofit organization described in subsection (b) to enable the nonprofit organization—
+- **(a)** In general From the amounts appropriated under subsection (c), the Secretary shall award a grant to one nonprofit organization described in subsection (b) to enable the nonprofit organization—
   - **(1)** to make publicly available the year-to-year postsecondary education enrollment rate trends of secondary school students, disaggregated by secondary school, in compliance with section 1232g of this title (commonly known as the “Family Educational Rights and Privacy Act of 1974”);
   - **(2)** to identify not less than 50 urban local educational agencies and five States with significant rural populations, each serving a significant population of low-income students, and to carry out a comprehensive assessment in the agencies and States of the factors known to contribute to improved postsecondary education enrollment rates, which factors shall include—
     - **(A)** the local educational agency’s and State’s leadership strategies and capacities;
@@ -23,11 +23,18 @@ status: "active"
   - **(3)** to provide comprehensive services to improve the schoolwide postsecondary education enrollment rates of each of not less than ten local educational agencies and States, with the federally funded portion of each project declining by not less than 20 percent each year beginning in the second year of the comprehensive services, that—
     - **(A)** participated in the needs assessment described in paragraph (2); and
     - **(B)** demonstrated a willingness and commitment to improving the postsecondary education enrollment rates of the local educational agency or State, respectively.
-- **(b)** The recipient of the grant awarded under subsection (a) shall be a nonprofit organization with demonstrated expertise—
+- **(b)** Grant recipient criteria The recipient of the grant awarded under subsection (a) shall be a nonprofit organization with demonstrated expertise—
   - **(1)** in increasing schoolwide postsecondary enrollment rates in low-income communities nationwide by providing curriculum, training, and technical assistance to secondary school staff and student peer influencers; and
   - **(2)** in a postsecondary education transition data management system.
-- **(c)** There are authorized to be appropriated to carry out this section such sums as may be necessary for fiscal year 2009 and each of the five succeeding fiscal years.
+- **(c)** Authorization of appropriations There are authorized to be appropriated to carry out this section such sums as may be necessary for fiscal year 2009 and each of the five succeeding fiscal years.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title VIII, § 808](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title VIII, § 801](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3396](https://www.govinfo.gov/link/statute/122/3396); amended [Pub. L. 111–39, title VIII, § 801(3)](https://www.govinfo.gov/link/plaw/111/public/39), July 1, 2009, [123 Stat. 1955](https://www.govinfo.gov/link/statute/123/1955).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (a)(1). Pub. L. 111–39 substituted “section 1232g of this title (commonly known as the ‘Family Educational Rights and Privacy Act of 1974’)” for “the Family Education Rights and Privacy Act of 1974”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–39 effective as if enacted on the date of enactment of Pub. L. 110–315 (Aug. 14, 2008), see section 3 of Pub. L. 111–39, set out as a note under section 1001 of this title.

@@ -3,16 +3,16 @@ title: "Section 3202 - Education partnerships"
 usc_title: 50
 usc_section: "3202"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3202"
-generated_at: "2026-11-23T21:26:39.021Z"
+generated_at: "2026-12-06T16:16:50.944Z"
 status: "active"
 ---
 
 # § 3202. Education partnerships
 
-- **(a)** In carrying out the Foreign Languages Program, the head of a covered element of the intelligence community may enter into one or more education partnership agreements with educational institutions in the United States in order to encourage and enhance the study in such educational institutions of foreign languages that are critical to the capability of the intelligence community to carry out the national security activities of the United States.
-- **(b)** Under an educational partnership agreement entered into with an educational institution pursuant to this section, the head of a covered element of the intelligence community may provide the following assistance to the educational institution:
+- **(a)** In general In carrying out the Foreign Languages Program, the head of a covered element of the intelligence community may enter into one or more education partnership agreements with educational institutions in the United States in order to encourage and enhance the study in such educational institutions of foreign languages that are critical to the capability of the intelligence community to carry out the national security activities of the United States.
+- **(b)** Assistance provided under educational partnership agreements Under an educational partnership agreement entered into with an educational institution pursuant to this section, the head of a covered element of the intelligence community may provide the following assistance to the educational institution:
   - **(1)** The loan of equipment and instructional materials of the element of the intelligence community to the educational institution for any purpose and duration that the head of the element considers appropriate.
   - **(2)** Notwithstanding any other provision of law relating to the transfer of surplus property, the transfer to the educational institution of any computer equipment, or other equipment, that is—
     - **(A)** commonly used by educational institutions;
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title X, § 1012, as added [Pub. L. 108–487, title VI, § 612(a)(2)](https://www.govinfo.gov/link/plaw/108/public/487), Dec. 23, 2004, [118 Stat. 3956](https://www.govinfo.gov/link/statute/118/3956).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 441j–1 of this title prior to editorial reclassification and renumbering as this section.

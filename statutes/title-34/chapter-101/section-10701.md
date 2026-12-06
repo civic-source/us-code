@@ -3,21 +3,21 @@ title: "Section 10701 - Description"
 usc_title: 34
 usc_section: "10701"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10701"
-generated_at: "2026-11-23T21:26:09.688Z"
+generated_at: "2026-12-06T16:16:26.374Z"
 status: "active"
 ---
 
 # § 10701. Description
 
-- **(a)** From amounts made available to carry out this subchapter, the Attorney General may make grants to States, units of local government, and Indian tribes, for use by the State, unit of local government, or Indian tribe to provide services primarily relating to opioid abuse, including for any one or more of the following:
+- **(a)** Grants authorized From amounts made available to carry out this subchapter, the Attorney General may make grants to States, units of local government, and Indian tribes, for use by the State, unit of local government, or Indian tribe to provide services primarily relating to opioid abuse, including for any one or more of the following:
   - **(1)** Developing, implementing, or expanding a treatment alternative to incarceration program, which may include—
     - **(A)** prebooking or postbooking components, which may include the activities described in subchapter XXIX or XXXIII of this chapter;
     - **(B)** training for criminal justice agency personnel on substance use disorders and co-occurring mental illness and substance use disorders;
     - **(C)** a mental health court, including the activities described in subchapter XXI of this chapter;
     - **(D)** a drug court, including the activities described in subchapter XXX of this chapter;
-    - **(E)** a veterans treatment court program, including the activities described in subsection (i) of section 10651 of this title ;
+    - **(E)** a veterans treatment court program, including the activities described in subsection (i) of section 10651 of this title;
     - **(F)** a focus on parents whose incarceration could result in their children entering the child welfare system;
     - **(G)** a community-based substance use diversion program sponsored by a law enforcement agency; and
     - **(H)** a pilot program for rural areas to implement community response programs that focus on reducing opioid overdose deaths, which may include presenting alternatives to incarceration, as described in subsection (f).
@@ -30,21 +30,27 @@ status: "active"
   - **(8)** Developing, implementing, or expanding a program (which may include demonstration projects) to utilize technology that provides a secure container for prescription drugs that would prevent or deter individuals, particularly adolescents, from gaining access to opioid medications that are lawfully prescribed for other individuals.
   - **(9)** Developing, implementing, or expanding a prescription drug take-back program.
   - **(10)** Developing, implementing, or expanding an integrated and comprehensive opioid abuse response program.
-- **(b)** A State, unit of local government, or Indian tribe may, in using a grant under this subchapter for purposes authorized by subsection (a), use all or a portion of that grant to contract with, or make one or more subawards to, one or more—
+- **(b)** Contracts and subawards A State, unit of local government, or Indian tribe may, in using a grant under this subchapter for purposes authorized by subsection (a), use all or a portion of that grant to contract with, or make one or more subawards to, one or more—
   - **(1)** local or regional organizations that are private and nonprofit, including faith-based organizations;
   - **(2)** units of local government; or
   - **(3)** tribal organizations.
-- **(c)**
-  - **(1)** Each program funded under this subchapter shall contain a program assessment component, developed pursuant to guidelines established by the Attorney General, in coordination with the National Institute of Justice.
-  - **(2)** The Attorney General may waive the requirement of paragraph (1) with respect to a program if, in the opinion of the Attorney General, the program is not of sufficient size to justify a full program assessment.
-- **(d)** Not more than 10 percent of a grant made under this subchapter may be used for costs incurred to administer such grant.
-- **(e)** The period of a grant made under this subchapter may not be longer than 4 years, except that renewals and extensions beyond that period may be granted at the discretion of the Attorney General.
-- **(f)**
-  - **(1)** The pilot program described under this subsection shall make grants to rural areas to implement community response programs to reduce opioid overdose deaths. Grants issued under this subsection shall be jointly operated by units of local government, in collaboration with public safety and public health agencies or public safety, public health and behavioral health collaborations. A community response program under this subsection shall identify gaps in community prevention, treatment, and recovery services for individuals who encounter the criminal justice system and shall establish treatment protocols to address identified shortcomings. The Attorney General, through the Office of Justice Programs, shall increase the amount provided as a grant under this section for a pilot program by no more than five percent for each of the two years following certification by the Attorney General of the submission of data by the rural area on the prescribing of schedules II, III, and IV controlled substances to a prescription drug monitoring program, or any other centralized database administered by an authorized State agency, which includes tracking the dispensation of such substances, and providing for interoperability and data sharing with each other such program (including an electronic health records system) in each other State, and with any interstate entity that shares information between such programs.
-  - **(2)** Nothing in this subsection shall be construed to—
+- **(c)** Program assessment component; waiver
+  - **(1)** Program assessment component Each program funded under this subchapter shall contain a program assessment component, developed pursuant to guidelines established by the Attorney General, in coordination with the National Institute of Justice.
+  - **(2)** Waiver The Attorney General may waive the requirement of paragraph (1) with respect to a program if, in the opinion of the Attorney General, the program is not of sufficient size to justify a full program assessment.
+- **(d)** Administrative costs Not more than 10 percent of a grant made under this subchapter may be used for costs incurred to administer such grant.
+- **(e)** Period The period of a grant made under this subchapter may not be longer than 4 years, except that renewals and extensions beyond that period may be granted at the discretion of the Attorney General.
+- **(f)** Rural pilot program
+  - **(1)** In general The pilot program described under this subsection shall make grants to rural areas to implement community response programs to reduce opioid overdose deaths. Grants issued under this subsection shall be jointly operated by units of local government, in collaboration with public safety and public health agencies or public safety, public health and behavioral health collaborations. A community response program under this subsection shall identify gaps in community prevention, treatment, and recovery services for individuals who encounter the criminal justice system and shall establish treatment protocols to address identified shortcomings. The Attorney General, through the Office of Justice Programs, shall increase the amount provided as a grant under this section for a pilot program by no more than five percent for each of the two years following certification by the Attorney General of the submission of data by the rural area on the prescribing of schedules II, III, and IV controlled substances to a prescription drug monitoring program, or any other centralized database administered by an authorized State agency, which includes tracking the dispensation of such substances, and providing for interoperability and data sharing with each other such program (including an electronic health records system) in each other State, and with any interstate entity that shares information between such programs.
+  - **(2)** Rules of construction Nothing in this subsection shall be construed to—
     - **(A)** direct or encourage a State to use a specific interstate data sharing program; or
     - **(B)** limit or prohibit the discretion of a prescription drug monitoring program for interoperability connections to other programs (including electronic health records systems, hospital systems, pharmacy dispensing systems, or health information exchanges).
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 3021](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 114–198, title II, § 201(a)(1)](https://www.govinfo.gov/link/plaw/114/public/198), July 22, 2016, [130 Stat. 711](https://www.govinfo.gov/link/statute/130/711); amended [Pub. L. 117–250, § 2](https://www.govinfo.gov/link/plaw/117/public/250), Dec. 20, 2022, [136 Stat. 2352](https://www.govinfo.gov/link/statute/136/2352).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3797ff of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2022—Subsec. (a)(1)(H). Pub. L. 117–250, § 2(1), added subpar. (H). Subsec. (f). Pub. L. 117–250, § 2(2), added subsec. (f).

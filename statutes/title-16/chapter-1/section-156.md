@@ -3,15 +3,15 @@ title: "Section 156 - Establishment; boundaries"
 usc_title: 16
 usc_section: "156"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 156"
-generated_at: "2026-11-23T21:25:51.383Z"
+generated_at: "2026-12-06T16:16:06.887Z"
 status: "active"
 ---
 
 # § 156. Establishment; boundaries
 
-When title to such lands as may be determined by the Secretary of the Interior as necessary for recreational park purposes within the boundaries to be determined by him within the area of approximately one million five hundred thousand acres, in the counties of Brewster and Presidio, in the State of Texas, known as the “Big Bend” area, shall have been vested in the United States, such lands shall be established, dedicated, and set apart as a public park for the benefit and enjoyment of the people and shall be known as the “Big Bend National Park”: Provided , That the United States shall not purchase by appropriation of public moneys any land within the aforesaid area, but such lands shall be secured by the United States only by public and private donations.
+When title to such lands as may be determined by the Secretary of the Interior as necessary for recreational park purposes within the boundaries to be determined by him within the area of approximately one million five hundred thousand acres, in the counties of Brewster and Presidio, in the State of Texas, known as the “Big Bend” area, shall have been vested in the United States, such lands shall be established, dedicated, and set apart as a public park for the benefit and enjoyment of the people and shall be known as the “Big Bend National Park”: Provided, That the United States shall not purchase by appropriation of public moneys any land within the aforesaid area, but such lands shall be secured by the United States only by public and private donations.
 
 
 ## Source Credit

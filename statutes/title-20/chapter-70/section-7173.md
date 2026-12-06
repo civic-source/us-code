@@ -3,28 +3,28 @@ title: "Section 7173 - State application"
 usc_title: 20
 usc_section: "7173"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7173"
-generated_at: "2026-11-23T21:25:47.553Z"
+generated_at: "2026-12-06T16:16:03.861Z"
 status: "active"
 ---
 
 # § 7173. State application
 
-- **(a)** In order to receive an allotment under section 7172 of this title for any fiscal year, a State shall submit to the Secretary, at such time as the Secretary may require, an application that—
+- **(a)** In general In order to receive an allotment under section 7172 of this title for any fiscal year, a State shall submit to the Secretary, at such time as the Secretary may require, an application that—
   - **(1)** designates the State educational agency as the agency responsible for the administration and supervision of programs assisted under this part;
   - **(2)** describes how the State educational agency will use funds received under this part, including funds reserved for State-level activities;
   - **(3)** contains an assurance that the State educational agency—
     - **(A)** will make awards under this part to eligible entities that serve—
       - **(i)** students who primarily attend—
-        - **(I)** schools implementing comprehensive support and improvement activities or targeted support and improvement activities under section 6311(d) of this title ; and
+        - **(I)** schools implementing comprehensive support and improvement activities or targeted support and improvement activities under section 6311(d) of this title; and
         - **(II)** other schools determined by the local educational agency to be in need of intervention and support; and
       - **(ii)** the families of such students; and
-    - **(B)** will further give priority to eligible entities that propose in the application to serve students described in subclauses (I) and (II) of section 7174(i)(1)(A)(i) of this title ;
+    - **(B)** will further give priority to eligible entities that propose in the application to serve students described in subclauses (I) and (II) of section 7174(i)(1)(A)(i) of this title;
   - **(4)** describes the procedures and criteria the State educational agency will use for reviewing applications and awarding funds to eligible entities on a competitive basis, which shall include procedures and criteria that take into consideration the likelihood that a proposed community learning center will help participating students meet the challenging State academic standards and any local academic standards;
   - **(5)** describes how the State educational agency will ensure that awards made under this part are—
     - **(A)** of sufficient size and scope to support high-quality, effective programs that are consistent with the purpose of this part; and
-    - **(B)** in amounts that are consistent with section 7174(h) of this title ;
+    - **(B)** in amounts that are consistent with section 7174(h) of this title;
   - **(6)** describes the steps the State educational agency will take to ensure that programs implement effective strategies, including providing ongoing technical assistance and training, evaluation, dissemination of promising practices, and coordination of professional development for staff in specific content areas and youth development;
   - **(7)** describes how programs under this part will be coordinated with programs under this chapter, and other programs as appropriate;
   - **(8)** contains an assurance that the State educational agency—
@@ -47,19 +47,26 @@ status: "active"
     - **(B)** a description of how data collected for the purposes of subparagraph (A) will be collected; and
     - **(C)** public dissemination of the evaluations of programs and activities carried out under this part; and
   - **(15)** provides for timely public notice of intent to file an application and an assurance that the application will be available for public review after submission.
-- **(b)** An application submitted by a State educational agency pursuant to subsection (a) shall be deemed to be approved by the Secretary unless the Secretary makes a written determination, prior to the expiration of the 120-day period beginning on the date on which the Secretary received the application, that the application is not in compliance with this part.
-- **(c)** The Secretary shall not finally disapprove the application, except after giving the State educational agency notice and an opportunity for a hearing.
-- **(d)** If the Secretary finds that the application is not in compliance, in whole or in part, with this part, the Secretary shall—
+- **(b)** Deemed approval An application submitted by a State educational agency pursuant to subsection (a) shall be deemed to be approved by the Secretary unless the Secretary makes a written determination, prior to the expiration of the 120-day period beginning on the date on which the Secretary received the application, that the application is not in compliance with this part.
+- **(c)** Disapproval The Secretary shall not finally disapprove the application, except after giving the State educational agency notice and an opportunity for a hearing.
+- **(d)** Notification If the Secretary finds that the application is not in compliance, in whole or in part, with this part, the Secretary shall—
   - **(1)** give the State educational agency notice and an opportunity for a hearing; and
   - **(2)** notify the State educational agency of the finding of noncompliance and, in such notification—
     - **(A)** cite the specific provisions in the application that are not in compliance; and
     - **(B)** request additional information, only as to the noncompliant provisions, needed to make the application compliant.
-- **(e)** If the State educational agency responds to the Secretary’s notification described in subsection (d)(2) during the 45-day period beginning on the date on which the agency received the notification, and resubmits the application with the requested information described in subsection (d)(2)(B), the Secretary shall approve or disapprove such application prior to the later of—
+- **(e)** Response If the State educational agency responds to the Secretary’s notification described in subsection (d)(2) during the 45-day period beginning on the date on which the agency received the notification, and resubmits the application with the requested information described in subsection (d)(2)(B), the Secretary shall approve or disapprove such application prior to the later of—
   - **(1)** the expiration of the 45-day period beginning on the date on which the application is resubmitted; or
   - **(2)** the expiration of the 120-day period described in subsection (b).
-- **(f)** If the State educational agency does not respond to the Secretary’s notification described in subsection (d)(2) during the 45-day period beginning on the date on which the agency received the notification, such application shall be deemed to be disapproved.
-- **(g)** The Secretary may not give a priority or a preference for States or eligible entities that seek to use funds made available under this part to extend the regular school day.
+- **(f)** Failure to respond If the State educational agency does not respond to the Secretary’s notification described in subsection (d)(2) during the 45-day period beginning on the date on which the agency received the notification, such application shall be deemed to be disapproved.
+- **(g)** Limitation The Secretary may not give a priority or a preference for States or eligible entities that seek to use funds made available under this part to extend the regular school day.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title IV, § 4203](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 107–110, title IV, § 401](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1767](https://www.govinfo.gov/link/statute/115/1767); amended [Pub. L. 114–95, title IV, § 4201(a)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1986](https://www.govinfo.gov/link/statute/129/1986).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Pub. L. 114–95 amended section generally. Prior to amendment, section related to State application, consisting of subsecs. (a) to (f).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

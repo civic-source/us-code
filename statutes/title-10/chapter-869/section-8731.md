@@ -3,9 +3,9 @@ title: "Section 8731 - Requirements as to consultation and approval"
 usc_title: 10
 usc_section: "8731"
 chapter: 869
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8731"
-generated_at: "2026-11-23T21:25:32.948Z"
+generated_at: "2026-12-06T16:15:51.734Z"
 status: "active"
 ---
 
@@ -18,12 +18,12 @@ status: "active"
   - **(4)** A contract for conservation or for compensation for estimated drainage.
   - **(5)** An agreement to exchange land, the right to royalty production, or the right to any money due the United States.
 - **(b)**
-  - **(1)** During the period of production authorized by section 8722(c) of this title , the Secretary shall submit to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives any new plans or substantial amendments to ongoing plans for the exploration, development, and production of the naval petroleum reserves.
+  - **(1)** During the period of production authorized by section 8722(c) of this title, the Secretary shall submit to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives any new plans or substantial amendments to ongoing plans for the exploration, development, and production of the naval petroleum reserves.
   - **(2)** All plans or substantial amendments submitted to the Congress pursuant to this section shall contain a report by the Attorney General of the United States with respect to the anticipated effects of such plans or amendments on competition. Such plans or amendments shall not be implemented until sixty days after such plans or amendments have been submitted to such committees.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7431 | 34 U.S.C. 524 (1st proviso of 4th par.). | June 4, 1920, ch. 228 (4th par., 1st proviso, of amended 3d and 4th provisos), 41 Stat. 813 ; June 30, 1938, ch. 851, § 1 , 52 Stat. 1252 ; June 17, 1944, ch. 262 , 58 Stat. 282 . |
+| 7431 | 34 U.S.C. 524 (1st proviso of 4th par.). | June 4, 1920, ch. 228 (4th par., 1st proviso, of amended 3d and 4th provisos), 41 Stat. 813; June 30, 1938, ch. 851, § 1, 52 Stat. 1252; June 17, 1944, ch. 262, 58 Stat. 282. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,11 @@ June 17, 1944, ch. 262
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 460, § 7431; [Pub. L. 87–796, § 1(7)](https://www.govinfo.gov/link/plaw/87/public/796), Oct. 11, 1962, [76 Stat. 905](https://www.govinfo.gov/link/statute/76/905); [Pub. L. 94–258, title II, § 201(12)](https://www.govinfo.gov/link/plaw/94/public/258), Apr. 5, 1976, [90 Stat. 311](https://www.govinfo.gov/link/statute/90/311); [Pub. L. 98–525, title XIV, § 1405(52)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2625](https://www.govinfo.gov/link/statute/98/2625); [Pub. L. 99–145, title XIII, § 1303(a)(25)](https://www.govinfo.gov/link/plaw/99/public/145), Nov. 8, 1985, [99 Stat. 740](https://www.govinfo.gov/link/statute/99/740); [Pub. L. 104–106, div. A, title XV, § 1502(a)(2)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 502](https://www.govinfo.gov/link/statute/110/502); [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); [Pub. L. 114–92, div. A, title X, § 1073(b)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 995](https://www.govinfo.gov/link/statute/129/995); renumbered § 8731 and amended [Pub. L. 115–232, div. A, title VIII](https://www.govinfo.gov/link/plaw/115/public/232), §§ 807(d)(5), 809(a), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836), 1840.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7431 34 U.S.C. 524 (1st proviso of 4th par.). June 4, 1920, ch. 228 (4th par., 1st proviso, of amended 3d and 4th provisos), 41 Stat. 813; June 30, 1938, ch. 851, § 1, 52 Stat. 1252; June 17, 1944, ch. 262, 58 Stat. 282.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232, § 807(d)(5), renumbered section 7431 of this title as this section. Subsec. (b)(1). Pub. L. 115–232, § 809(a), substituted “section 8722(c)” for “section 7422(c)”. 2015—Subsec. (c). Pub. L. 114–92 struck out subsec. (c) which required annual reports relating to naval petroleum reserves. 1999—Subsecs. (a), (b)(1), (c). Pub. L. 106–65 substituted “and the Committee on Armed Services” for “and the Committee on National Security”. 1996—Subsecs. (a), (b)(1), (c). Pub. L. 104–106 substituted “Committee on Armed Services of the Senate and the Committee on National Security of the House of Representatives” for “Committees on Armed Services of the Senate and the House of Representatives”. 1985—Subsec. (c). Pub. L. 99–145 in pars. (1) to (3) substituted “The” for “the” at beginning and periods for the semicolons at end, in par. (4) substituted “A summary” for “a summary” and a period for “; and”, and in par. (5) substituted “Such” for “such”. 1984—Subsecs. (b)(1), (c). Pub. L. 98–525 inserted “of this title” after “section 7422(c)”. 1976—Pub. L. 94–258 designated existing provisions as subsec. (a), struck out “or oil shale” in pars. (1) and (2) before “reserves”, struck out “and oil shale” in pars. (2) and (3), before “reserves” substituted “petroleum (other than royalty oil and gas)” for “oil and gas (other than royalty oil and gas), oil shale, and products therefrom” in par. (3), and added subsecs. (b) and (c). 1962—Pub. L. 87–796 included oil shale reserves in cls. (1) and (2), inserted provisions in cl. (2) excepting consultation and Presidential approval in connection with issuance of permits, licenses, easements, grazing and agricultural leases, rights-of-way, and similar contracts pertaining to use of surface area of naval petroleum and oil shale reserves, and included oil shale, and products therefrom produced from any part of oil shale reserves.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

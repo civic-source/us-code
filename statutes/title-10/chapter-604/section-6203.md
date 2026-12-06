@@ -3,9 +3,9 @@ title: "Section 6203 - River protection project"
 usc_title: 10
 usc_section: "6203"
 chapter: 604
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6203"
-generated_at: "2026-11-23T21:25:32.821Z"
+generated_at: "2026-12-06T16:15:51.504Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The tank waste remediation system environmental project, Richland, Washington, i
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1400](https://www.govinfo.gov/link/statute/139/1400).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6203 was renumbered section 8283 of this title. Provisions similar to those in this section were contained in section 2623 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).

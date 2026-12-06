@@ -3,11 +3,18 @@ title: "Section 13961 - Transferred"
 usc_title: 42
 usc_section: "13961"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13961"
-generated_at: "2026-11-23T21:26:33.628Z"
+generated_at: "2026-12-06T16:16:45.888Z"
 status: "transferred"
 ---
 
 # § 13961. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 13961 was editorially reclassified as section 12331 of Title 34, Crime Control and Law Enforcement.
+Statutory Notes and Related Subsidiaries
+Development of Research Agenda Identified by the Violence Against Women Act of 1994 Pub. L. 106–386, div. B, title IV, § 1404, Oct. 28, 2000, 114 Stat. 1514, required the Attorney General to direct the National Institute of Justice, in consultation and coordination with the Bureau of Justice Statistics and the National Academy of Sciences, through its National Research Council, to develop a research agenda based on the recommendations contained in the report entitled “Understanding Violence Against Women” of the National Academy of Sciences and, in consultation with the Secretary of the Department of Health and Human Services, to submit a report to Congress not later than Oct. 28, 2000, which was to include a description of the research agenda, a plan to implement the agenda, and recommendations for priorities in carrying out the agenda to most effectively advance knowledge about and means by which to prevent or reduce violence against women.

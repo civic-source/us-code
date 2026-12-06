@@ -3,15 +3,15 @@ title: "Section 2684b - Strengthening the Chief Information Officer of the Depar
 usc_title: 22
 usc_section: "2684b"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2684b"
-generated_at: "2026-11-23T21:25:58.528Z"
+generated_at: "2026-12-06T16:16:14.064Z"
 status: "active"
 ---
 
 # § 2684b. Strengthening the Chief Information Officer of the Department of State
 
-- **(a)** The Chief Information Officer of the Department shall be consulted on all decisions to approve or disapprove, significant new unclassified information technology expenditures, including software, of the Department, including expenditures related to information technology acquired, managed, and maintained by other bureaus and offices within the Department, in order to—
+- **(a)** In general The Chief Information Officer of the Department shall be consulted on all decisions to approve or disapprove, significant new unclassified information technology expenditures, including software, of the Department, including expenditures related to information technology acquired, managed, and maintained by other bureaus and offices within the Department, in order to—
   - **(1)** encourage the use of enterprise software and information technology solutions where such solutions exist or can be developed in a timeframe and manner consistent with maintaining and enhancing the continuity and improvement of Department operations;
   - **(2)** increase the bargaining power of the Department in acquiring information technology solutions across the Department;
   - **(3)** reduce the number of redundant Authorities to Operate (ATO), which, instead of using one ATO-approved platform across bureaus, requires multiple ATOs for software use cases across different bureaus;
@@ -20,27 +20,30 @@ status: "active"
   - **(6)** reduce costs related to the maintenance of, or effectuate the retirement of, legacy systems;
   - **(7)** ensure the development and maintenance of security protocols regarding the use of information technology solutions and software across the Department; and
   - **(8)** improve end-user training on the operation of information technology solutions and to enhance end-user cybersecurity practices.
-- **(b)**
-  - **(1)** Not later than 180 days after December 22, 2023 , the Chief Information Officer of the Department shall develop, in consultation with relevant bureaus and offices as appropriate, a strategy and a 5-year implementation plan to advance the objectives described in subsection (a).
-  - **(2)** No later than one year after December 22, 2023 , the Chief Information Officer shall submit the strategy required by this subsection to the appropriate congressional committees and shall consult with the appropriate congressional committees, not less than on an annual basis for 5 years, regarding the progress related to the implementation plan required by this subsection.
-- **(c)**
-  - **(1)** Not later than 180 days after December 22, 2023 , the Chief Information Officer shall develop policies and protocols to improve the customer service orientation, quality and timely delivery of information technology solutions, and training and support for bureau and office-level information technology officers.
-  - **(2)** Not later than one year after December 22, 2023 , and annually thereafter for five years, the Chief Information Officer shall undertake a client satisfaction survey of bureau information technology officers to obtain feedback on metrics related to—
+- **(b)** Strategy and implementation plan required
+  - **(1)** In general Not later than 180 days after December 22, 2023, the Chief Information Officer of the Department shall develop, in consultation with relevant bureaus and offices as appropriate, a strategy and a 5-year implementation plan to advance the objectives described in subsection (a).
+  - **(2)** Consultation No later than one year after December 22, 2023, the Chief Information Officer shall submit the strategy required by this subsection to the appropriate congressional committees and shall consult with the appropriate congressional committees, not less than on an annual basis for 5 years, regarding the progress related to the implementation plan required by this subsection.
+- **(c)** Improvement plan for the Bureau for Information Resources Management 1 1 So in original. Probably should be “Bureau of Information Resource Management”.
+  - **(1)** In general Not later than 180 days after December 22, 2023, the Chief Information Officer shall develop policies and protocols to improve the customer service orientation, quality and timely delivery of information technology solutions, and training and support for bureau and office-level information technology officers.
+  - **(2)** Survey Not later than one year after December 22, 2023, and annually thereafter for five years, the Chief Information Officer shall undertake a client satisfaction survey of bureau information technology officers to obtain feedback on metrics related to—
     - **(A)** customer service orientation of the Bureau of Information Resources Management; 1
     - **(B)** quality and timelines of capabilities delivered;
     - **(C)** maintenance and upkeep of information technology solutions;
     - **(D)** training and support for senior bureau and office-level information technology officers; and
     - **(E)** other matters which the Chief Information Officer, in consultation with client bureaus and offices, determines appropriate.
-  - **(3)** Not later than 60 days after completing each survey required under paragraph (2), the Chief Information Officer shall submit a summary of the findings to the appropriate congressional committees, the Committee on Homeland Security and Governmental Affairs of the Senate, and the Committee on Oversight and Accountability of the House of Representatives.
-- **(d)** For purposes of this section, the term “significant expenditure” means any cumulative expenditure in excess of $250,000 total in a single fiscal year for a new unclassified software or information technology capability.
-- **(e)** Nothing in this section may be construed—
+  - **(3)** Submission of findings Not later than 60 days after completing each survey required under paragraph (2), the Chief Information Officer shall submit a summary of the findings to the appropriate congressional committees, the Committee on Homeland Security and Governmental Affairs of the Senate, and the Committee on Oversight and Accountability of the House of Representatives.
+- **(d)** Significant expenditure defined For purposes of this section, the term “significant expenditure” means any cumulative expenditure in excess of $250,000 total in a single fiscal year for a new unclassified software or information technology capability.
+- **(e)** Rule of construction Nothing in this section may be construed—
   - **(1)** to alter the authorities of the United States Office of Management and Budget, Office of the National Cyber Director, the Department of Homeland Security, or the Cybersecurity and Infrastructure Security Agency with respect to Federal information systems; or
   - **(2)** to alter the responsibilities and authorities of the Chief Information Officer of the Department as described in titles 40 or 44 or any other law defining or assigning responsibilities or authorities to Federal Chief Information Officers.
-
-Organization
-
-Adjudication of Unresolved Budget and Management Decisions
 
 ## Source Credit
 
 *([Pub. L. 118–31, div. F, title LXIII, § 6304](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 987](https://www.govinfo.gov/link/statute/137/987).)*
+
+## Notes
+
+1 So in original. Probably should be “Bureau of Information Resource Management”.
+Statutory Notes and Related Subsidiaries
+Strengthening Enterprise Governance Pub. L. 119–60, div. E, title I, § 5174, Dec. 18, 2025, 139 Stat. 1588, provided that: “(a) Organization.— The Chief Information Officer and the Chief Data and Artificial Intelligence Officer of the Department should work collaboratively on strengthening enterprise governance of the Department [of State] and report directly to the Deputy Secretary [of State]. “(b) Adjudication of Unresolved Budget and Management Decisions.— Adjudication of unresolved budget and management decisions should be made by the Deputy Secretary.”
+Definitions For definitions of “Department” and “appropriate congressional committees” as used in this section, see section 6002 of Pub. L. 118–31, set out as a note under section 2651 of this title.

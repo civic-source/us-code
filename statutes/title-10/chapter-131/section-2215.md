@@ -3,17 +3,23 @@ title: "Section 2215 - Transfer of funds to other departments and agencies: limi
 usc_title: 10
 usc_section: "2215"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2215"
-generated_at: "2026-11-23T21:25:32.574Z"
+generated_at: "2026-12-06T16:15:51.039Z"
 status: "active"
 ---
 
 # § 2215. Transfer of funds to other departments and agencies: limitation
 
-Funds available for military functions of the Department of Defense may not be made available to any other department or agency of the Federal Government pursuant to a provision of law enacted after November 29, 1989 , unless, not less than 30 days before such funds are made available to such other department or agency, the Secretary of Defense submits to the congressional defense committees a certification that making those funds available to such other department or agency is in the national security interest of the United States.
+Funds available for military functions of the Department of Defense may not be made available to any other department or agency of the Federal Government pursuant to a provision of law enacted after November 29, 1989, unless, not less than 30 days before such funds are made available to such other department or agency, the Secretary of Defense submits to the congressional defense committees a certification that making those funds available to such other department or agency is in the national security interest of the United States.
 
 
 ## Source Credit
 
 *(Added [Pub. L. 103–160, div. A, title XI, § 1106(a)(1)](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1750](https://www.govinfo.gov/link/statute/107/1750); amended [Pub. L. 104–106, div. A, title XV, § 1502(a)(14)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 503](https://www.govinfo.gov/link/statute/110/503); [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); [Pub. L. 108–375, div. A, title X, § 1084(b)(1)](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 2060](https://www.govinfo.gov/link/statute/118/2060).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2215, added Pub. L. 99–661, div. A, title XIII, § 1307(a)(1), Nov. 14, 1986, 100 Stat. 3980, related to reports on unobligated balances, prior to repeal by Pub. L. 101–510, div. A, title XIII, § 1301(7), Nov. 5, 1990, 104 Stat. 1668. Provisions similar to those in this section were contained in Pub. L. 101–189, div. A, title XVI, § 1604, Nov. 29, 1989, 103 Stat. 1598, which was set out as a note under section 1531 of Title 31, Money and Finance, prior to repeal by Pub. L. 103–160, § 1106(b).
+Amendments 2004—Pub. L. 108–375 struck out subsec. (a) designation and heading before “Funds available”, substituted “congressional defense committees” for “congressional committees specified in subsection (b)”, and struck out heading and text of subsec. (b). Text of subsec. (b) read as follows: “The committees referred to in subsection (a) are— “(1) the Committee on Armed Services and the Committee on Appropriations of the Senate; and “(2) the Committee on Armed Services and the Committee on Appropriations of the House of Representatives.” 1999—Subsec. (b)(2). Pub. L. 106–65 substituted “Committee on Armed Services” for “Committee on National Security”. 1996—Pub. L. 104–106 designated existing provisions as subsec. (a), inserted heading, substituted “to the congressional committees specified in subsection (b)” for “to the Committees on Armed Services and the Committees on Appropriations of the Senate and House of Representatives”, and added subsec. (b).

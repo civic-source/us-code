@@ -3,9 +3,9 @@ title: "Section 1205 - Radiotelephone capability; maintenance; restoration; cons
 usc_title: 33
 usc_section: "1205"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1205"
-generated_at: "2026-11-23T21:26:11.359Z"
+generated_at: "2026-12-06T16:16:27.402Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever radiotelephone capability is required by this chapter, a vessel’s rad
 ## Source Credit
 
 *([Pub. L. 92–63, § 6](https://www.govinfo.gov/link/plaw/92/public/63), Aug. 4, 1971, [85 Stat. 165](https://www.govinfo.gov/link/statute/85/165).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective May 1, 1971, or six months after the promulgation of regulations which would implement its provisions, whichever is later, see section 10 of Pub. L. 92–63, set out as a note under section 1201 of this title.

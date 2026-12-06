@@ -3,9 +3,9 @@ title: "Section 667 - Annual reports"
 usc_title: 33
 usc_section: "667"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 667"
-generated_at: "2026-11-23T21:26:11.325Z"
+generated_at: "2026-12-06T16:16:27.335Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Said commission shall submit to the Chief of Engineers, for the information of t
 ## Source Credit
 
 *(Mar. 1, 1893, ch. 183, § 7, [27 Stat. 508](https://www.govinfo.gov/link/statute/27/508); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Transfer of Functions California Debris Commission abolished and functions transferred to Secretary of the Army by Pub. L. 99–662, title XI, § 1106, Nov. 17, 1986, 100 Stat. 4229, set out as a note under section 661 of this title.

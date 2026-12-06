@@ -3,9 +3,9 @@ title: "Section 6323 - Assessments of emergency preparedness of defense nuclear 
 usc_title: 10
 usc_section: "6323"
 chapter: 608
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6323"
-generated_at: "2026-11-23T21:25:32.828Z"
+generated_at: "2026-12-06T16:15:51.514Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Energy shall include, in each award-fee evaluation conducted un
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1441](https://www.govinfo.gov/link/statute/139/1441).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6323 was renumbered section 8323 of this title. Provisions similar to those in this section were contained in section 2782a of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).

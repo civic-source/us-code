@@ -3,9 +3,9 @@ title: "Section 1639s - Authorization of appropriations"
 usc_title: 7
 usc_section: "1639s"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1639s"
-generated_at: "2026-11-23T21:25:28.149Z"
+generated_at: "2026-12-06T16:15:46.151Z"
 status: "active"
 ---
 

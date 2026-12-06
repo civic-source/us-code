@@ -3,9 +3,9 @@ title: "Section 1916 - Seamen’s suits"
 usc_title: 28
 usc_section: "1916"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1916"
-generated_at: "2026-11-23T21:26:01.114Z"
+generated_at: "2026-12-06T16:16:16.877Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In all courts of the United States, seamen may institute and prosecute suits and
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 955](https://www.govinfo.gov/link/statute/62/955).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 837 (June 12, 1917, ch. 27, § 1, 40 Stat. 157; July 1, 1918, ch. 113, § 1, 40 Stat. 683). Changes in phraseology were made.

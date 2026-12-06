@@ -3,9 +3,9 @@ title: "Section 9526 - Publicity"
 usc_title: 15
 usc_section: "9526"
 chapter: 120
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9526"
-generated_at: "2026-11-23T21:25:40.149Z"
+generated_at: "2026-12-06T16:15:58.782Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 In carrying out the MBDA Business Center Program, the Under Secretary shall widely publicize the MBDA Business Center Program, including—
 
-  - **(1)** on the website of the Agency;
-  - **(2)** via social media outlets; and
-  - **(3)** by sharing information relating to the MBDA Business Center Program with community-based organizations, including interpretation groups where necessary, to communicate in the most common languages spoken by the groups served by those organizations.
+- **(1)** on the website of the Agency;
+- **(2)** via social media outlets; and
+- **(3)** by sharing information relating to the MBDA Business Center Program with community-based organizations, including interpretation groups where necessary, to communicate in the most common languages spoken by the groups served by those organizations.
 
 ## Source Credit
 

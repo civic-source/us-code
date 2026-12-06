@@ -3,9 +3,9 @@ title: "Section 33118 - Preemption of State and local law"
 usc_title: 49
 usc_section: "33118"
 chapter: 331
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 33118"
-generated_at: "2026-11-23T21:26:40.819Z"
+generated_at: "2026-12-06T16:16:53.181Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ When a motor vehicle theft prevention standard prescribed under section 33102 or
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 33118 | 15:2031. | Oct. 20, 1972 , Pub. L. 92–513 , 86 Stat. 947 , § 614; added Oct. 25, 1984 , Pub. L. 98–547, § 101(a) , 98 Stat. 2763 ; Oct. 25, 1992 , Pub. L. 102–519, § 306(a) , 106 Stat. 3397 . |
+| 33118 | 15:2031. | Oct. 20, 1972, Pub. L. 92–513, 86 Stat. 947, § 614; added Oct. 25, 1984, Pub. L. 98–547, § 101(a), 98 Stat. 2763; Oct. 25, 1992, Pub. L. 102–519, § 306(a), 106 Stat. 3397. |
 
 
 Historical and Revision Notes
@@ -44,3 +44,7 @@ Pub. L. 102–519, § 306(a)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1093](https://www.govinfo.gov/link/statute/108/1093).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 33118 15:2031. Oct. 20, 1972, Pub. L. 92–513, 86 Stat. 947, § 614; added Oct. 25, 1984, Pub. L. 98–547, § 101(a), 98 Stat. 2763; Oct. 25, 1992, Pub. L. 102–519, § 306(a), 106 Stat. 3397. The words “may not have” are substituted for “no . . . shall have any authority either to establish, or to continue in effect” to eliminate unnecessary words.

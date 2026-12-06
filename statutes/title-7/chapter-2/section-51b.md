@@ -3,9 +3,9 @@ title: "Section 51b - Licensing samplers; revocation and suspension of license"
 usc_title: 7
 usc_section: "51b"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 51b"
-generated_at: "2026-11-23T21:25:27.870Z"
+generated_at: "2026-12-06T16:15:45.858Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Further to carry out the purposes of this chapter the Secretary of Agriculture i
 ## Source Credit
 
 *(Mar. 4, 1933, ch. 284, § 2, [47 Stat. 1621](https://www.govinfo.gov/link/statute/47/1621).)*
+
+## Notes
+
+Editorial Notes
+Codification This section was not enacted as part of the United States Cotton Standards Act which comprises this chapter.

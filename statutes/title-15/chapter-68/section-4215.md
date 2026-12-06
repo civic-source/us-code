@@ -1,13 +1,21 @@
 ---
-title: "Section 4215 - Repealed. Pub. L. 102–555, § 4 , Oct. 28, 1992 , 106 Stat. 4166"
+title: "Section 4215 - Repealed. Pub. L. 102–555, § 4, Oct. 28, 1992, 106 Stat. 4166"
 usc_title: 15
 usc_section: "4215"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4215"
-generated_at: "2026-11-23T21:25:39.989Z"
+generated_at: "2026-12-06T16:15:58.630Z"
 status: "repealed"
 ---
 
-# §§ 4211 to 4215. Repealed. Pub. L. 102–555, § 4 , Oct. 28, 1992 , 106 Stat. 4166
+# §§ 4211 to 4215. Repealed. Pub. L. 102–555, § 4, Oct. 28, 1992, 106 Stat. 4166
 
+
+## Notes
+
+Section 4211, Pub. L. 98–365, title II, § 201, July 17, 1984, 98 Stat. 453, related to operation and data marketing of Landsat system by Secretary of Commerce and provided for Secretary’s authority to contract.
+Section 4212, Pub. L. 98–365, title II, § 202, July 17, 1984, 98 Stat. 454; Pub. L. 100–147, title III, § 304, Oct. 30, 1987, 101 Stat. 876, related to Secretary’s authority to contract for marketing of unenhanced data.
+Section 4213, Pub. L. 98–365, title II, § 203, July 17, 1984, 98 Stat. 454, related to conditions of competition for contract to market unenhanced data.
+Section 4214, Pub. L. 98–365, title II, § 204, July 17, 1984, 98 Stat. 455, related to sale of unenhanced data, entitlement to revenues from such sales, and the permissibility of marketing such data after end of Landsat system space segment.
+Section 4215, Pub. L. 98–365, title II, § 205, July 17, 1984, 98 Stat. 455, related to supply of unenhanced data to foreign ground stations and contract provisions relating thereto.

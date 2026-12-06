@@ -3,24 +3,23 @@ title: "Section 386 - Right of priority"
 usc_title: 35
 usc_section: "386"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 386"
-generated_at: "2026-11-23T21:26:08.641Z"
+generated_at: "2026-12-06T16:16:24.971Z"
 status: "active"
 ---
 
 # § 386. Right of priority
 
-- **(a)** In accordance with the conditions and requirements of subsections (a) through (d) of section 119 and section 172, a national application shall be entitled to the right of priority based on a prior international design application that designated at least 1 country other than the United States.
-- **(b)** In accordance with the conditions and requirements of subsections (a) through (d) of section 119 and section 172 and the treaty and the Regulations, an international design application designating the United States shall be entitled to the right of priority based on a prior foreign application, a prior international application as defined in section 351(c) designating at least 1 country other than the United States, or a prior international design application designating at least 1 country other than the United States.
-- **(c)** In accordance with the conditions and requirements of section 120, an international design application designating the United States shall be entitled to the benefit of the filing date of a prior national application, a prior international application as defined in section 351(c) designating the United States, or a prior international design application designating the United States, and a national application shall be entitled to the benefit of the filing date of a prior international design application designating the United States. If any claim for the benefit of an earlier filing date is based on a prior international application as defined in section 351(c) which designated but did not originate in the United States or a prior international design application which designated but did not originate in the United States, the Director may require the filing in the Patent and Trademark Office of a certified copy of such application together with a translation thereof into the English language, if it was filed in another language.
-
-National Application
-
-Prior Foreign Application
-
-Prior National Application
+- **(a)** National Application.— In accordance with the conditions and requirements of subsections (a) through (d) of section 119 and section 172, a national application shall be entitled to the right of priority based on a prior international design application that designated at least 1 country other than the United States.
+- **(b)** Prior Foreign Application.— In accordance with the conditions and requirements of subsections (a) through (d) of section 119 and section 172 and the treaty and the Regulations, an international design application designating the United States shall be entitled to the right of priority based on a prior foreign application, a prior international application as defined in section 351(c) designating at least 1 country other than the United States, or a prior international design application designating at least 1 country other than the United States.
+- **(c)** Prior National Application.— In accordance with the conditions and requirements of section 120, an international design application designating the United States shall be entitled to the benefit of the filing date of a prior national application, a prior international application as defined in section 351(c) designating the United States, or a prior international design application designating the United States, and a national application shall be entitled to the benefit of the filing date of a prior international design application designating the United States. If any claim for the benefit of an earlier filing date is based on a prior international application as defined in section 351(c) which designated but did not originate in the United States or a prior international design application which designated but did not originate in the United States, the Director may require the filing in the Patent and Trademark Office of a certified copy of such application together with a translation thereof into the English language, if it was filed in another language.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–211, title I, § 101(a)](https://www.govinfo.gov/link/plaw/112/public/211), Dec. 18, 2012, [126 Stat. 1529](https://www.govinfo.gov/link/statute/126/1529).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the later of the date that is 1 year after Dec. 18, 2012, or the date that the Geneva Act of the Hague Agreement Concerning the International Registration of Industrial Designs enters into force with respect to the United States (May 13, 2015), and applicable only to certain applications filed on and after that effective date and patents issuing thereon, see section 103 of Pub. L. 112–211, set out as an Effective Date of 2012 Amendment note under section 100 of this title.

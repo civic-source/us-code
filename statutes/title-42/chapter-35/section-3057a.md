@@ -3,9 +3,9 @@ title: "Section 3057a - Sense of Congress"
 usc_title: 42
 usc_section: "3057a"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3057a"
-generated_at: "2026-11-23T21:26:32.518Z"
+generated_at: "2026-12-06T16:16:44.952Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It is the sense of the Congress that older individuals who are Indians, older in
 ## Source Credit
 
 *([Pub. L. 89–73, title VI, § 602](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 100–175, title I, § 171](https://www.govinfo.gov/link/plaw/100/public/175), Nov. 29, 1987, [101 Stat. 959](https://www.govinfo.gov/link/statute/101/959); amended [Pub. L. 102–375, title IX, § 904(a)(20)](https://www.govinfo.gov/link/plaw/102/public/375), Sept. 30, 1992, [106 Stat. 1309](https://www.govinfo.gov/link/statute/106/1309).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3057a, Pub. L. 89–73, title VI, § 602, as added Pub. L. 95–478, title I, § 106, Oct. 18, 1978, 92 Stat. 1549; amended Pub. L. 97–115, § 3(d), Dec. 29, 1981, 95 Stat. 1597; Pub. L. 98–459, title VI, § 601, Oct. 9, 1984, 98 Stat. 1787, related to eligibility of an Indian tribe for assistance and definitions, prior to the general amendment of this subchapter by Pub. L. 100–175. See section 3057c of this title.
+Amendments 1992—Pub. L. 102–375 substituted “older individuals who are Indians, older individuals who are Alaskan Natives, and older individuals who are Native Hawaiians” for “older Indians, older Alaskan Natives, and older Native Hawaiians”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1987, except not applicable with respect to any area plan submitted under section 3026(a) of this title or any State plan submitted under section 3027(a) of this title and approved for any fiscal year beginning before Nov. 29, 1987, see section 701(a), (b) of Pub. L. 100–175, set out as an Effective Date of 1987 Amendment note under section 3001 of this title.

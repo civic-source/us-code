@@ -3,23 +3,19 @@ title: "Section 20202 - Original appointments: qualifications"
 usc_title: 10
 usc_section: "20202"
 chapter: 2005
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 20202"
-generated_at: "2026-11-23T21:25:33.084Z"
+generated_at: "2026-12-06T16:15:51.945Z"
 status: "active"
 ---
 
 # § 20202. Original appointments: qualifications
 
-- **(a)** An original appointment as a commissioned officer in the Space Force may be given only to a person who—
+- **(a)** In General.— An original appointment as a commissioned officer in the Space Force may be given only to a person who—
   - **(1)** is a citizen of the United States;
   - **(2)** is at least 18 years of age; and
   - **(3)** has such other physical, mental, moral, professional, and age qualifications as the Secretary of the Air Force may prescribe by regulation.
-- **(b)** A person who is otherwise qualified, but who has a physical condition that the Secretary of the Air Force determines will not interfere with the performance of the duties to which that person may be assigned, may be appointed as an officer in the Space Force.
-
-In General
-
-Exception
+- **(b)** Exception.— A person who is otherwise qualified, but who has a physical condition that the Secretary of the Air Force determines will not interfere with the performance of the duties to which that person may be assigned, may be appointed as an officer in the Space Force.
 
 ## Source Credit
 

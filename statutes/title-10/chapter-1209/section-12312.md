@@ -3,9 +3,9 @@ title: "Section 12312 - Active duty agreements: release from duty"
 usc_title: 10
 usc_section: "12312"
 chapter: 1209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12312"
-generated_at: "2026-11-23T21:25:33.044Z"
+generated_at: "2026-12-06T16:15:51.886Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 680(a) 680(b) | 50:963(a) (last sentence). 50:963(b). | July 9, 1952, ch. 608, § 235(a) (last sentence), (b), 66 Stat. 491 . |
+| 680(a) 680(b) | 50:963(a) (last sentence). 50:963(b). | July 9, 1952, ch. 608, § 235(a) (last sentence), (b), 66 Stat. 491. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,11 @@ July 9, 1952, ch. 608, § 235(a)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 30, § 680; [Pub. L. 87–509, § 2](https://www.govinfo.gov/link/plaw/87/public/509), June 28, 1962, [76 Stat. 121](https://www.govinfo.gov/link/statute/76/121); [Pub. L. 98–525, title V, § 533(b)](https://www.govinfo.gov/link/plaw/98/public/525), title XIV, § 1405(17), Oct. 19, 1984, [98 Stat. 2528](https://www.govinfo.gov/link/statute/98/2528), 2622; renumbered § 12312 and amended [Pub. L. 103–337, div. A, title XVI](https://www.govinfo.gov/link/plaw/103/public/337), §§ 1662(e)(2), 1675(c)(8), Oct. 5, 1994, [108 Stat. 2992](https://www.govinfo.gov/link/statute/108/2992), 3017.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 680(a) 680(b) 50:963(a) (last sentence). 50:963(b). July 9, 1952, ch. 608, § 235(a) (last sentence), (b), 66 Stat. 491. In subsections (a) and (b), the words “without his consent” are substituted for the word “involuntary”. In subsection (a)(1), the word “because” is substituted for the words “by reason”. The words “actual personnel strength” are substituted for the words “numerical strength of the military personnel”. In subsection (a)(2), the words “for any other reason” are substituted for the words “for reasons other than that prescribed in paragraph (1)”. The words “dismissed or discharged” are inserted for clarity. The words “at least” are substituted for the word “duration”. The words “is convicted and sentenced * * * and the sentence has become final” are substituted for the words “final conviction and sentence”. The words “from active duty” are omitted as surplusage. In subsection (b), the words “before the end of” are substituted for the words “prior to the expiration of the period of service under”. The words “computed by multiplying * * * and fractions of a year of his unexpired period of service under the agreement by the sum of one month’s * * * pay, and allowances” are substituted for the words “equal to one month’s pay and allowances multiplied by * * * (including any pro rata part thereof) remaining as the unexpired period of his agreement for active duty”. The words “basic * * * special pay * * * to which he is entitled on the day of his release” are substituted for 50:963(b) (2d sentence). The third sentence is substituted for 50:963(b) (last sentence). The last sentence is substituted for 50:963(b) (words within 1st parentheses). In subsection (b)(2), the words “because of” are substituted for the words “when such release is due to”. In subsection (b)(5), the words “to accept” are substituted for the words “for the purpose of accepting”. The words “of an armed force” are inserted for clarity.
+Editorial Notes
+Amendments 1994—Pub. L. 103–337, § 1662(e)(2), renumbered section 680 of this title as this section. Subsecs. (a), (b). Pub. L. 103–337, § 1675(c)(8), substituted “12311(a)” for “679(a)”. 1984—Subsec. (a)(2)(D). Pub. L. 98–525, § 1405(17), substituted “reserve officer” for “Reserve Officer”. Subsec. (b)(3). Pub. L. 98–525, § 533(b), inserted “, separation pay,” after “retired pay”. 1962—Subsec. (a)(2)(D). Pub. L. 87–509 added cl. (D).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

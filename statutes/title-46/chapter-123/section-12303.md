@@ -3,9 +3,9 @@ title: "Section 12303 - Exemption from numbering requirements"
 usc_title: 46
 usc_section: "12303"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12303"
-generated_at: "2026-11-23T21:26:37.140Z"
+generated_at: "2026-12-06T16:16:49.442Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 591](https://www.govinfo.gov/link/statute/97/591).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 12303 46:1468 Section 12303 permits the Secretary and any State, when it is the issuing authority, to exempt vessels from the numbering requirements.

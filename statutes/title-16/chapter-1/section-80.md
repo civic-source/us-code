@@ -3,17 +3,22 @@ title: "Section 80 - Land appraisal"
 usc_title: 16
 usc_section: "80"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 80"
-generated_at: "2026-11-23T21:25:51.464Z"
+generated_at: "2026-12-06T16:16:06.984Z"
 status: "active"
 ---
 
 # § 410aaa–80. Land appraisal
 
-Lands and interests in lands acquired pursuant to this Act shall be appraised without regard to the presence of a species listed as threatened or endangered pursuant to the Endangered Species Act of 1973 ( 16 U.S.C. 1531 et seq.).
+Lands and interests in lands acquired pursuant to this Act shall be appraised without regard to the presence of a species listed as threatened or endangered pursuant to the Endangered Species Act of 1973 (16 U.S.C. 1531 et seq.).
 
 
 ## Source Credit
 
 *([Pub. L. 103–433, title VII, § 710](https://www.govinfo.gov/link/plaw/103/public/433), Oct. 31, 1994, [108 Stat. 4501](https://www.govinfo.gov/link/statute/108/4501).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is defined in section 3 of Pub. L. 103–433, which is set out as a Definitions note under section 410aaa of this title. The Endangered Species Act of 1973, referred to in text, is Pub. L. 93–205, Dec. 28, 1973, 87 Stat. 884, which is classified principally to chapter 35 (§ 1531 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1531 of this title and Tables.

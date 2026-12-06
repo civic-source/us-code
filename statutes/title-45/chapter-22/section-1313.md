@@ -3,16 +3,16 @@ title: "Section 1313 - Fees"
 usc_title: 45
 usc_section: "1313"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 1313"
-generated_at: "2026-11-23T21:26:19.242Z"
+generated_at: "2026-12-06T16:16:35.407Z"
 status: "active"
 ---
 
 # § 1313. Fees
 
-- **(a)** The Secretary of Transportation, in consultation with the Secretary of the Treasury, shall agree to pay to investment banking firms and other persons participating with such firms in the public offering the absolute minimum amount in fees necessary to carry out the public offering.
-- **(b)** All costs of the public offering payable by the Secretary of Transportation shall be paid from the proceeds of the public offering.
+- **(a)** Investment banking firm fees The Secretary of Transportation, in consultation with the Secretary of the Treasury, shall agree to pay to investment banking firms and other persons participating with such firms in the public offering the absolute minimum amount in fees necessary to carry out the public offering.
+- **(b)** Costs of public offering All costs of the public offering payable by the Secretary of Transportation shall be paid from the proceeds of the public offering.
 
 ## Source Credit
 

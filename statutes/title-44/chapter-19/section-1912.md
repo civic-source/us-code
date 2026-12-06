@@ -3,9 +3,9 @@ title: "Section 1912 - Regional depositories; designation; functions; disposal o
 usc_title: 44
 usc_section: "1912"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1912"
-generated_at: "2026-11-23T21:26:18.400Z"
+generated_at: "2026-12-06T16:16:34.307Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Not more than two depository libraries in each State and the Commonwealth of Pue
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1286](https://www.govinfo.gov/link/statute/82/1286).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 84a (Pub. L. 87–579, § 9, Aug. 9, 1962, 76 Stat. 355.)

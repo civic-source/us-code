@@ -3,9 +3,9 @@ title: "Section 4662 - Duties"
 usc_title: 19
 usc_section: "4662"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4662"
-generated_at: "2026-11-23T21:25:42.896Z"
+generated_at: "2026-12-06T16:16:01.844Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 The duties described in this section are the following:
 
-  - **(1)** Assisting the Interagency Labor Committee to monitor and enforce the labor obligations of Mexico.
-  - **(2)** Submitting to the Interagency Labor Committee on a quarterly basis reports on the efforts undertaken by Mexico to comply with its labor obligations.
+- **(1)** Assisting the Interagency Labor Committee to monitor and enforce the labor obligations of Mexico.
+- **(2)** Submitting to the Interagency Labor Committee on a quarterly basis reports on the efforts undertaken by Mexico to comply with its labor obligations.
 
 ## Source Credit
 

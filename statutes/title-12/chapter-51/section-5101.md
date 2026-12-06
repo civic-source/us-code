@@ -3,9 +3,9 @@ title: "Section 5101 - Purposes and methods for establishing a mortgage licensin
 usc_title: 12
 usc_section: "5101"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5101"
-generated_at: "2026-11-23T21:25:37.227Z"
+generated_at: "2026-12-06T16:15:56.171Z"
 status: "active"
 ---
 
@@ -13,17 +13,23 @@ status: "active"
 
 In order to increase uniformity, reduce regulatory burden, enhance consumer protection, and reduce fraud, the States, through the Conference of State Bank Supervisors and the American Association of Residential Mortgage Regulators, are hereby encouraged to establish a Nationwide Mortgage Licensing System and Registry for the residential mortgage industry that accomplishes all of the following objectives:
 
-  - **(1)** Provides uniform license applications and reporting requirements for State-licensed loan originators.
-  - **(2)** Provides a comprehensive licensing and supervisory database.
-  - **(3)** Aggregates and improves the flow of information to and between regulators.
-  - **(4)** Provides increased accountability and tracking of loan originators.
-  - **(5)** Streamlines the licensing process and reduces the regulatory burden.
-  - **(6)** Enhances consumer protections and supports anti-fraud measures.
-  - **(7)** Provides consumers with easily accessible information, offered at no charge, utilizing electronic media, including the Internet, regarding the employment history of, and publicly adjudicated disciplinary and enforcement actions against, loan originators.
-  - **(8)** Establishes a means by which residential mortgage loan originators would, to the greatest extent possible, be required to act in the best interests of the consumer.
-  - **(9)** Facilitates responsible behavior in the subprime mortgage market place and provides comprehensive training and examination requirements related to subprime mortgage lending.
-  - **(10)** Facilitates the collection and disbursement of consumer complaints on behalf of State and Federal mortgage regulators.
+- **(1)** Provides uniform license applications and reporting requirements for State-licensed loan originators.
+- **(2)** Provides a comprehensive licensing and supervisory database.
+- **(3)** Aggregates and improves the flow of information to and between regulators.
+- **(4)** Provides increased accountability and tracking of loan originators.
+- **(5)** Streamlines the licensing process and reduces the regulatory burden.
+- **(6)** Enhances consumer protections and supports anti-fraud measures.
+- **(7)** Provides consumers with easily accessible information, offered at no charge, utilizing electronic media, including the Internet, regarding the employment history of, and publicly adjudicated disciplinary and enforcement actions against, loan originators.
+- **(8)** Establishes a means by which residential mortgage loan originators would, to the greatest extent possible, be required to act in the best interests of the consumer.
+- **(9)** Facilitates responsible behavior in the subprime mortgage market place and provides comprehensive training and examination requirements related to subprime mortgage lending.
+- **(10)** Facilitates the collection and disbursement of consumer complaints on behalf of State and Federal mortgage regulators.
 
 ## Source Credit
 
 *([Pub. L. 110–289, div. A, title V, § 1502](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2810](https://www.govinfo.gov/link/statute/122/2810).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2015 Amendment Pub. L. 114–94, div. G, title LXXXVIII, § 88001, Dec. 4, 2015, 129 Stat. 1799, provided that: “This title [amending section 5110 of this title] may be cited as the ‘State Licensing Efficiency Act of 2015’.”
+Short Title Pub. L. 110–289, div. A, title V, § 1501, July 30, 2008, 122 Stat. 2810, provided that: “This title [enacting this chapter] may be cited as the ‘Secure and Fair Enforcement for Mortgage Licensing Act of 2008’ or ‘S.A.F.E. Mortgage Licensing Act of 2008’.”

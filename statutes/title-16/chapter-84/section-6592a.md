@@ -3,25 +3,25 @@ title: "Section 6592a - Ecosystem restoration"
 usc_title: 16
 usc_section: "6592a"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6592a"
-generated_at: "2026-11-23T21:25:52.048Z"
+generated_at: "2026-12-06T16:16:07.770Z"
 status: "active"
 ---
 
 # § 6592a. Ecosystem restoration
 
-- **(a)** There is authorized to be appropriated to the Secretary of the Interior and the Secretary of Agriculture, acting through the Chief of the Forest Service, for the activities described in subsection (b), $2,130,000,000 for the period of fiscal years 2022 through 2026.
-- **(b)** Of the amounts made available under subsection (a) for the period of fiscal years 2022 through 2026—
+- **(a)** Authorization of appropriations There is authorized to be appropriated to the Secretary of the Interior and the Secretary of Agriculture, acting through the Chief of the Forest Service, for the activities described in subsection (b), $2,130,000,000 for the period of fiscal years 2022 through 2026.
+- **(b)** Activities Of the amounts made available under subsection (a) for the period of fiscal years 2022 through 2026—
   - **(1)** $300,000,000 shall be made available, in accordance with subsection (c), to the Secretary of the Interior and the Secretary of Agriculture—
     - **(A)** for—
       - **(i)** entering into contracts, including stewardship contracts or agreements, the purpose of each of which shall be to restore ecological health on not fewer than 10,000 acres of Federal land, including Indian forest land or rangeland, and for salaries and expenses associated with preparing and executing those contracts; and
-      - **(ii)** establishing a Working Capital Fund that may be accessed by the Secretary of the Interior or the Secretary of Agriculture to fund requirements of contracts described in clause (i), including cancellation and termination costs, consistent with section 6591c(h) of this title , and periodic payments over the span of the contract period; and
+      - **(ii)** establishing a Working Capital Fund that may be accessed by the Secretary of the Interior or the Secretary of Agriculture to fund requirements of contracts described in clause (i), including cancellation and termination costs, consistent with section 6591c(h) of this title, and periodic payments over the span of the contract period; and
     - **(B)** of which—
       - **(i)** $50,000,000 shall be made available to the Secretary of the Interior to enter into contracts described in subparagraph (A)(i);
       - **(ii)** $150,000,000 shall be made available to the Secretary of Agriculture to enter into contracts described in subparagraph (A)(i); and
       - **(iii)** $100,000,000 shall be made available until expended to the Secretary of the Interior, notwithstanding any other provision of this Act, to establish the Working Capital Fund described in subparagraph (A)(ii);
-  - **(2)** $200,000,000 shall be made available to provide to States and Indian Tribes for implementing restoration projects on Federal land pursuant to good neighbor agreements entered into under section 2113a of this title or agreements entered into under section 3115a(b) of title 25 , of which—
+  - **(2)** $200,000,000 shall be made available to provide to States and Indian Tribes for implementing restoration projects on Federal land pursuant to good neighbor agreements entered into under section 2113a of this title or agreements entered into under section 3115a(b) of title 25, of which—
     - **(A)** $40,000,000 shall be made available to the Secretary of the Interior; and
     - **(B)** $160,000,000 shall be made available to the Secretary of Agriculture;
   - **(3)** $400,000,000 shall be made available to the Secretary of Agriculture to provide financial assistance to facilities that purchase and process byproducts from ecosystem restoration projects in accordance with subsection (d);
@@ -40,13 +40,13 @@ status: "active"
     - **(A)** $70,000,000 shall be made available to the Secretary of the Interior; and
     - **(B)** $130,000,000 shall be made available to the Secretary of Agriculture; and
   - **(10)** $80,000,000 shall be made available to the Secretary of Agriculture, in coordination with the Secretary of the Interior, to establish a collaborative-based, landscape-scale restoration program to restore water quality or fish passage on Federal land, including Indian forest land or rangeland, in accordance with subsection (f).
-- **(c)**
-  - **(1)** Until the date on which all of the amounts made available to carry out subsection (b)(1)(A)(i) are expended, not later than 90 days before the end of each fiscal year, the Secretary of the Interior and the Secretary of Agriculture shall submit to the Committee on Energy and Natural Resources and the Committee on Appropriations of the Senate and the Committee on Natural Resources and the Committee on Appropriations of the House of Representatives a list of projects to be funded under that subsection in the subsequent fiscal year, including—
+- **(c)** Ecological health restoration contracts
+  - **(1)** Submission of list of projects to congress Until the date on which all of the amounts made available to carry out subsection (b)(1)(A)(i) are expended, not later than 90 days before the end of each fiscal year, the Secretary of the Interior and the Secretary of Agriculture shall submit to the Committee on Energy and Natural Resources and the Committee on Appropriations of the Senate and the Committee on Natural Resources and the Committee on Appropriations of the House of Representatives a list of projects to be funded under that subsection in the subsequent fiscal year, including—
     - **(A)** a detailed description of each project; and
     - **(B)** an estimate of the cost, including salaries and expenses, for the project.
-  - **(2)** Appropriations Acts may provide for alternate allocation of amounts made available under subsection (b)(1), consistent with the allocations under subparagraph (B) of that subsection.
-  - **(3)** If Congress has not enacted legislation establishing alternate allocations described in paragraph (2) by the date on which the Act making full-year appropriations for the Department of the Interior, Environment, and Related Agencies for the applicable fiscal year is enacted into law, amounts made available under subsection (b)(1)(B) shall be allocated by the President.
-- **(d)** The Secretary of Agriculture, in coordination with the Secretary of the Interior, shall—
+  - **(2)** Alternate allocation Appropriations Acts may provide for alternate allocation of amounts made available under subsection (b)(1), consistent with the allocations under subparagraph (B) of that subsection.
+  - **(3)** Lack of alternate allocations If Congress has not enacted legislation establishing alternate allocations described in paragraph (2) by the date on which the Act making full-year appropriations for the Department of the Interior, Environment, and Related Agencies for the applicable fiscal year is enacted into law, amounts made available under subsection (b)(1)(B) shall be allocated by the President.
+- **(d)** Wood products infrastructure The Secretary of Agriculture, in coordination with the Secretary of the Interior, shall—
   - **(1)** develop a ranking system that categorizes units of Federal land, including Indian forest land or rangeland, with regard to treating areas at risk of unnaturally severe wildfire or insect or disease infestation, as being—
     - **(A)** very low priority for ecological restoration involving vegetation removal;
     - **(B)** low priority for ecological restoration involving vegetation removal;
@@ -64,22 +64,22 @@ status: "active"
         - **(I)** exists in close proximity to the unit; and
         - **(II)** does substantially decrease the cost of conducting ecological restoration projects involving vegetation removal on the unit; or
       - **(ii)** that has received financial assistance under paragraph (3).
-- **(e)**
-  - **(1)** Of the amounts made available under subsection (b)(7), $45,000,000 shall be made available to the Secretary of the Interior and $35,000,000 shall be made available the 1 1 So in original. Probably should be preceded by “to”. Secretary of Agriculture to restore, prepare, or adapt recreation sites on Federal land, including Indian forest land or rangeland, that have experienced or may likely experience visitation and use beyond the carrying capacity of the sites.
-  - **(2)**
-    - **(A)** Of the amounts made available under subsection (b)(7), $20,000,000 shall be made available to the Secretary of Agriculture for—
+- **(e)** Recreation sites
+  - **(1)** Site restoration and improvements Of the amounts made available under subsection (b)(7), $45,000,000 shall be made available to the Secretary of the Interior and $35,000,000 shall be made available the 1 1 So in original. Probably should be preceded by “to”. Secretary of Agriculture to restore, prepare, or adapt recreation sites on Federal land, including Indian forest land or rangeland, that have experienced or may likely experience visitation and use beyond the carrying capacity of the sites.
+  - **(2)** Public use recreation cabins
+    - **(A)** In general Of the amounts made available under subsection (b)(7), $20,000,000 shall be made available to the Secretary of Agriculture for—
       - **(i)** the operation, repair, reconstruction, and construction of public use recreation cabins on National Forest System land; and
-      - **(ii)** to the extent necessary, the repair or reconstruction of historic buildings that are to be outleased under section 306121 of title 54 .
-    - **(B)** Of the amount described in subparagraph (A), $5,000,000 shall be made available to the Secretary of Agriculture for associated salaries and expenses in carrying out that subparagraph.
-    - **(C)** The Secretary of Agriculture may enter into a lease or cooperative agreement with a State, Indian Tribe, local government, or private entity—
+      - **(ii)** to the extent necessary, the repair or reconstruction of historic buildings that are to be outleased under section 306121 of title 54.
+    - **(B)** Inclusion Of the amount described in subparagraph (A), $5,000,000 shall be made available to the Secretary of Agriculture for associated salaries and expenses in carrying out that subparagraph.
+    - **(C)** Agreements The Secretary of Agriculture may enter into a lease or cooperative agreement with a State, Indian Tribe, local government, or private entity—
       - **(i)** to carry out the activities described in subparagraph (A); or
       - **(ii)** to manage the renting of a cabin or building described in subparagraph (A) to the public.
-  - **(3)** A project shall not be eligible for funding under this subsection if—
+  - **(3)** Exclusion A project shall not be eligible for funding under this subsection if—
     - **(A)** funding for the project would be used for deferred maintenance, as defined by Federal Accounting Standards Advisory Board; and
-    - **(B)** the Secretary of the Interior or the Secretary of Agriculture has identified the project for funding from the National Parks and Public Land Legacy Restoration Fund established by section 200402(a) of title 54 .
-- **(f)** Subject to the availability of appropriations, not later than 180 days after November 15, 2021 , the Secretary of Agriculture shall, in coordination with the Secretary of the Interior and using the amounts made available under subsection (b)(10)—
+    - **(B)** the Secretary of the Interior or the Secretary of Agriculture has identified the project for funding from the National Parks and Public Land Legacy Restoration Fund established by section 200402(a) of title 54.
+- **(f)** Collaborative-based, aquatic-focused, landscape-scale restoration program Subject to the availability of appropriations, not later than 180 days after November 15, 2021, the Secretary of Agriculture shall, in coordination with the Secretary of the Interior and using the amounts made available under subsection (b)(10)—
   - **(1)** solicit collaboratively developed proposals that—
-    - **(A)** are for 5-year projects to restore fish passage or water quality on Federal land and non-Federal land to the extent allowed under section 1011a(a) of this title , including Indian forest land or rangeland;
+    - **(A)** are for 5-year projects to restore fish passage or water quality on Federal land and non-Federal land to the extent allowed under section 1011a(a) of this title, including Indian forest land or rangeland;
     - **(B)** contain proposed accomplishments and proposed non-Federal funding; and
     - **(C)** request not more than $5,000,000 in funding made available under subsection (b)(10);
   - **(2)** select project proposals for funding in a manner that—
@@ -87,9 +87,19 @@ status: "active"
     - **(B)** discontinues funding for a project that fails to achieve the results included in a proposal submitted under paragraph (1) for more than 2 consecutive years; and
   - **(3)** publish a list of—
     - **(A)** all of the priority watersheds on National Forest System land;
-    - **(B)** the condition of each priority watershed on November 15, 2021 ; and
-    - **(C)** the condition of each priority watershed on the date that is 5 years after November 15, 2021 .
+    - **(B)** the condition of each priority watershed on November 15, 2021; and
+    - **(C)** the condition of each priority watershed on the date that is 5 years after November 15, 2021.
 
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title VIII, § 40804](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1105](https://www.govinfo.gov/link/statute/135/1105).)*
+
+## Notes
+
+1 So in original. Probably should be preceded by “to”.
+Editorial Notes
+References in Text This Act, referred to in subsec. (b)(1)(B)(iii), is Pub. L. 117–58, Nov. 15, 2021, 135 Stat. 429, known as the Infrastructure Investment and Jobs Act. For complete classification of this Act to the Code, see Short Title of 2021 Amendment note set out under section 101 of Title 23, Highways, and Tables.
+Codification Section was enacted as part of the Infrastructure Investment and Jobs Act, and not as part of the Healthy Forests Restoration Act of 2003 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of Title 42, The Public Health and Welfare.
+Definitions For definition of “Indian Tribe” as used in this section, see section 5304 of Title 25, Indians, as made applicable by section 18701(2) of Title 42, The Public Health and Welfare.

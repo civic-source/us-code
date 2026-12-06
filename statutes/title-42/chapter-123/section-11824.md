@@ -3,16 +3,16 @@ title: "Section 11824 - Applications"
 usc_title: 42
 usc_section: "11824"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11824"
-generated_at: "2026-11-23T21:26:33.442Z"
+generated_at: "2026-12-06T16:16:45.756Z"
 status: "active"
 ---
 
 # § 11824. Applications
 
-- **(a)** Any State, unit of local government (or combination of units of local government), agency, organization, institution, or individual desiring to receive a grant, or enter into a contract, under this subchapter shall submit an application at such time, in such manner, and containing or accompanied by such information as may be prescribed by the Federal officer who is authorized to make such grant or enter into such contract (hereinafter in this subchapter referred to as the “appropriate Federal officer”).
-- **(b)** In accordance with guidelines established by the appropriate Federal officer, each application for assistance under this subchapter shall—
+- **(a)** Submission of application Any State, unit of local government (or combination of units of local government), agency, organization, institution, or individual desiring to receive a grant, or enter into a contract, under this subchapter shall submit an application at such time, in such manner, and containing or accompanied by such information as may be prescribed by the Federal officer who is authorized to make such grant or enter into such contract (hereinafter in this subchapter referred to as the “appropriate Federal officer”).
+- **(b)** Contents of application In accordance with guidelines established by the appropriate Federal officer, each application for assistance under this subchapter shall—
   - **(1)** set forth a project or activity for carrying out one or more of the purposes for which such grant or contract is authorized to be made and expressly identify each such purpose such project or activity is designed to carry out,
   - **(2)** provide that such project or activity shall be administered by or under the supervision of the applicant,
   - **(3)** provide for the proper and efficient administration of such project or activity,

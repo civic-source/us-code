@@ -3,9 +3,9 @@ title: "Section 1303 - Registration of special groups"
 usc_title: 8
 usc_section: "1303"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1303"
-generated_at: "2026-11-23T21:25:25.171Z"
+generated_at: "2026-12-06T16:15:43.948Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 7, § 263, [66 Stat. 224](https://www.govinfo.gov/link/statute/66/224); [Pub. L. 104–208, div. C, title III](https://www.govinfo.gov/link/plaw/104/public/208), §§ 308(e)(1)(J), 323, Sept. 30, 1996, [110 Stat. 3009–619](https://www.govinfo.gov/link/statute/110/3009), 3009–629.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (a)(4). Pub. L. 104–208, § 308(e)(1)(J), substituted “removal” for “deportation”. Subsec. (a)(5), (6). Pub. L. 104–208, § 323, added cl. (5) and redesignated former cl. (5) as (6).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by section 308(e)(1)(J) of Pub. L. 104–208 effective, with certain transitional provisions, on the first day of the first month beginning more than 180 days after Sept. 30, 1996, see section 309 of Pub. L. 104–208, set out as a note under section 1101 of this title.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.
+References to Order of Removal Deemed To Include Order of Exclusion and Deportation For purposes of carrying out this chapter, any reference in law to an order of removal is deemed to include a reference to an order of exclusion and deportation or an order of deportation, see section 309(d)(2) of Pub. L. 104–208, set out in an Effective Date of 1996 Amendments note under section 1101 of this title.

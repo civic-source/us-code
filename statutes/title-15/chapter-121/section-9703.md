@@ -3,19 +3,19 @@ title: "Section 9703 - Observations and modeling for total water prediction"
 usc_title: 15
 usc_section: "9703"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9703"
-generated_at: "2026-11-23T21:25:40.153Z"
+generated_at: "2026-12-06T16:15:58.785Z"
 status: "active"
 ---
 
 # § 9703. Observations and modeling for total water prediction
 
-- **(a)**
-  - **(1)** The Administrator shall establish partnerships with 1 or more institutions of higher education (as defined in section 1001 of title 20 ) to evaluate observations that would improve total water prediction.
-  - **(2)** In establishing partnerships under paragraph (1), the Administrator shall prioritize partnerships to evaluate observations from uncrewed aerial systems.
-- **(b)** If the Administrator determines that incorporating additional observations improves total water prediction, the Administrator shall, to the extent practicable, continue incorporating those observations.
-- **(c)** The Administrator shall advance geographic coverage, resolution, skill, and efficiency of coastal oceanographic modeling, including efforts that improve the coupling of and interoperability between hydrological models and coastal ocean models.
+- **(a)** Partnerships
+  - **(1)** In general The Administrator shall establish partnerships with 1 or more institutions of higher education (as defined in section 1001 of title 20) to evaluate observations that would improve total water prediction.
+  - **(2)** Priority observations In establishing partnerships under paragraph (1), the Administrator shall prioritize partnerships to evaluate observations from uncrewed aerial systems.
+- **(b)** Maintained observations If the Administrator determines that incorporating additional observations improves total water prediction, the Administrator shall, to the extent practicable, continue incorporating those observations.
+- **(c)** Modeling improvements The Administrator shall advance geographic coverage, resolution, skill, and efficiency of coastal oceanographic modeling, including efforts that improve the coupling of and interoperability between hydrological models and coastal ocean models.
 
 ## Source Credit
 

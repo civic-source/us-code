@@ -3,95 +3,57 @@ title: "Section 3116 - Expedited hiring authority for post-secondary students; c
 usc_title: 5
 usc_section: "3116"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3116"
-generated_at: "2026-11-23T21:25:23.137Z"
+generated_at: "2026-12-06T16:15:41.015Z"
 status: "active"
 ---
 
 # § 3116. Expedited hiring authority for post-secondary students; competitive service
 
-- **(a)** In this section:
-  - **(1)** The term “Director” means the Director of the Office of Personnel Management.
-  - **(2)** The term “institution of higher education” has the meaning given the term in section 101(a) of the Higher Education Act of 1965 ( 20 U.S.C. 1001(a) ).
-  - **(3)** The term “student” means an individual enrolled or accepted for enrollment in an institution of higher education who is pursuing a baccalaureate or graduate degree on at least a part-time basis as determined by the institution of higher education.
-- **(b)**
-  - **(1)** The head of an agency may make a time-limited appointment of a student, without regard to any provision of sections 3309 through 3319 and 3330, to a position in the competitive service at the GS–11 level, or an equivalent level, or below for which the student is qualified.
-  - **(2)** An appointment under paragraph (1) shall be made in accordance with regulations prescribed by the Director.
-- **(c)**
-  - **(1)** The head of an agency making an appointment under subsection (b) shall publicly advertise positions available under this section.
-  - **(2)** In carrying out paragraph (1), the head of an agency shall—
+- **(a)** Definitions.— In this section:
+  - **(1)** Director.— The term “Director” means the Director of the Office of Personnel Management.
+  - **(2)** Institution of higher education.— The term “institution of higher education” has the meaning given the term in section 101(a) of the Higher Education Act of 1965 (20 U.S.C. 1001(a)).
+  - **(3)** Student.— The term “student” means an individual enrolled or accepted for enrollment in an institution of higher education who is pursuing a baccalaureate or graduate degree on at least a part-time basis as determined by the institution of higher education.
+- **(b)** Appointment.—
+  - **(1)** In general.— The head of an agency may make a time-limited appointment of a student, without regard to any provision of sections 3309 through 3319 and 3330, to a position in the competitive service at the GS–11 level, or an equivalent level, or below for which the student is qualified.
+  - **(2)** Restrictions.— An appointment under paragraph (1) shall be made in accordance with regulations prescribed by the Director.
+- **(c)** Public Notice.—
+  - **(1)** In general.— The head of an agency making an appointment under subsection (b) shall publicly advertise positions available under this section.
+  - **(2)** Requirements.— In carrying out paragraph (1), the head of an agency shall—
     - **(A)** adhere to merit system principles;
     - **(B)** advertise positions in a manner that provides for diverse and qualified applicants; and
     - **(C)** ensure potential applicants have appropriate information relevant to the positions available.
-- **(d)**
-  - **(1)** Except as provided in paragraph (2), the total number of students that the head of an agency may appoint under this section during a fiscal year may not exceed the number equal to 15 percent of the number of students that the agency head appointed during the previous fiscal year to a position at the GS–11 level, or an equivalent level, or below.
-  - **(2)** Under a regulation prescribed under subsection (g), the Director may establish a lower limit on the number of students that may be appointed under paragraph (1) of this subsection during a fiscal year based on any factor the Director considers appropriate.
-- **(e)** The head of an agency may, without regard to any provision of chapter 33 or any other provision of law relating to the examination, certification, and appointment of individuals in the competitive service, convert a student serving in an appointment under subsection (b) to a permanent appointment in the competitive service within the agency without further competition if the student—
+- **(d)** Limitation on Appointments.—
+  - **(1)** In general.— Except as provided in paragraph (2), the total number of students that the head of an agency may appoint under this section during a fiscal year may not exceed the number equal to 15 percent of the number of students that the agency head appointed during the previous fiscal year to a position at the GS–11 level, or an equivalent level, or below.
+  - **(2)** Exceptions.— Under a regulation prescribed under subsection (g), the Director may establish a lower limit on the number of students that may be appointed under paragraph (1) of this subsection during a fiscal year based on any factor the Director considers appropriate.
+- **(e)** Conversion.— The head of an agency may, without regard to any provision of chapter 33 or any other provision of law relating to the examination, certification, and appointment of individuals in the competitive service, convert a student serving in an appointment under subsection (b) to a permanent appointment in the competitive service within the agency without further competition if the student—
   - **(1)** has completed the course of study leading to the baccalaureate or graduate degree;
   - **(2)** has completed not less than 640 hours of current continuous employment in an appointment under subsection (b); and
   - **(3)** meets the qualification standards for the position to which the student will be converted.
-- **(f)** The head of an agency shall, without regard to any provision of chapter 35 or 75, terminate the appointment of a student appointed under subsection (b) upon completion of the designated academic course of study unless the student is selected for conversion under subsection (e).
-- **(g)** Not later than 180 days after the date of enactment of this section, the Director shall issue interim regulations, with an opportunity for comment, for the administration of this section.
-- **(h)**
-  - **(1)** Not later than September 30 of each of the first 3 fiscal years beginning after the date of enactment of this section, the head of an agency that makes an appointment under this section shall submit a report to—
+- **(f)** Termination.— The head of an agency shall, without regard to any provision of chapter 35 or 75, terminate the appointment of a student appointed under subsection (b) upon completion of the designated academic course of study unless the student is selected for conversion under subsection (e).
+- **(g)** Regulations.— Not later than 180 days after the date of enactment of this section, the Director shall issue interim regulations, with an opportunity for comment, for the administration of this section.
+- **(h)** Reporting.—
+  - **(1)** In general.— Not later than September 30 of each of the first 3 fiscal years beginning after the date of enactment of this section, the head of an agency that makes an appointment under this section shall submit a report to—
     - **(A)** Congress that assesses the impact of the use of the authority provided under this section during the fiscal year in which the report is submitted; and
     - **(B)** the Director that contains data that the Director considers necessary for the Director to assess the impact and effectiveness of the authority described in subparagraph (A).
-  - **(2)** The head of an agency shall include in each report under paragraph (1)—
+  - **(2)** Content.— The head of an agency shall include in each report under paragraph (1)—
     - **(A)** the total number of individuals appointed by the agency under this section, as well as the number of such individuals who are—
       - **(i)** minorities or members of other underrepresented groups; or
       - **(ii)** veterans;
     - **(B)** recruitment sources;
     - **(C)** the total number of individuals appointed by the agency during the applicable fiscal year to a position in the competitive service at the GS–11 level, or an equivalent level, or below; and
     - **(D)** any additional data specified by the Director.
-- **(i)**
-  - **(1)** Nothing in this section shall preclude the Secretary of Defense from exercising any authority to appoint a post-secondary student under section 1106 of the National Defense Authorization Act for Fiscal Year 2017 (10 U.S.C. note prec. 1580), or any applicable successor statute.
-  - **(2)** Any regulations prescribed by the Director for the administration of this section shall not apply to the Department of Defense during the period ending on the date on which the appointment authority of the Secretary of Defense under section 1106 of the National Defense Authorization Act for Fiscal Year 2017 (10 U.S.C. note prec. 1580), or any applicable successor statute, terminates.
-
-Definitions
-
-Director
-
-Institution of higher education
-
-Student
-
-Appointment.—
-
-In general
-
-Restrictions
-
-Public Notice
-
-In general
-
-Requirements
-
-Limitation on Appointments.—
-
-In general
-
-Exceptions
-
-Conversion
-
-Termination
-
-Regulations
-
-Reporting.—
-
-In general
-
-Content
-
-Special Provision Regarding the Department of Defense.—
-
-Authority
-
-Regulations
+- **(i)** Special Provision Regarding the Department of Defense.—
+  - **(1)** Authority.— Nothing in this section shall preclude the Secretary of Defense from exercising any authority to appoint a post-secondary student under section 1106 of the National Defense Authorization Act for Fiscal Year 2017 (10 U.S.C. note prec. 1580), or any applicable successor statute.
+  - **(2)** Regulations.— Any regulations prescribed by the Director for the administration of this section shall not apply to the Department of Defense during the period ending on the date on which the appointment authority of the Secretary of Defense under section 1106 of the National Defense Authorization Act for Fiscal Year 2017 (10 U.S.C. note prec. 1580), or any applicable successor statute, terminates.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–232, div. A, title XI, § 1108(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2007](https://www.govinfo.gov/link/statute/132/2007); amended [Pub. L. 116–92, div. A, title XI, § 1115](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1604](https://www.govinfo.gov/link/statute/133/1604).)*
+
+## Notes
+
+Editorial Notes
+References in Text GS–11, referred to in subsecs. (b)(1), (d)(1), and (h)(2)(C), is contained in the General Schedule which is set out under section 5332 of this title. The date of enactment of this section, referred to in subsecs. (g) and (h)(1), is the date of enactment of Pub. L. 115–232, which was approved Aug. 13, 2018. Section 1106 of the National Defense Authorization Act for Fiscal Year 2017, referred to in subsec. (i), is section 1106 of Pub. L. 114–328, which is set out as a note preceding section 1580 of Title 10, Armed Forces.
+Amendments 2019—Subsec. (d)(1). Pub. L. 116–92 amended par. (1) generally. Prior to amendment, text read as follows: “Except as provided in paragraph (2), the total number of students that the head of an agency may appoint under this section during a fiscal year may not exceed the number equal to 15 percent of the number of students that the agency head appointed during the previous fiscal year to a position in the competitive service at the GS–11 level, or an equivalent level, or below.”

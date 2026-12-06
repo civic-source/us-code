@@ -3,18 +3,18 @@ title: "Section 9553 - Report to Congress"
 usc_title: 15
 usc_section: "9553"
 chapter: 120
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9553"
-generated_at: "2026-11-23T21:25:40.150Z"
+generated_at: "2026-12-06T16:15:58.783Z"
 status: "active"
 ---
 
 # § 9553. Report to Congress
 
-Not later than 1 year after November 15, 2021 , the Under Secretary shall submit to the appropriate congressional committees a report that includes—
+Not later than 1 year after November 15, 2021, the Under Secretary shall submit to the appropriate congressional committees a report that includes—
 
-  - **(1)** a summary of the efforts of the Under Secretary to provide services to minority business enterprises located in States that lack an MBDA Business Center, as of November 15, 2021 , and especially in those States that have significant minority populations; and
-  - **(2)** recommendations for extending the outreach of the Agency to underserved areas.
+- **(1)** a summary of the efforts of the Under Secretary to provide services to minority business enterprises located in States that lack an MBDA Business Center, as of November 15, 2021, and especially in those States that have significant minority populations; and
+- **(2)** recommendations for extending the outreach of the Agency to underserved areas.
 
 ## Source Credit
 

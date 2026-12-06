@@ -3,9 +3,9 @@ title: "Section 1112 - Tax treatment of any gift, devise or bequest to the Commi
 usc_title: 16
 usc_section: "1112"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1112"
-generated_at: "2026-11-23T21:25:51.807Z"
+generated_at: "2026-12-06T16:16:07.425Z"
 status: "active"
 ---
 

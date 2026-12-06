@@ -3,9 +3,9 @@ title: "Section 178d - Research and development program by Secretary of Commerce
 usc_title: 7
 usc_section: "178d"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 178d"
-generated_at: "2026-11-23T21:25:27.923Z"
+generated_at: "2026-12-06T16:15:45.919Z"
 status: "active"
 ---
 
@@ -24,3 +24,8 @@ The Secretary of Commerce is authorized and directed to initiate and carry out r
 ## Source Credit
 
 *([Pub. L. 95–592, § 6](https://www.govinfo.gov/link/plaw/95/public/592), Nov. 4, 1978, [92 Stat. 2531](https://www.govinfo.gov/link/statute/92/2531); [Pub. L. 98–284, § 6](https://www.govinfo.gov/link/plaw/98/public/284), May 16, 1984, [98 Stat. 183](https://www.govinfo.gov/link/statute/98/183).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–284, § 6(1), (2), inserted in provisions preceding cl. (a) reference to the manufacture and commercialization of other critical agricultural materials from native agricultural crops having strategic and industrial importance, and struck out “may be carried out through the Regional Commissions or otherwise and” after “Such research”. Cl. (g). Pub. L. 98–284, § 6(5), added cl. (g).

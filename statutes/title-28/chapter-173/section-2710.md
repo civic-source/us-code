@@ -3,9 +3,9 @@ title: "Section 2710 - Right of attachment"
 usc_title: 28
 usc_section: "2710"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2710"
-generated_at: "2026-11-23T21:26:01.140Z"
+generated_at: "2026-12-06T16:16:16.928Z"
 status: "active"
 ---
 
@@ -19,3 +19,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 86–682, § 9](https://www.govinfo.gov/link/plaw/86/public/682), Sept. 2, 1960, [74 Stat. 706](https://www.govinfo.gov/link/statute/74/706).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was derived from R.S. § 924, which was originally classified to section 737 of former Title 28. Following the general revision and enactment of Title 28 by act June 25, 1948, R.S. § 924 was reclassified to section 837 of Title 39. R.S. § 924 was repealed by section 12(c) of Pub. L. 86–682 (section 1 of which revised and enacted Title 39), and reenacted by section 9 thereof as section 2710 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name References to Post Office Department, Postal Service, Postal Field Service, Field Postal Service, or Departmental Service or Departmental Headquarters of Post Office Department to be considered references to United States Postal Service pursuant to Pub. L. 91–375, § 6(o), Aug. 12, 1970, 84 Stat. 783, set out as a Cross Reference note preceding section 101 of Title 39, Postal Service.
+Effective Date Section effective Sept. 1, 1960, see section 11 of Pub. L. 86–682, 74 Stat. 708.

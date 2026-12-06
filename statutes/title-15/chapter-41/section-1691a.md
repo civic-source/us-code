@@ -3,9 +3,9 @@ title: "Section 1691a - Definitions; rules of construction"
 usc_title: 15
 usc_section: "1691a"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1691a"
-generated_at: "2026-11-23T21:25:39.882Z"
+generated_at: "2026-12-06T16:15:58.485Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–321, title VII, § 702](https://www.govinfo.gov/link/plaw/90/public/321), as added [Pub. L. 93–495, title V, § 503](https://www.govinfo.gov/link/plaw/93/public/495), Oct. 28, 1974, [88 Stat. 1522](https://www.govinfo.gov/link/statute/88/1522); amended [Pub. L. 111–203, title X, § 1085(1)](https://www.govinfo.gov/link/plaw/111/public/203), (2), July 21, 2010, [124 Stat. 2083](https://www.govinfo.gov/link/statute/124/2083).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (c). Pub. L. 111–203, § 1085(2), added subsec. (c) and struck out former subsec. (c) which read as follows: “The term ‘Board’ refers to the Board of Governors of the Federal Reserve System.” Subsec. (g). Pub. L. 111–203, § 1085(1), substituted “Bureau” for “Board”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.

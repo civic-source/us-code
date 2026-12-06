@@ -3,15 +3,15 @@ title: "Section 3813 - Soil surveys"
 usc_title: 16
 usc_section: "3813"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3813"
-generated_at: "2026-11-23T21:25:51.985Z"
+generated_at: "2026-12-06T16:16:07.675Z"
 status: "active"
 ---
 
 # § 3813. Soil surveys
 
-The Secretary shall, as soon as is practicable after December 23, 1985 , complete soil surveys on those private lands that do not have a soil survey suitable for use in determining the land capability class for purposes of this subchapter. In carrying out this section, the Secretary shall, insofar as possible, concentrate on those localities where significant amounts of highly erodible land are being converted to the production of agricultural commodities.
+The Secretary shall, as soon as is practicable after December 23, 1985, complete soil surveys on those private lands that do not have a soil survey suitable for use in determining the land capability class for purposes of this subchapter. In carrying out this section, the Secretary shall, insofar as possible, concentrate on those localities where significant amounts of highly erodible land are being converted to the production of agricultural commodities.
 
 
 ## Source Credit

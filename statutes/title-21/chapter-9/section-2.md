@@ -3,17 +3,17 @@ title: "Section 2 - Activities of the Food and Drug Administration"
 usc_title: 21
 usc_section: "2"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:56.169Z"
+generated_at: "2026-12-06T16:16:11.307Z"
 status: "active"
 ---
 
 # § 379dd–2. Activities of the Food and Drug Administration
 
-- **(a)** The Commissioner shall receive and assess the report submitted to the Commissioner by the Executive Director of the Foundation under section 379dd( l )(2) of this title.
-- **(b)** Beginning with fiscal year 2009, the Commissioner shall submit to Congress an annual report summarizing the incorporation of the information provided by the Foundation in the report described under section 379dd( l )(2) of this title and by other recipients of grants, contracts, memoranda of understanding, or cooperative agreements into regulatory and product review activities of the Food and Drug Administration.
-- **(c)** The provisions of this part and section 360bbb–5 of this title shall have no effect on any grant, contract, memorandum of understanding, or cooperative agreement between the Food and Drug Administration and any other entity entered into before, on, or after September 27, 2007 .
+- **(a)** In general The Commissioner shall receive and assess the report submitted to the Commissioner by the Executive Director of the Foundation under section 379dd(l)(2) of this title.
+- **(b)** Report to Congress Beginning with fiscal year 2009, the Commissioner shall submit to Congress an annual report summarizing the incorporation of the information provided by the Foundation in the report described under section 379dd(l)(2) of this title and by other recipients of grants, contracts, memoranda of understanding, or cooperative agreements into regulatory and product review activities of the Food and Drug Administration.
+- **(c)** Extramural grants The provisions of this part and section 360bbb–5 of this title shall have no effect on any grant, contract, memorandum of understanding, or cooperative agreement between the Food and Drug Administration and any other entity entered into before, on, or after September 27, 2007.
 
 ## Source Credit
 

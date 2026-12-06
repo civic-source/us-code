@@ -3,9 +3,9 @@ title: "Section 390uu - Waiver of sovereign immunity"
 usc_title: 43
 usc_section: "390uu"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 390uu"
-generated_at: "2026-11-23T21:26:19.773Z"
+generated_at: "2026-12-06T16:16:34.895Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Consent is given to join the United States as a necessary party defendant in any
 ## Source Credit
 
 *([Pub. L. 97–293, title II, § 221](https://www.govinfo.gov/link/plaw/97/public/293), Oct. 12, 1982, [96 Stat. 1271](https://www.govinfo.gov/link/statute/96/1271).)*
+
+## Notes
+
+Editorial Notes
+References in Text Federal reclamation law, referred to in text, is defined in section 390aa of this title.

@@ -3,9 +3,9 @@ title: "Section 493 - Use of railroad bridges by other railroad companies"
 usc_title: 33
 usc_section: "493"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 493"
-generated_at: "2026-11-23T21:26:11.309Z"
+generated_at: "2026-12-06T16:16:27.308Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All railroad companies desiring the use of any railroad bridge built in accordan
 ## Source Credit
 
 *(Mar. 23, 1906, ch. 1130, § 3, [34 Stat. 85](https://www.govinfo.gov/link/statute/34/85); [Pub. L. 97–449, § 2(d)(1)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2440](https://www.govinfo.gov/link/statute/96/2440).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1983—Pub. L. 97–449 substituted “Secretary of Transportation” for “Secretary of War”. See Transfer of Functions note below.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions, powers, and duties of Secretary of the Army [formerly War] and other offices and officers of Department of the Army [formerly War] under this section to extent that they relate generally to location and clearances of bridges and causeways in navigable waters of United States transferred to and vested in Secretary of Transportation by Pub. L. 89–670, § 6(g)(6)(B), Oct. 15, 1966, 80 Stat. 941. Pub. L. 97–449 amended this section to reflect transfer made by section 6(g)(6)(B) of Pub. L. 89–670, and repealed section 6(g)(6)(B).

@@ -3,9 +3,9 @@ title: "Section 70 - Obstruction of revenue officers by masters of vessels"
 usc_title: 19
 usc_section: "70"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 70"
-generated_at: "2026-11-23T21:25:42.685Z"
+generated_at: "2026-12-06T16:16:01.443Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If the master of any vessel shall obstruct or hinder, or shall intentionally cau
 ## Source Credit
 
 *(R.S. § 3068; Aug. 5, 1935, ch. 438, title III, § 307, [49 Stat. 528](https://www.govinfo.gov/link/statute/49/528).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 3068 derived from act Mar. 2, 1799, ch. 22, § 71, 1 Stat. 678.
+Amendments 1935—Act Aug. 5, 1935, inserted reference to navigation laws, and increased penalty from $500 and $50 to $2,000 and $500, respectively.

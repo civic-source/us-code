@@ -3,9 +3,9 @@ title: "Section 75a - Definitions"
 usc_title: 20
 usc_section: "75a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 75a"
-generated_at: "2026-11-23T21:25:46.917Z"
+generated_at: "2026-12-06T16:16:03.342Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ For the purposes of this subchapter—
 ## Source Credit
 
 *([Pub. L. 87–443, § 2](https://www.govinfo.gov/link/plaw/87/public/443), Apr. 27, 1962, [76 Stat. 62](https://www.govinfo.gov/link/statute/76/62); [Pub. L. 94–209](https://www.govinfo.gov/link/plaw/94/public/209), Feb. 5, 1976, [90 Stat. 30](https://www.govinfo.gov/link/statute/90/30).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Subsec. (e). Pub. L. 94–209 substituted “includes portraits and reproductions thereof made by any means or process, whether invented or developed heretofore or hereafter” for “for purposes of this subchapter shall mean painted or sculptured likenesses”.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 87–443, § 1, Apr. 27, 1962, 76 Stat. 62, provided: “That this Act [enacting this subchapter] may be cited as the ‘National Portrait Gallery Act’.”

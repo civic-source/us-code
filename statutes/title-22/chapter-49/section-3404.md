@@ -3,9 +3,9 @@ title: "Section 3404 - Transfer of facilities of United States Sinai Field Missi
 usc_title: 22
 usc_section: "3404"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3404"
-generated_at: "2026-11-23T21:25:58.587Z"
+generated_at: "2026-12-06T16:16:14.148Z"
 status: "active"
 ---
 

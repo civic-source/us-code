@@ -3,9 +3,9 @@ title: "Section 3481 - Gifts and bequests"
 usc_title: 20
 usc_section: "3481"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3481"
-generated_at: "2026-11-23T21:25:47.414Z"
+generated_at: "2026-12-06T16:16:03.755Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary is authorized to accept, hold, administer, and utilize gifts, bequ
 ## Source Credit
 
 *([Pub. L. 96–88, title IV, § 421](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 687](https://www.govinfo.gov/link/statute/93/687); [Pub. L. 103–382, title II, § 271(d)(2)](https://www.govinfo.gov/link/plaw/103/public/382), Oct. 20, 1994, [108 Stat. 3930](https://www.govinfo.gov/link/statute/108/3930).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–382 inserted “and to accept donations of services,” after “personal,”.

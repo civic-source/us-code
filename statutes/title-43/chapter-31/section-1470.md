@@ -3,9 +3,9 @@ title: "Section 1470 - Appropriations; availability for certain administrative e
 usc_title: 43
 usc_section: "1470"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1470"
-generated_at: "2026-11-23T21:26:19.839Z"
+generated_at: "2026-12-06T16:16:34.993Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Appropriations for field work of the Department of the Interior shall be availab
 ## Source Credit
 
 *(June 25, 1946, ch. 472, § 1, [60 Stat. 306](https://www.govinfo.gov/link/statute/60/306).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 692 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877.

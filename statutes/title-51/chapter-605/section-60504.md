@@ -3,9 +3,9 @@ title: "Section 60504 - Tornadoes and other severe storms"
 usc_title: 51
 usc_section: "60504"
 chapter: 605
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 60504"
-generated_at: "2026-11-23T21:26:42.560Z"
+generated_at: "2026-12-06T16:16:55.169Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator shall ensure that the Administration gives high priority to th
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60504 | 42 U.S.C. 17714 . | Pub. L. 110–422, title II, § 208 , Oct. 15, 2008 , 122 Stat. 4786 . |
+| 60504 | 42 U.S.C. 17714. | Pub. L. 110–422, title II, § 208, Oct. 15, 2008, 122 Stat. 4786. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 15, 2008
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3425](https://www.govinfo.gov/link/statute/124/3425).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60504 42 U.S.C. 17714. Pub. L. 110–422, title II, § 208, Oct. 15, 2008, 122 Stat. 4786.

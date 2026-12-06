@@ -3,9 +3,9 @@ title: "Section 1463 - Mailing indecent matter on wrappers or envelopes"
 usc_title: 18
 usc_section: "1463"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1463"
-generated_at: "2026-11-23T21:25:44.067Z"
+generated_at: "2026-12-06T16:16:04.791Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All matter otherwise mailable by law, upon the envelope or outside cover or wrap
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 769](https://www.govinfo.gov/link/statute/62/769); [Pub. L. 91–375, § 6(j)(13)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 778](https://www.govinfo.gov/link/statute/84/778); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed. § 335 (Mar. 4, 1909, ch. 321, § 212, 35 Stat. 1129). Said section 335 of title 18, U.S.C., 1940 ed., was incorporated in this section and section 1718 of this title. Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in last par. 1970—Pub. L. 91–375 substituted “Postal Service” for “Postmaster General”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.

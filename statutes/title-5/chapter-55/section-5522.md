@@ -3,9 +3,9 @@ title: "Section 5522 - Advance payments; rates; amounts recoverable"
 usc_title: 5
 usc_section: "5522"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5522"
-generated_at: "2026-11-23T21:25:23.270Z"
+generated_at: "2026-12-06T16:15:41.173Z"
 status: "active"
 ---
 
@@ -19,9 +19,12 @@ status: "active"
   - **(1)** setoff against accrued pay, amount of retirement credit, or other amount due to the employee from the Government of the United States or the government of the District of Columbia; and
   - **(2)** such other method as is provided by law.
 
+  The head of the agency concerned may waive in whole or in part a right of recovery of an advance of funds under subsection (a) of this section, if it is shown that the recovery would be against equity and good conscience or against the public interest.
+
+
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 3072 . | Sept. 26, 1961 , Pub. L. 87–304, § 2 , 75 Stat. 662 . |
+|  | 5 U.S.C. 3072. | Sept. 26, 1961, Pub. L. 87–304, § 2, 75 Stat. 662. |
 
 
 Historical and Revision Notes
@@ -37,3 +40,11 @@ Pub. L. 87–304, § 2
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 480](https://www.govinfo.gov/link/statute/80/480); [Pub. L. 96–465, title II](https://www.govinfo.gov/link/plaw/96/public/465) § 2303(a), (b), Oct. 17, 1980, [94 Stat. 2164](https://www.govinfo.gov/link/statute/94/2164), 2165.)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 3072. Sept. 26, 1961, Pub. L. 87–304, § 2, 75 Stat. 662. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1980—Subsec. (a). Pub. L. 96–465, § 2303(a), substituted “departure” for “evacuation”, substituted “is officially authorized or ordered” for “is ordered for military or other reasons which create imminent danger to the life or lives of the employee or of his dependents or immediate family”, and added pars. (1) and (2). Subsec. (b). Pub. L. 96–465, § 2303(b), substituted “departure” for “evacuation” after “issuance of the”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–465 effective Feb. 15, 1981, except as otherwise provided, see section 2403 of Pub. L. 96–465, set out as an Effective Date note under section 3901 of Title 22, Foreign Relations and Intercourse.

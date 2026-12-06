@@ -3,9 +3,9 @@ title: "Section 1507 - Additional Assistant Secretary; appointment; compensation
 usc_title: 15
 usc_section: "1507"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1507"
-generated_at: "2026-11-23T21:25:39.825Z"
+generated_at: "2026-12-06T16:15:58.419Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There shall be in the Department of Commerce, in addition to the Assistant Secre
 ## Source Credit
 
 *([Pub. L. 87–405](https://www.govinfo.gov/link/plaw/87/public/405), Feb. 16, 1962, [76 Stat. 9](https://www.govinfo.gov/link/statute/76/9).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 592a–4 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 378.

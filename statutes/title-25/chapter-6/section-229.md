@@ -3,9 +3,9 @@ title: "Section 229 - Injuries to property by Indians"
 usc_title: 25
 usc_section: "229"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 229"
-generated_at: "2026-11-23T21:25:54.550Z"
+generated_at: "2026-12-06T16:16:10.001Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ If any Indian, belonging to any tribe in amity with the United States, shall, wi
 ## Source Credit
 
 *(R.S. § 2156.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2156 derived from acts June 30, 1834, ch. 161, § 17, 4 Stat. 731; Feb. 28, 1859, ch. 66, § 8, 11 Stat. 401.
+Statutory Notes and Related Subsidiaries
+Indian Agents The services of Indian agents have been dispensed with. See note set out under section 64 of this title.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

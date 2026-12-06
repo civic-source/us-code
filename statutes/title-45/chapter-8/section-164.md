@@ -1,13 +1,17 @@
 ---
-title: "Section 164 - Repealed. Oct. 10, 1940, ch. 851, § 4 , 54 Stat. 1111"
+title: "Section 164 - Repealed. Oct. 10, 1940, ch. 851, § 4, 54 Stat. 1111"
 usc_title: 45
 usc_section: "164"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 164"
-generated_at: "2026-11-23T21:26:19.187Z"
+generated_at: "2026-12-06T16:16:35.329Z"
 status: "repealed"
 ---
 
-# § 164. Repealed. Oct. 10, 1940, ch. 851, § 4 , 54 Stat. 1111
+# § 164. Repealed. Oct. 10, 1940, ch. 851, § 4, 54 Stat. 1111
 
+
+## Notes
+
+Section, act Feb. 11, 1927, ch. 104, § 1, 44 Stat. 1072, related to advertisements for proposals for purchases or services rendered for Board of Mediation, including arbitration boards.

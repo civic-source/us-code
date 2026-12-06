@@ -3,9 +3,9 @@ title: "Section 1101 - Definitions"
 usc_title: 16
 usc_section: "1101"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1101"
-generated_at: "2026-11-23T21:25:51.807Z"
+generated_at: "2026-12-06T16:16:07.422Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ For the purposes of this chapter:
 ## Source Credit
 
 *([Pub. L. 88–363, § 2](https://www.govinfo.gov/link/plaw/88/public/363), July 7, 1964, [78 Stat. 299](https://www.govinfo.gov/link/statute/78/299).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 88–363, § 1, July 7, 1964, 78 Stat. 299, provided: “That this Act [enacting this chapter] may be cited as the ‘Roosevelt Campobello International Park Act’.”

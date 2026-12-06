@@ -3,9 +3,9 @@ title: "Section 2801 - Congressional findings and purposes"
 usc_title: 19
 usc_section: "2801"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2801"
-generated_at: "2026-11-23T21:25:42.830Z"
+generated_at: "2026-12-06T16:16:01.714Z"
 status: "active"
 ---
 
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–573, title IX, § 902](https://www.govinfo.gov/link/plaw/98/public/573), Oct. 30, 1984, [98 Stat. 3047](https://www.govinfo.gov/link/statute/98/3047).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 98–573, title IX, § 901, Oct. 30, 1984, 98 Stat. 3047, provided that: “This title [enacting this chapter] may be cited as the ‘Wine Equity and Export Expansion Act of 1984’.”

@@ -3,9 +3,9 @@ title: "Section 2567 - Limitation of damages; marking and notice"
 usc_title: 7
 usc_section: "2567"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2567"
-generated_at: "2026-11-23T21:25:28.300Z"
+generated_at: "2026-12-06T16:15:46.354Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Owners may give notice to the public by physically associating with or affixing 
 ## Source Credit
 
 *([Pub. L. 91–577, title III, § 127](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1557](https://www.govinfo.gov/link/statute/84/1557); [Pub. L. 96–574, § 19(b)](https://www.govinfo.gov/link/plaw/96/public/574), Dec. 22, 1980, [94 Stat. 3351](https://www.govinfo.gov/link/statute/94/3351); [Pub. L. 103–349, § 11](https://www.govinfo.gov/link/plaw/103/public/349), Oct. 6, 1994, [108 Stat. 3142](https://www.govinfo.gov/link/statute/108/3142).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–349 in first sentence struck out “novel” before “variety or” and before “variety, a”, and in second sentence struck out “novel” before “variety is distributed”. 1980—Pub. L. 96–574 substituted “either the words ‘Unauthorized Propagation Prohibited’ or the words ‘Unauthorized Seed Multiplication Prohibited’ ” for “the words ‘Propagation Prohibited’ ”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

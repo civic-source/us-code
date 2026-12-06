@@ -3,9 +3,9 @@ title: "Section 1519 - Lethal binary chemical munitions"
 usc_title: 50
 usc_section: "1519"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1519"
-generated_at: "2026-11-23T21:26:38.912Z"
+generated_at: "2026-12-06T16:16:50.735Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–106, title VIII, § 818](https://www.govinfo.gov/link/plaw/94/public/106), Oct. 7, 1975, [89 Stat. 544](https://www.govinfo.gov/link/statute/89/544).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 94–106, Oct. 7, 1975, 89 Stat. 531, known as the Department of Defense Appropriation Authorization Act, 1976. Provisions authorizing the appropriation of funds are not classified to the Code. For complete classification of this Act to the Code, see Tables.
+Codification Section was not enacted as part of Pub. L. 91–121, title IV, § 409, Nov. 19, 1969, 83 Stat. 209, which comprises this chapter.

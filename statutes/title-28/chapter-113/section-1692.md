@@ -3,9 +3,9 @@ title: "Section 1692 - Process and orders affecting property in different distri
 usc_title: 28
 usc_section: "1692"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1692"
-generated_at: "2026-11-23T21:26:01.100Z"
+generated_at: "2026-12-06T16:16:16.863Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In proceedings in a district court where a receiver is appointed for property, r
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 945](https://www.govinfo.gov/link/statute/62/945).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 117 (Mar. 3, 1911, ch. 231, § 56, 36 Stat. 1102). Provisions of section 117 of title 28, U.S.C., 1940 ed., as to jurisdiction and control of a receiver of property in several districts are the basis of section 754 of this title. For explanation of revision of section 117 of title 28, U.S.C., 1940 ed., and its extension to include property, not only in the same judicial circuit, but in any judicial circuit. (See reviser’s note under section 754 of this title.) Changes were made in phraseology.

@@ -3,15 +3,15 @@ title: "Section 3403 - Matter for blind and other handicapped persons"
 usc_title: 39
 usc_section: "3403"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3403"
-generated_at: "2026-11-23T21:26:12.786Z"
+generated_at: "2026-12-06T16:16:28.926Z"
 status: "active"
 ---
 
 # § 3403. Matter for blind and other handicapped persons
 
-- **(a)** The matter described in subsection (b) of this section (other than matter mailed under section 3404 of this title ) may be mailed free of postage, if—
+- **(a)** The matter described in subsection (b) of this section (other than matter mailed under section 3404 of this title) may be mailed free of postage, if—
   - **(1)** the matter is for the use of the blind or other persons who cannot use or read conventionally printed material because of a physical impairment and who are certified by competent authority as unable to read normal reading material in accordance with the provisions of sections 135a and 135b of title 2;
   - **(2)** no charge, or rental, subscription, or other fee, is required for such matter or a charge, or rental, subscription, or other fee is required for such matter not in excess of the cost thereof;
   - **(3)** the matter may be opened by the Postal Service for inspection; and
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 757](https://www.govinfo.gov/link/statute/84/757).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

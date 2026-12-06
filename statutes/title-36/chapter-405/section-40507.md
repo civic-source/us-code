@@ -3,9 +3,9 @@ title: "Section 40507 - Principal office"
 usc_title: 36
 usc_section: "40507"
 chapter: 405
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 40507"
-generated_at: "2026-11-23T21:26:13.567Z"
+generated_at: "2026-12-06T16:16:29.964Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The principal office of the corporation shall be in the District of Columbia or 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 40507 | 36:795(a). | Aug. 14, 1958 , Pub. L. 85–642, § 5(a) , 72 Stat. 598 . |
+| 40507 | 36:795(a). | Aug. 14, 1958, Pub. L. 85–642, § 5(a), 72 Stat. 598. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 85–642, § 5(a)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1334](https://www.govinfo.gov/link/statute/112/1334).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 40507 36:795(a). Aug. 14, 1958, Pub. L. 85–642, § 5(a), 72 Stat. 598. The word “various” is omitted as unnecessary. The word “States” is added for clarity and consistency in the revised title.

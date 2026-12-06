@@ -3,9 +3,9 @@ title: "Section 605a - Contracting parity"
 usc_title: 2
 usc_section: "605a"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 605a"
-generated_at: "2026-11-23T21:25:21.167Z"
+generated_at: "2026-12-06T16:15:39.514Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In fiscal year 2018 and thereafter, for all contracts for goods and services to 
 ## Source Credit
 
 *([Pub. L. 115–141, div. I, title I, § 130](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 779](https://www.govinfo.gov/link/statute/132/779).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the appropriation act cited as the credit to this section, and not as part of title II of the Congressional Budget and Impoundment Control Act of 1974 which comprises this chapter.

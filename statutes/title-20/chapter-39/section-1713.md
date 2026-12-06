@@ -3,9 +3,9 @@ title: "Section 1713 - Priority of remedies"
 usc_title: 20
 usc_section: "1713"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1713"
-generated_at: "2026-11-23T21:25:47.361Z"
+generated_at: "2026-12-06T16:16:03.702Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ In formulating a remedy for a denial of equal educational opportunity or a denia
 - **(a)** assigning students to the schools closest to their places of residence which provide the appropriate grade level and type of education for such students, taking into account school capacities and natural physical barriers;
 - **(b)** assigning students to the schools closest to their places of residence which provide the appropriate grade level and type of education for such students, taking into account only school capacities;
 - **(c)** permitting students to transfer from a school in which a majority of the students are of their race, color, or national origin to a school in which a minority of the students are of their race, color, or national origin;
-- **(d)** the creation or revision of attendance zones or grade structures without requiring transportation beyond that described in section 1714 of this title ;
+- **(d)** the creation or revision of attendance zones or grade structures without requiring transportation beyond that described in section 1714 of this title;
 - **(e)** the construction of new schools or the closing of inferior schools;
 - **(f)** the construction or establishment of magnet schools; or
 - **(g)** the development and implementation of any other plan which is educationally sound and administratively feasible, subject to the provisions of sections 1714 and 1715 of this title.
@@ -24,3 +24,8 @@ In formulating a remedy for a denial of equal educational opportunity or a denia
 ## Source Credit
 
 *([Pub. L. 93–380, title II, § 214](https://www.govinfo.gov/link/plaw/93/public/380), Aug. 21, 1974, [88 Stat. 517](https://www.govinfo.gov/link/statute/88/517).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on and after sixtieth day after Aug. 21, 1974, see section 2(c) of Pub. L. 93–380, set out as a note under section 1221–1 of this title.

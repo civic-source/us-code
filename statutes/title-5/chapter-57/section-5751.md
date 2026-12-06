@@ -3,9 +3,9 @@ title: "Section 5751 - Travel expenses of witnesses"
 usc_title: 5
 usc_section: "5751"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5751"
-generated_at: "2026-11-23T21:25:23.300Z"
+generated_at: "2026-12-06T16:15:41.222Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 91–563, § 4(a)](https://www.govinfo.gov/link/plaw/91/public/563), Dec. 19, 1970, [84 Stat. 1477](https://www.govinfo.gov/link/statute/84/1477); amended [Pub. L. 104–186, title II, § 215(9)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1746](https://www.govinfo.gov/link/statute/110/1746).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer” for “Clerk” in subsecs. (a) and (b).

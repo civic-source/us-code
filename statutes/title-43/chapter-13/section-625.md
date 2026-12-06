@@ -3,9 +3,9 @@ title: "Section 625 - Release of unentered land from lien on noncompletion of ir
 usc_title: 43
 usc_section: "625"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 625"
-generated_at: "2026-11-23T21:26:19.804Z"
+generated_at: "2026-12-06T16:16:34.941Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior may, upon the expiration of ten years from the dat
 ## Source Credit
 
 *(Aug. 11, 1916, ch. 319, § 3, [39 Stat. 508](https://www.govinfo.gov/link/statute/39/508).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the first proviso in section 3 of act Aug. 11, 1916. The remainder of section 3 is classified to section 623 of this title.

@@ -3,16 +3,16 @@ title: "Section 7201 - Short title and purpose"
 usc_title: 7
 usc_section: "7201"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7201"
-generated_at: "2026-11-23T21:25:28.416Z"
+generated_at: "2026-12-06T16:15:46.520Z"
 status: "active"
 ---
 
 # § 7201. Short title and purpose
 
-- **(a)** This chapter may be cited as the “Agricultural Market Transition Act”.
-- **(b)** It is the purpose of this chapter—
+- **(a)** Short title This chapter may be cited as the “Agricultural Market Transition Act”.
+- **(b)** Purpose It is the purpose of this chapter—
   - **(1)** to authorize the use of binding production flexibility contracts between the United States and agricultural producers to support farming certainty and flexibility while ensuring continued compliance with farm conservation and wetland protection requirements;
   - **(2)** to make nonrecourse marketing assistance loans and loan deficiency payments available for certain crops;
   - **(3)** to improve the operation of farm programs for milk, peanuts, and sugar; and
@@ -21,3 +21,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 104–127, title I, § 101](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 896](https://www.govinfo.gov/link/statute/110/896).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title I of Pub. L. 104–127, Apr. 4, 1996, 110 Stat. 896, which enacted this chapter and section 6933 of this title, amended sections 1308, 1308–1, 1308–3, 1358–1, 1358b, 1358c, 1359a, 1373, 1441, 1445j, 1508, 1516, 4504, 6401, 6402, 6413, 6414, and 6932 of this title and sections 713a–14, 714b, 714i, and 714k of Title 15, Commerce and Trade, repealed sections 1426, 1433f, 1441–2, 1444–2, 1444f, 1445b–3a, 1445c–3, 1445h, 1446e to 1446h, and 1519 of this title, enacted provisions set out as notes under sections 1373, 1446e, 1446e–1, and 1508 of this title, and repealed provisions set out as a note under section 1421 of this title. For complete classification of title I to the Code, see Tables.
+Statutory Notes and Related Subsidiaries
+Short Title of 1998 Amendment Pub. L. 105–228, § 1, Aug. 12, 1998, 112 Stat. 1516, provided that: “This Act [amending section 7212 of this title] may be cited as the ‘Emergency Farm Financial Relief Act’.”
+Short Title Pub. L. 104–127, § 1(a), Apr. 4, 1996, 110 Stat. 888, provided that: “This Act [see Tables for classification] may be cited as the ‘Federal Agriculture Improvement and Reform Act of 1996’.”
+Severability Pub. L. 104–127, title IX, § 928, Apr. 4, 1996, 110 Stat. 1197, provided that: “If any provision of this Act [see Short Title note above] or the application thereof to any person or circumstance is held invalid, the invalidity shall not affect other provisions or applications of this Act that can be given effect without regard to the invalid provision or application, and to this end the provisions of this Act are severable.”

@@ -3,17 +3,26 @@ title: "Section 6510 - Materials, supplies, and fuel payments from Senate contin
 usc_title: 2
 usc_section: "6510"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6510"
-generated_at: "2026-11-23T21:25:21.356Z"
+generated_at: "2026-12-06T16:15:39.704Z"
 status: "active"
 ---
 
 # § 6510. Materials, supplies, and fuel payments from Senate contingent fund
 
-Payments from the contingent fund of the Senate for materials and supplies (including fuel) purchased on and after July 8, 1935 , through the Administrator of General Services shall be made by check upon vouchers approved by the Committee on Rules and Administration of the Senate.
+Payments from the contingent fund of the Senate for materials and supplies (including fuel) purchased on and after July 8, 1935, through the Administrator of General Services shall be made by check upon vouchers approved by the Committee on Rules and Administration of the Senate.
 
 
 ## Source Credit
 
 *(July 8, 1935, ch. 374, [49 Stat. 463](https://www.govinfo.gov/link/statute/49/463); Aug. 2, 1946, ch. 753, title I, § 102, [60 Stat. 814](https://www.govinfo.gov/link/statute/60/814); June 30, 1949, ch. 288, title I, § 102(a), [63 Stat. 380](https://www.govinfo.gov/link/statute/63/380).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 68a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1946—Act Aug. 2, 1946, substituted “Committee on Rules and Administration” for “Committee to Audit and Control Contingent Expenses”.
+Statutory Notes and Related Subsidiaries
+Change of Name Effective Jan. 1, 1947, Procurement Division of Treasury Department changed to Bureau of Federal Supply by former regulation § 5.7 of subpart A of Part 5 of Title 41, Public Contracts, 11 F.R. 13638, issued by Secretary of the Treasury. Bureau of Federal Supply and its functions and duties transferred to Administrator of General Services by act June 30, 1949.
+Effective Date of 1946 Amendment Act Aug. 2, 1946, ch. 753, title I, § 142, 60 Stat. 834, provided that the amendment made by that act is effective Jan. 2, 1947.

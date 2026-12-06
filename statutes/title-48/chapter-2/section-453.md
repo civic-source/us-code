@@ -3,11 +3,16 @@ title: "Section 453 - Transferred"
 usc_title: 48
 usc_section: "453"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 453"
-generated_at: "2026-11-23T21:26:37.967Z"
+generated_at: "2026-12-06T16:16:48.518Z"
 status: "transferred"
 ---
 
 # § 453. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act May 28, 1908, ch. 211, § 2, 35 Stat. 424, which related to preference right of United States to purchase of coal for Army and Navy, was transferred to section 193a of Title 30, Mineral Lands and Mining.

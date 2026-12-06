@@ -3,9 +3,9 @@ title: "Section 803 - Art. 3. Jurisdiction to try certain personnel"
 usc_title: 10
 usc_section: "803"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 803"
-generated_at: "2026-11-23T21:25:32.324Z"
+generated_at: "2026-12-06T16:15:50.588Z"
 status: "active"
 ---
 
@@ -18,7 +18,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 803(a) 803(b) 803(c) | 50:553(a). 50:553(b). 50:553(c). | May 5, 1950, ch. 169, § 1 (Art. 3), 64 Stat. 109 . |
+| 803(a) 803(b) 803(c) | 50:553(a). 50:553(b). 50:553(c). | May 5, 1950, ch. 169, § 1 (Art. 3), 64 Stat. 109. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,13 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 38; [Pub. L. 99–661, div. A, title VIII, § 804(b)](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 3907](https://www.govinfo.gov/link/statute/100/3907); [Pub. L. 102–484, div. A, title X, § 1063](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2505](https://www.govinfo.gov/link/statute/106/2505); [Pub. L. 118–31, div. A, title XVII, § 1722(f)(2)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 671](https://www.govinfo.gov/link/statute/137/671).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 803(a) 803(b) 803(c) 50:553(a). 50:553(b). 50:553(c). May 5, 1950, ch. 169, § 1 (Art. 3), 64 Stat. 109. In subsection (a), the words “the provisions of” are omitted as surplusage. The words “no * * * may” are substituted for the words “any * * * shall not”. The word “for” is substituted for the word “of” before the words “five years”. The words “of a State, a Territory, or” are substituted for the words “any State or Territory thereof or of”. The word “court-martial” is substituted for the word “courts-martial”. In subsection (b), the words “Each person” are substituted for the words “All persons”. The words “who is later” are substituted for the word “subsequently”. The words “his discharge is” are substituted for the words “said discharge shall * * * be”. The words “the provisions of” are omitted as surplusage. The word “is” is substituted for the words “shall * * * be”. The words “he is” are substituted for the words “they shall be”. The word “before” is substituted for the words “prior to”. In subsection (c), the words “No * * * may” are substituted for the words “Any * * * shall not”. The word “later” is substituted for the word “subsequent”.
+Editorial Notes
+Codification Another section 1722(f) of Pub. L. 118–31 amended section 973 of this title.
+Amendments 2023—Subsec. (d). Pub. L. 118–31 inserted “or the Space Force” after “reserve component”. 1992—Subsec. (a). Pub. L. 102–484 amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “Subject to section 843 of this title (article 43), no person charged with having committed, while in a status in which he was subject to this chapter, an offense against this chapter, punishable by confinement for five years or more and for which the person cannot be tried in the courts of the United States or of a State, a Territory, or the District of Columbia, may be relieved from amenability to trial by court-martial by reason of the termination of that status.” 1986—Subsec. (d). Pub. L. 99–661 added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Pub. L. 102–484, div. A, title X, § 1067, Oct. 23, 1992, 106 Stat. 2506, provided that: “The amendments made by sections 1063, 1064, 1065, and 1066 [amending this section and sections 857, 863, 911, 918, and 920 of this title] shall take effect on the date of the enactment of this Act [Oct. 23, 1992] and shall apply with respect to offenses committed on or after that date.”
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–661 applicable to offenses committed on or after the earlier of (1) the last day of the 120-day period beginning on Nov. 14, 1986; or (2) the date specified in an Executive order, see sections 804(e) and 808 of Pub. L. 99–661, set out as notes under section 802 of this title.

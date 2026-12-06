@@ -3,9 +3,9 @@ title: "Section 773b - Acceptance or rejection of Commission recommendations"
 usc_title: 16
 usc_section: "773b"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 773b"
-generated_at: "2026-11-23T21:25:51.749Z"
+generated_at: "2026-12-06T16:16:07.337Z"
 status: "active"
 ---
 

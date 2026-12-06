@@ -3,15 +3,15 @@ title: "Section 8550 - Improvements to Cooperative Observer Program of National 
 usc_title: 15
 usc_section: "8550"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8550"
-generated_at: "2026-11-23T21:25:40.090Z"
+generated_at: "2026-12-06T16:15:58.737Z"
 status: "active"
 ---
 
 # § 8550. Improvements to Cooperative Observer Program of National Weather Service
 
-- **(a)** The Under Secretary of Commerce for Oceans and Atmosphere, acting through the National Weather Service, shall improve the Cooperative Observer Program by—
+- **(a)** In general The Under Secretary of Commerce for Oceans and Atmosphere, acting through the National Weather Service, shall improve the Cooperative Observer Program by—
   - **(1)** providing support to—
     - **(A)** State-coordinated programs relating to the Program; and
     - **(B)** States and regions where observations provided through the Program are scarce;
@@ -20,9 +20,14 @@ status: "active"
   - **(4)** prioritizing the recruitment of new volunteers for the Program;
   - **(5)** ensuring that opportunities exist for automated reporting to lessen the burden on volunteers to collect and report data by hand; and
   - **(6)** ensuring that integrated reporting is available for qualitative observations that cannot be automated, such as drought conditions, snow observations, and hazardous weather events, to ensure that volunteers in the Program can report and upload observations quickly and easily.
-- **(b)** Not less frequently than every 180 days, the National Weather Service shall coordinate with State and regional offices with respect to the status of Cooperative Observer Program stations.
-- **(c)** The National Weather Service shall coordinate with other Federal agencies, including the Forest Service, the Department of Agriculture, and the United States Geological Survey, to leverage opportunities to grow the Cooperative Observer Program network and to more effectively use existing infrastructure, weather stations, and staff of the Program.
+- **(b)** Coordination with States and regions Not less frequently than every 180 days, the National Weather Service shall coordinate with State and regional offices with respect to the status of Cooperative Observer Program stations.
+- **(c)** Coordination with Federal agencies The National Weather Service shall coordinate with other Federal agencies, including the Forest Service, the Department of Agriculture, and the United States Geological Survey, to leverage opportunities to grow the Cooperative Observer Program network and to more effectively use existing infrastructure, weather stations, and staff of the Program.
 
 ## Source Credit
 
 *([Pub. L. 115–423, § 8](https://www.govinfo.gov/link/plaw/115/public/423), Jan. 7, 2019, [132 Stat. 5461](https://www.govinfo.gov/link/statute/132/5461).)*
+
+## Notes
+
+Editorial Notes
+Codification This section was enacted as part of the National Integrated Drought Information System Reauthorization Act of 2018, and not as part of the Weather Research and Forecasting Innovation Act of 2017 which comprises this chapter.

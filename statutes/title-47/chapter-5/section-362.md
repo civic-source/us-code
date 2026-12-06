@@ -3,9 +3,9 @@ title: "Section 362 - Forfeitures; recovery"
 usc_title: 47
 usc_section: "362"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 362"
-generated_at: "2026-11-23T21:26:36.012Z"
+generated_at: "2026-12-06T16:16:48.129Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ The following forfeitures shall apply to this part, in addition to the penalties
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 364, formerly § 362, as added May 20, 1937, ch. 229, § 10(b), [50 Stat. 196](https://www.govinfo.gov/link/statute/50/196); renumbered § 364, Aug. 13, 1954, ch. 729, § 2(a)(1), [68 Stat. 706](https://www.govinfo.gov/link/statute/68/706); amended [Pub. L. 101–239, title III, § 3002(g)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2131](https://www.govinfo.gov/link/statute/103/2131).)*
+
+## Notes
+
+Editorial Notes
+References in Text This part, referred to in text, commences with section 351 of this title. This chapter, referred to in subsec. (b), was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Amendments 1989—Subsec. (a). Pub. L. 101–239, § 3002(g)(1), substituted “$5,000” for “$500”. Subsec. (b). Pub. L. 101–239, § 3002(g)(2), substituted “$1,000” for “$100”.
+Effective Date Section effective May 20, 1937, see section 16 of act May 20, 1937, set out as a note under section 351 of this title.

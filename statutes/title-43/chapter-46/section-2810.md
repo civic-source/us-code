@@ -3,9 +3,9 @@ title: "Section 2810 - Savings provision"
 usc_title: 43
 usc_section: "2810"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2810"
-generated_at: "2026-11-23T21:26:19.901Z"
+generated_at: "2026-12-06T16:16:35.080Z"
 status: "active"
 ---
 

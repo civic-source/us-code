@@ -3,15 +3,15 @@ title: "Section 876 - Fees for notarial acts; prima facie evidence of authority"
 usc_title: 33
 usc_section: "876"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 876"
-generated_at: "2026-11-23T21:26:11.343Z"
+generated_at: "2026-12-06T16:16:27.368Z"
 status: "active"
 ---
 
 # § 876. Fees for notarial acts; prima facie evidence of authority
 
-No fee of any kind shall be paid to any officer for the performance of any notarial act authorized by section 875 of this title . The signature without seal together with indication of grade of any officer performing any notarial act shall be prima facie evidence of his authority.
+No fee of any kind shall be paid to any officer for the performance of any notarial act authorized by section 875 of this title. The signature without seal together with indication of grade of any officer performing any notarial act shall be prima facie evidence of his authority.
 
 
 ## Source Credit

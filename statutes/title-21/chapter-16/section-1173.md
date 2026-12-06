@@ -3,11 +3,16 @@ title: "Section 1173 - Transferred and Omitted"
 usc_title: 21
 usc_section: "1173"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1173"
-generated_at: "2026-11-23T21:25:56.273Z"
+generated_at: "2026-12-06T16:16:11.408Z"
 status: "omitted"
 ---
 
 # § 1173. Transferred and Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 92–255, title IV, § 406, Mar. 21, 1972, 86 Stat. 78; Pub. L. 97–35, title IX, § 968(a), Aug. 13, 1981, 95 Stat. 595, established additional drug abuse prevention functions of the Secretary of Health and Human Services. Subsec. (a) was redesignated as section 503(e) of the Public Health Service Act by Pub. L. 98–24, § 2(b)(5), Apr. 26, 1983, 97 Stat. 177, and was classified to former section 290aa–2(e) of Title 42, The Public Health and Welfare, prior to repeal by Pub. L. 102–321, title I, § 101(b), July 10, 1992, 106 Stat. 331. Subsec. (b), which directed that the Secretary carry out his functions under subsec. (a) of this section through the National Institute on Drug Abuse, was omitted.

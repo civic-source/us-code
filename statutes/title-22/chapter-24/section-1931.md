@@ -1,13 +1,17 @@
 ---
-title: "Section 1931 - Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460"
+title: "Section 1931 - Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460"
 usc_title: 22
 usc_section: "1931"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1931"
-generated_at: "2026-11-23T21:25:58.418Z"
+generated_at: "2026-12-06T16:16:13.827Z"
 status: "repealed"
 ---
 
-# § 1931. Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460
+# § 1931. Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460
 
+
+## Notes
+
+Section, acts Aug. 26, 1954, ch. 937, ch. II, § 411, 68 Stat. 846; July 8, 1955, ch. 301, § 8(i), 69 Stat. 287; July 18, 1956, ch. 627, § 8(i), 70 Stat. 558; Aug. 14, 1957, Pub. L. 85–141, § 8(k), 71 Stat. 362; June 30, 1958, Pub. L. 85–477, ch. II, § 205(i), ch. V, § 501(15), 72 Stat. 267, 271; July 24, 1959, Pub. L. 86–108, ch. II, § 205(k), 73 Stat. 250; May 14, 1960, Pub. L. 86–472, ch. II, § 204(j), ch. V, § 501(b), 74 Stat. 137, 140, related to payment of administrative and other expenses. See sections 2396(b), (f) and 2397 of this title.

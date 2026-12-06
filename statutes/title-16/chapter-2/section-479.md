@@ -3,9 +3,9 @@ title: "Section 479 - Sites for schools and churches"
 usc_title: 16
 usc_section: "479"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 479"
-generated_at: "2026-11-23T21:25:51.646Z"
+generated_at: "2026-12-06T16:16:07.184Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The settlers residing within the exterior boundaries of national forests, or in 
 ## Source Credit
 
 *(June 4, 1897, ch. 2, § 1, [30 Stat. 36](https://www.govinfo.gov/link/statute/30/36).)*
+
+## Notes
+
+Editorial Notes
+Codification “National forests” substituted in text for “forest reservations”, and “national forest” substituted for “reservation” and “forest reservation” on authority of act Mar. 4, 1907, ch. 2907, 34 Stat. 1269, which provided that forest reserves shall hereafter be known as national forests.

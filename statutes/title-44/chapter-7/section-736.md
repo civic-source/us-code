@@ -3,9 +3,9 @@ title: "Section 736 - Binding at expense of Members of Congress"
 usc_title: 44
 usc_section: "736"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 736"
-generated_at: "2026-11-23T21:26:18.382Z"
+generated_at: "2026-12-06T16:16:34.292Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Director of the Government Publishing Office may bind at the Government Publ
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1254](https://www.govinfo.gov/link/statute/82/1254); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c)(1), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 171 (Dec. 10, 1877, ch. 6, 20 Stat. 5).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235, § 1301(c)(1), substituted “Director of the Government Publishing Office” for “Public Printer”.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of this title.

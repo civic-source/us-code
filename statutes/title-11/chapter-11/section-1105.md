@@ -3,9 +3,9 @@ title: "Section 1105 - Termination of trustee’s appointment"
 usc_title: 11
 usc_section: "1105"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1105"
-generated_at: "2026-11-23T21:25:34.948Z"
+generated_at: "2026-12-06T16:15:54.111Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ At any time before confirmation of a plan, on request of a party in interest or 
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2628](https://www.govinfo.gov/link/statute/92/2628); [Pub. L. 98–353, title III, § 501](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 384](https://www.govinfo.gov/link/statute/98/384); [Pub. L. 99–554, title II, § 223](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3102](https://www.govinfo.gov/link/statute/100/3102).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 This section authorizes the court to terminate the trustee’s appointment and to restore the debtor to possession and management of the property of the estate and to operation of the debtor’s business. Section 1104(a) provides that this section does not apply in the case of a public company, for which the appointment of a trustee is mandatory.
+house report no. 95–595 This section authorizes the court to terminate the trustee’s appointment and to restore the debtor to possession and management of the property of the estate, and to operation of the debtor’s business. This section would permit the court to reverse its decision to order the appointment of a trustee in light of new evidence.
+Editorial Notes
+Amendments 1986—Pub. L. 99–554 inserted “or the United States trustee” after “party in interest”. 1984—Pub. L. 98–353 substituted “estate and of the” for “estate, and”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Effective date and applicability of amendment by Pub. L. 99–554 dependent upon the judicial district involved, see section 302(d), (e) of Pub. L. 99–554, set out as a note under section 581 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

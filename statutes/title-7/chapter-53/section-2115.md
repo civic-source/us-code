@@ -3,9 +3,9 @@ title: "Section 2115 - Investigations by Secretary; subpenas; oaths and affirmat
 usc_title: 7
 usc_section: "2115"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2115"
-generated_at: "2026-11-23T21:25:28.274Z"
+generated_at: "2026-12-06T16:15:46.311Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary may make such investigations as he deems necessary for the effecti
 ## Source Credit
 
 *([Pub. L. 89–502, § 16](https://www.govinfo.gov/link/plaw/89/public/502), July 13, 1966, [80 Stat. 285](https://www.govinfo.gov/link/statute/80/285); [Pub. L. 91–452, title II, § 206(a)](https://www.govinfo.gov/link/plaw/91/public/452), Oct. 15, 1970, [84 Stat. 929](https://www.govinfo.gov/link/statute/84/929).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1970—Pub. L. 91–452 struck out designation “(a)” preceding first sentence and struck out subsec. (b) which related to immunity from prosecution of any individual compelled to testify or produce evidence, documentary or otherwise, after claiming his privilege against self-incrimination.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–452 effective on sixtieth day following Oct. 15, 1970, and not to affect any immunity to which any individual is entitled under this section by reason of any testimony given before sixtieth day following Oct. 15, 1970, see section 260 of Pub. L. 91–452, set out as an Effective Date; Savings Provision note under section 6001 of Title 18, Crimes and Criminal Procedure.

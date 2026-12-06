@@ -3,9 +3,9 @@ title: "Section 1706 - Injury to mail bags"
 usc_title: 18
 usc_section: "1706"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1706"
-generated_at: "2026-11-23T21:25:44.085Z"
+generated_at: "2026-12-06T16:16:04.807Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever tears, cuts, or otherwise injures any mail bag, pouch, or other thing us
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 779](https://www.govinfo.gov/link/statute/62/779); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 312 (Mar. 4, 1909, ch. 321, § 189, 35 Stat. 1124). A fine of “$1,000” was substituted for “$500” thus increasing the maximum to correspond with other comparable sections. (See section 1705 of this title.) Minor verbal changes were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

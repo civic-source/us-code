@@ -3,19 +3,19 @@ title: "Section 41312 - Report on female genital mutilation"
 usc_title: 34
 usc_section: "41312"
 chapter: 413
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 41312"
-generated_at: "2026-11-23T21:26:09.848Z"
+generated_at: "2026-12-06T16:16:26.512Z"
 status: "active"
 ---
 
 # § 41312. Report on female genital mutilation
 
-Not later than one year after January 5, 2021 , and annually thereafter, the Attorney General, in consultation with the Secretary of Homeland Security, the Secretary of State, the Secretary of Health and Human Services, and the Secretary of Education, shall submit to Congress a report that includes—
+Not later than one year after January 5, 2021, and annually thereafter, the Attorney General, in consultation with the Secretary of Homeland Security, the Secretary of State, the Secretary of Health and Human Services, and the Secretary of Education, shall submit to Congress a report that includes—
 
-  - **(1)** an estimate of the number of women and girls in the United States at risk of or who have been subjected to female genital mutilation;
-  - **(2)** the protections available and actions taken, if any, by Federal, State, and local agencies to protect such women and girls; and
-  - **(3)** the actions taken by Federal agencies to educate and assist communities and key stakeholders about female genital mutilation.
+- **(1)** an estimate of the number of women and girls in the United States at risk of or who have been subjected to female genital mutilation;
+- **(2)** the protections available and actions taken, if any, by Federal, State, and local agencies to protect such women and girls; and
+- **(3)** the actions taken by Federal agencies to educate and assist communities and key stakeholders about female genital mutilation.
 
 ## Source Credit
 

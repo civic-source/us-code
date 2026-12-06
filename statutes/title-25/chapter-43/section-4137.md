@@ -3,15 +3,15 @@ title: "Section 4137 - Lease requirements and tenant selection"
 usc_title: 25
 usc_section: "4137"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 4137"
-generated_at: "2026-11-23T21:25:54.708Z"
+generated_at: "2026-12-06T16:16:10.383Z"
 status: "active"
 ---
 
 # § 4137. Lease requirements and tenant selection
 
-- **(a)** Except to the extent otherwise provided by or inconsistent with tribal law, in renting dwelling units in affordable housing assisted with grant amounts provided under this chapter, the owner or manager of the housing shall utilize leases that—
+- **(a)** Leases Except to the extent otherwise provided by or inconsistent with tribal law, in renting dwelling units in affordable housing assisted with grant amounts provided under this chapter, the owner or manager of the housing shall utilize leases that—
   - **(1)** do not contain unreasonable terms and conditions;
   - **(2)** require the owner or manager to maintain the housing in compliance with applicable housing codes and quality standards;
   - **(3)** require the owner or manager to give adequate written notice of termination of the lease, which shall be the period of time required under State, tribal, or local law;
@@ -21,7 +21,7 @@ status: "active"
     - **(A)** threatens the health or safety of, or right to peaceful enjoyment of the premises by, other residents or employees of the owner or manager of the housing;
     - **(B)** threatens the health or safety of, or right to peaceful enjoyment of their premises by, persons residing in the immediate vicinity of the premises; or
     - **(C)** is criminal activity (including drug-related criminal activity) on or off the premises.
-- **(b)** The owner or manager of affordable rental housing assisted with grant amounts provided under this chapter shall adopt and utilize written tenant and homebuyer selection policies and criteria that—
+- **(b)** Tenant and homebuyer selection The owner or manager of affordable rental housing assisted with grant amounts provided under this chapter shall adopt and utilize written tenant and homebuyer selection policies and criteria that—
   - **(1)** are consistent with the purpose of providing housing for low-income families;
   - **(2)** are reasonably related to program eligibility and the ability of the applicant to perform the obligations of the lease; and
   - **(3)** provide for—
@@ -31,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 104–330, title II, § 207](https://www.govinfo.gov/link/plaw/104/public/330), Oct. 26, 1996, [110 Stat. 4034](https://www.govinfo.gov/link/statute/110/4034); [Pub. L. 105–276, title V, § 595(b)](https://www.govinfo.gov/link/plaw/105/public/276), (e)(9), Oct. 21, 1998, [112 Stat. 2656](https://www.govinfo.gov/link/statute/112/2656), 2658.)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 104–330, Oct. 26, 1996, 110 Stat. 4016, known as the Native American Housing Assistance and Self-Determination Act of 1996. For complete classification of this Act to the Code, see Short Title note set out under section 4101 of this title and Tables.
+Amendments 1998—Subsec. (b). Pub. L. 105–276, § 595(b)(1), (2), in heading substituted “Tenant and homebuyer selection” for “Tenant selection” and, in introductory provisions, inserted “and homebuyer” after “tenant”. Subsec. (b)(3)(A). Pub. L. 105–276, § 595(b)(3), inserted “and homebuyers” after “tenants”. Subsec. (b)(3)(B). Pub. L. 105–276, § 595(e)(9), substituted “to any rejected applicant of that rejection and the grounds for that rejection” for “of any rejected applicant of the grounds for any rejection”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1997, except as otherwise expressly provided, see section 107 of Pub. L. 104–330, set out as a note under section 4101 of this title.

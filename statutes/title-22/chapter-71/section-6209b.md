@@ -3,9 +3,9 @@ title: "Section 6209b - Role of the Secretary of State in foreign policy guidanc
 usc_title: 22
 usc_section: "6209b"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6209b"
-generated_at: "2026-11-23T21:25:58.682Z"
+generated_at: "2026-12-06T16:16:14.295Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ To assist the Agency in carrying out its functions, the Chief Executive Officer 
 ## Source Credit
 
 *([Pub. L. 103–236, title III, § 310B](https://www.govinfo.gov/link/plaw/103/public/236), as added [Pub. L. 114–328, div. A, title XII, § 1288(7)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2554](https://www.govinfo.gov/link/statute/130/2554); amended [Pub. L. 116–283, div. A, title XII, § 1299Q(e)(7)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4025](https://www.govinfo.gov/link/statute/134/4025).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 116–283, div. A, title XII, § 1299Q(e)(7), Jan. 1, 2021, 134 Stat. 4025, which amended this section, was itself amended by Pub. L. 116–260, div. O, title XIII, § 1301, Dec. 27, 2020, 134 Stat. 2158, to make it effective 90 days after Jan. 1, 2021. However, the amendment by Pub. L. 116–260 could not be executed because it was enacted before the provision from Pub. L. 116–283 that it amended.
+Amendments 2021—Pub. L. 116–283 substituted “Agency” for “Board”.

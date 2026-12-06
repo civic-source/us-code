@@ -3,16 +3,16 @@ title: "Section 1505a - Annual report on development and deployment of narcotics
 usc_title: 21
 usc_section: "1505a"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1505a"
-generated_at: "2026-11-23T21:25:56.276Z"
+generated_at: "2026-12-06T16:16:11.411Z"
 status: "active"
 ---
 
 # § 1505a. Annual report on development and deployment of narcotics detection technologies
 
-- **(a)** Not later than December 1st of each year, the Director of the Office of National Drug Control Policy shall submit to Congress and the President a report on the development and deployment of narcotics detection technologies by Federal agencies. Each such report shall be prepared in consultation with the Secretary of Defense, the Secretary of State, the Secretary of Homeland Security, and the Secretary of the Treasury.
-- **(b)** Each report under subsection (a) shall include—
+- **(a)** Report requirement Not later than December 1st of each year, the Director of the Office of National Drug Control Policy shall submit to Congress and the President a report on the development and deployment of narcotics detection technologies by Federal agencies. Each such report shall be prepared in consultation with the Secretary of Defense, the Secretary of State, the Secretary of Homeland Security, and the Secretary of the Treasury.
+- **(b)** Matters to be included Each report under subsection (a) shall include—
   - **(1)** a description of each project implemented by a Federal agency relating to the development or deployment of narcotics detection technology;
   - **(2)** the agency responsible for each project described in paragraph (1);
   - **(3)** the amount of funds obligated or expended to carry out each project described in paragraph (1) during the fiscal year in which the report is submitted or during any fiscal year preceding the fiscal year in which the report is submitted;
@@ -22,3 +22,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 105–85, div. A, title X, § 1034](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1884](https://www.govinfo.gov/link/statute/111/1884); [Pub. L. 107–296, title XVII, § 1704(e)(10)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2315](https://www.govinfo.gov/link/statute/116/2315).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the National Defense Authorization Act for Fiscal Year 1998, and not as part of the National Narcotics Leadership Act of 1988 which comprises this chapter.
+Amendments 2002—Subsec. (a). Pub. L. 107–296 substituted “of Homeland Security” for “of Transportation”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective on the date of transfer of the Coast Guard to the Department of Homeland Security, see section 1704(g) of Pub. L. 107–296, set out as a note under section 101 of Title 10, Armed Forces.

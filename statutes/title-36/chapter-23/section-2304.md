@@ -3,27 +3,24 @@ title: "Section 2304 - Administrative provisions"
 usc_title: 36
 usc_section: "2304"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 2304"
-generated_at: "2026-11-23T21:26:13.493Z"
+generated_at: "2026-12-06T16:16:29.907Z"
 status: "active"
 ---
 
 # § 2304. Administrative provisions
 
-- **(a)** The Museum may obtain the services of experts and consultants in accordance with the provisions of section 3109 of title 5 , at rates not to exceed the daily equivalent of the annual rate of basic pay in effect for positions at level IV of the Executive Schedule under section 5315 of title 5 .
-- **(b)** The Museum may, in accordance with applicable law, enter into contracts and other arrangements with public agencies and with private organizations and persons and may make such payments as may be necessary to carry out its functions under this chapter.
-- **(c)** The Secretary of the Smithsonian Institution, the Library of Congress, and the heads of all executive branch departments, agencies, and establishments of the United States may assist the Museum in the performance of its functions under this chapter.
-- **(d)** The Secretary of the Interior may provide administrative services and support to the Museum on a reimbursable basis.
-
-Experts and Consultants
-
-Authority To Contract
-
-Assistance From Other Federal Departments and Agencies
-
-Administrative Services and Support
+- **(a)** Experts and Consultants.— The Museum may obtain the services of experts and consultants in accordance with the provisions of section 3109 of title 5, at rates not to exceed the daily equivalent of the annual rate of basic pay in effect for positions at level IV of the Executive Schedule under section 5315 of title 5.
+- **(b)** Authority To Contract.— The Museum may, in accordance with applicable law, enter into contracts and other arrangements with public agencies and with private organizations and persons and may make such payments as may be necessary to carry out its functions under this chapter.
+- **(c)** Assistance From Other Federal Departments and Agencies.— The Secretary of the Smithsonian Institution, the Library of Congress, and the heads of all executive branch departments, agencies, and establishments of the United States may assist the Museum in the performance of its functions under this chapter.
+- **(d)** Administrative Services and Support.— The Secretary of the Interior may provide administrative services and support to the Museum on a reimbursable basis.
 
 ## Source Credit
 
 *(Added [Pub. L. 106–292, § 1](https://www.govinfo.gov/link/plaw/106/public/292), Oct. 12, 2000, [114 Stat. 1032](https://www.govinfo.gov/link/statute/114/1032).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2304, Pub. L. 105–225, Aug. 12, 1998, 112 Stat. 1278, related to gifts, bequests, and devises of property to the Holocaust Memorial Council, prior to the general amendment of this chapter by Pub. L. 106–292.

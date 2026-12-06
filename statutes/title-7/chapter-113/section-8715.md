@@ -1,13 +1,19 @@
 ---
-title: "Section 8715 - Repealed. Pub. L. 113–79, title I, § 1103(a) , Feb. 7, 2014 , 128 Stat. 658"
+title: "Section 8715 - Repealed. Pub. L. 113–79, title I, § 1103(a), Feb. 7, 2014, 128 Stat. 658"
 usc_title: 7
 usc_section: "8715"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8715"
-generated_at: "2026-11-23T21:25:28.479Z"
+generated_at: "2026-12-06T16:15:46.605Z"
 status: "repealed"
 ---
 
-# § 8715. Repealed. Pub. L. 113–79, title I, § 1103(a) , Feb. 7, 2014 , 128 Stat. 658
+# § 8715. Repealed. Pub. L. 113–79, title I, § 1103(a), Feb. 7, 2014, 128 Stat. 658
 
+
+## Notes
+
+Section, Pub. L. 110–234, title I, § 1105, May 22, 2008, 122 Stat. 945; Pub. L. 110–246, § 4(a), title I, § 1105, June 18, 2008, 122 Stat. 1664, 1673, related to the average crop revenue election program available during each of the 2009, 2010, 2011, and 2012 crop years.
+Statutory Notes and Related Subsidiaries
+Continued Application for 2013 Crop Year Pub. L. 113–79, title I, § 1103(b), Feb. 7, 2014, 128 Stat. 658, provided that: “Section 1105 of the Food, Conservation, and Energy Act of 2008 (7 U.S.C. 8715), as in effect on the day before the date of enactment of this Act [Feb. 7, 2014], shall continue to apply through the 2013 crop year with respect to all covered commodities (as defined in section 1001 of that Act (7 U.S.C. 8702)) and peanuts on a farm for which the irrevocable election under section 1105 of that Act was made before the date of enactment of this Act.”

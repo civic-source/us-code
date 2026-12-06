@@ -3,9 +3,9 @@ title: "Section 59 - Official papers in office of surveyor general in California
 usc_title: 43
 usc_section: "59"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 59"
-generated_at: "2026-11-23T21:26:19.743Z"
+generated_at: "2026-12-06T16:16:34.855Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All official books, papers, instruments of writing, documents, archives, officia
 ## Source Credit
 
 *(R.S. § 2229; Mar. 3, 1925, ch. 462, [43 Stat. 1144](https://www.govinfo.gov/link/statute/43/1144); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100); Oct. 25, 1951, ch. 562, § 3(3), [65 Stat. 639](https://www.govinfo.gov/link/statute/65/639).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2229 derived from act May 18, 1858, ch. 39, § 1, 11 Stat. 289.
+Amendments 1951—Act Oct. 25, 1951, inserted “until disposed of as provided by law”.
+Statutory Notes and Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Secretary of the Interior or such officer as he may designate” substituted for “Supervisor of Surveys” on authority on section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title. Previously, “Supervisor of Surveys” was substituted for “surveyor general” by act Mar. 3, 1925.

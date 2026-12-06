@@ -3,9 +3,9 @@ title: "Section 4952 - Purposes"
 usc_title: 10
 usc_section: "4952"
 chapter: 388
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4952"
-generated_at: "2026-11-23T21:25:32.802Z"
+generated_at: "2026-12-06T16:15:51.477Z"
 status: "active"
 ---
 
@@ -13,10 +13,19 @@ status: "active"
 
 The purposes of the program authorized by this chapter are—
 
-  - **(1)** to increase assistance by the Department of Defense to eligible entities furnishing procurement technical assistance to business entities;
-  - **(2)** to assist eligible entities in the payment of the costs of establishing and carrying out new procurement technical assistance programs and maintaining existing procurement technical assistance programs; and
-  - **(3)** to foster innovation for the defense industrial base and to diversify and expand the defense industrial base.
+- **(1)** to increase assistance by the Department of Defense to eligible entities furnishing procurement technical assistance to business entities;
+- **(2)** to assist eligible entities in the payment of the costs of establishing and carrying out new procurement technical assistance programs and maintaining existing procurement technical assistance programs; and
+- **(3)** to foster innovation for the defense industrial base and to diversify and expand the defense industrial base.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1872(a)(1)(B)](https://www.govinfo.gov/link/plaw/116/public/283), (3), Jan. 1, 2021, [134 Stat. 4287](https://www.govinfo.gov/link/statute/134/4287), 4288; [Pub. L. 117–81, div. A, title XVII, § 1701(m)(1)(B)](https://www.govinfo.gov/link/plaw/117/public/81), (3), Dec. 27, 2021, [135 Stat. 2144](https://www.govinfo.gov/link/statute/135/2144), 2145; [Pub. L. 119–60, div. A, title VIII, § 861(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 988](https://www.govinfo.gov/link/statute/139/988).)*
+
+## Notes
+
+Editorial Notes
+Codification The text of section 2412 of this title, which was transferred to this section by Pub. L. 116–283, § 1872(a)(3), was based on Pub. L. 98–525, title XII, § 1241(a)(1), Oct. 19, 1984, 98 Stat. 2605; Pub. L. 99–145, title IX, § 919(a), Nov. 8, 1985, 99 Stat. 692. Pub. L. 117–81, div. A, title XVII, § 1701(b)(24), (m)(2)(A), Dec. 27, 2021, 135 Stat. 2135, 2144, amended Pub. L. 116–283, § 1872(a)(5), which had originally transferred section 2413 of this title to this section and made an amendment in the text. After amendment by Pub. L. 117–81, section 1872(a)(5) of Pub. L. 116–283 instead transferred section 2413 to section 4954 of this title and consequently amended the text of that section.
+Amendments 2025—Par. (3). Pub. L. 119–60 added par. (3). 2021—Pub. L. 117–81, § 1701(m)(3), which directed amendment of section “1872(a)(B)” of Pub. L. 116–283, was executed as if it had referred to section “1872(a)(1)(B)” of Pub. L. 116–283, which enacted this section, to reflect the probable intent of Congress. Pub. L. 116–283, § 1872(a)(3), as amended by Pub. L. 117–81, § 1701(m)(1)(B), transferred the text of section 2412 of this title to this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 applicable as if included in the enactment of title XVIII of Pub. L. 116–283 as enacted, see section 1701(a)(2) of Pub. L. 117–81, set out in a note preceding section 3001 of this title and Effective Date note below.
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

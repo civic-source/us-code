@@ -3,9 +3,9 @@ title: "Section 2159 - Purchase and sale of obligations"
 usc_title: 12
 usc_section: "2159"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2159"
-generated_at: "2026-11-23T21:25:37.058Z"
+generated_at: "2026-12-06T16:15:56.027Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each bank of the System may purchase its own obligations and the obligations of 
 ## Source Credit
 
 *([Pub. L. 92–181, title IV, § 4](https://www.govinfo.gov/link/plaw/92/public/181).8, Dec. 10, 1971, [85 Stat. 612](https://www.govinfo.gov/link/statute/85/612); [Pub. L. 99–509, title I, § 1034](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1878](https://www.govinfo.gov/link/statute/100/1878); [Pub. L. 100–233, title II, § 205(a)](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1607](https://www.govinfo.gov/link/statute/101/1607); [Pub. L. 115–334, title V, § 5411(18)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4680](https://www.govinfo.gov/link/statute/132/4680).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–334 struck out subsec. (a) designation before “Each bank” and struck out subsec. (b) which described conditions under which each bank of the System could reduce the cost of its borrowings and amortize certain capitalizations through Dec. 31, 1992. 1988—Subsec. (b). Pub. L. 100–233 substituted “December 31, 1992” for “December 31, 1988” in two places. 1986—Pub. L. 99–509 designated existing provisions as subsec. (a) and added subsec. (b).

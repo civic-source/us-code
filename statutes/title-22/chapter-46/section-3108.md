@@ -3,17 +3,25 @@ title: "Section 3108 - Authorization of appropriations"
 usc_title: 22
 usc_section: "3108"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3108"
-generated_at: "2026-11-23T21:25:58.577Z"
+generated_at: "2026-12-06T16:16:14.132Z"
 status: "active"
 ---
 
 # § 3108. Authorization of appropriations
 
-To carry out this chapter, there are authorized to be appropriated $4,400,000 for the fiscal year ending September 30, 1980 , $4,500,000 for the fiscal year ending September 30, 1981 , $4,000,000 for the fiscal year ending September 30, 1982 , and such sums as may be necessary for any subsequent fiscal years.
+To carry out this chapter, there are authorized to be appropriated $4,400,000 for the fiscal year ending September 30, 1980, $4,500,000 for the fiscal year ending September 30, 1981, $4,000,000 for the fiscal year ending September 30, 1982, and such sums as may be necessary for any subsequent fiscal years.
 
 
 ## Source Credit
 
 *([Pub. L. 94–472, § 9](https://www.govinfo.gov/link/plaw/94/public/472), Oct. 11, 1976, [90 Stat. 2064](https://www.govinfo.gov/link/statute/90/2064); [Pub. L. 95–381, § 1](https://www.govinfo.gov/link/plaw/95/public/381), Sept. 22, 1978, [92 Stat. 726](https://www.govinfo.gov/link/statute/92/726); [Pub. L. 96–72, § 23(a)](https://www.govinfo.gov/link/plaw/96/public/72), Sept. 29, 1979, [93 Stat. 536](https://www.govinfo.gov/link/statute/93/536); [Pub. L. 97–33, § 5](https://www.govinfo.gov/link/plaw/97/public/33), Aug. 7, 1981, [95 Stat. 171](https://www.govinfo.gov/link/statute/95/171).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1981—Pub. L. 97–33 inserted provisions authorizing appropriations of $4,000,000 for fiscal year ending Sept. 30, 1982, and such sums as might be necessary for any subsequent fiscal years. 1979—Pub. L. 96–72 substituted provisions authorizing appropriations of $4,400,000 for fiscal year ending Sept. 30, 1980, and $4,500,000 for fiscal year ending Sept. 30, 1981, for provisions authorizing appropriations of $4,000,000 for fiscal year ending Sept. 30, 1979. 1978—Pub. L. 95–381 increased authorization from $1,000,000 to $4,000,000, and struck out provisions authorizing appropriation of $1,000,000 for fiscal year ending Sept. 30, 1978.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Pub. L. 96–72, § 23(b), Sept. 29, 1979, 93 Stat. 536, which provided that the amendment made to this section by Pub. L. 96–72 would take effect on Oct. 1, 1979, was repealed by Pub. L. 115–232, div. A, title XVII, § 1766(a), Aug. 13, 2018, 132 Stat. 2232.
+Effective Date of 1978 Amendment Pub. L. 95–381, § 4, Sept. 22, 1978, 92 Stat. 726, provided that: “The amendment made by the first section of this Act [amending this section] shall take effect on October 1, 1978.”

@@ -3,11 +3,16 @@ title: "Section 71q - Transferred"
 usc_title: 42
 usc_section: "71q"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 71q"
-generated_at: "2026-11-23T21:26:30.176Z"
+generated_at: "2026-12-06T16:16:42.311Z"
 status: "transferred"
 ---
 
 # §§ 71n to 71q. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 71n, act Apr. 9, 1930, ch. 125, § 10(b), 46 Stat. 152, which provided for pay and allowances of Surgeon General and for reversion in grade on expiration of term, was transferred to section 11a of this title. Section 71o, act Apr. 9, 1930, ch. 125, § 10(c), 46 Stat. 152, which provided for a Chief of the Narcotics Division, was transferred to section 28a of this title. Section 71p, act Aug. 9, 1930, ch. 125, § 11, 46 Stat. 152, which provided for appointment and qualifications of employees other than commissioned officers, was transferred to section 40 of this title. Section 71q, act Apr. 9, 1930, ch. 125, § 12, 46 Stat. 152, which provided for medical and hospital services to officers disabled by sickness or injury, was transferred to section 42 of this title.

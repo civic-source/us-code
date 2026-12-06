@@ -3,9 +3,9 @@ title: "Section 1706 - Importation in vessels under thirty tons and aircraft; li
 usc_title: 19
 usc_section: "1706"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1706"
-generated_at: "2026-11-23T21:25:42.761Z"
+generated_at: "2026-12-06T16:16:01.577Z"
 status: "active"
 ---
 

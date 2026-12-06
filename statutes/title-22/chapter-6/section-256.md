@@ -3,9 +3,9 @@ title: "Section 256 - Jurisdiction of consular officers in disputes between seam
 usc_title: 22
 usc_section: "256"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 256"
-generated_at: "2026-11-23T21:25:58.318Z"
+generated_at: "2026-12-06T16:16:13.653Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever it is stipulated by treaty or convention between the United States and 
 ## Source Credit
 
 *(R.S. § 4079.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4079 derived from act June 11, 1864, ch. 116, § 1, 13 Stat. 121.

@@ -3,16 +3,14 @@ title: "Section 3693 - Summary disposition or jury trial; notice—(Rule)"
 usc_title: 18
 usc_section: "3693"
 chapter: 233
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3693"
-generated_at: "2026-11-23T21:25:44.227Z"
+generated_at: "2026-12-06T16:16:04.979Z"
 status: "active"
 ---
 
 # § 3693. Summary disposition or jury trial; notice—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 

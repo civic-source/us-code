@@ -3,9 +3,9 @@ title: "Section 11 - Same; modification or correction; grounds; order"
 usc_title: 9
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "9 U.S.C. § 11"
-generated_at: "2026-11-23T21:25:24.636Z"
+generated_at: "2026-12-06T16:15:42.602Z"
 status: "active"
 ---
 
@@ -20,3 +20,7 @@ In either of the following cases the United States court in and for the district
 ## Source Credit
 
 *(July 30, 1947, ch. 392, [61 Stat. 673](https://www.govinfo.gov/link/statute/61/673).)*
+
+## Notes
+
+Derivation Act Feb. 12, 1925, ch. 213, § 11, 43 Stat. 885.

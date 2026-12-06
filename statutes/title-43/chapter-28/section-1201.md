@@ -3,11 +3,16 @@ title: "Section 1201 - Transferred"
 usc_title: 43
 usc_section: "1201"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1201"
-generated_at: "2026-11-23T21:26:19.825Z"
+generated_at: "2026-12-06T16:16:34.971Z"
 status: "transferred"
 ---
 
 # § 1201. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1201 was editorially reclassified as section 1457c of this title.

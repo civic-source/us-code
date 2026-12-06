@@ -3,9 +3,9 @@ title: "Section 553 - Setoff"
 usc_title: 11
 usc_section: "553"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 553"
-generated_at: "2026-11-23T21:25:34.930Z"
+generated_at: "2026-12-06T16:15:54.091Z"
 status: "active"
 ---
 
@@ -32,3 +32,15 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2602](https://www.govinfo.gov/link/statute/92/2602); [Pub. L. 98–353, title III](https://www.govinfo.gov/link/plaw/98/public/353), §§ 395, 467, July 10, 1984, [98 Stat. 365](https://www.govinfo.gov/link/statute/98/365), 380; [Pub. L. 101–311, title I, § 105](https://www.govinfo.gov/link/plaw/101/public/311), June 25, 1990, [104 Stat. 268](https://www.govinfo.gov/link/statute/104/268); [Pub. L. 103–394, title II](https://www.govinfo.gov/link/plaw/103/public/394), §§ 205(b), 222(b), title V, § 501(d)(19), Oct. 22, 1994, [108 Stat. 4123](https://www.govinfo.gov/link/statute/108/4123), 4129, 4146; [Pub. L. 109–8, title IX, § 907(n)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 181](https://www.govinfo.gov/link/statute/119/181).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 553 of the House amendment is derived from a similar provision contained in the Senate amendment, but is modified to clarify application of a two-point test with respect to setoffs.
+senate report no. 95–989 This section preserves, with some changes, the right of setoff in bankruptcy cases now found in section 68 of the Bankruptcy Act [section 108 of former title 11]. One exception to the right is the automatic stay, discussed in connection with proposed 11 U.S.C. 362. Another is the right of the trustee to use property under section 363 that is subject to a right of setoff. The section states that the right of setoff is unaffected by the bankruptcy code except to the extent that the creditor’s claim is disallowed, the creditor acquired (other than from the debtor) the claim during the 90 days preceding the case while the debtor was insolvent, the debt being offset was incurred for the purpose of obtaining a right of setoff, while the debtor was insolvent and during the 90-day prebankruptcy period, or the creditor improved his position in the 90-day period (similar to the improvement in position test found in the preference section 547(c)(5)). Only the last exception is an addition to current law. As under section 547(f), the debtor is presumed to have been insolvent during the 90 days before the case.
+Editorial Notes
+Amendments 2005—Subsec. (a)(2)(B)(ii). Pub. L. 109–8, § 907(n)(1), inserted “(except for a setoff of a kind described in section 362(b)(6), 362(b)(7), 362(b)(17), 362(b)(27), 555, 556, 559, 560, or 561)” before semicolon. Subsec. (a)(3)(C). Pub. L. 109–8, § 907(n)(2), inserted “(except for a setoff of a kind described in section 362(b)(6), 362(b)(7), 362(b)(17), 362(b)(27), 555, 556, 559, 560, or 561)” before period. Subsec. (b)(1). Pub. L. 109–8, § 907(n)(3), substituted “362(b)(17), 362(b)(27), 555, 556, 559, 560, 561,” for “362(b)(14),” in introductory provisions. 1994—Subsec. (a)(1). Pub. L. 103–394, § 501(d)(19)(A), struck out before semicolon at end “other than under section 502(b)(3) of this title”. Subsec. (b)(1). Pub. L. 103–394, § 501(d)(19)(B), substituted “section 362(b)(14),” for “section 362(b)(14),,”. Pub. L. 103–394, § 222(b), which directed the amendment of section 553(b)(1) by inserting “546(h),” after “365(h),” was executed by making the insertion in section 553(b)(1) of this title to reflect the probable intent of Congress. Pub. L. 103–394, § 205(b), substituted “365(h)” for “365(h)(2)”. 1990—Subsec. (b)(1). Pub. L. 101–311 substituted “362(b)(7), 362(b)(14),” for “362(b)(7),”. 1984—Subsec. (b)(1). Pub. L. 98–353 inserted “, 362(b)(7),” after “362(b)(6)”, and substituted “, 365(h)(2), or 365(i)(2)” for “or 365(h)(1)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–394 effective Oct. 22, 1994, and not applicable with respect to cases commenced under this title before Oct. 22, 1994, see section 702 of Pub. L. 103–394, set out as a note under section 101 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

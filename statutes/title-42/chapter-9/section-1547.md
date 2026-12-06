@@ -3,9 +3,9 @@ title: "Section 1547 - Preservation of local civil and criminal jurisdiction and
 usc_title: 42
 usc_section: "1547"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1547"
-generated_at: "2026-11-23T21:26:32.088Z"
+generated_at: "2026-12-06T16:16:44.616Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ Notwithstanding any other provision of law, the acquisition by the Secretary of 
 ## Source Credit
 
 *(Oct. 14, 1940, ch. 862, title III, § 307, formerly § 10, [54 Stat. 1128](https://www.govinfo.gov/link/statute/54/1128); renumbered title III, § 307, and amended June 28, 1941, ch. 260, § 4(b), [55 Stat. 363](https://www.govinfo.gov/link/statute/55/363); Ex. Ord. No. 9070, § 1, eff. Feb. 24, 1942, 7 F.R. 1529; Apr. 10, 1942, ch. 239, § 3(b), [56 Stat. 212](https://www.govinfo.gov/link/statute/56/212); Apr. 20, 1950, ch. 94, title II, § 204, [64 Stat. 73](https://www.govinfo.gov/link/statute/64/73); [Pub. L. 89–174, § 5(a)](https://www.govinfo.gov/link/plaw/89/public/174), Sept. 9, 1965, [79 Stat. 669](https://www.govinfo.gov/link/statute/79/669).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapters III and VI of this chapter, referred to in text, were comprised of sections 1531 to 1536 and 1571 to 1576, respectively, of this title and have been omitted from the Code. For further details, see note set out under section 1522 of this title.
+Codification Words “including any Territory or possession of the United States” were inserted upon authority of act June 28, 1941, ch. 260, § 4(b), 55 Stat. 363, which provided that when used in this section the term “ ‘State’ includes any Territory or possession of the United States”.
+Amendments 1950—Act Apr. 20, 1950, substituted “Housing and Home Finance Administrator” for “National Housing Administrator”. 1942—Act Apr. 10, 1942, inserted last sentence.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions to Secretary of Housing and Urban Development, see note set out under section 1522 of this title.
+Executive Documents
+Transfer of Functions Functions of Federal Works Administrator relating to defense housing consolidated with other agencies into National Housing Agency during World War II by Ex. Ord. No. 9070.

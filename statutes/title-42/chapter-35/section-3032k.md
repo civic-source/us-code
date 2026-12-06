@@ -3,31 +3,31 @@ title: "Section 3032k - Community innovations for aging in place"
 usc_title: 42
 usc_section: "3032k"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3032k"
-generated_at: "2026-11-23T21:26:32.506Z"
+generated_at: "2026-12-06T16:16:44.943Z"
 status: "active"
 ---
 
 # § 3032k. Community innovations for aging in place
 
-- **(a)** In this section:
-  - **(1)** The term “eligible entity”—
+- **(a)** Definitions In this section:
+  - **(1)** Eligible entity The term “eligible entity”—
     - **(A)** means a nonprofit health or social service organization, a community-based nonprofit organization, an area agency on aging or other local government agency, a tribal organization, or another entity that—
       - **(i)** the Assistant Secretary determines to be appropriate to carry out a project under this part; and
       - **(ii)** demonstrates a record of, and experience in, providing or administering group and individual health and social services for older individuals; and
-    - **(B)** does not include an entity providing housing under the congregate housing services program carried out under section 8011 of this title or the multifamily service coordinator program carried out under section 1701q(g) of title 12 .
-  - **(2)** The term “Naturally Occurring Retirement Community” means a community with a concentrated population of older individuals, which may include a residential building, a housing complex, an area (including a rural area) of single family residences, or a neighborhood composed of age-integrated housing—
+    - **(B)** does not include an entity providing housing under the congregate housing services program carried out under section 8011 of this title or the multifamily service coordinator program carried out under section 1701q(g) of title 12.
+  - **(2)** Naturally Occurring Retirement Community The term “Naturally Occurring Retirement Community” means a community with a concentrated population of older individuals, which may include a residential building, a housing complex, an area (including a rural area) of single family residences, or a neighborhood composed of age-integrated housing—
     - **(A)** where—
       - **(i)** 40 percent of the heads of households are older individuals; or
       - **(ii)** a critical mass of older individuals exists, based on local factors that, taken in total, allow an organization to achieve efficiencies in the provision of health and social services to older individuals living in the community; and
     - **(B)** that is not an institutional care or assisted living setting.
-- **(b)**
-  - **(1)** The Assistant Secretary shall make grants, on a competitive basis, to eligible entities to develop and carry out model aging in place projects. The projects shall promote aging in place for older individuals (including such individuals who reside in Naturally Occurring Retirement Communities), in order to sustain the independence of older individuals. A recipient of a grant under this subsection shall identify innovative strategies for providing, and linking older individuals to programs and services that provide, comprehensive and coordinated health and social services to sustain the quality of life of older individuals and support aging in place.
-  - **(2)** The Assistant Secretary shall make the grants for periods of 3 years.
-- **(c)**
-  - **(1)** To be eligible to receive a grant under subsection (b) for a project, an entity shall submit an application to the Assistant Secretary at such time, in such manner, and containing such information as the Assistant Secretary may require.
-  - **(2)** The application shall include—
+- **(b)** Grants
+  - **(1)** In general The Assistant Secretary shall make grants, on a competitive basis, to eligible entities to develop and carry out model aging in place projects. The projects shall promote aging in place for older individuals (including such individuals who reside in Naturally Occurring Retirement Communities), in order to sustain the independence of older individuals. A recipient of a grant under this subsection shall identify innovative strategies for providing, and linking older individuals to programs and services that provide, comprehensive and coordinated health and social services to sustain the quality of life of older individuals and support aging in place.
+  - **(2)** Grant periods The Assistant Secretary shall make the grants for periods of 3 years.
+- **(c)** Applications
+  - **(1)** In general To be eligible to receive a grant under subsection (b) for a project, an entity shall submit an application to the Assistant Secretary at such time, in such manner, and containing such information as the Assistant Secretary may require.
+  - **(2)** Contents The application shall include—
     - **(A)** a detailed description of the entity’s experience in providing services to older individuals in age-integrated settings;
     - **(B)** a definition of the contiguous service area and a description of the project area in which the older individuals reside or carry out activities to sustain their well-being;
     - **(C)** the results of a needs assessment that identifies—
@@ -43,8 +43,8 @@ status: "active"
     - **(I)** a description of how the entity will offer opportunities for older individuals to be involved in the governance, oversight, and operation of the project;
     - **(J)** an assurance that the entity will submit to the Assistant Secretary such evaluations and reports as the Assistant Secretary may require; and
     - **(K)** a plan for long-term sustainability of the project.
-- **(d)**
-  - **(1)** An eligible entity that receives a grant under subsection (b) shall use the funds made available through the grant to—
+- **(d)** Use of funds
+  - **(1)** In general An eligible entity that receives a grant under subsection (b) shall use the funds made available through the grant to—
     - **(A)** ensure access by older individuals in the project area to community-based health and social services consisting of—
       - **(i)** case management, case assistance, and social work services;
       - **(ii)** health care management and health care assistance, including disease prevention and health promotion services;
@@ -52,18 +52,18 @@ status: "active"
       - **(iv)** volunteer opportunities for project participants;
     - **(B)** conduct outreach to older individuals within the project area; and
     - **(C)** develop and implement innovative, comprehensive, and cost-effective approaches for the delivery and coordination of community-based health and social services, including those identified in subparagraph (A)(iv), which may include mental health services, for eligible older individuals.
-  - **(2)** An eligible entity receiving a grant under subsection (b) for a project shall coordinate activities with organizations providing services funded under subchapter III to support such services for or facilitate the delivery of such services to eligible older individuals served by the project.
-  - **(3)** In carrying out an aging in place project, an eligible entity shall, to the extent practicable, serve a community of low-income individuals and operate or locate the project and services in or in close proximity to a location where a large concentration of older individuals has aged in place and resided, such as a Naturally Occurring Retirement Community.
-  - **(4)** Funds made available to an eligible entity under subsection (b) shall be used to supplement, not supplant, any Federal, State, or other funds otherwise available to the entity to provide health and social services to eligible older individuals.
-- **(e)**
-  - **(1)** The Assistant Secretary shall (or shall make a grant, on a competitive basis, to an eligible nonprofit organization, to enable the organization to)—
+  - **(2)** Coordination An eligible entity receiving a grant under subsection (b) for a project shall coordinate activities with organizations providing services funded under subchapter III to support such services for or facilitate the delivery of such services to eligible older individuals served by the project.
+  - **(3)** Preference In carrying out an aging in place project, an eligible entity shall, to the extent practicable, serve a community of low-income individuals and operate or locate the project and services in or in close proximity to a location where a large concentration of older individuals has aged in place and resided, such as a Naturally Occurring Retirement Community.
+  - **(4)** Supplement not supplant Funds made available to an eligible entity under subsection (b) shall be used to supplement, not supplant, any Federal, State, or other funds otherwise available to the entity to provide health and social services to eligible older individuals.
+- **(e)** Competitive grants for technical assistance
+  - **(1)** Grants The Assistant Secretary shall (or shall make a grant, on a competitive basis, to an eligible nonprofit organization, to enable the organization to)—
     - **(A)** provide technical assistance to recipients of grants under subsection (b); and
     - **(B)** carry out other duties, as determined by the Assistant Secretary.
-  - **(2)** To be eligible to receive a grant under this subsection, an organization shall be a nonprofit organization (including a partnership of nonprofit organizations), that—
+  - **(2)** Eligible organization To be eligible to receive a grant under this subsection, an organization shall be a nonprofit organization (including a partnership of nonprofit organizations), that—
     - **(A)** has experience and expertise in providing technical assistance to a range of entities serving older individuals and experience evaluating and reporting on programs; and
     - **(B)** has demonstrated knowledge of and expertise in community-based health and social services.
-  - **(3)** To be eligible to receive a grant under this subsection, an organization (including a partnership of nonprofit organizations) shall submit an application to the Assistant Secretary at such time, in such manner, and containing such information as the Assistant Secretary may require, including an assurance that the organization will submit to the Assistant Secretary such evaluations and reports as the Assistant Secretary may require.
-- **(f)** The Assistant Secretary shall annually prepare and submit a report to Congress that shall include—
+  - **(3)** Application To be eligible to receive a grant under this subsection, an organization (including a partnership of nonprofit organizations) shall submit an application to the Assistant Secretary at such time, in such manner, and containing such information as the Assistant Secretary may require, including an assurance that the organization will submit to the Assistant Secretary such evaluations and reports as the Assistant Secretary may require.
+- **(f)** Report The Assistant Secretary shall annually prepare and submit a report to Congress that shall include—
   - **(1)** the findings resulting from the evaluations of the model projects conducted under this section;
   - **(2)** a description of recommended best practices regarding carrying out health and social service projects for older individuals aging in place; and
   - **(3)** recommendations for legislative or administrative action, as the Assistant Secretary determines appropriate.
@@ -71,3 +71,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–73, title IV, § 422](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 109–365, title IV, § 409](https://www.govinfo.gov/link/plaw/109/public/365), Oct. 17, 2006, [120 Stat. 2559](https://www.govinfo.gov/link/statute/120/2559).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 422 of Pub. L. 89–73 was classified to section 3035a of this title prior to the general amendment of this subchapter by Pub. L. 106–501. Another prior section 422 of Pub. L. 89–73 was classified to section 3035c of this title prior to the general amendment of this subchapter by Pub. L. 97–115.

@@ -3,9 +3,9 @@ title: "Section 2675 - Disposition by federal agency as prerequisite; evidence"
 usc_title: 28
 usc_section: "2675"
 chapter: 171
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2675"
-generated_at: "2026-11-23T21:26:01.139Z"
+generated_at: "2026-12-06T16:16:16.926Z"
 status: "active"
 ---
 
@@ -15,10 +15,17 @@ status: "active"
 - **(b)** Action under this section shall not be instituted for any sum in excess of the amount of the claim presented to the federal agency, except where the increased amount is based upon newly discovered evidence not reasonably discoverable at the time of presenting the claim to the federal agency, or upon allegation and proof of intervening facts, relating to the amount of the claim.
 - **(c)** Disposition of any claim by the Attorney General or other head of a federal agency shall not be competent evidence of liability or amount of damages.
 
-Act
-
-Act
-
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 983](https://www.govinfo.gov/link/statute/62/983); May 24, 1949, ch. 139, § 126, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107); [Pub. L. 89–506, § 2](https://www.govinfo.gov/link/plaw/89/public/506), July 18, 1966, [80 Stat. 306](https://www.govinfo.gov/link/statute/80/306).)*
+
+## Notes
+
+Historical and Revision Notes
+1948 Act Based on title 28, U.S.C., 1940 ed., § 931(b) (Aug. 2, 1946, ch. 753, § 410(b), 60 Stat. 844). Section constitutes all of section 931(b), except the first sentence, of title 28, U.S.C., 1940 ed. The remainder of such section 931(b) is incorporated in section 2677 of this title. Changes were made in phraseology.
+1949 Act This section corrects a typographical error in section 2675(b) of title 28, U.S.C.
+Editorial Notes
+References in Text The Federal Rules of Civil Procedure, referred to in subsec. (a), are set out in the Appendix to this title.
+Amendments 1966—Subsec. (a). Pub. L. 89–506, § 2(a), required that all administrative claims be filed with the agency or department and finally denied by the agency and sent by certified or registered mail prior to the filing of a court action against the United States, provided that the claimant be given the option of considering the claim to have been denied if the agency fails to make final disposition of the claim within six months of presentation of the claim to the agency, and provided that the requirements of the subsection would not apply to claims asserted under the Federal Rules of Civil Procedure by third party complaint, cross-claim, or counterclaim. Subsec. (b). Pub. L. 89–506, § 2(b), struck out provisions under which a claimant could, upon 15 days written notice, withdraw a claim from the agency and institute an action thereon. 1949—Subsec. (b). Act May 24, 1949, substituted “section” for “subsection”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1966 Amendment Amendment by Pub. L. 89–506 applicable to claims accruing six months or more after July 18, 1966, see section 10 of Pub. L. 89–506, set out as a note under section 2672 of this title.

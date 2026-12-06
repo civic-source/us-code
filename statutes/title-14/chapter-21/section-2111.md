@@ -3,9 +3,9 @@ title: "Section 2111 - Promotion zones"
 usc_title: 14
 usc_section: "2111"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2111"
-generated_at: "2026-11-23T21:25:35.412Z"
+generated_at: "2026-12-06T16:15:53.692Z"
 status: "active"
 ---
 
@@ -15,8 +15,16 @@ status: "active"
   - **(1)** the needs of the service;
   - **(2)** the estimated numbers of vacancies available in future years to provide comparable opportunity for promotion of officers in successive year groups; and
   - **(3)** the extent to which current terms of service in that grade conform to a desirable career promotion pattern.
+
+  However, such number of officers shall not exceed the number to be selected for promotion divided by one-half.
+
 - **(b)** Promotion zones from which officers will be selected for promotion to the grade of rear admiral (lower half) shall be established by the Secretary as the needs of the service require.
 
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 179](https://www.govinfo.gov/link/statute/77/179), § 256; amended [Pub. L. 89–444, § 1(16)](https://www.govinfo.gov/link/plaw/89/public/444), June 9, 1966, [80 Stat. 196](https://www.govinfo.gov/link/statute/80/196); [Pub. L. 97–417, § 2(3)](https://www.govinfo.gov/link/plaw/97/public/417), Jan. 4, 1983, [96 Stat. 2085](https://www.govinfo.gov/link/statute/96/2085); [Pub. L. 99–145, title V, § 514(c)(1)](https://www.govinfo.gov/link/plaw/99/public/145), Nov. 8, 1985, [99 Stat. 629](https://www.govinfo.gov/link/statute/99/629); [Pub. L. 99–661, div. A, title XIII, § 1343(c)](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 3995](https://www.govinfo.gov/link/statute/100/3995); renumbered § 2111 and amended [Pub. L. 115–282, title I, § 112(b)](https://www.govinfo.gov/link/plaw/115/public/282), title III, § 312, Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216), 4249.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 112(b), renumbered section 256 of this title as this section. Subsec. (a). Pub. L. 115–282, § 312, substituted “one-half.” for “six-tenths.” in concluding provisions. 1986—Subsec. (b). Pub. L. 99–661 substituted “rear admiral (lower half)” for “commodore”. 1985—Subsec. (a). Pub. L. 99–145 substituted “rear admiral (lower half)” for “commodore”. 1983—Subsecs. (a), (b). Pub. L. 97–417 substituted “commodore” for “rear admiral”. 1966—Subsec. (a). Pub. L. 89–444 limited promotion zone by requiring that list of officers under consideration be officers eligible for consideration for promotion to next higher grade.

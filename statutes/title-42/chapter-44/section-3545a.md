@@ -3,9 +3,9 @@ title: "Section 3545a - Notification of issuance of electronic notice of availab
 usc_title: 42
 usc_section: "3545a"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3545a"
-generated_at: "2026-11-23T21:26:32.579Z"
+generated_at: "2026-12-06T16:16:45.000Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Department of Housing and Urban Development shall, for fisc
 ## Source Credit
 
 *([Pub. L. 113–76, div. L, title II, § 226](https://www.govinfo.gov/link/plaw/113/public/76), Jan. 17, 2014, [128 Stat. 632](https://www.govinfo.gov/link/statute/128/632).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the appropriation act cited as the credit to this section, and not as part of the Department of Housing and Urban Development Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Provisions similar to those in this section were contained in the following appropriation acts: Pub. L. 119–75, div. D, title II, § 215, Feb. 3, 2026, 140 Stat. 415. Pub. L. 118–42, div. F, title II, § 216, Mar. 9, 2024, 138 Stat. 378. Pub. L. 117–328, div. L, title II, § 216, Dec. 29, 2022, 136 Stat. 5175. Pub. L. 117–103, div. L, title II, § 216, Mar. 15, 2022, 136 Stat. 759. Pub. L. 116–260, div. L, title II, § 216, Dec. 27, 2020, 134 Stat. 1897. Pub. L. 116–94, div. H, title II, § 216, Dec. 20, 2019, 133 Stat. 3004. Pub. L. 116–6, div. G, title II, § 218, Feb. 15, 2019, 133 Stat. 460. Pub. L. 115–141, div. L, title II, § 219, Mar. 23, 2018, 132 Stat. 1033. Pub. L. 115–31, div. K, title II, § 220, May 5, 2017, 131 Stat. 784. Pub. L. 114–113, div. L, title II, § 221, Dec. 18, 2015, 129 Stat. 2893. Pub. L. 113–235, div. K, title II, § 222, Dec. 16, 2014, 128 Stat. 2754. Pub. L. 112–55, div. C, title II, § 228, Nov. 18, 2011, 125 Stat. 701. Pub. L. 111–117, div. A, title II, § 228, Dec. 16, 2009, 123 Stat. 3103. Pub. L. 111–8, div. I, title II, § 233, Mar. 11, 2009, 123 Stat. 979.

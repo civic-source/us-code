@@ -3,9 +3,9 @@ title: "Section 40503 - Use of funds"
 usc_title: 34
 usc_section: "40503"
 chapter: 405
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 40503"
-generated_at: "2026-11-23T21:26:09.833Z"
+generated_at: "2026-12-06T16:16:26.499Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 An applicant receiving a grant award under this chapter may use such funds to—
 
-  - **(1)** pay for the costs incurred during or after fiscal year 2017 for the transportation, processing, identification, and reporting of missing persons and unidentified remains, including migrants;
-  - **(2)** establish and expand programs developed to improve the reporting of unidentified persons in accordance with the assurances provided in the application submitted pursuant to section 40502(b) of this title ;
-  - **(3)** hire and maintain additional DNA case analysts and technicians, fingerprint examiners, forensic odontologists, and forensic anthropologists, needed to support such identification programs; and
-  - **(4)** procure and maintain state of the art multi-modal, multi-purpose forensic and DNA-typing and analytical equipment.
+- **(1)** pay for the costs incurred during or after fiscal year 2017 for the transportation, processing, identification, and reporting of missing persons and unidentified remains, including migrants;
+- **(2)** establish and expand programs developed to improve the reporting of unidentified persons in accordance with the assurances provided in the application submitted pursuant to section 40502(b) of this title;
+- **(3)** hire and maintain additional DNA case analysts and technicians, fingerprint examiners, forensic odontologists, and forensic anthropologists, needed to support such identification programs; and
+- **(4)** procure and maintain state of the art multi-modal, multi-purpose forensic and DNA-typing and analytical equipment.
 
 ## Source Credit
 
 *([Pub. L. 106–177, title II, § 205](https://www.govinfo.gov/link/plaw/106/public/177), as added [Pub. L. 116–277, § 2(a)(3)](https://www.govinfo.gov/link/plaw/116/public/277), Dec. 31, 2020, [134 Stat. 3369](https://www.govinfo.gov/link/statute/134/3369).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 40503, Pub. L. 106–177, title II, § 204, Mar. 10, 2000, 114 Stat. 36, related to uses of funds that a State received to establish or expand programs developed to improve the reporting of unidentified persons, prior to repeal by Pub. L. 116–277, § 2(a)(3), Dec. 31, 2020, 134 Stat. 3369. Such section was formerly classified to section 14663 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as section 40503.

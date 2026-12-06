@@ -1,13 +1,18 @@
 ---
-title: "Section 11450 - Repealed. Pub. L. 105–220, title I, § 199(a)(5) , Aug. 7, 1998 , 112 Stat. 1059"
+title: "Section 11450 - Repealed. Pub. L. 105–220, title I, § 199(a)(5), Aug. 7, 1998, 112 Stat. 1059"
 usc_title: 42
 usc_section: "11450"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11450"
-generated_at: "2026-11-23T21:26:33.432Z"
+generated_at: "2026-12-06T16:16:45.749Z"
 status: "repealed"
 ---
 
-# §§ 11449, 11450. Repealed. Pub. L. 105–220, title I, § 199(a)(5) , Aug. 7, 1998 , 112 Stat. 1059
+# §§ 11449, 11450. Repealed. Pub. L. 105–220, title I, § 199(a)(5), Aug. 7, 1998, 112 Stat. 1059
 
+
+## Notes
+
+Section 11449, Pub. L. 100–77, title VII, § 739, July 22, 1987, 101 Stat. 531; Pub. L. 100–628, title VII, § 703(b), (c), Nov. 7, 1988, 102 Stat. 3246; Pub. L. 101–165, title IX, § 9119(a), Nov. 21, 1989, 103 Stat. 1157; Pub. L. 101–645, title VI, § 621(b), Nov. 29, 1990, 104 Stat. 4744; Pub. L. 102–590, § 11(b)(1), Nov. 10, 1992, 106 Stat. 5141; Pub. L. 103–239, title VII, § 701(a), May 4, 1994, 108 Stat. 605, authorized appropriations.
+Section 11450, Pub. L. 100–77, title VII, § 741, July 22, 1987, 101 Stat. 532; Pub. L. 101–645, title VI, § 621(c), Nov. 29, 1990, 104 Stat. 4744; Pub. L. 102–590, § 11(b)(2), Nov. 10, 1992, 106 Stat. 5141; Pub. L. 103–239, title VII, § 701(b), May 4, 1994, 108 Stat. 606; Pub. L. 104–110, title I, § 102(d)(2), Feb. 13, 1996, 110 Stat. 769; Pub. L. 105–114, title II, § 203(c)(2), Nov. 21, 1997, 111 Stat. 2288, provided for termination of this part on Dec. 31, 1999.

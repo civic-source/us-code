@@ -3,9 +3,9 @@ title: "Section 1446b - Policy with regard to dairy products"
 usc_title: 7
 usc_section: "1446b"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1446b"
-generated_at: "2026-11-23T21:25:28.086Z"
+generated_at: "2026-12-06T16:15:46.092Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The production and use of abundant supplies of high quality milk and dairy produ
 ## Source Credit
 
 *(Aug. 28, 1954, ch. 1041, title II, § 204(a), [68 Stat. 899](https://www.govinfo.gov/link/statute/68/899).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Agricultural Act of 1954, and not as part of the Agricultural Act of 1949 which is classified principally to this chapter. For complete classification of the 1949 Act to the Code, see Short Title note set out under section 1421 of this title and Tables.

@@ -1,13 +1,17 @@
 ---
-title: "Section 1846 - Repealed. Pub. L. 104–66, title I, § 1021(f) , Dec. 21, 1995 , 109 Stat. 713"
+title: "Section 1846 - Repealed. Pub. L. 104–66, title I, § 1021(f), Dec. 21, 1995, 109 Stat. 713"
 usc_title: 43
 usc_section: "1846"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1846"
-generated_at: "2026-11-23T21:26:19.888Z"
+generated_at: "2026-12-06T16:16:35.063Z"
 status: "repealed"
 ---
 
-# § 1846. Repealed. Pub. L. 104–66, title I, § 1021(f) , Dec. 21, 1995 , 109 Stat. 713
+# § 1846. Repealed. Pub. L. 104–66, title I, § 1021(f), Dec. 21, 1995, 109 Stat. 713
 
+
+## Notes
+
+Section, Pub. L. 95–372, title IV, § 406, Sept. 18, 1978, 92 Stat. 689, directed Secretary to submit annual reports to Congress setting forth Fishermen’s Contingency Fund damage descriptions and compensation amounts and, in first annual report, to evaluate feasibility of (1) fine or penalty impositions, or (2) bonding requirements.

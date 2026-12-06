@@ -3,9 +3,9 @@ title: "Section 30501 - Definitions"
 usc_title: 49
 usc_section: "30501"
 chapter: 305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 30501"
-generated_at: "2026-11-23T21:26:40.770Z"
+generated_at: "2026-12-06T16:16:53.096Z"
 status: "active"
 ---
 
@@ -13,25 +13,25 @@ status: "active"
 
 In this chapter—
 
-  - **(1)** “automobile” has the same meaning given that term in section 32901(a) of this title .
-  - **(2)** “certificate of title” means a document issued by a State showing ownership of an automobile.
-  - **(3)** “insurance carrier” means an individual or entity engaged in the business of underwriting automobile insurance.
-  - **(4)** “junk automobile” means an automobile that—
-    - **(A)** is incapable of operating on public streets, roads, and highways; and
-    - **(B)** has no value except as a source of parts or scrap.
-  - **(5)** “junk yard” means an individual or entity engaged in the business of acquiring or owning junk automobiles for—
-    - **(A)** resale in their entirety or as spare parts; or
-    - **(B)** rebuilding, restoration, or crushing.
-  - **(6)** “operator” means the individual or entity authorized or designated as the operator of the National Motor Vehicle Title Information System under section 30502(b) of this title , or the Attorney General, if there is no authorized or designated individual or entity.
-  - **(7)** “salvage automobile” means an automobile that is damaged by collision, fire, flood, accident, trespass, or other event, to the extent that its fair salvage value plus the cost of repairing the automobile for legal operation on public streets, roads, and highways would be more than the fair market value of the automobile immediately before the event that caused the damage.
-  - **(8)** “salvage yard” means an individual or entity engaged in the business of acquiring or owning salvage automobiles for—
-    - **(A)** resale in their entirety or as spare parts; or
-    - **(B)** rebuilding, restoration, or crushing.
-  - **(9)** “State” means a State of the United States or the District of Columbia.
+- **(1)** “automobile” has the same meaning given that term in section 32901(a) of this title.
+- **(2)** “certificate of title” means a document issued by a State showing ownership of an automobile.
+- **(3)** “insurance carrier” means an individual or entity engaged in the business of underwriting automobile insurance.
+- **(4)** “junk automobile” means an automobile that—
+  - **(A)** is incapable of operating on public streets, roads, and highways; and
+  - **(B)** has no value except as a source of parts or scrap.
+- **(5)** “junk yard” means an individual or entity engaged in the business of acquiring or owning junk automobiles for—
+  - **(A)** resale in their entirety or as spare parts; or
+  - **(B)** rebuilding, restoration, or crushing.
+- **(6)** “operator” means the individual or entity authorized or designated as the operator of the National Motor Vehicle Title Information System under section 30502(b) of this title, or the Attorney General, if there is no authorized or designated individual or entity.
+- **(7)** “salvage automobile” means an automobile that is damaged by collision, fire, flood, accident, trespass, or other event, to the extent that its fair salvage value plus the cost of repairing the automobile for legal operation on public streets, roads, and highways would be more than the fair market value of the automobile immediately before the event that caused the damage.
+- **(8)** “salvage yard” means an individual or entity engaged in the business of acquiring or owning salvage automobiles for—
+  - **(A)** resale in their entirety or as spare parts; or
+  - **(B)** rebuilding, restoration, or crushing.
+- **(9)** “State” means a State of the United States or the District of Columbia.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30501 | 15:2041. | Oct. 25, 1992 , Pub. L. 102–519, § 201 , 106 Stat. 3389 . |
+| 30501 | 15:2041. | Oct. 25, 1992, Pub. L. 102–519, § 201, 106 Stat. 3389. |
 
 
 Historical and Revision Notes
@@ -47,3 +47,11 @@ Pub. L. 102–519, § 201
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 979](https://www.govinfo.gov/link/statute/108/979); [Pub. L. 104–152](https://www.govinfo.gov/link/plaw/104/public/152), §§ 2(c), 3(a), July 2, 1996, [110 Stat. 1384](https://www.govinfo.gov/link/statute/110/1384); [Pub. L. 105–102, § 3(b)](https://www.govinfo.gov/link/plaw/105/public/102), Nov. 20, 1997, [111 Stat. 2215](https://www.govinfo.gov/link/statute/111/2215).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30501 15:2041. Oct. 25, 1992, Pub. L. 102–519, § 201, 106 Stat. 3389. In subsection (a)(2), the word “showing” is substituted for “evidencing” to use a more commonly understood term. In subsection (a)(3), (5), and (8), the words “individual or entity” are substituted for “individual, corporation, or other entity” for clarity and consistency in the revised title and with other titles of the United States Code. In subsection (a)(4) and (7), the words “public streets, roads, and highways” are substituted for “roads or highways” for clarity and consistency in the revised title. In subsection (a)(6), the words “National Automobile Title Information System” are substituted for “information system” for clarity. The words “no authorized or designated individual or entity” are substituted for “no such individual or entity is authorized” for clarity In subsection (a)(7), the word “event” is substituted for “occurrence” for clarity and consistency. The text of 15:2041(9) is omitted because the complete title of the Secretary of Transportation is used the first time the term appears in a section.
+Editorial Notes
+Amendments 1997—Par. (6). Pub. L. 105–102 amended directory language of Pub. L. 104–152, § 2(c). See 1996 Amendment note below. 1996—Par. (6). Pub. L. 104–152, § 3(a), substituted “Attorney General” for “Secretary of Transportation”. Pub. L. 104–152, § 2(c), as amended by Pub. L. 105–102, § 3(b), substituted “National Motor Vehicle Title Information System” for “National Automobile Title Information System”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Pub. L. 105–102, § 3(b), Nov. 20, 1997, 111 Stat. 2215, provided that the amendment made by section 3(b) is effective July 2, 1996. Amendment by Pub. L. 105–102 effective as if included in the provisions of the Act to which the amendment relates, see section 3(f) of Pub. L. 105–102, set out as a note under section 106 of this title.

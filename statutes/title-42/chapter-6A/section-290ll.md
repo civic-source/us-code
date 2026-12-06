@@ -3,21 +3,26 @@ title: "Section 290ll - Fellowships"
 usc_title: 42
 usc_section: "290ll"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 290ll"
-generated_at: "2026-11-23T21:26:30.605Z"
+generated_at: "2026-12-06T16:16:42.644Z"
 status: "active"
 ---
 
 # § 290ll. Fellowships
 
-- **(a)** The Secretary shall maintain a program, to be known as the Minority Fellowship Program, under which the Secretary shall award fellowships, which may include stipends, for the purposes of—
+- **(a)** In general The Secretary shall maintain a program, to be known as the Minority Fellowship Program, under which the Secretary shall award fellowships, which may include stipends, for the purposes of—
   - **(1)** increasing the knowledge of mental and substance use disorders practitioners on issues related to diagnosis, prevention, treatment, and recovery support for individuals who are from racial and ethnic minority populations and who have a mental or substance use disorder;
   - **(2)** improving the quality of mental and substance use disorder prevention and treatment services delivered to racial and ethnic minority populations; and
   - **(3)** increasing the number of culturally competent mental and substance use disorders professionals who teach, administer services, conduct research, and provide direct mental or substance use disorder services to racial and ethnic minority populations.
-- **(b)** The fellowships awarded under subsection (a) shall be for postbaccalaureate training (including for master’s and doctoral degrees) for mental and substance use disorder treatment professionals, including in the fields of psychiatry, addiction medicine, nursing, social work, psychology, marriage and family therapy, mental health counseling, and substance use disorder and addiction counseling.
-- **(c)** To carry out this section, there are authorized to be appropriated $25,000,000 for each of fiscal years 2023 through 2027.
+- **(b)** Training covered The fellowships awarded under subsection (a) shall be for postbaccalaureate training (including for master’s and doctoral degrees) for mental and substance use disorder treatment professionals, including in the fields of psychiatry, addiction medicine, nursing, social work, psychology, marriage and family therapy, mental health counseling, and substance use disorder and addiction counseling.
+- **(c)** Authorization of appropriations To carry out this section, there are authorized to be appropriated $25,000,000 for each of fiscal years 2023 through 2027.
 
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title V, § 597, as added [Pub. L. 114–255, div. B, title IX, § 9024](https://www.govinfo.gov/link/plaw/114/public/255), Dec. 13, 2016, [130 Stat. 1253](https://www.govinfo.gov/link/statute/130/1253); amended [Pub. L. 117–328, div. FF, title I, § 1312](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5697](https://www.govinfo.gov/link/statute/136/5697); [Pub. L. 119–44, title II, § 202](https://www.govinfo.gov/link/plaw/119/public/44), Dec. 1, 2025, [139 Stat. 680](https://www.govinfo.gov/link/statute/139/680).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a)(1). Pub. L. 119–44, § 202(1), inserted “diagnosis,” after “related to”. Subsec. (b). Pub. L. 119–44, § 202(2), inserted “addiction medicine,” after “psychiatry,”. 2022—Subsec. (c). Pub. L. 117–328 substituted “$25,000,000 for each of fiscal years 2023 through 2027” for “$12,669,000 for each of fiscal years 2018 through 2022”.

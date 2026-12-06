@@ -3,9 +3,9 @@ title: "Section 970 - Protection of property occupied by foreign governments"
 usc_title: 18
 usc_section: "970"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 970"
-generated_at: "2026-11-23T21:25:44.022Z"
+generated_at: "2026-12-06T16:16:04.751Z"
 status: "active"
 ---
 
@@ -23,8 +23,16 @@ status: "active"
     - **(B)** by a foreign official or any member of the foreign official’s staff who is authorized by the foreign official to make such request;
     - **(C)** by an official guest or any member of the official guest’s staff who is authorized by the official guest to make such request; or
     - **(D)** by any person present having law enforcement powers;
-- **(c)** For the purpose of this section “foreign government”, “foreign official”, “international organization”, and “official guest” shall have the same meanings as those provided in section 1116(b) of this title .
+
+  shall be fined under this title or imprisoned not more than six months, or both.
+
+- **(c)** For the purpose of this section “foreign government”, “foreign official”, “international organization”, and “official guest” shall have the same meanings as those provided in section 1116(b) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 92–539, title IV, § 401](https://www.govinfo.gov/link/plaw/92/public/539), Oct. 24, 1972, [86 Stat. 1073](https://www.govinfo.gov/link/statute/86/1073); amended [Pub. L. 94–467, § 7](https://www.govinfo.gov/link/plaw/94/public/467), Oct. 8, 1976, [90 Stat. 2000](https://www.govinfo.gov/link/statute/90/2000); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI, § 601(a)(2)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–294 substituted “fined under this title” for “fined not more than $500” in concluding provisions. 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”. 1976—Subsecs. (b), (c). Pub. L. 94–467 added subsec. (b), redesignated former subsec. (b) as (c), and struck out reference to section 1116(c) of this title.

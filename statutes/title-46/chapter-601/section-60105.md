@@ -3,37 +3,31 @@ title: "Section 60105 - Clearance of vessels"
 usc_title: 46
 usc_section: "60105"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 60105"
-generated_at: "2026-11-23T21:26:37.334Z"
+generated_at: "2026-12-06T16:16:49.619Z"
 status: "active"
 ---
 
 # § 60105. Clearance of vessels
 
-- **(a)** Except as otherwise provided by law, a vessel of the United States shall obtain clearance from the Secretary of Homeland Security before proceeding from a port or place in the United States—
+- **(a)** Vessels of the United States.— Except as otherwise provided by law, a vessel of the United States shall obtain clearance from the Secretary of Homeland Security before proceeding from a port or place in the United States—
   - **(1)** for a foreign port or place;
   - **(2)** for another port or place in the United States if the vessel has on board foreign merchandise for which entry has not been made; or
   - **(3)** outside the territorial sea to visit a hovering vessel or to receive merchandise while outside the territorial sea.
-- **(b)** Except as otherwise provided by law, a vessel that is not a vessel of the United States shall obtain clearance from the Secretary before proceeding from a port or place in the United States—
+- **(b)** Other Vessels.— Except as otherwise provided by law, a vessel that is not a vessel of the United States shall obtain clearance from the Secretary before proceeding from a port or place in the United States—
   - **(1)** for a foreign port or place;
   - **(2)** for another port or place in the United States; or
   - **(3)** outside the territorial sea to visit a hovering vessel or to receive or deliver merchandise while outside the territorial sea.
-- **(c)** The Secretary may by regulation—
+- **(c)** Regulations.— The Secretary may by regulation—
   - **(1)** prescribe the manner in which clearance under this section is to be obtained, including the documents, data, or information which shall be submitted or transmitted, pursuant to an authorized data interchange system, to obtain the clearance;
   - **(2)** permit clearance to be obtained before all requirements for clearance are complied with, but only if the owner or operator of the vessel files a bond in an amount set by the Secretary conditioned on the compliance by the owner or operator with all specified requirements for clearance within a time period (not exceeding 4 business days) established by the Secretary; and
   - **(3)** permit clearance to be obtained at a place other than a designated port of entry, under conditions the Secretary may prescribe.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60105 | 46 App.:91. | R.S. § 4197; Aug. 5, 1935, ch. 438 , title II, § 209, 49 Stat. 526 ; June 16, 1938, ch. 476, § 1 , 52 Stat. 758 ; Sept. 1, 1954, ch. 1213 , title V, § 501(a), 68 Stat. 1140 ; Pub. L. 103–182, title VI, § 686(b) , Dec. 8, 1993 , 107 Stat. 2221 ; Pub. L. 106–476, title I, § 1452(a)(3) , Nov. 9, 2000 , 114 Stat. 2167 . |
+| 60105 | 46 App.:91. | R.S. § 4197; Aug. 5, 1935, ch. 438, title II, § 209, 49 Stat. 526; June 16, 1938, ch. 476, § 1, 52 Stat. 758; Sept. 1, 1954, ch. 1213, title V, § 501(a), 68 Stat. 1140; Pub. L. 103–182, title VI, § 686(b), Dec. 8, 1993, 107 Stat. 2221; Pub. L. 106–476, title I, § 1452(a)(3), Nov. 9, 2000, 114 Stat. 2167. |
 
-
-Vessels of the United States
-
-Other Vessels
-
-Regulations
 
 Historical and Revision Notes
 
@@ -66,3 +60,7 @@ Nov. 9, 2000
 ## Source Credit
 
 *([Pub. L. 109–304, § 9(b)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1675](https://www.govinfo.gov/link/statute/120/1675).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60105 46 App.:91. R.S. § 4197; Aug. 5, 1935, ch. 438, title II, § 209, 49 Stat. 526; June 16, 1938, ch. 476, § 1, 52 Stat. 758; Sept. 1, 1954, ch. 1213, title V, § 501(a), 68 Stat. 1140; Pub. L. 103–182, title VI, § 686(b), Dec. 8, 1993, 107 Stat. 2221; Pub. L. 106–476, title I, § 1452(a)(3), Nov. 9, 2000, 114 Stat. 2167. The Secretary of Homeland Security is substituted for the Customs Service and for the Secretary of the Treasury because the functions of the Customs Service and of the Secretary of the Treasury relating thereto were transferred to the Secretary of Homeland Security by section 403(1) of the Homeland Security Act of 2002 (Pub. L. 107–296, 116 Stat. 2178).

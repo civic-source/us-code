@@ -3,9 +3,9 @@ title: "Section 698j - Hunting, fishing, and trapping in Big Cypress Preserve an
 usc_title: 16
 usc_section: "698j"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 698j"
-generated_at: "2026-11-23T21:25:51.727Z"
+generated_at: "2026-12-06T16:16:07.301Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall permit hunting, fishing, and trapping on lands and waters un
 ## Source Credit
 
 *([Pub. L. 93–440, § 5](https://www.govinfo.gov/link/plaw/93/public/440), Oct. 11, 1974, [88 Stat. 1260](https://www.govinfo.gov/link/statute/88/1260); [Pub. L. 100–301, § 3(b)](https://www.govinfo.gov/link/plaw/100/public/301), Apr. 29, 1988, [102 Stat. 444](https://www.govinfo.gov/link/statute/102/444).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–301 inserted “and the Addition” in two places.

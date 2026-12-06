@@ -3,19 +3,26 @@ title: "Section 2005b - Conditions of assistance"
 usc_title: 42
 usc_section: "2005b"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2005b"
-generated_at: "2026-11-23T21:26:32.311Z"
+generated_at: "2026-12-06T16:16:44.792Z"
 status: "active"
 ---
 
 # § 2005b. Conditions of assistance
 
-As a condition to providing assistance under section 2005 of this title , the Surgeon General shall—
+As a condition to providing assistance under section 2005 of this title, the Surgeon General shall—
 
 - **(a)** require plans and specifications meeting such standards of construction and equipment as he may prescribe, and
-- **(b)** obtain such assurances and agreements as in his judgment are equitable in the light of the financial assistance provided under this subchapter and are necessary to assure the availability of the facility for the provision of hospital and medical care to Indians and to assure that the hospital is operated in compliance with State standards for operation and maintenance of hospitals which receive Federal aid under title VI of the Public Health Service Act [ 42 U.S.C. 291 et seq.].
+- **(b)** obtain such assurances and agreements as in his judgment are equitable in the light of the financial assistance provided under this subchapter and are necessary to assure the availability of the facility for the provision of hospital and medical care to Indians and to assure that the hospital is operated in compliance with State standards for operation and maintenance of hospitals which receive Federal aid under title VI of the Public Health Service Act [42 U.S.C. 291 et seq.].
 
 ## Source Credit
 
 *([Pub. L. 85–151, § 3](https://www.govinfo.gov/link/plaw/85/public/151), Aug. 16, 1957, [71 Stat. 371](https://www.govinfo.gov/link/statute/71/371).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Public Health Service Act, referred to in par. (b), is act July 1, 1944, ch. 373, 58 Stat. 682. Title VI of the Act is classified generally to subchapter IV (§ 291 et seq.) of chapter 6A of this title. For complete classification of this Act to the Code, see Short Title note set out under section 201 of this title and Tables.
+Executive Documents
+Transfer of Functions Office of Surgeon General abolished by section 3 of Reorg. Plan No. 3 of 1966, eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, and functions thereof transferred to Secretary of Health, Education, and Welfare by section 1 of Reorg. Plan No. 3 of 1966, set out as a note under section 202 of this title. Secretary of Health, Education, and Welfare redesignated Secretary of Health and Human Services by section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education. Office of Surgeon General reestablished within the Office of the Assistant Secretary for Health, see Notice of Department of Health and Human Services, Office of the Assistant Secretary for Health, Mar. 30, 1987, 52 F.R. 11754.

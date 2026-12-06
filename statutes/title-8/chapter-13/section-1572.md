@@ -3,9 +3,9 @@ title: "Section 1572 - Definitions"
 usc_title: 8
 usc_section: "1572"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1572"
-generated_at: "2026-11-23T21:25:25.208Z"
+generated_at: "2026-12-06T16:15:44.007Z"
 status: "active"
 ---
 
@@ -13,9 +13,16 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)** The term “backlog” means, with respect to an immigration benefit application, the period of time in excess of 180 days that such application has been pending before the Immigration and Naturalization Service.
-  - **(2)** The term “immigration benefit application” means any application or petition to confer, certify, change, adjust, or extend any status granted under the Immigration and Nationality Act [ 8 U.S.C. 1101 et seq.].
+- **(1)** Backlog The term “backlog” means, with respect to an immigration benefit application, the period of time in excess of 180 days that such application has been pending before the Immigration and Naturalization Service.
+- **(2)** Immigration benefit application The term “immigration benefit application” means any application or petition to confer, certify, change, adjust, or extend any status granted under the Immigration and Nationality Act [8 U.S.C. 1101 et seq.].
 
 ## Source Credit
 
 *([Pub. L. 106–313, title II, § 203](https://www.govinfo.gov/link/plaw/106/public/313), Oct. 17, 2000, [114 Stat. 1263](https://www.govinfo.gov/link/statute/114/1263).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Immigration and Nationality Act, referred to in par. (2), is act June 27, 1952, ch. 477, 66 Stat. 163, which is classified principally to chapter 12 (§ 1101 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

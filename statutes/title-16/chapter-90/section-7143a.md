@@ -3,21 +3,28 @@ title: "Section 7143a - Amounts obligated but unspent; prohibition on use of fun
 usc_title: 16
 usc_section: "7143a"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7143a"
-generated_at: "2026-11-23T21:25:52.064Z"
+generated_at: "2026-12-06T16:16:07.793Z"
 status: "active"
 ---
 
 # § 7143a. Amounts obligated but unspent; prohibition on use of funds
 
-- **(a)** Any county funds that were obligated by the applicable participating county before October 1, 2017 , but are unspent on October 1, 2020 —
-  - **(1)** may, at the option of the participating county, be deemed to have been reserved by the participating county on October 1, 2020 , for expenditure in accordance with this subchapter; and
+- **(a)** Amounts obligated but unspent Any county funds that were obligated by the applicable participating county before October 1, 2017, but are unspent on October 1, 2020—
+  - **(1)** may, at the option of the participating county, be deemed to have been reserved by the participating county on October 1, 2020, for expenditure in accordance with this subchapter; and
   - **(2)**
-    - **(A)** may be used by the participating county for any authorized use under section 7142(a) of this title ; and
-    - **(B)** on a determination by the participating county under subparagraph (A) to use the county funds, shall be available for projects initiated after October 1, 2020 , subject to section 7144 of this title .
-- **(b)** Notwithstanding any other provision of law, effective beginning on November 15, 2021 , no county funds made available under this subchapter may be used by any participating county for any lobbying activity, regardless of the purpose for which the funds are obligated on or before that date.
+    - **(A)** may be used by the participating county for any authorized use under section 7142(a) of this title; and
+    - **(B)** on a determination by the participating county under subparagraph (A) to use the county funds, shall be available for projects initiated after October 1, 2020, subject to section 7144 of this title.
+- **(b)** Prohibition on use of funds Notwithstanding any other provision of law, effective beginning on November 15, 2021, no county funds made available under this subchapter may be used by any participating county for any lobbying activity, regardless of the purpose for which the funds are obligated on or before that date.
 
 ## Source Credit
 
 *([Pub. L. 106–393, title III, § 304](https://www.govinfo.gov/link/plaw/106/public/393), as added [Pub. L. 117–58, div. D, title XII, § 41202(g)(2)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1134](https://www.govinfo.gov/link/statute/135/1134).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 304 of Pub. L. 106–393 was renumbered section 305 and is classified to section 7144 of this title.
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of Title 42, The Public Health and Welfare.

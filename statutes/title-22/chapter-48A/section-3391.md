@@ -3,9 +3,9 @@ title: "Section 3391 - Rule of construction"
 usc_title: 22
 usc_section: "3391"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3391"
-generated_at: "2026-11-23T21:25:58.587Z"
+generated_at: "2026-12-06T16:16:14.148Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 Nothing in this chapter may be construed—
 
-  - **(1)** to restore diplomatic relations with the Republic of China; or
-  - **(2)** to alter the United States Government’s position with respect to the international status of the Republic of China.
+- **(1)** to restore diplomatic relations with the Republic of China; or
+- **(2)** to alter the United States Government’s position with respect to the international status of the Republic of China.
 
 ## Source Credit
 
 *([Pub. L. 117–263, div. E, title LV, § 5539](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3334](https://www.govinfo.gov/link/statute/136/3334).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this subtitle”, meaning subtitle A (§§ 5501–5540) of Pub. L. 117–263, div. E, title LV, Dec. 23, 2022, 136 Stat. 3292, known as the Taiwan Enhanced Resilience Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 3351 of this title and Tables.

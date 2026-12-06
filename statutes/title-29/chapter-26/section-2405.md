@@ -1,13 +1,21 @@
 ---
-title: "Section 2405 - Repealed. Pub. L. 105–332, § 6(b)(3) , Oct. 31, 1998 , 112 Stat. 3128"
+title: "Section 2405 - Repealed. Pub. L. 105–332, § 6(b)(3), Oct. 31, 1998, 112 Stat. 3128"
 usc_title: 29
 usc_section: "2405"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2405"
-generated_at: "2026-11-23T21:26:02.314Z"
+generated_at: "2026-12-06T16:16:17.857Z"
 status: "repealed"
 ---
 
-# §§ 2401 to 2405. Repealed. Pub. L. 105–332, § 6(b)(3) , Oct. 31, 1998 , 112 Stat. 3128
+# §§ 2401 to 2405. Repealed. Pub. L. 105–332, § 6(b)(3), Oct. 31, 1998, 112 Stat. 3128
 
+
+## Notes
+
+Section 2401, Pub. L. 102–325, title XV, § 1511, July 23, 1992, 106 Stat. 831, stated purpose of chapter.
+Section 2402, Pub. L. 102–325, title XV, § 1512, July 23, 1992, 106 Stat. 831, authorized establishment of National Center for the Workplace.
+Section 2403, Pub. L. 102–325, title XV, § 1513, July 23, 1992, 106 Stat. 832, related to use of funds.
+Section 2404, Pub. L. 102–325, title XV, § 1514, July 23, 1992, 106 Stat. 833, related to gifts and donations.
+Section 2405, Pub. L. 102–325, title XV, § 1515, July 23, 1992, 106 Stat. 833, authorized appropriations.

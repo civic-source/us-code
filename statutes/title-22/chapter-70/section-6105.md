@@ -3,9 +3,9 @@ title: "Section 6105 - Liability for repayments"
 usc_title: 22
 usc_section: "6105"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6105"
-generated_at: "2026-11-23T21:25:58.679Z"
+generated_at: "2026-12-06T16:16:14.287Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 If any fellow fails to fulfill the fellow’s agreement to pay the United States Information Agency for the expenses incurred by the United States Information Agency in connection with the fellowship, a sum equal to the amount of the expenses of the fellowship shall be recoverable by the United States Information Agency from the fellow (or a legal representative) by—
 
-  - **(1)** setoff against accrued pay, compensation, amount of retirement credit, or other amount due the fellow from the Federal Government; and
-  - **(2)** such other method as is provided by law for the recovery of amounts owing to the Federal Government.
+- **(1)** setoff against accrued pay, compensation, amount of retirement credit, or other amount due the fellow from the Federal Government; and
+- **(2)** such other method as is provided by law for the recovery of amounts owing to the Federal Government.
 
 ## Source Credit
 
 *([Pub. L. 103–236, title II, § 256](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 432](https://www.govinfo.gov/link/statute/108/432).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions United States Information Agency (other than Broadcasting Board of Governors and International Broadcasting Bureau) abolished and functions transferred to Secretary of State, see sections 6531 and 6532 of this title.

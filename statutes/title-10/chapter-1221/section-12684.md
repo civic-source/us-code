@@ -3,9 +3,9 @@ title: "Section 12684 - Reserves: separation for absence without authority or se
 usc_title: 10
 usc_section: "12684"
 chapter: 1221
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12684"
-generated_at: "2026-11-23T21:25:33.052Z"
+generated_at: "2026-12-06T16:15:51.902Z"
 status: "active"
 ---
 
@@ -13,10 +13,18 @@ status: "active"
 
 The President or the Secretary concerned may drop from the rolls of the armed force concerned any Reserve—
 
-  - **(1)** who has been absent without authority for at least three months;
-  - **(2)** who may be separated under section 12687 of this title by reason of a sentence to confinement adjudged by a court-martial; or
-  - **(3)** who is sentenced to confinement in a Federal or State penitentiary or correctional institution after having been found guilty of an offense by a court other than a court-martial or other military court, and whose sentence has become final.
+- **(1)** who has been absent without authority for at least three months;
+- **(2)** who may be separated under section 12687 of this title by reason of a sentence to confinement adjudged by a court-martial; or
+- **(3)** who is sentenced to confinement in a Federal or State penitentiary or correctional institution after having been found guilty of an offense by a court other than a court-martial or other military court, and whose sentence has become final.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1662(i)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2998](https://www.govinfo.gov/link/statute/108/2998); amended [Pub. L. 104–106, div. A, title V, § 563(b)(2)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 325](https://www.govinfo.gov/link/statute/110/325).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 1163(b) of this title, prior to repeal by Pub. L. 103–337, § 1662(i)(2).
+Amendments 1996—Pub. L. 104–106 struck out “or” at end of par. (1), added par. (2), and redesignated former par. (2) as (3).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

@@ -3,34 +3,24 @@ title: "Section 593 - Protection for veterans preference employees"
 usc_title: 40
 usc_section: "593"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 593"
-generated_at: "2026-11-23T21:26:14.828Z"
+generated_at: "2026-12-06T16:16:32.234Z"
 status: "active"
 ---
 
 # § 593. Protection for veterans preference employees
 
-- **(a)** In this section, the following definitions apply:
-  - **(1)** The term “covered services” means any guard, elevator operator, messenger, or custodial services.
-  - **(2)** The term “sheltered workshop” means a sheltered workshop employing the severely handicapped under chapter 85 of title 41.
-- **(b)** Except as provided in subsection (c), amounts made available to the General Services Administration pursuant to section 592 of this title may not be obligated or expended to procure covered services by contract if an employee who was a permanent veterans preference employee of the Administration on November 19, 1995 , would be terminated as a result.
-- **(c)** Amounts made available to the Administration pursuant to section 592 of this title may be obligated and expended to procure covered services by contract with a sheltered workshop or, if sheltered workshops decline to contract for the provision of covered services, by competitive contract for a period of no longer than 5 years. When a competitive contract expires, or is terminated for any reason, the Administration shall again offer to procure the covered services by contract with a sheltered workshop before procuring the covered services by competitive contract.
+- **(a)** Definitions.— In this section, the following definitions apply:
+  - **(1)** Covered services.— The term “covered services” means any guard, elevator operator, messenger, or custodial services.
+  - **(2)** Sheltered workshop.— The term “sheltered workshop” means a sheltered workshop employing the severely handicapped under chapter 85 of title 41.
+- **(b)** In General.— Except as provided in subsection (c), amounts made available to the General Services Administration pursuant to section 592 of this title may not be obligated or expended to procure covered services by contract if an employee who was a permanent veterans preference employee of the Administration on November 19, 1995, would be terminated as a result.
+- **(c)** Exception.— Amounts made available to the Administration pursuant to section 592 of this title may be obligated and expended to procure covered services by contract with a sheltered workshop or, if sheltered workshops decline to contract for the provision of covered services, by competitive contract for a period of no longer than 5 years. When a competitive contract expires, or is terminated for any reason, the Administration shall again offer to procure the covered services by contract with a sheltered workshop before procuring the covered services by competitive contract.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 593 | 40:490c. | Pub. L. 104–52, title V, § 503 , Nov. 19, 1995 , 109 Stat. 491 . |
+| 593 | 40:490c. | Pub. L. 104–52, title V, § 503, Nov. 19, 1995, 109 Stat. 491. |
 
-
-Definitions
-
-Covered services
-
-Sheltered workshop
-
-In General
-
-Exception
 
 Historical and Revision Notes
 
@@ -44,4 +34,10 @@ Nov. 19, 1995
 
 ## Source Credit
 
-*([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1120](https://www.govinfo.gov/link/statute/116/1120); [Pub. L. 109–284, § 6(6)](https://www.govinfo.gov/link/plaw/109/public/284), Sept. 27, 2006, [120 Stat. 1212](https://www.govinfo.gov/link/statute/120/1212); [Pub. L. 111–350, § 5](https://www.govinfo.gov/link/plaw/111/public/350) (l)(11), Jan. 4, 2011, [124 Stat. 3852](https://www.govinfo.gov/link/statute/124/3852).)*
+*([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1120](https://www.govinfo.gov/link/statute/116/1120); [Pub. L. 109–284, § 6(6)](https://www.govinfo.gov/link/plaw/109/public/284), Sept. 27, 2006, [120 Stat. 1212](https://www.govinfo.gov/link/statute/120/1212); [Pub. L. 111–350, § 5](https://www.govinfo.gov/link/plaw/111/public/350)(l)(11), Jan. 4, 2011, [124 Stat. 3852](https://www.govinfo.gov/link/statute/124/3852).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 593 40:490c. Pub. L. 104–52, title V, § 503, Nov. 19, 1995, 109 Stat. 491.
+Editorial Notes
+Amendments 2011—Subsec. (a)(2). Pub. L. 111–350 substituted “chapter 85 of title 41” for “the Javits-Wagner-O’Day Act (41 U.S.C. 46 et seq.)”. 2006—Subsec. (b). Pub. L. 109–284 substituted “available to the General Services Administration” for “available to the Administration”.

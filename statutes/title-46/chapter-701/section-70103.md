@@ -3,15 +3,15 @@ title: "Section 70103 - Maritime transportation security plans"
 usc_title: 46
 usc_section: "70103"
 chapter: 701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 70103"
-generated_at: "2026-11-23T21:26:37.347Z"
+generated_at: "2026-12-06T16:16:49.633Z"
 status: "active"
 ---
 
 # § 70103. Maritime transportation security plans
 
-- **(a)**
+- **(a)** National Maritime Transportation Security Plan.—
   - **(1)** The Secretary shall prepare a National Maritime Transportation Security Plan for deterring and responding to a transportation security incident.
   - **(2)** The National Maritime Transportation Security Plan shall provide for efficient, coordinated, and effective action to deter and minimize damage from a transportation security incident, and shall include the following:
     - **(A)** Assignment of duties and responsibilities among Federal departments and agencies and coordination with State and local governmental agencies.
@@ -32,7 +32,7 @@ status: "active"
   - **(3)** The Secretary shall, as the Secretary considers advisable, revise or otherwise amend the National Maritime Transportation Security Plan.
   - **(4)** Actions by Federal agencies to deter and minimize damage from a transportation security incident shall, to the greatest extent possible, be in accordance with the National Maritime Transportation Security Plan.
   - **(5)** The Secretary shall inform vessel and facility owners or operators of the provisions in the National Transportation Security Plan that the Secretary considers necessary for security purposes.
-- **(b)**
+- **(b)** Area Maritime Transportation Security Plans.—
   - **(1)** The Federal Maritime Security Coordinator designated under subsection (a)(2)(G) for an area shall—
     - **(A)** submit to the Secretary an Area Maritime Transportation Security Plan for the area; and
     - **(B)** solicit advice from the Area Security Advisory Committee required under this chapter, for the area to assure preplanning of joint deterrence efforts, including appropriate procedures for deterrence of a transportation security incident.
@@ -41,7 +41,7 @@ status: "active"
     - **(B)** describe the area and infrastructure covered by the plan, including the areas of population or special economic, environmental, or national security importance that might be damaged by a transportation security incident;
     - **(C)** describe in detail how the plan is integrated with other Area Maritime Transportation Security Plans, and with facility security plans and vessel security plans under this section;
     - **(D)** include consultation and coordination with the Department of Defense on matters relating to Department of Defense facilities and vessels;
-    - **(E)** establish area response and recovery protocols to prepare for, respond to, mitigate against, and recover from a transportation security incident consistent with section 202 of the SAFE Port Act of 2006 ( 6 U.S.C. 942 ) and subsection (a) of this section;
+    - **(E)** establish area response and recovery protocols to prepare for, respond to, mitigate against, and recover from a transportation security incident consistent with section 202 of the SAFE Port Act of 2006 (6 U.S.C. 942) and subsection (a) of this section;
     - **(F)** include any other information the Secretary requires;
     - **(G)** include a salvage response plan—
       - **(i)** to identify salvage equipment capable of restoring operational trade capacity; and
@@ -52,7 +52,7 @@ status: "active"
   - **(4)** In security zones designated by the Secretary in each Area Maritime Transportation Security Plan, the Secretary shall consider—
     - **(A)** the use of public/private partnerships to enforce security within the security zones, shoreside protection alternatives, and the environmental, public safety, and relative effectiveness of such alternatives; and
     - **(B)** technological means of enhancing the security zones of port, territorial waters, and waterways of the United States.
-- **(c)**
+- **(c)** Vessel and Facility Security Plans.—
   - **(1)** Within 6 months after the prescription of interim final regulations on vessel and facility security plans, an owner or operator of a vessel or facility described in paragraph (2) shall prepare and submit to the Secretary a security plan for the vessel or facility, for deterring a transportation security incident to the maximum extent practicable.
   - **(2)** The vessels and facilities referred to in paragraph (1)—
     - **(A)** except as provided in subparagraph (B), are vessels and facilities that the Secretary believes may be involved in a transportation security incident; and
@@ -86,41 +86,34 @@ status: "active"
   - **(8)**
     - **(A)** The Secretary shall require that the qualified individual having full authority to implement security actions for a facility described in paragraph (2) shall be a citizen of the United States.
     - **(B)** The Secretary may waive the requirement of subparagraph (A) with respect to an individual if the Secretary determines that it is appropriate to do so based on a complete background check of the individual and a review of all terrorist watch lists to ensure that the individual is not identified on any such terrorist watch list.
-  - **(9)** The Secretary may conduct no-notice exercises in Captain of the Port Zones (as described in part 3 of title 33, Code of Federal Regulations as in effect on the date of enactment of the Coast Guard Authorization Act of 2025 [ Dec. 18, 2025 ]) involving a facility or vessel required to maintain a security plan under this subsection.
-- **(d)**
-  - **(1)** Information developed under this section or sections 70102, 70104, and 70108 is not required to be disclosed to the public, including—
+  - **(9)** The Secretary may conduct no-notice exercises in Captain of the Port Zones (as described in part 3 of title 33, Code of Federal Regulations as in effect on the date of enactment of the Coast Guard Authorization Act of 2025 [Dec. 18, 2025]) involving a facility or vessel required to maintain a security plan under this subsection.
+- **(d)** Nondisclosure of Information.—
+  - **(1)** In general.— Information developed under this section or sections 70102, 70104, and 70108 is not required to be disclosed to the public, including—
     - **(A)** facility security plans, vessel security plans, and port vulnerability assessments; and
     - **(B)** other information related to security plans, procedures, or programs for vessels or facilities authorized under this section or sections 70102, 70104, and 70108.
-  - **(2)** Nothing in paragraph (1) shall be construed to authorize the designation of information as sensitive security information (as defined in section 1520.5 of title 49, Code of Federal Regulations)—
+  - **(2)** Limitations.— Nothing in paragraph (1) shall be construed to authorize the designation of information as sensitive security information (as defined in section 1520.5 of title 49, Code of Federal Regulations)—
     - **(A)** to conceal a violation of law, inefficiency, or administrative error;
     - **(B)** to prevent embarrassment to a person, organization, or agency;
     - **(C)** to restrain competition; or
     - **(D)** to prevent or delay the release of information that does not require protection in the interest of transportation security, including basic scientific research information not clearly related to transportation security.
-- **(e)**
-  - **(1)** Consistent with other provisions of Federal law, the Coast Guard shall coordinate and be responsible for the enforcement of any Federal security zone established by the Coast Guard around a vessel containing especially hazardous cargo. The Coast Guard shall allocate available resources so as to deter and respond to a transportation security incident, to the maximum extent practicable, and to protect lives or protect property in danger.
-  - **(2)** In this subsection, the term “especially hazardous cargo” means anhydrous ammonia, ammonium nitrate, chlorine, liquefied natural gas, liquefied petroleum gas, and any other substance, material, or group or class of material, in a particular amount and form that the Secretary determines by regulation poses a significant risk of creating a transportation security incident while being transported in maritime commerce.
-- **(f)** Notwithstanding any other provision of law, information related to security plans, procedures, or programs for passenger vessels or passenger terminals authorized under this chapter is not required to be disclosed to the public.
-
-National Maritime Transportation Security Plan
-
-Area Maritime Transportation Security Plans
-
-Vessel and Facility Security Plans
-
-Nondisclosure of Information.—
-
-In general
-
-Limitations
-
-Especially Hazardous Cargo.—
-
-Enforcement of security zones
-
-Especially hazardous cargo defined
-
-Nondisclosure of Port Security Plans
+- **(e)** Especially Hazardous Cargo.—
+  - **(1)** Enforcement of security zones.— Consistent with other provisions of Federal law, the Coast Guard shall coordinate and be responsible for the enforcement of any Federal security zone established by the Coast Guard around a vessel containing especially hazardous cargo. The Coast Guard shall allocate available resources so as to deter and respond to a transportation security incident, to the maximum extent practicable, and to protect lives or protect property in danger.
+  - **(2)** Especially hazardous cargo defined.— In this subsection, the term “especially hazardous cargo” means anhydrous ammonia, ammonium nitrate, chlorine, liquefied natural gas, liquefied petroleum gas, and any other substance, material, or group or class of material, in a particular amount and form that the Secretary determines by regulation poses a significant risk of creating a transportation security incident while being transported in maritime commerce.
+- **(f)** Nondisclosure of Port Security Plans.— Notwithstanding any other provision of law, information related to security plans, procedures, or programs for passenger vessels or passenger terminals authorized under this chapter is not required to be disclosed to the public.
 
 ## Source Credit
 
 *(Added [Pub. L. 107–295, title I, § 102(a)](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2069](https://www.govinfo.gov/link/statute/116/2069); amended [Pub. L. 108–458, title IV, § 4072(a)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3730](https://www.govinfo.gov/link/statute/118/3730); [Pub. L. 109–347, title I](https://www.govinfo.gov/link/plaw/109/public/347), §§ 101–103, 113(c), Oct. 13, 2006, [120 Stat. 1887](https://www.govinfo.gov/link/statute/120/1887), 1888, 1896; [Pub. L. 111–83, title V, § 561(b)](https://www.govinfo.gov/link/plaw/111/public/83), Oct. 28, 2009, [123 Stat. 2182](https://www.govinfo.gov/link/statute/123/2182); [Pub. L. 111–281, title VIII](https://www.govinfo.gov/link/plaw/111/public/281), §§ 812(c), 826, Oct. 15, 2010, [124 Stat. 2997](https://www.govinfo.gov/link/statute/124/2997), 3004; [Pub. L. 115–254, div. J](https://www.govinfo.gov/link/plaw/115/public/254), §§ 1805(d)(2), 1806, Oct. 5, 2018, [132 Stat. 3535](https://www.govinfo.gov/link/statute/132/3535), 3536; [Pub. L. 115–282, title IV](https://www.govinfo.gov/link/plaw/115/public/282), §§ 402(c), 408(d), Dec. 4, 2018, [132 Stat. 4264](https://www.govinfo.gov/link/statute/132/4264), 4268; [Pub. L. 116–283, div. G, title LVXXXII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXII], § 8240(a), title LVXXXIII [LXXXIII], § 8344, title LVXXXV [LXXXV], § 8507(d)(1), Jan. 1, 2021, [134 Stat. 4666](https://www.govinfo.gov/link/statute/134/4666), 4710, 4754; [Pub. L. 119–60, div. G, title LXXIII, § 7325](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1770](https://www.govinfo.gov/link/statute/139/1770).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 1226(c) of Title 33, Navigation and Navigable Waters, which was transferred and redesignated as subsec. (f) of this section by Pub. L. 115–282, title IV, §§ 402(c)(1), 408(d)(1), Dec. 4, 2018, 132 Stat. 4264, 4268, was based on section 7(c) of Pub. L. 92–340, as added by Pub. L. 104–324, title III, § 302, Oct. 19, 1996, 110 Stat. 3917.
+Amendments 2025—Subsec. (c)(9). Pub. L. 119–60 added par. (9). 2021—Subsec. (b)(3). Pub. L. 116–283, § 8344(1), amended par. (3) generally. Prior to amendment, par. (3) read as follows: “The Secretary shall— “(A) review and approve Area Maritime Transportation Security Plans under this subsection; and “(B) periodically review previously approved Area Maritime Transportation Security Plans.” Subsec. (c)(4). Pub. L. 116–283, § 8344(2), inserted “or update” after “plan” wherever appearing. Subsec. (e). Pub. L. 116–283, § 8240(a), amended subsec. (e) generally. Prior to amendment, subsec. (e) consisted of pars. (1) and (2) relating to enforcement of security zones and resource deficiency reporting, respectively. Subsec. (f). Pub. L. 116–283, § 8507(d)(1), repealed amendments by Pub. L. 115–282, § 408(d). See 2018 Amendment notes below. 2018—Subsec. (a)(1). Pub. L. 115–254, § 1805(d)(2)(A), substituted “The” for “Not later than April 1, 2005, the”. Subsec. (a)(2)(K). Pub. L. 115–254, § 1805(d)(2)(B), added subpar. (K). Subsec. (b)(2)(H), (I). Pub. L. 115–254, § 1805(d)(2)(C), added subpar. (H) and redesignated former subpar. (H) as (I). Subsec. (c)(3)(v), (vi). Pub. L. 115–254, § 1805(d)(2)(D), added cl. (v) and redesignated former cl. (v) as (vi). Subsec. (c)(4)(D). Pub. L. 115–254, § 1806, amended subpar. (D) generally. Prior to amendment, subpar. (D) read as follows: “subject to the availability of appropriations, verify the effectiveness of each such facility security plan periodically, but not less than 2 times per year, at least 1 of which shall be an inspection of the facility that is conducted without notice to the facility.” Subsec. (f). Pub. L. 115–282, § 408(d)(2), which directed substitution of “this chapter” for “this Act” identical to amendment made by section 402(c)(2) of Pub. L. 115–282, was repealed by Pub. L. 116–283, § 8507(d)(1). Pub. L. 115–282, § 402(c)(2), substituted “this chapter” for “this Act”. Pub. L. 115–282, § 408(d)(1), which directed redesignation and transfer of subsec. (c) of section 7 of Pub. L. 92–340 to subsec. (f) of this section identical to amendment made by section 402(c)(1) of Pub. L. 115–282, was repealed by Pub. L. 116–283, § 8507(d)(1). Pub. L. 115–282, § 402(c)(1), redesignated and transferred subsec. (c) of section 7 of Pub. L. 92–340 to subsec. (f) of this section. See Codification note above. 2010—Subsec. (b)(2)(E) to (H). Pub. L. 111–281, § 826, added subpar. (E) and redesignated former subpars. (E) to (G) as (F) to (H), respectively. Subsec. (e). Pub. L. 111–281, § 812(c), added subsec.(e). 2009—Subsec. (d). Pub. L. 111–83 amended subsec. (d) generally. Prior to amendment, text read as follows: “Notwithstanding any other provision of law, information developed under this chapter is not required to be disclosed to the public, including— “(1) facility security plans, vessel security plans, and port vulnerability assessments; and “(2) other information related to security plans, procedures, or programs for vessels or facilities authorized under this chapter.” 2006—Subsec. (b)(2)(F), (G). Pub. L. 109–347, § 101, added subpar. (F) and redesignated former subpar. (F) as (G). Subsec. (c)(3)(C)(ii). Pub. L. 109–347, § 102(1)(A), substituted “facility, including access by persons engaged in the surface transportation of intermodal containers in or out of a port facility” for “facility”. Subsec. (c)(3)(F), (G). Pub. L. 109–347, § 113(c), added subpar. (F) and redesignated former subpar. (F) as (G). Former subpar. (G) redesignated (H). Subsec. (c)(3)(H). Pub. L. 109–347, § 113(c)(1), redesignated subpar. (G) as (H). Former subpar. (H) redesignated (I). Pub. L. 109–347, § 102(1)(B)–(D), added subpar. (H). Subsec. (c)(3)(I). Pub. L. 109–347, § 113(c)(1), redesignated subpar. (H) as (I). Subsec. (c)(4)(D). Pub. L. 109–347, § 103, amended subpar. (D) generally. Prior to amendment, subpar. (D) read as follows: “review each plan periodically thereafter.” Subsec. (c)(8). Pub. L. 109–347, § 102(2), added par. (8). 2004—Subsec. (a)(1). Pub. L. 108–458 substituted “Not later than April 1, 2005, the Secretary” for “The Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by section 8507(d)(1) of div. G of Pub. L. 116–283 effective Dec. 4, 2018, as if included in Pub. L. 115—282, see section 8507(d)(7) of Pub. L. 116—283, set out as a note under section 1226 of Title 33, Navigation and Navigable Waters.
+Effective Date of 2018 Amendment Amendment of section by section 1805(d) of Pub. L. 115–254 applicable to assessments or security plans, or updates to such assessments or plans, submitted after the date that the cybersecurity risk assessment model is developed under subsection 1805(a) of Pub. L. 115–254, set out as a note under section 70112 of this title, see section 1805(d)(3) of Pub. L. 115–254, set out as a note under section 70102 of this title.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.
+Seamen’s Shoreside Access Pub. L. 111–281, title VIII, § 811, Oct. 15, 2010, 124 Stat. 2995, provided that: “Each facility security plan approved under section 70103(c) of title 46, United States Code, shall provide a system for seamen assigned to a vessel at that facility, pilots, and representatives of seamen’s welfare and labor organizations to board and depart the vessel through the facility in a timely manner at no cost to the individual.”
+Risk Assessment Tool Pub. L. 109–347, title I, § 111, Oct. 13, 2006, 120 Stat. 1894, provided that: “In updating Area Maritime Security Plans required under section 70103(b)(2)(F) [now section 70103(b)(2)(G)] of title 46, United States Code, and in applying for grants under section 70107 of such title, the Secretary of the Department in which the Coast Guard is operating shall make available, and Area Maritime Security Committees may use a risk assessment tool that uses standardized risk criteria, such as the Maritime Security Risk Assessment Tool used by the Coast Guard.”
+Revision of Port Security Planning Guide Pub. L. 107–295, title I, § 113, Nov. 25, 2002, 116 Stat. 2093, provided that: “The Secretary of Transportation, acting through the Maritime Administration and after consultation with the National Maritime Security Advisory Committee and the Coast Guard, shall publish a revised version of the document entitled ‘Port Security: A National Planning Guide’, incorporating the requirements prescribed under chapter 701 of title 46, United States Code, as amended by this Act, within 3 years after the date of enactment of this Act [Nov. 25, 2002], and make that revised document available on the Internet.”

@@ -3,21 +3,22 @@ title: "Section 7413 - Treatment of podiatrists; clinical oversight standards"
 usc_title: 38
 usc_section: "7413"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7413"
-generated_at: "2026-11-23T21:26:16.871Z"
+generated_at: "2026-12-06T16:16:31.783Z"
 status: "active"
 ---
 
 # § 7413. Treatment of podiatrists; clinical oversight standards
 
-- **(a)** Except as provided by subsection (b), a doctor of podiatric medicine who is appointed as a podiatrist under section 7401(1) of this title is eligible for any supervisory position in the Veterans Health Administration to the same degree that a physician appointed under such section is eligible for the position.
-- **(b)** The Secretary, in consultation with appropriate stakeholders, shall establish standards to ensure that specialists appointed in the Veterans Health Administration to supervisory positions do not provide direct clinical oversight for purposes of peer review or practice evaluation for providers of other clinical specialties.
-
-Podiatrists
-
-Establishment of Clinical Oversight Standards
+- **(a)** Podiatrists.— Except as provided by subsection (b), a doctor of podiatric medicine who is appointed as a podiatrist under section 7401(1) of this title is eligible for any supervisory position in the Veterans Health Administration to the same degree that a physician appointed under such section is eligible for the position.
+- **(b)** Establishment of Clinical Oversight Standards.— The Secretary, in consultation with appropriate stakeholders, shall establish standards to ensure that specialists appointed in the Veterans Health Administration to supervisory positions do not provide direct clinical oversight for purposes of peer review or practice evaluation for providers of other clinical specialties.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–182, title V, § 502(a)(1)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1475](https://www.govinfo.gov/link/statute/132/1475).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 502(a)(1) of Pub. L. 115–182, which directed that this section be added at the end of subchapter I of chapter 74, without specifying the Code title to be amended, was executed by adding this section at the end of this subchapter, to reflect the probable intent of Congress.

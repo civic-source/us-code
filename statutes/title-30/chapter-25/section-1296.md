@@ -3,9 +3,9 @@ title: "Section 1296 - Annual report to President and Congress"
 usc_title: 30
 usc_section: "1296"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1296"
-generated_at: "2026-11-23T21:26:00.432Z"
+generated_at: "2026-12-06T16:16:16.150Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall submit annually to the President and the Congress a report c
 ## Source Credit
 
 *([Pub. L. 95–87, title VII, § 706](https://www.govinfo.gov/link/plaw/95/public/87), Aug. 3, 1977, [91 Stat. 521](https://www.govinfo.gov/link/statute/91/521).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section relating to requirement to submit a report annually to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 109 of House Document No. 103–7.

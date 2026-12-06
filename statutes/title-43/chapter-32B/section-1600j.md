@@ -3,20 +3,24 @@ title: "Section 1600j - Federal leases"
 usc_title: 43
 usc_section: "1600j"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1600j"
-generated_at: "2026-11-23T21:26:19.850Z"
+generated_at: "2026-12-06T16:16:35.009Z"
 status: "active"
 ---
 
 # § 1600j. Federal leases
 
-- **(a)** No lease of lands owned in whole or in part by the United States and within the Colorado River Floodway shall be granted after October 8, 1986 , unless the Secretary determines that such lease would be consistent with the operation and maintenance of the Colorado River Floodway.
-- **(b)** No existing lease of lands owned in whole or in part by the United States and within the Colorado River Floodway shall be extended beyond October 8, 1986 , or the stated expiration date of its current term, whichever is later, unless the lessee agrees to take reasonable and prudent steps determined to be necessary by the Secretary to minimize the inconsistency of operation under such lease with the operation and maintenance of the Colorado River Floodway.
-- **(c)** No lease of lands owned in whole or part by the United States between Hoover Dam and Davis Dam below elevation 655.0 feet on Lake Mohave shall be granted unless the Secretary determines that such lease would be consistent with the operation of Lake Mohave.
-- **(d)** The provisions of subsections (a) and (b) of this section shall not apply to lease operations on Indian lands pursuant to a lease providing for activities which are exempted under section 1600e of this title .
-- **(e)** Subsections (a) and (b) of this section shall not apply to lands held in trust by the United States for the benefit of any Indian tribe or individual with respect to any lease where capital improvements, and operation and maintenance costs are not provided for by Federal financial assistance if the lessee, tribe, or individual has provided insurance or other security for the benefit of the Secretary sufficient to insure against all reasonably forseeable, 1 1 So in original. Probably should be “foreseeable,”. direct, and consequential damages to the property of the tribe, private persons, and the United States, which may result from the proposed lease.
+- **(a)** Lease of lands owned in whole or in part by United States within Floodway; determination of consistency with operation and maintenance No lease of lands owned in whole or in part by the United States and within the Colorado River Floodway shall be granted after October 8, 1986, unless the Secretary determines that such lease would be consistent with the operation and maintenance of the Colorado River Floodway.
+- **(b)** Extension of existing leases; minimization of inconsistency with operation and maintenance of Floodway No existing lease of lands owned in whole or in part by the United States and within the Colorado River Floodway shall be extended beyond October 8, 1986, or the stated expiration date of its current term, whichever is later, unless the lessee agrees to take reasonable and prudent steps determined to be necessary by the Secretary to minimize the inconsistency of operation under such lease with the operation and maintenance of the Colorado River Floodway.
+- **(c)** Lease of lands owned in whole or in part by United States between Hoover Dam and Davis Dam No lease of lands owned in whole or part by the United States between Hoover Dam and Davis Dam below elevation 655.0 feet on Lake Mohave shall be granted unless the Secretary determines that such lease would be consistent with the operation of Lake Mohave.
+- **(d)** Lease operations on Indian lands The provisions of subsections (a) and (b) of this section shall not apply to lease operations on Indian lands pursuant to a lease providing for activities which are exempted under section 1600e of this title.
+- **(e)** Lands held in trust by United States for benefit of Indian tribes or individuals Subsections (a) and (b) of this section shall not apply to lands held in trust by the United States for the benefit of any Indian tribe or individual with respect to any lease where capital improvements, and operation and maintenance costs are not provided for by Federal financial assistance if the lessee, tribe, or individual has provided insurance or other security for the benefit of the Secretary sufficient to insure against all reasonably forseeable,1 1 So in original. Probably should be “foreseeable,”. direct, and consequential damages to the property of the tribe, private persons, and the United States, which may result from the proposed lease.
 
 ## Source Credit
 
 *([Pub. L. 99–450, § 13](https://www.govinfo.gov/link/plaw/99/public/450), Oct. 8, 1986, [100 Stat. 1135](https://www.govinfo.gov/link/statute/100/1135).)*
+
+## Notes
+
+1 So in original. Probably should be “foreseeable,”.

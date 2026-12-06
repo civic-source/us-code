@@ -1,13 +1,19 @@
 ---
-title: "Section 9835 - Repealed. Pub. L. 107–314, div. A, title X, § 1006(c)(1) , Dec. 2, 2002 , 116 Stat. 2633 ]"
+title: "Section 9835 - Repealed. Pub. L. 107–314, div. A, title X, § 1006(c)(1), Dec. 2, 2002, 116 Stat. 2633]"
 usc_title: 10
 usc_section: "9835"
 chapter: 983
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9835"
-generated_at: "2026-11-23T21:25:33.019Z"
+generated_at: "2026-12-06T16:15:51.839Z"
 status: "repealed"
 ---
 
-# [§ 9835. Repealed. Pub. L. 107–314, div. A, title X, § 1006(c)(1) , Dec. 2, 2002 , 116 Stat. 2633 ]
+# [§ 9835. Repealed. Pub. L. 107–314, div. A, title X, § 1006(c)(1), Dec. 2, 2002, 116 Stat. 2633]
 
+
+## Notes
+
+Section, act Aug. 10, 1956, ch. 1041, 70A Stat. 593, related to action upon reports of surveys and vouchers pertaining to the loss, spoilage, unserviceability, unsuitability, or destruction of or damage to property of the United States under the control of the Department of the Air Force.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal applicable with respect to loss, spoilage, unserviceability, unsuitability, or destruction of, or damage to, property of United States under control of Department of Defense occurring on or after effective date of regulations prescribed pursuant to section 2787 of this title, see section 1006(d) of Pub. L. 107–314, set out as an Effective Date note under section 2787 of this title.

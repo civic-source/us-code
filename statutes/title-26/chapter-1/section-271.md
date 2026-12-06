@@ -3,26 +3,33 @@ title: "Section 271 - Debts owed by political parties, etc."
 usc_title: 26
 usc_section: "271"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 271"
-generated_at: "2026-11-23T21:26:06.118Z"
+generated_at: "2026-12-06T16:16:22.266Z"
 status: "active"
 ---
 
 # § 271. Debts owed by political parties, etc.
 
-- **(a)** In the case of a taxpayer (other than a bank as defined in section 581) no deduction shall be allowed under section 166 (relating to bad debts) or under section 165(g) (relating to worthlessness of securities) by reason of the worthlessness of any debt owed by a political party.
-- **(b)**
-  - **(1)** For purposes of subsection (a), the term “political party” means—
+- **(a)** General rule In the case of a taxpayer (other than a bank as defined in section 581) no deduction shall be allowed under section 166 (relating to bad debts) or under section 165(g) (relating to worthlessness of securities) by reason of the worthlessness of any debt owed by a political party.
+- **(b)** Definitions
+  - **(1)** Political party For purposes of subsection (a), the term “political party” means—
     - **(A)** a political party;
     - **(B)** a national, State, or local committee of a political party; or
     - **(C)** a committee, association, or organization which accepts contributions or makes expenditures for the purpose of influencing or attempting to influence the election of presidential or vice-presidential electors or of any individual whose name is presented for election to any Federal, State, or local elective public office, whether or not such individual is elected.
-  - **(2)** For purposes of paragraph (1)(C), the term “contributions” includes a gift, subscription, loan, advance, or deposit, of money, or anything of value, and includes a contract, promise, or agreement to make a contribution, whether or not legally enforceable.
-  - **(3)** For purposes of paragraph (1)(C), the term “expenditures” includes a payment, distribution, loan, advance, deposit, or gift, of money, or anything of value, and includes a contract, promise, or agreement to make an expenditure, whether or not legally enforceable.
-- **(c)** In the case of a taxpayer who uses an accrual method of accounting, subsection (a) shall not apply to a debt which accrued as a receivable on a bona fide sale of goods or services in the ordinary course of the taxpayer’s trade or business if—
+  - **(2)** Contributions For purposes of paragraph (1)(C), the term “contributions” includes a gift, subscription, loan, advance, or deposit, of money, or anything of value, and includes a contract, promise, or agreement to make a contribution, whether or not legally enforceable.
+  - **(3)** Expenditures For purposes of paragraph (1)(C), the term “expenditures” includes a payment, distribution, loan, advance, deposit, or gift, of money, or anything of value, and includes a contract, promise, or agreement to make an expenditure, whether or not legally enforceable.
+- **(c)** Exception In the case of a taxpayer who uses an accrual method of accounting, subsection (a) shall not apply to a debt which accrued as a receivable on a bona fide sale of goods or services in the ordinary course of the taxpayer’s trade or business if—
   - **(1)** for the taxable year in which such receivable accrued, more than 30 percent of all receivables which accrued in the ordinary course of the trades and businesses of the taxpayer were due from political parties, and
   - **(2)** the taxpayer made substantial continuing efforts to collect on the debt.
 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 82; [Pub. L. 94–455, title XXI, § 2104(a)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1901](https://www.govinfo.gov/link/statute/90/1901).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Subsec. (c). Pub. L. 94–455 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Pub. L. 94–455, title XXI, § 2104(b), Oct. 4, 1976, 90 Stat. 1902, provided that: “The amendment made by subsection (a) [amending this section] shall apply to taxable years beginning after December 31, 1975.”

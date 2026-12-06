@@ -3,9 +3,9 @@ title: "Section 1602 - Findings and declaration of purpose"
 usc_title: 28
 usc_section: "1602"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1602"
-generated_at: "2026-11-23T21:26:01.094Z"
+generated_at: "2026-12-06T16:16:16.856Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Congress finds that the determination by United States courts of the claims 
 ## Source Credit
 
 *(Added [Pub. L. 94–583, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/583), Oct. 21, 1976, [90 Stat. 2892](https://www.govinfo.gov/link/statute/90/2892).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 94–583, § 8, Oct. 21, 1976, 90 Stat. 2898, provided that: “This Act [enacting this chapter and section 1330 of this title, amending sections 1332, 1391, and 1441 of this title, and enacting provisions set out as notes under this section and section 1 of this title] shall take effect ninety days after the date of its enactment [Oct. 21, 1976].”
+Short Title For short title of Pub. L. 94–583 as the “Foreign Sovereign Immunities Act of 1976”, see section 1 of Pub. L. 94–583, set out as a Short Title of 1976 Amendments note under section 1 of this title.
+Separability Pub. L. 94–583, § 7, Oct. 21, 1976, 90 Stat. 2898, provided that: “If any provision of this Act [enacting this chapter and section 1330 of this title, amending sections 1332, 1391, and 1441 of this title, and enacting provisions set out as notes under this section and section 1 of this title] or the application thereof to any foreign state is held invalid, the invalidity does not affect other provisions or applications of the Act which can be given effect without the invalid provision or application, and to this end the provisions of this Act are severable.”

@@ -3,9 +3,9 @@ title: "Section 554 - Forest supervisors and rangers"
 usc_title: 16
 usc_section: "554"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 554"
-generated_at: "2026-11-23T21:25:51.673Z"
+generated_at: "2026-12-06T16:16:07.228Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Forest supervisors and rangers shall be selected, when practicable, from qualifi
 ## Source Credit
 
 *(Feb. 1, 1905, ch. 288, § 3, [33 Stat. 628](https://www.govinfo.gov/link/statute/33/628).)*
+
+## Notes
+
+Editorial Notes
+Codification “National forests” substituted in text for “reserves” on authority of act Mar. 4, 1907, ch. 2907, 34 Stat. 1269, which provided that forest reserves shall hereafter be known as national forests.

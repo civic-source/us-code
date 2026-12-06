@@ -3,9 +3,9 @@ title: "Section 559a - Reward for information leading to arrest and conviction f
 usc_title: 16
 usc_section: "559a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 559a"
-generated_at: "2026-11-23T21:25:51.675Z"
+generated_at: "2026-12-06T16:16:07.231Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture may pay rewards from appropriations available for t
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title II, § 201, [58 Stat. 736](https://www.govinfo.gov/link/statute/58/736).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as a part of the Department of Agriculture Organic Act of 1944.

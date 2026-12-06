@@ -3,24 +3,23 @@ title: "Section 948i - Who may serve on military commissions"
 usc_title: 10
 usc_section: "948i"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 948i"
-generated_at: "2026-11-23T21:25:32.359Z"
+generated_at: "2026-12-06T16:15:50.667Z"
 status: "active"
 ---
 
 # § 948i. Who may serve on military commissions
 
-- **(a)** Any commissioned officer of the armed forces on active duty is eligible to serve on a military commission under this chapter, including commissioned officers of the reserve components of the armed forces on active duty, commissioned officers of the National Guard on active duty in Federal service, or retired commissioned officers recalled to active duty.
-- **(b)** When convening a military commission under this chapter, the convening authority shall detail as members thereof such members of the armed forces eligible under subsection (a) who, in the opinion of the convening authority, are best qualified for the duty by reason of age, education, training, experience, length of service, and judicial temperament. No member of an armed force is eligible to serve as a member of a military commission when such member is the accuser or a witness for the prosecution or has acted as an investigator or counsel in the same case.
-- **(c)** Before a military commission under this chapter is assembled for the trial of a case, the convening authority may excuse a member from participating in the case.
-
-In General
-
-Detail of Members
-
-Excuse of Members
+- **(a)** In General.— Any commissioned officer of the armed forces on active duty is eligible to serve on a military commission under this chapter, including commissioned officers of the reserve components of the armed forces on active duty, commissioned officers of the National Guard on active duty in Federal service, or retired commissioned officers recalled to active duty.
+- **(b)** Detail of Members.— When convening a military commission under this chapter, the convening authority shall detail as members thereof such members of the armed forces eligible under subsection (a) who, in the opinion of the convening authority, are best qualified for the duty by reason of age, education, training, experience, length of service, and judicial temperament. No member of an armed force is eligible to serve as a member of a military commission when such member is the accuser or a witness for the prosecution or has acted as an investigator or counsel in the same case.
+- **(c)** Excuse of Members.— Before a military commission under this chapter is assembled for the trial of a case, the convening authority may excuse a member from participating in the case.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–84, div. A, title XVIII, § 1802](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2576](https://www.govinfo.gov/link/statute/123/2576).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 948i, added Pub. L. 109–366, § 3(a)(1), Oct. 17, 2006, 120 Stat. 2603, related to who may serve on military commissions, prior to the general amendment of this chapter by Pub. L. 111–84.

@@ -1,13 +1,17 @@
 ---
-title: "Section 2264 - Repealed. Pub. L. 116–260, div. AA, title III, § 360(a) , Dec. 27, 2020 , 134 Stat. 2732"
+title: "Section 2264 - Repealed. Pub. L. 116–260, div. AA, title III, § 360(a), Dec. 27, 2020, 134 Stat. 2732"
 usc_title: 33
 usc_section: "2264"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2264"
-generated_at: "2026-11-23T21:26:11.431Z"
+generated_at: "2026-12-06T16:16:27.532Z"
 status: "repealed"
 ---
 
-# § 2264. Repealed. Pub. L. 116–260, div. AA, title III, § 360(a) , Dec. 27, 2020 , 134 Stat. 2732
+# § 2264. Repealed. Pub. L. 116–260, div. AA, title III, § 360(a), Dec. 27, 2020, 134 Stat. 2732
 
+
+## Notes
+
+Section, Pub. L. 99–662, title VII, § 710, Nov. 17, 1986, 100 Stat. 4160; Pub. L. 106–109, § 8(b), Nov. 24, 1999, 113 Stat. 1495, related to deauthorization of studies.

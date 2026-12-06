@@ -3,9 +3,9 @@ title: "Section 10721 - Government traffic"
 usc_title: 49
 usc_section: "10721"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 10721"
-generated_at: "2026-11-23T21:26:40.675Z"
+generated_at: "2026-12-06T16:16:52.917Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ A rail carrier providing transportation or service for the United States Governm
 
 ## Source Credit
 
-*(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 819](https://www.govinfo.gov/link/statute/109/819); amended [Pub. L. 111–350, § 5](https://www.govinfo.gov/link/plaw/111/public/350) (o)(4), Jan. 4, 2011, [124 Stat. 3853](https://www.govinfo.gov/link/statute/124/3853).)*
+*(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 819](https://www.govinfo.gov/link/statute/109/819); amended [Pub. L. 111–350, § 5](https://www.govinfo.gov/link/plaw/111/public/350)(o)(4), Jan. 4, 2011, [124 Stat. 3853](https://www.govinfo.gov/link/statute/124/3853).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 10721, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1383; Pub. L. 96–454, § 10(b), Oct. 15, 1980, 94 Stat. 2022; Pub. L. 103–272, § 5(m)(22), July 5, 1994, 108 Stat. 1378, related to Government traffic, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See sections 10721, 13712, and 15504 of this title.
+Amendments 2011—Pub. L. 111–350 substituted “Section 6101(b) to (d) of title 41” for “Section 3709 of the Revised Statutes (41 U.S.C. 5)”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

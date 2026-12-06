@@ -1,13 +1,17 @@
 ---
-title: "Section 623 - Repealed. Oct. 31, 1951, ch. 654, § 1(57) , 65 Stat. 703"
+title: "Section 623 - Repealed. Oct. 31, 1951, ch. 654, § 1(57), 65 Stat. 703"
 usc_title: 33
 usc_section: "623"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 623"
-generated_at: "2026-11-23T21:26:11.323Z"
+generated_at: "2026-12-06T16:16:27.330Z"
 status: "repealed"
 ---
 
-# § 623. Repealed. Oct. 31, 1951, ch. 654, § 1(57) , 65 Stat. 703
+# § 623. Repealed. Oct. 31, 1951, ch. 654, § 1(57), 65 Stat. 703
 
+
+## Notes
+
+Section, act Aug. 11, 1888, ch. 860, § 3, 25 Stat. 423, related to letting of contracts to lowest responsible bidder.

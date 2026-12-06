@@ -3,19 +3,22 @@ title: "Section 535 - Congressional consent to construction, maintenance, and op
 usc_title: 33
 usc_section: "535"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 535"
-generated_at: "2026-11-23T21:26:11.312Z"
+generated_at: "2026-12-06T16:16:27.313Z"
 status: "active"
 ---
 
 # § 535. Congressional consent to construction, maintenance, and operation of international bridges; conditions of consent
 
-  - **(1)** the approval of the proper authorities in the foreign country concerned;
-  - **(2)** the provisions of sections 491 to 494 and 495 to 498 of this title, except section 496 of this title , whether or not such bridge is to be built across or over any of the navigable waters of the United States; and
-  - **(3)** of the provisions of this subchapter.
+The consent of Congress is hereby granted to the construction, maintenance, and operation of any bridge and approaches thereto, which will connect the United States with any foreign country (hereinafter in this subchapter referred to as an “international bridge”) and to the collection of tolls for its use, so far as the United States has jurisdiction. Such consent shall be subject to (1) the approval of the proper authorities in the foreign country concerned; (2) the provisions of sections 491 to 494 and 495 to 498 of this title, except section 496 of this title, whether or not such bridge is to be built across or over any of the navigable waters of the United States; and (3) of the provisions of this subchapter.
 
 
 ## Source Credit
 
 *([Pub. L. 92–434, § 2](https://www.govinfo.gov/link/plaw/92/public/434), Sept. 26, 1972, [86 Stat. 731](https://www.govinfo.gov/link/statute/86/731).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 92–434, § 1, Sept. 26, 1972, 86 Stat. 731, provided: “That this Act [enacting this subchapter and amending section 129 of Title 23, Highways] may be cited as the ‘International Bridge Act of 1972’.”

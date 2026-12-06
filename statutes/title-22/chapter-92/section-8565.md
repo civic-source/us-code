@@ -3,24 +3,29 @@ title: "Section 8565 - Exceptions; waivers; implementation"
 usc_title: 22
 usc_section: "8565"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8565"
-generated_at: "2026-11-23T21:25:58.747Z"
+generated_at: "2026-12-06T16:16:14.392Z"
 status: "active"
 ---
 
 # § 8565. Exceptions; waivers; implementation
 
-- **(a)**
-  - **(1)** Sanctions under sections 8563 and 8564 of this title shall not apply to any authorized intelligence, law enforcement, or national security activities of the United States.
-  - **(2)** Sanctions under section 8563(c)(2) of this title shall not apply with respect to the admission of an individual to the United States if the admission of the individual is necessary to permit the United States to comply with the Agreement regarding the Headquarters of the United Nations, signed at Lake Success June 26, 1947 , and entered into force November 21, 1947 , between the United Nations and the United States, the Convention on Consular Relations, done at Vienna April 24, 1963 , and entered into force March 19, 1967 , or other applicable international obligations.
-- **(b)** The President may waive the application of sanctions under section 8563 of this title with respect to a person if the President—
+- **(a)** Exceptions
+  - **(1)** Exception for intelligence, law enforcement, and national security activities Sanctions under sections 8563 and 8564 of this title shall not apply to any authorized intelligence, law enforcement, or national security activities of the United States.
+  - **(2)** Exception to comply with United Nations Headquarters agreement Sanctions under section 8563(c)(2) of this title shall not apply with respect to the admission of an individual to the United States if the admission of the individual is necessary to permit the United States to comply with the Agreement regarding the Headquarters of the United Nations, signed at Lake Success June 26, 1947, and entered into force November 21, 1947, between the United Nations and the United States, the Convention on Consular Relations, done at Vienna April 24, 1963, and entered into force March 19, 1967, or other applicable international obligations.
+- **(b)** National interests waiver The President may waive the application of sanctions under section 8563 of this title with respect to a person if the President—
   - **(1)** determines that the waiver is in the national interests of the United States; and
   - **(2)** submits to the appropriate congressional committees a report on the waiver and the reasons for the waiver.
-- **(c)**
-  - **(1)** The President may exercise all authorities provided to the President under sections 1702 and 1704 of title 50 to carry out this subchapter.
-  - **(2)** A person that violates, attempts to violate, conspires to violate, or causes a violation of section 8563(c)(1) or 8564(b) of this title or any regulation, license, or order issued to carry out either such section shall be subject to the penalties set forth in subsections (b) and (c) of section 1705 of title 50 to the same extent as a person that commits an unlawful act described in subsection (a) of that section.
+- **(c)** Implementation; penalties
+  - **(1)** Implementation The President may exercise all authorities provided to the President under sections 1702 and 1704 of title 50 to carry out this subchapter.
+  - **(2)** Penalties A person that violates, attempts to violate, conspires to violate, or causes a violation of section 8563(c)(1) or 8564(b) of this title or any regulation, license, or order issued to carry out either such section shall be subject to the penalties set forth in subsections (b) and (c) of section 1705 of title 50 to the same extent as a person that commits an unlawful act described in subsection (a) of that section.
 
 ## Source Credit
 
 *([Pub. L. 117–328, div. AA, title II, § 206](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5535](https://www.govinfo.gov/link/statute/136/5535).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Masih Alinejad Harassment and Unlawful Targeting Act of 2022, also known as the Masih Alinejad HUNT Act of 2022, and not as part of the Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010 which comprises this chapter.

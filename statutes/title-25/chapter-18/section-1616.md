@@ -3,15 +3,15 @@ title: "Section 1616 - Community Health Representative Program"
 usc_title: 25
 usc_section: "1616"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1616"
-generated_at: "2026-11-23T21:25:54.612Z"
+generated_at: "2026-12-06T16:16:10.128Z"
 status: "active"
 ---
 
 # § 1616. Community Health Representative Program
 
-- **(a)** Under the authority of section 13 of this title , the Secretary shall maintain a Community Health Representative Program under which the Service—
+- **(a)** Under the authority of section 13 of this title, the Secretary shall maintain a Community Health Representative Program under which the Service—
   - **(1)** provides for the training of Indians as health paraprofessionals, and
   - **(2)** uses such paraprofessionals in the provision of health care, health promotion, and disease prevention services to Indian communities.
 - **(b)** The Secretary, acting through the Community Health Representative Program of the Service, shall—
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–437, title I, § 107](https://www.govinfo.gov/link/plaw/94/public/437), as added [Pub. L. 100–713, title I, § 107](https://www.govinfo.gov/link/plaw/100/public/713), Nov. 23, 1988, [102 Stat. 4788](https://www.govinfo.gov/link/statute/102/4788); amended [Pub. L. 102–573, title I, § 105](https://www.govinfo.gov/link/plaw/102/public/573), Oct. 29, 1992, [106 Stat. 4535](https://www.govinfo.gov/link/statute/106/4535).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Subsec. (b)(2). Pub. L. 102–573, § 105(1), inserted “and maintain” in introductory provisions. Subsec. (b)(2)(B). Pub. L. 102–573, § 105(2), inserted at end “with appropriate consideration given to lifestyle factors that have an impact on Indian health status, such as alcoholism, family dysfunction, and poverty,”. Subsec. (b)(3). Pub. L. 102–573, § 105(3), substituted “maintain” for “develop” in two places. Subsec. (b)(4). Pub. L. 102–573, § 105(4), struck out “develop and” before “maintain”. Subsec. (b)(5). Pub. L. 102–573, § 105(3), substituted “maintain” for “develop”.

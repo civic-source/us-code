@@ -1,13 +1,18 @@
 ---
-title: "Section 3175 - Repealed. Pub. L. 108–177, title III, § 313(a) , Dec. 13, 2003 , 117 Stat. 2610"
+title: "Section 3175 - Repealed. Pub. L. 108–177, title III, § 313(a), Dec. 13, 2003, 117 Stat. 2610"
 usc_title: 50
 usc_section: "3175"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3175"
-generated_at: "2026-11-23T21:26:39.020Z"
+generated_at: "2026-12-06T16:16:50.944Z"
 status: "repealed"
 ---
 
-# § 3175. Repealed. Pub. L. 108–177, title III, § 313(a) , Dec. 13, 2003 , 117 Stat. 2610
+# § 3175. Repealed. Pub. L. 108–177, title III, § 313(a), Dec. 13, 2003, 117 Stat. 2610
 
+
+## Notes
+
+Section, act July 26, 1947, ch. 343, title IX, § 905, as added Pub. L. 104–93, title III, § 303(a), Jan. 6, 1996, 109 Stat. 965; amended Pub. L. 104–293, title III, § 304, Oct. 11, 1996, 110 Stat. 3464; Pub. L. 105–107, title III, § 304, Nov. 20, 1997, 111 Stat. 2252; Pub. L. 105–272, title III, § 303, Oct. 20, 1998, 112 Stat. 2400, provided that this subchapter would cease to be effective on Jan. 6, 2000.
+Section was formerly classified to section 441d of this title and repealed prior to editorial reclassification and renumbering as this section.

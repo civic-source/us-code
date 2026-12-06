@@ -3,9 +3,9 @@ title: "Section 7232 - Failure to register or reregister under section 4101, fal
 usc_title: 26
 usc_section: "7232"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7232"
-generated_at: "2026-11-23T21:26:06.946Z"
+generated_at: "2026-12-06T16:16:23.287Z"
 status: "active"
 ---
 
@@ -17,3 +17,15 @@ Every person who fails to register or reregister as required by section 4101, or
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 858; [Pub. L. 89–44, title VIII, § 802(b)(4)](https://www.govinfo.gov/link/plaw/89/public/44), June 21, 1965, [79 Stat. 159](https://www.govinfo.gov/link/statute/79/159); [Pub. L. 100–647, title III, § 3001(b)(3)(A)](https://www.govinfo.gov/link/plaw/100/public/647), (B), Nov. 10, 1988, [102 Stat. 3614](https://www.govinfo.gov/link/statute/102/3614); [Pub. L. 104–188, title I, § 1704(t)(20)(A)](https://www.govinfo.gov/link/plaw/104/public/188), Aug. 20, 1996, [110 Stat. 1888](https://www.govinfo.gov/link/statute/110/1888); [Pub. L. 105–34, title X, § 1032(e)(12)(A)](https://www.govinfo.gov/link/plaw/105/public/34), (B), Aug. 5, 1997, [111 Stat. 935](https://www.govinfo.gov/link/statute/111/935); [Pub. L. 105–206, title VI, § 6010(h)(2)](https://www.govinfo.gov/link/plaw/105/public/206), July 22, 1998, [112 Stat. 815](https://www.govinfo.gov/link/statute/112/815); [Pub. L. 108–357, title VIII, § 863(b)](https://www.govinfo.gov/link/plaw/108/public/357), Oct. 22, 2004, [118 Stat. 1620](https://www.govinfo.gov/link/statute/118/1620); [Pub. L. 109–59, title XI, § 11164(b)(2)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1975](https://www.govinfo.gov/link/statute/119/1975).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Pub. L. 109–59 inserted “or reregister” after “register” in section catchline and text and “or reregistration” after “registration” in text. 2004—Pub. L. 108–357 substituted “$10,000” for “$5,000”. 1998—Pub. L. 105–206 provided that amendment made by section 1032(e)(12)(A) of Pub. L. 105–34 shall be applied as if “gasoline, diesel fuel,” were the material proposed to be stricken. See 1997 Amendment note below. 1997—Pub. L. 105–34, § 1032(e)(12)(B), amended section catchline generally. Prior to amendment, catchline read as follows: “Failure to register, or false statement by manufacturer or producer of gasoline, diesel fuel, or aviation fuel”. Pub. L. 105–34, § 1032(e)(12)(A), which directed the substitution of “any taxable fuel (as defined in section 4083)” for “gasoline, lubricating oil, diesel fuel”, was executed by making the substitution for “gasoline, diesel fuel,” to reflect the probable intent of Congress. See 1998 Amendment note above. 1996—Pub. L. 104–188 struck out “lubricating oil,” after “gasoline,” in section catchline and text. 1988—Pub. L. 100–647 substituted “, lubricating oil, diesel fuel, or aviation fuel” for “or lubricating oil” in section catchline and in text. 1965—Pub. L. 89–44 struck out “or give bond” after “Failure to register” in section catchline and “or give bond” after “register” and “and bonded” after “registered” in text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–59 applicable to actions, or failures to act, after Aug. 10, 2005, see section 11164(c) of Pub. L. 109–59, set out as a note under section 4101 of this title.
+Effective Date of 2004 Amendment Amendment by Pub. L. 108–357 applicable to penalties imposed after Dec. 31, 2004, see section 863(e) of Pub. L. 108–357, set out as an Effective Date note under section 6719 of this title.
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–206 effective, except as otherwise provided, as if included in the provisions of the Taxpayer Relief Act of 1997, Pub. L. 105–34, to which such amendment relates, see section 6024 of Pub. L. 105–206, set out as a note under section 1 of this title.
+Effective Date of 1997 Amendment Amendment by Pub. L. 105–34 effective July 1, 1998, see section 1032(f)(1) of Pub. L. 105–34, as amended, set out as a note under section 4041 of this title.
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–647 effective Jan. 1, 1989, see section 3001(c) of Pub. L. 100–647, set out as a note under section 6724 of this title.
+Effective Date of 1965 Amendment Amendment by Pub. L. 89–44 applicable with respect to articles sold on or after July 1, 1965, see section 802(d)(1) of Pub. L. 89–44, set out as a note under section 4082 of this title.

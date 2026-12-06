@@ -3,9 +3,9 @@ title: "Section 1964 - Civil remedies"
 usc_title: 18
 usc_section: "1964"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1964"
-generated_at: "2026-11-23T21:25:44.111Z"
+generated_at: "2026-12-06T16:16:04.833Z"
 status: "active"
 ---
 
@@ -19,3 +19,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 91–452, title IX, § 901(a)](https://www.govinfo.gov/link/plaw/91/public/452), Oct. 15, 1970, [84 Stat. 943](https://www.govinfo.gov/link/statute/84/943); amended [Pub. L. 98–620, title IV, § 402(24)(A)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3359](https://www.govinfo.gov/link/statute/98/3359); [Pub. L. 104–67, title I, § 107](https://www.govinfo.gov/link/plaw/104/public/67), Dec. 22, 1995, [109 Stat. 758](https://www.govinfo.gov/link/statute/109/758).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1995—Subsec. (c). Pub. L. 104–67 inserted before period at end “, except that no person may rely upon any conduct that would have been actionable as fraud in the purchase or sale of securities to establish a violation of section 1962. The exception contained in the preceding sentence does not apply to an action against any person that is criminally convicted in connection with the fraud, in which case the statute of limitations shall start to run on the date on which the conviction becomes final”. 1984—Subsec. (b). Pub. L. 98–620 struck out provision that in any action brought by the United States under this section, the court had to proceed as soon as practicable to the hearing and determination thereof.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1995 Amendment Amendment by Pub. L. 104–67 not to affect or apply to any private action arising under title I of the Securities Exchange Act of 1934 (15 U.S.C. 78a et seq.) or title I of the Securities Act of 1933 (15 U.S.C. 77a et seq.), commenced before and pending on Dec. 22, 1995, see section 108 of Pub. L. 104–67, set out as a note under section 77l of Title 15, Commerce and Trade.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–620 not applicable to cases pending on Nov. 8, 1984, see section 403 of Pub. L. 98–620, set out as an Effective Date note under section 1657 of Title 28, Judiciary and Judicial Procedure.
+Construction of 1995 Amendment Nothing in amendment by Pub. L. 104–67 to be deemed to create or ratify any implied right of action, or to prevent Securities and Exchange Commission, by rule or regulation, from restricting or otherwise regulating private actions under Securities Exchange Act of 1934 (15 U.S.C. 78a et seq.), see section 203 of Pub. L. 104–67, set out as a Construction note under section 78j–1 of Title 15, Commerce and Trade.

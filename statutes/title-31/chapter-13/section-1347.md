@@ -3,9 +3,9 @@ title: "Section 1347 - Appropriations or authorizations required for agencies in
 usc_title: 31
 usc_section: "1347"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1347"
-generated_at: "2026-11-23T21:26:10.553Z"
+generated_at: "2026-12-06T16:16:25.624Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1347(a) | 31:696(1st, 2d sentences). | June 27, 1944, ch. 286, § 213 , 58 Stat. 387 . |
+| 1347(a) | 31:696(1st, 2d sentences). | June 27, 1944, ch. 286, § 213, 58 Stat. 387. |
 | 1347(b) | 31:696(last sentence). |  |
 
 
@@ -33,3 +33,7 @@ June 27, 1944, ch. 286, § 213
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 925](https://www.govinfo.gov/link/statute/96/925).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1347(a) 31:696(1st, 2d sentences). June 27, 1944, ch. 286, § 213, 58 Stat. 387. 1347(b) 31:696(last sentence). In the section, the word “agency” is substituted for “agency or instrumentality” because of section 101 of the revised title and for consistency. The words “amounts otherwise available for obligation” are substituted for “any appropriation or fund made available by this or any other Act”, and the words “duties and powers” are substituted for “functions”, for consistency in the revised title. In subsection (a), the words “After January 1, 1945” are omitted as executed. The words “including those established by Executive order” are omitted the first time they appear as surplus. The words “from the date . . . came into existence” are substituted for “during the existence” for clarity. In subsection (b), the word “amounts” is substituted for “appropriations” for consistency in the revised title.

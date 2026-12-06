@@ -3,9 +3,9 @@ title: "Section 8151 - Civil service retention rights"
 usc_title: 5
 usc_section: "8151"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8151"
-generated_at: "2026-11-23T21:25:23.361Z"
+generated_at: "2026-12-06T16:15:41.312Z"
 status: "active"
 ---
 
@@ -19,3 +19,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 93–416, § 22](https://www.govinfo.gov/link/plaw/93/public/416), Sept. 7, 1974, [88 Stat. 1149](https://www.govinfo.gov/link/statute/88/1149); amended [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Subsec. (b). Pub. L. 95–454 substituted “Office of Personnel Management” for “Civil Service Commission”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Effective Date Section applicable to cases where injury or death occurred prior to Sept. 7, 1974, but only to a period beginning on or after Sept. 7, 1974, see section 28(a) of Pub. L. 93–416, set out as an Effective Date of 1974 Amendment note under section 8101 of this title.

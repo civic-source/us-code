@@ -3,17 +3,26 @@ title: "Section 1514 - Enforcement in House of Representatives"
 usc_title: 2
 usc_section: "1514"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1514"
-generated_at: "2026-11-23T21:25:21.233Z"
+generated_at: "2026-12-06T16:15:39.591Z"
 status: "active"
 ---
 
 # § 1514. Enforcement in House of Representatives
 
-- **(a)**
-- **(b)** The Committee on Rules shall include in the report required by clause 1(d) 1 1 See References in Text note below. of rule XI (relating to its activities during the Congress) of the Rules of the House of Representatives a separate item identifying all waivers of points of order relating to Federal mandates, listed by bill or joint resolution number and the subject matter of that measure.
+- **(a)** Omitted
+- **(b)** Committee on Rules reports on waived points of order The Committee on Rules shall include in the report required by clause 1(d) 1 1 See References in Text note below. of rule XI (relating to its activities during the Congress) of the Rules of the House of Representatives a separate item identifying all waivers of points of order relating to Federal mandates, listed by bill or joint resolution number and the subject matter of that measure.
 
 ## Source Credit
 
 *([Pub. L. 104–4, title I, § 107](https://www.govinfo.gov/link/plaw/104/public/4), Mar. 22, 1995, [109 Stat. 63](https://www.govinfo.gov/link/statute/109/63).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Clause 1(d) of Rule XI of the Rules of the House of Representatives, referred to in subsec. (b), was amended generally by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011.
+Codification Section is comprised of section 107 of Pub. L. 104–4. Subsec. (a) of section 107 of Pub. L. 104–4 amended the Rules of the House of Representatives, which are not classified to the Code.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, or on the date 90 days after appropriations are made available as authorized under section 1516 of this title, whichever is earlier, and applicable to legislation considered on and after such date, see section 110 of Pub. L. 104–4, set out as a note under section 1511 of this title.

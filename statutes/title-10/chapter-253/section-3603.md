@@ -3,36 +3,36 @@ title: "Section 3603 - Software acquisition pathways"
 usc_title: 10
 usc_section: "3603"
 chapter: 253
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3603"
-generated_at: "2026-11-23T21:25:32.733Z"
+generated_at: "2026-12-06T16:15:51.333Z"
 status: "active"
 ---
 
 # § 3603. Software acquisition pathways
 
-- **(a)** The Secretary of Defense shall establish pathways as described under subsection (b) to provide for the efficient and effective acquisition, development, integration, and timely delivery of software and covered hardware.
-- **(b)** The Secretary of Defense may establish as many pathways under this section as the Secretary determines appropriate and shall establish the following pathways:
-  - **(1)** The applications pathway shall provide for the use of rapid development and implementation of applications and other software or software improvements operated by the Department of Defense, which may include applications and associated procurement of covered hardware (including modifications of a type not customarily available in the commercial marketplace to meet Department requirements), commercially available cloud computing platforms, and other nondevelopmental items.
-  - **(2)** The embedded systems pathway shall provide for the rapid development and insertion of upgrades and improvements for software and covered hardware embedded in weapon systems and other hardware systems unique to the Department of Defense.
-- **(c)** A pathway established under this section shall provide for the use of proven technologies and solutions to continuously engineer and deliver capabilities for software and covered hardware.
-- **(d)** In using the authority under this section, the Secretary shall consider how such use will—
+- **(a)** Software Acquisition and Development Pathways.— The Secretary of Defense shall establish pathways as described under subsection (b) to provide for the efficient and effective acquisition, development, integration, and timely delivery of software and covered hardware.
+- **(b)** Pathways.— The Secretary of Defense may establish as many pathways under this section as the Secretary determines appropriate and shall establish the following pathways:
+  - **(1)** Applications.— The applications pathway shall provide for the use of rapid development and implementation of applications and other software or software improvements operated by the Department of Defense, which may include applications and associated procurement of covered hardware (including modifications of a type not customarily available in the commercial marketplace to meet Department requirements), commercially available cloud computing platforms, and other nondevelopmental items.
+  - **(2)** Embedded systems.— The embedded systems pathway shall provide for the rapid development and insertion of upgrades and improvements for software and covered hardware embedded in weapon systems and other hardware systems unique to the Department of Defense.
+- **(c)** Requirements for Pathways.— A pathway established under this section shall provide for the use of proven technologies and solutions to continuously engineer and deliver capabilities for software and covered hardware.
+- **(d)** Considerations for Use of Authority.— In using the authority under this section, the Secretary shall consider how such use will—
   - **(1)** initiate the engineering of new software capabilities quickly and, if applicable, the integration of such capabilities into covered hardware;
   - **(2)** demonstrate the viability and effectiveness of such capabilities for operational use not later than one year after the date on which funds are first obligated to acquire or develop software; and
   - **(3)** allow for the continuous updating and delivery of new capabilities not less frequently than annually to iteratively meet a requirement.
-- **(e)** Software and covered hardware acquired or developed using the authority under this section shall not be treated as a major defense acquisition program for purposes of section 4201 of title 10 , United States Code, or Department of Defense Directive 5000.01 without the specific designation of such software and covered hardware by the Under Secretary of Defense for Acquisition and Sustainment or a service acquisition executive.
-- **(f)** The Secretary of Defense shall use a risk-based approach for the consideration of innovative technologies and new capabilities for software and covered hardware to be acquired or developed under this authority to meet needs communicated by the Joint Chiefs of Staff and the combatant commanders.
-- **(g)**
-  - **(1)** A pathway established under this section shall provide for—
+- **(e)** Treatment Not as Major Defense Acquisition Program.— Software and covered hardware acquired or developed using the authority under this section shall not be treated as a major defense acquisition program for purposes of section 4201 of title 10, United States Code, or Department of Defense Directive 5000.01 without the specific designation of such software and covered hardware by the Under Secretary of Defense for Acquisition and Sustainment or a service acquisition executive.
+- **(f)** Risk-based Approach.— The Secretary of Defense shall use a risk-based approach for the consideration of innovative technologies and new capabilities for software and covered hardware to be acquired or developed under this authority to meet needs communicated by the Joint Chiefs of Staff and the combatant commanders.
+- **(g)** Expedited Process.—
+  - **(1)** In general.— A pathway established under this section shall provide for—
     - **(A)** a streamlined and coordinated requirements, budget, and acquisition process to support rapid fielding of software applications and of software upgrades to embedded systems for operational use in a period of not more than one year from the time that the process is initiated;
     - **(B)** the collection of data on software and covered hardware fielded; and
     - **(C)** continuous engagement with the users of software and covered hardware to support—
       - **(i)** engineering activities of the Department of Defense; and
       - **(ii)** delivery of software and covered hardware for operational use in periods of not more than one year.
-  - **(2)**
-    - **(A)** Software and covered hardware acquisition or development conducted under the authority of this section shall not be subject to the Joint Capabilities Integration and Development System Manual, except pursuant to a modified process specifically provided for the acquisition or development of software by the Vice Chairman of the Joint Chiefs of Staff, in consultation with Under Secretary of Defense for Acquisition and Sustainment and each service acquisition executive.
-    - **(B)** Software and covered hardware acquisition or development conducted under the authority of this section shall not be subject to Department of Defense Directive 5000.01, except when specifically provided for the acquisition or development of software by the Under Secretary of Defense for Acquisition and Sustainment, in consultation with the Vice Chairman of the Joint Chiefs of Staff and each service acquisition executive.
-- **(h)** In implementing a pathway established under the authority of this section, the Secretary shall tailor requirements relating to—
+  - **(2)** Expedited software requirements process.—
+    - **(A)** Inapplicability of joint capabilities integration and development system manual.— Software and covered hardware acquisition or development conducted under the authority of this section shall not be subject to the Joint Capabilities Integration and Development System Manual, except pursuant to a modified process specifically provided for the acquisition or development of software by the Vice Chairman of the Joint Chiefs of Staff, in consultation with Under Secretary of Defense for Acquisition and Sustainment and each service acquisition executive.
+    - **(B)** Inapplicability of defense acquisition system directive.— Software and covered hardware acquisition or development conducted under the authority of this section shall not be subject to Department of Defense Directive 5000.01, except when specifically provided for the acquisition or development of software by the Under Secretary of Defense for Acquisition and Sustainment, in consultation with the Vice Chairman of the Joint Chiefs of Staff and each service acquisition executive.
+- **(h)** Elements.— In implementing a pathway established under the authority of this section, the Secretary shall tailor requirements relating to—
   - **(1)** iterative development of requirements for software and covered hardware to be acquired or developed under the authority of this section through engagement with the user community and through user feedback, in order to continuously define and update priorities for such requirements;
   - **(2)** early identification of the warfighter or user needs including the rationale for how software and covered hardware to be acquired or developed under the authority of this section will be tailored to address such needs;
   - **(3)** initial contract requirements and format, including the use of summary-level lists of problems in existing software and desired features or capabilities of new or upgraded software;
@@ -45,52 +45,21 @@ status: "active"
   - **(10)** administrative procedures, including procedures relating to who may initiate and approve an acquisition under this authority, the roles and responsibilities of persons implementing or supporting the use of authority under this section, team selection and staffing process, governance and oversight roles and responsibilities, and appropriate independent technology assessments, testing, and cost estimation (including relevant thresholds or designation criteria);
   - **(11)** mechanisms and waivers designed to ensure flexibility in the implementation of a pathway under this section, including the use of other transaction authority, broad agency announcements, and other procedures; and
   - **(12)** mechanisms the Secretary will use for appropriate reporting to Congress on the use of the authority under this section, including notice of initiation of the use of a pathway and data regarding individual programs or acquisition activities, how acquisition activities are reflected in budget justification materials or requests to reprogram appropriated funds, and compliance with other reporting requirements.
-- **(i)** In this section:
+- **(i)** Definitions.— In this section:
   - **(1)** The term “covered hardware” means hardware—
-    - **(A)** that is a commercial product (as defined in section 103 of title 41 ) or a nondevelopmental item; and
+    - **(A)** that is a commercial product (as defined in section 103 of title 41) or a nondevelopmental item; and
     - **(B)** in which software acquired under this section is embedded.
-  - **(2)** The term “nondevelopmental item” has the meaning given in section 110 of title 41 .
-
-Software Acquisition and Development Pathways
-
-Pathways
-
-Applications
-
-Embedded systems
-
-Requirements for Pathways
-
-Considerations for Use of Authority
-
-Treatment Not as Major Defense Acquisition Program
-
-Risk-based Approach
-
-Expedited Process.—
-
-In general
-
-Expedited software requirements process.—
-
-Inapplicability of joint capabilities integration and development system manual
-
-Inapplicability of defense acquisition system directive
-
-Elements
-
-Definitions
-
-Implementation Required
-
-Exceptions.—
-
-Delayed implementation
-
-Nonimplementation
-
-Implementation Plans
+  - **(2)** The term “nondevelopmental item” has the meaning given in section 110 of title 41.
 
 ## Source Credit
 
 *(Added [Pub. L. 118–159, div. A, title VIII, § 805(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1969](https://www.govinfo.gov/link/statute/138/1969); amended [Pub. L. 119–60, div. A, title XVII, § 1701(a)(24)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1209](https://www.govinfo.gov/link/statute/139/1209).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in Pub. L. 116–92, div. A, title VIII, § 800, Dec. 20, 2019, 133 Stat. 1478, which was set out in a note under section 4571 of this title, prior to repeal by Pub. L. 118–159, div. A, title VIII, § 805(c)(1), Dec. 23, 2024, 138 Stat. 1972.
+Amendments 2025—Subsec. (a). Pub. L. 119–60 struck out “Such a pathway shall include the following:” at end.
+Statutory Notes and Related Subsidiaries
+Guidance Required Pub. L. 118–159, div. A, title VIII, § 805(b), Dec. 23, 2024, 138 Stat. 1972, provided that: “Not later than 90 days after the date of the enactment of this Act [Dec. 23, 2024], the Secretary of Defense shall issue or modify guidance to implement the requirements of this section.”
+Implementation of Recommendations of the Final Report of the Defense Science Board Task Force on the Design and Acquisition of Software for Defense Systems Pub. L. 115–232, div. A, title VIII, § 868, Aug. 13, 2018, 132 Stat. 1902, provided that: “(a) Implementation Required.— Not later than 18 months after the date of the enactment of this Act [Aug. 13, 2018], the Secretary of Defense shall, except as provided under subsection (b), commence implementation of each recommendation submitted as part of the final report of the Defense Science Board Task Force on the Design and Acquisition of Software for Defense Systems. “(b) Exceptions.— “(1) Delayed implementation.— The Secretary of Defense may commence implementation of a recommendation described under subsection (a) later than the date required under such subsection if the Secretary provides the congressional defense committees [Committees on Armed Services and Appropriations of the Senate and the House of Representatives] with a specific justification for the delay in implementation of such recommendation. “(2) Nonimplementation.— The Secretary of Defense may opt not to implement a recommendation described under subsection (a) if the Secretary provides to the congressional defense committees— “(A) the reasons for the decision not to implement the recommendation; and “(B) a summary of the alternative actions the Secretary plans to take to address the purposes underlying the recommendation. “(c) Implementation Plans.— For each recommendation that the Secretary is implementing, or that the Secretary plans to implement, the Secretary shall submit to the congressional defense committees— “(1) a summary of actions that have been taken to implement the recommendation; and “(2) a schedule, with specific milestones, for completing the implementation of the recommendation.”

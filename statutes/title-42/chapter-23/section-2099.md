@@ -3,9 +3,9 @@ title: "Section 2099 - Prohibitions against issuance of license"
 usc_title: 42
 usc_section: "2099"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2099"
-generated_at: "2026-11-23T21:26:32.334Z"
+generated_at: "2026-12-06T16:16:44.810Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Commission shall not license any person to transfer or deliver, receive poss
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 69, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 934](https://www.govinfo.gov/link/statute/68/934); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1805(d)(2) of this title, prior to the general amendment and renumbering of act Aug. 1, 1946, by act Aug. 30, 1954.

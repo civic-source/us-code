@@ -3,9 +3,9 @@ title: "Section 3601 - Definitions"
 usc_title: 7
 usc_section: "3601"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3601"
-generated_at: "2026-11-23T21:25:28.338Z"
+generated_at: "2026-12-06T16:15:46.408Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 For purposes of this chapter—
 
-  - **(1)** The term “Agreement” means the International Sugar Agreement, 1977, signed at New York City on December 9, 1977 .
-  - **(2)** The term “sugar” has the same meaning as is given to such term in paragraph (12) of Article 2 of the Agreement.
-  - **(3)** The term “entry” means entry, or withdrawal from warehouse, for consumption in the customs territory of the United States.
+- **(1)** The term “Agreement” means the International Sugar Agreement, 1977, signed at New York City on December 9, 1977.
+- **(2)** The term “sugar” has the same meaning as is given to such term in paragraph (12) of Article 2 of the Agreement.
+- **(3)** The term “entry” means entry, or withdrawal from warehouse, for consumption in the customs territory of the United States.
 
 ## Source Credit
 

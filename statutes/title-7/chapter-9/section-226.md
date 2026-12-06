@@ -3,9 +3,9 @@ title: "Section 226 - Powers of Interstate Commerce Commission unaffected"
 usc_title: 7
 usc_section: "226"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 226"
-generated_at: "2026-11-23T21:25:27.934Z"
+generated_at: "2026-12-06T16:15:45.927Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Nothing in this chapter shall affect the power or jurisdiction of the Interstate
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title IV, § 406(a), [42 Stat. 169](https://www.govinfo.gov/link/statute/42/169).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of subsec. (a) of section 406, of act Aug. 15, 1921. Subsecs. (b) to (e) of section 406, as amended, are classified to section 227 of this title.
+Statutory Notes and Related Subsidiaries
+Abolition of Interstate Commerce Commission and Transfer of Functions Interstate Commerce Commission abolished and functions of Commission transferred, except as otherwise provided in Pub. L. 104–88, to Surface Transportation Board effective Jan. 1, 1996, by section 1302 of Title 49, Transportation, and section 101 of Pub. L. 104–88, set out as a note under section 1301 of Title 49. References to Interstate Commerce Commission deemed to refer to Surface Transportation Board, a member or employee of the Board, or Secretary of Transportation, as appropriate, see section 205 of Pub. L. 104–88, set out as a note under section 1301 of Title 49.

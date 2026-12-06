@@ -3,9 +3,9 @@ title: "Section 9655 - Arms and ammunition: agencies and departments of United S
 usc_title: 10
 usc_section: "9655"
 chapter: 971
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9655"
-generated_at: "2026-11-23T21:25:33.012Z"
+generated_at: "2026-12-06T16:15:51.832Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9655(a) 9655(b) | 50:61 (less proviso). 50:61 (proviso). | Mar. 3, 1879, ch. 183 (2d par. under “Miscellaneous”); restated Apr. 14, 1937, ch. 79 , 50 Stat. 63 . |
+| 9655(a) 9655(b) | 50:61 (less proviso). 50:61 (proviso). | Mar. 3, 1879, ch. 183 (2d par. under “Miscellaneous”); restated Apr. 14, 1937, ch. 79, 50 Stat. 63. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Apr. 14, 1937, ch. 79
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 582.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9655(a) 9655(b) 50:61 (less proviso). 50:61 (proviso). Mar. 3, 1879, ch. 183 (2d par. under “Miscellaneous”); restated Apr. 14, 1937, ch. 79, 50 Stat. 63. In subsection (a), the word “lend” is substituted for the word “issue”, with respect to arms and accouterments, since the property must be returned when the necessity for its use has expired. The words “and not properly expended” are inserted for clarity. The words “United States” are substituted for the word “Government”. The word “their” is substituted for the words “suitable * * * for use therewith”. The words “it is no longer needed” are substituted for the words “the necessity for their use has expired”. In subsection (b), the words “hereafter”, “borrowed”, and “under the authority of this section” are omitted as surplusage.

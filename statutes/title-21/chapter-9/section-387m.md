@@ -3,9 +3,9 @@ title: "Section 387m - Equal treatment of retail outlets"
 usc_title: 21
 usc_section: "387m"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 387m"
-generated_at: "2026-11-23T21:25:56.188Z"
+generated_at: "2026-12-06T16:16:11.323Z"
 status: "active"
 ---
 

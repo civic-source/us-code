@@ -3,9 +3,9 @@ title: "Section 10302 - Army Reserve Forces Policy Committee"
 usc_title: 10
 usc_section: "10302"
 chapter: 1009
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10302"
-generated_at: "2026-11-23T21:25:33.026Z"
+generated_at: "2026-12-06T16:15:51.853Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3033(a) 3033(b) 3033(c) 3033(d) 3033(e) 3033(f) | 10:38 (1st par., less last 37 words). 10:38 (last 37 words of 1st par.). 10:38 (1st sentence, less proviso of 2d par.). 10:38 (proviso of 1st sentence of 2d par.). 10:38 (2d sentence, and 3d sentence less proviso, of 2d par.). 10:38 (proviso of 3d sentence, and last sentence, of 2d par.). | June 3, 1916, ch. 134, § 5 (less last par.); June 4, 1920, ch. 227 , subch. I, § 5 (1st 7 pars.); Sept. 22, 1922, ch. 423, § 1 ; July 2, 1926, ch. 721, § 5 ; May 21, 1928, ch. 647 ; added June 15, 1933, ch. 87, § 2 (less last par.), 48 Stat. 153 ; June 3, 1938, ch. 319 ; July 14, 1939, ch. 269 ; June 28, 1950, ch. 383, § 401(b) , 64 Stat. 271 . |
+| 3033(a) 3033(b) 3033(c) 3033(d) 3033(e) 3033(f) | 10:38 (1st par., less last 37 words). 10:38 (last 37 words of 1st par.). 10:38 (1st sentence, less proviso of 2d par.). 10:38 (proviso of 1st sentence of 2d par.). 10:38 (2d sentence, and 3d sentence less proviso, of 2d par.). 10:38 (proviso of 3d sentence, and last sentence, of 2d par.). | June 3, 1916, ch. 134, § 5 (less last par.); June 4, 1920, ch. 227, subch. I, § 5 (1st 7 pars.); Sept. 22, 1922, ch. 423, § 1; July 2, 1926, ch. 721, § 5; May 21, 1928, ch. 647; added June 15, 1933, ch. 87, § 2 (less last par.), 48 Stat. 153; June 3, 1938, ch. 319; July 14, 1939, ch. 269; June 28, 1950, ch. 383, § 401(b), 64 Stat. 271. |
 
 
 Historical and Revision Notes
@@ -66,8 +66,16 @@ June 28, 1950, ch. 383, § 401(b)
 
 64 Stat. 271
 
-Act
-
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 161, § 3033; [Pub. L. 85–861, § 33(a)(17)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1565](https://www.govinfo.gov/link/statute/72/1565); [Pub. L. 90–168, § 2(18)](https://www.govinfo.gov/link/plaw/90/public/168), Dec. 1, 1967, [81 Stat. 524](https://www.govinfo.gov/link/statute/81/524); renumbered § 3021 and amended [Pub. L. 99–433, title V, § 501(a)(8)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1039](https://www.govinfo.gov/link/statute/100/1039); renumbered § 10302, [Pub. L. 103–337, div. A, title XVI, § 1661(b)(2)(A)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2981](https://www.govinfo.gov/link/statute/108/2981); [Pub. L. 115–232, div. A, title V, § 516](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1753](https://www.govinfo.gov/link/statute/132/1753).)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 3033(a) 3033(b) 3033(c) 3033(d) 3033(e) 3033(f) 10:38 (1st par., less last 37 words). 10:38 (last 37 words of 1st par.). 10:38 (1st sentence, less proviso of 2d par.). 10:38 (proviso of 1st sentence of 2d par.). 10:38 (2d sentence, and 3d sentence less proviso, of 2d par.). 10:38 (proviso of 3d sentence, and last sentence, of 2d par.). June 3, 1916, ch. 134, § 5 (less last par.); June 4, 1920, ch. 227, subch. I, § 5 (1st 7 pars.); Sept. 22, 1922, ch. 423, § 1; July 2, 1926, ch. 721, § 5; May 21, 1928, ch. 647; added June 15, 1933, ch. 87, § 2 (less last par.), 48 Stat. 153; June 3, 1938, ch. 319; July 14, 1939, ch. 269; June 28, 1950, ch. 383, § 401(b), 64 Stat. 271. In subsection (a), the words “the following subjects” are inserted for clarity. In subsections (a) and (c), the words “of officers”, after the word “committee”, are inserted for clarity. The words “and of” are substituted for the words “to which shall be added”. In subsection (e), the words “For the purpose specified herein” are omitted as surplusage. The words “on that duty” are substituted for the words “so serving”.
+1958 Act The change is necessary to make subsection (d) coextensive with subsection (c), to which it was a proviso in the source law, the Act of June 3, 1916, chapter 134, section 5 (1st sentence of 2d par.) (formerly 10 U.S.C. 38 (1st sentence of 2d par.)).
+Editorial Notes
+Amendments 2018—Subsec. (b)(2), (3). Pub. L. 115–232, § 516(1), struck out “not on active duty” after “United States” in par. (2) and after “Army Reserve” in par. (3). Subsec. (c). Pub. L. 115–232, § 516(2), inserted “of the reserve components” after “among the members” and struck out “not on active duty” before period at end. 1994—Pub. L. 103–337 renumbered section 3021 of this title as this section. 1986—Pub. L. 99–433, § 501(a)(8)(C), renumbered section 3033 of this title as this section, and substituted “Army Reserve Forces Policy Committee” for “Reserve components of Army; policies and regulations for government of” in section catchline. Subsec. (a). Pub. L. 99–433, § 501(a)(8)(A), substituted “Office” for “office” and “Committee. The Committee” for “Committee which”, inserted “and the mobilization preparedness”, and substituted “Army. The” for “Army, and the” and “Secretary of the Army and the Chief of Staff” for “Chief of Staff and the Assistant Secretary responsible for reserve affairs”. Subsec. (h). Pub. L. 99–433, § 501(a)(8)(B), struck out “General” before “Staff” in two places. 1967—Pub. L. 90–168 amended section generally, and restated with certain changes the existing authority relating to the Army Reserve Forces Policy Committee within the Office of the Secretary of the Army, reduced the membership of the Committee from 21 to 15, reduced the grade requirements so as to permit inclusion of colonels, and provided that the Committee review and comment upon all major policies affecting Army Reserve matters and that the Committee comments accompany any final submission to the Chief of Staff and Assistant Secretary responsible for Reserve Affairs. 1958—Subsec. (d). Pub. L. 85–861 substituted “affecting the organization, distribution, training, appointment, assignment, promotion, or discharge of members of the Army Reserve and those of either” for “affecting the Army Reserve and either”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1967 Amendment Amendment by Pub. L. 90–168 effective on first day of first calendar month following date of enactment of Pub. L. 90–168, which was approved Dec. 1, 1967, see section 7 of Pub. L. 90–168, set out as a note under section 138 of this title.
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–861 effective Aug. 10, 1956, see section 33(g) of Pub. L. 85–861, set out as a note under section 101 of this title.

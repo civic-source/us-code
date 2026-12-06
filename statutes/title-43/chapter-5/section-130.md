@@ -3,9 +3,9 @@ title: "Section 130 - Entry of public lands in States where no land offices exis
 usc_title: 43
 usc_section: "130"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 130"
-generated_at: "2026-11-23T21:26:19.746Z"
+generated_at: "2026-12-06T16:16:34.859Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Public lands situated in States in which there are no land offices may be entere
 ## Source Credit
 
 *(Mar. 3, 1877, ch. 102, § 1, [19 Stat. 315](https://www.govinfo.gov/link/statute/19/315); June 19, 1878, ch. 329, § 1, [20 Stat. 201](https://www.govinfo.gov/link/statute/20/201); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Bureau of Land Management” substituted for “General Land Office” and “Secretary of the Interior, or such officer as he may designate,” substituted for “Commissioner of the General Land Office” on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

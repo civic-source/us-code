@@ -3,11 +3,16 @@ title: "Section 72b - Transferred"
 usc_title: 2
 usc_section: "72b"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 72b"
-generated_at: "2026-11-23T21:25:21.127Z"
+generated_at: "2026-12-06T16:15:39.443Z"
 status: "transferred"
 ---
 
 # § 72b. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 72b was editorially reclassified as section 4312 of this title.

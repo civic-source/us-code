@@ -3,19 +3,25 @@ title: "Section 1808 - Operations"
 usc_title: 48
 usc_section: "1808"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1808"
-generated_at: "2026-11-23T21:26:38.030Z"
+generated_at: "2026-12-06T16:16:48.588Z"
 status: "active"
 ---
 
 # § 1808. Operations
 
-  - **(1)** At any time on and after May 8, 2008 , the Attorney General, Secretary of Homeland Security, and the Secretary of Labor may establish and maintain offices and other operations in the Commonwealth for the purpose of carrying out duties under—
-    - **(A)** the Immigration and Nationality Act ( 8 U.S.C. 1101 et seq.); and
-    - **(B)** the transition program established under section 1806 of this title , as added by subsection (a).
-  - **(2)** To the maximum extent practicable and consistent with the satisfactory performance of assigned duties under applicable law, the Attorney General, Secretary of Homeland Security, and the Secretary of Labor shall recruit and hire personnel from among qualified United States citizens and national applicants residing in the Commonwealth to serve as staff in carrying out operations described in paragraph (1).
+- **(1)** Establishment At any time on and after May 8, 2008, the Attorney General, Secretary of Homeland Security, and the Secretary of Labor may establish and maintain offices and other operations in the Commonwealth for the purpose of carrying out duties under—
+  - **(A)** the Immigration and Nationality Act (8 U.S.C. 1101 et seq.); and
+  - **(B)** the transition program established under section 1806 of this title, as added by subsection (a).
+- **(2)** Personnel To the maximum extent practicable and consistent with the satisfactory performance of assigned duties under applicable law, the Attorney General, Secretary of Homeland Security, and the Secretary of Labor shall recruit and hire personnel from among qualified United States citizens and national applicants residing in the Commonwealth to serve as staff in carrying out operations described in paragraph (1).
 
 ## Source Credit
 
 *([Pub. L. 110–229, title VII, § 702(f)](https://www.govinfo.gov/link/plaw/110/public/229), May 8, 2008, [122 Stat. 863](https://www.govinfo.gov/link/statute/122/863).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Immigration and Nationality Act, referred to in par. (1)(A), is act June 27, 1952, ch. 477, 66 Stat. 163, which is classified principally to chapter 12 (§ 1101 et seq.) of Title 8, Aliens and Nationality. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of Title 8 and Tables. Section 1806 of this title, as added by subsection (a), referred to in par. (1)(B), is section 1806 of this title, as added by subsection (a) of section 702 of Pub. L. 110–229.
+Codification Section was enacted as part of the Consolidated Natural Resources Act of 2008, and not as part of Pub. L. 94–241 which comprises this subchapter.

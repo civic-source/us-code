@@ -3,26 +3,26 @@ title: "Section 7475 - Preconstruction requirements"
 usc_title: 42
 usc_section: "7475"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7475"
-generated_at: "2026-11-23T21:26:33.101Z"
+generated_at: "2026-12-06T16:16:45.465Z"
 status: "active"
 ---
 
 # § 7475. Preconstruction requirements
 
-- **(a)** No major emitting facility on which construction is commenced after August 7, 1977 , may be constructed in any area to which this part applies unless—
+- **(a)** Major emitting facilities on which construction is commenced No major emitting facility on which construction is commenced after August 7, 1977, may be constructed in any area to which this part applies unless—
   - **(1)** a permit has been issued for such proposed facility in accordance with this part setting forth emission limitations for such facility which conform to the requirements of this part;
   - **(2)** the proposed permit has been subject to a review in accordance with this section, the required analysis has been conducted in accordance with regulations promulgated by the Administrator, and a public hearing has been held with opportunity for interested persons including representatives of the Administrator to appear and submit written or oral presentations on the air quality impact of such source, alternatives thereto, control technology requirements, and other appropriate considerations;
-  - **(3)** the owner or operator of such facility demonstrates, as required pursuant to section 7410(j) of this title , that emissions from construction or operation of such facility will not cause, or contribute to, air pollution in excess of any (A) maximum allowable increase or maximum allowable concentration for any pollutant in any area to which this part applies more than one time per year, (B) national ambient air quality standard in any air quality control region, or (C) any other applicable emission standard or standard of performance under this chapter;
+  - **(3)** the owner or operator of such facility demonstrates, as required pursuant to section 7410(j) of this title, that emissions from construction or operation of such facility will not cause, or contribute to, air pollution in excess of any (A) maximum allowable increase or maximum allowable concentration for any pollutant in any area to which this part applies more than one time per year, (B) national ambient air quality standard in any air quality control region, or (C) any other applicable emission standard or standard of performance under this chapter;
   - **(4)** the proposed facility is subject to the best available control technology for each pollutant subject to regulation under this chapter emitted from, or which results from, such facility;
   - **(5)** the provisions of subsection (d) with respect to protection of class I areas have been complied with for such facility;
   - **(6)** there has been an analysis of any air quality impacts projected for the area as a result of growth associated with such facility;
   - **(7)** the person who owns or operates, or proposes to own or operate, a major emitting facility for which a permit is required under this part agrees to conduct such monitoring as may be necessary to determine the effect which emissions from any such facility may have, or is having, on air quality in any area which may be affected by emissions from such source; and
-  - **(8)** in the case of a source which proposes to construct in a class III area, emissions from which would cause or contribute to exceeding the maximum allowable increments applicable in a class II area and where no standard under section 7411 of this title has been promulgated subsequent to August 7, 1977 , for such source category, the Administrator has approved the determination of best available technology as set forth in the permit.
-- **(b)** The demonstration pertaining to maximum allowable increases required under subsection (a)(3) shall not apply to maximum allowable increases for class II areas in the case of an expansion or modification of a major emitting facility which is in existence on August 7, 1977 , whose allowable emissions of air pollutants, after compliance with subsection (a)(4), will be less than fifty tons per year and for which the owner or operator of such facility demonstrates that emissions of particulate matter and sulfur oxides will not cause or contribute to ambient air quality levels in excess of the national secondary ambient air quality standard for either of such pollutants.
-- **(c)** Any completed permit application under section 7410 of this title for a major emitting facility in any area to which this part applies shall be granted or denied not later than one year after the date of filing of such completed application.
-- **(d)**
+  - **(8)** in the case of a source which proposes to construct in a class III area, emissions from which would cause or contribute to exceeding the maximum allowable increments applicable in a class II area and where no standard under section 7411 of this title has been promulgated subsequent to August 7, 1977, for such source category, the Administrator has approved the determination of best available technology as set forth in the permit.
+- **(b)** Exception The demonstration pertaining to maximum allowable increases required under subsection (a)(3) shall not apply to maximum allowable increases for class II areas in the case of an expansion or modification of a major emitting facility which is in existence on August 7, 1977, whose allowable emissions of air pollutants, after compliance with subsection (a)(4), will be less than fifty tons per year and for which the owner or operator of such facility demonstrates that emissions of particulate matter and sulfur oxides will not cause or contribute to ambient air quality levels in excess of the national secondary ambient air quality standard for either of such pollutants.
+- **(c)** Permit applications Any completed permit application under section 7410 of this title for a major emitting facility in any area to which this part applies shall be granted or denied not later than one year after the date of filing of such completed application.
+- **(d)** Action taken on permit applications; notice; adverse impact on air quality related values; variance; emission limitations
   - **(1)** Each State shall transmit to the Administrator a copy of each permit application relating to a major emitting facility received by such State and provide notice to the Administrator of every action related to the consideration of such permit.
   - **(2)**
     - **(A)** The Administrator shall provide notice of the permit application to the Federal Land Manager and the Federal official charged with direct responsibility for management of any lands within a class I area which may be affected by emissions from the proposed facility.
@@ -54,14 +54,17 @@ status: "active"
 | 3-hr maximum | 130 | 221 |
 
       - **(iv)** For purposes of clause (iii), the term “high terrain area” means with respect to any facility, any area having an elevation of 900 feet or more above the base of the stack of such facility, and the term “low terrain area” means any area other than a high terrain area.
-- **(e)**
+- **(e)** Analysis; continuous air quality monitoring data; regulations; model adjustments
   - **(1)** The review provided for in subsection (a) shall be preceded by an analysis in accordance with regulations of the Administrator, promulgated under this subsection, which may be conducted by the State (or any general purpose unit of local government) or by the major emitting facility applying for such permit, of the ambient air quality at the proposed site and in areas which may be affected by emissions from such facility for each pollutant subject to regulation under this chapter which will be emitted from such facility.
-  - **(2)** Effective one year after August 7, 1977 , the analysis required by this subsection shall include continuous air quality monitoring data gathered for purposes of determining whether emissions from such facility will exceed the maximum allowable increases or the maximum allowable concentration permitted under this part. Such data shall be gathered over a period of one calendar year preceding the date of application for a permit under this part unless the State, in accordance with regulations promulgated by the Administrator, determines that a complete and adequate analysis for such purposes may be accomplished in a shorter period. The results of such analysis shall be available at the time of the public hearing on the application for such permit.
-  - **(3)** The Administrator shall within six months after August 7, 1977 , promulgate regulations respecting the analysis required under this subsection which regulations—
+  - **(2)** Effective one year after August 7, 1977, the analysis required by this subsection shall include continuous air quality monitoring data gathered for purposes of determining whether emissions from such facility will exceed the maximum allowable increases or the maximum allowable concentration permitted under this part. Such data shall be gathered over a period of one calendar year preceding the date of application for a permit under this part unless the State, in accordance with regulations promulgated by the Administrator, determines that a complete and adequate analysis for such purposes may be accomplished in a shorter period. The results of such analysis shall be available at the time of the public hearing on the application for such permit.
+  - **(3)** The Administrator shall within six months after August 7, 1977, promulgate regulations respecting the analysis required under this subsection which regulations—
     - **(A)** shall not require the use of any automatic or uniform buffer zone or zones,
     - **(B)** shall require an analysis of the ambient air quality, climate and meteorology, terrain, soils and vegetation, and visibility at the site of the proposed major emitting facility and in the area potentially affected by the emissions from such facility for each pollutant regulated under this chapter which will be emitted from, or which results from the construction or operation of, such facility, the size and nature of the proposed facility, the degree of continuous emission reduction which could be achieved by such facility, and such other factors as may be relevant in determining the effect of emissions from a proposed facility on any air quality control region,
     - **(C)** shall require the results of such analysis shall be available at the time of the public hearing on the application for such permit, and
     - **(D)** shall specify with reasonable particularity each air quality model or models to be used under specified sets of conditions for purposes of this part.
+
+    Any model or models designated under such regulations may be adjusted upon a determination, after notice and opportunity for public hearing, by the Administrator that such adjustment is necessary to take into account unique terrain or meteorological characteristics of an area potentially affected by emissions from a source applying for a permit required under this part.
+
 
 Annual geometric mean
 
@@ -79,4 +82,9 @@ Three-hour maximum
 
 ## Source Credit
 
-*(July 14, 1955, ch. 360, title I, § 165, as added [Pub. L. 95–95, title I, § 127(a)](https://www.govinfo.gov/link/plaw/95/public/95), Aug. 7, 1977, [91 Stat. 735](https://www.govinfo.gov/link/statute/91/735); amended [Pub. L. 95–190, § 14(a)(44)](https://www.govinfo.gov/link/plaw/95/public/190) –(51), Nov. 16, 1977, [91 Stat. 1402](https://www.govinfo.gov/link/statute/91/1402).)*
+*(July 14, 1955, ch. 360, title I, § 165, as added [Pub. L. 95–95, title I, § 127(a)](https://www.govinfo.gov/link/plaw/95/public/95), Aug. 7, 1977, [91 Stat. 735](https://www.govinfo.gov/link/statute/91/735); amended [Pub. L. 95–190, § 14(a)(44)](https://www.govinfo.gov/link/plaw/95/public/190)–(51), Nov. 16, 1977, [91 Stat. 1402](https://www.govinfo.gov/link/statute/91/1402).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1977—Subsec. (a)(1). Pub. L. 95–190, § 14(a)(44), substituted “part;” for “part:”. Subsec. (a)(3). Pub. L. 95–190, § 14(a)(45), inserted provision making applicable requirement of section 7410(j) of this title. Subsec. (b). Pub. L. 95–190, § 14(a)(46), inserted “cause or” before “contribute” and struck out “actual” before “allowable emissions”. Subsec. (d)(2)(C). Pub. L. 95–190, § 14(a)(47)–(49), in cl. (ii) substituted “contribute” for “contrbute”, in cl. (iii) substituted “quality-related” for “quality related” and “concentrations which” for “concentrations, which”, and in cl. (iv) substituted “such facility” for “such sources” and “will not cause or contribute to concentrations of such pollutant which exceed” for “together with all other sources, will not exceed”. Subsec. (d)(2)(D). Pub. L. 95–190, § 14(a)(50), (51), in cl. (iii) substituted provisions relating to determinations of amounts of emissions of sulfur oxides from facilities, for provisions relating to determinations of amounts of emissions of sulfur oxides from sources operating under permits issued pursuant to this subpar., together with all other sources, and added cl. (iv).

@@ -3,9 +3,9 @@ title: "Section 950 - Designation, powers, and accountability of deputy disbursi
 usc_title: 14
 usc_section: "950"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 950"
-generated_at: "2026-11-23T21:25:35.392Z"
+generated_at: "2026-12-06T16:15:53.673Z"
 status: "active"
 ---
 
@@ -28,3 +28,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–201, div. A, title X, § 1009(a)(2)(A)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2634](https://www.govinfo.gov/link/statute/110/2634), § 673; amended [Pub. L. 107–296, title XVII, § 1704(a)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2314](https://www.govinfo.gov/link/statute/116/2314); [Pub. L. 112–213, title II, § 217(11)](https://www.govinfo.gov/link/plaw/112/public/213), Dec. 20, 2012, [126 Stat. 1558](https://www.govinfo.gov/link/statute/126/1558); renumbered § 950, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 673 of this title as this section. 2012—Subsec. (a)(3). Pub. L. 112–213 struck out “of Homeland Security (when the Coast Guard is not operating as a service in the Navy)” after “Secretary”. 2002—Subsec. (a)(3). Pub. L. 107–296 substituted “of Homeland Security” for “of Transportation”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective on the date of transfer of the Coast Guard to the Department of Homeland Security, see section 1704(g) of Pub. L. 107–296, set out as a note under section 101 of Title 10, Armed Forces.

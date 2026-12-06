@@ -3,15 +3,15 @@ title: "Section 1644h - Certification of amounts; priority of payments"
 usc_title: 22
 usc_section: "1644h"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1644h"
-generated_at: "2026-11-23T21:25:58.410Z"
+generated_at: "2026-12-06T16:16:13.807Z"
 status: "active"
 ---
 
 # § 1644h. Certification of amounts; priority of payments
 
-- **(a)** The Commission shall certify to the Secretary of the Treasury, in terms of United States currency, each award made pursuant to section 1644b of this title .
+- **(a)** The Commission shall certify to the Secretary of the Treasury, in terms of United States currency, each award made pursuant to section 1644b of this title.
 - **(b)** Upon certification of such award, the Secretary of the Treasury is authorized and directed, out of the sums covered into the Claims Fund, to make payments on account of such awards as follows, and in the following order of priority:
   - **(1)** payment in full of the principal amount of each award of $1,000 or less;
   - **(2)** payment in the amount of $1,000 on account of the principal amount of each award of more than $1,000 in principal amount;

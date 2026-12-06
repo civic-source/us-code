@@ -3,9 +3,9 @@ title: "Section 912 - Procedure after report or discharge of committee; debate; 
 usc_title: 5
 usc_section: "912"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 912"
-generated_at: "2026-11-23T21:25:23.092Z"
+generated_at: "2026-12-06T16:15:40.958Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 133z–14 . | June 20, 1949, ch. 226, § 205 , 63 Stat. 207 . |
+|  | 5 U.S.C. 133z–14. | June 20, 1949, ch. 226, § 205, 63 Stat. 207. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,9 @@ June 20, 1949, ch. 226, § 205
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 398](https://www.govinfo.gov/link/statute/80/398); [Pub. L. 95–17, § 2](https://www.govinfo.gov/link/plaw/95/public/17), Apr. 6, 1977, [91 Stat. 34](https://www.govinfo.gov/link/statute/91/34); [Pub. L. 98–614, § 3(d)](https://www.govinfo.gov/link/plaw/98/public/614), (e)(1), (2), Nov. 8, 1984, [98 Stat. 3193](https://www.govinfo.gov/link/statute/98/3193).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 133z–14. June 20, 1949, ch. 226, § 205, 63 Stat. 207. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1984—Pub. L. 98–614, § 3(e)(2), substituted “passage” for “disapproval” in section catchline. Subsec. (b). Pub. L. 98–614, § 3(d)(1), substituted “passed or rejected” for “agreed to or disagreed to”. Subsec. (c). Pub. L. 98–614, § 3(d)(2), substituted “final passage” for “final approval”. Subsec. (e). Pub. L. 98–614, § 3(e)(1), added subsec. (e). 1977—Pub. L. 95–17 inserted “; vote on final disapproval” after “debate” in section catchline. Subsec. (a). Pub. L. 95–17 inserted provisions that a motion to discharge a committee is not subject to a motion to postpone or to a motion to proceed to the consideration of other business and that if a motion to proceed to the consideration of the resolution is agreed to, the resolution shall remain the unfinished business of the respective House until disposed of. Subsec. (b). Pub. L. 95–17 inserted provisions that a motion to postpone or a motion to proceed to the consideration of other business is not in order. Subsec. (c). Pub. L. 95–17 added subsec. (c). Subsec. (d). Pub. L. 95–17 added subsec. (d) which provisions were formerly set out in section 913(b) of this title.

@@ -3,9 +3,9 @@ title: "Section 394 - Proceeds from sale of products of or leases of withdrawn o
 usc_title: 43
 usc_section: "394"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 394"
-generated_at: "2026-11-23T21:26:19.774Z"
+generated_at: "2026-12-06T16:16:34.897Z"
 status: "active"
 ---
 
@@ -14,8 +14,11 @@ status: "active"
 The proceeds heretofore or hereafter received from the lease of any lands reserved or withdrawn under the reclamation law or from the sale of the products therefrom shall be covered into the reclamation fund; and where such lands are affected by a reservation or withdrawal under some other law, the proceeds from the lease of land and the sale of products therefrom shall likewise be covered into the reclamation fund in all cases where such lands are needed for the protection or operation of any reservoir or other works constructed under the reclamation law, and such lands shall be and remain under the jurisdiction of the Secretary of the Interior.
 
 
-reclamation service
-
 ## Source Credit
 
 *(July 19, 1919, ch. 24, [41 Stat. 202](https://www.govinfo.gov/link/statute/41/202).)*
+
+## Notes
+
+Editorial Notes
+References in Text The reclamation law, referred to in text, is identified in act July 19, 1919, ch. 24, 41 Stat. 200, under the heading “reclamation service”, as act June 17, 1902, ch. 1093, 32 Stat. 388, and Acts amendatory thereof and supplementary thereto. Act June 17, 1902, popularly known as the Reclamation Act, is classified generally to this chapter. For complete classification of act June 17, 1902, to the Code, see Short Title note set out under section 371 of this title and Tables.

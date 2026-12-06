@@ -3,9 +3,9 @@ title: "Section 858b - Art. 58b. Sentences: forfeiture of pay and allowances dur
 usc_title: 10
 usc_section: "858b"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 858b"
-generated_at: "2026-11-23T21:25:32.340Z"
+generated_at: "2026-12-06T16:15:50.620Z"
 status: "active"
 ---
 
@@ -22,3 +22,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. A, title XI, § 1122(a)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 463](https://www.govinfo.gov/link/statute/110/463); amended [Pub. L. 104–201, div. A, title X, § 1068(a)(1)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2655](https://www.govinfo.gov/link/statute/110/2655); [Pub. L. 105–85, div. A, title X, § 1073(a)(9)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1900](https://www.govinfo.gov/link/statute/111/1900); [Pub. L. 114–328, div. E, title LVIII, § 5302(b)(3)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2923](https://www.govinfo.gov/link/statute/130/2923); [Pub. L. 115–91, div. A, title V, § 531(g)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1385](https://www.govinfo.gov/link/statute/131/1385).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (b). Pub. L. 115–91 substituted “section 860a or 860b of this title (article 60a or 60b)” for “section 860 of this title (article 60)”. 2016—Subsec. (a)(1). Pub. L. 114–328 substituted “section 857 of this title (article 57)” for “section 857(a) of this title (article 57(a))”. 1997—Subsec. (a)(1). Pub. L. 105–85 substituted “forfeiture of pay, or of pay and allowances, due that member” for “forfeiture of pay and (if adjudged by a general court-martial) allowances due that member” in first sentence. 1996—Subsec. (a)(1). Pub. L. 104–201, § 1068(a)(1)(B), substituted “two-thirds of all pay” for “two-thirds of all pay and allowances” in third sentence. Pub. L. 104–201, § 1068(a)(1)(A), which directed amendment of first sentence by inserting “(if adjudged by a general court-martial)” after “all pay and”, was executed by making the insertion after “of pay and” in first sentence to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–91 effective immediately after the amendments made by div. E (§§ 5001–5542) of Pub. L. 114–328 take effect as provided for in section 5542 of that Act (10 U.S.C. 801 note), see section 531(p) of Pub. L. 115–91, set out as a note under section 801 of this title.
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 1996 Amendment Pub. L. 104–201, div. A, title X, § 1068(a)(2), Sept. 23, 1996, 110 Stat. 2655, provided that: “The amendments made by paragraph (1) [amending this section] shall take effect as of April 1, 1996, and shall apply to any case in which a sentence is adjudged by a court-martial on or after that date.”
+Effective Date Pub. L. 104–106, div. A, title XI, § 1122(b), Feb. 10, 1996, 110 Stat. 463, provided that: “The section (article) added by the amendment made by subsection (a)(1) [this section] shall apply to a case in which a sentence is adjudged by a court-martial on or after the first day of the first month that begins at least 30 days after the date of the enactment of this Act [Feb. 10, 1996].”

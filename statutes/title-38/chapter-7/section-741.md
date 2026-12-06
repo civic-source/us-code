@@ -3,28 +3,28 @@ title: "Section 741 - Executive Management Fellowship Program"
 usc_title: 38
 usc_section: "741"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 741"
-generated_at: "2026-11-23T21:26:16.565Z"
+generated_at: "2026-12-06T16:16:31.317Z"
 status: "active"
 ---
 
 # § 741. Executive Management Fellowship Program
 
-- **(a)** There is in the Department an Executive Management Fellowship Program. The purpose of the program shall be to provide—
+- **(a)** Fellowship Program.— There is in the Department an Executive Management Fellowship Program. The purpose of the program shall be to provide—
   - **(1)** eligible employees of the Veterans Benefits Administration and the Veterans Health Administration with training and experience in the private sector; and
   - **(2)** eligible employees of a private-sector entity with training and experience in the Department of Veterans Affairs.
-- **(b)**
+- **(b)** Fellowship.—
   - **(1)** A fellowship provided under this section is a 1-year fellowship during which—
     - **(A)** with respect to a Department participant, the participant receives training and experience at a private-sector entity that is engaged in the administration and delivery of health care or other services similar to the benefits administered by the Secretary; and
     - **(B)** with respect to a private-sector participant, the participant receives training and experience at the Veterans Benefits Administration or the Veterans Health Administration.
   - **(2)** The Secretary shall enter into such agreements with private-sector entities as are necessary to carry out this section.
-- **(c)**
+- **(c)** Selection of Recipients.—
   - **(1)** In August of each year, the Secretary shall select—
     - **(A)** not fewer than 18 and not more than 30 eligible employees of the Veterans Benefits Administration and the Veterans Health Administration to receive a fellowship under this section; and
     - **(B)** not fewer than 18 and not more than 30 eligible employees of private-sector entities to receive a fellowship under this section.
   - **(2)** To the extent practicable, the Secretary shall select eligible employees under subparagraphs (A) and (B) of paragraph (1) from among eligible employees who are veterans in a manner that is reflective of the demographics of the veteran population of the United States and that whenever practicable provides a preference to such employees who represent or service rural areas.
-- **(d)** For the purposes of this section, an eligible employee is—
+- **(d)** Eligible Employees.— For the purposes of this section, an eligible employee is—
   - **(1)** with respect to an employee of the Veterans Benefits Administration or the Veterans Health Administration, an employee who—
     - **(A)** is compensated at a rate of basic pay not less than the minimum rate of basic pay payable for grade GS–14 of the General Schedule and not more than either the minimum rate of basic pay payable to a member of the Senior Executive Service under section 5382 of title 5 or the minimum rate of basic pay payable pursuant to chapter 74 of this title, as the case may be;
     - **(B)** enters into an agreement with the Secretary under subsection (e); and
@@ -33,7 +33,7 @@ status: "active"
     - **(A)** is employed in a position whose duties and responsibilities are commensurate with an employee of the Department described in paragraph (1);
     - **(B)** enters into an agreement with the Secretary under subsection (e); and
     - **(C)** submits to the Secretary an application containing such information and assurances as the Secretary may require.
-- **(e)**
+- **(e)** Agreements.—
   - **(1)** An agreement between the Secretary and a Department participant shall be in writing, shall be signed by the participant, and shall include the following provisions:
     - **(A)** The Secretary’s agreement to provide the participant with a fellowship under this section;
     - **(B)** The participant’s agreement—
@@ -47,34 +47,25 @@ status: "active"
     - **(A)** The Secretary’s agreement to provide the participant with a fellowship under this section.
     - **(B)** The participant’s agreement to accept the fellowship.
     - **(C)** Such other terms as the Secretary determines are required to be included in the agreement.
-- **(f)**
+- **(f)** Treatment of Recipients.—
   - **(1)** A Department participant shall be considered an employee of the Department for all purposes, including for purposes of receiving a salary and benefits, and shall remain eligible for all promotion and incentive programs otherwise available to such an employee.
   - **(2)** A private-sector participant shall be considered an employee of the private-sector entity that employs the participant for all purposes, including for purposes of receiving a salary and benefits, and during the fellowship shall be treated as a contractor of the Department.
-- **(g)**
+- **(g)** Reports.—
   - **(1)** Not later than 60 days after completing a fellowship under this section, a recipient of the fellowship shall submit to the Secretary a report on the fellowship.
   - **(2)** Each such report shall describe the duties of the recipient during the fellowship and any recommendations of the recipient for the application by the Secretary of industry processes, technologies, and best practices.
   - **(3)** Not later than 7 days after receiving each such report, the Secretary shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives such report without change.
-- **(h)** In this section:
+- **(h)** Definitions.— In this section:
   - **(1)** The term “Department participant” means an employee of the Veterans Benefits Administration or the Veterans Health Administration who is participating in the fellowship under this section.
   - **(2)** The term “private-sector entity” includes an entity operating under a public-private partnership.
   - **(3)** The term “private-sector participant” means an employee of a private-sector entity who is participating in the fellowship under this section.
 
-Fellowship Program
-
-Fellowship
-
-Selection of Recipients
-
-Eligible Employees
-
-Agreements
-
-Treatment of Recipients
-
-Reports
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 115–46, title II, § 202(a)](https://www.govinfo.gov/link/plaw/115/public/46), Aug. 12, 2017, [131 Stat. 959](https://www.govinfo.gov/link/statute/131/959).)*
+
+## Notes
+
+Editorial Notes
+References in Text Grade GS–14 of the General Schedule, referred to in subsec. (d)(1)(A), is set out under section 5332 of Title 5, Government Organization and Employees.
+Statutory Notes and Related Subsidiaries
+Deadline for Implementation Pub. L. 115–46, title II, § 202(b), Aug. 12, 2017, 131 Stat. 962, provided that: “Not later than 1 year after the date of the enactment of this Act [Aug. 12, 2017], the Secretary of Veterans Affairs shall implement the Executive Management Fellowship Program required under section 741 of title 38, United States Code, as added by subsection (a).”

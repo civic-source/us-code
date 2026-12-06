@@ -1,13 +1,17 @@
 ---
-title: "Section 181 - Repealed. Dec. 16, 1930, ch. 14, § 1 , 46 Stat. 1029"
+title: "Section 181 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1029"
 usc_title: 43
 usc_section: "181"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 181"
-generated_at: "2026-11-23T21:26:19.748Z"
+generated_at: "2026-12-06T16:16:34.862Z"
 status: "repealed"
 ---
 
-# § 181. Repealed. Dec. 16, 1930, ch. 14, § 1 , 46 Stat. 1029
+# § 181. Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1029
 
+
+## Notes
+
+Section, act June 5, 1900, ch. 716, § 3, 31 Stat. 270, provided that a person making an entry which was lost or forfeited should be entitled to benefits of homestead laws as though the former entry had not been made. See section 182 of this title.

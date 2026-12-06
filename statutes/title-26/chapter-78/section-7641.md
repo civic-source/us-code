@@ -1,13 +1,19 @@
 ---
-title: "Section 7641 - Repealed. Pub. L. 94–455, title XIX, § 1906(a)(54) , Oct. 4, 1976 , 90 Stat. 1832 ]"
+title: "Section 7641 - Repealed. Pub. L. 94–455, title XIX, § 1906(a)(54), Oct. 4, 1976, 90 Stat. 1832]"
 usc_title: 26
 usc_section: "7641"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7641"
-generated_at: "2026-11-23T21:26:06.995Z"
+generated_at: "2026-12-06T16:16:23.335Z"
 status: "repealed"
 ---
 
-# [§ 7641. Repealed. Pub. L. 94–455, title XIX, § 1906(a)(54) , Oct. 4, 1976 , 90 Stat. 1832 ]
+# [§ 7641. Repealed. Pub. L. 94–455, title XIX, § 1906(a)(54), Oct. 4, 1976, 90 Stat. 1832]
 
+
+## Notes
+
+Section, acts Aug. 16, 1954, ch. 736, 68A Stat. 905; Oct. 27, 1970, Pub. L. 91–513, title III, § 1102(i), 84 Stat. 1293; Oct. 26, 1974, Pub. L. 93–490, § 3(b)(8), 88 Stat. 1467, related to supervision of operations of every manufacturer of oleomargarine, process or renovated butter or adulterated butter, or white phosphorous matches by the officers or employees of the Treasury Department.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on first day of first month which begins more than 90 days after Oct. 4, 1976, see section 1906(d)(1) of Pub. L. 94–455, set out as an Effective Date of 1976 Amendment note under section 6013 of this title.

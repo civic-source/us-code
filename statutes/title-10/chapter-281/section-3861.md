@@ -3,9 +3,9 @@ title: "Section 3861 - Research and development contracts: indemnification provi
 usc_title: 10
 usc_section: "3861"
 chapter: 281
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3861"
-generated_at: "2026-11-23T21:25:32.744Z"
+generated_at: "2026-12-06T16:15:51.357Z"
 status: "active"
 ---
 
@@ -26,3 +26,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 134, § 2354; renumbered § 3861 and amended [Pub. L. 116–283, div. A, title XVIII, § 1836(b)](https://www.govinfo.gov/link/plaw/116/public/283), (c), Jan. 1, 2021, [134 Stat. 4241](https://www.govinfo.gov/link/statute/134/4241).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 renumbered section 2354 of this title as this section and substituted “Research and development contracts: indemnification provisions” for “Contracts: indemnification provisions” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

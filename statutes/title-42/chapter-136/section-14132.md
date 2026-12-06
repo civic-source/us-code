@@ -3,11 +3,16 @@ title: "Section 14132 - Transferred"
 usc_title: 42
 usc_section: "14132"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14132"
-generated_at: "2026-11-23T21:26:33.633Z"
+generated_at: "2026-12-06T16:16:45.892Z"
 status: "transferred"
 ---
 
 # § 14132. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 14132 was editorially reclassified as section 12592 of Title 34, Crime Control and Law Enforcement.

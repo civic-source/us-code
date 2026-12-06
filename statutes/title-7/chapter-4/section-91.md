@@ -3,9 +3,9 @@ title: "Section 91 - Short title"
 usc_title: 7
 usc_section: "91"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 91"
-generated_at: "2026-11-23T21:25:27.882Z"
+generated_at: "2026-12-06T16:15:45.875Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For convenience of reference, this chapter may be designated and cited as “The
 ## Source Credit
 
 *(Mar. 3, 1923, ch. 217, § 1, [42 Stat. 1435](https://www.govinfo.gov/link/statute/42/1435).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Act Mar. 3, 1923, ch. 217, § 10, 42 Stat. 1437, provided: “That this Act [enacting this chapter] shall become effective at the expiration of ninety days next after the date of its approval [Mar. 23, 1923].”

@@ -3,16 +3,16 @@ title: "Section 18444 - Counterfeit parts"
 usc_title: 42
 usc_section: "18444"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18444"
-generated_at: "2026-11-23T21:26:33.824Z"
+generated_at: "2026-12-06T16:16:46.063Z"
 status: "active"
 ---
 
 # § 18444. Counterfeit parts
 
-- **(a)** The Administrator shall plan, develop, and implement a program, in coordination with other Federal agencies, to detect, track, catalog, and reduce the number of counterfeit electronic parts in the NASA supply chain.
-- **(b)** In carrying out the program, the Administrator shall establish—
+- **(a)** In general The Administrator shall plan, develop, and implement a program, in coordination with other Federal agencies, to detect, track, catalog, and reduce the number of counterfeit electronic parts in the NASA supply chain.
+- **(b)** Requirements In carrying out the program, the Administrator shall establish—
   - **(1)** counterfeit part identification training for all employees that procure, process, distribute, and install electronic parts that will—
     - **(A)** teach employees how to identify counterfeit parts;
     - **(B)** educate employees on procedures to follow if they suspect a part is counterfeit;
@@ -26,9 +26,9 @@ status: "active"
     - **(E)** United States Customs seizures; and
     - **(F)** Government-Industry Data Exchange Program reports and other public or private sector database notifications; and
   - **(3)** a mechanism to report all information on suspected and confirmed counterfeit electronic parts to law enforcement agencies, industry associations, and other databases, and to issue bulletins to industry on counterfeit electronic parts and related counterfeit activity.
-- **(c)**
-  - **(1)** In establishing the program, the Administrator shall amend existing acquisition and procurement policy to purchase electronic parts from trusted or approved manufacturers. To determine trusted or approved manufacturers, the Administrator shall establish a list, assessed and adjusted at least annually, and create criteria for manufacturers to meet in order to be placed onto the list.
-  - **(2)** The criteria may include—
+- **(c)** Review of procurement and acquisition policy
+  - **(1)** In general In establishing the program, the Administrator shall amend existing acquisition and procurement policy to purchase electronic parts from trusted or approved manufacturers. To determine trusted or approved manufacturers, the Administrator shall establish a list, assessed and adjusted at least annually, and create criteria for manufacturers to meet in order to be placed onto the list.
+  - **(2)** Criteria The criteria may include—
     - **(A)** authentication or encryption codes;
     - **(B)** embedded security markings in parts;
     - **(C)** unique, harder to copy labels and markings;
@@ -39,7 +39,7 @@ status: "active"
     - **(H)** maintenance of procedures for handling any counterfeit parts that slip through;
     - **(I)** maintenance of secure facilities to prevent unauthorized access to proprietary information; and
     - **(J)** maintenance of product return, buy back, and inventory control practices that limit counterfeiting.
-- **(d)** Within one year after October 11, 2010 , the Administrator shall report on the progress of implementing this section to the appropriate committees of Congress.
+- **(d)** Report to Congress Within one year after October 11, 2010, the Administrator shall report on the progress of implementing this section to the appropriate committees of Congress.
 
 ## Source Credit
 

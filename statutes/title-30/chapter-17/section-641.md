@@ -3,9 +3,9 @@ title: "Section 641 - Establishment and maintenance of program for exploration; 
 usc_title: 30
 usc_section: "641"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 641"
-generated_at: "2026-11-23T21:26:00.387Z"
+generated_at: "2026-12-06T16:16:16.091Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is hereby authorized and directed, in order to pro
 ## Source Credit
 
 *([Pub. L. 85–701, § 1](https://www.govinfo.gov/link/plaw/85/public/701), Aug. 21, 1958, [72 Stat. 700](https://www.govinfo.gov/link/statute/72/700).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Congressional Declaration of Policy The recital clause of Pub. L. 85–701, Aug. 21, 1958, 72 Stat. 700, which preceded section 1, provided: “That it is declared to be the policy of the Congress to stimulate exploration for minerals within the United States, its Territories and possessions.”

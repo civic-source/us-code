@@ -3,9 +3,9 @@ title: "Section 3702 - Advertisements not to be published without written author
 usc_title: 44
 usc_section: "3702"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3702"
-generated_at: "2026-11-23T21:26:18.446Z"
+generated_at: "2026-12-06T16:16:34.364Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Advertisements, notices, or proposals for an executive department of the Governm
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1305](https://www.govinfo.gov/link/statute/82/1305).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 324 (R.S. § 3828).

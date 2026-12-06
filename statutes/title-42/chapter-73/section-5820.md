@@ -3,9 +3,9 @@ title: "Section 5820 - Coordination with environmental efforts"
 usc_title: 42
 usc_section: "5820"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5820"
-generated_at: "2026-11-23T21:26:32.825Z"
+generated_at: "2026-12-06T16:16:45.224Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Administrator is authorized to establish programs to utilize research and de
 ## Source Credit
 
 *([Pub. L. 93–438, title I, § 110](https://www.govinfo.gov/link/plaw/93/public/438), Oct. 11, 1974, [88 Stat. 1242](https://www.govinfo.gov/link/statute/88/1242).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Energy Research and Development Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of this title.
+Research Applied to National Needs; Coordination of Energy Research and Development Activities Pub. L. 94–471, § 2(e)(3), Oct. 11, 1976, 90 Stat. 2053, provided that: “In the conduct of the energy research and development activities under the ‘Research Applied to National Needs’ category, the National Science Foundation shall coordinate all new energy research project awards with the Administrator of the Energy Research and Development Administration or his designee.” Similar provisions were contained in Pub. L. 94–86, § 5, Aug. 9, 1975, 89 Stat. 430.

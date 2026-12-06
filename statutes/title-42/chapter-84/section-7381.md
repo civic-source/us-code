@@ -3,15 +3,15 @@ title: "Section 7381 - Findings and purposes"
 usc_title: 42
 usc_section: "7381"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7381"
-generated_at: "2026-11-23T21:26:33.064Z"
+generated_at: "2026-12-06T16:16:45.421Z"
 status: "active"
 ---
 
 # § 7381. Findings and purposes
 
-- **(a)** The Congress finds the following:
+- **(a)** Findings The Congress finds the following:
   - **(1)** Scientific, technical, and engineering competence is essential to the Nation’s future well-being.
   - **(2)** The scientific, technical, and engineering capability at the Federal laboratories is unmatched throughout the world.
   - **(3)** Superb research, development, testing, and evaluation occur in Department of Energy research and development facilities.
@@ -21,10 +21,18 @@ status: "active"
   - **(7)** United States college and university enrollment in science, mathematics, and engineering programs is sharply declining at undergraduate, graduate, and post-graduate levels.
   - **(8)** The Federal Government is the largest United States employer of research scientists, mathematicians, and engineers, and the Department of Energy has a growing need for scientists, mathematicians, and engineers at a time when these enrollments are declining.
   - **(9)** Women and minorities are grossly underrepresented in science and mathematics fields, and this group represents more than 80 percent of the projected increase in the national workforce through the year 2000.
-- **(b)** The purposes of this subchapter are—
+- **(b)** Purposes The purposes of this subchapter are—
   - **(1)** to encourage the development and implementation of science, mathematics, and engineering education programs at the Department of Energy and at its research and development facilities as part of a national effort to improve science, mathematics, and engineering education; and
   - **(2)** to provide more efficient coordination among science, mathematics, and engineering education programs.
 
 ## Source Credit
 
 *([Pub. L. 101–510, div. C, title XXXI, § 3162](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1840](https://www.govinfo.gov/link/statute/104/1840).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsec. (b), was in the original “this part”, meaning part E of title XXXI of div. C of Pub. L. 101–510, which is classified principally to this subchapter. For complete classification of part E to the Code, see Short Title note set out below and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–510, div. C, title XXXI, § 3161, Nov. 5, 1990, 104 Stat. 1840, provided that: “This part [part E (§§ 3161–3168) of title XXXI of div. C of Pub. L. 101–510, enacting this subchapter and amending section 7112 of this title] may be cited as the ‘Department of Energy Science Education Enhancement Act’.”
+University-Based Research Collaboration Program Pub. L. 105–85, div. C, title XXXI, § 3155, Nov. 18, 1997, 111 Stat. 2044, which was formerly set out as a note under this section, was renumbered section 4814 of Pub. L. 107–314 by Pub. L. 108–136, div. C, title XXXI, § 3141(k)(9)(A)–(C), Nov. 24, 2003, 117 Stat. 1785, and classified to section 2795 of Title 50, War and National Defense, and was repealed and restated as section 6338 of Title 10, Armed Forces, by Pub. L. 119–60, div. C, title XXXI, § 3111(a), (b)(1), Dec. 18, 2025, 139 Stat. 1451, 1458.

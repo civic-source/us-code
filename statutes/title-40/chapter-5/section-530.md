@@ -3,25 +3,29 @@ title: "Section 530 - Internal guidance on excess personal property"
 usc_title: 40
 usc_section: "530"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 530"
-generated_at: "2026-11-23T21:26:14.804Z"
+generated_at: "2026-12-06T16:16:32.218Z"
 status: "active"
 ---
 
 # § 530. Internal guidance on excess personal property
 
-- **(a)** Not later than 180 days after the date of enactment of this section, each executive agency shall submit to the Administrator of General Services and make publicly available on the website of the executive agency the internal guidance of the executive agency on considering using excess personal property to meet the needs of the executive agency, which shall include—
+- **(a)** Initial Report.— Not later than 180 days after the date of enactment of this section, each executive agency shall submit to the Administrator of General Services and make publicly available on the website of the executive agency the internal guidance of the executive agency on considering using excess personal property to meet the needs of the executive agency, which shall include—
   - **(1)** a requirement to consider excess personal property before buying new;
   - **(2)** when it is practicable to check for and obtain excess personal property;
   - **(3)** how to evaluate the suitability of excess personal property for use; and
   - **(4)** defined roles and responsibilities relevant to considering the use of excess personal property, including the designation of an employee as responsible for searching through available excess personal property for items that meet the needs of the executive agency.
-- **(b)** Each executive agency shall submit to the Administrator of General Services and update on the website of the executive agency any changes to the internal guidance submitted and made available under subsection (a).
-
-Initial Report
-
-Updates
+- **(b)** Updates.— Each executive agency shall submit to the Administrator of General Services and update on the website of the executive agency any changes to the internal guidance submitted and made available under subsection (a).
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 118–99, § 2(a)(2)](https://www.govinfo.gov/link/plaw/118/public/99), (e)(2), Oct. 1, 2024, [138 Stat. 1578](https://www.govinfo.gov/link/statute/138/1578), 1579.)*
+
+## Notes
+
+Repeal of Section Pub. L. 118–99, § 2(e)(2), Oct. 1, 2024, 138 Stat. 1579, provided that, effective on the date that is 5 years after Oct. 1, 2024, this section is repealed.
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (a), is the date of enactment of Pub. L. 118–99, which was approved Oct. 1, 2024.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 118–99, § 2(e), Oct. 1, 2024, 138 Stat. 1579, provided that the repeal of this section by section 2(e)(2) is effective on the date that is 5 years after Oct. 1, 2024.

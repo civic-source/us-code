@@ -3,9 +3,9 @@ title: "Section 9506 - Civil penalty"
 usc_title: 40
 usc_section: "9506"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 9506"
-generated_at: "2026-11-23T21:26:14.936Z"
+generated_at: "2026-12-06T16:16:32.318Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1234](https://www.govinfo.gov/link/statute/116/1234).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 9506 40:56. R.S. § 1803. The words “in charge of public buildings and works” in section 1803 of the Revised Statutes are omitted because the Office of Public Buildings and Grounds under the Chief of Engineers was abolished and the functions of the Chief of Engineers with respect to public buildings and works were transferred to the Director of Public Buildings and Public Parks of the National Capital by section 3 of the Act of February 26, 1925 (ch. 339, 43 Stat. 983). Those functions subsequently were transferred to the National Park Service by section 2 of Executive Order No. 6166 (eff. June 10, 1933) and the Act of March 2, 1934 (ch. 38, 48 Stat. 389), the Public Buildings Administrator in the Federal Works Agency by sections 301 and 303 of Reorganization Plan No. I of 1939 (eff. July 1, 1939, 53 Stat. 1426, 1427), and the Administrator of General Services by section 103(a) of the Federal Property and Administrative Services Act of 1949 (ch. 288, 63 Stat. 380), which is restated as section 303(c) [303(b)] of the revised title. The words “or hereafter to be laid” are omitted as unnecessary. The words “is liable to the government for a civil penalty” are substituted for “under a penalty” for consistency in the revised title and with other titles of the United States Code.

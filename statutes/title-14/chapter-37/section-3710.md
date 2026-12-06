@@ -3,9 +3,9 @@ title: "Section 3710 - Reserve student pre-commissioning assistance program"
 usc_title: 14
 usc_section: "3710"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3710"
-generated_at: "2026-11-23T21:25:35.456Z"
+generated_at: "2026-12-06T16:15:53.729Z"
 status: "active"
 ---
 
@@ -37,8 +37,13 @@ status: "active"
   - **(1)** If a member requests to be released from the program and the request is accepted by the Secretary, or if the member fails because of misconduct to complete the period of active duty specified, or if the member fails to fulfill any term or condition of the written agreement required to be eligible for financial assistance under this section, the financial assistance shall be terminated. The Secretary may request the member to reimburse the United States in an amount that bears the same ratio to the total costs of the education provided to that member as the unserved portion of active duty bears to the total period of active duty the member agreed to serve. The Secretary shall have the option to order such reimbursement without first ordering the member to active duty. An obligation to reimburse the United States imposed under this paragraph is a debt owed to the United States.
   - **(2)** The Secretary may waive the service obligated under subsection (f) of a member who becomes unqualified to serve on active duty due to a circumstance not within the control of that member or who is not physically qualified for appointment and who is determined to be unqualified for service as an enlisted member of the Coast Guard Reserve due to a physical or medical condition that was not the result of the member’s own misconduct or grossly negligent conduct.
   - **(3)** A discharge in bankruptcy under title 11 that is entered less than 5 years after the termination of a written agreement entered into under subsection (b) does not discharge the individual signing the agreement from a debt arising under such agreement or under paragraph (1).
-- **(h)** As used in this section, the term “institution of higher education” has the meaning given that term in section 101 of the Higher Education Act of 1965 ( 20 U.S.C. 1001 ).
+- **(h)** As used in this section, the term “institution of higher education” has the meaning given that term in section 101 of the Higher Education Act of 1965 (20 U.S.C. 1001).
 
 ## Source Credit
 
 *(Added [Pub. L. 107–295, title IV, § 413(a)](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2119](https://www.govinfo.gov/link/statute/116/2119), § 709a; renumbered § 3710, [Pub. L. 115–282, title I, § 118(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4233](https://www.govinfo.gov/link/statute/132/4233).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 709a of this title as this section.

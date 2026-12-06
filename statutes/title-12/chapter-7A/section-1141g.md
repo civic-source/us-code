@@ -3,11 +3,16 @@ title: "Section 1141g - Omitted"
 usc_title: 12
 usc_section: "1141g"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1141g"
-generated_at: "2026-11-23T21:25:36.817Z"
+generated_at: "2026-12-06T16:15:55.662Z"
 status: "omitted"
 ---
 
 # § 1141g. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act June 15, 1929, ch. 24, § 9, 46 Stat. 15; Ex. Ord. No. 6084, Mar. 27, 1933, provided for the recognition, upon application of the advisory commodity committee, of stabilization corporations for commodities, and prescribed functions and operations in connection therewith. Ex. Ord. No. 6084 abolished the authority conferred by this section and ordered the Farm Credit Administration to take appropriate steps for winding up the activities of such corporations. The order is set out as a note preceding section 2241 of this title.

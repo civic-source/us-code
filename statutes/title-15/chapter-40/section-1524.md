@@ -3,17 +3,22 @@ title: "Section 1524 - Investment and reinvestments of moneys; credit and disbur
 usc_title: 15
 usc_section: "1524"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1524"
-generated_at: "2026-11-23T21:25:39.829Z"
+generated_at: "2026-12-06T16:15:58.429Z"
 status: "active"
 ---
 
 # § 1524. Investment and reinvestments of moneys; credit and disbursement of interest
 
-Upon the request of the Secretary of Commerce, the Secretary of the Treasury may invest and reinvest in securities of the United States or in securities guaranteed as to principal and interest by the United States any moneys contained in the fund authorized herein. Income accruing from such securities, and from any other property accepted pursuant to section 1522 of this title , shall be deposited to the credit of the fund authorized herein, and shall be disbursed upon order of the Secretary of Commerce.
+Upon the request of the Secretary of Commerce, the Secretary of the Treasury may invest and reinvest in securities of the United States or in securities guaranteed as to principal and interest by the United States any moneys contained in the fund authorized herein. Income accruing from such securities, and from any other property accepted pursuant to section 1522 of this title, shall be deposited to the credit of the fund authorized herein, and shall be disbursed upon order of the Secretary of Commerce.
 
 
 ## Source Credit
 
 *([Pub. L. 88–611, § 3](https://www.govinfo.gov/link/plaw/88/public/611), Oct. 2, 1964, [78 Stat. 991](https://www.govinfo.gov/link/statute/78/991).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 608c of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

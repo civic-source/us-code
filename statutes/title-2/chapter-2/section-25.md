@@ -3,9 +3,9 @@ title: "Section 25 - Oath of Speaker, Members, and Delegates"
 usc_title: 2
 usc_section: "25"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 25"
-generated_at: "2026-11-23T21:25:21.108Z"
+generated_at: "2026-12-06T16:15:39.420Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ At the first session of Congress after every general election of Representatives
 ## Source Credit
 
 *(R.S. § 30; Feb. 18, 1948, ch. 53, [62 Stat. 20](https://www.govinfo.gov/link/statute/62/20).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 30 derived from act June 1, 1789, ch. 1, § 2, 1 Stat. 23. The last paragraph of this section, which permitted Members and Delegates of the House of Representatives of the Eightieth Congress to subscribe and deliver two signed copies of the printed oath of office at any time before the expiration of the Eightieth Congress, was omitted.
+Amendments 1948—Act Feb. 18, 1948, added last two paragraphs to provide a way by which any Member of House of Representatives can establish by record evidence the fact that the Member took the oath of office and so became a Member.

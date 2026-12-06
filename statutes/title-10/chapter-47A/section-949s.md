@@ -3,9 +3,9 @@ title: "Section 949s - Cruel or unusual punishments prohibited"
 usc_title: 10
 usc_section: "949s"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 949s"
-generated_at: "2026-11-23T21:25:32.362Z"
+generated_at: "2026-12-06T16:15:50.673Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Punishment by flogging, or by branding, marking, or tattooing on the body, or an
 ## Source Credit
 
 *(Added [Pub. L. 111–84, div. A, title XVIII, § 1802](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2598](https://www.govinfo.gov/link/statute/123/2598).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 949s, added Pub. L. 109–366, § 3(a)(1), Oct. 17, 2006, 120 Stat. 2617, prohibited cruel or unusual punishments, prior to the general amendment of this chapter by Pub. L. 111–84.

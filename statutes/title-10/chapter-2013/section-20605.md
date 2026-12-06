@@ -3,15 +3,15 @@ title: "Section 20605 - Applicability of other provisions of law relating to ret
 usc_title: 10
 usc_section: "20605"
 chapter: 2013
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 20605"
-generated_at: "2026-11-23T21:25:33.093Z"
+generated_at: "2026-12-06T16:15:51.951Z"
 status: "active"
 ---
 
 # § 20605. Applicability of other provisions of law relating to retirement
 
-- **(a)** Except as specifically provided for by this chapter, the provisions of this title specified in subsection (b) apply to members of the Space Force as follows:
+- **(a)** Applicability to Members of the Space Force.— Except as specifically provided for by this chapter, the provisions of this title specified in subsection (b) apply to members of the Space Force as follows:
   - **(1)** Provisions pertaining to an officer of the Air Force shall apply to an officer of the Space Force.
   - **(2)** Provisions pertaining to an enlisted member of the Air Force shall apply to an enlisted member of the Space Force.
   - **(3)** Provisions pertaining to a regular officer shall apply to an officer who is on sustained duty in the Space Force.
@@ -22,7 +22,7 @@ status: "active"
   - **(8)** Provisions pertaining to service in a reserve component shall apply to service in a space force active status not on sustained duty.
   - **(9)** Provisions pertaining to a member of the Ready Reserve shall apply to a member of the Space Force who is in a space force active status prior to being ordered to active duty.
   - **(10)** Provisions pertaining to a member of the Retired Reserve shall apply to a member of the Space Force who has retired under chapter 1223 of this title.
-- **(b)** The provisions of this title referred to in subsection (a) are the following:
+- **(b)** Provisions of Law.— The provisions of this title referred to in subsection (a) are the following:
   - **(1)** Chapter 61, relating to retirement or separation for physical disability.
   - **(2)** Chapter 63, relating to retirement for age.
   - **(3)** Chapter 69, relating to retired grade.
@@ -31,10 +31,6 @@ status: "active"
   - **(6)** Chapter 945, relating to computation of retired pay.
   - **(7)** Chapter 1223, relating to retired pay for non-regular service.
   - **(8)** Chapter 1225, relating to retired grade.
-
-Applicability to Members of the Space Force
-
-Provisions of Law
 
 ## Source Credit
 

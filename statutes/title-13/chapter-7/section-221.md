@@ -3,9 +3,9 @@ title: "Section 221 - Refusal or neglect to answer questions; false answers"
 usc_title: 13
 usc_section: "221"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 221"
-generated_at: "2026-11-23T21:25:34.409Z"
+generated_at: "2026-12-06T16:15:53.259Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *(Aug. 31, 1954, ch. 1158, [68 Stat. 1023](https://www.govinfo.gov/link/statute/68/1023); [Pub. L. 85–207, § 15](https://www.govinfo.gov/link/plaw/85/public/207), Aug. 28, 1957, [71 Stat. 484](https://www.govinfo.gov/link/statute/71/484); [Pub. L. 94–521, § 13](https://www.govinfo.gov/link/plaw/94/public/521), Oct. 17, 1976, [90 Stat. 2465](https://www.govinfo.gov/link/statute/90/2465).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 13, U.S.C., 1952 ed., §§ 122, 209, and section 1442 of title 42, U.S.C., 1952 ed., The Public Health and Welfare (June 18, 1929, ch. 28, § 9, 46 Stat. 23; June 19, 1948, ch. 502, § 2, 62 Stat. 479; July 15, 1949, ch. 338, title VI, § 607, 63 Stat. 441). Section consolidates the first paragraph of section 209 of title 13, U.S.C., 1952 ed., which section related to the decennial censuses of population, agriculture, etc. (see subchapter II of chapter 5 of this revised title), with that part of section 122 of such title which made such section 209 applicable to the quinquennial censuses of manufactures, the mineral industries, and other businesses (see subchapter I of chapter 5 of this revised title) and applicable to the surveys provided for by section 121(b) of such title (see subchapter IV of chapter 5 of this revised title), and that part of subsection (b) of section 1442 of title 42, U.S.C., 1952 ed., which made such section 209 applicable to the decennial censuses of housing (see subchapter II of chapter 5 of this revised title). For remainder of sections 122 and 209 of title 13, U.S.C., 1952 ed., and of section 1442 of title 42, U.S.C., 1952 ed. (which section has been transferred in its entirety to this revised title), see Distribution Table. The language of section 209 of title 13, U.S.C., 1952 ed., providing that it should “be the duty” of all persons over eighteen years of age, to answer correctly, to the best of their knowledge, when requested, etc., was omitted as unnecessary and redundant. The provisions, as herein revised, define offenses and prescribe penalties for committing them, and are deemed sufficient for the purpose of enforcement. However, some of the language used in the omitted provisions was necessarily included in the description of the offense. The designation of the first offense, herein described, as a “misdemeanor”, was omitted as covered by section 1 of title 18, U.S.C., 1952 ed., Crimes and Criminal Procedure, classifying crimes; and words “upon conviction thereof” were omitted as surplusage. References to the Secretary (of Commerce) and to any “authorized officer or employee of the Department of Commerce or bureau or agency thereof”, etc., were substituted for references to the Director of the Census and to any “supervisor, enumerator, or special agent, or other employee of the Census Office”, to conform with 1950 Reorganization Plan No. 5, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1263. See revision note to section 4 of this title. Changes were made in phraseology.
+Editorial Notes
+Amendments 1976—Subsec. (a). Pub. L. 94–521, § 13(1), struck out provision authorizing imprisonment for not more than sixty days for refusing or willfully neglecting to answer questions under this section. Subsec. (b). Pub. L. 94–521, § 13(2), struck out provision authorizing imprisonment for not more than one year for willfully giving a false answer to a question under this section. Subsec. (c). Pub. L. 94–521, § 13(3), added subsec. (c). 1957—Subsec. (a). Pub. L. 85–207 substituted “I, II, IV, and V” for “I, II, and IV”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–521 effective Oct. 17, 1976, see section 17 of Pub. L. 94–521, set out as a note under section 1 of this title.

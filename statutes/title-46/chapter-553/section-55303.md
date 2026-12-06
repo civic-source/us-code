@@ -3,9 +3,9 @@ title: "Section 55303 - Motor vehicles owned by United States Government personn
 usc_title: 46
 usc_section: "55303"
 chapter: 553
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 55303"
-generated_at: "2026-11-23T21:26:37.307Z"
+generated_at: "2026-12-06T16:16:49.594Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Notwithstanding any other law, privately-owned American shipping services may be
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 55303 | 46 App.:1241(c). | June 29, 1936, ch. 858 , title IX, § 901(c), as added May 28, 1956, ch. 325 , 70 Stat. 187 . |
+| 55303 | 46 App.:1241(c). | June 29, 1936, ch. 858, title IX, § 901(c), as added May 28, 1956, ch. 325, 70 Stat. 187. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ May 28, 1956, ch. 325
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1642](https://www.govinfo.gov/link/statute/120/1642).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 55303 46 App.:1241(c). June 29, 1936, ch. 858, title IX, § 901(c), as added May 28, 1956, ch. 325, 70 Stat. 187.

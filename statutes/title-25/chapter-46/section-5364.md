@@ -3,29 +3,34 @@ title: "Section 5364 - Compacts"
 usc_title: 25
 usc_section: "5364"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5364"
-generated_at: "2026-11-23T21:25:54.729Z"
+generated_at: "2026-12-06T16:16:10.423Z"
 status: "active"
 ---
 
 # § 5364. Compacts
 
-- **(a)** The Secretary shall negotiate and enter into a written compact with each Indian Tribe participating in self-governance in a manner consistent with the trust responsibility of the Federal Government, treaty obligations, and the government-to-government relationship between Indian Tribes and the United States.
-- **(b)** A compact under subsection (a) shall—
+- **(a)** In general The Secretary shall negotiate and enter into a written compact with each Indian Tribe participating in self-governance in a manner consistent with the trust responsibility of the Federal Government, treaty obligations, and the government-to-government relationship between Indian Tribes and the United States.
+- **(b)** Contents A compact under subsection (a) shall—
   - **(1)** specify and affirm the general terms of the government-to-government relationship between the Indian Tribe and the Secretary; and
   - **(2)** include such terms as the parties intend shall control during the term of the compact.
-- **(c)** A compact under subsection (a) may be amended only by agreement of the parties.
-- **(d)** The effective date of a compact under subsection (a) shall be—
+- **(c)** Amendment A compact under subsection (a) may be amended only by agreement of the parties.
+- **(d)** Effective date The effective date of a compact under subsection (a) shall be—
   - **(1)** the date of the execution of the compact by the parties; or
   - **(2)** such date as is mutually agreed upon by the parties.
-- **(e)** A compact under subsection (a) shall remain in effect—
+- **(e)** Duration A compact under subsection (a) shall remain in effect—
   - **(1)** for so long as permitted by Federal law; or
   - **(2)** until termination by written agreement, retrocession, or reassumption.
-- **(f)** An Indian Tribe participating in self-governance under this subchapter, as in effect on October 21, 2020 , shall have the option at any time after that date—
+- **(f)** Existing compacts An Indian Tribe participating in self-governance under this subchapter, as in effect on October 21, 2020, shall have the option at any time after that date—
   - **(1)** to retain its negotiated compact (in whole or in part) to the extent that the provisions of the compact are not directly contrary to any express provision of this subchapter; or
   - **(2)** to negotiate a new compact in a manner consistent with this subchapter.
 
 ## Source Credit
 
 *([Pub. L. 93–638, title IV, § 404](https://www.govinfo.gov/link/plaw/93/public/638), as added [Pub. L. 116–180, title I, § 101(e)](https://www.govinfo.gov/link/plaw/116/public/180), Oct. 21, 2020, [134 Stat. 864](https://www.govinfo.gov/link/statute/134/864).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5364, Pub. L. 93–638, title IV, § 404, as added Pub. L. 103–413, title II, § 204, Oct. 25, 1994, 108 Stat. 4275, related to identification of funds in annual budget request, prior to repeal by Pub. L. 116–180, title I, § 101(e), Oct. 21, 2020, 134 Stat. 864. See section 5371 of this title. Such section was formerly classified to section 458dd of this title prior to editorial reclassification and renumbering as section 5364.

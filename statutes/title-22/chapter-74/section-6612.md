@@ -3,20 +3,25 @@ title: "Section 6612 - Transfer and allocation of appropriations"
 usc_title: 22
 usc_section: "6612"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6612"
-generated_at: "2026-11-23T21:25:58.693Z"
+generated_at: "2026-12-06T16:16:14.312Z"
 status: "active"
 ---
 
 # § 6612. Transfer and allocation of appropriations
 
-- **(a)** Except as otherwise provided in this chapter, the assets, liabilities (including contingent liabilities arising from suits continued with a substitution or addition of parties under section 6615(e) of this title ), contracts, property, records, and unexpended balance of appropriations, authorizations, allocations, and other funds employed, held, used, arising from, available to, or to be made available in connection with the functions and offices, or portions thereof, transferred by any subchapter of this chapter shall be transferred to the Secretary for appropriate allocation.
-- **(b)** Except as provided in subsection (c), unexpended and unobligated funds transferred pursuant to any subchapter of this chapter shall be used only for the purposes for which the funds were originally authorized and appropriated.
-- **(c)**
-  - **(1)** Funds transferred pursuant to subsection (a) may be available for the purposes of reorganization subject to notification of the appropriate congressional committees in accordance with the procedures applicable to a reprogramming of funds under section 2706 of this title .
-  - **(2)** Funds in any account appropriated to the Department of State may be transferred to another such account for the purposes of reorganization, subject to notification of the appropriate congressional committees in accordance with the procedures applicable to a reprogramming of funds under section 2706 of this title . The authority in this paragraph is in addition to any other transfer authority available to the Secretary of State and shall expire September 30, 2000 .
+- **(a)** In general Except as otherwise provided in this chapter, the assets, liabilities (including contingent liabilities arising from suits continued with a substitution or addition of parties under section 6615(e) of this title), contracts, property, records, and unexpended balance of appropriations, authorizations, allocations, and other funds employed, held, used, arising from, available to, or to be made available in connection with the functions and offices, or portions thereof, transferred by any subchapter of this chapter shall be transferred to the Secretary for appropriate allocation.
+- **(b)** Limitation on use of transferred funds Except as provided in subsection (c), unexpended and unobligated funds transferred pursuant to any subchapter of this chapter shall be used only for the purposes for which the funds were originally authorized and appropriated.
+- **(c)** Funds to facilitate transition
+  - **(1)** Congressional notification Funds transferred pursuant to subsection (a) may be available for the purposes of reorganization subject to notification of the appropriate congressional committees in accordance with the procedures applicable to a reprogramming of funds under section 2706 of this title.
+  - **(2)** Transfer authority Funds in any account appropriated to the Department of State may be transferred to another such account for the purposes of reorganization, subject to notification of the appropriate congressional committees in accordance with the procedures applicable to a reprogramming of funds under section 2706 of this title. The authority in this paragraph is in addition to any other transfer authority available to the Secretary of State and shall expire September 30, 2000.
 
 ## Source Credit
 
 *([Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XVI, § 1612, Oct. 21, 1998, [112 Stat. 2681–798](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b), was in the original “this subdivision”, meaning subdiv. A of div. G of Pub. L. 105–277, Oct. 21, 1998, 112 Stat. 2681–765, known as the Foreign Affairs Agencies Consolidation Act of 1998. For complete classification of this subdivision to the Code, see Short Title note set out under section 6501 of this title and Tables.

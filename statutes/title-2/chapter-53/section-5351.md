@@ -3,9 +3,9 @@ title: "Section 5351 - Delivery of Daily Calendar"
 usc_title: 2
 usc_section: "5351"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5351"
-generated_at: "2026-11-23T21:25:21.329Z"
+generated_at: "2026-12-06T16:15:39.686Z"
 status: "active"
 ---
 

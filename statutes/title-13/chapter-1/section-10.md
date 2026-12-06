@@ -1,13 +1,17 @@
 ---
-title: "Section 10 - Repealed. Pub. L. 86–682, § 12(a) , Sept. 2, 1960 , 74 Stat. 708 , eff. Sept. 1, 1960 ]"
+title: "Section 10 - Repealed. Pub. L. 86–682, § 12(a), Sept. 2, 1960, 74 Stat. 708, eff. Sept. 1, 1960]"
 usc_title: 13
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 10"
-generated_at: "2026-11-23T21:25:34.402Z"
+generated_at: "2026-12-06T16:15:53.251Z"
 status: "repealed"
 ---
 
-# [§ 10. Repealed. Pub. L. 86–682, § 12(a) , Sept. 2, 1960 , 74 Stat. 708 , eff. Sept. 1, 1960 ]
+# [§ 10. Repealed. Pub. L. 86–682, § 12(a), Sept. 2, 1960, 74 Stat. 708, eff. Sept. 1, 1960]
 
+
+## Notes
+
+Section, act Aug. 31, 1954, ch. 1158, § 1, 68 Stat. 1014, related to free transmittal of official mail in census matters.

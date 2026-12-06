@@ -3,9 +3,9 @@ title: "Section 2085 - Advisory boards"
 usc_title: 2
 usc_section: "2085"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2085"
-generated_at: "2026-11-23T21:25:21.279Z"
+generated_at: "2026-12-06T16:15:39.635Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Commission may establish appropriate boards to provide advice and assistance
 ## Source Credit
 
 *([Pub. L. 100–696, title VIII, § 805](https://www.govinfo.gov/link/plaw/100/public/696), Nov. 18, 1988, [102 Stat. 4610](https://www.govinfo.gov/link/statute/102/4610).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 188a–4 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.

@@ -3,9 +3,9 @@ title: "Section 1011g - Application of peer review process"
 usc_title: 20
 usc_section: "1011g"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1011g"
-generated_at: "2026-11-23T21:25:47.002Z"
+generated_at: "2026-12-06T16:16:03.428Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All applications submitted under the provisions of this chapter which require pe
 ## Source Credit
 
 *([Pub. L. 89–329, title I, § 118](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title I, § 101(a)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1595](https://www.govinfo.gov/link/statute/112/1595).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1145d–1 of this title prior to repeal by Pub. L. 105–244. A prior section 1011g, Pub. L. 89–329, title I, § 128, as added Pub. L. 102–325, title I, § 101, July 23, 1992, 106 Stat. 464, related to reports and evaluation of programs, prior to the general amendment of this subchapter by Pub. L. 105–244.

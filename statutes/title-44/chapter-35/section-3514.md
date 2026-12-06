@@ -3,9 +3,9 @@ title: "Section 3514 - Responsiveness to Congress"
 usc_title: 44
 usc_section: "3514"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3514"
-generated_at: "2026-11-23T21:26:18.432Z"
+generated_at: "2026-12-06T16:16:34.349Z"
 status: "active"
 ---
 
@@ -28,4 +28,14 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 181](https://www.govinfo.gov/link/statute/109/181); amended [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 181](https://www.govinfo.gov/link/statute/109/181); amended [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3514, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2823, and Pub. L. 99–500, § 101(m) [title VIII, § 819], Oct. 18, 1986, 100 Stat. 1783–308, 1783–339, and Pub. L. 99–591, § 101(m) [title VIII, § 819], Oct. 30, 1986, 100 Stat. 3341–308, 3341–339, related to requirement that Director keep Congress fully informed prior to the general amendment of this chapter by Pub. L. 104–13.
+Amendments 2000—Subsec. (a)(1)(A), (2)(A)(ii). Pub. L. 106–398 substituted “subchapter” for “chapter” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–398 effective 30 days after Oct. 30, 2000, see section 1 [[div. A], title X, § 1065] of Pub. L. 106–398, Oct. 30, 2000, 114 Stat. 1654, formerly set out as an Effective Date note under former section 3531 of this title.
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which the 8th item on page 41 identifies an annual reporting requirement which, as subsequently amended, is contained in subsec. (a) of this section), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.

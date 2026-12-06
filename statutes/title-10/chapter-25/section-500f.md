@@ -3,16 +3,16 @@ title: "Section 500f - Evaluations of abilities of armed forces and combatant co
 usc_title: 10
 usc_section: "500f"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 500f"
-generated_at: "2026-11-23T21:25:32.276Z"
+generated_at: "2026-12-06T16:15:50.476Z"
 status: "active"
 ---
 
 # § 500f. Evaluations of abilities of armed forces and combatant commands to perform electromagnetic spectrum operations missions
 
-- **(a)**
-  - **(1)** Not later than October 1, 2024 , and annually thereafter through 2029, the Chief of Staff of the Army, the Chief of Naval Operations, the Chief of Staff of the Air Force, the Commandant of the Marine Corps, and the Chief of Space Operations shall each carry out an evaluation of the ability of the armed force concerned to perform electromagnetic spectrum operations missions required by each of the following:
+- **(a)** Evaluations of Armed Forces.—
+  - **(1)** Not later than October 1, 2024, and annually thereafter through 2029, the Chief of Staff of the Army, the Chief of Naval Operations, the Chief of Staff of the Air Force, the Commandant of the Marine Corps, and the Chief of Space Operations shall each carry out an evaluation of the ability of the armed force concerned to perform electromagnetic spectrum operations missions required by each of the following:
     - **(A)** The Electromagnetic Spectrum Superiority Strategy.
     - **(B)** The Joint Staff-developed concept of operations for electromagnetic spectrum operations.
     - **(C)** The operations and contingency plans of the combatant commands.
@@ -30,8 +30,8 @@ status: "active"
       - **(i)** maneuver, distribution of assets, and the use of decoys; and
       - **(ii)** integration of non-kinetic and kinetic fires.
     - **(F)** Other matters relevant to evaluating the ability of the armed force concerned to perform electromagnetic spectrum operations missions described in paragraph (1).
-- **(b)**
-  - **(1)** Not later than October 1, 2024 , and annually thereafter through 2029, the Chairman of the Joint Chiefs of Staff, acting through the Electromagnetic Spectrum Enterprise Operational Lead for Joint Electromagnetic Spectrum Operations established under section 500e 1 1 So in original. Probably should refer to section 505 of this chapter. (in this section referred to as the “operational lead”), shall carry out an evaluation of the plans and posture of the combatant commands to execute the electromagnetic spectrum operations envisioned in each of the following:
+- **(b)** Evaluations of Combatant Commands.—
+  - **(1)** Not later than October 1, 2024, and annually thereafter through 2029, the Chairman of the Joint Chiefs of Staff, acting through the Electromagnetic Spectrum Enterprise Operational Lead for Joint Electromagnetic Spectrum Operations established under section 500e 1 1 So in original. Probably should refer to section 505 of this chapter. (in this section referred to as the “operational lead”), shall carry out an evaluation of the plans and posture of the combatant commands to execute the electromagnetic spectrum operations envisioned in each of the following:
     - **(A)** The Electromagnetic Spectrum Superiority Strategy.
     - **(B)** The Joint Staff-developed concept of operations for electromagnetic spectrum operations.
   - **(2)** Each evaluation under paragraph (1) shall include an assessment, as relevant, of the following:
@@ -41,10 +41,12 @@ status: "active"
     - **(D)** Force positioning, posture, and readiness.
   - **(3)** Not later than December 31 of each year in which an evaluation is required under paragraph (A), the Chairman of the Joint Chiefs of Staff, acting through the operational lead, shall brief the congressional defense committees on the results of the evaluation.
 
-Evaluations of Armed Forces
-
-Evaluations of Combatant Commands
-
 ## Source Credit
 
 *(Added [Pub. L. 118–31, div. A, title XVI, § 1682(a)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 616](https://www.govinfo.gov/link/statute/137/616), § 506; renumbered § 500f, [Pub. L. 118–159, div. A, title XVII, § 1701(a)(10)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2203](https://www.govinfo.gov/link/statute/138/2203).)*
+
+## Notes
+
+1 So in original. Probably should refer to section 505 of this chapter.
+Editorial Notes
+Amendments 2024—Pub. L. 118–159 renumbered section 506 of this title, relating to evaluations of the abilities of armed forces and combatant commands to perform electromagnetic spectrum operations missions, as this section.

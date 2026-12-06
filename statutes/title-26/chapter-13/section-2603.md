@@ -3,21 +3,28 @@ title: "Section 2603 - Liability for tax"
 usc_title: 26
 usc_section: "2603"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2603"
-generated_at: "2026-11-23T21:26:06.540Z"
+generated_at: "2026-12-06T16:16:22.811Z"
 status: "active"
 ---
 
 # § 2603. Liability for tax
 
-- **(a)**
-  - **(1)** In the case of a taxable distribution, the tax imposed by section 2601 shall be paid by the transferee.
-  - **(2)** In the case of a taxable termination or a direct skip from a trust, the tax shall be paid by the trustee.
-  - **(3)** In the case of a direct skip (other than a direct skip from a trust), the tax shall be paid by the transferor.
-- **(b)** Unless otherwise directed pursuant to the governing instrument by specific reference to the tax imposed by this chapter, the tax imposed by this chapter on a generation-skipping transfer shall be charged to the property constituting such transfer.
-- **(c)** For provisions making estate and gift tax provisions with respect to transferee liability, liens, and related matters applicable to the tax imposed by section 2601, see section 2661.
+- **(a)** Personal liability
+  - **(1)** Taxable distributions In the case of a taxable distribution, the tax imposed by section 2601 shall be paid by the transferee.
+  - **(2)** Taxable termination In the case of a taxable termination or a direct skip from a trust, the tax shall be paid by the trustee.
+  - **(3)** Direct skip In the case of a direct skip (other than a direct skip from a trust), the tax shall be paid by the transferor.
+- **(b)** Source of tax Unless otherwise directed pursuant to the governing instrument by specific reference to the tax imposed by this chapter, the tax imposed by this chapter on a generation-skipping transfer shall be charged to the property constituting such transfer.
+- **(c)** Cross reference For provisions making estate and gift tax provisions with respect to transferee liability, liens, and related matters applicable to the tax imposed by section 2601, see section 2661.
 
 ## Source Credit
 
 *(Added [Pub. L. 94–455, title XX, § 2006(a)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1881](https://www.govinfo.gov/link/statute/90/1881); amended [Pub. L. 99–514, title XIV, § 1431(a)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2718](https://www.govinfo.gov/link/statute/100/2718).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Pub. L. 99–514 amended section generally, substituting tax liability provisions consisting of language placing liability, under different circumstances, on the transferee, the trustee, or the transferor, the source of the tax, and a cross reference to section 2661 for former provisions which covered the question of liability for tax with language covering the trustee and the distributee, the limitation on personal liability of the trustee who relied on certain information furnished by the Secretary, the limitation on personal liability of distributee, and the lien on property transferred until the tax was paid in full or became unenforceable by reason of lapse of time.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Section applicable to generation-skipping transfers (within the meaning of section 2611 of this title) made after Oct. 22, 1986, except as otherwise provided, see section 1433 of Pub. L. 99–514, set out as a note under section 2601 of this title.

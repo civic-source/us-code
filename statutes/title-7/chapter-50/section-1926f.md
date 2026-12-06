@@ -3,17 +3,24 @@ title: "Section 1926f - Contracts with not-for-profit third parties"
 usc_title: 7
 usc_section: "1926f"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1926f"
-generated_at: "2026-11-23T21:25:28.195Z"
+generated_at: "2026-12-06T16:15:46.199Z"
 status: "active"
 ---
 
 # § 1926f. Contracts with not-for-profit third parties
 
-On and after November 10, 2005 , notwithstanding the provisions of the Consolidated Farm and Rural Development Act [ 7 U.S.C. 1921 et seq.] (including the associated regulations) governing the Community Facilities Program, the Secretary may allow all Community Facility Program facility borrowers and grantees to enter into contracts with not-for-profit third parties for services consistent with the requirements of the Program, grant, and/or loan: Provided , That the contracts protect the interests of the Government regarding cost, liability, maintenance, and administrative fees.
+On and after November 10, 2005, notwithstanding the provisions of the Consolidated Farm and Rural Development Act [7 U.S.C. 1921 et seq.] (including the associated regulations) governing the Community Facilities Program, the Secretary may allow all Community Facility Program facility borrowers and grantees to enter into contracts with not-for-profit third parties for services consistent with the requirements of the Program, grant, and/or loan: Provided, That the contracts protect the interests of the Government regarding cost, liability, maintenance, and administrative fees.
 
 
 ## Source Credit
 
 *([Pub. L. 109–97, title VII, § 756](https://www.govinfo.gov/link/plaw/109/public/97), Nov. 10, 2005, [119 Stat. 2157](https://www.govinfo.gov/link/statute/119/2157).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Consolidated Farm and Rural Development Act, referred to in text, is title III of Pub. L. 87–128, Aug. 8, 1961, 75 Stat. 307, which is classified principally to this chapter. For complete classification of the Act to the Code, see Short Title note set out under section 1921 of this title and Tables.
+Codification Section was enacted as part of the Agriculture, Rural Development, Food and Drug Administration, and Related Agencies Appropriations Act, 2006, and not as part of the Consolidated Farm and Rural Development Act which comprises this chapter.
+Prior Provisions Provisions similar to those in this section were contained in the following prior appropriation acts: Pub. L. 108–447, div. A, title VII, § 770, Dec. 8, 2004, 118 Stat. 2848. Pub. L. 108–199, div. A, title VII, § 775, Jan. 23, 2004, 118 Stat. 40.

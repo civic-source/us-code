@@ -3,9 +3,9 @@ title: "Section 7313 - Riots and civil disorders"
 usc_title: 5
 usc_section: "7313"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7313"
-generated_at: "2026-11-23T21:25:23.338Z"
+generated_at: "2026-12-06T16:15:41.276Z"
 status: "active"
 ---
 
@@ -16,8 +16,17 @@ status: "active"
   - **(2)** organizing, promoting, encouraging, or participating in a riot or civil disorder;
   - **(3)** aiding or abetting any person in committing any offense specified in clause (1) or (2); or
   - **(4)** any offense determined by the head of the employing agency to have been committed in furtherance of, or while participating in, a riot or civil disorder;
+
+  shall, if the offense for which he is convicted is a felony, be ineligible to accept or hold any position in the Government of the United States or in the government of the District of Columbia for the five years immediately following the date upon which his conviction becomes final. Any such individual holding a position in the Government of the United States or the government of the District of Columbia on the date his conviction becomes final shall be removed from such position.
+
 - **(b)** For the purposes of this section, “felony” means any offense for which imprisonment is authorized for a term exceeding one year.
 
 ## Source Credit
 
 *(Added [Pub. L. 90–351, title V, § 1001(a)](https://www.govinfo.gov/link/plaw/90/public/351), June 19, 1968, [82 Stat. 235](https://www.govinfo.gov/link/statute/82/235).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 90–351, title V, § 1002, June 19, 1968, 82 Stat. 235, provided that: “The provisions of section 1001(a) of this title [enacting this section] shall apply only with respect to acts referred to in section 7313(a)(1)–(4) of title 5, United States Code, as added by section 1001 of this title, which are committed after the date of enactment of this title [June 19, 1968].”
+Receipt of Benefits Under Laws Providing Relief for Disaster Victims Pub. L. 90–448, title XI, § 1106(e), Aug. 1, 1968, 82 Stat. 567, provided that: “No person who has been convicted of committing a felony during and in connection with a riot or civil disorder shall be permitted, for a period of one year after the date of his conviction, to receive any benefit under any law of the United States providing relief for disaster victims.”

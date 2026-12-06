@@ -3,9 +3,9 @@ title: "Section 1519 - Annual and special reports"
 usc_title: 15
 usc_section: "1519"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1519"
-generated_at: "2026-11-23T21:25:39.829Z"
+generated_at: "2026-12-06T16:15:58.428Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of Commerce shall annually, at the close of each fiscal year, make
 ## Source Credit
 
 *(Feb. 14, 1903, ch. 552, § 8, [32 Stat. 829](https://www.govinfo.gov/link/statute/32/829); [Pub. L. 97–31, § 12(7)](https://www.govinfo.gov/link/plaw/97/public/31), Aug. 6, 1981, [95 Stat. 154](https://www.govinfo.gov/link/statute/95/154).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 604 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Amendments 1981—Pub. L. 97–31 struck out references to shipping and transportation facilities.
+Statutory Notes and Related Subsidiaries
+Change of Name Act Mar. 4, 1913, ch. 141, 37 Stat. 736, provided that the Department of Commerce and Labor and Secretary of Commerce and Labor were to be thereafter called the Department of Commerce and Secretary of Commerce and that the act creating the Department of Commerce and Labor (act Feb. 14, 1903) was amended accordingly.

@@ -3,9 +3,9 @@ title: "Section 8505 - Payments to States"
 usc_title: 5
 usc_section: "8505"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8505"
-generated_at: "2026-11-23T21:25:23.439Z"
+generated_at: "2026-12-06T16:15:41.430Z"
 status: "active"
 ---
 
@@ -24,7 +24,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 42 U.S.C. 1366 . | Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1506”, 68 Stat. 1133 . |
+|  | 42 U.S.C. 1366. | Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1506”, 68 Stat. 1133. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,11 @@ Sept. 1, 1954, ch. 1212, § 4(a)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 588](https://www.govinfo.gov/link/statute/80/588); [Pub. L. 94–566, title II, § 214(a)](https://www.govinfo.gov/link/plaw/94/public/566), Oct. 20, 1976, [90 Stat. 2678](https://www.govinfo.gov/link/statute/90/2678); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 42 U.S.C. 1366. Sept. 1, 1954, ch. 1212, § 4(a) “Sec. 1506”, 68 Stat. 1133. In the first sentence of subsection (d), the word “may” is substituted for “shall” since the sentence does not direct the use of the money, rather it limits the purposes for which the money may be used. In subsections (f) and (g), the word “official” is substituted for “officer” because of the definition of “officer” in section 2104. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2004—Subsec. (c). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 1976—Subsec. (a). Pub. L. 94–566 substituted provisions that each State is entitled to be paid by the United States with respect to each individual whose base period wages included Federal wages an amount which shall bear the same ratio to the total amount of compensation paid to such individual as the amount of his Federal wages in his base period bears to the total amount of his base period wages for provisions that each State is entitled to be paid by the United States an amount equal to the additional cost to the State of payments of compensation in accordance with an agreement under this subchapter which would not have been made by the State but for the agreement.
+Statutory Notes and Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–566 applicable with regard to compensation paid on the basis of claims for compensation filed on or after July 1, 1977, see section 214(c) of Pub. L. 94–566, set out as a note under section 8501 of this title.

@@ -3,9 +3,9 @@ title: "Section 5105 - Load line surveys"
 usc_title: 46
 usc_section: "5105"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 5105"
-generated_at: "2026-11-23T21:26:37.070Z"
+generated_at: "2026-12-06T16:16:49.387Z"
 status: "active"
 ---
 
@@ -24,3 +24,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1916](https://www.govinfo.gov/link/statute/100/1916).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 5105 Section 5105 authorizes the Secretary of Transportation to provide for load line surveys and requires that while conducting a load line survey, the Secretary must consider various strength, stability, design, and construction features of the vessel.

@@ -3,9 +3,9 @@ title: "Section 1451 - Rights of Indians not impaired; boundaries"
 usc_title: 48
 usc_section: "1451"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1451"
-generated_at: "2026-11-23T21:26:38.002Z"
+generated_at: "2026-12-06T16:16:48.556Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Nothing in title 23 of the Revised Statutes shall be construed to impair the rig
 ## Source Credit
 
 *(R.S. § 1839; [Pub. L. 98–213, § 15(a)](https://www.govinfo.gov/link/plaw/98/public/213), Dec. 8, 1983, [97 Stat. 1462](https://www.govinfo.gov/link/statute/97/1462).)*
+
+## Notes
+
+Editorial Notes
+References in Text Title 23 of the Revised Statutes, referred to in text, was in the original “this Title”, meaning title XXIII of the Revised Statutes, consisting of R.S. §§ 1839 to 1976, and which, insofar as classified to the Code, is classified to sections 1451 to 1455, 1457 to 1460a, 1463, 1463a, 1465, 1467 to 1470, 1480, and 1482 to 1485 of this title and to sections 644 to 647, 649, and 655 to 657 of Title 16, Conservation. For complete classification of R.S. §§ 1839 to 1976 to the Code, see Tables.
+Codification R.S. § 1839 derived from N.M., act Sept. 9, 1850, ch. 49, § 2, 9 Stat. 447. Utah, act Sept. 9, 1850, ch. 51, § 1, 9 Stat. 453. Wash., act Mar. 2, 1853, ch. 90, § 1, 10 Stat. 172. Colo., act Feb. 28, 1861, ch. 59, § 1, 12 Stat. 172. Dak., act Mar. 2, 1861, ch. 86, § 1, 12 Stat. 239. Ariz., act Feb. 24, 1863, ch. 56, § 1, 12 Stat. 664. Idaho, act Mar. 3, 1863, ch. 117, § 1, 12 Stat. 808. Mont., act May 26, 1864, ch. 95, § 1, 13 Stat. 85. Wyo., act July 25, 1868, ch. 235, § 1, 15 Stat. 178.
+Amendments 1983—Pub. L. 98–213 inserted provisions excluding from the term “Territory” the Virgin Islands, Puerto Rico, American Samoa, Guam, or the Northern Mariana Islands.

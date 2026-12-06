@@ -3,24 +3,24 @@ title: "Section 2352 - Use of national emergency authorities; reporting"
 usc_title: 21
 usc_section: "2352"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2352"
-generated_at: "2026-11-23T21:25:56.308Z"
+generated_at: "2026-12-06T16:16:11.440Z"
 status: "active"
 ---
 
 # § 2352. Use of national emergency authorities; reporting
 
-- **(a)** The President may exercise all authorities provided under sections 1702 and 1704 of title 50 to carry out this subchapter.
-- **(b)**
-  - **(1)** Not later than 180 days after April 24, 2024 , and annually thereafter, the President shall submit to the appropriate congressional committees a report on actions taken by the executive branch pursuant to this subchapter and any national emergency declared with respect to the trafficking of fentanyl and trade in other illicit drugs, including—
+- **(a)** In general The President may exercise all authorities provided under sections 1702 and 1704 of title 50 to carry out this subchapter.
+- **(b)** Report required
+  - **(1)** In general Not later than 180 days after April 24, 2024, and annually thereafter, the President shall submit to the appropriate congressional committees a report on actions taken by the executive branch pursuant to this subchapter and any national emergency declared with respect to the trafficking of fentanyl and trade in other illicit drugs, including—
     - **(A)** the issuance of any new or revised regulations, policies, or guidance;
     - **(B)** the imposition of sanctions;
     - **(C)** the collection of relevant information from outside parties;
     - **(D)** the issuance or closure of general licenses, specific licenses, and statements of licensing policy by the Office of Foreign Assets Control;
     - **(E)** a description of any pending enforcement cases; and
     - **(F)** the implementation of mitigation procedures.
-  - **(2)** Each report required under paragraph (1) shall be submitted in unclassified form, but may include the matters required under subparagraphs (C), (D), (E), and (F) of such paragraph in a classified annex.
+  - **(2)** Form of report Each report required under paragraph (1) shall be submitted in unclassified form, but may include the matters required under subparagraphs (C), (D), (E), and (F) of such paragraph in a classified annex.
 
 ## Source Credit
 

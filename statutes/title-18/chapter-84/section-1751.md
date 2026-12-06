@@ -3,9 +3,9 @@ title: "Section 1751 - Presidential and Presidential staff assassination, kidnap
 usc_title: 18
 usc_section: "1751"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1751"
-generated_at: "2026-11-23T21:25:44.092Z"
+generated_at: "2026-12-06T16:16:04.813Z"
 status: "active"
 ---
 
@@ -26,3 +26,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 89–141, § 1](https://www.govinfo.gov/link/plaw/89/public/141), Aug. 28, 1965, [79 Stat. 580](https://www.govinfo.gov/link/statute/79/580); amended [Pub. L. 97–285](https://www.govinfo.gov/link/plaw/97/public/285), §§ 3, 4(a), Oct. 6, 1982, [96 Stat. 1220](https://www.govinfo.gov/link/statute/96/1220); [Pub. L. 103–322, title XXXII, § 320101(e)](https://www.govinfo.gov/link/plaw/103/public/322), title XXXIII, §§ 330016(1)(K), (L), 330021(1), Sept. 13, 1994, [108 Stat. 2108](https://www.govinfo.gov/link/statute/108/2108), 2147, 2150; [Pub. L. 104–294, title VI, § 604(b)(12)(D)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3507](https://www.govinfo.gov/link/statute/110/3507).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (e). Pub. L. 104–294, § 604(b)(12)(D), repealed Pub. L. 103–322, § 320101(e)(1), (2). See 1994 Amendment notes below. 1994—Pub. L. 103–322, § 330021(1), substituted “kidnapping” for “kidnaping” in section catchline. Subsec. (e). Pub. L. 103–322, § 330016(1)(K), substituted “fined under this title” for “fined not more than $5,000” after “subsection (a)(2) shall be”. Pub. L. 103–322, § 330016(1)(L), substituted “fined under this title” for “fined not more than $10,000” after “subsection (a)(1) shall be” and after “results, shall be”. Pub. L. 103–322, § 320101(e)(3), inserted “the assault involved the use of a dangerous weapon, or” before “personal injury results”. Pub. L. 103–322, § 320101(e)(2), which provided for amendment identical to Pub. L. 103–322, § 330016(1)(K), above, was repealed by Pub. L. 104–294, § 604(b)(12)(D). Pub. L. 103–322, § 320101(e)(1), which provided for amendment identical to Pub. L. 103–322, § 330016(1)(L), above, was repealed by Pub. L. 104–294, § 604(b)(12)(D). 1982—Pub. L. 97–285, § 4(a), inserted “and Presidential staff” after “Presidential” in section catchline. Subsec. (a). Pub. L. 97–285, § 3(a), inserted “(1)” after “Whoever kills” and “or (2) any person appointed under section 105(a)(2)(A) of title 3 employed in the Executive Office of the President or appointed under section 106(a)(1)(A) of title 3 employed in the Office of the Vice President,” after “laws of the United States”. Subsec. (e). Pub. L. 97–285, § 3(b), substituted “(a)(1)” for “(a)” and inserted provision that whoever assaults any person designated in subsec. (a)(2) of this section shall be fined not more than $5,000, or imprisoned not more than one year, or both; and if personal injury results, shall be fined not more than $10,000, or imprisoned not more than ten years, or both. Subsec. (g). Pub. L. 97–285, § 3(c), substituted “subsection (a)(1)” for “this section” after “a violation of”. Subsecs. (j), (k). Pub. L. 97–285, § 3(d), added subsecs. (j) and (k).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–294 effective Sept. 13, 1994, see section 604(d) of Pub. L. 104–294, set out as a note under section 13 of this title.

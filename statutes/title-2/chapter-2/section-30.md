@@ -3,9 +3,9 @@ title: "Section 30 - Term of service of Members of Congress as trustees or direc
 usc_title: 2
 usc_section: "30"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 30"
-generated_at: "2026-11-23T21:25:21.110Z"
+generated_at: "2026-12-06T16:15:39.422Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In all cases where Members of Congress or Senators are appointed to represent Co
 ## Source Credit
 
 *(Mar. 3, 1893, ch. 199, § 1, [27 Stat. 553](https://www.govinfo.gov/link/statute/27/553).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 722 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877.

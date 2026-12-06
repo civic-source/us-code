@@ -3,9 +3,9 @@ title: "Section 3164 - Definitions"
 usc_title: 50
 usc_section: "3164"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3164"
-generated_at: "2026-11-23T21:26:39.020Z"
+generated_at: "2026-12-06T16:16:50.943Z"
 status: "active"
 ---
 
@@ -13,15 +13,24 @@ status: "active"
 
 For purposes of this subchapter—
 
-  - **(1)** the term “authorized investigative agency” means an agency authorized by law or regulation to conduct a counterintelligence investigation or investigations of persons who are proposed for access to classified information to ascertain whether such persons satisfy the criteria for obtaining and retaining access to such information;
-  - **(2)** the term “classified information” means any information that has been determined pursuant to Executive Order No. 12356 of April 2, 1982 , or successor orders, or the Atomic Energy Act of 1954 [ 42 U.S.C. 2011 et seq.], to require protection against unauthorized disclosure and that is so designated;
-  - **(3)** the term “consumer reporting agency” has the meaning given such term in section 1681a of title 15 ;
-  - **(4)** the term “employee” includes any person who receives a salary or compensation of any kind from the United States Government, is a contractor of the United States Government or an employee thereof, is an unpaid consultant of the United States Government, or otherwise acts for or on behalf of the United States Government, except as otherwise determined by the President;
-  - **(5)** the terms “financial agency” and “financial institution” have the meanings given to such terms in section 5312(a) of title 31 and the term “holding company” has the meaning given to such term in section 3401(6) of title 12 ;
-  - **(6)** the terms “foreign power” and “agent of a foreign power” have the same meanings as set forth in subsections (a) and (b) of section 1801, respectively, of this title;
-  - **(7)** the term “State” means each of the several States of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, the United States Virgin Islands, Guam, American Samoa, the Republic of the Marshall Islands, the Federated States of Micronesia, and the Republic of Palau, and any other possession of the United States; and
-  - **(8)** the term “computer” means any electronic, magnetic, optical, electrochemical, or other high speed data processing device performing logical, arithmetic, or storage functions, and includes any data storage facility or communications facility directly related to or operating in conjunction with such device and any data or other information stored or contained in such device.
+- **(1)** the term “authorized investigative agency” means an agency authorized by law or regulation to conduct a counterintelligence investigation or investigations of persons who are proposed for access to classified information to ascertain whether such persons satisfy the criteria for obtaining and retaining access to such information;
+- **(2)** the term “classified information” means any information that has been determined pursuant to Executive Order No. 12356 of April 2, 1982, or successor orders, or the Atomic Energy Act of 1954 [42 U.S.C. 2011 et seq.], to require protection against unauthorized disclosure and that is so designated;
+- **(3)** the term “consumer reporting agency” has the meaning given such term in section 1681a of title 15;
+- **(4)** the term “employee” includes any person who receives a salary or compensation of any kind from the United States Government, is a contractor of the United States Government or an employee thereof, is an unpaid consultant of the United States Government, or otherwise acts for or on behalf of the United States Government, except as otherwise determined by the President;
+- **(5)** the terms “financial agency” and “financial institution” have the meanings given to such terms in section 5312(a) of title 31 and the term “holding company” has the meaning given to such term in section 3401(6) of title 12;
+- **(6)** the terms “foreign power” and “agent of a foreign power” have the same meanings as set forth in subsections (a) and (b) of section 1801, respectively, of this title;
+- **(7)** the term “State” means each of the several States of the United States, the District of Columbia, the Commonwealth of Puerto Rico, the Commonwealth of the Northern Mariana Islands, the United States Virgin Islands, Guam, American Samoa, the Republic of the Marshall Islands, the Federated States of Micronesia, and the Republic of Palau, and any other possession of the United States; and
+- **(8)** the term “computer” means any electronic, magnetic, optical, electrochemical, or other high speed data processing device performing logical, arithmetic, or storage functions, and includes any data storage facility or communications facility directly related to or operating in conjunction with such device and any data or other information stored or contained in such device.
 
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title VIII, § 805, formerly § 804, as added [Pub. L. 103–359, title VIII, § 802(a)](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3438](https://www.govinfo.gov/link/statute/108/3438); amended [Pub. L. 106–120, title III, § 305(b)](https://www.govinfo.gov/link/plaw/106/public/120), Dec. 3, 1999, [113 Stat. 1611](https://www.govinfo.gov/link/statute/113/1611); renumbered § 805, [Pub. L. 116–92, div. E, title LXVI, § 6605(a)(1)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2213](https://www.govinfo.gov/link/statute/133/2213); [Pub. L. 118–31, div. G, title IX, § 7901(a)(3)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 1106](https://www.govinfo.gov/link/statute/137/1106).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Order No. 12356, referred to in par. (2), which was formerly set out as a note under section 435 (now section 3161) of this title, was revoked by Ex. Ord. No. 12958, § 6.1(d), Apr. 17, 1995, 60 F.R. 19843. The Atomic Energy Act of 1954, referred to in par. (2), is act Aug. 1, 1946, ch. 724, as added by act Aug. 30, 1954, ch. 1073, § 1, 68 Stat. 919, which is classified principally to chapter 23 (§ 2011 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 2011 of Title 42 and Tables.
+Codification Section was formerly classified to section 438 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2023—Par. (6). Pub. L. 118–31 substituted “subsections (a) and (b) of section 1801” for “sections 1801(a) and (b)”. 1999—Par. (8). Pub. L. 106–120 added par. (8).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Oct. 14, 1994, see section 802(c) of Pub. L. 103–359, set out as a note under section 3161 of this title.

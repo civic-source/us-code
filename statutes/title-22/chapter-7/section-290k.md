@@ -3,9 +3,9 @@ title: "Section 290k - Acceptance of membership"
 usc_title: 22
 usc_section: "290k"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 290k"
-generated_at: "2026-11-23T21:25:58.377Z"
+generated_at: "2026-12-06T16:16:13.742Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ The President is hereby authorized to accept membership for the United States in
 
 ## Source Credit
 
-*([Pub. L. 100–202, § 101(e) [title I]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–131](https://www.govinfo.gov/link/statute/101/1329), 1329–134.)*
+*([Pub. L. 100–202, § 101(e) \[title I\]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–131](https://www.govinfo.gov/link/statute/101/1329), 1329–134.)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 403 of title IV of H.R. 3750, One Hundredth Congress, as introduced Dec. 11, 1987, and enacted into law by Pub. L. 100–202. Section 402 of title IV of H.R. 3750, as introduced Dec. 11, 1987, and as enacted into law by section 101(e) [title I] of Pub. L. 100–202, provided that: “This title [enacting this subchapter] shall be codified as subchapter XXVI of chapter 7 of title 22 of the United States Code.”
+Statutory Notes and Related Subsidiaries
+Short Title Section 401 of title IV of H.R. 3750, as introduced Dec. 11, 1987, and as enacted into law by Pub. L. 100–202, § 101(e) [title I], Dec. 22, 1987, 101 Stat. 1329–131, 1329–134, provided that: “This title [enacting this subchapter] may be cited as the ‘Multilateral Investment Guarantee Agency Act’.”

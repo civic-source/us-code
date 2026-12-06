@@ -3,9 +3,9 @@ title: "Section 6302 - Role of international financial institutions"
 usc_title: 22
 usc_section: "6302"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6302"
-generated_at: "2026-11-23T21:25:58.684Z"
+generated_at: "2026-12-06T16:16:14.298Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Treasury shall instruct the United States executive directo
 ## Source Credit
 
 *([Pub. L. 103–236, title VIII, § 823(a)](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 512](https://www.govinfo.gov/link/statute/108/512).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 60 days after Apr. 30, 1994, see section 831 of Pub. L. 103–236, set out as a note under section 6301 of this title.

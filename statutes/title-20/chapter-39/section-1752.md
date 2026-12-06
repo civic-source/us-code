@@ -3,17 +3,22 @@ title: "Section 1752 - Appeals from Federal district court transfer or transport
 usc_title: 20
 usc_section: "1752"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1752"
-generated_at: "2026-11-23T21:25:47.362Z"
+generated_at: "2026-12-06T16:16:03.702Z"
 status: "active"
 ---
 
 # § 1752. Appeals from Federal district court transfer or transportation orders affecting school attendance areas and achieving balancing of students; postponement of Federal court orders pending exercise of appellate remedy; expiration of section
 
-Notwithstanding any other law or provision of law, in the case of any order on the part of any United States district court which requires the transfer or transportation of any student or students from any school attendance area prescribed by competent State or local authority for the purposes of achieving a balance among students with respect to race, sex, religion, or socioeconomic status, the effectiveness of such order shall be postponed until all appeals in connection with such order have been exhausted or, in the event no appeals are taken, until the time for such appeals has expired. This section shall expire at midnight on June 30, 1978 .
+Notwithstanding any other law or provision of law, in the case of any order on the part of any United States district court which requires the transfer or transportation of any student or students from any school attendance area prescribed by competent State or local authority for the purposes of achieving a balance among students with respect to race, sex, religion, or socioeconomic status, the effectiveness of such order shall be postponed until all appeals in connection with such order have been exhausted or, in the event no appeals are taken, until the time for such appeals has expired. This section shall expire at midnight on June 30, 1978.
 
 
 ## Source Credit
 
 *([Pub. L. 93–380, title II, § 253](https://www.govinfo.gov/link/plaw/93/public/380), Aug. 21, 1974, [88 Stat. 519](https://www.govinfo.gov/link/statute/88/519).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on and after sixtieth day after Aug. 21, 1974, see section 2(c) of Pub. L. 93–380, set out as a note under section 1221–1 of this title.

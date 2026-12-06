@@ -3,9 +3,9 @@ title: "Section 10314 - Advances"
 usc_title: 46
 usc_section: "10314"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10314"
-generated_at: "2026-11-23T21:26:37.111Z"
+generated_at: "2026-12-06T16:16:49.422Z"
 status: "active"
 ---
 
@@ -34,3 +34,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 567](https://www.govinfo.gov/link/statute/97/567); [Pub. L. 99–640, § 10(b)(4)](https://www.govinfo.gov/link/plaw/99/public/640), Nov. 10, 1986, [100 Stat. 3550](https://www.govinfo.gov/link/statute/100/3550).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10314 46:599 Section 10314 forbids advance payment of wages to seamen prior to the commencement of the seaman’s employment. It provides a civil penalty of $500 for any person making such a payment, and for any person demanding or receiving remuneration for providing a seaman with employment. This means that the use of employment agencies for hiring seamen is prohibited. It also requires compliance with section 10302 regarding the signing of articles of agreement before a vessel can be cleared from a United States port. This section applies to foreign vessels in United States waters but not to fishing vessels, whaling vessels or yachts.
+Editorial Notes
+Amendments 1986—Subsec. (e). Pub. L. 99–640 struck out last sentence which read as follows: “However, this section applies to a vessel taking oysters.”

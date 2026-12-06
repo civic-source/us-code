@@ -3,9 +3,9 @@ title: "Section 9657 - Separability; contribution"
 usc_title: 42
 usc_section: "9657"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9657"
-generated_at: "2026-11-23T21:26:33.270Z"
+generated_at: "2026-12-06T16:16:45.626Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If any provision of this chapter, or the application of any provision of this ch
 ## Source Credit
 
 *([Pub. L. 96–510, title III, § 308](https://www.govinfo.gov/link/plaw/96/public/510), Dec. 11, 1980, [94 Stat. 2811](https://www.govinfo.gov/link/statute/94/2811); [Pub. L. 99–499, title I, § 122(b)](https://www.govinfo.gov/link/plaw/99/public/499), Oct. 17, 1986, [100 Stat. 1688](https://www.govinfo.gov/link/statute/100/1688).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 96–510, Dec. 11, 1980, 94 Stat. 2767, known as the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, which enacted this chapter, section 6911a of this title, and sections 4611, 4612, 4661, 4662, 4681, and 4682 of Title 26, Internal Revenue Code, amended section 6911 of this title, section 1364 of Title 33, Navigation and Navigable Waters, and section 11901 of Title 49, Transportation, and enacted provisions set out as notes under section 6911 of this title and sections 1 and 4611 of Title 26. For complete classification of this Act to the Code, see Short Title note set out under section 9601 of this title and Tables.
+Amendments 1986—Pub. L. 99–499 inserted sentence at end relating to administrative settlements under section 9622 of this title which have effect of limiting any person’s right to obtain contribution from any party to such settlement.

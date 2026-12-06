@@ -3,9 +3,9 @@ title: "Section 2414 - Payment of judgments and compromise settlements"
 usc_title: 28
 usc_section: "2414"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2414"
-generated_at: "2026-11-23T21:26:01.131Z"
+generated_at: "2026-12-06T16:16:16.913Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Except as provided by chapter 71 of title 41, payment of final judgments rendere
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 974](https://www.govinfo.gov/link/statute/62/974); [Pub. L. 87–187, § 1](https://www.govinfo.gov/link/plaw/87/public/187), Aug. 30, 1961, [75 Stat. 415](https://www.govinfo.gov/link/statute/75/415); [Pub. L. 95–563, § 14(d)](https://www.govinfo.gov/link/plaw/95/public/563), Nov. 1, 1978, [92 Stat. 2390](https://www.govinfo.gov/link/statute/92/2390); [Pub. L. 96–417, title V, § 512](https://www.govinfo.gov/link/plaw/96/public/417), Oct. 10, 1980, [94 Stat. 1744](https://www.govinfo.gov/link/statute/94/1744); [Pub. L. 104–316, title II, § 202(k)](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3843](https://www.govinfo.gov/link/statute/110/3843); [Pub. L. 111–350, § 5(g)(10)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3848](https://www.govinfo.gov/link/statute/124/3848).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 228 of title 31, U.S.C., 1940 ed., Money and Finance (Feb. 18, 1904, ch. 160, § 1, 33 Stat. 41; June 10, 1921, ch. 18, § 304, 42 Stat. 24). Similar provisions of section 228 of title 31, U.S.C., 1940 ed., relating to judgments of the court of claims are incorporated in section 2517 of this title. The second paragraph was added to make clear that the payment of judgments not appealed may be expedited by certificate to that effect. Changes were made in phraseology.
+Editorial Notes
+Amendments 2011—Pub. L. 111–350 substituted “chapter 71 of title 41” for “the Contract Disputes Act of 1978” in first par. 1996—Pub. L. 104–316 in first par. substituted “Secretary of the Treasury” for “General Accounting Office” in two places. 1980—Pub. L. 96–417 provided for payment of final judgments rendered by the Court of International Trade against the United States on settlements by the General Accounting Office. 1978—Pub. L. 95–563 inserted Contract Disputes Act of 1978 exception. 1961—Pub. L. 87–187 provided for payment of final judgments rendered by a State or foreign court against the United States, its agencies or officials and compromise settlements and substituted “and compromise settlements” for “against the United States” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–417 effective Nov. 1, 1980, and applicable with respect to civil actions pending on or commenced on or after such date, see section 701(a) of Pub. L. 96–417, set out as a note under section 251 of this title.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–563 effective with respect to contracts entered into 120 days after Nov. 1, 1978, and, at the election of the contractor, with respect to any claim pending at such time before the contracting officer or initiated thereafter, see section 16 of Pub. L. 95–563, Nov. 1, 1978, 92 Stat. 2391, formerly set out as an Effective Date note under section 601 of former Title 41, Public Contracts.

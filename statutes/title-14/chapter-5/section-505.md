@@ -3,9 +3,9 @@ title: "Section 505 - Functions and powers vested in the Commandant"
 usc_title: 14
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 505"
-generated_at: "2026-11-23T21:25:35.366Z"
+generated_at: "2026-12-06T16:15:53.654Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All powers and functions conferred upon the Coast Guard, or the Commandant, by o
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 545](https://www.govinfo.gov/link/statute/63/545), § 632; renumbered § 505, [Pub. L. 115–282, title I, § 105(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4200](https://www.govinfo.gov/link/statute/132/4200).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 5, U.S.C., 1946 ed., § 41, and on title 14, U.S.C., 1946 ed. §§ 22, 58, 91, 99, 103 (R.S. 2749; June 18, 1878, ch. 265, §§ 7, 8, 22 Stat. 164; May 4, 1882, ch. 117, § 5, 22 Stat. 57; Mar. 4, 1907, ch. 2918, 34 Stat. 1309; Jan. 28, 1915, ch. 20, § 1, 38 Stat. 800; Aug. 29, 1916, ch. 417, 39 Stat. 601; June 10, 1921, ch. 18, § 304, 42 Stat. 23; July 3, 1926, ch. 742, § 9, 44 Stat. 817). Said section 91 has been divided. That part dealing with investigation of plans and inventions is covered in section 93(d) of this title. The remainder is covered in general terms. It has been rewritten in broad terms, making clear that the Commandant is granted the necessary authority to administer the Coast Guard under the Secretary, including authority to issue rules, orders, and instructions. This section is primarily a consolidation of existing functions rather than a codification of existing laws. It does not, for the most part, grant new authority to the Coast Guard as an organization. It merely clarifies the method by which Coast Guard functions shall be administered. Under existing statutes, functions relating to the Coast Guard have been conferred upon the President, the Secretary of the Treasury, and the Commandant, and sometimes upon the Secretary of the Treasury in times of peace and the Secretary of the Navy in times of war. This revision confers some functions directly upon the Coast Guard, and this section provides for the execution of those functions by the Commandant, the military head of the organization, thereby making for consistency and uniformity. The functions are to be executed “subject to the general supervision of the Secretary”. Title 14, U.S.C., 1946 ed., § 91 now grants authority to the Commandant to prescribe regulations; this is changed to the issuance of rules, orders, and instructions as the promulgation of regulations in a military organization is properly a function of the Secretary. Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Prior Provisions A prior section 505 was renumbered section 2734 of this title. Another prior section 505, act Aug. 4, 1949, ch. 393, 63 Stat. 537, related to escorts to the place of burial for the bodies of deceased Coast Guard personnel, prior to repeal by act July 15, 1954, ch. 507, § 14(c)(5), 68 Stat. 481. For provisions relating to recovery, care, and disposition of the remains of deceased personnel of the uniformed services and deceased civilian personnel, see section 1481 of Title 10, Armed Forces.
+Amendments 2018—Pub. L. 115–282 renumbered section 632 of this title as this section.

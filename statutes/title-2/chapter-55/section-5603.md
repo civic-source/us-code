@@ -3,9 +3,9 @@ title: "Section 5603 - Symbol of office of Sergeant at Arms"
 usc_title: 2
 usc_section: "5603"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5603"
-generated_at: "2026-11-23T21:25:21.338Z"
+generated_at: "2026-12-06T16:15:39.692Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The symbol of his office shall be the mace, which shall be borne by him while en
 ## Source Credit
 
 *(Oct. 1, 1890, ch. 1256, § 2, [26 Stat. 645](https://www.govinfo.gov/link/statute/26/645).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 79 of this title prior to editorial reclassification and renumbering as this section.

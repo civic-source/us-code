@@ -3,9 +3,9 @@ title: "Section 511 - Definitions"
 usc_title: 7
 usc_section: "511"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 511"
-generated_at: "2026-11-23T21:25:27.969Z"
+generated_at: "2026-12-06T16:15:45.964Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 554a - Employees to be appointed without regard to political aff
 usc_title: 16
 usc_section: "554a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 554a"
-generated_at: "2026-11-23T21:25:51.673Z"
+generated_at: "2026-12-06T16:16:07.228Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Forest inspectors, superintendents, supervisors, surveyors, rangers, and fire pa
 ## Source Credit
 
 *(July 7, 1898, ch. 571, § 1, [30 Stat. 673](https://www.govinfo.gov/link/statute/30/673); Feb. 1, 1905, ch. 288, § 1, [33 Stat. 628](https://www.govinfo.gov/link/statute/33/628).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Act Feb. 1, 1905, transferred certain functions with regard to the administration of public forests from Secretary of the Interior to Secretary of Agriculture.

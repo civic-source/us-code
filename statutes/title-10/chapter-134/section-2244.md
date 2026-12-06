@@ -3,9 +3,9 @@ title: "Section 2244 - Security investigations"
 usc_title: 10
 usc_section: "2244"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2244"
-generated_at: "2026-11-23T21:25:32.587Z"
+generated_at: "2026-12-06T16:15:51.073Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–510, div. A, title IX, § 904(a)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1621](https://www.govinfo.gov/link/statute/104/1621); amended [Pub. L. 102–190, div. A, title X, § 1061(a)(11)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1473](https://www.govinfo.gov/link/statute/105/1473).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Subsec. (a)(1), (2). Pub. L. 102–190 substituted “Government” for “government”.

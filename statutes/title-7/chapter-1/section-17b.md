@@ -3,9 +3,9 @@ title: "Section 17b - Separability of 1968 amendment"
 usc_title: 7
 usc_section: "17b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 17b"
-generated_at: "2026-11-23T21:25:27.864Z"
+generated_at: "2026-12-06T16:15:45.850Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If any provision of this Act or the application thereof to any person or circums
 ## Source Credit
 
 *([Pub. L. 90–258, § 27](https://www.govinfo.gov/link/plaw/90/public/258), Feb. 19, 1968, [82 Stat. 34](https://www.govinfo.gov/link/statute/82/34).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 90–258, Feb. 19, 1968, 82 Stat. 26. For complete classification of this Act to the Code, see Tables. Effective date of this Act, referred to in text, as one hundred and twenty days after Feb. 19, 1968, see section 28 of Pub. L. 90–258, set out as an Effective Date of 1968 Amendment note under section 2 of this title.
+Codification Section was not enacted as part of the Commodity Exchange Act which comprises this chapter.

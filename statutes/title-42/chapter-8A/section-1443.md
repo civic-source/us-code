@@ -3,9 +3,9 @@ title: "Section 1443 - Provisions as controlling over other laws"
 usc_title: 42
 usc_section: "1443"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1443"
-generated_at: "2026-11-23T21:26:32.044Z"
+generated_at: "2026-12-06T16:16:44.582Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Insofar as the provisions of any other law are inconsistent with the provisions 
 ## Source Credit
 
 *(July 15, 1949, ch. 338, title VI, § 610, [63 Stat. 443](https://www.govinfo.gov/link/statute/63/443).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act July 15, 1949, ch. 338, 63 Stat. 413, known as the Housing Act of 1949, which is classified principally to this chapter (§ 1441 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 1441 of this title and Tables.

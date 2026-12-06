@@ -3,9 +3,9 @@ title: "Section 740 - Senate Service Department and House Publications Distribut
 usc_title: 44
 usc_section: "740"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 740"
-generated_at: "2026-11-23T21:26:18.382Z"
+generated_at: "2026-12-06T16:16:34.293Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There shall be a Senate Service Department and a House of Representatives Public
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1255](https://www.govinfo.gov/link/statute/82/1255); [Pub. L. 104–186, title II, § 223(6)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1751](https://www.govinfo.gov/link/statute/110/1751).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 166 (Jan. 12, 1895, ch. 23, § 71, 28 Stat. 612; July 2, 1954, ch. 455, title I, § 101, 68 Stat. 397). “House of Representatives Publications Distribution Service” is substituted for “House Folding Room” because of the change of name under authority of Public Law 88–652.
+Editorial Notes
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer of the House of Representatives” for “Doorkeeper of the House”.

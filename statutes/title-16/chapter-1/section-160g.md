@@ -3,9 +3,9 @@ title: "Section 160g - Designation by Secretary of recreational fishing zones; c
 usc_title: 16
 usc_section: "160g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 160g"
-generated_at: "2026-11-23T21:25:51.385Z"
+generated_at: "2026-12-06T16:16:06.889Z"
 status: "active"
 ---
 

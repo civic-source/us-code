@@ -3,9 +3,9 @@ title: "Section 460v - Establishment"
 usc_title: 16
 usc_section: "460v"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 460v"
-generated_at: "2026-11-23T21:25:51.575Z"
+generated_at: "2026-12-06T16:16:07.102Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to provide, in furtherance of the purposes of the Colorado River storag
 ## Source Credit
 
 *([Pub. L. 90–540, § 1](https://www.govinfo.gov/link/plaw/90/public/540), Oct. 1, 1968, [82 Stat. 904](https://www.govinfo.gov/link/statute/82/904).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Dutch John Federal Property Disposition and Assistance Pub. L. 105–326, Oct. 30, 1998, 112 Stat. 3040, as amended by Pub. L. 106–176, title III, § 303, Mar. 10, 2000, 114 Stat. 32, related to disposition of certain Federal properties located in Dutch John, Utah, and to assistance to local government in interim delivery of basic services to Dutch John community.

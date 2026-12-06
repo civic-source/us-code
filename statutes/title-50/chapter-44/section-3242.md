@@ -3,16 +3,16 @@ title: "Section 3242 - Annual reports on certain cyber vulnerabilities procured 
 usc_title: 50
 usc_section: "3242"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3242"
-generated_at: "2026-11-23T21:26:39.028Z"
+generated_at: "2026-12-06T16:16:50.952Z"
 status: "active"
 ---
 
 # § 3242. Annual reports on certain cyber vulnerabilities procured by intelligence community and foreign commercial providers of cyber vulnerabilities
 
-- **(a)** On an annual basis through 2026, the Director of the Central Intelligence Agency and the Director of the National Security Agency, in coordination with the Director of National Intelligence, shall jointly submit to the congressional intelligence committees a report containing information on foreign commercial providers and the cyber vulnerabilities procured by the intelligence community through foreign commercial providers.
-- **(b)** Each report under subsection (a) shall include, with respect to the period covered by the report, the following:
+- **(a)** Annual reports On an annual basis through 2026, the Director of the Central Intelligence Agency and the Director of the National Security Agency, in coordination with the Director of National Intelligence, shall jointly submit to the congressional intelligence committees a report containing information on foreign commercial providers and the cyber vulnerabilities procured by the intelligence community through foreign commercial providers.
+- **(b)** Elements Each report under subsection (a) shall include, with respect to the period covered by the report, the following:
   - **(1)** A description of each cyber vulnerability procured through a foreign commercial provider, including—
     - **(A)** a description of the vulnerability;
     - **(B)** the date of the procurement;
@@ -27,11 +27,16 @@ status: "active"
       - **(i)** has used the cyber vulnerabilities to target United States persons, the United States Government, journalists, or dissidents; or
       - **(ii)** has an established pattern or practice of violating human rights or suppressing dissent.
   - **(3)** An assessment of whether the intelligence community has conducted business with the foreign commercial providers identified under paragraph (2) during the 5-year period preceding the date of the report.
-- **(c)** Each report under subsection (a) may be submitted in classified form.
-- **(d)** In this section:
-  - **(1)** The term “commercial provider” means any person that sells, or acts as a broker, for a cyber vulnerability.
-  - **(2)** The term “cyber vulnerability” means any tool, exploit, vulnerability, or code that is intended to compromise a device, network, or system, including such a tool, exploit, vulnerability, or code procured by the intelligence community for purposes of research and development.
+- **(c)** Form Each report under subsection (a) may be submitted in classified form.
+- **(d)** Definitions In this section:
+  - **(1)** Commercial provider The term “commercial provider” means any person that sells, or acts as a broker, for a cyber vulnerability.
+  - **(2)** Cyber vulnerability The term “cyber vulnerability” means any tool, exploit, vulnerability, or code that is intended to compromise a device, network, or system, including such a tool, exploit, vulnerability, or code procured by the intelligence community for purposes of research and development.
 
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title XI, § 1112, as added [Pub. L. 117–103, div. X, title VIII, § 822(a)](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 1020](https://www.govinfo.gov/link/statute/136/1020).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+First Report Pub. L. 117–103, div. X, title VIII, § 822(b), Mar. 15, 2022, 136 Stat. 1021, provided that: “Not later than 90 days after the date of the enactment of this Act [Mar. 15, 2022], the Director of the Central Intelligence Agency and the Director of the National Security Agency shall jointly submit the first report required under section 1112 of the National Security Act of 1947 [50 U.S.C. 3242], as added by subsection (a).”

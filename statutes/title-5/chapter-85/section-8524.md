@@ -1,13 +1,19 @@
 ---
-title: "Section 8524 - Repealed. Pub. L. 91–373, title I, § 107 , Aug. 10, 1970 , 84 Stat. 701 ]"
+title: "Section 8524 - Repealed. Pub. L. 91–373, title I, § 107, Aug. 10, 1970, 84 Stat. 701]"
 usc_title: 5
 usc_section: "8524"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8524"
-generated_at: "2026-11-23T21:25:23.440Z"
+generated_at: "2026-12-06T16:15:41.435Z"
 status: "repealed"
 ---
 
-# [§ 8524. Repealed. Pub. L. 91–373, title I, § 107 , Aug. 10, 1970 , 84 Stat. 701 ]
+# [§ 8524. Repealed. Pub. L. 91–373, title I, § 107, Aug. 10, 1970, 84 Stat. 701]
 
+
+## Notes
+
+Section, Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 591, provided that a payment to ex-servicemen for unused accrued leave was to be deemed to continue Federal service during period after termination with respect to which the serviceman received payment and that such payment was to be deemed Federal wages subject to regulations concerning allocation over the period after termination.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 91–373, title I, § 107, Aug. 10, 1970, 84 Stat. 701, provided that the repeal is effective with respect to benefit years which begin more than 30 days after the date of enactment of Pub. L. 91–373, which was approved on Aug. 10, 1970.

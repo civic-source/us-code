@@ -3,16 +3,16 @@ title: "Section 39 - Peer-supported mental health services"
 usc_title: 42
 usc_section: "39"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 39"
-generated_at: "2026-11-23T21:26:30.572Z"
+generated_at: "2026-12-06T16:16:42.606Z"
 status: "active"
 ---
 
 # § 290bb–39. Peer-supported mental health services
 
-- **(a)** The Secretary, acting through the Assistant Secretary for Mental Health and Substance Use, shall award grants to eligible entities to enable such entities to develop, expand, and enhance access to mental health peer-delivered services.
-- **(b)** Grants awarded under subsection (a) shall be used to develop, expand, and enhance national, statewide, or community-focused programs, including virtual peer-support services and technology-related capabilities, including by—
+- **(a)** Grants authorized The Secretary, acting through the Assistant Secretary for Mental Health and Substance Use, shall award grants to eligible entities to enable such entities to develop, expand, and enhance access to mental health peer-delivered services.
+- **(b)** Use of funds Grants awarded under subsection (a) shall be used to develop, expand, and enhance national, statewide, or community-focused programs, including virtual peer-support services and technology-related capabilities, including by—
   - **(1)** carrying out workforce development, recruitment, and retention activities, to train, recruit, and retain peer-support providers;
   - **(2)** building connections between mental health treatment programs, including between community organizations and peer-support networks, including virtual peer-support networks, and with other mental health support services;
   - **(3)** reducing stigma associated with mental health disorders;
@@ -21,14 +21,19 @@ status: "active"
     - **(A)** the signs of mental illness;
     - **(B)** the resources available to individuals with mental illness and to their families; and
     - **(C)** the resources available to help support individuals living with mental illness.
-- **(c)** In carrying out this section, the Secretary shall give special consideration to the unique needs of rural areas.
-- **(d)** In this section, the term “eligible entity” means—
+- **(c)** Special consideration In carrying out this section, the Secretary shall give special consideration to the unique needs of rural areas.
+- **(d)** Definition In this section, the term “eligible entity” means—
   - **(1)** a consumer-run nonprofit organization that—
     - **(A)** is principally governed by people living with a mental health condition; and
     - **(B)** mobilizes resources within and outside of the mental health community, which may include through peer-support networks, to increase the prevalence and quality of long-term wellness of individuals living with a mental health condition, including those with a co-occurring substance use disorder; or
   - **(2)** an Indian Tribe, Tribal organization, Urban Indian organization, or consortium of Tribes or Tribal organizations.
-- **(e)** There is authorized to be appropriated to carry out this section $13,000,000 for each of fiscal years 2023 through 2027.
+- **(e)** Authorization of appropriations There is authorized to be appropriated to carry out this section $13,000,000 for each of fiscal years 2023 through 2027.
 
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title V, § 520H, as added [Pub. L. 117–328, div. FF, title I, § 1151](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5658](https://www.govinfo.gov/link/statute/136/5658).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 290bb–39, act July 1, 1944, ch. 373, title V, § 520H, as added Pub. L. 106–310, div. B, title XXXII, § 3211, Oct. 17, 2000, 114 Stat. 1203, related to improving outcomes for children and adolescents through services integration between child welfare and mental health services, prior to repeal by Pub. L. 114–255, div. B, title IX, § 9017, Dec. 13, 2016, 130 Stat. 1248.

@@ -3,9 +3,9 @@ title: "Section 550 - Marking pierheads in certain lakes"
 usc_title: 14
 usc_section: "550"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 550"
-generated_at: "2026-11-23T21:25:35.377Z"
+generated_at: "2026-12-06T16:15:53.660Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Commandant of the Coast Guard shall properly mark all pierheads belonging to
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8509(b), Jan. 1, 2021, [134 Stat. 4756](https://www.govinfo.gov/link/statute/134/4756).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 551 to 555 were renumbered sections 2921 to 2925 of this title, respectively.

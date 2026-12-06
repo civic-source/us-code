@@ -3,15 +3,15 @@ title: "Section 1103 - Powers of Commission"
 usc_title: 16
 usc_section: "1103"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1103"
-generated_at: "2026-11-23T21:25:51.807Z"
+generated_at: "2026-12-06T16:16:07.422Z"
 status: "active"
 ---
 
 # § 1103. Powers of Commission
 
-The Commission shall have juridical personality and all powers and capacity necessary or appropriate for the purpose of performing its functions pursuant to the agreement between the Governments of the United States and Canada signed January 22, 1964 , which shall include but not be limited to the power and capacity—
+The Commission shall have juridical personality and all powers and capacity necessary or appropriate for the purpose of performing its functions pursuant to the agreement between the Governments of the United States and Canada signed January 22, 1964, which shall include but not be limited to the power and capacity—
 
 - **(a)** to acquire property, both real and personal, or interests therein, by gift, including conditional gifts whether conditioned on the expenditure of funds to be met therefrom or not, by purchase, by lease or otherwise, and to hold or dispose of the same under such terms and conditions as it sees fit, excepting the power to dispose of the Roosevelt home and the tract of land on which it is located;
 - **(b)** to enter into contracts;

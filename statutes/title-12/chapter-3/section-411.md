@@ -3,9 +3,9 @@ title: "Section 411 - Issuance to reserve banks; nature of obligation; redemptio
 usc_title: 12
 usc_section: "411"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 411"
-generated_at: "2026-11-23T21:25:36.793Z"
+generated_at: "2026-12-06T16:15:55.624Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Federal reserve notes, to be issued at the discretion of the Board of Governors 
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 16 (par.), [38 Stat. 265](https://www.govinfo.gov/link/statute/38/265); Jan. 30, 1934, ch. 6, § 2(b)(1), [48 Stat. 337](https://www.govinfo.gov/link/statute/48/337); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+References in Text Phrase “hereinafter set forth” is from section 16 of the Federal Reserve Act, act Dec. 23, 1913. Reference probably means as set forth in sections 17 et seq. of the Federal Reserve Act. For classification of these sections to the Code, see Tables.
+Codification Section is comprised of first par. of section 16 of act Dec. 23, 1913. Pars. 2 to 5, 6 (formerly 7), 7 to 10 (formerly 8 to 11, respectively), 12 (formerly 13), 13 (formerly 14), and 14 to 16 (formerly 15, 16, and 18, respectively) of section 16 of act Dec. 23, 1913, are classified to sections 412 to 415, 416, 418 to 421, 360, 248–1, and 467, respectively, of this title. Former pars. 6 and 17 of section 16 of act Dec. 23, 1913, formerly classified to sections 415 and 467, respectively, of this title, were repealed by Pub. L. 90–269, §§ 5, 7, Mar. 18, 1968, 82 Stat. 50. Par. 11 (formerly 12) of section 16 of act Dec. 23, 1913, formerly classified to section 422 of this title, was superseded by act June 26, 1934, ch. 756, § 1(a), (b)(3), 48 Stat. 1225.
+Amendments 1934—Act Jan. 30, 1934, struck out from last sentence provision permitting redemption in gold.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

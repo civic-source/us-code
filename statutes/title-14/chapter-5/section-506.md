@@ -3,34 +3,32 @@ title: "Section 506 - Prospective payment of funds necessary to provide medical 
 usc_title: 14
 usc_section: "506"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 506"
-generated_at: "2026-11-23T21:25:35.366Z"
+generated_at: "2026-12-06T16:15:53.654Z"
 status: "active"
 ---
 
 # § 506. Prospective payment of funds necessary to provide medical care
 
-- **(a)** In lieu of the reimbursement required under section 1085 of title 10 , the Secretary of Homeland Security shall make a prospective payment to the Secretary of Defense of an amount that represents the actuarial valuation of treatment or care—
+- **(a)** Prospective Payment Required.— In lieu of the reimbursement required under section 1085 of title 10, the Secretary of Homeland Security shall make a prospective payment to the Secretary of Defense of an amount that represents the actuarial valuation of treatment or care—
   - **(1)** that the Department of Defense shall provide to members of the Coast Guard, former members of the Coast Guard, and dependents of such members and former members (other than former members and dependents of former members who are a Medicare-eligible beneficiary or for whom the payment for treatment or care is made from the Medicare-Eligible Retiree Health Care Fund as established under chapter 56 of title 10) at facilities under the jurisdiction of the Department of Defense or a military department; and
   - **(2)** for which a reimbursement would otherwise be made under section 1085.
-- **(b)** The amount of the prospective payment under subsection (a) shall be—
+- **(b)** Amount.— The amount of the prospective payment under subsection (a) shall be—
   - **(1)** in the case of treatment or care to be provided to members of the Coast Guard and their dependents, derived from amounts appropriated for the operations and support of the Coast Guard;
   - **(2)** in the case of treatment or care to be provided former members of the Coast Guard and their dependents, derived from amounts appropriated for retired pay;
   - **(3)** determined under procedures established by the Secretary of Defense;
   - **(4)** paid during the fiscal year in which treatment or care is provided; and
   - **(5)** subject to adjustment or reconciliation as the Secretaries determine appropriate during or promptly after such fiscal year in cases in which the prospective payment is determined excessive or insufficient based on the services actually provided.
-- **(c)** No prospective payment shall be made under this section for any period during which the Coast Guard operates as a service in the Navy.
-- **(d)** This section shall not be construed to require a payment for, or the prospective payment of an amount that represents the value of, treatment or care provided under any TRICARE program.
-
-Prospective Payment Required
-
-Amount
-
-No Prospective Payment When Service in Navy
-
-Relationship to TRICARE
+- **(c)** No Prospective Payment When Service in Navy.— No prospective payment shall be made under this section for any period during which the Coast Guard operates as a service in the Navy.
+- **(d)** Relationship to TRICARE.— This section shall not be construed to require a payment for, or the prospective payment of an amount that represents the value of, treatment or care provided under any TRICARE program.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–328, div. A, title VII, § 722(a)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2228](https://www.govinfo.gov/link/statute/130/2228), § 520; renumbered § 506, [Pub. L. 115–282, title I, § 105(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4200](https://www.govinfo.gov/link/statute/132/4200); amended [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8513(a)(1), Jan. 1, 2021, [134 Stat. 4760](https://www.govinfo.gov/link/statute/134/4760).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 506, act Aug. 4, 1949, ch. 393, 63 Stat. 537, related to the issue of the national flag to be used for draping the coffin of any deceased member of the Coast Guard, prior to repeal by act July 15, 1954, ch. 507, § 14(c)(5), 68 Stat. 481. For provisions relating to recovery, care, and disposition of the remains of deceased personnel of the uniformed services and deceased civilian personnel, see section 1481 of Title 10, Armed Forces.
+Amendments 2021—Subsec. (a)(1). Pub. L. 116–283, § 8513(a)(1)(A), inserted “as established under chapter 56 of title 10” after “Medicare-Eligible Retiree Health Care Fund”. Subsec. (b)(1). Pub. L. 116–283, § 8513(a)(1)(B), substituted “operations and support” for “operating expenses”. 2018—Pub. L. 115–282 renumbered section 520 of this title as this section.

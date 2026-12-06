@@ -3,9 +3,9 @@ title: "Section 195 - Fees of witnesses in District of Columbia"
 usc_title: 2
 usc_section: "195"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 195"
-generated_at: "2026-11-23T21:25:21.150Z"
+generated_at: "2026-12-06T16:15:39.483Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Witnesses residing in the District of Columbia and not in the service of the gov
 ## Source Credit
 
 *(May 1, 1876, ch. 88, [19 Stat. 41](https://www.govinfo.gov/link/statute/19/41).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+House Rule on Pay of Witnesses Rule XI, clause 5, Rules of the House of Representatives, provides that: “Witnesses appearing before the House or any of its committees shall be paid the same per diem rate as established, authorized, and regulated by the Committee on House Administration for Members, Delegates, the Resident Commissioner, and employees of the House, plus actual expenses of travel to or from the place of examination. Such per diem may not be paid when a witness has been summoned at the place of examination.”

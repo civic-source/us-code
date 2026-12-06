@@ -3,15 +3,15 @@ title: "Section 53903 - Insurable interests"
 usc_title: 46
 usc_section: "53903"
 chapter: 539
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 53903"
-generated_at: "2026-11-23T21:26:37.294Z"
+generated_at: "2026-12-06T16:16:49.584Z"
 status: "active"
 ---
 
 # § 53903. Insurable interests
 
-- **(a)** The Secretary of Transportation may provide insurance and reinsurance under this chapter for—
+- **(a)** In General.— The Secretary of Transportation may provide insurance and reinsurance under this chapter for—
   - **(1)** an American vessel, including a vessel under construction;
   - **(2)** a foreign vessel—
     - **(A)** owned by a citizen of the United States; or
@@ -25,21 +25,15 @@ status: "active"
   - **(5)** personal effects of an individual on a vessel insurable under this section;
   - **(6)** loss of life, injury, or detention by an enemy of the United States after capture, with respect to an individual on a vessel insurable under this section; and
   - **(7)** statutory or contractual obligations or other liabilities of a vessel insurable under this section or of the owner or charterer of such a vessel, of a nature customarily covered by insurance.
-- **(b)** In determining whether to provide insurance or reinsurance for a foreign vessel, the Secretary shall consider the characteristics, employment, and general management of the vessel by the owner or charterer.
-- **(c)** Insurance of a risk under subsection (a)(5)–(7), insofar as it involves a liability related to an individual on the vessel, may include risks other than war risks to the extent the Secretary considers advisable.
+- **(b)** Considerations for Foreign Vessels.— In determining whether to provide insurance or reinsurance for a foreign vessel, the Secretary shall consider the characteristics, employment, and general management of the vessel by the owner or charterer.
+- **(c)** Non-War Risks.— Insurance of a risk under subsection (a)(5)–(7), insofar as it involves a liability related to an individual on the vessel, may include risks other than war risks to the extent the Secretary considers advisable.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 53903(a) | 46 App.:1283(a) (1st sentence), (b) (1st sentence), (c)–(f). | June 29, 1936, ch. 858 , title XII, § 1203(a) (1st, 2d sentences), (b) (1st sentence), (c)–(f), as added Sept. 7, 1950, ch. 906 , 64 Stat. 773 , 774; Pub. L. 94–523 , §§ 1–3, Oct. 17, 1976 , 90 Stat. 2474 . |
+| 53903(a) | 46 App.:1283(a) (1st sentence), (b) (1st sentence), (c)–(f). | June 29, 1936, ch. 858, title XII, § 1203(a) (1st, 2d sentences), (b) (1st sentence), (c)–(f), as added Sept. 7, 1950, ch. 906, 64 Stat. 773, 774; Pub. L. 94–523, §§ 1–3, Oct. 17, 1976, 90 Stat. 2474. |
 | 53903(b) | 46 App.:1283(a) (2d sentence). |  |
-| 53903(c) | 46 App.:1284. | June 29, 1936, ch. 858 , title XII, § 1204, as added Sept. 7, 1950, ch. 906 , 64 Stat. 774 . |
+| 53903(c) | 46 App.:1284. | June 29, 1936, ch. 858, title XII, § 1204, as added Sept. 7, 1950, ch. 906, 64 Stat. 774. |
 
-
-In General
-
-Considerations for Foreign Vessels
-
-Non-War Risks
 
 Historical and Revision Notes
 
@@ -70,3 +64,7 @@ Sept. 7, 1950, ch. 906
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1627](https://www.govinfo.gov/link/statute/120/1627).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 53903(a) 46 App.:1283(a) (1st sentence), (b) (1st sentence), (c)–(f). June 29, 1936, ch. 858, title XII, § 1203(a) (1st, 2d sentences), (b) (1st sentence), (c)–(f), as added Sept. 7, 1950, ch. 906, 64 Stat. 773, 774; Pub. L. 94–523, §§ 1–3, Oct. 17, 1976, 90 Stat. 2474. 53903(b) 46 App.:1283(a) (2d sentence). 53903(c) 46 App.:1284. June 29, 1936, ch. 858, title XII, § 1204, as added Sept. 7, 1950, ch. 906, 64 Stat. 774. In subsections (a)(2) and (b), the words “foreign vessel” are substituted for “foreign-flag vessels” because of the definition of “foreign vessel” in chapter 1 of the revised title. In paragraph (3), references to the territories and possessions of the United States are omitted as unnecessary because of the definition of “United States” in chapter 1 of the revised title. In paragraph (5), the words “individual on a vessel insurable under this section” are substituted for “masters, officers, and crews of such vessels, and of other persons transported on such vessels” to eliminate unnecessary words. In paragraph (6), the words “individual on a vessel insurable under this section” are substituted for “Masters, officers, members of the crews of such vessels and other persons employed or transported thereon” to eliminate unnecessary words.

@@ -3,9 +3,9 @@ title: "Section 1656 - Creation of new district or division or transfer of terri
 usc_title: 28
 usc_section: "1656"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1656"
-generated_at: "2026-11-23T21:26:01.099Z"
+generated_at: "2026-12-06T16:16:16.863Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The creation of a new district or division or the transfer of any territory to a
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 944](https://www.govinfo.gov/link/statute/62/944); [Pub. L. 95–598, title II, § 242](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2671](https://www.govinfo.gov/link/statute/92/2671).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 122 (Mar. 3, 1911, ch. 231, § 60, 36 Stat. 1103). A provision as to creation of a new district or division or transfer of territory before March 3, 1911, was omitted as obsolete. Words descriptive of the lien were omitted as unnecessary. Changes were made in phraseology.
+Editorial Notes
+Amendments 1978—Pub. L. 95–598 directed the amendment of section by inserting “or in a bankruptcy court” after “a district court”, which amendment did not become effective pursuant to section 402(b) of Pub. L. 95–598, as amended, set out as an Effective Date note preceding section 101 of Title 11, Bankruptcy.

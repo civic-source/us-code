@@ -3,9 +3,9 @@ title: "Section 1944 - Soil conservation district loans; limitation; purchase of
 usc_title: 7
 usc_section: "1944"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1944"
-generated_at: "2026-11-23T21:25:28.206Z"
+generated_at: "2026-12-06T16:15:46.210Z"
 status: "active"
 ---
 

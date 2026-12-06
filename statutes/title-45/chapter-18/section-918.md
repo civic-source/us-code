@@ -3,9 +3,9 @@ title: "Section 918 - Authority of Railroad Retirement Board"
 usc_title: 45
 usc_section: "918"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 918"
-generated_at: "2026-11-23T21:26:19.235Z"
+generated_at: "2026-12-06T16:16:35.397Z"
 status: "active"
 ---
 

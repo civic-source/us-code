@@ -1,13 +1,17 @@
 ---
-title: "Section 16 - Repealed. Pub. L. 103–272, § 7(b) , July 5, 1994 , 108 Stat. 1379"
+title: "Section 16 - Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 Stat. 1379"
 usc_title: 45
 usc_section: "16"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 16"
-generated_at: "2026-11-23T21:26:19.180Z"
+generated_at: "2026-12-06T16:16:35.315Z"
 status: "repealed"
 ---
 
-# § 16. Repealed. Pub. L. 103–272, § 7(b) , July 5, 1994 , 108 Stat. 1379
+# § 16. Repealed. Pub. L. 103–272, § 7(b), July 5, 1994, 108 Stat. 1379
 
+
+## Notes
+
+Section, acts Apr. 14, 1910, ch. 160, § 1, 36 Stat. 298; June 22, 1988, Pub. L. 100–342, § 13(3)(E), 102 Stat. 632, defined “railroad” as used in sections 1 to 16 of this title. See section 20102 of Title 49, Transportation.

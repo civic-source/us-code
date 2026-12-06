@@ -3,18 +3,25 @@ title: "Section 2349a - Authorization and utilization of funds"
 usc_title: 22
 usc_section: "2349a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2349a"
-generated_at: "2026-11-23T21:25:58.472Z"
+generated_at: "2026-12-06T16:16:13.949Z"
 status: "active"
 ---
 
 # § 2349a. Authorization and utilization of funds
 
-- **(a)** There is authorized to be appropriated to the President to carry out this part not to exceed $800,000,000, which may be made available until expended.
-- **(b)** Upon agreement by the Government of Israel to provide to the Government of the United States funds equal to the difference between the amount required to complete the agreed construction work and the amount appropriated pursuant to subsection (a) of this section, and to make those funds available, in advance of the time when payments are due, in such amounts and at such times as may be required by the Government of the United States to meet those additional costs of construction, the President may incur obligations and enter into contracts to the extent necessary to complete the agreed construction work, except that this authority shall be effective only to such extent or in such amounts as are provided in advance in appropriation Acts.
-- **(c)** Funds made available by the Government of Israel pursuant to subsection (b) of this section may be credited to the appropriation account established to carry out the purposes of this section for the payment of obligations incurred and for refund to the Government of Israel if they are unnecessary for that purpose, as determined by the President. Credits and the proceeds of guaranteed loans made available to the Government of Israel pursuant to the Arms Export Control Act [ 22 U.S.C. 2751 et seq.], as well as any other source of financing available to it, may be used by Israel to carry out its undertaking to provide such additional funds.
+- **(a)** Authorization of appropriation There is authorized to be appropriated to the President to carry out this part not to exceed $800,000,000, which may be made available until expended.
+- **(b)** Presidential authority to incur obligations and enter into contracts Upon agreement by the Government of Israel to provide to the Government of the United States funds equal to the difference between the amount required to complete the agreed construction work and the amount appropriated pursuant to subsection (a) of this section, and to make those funds available, in advance of the time when payments are due, in such amounts and at such times as may be required by the Government of the United States to meet those additional costs of construction, the President may incur obligations and enter into contracts to the extent necessary to complete the agreed construction work, except that this authority shall be effective only to such extent or in such amounts as are provided in advance in appropriation Acts.
+- **(c)** Crediting of funds to proper appropriation account Funds made available by the Government of Israel pursuant to subsection (b) of this section may be credited to the appropriation account established to carry out the purposes of this section for the payment of obligations incurred and for refund to the Government of Israel if they are unnecessary for that purpose, as determined by the President. Credits and the proceeds of guaranteed loans made available to the Government of Israel pursuant to the Arms Export Control Act [22 U.S.C. 2751 et seq.], as well as any other source of financing available to it, may be used by Israel to carry out its undertaking to provide such additional funds.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. II, § 562, as added [Pub. L. 96–35, § 3](https://www.govinfo.gov/link/plaw/96/public/35), July 20, 1979, [93 Stat. 90](https://www.govinfo.gov/link/statute/93/90).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Arms Export Control Act, referred to in subsec. (c), is Pub. L. 90–629, Oct. 22, 1968, 82 Stat. 1320, which is classified principally to chapter 39 (§ 2751 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2751 of this title and Tables.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

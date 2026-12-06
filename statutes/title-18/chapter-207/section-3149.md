@@ -3,9 +3,9 @@ title: "Section 3149 - Surrender of an offender by a surety"
 usc_title: 18
 usc_section: "3149"
 chapter: 207
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3149"
-generated_at: "2026-11-23T21:25:44.182Z"
+generated_at: "2026-12-06T16:16:04.917Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A person charged with an offense, who is released upon the execution of an appea
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 203(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1984](https://www.govinfo.gov/link/statute/98/1984).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3149, added Pub. L. 89–465, § 3(a), June 22, 1966, 80 Stat. 216, related to release of material witnesses, prior to repeal in the revision of this chapter by section 203(a) of Pub. L. 98–473.

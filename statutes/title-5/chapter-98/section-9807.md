@@ -3,9 +3,9 @@ title: "Section 9807 - Pay authority for critical positions"
 usc_title: 5
 usc_section: "9807"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9807"
-generated_at: "2026-11-23T21:25:23.463Z"
+generated_at: "2026-12-06T16:15:41.476Z"
 status: "active"
 ---
 
@@ -27,8 +27,8 @@ status: "active"
   - **(2)** The number of positions with pay fixed under this section may not exceed 10 at any time.
 - **(d)**
   - **(1)** The rate of basic pay fixed under this section may not be less than the rate of basic pay (including any comparability payments) which would otherwise be payable for the position involved if this section had never been enacted.
-  - **(2)** The annual rate of basic pay fixed under this section may not exceed the per annum rate of salary payable under section 104 of title 3 .
-  - **(3)** Notwithstanding any provision of section 5307, in the case of an employee who, during any calendar year, is receiving pay at a rate fixed under this section, no allowance, differential, bonus, award, or similar cash payment may be paid to such employee if, or to the extent that, when added to basic pay paid or payable to such employee (for service performed in such calendar year as an employee in the executive branch or as an employee outside the executive branch to whom chapter 51 applies), such payment would cause the total to exceed the per annum rate of salary which, as of the end of such calendar year, is payable under section 104 of title 3 .
+  - **(2)** The annual rate of basic pay fixed under this section may not exceed the per annum rate of salary payable under section 104 of title 3.
+  - **(3)** Notwithstanding any provision of section 5307, in the case of an employee who, during any calendar year, is receiving pay at a rate fixed under this section, no allowance, differential, bonus, award, or similar cash payment may be paid to such employee if, or to the extent that, when added to basic pay paid or payable to such employee (for service performed in such calendar year as an employee in the executive branch or as an employee outside the executive branch to whom chapter 51 applies), such payment would cause the total to exceed the per annum rate of salary which, as of the end of such calendar year, is payable under section 104 of title 3.
 
 ## Source Credit
 

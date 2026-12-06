@@ -3,9 +3,9 @@ title: "Section 90b - Land acquisition; authority of Secretary; manner and place
 usc_title: 16
 usc_section: "90b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 90b"
-generated_at: "2026-11-23T21:25:51.377Z"
+generated_at: "2026-12-06T16:16:06.880Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–544, title III, § 301](https://www.govinfo.gov/link/plaw/90/public/544), Oct. 2, 1968, [82 Stat. 927](https://www.govinfo.gov/link/statute/82/927); [Pub. L. 100–668, title II, § 203](https://www.govinfo.gov/link/plaw/100/public/668), Nov. 16, 1988, [102 Stat. 3963](https://www.govinfo.gov/link/statute/102/3963).)*
+
+## Notes
+
+1 Subsec. (a) designation editorially supplied.
+Editorial Notes
+Amendments 1988—Subsec. (b). Pub. L. 100–668 added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Boundary Adjustments for Road Pub. L. 100–668, title II, § 207, as added by Pub. L. 113–291, div. B, title XXX, § 3040, Dec. 19, 2014, 128 Stat. 3788, authorized Secretary to adjust boundaries of North Cascades National Park and Stephen Mather Wilderness in order to provide a 100-foot-wide corridor along which the Stehekin Valley Road could be rebuilt and directed that such adjustment be made so that equal acreage amounts would be exchanged, resulting in no net loss of acreage to either the Park or the Wilderness.

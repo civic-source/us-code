@@ -1,13 +1,19 @@
 ---
-title: "Section 11332 - Repealed. Pub. L. 107–296, title X, § 1005(a)(1) , Nov. 25, 2002 , 116 Stat. 2272 ; Pub. L. 107–347, title III, § 305(a) , Dec. 17, 2002 , 116 Stat. 2960 ]"
+title: "Section 11332 - Repealed. Pub. L. 107–296, title X, § 1005(a)(1), Nov. 25, 2002, 116 Stat. 2272; Pub. L. 107–347, title III, § 305(a), Dec. 17, 2002, 116 Stat. 2960]"
 usc_title: 40
 usc_section: "11332"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 11332"
-generated_at: "2026-11-23T21:26:14.949Z"
+generated_at: "2026-12-06T16:16:32.327Z"
 status: "repealed"
 ---
 
-# [§ 11332. Repealed. Pub. L. 107–296, title X, § 1005(a)(1) , Nov. 25, 2002 , 116 Stat. 2272 ; Pub. L. 107–347, title III, § 305(a) , Dec. 17, 2002 , 116 Stat. 2960 ]
+# [§ 11332. Repealed. Pub. L. 107–296, title X, § 1005(a)(1), Nov. 25, 2002, 116 Stat. 2272; Pub. L. 107–347, title III, § 305(a), Dec. 17, 2002, 116 Stat. 2960]
 
+
+## Notes
+
+Section, Pub. L. 107–217, Aug. 21, 2002, 116 Stat. 1244, related to Federal computer system security training and plan.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Dec. 17, 2002, see section 402(b) of Pub. L. 107–347, set out as an Effective Date of 2002 Amendments note under section 3504 of Title 44, Public Printing and Documents. Repeal by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.

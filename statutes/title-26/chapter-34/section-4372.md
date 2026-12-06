@@ -3,23 +3,31 @@ title: "Section 4372 - Definitions"
 usc_title: 26
 usc_section: "4372"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 4372"
-generated_at: "2026-11-23T21:26:06.619Z"
+generated_at: "2026-12-06T16:16:22.932Z"
 status: "active"
 ---
 
 # § 4372. Definitions
 
-- **(a)** For purposes of section 4371, the term “foreign insurer or reinsurer” means an insurer or reinsurer who is a nonresident alien individual, or a foreign partnership, or a foreign corporation. The term includes a nonresident alien individual, foreign partnership, or foreign corporation which shall become bound by an obligation of the nature of an indemnity bond. The term does not include a foreign government, or municipal or other corporation exercising the taxing power.
-- **(b)** For purposes of section 4371(1), the term “policy of casualty insurance” means any policy (other than life) or other instrument by whatever name called whereby a contract of insurance is made, continued, or renewed.
-- **(c)** For purposes of this chapter, the term “indemnity bond” means any instrument by whatever name called whereby an obligation of the nature of an indemnity, fidelity, or surety bond is made, continued, or renewed. The term includes any bond for indemnifying any person who shall have become bound or engaged as surety, and any bond for the due execution or performance of any contract, obligation, or requirement, or the duties of any office or position, and to account for money received by virtue thereof, where a premium is charged for the execution of such bond.
-- **(d)** For purposes of section 4371(1), the term “insured” means—
+- **(a)** Foreign insurer or reinsurer For purposes of section 4371, the term “foreign insurer or reinsurer” means an insurer or reinsurer who is a nonresident alien individual, or a foreign partnership, or a foreign corporation. The term includes a nonresident alien individual, foreign partnership, or foreign corporation which shall become bound by an obligation of the nature of an indemnity bond. The term does not include a foreign government, or municipal or other corporation exercising the taxing power.
+- **(b)** Policy of casualty insurance For purposes of section 4371(1), the term “policy of casualty insurance” means any policy (other than life) or other instrument by whatever name called whereby a contract of insurance is made, continued, or renewed.
+- **(c)** Indemnity bond For purposes of this chapter, the term “indemnity bond” means any instrument by whatever name called whereby an obligation of the nature of an indemnity, fidelity, or surety bond is made, continued, or renewed. The term includes any bond for indemnifying any person who shall have become bound or engaged as surety, and any bond for the due execution or performance of any contract, obligation, or requirement, or the duties of any office or position, and to account for money received by virtue thereof, where a premium is charged for the execution of such bond.
+- **(d)** Insured For purposes of section 4371(1), the term “insured” means—
   - **(1)** a domestic corporation or partnership, or an individual resident of the United States, against, or with respect to, hazards, risks, losses, or liabilities wholly or partly within the United States, or
   - **(2)** a foreign corporation, foreign partnership, or nonresident individual, engaged in a trade or business within the United States, against, or with respect to, hazards, risks, losses, or liabilities within the United States.
-- **(e)** For the purpose of section 4371(2), the term “policy of life, sickness, or accident insurance, or annuity contract” means any policy or other instrument by whatever name called whereby a contract of insurance or an annuity contract is made, continued, or renewed with respect to the life or hazards to the person of a citizen or resident of the United States.
-- **(f)** For the purpose of section 4371(3), the term “policy of reinsurance” means any policy or other instrument by whatever name called whereby a contract of reinsurance is made, continued, or renewed against, or with respect to, any of the hazards, risks, losses, or liabilities covered by contracts taxable under paragraph (1) or (2) of section 4371.
+- **(e)** Policy of life, sickness, or accident insurance, or annuity contract For the purpose of section 4371(2), the term “policy of life, sickness, or accident insurance, or annuity contract” means any policy or other instrument by whatever name called whereby a contract of insurance or an annuity contract is made, continued, or renewed with respect to the life or hazards to the person of a citizen or resident of the United States.
+- **(f)** Policy of reinsurance For the purpose of section 4371(3), the term “policy of reinsurance” means any policy or other instrument by whatever name called whereby a contract of reinsurance is made, continued, or renewed against, or with respect to, any of the hazards, risks, losses, or liabilities covered by contracts taxable under paragraph (1) or (2) of section 4371.
 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 521; [Pub. L. 85–859, title I, § 141(a)](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1300](https://www.govinfo.gov/link/statute/72/1300); [Pub. L. 94–455, title XIX, § 1904(a)(12)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1812](https://www.govinfo.gov/link/statute/90/1812).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Subsec. (a). Pub. L. 94–455 substituted “section 4371” for “this subchapter”, and inserted provision that term does not include a foreign government, or municipal or other corporation exercising the taxing power. Subsec. (c). Pub. L. 94–455 substituted “this chapter” for “this subchapter”. 1958—Subsec. (d)(2). Pub. L. 85–859 substituted “against, or with respect to, hazards, risks, losses, or liabilities” for “with respect to hazards, risks, or liabilities”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–455 effective on first day of first month which begins more than 90 days after Oct. 4, 1976, see section 1904(d) of Pub. L. 94–455, set out as a note under section 4041 of this title.
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–859 effective on first day of first calendar quarter which begins more than 60 days after Sept. 2, 1958, see section 1(c) of Pub. L. 85–859, Sept. 2, 1958, 72 Stat. 1275.

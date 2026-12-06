@@ -3,17 +3,17 @@ title: "Section 7232 - Study of mandatory rotation of registered public accounti
 usc_title: 15
 usc_section: "7232"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7232"
-generated_at: "2026-11-23T21:25:40.048Z"
+generated_at: "2026-12-06T16:15:58.704Z"
 status: "active"
 ---
 
 # § 7232. Study of mandatory rotation of registered public accounting firms
 
-- **(a)** The Comptroller General of the United States shall conduct a study and review of the potential effects of requiring the mandatory rotation of registered public accounting firms.
-- **(b)** Not later than 1 year after July 30, 2002 , the Comptroller General shall submit a report to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives on the results of the study and review required by this section.
-- **(c)** For purposes of this section, the term “mandatory rotation” refers to the imposition of a limit on the period of years in which a particular registered public accounting firm may be the auditor of record for a particular issuer.
+- **(a)** Study and review required The Comptroller General of the United States shall conduct a study and review of the potential effects of requiring the mandatory rotation of registered public accounting firms.
+- **(b)** Report required Not later than 1 year after July 30, 2002, the Comptroller General shall submit a report to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives on the results of the study and review required by this section.
+- **(c)** Definition For purposes of this section, the term “mandatory rotation” refers to the imposition of a limit on the period of years in which a particular registered public accounting firm may be the auditor of record for a particular issuer.
 
 ## Source Credit
 

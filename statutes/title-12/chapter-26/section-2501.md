@@ -3,9 +3,9 @@ title: "Section 2501 - Congressional findings and declaration of purpose"
 usc_title: 12
 usc_section: "2501"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2501"
-generated_at: "2026-11-23T21:25:37.101Z"
+generated_at: "2026-12-06T16:15:56.062Z"
 status: "active"
 ---
 
@@ -13,12 +13,17 @@ status: "active"
 
 The Congress finds and declares that—
 
-  - **(1)** the books and records of banking and financial organizations and business associations engaged in issuing and selling money orders and traveler’s checks do not, as a matter of business practice, show the last known addresses of purchasers of such instruments;
-  - **(2)** a substantial majority of such purchasers reside in the States where such instruments are purchased;
-  - **(3)** the States wherein the purchasers of money orders and traveler’s checks reside should, as a matter of equity among the several States, be entitled to the proceeds of such instruments in the event of abandonment;
-  - **(4)** it is a burden on interstate commerce that the proceeds of such instruments are not being distributed to the States entitled thereto; and
-  - **(5)** the cost of maintaining and retrieving addresses of purchasers of money orders and traveler’s checks is an additional burden on interstate commerce since it has been determined that most purchasers reside in the State of purchase of such instruments.
+- **(1)** the books and records of banking and financial organizations and business associations engaged in issuing and selling money orders and traveler’s checks do not, as a matter of business practice, show the last known addresses of purchasers of such instruments;
+- **(2)** a substantial majority of such purchasers reside in the States where such instruments are purchased;
+- **(3)** the States wherein the purchasers of money orders and traveler’s checks reside should, as a matter of equity among the several States, be entitled to the proceeds of such instruments in the event of abandonment;
+- **(4)** it is a burden on interstate commerce that the proceeds of such instruments are not being distributed to the States entitled thereto; and
+- **(5)** the cost of maintaining and retrieving addresses of purchasers of money orders and traveler’s checks is an additional burden on interstate commerce since it has been determined that most purchasers reside in the State of purchase of such instruments.
 
 ## Source Credit
 
 *([Pub. L. 93–495, title VI, § 601](https://www.govinfo.gov/link/plaw/93/public/495), Oct. 28, 1974, [88 Stat. 1525](https://www.govinfo.gov/link/statute/88/1525).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Applicability to Sums Payable on Money Orders, Etc., Deemed Abandoned on or After February 1, 1965; Exception Pub. L. 93–495, title VI, § 604, Oct. 28, 1974, 88 Stat. 1526, provided that: “This title [enacting this chapter] shall be applicable to sums payable on money orders, traveler’s checks, and similar written instruments deemed abandoned on or after February 1, 1965, except to the extent that such sums have been paid over to a State prior to January 1, 1974.”

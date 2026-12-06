@@ -3,9 +3,9 @@ title: "Section 14505 - Effect of failure of selection for promotion: reserve ca
 usc_title: 10
 usc_section: "14505"
 chapter: 1407
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 14505"
-generated_at: "2026-11-23T21:25:33.066Z"
+generated_at: "2026-12-06T16:15:51.922Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Unless retained as provided in section 12646 or 12686 of this title, a captain o
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1611](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2950](https://www.govinfo.gov/link/statute/108/2950); amended [Pub. L. 118–159, div. A, title V](https://www.govinfo.gov/link/plaw/118/public/159), §§ 505(b)(5), 513(c)(2), Dec. 23, 2024, [138 Stat. 1870](https://www.govinfo.gov/link/statute/138/1870), 1876.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Pub. L. 118–159, § 513(c)(2), inserted “or 14701a” after “14701”. Pub. L. 118–159, § 505(b)(5), substituted “the Secretary concerned releases the promotion results of the board which considered the officer for the second time to the public” for “the President approves the report of the board which considered the officer for the second time”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1996, see section 1691(b)(1) of Pub. L. 103–337, set out as a note under section 10001 of this title.

@@ -3,17 +3,24 @@ title: "Section 5661 - Penalty and forfeiture for violation of laws and regulati
 usc_title: 26
 usc_section: "5661"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5661"
-generated_at: "2026-11-23T21:26:06.733Z"
+generated_at: "2026-12-06T16:16:23.062Z"
 status: "active"
 ---
 
 # § 5661. Penalty and forfeiture for violation of laws and regulations relating to wine
 
-- **(a)** Whoever, with intent to defraud the United States, fails to pay any tax imposed upon wine or violates, or fails to comply with, any provision of subchapter F or subpart C of part I of subchapter A, or regulations issued pursuant thereto, or recovers or attempts to recover any spirits from wine, shall be fined not more than $5,000, or imprisoned not more than 5 years, or both, for each such offense, and all products and materials used in any such violation shall be forfeited to the United States.
-- **(b)** Any proprietor of premises subject to the provisions of subchapter F, or any employee or agent of such proprietor, or any other person, who otherwise than with intent to defraud the United States violates or fails to comply with any provision of subchapter F or subpart C of part I of subchapter A, or regulations issued pursuant thereto, or who aids or abets in any such violation, shall be fined not more than $1,000, or imprisoned not more than 1 year, or both, for each such offense.
+- **(a)** Fraudulent offenses Whoever, with intent to defraud the United States, fails to pay any tax imposed upon wine or violates, or fails to comply with, any provision of subchapter F or subpart C of part I of subchapter A, or regulations issued pursuant thereto, or recovers or attempts to recover any spirits from wine, shall be fined not more than $5,000, or imprisoned not more than 5 years, or both, for each such offense, and all products and materials used in any such violation shall be forfeited to the United States.
+- **(b)** Other offenses Any proprietor of premises subject to the provisions of subchapter F, or any employee or agent of such proprietor, or any other person, who otherwise than with intent to defraud the United States violates or fails to comply with any provision of subchapter F or subpart C of part I of subchapter A, or regulations issued pursuant thereto, or who aids or abets in any such violation, shall be fined not more than $1,000, or imprisoned not more than 1 year, or both, for each such offense.
 
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1407](https://www.govinfo.gov/link/statute/72/1407).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5661, act Aug. 16, 1954, ch. 736, 68A Stat. 695, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859. Prior section 5661(a) also provided for an additional penalty “of double the tax due, to be assessed, levied and collected in the same manner as taxes are collected”. See section 6651 et seq. of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1959, see section 210(a)(1) of Pub. L. 85–859, set out as a note under section 5001 of this title.

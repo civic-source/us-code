@@ -3,9 +3,9 @@ title: "Section 403a - Creation or continuance of obstruction of navigable water
 usc_title: 33
 usc_section: "403a"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 403a"
-generated_at: "2026-11-23T21:26:11.296Z"
+generated_at: "2026-12-06T16:16:27.284Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The creation of any obstruction, not affirmatively authorized by law, to the nav
 ## Source Credit
 
 *(Sept. 19, 1890, ch. 907, § 10, [26 Stat. 454](https://www.govinfo.gov/link/statute/26/454); Mar. 3, 1911, ch. 231, § 291, [36 Stat. 1167](https://www.govinfo.gov/link/statute/36/1167).)*
+
+## Notes
+
+Editorial Notes
+References in Text This act, referred to in text, is act Sept. 19, 1890, ch. 907, 26 Stat. 426. Sections 6 to 9 of the Act are not classified to the Code. For complete classification of this act to the Code, see Tables.
+Codification Text of section, which was previously omitted from the Code, was restored in view of conflicting court decisions as to whether or not section had been repealed or superseded. See eg. United States v. Wishkah Boom Co., 136 F. 42 (9th Cir. 1905), (appeal dismissed [1906] 202 U.S. 613); United States v. Wilson, 235 F.2d 251 (2d Cir. 1956).

@@ -1,13 +1,17 @@
 ---
-title: "Section 829a - Repealed. Pub. L. 97–300, title I, § 184(a)(2) , Oct. 13, 1982 , 96 Stat. 1358"
+title: "Section 829a - Repealed. Pub. L. 97–300, title I, § 184(a)(2), Oct. 13, 1982, 96 Stat. 1358"
 usc_title: 29
 usc_section: "829a"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 829a"
-generated_at: "2026-11-23T21:26:02.221Z"
+generated_at: "2026-12-06T16:16:17.704Z"
 status: "repealed"
 ---
 
-# § 829a. Repealed. Pub. L. 97–300, title I, § 184(a)(2) , Oct. 13, 1982 , 96 Stat. 1358
+# § 829a. Repealed. Pub. L. 97–300, title I, § 184(a)(2), Oct. 13, 1982, 96 Stat. 1358
 
+
+## Notes
+
+Section, Pub. L. 95–524, § 5(b), Oct. 27, 1978, 92 Stat. 2019, related to development of methods to ascertain energy development and conservation employment impact data, and the presentation of best available data to the Secretary of Energy, Secretary of Housing and Urban Development, Director of the Office of Management and Budget, and committees of Congress.

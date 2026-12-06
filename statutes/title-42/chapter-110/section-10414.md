@@ -3,20 +3,20 @@ title: "Section 10414 - Domestic Violence Prevention Enhancement and Leadership 
 usc_title: 42
 usc_section: "10414"
 chapter: 110
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10414"
-generated_at: "2026-11-23T21:26:33.374Z"
+generated_at: "2026-12-06T16:16:45.706Z"
 status: "active"
 ---
 
 # § 10414. Domestic Violence Prevention Enhancement and Leadership Through Alliances (DELTA)
 
-- **(a)** The Secretary shall enter into cooperative agreements with State Domestic Violence Coalitions for the purposes of establishing, operating, and maintaining local community projects to prevent family violence, domestic violence, and dating violence, including violence committed by and against youth, using a coordinated community response model and through prevention and education programs.
-- **(b)** The Secretary shall enter into a cooperative agreement under this section for a period of not more than 5 fiscal years.
-- **(c)** The provision of payments under a cooperative agreement under this section shall be subject to—
+- **(a)** In general The Secretary shall enter into cooperative agreements with State Domestic Violence Coalitions for the purposes of establishing, operating, and maintaining local community projects to prevent family violence, domestic violence, and dating violence, including violence committed by and against youth, using a coordinated community response model and through prevention and education programs.
+- **(b)** Term The Secretary shall enter into a cooperative agreement under this section for a period of not more than 5 fiscal years.
+- **(c)** Conditions on payment The provision of payments under a cooperative agreement under this section shall be subject to—
   - **(1)** annual approval by the Secretary; and
   - **(2)** the availability of appropriations for each fiscal year to make the payments.
-- **(d)** To be eligible to enter into a cooperative agreement under this section, an organization shall—
+- **(d)** Eligibility To be eligible to enter into a cooperative agreement under this section, an organization shall—
   - **(1)** be a State Domestic Violence Coalition; and
   - **(2)** include representatives of pertinent sectors of the local community, which may include—
     - **(A)** health care providers and State or local health departments;
@@ -27,7 +27,7 @@ status: "active"
     - **(F)** human service entities such as State child services divisions;
     - **(G)** business and civic leaders; and
     - **(H)** other pertinent sectors.
-- **(e)** An organization that desires to enter into a cooperative agreement under this section shall submit to the Secretary an application, in such form and in such manner as the Secretary shall require, that—
+- **(e)** Applications An organization that desires to enter into a cooperative agreement under this section shall submit to the Secretary an application, in such form and in such manner as the Secretary shall require, that—
   - **(1)** demonstrates the capacity of the applicant, who may enter into a partnership with a local family violence, domestic violence, or dating violence service provider or community-based organization, to undertake the project involved;
   - **(2)** demonstrates that the project will include a coordinated community response to improve and expand prevention strategies through increased communication and coordination among all affected sectors of the local community;
   - **(3)** includes a complete description of the applicant’s plan for the establishment and implementation of the coordinated community response, including a description of—
@@ -38,14 +38,14 @@ status: "active"
   - **(4)** demonstrates that the applicant has experience in providing, or the capacity to provide, prevention-focused training and technical assistance;
   - **(5)** demonstrates that the applicant has the capacity to carry out collaborative community initiatives to prevent family violence, domestic violence, and dating violence; and
   - **(6)** contains such other information, agreements, and assurances as the Secretary may require.
-- **(f)** The Secretary shall enter into cooperative agreements under this section with organizations in States geographically dispersed throughout the Nation.
-- **(g)**
-  - **(1)** An organization that enters into a cooperative agreement under subsection (a) shall use the funds made available through the agreement to establish, operate, and maintain comprehensive family violence, domestic violence, and dating violence prevention programming.
-  - **(2)** The Secretary may use a portion of the funds provided under this section to—
+- **(f)** Geographical dispersion The Secretary shall enter into cooperative agreements under this section with organizations in States geographically dispersed throughout the Nation.
+- **(g)** Use of funds
+  - **(1)** In general An organization that enters into a cooperative agreement under subsection (a) shall use the funds made available through the agreement to establish, operate, and maintain comprehensive family violence, domestic violence, and dating violence prevention programming.
+  - **(2)** Technical assistance, evaluation and monitoring The Secretary may use a portion of the funds provided under this section to—
     - **(A)** provide technical assistance;
     - **(B)** monitor the performance of organizations carrying out activities under the cooperative agreements; and
     - **(C)** conduct an independent evaluation of the program carried out under this section.
-  - **(3)** In establishing and operating a project under this section, an eligible organization shall—
+  - **(3)** Requirements In establishing and operating a project under this section, an eligible organization shall—
     - **(A)** establish protocols to improve and expand family violence, domestic violence, and dating violence prevention and intervention strategies within affected community sectors described in subsection (d)(2);
     - **(B)** develop comprehensive prevention plans to coordinate prevention efforts with other community sectors;
     - **(C)** provide for periodic evaluation of the project, and analysis to assist in replication of the prevention strategies used in the project in other communities, and submit a report under subsection (h) that contains the evaluation and analysis;
@@ -58,8 +58,15 @@ status: "active"
       - **(vi)** the dissemination of information about the results of programs conducted under this subparagraph;
     - **(E)** utilize evidence-informed prevention program planning; and
     - **(F)** recognize, in applicable cases, the needs of underserved populations, racial and linguistic populations, and individuals with disabilities.
-- **(h)** Each organization entering into a cooperative agreement under this section shall submit a performance report to the Secretary at such time as shall be reasonably required by the Secretary. Such performance report shall describe activities that have been carried out with the funds made available through the agreement, contain an evaluation of the effectiveness of such activities, and provide such additional information as the Secretary may reasonably require. The Secretary shall make the evaluations received under this subsection publicly available on the Department of Health and Human Services website. The reports shall also be submitted to the Committee on Education and Labor of the House of Representatives and the Committee on Health, Education, Labor, and Pensions of the Senate.
+- **(h)** Reports and evaluation Each organization entering into a cooperative agreement under this section shall submit a performance report to the Secretary at such time as shall be reasonably required by the Secretary. Such performance report shall describe activities that have been carried out with the funds made available through the agreement, contain an evaluation of the effectiveness of such activities, and provide such additional information as the Secretary may reasonably require. The Secretary shall make the evaluations received under this subsection publicly available on the Department of Health and Human Services website. The reports shall also be submitted to the Committee on Education and Labor of the House of Representatives and the Committee on Health, Education, Labor, and Pensions of the Senate.
 
 ## Source Credit
 
 *([Pub. L. 98–457, title III, § 314](https://www.govinfo.gov/link/plaw/98/public/457), as added [Pub. L. 111–320, title II, § 201](https://www.govinfo.gov/link/plaw/111/public/320), Dec. 20, 2010, [124 Stat. 3507](https://www.govinfo.gov/link/statute/124/3507).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 10414, Pub. L. 98–457, title III, § 314, as added Pub. L. 102–295, title III, § 320, May 28, 1992, 106 Stat. 209, related to grants for public information campaigns, prior to the general amendment of this chapter by Pub. L. 111–320.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Education and Labor of House of Representatives changed to Committee on Education and the Workforce of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

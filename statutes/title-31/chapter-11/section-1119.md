@@ -1,13 +1,18 @@
 ---
-title: "Section 1119 - Repealed. Pub. L. 118–190, § 6(a) , Dec. 23, 2024 , 138 Stat. 2656 ]"
+title: "Section 1119 - Repealed. Pub. L. 118–190, § 6(a), Dec. 23, 2024, 138 Stat. 2656]"
 usc_title: 31
 usc_section: "1119"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1119"
-generated_at: "2026-11-23T21:26:10.542Z"
+generated_at: "2026-12-06T16:16:25.611Z"
 status: "repealed"
 ---
 
-# [§§ 1118, 1119. Repealed. Pub. L. 118–190, § 6(a) , Dec. 23, 2024 , 138 Stat. 2656 ]
+# [§§ 1118, 1119. Repealed. Pub. L. 118–190, § 6(a), Dec. 23, 2024, 138 Stat. 2656]
 
+
+## Notes
+
+Section 1118, added Pub. L. 103–62, § 6(a), Aug. 3, 1993, 107 Stat. 290, designated agencies as pilot projects in performance measurement for fiscal years 1994, 1995, and 1996.
+Section 1119, added Pub. L. 103–62, § 6(c), Aug. 3, 1993, 107 Stat. 291, designated agencies as pilot projects in performance budgeting for fiscal years 1998 and 1999.

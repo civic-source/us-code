@@ -3,21 +3,28 @@ title: "Section 2610 - Evidentiary requirements"
 usc_title: 19
 usc_section: "2610"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2610"
-generated_at: "2026-11-23T21:25:42.820Z"
+generated_at: "2026-12-06T16:16:01.698Z"
 status: "active"
 ---
 
 # § 2610. Evidentiary requirements
 
-Notwithstanding the provisions of section 1615 of this title , in any forfeiture proceeding brought under this chapter in which the material or article, as the case may be, is claimed by any person, the United States shall establish—
+Notwithstanding the provisions of section 1615 of this title, in any forfeiture proceeding brought under this chapter in which the material or article, as the case may be, is claimed by any person, the United States shall establish—
 
-  - **(1)** in the case of any material subject to the provisions of section 2606 of this title , that the material has been listed by the Secretary in accordance with section 2604 of this title ; and
-  - **(2)** in the case of any article subject to section 2607 of this title , that the article—
-    - **(A)** is documented as appertaining to the inventory of a museum or religious or secular public monument or similar institution in a State Party, and
-    - **(B)** was stolen from such institution after the effective date of this chapter, or after the date of entry into force of the Convention for the State Party concerned, whichever date is later.
+- **(1)** in the case of any material subject to the provisions of section 2606 of this title, that the material has been listed by the Secretary in accordance with section 2604 of this title; and
+- **(2)** in the case of any article subject to section 2607 of this title, that the article—
+  - **(A)** is documented as appertaining to the inventory of a museum or religious or secular public monument or similar institution in a State Party, and
+  - **(B)** was stolen from such institution after the effective date of this chapter, or after the date of entry into force of the Convention for the State Party concerned, whichever date is later.
 
 ## Source Credit
 
 *([Pub. L. 97–446, title III, § 311](https://www.govinfo.gov/link/plaw/97/public/446), Jan. 12, 1983, [96 Stat. 2361](https://www.govinfo.gov/link/statute/96/2361).)*
+
+## Notes
+
+Editorial Notes
+References in Text For the effective date of this chapter, referred to in par. (2)(B), see section 315 of Pub. L. 97–446, set out as an Effective Date note under section 2601 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the 90th day after Jan. 12, 1983, or on any date which the President shall prescribe and publish in the Federal Register, with exceptions, see section 315 of Pub. L. 97–446, set out as a note under section 2601 of this title.

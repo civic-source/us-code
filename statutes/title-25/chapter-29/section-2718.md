@@ -3,17 +3,22 @@ title: "Section 2718 - Authorization of appropriations"
 usc_title: 25
 usc_section: "2718"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2718"
-generated_at: "2026-11-23T21:25:54.676Z"
+generated_at: "2026-12-06T16:16:10.326Z"
 status: "active"
 ---
 
 # § 2718. Authorization of appropriations
 
-- **(a)** Subject to section 2717 of this title , there are authorized to be appropriated, for fiscal year 1998, and for each fiscal year thereafter, an amount equal to the amount of funds derived from the assessments authorized by section 2717(a) of this title .
-- **(b)** Notwithstanding section 2717 of this title , there are authorized to be appropriated to fund the operation of the Commission, $2,000,000 for fiscal year 1998, and $2,000,000 for each fiscal year thereafter. The amounts authorized to be appropriated in the preceding sentence shall be in addition to the amounts authorized to be appropriated under subsection (a).
+- **(a)** Subject to section 2717 of this title, there are authorized to be appropriated, for fiscal year 1998, and for each fiscal year thereafter, an amount equal to the amount of funds derived from the assessments authorized by section 2717(a) of this title.
+- **(b)** Notwithstanding section 2717 of this title, there are authorized to be appropriated to fund the operation of the Commission, $2,000,000 for fiscal year 1998, and $2,000,000 for each fiscal year thereafter. The amounts authorized to be appropriated in the preceding sentence shall be in addition to the amounts authorized to be appropriated under subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 100–497, § 19](https://www.govinfo.gov/link/plaw/100/public/497), Oct. 17, 1988, [102 Stat. 2485](https://www.govinfo.gov/link/statute/102/2485); [Pub. L. 102–238, § 2(b)](https://www.govinfo.gov/link/plaw/102/public/238), Dec. 17, 1991, [105 Stat. 1908](https://www.govinfo.gov/link/statute/105/1908); [Pub. L. 105–83, title I, § 123(b)](https://www.govinfo.gov/link/plaw/105/public/83), Nov. 14, 1997, [111 Stat. 1566](https://www.govinfo.gov/link/statute/111/1566); [Pub. L. 105–119, title VI, § 627](https://www.govinfo.gov/link/plaw/105/public/119), Nov. 26, 1997, [111 Stat. 2522](https://www.govinfo.gov/link/statute/111/2522).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1997—Subsec. (a). Pub. L. 105–119 amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “Subject to the provisions of section 2717 of this title, there are hereby authorized to be appropriated for fiscal year 1998, and for each fiscal year thereafter, an amount equal to the amount of funds derived from the assessments authorized by section 2717(a) of this title for the fiscal year immediately preceding the fiscal year involved, for the operation of the Commission.” Pub. L. 105–83, § 123(b)(1), substituted “for fiscal year 1998, and for each fiscal year thereafter, an amount equal to the amount of funds derived from the assessments authorized by section 2717(a) of this title for the fiscal year immediately preceding the fiscal year involved,” for “such sums as may be necessary”. Subsec. (b). Pub. L. 105–83, § 123(b)(2), added subsec. (b) and struck out former subsec. (b) which read as follows: “Notwithstanding the provisions of section 2717 of this title, there are hereby authorized to be appropriated not to exceed $2,000,000 to fund the operation of the Commission for each of the fiscal years beginning October 1, 1988, and October 1, 1989. Notwithstanding the provisions of section 2717 of this title, there are authorized to be appropriated such sums as may be necessary to fund the operation of the Commission for each of the fiscal years beginning October 1, 1991, and October 1, 1992.” 1991—Subsec. (b). Pub. L. 102–238 inserted at end “Notwithstanding the provisions of section 2717 of this title, there are authorized to be appropriated such sums as may be necessary to fund the operation of the Commission for each of the fiscal years beginning October 1, 1991, and October 1, 1992.”

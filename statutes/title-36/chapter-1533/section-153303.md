@@ -3,9 +3,9 @@ title: "Section 153303 - Powers"
 usc_title: 36
 usc_section: "153303"
 chapter: 1533
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 153303"
-generated_at: "2026-11-23T21:26:13.692Z"
+generated_at: "2026-12-06T16:16:30.047Z"
 status: "active"
 ---
 
@@ -13,16 +13,16 @@ status: "active"
 
 The corporation may—
 
-  - **(1)** adopt and amend a constitution, bylaws, and regulations for the admission, government, suspension, and expulsion of its members;
-  - **(2)** adopt and alter a seal;
-  - **(3)** provide for the election of its officers and define their duties;
-  - **(4)** provide for State societies or chapters with regulations for their conduct, and regulate and provide for the management, safe-keeping, and protection of their property and funds;
-  - **(5)** acquire, own, lease, encumber, and transfer property as necessary or convenient to carry out the purposes of the corporation; and
-  - **(6)** sue and be sued.
+- **(1)** adopt and amend a constitution, bylaws, and regulations for the admission, government, suspension, and expulsion of its members;
+- **(2)** adopt and alter a seal;
+- **(3)** provide for the election of its officers and define their duties;
+- **(4)** provide for State societies or chapters with regulations for their conduct, and regulate and provide for the management, safe-keeping, and protection of their property and funds;
+- **(5)** acquire, own, lease, encumber, and transfer property as necessary or convenient to carry out the purposes of the corporation; and
+- **(6)** sue and be sued.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 153303 | 36:20c. | June 9, 1906, ch. 3065, § 3 , 34 Stat. 228 ; Sept. 8, 1961 , Pub. L. 87–214 , 75 Stat. 489 . |
+| 153303 | 36:20c. | June 9, 1906, ch. 3065, § 3, 34 Stat. 228; Sept. 8, 1961, Pub. L. 87–214, 75 Stat. 489. |
 
 
 Historical and Revision Notes
@@ -42,3 +42,7 @@ Pub. L. 87–214
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1424](https://www.govinfo.gov/link/statute/112/1424).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 153303 36:20c. June 9, 1906, ch. 3065, § 3, 34 Stat. 228; Sept. 8, 1961, Pub. L. 87–214, 75 Stat. 489. In clause (1), the words “make and” and “rules” are omitted as unnecessary. The word “amend” is substituted for “and from time to time to alter and repeal such constitution, by-laws, rules, and regulations, and to adopt others in their places” for consistency in the revised title and to eliminate unnecessary words. The words “Provided always, That such constitution, by-laws, rules, and regulations be not inconsistent with the laws of the United States or any of the States thereof” are omitted as unnecessary. Clause (2) is substituted for “to adopt a common seal, and to alter the same at pleasure” for consistency in the revised title and to eliminate unnecessary words. In clause (4), the word “regulations” is substituted for “rules” for consistency. The word “their” is substituted for “its” for clarity. Clause (5) is substituted for “receive, purchase, hold, sell, and convey real and personal estate, so far only as may be necessary or convenient for its lawful purposes” for consistency in the revised title and to eliminate unnecessary words. In clause (6), the words “complain and defend in any court” are omitted as unnecessary.

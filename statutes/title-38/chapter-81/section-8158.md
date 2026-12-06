@@ -3,16 +3,16 @@ title: "Section 8158 - Deposit in escrow"
 usc_title: 38
 usc_section: "8158"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8158"
-generated_at: "2026-11-23T21:26:16.910Z"
+generated_at: "2026-12-06T16:16:31.836Z"
 status: "active"
 ---
 
 # § 8158. Deposit in escrow
 
-- **(a)** To facilitate the procurement of medical equipment pursuant to section 8157 of this title , the Secretary may enter into escrow agreements with institutions described in section 8153(a) of this title . Any such agreement shall provide that—
-  - **(1)** the institutions shall pay to the Secretary the funds necessary to make a payment under section 8157(b)(4) of this title ;
+- **(a)** To facilitate the procurement of medical equipment pursuant to section 8157 of this title, the Secretary may enter into escrow agreements with institutions described in section 8153(a) of this title. Any such agreement shall provide that—
+  - **(1)** the institutions shall pay to the Secretary the funds necessary to make a payment under section 8157(b)(4) of this title;
   - **(2)** the Secretary, as escrow agent, shall administer those funds in an escrow account; and
   - **(3)** the Secretary shall disburse the escrowed funds to pay for such equipment upon its delivery or in accordance with the contract to procure the equipment and shall disburse all accrued interest or other earnings on the escrowed funds to the institution.
 - **(b)** As escrow agent for funds placed in escrow pursuant to an agreement under subsection (a), the Secretary may—

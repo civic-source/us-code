@@ -3,16 +3,16 @@ title: "Section 7317 - Hazardous research projects: indemnification of contracto
 usc_title: 38
 usc_section: "7317"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7317"
-generated_at: "2026-11-23T21:26:16.853Z"
+generated_at: "2026-12-06T16:16:31.768Z"
 status: "active"
 ---
 
 # § 7317. Hazardous research projects: indemnification of contractors
 
 - **(a)**
-  - **(1)** With the approval of the Secretary, any contract or research authorized by section 7303 of this title , the performance of which involves a risk of an unusually hazardous nature, may provide that the United States will indemnify the contractor as provided in paragraph (2), but only to the extent that the liability, loss, or damage concerned arises out of the direct performance of the contract and to the extent not covered by the financial protection required under subsection (e).
+  - **(1)** With the approval of the Secretary, any contract or research authorized by section 7303 of this title, the performance of which involves a risk of an unusually hazardous nature, may provide that the United States will indemnify the contractor as provided in paragraph (2), but only to the extent that the liability, loss, or damage concerned arises out of the direct performance of the contract and to the extent not covered by the financial protection required under subsection (e).
   - **(2)** Indemnity under paragraph (1) is indemnity against either or both of the following:
     - **(A)** Liability (including reasonable expenses of litigation or settlement) to third persons, except liability under State or Federal workers’ injury compensation laws to employees of the contractor employed at the site of and in connection with the contract for which indemnification is granted, for death, bodily injury, or loss of or damage to property, from a risk that the contract defines as unusually hazardous.
     - **(B)** Loss of or damage to property of the contractor from a risk that the contract defines as unusually hazardous.
@@ -33,3 +33,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(a)(3)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 220](https://www.govinfo.gov/link/statute/105/220); amended [Pub. L. 111–350, § 5(j)(4)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3850](https://www.govinfo.gov/link/statute/124/3850).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Subsec. (f). Pub. L. 111–350 substituted “section 6101(b) to (d) of title 41” for “section 3709 of the Revised Statutes (41 U.S.C. 5)”.

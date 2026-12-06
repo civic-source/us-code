@@ -3,23 +3,28 @@ title: "Section 24a - Activities regarding women’s health"
 usc_title: 42
 usc_section: "24a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 24a"
-generated_at: "2026-11-23T21:26:30.680Z"
+generated_at: "2026-12-06T16:16:42.746Z"
 status: "active"
 ---
 
 # § 299b–24a. Activities regarding women’s health
 
-- **(a)** There is established within the Office of the Director, an Office of Women’s Health and Gender-Based Research (referred to in this section as the “Office”). The Office shall be headed by a director who shall be appointed by the Director of Healthcare and Research Quality.
-- **(b)** The official designated under subsection (a) shall—
+- **(a)** Establishment There is established within the Office of the Director, an Office of Women’s Health and Gender-Based Research (referred to in this section as the “Office”). The Office shall be headed by a director who shall be appointed by the Director of Healthcare and Research Quality.
+- **(b)** Purpose The official designated under subsection (a) shall—
   - **(1)** report to the Director on the current Agency level of activity regarding women’s health, across, where appropriate, age, biological, and sociocultural contexts, in all aspects of Agency work, including the development of evidence reports and clinical practice protocols and the conduct of research into patient outcomes, delivery of health care services, quality of care, and access to health care;
   - **(2)** establish short-range and long-range goals and objectives within the Agency for research important to women’s health and, as relevant and appropriate, coordinate with other appropriate offices on activities within the Agency that relate to health services and medical effectiveness research, for issues of particular concern to women;
   - **(3)** identify projects in women’s health that should be conducted or supported by the Agency;
   - **(4)** consult with health professionals, nongovernmental organizations, consumer organizations, women’s health professionals, and other individuals and groups, as appropriate, on Agency policy with regard to women; and
-  - **(5)** serve as a member of the Department of Health and Human Services Coordinating Committee on Women’s Health (established under section 237a(b)(4) of this title ).
-- **(c)** For the purpose of carrying out this section, there are authorized to be appropriated such sums as may be necessary for each of the fiscal years 2010 through 2014.
+  - **(5)** serve as a member of the Department of Health and Human Services Coordinating Committee on Women’s Health (established under section 237a(b)(4) of this title).
+- **(c)** Authorization of appropriations For the purpose of carrying out this section, there are authorized to be appropriated such sums as may be necessary for each of the fiscal years 2010 through 2014.
 
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IX, § 925, as added [Pub. L. 111–148, title III, § 3509(e)(2)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 534](https://www.govinfo.gov/link/statute/124/534).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 925 of act July 1, 1944, was renumbered section 926 and is classified to section 299b–25 of this title. Another prior section 925 of act July 1, 1944, was renumbered section 945 and is classified to section 299c–4 of this title. Another prior section 925 of act July 1, 1944, was classified to section 299c–4 of this title prior to the general amendment of this subchapter by Pub. L. 106–129.

@@ -3,9 +3,9 @@ title: "Section 893 - Salary of Commissioner; allowances; franking privilege"
 usc_title: 48
 usc_section: "893"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 893"
-generated_at: "2026-11-23T21:26:37.976Z"
+generated_at: "2026-12-06T16:16:48.531Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Resident Commissioner shall receive a salary payable monthly by the United S
 ## Source Credit
 
 *(Mar. 2, 1917, ch. 145, § 36, [39 Stat. 963](https://www.govinfo.gov/link/statute/39/963); Mar. 4, 1925, ch. 549, § 4, [43 Stat. 1301](https://www.govinfo.gov/link/statute/43/1301).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of parts of third and fourth sentences of section 36 of act Mar. 2, 1917. For classification of the remainder of section 36, see Codification note set out under section 891 of this title.

@@ -3,29 +3,29 @@ title: "Section 333 - Training courses on workings of Congress"
 usc_title: 14
 usc_section: "333"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 333"
-generated_at: "2026-11-23T21:25:35.359Z"
+generated_at: "2026-12-06T16:15:53.616Z"
 status: "active"
 ---
 
 # § 333. Training courses on workings of Congress
 
-- **(a)**
-  - **(1)**
-    - **(A)** The Commandant, and such other individuals and organizations as the Commandant considers appropriate, shall develop a training course on the workings of Congress.
-    - **(B)**
-      - **(i)** The training course developed in subparagraph (A) shall be offered at least once each year.
-      - **(ii)** The training developed under subparagraph (A) may be provided more than once a year to facilitate timely receipt by covered recipients.
-  - **(2)**
-    - **(A)** At least once each year, any covered recipients shall receive the training developed under paragraph (1).
-    - **(B)** In this paragraph, the term “covered recipients” means—
+- **(a)** In General.—
+  - **(1)** Training course.—
+    - **(A)** In general.— The Commandant, and such other individuals and organizations as the Commandant considers appropriate, shall develop a training course on the workings of Congress.
+    - **(B)** Timing.—
+      - **(i)** In general.— The training course developed in subparagraph (A) shall be offered at least once each year.
+      - **(ii)** Additional training.— The training developed under subparagraph (A) may be provided more than once a year to facilitate timely receipt by covered recipients.
+  - **(2)** Annual basis.—
+    - **(A)** In general.— At least once each year, any covered recipients shall receive the training developed under paragraph (1).
+    - **(B)** Covered recipients.— In this paragraph, the term “covered recipients” means—
       - **(i)** flag officers serving in the Coast Guard;
       - **(ii)** members of the senior executive service (career reserved) serving in positions in the Coast Guard; and
       - **(iii)** political appointees—
         - **(I)** serving in positions in the Coast Guard; or
         - **(II)** at the Department of Homeland Security with Coast Guard in their portfolio, including any Senior Advisor to the Secretary for the Coast Guard.
-  - **(3)** The training course required by this subsection shall provide an overview and introduction to Congress and the Federal legislative process, including—
+  - **(3)** Course subject matter.— The training course required by this subsection shall provide an overview and introduction to Congress and the Federal legislative process, including—
     - **(A)** the history and structure of Congress and the committee systems of the House of Representatives and the Senate, including the functions and responsibilities of the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate;
     - **(B)** the documents produced by Congress, including bills, resolutions, committee reports, and conference reports, and the purposes and functions of such documents;
     - **(C)** the legislative processes and rules of the House of Representatives and the Senate, including similarities and differences between the 2 processes and 2 sets of rules, including—
@@ -45,9 +45,9 @@ status: "active"
       - **(ii)** ethics;
       - **(iii)** professionalism; and
       - **(iv)** timeliness of response to Congressional oversight requests, including requests from independent oversight entities.
-- **(b)**
-  - **(1)** The Commandant shall develop a training course on the workings of Congress, which shall be administered in person for to 2 2 So in original. any required participant.
-  - **(2)** In this subsection, the term “required participant” means—
+- **(b)** Training for Congressional Affairs Personnel.—
+  - **(1)** In general.— The Commandant shall develop a training course on the workings of Congress, which shall be administered in person for to 2 2 So in original. any required participant.
+  - **(2)** Required participant.— In this subsection, the term “required participant” means—
     - **(A)** any member of the Coast Guard Office of Congressional and Governmental Affairs selected for a position as—
       - **(i)** a fellow;
       - **(ii)** a liaison;
@@ -59,8 +59,8 @@ status: "active"
       - **(i)** the Office of Coordination, Programs, and Accountability or successor office; or
       - **(ii)** the Force Design 2028 office; and
       - **(iii)** Coast Guard Office of General Law personnel, including such personnel detailed to the Coast Guard.
-  - **(3)**
-    - **(A)** The training course required under this subsection shall provide an overview and introduction to Congress and the Federal legislative process, including—
+  - **(3)** Course subject matter.—
+    - **(A)** In general.— The training course required under this subsection shall provide an overview and introduction to Congress and the Federal legislative process, including—
       - **(i)** the items described in subparagraphs (C) through (K) of subsection (a)(2); 3 3 So in original. Probably should be “subparagraphs (C) through (J) of subsection (a)(3);”.
       - **(ii)** the roles of Coast Guard fellows, liaisons, counsels, governmental affairs officers, the Coast Guard Office of Program Review, the Coast Guard Headquarters program offices, and any other entity the Commandant considers relevant;
       - **(iii)** the roles and responsibilities of Coast Guard public affairs and external communications personnel with respect to Members of Congress and the staff of such Members necessary to enhance communication between Coast Guard units, sectors, and districts and Member offices and committees of jurisdiction so as to ensure visibility of Coast Guard activities; and
@@ -69,58 +69,25 @@ status: "active"
         - **(II)** ethics;
         - **(III)** professionalism; and
         - **(IV)** timeliness of response to Congressional oversight requests, including requests from independent oversight entities.
-  - **(4)**
-    - **(A)** At the written request of a receiving congressional office, the training course required under this section shall include a multi-day detail within the Coast Guard Office of Coordination, Programs, 4 4 So in original. Probably should be followed by “and”. Accountability to ensure adequate exposure to Coast Guard policy, oversight, and requests from Congress.
-    - **(B)** A detail under this paragraph is not required to be consecutive with the balance of the training.
-  - **(5)** A member of the Coast Guard selected for a position described in subsection (a) shall complete the training required by this section before the date on which such member reports for duty for such position.
-- **(c)**
-  - **(1)** The Commandant shall ensure that not less than 60 percent of the lecturers, panelists, and other individuals providing education and instruction as part of the training courses required under this section are experts on Congress and the Federal legislative process who are not employed by the executive branch of the Federal Government.
-  - **(2)** In satisfying the requirement under paragraph (1), the Commandant shall seek, and may accept, educational and instructional services of lecturers, panelists, and other individuals and organizations provided to the Coast Guard on a pro bono basis.
-
-In General.—
-
-Training course.—
-
-In general
-
-Timing.—
-
-In general
-
-Additional training
-
-Annual basis.—
-
-In general
-
-Covered recipients
-
-Course subject matter
-
-Training for Congressional Affairs Personnel.—
-
-In general
-
-Required participant
-
-Course subject matter.—
-
-In general
-
-Detail within coast guard office of budget and programs.—
-
-In general
-
-Nonconsecutive detail permitted
-
-Completion of required training
-
-Lecturers and Panelists.—
-
-Outside experts
-
-Authority to accept pro bono services
+  - **(4)** Detail within coast guard office of budget and programs.—
+    - **(A)** In general.— At the written request of a receiving congressional office, the training course required under this section shall include a multi-day detail within the Coast Guard Office of Coordination, Programs,4 4 So in original. Probably should be followed by “and”. Accountability to ensure adequate exposure to Coast Guard policy, oversight, and requests from Congress.
+    - **(B)** Nonconsecutive detail permitted.— A detail under this paragraph is not required to be consecutive with the balance of the training.
+  - **(5)** Completion of required training.— A member of the Coast Guard selected for a position described in subsection (a) shall complete the training required by this section before the date on which such member reports for duty for such position.
+- **(c)** Lecturers and Panelists.—
+  - **(1)** Outside experts.— The Commandant shall ensure that not less than 60 percent of the lecturers, panelists, and other individuals providing education and instruction as part of the training courses required under this section are experts on Congress and the Federal legislative process who are not employed by the executive branch of the Federal Government.
+  - **(2)** Authority to accept pro bono services.— In satisfying the requirement under paragraph (1), the Commandant shall seek, and may accept, educational and instructional services of lecturers, panelists, and other individuals and organizations provided to the Coast Guard on a pro bono basis.
 
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. G, title LXXII, § 7201(e)(7)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1681](https://www.govinfo.gov/link/statute/139/1681).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “to”.
+2 So in original.
+3 So in original. Probably should be “subparagraphs (C) through (J) of subsection (a)(3);”.
+4 So in original. Probably should be followed by “and”.
+Editorial Notes
+Prior Provisions A prior section 333, added Pub. L. 114–120, title II, § 214(b)(1), Feb. 8, 2016, 130 Stat. 43, § 60; amended Pub. L. 114–328, div. C, title XXXV, § 3503(a), Dec. 23, 2016, 130 Stat. 2775; Pub. L. 115–232, div. C, title XXXV, § 3532, Aug. 13, 2018, 132 Stat. 2321; renumbered § 315, Pub. L. 115–282, title I, § 104(b), Dec. 4, 2018, 132 Stat. 4196; Pub. L. 117–263, div. K, title CXII, § 11251(a), Dec. 23, 2022, 136 Stat. 4052; renumbered § 333, Pub. L. 119–60, div. G, title LXXII, § 7201(b), Dec. 18, 2025, 139 Stat. 1675, which related to training for congressional affairs personnel, was repealed, just after its renumbering, by Pub. L. 119–60, div. G, title LXXII, § 7201(e)(7), Dec. 18, 2025, 139 Stat. 1681. Another prior section 333 was renumbered section 2165 of this title.
+Statutory Notes and Related Subsidiaries
+Effect of Law Pub. L. 119–60, div. G, title LXXII, § 7201(g), Dec. 18, 2025, 139 Stat. 1685, provided that: “The training required by subsection (a) of section 333 of title 14, United States Code (as amended by this Act), shall replace the training that was required by the Commandant [of the Coast Guard] on the day before the date of enactment of this Act [Dec. 18, 2025].”

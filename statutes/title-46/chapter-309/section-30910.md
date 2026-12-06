@@ -3,9 +3,9 @@ title: "Section 30910 - Exoneration and limitation"
 usc_title: 46
 usc_section: "30910"
 chapter: 309
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30910"
-generated_at: "2026-11-23T21:26:37.165Z"
+generated_at: "2026-12-06T16:16:49.467Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The United States is entitled to the exemptions from and limitations of liabilit
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30910 | 46 App.:746. | Mar. 9, 1920, ch. 95, § 6 , 41 Stat. 527 . |
+| 30910 | 46 App.:746. | Mar. 9, 1920, ch. 95, § 6, 41 Stat. 527. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Mar. 9, 1920, ch. 95, § 6
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1519](https://www.govinfo.gov/link/statute/120/1519).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30910 46 App.:746. Mar. 9, 1920, ch. 95, § 6, 41 Stat. 527.

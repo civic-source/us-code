@@ -3,9 +3,9 @@ title: "Section 154 - Investigations by registrar; revocation of certificate of 
 usc_title: 15
 usc_section: "154"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 154"
-generated_at: "2026-11-23T21:25:39.607Z"
+generated_at: "2026-12-06T16:15:58.155Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The registrar may, in order to ascertain if the affairs of a China Trade Act cor
 ## Source Credit
 
 *(Sept. 19, 1922, ch. 346, § 14, [42 Stat. 853](https://www.govinfo.gov/link/statute/42/853).)*
+
+## Notes
+
+Editorial Notes
+References in Text United States Court for China, referred to in text, has been abolished. See Codification note set out under section 142 of this title.

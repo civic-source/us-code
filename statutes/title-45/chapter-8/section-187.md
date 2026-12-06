@@ -3,9 +3,9 @@ title: "Section 187 - Separability"
 usc_title: 45
 usc_section: "187"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 187"
-generated_at: "2026-11-23T21:26:19.188Z"
+generated_at: "2026-12-06T16:16:35.330Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1334 - Naval Intelligence Office: additional copies of publicati
 usc_title: 44
 usc_section: "1334"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1334"
-generated_at: "2026-11-23T21:26:18.392Z"
+generated_at: "2026-12-06T16:16:34.300Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In addition to one thousand copies previously authorized, the Secretary of the N
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1271](https://www.govinfo.gov/link/statute/82/1271).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 278 (Mar. 21, 1900, No. 14, 31 Stat. 713).

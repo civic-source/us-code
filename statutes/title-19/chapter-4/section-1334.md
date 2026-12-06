@@ -3,9 +3,9 @@ title: "Section 1334 - Cooperation with other agencies"
 usc_title: 19
 usc_section: "1334"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1334"
-generated_at: "2026-11-23T21:25:42.696Z"
+generated_at: "2026-12-06T16:16:01.470Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The commission shall in appropriate matters act in conjunction and cooperation w
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title III, § 334, [46 Stat. 700](https://www.govinfo.gov/link/statute/46/700).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Sept. 8, 1916, ch. 463, § 707, 39 Stat. 797. That section was superseded by section 334 of act June 17, 1930, comprising this section.
+Executive Documents
+Transfer of Functions Executive and administrative functions of Federal Trade Commission transferred, with certain reservations, to Chairman of such Commission by Reorg. Plan No. 8 of 1950, § 1, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1264, set out in the Appendix to Title 5, Government Organization and Employees.

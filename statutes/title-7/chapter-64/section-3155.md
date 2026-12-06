@@ -3,32 +3,40 @@ title: "Section 3155 - Agricultural and food policy research centers"
 usc_title: 7
 usc_section: "3155"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3155"
-generated_at: "2026-11-23T21:25:28.316Z"
+generated_at: "2026-12-06T16:15:46.380Z"
 status: "active"
 ---
 
 # § 3155. Agricultural and food policy research centers
 
-- **(a)** Consistent with this section, the Secretary shall, acting through the Office of the Chief Economist, make competitive grants to, or enter into cooperative agreements with, policy research centers described in subsection (b) to conduct research and education programs that are objective, operationally independent, and external to the Federal Government and that concern the effect of public policies and trade agreements on—
+- **(a)** In general Consistent with this section, the Secretary shall, acting through the Office of the Chief Economist, make competitive grants to, or enter into cooperative agreements with, policy research centers described in subsection (b) to conduct research and education programs that are objective, operationally independent, and external to the Federal Government and that concern the effect of public policies and trade agreements on—
   - **(1)** the farm and agricultural sectors (including commodities, livestock, dairy, and specialty crops);
   - **(2)** the environment;
   - **(3)** rural families, households, and economies; and
   - **(4)** consumers, food, and nutrition.
-- **(b)** An entity eligible to apply for funding under subsection (a) is a State agricultural experiment station, college or university, or other public research institution or organization that has a history of providing—
+- **(b)** Eligible recipients An entity eligible to apply for funding under subsection (a) is a State agricultural experiment station, college or university, or other public research institution or organization that has a history of providing—
   - **(1)** unbiased, nonpartisan economic analysis to Congress on the areas specified in paragraphs (1) through (4) of subsection (a); or
   - **(2)** objective, scientific information to Federal agencies and the public to support and enhance efficient, accurate implementation of Federal drought preparedness and drought response programs, including interagency thresholds used to determine eligibility for mitigation or emergency assistance.
-- **(c)** In making awards under this section, the Secretary shall give a preference to policy research centers that have—
+- **(c)** Preference In making awards under this section, the Secretary shall give a preference to policy research centers that have—
   - **(1)** extensive databases, models, and demonstrated experience in providing Congress with agricultural market projections, rural development analysis, agricultural policy analysis, and baseline projections at the farm, multiregional, national, and international levels; or
   - **(2)** information, analysis, and research relating to drought mitigation.
-- **(d)** Under this section, funding may be provided for disciplinary and interdisciplinary research and education concerning policy research activities consistent with this section, including activities that—
+- **(d)** Activities Under this section, funding may be provided for disciplinary and interdisciplinary research and education concerning policy research activities consistent with this section, including activities that—
   - **(1)** quantify the implications of public policies and regulations;
   - **(2)** develop theoretical and applied research methods;
   - **(3)** collect, analyze, and disseminate data for policymakers, analysts, and individuals; and
   - **(4)** develop programs to train analysts.
-- **(e)** There are authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2014 through 2023.
+- **(e)** Authorization of appropriations There are authorized to be appropriated to carry out this section $10,000,000 for each of fiscal years 2014 through 2023.
 
 ## Source Credit
 
 *([Pub. L. 95–113, title XIV, § 1419A](https://www.govinfo.gov/link/plaw/95/public/113), as added [Pub. L. 104–127, title VIII, § 807](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1162](https://www.govinfo.gov/link/statute/110/1162); amended [Pub. L. 105–185, title II, § 224](https://www.govinfo.gov/link/plaw/105/public/185), title III, § 301(a)(3), June 23, 1998, [112 Stat. 540](https://www.govinfo.gov/link/statute/112/540), 562; [Pub. L. 107–171, title VII](https://www.govinfo.gov/link/plaw/107/public/171), §§ 7103, 7216, May 13, 2002, [116 Stat. 432](https://www.govinfo.gov/link/statute/116/432), 449; [Pub. L. 110–234, title VII, § 7111](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1219](https://www.govinfo.gov/link/statute/122/1219); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VII, § 7111, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 1980; [Pub. L. 113–79, title VII, § 7106](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 869](https://www.govinfo.gov/link/statute/128/869); [Pub. L. 115–334, title VII, § 7108](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4783](https://www.govinfo.gov/link/statute/132/4783).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2018—Subsec. (e). Pub. L. 115–334 substituted “2023” for “2018”. 2014—Pub. L. 113–79, § 7106(1), substituted “Agricultural and food policy” for “Policy” in section catchline. Subsec. (a). Pub. L. 113–79, § 7106(2), substituted “Secretary shall, acting through the Office of the Chief Economist, make competitive grants to, or enter into cooperative agreements with,” for “Secretary may make grants, competitive grants, and special research grants to, and enter into cooperative agreements and other contracting instruments with,” in introductory provisions. Subsec. (b). Pub. L. 113–79, § 7106(3), added subsec. (b) and struck out former subsec. (b). Prior to amendment, text read as follows: “State agricultural experiment stations, colleges and universities, other research institutions and organizations (including the Food Agricultural Policy Research Institute, the Agricultural and Food Policy Center, the Rural Policy Research Institute, and the National Drought Mitigation Center), private organizations, corporations, and individuals shall be eligible to apply for funding under subsection (a) of this section.” Subsec. (c). Pub. L. 113–79, § 7106(5), added subsec. (c). Former subsec. (c) redesignated (d). Subsec. (d). Pub. L. 113–79, § 7106(4), redesignated subsec. (c) as (d). Former subsec. (d) redesignated (e). Subsec. (d)(2). Pub. L. 113–79, § 7106(6), inserted “applied” after “theoretical and”. Subsec. (e). Pub. L. 113–79, § 7106(7), added subsec. (e) and struck out former subsec. (e). Prior to amendment, text read as follows: “There are authorized to be appropriated such sums as are necessary to carry out this section for each of fiscal years 1996 through 2012.” Pub. L. 113–79, § 7106(4), redesignated subsec. (d) as (e). 2008—Subsec. (a)(1). Pub. L. 110–246, § 7111(1), inserted “(including commodities, livestock, dairy, and specialty crops)” after “agricultural sectors”. Subsec. (b). Pub. L. 110–246, § 7111(2), inserted “(including the Food Agricultural Policy Research Institute, the Agricultural and Food Policy Center, the Rural Policy Research Institute, and the National Drought Mitigation Center)” after “research institutions and organizations”. Subsec. (d). Pub. L. 110–246, § 7111(3), substituted “2012” for “2007”. 2002—Subsec. (c)(3). Pub. L. 107–171, § 7216, substituted “collect, analyze, and disseminate data” for “collect and analyze data”. Subsec. (d). Pub. L. 107–171, § 7103, substituted “2007” for “2002”. 1998—Subsec. (a). Pub. L. 105–185, § 224, inserted “and trade agreements” after “public policies” in introductory provisions. Subsec. (d). Pub. L. 105–185, § 301(a)(3), substituted “each of fiscal years 1996 through 2002” for “fiscal years 1996 and 1997”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.

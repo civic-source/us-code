@@ -3,16 +3,16 @@ title: "Section 822 - Assessment of global catastrophic risk"
 usc_title: 6
 usc_section: "822"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 822"
-generated_at: "2026-11-23T21:25:25.851Z"
+generated_at: "2026-12-06T16:15:43.287Z"
 status: "active"
 ---
 
 # § 822. Assessment of global catastrophic risk
 
-- **(a)** The Secretary and the Administrator shall coordinate an assessment of global catastrophic risk.
-- **(b)** When coordinating the assessment under subsection (a), the Secretary and the Administrator shall coordinate with senior designees of—
+- **(a)** In general The Secretary and the Administrator shall coordinate an assessment of global catastrophic risk.
+- **(b)** Coordination When coordinating the assessment under subsection (a), the Secretary and the Administrator shall coordinate with senior designees of—
   - **(1)** the Assistant to the President for National Security Affairs;
   - **(2)** the Director of the Office of Science and Technology Policy;
   - **(3)** the Secretary of State and the Under Secretary of State for Arms Control and International Security;

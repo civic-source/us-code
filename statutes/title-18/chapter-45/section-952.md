@@ -3,9 +3,9 @@ title: "Section 952 - Diplomatic codes and correspondence"
 usc_title: 18
 usc_section: "952"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 952"
-generated_at: "2026-11-23T21:25:44.019Z"
+generated_at: "2026-12-06T16:16:04.748Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, by virtue of his employment by the United States, obtains from another 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 743](https://www.govinfo.gov/link/statute/62/743); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 135 of title 22, U.S.C., 1940 ed., Foreign Relations and Intercourse (June 10, 1933, ch. 57, 48 Stat. 122). Minor changes of phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.

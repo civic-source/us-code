@@ -3,9 +3,9 @@ title: "Section 8468 - Board of Visitors"
 usc_title: 10
 usc_section: "8468"
 chapter: 853
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8468"
-generated_at: "2026-11-23T21:25:32.923Z"
+generated_at: "2026-12-06T16:15:51.691Z"
 status: "active"
 ---
 
@@ -36,12 +36,12 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6968(a), (b) | 34 U.S.C. 1083 . | June 29, 1948, ch. 714, § 1 , 62 Stat. 1094 . |
-|  | 34 U.S.C. 1084 . | June 29, 1948, ch. 714, § 2 , 62 Stat. 1094 . |
-| 6968(c) | 34 U.S.C. 1085 . | June 29, 1948, ch. 714, § 3 , 62 Stat. 1094 . |
-| 6968(d) | 34 U.S.C. 1086 . | June 29, 1948, ch. 714, § 4 , 62 Stat. 1094 ; June 30, 1954, ch. 432, § 732 , 68 Stat. 356 . |
-| 6968(e), (f), (g) | 34 U.S.C. 1087 . | June 29, 1948, ch. 714, § 5 , 62 Stat. 1094 . |
-| 6968(h) | 34 U.S.C. 1088 . | June 29, 1948, ch. 714, § 6 , 62 Stat. 1094 . |
+| 6968(a), (b) | 34 U.S.C. 1083. | June 29, 1948, ch. 714, § 1, 62 Stat. 1094. |
+|  | 34 U.S.C. 1084. | June 29, 1948, ch. 714, § 2, 62 Stat. 1094. |
+| 6968(c) | 34 U.S.C. 1085. | June 29, 1948, ch. 714, § 3, 62 Stat. 1094. |
+| 6968(d) | 34 U.S.C. 1086. | June 29, 1948, ch. 714, § 4, 62 Stat. 1094; June 30, 1954, ch. 432, § 732, 68 Stat. 356. |
+| 6968(e), (f), (g) | 34 U.S.C. 1087. | June 29, 1948, ch. 714, § 5, 62 Stat. 1094. |
+| 6968(h) | 34 U.S.C. 1088. | June 29, 1948, ch. 714, § 6, 62 Stat. 1094. |
 
 
 Historical and Revision Notes
@@ -97,3 +97,11 @@ June 29, 1948, ch. 714, § 6
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 434, § 6968; [Pub. L. 96–579, § 13(b)](https://www.govinfo.gov/link/plaw/96/public/579), Dec. 23, 1980, [94 Stat. 3369](https://www.govinfo.gov/link/statute/94/3369); [Pub. L. 104–106, div. A, title X, § 1061(e)(2)](https://www.govinfo.gov/link/plaw/104/public/106), title XV, § 1502(a)(12), Feb. 10, 1996, [110 Stat. 443](https://www.govinfo.gov/link/statute/110/443), 503; [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); renumbered § 8468, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836); [Pub. L. 117–81, div. A, title V](https://www.govinfo.gov/link/plaw/117/public/81), §§ 554(b), 555(b), Dec. 27, 2021, [135 Stat. 1738](https://www.govinfo.gov/link/statute/135/1738), 1739; [Pub. L. 118–159, div. A, title V, § 558(b)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1898](https://www.govinfo.gov/link/statute/138/1898); [Pub. L. 119–60, div. A, title V, § 557(b)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 879](https://www.govinfo.gov/link/statute/139/879).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6968(a), (b) 34 U.S.C. 1083. June 29, 1948, ch. 714, § 1, 62 Stat. 1094. 34 U.S.C. 1084. June 29, 1948, ch. 714, § 2, 62 Stat. 1094. 6968(c) 34 U.S.C. 1085. June 29, 1948, ch. 714, § 3, 62 Stat. 1094. 6968(d) 34 U.S.C. 1086. June 29, 1948, ch. 714, § 4, 62 Stat. 1094; June 30, 1954, ch. 432, § 732, 68 Stat. 356. 6968(e), (f), (g) 34 U.S.C. 1087. June 29, 1948, ch. 714, § 5, 62 Stat. 1094. 6968(h) 34 U.S.C. 1088. June 29, 1948, ch. 714, § 6, 62 Stat. 1094. In subsection (a) the words “A Board of Visitors to the Naval Academy is constituted annually” are substituted for the words “There shall be appointed * * * every year a Board of Visitors”, since appointments, in the strict sense, are not involved. In subsection (b) the language establishing staggered terms is eliminated as executed, and the existence of such terms is recognized by the use of the words “two persons shall be designated by him each year to succeed the members whose terms expire that year”. No effect is given to the language “the nine Presidential appointees”. The hearings indicate that one of the bills considered provided for nine such “appointees”, and it appears that the number nine was inadvertently retained. The provision specifically authorizes only six Presidential designees.
+Editorial Notes
+Amendments 2025—Subsec. (a)(8). Pub. L. 119–60 substituted “two other members” for “one other member”. 2024—Subsec. (a). Pub. L. 118–159, § 558(b)(1), added subsec. (a) and struck out former subsec. (a) which related to membership of Board of Visitors. Subsec. (f). Pub. L. 118–159, § 558(b)(2), inserted “and the Committees on Armed Services of the Senate and House of Representatives” after “the President” in two places. 2021—Subsec. (b). Pub. L. 117–81, § 554(b), substituted “is appointed by the President” for “is appointed”. Subsec. (i). Pub. L. 117–81, § 555(b), added subsec. (i). 2018—Pub. L. 115–232 renumbered section 6968 of this title as this section. 1999—Subsec. (a)(3). Pub. L. 106–65 substituted “Committee on Armed Services” for “Committee on National Security”. 1996—Subsec. (a)(3). Pub. L. 104–106, § 1502(a)(12), substituted “National Security” for “Armed Services”. Subsec. (h). Pub. L. 104–106, § 1061(e)(2), struck out “is entitled to not more than $5 a day and” after “each adviser”. 1980—Subsec. (b). Pub. L. 96–579 required member whose term of office had expired to continue service until appointment of a successor.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

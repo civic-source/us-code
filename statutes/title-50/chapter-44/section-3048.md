@@ -3,18 +3,18 @@ title: "Section 3048 - Detail of intelligence community personnel—Intelligence
 usc_title: 50
 usc_section: "3048"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3048"
-generated_at: "2026-11-23T21:26:39.002Z"
+generated_at: "2026-12-06T16:16:50.904Z"
 status: "active"
 ---
 
 # § 3048. Detail of intelligence community personnel—Intelligence Community Assignment Program
 
-- **(a)**
+- **(a)** Detail
   - **(1)** Notwithstanding any other provision of law, the head of a department with an element in the intelligence community or the head of an intelligence community agency or element may detail any employee within that department, agency, or element to serve in any position in the Intelligence Community Assignment Program on a reimbursable or a nonreimbursable basis.
   - **(2)** Nonreimbursable details may be for such periods as are agreed to between the heads of the parent and host agencies, up to a maximum of three years, except that such details may be extended for a period not to exceed one year when the heads of the parent and host agencies determine that such extension is in the public interest.
-- **(b)**
+- **(b)** Benefits, allowances, travel, incentives
   - **(1)** An employee detailed under subsection (a) may be authorized any benefit, allowance, travel, or incentive otherwise provided to enhance staffing by the organization from which the employee is detailed.
   - **(2)** The head of an agency of an employee detailed under subsection (a) may pay a lodging allowance for the employee subject to the following conditions:
     - **(A)** The allowance shall be the lesser of the cost of the lodging or a maximum amount payable for the lodging as established jointly by the Director of National Intelligence and—
@@ -29,3 +29,13 @@ status: "active"
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title I, § 113, as added [Pub. L. 105–107, title III, § 303(a)](https://www.govinfo.gov/link/plaw/105/public/107), Nov. 20, 1997, [111 Stat. 2251](https://www.govinfo.gov/link/statute/111/2251); amended [Pub. L. 107–108, title III, § 304](https://www.govinfo.gov/link/plaw/107/public/108), Dec. 28, 2001, [115 Stat. 1398](https://www.govinfo.gov/link/statute/115/1398); [Pub. L. 107–306, title VIII, § 841(a)](https://www.govinfo.gov/link/plaw/107/public/306), Nov. 27, 2002, [116 Stat. 2431](https://www.govinfo.gov/link/statute/116/2431); [Pub. L. 108–458, title I, § 1071(a)(1)(M)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3689](https://www.govinfo.gov/link/statute/118/3689).)*
+
+## Notes
+
+Editorial Notes
+References in Text GS–15 of the General Schedule, referred to in subsec. (b)(2)(F), is set out under section 5332 of Title 5, Government Organization and Employees.
+Codification Section was formerly classified to section 404h of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2004—Subsec. (b)(2)(A). Pub. L. 108–458 substituted “Director of National Intelligence” for “Director of Central Intelligence” in introductory provisions. 2002—Subsec. (c). Pub. L. 107–306 struck out heading and text of subsec. (c). Text read as follows: “Not later than March 1, 1999, and annually thereafter, the Director of Central Intelligence shall submit to the Permanent Select Committee on Intelligence of the House of Representatives and the Select Committee on Intelligence of the Senate a report describing the detail of intelligence community personnel pursuant to subsection (a) during the 12-month period ending on the date of the report. The report shall set forth the number of personnel detailed, the identity of parent and host agencies or elements, and an analysis of the benefits of the details.” 2001—Subsec. (b). Pub. L. 107–108 designated existing provisions as par. (1) and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2004 Amendment For Determination by President that amendment by Pub. L. 108–458 take effect on Apr. 21, 2005, see Memorandum of President of the United States, Apr. 21, 2005, 70 F.R. 23925, set out as a note under section 3001 of this title. Amendment by Pub. L. 108–458 effective not later than six months after Dec. 17, 2004, except as otherwise expressly provided, see section 1097(a) of Pub. L. 108–458, set out in an Effective Date of 2004 Amendment; Transition Provisions note under section 3001 of this title.
+Effective Date Pub. L. 105–107, title III, § 303(d), Nov. 20, 1997, 111 Stat. 2252, provided that: “The amendment made by subsection (a) [enacting this section] shall apply to an employee on detail on or after January 1, 1997.”

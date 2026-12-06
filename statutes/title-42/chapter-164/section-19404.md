@@ -3,15 +3,15 @@ title: "Section 19404 - Applicability"
 usc_title: 42
 usc_section: "19404"
 chapter: 164
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19404"
-generated_at: "2026-11-23T21:26:33.887Z"
+generated_at: "2026-12-06T16:16:46.116Z"
 status: "active"
 ---
 
 # § 19404. Applicability
 
-This chapter shall apply with respect to a claim that is filed under Federal, State, or Tribal law on or after December 7, 2022 .
+This chapter shall apply with respect to a claim that is filed under Federal, State, or Tribal law on or after December 7, 2022.
 
 
 ## Source Credit

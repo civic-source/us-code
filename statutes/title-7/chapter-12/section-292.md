@@ -3,9 +3,9 @@ title: "Section 292 - Monopolizing or restraining trade and unduly enhancing pri
 usc_title: 7
 usc_section: "292"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 292"
-generated_at: "2026-11-23T21:25:27.941Z"
+generated_at: "2026-12-06T16:15:45.933Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If the Secretary of Agriculture shall have reason to believe that any such assoc
 ## Source Credit
 
 *(Feb. 18, 1922, ch. 57, § 2, [42 Stat. 388](https://www.govinfo.gov/link/statute/42/388).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Restriction on Use of Funds Respecting Study, Investigation, or Prosecution of any Agricultural Cooperative or Study or Investigation of any Agricul­tural Marketing Orders For provisions restricting the use of funds authorized to be appropriated to carry out section 41 et seq. of Title 15, Commerce and Trade, for fiscal year 1980, 1981, or 1982, for the purpose of conducting any study, investigation, or prosecution of any provisions of this chapter, see section 20 of Pub. L. 96–252, set out as a note under section 57c of Title 15.

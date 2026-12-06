@@ -3,11 +3,17 @@ title: "Section 5665 - Transferred"
 usc_title: 42
 usc_section: "5665"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5665"
-generated_at: "2026-11-23T21:26:32.818Z"
+generated_at: "2026-12-06T16:16:45.219Z"
 status: "transferred"
 ---
 
 # § 5665. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 5665 was editorially reclassified as section 11171 of Title 34, Crime Control and Law Enforcement.
+Prior Provisions A prior section 5665a, Pub. L. 93–415, title II, § 262, as added Pub. L. 100–690, title VII, § 7263(a)(2)(F), Nov. 18, 1988, 102 Stat. 4445; amended Pub. L. 102–586, § 2(h), Nov. 4, 1992, 106 Stat. 5001, related to considerations for approval of applications, prior to repeal by Pub. L. 107–273, div. C, title II, § 12210(1), Nov. 2, 2002, 116 Stat. 1880.

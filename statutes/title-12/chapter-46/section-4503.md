@@ -3,9 +3,9 @@ title: "Section 4503 - Protection of taxpayers against liability"
 usc_title: 12
 usc_section: "4503"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4503"
-generated_at: "2026-11-23T21:25:37.179Z"
+generated_at: "2026-12-06T16:15:56.129Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This chapter may not be construed as obligating the Federal Government, either d
 ## Source Credit
 
 *([Pub. L. 102–550, title XIII, § 1304](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3944](https://www.govinfo.gov/link/statute/106/3944).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “This title and the amendments made by this title”, meaning title XIII of Pub. L. 102–550, Oct. 28, 1992, 106 Stat. 3941, which is classified principally to this chapter. For complete classification of title XIII to the Code, see Short Title note set out under section 4501 of this title and Tables.

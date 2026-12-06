@@ -3,9 +3,9 @@ title: "Section 1307 - Exceptions relating to certain advertisements and other i
 usc_title: 18
 usc_section: "1307"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1307"
-generated_at: "2026-11-23T21:25:44.055Z"
+generated_at: "2026-12-06T16:16:04.780Z"
 status: "active"
 ---
 
@@ -27,3 +27,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 93–583, § 1](https://www.govinfo.gov/link/plaw/93/public/583), Jan. 2, 1975, [88 Stat. 1916](https://www.govinfo.gov/link/statute/88/1916); amended [Pub. L. 94–525, § 1](https://www.govinfo.gov/link/plaw/94/public/525), Oct. 17, 1976, [90 Stat. 2478](https://www.govinfo.gov/link/statute/90/2478); [Pub. L. 96–90, § 1](https://www.govinfo.gov/link/plaw/96/public/90), Oct. 23, 1979, [93 Stat. 698](https://www.govinfo.gov/link/statute/93/698); [Pub. L. 100–625](https://www.govinfo.gov/link/plaw/100/public/625), §§ 2(a), (b), 3(a)(1), (3), Nov. 7, 1988, [102 Stat. 3205](https://www.govinfo.gov/link/statute/102/3205), 3206.)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 501 of the Internal Revenue Code of 1986, referred to in subsec. (d), is classified to section 501 of Title 26, Internal Revenue Code.
+Amendments 1988—Pub. L. 100–625, § 3(a)(1), substituted “Exceptions relating to certain advertisements and other information and to State-conducted lotteries” for “State-conducted lotteries” in section catchline. Subsec. (a). Pub. L. 100–625, § 2(a), amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “The provisions of sections 1301, 1302, 1303, and 1304 shall not apply to an advertisement, list of prizes, or information concerning a lottery conducted by a State acting under the authority of State law— “(1) contained in a newspaper published in that State or in an adjacent State which conducts such a lottery, or “(2) broadcast by a radio or television station licensed to a location in that State or an adjacent State which conducts such a lottery.” Subsec. (d). Pub. L. 100–625, §§ 2(b), 3(a)(3), inserted “subsection (b) of” after “purposes of” and inserted at end “For purposes of this section, the term a ‘not-for-profit organization’ means any organization that would qualify as tax exempt under section 501 of the Internal Revenue Code of 1986.” 1979—Subsec. (b). Pub. L. 96–90, § 1(a), incorporated existing provision in text designated cl. (1), included mailing of equipment, and added cl. (2). Subsec. (c). Pub. L. 96–90, § 1(b), designated existing text as cl. (1) and added cl. (2). 1976—Subsec. (a)(1). Pub. L. 94–525 inserted “or in an adjacent State which conducts such a lottery” after “State”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–625 effective 18 months after Nov. 7, 1988, see section 5 of Pub. L. 100–625, set out as a note under section 1304 of this title.
+Severability Pub. L. 100–625, § 4, Nov. 7, 1988, 102 Stat. 3206, provided that: “If any provision of this Act or the amendments made by this Act [amending sections 1304 and 1307 of this title and section 3005 of Title 39, Postal Service, and enacting provisions set out as notes under sections 1301 and 1304 of this title], or the application of such provision to any person or circumstance, is held invalid, the remainder of this Act and the amendments made by this Act, and the application of such provision to other persons not similarly situated or to other circumstances, shall not be affected by such invalidation.”

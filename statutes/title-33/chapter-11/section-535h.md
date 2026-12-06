@@ -1,13 +1,17 @@
 ---
-title: "Section 535h - Repealed. Pub. L. 114–120, title III, § 306(b)(6)(C) , Feb. 8, 2016 , 130 Stat. 56"
+title: "Section 535h - Repealed. Pub. L. 114–120, title III, § 306(b)(6)(C), Feb. 8, 2016, 130 Stat. 56"
 usc_title: 33
 usc_section: "535h"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 535h"
-generated_at: "2026-11-23T21:26:11.313Z"
+generated_at: "2026-12-06T16:16:27.314Z"
 status: "repealed"
 ---
 
-# § 535h. Repealed. Pub. L. 114–120, title III, § 306(b)(6)(C) , Feb. 8, 2016 , 130 Stat. 56
+# § 535h. Repealed. Pub. L. 114–120, title III, § 306(b)(6)(C), Feb. 8, 2016, 130 Stat. 56
 
+
+## Notes
+
+Section, Pub. L. 92–434, § 11, Sept. 26, 1972, 86 Stat. 733, related to report of Secretary of Transportation’s approvals granted during fiscal year pursuant to section 535c of this title.

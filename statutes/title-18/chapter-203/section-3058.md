@@ -3,9 +3,9 @@ title: "Section 3058 - Interned belligerent nationals"
 usc_title: 18
 usc_section: "3058"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3058"
-generated_at: "2026-11-23T21:25:44.176Z"
+generated_at: "2026-12-06T16:16:04.908Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, belonging to the armed land or naval forces of a belligerent nation or 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 818](https://www.govinfo.gov/link/statute/62/818); [Pub. L. 101–647, title XXXV, § 3571](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4928](https://www.govinfo.gov/link/statute/104/4928).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 37 (June 15, 1917, ch. 30, title V, § 7, 40 Stat. 223). Said section 37 was incorporated in this section and section 756 of this title. Minor verbal changes were made.
+Editorial Notes
+Amendments 1990—Pub. L. 101–647 substituted “belligerent” for “beligerent” before “nation”.

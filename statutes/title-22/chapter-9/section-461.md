@@ -3,9 +3,9 @@ title: "Section 461 - Enforcement by courts; employment of land or naval forces"
 usc_title: 22
 usc_section: "461"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 461"
-generated_at: "2026-11-23T21:25:58.387Z"
+generated_at: "2026-12-06T16:16:13.755Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The district courts shall take cognizance of all complaints, by whomsoever insti
 ## Source Credit
 
 *(Mar. 4, 1909, ch. 321, § 14, [35 Stat. 1090](https://www.govinfo.gov/link/statute/35/1090).)*
+
+## Notes
+
+Editorial Notes
+Codification This subchapter and sections 958 to 962 of title 18, referred to in text, was in the original “this chapter”, meaning chapter 2 of the act of Mar. 4, 1909, which had been classified to sections 461 to 464 of this title and sections 21 to 25, and 30 of former Title 18, Criminal Code and Criminal Procedure. “This subchapter” substituted in text for “sections 461 to 464 of this title”. “Sections 958 to 962 of title 18” substituted in text for “sections 21 to 25, and 30 of title 18” on authority of act June 25, 1948, ch. 645, 62 Stat. 683, section 1 of which enacted Title 18, Crimes and Criminal Procedure. Section was formerly classified to section 26 of title 18 prior to the general revision and enactment of Title 18 by act June 25, 1948, ch. 645, § 1, 62 Stat. 683.
+Prior Provisions Section was derived from R.S. § 5287 (act Apr. 20, 1818, ch. 88, § 8, 3 Stat. 449) which was amended by act Feb. 18, 1875, ch. 80, 18 Stat. 320, and was repealed by section 341 of the act of Mar. 4, 1909.

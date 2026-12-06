@@ -3,9 +3,9 @@ title: "Section 19101 - Establishment"
 usc_title: 42
 usc_section: "19101"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19101"
-generated_at: "2026-11-23T21:26:33.868Z"
+generated_at: "2026-12-06T16:16:46.101Z"
 status: "active"
 ---
 

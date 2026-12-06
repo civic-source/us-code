@@ -3,9 +3,9 @@ title: "Section 568 - Use of reclamation fund for expenses of and disposal of pr
 usc_title: 43
 usc_section: "568"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 568"
-generated_at: "2026-11-23T21:26:19.791Z"
+generated_at: "2026-12-06T16:16:34.923Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Reclamation funds shall be available for the payment of all expenses incurred in
 ## Source Credit
 
 *(June 27, 1906, ch. 3559, § 4, [34 Stat. 520](https://www.govinfo.gov/link/statute/34/520).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on part of the proviso of section 4 of act June 27, 1906. The remainder of section 4 is classified to section 561 and former section 594 of this title.

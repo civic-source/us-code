@@ -3,9 +3,9 @@ title: "Section 583c - Agreements between Secretaries of Agriculture and the Int
 usc_title: 16
 usc_section: "583c"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 583c"
-generated_at: "2026-11-23T21:25:51.682Z"
+generated_at: "2026-12-06T16:16:07.247Z"
 status: "active"
 ---
 

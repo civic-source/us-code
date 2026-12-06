@@ -3,9 +3,9 @@ title: "Section 4109 - Detailed reports of receipts and expenditures by Secretar
 usc_title: 2
 usc_section: "4109"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4109"
-generated_at: "2026-11-23T21:25:21.295Z"
+generated_at: "2026-12-06T16:15:39.646Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Senate and the Chief Administrative Officer of the House of
 ## Source Credit
 
 *(R.S. § 70; [Pub. L. 104–186, title II, § 204(60)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1738](https://www.govinfo.gov/link/statute/110/1738).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 113 of this title prior to editorial reclassification and renumbering as this section. R.S. § 70 derived from act July 15, 1870, ch. 302, § 1, 16 Stat. 365.
+Amendments 1996—Pub. L. 104–186 substituted “Chief Administrative Officer” for “Clerk”.

@@ -3,26 +3,18 @@ title: "Section 3459 - Limitation on required flowdown of contract clauses to su
 usc_title: 10
 usc_section: "3459"
 chapter: 247
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3459"
-generated_at: "2026-11-23T21:25:32.730Z"
+generated_at: "2026-12-06T16:15:51.327Z"
 status: "active"
 ---
 
 # § 3459. Limitation on required flowdown of contract clauses to subcontractors providing commercial products or commercial services
 
-- **(a)** The Secretary of Defense may not require that a clause be included in a subcontract for the acquisition of commercial products or commercial services other than a clause that is on the lists required by section 3452 of this title or unless otherwise applicable pursuant to subsection (e) of such section.
-- **(b)** The Secretary of Defense may not require the application of any contract clauses to other supply agreements unless otherwise applicable pursuant to subsection (e) of section 3452 of this title .
-- **(c)** In this section, the terms “other supply agreement” and “subcontract” have the meanings given such terms, respectively, in section 3452(c)(2) of this title .
-- **(d)** Subsection (a) shall apply only with respect to subcontracts entered into after the earliest date on which the lists required by section 3452 of this title are published in the Defense Federal Acquisition Regulation Supplement.
-
-In General
-
-Applicability to Other Supply Agreements
-
-Definitions
-
-Applicability
+- **(a)** In General.— The Secretary of Defense may not require that a clause be included in a subcontract for the acquisition of commercial products or commercial services other than a clause that is on the lists required by section 3452 of this title or unless otherwise applicable pursuant to subsection (e) of such section.
+- **(b)** Applicability to Other Supply Agreements.— The Secretary of Defense may not require the application of any contract clauses to other supply agreements unless otherwise applicable pursuant to subsection (e) of section 3452 of this title.
+- **(c)** Definitions.— In this section, the terms “other supply agreement” and “subcontract” have the meanings given such terms, respectively, in section 3452(c)(2) of this title.
+- **(d)** Applicability.— Subsection (a) shall apply only with respect to subcontracts entered into after the earliest date on which the lists required by section 3452 of this title are published in the Defense Federal Acquisition Regulation Supplement.
 
 ## Source Credit
 

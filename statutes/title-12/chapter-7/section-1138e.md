@@ -1,13 +1,17 @@
 ---
-title: "Section 1138e - Repealed. Pub. L. 92–181, title V, § 5 .26(a), Dec. 10, 1971 , 85 Stat. 624"
+title: "Section 1138e - Repealed. Pub. L. 92–181, title V, § 5.26(a), Dec. 10, 1971, 85 Stat. 624"
 usc_title: 12
 usc_section: "1138e"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1138e"
-generated_at: "2026-11-23T21:25:36.817Z"
+generated_at: "2026-12-06T16:15:55.661Z"
 status: "repealed"
 ---
 
-# § 1138e. Repealed. Pub. L. 92–181, title V, § 5 .26(a), Dec. 10, 1971 , 85 Stat. 624
+# § 1138e. Repealed. Pub. L. 92–181, title V, § 5.26(a), Dec. 10, 1971, 85 Stat. 624
 
+
+## Notes
+
+Section, acts June 16, 1933, ch. 98, title VI, § 65, 48 Stat. 269; Aug. 11, 1955, ch. 785, title I, § 110(a), 69 Stat. 662; July 26, 1956, ch. 741, title I, § 105(p), 70 Stat. 666, provided for receivership and voluntary liquidation for production credit associations and banks for cooperatives. See section 2183 of this title.

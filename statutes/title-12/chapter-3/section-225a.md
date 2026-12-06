@@ -3,9 +3,9 @@ title: "Section 225a - Maintenance of long run growth of monetary and credit agg
 usc_title: 12
 usc_section: "225a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 225a"
-generated_at: "2026-11-23T21:25:36.777Z"
+generated_at: "2026-12-06T16:15:55.598Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Board of Governors of the Federal Reserve System and the Federal Open Market
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 2A, as added [Pub. L. 95–188, title II, § 202](https://www.govinfo.gov/link/plaw/95/public/188), Nov. 16, 1977, [91 Stat. 1387](https://www.govinfo.gov/link/statute/91/1387); amended [Pub. L. 95–523, title I, § 108(a)](https://www.govinfo.gov/link/plaw/95/public/523), Oct. 27, 1978, [92 Stat. 1897](https://www.govinfo.gov/link/statute/92/1897); [Pub. L. 100–418, title III, § 3005(c)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1375](https://www.govinfo.gov/link/statute/102/1375); [Pub. L. 106–569, title X, § 1003(a)](https://www.govinfo.gov/link/plaw/106/public/569), Dec. 27, 2000, [114 Stat. 3028](https://www.govinfo.gov/link/statute/114/3028).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 202 of Pub. L. 95–188 amended section 302 of this title.
+Amendments 2000—Pub. L. 106–569 struck out provisions after first sentence relating to annual reports to Congress, transmittal of reports to Congressional Committees, consultations with Committees, report of Committee, changing conditions affecting achievement of objectives and plans, and explanation for deviations from objectives and plans. 1988—Pub. L. 100–418 inserted “, including an analysis of the impact of the exchange rate of the dollar on those trends” after “the Nation” in cl. (1). 1978—Pub. L. 95–523 substituted provisions relating to independent written reports of the Board of Governors to the Congress for provisions relating to the consultations of the Board of Governors with Congress at semi-annual hearings, substituted “the objectives and plans with respect to the ranges” for “such ranges”, inserted “of the monetary and credit aggregates disclosed in the reports submitted under this section” after “growth or diminution”, and inserted proviso respecting the inclusion of an explanation of reasons for revisions or deviations in subsequent consultations and reports.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Pub. L. 95–523, title I, § 108(b), Oct. 27, 1978, 92 Stat. 1898, provided that: “The amendment made by subsection (a) [amending this section] takes effect on January 1, 1979.”

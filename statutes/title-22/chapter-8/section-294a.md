@@ -3,9 +3,9 @@ title: "Section 294a - Contracts requiring payment in foreign currency"
 usc_title: 22
 usc_section: "294a"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 294a"
-generated_at: "2026-11-23T21:25:58.381Z"
+generated_at: "2026-12-06T16:16:13.750Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever a contract is made for the construction, alteration, or repair of a For
 ## Source Credit
 
 *(May 14, 1940, ch. 189, title I, [54 Stat. 186](https://www.govinfo.gov/link/statute/54/186).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as a part of the Foreign Service Buildings Act, 1926, which comprises this chapter.
+Prior Provisions Prior similar provisions were contained in act June 29, 1939, ch. 248, title I, 53 Stat. 890.

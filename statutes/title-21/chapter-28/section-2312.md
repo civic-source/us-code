@@ -3,9 +3,9 @@ title: "Section 2312 - Imposition of sanctions"
 usc_title: 21
 usc_section: "2312"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2312"
-generated_at: "2026-11-23T21:25:56.305Z"
+generated_at: "2026-12-06T16:16:11.437Z"
 status: "active"
 ---
 
@@ -13,13 +13,20 @@ status: "active"
 
 The President shall impose five or more of the sanctions described in section 2313 of this title with respect to each foreign person that is an entity, and four or more of such sanctions with respect to each foreign person that is an individual, that—
 
-  - **(1)** is identified as a foreign opioid trafficker in a report submitted under section 2311(a) of this title ;
-  - **(2)** the President determines is owned, controlled, directed by, knowingly supplying or sourcing precursors for, or knowingly acting for or on behalf of, such a foreign opioid trafficker;
-  - **(3)** the President determines has knowingly engaged in, on or after December 18, 2025 , a pattern of significant activity that has materially contributed to opioid trafficking; or
-  - **(4)** the President determines—
-    - **(A)** has knowingly engaged in a pattern of providing significant financial, material, or technological support for, including through the provision of goods or services in support of, any activity or transaction described in paragraph (3); or
-    - **(B)** is owned, controlled, or directed by any foreign person described in subparagraph (A) or in paragraph (3), or has knowingly acted or purported to act for or on behalf of, directly or indirectly, such a foreign person.
+- **(1)** is identified as a foreign opioid trafficker in a report submitted under section 2311(a) of this title;
+- **(2)** the President determines is owned, controlled, directed by, knowingly supplying or sourcing precursors for, or knowingly acting for or on behalf of, such a foreign opioid trafficker;
+- **(3)** the President determines has knowingly engaged in, on or after December 18, 2025, a pattern of significant activity that has materially contributed to opioid trafficking; or
+- **(4)** the President determines—
+  - **(A)** has knowingly engaged in a pattern of providing significant financial, material, or technological support for, including through the provision of goods or services in support of, any activity or transaction described in paragraph (3); or
+  - **(B)** is owned, controlled, or directed by any foreign person described in subparagraph (A) or in paragraph (3), or has knowingly acted or purported to act for or on behalf of, directly or indirectly, such a foreign person.
 
 ## Source Credit
 
 *([Pub. L. 116–92, div. F, title LXXII, § 7212](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2265](https://www.govinfo.gov/link/statute/133/2265); [Pub. L. 119–60, div. H, title LXXXIII, § 8316](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1858](https://www.govinfo.gov/link/statute/139/1858).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Pars. (3), (4). Pub. L. 119–60 added pars. (3) and (4).
+Executive Documents
+Delegation of Functions Functions and authorities of President under this section delegated to Secretary of the Treasury, in consultation with the Secretary of State, by section 1(d)(v) of Memorandum of President of the United States, Mar. 31, 2020, 85 F.R. 22343, set out as a note under section 2311 of this title.

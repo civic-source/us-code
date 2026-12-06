@@ -3,9 +3,9 @@ title: "Section 2472 - Prohibition on management of depot employees by end stren
 usc_title: 10
 usc_section: "2472"
 chapter: 146
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2472"
-generated_at: "2026-11-23T21:25:32.616Z"
+generated_at: "2026-12-06T16:15:51.126Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The civilian employees of the Department of Defense, including the civilian empl
 ## Source Credit
 
 *(Added and amended [Pub. L. 104–106, div. A, title III, § 312(a)](https://www.govinfo.gov/link/plaw/104/public/106), (b), Feb. 10, 1996, [110 Stat. 250](https://www.govinfo.gov/link/statute/110/250); [Pub. L. 105–85, div. A, title III, § 360](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1700](https://www.govinfo.gov/link/statute/111/1700); [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); [Pub. L. 108–375, div. A, title III, § 322(a)](https://www.govinfo.gov/link/plaw/108/public/375), (b)(1), Oct. 28, 2004, [118 Stat. 1846](https://www.govinfo.gov/link/statute/118/1846).)*
+
+## Notes
+
+Editorial Notes
+Codification The text of section 2466(b) of this title, which was transferred to this section and redesignated subsec. (a) by Pub. L. 104–106, § 312(b), was based on Pub. L. 102–190, div. A, title III, § 314(a)(1), Dec. 5, 1991, 105 Stat. 1336; Pub. L. 103–337, div. A, title III, § 332(b), Oct. 5, 1994, 108 Stat. 2715.
+Amendments 2004—Pub. L. 108–375 substituted “Prohibition on management of depot employees by end strength” for “Management of depot employees” in section catchline, struck out subsec. (a) designation and heading before “The civilian”, and struck out heading and text of subsec. (b). Text read as follows: “Not later than December 1 of each fiscal year, the Secretary of Defense shall submit to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives a report on the number of employees employed and expected to be employed by the Department of Defense during that fiscal year to perform depot-level maintenance and repair of materiel. The report shall indicate whether that number is sufficient to perform the depot-level maintenance and repair functions for which funds are expected to be provided for that fiscal year for performance by Department of Defense employees.” 1999—Subsec. (b). Pub. L. 106–65 substituted “and the Committee on Armed Services” for “and the Committee on National Security”. 1997—Subsec. (a). Pub. L. 105–85 inserted first sentence and struck out former first sentence which read as follows: “The civilian employees of the Department of Defense involved in the depot-level maintenance and repair of materiel may not be managed on the basis of any end-strength constraint or limitation on the number of such employees who may be employed on the last day of a fiscal year.” 1996—Subsec. (a). Pub. L. 104–106, § 312(b), renumbered section 2466(b) of this title as subsec. (a) of this section.
+Statutory Notes and Related Subsidiaries
+Submission of Initial Report Pub. L. 104–106, div. A, title III, § 312(c), Feb. 10, 1996, 110 Stat. 250, required the report under subsec. (b) of this section for fiscal year 1996 to be submitted not later than Mar. 15, 1996.

@@ -3,9 +3,9 @@ title: "Section 185 - Protection of Indians desiring civilized life"
 usc_title: 25
 usc_section: "185"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 185"
-generated_at: "2026-11-23T21:25:54.548Z"
+generated_at: "2026-12-06T16:16:09.999Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever any Indian, being a member of any band or tribe with whom the Governmen
 ## Source Credit
 
 *(R.S. § 2119.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2119 derived from act June 14, 1862, ch. 101, § 1, 12 Stat. 427.
+Statutory Notes and Related Subsidiaries
+Indian Agents The services of Indian agents have been dispensed with. See note set out under section 64 of this title.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

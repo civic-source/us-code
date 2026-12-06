@@ -3,9 +3,9 @@ title: "Section 520 - Regulations as to mineral resources"
 usc_title: 16
 usc_section: "520"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 520"
-generated_at: "2026-11-23T21:25:51.653Z"
+generated_at: "2026-12-06T16:16:07.197Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ The Secretary of Agriculture is authorized, under general regulations to be pres
 
 ## Source Credit
 
-*(Mar. 4, 1917, ch. 179, [39 Stat. 1150](https://www.govinfo.gov/link/statute/39/1150); 1946 Reorg. Plan No. 3, § 402, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1099](https://www.govinfo.gov/link/statute/60/1099); [Pub. L. 86–509, § 1](https://www.govinfo.gov/link/plaw/86/public/509) (l), June 11, 1960, [74 Stat. 205](https://www.govinfo.gov/link/statute/74/205).)*
+*(Mar. 4, 1917, ch. 179, [39 Stat. 1150](https://www.govinfo.gov/link/statute/39/1150); 1946 Reorg. Plan No. 3, § 402, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1099](https://www.govinfo.gov/link/statute/60/1099); [Pub. L. 86–509, § 1](https://www.govinfo.gov/link/plaw/86/public/509)(l), June 11, 1960, [74 Stat. 205](https://www.govinfo.gov/link/statute/74/205).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Act of March first, nineteen hundred and eleven, referred to in text, is act Mar. 1, 1911, ch. 186, 36 Stat. 961, popularly known as the Weeks Law, which enacted former sections 513 and 514 and sections 515 to 519, 521, 552, and 563 of this title and amended sections 480 and 500 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 552 of this title and Tables.
+Executive Documents
+Transfer of Functions Functions of Secretary of Agriculture with respect to uses of mineral deposits under this section transferred to Secretary of the Interior by section 402 of Reorg. Plan No. 3 of 1946, set out in the Appendix to Title 5, Government Organization and Employees, which provided that mineral development on such lands shall be authorized by Secretary of the Interior only when he is advised by Secretary of Agriculture that such development will not interfere with purposes for which land was acquired and only in accordance with such conditions as may be specified by Secretary of Agriculture in order to protect such purposes. For provisions concerning crediting and distribution of revenues and access to title records, see text of Reorg. Plan No. 3 of 1946. Functions of Secretary of the Interior under section 402 of Reorg. Plan No. 3 of 1946, with respect to use and disposal from lands under jurisdiction of Secretary of Agriculture of those mineral materials which Secretary of Agriculture is authorized to dispose of from other lands under his jurisdiction under sections 601 to 604 and 611 to 615 of Title 30, Mineral Lands and Mining, transferred to Secretary of Agriculture, see Pub. L. 86–509, June 11, 1960, 74 Stat. 205, set out as a note under section 2201 of Title 7, Agriculture.

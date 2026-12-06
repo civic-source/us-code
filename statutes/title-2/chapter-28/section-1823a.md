@@ -3,21 +3,26 @@ title: "Section 1823a - Acquisition of real property for Library of Congress"
 usc_title: 2
 usc_section: "1823a"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1823a"
-generated_at: "2026-11-23T21:25:21.245Z"
+generated_at: "2026-12-06T16:15:39.604Z"
 status: "active"
 ---
 
 # § 1823a. Acquisition of real property for Library of Congress
 
-- **(a)** Subject to the availability of funds, the Architect of the Capitol may acquire real property by lease for the use of the Library of Congress in any State or the District of Columbia if—
+- **(a)** Permitting leasing of space Subject to the availability of funds, the Architect of the Capitol may acquire real property by lease for the use of the Library of Congress in any State or the District of Columbia if—
   - **(1)** the Architect of the Capitol and the Librarian of Congress submit a joint request for the Architect to lease the property to the Joint Committee on the Library and to the Committees on Appropriations of the House of Representatives and Senate; and
   - **(2)** the Joint Committee on the Library and the Committees on Appropriations of the House of Representatives and Senate each approve the request.
-- **(b)** Subject to the approval of the Joint Committee on the Library and the Committees on Appropriations of the House of Representatives and the Senate, the Architect of the Capitol and the Librarian of Congress may transfer between themselves appropriations or other available funds to pay the costs incurred in acquiring real property pursuant to the authority of this section and the costs of necessary expenses incurred in connection with the acquisition of the property.
-- **(c)** No obligation entered into pursuant to the authority of this section shall be in advance of, or in excess of, available appropriations.
-- **(d)** This section shall apply with respect to fiscal year 2009 and each succeeding fiscal year.
+- **(b)** Transfer of funds Subject to the approval of the Joint Committee on the Library and the Committees on Appropriations of the House of Representatives and the Senate, the Architect of the Capitol and the Librarian of Congress may transfer between themselves appropriations or other available funds to pay the costs incurred in acquiring real property pursuant to the authority of this section and the costs of necessary expenses incurred in connection with the acquisition of the property.
+- **(c)** Limit on obligations No obligation entered into pursuant to the authority of this section shall be in advance of, or in excess of, available appropriations.
+- **(d)** Effective date This section shall apply with respect to fiscal year 2009 and each succeeding fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 111–8, div. G, title I, § 1102](https://www.govinfo.gov/link/plaw/111/public/8), Mar. 11, 2009, [123 Stat. 823](https://www.govinfo.gov/link/statute/123/823).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from the Legislative Branch Appropriations Act, 2009, which is div. G of the Omnibus Appropriations Act, 2009.

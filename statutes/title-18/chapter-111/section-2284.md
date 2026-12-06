@@ -3,20 +3,16 @@ title: "Section 2284 - Transportation of terrorists"
 usc_title: 18
 usc_section: "2284"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2284"
-generated_at: "2026-11-23T21:25:44.134Z"
+generated_at: "2026-12-06T16:16:04.859Z"
 status: "active"
 ---
 
 # § 2284. Transportation of terrorists
 
-- **(a)** Whoever knowingly and intentionally transports any terrorist aboard any vessel within the United States and on waters subject to the jurisdiction of the United States or any vessel outside the United States and on the high seas or having United States nationality, knowing that the transported person is a terrorist, shall be fined under this title or imprisoned for any term of years or for life, or both.
-- **(b)** In this section, the term “terrorist” means any person who intends to commit, or is avoiding apprehension after having committed, an offense listed under section 2332b(g)(5)(B).
-
-In General
-
-Defined Term
+- **(a)** In General.— Whoever knowingly and intentionally transports any terrorist aboard any vessel within the United States and on waters subject to the jurisdiction of the United States or any vessel outside the United States and on the high seas or having United States nationality, knowing that the transported person is a terrorist, shall be fined under this title or imprisoned for any term of years or for life, or both.
+- **(b)** Defined Term.— In this section, the term “terrorist” means any person who intends to commit, or is avoiding apprehension after having committed, an offense listed under section 2332b(g)(5)(B).
 
 ## Source Credit
 

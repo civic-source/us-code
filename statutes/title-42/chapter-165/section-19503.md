@@ -3,25 +3,25 @@ title: "Section 19503 - Unlocking Housing Supply Through Streamlined and Moderni
 usc_title: 42
 usc_section: "19503"
 chapter: 165
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19503"
-generated_at: "2026-11-23T21:26:33.888Z"
+generated_at: "2026-12-06T16:16:46.117Z"
 status: "active"
 ---
 
 # § 19503. Unlocking Housing Supply Through Streamlined and Modernized Reviews Act
 
-- **(a)** In this section:
-  - **(1)** The term “infill project” means a project that—
+- **(a)** Definitions In this section:
+  - **(1)** Infill project The term “infill project” means a project that—
     - **(A)** occurs within the geographic limits of a municipality;
     - **(B)** is adequately served by existing utilities and public services as required under applicable law;
     - **(C)** is located on a site of previously disturbed land of not more than 5 acres and substantially surrounded by residential or commercial development;
     - **(D)** will repurpose a vacant or underutilized parcel of land, or a dilapidated or abandoned structure; and
     - **(E)** will serve a residential or commercial purpose.
-  - **(2)** The term “Secretary” means the Secretary of Housing and Urban Development.
-- **(b)**
-  - **(1)** The Secretary shall, in accordance with section 553 of title 5 and section 4333 of this title , expand and reclassify housing-related activities under the necessary administrative regulations as follows:
-    - **(A)** The following housing-related activities shall be subject to regulations equivalent or substantially similar to the regulations entitled “exempt activities” as set forth in section 58.34 of title 24, Code of Federal Regulations, as in effect on January 1, 2025 :
+  - **(2)** Secretary The term “Secretary” means the Secretary of Housing and Urban Development.
+- **(b)** NEPA streamlining for HUD housing-related activities
+  - **(1)** In general The Secretary shall, in accordance with section 553 of title 5 and section 4333 of this title, expand and reclassify housing-related activities under the necessary administrative regulations as follows:
+    - **(A)** The following housing-related activities shall be subject to regulations equivalent or substantially similar to the regulations entitled “exempt activities” as set forth in section 58.34 of title 24, Code of Federal Regulations, as in effect on January 1, 2025:
       - **(i)** Tenant-based rental assistance.
       - **(ii)** Supportive services, including health care, housing services, permanent housing placement, day care, nutritional services, short-term payments for rent, mortgage, or utility costs, and assistance in gaining access to Federal Government and State and local government benefits and services.
       - **(iii)** Operating costs, including maintenance, security, operation, utilities, furnishings, equipment, supplies, staff training, and recruitment and other incidental costs.
@@ -30,12 +30,12 @@ status: "active"
       - **(vi)** Affordable housing predevelopment costs related to obtaining site options, project financing, administrative costs and fees for loan commitment, zoning approvals, and other related activities that do not have a physical impact.
       - **(vii)** Approval of supplemental assistance, including insurance or guarantee, to a project previously approved by the Secretary.
       - **(viii)** Emergency home-owner or renter assistance for the repair or replacement of HVAC, hot water heaters, and other necessary existing utilities required under applicable law.
-    - **(B)** The following housing-related activities shall be subject to regulations equivalent or substantially similar to the regulations entitled, (i) “categorical exclusions not subject to section 58.5” and (ii) “categorical exclusions not subject to the Federal laws and authorities cited in section 50.4” in section 58.35(b) and section 50.19, respectively of title 24, Code of Federal Regulations, as in effect on January 1, 2025 , if such activities do not materially alter environmental conditions and do not materially exceed the original scope of the project:
+    - **(B)** The following housing-related activities shall be subject to regulations equivalent or substantially similar to the regulations entitled, (i) “categorical exclusions not subject to section 58.5” and (ii) “categorical exclusions not subject to the Federal laws and authorities cited in section 50.4” in section 58.35(b) and section 50.19, respectively of title 24, Code of Federal Regulations, as in effect on January 1, 2025, if such activities do not materially alter environmental conditions and do not materially exceed the original scope of the project:
       - **(i)** Acquisition, repair, improvement, reconstruction, or rehabilitation of public facilities and improvements (other than buildings) if the facilities and improvements are in place and will be retained in the same use without change in size or capacity of more than 20 percent, including replacement of water or sewer lines, reconstruction of curbs and sidewalks, and repaving of streets.
       - **(ii)** Rehabilitation of 1-to-4 unit residential buildings, and existing housing-related infrastructure, such as repairs or rehabilitation of existing wells, septics, or utility lines that connect to that housing.
       - **(iii)** New construction, development, demolition, acquisition, or disposition of up to 4 scattered site existing dwelling units where there is a maximum of 4 units on any 1 site.
       - **(iv)** Acquisitions (including leasing) of, disposition of, or equity loans on an existing structure, or acquisition (including leasing) of vacant land if the structure or land acquired, financed, or disposed of will be retained for the same use.
-    - **(C)** The following housing-related activities shall be subject to regulations equivalent or substantially similar to the regulations entitled, (i) “categorical exclusions subject to section 58.5” and (ii) “categorical exclusions subject to the Federal laws and authorities cited in section 50.4” in section 58.35(a) and section 50.20, respectively, of title 24, Code of Federal Regulations, as in effect on January 1, 2025 , if such activities do not materially alter environmental conditions and do not materially exceed the original scope of the project:
+    - **(C)** The following housing-related activities shall be subject to regulations equivalent or substantially similar to the regulations entitled, (i) “categorical exclusions subject to section 58.5” and (ii) “categorical exclusions subject to the Federal laws and authorities cited in section 50.4” in section 58.35(a) and section 50.20, respectively, of title 24, Code of Federal Regulations, as in effect on January 1, 2025, if such activities do not materially alter environmental conditions and do not materially exceed the original scope of the project:
       - **(i)** Acquisitions of open space or residential property, where such property will be retained for the same use or will be converted to open space to help residents relocate out of an area designated as a high-risk area by the Secretary.
       - **(ii)** Conversion of existing office buildings into residential development, subject to—
         - **(I)** a maximum number of units to be determined by the Secretary; and
@@ -47,10 +47,10 @@ status: "active"
       - **(vii)** The voluntary acquisition of properties—
         - **(I)** located in—
         - **(II)** that have been impacted by a predictable environmental threat to the safety and well-being of program beneficiaries caused or exacerbated by a federally declared disaster.
-- **(c)** For purposes of implementing the streamlining of environmental review for housing-related activities under subsection (b), the agency actions carried out under that subsection—
+- **(c)** Implementation For purposes of implementing the streamlining of environmental review for housing-related activities under subsection (b), the agency actions carried out under that subsection—
   - **(1)** shall only apply with respect to funds appropriated after the effective date of those actions; and
   - **(2)** shall not apply with respect to a grantee that combines funds appropriated before and after the effective date of those actions to carry out a project.
-- **(d)** The Secretary shall submit to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives an annual report during the 5-year period beginning on the date that is 2 years after July 11, 2026 , that provides a summary of findings of reductions in review times and administrative cost reduction, with a particular focus on the affordable housing sector, as a result of the actions set forth in this section, and any recommendations of the Secretary for future congressional action with respect to revising categorical exclusions or exemptions under title 24, Code of Federal Regulations.
+- **(d)** Report The Secretary shall submit to the Committee on Banking, Housing, and Urban Affairs of the Senate and the Committee on Financial Services of the House of Representatives an annual report during the 5-year period beginning on the date that is 2 years after July 11, 2026, that provides a summary of findings of reductions in review times and administrative cost reduction, with a particular focus on the affordable housing sector, as a result of the actions set forth in this section, and any recommendations of the Secretary for future congressional action with respect to revising categorical exclusions or exemptions under title 24, Code of Federal Regulations.
 
 (aa) a floodway;
 

@@ -3,17 +3,17 @@ title: "Section 8512 - Weather research and forecasting innovation"
 usc_title: 15
 usc_section: "8512"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8512"
-generated_at: "2026-11-23T21:25:40.083Z"
+generated_at: "2026-12-06T16:15:58.730Z"
 status: "active"
 ---
 
 # § 8512. Weather research and forecasting innovation
 
-- **(a)** The Assistant Administrator for the Office of Oceanic and Atmospheric Research shall conduct a program to develop improved understanding of and forecast capabilities for atmospheric events and their impacts, placing priority on developing more accurate, timely, and effective warnings and forecasts of high impact weather events that endanger life and property.
-- **(b)** The program described in subsection (a) shall focus on the following activities:
-  - **(1)** Improving the fundamental understanding of weather consistent with section 8511 of this title , including the boundary layer and other processes affecting high impact weather events.
+- **(a)** Program The Assistant Administrator for the Office of Oceanic and Atmospheric Research shall conduct a program to develop improved understanding of and forecast capabilities for atmospheric events and their impacts, placing priority on developing more accurate, timely, and effective warnings and forecasts of high impact weather events that endanger life and property.
+- **(b)** Program elements The program described in subsection (a) shall focus on the following activities:
+  - **(1)** Improving the fundamental understanding of weather consistent with section 8511 of this title, including the boundary layer and other processes affecting high impact weather events.
   - **(2)** Improving the understanding of how the public receives, interprets, and responds to warnings and forecasts of high impact weather events that endanger life and property.
   - **(3)** Research and development, and transfer of knowledge, technologies, and applications to the National Weather Service and other appropriate agencies and entities, including the United States weather industry and academic partners, related to—
     - **(A)** advanced radar, radar networking technologies, and other ground-based technologies, including those emphasizing rapid, fine-scale sensing of the boundary layer and lower troposphere, and the use of innovative, dual-polarization, phased-array technologies;
@@ -24,7 +24,7 @@ status: "active"
       - **(ii)** more effective use of existing, and the development of new, regional and national cloud-resolving models;
       - **(iii)** enhanced global weather models; and
       - **(iv)** integrated assessment models;
-    - **(E)** quantitative assessment tools for measuring the impact and value of data and observing systems, including Observing System Simulation Experiments (as described in section 8517 of this title ), Observing System Experiments, and Analyses of Alternatives;
+    - **(E)** quantitative assessment tools for measuring the impact and value of data and observing systems, including Observing System Simulation Experiments (as described in section 8517 of this title), Observing System Experiments, and Analyses of Alternatives;
     - **(F)** atmospheric chemistry and interactions essential to accurately characterizing atmospheric composition and predicting meteorological processes, including cloud microphysical, precipitation, and atmospheric electrification processes, to more effectively understand their role in severe weather; and
     - **(G)** additional sources of weather data and information, including commercial observing systems.
   - **(4)** A technology transfer initiative, carried out jointly and in coordination with the Director of the National Weather Service, and in cooperation with the United States weather industry and academic partners, to ensure continuous development and transition of the latest scientific and technological advances into operations of the National Weather Service and to establish a process to sunset outdated and expensive operational methods and tools to enable cost-effective transfer of new methods and tools into operations.
@@ -37,11 +37,16 @@ status: "active"
       - **(i)** is accessible by the public;
       - **(ii)** meets basic end-user requirements for running on public computers and networks located outside of secure National Oceanic and Atmospheric Administration information and technology systems; and
       - **(iii)** utilizes, whenever appropriate and cost-effective, innovative strategies and methods, including cloud-based computing capabilities, for hosting and management of part or all of the system described in this subsection.
-- **(c)**
-  - **(1)** In carrying out the program under this section, the Assistant Administrator for Oceanic and Atmospheric Research shall collaborate with and support the non-Federal weather research community, which includes institutions of higher education, private entities, and nongovernmental organizations, by making funds available through competitive grants, contracts, and cooperative agreements.
-  - **(2)** It is the sense of Congress that not less than 30 percent of the funds for weather research and development at the Office of Oceanic and Atmospheric Research should be made available for the purpose described in paragraph (1).
-- **(d)** Each year, concurrent with the annual budget request submitted by the President to Congress under section 1105 of title 31 for the National Oceanic and Atmospheric Administration, the Under Secretary shall submit to Congress a description of current and planned activities under this section.
+- **(c)** Extramural research
+  - **(1)** In general In carrying out the program under this section, the Assistant Administrator for Oceanic and Atmospheric Research shall collaborate with and support the non-Federal weather research community, which includes institutions of higher education, private entities, and nongovernmental organizations, by making funds available through competitive grants, contracts, and cooperative agreements.
+  - **(2)** Sense of Congress It is the sense of Congress that not less than 30 percent of the funds for weather research and development at the Office of Oceanic and Atmospheric Research should be made available for the purpose described in paragraph (1).
+- **(d)** Annual report Each year, concurrent with the annual budget request submitted by the President to Congress under section 1105 of title 31 for the National Oceanic and Atmospheric Administration, the Under Secretary shall submit to Congress a description of current and planned activities under this section.
 
 ## Source Credit
 
 *([Pub. L. 115–25, title I, § 102](https://www.govinfo.gov/link/plaw/115/public/25), Apr. 18, 2017, [131 Stat. 92](https://www.govinfo.gov/link/statute/131/92); [Pub. L. 115–423, § 4(a)](https://www.govinfo.gov/link/plaw/115/public/423), Jan. 7, 2019, [132 Stat. 5456](https://www.govinfo.gov/link/statute/132/5456); [Pub. L. 117–263, div. J, title CVI, § 10601(c)(8)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3997](https://www.govinfo.gov/link/statute/136/3997).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (b)(4), (5). Pub. L. 117–263 redesignated par. (4) relating to advancing weather modeling skill as (5). 2019—Subsec. (b)(4). Pub. L. 115–423 added par. (4) relating to advancing weather modeling skill.

@@ -3,30 +3,30 @@ title: "Section 1322 - Board action"
 usc_title: 49
 usc_section: "1322"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 1322"
-generated_at: "2026-11-23T21:26:40.613Z"
+generated_at: "2026-12-06T16:16:52.812Z"
 status: "active"
 ---
 
 # § 1322. Board action
 
-- **(a)** Unless otherwise provided in subtitle IV, the Board may determine, within a reasonable time, when its actions, other than an action ordering the payment of money, take effect.
-- **(b)** An action of the Board remains in effect under its own terms or until superseded. The Board may change, suspend, or set aside any such action on notice. Notice may be given in a manner determined by the Board. A court of competent jurisdiction may suspend or set aside any such action.
-- **(c)** The Board may, at any time on its own initiative because of material error, new evidence, or substantially changed circumstances—
+- **(a)** Effective Date of Actions.— Unless otherwise provided in subtitle IV, the Board may determine, within a reasonable time, when its actions, other than an action ordering the payment of money, take effect.
+- **(b)** Terminating and Changing Actions.— An action of the Board remains in effect under its own terms or until superseded. The Board may change, suspend, or set aside any such action on notice. Notice may be given in a manner determined by the Board. A court of competent jurisdiction may suspend or set aside any such action.
+- **(c)** Reconsidering Actions.— The Board may, at any time on its own initiative because of material error, new evidence, or substantially changed circumstances—
   - **(1)** reopen a proceeding;
   - **(2)** grant rehearing, reargument, or reconsideration of an action of the Board; or
   - **(3)** change an action of the Board.
-- **(d)** Notwithstanding subtitle IV, an action of the Board under this section is final on the date on which it is served, and a civil action to enforce, enjoin, suspend, or set aside the action may be filed after that date.
 
-Effective Date of Actions
+  An interested party may petition to reopen and reconsider an action of the Board under this subsection under regulations of the Board.
 
-Terminating and Changing Actions
-
-Reconsidering Actions
-
-Finality of Actions
+- **(d)** Finality of Actions.— Notwithstanding subtitle IV, an action of the Board under this section is final on the date on which it is served, and a civil action to enforce, enjoin, suspend, or set aside the action may be filed after that date.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title II, § 201(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 936](https://www.govinfo.gov/link/statute/109/936), § 722; renumbered § 1322, [Pub. L. 114–110, § 3(a)(5)](https://www.govinfo.gov/link/plaw/114/public/110), Dec. 18, 2015, [129 Stat. 2228](https://www.govinfo.gov/link/statute/129/2228).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Pub. L. 114–110 renumbered section 722 of this title as this section.

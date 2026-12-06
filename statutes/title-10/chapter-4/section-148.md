@@ -3,22 +3,22 @@ title: "Section 148 - Joint Energetics Transition Office"
 usc_title: 10
 usc_section: "148"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 148"
-generated_at: "2026-11-23T21:25:32.223Z"
+generated_at: "2026-12-06T16:15:50.333Z"
 status: "active"
 ---
 
 # § 148. Joint Energetics Transition Office
 
-- **(a)** The Secretary of Defense shall establish a Joint Energetics Transition Office (in this section referred to as the “Office”) within the Department of Defense. The Office shall carry out the activities described in subsection (c) and shall have such other responsibilities relating to energetic materials as the Secretary shall specify.
-- **(b)**
+- **(a)** In General.— The Secretary of Defense shall establish a Joint Energetics Transition Office (in this section referred to as the “Office”) within the Department of Defense. The Office shall carry out the activities described in subsection (c) and shall have such other responsibilities relating to energetic materials as the Secretary shall specify.
+- **(b)** Leadership and Administration.—
   - **(1)** The Under Secretary of Defense for Acquisition and Sustainment shall designate an individual to serve as the head of the Office. The Under Secretary shall select such individual from among officials of the Department of Defense serving in organizations under the jurisdiction of the Under Secretary at the time of such designation. The head of the Office shall—
     - **(A)** report directly to the Under Secretary of Defense for Acquisition and Sustainment; and
     - **(B)** coordinate, as appropriate, with the Under Secretary of Defense for Research and Engineering.
   - **(2)** The Under Secretary of Defense for Research and Engineering shall designate an individual to serve as the deputy head of the Office. The Under Secretary shall select such individual from among officials of the Department of Defense serving in organizations under the jurisdiction of the Under Secretary at the time of such designation. The deputy head of the Office shall report directly to the head of the Office and to the Under Secretary of Defense for Research and Engineering.
   - **(3)** The head of the Office and deputy head of the Office shall be responsible for the overall management and operation of the Office. The Under Secretaries shall ensure that the head and deputy head of the Office are not assigned outside duties that would diminish their ability to effectively manage and operate the Office.
-- **(c)** The Office shall do the following:
+- **(c)** Responsibilities.— The Office shall do the following:
   - **(1)** Develop and periodically update an energetic materials strategic plan and investment strategy to guide investments in both new and legacy energetic materials and technologies across the entire supply chain for the total life cycle of energetic materials, including raw materials, ingredients, propellants, pyrotechnics, and explosives for munitions, weapons, and propulsion systems. Such strategy and plan shall provide for—
     - **(A)** developing or supporting the development of strategic plans for energetic materials and technologies, including associated performance metrics for the Office, over the periods covered by the future-years defense program required under section 221 of this title and the program objective memorandum process;
     - **(B)** initiating special studies or analyses—
@@ -37,27 +37,22 @@ status: "active"
     - **(B)** the qualification process for energetic materials, from discovery through transition to production and integration into weapon systems.
   - **(4)** Recommend changes to laws, regulations, and policies that present barriers or extend timelines for the expedited process described in paragraph (3).
   - **(5)** Coordinate with other organizations involved in energetic materials activities within the Department of Defense, including the Armed Forces, and across other departments and agencies of the Federal Government.
-  - **(6)** Pursuant to the authority provided under section 191 of this title , establish and manage a Department of Defense Field Activity dedicated to systems engineering associated with energetic materials. Such Field Activity shall be funded under budget activity 3 (advanced technology development) or budget activity 4 (advanced component development and prototypes) (as such budget activity classifications are set forth in volume 2B, chapter 5 of the Department of Defense Financial Management Regulation (DOD 7000.14-R)) to reduce technical risk, integrate research, development, test, and evaluation, and perform system demonstration programs of the Department of Defense on novel energetic materials for use in weapon systems.
+  - **(6)** Pursuant to the authority provided under section 191 of this title, establish and manage a Department of Defense Field Activity dedicated to systems engineering associated with energetic materials. Such Field Activity shall be funded under budget activity 3 (advanced technology development) or budget activity 4 (advanced component development and prototypes) (as such budget activity classifications are set forth in volume 2B, chapter 5 of the Department of Defense Financial Management Regulation (DOD 7000.14-R)) to reduce technical risk, integrate research, development, test, and evaluation, and perform system demonstration programs of the Department of Defense on novel energetic materials for use in weapon systems.
   - **(7)** Carry out such other responsibilities relating to energetic materials as the Secretary shall specify.
-- **(d)**
+- **(d)** Budgeting and Funding Requirements.—
   - **(1)** The Secretary of Defense shall ensure that the Office is budgeted for and funded in a manner sufficient to ensure the Office has the staff and other resources necessary to effectively carry out the responsibilities specified in subsection (c).
-  - **(2)** In the budget justification materials submitted to Congress in support of the Department of Defense budget for fiscal year 2027 and each fiscal year thereafter (as submitted with the budget of the President under section 1105(a) of title 31 ), the Secretary of Defense shall include a dedicated budget line item for the implementation of subsection (a) and for the testing and evaluation of energetic materials and technologies by the Office.
-- **(e)** In this section, the term “energetic materials” means critical chemicals and formulations that—
+  - **(2)** In the budget justification materials submitted to Congress in support of the Department of Defense budget for fiscal year 2027 and each fiscal year thereafter (as submitted with the budget of the President under section 1105(a) of title 31), the Secretary of Defense shall include a dedicated budget line item for the implementation of subsection (a) and for the testing and evaluation of energetic materials and technologies by the Office.
+- **(e)** Definitions.— In this section, the term “energetic materials” means critical chemicals and formulations that—
   - **(1)** release large amounts of stored chemical energy; and
   - **(2)** are capable of being used as explosives, propellants, pyrotechnics, and reactive materials that—
     - **(A)** create lethal effects in warheads in kinetic weapons components and systems; or
     - **(B)** increase propellant performance in a weapon propulsion system as related to lethal effects, range, or speed.
 
-In General
-
-Leadership and Administration.—
-
-Responsibilities
-
-Budgeting and Funding Requirements.—
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 118–31, div. A, title II, § 241(a)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 205](https://www.govinfo.gov/link/statute/137/205); amended [Pub. L. 118–159, div. A, title II, § 211](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1823](https://www.govinfo.gov/link/statute/138/1823); [Pub. L. 119–60, div. A, title II, § 251](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 800](https://www.govinfo.gov/link/statute/139/800).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (c)(1)(D). Pub. L. 119–60 added subpar. (D). 2024—Subsec. (d). Pub. L. 118–159 amended subsec. (d) generally. Prior to amendment, text read as follows: “The Secretary of Defense shall ensure that the Office is budgeted for and funded in a manner sufficient to ensure the Office has the staff and other resources necessary to effectively carry out the responsibilities specified in subsection (c).”

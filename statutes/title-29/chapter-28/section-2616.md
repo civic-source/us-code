@@ -3,19 +3,24 @@ title: "Section 2616 - Investigative authority"
 usc_title: 29
 usc_section: "2616"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2616"
-generated_at: "2026-11-23T21:26:02.316Z"
+generated_at: "2026-12-06T16:16:17.862Z"
 status: "active"
 ---
 
 # § 2616. Investigative authority
 
-- **(a)** To ensure compliance with the provisions of this subchapter, or any regulation or order issued under this subchapter, the Secretary shall have, subject to subsection (c), the investigative authority provided under section 211(a) of this title .
-- **(b)** Any employer shall make, keep, and preserve records pertaining to compliance with this subchapter in accordance with section 211(c) of this title and in accordance with regulations issued by the Secretary.
-- **(c)** The Secretary shall not under the authority of this section require any employer or any plan, fund, or program to submit to the Secretary any books or records more than once during any 12-month period, unless the Secretary has reasonable cause to believe there may exist a violation of this subchapter or any regulation or order issued pursuant to this subchapter, or is investigating a charge pursuant to section 2617(b) of this title .
-- **(d)** For the purposes of any investigation provided for in this section, the Secretary shall have the subpoena authority provided for under section 209 of this title .
+- **(a)** In general To ensure compliance with the provisions of this subchapter, or any regulation or order issued under this subchapter, the Secretary shall have, subject to subsection (c), the investigative authority provided under section 211(a) of this title.
+- **(b)** Obligation to keep and preserve records Any employer shall make, keep, and preserve records pertaining to compliance with this subchapter in accordance with section 211(c) of this title and in accordance with regulations issued by the Secretary.
+- **(c)** Required submissions generally limited to annual basis The Secretary shall not under the authority of this section require any employer or any plan, fund, or program to submit to the Secretary any books or records more than once during any 12-month period, unless the Secretary has reasonable cause to believe there may exist a violation of this subchapter or any regulation or order issued pursuant to this subchapter, or is investigating a charge pursuant to section 2617(b) of this title.
+- **(d)** Subpoena powers For the purposes of any investigation provided for in this section, the Secretary shall have the subpoena authority provided for under section 209 of this title.
 
 ## Source Credit
 
 *([Pub. L. 103–3, title I, § 106](https://www.govinfo.gov/link/plaw/103/public/3), Feb. 5, 1993, [107 Stat. 15](https://www.govinfo.gov/link/statute/107/15).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 6 months after Feb. 5, 1993, except that, in the case of collective bargaining agreements in effect on that effective date, section applicable on the earlier of (1) the date of termination of such agreement, or (2) the date that occurs 12 months after Feb. 5, 1993, see section 405(b) of Pub. L. 103–3, set out as a note under section 2601 of this title.

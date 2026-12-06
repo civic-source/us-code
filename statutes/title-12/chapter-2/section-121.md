@@ -1,13 +1,17 @@
 ---
-title: "Section 121 - Repealed. Pub. L. 103–325, title VI, § 602(f)(4)(B) , Sept. 23, 1994 , 108 Stat. 2292"
+title: "Section 121 - Repealed. Pub. L. 103–325, title VI, § 602(f)(4)(B), Sept. 23, 1994, 108 Stat. 2292"
 usc_title: 12
 usc_section: "121"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 121"
-generated_at: "2026-11-23T21:25:36.770Z"
+generated_at: "2026-12-06T16:15:55.585Z"
 status: "repealed"
 ---
 
-# § 121. Repealed. Pub. L. 103–325, title VI, § 602(f)(4)(B) , Sept. 23, 1994 , 108 Stat. 2292
+# § 121. Repealed. Pub. L. 103–325, title VI, § 602(f)(4)(B), Sept. 23, 1994, 108 Stat. 2292
 
+
+## Notes
+
+Section, acts June 20, 1874, ch. 343, § 3, 18 Stat. 123; Dec. 23, 1913, ch. 6, § 20, 38 Stat. 271; May 29, 1920, ch. 214, § 1, 41 Stat. 654, provided that every national banking association was to establish reserve in Treasury for redemption of notes by Treasurer of United States, forward notes unfit for use to Treasurer for disposition, and reimburse expenses of Treasury.

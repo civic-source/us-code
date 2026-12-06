@@ -3,9 +3,9 @@ title: "Section 7474 - Fee for transcript of record"
 usc_title: 26
 usc_section: "7474"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7474"
-generated_at: "2026-11-23T21:26:06.972Z"
+generated_at: "2026-12-06T16:16:23.313Z"
 status: "active"
 ---
 

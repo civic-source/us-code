@@ -3,9 +3,9 @@ title: "Section 425n - Interpretation"
 usc_title: 16
 usc_section: "425n"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 425n"
-generated_at: "2026-11-23T21:25:51.507Z"
+generated_at: "2026-12-06T16:16:07.027Z"
 status: "active"
 ---
 

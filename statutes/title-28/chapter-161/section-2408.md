@@ -3,9 +3,9 @@ title: "Section 2408 - Security not required of United States"
 usc_title: 28
 usc_section: "2408"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2408"
-generated_at: "2026-11-23T21:26:01.129Z"
+generated_at: "2026-12-06T16:16:16.910Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Security for damages or costs shall not be required of the United States, any de
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 972](https://www.govinfo.gov/link/statute/62/972).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 870 (R.S. § 1001; Mar. 3, 1911, ch. 231, §§ 117, 289, 36 Stat. 1131, 1167; Jan. 31, 1928, ch. 14, § 1, 45 Stat. 54; June 19, 1934, ch. 653, § 7, 48 Stat. 1109). Section 870 of title 28, U.S.C., 1940 ed., applied only to the Supreme Court and district courts. The revised section applies to all courts. Words “process or the institution or prosecution of any proceeding” were substituted for “appeal, or other process in law, admiralty, or equity.” Word “agency” was substituted for “any corporation all the stock of which is beneficially owned by the United States, either directly or indirectly”, in view of the creation of many independent governmental agencies since the enactment of the original law on which this section is based. Changes were made in phraseology.

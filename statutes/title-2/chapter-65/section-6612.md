@@ -3,9 +3,9 @@ title: "Section 6612 - Travel expenses of Sergeant at Arms and Doorkeeper of Sen
 usc_title: 2
 usc_section: "6612"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6612"
-generated_at: "2026-11-23T21:25:21.365Z"
+generated_at: "2026-12-06T16:15:39.714Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ For the purpose of carrying out his duties, the Sergeant at Arms and Doorkeeper 
 ## Source Credit
 
 *([Pub. L. 94–303, title I, § 117](https://www.govinfo.gov/link/plaw/94/public/303), June 1, 1976, [90 Stat. 615](https://www.govinfo.gov/link/statute/90/615); [Pub. L. 95–391, title I, § 106](https://www.govinfo.gov/link/plaw/95/public/391), Sept. 30, 1978, [92 Stat. 772](https://www.govinfo.gov/link/statute/92/772); [Pub. L. 96–86, § 111(c)](https://www.govinfo.gov/link/plaw/96/public/86), Oct. 12, 1979, [93 Stat. 661](https://www.govinfo.gov/link/statute/93/661); [Pub. L. 97–12, title I, § 108](https://www.govinfo.gov/link/plaw/97/public/12), June 5, 1981, [95 Stat. 62](https://www.govinfo.gov/link/statute/95/62); [Pub. L. 100–458, title I, § 6](https://www.govinfo.gov/link/plaw/100/public/458), Oct. 1, 1988, [102 Stat. 2161](https://www.govinfo.gov/link/statute/102/2161); [Pub. L. 101–520, title I, § 6](https://www.govinfo.gov/link/plaw/101/public/520), Nov. 5, 1990, [104 Stat. 2258](https://www.govinfo.gov/link/statute/104/2258).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 61f–1a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1990—Pub. L. 101–520 amended section generally. Prior to amendment, section read as follows: “For the purpose of carrying out his duties, the Sergeant at Arms and Doorkeeper of the Senate is authorized to incur official travel expenses not to exceed $250,000 during any fiscal year. With the approval of the Sergeant at Arms and Doorkeeper, the Secretary of the Senate is authorized to advance to any designated employee under the jurisdiction of the Sergeant at Arms and Doorkeeper such sums as may be necessary, not exceeding $1,000, to defray official travel expenses in assisting the Sergeant at Arms and Doorkeeper in carrying out his duties. Any such employee shall, as soon as practicable, furnish to the Sergeant at Arms and Doorkeeper a detailed voucher for such expenses incurred and make settlement with respect to any amount so advanced. For purposes of this section, official travel expenses includes travel expenses incurred in connection with training of employees only if the training has been approved by the Committee on Rules and Administration of the Senate. Payments under this section shall be made from funds included in the appropriation ‘Miscellaneous Items’ under the heading ‘Contingent Expenses of the Senate’ upon vouchers approved by the Sergeant at Arms and Doorkeeper.” 1988—Pub. L. 100–458, which directed the substitution of “not to exceed $250,000 during any fiscal year” for “not to exceed $167,000 during any fiscal year” was executed by making the substitution for “not exceeding $167,000 during any fiscal year” as the probable intent of Congress because of absence of “not to exceed” in text. 1981—Pub. L. 97–12 substituted “$167,000” for “$92,000”. 1979—Pub. L. 96–86 substituted “$92,000” for “$25,000”. 1978—Pub. L. 95–391 substituted “$25,000” for “$10,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–520, title I, § 6, Nov. 5, 1990, 104 Stat. 2258, provided that the amendment made by section 6 is effective in the case of fiscal years which begin after Sept. 30, 1990.
+Effective Date of 1988 Amendment Pub. L. 100–458, title I, § 6, Oct. 1, 1988, 102 Stat. 2161, provided that the amendment made by section 6 is effective with fiscal year ending Sept. 30, 1988.
+Effective Date of 1981 Amendment Pub. L. 97–12, title I, § 108, June 5, 1981, 95 Stat. 62, provided that the amendment made by section 108 is effective with the fiscal year ending Sept. 30, 1981.
+Effective Date of 1979 Amendment Pub. L. 96–86, § 111(c), Oct. 12, 1979, 93 Stat. 661, provided that the amendment made by section 111(c) is effective with the fiscal year ending Sept. 30, 1980.

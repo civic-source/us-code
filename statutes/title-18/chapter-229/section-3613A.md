@@ -3,9 +3,9 @@ title: "Section 3613A - Effect of default"
 usc_title: 18
 usc_section: "3613A"
 chapter: 229
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3613A"
-generated_at: "2026-11-23T21:25:44.217Z"
+generated_at: "2026-12-06T16:16:04.965Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–132, title II, § 207(c)(4)](https://www.govinfo.gov/link/plaw/104/public/132), Apr. 24, 1996, [110 Stat. 1239](https://www.govinfo.gov/link/statute/110/1239).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section to be effective, to extent constitutionally permissible, for sentencing proceedings in cases in which the defendant is convicted on or after Apr. 24, 1996, see section 211 of Pub. L. 104–132, set out as an Effective Date of 1996 Amendment note under section 2248 of this title.

@@ -3,16 +3,16 @@ title: "Section 516 - Research and development"
 usc_title: 23
 usc_section: "516"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 516"
-generated_at: "2026-11-23T21:25:53.940Z"
+generated_at: "2026-12-06T16:16:11.979Z"
 status: "active"
 ---
 
 # § 516. Research and development
 
-- **(a)** The Secretary shall carry out a comprehensive program of intelligent transportation system research and development, and operational tests of intelligent vehicles, intelligent infrastructure systems, and other similar activities that are necessary to carry out this chapter.
-- **(b)** Under the program, the Secretary shall give higher priority to funding projects that—
+- **(a)** In General.— The Secretary shall carry out a comprehensive program of intelligent transportation system research and development, and operational tests of intelligent vehicles, intelligent infrastructure systems, and other similar activities that are necessary to carry out this chapter.
+- **(b)** Priority Areas.— Under the program, the Secretary shall give higher priority to funding projects that—
   - **(1)** enhance mobility and productivity through improved traffic management, incident management, transit management, freight management, road weather management, toll collection, traveler information, or highway operations systems and remote sensing products;
   - **(2)** use interdisciplinary approaches to develop traffic management strategies and tools to address multiple impacts of congestion concurrently;
   - **(3)** address traffic management, incident management, transit management, toll collection traveler information, or highway operations systems;
@@ -20,14 +20,16 @@ status: "active"
   - **(5)** enhance intermodal use of intelligent transportation systems for diverse groups, including for emergency and health-related services;
   - **(6)** enhance safety through improved crash avoidance and protection, crash and other notification, commercial motor vehicle operations, and infrastructure-based or cooperative safety systems, including animal detection systems to reduce the number of wildlife-vehicle collisions; or
   - **(7)** facilitate the integration of intelligent infrastructure, vehicle, and control technologies.
-- **(c)** The Federal share payable on account of any project or activity carried out under subsection (a) shall not exceed 80 percent.
-
-In General
-
-Priority Areas
-
-Federal Share
+- **(c)** Federal Share.— The Federal share payable on account of any project or activity carried out under subsection (a) shall not exceed 80 percent.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–141, div. E, title III, § 53004(a)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 902](https://www.govinfo.gov/link/statute/126/902); amended [Pub. L. 117–58, div. A, title III, § 13008(b)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 641](https://www.govinfo.gov/link/statute/135/641).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (b)(6). Pub. L. 117–58 inserted “, including animal detection systems to reduce the number of wildlife-vehicle collisions” after “systems”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–58 effective Oct. 1, 2021, see section 10003 of Pub. L. 117–58, set out as a note under section 101 of this title.
+Effective Date Section effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of this title.

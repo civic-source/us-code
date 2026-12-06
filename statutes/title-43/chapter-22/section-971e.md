@@ -3,9 +3,9 @@ title: "Section 971e - Definition of restored Alaskan lands"
 usc_title: 43
 usc_section: "971e"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 971e"
-generated_at: "2026-11-23T21:26:19.819Z"
+generated_at: "2026-12-06T16:16:34.962Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purposes of sections 971a to 971e of this title, the words “restored l
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 848, § 5, as added [Pub. L. 86–512](https://www.govinfo.gov/link/plaw/86/public/512), June 11, 1960, [74 Stat. 207](https://www.govinfo.gov/link/statute/74/207).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 420d of Title 48, Territories and Insular Possessions.

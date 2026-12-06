@@ -3,9 +3,9 @@ title: "Section 18 - Hiring and leasing authority of Commission"
 usc_title: 15
 usc_section: "18"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 18"
-generated_at: "2026-11-23T21:25:39.605Z"
+generated_at: "2026-12-06T16:15:58.149Z"
 status: "active"
 ---
 
@@ -13,9 +13,18 @@ status: "active"
 
 The provisions of section 78d(b) of this title shall be applicable with respect to the power of the Commission—
 
-  - **(1)** to appoint and fix the compensation of such other employees as may be necessary for carrying out its functions under this subchapter, and
-  - **(2)** to lease and allocate such real property as may be necessary for carrying out its functions under this subchapter.
+- **(1)** to appoint and fix the compensation of such other employees as may be necessary for carrying out its functions under this subchapter, and
+- **(2)** to lease and allocate such real property as may be necessary for carrying out its functions under this subchapter.
 
 ## Source Credit
 
 *(Aug. 22, 1940, ch. 686, title II, § 218, [54 Stat. 857](https://www.govinfo.gov/link/statute/54/857); Oct. 28, 1949, ch. 782, title XI, § 1106(a), [63 Stat. 972](https://www.govinfo.gov/link/statute/63/972); [Pub. L. 101–550, title I, § 104(d)](https://www.govinfo.gov/link/plaw/101/public/550), Nov. 15, 1990, [104 Stat. 2714](https://www.govinfo.gov/link/statute/104/2714).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–550 amended section generally. Prior to amendment, section related to appointment and compensation of employees. 1949—Act Oct. 28, 1949, substituted “Classification Act of 1949” for “Classification Act of 1923”.
+Statutory Notes and Related Subsidiaries
+Repeals Act Oct. 28, 1949, ch. 782, cited as a credit to this section, was repealed (subject to a savings clause) by Pub. L. 89–554, Sept. 6, 1966, § 8, 80 Stat. 632, 655.
+Executive Documents
+Transfer of Functions For transfer of functions of Securities and Exchange Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 10 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1265, set out under section 78d of this title.

@@ -3,9 +3,9 @@ title: "Section 876 - Art. 76. Finality of proceedings, findings, and sentences"
 usc_title: 10
 usc_section: "876"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 876"
-generated_at: "2026-11-23T21:25:32.344Z"
+generated_at: "2026-12-06T16:15:50.636Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The appellate review of records of trial provided by this chapter, the proceedin
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 876 | 50:663. | May 5, 1950, ch. 169, § 1 (Art. 76), 64 Stat. 132 . |
+| 876 | 50:663. | May 5, 1950, ch. 169, § 1 (Art. 76), 64 Stat. 132. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 64.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 876 50:663. May 5, 1950, ch. 169, § 1 (Art. 76), 64 Stat. 132. The word “under” is substituted for the words “pursuant to”. The word “are” is substituted for the words “shall be”. The words “Secretary concerned” are substituted for the words “Secretary of a Department”.

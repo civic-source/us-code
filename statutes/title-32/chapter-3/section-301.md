@@ -3,9 +3,9 @@ title: "Section 301 - Federal recognition of enlisted members"
 usc_title: 32
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 301"
-generated_at: "2026-11-23T21:26:08.283Z"
+generated_at: "2026-12-06T16:16:24.783Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ To be eligible for Federal recognition as an enlisted member of the National Gua
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 301 | 50:1113(a) (as applicable to enlisted members). | July 9, 1952, ch. 608, § 703(a) (as applicable to enlisted members), 66 Stat. 502 . |
+| 301 | 50:1113(a) (as applicable to enlisted members). | July 9, 1952, ch. 608, § 703(a) (as applicable to enlisted members), 66 Stat. 502. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ July 9, 1952, ch. 608, § 703(a)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 601.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 301 50:1113(a) (as applicable to enlisted members). July 9, 1952, ch. 608, § 703(a) (as applicable to enlisted members), 66 Stat. 502.

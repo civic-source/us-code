@@ -3,9 +3,9 @@ title: "Section 6400 - Limitation on loan guarantees"
 usc_title: 42
 usc_section: "6400"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6400"
-generated_at: "2026-11-23T21:26:32.956Z"
+generated_at: "2026-12-06T16:16:45.330Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Loan guarantees and obligation guarantees under this Act or any amendment to ano
 ## Source Credit
 
 *([Pub. L. 94–163, title V, § 530](https://www.govinfo.gov/link/plaw/94/public/163), Dec. 22, 1975, [89 Stat. 964](https://www.govinfo.gov/link/statute/89/964).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means Pub. L. 94–163, Dec. 22, 1975, 89 Stat. 871, known as the Energy Policy and Conservation Act, which is classified principally to this chapter (§ 6201 et seq.). For complete classification of this Act to the Code, see Short Title note set out under section 6201 of this title and Tables.

@@ -3,9 +3,9 @@ title: "Section 5621 - Purpose"
 usc_title: 12
 usc_section: "5621"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5621"
-generated_at: "2026-11-23T21:25:37.299Z"
+generated_at: "2026-12-06T16:15:56.230Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The purpose of this subchapter is to encourage initiatives for financial product
 ## Source Credit
 
 *([Pub. L. 111–203, title XII, § 1202](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2129](https://www.govinfo.gov/link/statute/124/2129).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title XII of Pub. L. 111–203, July 21, 2010, 124 Stat. 2129, known as the Improving Access to Mainstream Financial Institutions Act of 2010, which is classified principally to this subchapter. For complete classification of title XII to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Subchapter effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.
+Short Title This subchapter known as the “Improving Access to Mainstream Financial Institutions Act of 2010”, see Short Title note set out under section 5301 of this title.

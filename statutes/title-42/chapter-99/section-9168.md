@@ -3,21 +3,26 @@ title: "Section 9168 - Report to Congress on promotion and enhancement of export
 usc_title: 42
 usc_section: "9168"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9168"
-generated_at: "2026-11-23T21:26:33.232Z"
+generated_at: "2026-12-06T16:16:45.595Z"
 status: "active"
 ---
 
 # § 9168. Report to Congress on promotion and enhancement of export potential of ocean thermal energy conversion components, facilities, and plantships
 
-Within 18 months after November 8, 1984 , the Administrator shall submit to the President of the Senate and the Speaker of the House of Representatives a report detailing what steps the United States Government is taking and plans to take to promote and enhance the export potential of ocean thermal energy conversion components, facilities, and plantships manufactured by United States industry. Such report shall include—
+Within 18 months after November 8, 1984, the Administrator shall submit to the President of the Senate and the Speaker of the House of Representatives a report detailing what steps the United States Government is taking and plans to take to promote and enhance the export potential of ocean thermal energy conversion components, facilities, and plantships manufactured by United States industry. Such report shall include—
 
-  - **(1)** the relevant views of the National Oceanic and Atmospheric Administration, International Trade Administration, Maritime Administration, Department of Energy, Small Business Administration, United States International Development Cooperative Agency, the Office of the Special Trade Representative, and other relevant United States Government agencies;
-  - **(2)** the findings of studies conducted by the Administrator to fulfill the intent of this section;
-  - **(3)** a summary of activities, including consultations held with representatives of both the ocean thermal energy conversion and financial industries conducted by the Administrator to fulfill the intent of this section; and
-  - **(4)** such recommendations as the Administrator deems appropriate for amending this chapter or other relevant Acts to better promote and enhance the export potential of ocean thermal energy conversion components, facilities and plantships manufactured by United States industry.
+- **(1)** the relevant views of the National Oceanic and Atmospheric Administration, International Trade Administration, Maritime Administration, Department of Energy, Small Business Administration, United States International Development Cooperative Agency, the Office of the Special Trade Representative, and other relevant United States Government agencies;
+- **(2)** the findings of studies conducted by the Administrator to fulfill the intent of this section;
+- **(3)** a summary of activities, including consultations held with representatives of both the ocean thermal energy conversion and financial industries conducted by the Administrator to fulfill the intent of this section; and
+- **(4)** such recommendations as the Administrator deems appropriate for amending this chapter or other relevant Acts to better promote and enhance the export potential of ocean thermal energy conversion components, facilities and plantships manufactured by United States industry.
 
 ## Source Credit
 
 *([Pub. L. 96–320, title IV, § 408](https://www.govinfo.gov/link/plaw/96/public/320), as added [Pub. L. 98–623, title VI, § 602(d)](https://www.govinfo.gov/link/plaw/98/public/623), Nov. 8, 1984, [98 Stat. 3411](https://www.govinfo.gov/link/statute/98/3411).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in par. (4), was in the original “the Ocean Thermal Energy Conversion Act of 1980 (Public Law 96–320)”, meaning Pub. L. 96–320, Aug. 3, 1980, 94 Stat. 974, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 9101 of this title and Tables.

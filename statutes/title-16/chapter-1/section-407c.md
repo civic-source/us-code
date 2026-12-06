@@ -1,13 +1,17 @@
 ---
-title: "Section 407c - Repealed. Pub. L. 88–249, § 5 , Dec. 30, 1963 , 77 Stat. 819"
+title: "Section 407c - Repealed. Pub. L. 88–249, § 5, Dec. 30, 1963, 77 Stat. 819"
 usc_title: 16
 usc_section: "407c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 407c"
-generated_at: "2026-11-23T21:25:51.428Z"
+generated_at: "2026-12-06T16:16:06.937Z"
 status: "repealed"
 ---
 
-# § 407c. Repealed. Pub. L. 88–249, § 5 , Dec. 30, 1963 , 77 Stat. 819
+# § 407c. Repealed. Pub. L. 88–249, § 5, Dec. 30, 1963, 77 Stat. 819
 
+
+## Notes
+
+Section, act May 14, 1930, ch. 272, § 4, 46 Stat. 279, related to the boundaries of Carlsbad Caverns National Park. See section 407e of this title.

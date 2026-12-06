@@ -3,9 +3,9 @@ title: "Section 871 - Threats against President and successors to the Presidency
 usc_title: 18
 usc_section: "871"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 871"
-generated_at: "2026-11-23T21:25:43.999Z"
+generated_at: "2026-12-06T16:16:04.726Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 740](https://www.govinfo.gov/link/statute/62/740); June 1, 1955, ch. 115, § 1, [69 Stat. 80](https://www.govinfo.gov/link/statute/69/80); [Pub. L. 87–829, § 1](https://www.govinfo.gov/link/plaw/87/public/829), Oct. 15, 1962, [76 Stat. 956](https://www.govinfo.gov/link/statute/76/956); [Pub. L. 97–297, § 2](https://www.govinfo.gov/link/plaw/97/public/297), Oct. 12, 1982, [96 Stat. 1318](https://www.govinfo.gov/link/statute/96/1318); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 89 (Feb. 14, 1917, ch. 64, 39 Stat. 919). Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”. 1982—Subsec. (a). Pub. L. 97–297 inserted “, to kidnap,” after “containing any threat to take the life of”. 1962—Pub. L. 87–829 designated existing provisions as subsec. (a), extended the provisions of such subsection to include any other officer next on the order of succession to the office of President and the Vice-President-elect, added subsec. (b), and substituted “and successors to the Presidency” for “, President-elect, and Vice President” in section catchline. 1955—Act June 1, 1955, included in section catchline and in text, provision for penalties for threats against the President-elect and the Vice President.
+Statutory Notes and Related Subsidiaries
+Short Title of 2000 Amendment Pub. L. 106–544, § 1, Dec. 19, 2000, 114 Stat. 2715, provided that: “This Act [amending sections 879, 3056 and 3486 of this title, repealing section 3486A of this title, and enacting provisions set out as notes under section 3056 of this title, section 551 of Title 5, Government Organization and Employees, and section 566 of Title 28, Judiciary and Judicial Procedure] may be cited as the ‘Presidential Threat Protection Act of 2000’.”

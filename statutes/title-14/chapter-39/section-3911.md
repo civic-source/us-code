@@ -3,9 +3,9 @@ title: "Section 3911 - Availability of appropriations"
 usc_title: 14
 usc_section: "3911"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3911"
-generated_at: "2026-11-23T21:25:35.461Z"
+generated_at: "2026-12-06T16:15:53.736Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 556](https://www.govinfo.gov/link/statute/63/556), § 830; [Pub. L. 99–640, § 8](https://www.govinfo.gov/link/plaw/99/public/640), Nov. 10, 1986, [100 Stat. 3548](https://www.govinfo.gov/link/statute/100/3548); [Pub. L. 104–324, title IV, § 404(a)](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3924](https://www.govinfo.gov/link/statute/110/3924); [Pub. L. 109–241, title II, § 208(b)](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 522](https://www.govinfo.gov/link/statute/120/522); [Pub. L. 115–232, div. C, title XXXV, § 3533(k)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2321](https://www.govinfo.gov/link/statute/132/2321); renumbered § 3911 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 119(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4236](https://www.govinfo.gov/link/statute/132/4236), 4240.)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 267 (Feb. 19, 1941, ch. 8, title I, § 8, 55 Stat. 10; June 6, 1942, ch. 385, § 1(1), 56 Stat. 329; Sept. 30, 1944, ch. 449, § 2, 58 Stat. 757; Sept. 30, 1944, ch. 453, § 5, 58 Stat. 760). Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+References in Text Section 6621 of the Internal Revenue Code of 1986, referred to in subsec. (b), is classified to section 6621 of Title 26, Internal Revenue Code.
+Amendments 2018—Pub. L. 115–282, § 119(b), renumbered section 830 of this title as this section. Subsec. (a). Pub. L. 115–282, § 123(b)(2), substituted “section 3907(b)” for “section 826(b)” wherever appearing. Subsec. (b). Pub. L. 115–232 substituted “1986” for “1954”. 2006—Subsec. (a). Pub. L. 109–241 substituted “radio station, or motorized vehicle utilized under section 826(b)” for “or radio station” wherever appearing. 1996—Subsec. (a). Pub. L. 104–324 struck out “specific” after “authorized”. 1986—Pub. L. 99–640 designated existing provisions as subsec. (a) and added subsec. (b).

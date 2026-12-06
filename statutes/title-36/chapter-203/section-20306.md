@@ -3,9 +3,9 @@ title: "Section 20306 - Annual report"
 usc_title: 36
 usc_section: "20306"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 20306"
-generated_at: "2026-11-23T21:26:13.505Z"
+generated_at: "2026-12-06T16:16:29.916Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall make an annual report to Congress, to be filed with the Li
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 20306 | 36:4204 (related to report). | Apr. 17, 1916, ch. 77, § 4 (related to report), 39 Stat. 51 . |
+| 20306 | 36:4204 (related to report). | Apr. 17, 1916, ch. 77, § 4 (related to report), 39 Stat. 51. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ Apr. 17, 1916, ch. 77, § 4
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1287](https://www.govinfo.gov/link/statute/112/1287).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20306 36:4204 (related to report). Apr. 17, 1916, ch. 77, § 4 (related to report), 39 Stat. 51.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of reporting provisions in this section, see section 3003 of Pub. L. 104–66, set out as a note under section 1113 of Title 31, Money and Finance, and page 196 of House Document No. 103–7.

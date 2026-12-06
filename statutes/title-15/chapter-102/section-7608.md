@@ -3,17 +3,24 @@ title: "Section 7608 - Violations"
 usc_title: 15
 usc_section: "7608"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7608"
-generated_at: "2026-11-23T21:25:40.065Z"
+generated_at: "2026-12-06T16:15:58.716Z"
 status: "active"
 ---
 
 # § 7608. Violations
 
-- **(a)** Any violation of this chapter or the rules required under section 7607 of this title shall be treated as a violation of a rule under section 18 of the Federal Trade Commission Act ( 15 U.S.C. 57a ) regarding unfair or deceptive acts or practices.
-- **(b)** The Federal Trade Commission shall enforce this chapter in the same manner, by the same means, and with the same jurisdiction, powers, and duties as though all applicable terms and provisions of the Federal Trade Commission Act ( 15 U.S.C. 41 et seq.) were incorporated into and made a part of this chapter.
+- **(a)** In general Any violation of this chapter or the rules required under section 7607 of this title shall be treated as a violation of a rule under section 18 of the Federal Trade Commission Act (15 U.S.C. 57a) regarding unfair or deceptive acts or practices.
+- **(b)** Actions by the Commission The Federal Trade Commission shall enforce this chapter in the same manner, by the same means, and with the same jurisdiction, powers, and duties as though all applicable terms and provisions of the Federal Trade Commission Act (15 U.S.C. 41 et seq.) were incorporated into and made a part of this chapter.
 
 ## Source Credit
 
 *([Pub. L. 108–164, § 9](https://www.govinfo.gov/link/plaw/108/public/164), Dec. 6, 2003, [117 Stat. 2026](https://www.govinfo.gov/link/statute/117/2026).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Trade Commission Act, referred to in subsec. (b), is act Sept. 26, 1914, ch. 311, 38 Stat. 717, which is classified generally to subchapter I (§ 41 et seq.) of chapter 2 of this title. For complete classification of this Act to the Code, see section 58 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 60 days after Dec. 6, 2003, see section 12 of Pub. L. 108–164, set out as a note under section 7601 of this title.

@@ -3,30 +3,26 @@ title: "Section 41105 - Transfers of certificates"
 usc_title: 49
 usc_section: "41105"
 chapter: 411
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41105"
-generated_at: "2026-11-23T21:26:40.848Z"
+generated_at: "2026-12-06T16:16:53.241Z"
 status: "active"
 ---
 
 # § 41105. Transfers of certificates
 
-- **(a)** A certificate issued under section 41102 of this title may be transferred only when the Secretary of Transportation approves the transfer as being consistent with the public interest.
-- **(b)** When a certificate is transferred, the Secretary shall certify to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives that the transfer is consistent with the public interest. The Secretary shall include with the certification a report analyzing the effects of the transfer on—
+- **(a)** General.— A certificate issued under section 41102 of this title may be transferred only when the Secretary of Transportation approves the transfer as being consistent with the public interest.
+- **(b)** Certification to Congress.— When a certificate is transferred, the Secretary shall certify to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives that the transfer is consistent with the public interest. The Secretary shall include with the certification a report analyzing the effects of the transfer on—
   - **(1)** the viability of each carrier involved in the transfer;
   - **(2)** competition in the domestic airline industry; and
   - **(3)** the trade position of the United States in the international air transportation market.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 41105(a) | 49 App.:1371(h)(1). | Aug. 23, 1958 , Pub. L. 85–726, § 401(h)(1) , 72 Stat. 756 ; Nov. 5, 1990 , Pub. L. 101–508, § 9127(1) , 104 Stat. 1388–371 . |
-|  | 49 App.:1551(b)(1)(E). | Aug. 23, 1958 , Pub. L. 85–726 , 72 Stat. 731 , § 1601(b)(1)(E); added Oct. 4, 1984 , Pub. L. 98–443, § 3(e) , 98 Stat. 1704 . |
-| 41105(b) | 49 App.:1371(h)(2), (3). | Aug. 23, 1958 , Pub. L. 85–726 , 72 Stat. 731 , § 401(h)(2), (3); added Nov. 5, 1990 , Pub. L. 101–508, § 9127(2) , 104 Stat. 1388–371 . |
+| 41105(a) | 49 App.:1371(h)(1). | Aug. 23, 1958, Pub. L. 85–726, § 401(h)(1), 72 Stat. 756; Nov. 5, 1990, Pub. L. 101–508, § 9127(1), 104 Stat. 1388–371. |
+|  | 49 App.:1551(b)(1)(E). | Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 1601(b)(1)(E); added Oct. 4, 1984, Pub. L. 98–443, § 3(e), 98 Stat. 1704. |
+| 41105(b) | 49 App.:1371(h)(2), (3). | Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 401(h)(2), (3); added Nov. 5, 1990, Pub. L. 101–508, § 9127(2), 104 Stat. 1388–371. |
 
-
-General
-
-Certification to Congress
 
 Historical and Revision Notes
 
@@ -73,3 +69,9 @@ Pub. L. 101–508, § 9127(2)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1121](https://www.govinfo.gov/link/statute/108/1121); [Pub. L. 104–287, § 5(9)](https://www.govinfo.gov/link/plaw/104/public/287), Oct. 11, 1996, [110 Stat. 3389](https://www.govinfo.gov/link/statute/110/3389).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 41105(a) 49 App.:1371(h)(1). Aug. 23, 1958, Pub. L. 85–726, § 401(h)(1), 72 Stat. 756; Nov. 5, 1990, Pub. L. 101–508, § 9127(1), 104 Stat. 1388–371. 49 App.:1551(b)(1)(E). Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 1601(b)(1)(E); added Oct. 4, 1984, Pub. L. 98–443, § 3(e), 98 Stat. 1704. 41105(b) 49 App.:1371(h)(2), (3). Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 401(h)(2), (3); added Nov. 5, 1990, Pub. L. 101–508, § 9127(2), 104 Stat. 1388–371.
+Editorial Notes
+Amendments 1996—Subsec. (b). Pub. L. 104–287 substituted “Transportation and Infrastructure” for “Public Works and Transportation”.

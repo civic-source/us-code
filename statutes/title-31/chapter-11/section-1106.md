@@ -3,15 +3,15 @@ title: "Section 1106 - Supplemental budget estimates and changes"
 usc_title: 31
 usc_section: "1106"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1106"
-generated_at: "2026-11-23T21:26:10.539Z"
+generated_at: "2026-12-06T16:16:25.603Z"
 status: "active"
 ---
 
 # § 1106. Supplemental budget estimates and changes
 
-- **(a)** Before July 16 of each year, the President shall submit to Congress a supplemental summary of the budget for the fiscal year for which the budget is submitted under section 1105(a) of this title . The summary shall include—
+- **(a)** Before July 16 of each year, the President shall submit to Congress a supplemental summary of the budget for the fiscal year for which the budget is submitted under section 1105(a) of this title. The summary shall include—
   - **(1)** for that fiscal year—
     - **(A)** substantial changes in or reappraisals of estimates of expenditures and receipts;
     - **(B)** substantial obligations imposed on the budget after its submission;
@@ -24,8 +24,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1106(a) | 31:11(b), (c). | June 10, 1921, ch. 18 , 42 Stat. 20 , § 201(b), (c); added Aug. 25, 1958 , Pub. L. 85–759, § 1 , 72 Stat. 852 ; restated Oct. 26, 1970 , Pub. L. 91–510, § 221(b) , 84 Stat. 1169 ; July 12, 1974 , Pub. L. 93–344, § 602 , 88 Stat. 324 . |
-| 1106(b) | 31:11(g)(1st–3d sentences). | June 10, 1921, ch. 18 , 42 Stat. 20 , § 201(g)(1st–3d sentences); added July 12, 1974 , Pub. L. 93–344, § 601 , 88 Stat. 323 . |
+| 1106(a) | 31:11(b), (c). | June 10, 1921, ch. 18, 42 Stat. 20, § 201(b), (c); added Aug. 25, 1958, Pub. L. 85–759, § 1, 72 Stat. 852; restated Oct. 26, 1970, Pub. L. 91–510, § 221(b), 84 Stat. 1169; July 12, 1974, Pub. L. 93–344, § 602, 88 Stat. 324. |
+| 1106(b) | 31:11(g)(1st–3d sentences). | June 10, 1921, ch. 18, 42 Stat. 20, § 201(g)(1st–3d sentences); added July 12, 1974, Pub. L. 93–344, § 601, 88 Stat. 323. |
 
 
 Historical and Revision Notes
@@ -69,3 +69,11 @@ Pub. L. 93–344, § 601
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 911](https://www.govinfo.gov/link/statute/96/911); [Pub. L. 99–177, title II, § 242](https://www.govinfo.gov/link/plaw/99/public/177), Dec. 12, 1985, [99 Stat. 1063](https://www.govinfo.gov/link/statute/99/1063).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1106(a) 31:11(b), (c). June 10, 1921, ch. 18, 42 Stat. 20, § 201(b), (c); added Aug. 25, 1958, Pub. L. 85–759, § 1, 72 Stat. 852; restated Oct. 26, 1970, Pub. L. 91–510, § 221(b), 84 Stat. 1169; July 12, 1974, Pub. L. 93–344, § 602, 88 Stat. 324. 1106(b) 31:11(g)(1st–3d sentences). June 10, 1921, ch. 18, 42 Stat. 20, § 201(g)(1st–3d sentences); added July 12, 1974, Pub. L. 93–344, § 601, 88 Stat. 323. In subsection (a), before clause (1), the words “Before July 16” are substituted for “on or before July 15” for consistency. The words “budget for the fiscal year for which the budget is submitted” are substituted for “Budget for the ensuing fiscal year transmitted to the Congress by the President” to eliminate unnecessary words and for consistency in the chapter. The words “in such form and detail as he may determine” are omitted as unnecessary. In clause (1)(D), the words “in summary form” and “summary of” are omitted as unnecessary. The word “necessary” is omitted as being included in “advisable”. In clauses (2) and (3), the word “information” is substituted for “summaries” because of the restatement. In clause (2), the words “programs authorized to continue in future years, or that are considered mandatory, under law” are substituted for “continuing programs which have a legal commitment for future years or are considered mandatory under existing law” for consistency. In subsection (b), the words “Before April 11 and July 16” are substituted for “on or before April 10 and July 15”, the word “changes” is substituted for “all amendments to or revisions in”, and the words “budget outlays” are substituted for “outlays”, the words “fiscal year for which the budget is submitted” are substituted for “ensuing fiscal year set forth in the Budget transmitted pursuant to subsection (a) of this section”, for consistency. The word “information” is substituted for “summary data” because of the restatement.
+Editorial Notes
+Amendments 1985—Subsec. (b). Pub. L. 99–177, § 242(a), struck out “April 11 and” before “July 16”. Subsec. (c). Pub. L. 99–177, § 242(b), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates of 1985 Amendment Amendment by Pub. L. 99–177 effective Dec. 12, 1985, and applicable with respect to fiscal years beginning after Sept. 30, 1985, but with subsec. (c) to expire Sept. 30, 2002, see section 275(a)(1), (b) of Pub. L. 99–177, formerly set out as an Effective and Termination Dates note under section 900 of Title 2, The Congress, prior to repeal by Pub. L. 112–25, title I, § 104(a), Aug. 2, 2011, 125 Stat. 246.

@@ -3,9 +3,9 @@ title: "Section 6384 - Employment and benefits protection"
 usc_title: 5
 usc_section: "6384"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6384"
-generated_at: "2026-11-23T21:25:23.331Z"
+generated_at: "2026-12-06T16:15:41.259Z"
 status: "active"
 ---
 
@@ -24,3 +24,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–3, title II, § 201(a)(1)](https://www.govinfo.gov/link/plaw/103/public/3), Feb. 5, 1993, [107 Stat. 22](https://www.govinfo.gov/link/statute/107/22).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 6 months after Feb. 5, 1993, see section 405(b)(1) of Pub. L. 103–3, set out as a note under section 2601 of Title 29, Labor.

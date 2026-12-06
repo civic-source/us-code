@@ -3,11 +3,16 @@ title: "Section 1404 - Omitted"
 usc_title: 16
 usc_section: "1404"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1404"
-generated_at: "2026-11-23T21:25:51.870Z"
+generated_at: "2026-12-06T16:16:07.506Z"
 status: "omitted"
 ---
 
 # § 1404. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 92–522, title II, § 204, Oct. 21, 1972, 86 Stat. 1045, which required the Marine Mammal Commission to transmit to Congress, by January 31 of each year, a report including a description of the Commission’s activities and accomplishments during the preceding year and all findings and recommendations made by and to the Commission pursuant to section 1402 of this title together with responses made to those recommendations, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 176 of House Document No. 103–7.

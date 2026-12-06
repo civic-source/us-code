@@ -3,16 +3,16 @@ title: "Section 2741 - Authority to pay for or reimburse for certain security se
 usc_title: 22
 usc_section: "2741"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2741"
-generated_at: "2026-11-23T21:25:58.542Z"
+generated_at: "2026-12-06T16:16:14.086Z"
 status: "active"
 ---
 
 # § 2741. Authority to pay for or reimburse for certain security services
 
-- **(a)** The Secretary and the Administrator are authorized to pay for or reimburse for appropriate security services to mitigate risks to certain employees or members of their households resulting from or related to the employee’s official duties or affiliation with the Department or USAID. These security equipment or services may include security cameras and services to de-prioritize or remove internet search results revealing personally identifiable information.
-- **(b)** Prior to paying for or reimbursing services pursuant to subsection (a), the Department shall establish a policy that—
+- **(a)** In general The Secretary and the Administrator are authorized to pay for or reimburse for appropriate security services to mitigate risks to certain employees or members of their households resulting from or related to the employee’s official duties or affiliation with the Department or USAID. These security equipment or services may include security cameras and services to de-prioritize or remove internet search results revealing personally identifiable information.
+- **(b)** Required policy Prior to paying for or reimbursing services pursuant to subsection (a), the Department shall establish a policy that—
   - **(1)** outlines the requirements for qualifying for the payment of or reimbursement of services;
   - **(2)** identifies the office responsible for vetting requests for paying for or reimbursing of services; and
   - **(3)** mandates expeditious consideration of such requests.
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 118–159, div. G, title LXXI, § 7115](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2527](https://www.govinfo.gov/link/statute/138/2527).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of “Secretary”, “Administrator”, “Department”, and “USAID” as used in this section, see section 7002 of Pub. L. 118–159, set out as a note under section 2651 of this title.

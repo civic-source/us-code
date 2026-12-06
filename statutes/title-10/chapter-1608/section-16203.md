@@ -3,25 +3,29 @@ title: "Section 16203 - Penalties and limitations"
 usc_title: 10
 usc_section: "16203"
 chapter: 1608
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 16203"
-generated_at: "2026-11-23T21:25:33.075Z"
+generated_at: "2026-12-06T16:15:51.935Z"
 status: "active"
 ---
 
 # § 16203. Penalties and limitations
 
-- **(a)**
+- **(a)** Failure to Complete Program of Training.—
   - **(1)** A member of the program who, under regulations prescribed by the Secretary of Defense, is dropped from the program for deficiency in training, or for other reasons, shall be required, at the discretion of the Secretary concerned—
     - **(A)** to perform one year of active duty for each year (or part thereof) for which such person was provided financial assistance under this section; or
     - **(B)** to comply with the repayment provisions of section 303a(e) or 373 of title 37.
   - **(2)** The Secretary of a military department, under regulations prescribed by the Secretary of Defense, may relieve a member participating in the program who is dropped from the program from any requirement that may be imposed under paragraph (1), but such relief shall not relieve him from any military obligation imposed by any other law.
-- **(b)** Financial assistance may not be provided under this section to a member receiving financial assistance under section 2107 of this title .
-
-Failure to Complete Program of Training
-
-Prohibitions of Duplicate Benefits
+- **(b)** Prohibitions of Duplicate Benefits.— Financial assistance may not be provided under this section to a member receiving financial assistance under section 2107 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 100–180, div. A, title VII, § 711(a)(3)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1111](https://www.govinfo.gov/link/statute/101/1111), § 2130; renumbered § 16203 and amended [Pub. L. 103–337, div. A, title XVI, § 1663(c)(4)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 3008](https://www.govinfo.gov/link/statute/108/3008); [Pub. L. 109–163, div. A, title VI, § 687(c)(13)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3335](https://www.govinfo.gov/link/statute/119/3335); [Pub. L. 115–91, div. A, title VI, § 618(a)(1)(O)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1426](https://www.govinfo.gov/link/statute/131/1426).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (a)(1)(B). Pub. L. 115–91 inserted “or 373” before “of title 37”. 2006—Subsec. (a)(1)(B). Pub. L. 109–163 amended subpar. (B) generally. Prior to amendment, subpar. (B) read as follows: “to repay the United States an amount equal to the total amount paid to such person under the program.” 1994—Pub. L. 103–337, § 1663(c)(4), renumbered section 2130 of this title as this section and substituted “Penalties and limitations” for “Penalties, limitations, and other administrative provisions” as section catchline. Subsec. (c). Pub. L. 103–337, § 1663(c)(4)(A), struck out subsec. (c) which related to regulations. See section 16204 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.
+Savings Provision For savings provision relating to payment or repayment of any bonus, incentive pay, special pay, or similar pay obligated to be paid before Apr. 1, 2006, under a provision of this section amended by section 687(c) of Pub. L. 109–163, see section 687(f) of Pub. L. 109–163, set out as a note under section 510 of this title.

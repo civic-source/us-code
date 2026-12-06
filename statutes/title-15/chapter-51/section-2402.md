@@ -3,9 +3,9 @@ title: "Section 2402 - Congressional statement of purpose"
 usc_title: 15
 usc_section: "2402"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2402"
-generated_at: "2026-11-23T21:25:39.927Z"
+generated_at: "2026-12-06T16:15:58.549Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 It is the purpose of this chapter—
 
-  - **(1)** to establish a national policy which will encourage productivity growth consistent with needs of the economy, the natural environment, and the needs, rights, and best interests of management, the work force, and consumers; and
-  - **(2)** to establish as an independent establishment of the executive branch a National Center for Productivity and Quality of Working Life to focus, coordinate, and promote efforts to improve the rate of productivity growth.
+- **(1)** to establish a national policy which will encourage productivity growth consistent with needs of the economy, the natural environment, and the needs, rights, and best interests of management, the work force, and consumers; and
+- **(2)** to establish as an independent establishment of the executive branch a National Center for Productivity and Quality of Working Life to focus, coordinate, and promote efforts to improve the rate of productivity growth.
 
 ## Source Credit
 

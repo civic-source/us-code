@@ -3,9 +3,9 @@ title: "Section 968 - Service of subpena; proof of service"
 usc_title: 21
 usc_section: "968"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 968"
-generated_at: "2026-11-23T21:25:56.265Z"
+generated_at: "2026-12-06T16:16:11.395Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A subpena of the Secretary of the Treasury may be served by any person designate
 ## Source Credit
 
 *(Aug. 11, 1955, ch. 800, § 2, [69 Stat. 685](https://www.govinfo.gov/link/statute/69/685).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Comprehensive Drug Abuse Prevention and Control Act of 1970 which comprises this chapter. Section was formerly classified to section 1035 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877. Section was also formerly classified to section 198b of this title.

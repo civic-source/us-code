@@ -3,9 +3,9 @@ title: "Section 9703 - Research, development, and demonstration program; establi
 usc_title: 42
 usc_section: "9703"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9703"
-generated_at: "2026-11-23T21:26:33.275Z"
+generated_at: "2026-12-06T16:16:45.630Z"
 status: "active"
 ---
 
@@ -25,7 +25,7 @@ status: "active"
     - **(F)** improved instrumentation for monitoring reactor cores;
     - **(G)** engineered-barrier failure modes; and
     - **(H)** fission product release and transport from failed fuel;
-  - **(6)** provide for the examination and analysis of any nuclear powerplant fuel, component, or system which the Secretary deems to offer significant benefit in safety analysis and which is made available to the Secretary for a nominal cost, such as $1: Provided, however , That the Secretary shall accept only the number of samples of such fuel, component, or system necessary to carry out such examination and analysis; and
+  - **(6)** provide for the examination and analysis of any nuclear powerplant fuel, component, or system which the Secretary deems to offer significant benefit in safety analysis and which is made available to the Secretary for a nominal cost, such as $1: Provided, however, That the Secretary shall accept only the number of samples of such fuel, component, or system necessary to carry out such examination and analysis; and
   - **(7)** identify the aptitudes, training, and manning levels which are necessary to assure reliable operator performance under normal, abnormal, and emergency conditions.
 - **(b)** In carrying out the generic safety research, development, and demonstration program established under this chapter, the Secretary—
   - **(1)** shall coordinate with the Commission and, to the extent necessary, enter into a new memorandum of understanding or revise existing memoranda for the purpose of eliminating unnecessary duplication and avoiding programmatic conflict with any reactor safety research program of the Commission, including the Improved Safety Systems Research program;
@@ -36,3 +36,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–567, § 4](https://www.govinfo.gov/link/plaw/96/public/567), Dec. 22, 1980, [94 Stat. 3330](https://www.govinfo.gov/link/statute/94/3330).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of certain functions from Nuclear Regulatory Commission to Chairman thereof, see Reorg. Plan No. 1 of 1980, 45 F.R. 40561, 94 Stat. 3585, set out as a note under section 5841 of this title.

@@ -3,9 +3,9 @@ title: "Section 6283 - Funds available for all national security programs of the
 usc_title: 10
 usc_section: "6283"
 chapter: 607
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6283"
-generated_at: "2026-11-23T21:25:32.826Z"
+generated_at: "2026-12-06T16:15:51.511Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Subject to the provisions of appropriation Acts and section 6272, amounts approp
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1431](https://www.govinfo.gov/link/statute/139/1431).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2752 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).

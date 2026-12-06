@@ -3,9 +3,9 @@ title: "Section 5113 - Detention of vessels"
 usc_title: 46
 usc_section: "5113"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 5113"
-generated_at: "2026-11-23T21:26:37.071Z"
+generated_at: "2026-12-06T16:16:49.387Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1918](https://www.govinfo.gov/link/statute/100/1918); [Pub. L. 109–304, § 15(20)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1703](https://www.govinfo.gov/link/statute/120/1703).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 5113 Source: Section (U.S. Code) 46 App. U.S.C. 86h, 88f. Section 5113 authorizes the Secretary to detain a vessel if the Secretary believes that the vessel is in violation of the load line requirements, and describes the process through which a vessel may be cleared. It also states that a vessel owner is liable for certain costs resulting from a petition for review and load line survey that is made pursuant to a violation of load line requirements.
+Editorial Notes
+Amendments 2006—Subsec. (b). Pub. L. 109–304 substituted “section 60105 of this title” for “section 4197 of the Revised Statutes (46 App. U.S.C. 91)”.

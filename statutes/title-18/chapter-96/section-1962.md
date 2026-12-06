@@ -3,9 +3,9 @@ title: "Section 1962 - Prohibited activities"
 usc_title: 18
 usc_section: "1962"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1962"
-generated_at: "2026-11-23T21:25:44.110Z"
+generated_at: "2026-12-06T16:16:04.830Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 91–452, title IX, § 901(a)](https://www.govinfo.gov/link/plaw/91/public/452), Oct. 15, 1970, [84 Stat. 942](https://www.govinfo.gov/link/statute/84/942); amended [Pub. L. 100–690, title VII, § 7033](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4398](https://www.govinfo.gov/link/statute/102/4398).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (d). Pub. L. 100–690 substituted “subsection” for “subsections”.

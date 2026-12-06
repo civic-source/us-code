@@ -3,15 +3,15 @@ title: "Section 5943 - Rice research"
 usc_title: 7
 usc_section: "5943"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5943"
-generated_at: "2026-11-23T21:25:28.378Z"
+generated_at: "2026-12-06T16:15:46.474Z"
 status: "active"
 ---
 
 # § 5943. Rice research
 
-- **(a)** The Secretary of Agriculture may, under rules prescribed by such Secretary, carry out regional and national research programs with regard to rice for the following purposes:
+- **(a)** Regional and national research programs; rules; purposes The Secretary of Agriculture may, under rules prescribed by such Secretary, carry out regional and national research programs with regard to rice for the following purposes:
   - **(1)** to reduce fertilizer and herbicide usage in excess of production needs;
   - **(2)** to develop varieties of rice more susceptible to complete fertilizer utilization;
   - **(3)** to improve the resistance of rice plants to disease and to enhance their conservation and environmental qualities;
@@ -20,9 +20,14 @@ status: "active"
   - **(6)** to develop more efficient rice storage practices;
   - **(7)** to improve domestic and international marketing of rice; and
   - **(8)** to benefit the general welfare.
-- **(b)** The Secretary shall, in implementing the program authorized in subsection (a), utilize the technical and related services of appropriate Federal, State, local governmental, and private agencies, with priority consideration for land grant universities, State experiment stations, and other agricultural institutions of higher learning.
-- **(c)** There is authorized to be appropriated not more than $1,000,000 for the period ending September 30, 1976 , to carry out the provisions of this section. No funds authorized by this section shall be used for advertising or promotional activities.
+- **(b)** Utilization of services of Federal, State, local governmental and private agencies; priority consideration The Secretary shall, in implementing the program authorized in subsection (a), utilize the technical and related services of appropriate Federal, State, local governmental, and private agencies, with priority consideration for land grant universities, State experiment stations, and other agricultural institutions of higher learning.
+- **(c)** Authorization of appropriations; use restriction There is authorized to be appropriated not more than $1,000,000 for the period ending September 30, 1976, to carry out the provisions of this section. No funds authorized by this section shall be used for advertising or promotional activities.
 
 ## Source Credit
 
 *([Pub. L. 94–214, title II, § 201](https://www.govinfo.gov/link/plaw/94/public/214), Feb. 16, 1976, [90 Stat. 187](https://www.govinfo.gov/link/statute/90/187).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 428c of this title prior to editorial reclassification and renumbering as this section. Section was enacted as part of the Rice Production Act of 1975, and not as part of subtitle H of title XVI of the Food, Agriculture, Conservation, and Trade Act of 1990 which comprises this subchapter.

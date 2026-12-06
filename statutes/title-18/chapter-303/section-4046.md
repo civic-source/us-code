@@ -3,9 +3,9 @@ title: "Section 4046 - Shock incarceration program"
 usc_title: 18
 usc_section: "4046"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4046"
-generated_at: "2026-11-23T21:25:44.235Z"
+generated_at: "2026-12-06T16:16:04.989Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–647, title XXX, § 3001(a)](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4915](https://www.govinfo.gov/link/statute/104/4915).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Authorization of Appropriations Pub. L. 101–647, title XXX, § 3002, Nov. 29, 1990, 104 Stat. 4915, provided that: “There are authorized to be appropriated for fiscal year 1990 and each fiscal year thereafter such sums as may be necessary to carry out the shock incarceration program established under the amendments made by this Act [see Tables for classification]”.

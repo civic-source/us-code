@@ -3,9 +3,9 @@ title: "Section 506 - Regular components: extension of enlistments during war"
 usc_title: 10
 usc_section: "506"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 506"
-generated_at: "2026-11-23T21:25:32.279Z"
+generated_at: "2026-12-06T16:15:50.482Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ An enlistment in the Regular Army, Regular Navy, Regular Air Force, Regular Mari
 ## Source Credit
 
 *(Added [Pub. L. 90–235, § 2(a)(1)(B)](https://www.govinfo.gov/link/plaw/90/public/235), Jan. 2, 1968, [81 Stat. 754](https://www.govinfo.gov/link/statute/81/754); amended [Pub. L. 116–283, div. A, title IX, § 924(b)(5)(B)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3822](https://www.govinfo.gov/link/statute/134/3822); [Pub. L. 118–31, div. A, title XVII, § 1717(b)(3)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 655](https://www.govinfo.gov/link/statute/137/655).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 506 was renumbered section 500f of this title.
+Amendments 2023—Pub. L. 118–31 struck out “Regular” before “Space Force”. 2021—Pub. L. 116–283 substituted “Regular Marine Corps, Regular Space Force,” for “Regular Marine Corps,”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

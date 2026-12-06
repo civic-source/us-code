@@ -3,21 +3,21 @@ title: "Section 1500 - National Cyber Director"
 usc_title: 6
 usc_section: "1500"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1500"
-generated_at: "2026-11-23T21:25:25.877Z"
+generated_at: "2026-12-06T16:15:43.309Z"
 status: "active"
 ---
 
 # § 1500. National Cyber Director
 
-- **(a)** There is established, within the Executive Office of the President, the Office of the National Cyber Director (in this section referred to as the “Office”).
-- **(b)**
-  - **(1)** The Office shall be headed by the National Cyber Director (in this section referred to as the “Director”) who shall be appointed by the President, by and with the advice and consent of the Senate.
-  - **(2)** The Director shall hold office at the pleasure of the President.
-  - **(3)** The Director shall be entitled to receive the same pay and allowances as are provided for level II of the Executive Schedule under section 5313 of title 5 .
-- **(c)**
-  - **(1)** Subject to the authority, direction, and control of the President, the Director shall—
+- **(a)** Establishment There is established, within the Executive Office of the President, the Office of the National Cyber Director (in this section referred to as the “Office”).
+- **(b)** National Cyber Director
+  - **(1)** In general The Office shall be headed by the National Cyber Director (in this section referred to as the “Director”) who shall be appointed by the President, by and with the advice and consent of the Senate.
+  - **(2)** Position The Director shall hold office at the pleasure of the President.
+  - **(3)** Pay and allowances The Director shall be entitled to receive the same pay and allowances as are provided for level II of the Executive Schedule under section 5313 of title 5.
+- **(c)** Duties of the National Cyber Director
+  - **(1)** In general Subject to the authority, direction, and control of the President, the Director shall—
     - **(A)** serve as the principal advisor to the President on cybersecurity policy and strategy relating to the coordination of—
       - **(i)** information security and data protection;
       - **(ii)** programs and policies intended to improve the cybersecurity posture of the United States;
@@ -50,27 +50,27 @@ status: "active"
     - **(F)** coordinate and consult with private sector leaders on cybersecurity and emerging technology issues in support of, and in coordination with, the Director of the Cybersecurity and Infrastructure Security Agency, the Director of National Intelligence, and the heads of other Federal departments and agencies, as appropriate;
     - **(G)** annually report to Congress on cybersecurity threats and issues facing the United States, including any new or emerging technologies that may affect national security, economic prosperity, or enforcing the rule of law; and
     - **(H)** be responsible for such other functions as the President may direct.
-  - **(2)**
+  - **(2)** Delegation of authority
     - **(A)** The Director may—
       - **(i)** serve as the senior representative to any organization that the President may establish for the purpose of providing the President advice on cybersecurity;
       - **(ii)** subject to subparagraph (B), be included as a participant in preparations for and, when appropriate, the execution of domestic and international summits and other international meetings at which cybersecurity is a major topic;
       - **(iii)** delegate any of the Director’s functions, powers, and duties to such officers and employees of the Office as the Director considers appropriate; and
       - **(iv)** authorize such successive re-delegations of such functions, powers, and duties to such officers and employees of the Office as the Director considers appropriate.
     - **(B)** In acting under subparagraph (A)(ii) in the case of a summit or a meeting with an international partner, the Director shall act in coordination with the Secretary of State.
-- **(d)**
-- **(e)**
-  - **(1)** The Director may, for the purposes of carrying out the functions of the Director under this section—
-    - **(A)** subject to the civil service and classification laws, select, appoint, employ, and fix the compensation of such officers and employees as are necessary and prescribe their duties, except that not more than 75 individuals may be employed without regard to any provision of law regulating the employment or compensation at rates not to exceed the basic rate of basic pay payable for level IV of the Executive Schedule under section 5315 of title 5 ;
-    - **(B)** employ experts and consultants in accordance with section 3109 of title 5 , and compensate individuals so employed for each day (including travel time) at rates not in excess of the maximum rate of basic pay for grade GS–15 as provided in section 5332 of such title, and while such experts and consultants are so serving away from their homes or regular place of business, to pay such employees travel expenses and per diem in lieu of subsistence at rates authorized by section 5703 of such title 5 for persons in Federal Government service employed intermittently;
-    - **(C)** accept officers or employees of the United States or members of the Armed Forces on a detail from an element of the intelligence community (as such term is defined in section 3003(4) of title 50 ) or from another element of the Federal Government on a nonreimbursable basis, as jointly agreed to by the heads of the receiving and detailing elements, for a period not to exceed three years;
+- **(d)** Omitted
+- **(e)** Powers of the Director
+  - **(1)** In general The Director may, for the purposes of carrying out the functions of the Director under this section—
+    - **(A)** subject to the civil service and classification laws, select, appoint, employ, and fix the compensation of such officers and employees as are necessary and prescribe their duties, except that not more than 75 individuals may be employed without regard to any provision of law regulating the employment or compensation at rates not to exceed the basic rate of basic pay payable for level IV of the Executive Schedule under section 5315 of title 5;
+    - **(B)** employ experts and consultants in accordance with section 3109 of title 5, and compensate individuals so employed for each day (including travel time) at rates not in excess of the maximum rate of basic pay for grade GS–15 as provided in section 5332 of such title, and while such experts and consultants are so serving away from their homes or regular place of business, to pay such employees travel expenses and per diem in lieu of subsistence at rates authorized by section 5703 of such title 5 for persons in Federal Government service employed intermittently;
+    - **(C)** accept officers or employees of the United States or members of the Armed Forces on a detail from an element of the intelligence community (as such term is defined in section 3003(4) of title 50) or from another element of the Federal Government on a nonreimbursable basis, as jointly agreed to by the heads of the receiving and detailing elements, for a period not to exceed three years;
     - **(D)** promulgate such rules and regulations as may be necessary to carry out the functions, powers, and duties vested in the Director;
     - **(E)** utilize, with their consent, the services, personnel, and facilities of other Federal agencies;
     - **(F)** enter into and perform such contracts, leases, cooperative agreements, or other transactions as may be necessary in the conduct of the work of the Office and on such terms as the Director may determine appropriate, with any Federal agency, or with any public or private person or entity;
-    - **(G)** accept voluntary and uncompensated services, notwithstanding the provisions of section 1342 of title 31 ;
+    - **(G)** accept voluntary and uncompensated services, notwithstanding the provisions of section 1342 of title 31;
     - **(H)** adopt an official seal, which shall be judicially noticed; and
     - **(I)** provide, where authorized by law, copies of documents to persons at cost, except that any funds so received shall be credited to, and be available for use from, the account from which expenditures relating thereto were made.
-  - **(2)** Nothing in paragraph (1)(C) may be construed as imposing any limitation on any other authority for reimbursable or nonreimbursable details. A nonreimbursable detail made pursuant to such paragraph shall not be considered an augmentation of the appropriations of the receiving element of the Office of the National Cyber Director.
-- **(f)** Nothing in this section may be construed as—
+  - **(2)** Rules of construction regarding details Nothing in paragraph (1)(C) may be construed as imposing any limitation on any other authority for reimbursable or nonreimbursable details. A nonreimbursable detail made pursuant to such paragraph shall not be considered an augmentation of the appropriations of the receiving element of the Office of the National Cyber Director.
+- **(f)** Rules of construction Nothing in this section may be construed as—
   - **(1)** modifying any authority or responsibility, including any operational authority or responsibility of any head of a Federal department or agency;
   - **(2)** authorizing the Director or any person acting under the authority of the Director to interfere with or to direct a criminal or national security investigation, arrest, search, seizure, or disruption operation;
   - **(3)** amending a legal restriction that was in effect on the day before January 1, 2021 that requires a law enforcement agency to keep confidential information learned in the course of a criminal or national security investigation;
@@ -78,7 +78,7 @@ status: "active"
   - **(5)** authorizing the Director or any person acting under the authority of the Director to interfere with or to direct any diplomatic or consular activity;
   - **(6)** authorizing the Director or any person acting under the authority of the Director to interfere with or to direct an intelligence activity, resource, or operation; or
   - **(7)** authorizing the Director or any person acting under the authority of the Director to modify the classification of intelligence information.
-- **(g)** In this section:
+- **(g)** Definitions In this section:
   - **(1)** The term “cybersecurity posture” means the ability to identify, to protect against, to detect, to respond to, and to recover from an intrusion in an information system the compromise of which could constitute a cyber attack or cyber campaign of significant consequence.
   - **(2)** The term “cyber attack and cyber campaign of significant consequence” means an incident or series of incidents that has the purpose or effect of—
     - **(A)** causing a significant disruption to the confidentiality, integrity, or availability of a Federal information system;
@@ -86,11 +86,19 @@ status: "active"
     - **(C)** significantly compromising the provision of services by one or more entities in a critical infrastructure sector;
     - **(D)** causing a significant misappropriation of funds or economic resources, trade secrets, personal identifiers, or financial information for commercial or competitive advantage or private financial gain; or
     - **(E)** otherwise constituting a significant threat to the national security, foreign policy, or economic health or financial stability of the United States.
-  - **(3)** The term “incident” has the meaning given such term in section 3552 of title 44 .
+  - **(3)** The term “incident” has the meaning given such term in section 3552 of title 44.
   - **(4)** The term “incident response” means a government or private sector activity that detects, mitigates, or recovers from a cyber attack or cyber campaign of significant consequence.
-  - **(5)** The term “information security” has the meaning given such term in section 3552 of title 44 .
-  - **(6)** The term “intelligence” has the meaning given such term in section 3003 of title 50 .
+  - **(5)** The term “information security” has the meaning given such term in section 3552 of title 44.
+  - **(6)** The term “intelligence” has the meaning given such term in section 3003 of title 50.
 
 ## Source Credit
 
 *([Pub. L. 116–283, div. A, title XVII, § 1752](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4144](https://www.govinfo.gov/link/statute/134/4144); [Pub. L. 117–81, div. A, title XV, § 1552](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2070](https://www.govinfo.gov/link/statute/135/2070).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, and not as part of the Cybersecurity Information Sharing Act of 2015 which comprises this subchapter and not as part of the Cybersecurity Act of 2015 which comprises this chapter. Section is comprised of section 1752 of Pub. L. 116–283. Subsec. (d) of section 1752 of Pub. L. 116–283 amended section 3021 of Title 50, War and National Defense.
+Amendments 2021—Subsec. (e). Pub. L. 117–81, § 1552(1), (2), (4), designated existing provisions as par. (1) and inserted heading, redesignated former pars. (1) to (8) as subpars. (A) to (H), respectively, of par. (1) and realigned margins, and added par. (2). Subsec. (e)(1)(C) to (I). Pub. L. 117–81, § 1552(3), added subpar. (C) and redesignated former subpars. (C) to (H) (as redesignated by section 1552(1) of Pub. L. 117–81, see above) as (D) to (I), respectively.
+Statutory Notes and Related Subsidiaries
+Short Title of 2022 Amendment Pub. L. 117–260, § 1, Dec. 21, 2022, 136 Stat. 2389, provided that: “This Act [enacting section 1526 of this title and provisions set out as notes under section 1526 of this title] may be cited as the ‘Quantum Computing Cybersecurity Preparedness Act’.”

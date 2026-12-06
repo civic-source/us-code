@@ -3,9 +3,9 @@ title: "Section 1741 - State taxation of realty held by Secretary"
 usc_title: 12
 usc_section: "1741"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1741"
-generated_at: "2026-11-23T21:25:36.923Z"
+generated_at: "2026-12-06T16:15:55.867Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this subchapter shall be construed to exempt any real property acquir
 ## Source Credit
 
 *(June 27, 1934, ch. 847, title VI, § 606, as added Mar. 28, 1941, ch. 31, § 1, [55 Stat. 61](https://www.govinfo.gov/link/statute/55/61); amended Apr. 20, 1950, ch. 94, title I, § 122, [64 Stat. 59](https://www.govinfo.gov/link/statute/64/59); [Pub. L. 90–19, § 1(a)(3)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 17](https://www.govinfo.gov/link/statute/81/17).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1967—Pub. L. 90–19 substituted “Secretary” for “Commissioner”. 1950—Act Apr. 20, 1950, substituted “Commissioner” for “Administrator”.

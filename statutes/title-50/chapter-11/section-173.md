@@ -1,13 +1,18 @@
 ---
-title: "Section 173 - Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641"
+title: "Section 173 - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 50
 usc_section: "173"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 173"
-generated_at: "2026-11-23T21:26:38.900Z"
+generated_at: "2026-12-06T16:16:50.703Z"
 status: "repealed"
 ---
 
-# §§ 172, 173. Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641
+# §§ 172, 173. Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641
 
+
+## Notes
+
+Section 172, act July 9, 1918, ch. 143, subch. XV § 8, 40 Stat. 888, related to acquisition of property for production of lumber. See section 2665 of Title 10, Armed Forces.
+Section 173, act Apr. 28, 1904, ch. 1762, § 1, 33 Stat. 497, related to purchase of land for quarters and barracks in addition to sites for fortifications.

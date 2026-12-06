@@ -3,9 +3,9 @@ title: "Section 5 - Exemption of Commodity Credit Corporation and its obligation
 usc_title: 15
 usc_section: "5"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5"
-generated_at: "2026-11-23T21:25:39.735Z"
+generated_at: "2026-12-06T16:15:58.328Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Bonds, notes, debentures, and other similar obligations issued by the Commodity 
 ## Source Credit
 
 *(Mar. 8, 1938, ch. 44, § 5, [52 Stat. 108](https://www.govinfo.gov/link/statute/52/108).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 713a–1 to 713a–5, referred to in text, was in the original “this Act”. Section 1 and 2 of that act, set out as sections 713a–1 and 713a–2 of this title, have been repealed and section 3 of that act, set out as section 713a–3 of this title, has been omitted.
+Executive Documents
+Exceptions From Transfer of Functions For exception of functions of corporations of Department of Agriculture from transfer of functions to Secretary of Agriculture by Reorg. Plan No. 2 of 1953, see Exceptions From Transfer of Functions note set out under section 712a of this title.

@@ -3,9 +3,9 @@ title: "Section 1859 - Donation to penal and correctional institutions"
 usc_title: 7
 usc_section: "1859"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1859"
-generated_at: "2026-11-23T21:25:28.187Z"
+generated_at: "2026-12-06T16:15:46.190Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other limitations as to the disposal of surplus commodities 
 ## Source Credit
 
 *(May 28, 1956, ch. 327, title II, § 210, [70 Stat. 202](https://www.govinfo.gov/link/statute/70/202).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Authorization for Commodity Credit Corporation To Purchase and Donate Flour and Cornmeal Pub. L. 85–683, Aug. 19, 1958, 72 Stat. 635, as authorizing Commodity Credit Corporation to purchase and donate flour and cornmeal when it has wheat or corn available for donation pursuant to this section, see note set out under section 1431 of this title.

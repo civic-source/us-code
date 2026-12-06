@@ -3,9 +3,9 @@ title: "Section 261 - Creation; membership; compensation; meetings; officers; pr
 usc_title: 12
 usc_section: "261"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 261"
-generated_at: "2026-11-23T21:25:36.780Z"
+generated_at: "2026-12-06T16:15:55.604Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is created a Federal Advisory Council, which shall consist of as many memb
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 12 (par.), [38 Stat. 263](https://www.govinfo.gov/link/statute/38/263); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of first par. of section 12 of act Dec. 23, 1913. Second par. of section 12 is classified to section 262 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

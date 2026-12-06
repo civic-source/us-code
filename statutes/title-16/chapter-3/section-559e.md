@@ -3,9 +3,9 @@ title: "Section 559e - Forest Service authorization"
 usc_title: 16
 usc_section: "559e"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 559e"
-generated_at: "2026-11-23T21:25:51.675Z"
+generated_at: "2026-12-06T16:16:07.231Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to improve Federal law enforcement activities relating to the use and p
 ## Source Credit
 
 *([Pub. L. 99–570, title XV, § 15006](https://www.govinfo.gov/link/plaw/99/public/570), Oct. 27, 1986, [100 Stat. 3207–192](https://www.govinfo.gov/link/statute/100/3207); [Pub. L. 100–690, title VI, § 6254(d)(1)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4364](https://www.govinfo.gov/link/statute/102/4364).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–690 amended section generally. Prior to amendment, section read as follows: “There is authorized to be appropriated $10,000,000 for each fiscal year to carry out sections 559b to 559f of this title.”

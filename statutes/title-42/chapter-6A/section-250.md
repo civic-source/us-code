@@ -3,17 +3,26 @@ title: "Section 250 - Medical care and treatment of Federal prisoners"
 usc_title: 42
 usc_section: "250"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 250"
-generated_at: "2026-11-23T21:26:30.326Z"
+generated_at: "2026-12-06T16:16:42.418Z"
 status: "active"
 ---
 
 # § 250. Medical care and treatment of Federal prisoners
 
-The Service shall supervise and furnish medical treatment and other necessary medical, psychiatric, and related technical and scientific services, authorized by section 4005 of title 18 , in penal and correctional institutions of the United States.
+The Service shall supervise and furnish medical treatment and other necessary medical, psychiatric, and related technical and scientific services, authorized by section 4005 of title 18, in penal and correctional institutions of the United States.
 
 
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title III, § 323, [58 Stat. 697](https://www.govinfo.gov/link/statute/58/697).)*
+
+## Notes
+
+Editorial Notes
+Codification “Section 4005 of title 18” substituted in text for “the Act of May 13, 1930, as amended (U.S.C., 1940 edition, title 18, secs. 751, 752)” on authority of act June 25, 1948, ch. 645, 62 Stat. 684, the first section of which enacted Title 18, Crimes and Criminal Procedure.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Executive Documents
+Transfer of Functions Functions of Public Health Service, Surgeon General of Public Health Service, and all other officers and employees of Public Health Service, and functions of all agencies of or in Public Health Service transferred to Secretary of Health, Education, and Welfare by Reorg. Plan No. 3 of 1966, eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, set out as a note under section 202 of this title.

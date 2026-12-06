@@ -3,17 +3,25 @@ title: "Section 2036 - Survivor annuities for previous spouses"
 usc_title: 50
 usc_section: "2036"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2036"
-generated_at: "2026-11-23T21:26:38.956Z"
+generated_at: "2026-12-06T16:16:50.826Z"
 status: "active"
 ---
 
 # § 2036. Survivor annuities for previous spouses
 
-The Director shall prescribe regulations under which a previous spouse who is divorced after September 29, 1988 , from a participant, former participant, or retired participant shall be eligible for a survivor annuity to the same extent and, to the greatest extent practicable, under the same conditions (including reductions to be made in the annuity of the participant) applicable to former spouses (as defined in section 8331(23) of title 5 ) of participants in the Civil Service Retirement and Disability System (CSRS) as prescribed by the Civil Service Retirement Spouse Equity Act of 1984.
+The Director shall prescribe regulations under which a previous spouse who is divorced after September 29, 1988, from a participant, former participant, or retired participant shall be eligible for a survivor annuity to the same extent and, to the greatest extent practicable, under the same conditions (including reductions to be made in the annuity of the participant) applicable to former spouses (as defined in section 8331(23) of title 5) of participants in the Civil Service Retirement and Disability System (CSRS) as prescribed by the Civil Service Retirement Spouse Equity Act of 1984.
 
 
 ## Source Credit
 
 *([Pub. L. 88–643, title II, § 226](https://www.govinfo.gov/link/plaw/88/public/643), as added [Pub. L. 102–496, title VIII, § 802](https://www.govinfo.gov/link/plaw/102/public/496), Oct. 24, 1992, [106 Stat. 3220](https://www.govinfo.gov/link/statute/106/3220).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Civil Service Retirement Spouse Equity Act of 1984, referred to in text, is Pub. L. 98–615, Nov. 8, 1984, 98 Stat. 3195. For complete classification of this Act to the Code, see Short Title of 1984 Amendment note set out under section 8331 of Title 5, Government Organization and Employees, and Tables.
+Prior Provisions A prior section 226 of Pub. L. 88–643, as added Pub. L. 100–453, title III, § 302(a), Sept. 29, 1988, 102 Stat. 1906; amended Pub. L. 102–88, title III, § 304(b), (c), Aug. 14, 1991, 105 Stat. 431, 432; Pub. L. 102–183, title III, § 306(a), (b), Dec. 4, 1991, 105 Stat. 1265, related to survivor annuities for previous spouses and second chance to elect survivor annuity for certain spouses and was set out as a note under section 403 of this title prior to the general amendment of Pub. L. 88–643 by section 802 of Pub. L. 102–496.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of fourth month beginning after Oct. 24, 1992, see section 805 of Pub. L. 102–496, set out as a note under section 2001 of this title.

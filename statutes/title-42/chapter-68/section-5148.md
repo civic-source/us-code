@@ -3,9 +3,9 @@ title: "Section 5148 - Nonliability of Federal Government"
 usc_title: 42
 usc_section: "5148"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5148"
-generated_at: "2026-11-23T21:26:32.747Z"
+generated_at: "2026-12-06T16:16:45.146Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Federal Government shall not be liable for any claim based upon the exercise
 ## Source Credit
 
 *([Pub. L. 93–288, title III, § 305](https://www.govinfo.gov/link/plaw/93/public/288), formerly § 308, May 22, 1974, [88 Stat. 149](https://www.govinfo.gov/link/statute/88/149); renumbered § 305, [Pub. L. 100–707, title I, § 105(d)](https://www.govinfo.gov/link/plaw/100/public/707), Nov. 23, 1988, [102 Stat. 4691](https://www.govinfo.gov/link/statute/102/4691).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–288, May 22, 1974, 88 Stat. 143. For complete classification of this Act to the Code, see Short Title note set out under section 5121 of this title and Tables.
+Prior Provisions A prior section 305 of Pub. L. 93–288 was classified to section 5145 of this title prior to repeal by Pub. L. 100–707.

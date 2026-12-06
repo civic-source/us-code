@@ -3,9 +3,9 @@ title: "Section 213 - Prevention of unfair, discriminatory, or deceptive practic
 usc_title: 7
 usc_section: "213"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 213"
-generated_at: "2026-11-23T21:25:27.932Z"
+generated_at: "2026-12-06T16:15:45.925Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title III, § 312, [42 Stat. 167](https://www.govinfo.gov/link/statute/42/167); [Pub. L. 85–909, § 2(5)](https://www.govinfo.gov/link/plaw/85/public/909), Sept. 2, 1958, [72 Stat. 1750](https://www.govinfo.gov/link/statute/72/1750); [Pub. L. 90–446, § 1(e)](https://www.govinfo.gov/link/plaw/90/public/446), July 31, 1968, [82 Stat. 475](https://www.govinfo.gov/link/statute/82/475); [Pub. L. 94–410, § 3](https://www.govinfo.gov/link/plaw/94/public/410), Sept. 13, 1976, [90 Stat. 1249](https://www.govinfo.gov/link/statute/90/1249).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Subsec. (a). Pub. L. 94–410, § 3(a), (c), struck out “in commerce” after “or handling” and substituted “livestock” for “live stock”. Subsec. (b). Pub. L. 94–410, § 3(b), inserted provisions dealing with authority of Secretary to assess a civil penalty for violations and, upon failure to pay, procedure for recovery of such penalty. 1968—Subsec. (a). Pub. L. 90–446 inserted “determining whether persons should be authorized to operate at stockyards, or with” after “in connection with”. 1958—Subsec. (a). Pub. L. 85–909 struck out “at a stockyard” after “in commerce”.

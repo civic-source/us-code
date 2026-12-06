@@ -3,9 +3,9 @@ title: "Section 121 - Limitations on exclusive rights: Reproduction for blind or
 usc_title: 17
 usc_section: "121"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 121"
-generated_at: "2026-11-23T21:25:41.707Z"
+generated_at: "2026-12-06T16:16:00.392Z"
 status: "active"
 ---
 
@@ -34,3 +34,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–197, title III, § 316(a)](https://www.govinfo.gov/link/plaw/104/public/197), Sept. 16, 1996, [110 Stat. 2416](https://www.govinfo.gov/link/statute/110/2416); amended [Pub. L. 106–379, § 3(b)](https://www.govinfo.gov/link/plaw/106/public/379), Oct. 27, 2000, [114 Stat. 1445](https://www.govinfo.gov/link/statute/114/1445); [Pub. L. 107–273, div. C, title III, § 13210(3)(A)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1909](https://www.govinfo.gov/link/statute/116/1909); [Pub. L. 108–446, title III, § 306](https://www.govinfo.gov/link/plaw/108/public/446), Dec. 3, 2004, [118 Stat. 2807](https://www.govinfo.gov/link/statute/118/2807); [Pub. L. 115–261, § 2(a)(1)](https://www.govinfo.gov/link/plaw/115/public/261), Oct. 9, 2018, [132 Stat. 3667](https://www.govinfo.gov/link/statute/132/3667).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 612, 613, and 674 of the Individuals with Disabilities Education Act, referred to in subsecs. (c) and (d)(4), are classified to sections 1412, 1413, and 1474, respectively, of Title 20, Education.
+Amendments 2018—Subsec. (a). Pub. L. 115–261, § 2(a)(1)(A), inserted “in the United States” after “distribute” and “or of a previously published musical work that has been fixed in the form of text or notation” after “literary work”, struck out “, nondramatic” after “previously published”, and substituted “accessible formats” for “specialized formats” and “eligible persons” for “blind or other persons with disabilities”. Subsec. (b)(1)(A). Pub. L. 115–261, § 2(a)(1)(B)(i), inserted “in the United States” after “distributed” and substituted “an accessible format” for “a specialized format” and “eligible persons” for “blind or other persons with disabilities”. Subsec. (b)(1)(B). Pub. L. 115–261, § 2(a)(1)(B)(ii), substituted “an accessible format” for “a specialized format”. Subsec. (c)(3). Pub. L. 115–261, § 2(a)(1)(C), substituted “accessible formats” for “specialized formats”. Subsec. (d). Pub. L. 115–261, § 2(a)(1)(D), added pars. (1) and (3), redesignated former pars. (1) and (3) as (2) and (4), respectively, substituted a period for “; and” at end of par. (4), and struck out former pars. (2) and (4) which defined “blind or other persons with disabilities” and “specialized formats”, respectively. 2004—Subsec. (c). Pub. L. 108–446, § 306(2), added subsec. (c). Former subsec. (c) redesignated (d). Subsec. (d). Pub. L. 108–446, § 306(1), redesignated subsec. (c) as (d). Subsec. (d)(3), (4). Pub. L. 108–446, § 306(3), added pars. (3) and (4) and struck out former par. (3) which read as follows: “ ‘specialized formats’ means braille, audio, or digital text which is exclusively for use by blind or other persons with disabilities.” 2002—Pub. L. 107–273 substituted “Reproduction” for “reproduction” in section catchline. 2000—Subsec. (a). Pub. L. 106–379 substituted “section 106” for “sections 106 and 710”.

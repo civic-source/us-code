@@ -3,16 +3,16 @@ title: "Section 4603 - Semiconductor Technology Council"
 usc_title: 15
 usc_section: "4603"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4603"
-generated_at: "2026-11-23T21:25:39.996Z"
+generated_at: "2026-12-06T16:15:58.635Z"
 status: "active"
 ---
 
 # § 4603. Semiconductor Technology Council
 
-- **(a)** There is established the Semiconductor Technology Council.
-- **(b)**
+- **(a)** Establishment There is established the Semiconductor Technology Council.
+- **(b)** Purposes and functions
   - **(1)** The purposes of the Council are the following:
     - **(A)** To link assessment by the semiconductor industry of future market and national security needs to opportunities for technology development through cooperative public and private investment.
     - **(B)** To seek ways to respond to the technology challenges for semiconductors by fostering precompetitive cooperation among industry, the Federal Government, and institutions of higher education.
@@ -27,7 +27,7 @@ status: "active"
     - **(G)** Make recommendations regarding the semiconductor technology development efforts that should be supported by Federal agencies and industry.
     - **(H)** Appoint subgroups as appropriate in connection with the updating of the semiconductor technology roadmap.
     - **(I)** Publish and submit to Congress by March 31 of each year an annual report addressing the semiconductor technology challenges and developments for industry, government, and institutions of higher education and the relationship among the challenges and developments for each, including an evaluation of the role of Sematech.
-- **(c)** The Council shall be composed of 16 members as follows:
+- **(c)** Membership The Council shall be composed of 16 members as follows:
   - **(1)** The Under Secretary of Defense for Acquisition, Technology, and Logistics who shall be Cochairman of the Council.
   - **(2)** The Under Secretary of Energy responsible for science and technology matters.
   - **(3)** The Under Secretary of Commerce for Technology.
@@ -39,16 +39,25 @@ status: "active"
     - **(B)** Two individuals who are eminent in the semiconductor equipment and materials industry.
     - **(C)** Three individuals who are eminent in the semiconductor user industry, including representatives from the telecommunications and computer industries.
     - **(D)** One individual who is eminent in an academic institution.
-- **(d)** Each member of the Council appointed under subsection (c)(7) shall be appointed for a term of three years, except that of the members first appointed, two shall be appointed for a term of one year, five shall be appointed for a term of two years, and three shall be appointed for a term of three years, as designated by the President at the time of appointment. A member of the Council may serve after the expiration of the member’s term until a successor has taken office.
-- **(e)** A vacancy in the Council shall not affect its powers but, in the case of a member appointed under subsection (c)(7), shall be filled in the same manner as the original appointment was made. Any member appointed to fill a vacancy for an unexpired term shall be appointed for the remainder of such term.
-- **(f)** Eleven members of the Council shall constitute a quorum.
-- **(g)** The Council shall meet at the call of a Cochairman.
-- **(h)**
+- **(d)** Terms of membership Each member of the Council appointed under subsection (c)(7) shall be appointed for a term of three years, except that of the members first appointed, two shall be appointed for a term of one year, five shall be appointed for a term of two years, and three shall be appointed for a term of three years, as designated by the President at the time of appointment. A member of the Council may serve after the expiration of the member’s term until a successor has taken office.
+- **(e)** Vacancies A vacancy in the Council shall not affect its powers but, in the case of a member appointed under subsection (c)(7), shall be filled in the same manner as the original appointment was made. Any member appointed to fill a vacancy for an unexpired term shall be appointed for the remainder of such term.
+- **(f)** Quorum Eleven members of the Council shall constitute a quorum.
+- **(g)** Meetings The Council shall meet at the call of a Cochairman.
+- **(h)** Compensation
   - **(1)** Each member of the Council shall serve without compensation.
   - **(2)** While away from their homes or regular places of business in the performance of duties for the Council, members of the Council shall be allowed travel expenses, including per diem in lieu of subsistence, at rates authorized for employees of agencies under sections 5702 and 5703 of title 5.
-- **(i)** Section 1013 of title 5 shall not apply to the Council.
-- **(j)** The Council shall use Federal funds made available to Sematech as needed for general and administrative support in accomplishing the Council’s purposes.
+- **(i)** Chapter 10 of title 5 Section 1013 of title 5 shall not apply to the Council.
+- **(j)** Support for Council The Council shall use Federal funds made available to Sematech as needed for general and administrative support in accomplishing the Council’s purposes.
 
 ## Source Credit
 
 *([Pub. L. 100–180, div. A, title II, § 273](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1070](https://www.govinfo.gov/link/statute/101/1070); [Pub. L. 102–245, title I, § 103(e)](https://www.govinfo.gov/link/plaw/102/public/245), Feb. 14, 1992, [106 Stat. 9](https://www.govinfo.gov/link/statute/106/9); [Pub. L. 103–160, div. A, title II, § 263(b)](https://www.govinfo.gov/link/plaw/103/public/160), (c)(3)–(e), Nov. 30, 1993, [107 Stat. 1608](https://www.govinfo.gov/link/statute/107/1608), 1610; [Pub. L. 103–337, div. A, title II, § 251](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2702](https://www.govinfo.gov/link/statute/108/2702); [Pub. L. 106–65, div. A, title IX, § 911(a)(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 717](https://www.govinfo.gov/link/statute/113/717); [Pub. L. 117–286, § 4(a)(72)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4313](https://www.govinfo.gov/link/statute/136/4313).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (i). Pub. L. 117–286 substituted “Chapter 10 of title 5” for “Federal Advisory Committee Act” in heading and “Section 1013 of title 5” for “Section 14 of the Federal Advisory Committee Act” in text. 1999—Subsec. (c)(1). Pub. L. 106–65 substituted “Under Secretary of Defense for Acquisition, Technology, and Logistics” for “Under Secretary of Defense for Acquisition and Technology”. 1994—Subsec. (b)(2)(I). Pub. L. 103–337 inserted “and submit to Congress by March 31 of each year” after “Publish”. 1993—Pub. L. 103–160, § 263(b), substituted “Semiconductor Technology Council” for “Advisory Council” in section catchline. Subsec. (a). Pub. L. 103–160, § 263(b), added subsec. (a) and struck out former subsec. (a) which read as follows: “There is established the Advisory Council on Federal Participation in Sematech.” Subsec. (b). Pub. L. 103–160, § 263(b), added subsec. (b) and struck out former subsec. (b) which related to the functions of the Advisory Council of Federal Participation in Sematech. Subsec. (c). Pub. L. 103–160, § 263(b), added subsec. (c) and struck out former subsec. (c) which related to the membership of the Advisory Council on Federal Participation in Sematech. Subsec. (d). Pub. L. 103–160, § 263(c)(3)(A), substituted “subsection (c)(7)” for “subsection (c)(6)” and “five shall be appointed for a term of two years” for “two shall be appointed for a term of two years”. Subsec. (e). Pub. L. 103–160, § 263(c)(3)(B), substituted “subsection (c)(7)” for “subsection (c)(6)”. Subsec. (f). Pub. L. 103–160, § 263(c)(3)(C), substituted “Eleven members” for “Seven members”. Subsec. (g). Pub. L. 103–160, § 263(d), substituted “a Cochairman” for “the Chairman or a majority of its members”. Subsec. (j). Pub. L. 103–160, § 263(e), added subsec. (j). 1992—Subsec. (c)(4). Pub. L. 102–245 substituted “Technology” for “Economic Affairs”.
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Council on Federal Participation in Sematech Pub. L. 103–160, div. A, title II, § 263(a), Nov. 30, 1993, 107 Stat. 1608, provided that: “The advisory council known as the Advisory Council on Federal Participation in Sematech, established by section 273 of the National Defense Authorization Act for Fiscal Years 1988 and 1989 (15 U.S.C. 4603), is hereby terminated.”
+First Meeting of Semiconductor Technology Council Pub. L. 103–160, div. A, title II, § 263(f), Nov. 30, 1993, 107 Stat. 1610, provided that: “The first meeting of the Semiconductor Technology Council shall be held not later than 45 days after the date of the enactment of this Act [Nov. 30, 1993].”
+References to Terminated Council Pub. L. 103–160, div. A, title II, § 263(g), Nov. 30, 1993, 107 Stat. 1610, provided that: “A reference in any provision of law to the Advisory Council on Federal Participation in Sematech shall be deemed to refer to the Semiconductor Technology Council established by section 273 of the National Defense Authorization Act for Fiscal Years 1988 and 1989 [15 U.S.C. 4603], as amended by subsection (b).”

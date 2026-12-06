@@ -1,13 +1,19 @@
 ---
-title: "Section 353a - Repealed. Pub. L. 97–468, title VI, § 615(a)(1) , Jan. 14, 1983 , 96 Stat. 2577"
+title: "Section 353a - Repealed. Pub. L. 97–468, title VI, § 615(a)(1), Jan. 14, 1983, 96 Stat. 2577"
 usc_title: 16
 usc_section: "353a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 353a"
-generated_at: "2026-11-23T21:25:51.415Z"
+generated_at: "2026-12-06T16:16:06.921Z"
 status: "repealed"
 ---
 
-# § 353a. Repealed. Pub. L. 97–468, title VI, § 615(a)(1) , Jan. 14, 1983 , 96 Stat. 2577
+# § 353a. Repealed. Pub. L. 97–468, title VI, § 615(a)(1), Jan. 14, 1983, 96 Stat. 2577
 
+
+## Notes
+
+Section, act Mar. 12, 1914, ch. 37, § 1, as added Mar. 29, 1940, ch. 74, 54 Stat. 80; Dec. 2, 1980, Pub. L. 96–487, title II, § 202(3)(a), 94 Stat. 2382, authorized appropriation of not to exceed $30,000 for construction and operation of facilities for visitors and residents to Denali National Park in Alaska.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on date of transfer of Alaska Railroad to the State [Jan. 5, 1985], pursuant to section 1203 of Title 45, Railroads, see section 615(a) of Pub. L. 97–468.

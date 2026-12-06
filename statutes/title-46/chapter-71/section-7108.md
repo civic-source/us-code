@@ -3,9 +3,9 @@ title: "Section 7108 - Termination of licenses and certificates of registry"
 usc_title: 46
 usc_section: "7108"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7108"
-generated_at: "2026-11-23T21:26:37.077Z"
+generated_at: "2026-12-06T16:16:49.392Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 540](https://www.govinfo.gov/link/statute/97/540).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7108 46:229c 46:243 Section 7108 specifies if any individual issued a license or certificate of registry fails to have the required FCC or appropriate State medical license, the license or certificate is automatically terminated. The suspension and revocation procedures provided in chapter 77 are not applicable in these cases.

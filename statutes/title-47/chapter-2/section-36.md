@@ -3,9 +3,9 @@ title: "Section 36 - Preventing landing or operating of cables; injunction"
 usc_title: 47
 usc_section: "36"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 36"
-generated_at: "2026-11-23T21:26:35.926Z"
+generated_at: "2026-12-06T16:16:48.052Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President is empowered to prevent the landing of any cable about to be lande
 ## Source Credit
 
 *(May 27, 1921, ch. 12, § 3, [42 Stat. 8](https://www.govinfo.gov/link/statute/42/8).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Submarine Cable Act which comprises this chapter.
+Executive Documents
+Delegation of Functions For delegation of functions vested in President by this section to Federal Communications Commission, see note set out under section 34 of this title.

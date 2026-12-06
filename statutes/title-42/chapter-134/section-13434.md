@@ -3,9 +3,9 @@ title: "Section 13434 - Biofuels user facility"
 usc_title: 42
 usc_section: "13434"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13434"
-generated_at: "2026-11-23T21:26:33.605Z"
+generated_at: "2026-12-06T16:16:45.874Z"
 status: "active"
 ---
 

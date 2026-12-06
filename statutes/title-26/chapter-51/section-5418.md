@@ -3,9 +3,9 @@ title: "Section 5418 - Beer imported in bulk"
 usc_title: 26
 usc_section: "5418"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5418"
-generated_at: "2026-11-23T21:26:06.726Z"
+generated_at: "2026-12-06T16:16:23.055Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Beer imported or brought into the United States in bulk containers may, under su
 ## Source Credit
 
 *(Added [Pub. L. 105–34, title XIV, § 1421(a)](https://www.govinfo.gov/link/plaw/105/public/34), Aug. 5, 1997, [111 Stat. 1049](https://www.govinfo.gov/link/statute/111/1049).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 105–34, title XIV, § 1421(c), Aug. 5, 1997, 111 Stat. 1049, provided that: “The amendments made by this section [enacting this section] shall take effect on the 1st day of the 1st calendar quarter that begins at least 180 days after the date of the enactment of this Act [Aug. 5, 1997].”

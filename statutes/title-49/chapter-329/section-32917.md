@@ -3,16 +3,16 @@ title: "Section 32917 - Standards for executive agency automobiles"
 usc_title: 49
 usc_section: "32917"
 chapter: 329
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 32917"
-generated_at: "2026-11-23T21:26:40.814Z"
+generated_at: "2026-12-06T16:16:53.174Z"
 status: "active"
 ---
 
 # § 32917. Standards for executive agency automobiles
 
-- **(a)** In this section, “executive agency” has the same meaning given that term in section 105 of title 5 .
-- **(b)**
+- **(a)** Definition.— In this section, “executive agency” has the same meaning given that term in section 105 of title 5.
+- **(b)** Fleet Average Fuel Economy.—
   - **(1)** The President shall prescribe regulations that require passenger automobiles leased for at least 60 consecutive days or bought by executive agencies in a fiscal year to achieve a fleet average fuel economy (determined under paragraph (2) of this subsection) for that year of at least the greater of—
     - **(A)** 18 miles a gallon; or
     - **(B)** the applicable average fuel economy standard under section 32902(b) or (c) of this title for the model year that includes January 1 of that fiscal year.
@@ -22,13 +22,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 32917(a) | 15:2010(b)(2). | Oct. 20, 1972 , Pub. L. 92–513 , 86 Stat. 947 , § 510; added Dec. 22, 1975 , Pub. L. 94–163, § 301 , 89 Stat. 915 . |
+| 32917(a) | 15:2010(b)(2). | Oct. 20, 1972, Pub. L. 92–513, 86 Stat. 947, § 510; added Dec. 22, 1975, Pub. L. 94–163, § 301, 89 Stat. 915. |
 | 32917(b) | 15:2010(a), (b)(1), (3). |  |
 
-
-Definition
-
-Fleet Average Fuel Economy
 
 Historical and Revision Notes
 
@@ -51,3 +47,7 @@ Pub. L. 94–163, § 301
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1075](https://www.govinfo.gov/link/statute/108/1075).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 32917(a) 15:2010(b)(2). Oct. 20, 1972, Pub. L. 92–513, 86 Stat. 947, § 510; added Dec. 22, 1975, Pub. L. 94–163, § 301, 89 Stat. 915. 32917(b) 15:2010(a), (b)(1), (3). In subsection (b)(1), before clause (A), the words “within 120 days after December 22, 1975” and “which begins after December 22, 1975” are omitted as executed. The words “(determined under paragraph (2) of this subsection)” are added for clarity. In subsection (b)(2), before clause (A), the words “As used in this section: (1) The term” are omitted as surplus. In clause (A), the words “to which this section applies” and “for the Armed Forces” are omitted as surplus. In clause (B), the words “the sum of the fractions obtained” are substituted for “a sum of terms, each term of which is a fraction created” to eliminate unnecessary words.

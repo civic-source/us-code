@@ -3,9 +3,9 @@ title: "Section 207 - Persons affected by suspension of commercial intercourse"
 usc_title: 50
 usc_section: "207"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 207"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-12-06T16:16:50.705Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The provisions of this chapter in relation to commercial intercourse shall apply
 ## Source Credit
 
 *(R.S. § 5303.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5303 derived from act July 2, 1864, ch. 225, § 4, 13 Stat. 376.

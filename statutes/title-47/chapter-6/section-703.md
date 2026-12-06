@@ -1,13 +1,17 @@
 ---
-title: "Section 703 - Repealed. Pub. L. 115–141, div. P, title IV, § 402(b) , Mar. 23, 2018 , 132 Stat. 1089"
+title: "Section 703 - Repealed. Pub. L. 115–141, div. P, title IV, § 402(b), Mar. 23, 2018, 132 Stat. 1089"
 usc_title: 47
 usc_section: "703"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 703"
-generated_at: "2026-11-23T21:26:36.065Z"
+generated_at: "2026-12-06T16:16:48.166Z"
 status: "repealed"
 ---
 
-# § 703. Repealed. Pub. L. 115–141, div. P, title IV, § 402(b) , Mar. 23, 2018 , 132 Stat. 1089
+# § 703. Repealed. Pub. L. 115–141, div. P, title IV, § 402(b), Mar. 23, 2018, 132 Stat. 1089
 
+
+## Notes
+
+Section, Pub. L. 109–34, § 4, July 12, 2005, 119 Stat. 377, required the Federal Communications Commission to submit to Congress an annual report related to competitive market conditions with respect to domestic and international satellite communications services.

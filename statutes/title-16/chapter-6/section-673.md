@@ -3,9 +3,9 @@ title: "Section 673 - Wyoming Elk Reserve"
 usc_title: 16
 usc_section: "673"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 673"
-generated_at: "2026-11-23T21:25:51.721Z"
+generated_at: "2026-12-06T16:16:07.292Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is established a winter game (elk) reserve in the State of Wyoming, which 
 ## Source Credit
 
 *(Aug. 10, 1912, ch. 284, [37 Stat. 293](https://www.govinfo.gov/link/statute/37/293); Mar. 4, 1913, ch. 145, § 1 (part), [37 Stat. 847](https://www.govinfo.gov/link/statute/37/847); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is a combination provision, the first sentence being from act Aug. 10, 1912, and the last from act Mar. 4, 1913. As originally enacted, the first sentence was in the form of an appropriation for the purposes thereof as was also the second sentence which began with the following words: “For the establishment and maintenance of a winter elk refuge in the State of Wyoming, $5,000, to be available until expended, and the Secretary, etc.” Res. Feb. 25, 1927, ch. 205, 44 Stat. 1246, authorized the acceptance of title to certain lands in accordance with this section.
+Executive Documents
+Transfer of Functions Reorg. Plan No. II of 1939, set out in the Appendix to Title 5, Government Organization and Employees, transferred functions of Secretary of Agriculture relating to conservation of wildlife, game, and migratory birds to Secretary of the Interior.

@@ -3,23 +3,28 @@ title: "Section 5531 - Program to increase employment opportunities in House of 
 usc_title: 2
 usc_section: "5531"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5531"
-generated_at: "2026-11-23T21:25:21.333Z"
+generated_at: "2026-12-06T16:15:39.688Z"
 status: "active"
 ---
 
 # § 5531. Program to increase employment opportunities in House of Representatives for individuals with disabilities
 
-- **(a)** In order to promote an increase in opportunities for individuals with disabilities to provide services to the House of Representatives, the Chief Administrative Officer of the House of Representatives is authorized to—
+- **(a)** In general In order to promote an increase in opportunities for individuals with disabilities to provide services to the House of Representatives, the Chief Administrative Officer of the House of Representatives is authorized to—
   - **(1)** enter into 1 or more contracts with nongovernmental entities to provide for the performance of services for offices of the House of Representatives by individuals with disabilities who are employees of, or under contract with, such entities; and
   - **(2)** provide reasonable accommodations, including assistive technology devices and assistive technology services, to enable such individuals to perform such services under such contracts.
-- **(b)** The Chief Administrative Officer of the House of Representatives, in entering into any contract under subsection (a), shall seek to ensure that—
+- **(b)** Elements of program The Chief Administrative Officer of the House of Representatives, in entering into any contract under subsection (a), shall seek to ensure that—
   - **(1)** traditional and nontraditional outreach efforts are used to attract individuals with disabilities for educational benefit and employment opportunities in the House;
   - **(2)** the non-governmental entity provides adequate education and training for individuals with disabilities to enhance such employment opportunities; and
   - **(3)** efforts are made to educate employing offices in the House about opportunities to employ individuals with disabilities.
-- **(c)** There are authorized to be appropriated from the applicable accounts of the House of Representatives $500,000 to carry out this section for each of the fiscal years 2003 through 2007.
+- **(c)** Funding There are authorized to be appropriated from the applicable accounts of the House of Representatives $500,000 to carry out this section for each of the fiscal years 2003 through 2007.
 
 ## Source Credit
 
 *([Pub. L. 108–7, div. H, title I, § 106](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 354](https://www.govinfo.gov/link/statute/117/354).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 130j of this title prior to editorial reclassification and renumbering as this section. Section is from the Legislative Branch Appropriations Act, 2003, which is div. H of the Consolidated Appropriations Resolution, 2003.

@@ -3,9 +3,9 @@ title: "Section 306 - Limited appearance"
 usc_title: 11
 usc_section: "306"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 306"
-generated_at: "2026-11-23T21:25:34.891Z"
+generated_at: "2026-12-06T16:15:54.044Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ An appearance in a bankruptcy court by a foreign representative in connection wi
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2561](https://www.govinfo.gov/link/statute/92/2561); [Pub. L. 109–8, title VIII, § 802(d)(5)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 146](https://www.govinfo.gov/link/statute/119/146).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 Section 306 permits a foreign representative that is seeking dismissal or suspension under section 305 of an ancillary case or that is appearing in connection with a petition under section 303 or 304 to appear without subjecting himself to the jurisdiction of any other court in the United States, including State courts. The protection is necessary to allow the foreign representative to present his case and the case of the foreign estate, without waiving the normal jurisdictional rules of the foreign country. That is, creditors in this country will still have to seek redress against the foreign estate according to the host country’s jurisdictional rules. Any other result would permit local creditors to obtain unfair advantage by filing an involuntary case, thus requiring the foreign representative to appear, and then obtaining local jurisdiction over the representative in connection with his appearance in this country. That kind of bankruptcy law would legalize an ambush technique that has frequently been rejected by the common law in other contexts. However, the bankruptcy court is permitted under section 306 to condition any relief under section 303, 304, or 305 on the compliance by the foreign representative with the orders of the bankruptcy court. The last provision is not carte blanche to the bankruptcy court to require the foreign representative to submit to jurisdiction in other courts contrary to the general policy of the section. It is designed to enable the bankruptcy court to enforce its own orders that are necessary to the appropriate relief granted under section 303, 304, or 305.
+Editorial Notes
+Amendments 2005—Pub. L. 109–8 struck out “, 304,” after “section 303” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.

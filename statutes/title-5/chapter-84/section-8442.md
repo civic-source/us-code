@@ -3,16 +3,16 @@ title: "Section 8442 - Rights of a widow or widower"
 usc_title: 5
 usc_section: "8442"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8442"
-generated_at: "2026-11-23T21:25:23.429Z"
+generated_at: "2026-12-06T16:15:41.420Z"
 status: "active"
 ---
 
 # § 8442. Rights of a widow or widower
 
 - **(a)**
-  - **(1)** Except as provided in subsection (g), if an annuitant dies and is survived by a widow or widower, the widow or widower is entitled to an annuity equal to 50 percent of an annuity computed under section 8415 with respect to the annuitant, (or one-half thereof, if designated for this purpose under section 8419 of this title ), unless—
+  - **(1)** Except as provided in subsection (g), if an annuitant dies and is survived by a widow or widower, the widow or widower is entitled to an annuity equal to 50 percent of an annuity computed under section 8415 with respect to the annuitant, (or one-half thereof, if designated for this purpose under section 8419 of this title), unless—
     - **(A)** the right to an annuity was waived under section 8416(a) (and no election was subsequently made under section 8416(d) nullifying the waiver); or
     - **(B)** in the case of a marriage after retirement, the annuitant did not file an election under section 8416(b) or (c), as the case may be.
   - **(2)** A spouse acquired after retirement is entitled to an annuity under this subsection (as provided in paragraph (1)) only upon electing this annuity instead of any other survivor benefit to which such spouse may be entitled under this subchapter or section 8424 or under another retirement system for Government employees.
@@ -27,6 +27,9 @@ status: "active"
     - **(B)** on a monthly basis—
       - **(i)** over a period of 3 years beginning on the day after the employee’s or Member’s death; or
       - **(ii)** over any other period established under the regulations.
+
+    Any method of payment provided for under subparagraph (B) shall be designed such that the present value of the benefits provided under such method is actuarially equivalent to the present value of a lump-sum payment under subparagraph (A).
+
   - **(3)** An amount payable under paragraph (1)(A) shall not be considered to be part of an annuity for purposes of this chapter.
 - **(c)**
   - **(1)** If a former employee or Member dies after having separated from the service with title to a deferred annuity under section 8413 but before having established a valid claim for an annuity, and is survived by a widow or widower to whom married on the date of separation, the widow or widower may elect to receive—
@@ -77,7 +80,7 @@ status: "active"
     - **(C)** as if the service of the deceased annuitant were creditable under such subchapter.
   - **(6)** An amount payable under this subsection shall be adjusted under section 8462 and shall otherwise be treated under this chapter in the same way as an amount payable under subsection (a).
 - **(g)**
-  - **(1)** If the widow or widower of an annuitant under section 8452 (hereinafter in this subsection referred to as a “disability annuitant”) is determined under subsection (a) to be entitled to an annuity based on the service of such disability annuitant, the annuity of the widow or widower shall be equal to 50 percent of the amount determined under paragraph (2) (or one-half thereof if designated for this purpose under section 8419 of this title ), rather than of the amount referred to in subsection (a).
+  - **(1)** If the widow or widower of an annuitant under section 8452 (hereinafter in this subsection referred to as a “disability annuitant”) is determined under subsection (a) to be entitled to an annuity based on the service of such disability annuitant, the annuity of the widow or widower shall be equal to 50 percent of the amount determined under paragraph (2) (or one-half thereof if designated for this purpose under section 8419 of this title), rather than of the amount referred to in subsection (a).
   - **(2)**
     - **(A)** Except as provided in subparagraph (B), the amount on which the annuity of the widow or widower of a disability annuitant is based shall be the amount of the annuity to which such disability annuitant was entitled, as computed under section 8452 (including appropriate reduction under subsection (a)(2) of such section and any adjustments under section 8462 allowed under section 8452), as of the day before the date of the disability annuitant’s death.
     - **(B)**
@@ -97,3 +100,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 559](https://www.govinfo.gov/link/statute/100/559); amended [Pub. L. 99–556, title I, § 120](https://www.govinfo.gov/link/plaw/99/public/556), Oct. 27, 1986, [100 Stat. 3134](https://www.govinfo.gov/link/statute/100/3134); [Pub. L. 100–238, title I, § 131(b)](https://www.govinfo.gov/link/plaw/100/public/238), Jan. 8, 1988, [101 Stat. 1760](https://www.govinfo.gov/link/statute/101/1760); [Pub. L. 105–61, title V, § 518(b)(1)](https://www.govinfo.gov/link/plaw/105/public/61), Oct. 10, 1997, [111 Stat. 1307](https://www.govinfo.gov/link/statute/111/1307).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (f)(3), (4), is act Aug. 14, 1935, ch. 531, 49 Stat. 620, which is classified generally to chapter 7 (§ 301 et seq.) of Title 42, The Public Health and Welfare. Title II of the Social Security Act is classified generally to subchapter II (§ 401 et seq.) of chapter 7 of Title 42. Sections 202, 203, and 215 are classified to sections 402, 403, and 415, respectively, of Title 42. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Amendments 1997—Subsec. (d)(1)(B). Pub. L. 105–61, § 518(b)(1)(B), substituted “except as provided in paragraph (3), remarries” for “remarries”. Subsec. (d)(3). Pub. L. 105–61, § 518(b)(1)(A), added par. (3). 1988—Subsec. (a)(1). Pub. L. 100–238, § 131(b)(1), inserted “(or one-half thereof, if designated for this purpose under section 8419 of this title),” after “with respect to the annuitant,”. Subsec. (g)(1). Pub. L. 100–238, § 131(b)(2), inserted “(or one-half thereof if designated for this purpose under section 8419 of this title)” after “paragraph (2)”. 1986—Subsec. (c)(2)(B)(i)(I). Pub. L. 99–556 which directed that subsec. (c)(2)(B)(i)(I) of this section be amended generally was executed to subsec. (c)(2)(B)(i)(I) of this section, as the probable intent of Congress. Prior to the amendment, subcl. (I) read as follows: “on the day after the date on which the former employee or Member would have attained age 62; or”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Amendment by Pub. L. 105–61 applicable with respect to remarriages occurring on or after Jan. 1, 1995, see section 518(c) of Pub. L. 105–61, set out as a note under section 8341 of this title.

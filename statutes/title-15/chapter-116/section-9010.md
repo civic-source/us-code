@@ -3,16 +3,16 @@ title: "Section 9010 - Resources and services in languages other than English"
 usc_title: 15
 usc_section: "9010"
 chapter: 116
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 9010"
-generated_at: "2026-11-23T21:25:40.110Z"
+generated_at: "2026-12-06T16:15:58.752Z"
 status: "active"
 ---
 
 # § 9010. Resources and services in languages other than English
 
-- **(a)** The Administrator shall provide the resources and services made available by the Administration to small business concerns in the 10 most commonly spoken languages, other than English, in the United States, which shall include Mandarin, Cantonese, Japanese, and Korean.
-- **(b)** There is authorized to be appropriated to the Administrator $25,000,000 to carry out this section.
+- **(a)** In general The Administrator shall provide the resources and services made available by the Administration to small business concerns in the 10 most commonly spoken languages, other than English, in the United States, which shall include Mandarin, Cantonese, Japanese, and Korean.
+- **(b)** Authorization of appropriations There is authorized to be appropriated to the Administrator $25,000,000 to carry out this section.
 
 ## Source Credit
 

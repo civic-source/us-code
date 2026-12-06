@@ -3,9 +3,9 @@ title: "Section 207b - Exchange of lands with California; adjustment of boundary
 usc_title: 16
 usc_section: "207b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 207b"
-generated_at: "2026-11-23T21:25:51.391Z"
+generated_at: "2026-12-06T16:16:06.895Z"
 status: "active"
 ---
 

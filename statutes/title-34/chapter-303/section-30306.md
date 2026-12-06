@@ -3,37 +3,37 @@ title: "Section 30306 - National Prison Rape Elimination Commission"
 usc_title: 34
 usc_section: "30306"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 30306"
-generated_at: "2026-11-23T21:26:09.822Z"
+generated_at: "2026-12-06T16:16:26.490Z"
 status: "active"
 ---
 
 # § 30306. National Prison Rape Elimination Commission
 
-- **(a)** There is established a commission to be known as the National Prison Rape Elimination Commission (in this section referred to as the “Commission”).
-- **(b)**
-  - **(1)** The Commission shall be composed of 9 members, of whom—
+- **(a)** Establishment There is established a commission to be known as the National Prison Rape Elimination Commission (in this section referred to as the “Commission”).
+- **(b)** Members
+  - **(1)** In general The Commission shall be composed of 9 members, of whom—
     - **(A)** 3 shall be appointed by the President;
     - **(B)** 2 shall be appointed by the Speaker of the House of Representatives, unless the Speaker is of the same party as the President, in which case 1 shall be appointed by the Speaker of the House of Representatives and 1 shall be appointed by the minority leader of the House of Representatives;
     - **(C)** 1 shall be appointed by the minority leader of the House of Representatives (in addition to any appointment made under subparagraph (B));
     - **(D)** 2 shall be appointed by the majority leader of the Senate, unless the majority leader is of the same party as the President, in which case 1 shall be appointed by the majority leader of the Senate and 1 shall be appointed by the minority leader of the Senate; and
     - **(E)** 1 member appointed by the minority leader of the Senate (in addition to any appointment made under subparagraph (D)).
-  - **(2)** Each member of the Commission shall be an individual who has knowledge or expertise in matters to be studied by the Commission.
-  - **(3)** The President, the Speaker and minority leader of the House of Representatives, and the majority leader and minority leader of the Senate shall consult with one another prior to the appointment of the members of the Commission to achieve, to the maximum extent possible, fair and equitable representation of various points of view with respect to the matters to be studied by the Commission.
-  - **(4)** Each member shall be appointed for the life of the Commission.
-  - **(5)** The appointment of the members shall be made not later than 60 days after September 4, 2003 .
-  - **(6)** A vacancy in the Commission shall be filled in the manner in which the original appointment was made, and shall be made not later than 60 days after the date on which the vacancy occurred.
-- **(c)**
-  - **(1)** Not later than 15 days after appointments of all the members are made, the President shall appoint a chairperson for the Commission from among its members.
-  - **(2)** The Commission shall meet at the call of the chairperson. The initial meeting of the Commission shall take place not later than 30 days after the initial appointment of the members is completed.
-  - **(3)** A majority of the members of the Commission shall constitute a quorum to conduct business, but the Commission may establish a lesser quorum for conducting hearings scheduled by the Commission.
-  - **(4)** The Commission may establish by majority vote any other rules for the conduct of Commission business, if such rules are not inconsistent with this chapter or other applicable law.
-- **(d)**
-  - **(1)** The Commission shall carry out a comprehensive legal and factual study of the penalogical, physical, mental, medical, social, and economic impacts of prison rape in the United States on—
+  - **(2)** Persons eligible Each member of the Commission shall be an individual who has knowledge or expertise in matters to be studied by the Commission.
+  - **(3)** Consultation required The President, the Speaker and minority leader of the House of Representatives, and the majority leader and minority leader of the Senate shall consult with one another prior to the appointment of the members of the Commission to achieve, to the maximum extent possible, fair and equitable representation of various points of view with respect to the matters to be studied by the Commission.
+  - **(4)** Term Each member shall be appointed for the life of the Commission.
+  - **(5)** Time for initial appointments The appointment of the members shall be made not later than 60 days after September 4, 2003.
+  - **(6)** Vacancies A vacancy in the Commission shall be filled in the manner in which the original appointment was made, and shall be made not later than 60 days after the date on which the vacancy occurred.
+- **(c)** Operation
+  - **(1)** Chairperson Not later than 15 days after appointments of all the members are made, the President shall appoint a chairperson for the Commission from among its members.
+  - **(2)** Meetings The Commission shall meet at the call of the chairperson. The initial meeting of the Commission shall take place not later than 30 days after the initial appointment of the members is completed.
+  - **(3)** Quorum A majority of the members of the Commission shall constitute a quorum to conduct business, but the Commission may establish a lesser quorum for conducting hearings scheduled by the Commission.
+  - **(4)** Rules The Commission may establish by majority vote any other rules for the conduct of Commission business, if such rules are not inconsistent with this chapter or other applicable law.
+- **(d)** Comprehensive study of the impacts of prison rape
+  - **(1)** In general The Commission shall carry out a comprehensive legal and factual study of the penalogical, physical, mental, medical, social, and economic impacts of prison rape in the United States on—
     - **(A)** Federal, State, and local governments; and
     - **(B)** communities and social institutions generally, including individuals, families, and businesses within such communities and social institutions.
-  - **(2)** The study under paragraph (1) shall include—
+  - **(2)** Matters included The study under paragraph (1) shall include—
     - **(A)** a review of existing Federal, State, and local government policies and practices with respect to the prevention, detection, and punishment of prison rape;
     - **(B)** an assessment of the relationship between prison rape and prison conditions, and of existing monitoring, regulatory, and enforcement practices that are intended to address any such relationship;
     - **(C)** an assessment of pathological or social causes of prison rape;
@@ -48,8 +48,8 @@ status: "active"
     - **(L)** an assessment of the general relationship between prison rape and prison violence;
     - **(M)** an assessment of the relationship between prison rape and levels of training, supervision, and discipline of prison staff; and
     - **(N)** an assessment of existing Federal and State systems for reporting incidents of prison rape, including an assessment of whether existing systems provide an adequate assurance of confidentiality, impartiality and the absence of reprisal.
-  - **(3)**
-    - **(A)** Not later than 5 years after the date of the initial meeting of the Commission, the Commission shall submit a report on the study carried out under this subsection to—
+  - **(3)** Report
+    - **(A)** Distribution Not later than 5 years after the date of the initial meeting of the Commission, the Commission shall submit a report on the study carried out under this subsection to—
       - **(i)** the President;
       - **(ii)** the Congress;
       - **(iii)** the Attorney General;
@@ -57,14 +57,14 @@ status: "active"
       - **(v)** the Director of the Federal Bureau of Prisons;
       - **(vi)** the chief executive of each State; and
       - **(vii)** the head of the department of corrections of each State.
-    - **(B)** The report under subparagraph (A) shall include—
+    - **(B)** Contents The report under subparagraph (A) shall include—
       - **(i)** the findings and conclusions of the Commission;
       - **(ii)** recommended national standards for reducing prison rape;
       - **(iii)** recommended protocols for preserving evidence and treating victims of prison rape; and
       - **(iv)** a summary of the materials relied on by the Commission in the preparation of the report.
-- **(e)**
-  - **(1)** In conjunction with the report submitted under subsection (d)(3), the Commission shall provide the Attorney General and the Secretary of Health and Human Services with recommended national standards for enhancing the detection, prevention, reduction, and punishment of prison rape.
-  - **(2)** The information provided under paragraph (1) shall include recommended national standards relating to—
+- **(e)** Recommendations
+  - **(1)** In general In conjunction with the report submitted under subsection (d)(3), the Commission shall provide the Attorney General and the Secretary of Health and Human Services with recommended national standards for enhancing the detection, prevention, reduction, and punishment of prison rape.
+  - **(2)** Matters included The information provided under paragraph (1) shall include recommended national standards relating to—
     - **(A)** the classification and assignment of prisoners, using proven standardized instruments and protocols, in a manner that limits the occurrence of prison rape;
     - **(B)** the investigation and resolution of rape complaints by responsible prison authorities, local and State police, and Federal and State prosecution authorities;
     - **(C)** the preservation of physical and testimonial evidence for use in an investigation of the circumstances relating to the rape;
@@ -83,27 +83,35 @@ status: "active"
       - **(ii)** prison staff sexual misconduct; and
       - **(iii)** the resolution of prison rape complaints by prison officials and Federal, State, and local investigation and prosecution authorities; and
     - **(M)** such other matters as may reasonably be related to the detection, prevention, reduction, and punishment of prison rape.
-  - **(3)** The Commission shall not propose a recommended standard that would impose substantial additional costs compared to the costs presently expended by Federal, State, and local prison authorities.
-- **(f)** In developing recommended national standards for enhancing the detection, prevention, reduction, and punishment of prison rape, the Commission shall consider any standards that have already been developed, or are being developed simultaneously to the deliberations of the Commission. The Commission shall consult with accreditation organizations responsible for the accreditation of Federal, State, local or private prisons, that have developed or are currently developing standards related to prison rape. The Commission will also consult with national associations representing the corrections profession that have developed or are currently developing standards related to prison rape.
-- **(g)**
-  - **(1)** The Commission shall hold public hearings. The Commission may hold such hearings, sit and act at such times and places, take such testimony, and receive such evidence as the Commission considers advisable to carry out its duties under this section.
-  - **(2)** Witnesses requested to appear before the Commission shall be paid the same fees as are paid to witnesses under section 1821 of title 28 . The per diem and mileage allowances for witnesses shall be paid from funds appropriated to the Commission.
-- **(h)** The Commission may secure directly from any Federal department or agency such information as the Commission considers necessary to carry out its duties under this section. The Commission may request the head of any State or local department or agency to furnish such information to the Commission.
-- **(i)**
-  - **(1)** The members of the Commission shall be allowed travel expenses, including per diem in lieu of subsistence, at rates authorized for employees of agencies under subchapter I of chapter 57 of title 5 while away from their homes or regular places of business in the performance of service for the Commission.
-  - **(2)** With the affirmative vote of ⅔ of the Commission, any Federal Government employee, with the approval of the head of the appropriate Federal agency, may be detailed to the Commission without reimbursement, and such detail shall be without interruption or loss of civil service status, benefits, or privileges.
-  - **(3)** Upon the request of the Commission, the Attorney General shall provide reasonable and appropriate office space, supplies, and administrative assistance.
-- **(j)**
-  - **(1)** With a ⅔ affirmative vote, the Commission may select nongovernmental researchers and experts to assist the Commission in carrying out its duties under this chapter. The National Institute of Justice shall contract with the researchers and experts selected by the Commission to provide funding in exchange for their services.
-  - **(2)** Nothing in this subsection shall be construed to limit the ability of the Commission to enter into contracts with other entities or organizations for research necessary to carry out the duties of the Commission under this section.
-- **(k)**
-  - **(1)** The Commission may issue subpoenas for the attendance of witnesses and the production of written or other matter.
-  - **(2)** In the case of contumacy or refusal to obey a subpoena, the Attorney General may in a Federal court of appropriate jurisdiction obtain an appropriate order to enforce the subpoena.
-  - **(3)** Documents provided to the Commission pursuant to a subpoena issued under this subsection shall not be released publicly without the affirmative vote of ⅔ of the Commission.
-- **(l)** There are authorized to be appropriated such sums as may be necessary to carry out this section.
-- **(m)** The Commission shall terminate on the date that is 60 days after the date on which the Commission submits the reports required by this section.
-- **(n)** The Commission shall be exempt from chapter 10 of title 5.
+  - **(3)** Limitation The Commission shall not propose a recommended standard that would impose substantial additional costs compared to the costs presently expended by Federal, State, and local prison authorities.
+- **(f)** Consultation with accreditation organizations In developing recommended national standards for enhancing the detection, prevention, reduction, and punishment of prison rape, the Commission shall consider any standards that have already been developed, or are being developed simultaneously to the deliberations of the Commission. The Commission shall consult with accreditation organizations responsible for the accreditation of Federal, State, local or private prisons, that have developed or are currently developing standards related to prison rape. The Commission will also consult with national associations representing the corrections profession that have developed or are currently developing standards related to prison rape.
+- **(g)** Hearings
+  - **(1)** In general The Commission shall hold public hearings. The Commission may hold such hearings, sit and act at such times and places, take such testimony, and receive such evidence as the Commission considers advisable to carry out its duties under this section.
+  - **(2)** Witness expenses Witnesses requested to appear before the Commission shall be paid the same fees as are paid to witnesses under section 1821 of title 28. The per diem and mileage allowances for witnesses shall be paid from funds appropriated to the Commission.
+- **(h)** Information from Federal or State agencies The Commission may secure directly from any Federal department or agency such information as the Commission considers necessary to carry out its duties under this section. The Commission may request the head of any State or local department or agency to furnish such information to the Commission.
+- **(i)** Personnel matters
+  - **(1)** Travel expenses The members of the Commission shall be allowed travel expenses, including per diem in lieu of subsistence, at rates authorized for employees of agencies under subchapter I of chapter 57 of title 5 while away from their homes or regular places of business in the performance of service for the Commission.
+  - **(2)** Detail of Federal employees With the affirmative vote of ⅔ of the Commission, any Federal Government employee, with the approval of the head of the appropriate Federal agency, may be detailed to the Commission without reimbursement, and such detail shall be without interruption or loss of civil service status, benefits, or privileges.
+  - **(3)** Procurement of temporary and intermittent services Upon the request of the Commission, the Attorney General shall provide reasonable and appropriate office space, supplies, and administrative assistance.
+- **(j)** Contracts for research
+  - **(1)** National Institute of Justice With a ⅔ affirmative vote, the Commission may select nongovernmental researchers and experts to assist the Commission in carrying out its duties under this chapter. The National Institute of Justice shall contract with the researchers and experts selected by the Commission to provide funding in exchange for their services.
+  - **(2)** Other organizations Nothing in this subsection shall be construed to limit the ability of the Commission to enter into contracts with other entities or organizations for research necessary to carry out the duties of the Commission under this section.
+- **(k)** Subpoenas
+  - **(1)** Issuance The Commission may issue subpoenas for the attendance of witnesses and the production of written or other matter.
+  - **(2)** Enforcement In the case of contumacy or refusal to obey a subpoena, the Attorney General may in a Federal court of appropriate jurisdiction obtain an appropriate order to enforce the subpoena.
+  - **(3)** Confidentiality of documentary evidence Documents provided to the Commission pursuant to a subpoena issued under this subsection shall not be released publicly without the affirmative vote of ⅔ of the Commission.
+- **(l)** Authorization of appropriations There are authorized to be appropriated such sums as may be necessary to carry out this section.
+- **(m)** Termination The Commission shall terminate on the date that is 60 days after the date on which the Commission submits the reports required by this section.
+- **(n)** Exemption The Commission shall be exempt from chapter 10 of title 5.
 
 ## Source Credit
 
 *([Pub. L. 108–79, § 7](https://www.govinfo.gov/link/plaw/108/public/79), Sept. 4, 2003, [117 Stat. 980](https://www.govinfo.gov/link/statute/117/980); [Pub. L. 108–447, div. B, title I, § 123(1)](https://www.govinfo.gov/link/plaw/108/public/447), Dec. 8, 2004, [118 Stat. 2871](https://www.govinfo.gov/link/statute/118/2871); [Pub. L. 109–108, title I, § 113(b)](https://www.govinfo.gov/link/plaw/109/public/108), Nov. 22, 2005, [119 Stat. 2305](https://www.govinfo.gov/link/statute/119/2305); [Pub. L. 109–162, title XI, § 1181](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3126](https://www.govinfo.gov/link/statute/119/3126); [Pub. L. 110–199, title II, § 261](https://www.govinfo.gov/link/plaw/110/public/199), Apr. 9, 2008, [122 Stat. 694](https://www.govinfo.gov/link/statute/122/694); [Pub. L. 117–286, § 4(a)(212)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4329](https://www.govinfo.gov/link/statute/136/4329).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15606 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2022—Subsec. (n). Pub. L. 117–286 substituted “chapter 10 of title 5.” for “the Federal Advisory Committee Act.” 2008—Subsec. (d)(3)(A). Pub. L. 110–199 substituted “5 years” for “3 years” in introductory provisions. 2006—Subsec. (d)(3)(A). Pub. L. 109–162 made amendment identical to that made by Pub. L. 109–108. See 2005 Amendment note below. 2005—Subsec. (d)(3)(A). Pub. L. 109–108 substituted “3 years” for “2 years”. 2004—Pub. L. 108–447 substituted “Elimination” for “Reduction” in section catchline and in text of subsec. (a).
+Statutory Notes and Related Subsidiaries
+Construction of 2008 Amendment For construction of amendments by Pub. L. 110–199 and requirements for grants made under such amendments, see section 60504 of this title.

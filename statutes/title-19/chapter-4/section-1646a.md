@@ -3,9 +3,9 @@ title: "Section 1646a - Supervision by customs officers"
 usc_title: 19
 usc_section: "1646a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1646a"
-generated_at: "2026-11-23T21:25:42.738Z"
+generated_at: "2026-12-06T16:16:01.546Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Wherever in this chapter any action or thing is required to be done or maintaine
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 646, as added Aug. 8, 1953, ch. 397, § 22, [67 Stat. 520](https://www.govinfo.gov/link/statute/67/520).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on and after thirtieth day following Aug. 8, 1953, see Effective Date of 1953 Amendments note set out under section 1304 of this title.

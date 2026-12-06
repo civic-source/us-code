@@ -3,9 +3,9 @@ title: "Section 1382 - Determination and collection of liability; notification o
 usc_title: 29
 usc_section: "1382"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1382"
-generated_at: "2026-11-23T21:26:02.297Z"
+generated_at: "2026-12-06T16:16:17.831Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 When an employer withdraws from a multiemployer plan, the plan sponsor, in accordance with this part, shall—
 
-  - **(1)** determine the amount of the employer’s withdrawal liability,
-  - **(2)** notify the employer of the amount of the withdrawal liability, and
-  - **(3)** collect the amount of the withdrawal liability from the employer.
+- **(1)** determine the amount of the employer’s withdrawal liability,
+- **(2)** notify the employer of the amount of the withdrawal liability, and
+- **(3)** collect the amount of the withdrawal liability from the employer.
 
 ## Source Credit
 

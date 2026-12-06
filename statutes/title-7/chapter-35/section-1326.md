@@ -3,9 +3,9 @@ title: "Section 1326 - Adjustment of farm marketing quotas"
 usc_title: 7
 usc_section: "1326"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1326"
-generated_at: "2026-11-23T21:25:28.033Z"
+generated_at: "2026-12-06T16:15:46.030Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 326, [52 Stat. 51](https://www.govinfo.gov/link/statute/52/51).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 1324 of this title, referred to in subsec. (b), was repealed by act Aug. 28, 1954, ch. 1041, title III, § 304, 68 Stat. 902.
+Statutory Notes and Related Subsidiaries
+Inapplicability of Section Section inapplicable to 2014 through 2018 crops of covered commodities, cotton, and sugar and inapplicable to milk during period beginning Feb. 7, 2014, through Dec. 31, 2018, see section 9092(a)(1) of this title. Section inapplicable to 2008 through 2012 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning June 18, 2008, through Dec. 31, 2012, see section 8782(a)(1) of this title. Section inapplicable to 2002 through 2007 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning May 13, 2002, through Dec. 31, 2007, see section 7992(a)(1) of this title. Section inapplicable to 1996 through 2001 crops of loan commodities, peanuts, and sugar and inapplicable to milk during period beginning Apr. 4, 1996, and ending Dec. 31, 2002, see section 7301(a)(1)(A) of this title.
+Repeals Act Aug. 28, 1954, ch. 1041, title III, § 304, 68 Stat. 902, repealed this section insofar as it is applicable to corn. Section has been made applicable to wheat by sections 1330(6) and 1340(6) of this title.

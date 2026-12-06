@@ -3,15 +3,15 @@ title: "Section 12835 - Citizen participation"
 usc_title: 42
 usc_section: "12835"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12835"
-generated_at: "2026-11-23T21:26:33.558Z"
+generated_at: "2026-12-06T16:16:45.843Z"
 status: "active"
 ---
 
 # § 12835. Citizen participation
 
-The Secretary shall ensure that each participating jurisdiction, and each jurisdiction seeking to become a participating jurisdiction, complies with the requirements of section 12707 of this title .
+The Secretary shall ensure that each participating jurisdiction, and each jurisdiction seeking to become a participating jurisdiction, complies with the requirements of section 12707 of this title.
 
 
 ## Source Credit

@@ -1,13 +1,19 @@
 ---
-title: "Section 2275 - Repealed. Pub. L. 115–334, title V, § 5411(36) , Dec. 20, 2018 , 132 Stat. 4683"
+title: "Section 2275 - Repealed. Pub. L. 115–334, title V, § 5411(36), Dec. 20, 2018, 132 Stat. 4683"
 usc_title: 12
 usc_section: "2275"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2275"
-generated_at: "2026-11-23T21:25:37.074Z"
+generated_at: "2026-12-06T16:15:56.042Z"
 status: "repealed"
 ---
 
-# § 2275. Repealed. Pub. L. 115–334, title V, § 5411(36) , Dec. 20, 2018 , 132 Stat. 4683
+# § 2275. Repealed. Pub. L. 115–334, title V, § 5411(36), Dec. 20, 2018, 132 Stat. 4683
 
+
+## Notes
+
+Section, Pub. L. 92–181, title V, § 5.44, formerly § 5.30, as added Pub. L. 96–592, title V, § 509, Dec. 24, 1980, 94 Stat. 3450; renumbered § 5.44, Pub. L. 99–205, title II, § 205(a)(2), Dec. 23, 1985, 99 Stat. 1703; Pub. L. 108–271, § 8(b), July 7, 2004, 118 Stat. 814, related to Government Accountability Office audit, report to Congress, and access and examination of recorded information by the Comptroller General. See section 2276 of this title.
+Editorial Notes
+Codification Section was formerly classified to section 2260 of this title.

@@ -3,9 +3,9 @@ title: "Section 8302 - Necessity for coordination in the development of the Wash
 usc_title: 40
 usc_section: "8302"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 8302"
-generated_at: "2026-11-23T21:26:14.915Z"
+generated_at: "2026-12-06T16:16:32.300Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Because the District of Columbia is the seat of the Federal Government and has b
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8302 | 40:131. | Pub. L. 86–527, § 2 , June 27, 1960 , 74 Stat. 223 . |
+| 8302 | 40:131. | Pub. L. 86–527, § 2, June 27, 1960, 74 Stat. 223. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ June 27, 1960
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1210](https://www.govinfo.gov/link/statute/116/1210).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 8302 40:131. Pub. L. 86–527, § 2, June 27, 1960, 74 Stat. 223. The words “The Congress hereby declares that” are omitted as obsolete. The words “at the seat of said Government” are omitted as unnecessary.

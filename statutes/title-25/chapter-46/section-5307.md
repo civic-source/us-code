@@ -3,20 +3,28 @@ title: "Section 5307 - Wage and labor standards"
 usc_title: 25
 usc_section: "5307"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5307"
-generated_at: "2026-11-23T21:25:54.722Z"
+generated_at: "2026-12-06T16:16:10.411Z"
 status: "active"
 ---
 
 # § 5307. Wage and labor standards
 
-- **(a)** All laborers and mechanics employed by contractors or subcontractors (excluding tribes and tribal organizations) in the construction, alteration, or repair, including painting or decorating of buildings or other facilities in connection with contracts or grants entered into pursuant to this chapter, shall be paid wages at not less than those prevailing on similar construction in the locality, as determined by the Secretary of Labor in accordance with sections 3141–3144, 3146, and 3147 of title 40. With respect to construction, alteration, or repair work to which the Act of March 3, 1921 1 1 See References in Text note below. is applicable under the terms of this section, the Secretary of Labor shall have the authority and functions set forth in Reorganization Plan Numbered 14, of 1950, and section 3145 of title 40 .
-- **(b)** Any contract, subcontract, grant, or subgrant pursuant to this chapter, the Act of April 16, 1934 ( 48 Stat. 596 ), as amended [ 25 U.S.C. 5342 et seq.], or any other Act authorizing Federal contracts with or grants to Indian organizations or for the benefit of Indians, shall require that to the greatest extent feasible—
+- **(a)** Similar construction in locality All laborers and mechanics employed by contractors or subcontractors (excluding tribes and tribal organizations) in the construction, alteration, or repair, including painting or decorating of buildings or other facilities in connection with contracts or grants entered into pursuant to this chapter, shall be paid wages at not less than those prevailing on similar construction in the locality, as determined by the Secretary of Labor in accordance with sections 3141–3144, 3146, and 3147 of title 40. With respect to construction, alteration, or repair work to which the Act of March 3, 1921 1 1 See References in Text note below. is applicable under the terms of this section, the Secretary of Labor shall have the authority and functions set forth in Reorganization Plan Numbered 14, of 1950, and section 3145 of title 40.
+- **(b)** Preference requirements for wages and grants Any contract, subcontract, grant, or subgrant pursuant to this chapter, the Act of April 16, 1934 (48 Stat. 596), as amended [25 U.S.C. 5342 et seq.], or any other Act authorizing Federal contracts with or grants to Indian organizations or for the benefit of Indians, shall require that to the greatest extent feasible—
   - **(1)** preferences and opportunities for training and employment in connection with the administration of such contracts or grants shall be given to Indians; and
-  - **(2)** preference in the award of subcontracts and subgrants in connection with the administration of such contracts or grants shall be given to Indian organizations and to Indian-owned economic enterprises as defined in section 1452 of this title .
-- **(c)** Notwithstanding subsections (a) and (b) of this section, with respect to any self-determination contract, or portion of a self-determination contract, that is intended to benefit one tribe, the tribal employment or contract preference laws adopted by such tribe shall govern with respect to the administration of the contract or portion of the contract.
+  - **(2)** preference in the award of subcontracts and subgrants in connection with the administration of such contracts or grants shall be given to Indian organizations and to Indian-owned economic enterprises as defined in section 1452 of this title.
+- **(c)** Self-determination contracts Notwithstanding subsections (a) and (b) of this section, with respect to any self-determination contract, or portion of a self-determination contract, that is intended to benefit one tribe, the tribal employment or contract preference laws adopted by such tribe shall govern with respect to the administration of the contract or portion of the contract.
 
 ## Source Credit
 
 *([Pub. L. 93–638, § 7](https://www.govinfo.gov/link/plaw/93/public/638), Jan. 4, 1975, [88 Stat. 2205](https://www.govinfo.gov/link/statute/88/2205); [Pub. L. 103–413, title I, § 102(3)](https://www.govinfo.gov/link/plaw/103/public/413), (4), Oct. 25, 1994, [108 Stat. 4251](https://www.govinfo.gov/link/statute/108/4251).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b), was in the original “this Act”, meaning Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, known as the Indian Self-Determination and Education Assistance Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables. Act of March 3, 1921, referred to in subsec. (a), probably means the act of March 3, 1931, ch. 411, 46 Stat. 1494, known as the Davis Bacon Act, which was classified generally to sections 276a to 276a–5 of former Title 40, Public Buildings, Property, and Works, and was repealed and reenacted as sections 3141–3144, 3146, and 3147 of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, §§ 1, 6(b), Aug. 21, 2002, 116 Stat. 1062, 1304. Reorganization Plan Numbered 14 of 1950, referred to in subsec. (a), is set out in the Appendix to Title 5, Government Organization and Employees. Act of April 16, 1934, referred to in subsec. (b), is act Apr. 16, 1934, ch. 147, 48 Stat. 596, popularly known as the Johnson-O’Malley Act, which is classified generally to section 5342 et seq. of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Codification Section was formerly classified to section 450e of this title prior to editorial reclassification and renumbering as this section. In subsec. (a), “sections 3141–3144, 3146, and 3147 of title 40” substituted for “the Davis-Bacon Act of March 3, 1931 (46 Stat. 1494), as amended” and “section 3145 of title 40” substituted for “section 2 of the Act of June 13, 1934 (48 Stat. 948, 40 U.S.C. 276c)” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, the first section of which enacted Title 40, Public Buildings, Property, and Works.
+Amendments 1994—Subsec. (a). Pub. L. 103–413, § 102(3), substituted “or subcontractors (excluding tribes and tribal organizations)” for “of subcontractors”. Subsec. (c). Pub. L. 103–413, § 102(4), added subsec. (c).

@@ -3,9 +3,9 @@ title: "Section 772 - Annuity of the Comptroller General"
 usc_title: 31
 usc_section: "772"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 772"
-generated_at: "2026-11-23T21:26:10.533Z"
+generated_at: "2026-12-06T16:16:25.586Z"
 status: "active"
 ---
 
@@ -27,10 +27,10 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 772(a) | 31:43(2d par. 1st sentence). | June 10, 1921, ch. 18 , 42 Stat. 20 , § 303(2d par. 1st, 2d, last sentences); added July 28, 1953, ch. 256 , 67 Stat. 229 . |
+| 772(a) | 31:43(2d par. 1st sentence). | June 10, 1921, ch. 18, 42 Stat. 20, § 303(2d par. 1st, 2d, last sentences); added July 28, 1953, ch. 256, 67 Stat. 229. |
 | 772(b) | 31:43(2d par. 2d sentence). |  |
-| 772(c) | 31:43(3d par. 1st, 2d sentences, 3d sentence words before comma). | June 10, 1921, ch. 18 , 42 Stat. 20 , § 303(3d par. 1st–3d sentences); added July 26, 1966 , Pub. L. 89–520, § 1 , 80 Stat. 329 ; Oct. 25, 1978 , Pub. L. 95–512, § 4(b)(1) , 92 Stat. 1800 . |
-| 772(d) | 31:43(2d par. 4th sentence, 3d par. last sentence). | June 10, 1921, ch. 18 , 42 Stat. 20 , § 303(2d par. 4th sentence, 3d par. last sentence); added Oct. 25, 1978 , Pub. L. 95–512, § 4(a) , (b)(2), 92 Stat. 1800 . |
+| 772(c) | 31:43(3d par. 1st, 2d sentences, 3d sentence words before comma). | June 10, 1921, ch. 18, 42 Stat. 20, § 303(3d par. 1st–3d sentences); added July 26, 1966, Pub. L. 89–520, § 1, 80 Stat. 329; Oct. 25, 1978, Pub. L. 95–512, § 4(b)(1), 92 Stat. 1800. |
+| 772(d) | 31:43(2d par. 4th sentence, 3d par. last sentence). | June 10, 1921, ch. 18, 42 Stat. 20, § 303(2d par. 4th sentence, 3d par. last sentence); added Oct. 25, 1978, Pub. L. 95–512, § 4(a), (b)(2), 92 Stat. 1800. |
 | 772(e) | 31:43(2d par. last sentence, 3d par. 3d sentence words after comma). |  |
 
 
@@ -83,3 +83,11 @@ Pub. L. 95–512, § 4(a)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 902](https://www.govinfo.gov/link/statute/96/902); [Pub. L. 100–426, title II, § 203](https://www.govinfo.gov/link/plaw/100/public/426), Sept. 9, 1988, [102 Stat. 1600](https://www.govinfo.gov/link/statute/102/1600); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 772(a) 31:43(2d par. 1st sentence). June 10, 1921, ch. 18, 42 Stat. 20, § 303(2d par. 1st, 2d, last sentences); added July 28, 1953, ch. 256, 67 Stat. 229. 772(b) 31:43(2d par. 2d sentence). 772(c) 31:43(3d par. 1st, 2d sentences, 3d sentence words before comma). June 10, 1921, ch. 18, 42 Stat. 20, § 303(3d par. 1st–3d sentences); added July 26, 1966, Pub. L. 89–520, § 1, 80 Stat. 329; Oct. 25, 1978, Pub. L. 95–512, § 4(b)(1), 92 Stat. 1800. 772(d) 31:43(2d par. 4th sentence, 3d par. last sentence). June 10, 1921, ch. 18, 42 Stat. 20, § 303(2d par. 4th sentence, 3d par. last sentence); added Oct. 25, 1978, Pub. L. 95–512, § 4(a), (b)(2), 92 Stat. 1800. 772(e) 31:43(2d par. last sentence, 3d par. 3d sentence words after comma). In subsections (a) and (b), the words “Except as provided in subsection (c) of this section” are added for clarity. The words “is entitled to receive” are substituted for “shall receive” as being more precise and for consistency with title 5. In subsection (a), the words “under section 703(e)(1) of this title” are added for clarity. The words “in his office” are omitted as surplus. The words “before becoming 65 years of age” are added for clarity. The words “at such completion” are omitted as surplus. In subsection (b), before clause (1), the words “from performing his duties” are omitted as surplus. In subsections (c) and (d), the words “Comptroller General” are substituted for “person appointed to the Office of Comptroller General” and “person who is appointed to the Office of Comptroller General” to eliminate unnecessary words. In subsection (c), the words “Notwithstanding the preceding paragraph of this section” are omitted as surplus. The words “after January 1, 1966” are omitted as executed. The words “receive an annuity under this section” are substituted for “and no deduction from his salary shall be made under the preceding paragraph . . . be subject to the provisions of the preceding paragraph of this section” for clarity and because of the restatement. In subsection (d), before clause (1), the words “after October 25, 1978” are omitted as executed. The words “(except a Comptroller General remaining subject to subchapter III of chapter 83 of title 5)” are added for clarity. In clauses (1) and (2), the word “pay” is substituted for “salary” for consistency in the revised title and with other titles of the United States Code. The words “a sum equal to” are omitted as surplus. In clause (1), before subclause (A), the words “makes such an election under this paragraph” are omitted as surplus. The word “redeposit” is substituted for “covering” for clarity. The words “the general fund of” and “authorized under the preceding paragraph” are omitted as surplus. In subclauses (A) and (B), the words “before deductions are made under clause (2)(A) of this subsection” and “before deductions are made under clause (2)(B) of this subsection” are substituted for “prior to the date current deductions begin from his salary” for clarity. The words “per annum” are omitted as surplus. In clause (2), the words “authorized by this paragraph” are omitted as surplus. In subsection (e), the words “Comptroller General” are substituted for “person” for clarity.
+Editorial Notes
+Amendments 2004—Subsec. (d)(1). Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office” in introductory provisions. 1988—Subsec. (a). Pub. L. 100–426, § 203(1), substituted “retires under section 703(e)(1) of this title” for “is retired for age under section 703(e)(1) of this title after serving at least 10 years”. Subsec. (c). Pub. L. 100–426, § 203(2), substituted “subchapter III of chapter 83 or chapter 84 of title 5 remains subject to such subchapter III or such chapter 84 (as the case may be)” for “subchapter III of chapter 83 of title 5 remains subject to subchapter III”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Pub. L. 100–426, title II, § 208, Sept. 9, 1988, 102 Stat. 1601, provided that: “The amendments made by this title [amending this section and sections 703, 771, 773, 774, 776, and 777 of this title] shall be effective after the end of the 60-day period beginning on the date of enactment of this Act [Sept. 9, 1988], except that an individual who, as of such date of enactment, is receiving an annuity under subchapter V of chapter 7 of title 31, United States Code, as a retired Comptroller General (and the spouse and any dependent children of such individual who may survive such individual) shall remain subject to the provisions of such subchapter, as in effect immediately before such date, if the retired Comptroller General makes an election under this section. An election under this section shall be ineffective unless it is made in writing and received by the General Counsel of the General Accounting Office [now Government Accountability Office] before the end of the 60-day period referred to in the preceding sentence.”

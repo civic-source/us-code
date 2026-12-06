@@ -3,9 +3,9 @@ title: "Section 1458 - Compilation of naturalization statistics and payment for 
 usc_title: 8
 usc_section: "1458"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1458"
-generated_at: "2026-11-23T21:25:25.198Z"
+generated_at: "2026-12-06T16:15:43.995Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Attorney General is authorized and directed to prepare from the records in t
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title III, ch. 2, § 347, [66 Stat. 266](https://www.govinfo.gov/link/statute/66/266).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original, “this Act”, meaning act June 27, 1952, ch. 477, 66 Stat. 163, known as the Immigration and Nationality Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after June 27, 1952, see section 407 of act June 27, 1952, set out as a note under section 1101 of this title.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

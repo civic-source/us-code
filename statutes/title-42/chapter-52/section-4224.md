@@ -1,13 +1,17 @@
 ---
-title: "Section 4224 - Repealed. Pub. L. 96–470, title I, § 101(b) , Oct. 19, 1980 , 94 Stat. 2237"
+title: "Section 4224 - Repealed. Pub. L. 96–470, title I, § 101(b), Oct. 19, 1980, 94 Stat. 2237"
 usc_title: 42
 usc_section: "4224"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4224"
-generated_at: "2026-11-23T21:26:32.642Z"
+generated_at: "2026-12-06T16:16:45.056Z"
 status: "repealed"
 ---
 
-# § 4224. Repealed. Pub. L. 96–470, title I, § 101(b) , Oct. 19, 1980 , 94 Stat. 2237
+# § 4224. Repealed. Pub. L. 96–470, title I, § 101(b), Oct. 19, 1980, 94 Stat. 2237
 
+
+## Notes
+
+Section, Pub. L. 90–577, title III, § 304, Oct. 16, 1968, 82 Stat. 1102, provided that the Secretary of any department or the administrative head of any agency of the executive branch of the Federal Government furnish annually to the respective Committees on Government Operations of the Senate and House of Representatives a summary report on the scope of the services provided under the administration of this subchapter.

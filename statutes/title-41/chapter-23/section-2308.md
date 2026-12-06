@@ -3,17 +3,17 @@ title: "Section 2308 - Modular contracting for information technology"
 usc_title: 41
 usc_section: "2308"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 2308"
-generated_at: "2026-11-23T21:26:18.799Z"
+generated_at: "2026-12-06T16:16:34.048Z"
 status: "active"
 ---
 
 # § 2308. Modular contracting for information technology
 
-- **(a)** To the maximum extent practicable, the head of an executive agency should use modular contracting for an acquisition of a major system of information technology.
-- **(b)** Under modular contracting, an executive agency’s need for a system is satisfied in successive acquisitions of interoperable increments. Each increment complies with common or commercially accepted standards applicable to information technology so that the increments are compatible with other increments of information technology comprising the system.
-- **(c)** The Federal Acquisition Regulation shall provide that—
+- **(a)** Use.— To the maximum extent practicable, the head of an executive agency should use modular contracting for an acquisition of a major system of information technology.
+- **(b)** Modular Contracting Described.— Under modular contracting, an executive agency’s need for a system is satisfied in successive acquisitions of interoperable increments. Each increment complies with common or commercially accepted standards applicable to information technology so that the increments are compatible with other increments of information technology comprising the system.
+- **(c)** Provisions in Federal Acquisition Regulation.— The Federal Acquisition Regulation shall provide that—
   - **(1)** under the modular contracting process, an acquisition of a major system of information technology may be divided into several smaller acquisition increments that—
     - **(A)** are easier to manage individually than would be one comprehensive acquisition;
     - **(B)** address complex information technology objectives incrementally in order to enhance the likelihood of achieving workable solutions for attaining those objectives;
@@ -24,14 +24,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2308 | 41:434. | Pub. L. 93–400, § 38 , formerly § 35, as added Pub. L. 104–106, title LII, § 5202(a) , Feb. 10, 1996 , 110 Stat. 690 ; renumbered § 38, Pub. L. 104–201, title X, § 1074(d)(1) , Sept. 23, 1996 , 110 Stat. 2660 . |
+| 2308 | 41:434. | Pub. L. 93–400, § 38, formerly § 35, as added Pub. L. 104–106, title LII, § 5202(a), Feb. 10, 1996, 110 Stat. 690; renumbered § 38, Pub. L. 104–201, title X, § 1074(d)(1), Sept. 23, 1996, 110 Stat. 2660. |
 
-
-Use
-
-Modular Contracting Described
-
-Provisions in Federal Acquisition Regulation
 
 Historical and Revision Notes
 
@@ -54,3 +48,7 @@ Sept. 23, 1996
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3737](https://www.govinfo.gov/link/statute/124/3737).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 2308 41:434. Pub. L. 93–400, § 38, formerly § 35, as added Pub. L. 104–106, title LII, § 5202(a), Feb. 10, 1996, 110 Stat. 690; renumbered § 38, Pub. L. 104–201, title X, § 1074(d)(1), Sept. 23, 1996, 110 Stat. 2660.

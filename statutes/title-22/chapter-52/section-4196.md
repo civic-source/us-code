@@ -3,9 +3,9 @@ title: "Section 4196 - Notification of death of decedent; transmission of invent
 usc_title: 22
 usc_section: "4196"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4196"
-generated_at: "2026-11-23T21:25:58.635Z"
+generated_at: "2026-12-06T16:16:14.217Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ For the information of the representative of the deceased, the consular officer,
 ## Source Credit
 
 *(R.S. § 1710; July 12, 1940, ch. 618, [54 Stat. 760](https://www.govinfo.gov/link/statute/54/760).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1710 derived from act Apr. 14, 1792, ch. 24, § 2, 1 Stat. 255. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1176 of this title, and prior thereto to section 76 of this title.
+Amendments 1940—Act July 12, 1940, substituted “the consular officer, or, if no consular officer is present, a diplomatic officer,” for “the consul or vice-consul,”.

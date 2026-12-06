@@ -3,9 +3,9 @@ title: "Section 4714 - Enforcement actions"
 usc_title: 19
 usc_section: "4714"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4714"
-generated_at: "2026-11-23T21:25:42.898Z"
+generated_at: "2026-12-06T16:16:01.847Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 The Interagency Environment Committee—
 
-  - **(1)** may request the Trade Representative to, within a reasonable period of time, request consultations under—
-    - **(A)** article 24.29 of the USMCA (relating to environment consultations) with respect to the USMCA country; or
-    - **(B)** articles 31.4 and 31.6 of the USMCA (relating to dispute settlement consultations) with respect to the USMCA country; or
-  - **(2)** may request the heads of other Federal agencies described in section 4715 of this title to initiate monitoring or enforcement actions with respect to the USMCA country under the provisions of law described in section 4715 of this title .
+- **(1)** may request the Trade Representative to, within a reasonable period of time, request consultations under—
+  - **(A)** article 24.29 of the USMCA (relating to environment consultations) with respect to the USMCA country; or
+  - **(B)** articles 31.4 and 31.6 of the USMCA (relating to dispute settlement consultations) with respect to the USMCA country; or
+- **(2)** may request the heads of other Federal agencies described in section 4715 of this title to initiate monitoring or enforcement actions with respect to the USMCA country under the provisions of law described in section 4715 of this title.
 
 ## Source Credit
 

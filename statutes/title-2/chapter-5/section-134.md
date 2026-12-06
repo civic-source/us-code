@@ -3,9 +3,9 @@ title: "Section 134 - Incidental expenses of law library"
 usc_title: 2
 usc_section: "134"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 134"
-generated_at: "2026-11-23T21:25:21.133Z"
+generated_at: "2026-12-06T16:15:39.461Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The incidental expenses of the law library shall be paid out of the appropriatio
 ## Source Credit
 
 *(R.S. § 83.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 83 derived from act July 14, 1832, ch. 221, § 3, 4 Stat. 579.

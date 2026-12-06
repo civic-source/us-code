@@ -3,16 +3,16 @@ title: "Section 18654 - Midscale instrumentation and research equipment program"
 usc_title: 42
 usc_section: "18654"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18654"
-generated_at: "2026-11-23T21:26:33.834Z"
+generated_at: "2026-12-06T16:16:46.071Z"
 status: "active"
 ---
 
 # § 18654. Midscale instrumentation and research equipment program
 
-- **(a)** The Director shall establish a midscale instrumentation and research equipment program to develop, acquire, and commercialize research instrumentation and equipment needed to meet the missions of the Department and to provide platform technologies for the broader scientific community.
-- **(b)** Under the program established under subsection (a), the Director shall—
+- **(a)** In general The Director shall establish a midscale instrumentation and research equipment program to develop, acquire, and commercialize research instrumentation and equipment needed to meet the missions of the Department and to provide platform technologies for the broader scientific community.
+- **(b)** Activities Under the program established under subsection (a), the Director shall—
   - **(1)** enable the development and acquisition of novel, state-of-the-art instruments that—
     - **(A)** range in cost from $1,000,000 to $20,000,000 each; and
     - **(B)** would significantly accelerate scientific breakthroughs at user facilities; and
@@ -20,14 +20,18 @@ status: "active"
     - **(A)** National Laboratories;
     - **(B)** user facilities; and
     - **(C)**
-      - **(i)** institutions in a State receiving funding under the Established Program to Stimulate Competitive Research established under section 13503(b)(3) of this title ;
+      - **(i)** institutions in a State receiving funding under the Established Program to Stimulate Competitive Research established under section 13503(b)(3) of this title;
       - **(ii)** historically Black colleges or universities;
       - **(iii)** minority-serving institutions of higher education; or
       - **(iv)** institutions of higher education in a rural area.
-- **(c)** The Director shall coordinate the program established under subsection (a) with all other programs carried out by the Office of Science of the Department.
-- **(d)** The Director shall encourage coordination among the Office of Science, the National Laboratories, the Office of Technology Transitions, and relevant academic and private sector entities to identify, disseminate, and commercialize research instruments, equipment, and related technologies developed to aid basic science research discoveries that meet the mission of the Department.
-- **(e)** Out of funds authorized to be appropriated for the Office of Science in a fiscal year, there is authorized to be appropriated to carry out this section $150,000,000 for each of fiscals 1 1 So in original. Probably should be “fiscal”. years 2023 through 2027.
+- **(c)** Coordination with other programs The Director shall coordinate the program established under subsection (a) with all other programs carried out by the Office of Science of the Department.
+- **(d)** Research equipment and technology development coordination The Director shall encourage coordination among the Office of Science, the National Laboratories, the Office of Technology Transitions, and relevant academic and private sector entities to identify, disseminate, and commercialize research instruments, equipment, and related technologies developed to aid basic science research discoveries that meet the mission of the Department.
+- **(e)** Authorization of appropriations Out of funds authorized to be appropriated for the Office of Science in a fiscal year, there is authorized to be appropriated to carry out this section $150,000,000 for each of fiscals 1 1 So in original. Probably should be “fiscal”. years 2023 through 2027.
 
 ## Source Credit
 
 *([Pub. L. 115–246, title III, § 316](https://www.govinfo.gov/link/plaw/115/public/246), as added [Pub. L. 117–167, div. B, title I, § 10112(a)](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1463](https://www.govinfo.gov/link/statute/136/1463).)*
+
+## Notes
+
+1 So in original. Probably should be “fiscal”.

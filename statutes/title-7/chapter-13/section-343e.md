@@ -1,13 +1,17 @@
 ---
-title: "Section 343e - Repealed. Oct. 27, 1949, ch. 768, § 3 , 63 Stat. 940"
+title: "Section 343e - Repealed. Oct. 27, 1949, ch. 768, § 3, 63 Stat. 940"
 usc_title: 7
 usc_section: "343e"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 343e"
-generated_at: "2026-11-23T21:25:27.948Z"
+generated_at: "2026-12-06T16:15:45.939Z"
 status: "repealed"
 ---
 
-# § 343e. Repealed. Oct. 27, 1949, ch. 768, § 3 , 63 Stat. 940
+# § 343e. Repealed. Oct. 27, 1949, ch. 768, § 3, 63 Stat. 940
 
+
+## Notes
+
+Section, act June 20, 1936, ch. 631, §§ 1, 3, 49 Stat. 1553, 1554, related to extension of benefits of former sections 343a and 343b of this title to Alaska. See notes thereunder.

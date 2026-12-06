@@ -3,9 +3,9 @@ title: "Section 528 - Statement of construction costs of privately owned interst
 usc_title: 33
 usc_section: "528"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 528"
-generated_at: "2026-11-23T21:26:11.312Z"
+generated_at: "2026-12-06T16:16:27.312Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Within ninety days after the completion of a privately owned interstate toll bri
 ## Source Credit
 
 *(Aug. 2, 1946, ch. 753, title V, § 505, [60 Stat. 848](https://www.govinfo.gov/link/statute/60/848); [Pub. L. 97–449, § 2(d)(1)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2440](https://www.govinfo.gov/link/statute/96/2440).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1983—Pub. L. 97–449 substituted “Secretary of Transportation” for “Secretary of War” wherever appearing. See Transfer of Functions note below.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Section 6(g)(6)(C) of Pub. L. 89–670 transferred functions, powers, and duties of Secretary of the Army [formerly War] and other offices and officers of Department of the Army [formerly War] under this subchapter to extent that they relate generally to location and clearances of bridges and causeways in navigable waters of United States to Secretary of Transportation. Pub. L. 97–449 amended this section to reflect transfer made by section 6(g)(6)(C) of Pub. L. 89–670, and repealed section 6(g)(6)(C).

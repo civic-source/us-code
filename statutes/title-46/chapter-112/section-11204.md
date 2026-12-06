@@ -3,21 +3,22 @@ title: "Section 11204 - Processing fees"
 usc_title: 46
 usc_section: "11204"
 chapter: 112
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11204"
-generated_at: "2026-11-23T21:26:37.124Z"
+generated_at: "2026-12-06T16:16:49.430Z"
 status: "active"
 ---
 
 # § 11204. Processing fees
 
-- **(a)** The Secretary, or in the case of personnel of the Army Transport Service or the Naval Transport Service, the Secretary of Defense, shall collect a fee of $30 from each applicant for processing an application submitted under section 11203(a) of this title .
-- **(b)** Amounts received by the Secretary under this section shall be deposited in the General Fund of the Treasury as offsetting receipts of the department in which the Coast Guard is operating and ascribed to Coast Guard activities. Amounts received by the Secretary of Defense under this section shall be deposited in the General Fund of the Treasury as offsetting receipts of the Department of Defense. In either case, such amounts shall be available, subject to appropriation, for the administrative costs of processing applications under section 11203 of this title .
-
-Collection of Fees
-
-Treatment of Fees Collected
+- **(a)** Collection of Fees.— The Secretary, or in the case of personnel of the Army Transport Service or the Naval Transport Service, the Secretary of Defense, shall collect a fee of $30 from each applicant for processing an application submitted under section 11203(a) of this title.
+- **(b)** Treatment of Fees Collected.— Amounts received by the Secretary under this section shall be deposited in the General Fund of the Treasury as offsetting receipts of the department in which the Coast Guard is operating and ascribed to Coast Guard activities. Amounts received by the Secretary of Defense under this section shall be deposited in the General Fund of the Treasury as offsetting receipts of the Department of Defense. In either case, such amounts shall be available, subject to appropriation, for the administrative costs of processing applications under section 11203 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 105–368, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3337](https://www.govinfo.gov/link/statute/112/3337).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

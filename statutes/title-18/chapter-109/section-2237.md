@@ -3,9 +3,9 @@ title: "Section 2237 - Criminal sanctions for failure to heave to, obstruction o
 usc_title: 18
 usc_section: "2237"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2237"
-generated_at: "2026-11-23T21:25:44.118Z"
+generated_at: "2026-12-06T16:16:04.841Z"
 status: "active"
 ---
 
@@ -28,13 +28,13 @@ status: "active"
         - **(III)** an offense under section 2241.
   - **(3)** If the offense is one under paragraph (1) or (2)(A) of subsection (a) and results in serious bodily injury (as defined in section 1365), the offender shall be fined under this title or imprisoned for not more than 15 years, or both.
   - **(4)** If the offense is one under paragraph (1) or (2)(A) of subsection (a), involves knowing transportation under inhumane conditions, and is committed in the course of a violation of section 274 of the Immigration and Nationality Act, or chapter 77 or section 113 (other than under subsection (a)(4) or (a)(5) of such section) or 117 of this title, the offender shall be fined under this title or imprisoned for not more than 15 years, or both.
-- **(c)** This section does not limit the authority of a customs officer under section 581 of the Tariff Act of 1930 ( 19 U.S.C. 1581 ), or any other provision of law enforced or administered by the Secretary of the Treasury or the Secretary of Homeland Security, or the authority of any Federal law enforcement officer under any law of the United States, to order a vessel to stop or heave to.
+- **(c)** This section does not limit the authority of a customs officer under section 581 of the Tariff Act of 1930 (19 U.S.C. 1581), or any other provision of law enforced or administered by the Secretary of the Treasury or the Secretary of Homeland Security, or the authority of any Federal law enforcement officer under any law of the United States, to order a vessel to stop or heave to.
 - **(d)** A foreign nation may consent or waive objection to the enforcement of United States law by the United States under this section by radio, telephone, or similar oral or electronic means. Consent or waiver may be proven by certification of the Secretary of State or the designee of the Secretary of State.
 - **(e)** In this section—
   - **(1)** the term “Federal law enforcement officer” has the meaning given the term in section 115(c);
   - **(2)** the term “heave to” means to cause a vessel to slow, come to a stop, or adjust its course or speed to account for the weather conditions and sea state to facilitate a law enforcement boarding;
-  - **(3)** the term “vessel subject to the jurisdiction of the United States” has the meaning given the term in section 70502 of title 46 ;
-  - **(4)** the term “vessel of the United States” has the meaning given the term in section 70502 of title 46 ; and
+  - **(3)** the term “vessel subject to the jurisdiction of the United States” has the meaning given the term in section 70502 of title 46;
+  - **(4)** the term “vessel of the United States” has the meaning given the term in section 70502 of title 46; and
   - **(5)** the term “transportation under inhumane conditions” means—
     - **(A)** transportation—
       - **(i)** of one or more persons in an engine compartment, storage compartment, or other confined space;
@@ -45,3 +45,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–177, title III, § 303(a)](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 233](https://www.govinfo.gov/link/statute/120/233); amended [Pub. L. 111–281, title IX, § 917](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 3021](https://www.govinfo.gov/link/statute/124/3021).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 274 of the Immigration and Nationality Act, referred to in subsec. (b)(4), is classified to section 1324 of Title 8, Aliens and Nationality.
+Amendments 2010—Subsec. (b). Pub. L. 111–281, § 917(a), amended subsec. (b) generally. Prior to amendment subsec. (b) read as follows: “Any person who intentionally violates this section shall be fined under this title or imprisoned for not more than 5 years, or both.” Subsec. (e)(3). Pub. L. 111–281, § 917(b)(1), amended par. (3) generally. Prior to amendment, par. (3) read as follows: “the term ‘vessel subject to the jurisdiction of the United States’ has the meaning given the term in section 2 of the Maritime Drug Law Enforcement Act (46 U.S.C. App. 1903); and”. Subsec. (e)(4). Pub. L. 111–281, § 917(b)(2), substituted “section 70502 of title 46; and” for “section 2 of the Maritime Drug Law Enforcement Act (46 U.S.C. App. 1903).” Subsec. (e)(5). Pub. L. 111–281, § 917(b)(3), added par. (5).

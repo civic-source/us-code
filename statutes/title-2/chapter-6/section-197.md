@@ -3,9 +3,9 @@ title: "Section 197 - Compensation of employees"
 usc_title: 2
 usc_section: "197"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 197"
-generated_at: "2026-11-23T21:25:21.150Z"
+generated_at: "2026-12-06T16:15:39.483Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The rate of compensation for any position under the appropriations now available
 ## Source Credit
 
 *(Feb. 9, 1937, ch. 9, title I, § 1, [50 Stat. 9](https://www.govinfo.gov/link/statute/50/9); Oct. 28, 1949, ch. 782, title XI, § 1106(a), [63 Stat. 972](https://www.govinfo.gov/link/statute/63/972).)*
+
+## Notes
+
+Editorial Notes
+Codification “Chapter 51 and subchapter III of chapter 53 of title 5” substituted in text for “the Classification Act of 1949” on authority of section 7(b) of Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 631, section 1 of which enacted Title 5, Government Organization and Employees.
+Amendments 1949—Act Oct. 28, 1949, substituted “Classification Act of 1949” for “Classification Act of 1923”.
+Statutory Notes and Related Subsidiaries
+Repeals Act Oct. 28, 1949, ch. 782, cited as a credit to this section, was repealed (subject to a savings clause) by Pub. L. 89–554, Sept. 6, 1966, § 8, 80 Stat. 632, 655.

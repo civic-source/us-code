@@ -3,9 +3,9 @@ title: "Section 3128 - Proof of death to support payment"
 usc_title: 31
 usc_section: "3128"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3128"
-generated_at: "2026-11-23T21:26:10.567Z"
+generated_at: "2026-12-06T16:16:25.650Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A finding of death made by an officer or employee of the United States Governmen
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3128 | 31:757d. | Sept. 24, 1917, ch. 56 , 40 Stat. 288 , § 23; added Apr. 3, 1945, ch. 51, § 4 , 59 Stat. 48 . |
+| 3128 | 31:757d. | Sept. 24, 1917, ch. 56, 40 Stat. 288, § 23; added Apr. 3, 1945, ch. 51, § 4, 59 Stat. 48. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Apr. 3, 1945, ch. 51, § 4
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 947](https://www.govinfo.gov/link/statute/96/947).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3128 31:757d. Sept. 24, 1917, ch. 56, 40 Stat. 288, § 23; added Apr. 3, 1945, ch. 51, § 4, 59 Stat. 48. The words “officer or employee” are substituted for “official or agency” for clarity and consistency with other titles of the United States Code. The word “Government” is added for consistency. The words “section 1005 of Appendix to title 50” are omitted because the section was repealed by section 8(a) of the Act of Sept. 6, 1966 (Pub. L. 89–554, 80 Stat. 651). The words “or by any other” are omitted as surplus. The words “or by the Secretary of the Army or the Secretary of the Navy” are omitted because of 10:ch. 75. The word “official” is substituted for “officer” for consistency. The words “bonds and other” are omitted as surplus. The words “Secretary of the Treasury” are substituted for “Treasury Department” for accuracy and consistency.

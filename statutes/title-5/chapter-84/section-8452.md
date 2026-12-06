@@ -3,9 +3,9 @@ title: "Section 8452 - Computation of disability annuity"
 usc_title: 5
 usc_section: "8452"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8452"
-generated_at: "2026-11-23T21:25:23.431Z"
+generated_at: "2026-12-06T16:15:41.421Z"
 status: "active"
 ---
 
@@ -23,6 +23,9 @@ status: "active"
     - **(A)** For any month in which an annuitant is entitled both to an annuity under this subchapter as computed under paragraph (1) and to a disability insurance benefit under section 223 of the Social Security Act, the annuitant’s annuity for such month (as so computed) shall—
       - **(i)** if such month occurs during a period referred to in paragraph (1)(A)(i), be reduced by 100 percent of the annuitant’s assumed disability insurance benefit for such month; or
       - **(ii)** if such month occurs other than during a period referred to in paragraph (1)(A)(i), be reduced by 60 percent of the annuitant’s assumed disability insurance benefit for such month;
+
+      except that an annuity may not be reduced below zero by reason of this paragraph.
+
     - **(B)**
       - **(i)** For purposes of this paragraph, the assumed disability insurance benefit of an annuitant for any month shall be equal to—
         - **(I)** the amount of the disability insurance benefit to which the annuitant is entitled under section 223 of the Social Security Act for the month in which the annuity under this subchapter commences, or is restored, or, if no entitlement to such disability insurance benefits exists for such month, the first month thereafter for which the annuitant is entitled both to an annuity under this subchapter and disability insurance benefits under section 223 of the Social Security Act, adjusted by
@@ -49,4 +52,13 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 566](https://www.govinfo.gov/link/statute/100/566); amended [Pub. L. 99–556, title I](https://www.govinfo.gov/link/plaw/99/public/556), §§ 104, 106, Oct. 27, 1986, [100 Stat. 3131](https://www.govinfo.gov/link/statute/100/3131), 3132; [Pub. L. 100–238, title I, § 122(a)](https://www.govinfo.gov/link/plaw/100/public/238) –(c), Jan. 8, 1988, [101 Stat. 1753](https://www.govinfo.gov/link/statute/101/1753), 1754; [Pub. L. 108–176, title II, § 226(b)(2)(B)](https://www.govinfo.gov/link/plaw/108/public/176), Dec. 12, 2003, [117 Stat. 2530](https://www.govinfo.gov/link/statute/117/2530); [Pub. L. 112–96, title V, § 5001(c)(2)(B)](https://www.govinfo.gov/link/plaw/112/public/96), Feb. 22, 2012, [126 Stat. 200](https://www.govinfo.gov/link/statute/126/200).)*
+*(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 566](https://www.govinfo.gov/link/statute/100/566); amended [Pub. L. 99–556, title I](https://www.govinfo.gov/link/plaw/99/public/556), §§ 104, 106, Oct. 27, 1986, [100 Stat. 3131](https://www.govinfo.gov/link/statute/100/3131), 3132; [Pub. L. 100–238, title I, § 122(a)](https://www.govinfo.gov/link/plaw/100/public/238)–(c), Jan. 8, 1988, [101 Stat. 1753](https://www.govinfo.gov/link/statute/101/1753), 1754; [Pub. L. 108–176, title II, § 226(b)(2)(B)](https://www.govinfo.gov/link/plaw/108/public/176), Dec. 12, 2003, [117 Stat. 2530](https://www.govinfo.gov/link/statute/117/2530); [Pub. L. 112–96, title V, § 5001(c)(2)(B)](https://www.govinfo.gov/link/plaw/112/public/96), Feb. 22, 2012, [126 Stat. 200](https://www.govinfo.gov/link/statute/126/200).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 223 and 224 of the Social Security Act, referred to in subsec. (a)(2), are classified to sections 423 and 424a, respectively, of Title 42, The Public Health and Welfare.
+Amendments 2012—Subsec. (d)(1). Pub. L. 112–96 substituted “subsection (h)” for “subsection (g)”. 2003—Subsec. (d)(1). Pub. L. 108–176 substituted “subsection (g)” for “subsection (f)”. 1988—Subsec. (a)(1)(B). Pub. L. 100–238, § 122(c)(2)(A), amended subpar. (B) generally. Prior to amendment, subpar. (B) read as follows: “An annuity computed under this paragraph shall not, for purposes of any adjustment under section 8462 (including any adjustment under subsection (c)(1) of such section), be considered to have commenced until after such annuity ceases to be determined under subparagraph (A)(i).” Subsec. (a)(2)(B)(i). Pub. L. 100–238, § 122(a), amended cl. (i) generally. Prior to amendment, cl. (i) read as follows: “For purposes of this paragraph, the assumed disability insurance benefit of an annuitant for any month shall be equal to— “(I) the amount of the disability insurance benefit to which the annuitant would have been entitled under section 223 of the Social Security Act for the month in which the annuity under this subchapter commenced, or was restored, determined as if such annuitant had then satisfied all requirements for entitlement to a benefit under such section, adjusted by “(II) all adjustments made under section 8462(b) between the date on which the annuity commenced, or was restored, and the start of the month involved (without regard to whether the annuitant’s annuity was affected by any of those adjustments). For purposes of computing the assumed disability insurance benefit, the month in which the annuitant’s disability began (as determined under section 216(i)(2)(C) of the Social Security Act) shall be the month in which the annuity commenced or, if earlier (and if a determination was actually made) the month determined under such section.” Subsec. (a)(3). Pub. L. 100–238, § 122(c)(2)(B), added par. (3). Subsec. (b). Pub. L. 100–238, § 122(b), amended subsec. (b) generally, substituting pars. (1) and (2) for former pars. (1) to (4). Subsec. (d). Pub. L. 100–238, § 122(c)(1), designated existing provisions as par. (1) and added par. (2). 1986—Subsec. (b)(3). Pub. L. 99–556, § 106, substituted “(a)(1)(A)(i)” for “(a)(1)(A)” in second sentence. Subsec. (d). Pub. L. 99–556, § 104, inserted “(after the reduction under subsection (a)(2), if applicable, has been made)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–176 effective on 60th day after Dec. 12, 2003, and applicable with respect to any annuity entitlement based on an individual’s separation from service occurring on or after such effective date, and any service performed by any such individual before, on, or after such effective date, subject to special rule relating to deposit requirement, see section 226(c) of Pub. L. 108–176, set out as a note under section 8401 of this title.
+Effective Date of 1988 Amendment Section 122(d) of Pub. L. 100–238 provided that: “The amendments made by this section [amending this section] shall be effective as of January 1, 1987, as if they had been enacted as part of the Federal Employees’ Retirement System Act of 1986 (Public Law 99–335; 100 Stat. 514 and following).”

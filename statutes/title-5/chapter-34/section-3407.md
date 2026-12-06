@@ -1,13 +1,17 @@
 ---
-title: "Section 3407 - Repealed. Pub. L. 104–66, title III, § 3001(a)(1) , Dec. 21, 1995 , 109 Stat. 733 ]"
+title: "Section 3407 - Repealed. Pub. L. 104–66, title III, § 3001(a)(1), Dec. 21, 1995, 109 Stat. 733]"
 usc_title: 5
 usc_section: "3407"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3407"
-generated_at: "2026-11-23T21:25:23.168Z"
+generated_at: "2026-12-06T16:15:41.066Z"
 status: "repealed"
 ---
 
-# [§ 3407. Repealed. Pub. L. 104–66, title III, § 3001(a)(1) , Dec. 21, 1995 , 109 Stat. 733 ]
+# [§ 3407. Repealed. Pub. L. 104–66, title III, § 3001(a)(1), Dec. 21, 1995, 109 Stat. 733]
 
+
+## Notes
+
+Section, added Pub. L. 95–437, § 3(a), Oct. 10, 1978, 92 Stat. 1058, § 3397; renumbered § 3407 and amended Pub. L. 95–454, title IX, § 906(c)(1)(B), (2)(D), (E), Oct. 13, 1978, 92 Stat. 1226, 1227, related to reports.

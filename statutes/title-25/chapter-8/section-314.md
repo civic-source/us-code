@@ -3,9 +3,9 @@ title: "Section 314 - Survey; maps; compensation"
 usc_title: 25
 usc_section: "314"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 314"
-generated_at: "2026-11-23T21:25:54.558Z"
+generated_at: "2026-12-06T16:16:10.012Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1013 - Farm loan bonds and credit bank debentures"
 usc_title: 18
 usc_section: "1013"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1013"
-generated_at: "2026-11-23T21:25:44.030Z"
+generated_at: "2026-12-06T16:16:04.759Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever deceives, defrauds, or imposes upon, or attempts to deceive, defraud, or
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 752](https://www.govinfo.gov/link/statute/62/752); [Pub. L. 97–297, § 4(a)](https://www.govinfo.gov/link/plaw/97/public/297), Oct. 12, 1982, [96 Stat. 1318](https://www.govinfo.gov/link/statute/96/1318); [Pub. L. 103–322, title XXXIII](https://www.govinfo.gov/link/plaw/103/public/322), §§ 330004(8), 330016(1)(G), Sept. 13, 1994, [108 Stat. 2141](https://www.govinfo.gov/link/statute/108/2141), 2147.)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 985, 1127, and 1317 of title 12, U.S.C., 1940 ed., Banks and Banking (July 17, 1916, ch. 245, § 31, fifth paragraph, 39 Stat. 384; July 17, 1916, ch. 245, § 211(g), as added Mar. 4, 1923, ch. 252, § 2, 42 Stat. 1461; Mar. 4, 1923, ch. 252, title II, § 216(g), 42 Stat. 1473). This section condenses and simplifies sections 985, 1127, and 1317 of title 12, U.S.C., 1940 ed., Banks and Banking, each of which contained similar provisions and similar language. The punishment provisions of all three sections were the same. References to “chapter” and “subchapter” were omitted and words describing the various types of banks or organizations to which said sections 985, 1127, and 1317 of title 12, U.S.C., 1940 ed., Banks and Banking, related, were inserted in lieu. This necessitated some rephrasing and transposition of phrases, but without change of meaning or substance. Words “upon conviction” which were contained in sections 1127 and 1317 of title 12, U.S.C., 1940 ed., Banks and Banking, were omitted as surplusage, because punishment cannot be imposed until after conviction. Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322, § 330016(1)(G), substituted “fined under this title” for “fined not more than $500”. Pub. L. 103–322, § 330004(8), struck out “, or by any National Agricultural Credit Corporation” after “credit bank or banks”. 1982—Pub. L. 97–297 struck out “, or by any joint-stock land bank or banks” after “issued by any Federal land bank or banks”.

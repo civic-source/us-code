@@ -3,9 +3,9 @@ title: "Section 831f - Control of plants and property vested in Corporation; tra
 usc_title: 16
 usc_section: "831f"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 831f"
-generated_at: "2026-11-23T21:25:51.773Z"
+generated_at: "2026-12-06T16:16:07.374Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ In order to enable the Corporation to exercise the powers and duties vested in i
 ## Source Credit
 
 *(May 18, 1933, ch. 32, § 7, [48 Stat. 63](https://www.govinfo.gov/link/statute/48/63).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions Authority of President under subsection (b) of this section to provide for transfer to Tennessee Valley Authority of use, possession, and control of real or personal property of United States deemed by Administrator of General Services to be necessary and proper for purposes of that Authority as provided for in this section, delegated to Administrator of General Services, see section 1(17) of Ex. Ord. No. 11609, July 22, 1971, 36 F.R. 13747, set out as a note under section 301 of Title 3, The President.

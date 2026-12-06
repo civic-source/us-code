@@ -3,9 +3,9 @@ title: "Section 441b - Construction of highway by State of South Dakota"
 usc_title: 16
 usc_section: "441b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 441b"
-generated_at: "2026-11-23T21:25:51.527Z"
+generated_at: "2026-12-06T16:16:07.047Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The establishment of said park is conditioned upon the State of South Dakota fir
 ## Source Credit
 
 *(Mar. 4, 1929, ch. 693, § 3, [45 Stat. 1555](https://www.govinfo.gov/link/statute/45/1555); [Pub. L. 95–625, title VI, § 611](https://www.govinfo.gov/link/plaw/95/public/625), Nov. 10, 1978, [92 Stat. 3521](https://www.govinfo.gov/link/statute/92/3521).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Word “park” substituted in text for “monument” pursuant to Pub. L. 95–625, § 611, which is classified to section 441e–1 of this title and which redesignated Badlands National Monument as Badlands National Park.

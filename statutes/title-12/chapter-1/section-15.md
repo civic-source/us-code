@@ -1,13 +1,17 @@
 ---
-title: "Section 15 - Repealed. Aug. 7, 1946, ch. 770, § 1 (40, 50), 60 Stat. 869 , 870"
+title: "Section 15 - Repealed. Aug. 7, 1946, ch. 770, § 1(40, 50), 60 Stat. 869, 870"
 usc_title: 12
 usc_section: "15"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 15"
-generated_at: "2026-11-23T21:25:36.760Z"
+generated_at: "2026-12-06T16:15:55.568Z"
 status: "repealed"
 ---
 
-# § 15. Repealed. Aug. 7, 1946, ch. 770, § 1 (40, 50), 60 Stat. 869 , 870
+# § 15. Repealed. Aug. 7, 1946, ch. 770, § 1(40, 50), 60 Stat. 869, 870
 
+
+## Notes
+
+Section, act Apr. 28, 1902, ch. 594, § 1, 32 Stat. 138, required inclusion of expenses of liquidation of national banks in annual report of Comptroller of the Currency.

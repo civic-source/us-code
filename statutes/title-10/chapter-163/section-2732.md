@@ -3,9 +3,9 @@ title: "Section 2732 - Payment of claims: availability of appropriations"
 usc_title: 10
 usc_section: "2732"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2732"
-generated_at: "2026-11-23T21:25:32.665Z"
+generated_at: "2026-12-06T16:15:51.219Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 Appropriations available to the Department of Defense for operation and maintenance may be used for payment of claims authorized by law to be paid by the Department of Defense (except for civil functions), including—
 
-  - **(1)** claims for damages arising under training contracts with carriers; and
-  - **(2)** repayment of amounts determined by the Secretary concerned to have been erroneously collected—
-    - **(A)** from military and civilian personnel of the Department of Defense; or
-    - **(B)** from States or territories or the District of Columbia (or members of the National Guard units thereof).
+- **(1)** claims for damages arising under training contracts with carriers; and
+- **(2)** repayment of amounts determined by the Secretary concerned to have been erroneously collected—
+  - **(A)** from military and civilian personnel of the Department of Defense; or
+  - **(B)** from States or territories or the District of Columbia (or members of the National Guard units thereof).
 
 ## Source Credit
 
 *(Added [Pub. L. 101–510, div. A, title XIV, § 1481(j)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1708](https://www.govinfo.gov/link/statute/104/1708).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in Pub. L. 100–463, title VIII, § 8098, Oct. 1, 1988, 102 Stat. 2270–35, which was set out as a note under section 2241 of this title, prior to repeal by Pub. L. 101–510, § 1481(j)(3). A prior section 2732, acts Aug. 10, 1956, ch. 1041, 70A Stat. 152; Sept. 2, 1958, Pub. L. 85–861, §§ 1(53), 33(a)(16), 72 Stat. 1461, 1565; Sept. 15, 1965, Pub. L. 89–185, § 1, 79 Stat. 789, related to settlement of property loss incident to service, prior to repeal by Pub. L. 88–558, § 5(3), Aug. 31, 1964, 78 Stat. 768, effective two years from Aug. 31, 1964. See section 3701 et seq. of Title 31, Money and Finance.

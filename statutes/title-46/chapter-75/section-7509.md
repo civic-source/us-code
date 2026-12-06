@@ -3,28 +3,27 @@ title: "Section 7509 - Medical certification by trusted agents"
 usc_title: 46
 usc_section: "7509"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7509"
-generated_at: "2026-11-23T21:26:37.085Z"
+generated_at: "2026-12-06T16:16:49.404Z"
 status: "active"
 ---
 
 # § 7509. Medical certification by trusted agents
 
-- **(a)** Notwithstanding any other provision of law and pursuant to regulations prescribed by the Secretary, a trusted agent may issue a medical certificate to an individual who—
+- **(a)** In General.— Notwithstanding any other provision of law and pursuant to regulations prescribed by the Secretary, a trusted agent may issue a medical certificate to an individual who—
   - **(1)** must hold such certificate to qualify for a license, certificate of registry, or merchant mariner’s document, or endorsement thereto under this part; and
   - **(2)** is qualified as to sight, hearing, and physical condition to perform the duties of such license, certificate, document, or endorsement, as determined by the trusted agent.
-- **(b)** A final rule implementing this section shall include a process for—
+- **(b)** Process for Issuance of Certificates by Secretary.— A final rule implementing this section shall include a process for—
   - **(1)** the Secretary of the department in which the Coast Guard is operating to issue medical certificates to mariners who submit applications for such certificates to the Secretary; and
   - **(2)** a trusted agent to defer to the Secretary the issuance of a medical certificate.
-- **(c)** In this section the term “trusted agent” means a medical practitioner certified by the Secretary to perform physical examinations of an individual for purposes of a license, certificate of registry, or merchant mariner’s document under this part.
-
-In General
-
-Process for Issuance of Certificates by Secretary
-
-Trusted Agent Defined
+- **(c)** Trusted Agent Defined.— In this section the term “trusted agent” means a medical practitioner certified by the Secretary to perform physical examinations of an individual for purposes of a license, certificate of registry, or merchant mariner’s document under this part.
 
 ## Source Credit
 
 *(Added [Pub. L. 114–120, title III, § 309(a)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 56](https://www.govinfo.gov/link/statute/130/56).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Implementation Deadline Pub. L. 114–120, title III, § 309(b), Feb. 8, 2016, 130 Stat. 57, provided that: “Not later than 5 years after the date of the enactment of this Act [Feb. 8, 2016], the Secretary of the department in which the Coast Guard is operating shall issue a final rule implementing section 7509 of title 46, United States Code, as added by this section.”

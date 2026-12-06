@@ -3,15 +3,15 @@ title: "Section 7241 - Corporate responsibility for financial reports"
 usc_title: 15
 usc_section: "7241"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7241"
-generated_at: "2026-11-23T21:25:40.048Z"
+generated_at: "2026-12-06T16:15:58.704Z"
 status: "active"
 ---
 
 # § 7241. Corporate responsibility for financial reports
 
-- **(a)** The Commission shall, by rule, require, for each company filing periodic reports under section 78m(a) or 78 o (d) of this title, that the principal executive officer or officers and the principal financial officer or officers, or persons performing similar functions, certify in each annual or quarterly report filed or submitted under either such section of this title that—
+- **(a)** Regulations required The Commission shall, by rule, require, for each company filing periodic reports under section 78m(a) or 78o(d) of this title, that the principal executive officer or officers and the principal financial officer or officers, or persons performing similar functions, certify in each annual or quarterly report filed or submitted under either such section of this title that—
   - **(1)** the signing officer has reviewed the report;
   - **(2)** based on the officer’s knowledge, the report does not contain any untrue statement of a material fact or omit to state a material fact necessary in order to make the statements made, in light of the circumstances under which such statements were made, not misleading;
   - **(3)** based on such officer’s knowledge, the financial statements, and other financial information included in the report, fairly present in all material respects the financial condition and results of operations of the issuer as of, and for, the periods presented in the report;
@@ -24,8 +24,8 @@ status: "active"
     - **(A)** all significant deficiencies in the design or operation of internal controls which could adversely affect the issuer’s ability to record, process, summarize, and report financial data and have identified for the issuer’s auditors any material weaknesses in internal controls; and
     - **(B)** any fraud, whether or not material, that involves management or other employees who have a significant role in the issuer’s internal controls; and
   - **(6)** the signing officers have indicated in the report whether or not there were significant changes in internal controls or in other factors that could significantly affect internal controls subsequent to the date of their evaluation, including any corrective actions with regard to significant deficiencies and material weaknesses.
-- **(b)** Nothing in this section shall be interpreted or applied in any way to allow any issuer to lessen the legal force of the statement required under this section, by an issuer having reincorporated or having engaged in any other transaction that resulted in the transfer of the corporate domicile or offices of the issuer from inside the United States to outside of the United States.
-- **(c)** The rules required by subsection (a) shall be effective not later than 30 days after July 30, 2002 .
+- **(b)** Foreign reincorporations have no effect Nothing in this section shall be interpreted or applied in any way to allow any issuer to lessen the legal force of the statement required under this section, by an issuer having reincorporated or having engaged in any other transaction that resulted in the transfer of the corporate domicile or offices of the issuer from inside the United States to outside of the United States.
+- **(c)** Deadline The rules required by subsection (a) shall be effective not later than 30 days after July 30, 2002.
 
 ## Source Credit
 

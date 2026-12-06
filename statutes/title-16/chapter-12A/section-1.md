@@ -3,9 +3,9 @@ title: "Section 1 - Approval of plans by Board as condition precedent to constru
 usc_title: 16
 usc_section: "1"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:51.777Z"
+generated_at: "2026-12-06T16:16:07.381Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The unified development and regulation of the Tennessee River system requires th
 ## Source Credit
 
 *(May 18, 1933, ch. 32, § 26a, as added Aug. 31, 1935, ch. 836, § 11, [49 Stat. 1079](https://www.govinfo.gov/link/statute/49/1079); amended July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued military Department of the Army under administrative supervision of Secretary of the Army.

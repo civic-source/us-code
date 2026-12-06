@@ -3,9 +3,9 @@ title: "Section 1928a - North Atlantic Treaty Parliamentary Conference; particip
 usc_title: 22
 usc_section: "1928a"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1928a"
-generated_at: "2026-11-23T21:25:58.417Z"
+generated_at: "2026-12-06T16:16:13.825Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Not to exceed twenty-four Members of Congress shall be appointed to meet jointly
 ## Source Credit
 
 *(July 11, 1956, ch. 562, § 1, [70 Stat. 523](https://www.govinfo.gov/link/statute/70/523); [Pub. L. 88–205](https://www.govinfo.gov/link/plaw/88/public/205), pt. IV, § 406, Dec. 16, 1963, [77 Stat. 392](https://www.govinfo.gov/link/statute/77/392); [Pub. L. 95–45, § 4(c)](https://www.govinfo.gov/link/plaw/95/public/45), June 15, 1977, [91 Stat. 222](https://www.govinfo.gov/link/statute/91/222); [Pub. L. 100–204, title VII, § 744(a)](https://www.govinfo.gov/link/plaw/100/public/204), Dec. 22, 1987, [101 Stat. 1396](https://www.govinfo.gov/link/statute/101/1396); [Pub. L. 103–437, § 9(a)(5)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4588](https://www.govinfo.gov/link/statute/108/4588).)*
+
+## Notes
+
+Editorial Notes
+Codification This section was not enacted as part of the Mutual Security Act of 1954 which comprises this chapter.
+Amendments 1994—Pub. L. 103–437 substituted “Foreign Affairs” for “International Relations” wherever appearing. 1987—Pub. L. 100–204 inserted at end “Each delegation shall have a secretary. The secretaries of the Senate and House delegations shall be appointed, respectively, by the chairman of the Committee on Foreign Relations of the Senate and the chairman of the Committee on Foreign Affairs of the House of Representatives.” 1977—Pub. L. 95–45 increased the size of the United States Group from eighteen to twenty-four, inserted requirement that not less than four of the appointees from the House of Representatives be from the Committee on International Relations, inserted requirement that the appointment of the Senate appointees by the President of the Senate be made upon recommendations of the majority and minority leaders of the Senate, substituted requirement that not more than seven of the appointees from the Senate be of the same political party for requirement which had provided that not more than five of the appointees from each of the respective Houses be of the same political party, and inserted provision that the Chairman or Vice Chairman of the House delegation be a Member from the International Relations Committee, and, unless the President of the Senate, upon the recommendation of the Majority Leader, determines otherwise, the Chairman or Vice Chairman of the Senate delegation be a Member from the Foreign Relations Committee. 1963—Pub. L. 88–205 struck out “and when Congress is not in session” after “to meet jointly and annually”.

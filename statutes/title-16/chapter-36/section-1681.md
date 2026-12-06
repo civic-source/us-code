@@ -3,9 +3,9 @@ title: "Section 1681 - Congressional statement of purpose"
 usc_title: 16
 usc_section: "1681"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1681"
-generated_at: "2026-11-23T21:25:51.909Z"
+generated_at: "2026-12-06T16:16:07.555Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The purpose of this subchapter is to develop, demonstrate, and make available in
 ## Source Credit
 
 *([Pub. L. 96–554, § 2](https://www.govinfo.gov/link/plaw/96/public/554), Dec. 19, 1980, [94 Stat. 3257](https://www.govinfo.gov/link/statute/94/3257).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 96–554, § 9, Dec. 19, 1980, 94 Stat. 3259, provided that: “This Act [enacting this subchapter and enacting a provision set out as a note under section 1600 of this title] shall become effective October 1, 1981”.
+Short Title For short title of Pub. L. 96–554, Dec. 19, 1980, 94 Stat. 3257, as the Wood Residue Utilization Act of 1980, see Short Title of 1980 Amendment note set out under section 1600 of this title.

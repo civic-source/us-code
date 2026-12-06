@@ -3,16 +3,16 @@ title: "Section 2651 - Public protection"
 usc_title: 15
 usc_section: "2651"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2651"
-generated_at: "2026-11-23T21:25:39.948Z"
+generated_at: "2026-12-06T16:15:58.573Z"
 status: "active"
 ---
 
 # § 2651. Public protection
 
-- **(a)** No State or local educational agency may discriminate against a person in any way, including firing a person who is an employee, because the person provided information relating to a potential violation of this subchapter to any other person, including a State or the Federal Government.
-- **(b)** Any public or private employee or representative of employees who believes he or she has been fired or otherwise discriminated against in violation of subsection (a) may within 90 days after the alleged violation occurs apply to the Secretary of Labor for a review of the firing or alleged discrimination. The review shall be conducted in accordance with section 660(c) of title 29 .
+- **(a)** Public protection No State or local educational agency may discriminate against a person in any way, including firing a person who is an employee, because the person provided information relating to a potential violation of this subchapter to any other person, including a State or the Federal Government.
+- **(b)** Labor Department review Any public or private employee or representative of employees who believes he or she has been fired or otherwise discriminated against in violation of subsection (a) may within 90 days after the alleged violation occurs apply to the Secretary of Labor for a review of the firing or alleged discrimination. The review shall be conducted in accordance with section 660(c) of title 29.
 
 ## Source Credit
 

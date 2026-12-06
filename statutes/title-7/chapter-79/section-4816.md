@@ -3,21 +3,21 @@ title: "Section 4816 - Investigations"
 usc_title: 7
 usc_section: "4816"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4816"
-generated_at: "2026-11-23T21:25:28.354Z"
+generated_at: "2026-12-06T16:15:46.430Z"
 status: "active"
 ---
 
 # § 4816. Investigations
 
-- **(a)** The Secretary may make such investigations as the Secretary considers necessary—
+- **(a)** Purposes The Secretary may make such investigations as the Secretary considers necessary—
   - **(1)** for the effective administration of this chapter; or
   - **(2)** to determine whether a person subject to this chapter has engaged, or is about to engage, in an act that constitutes, or will constitute, a violation of this chapter or an order, rule, or regulation issued under this chapter.
-- **(b)**
+- **(b)** Oaths and affirmations; subpenas
   - **(1)** For the purpose of such investigation, the Secretary may administer oaths and affirmations, subpoena witnesses, compel their attendance, take evidence, and require the production of any records that are relevant to the inquiry.
   - **(2)** Such attendance of witnesses and the production of such records may be required from any place in the United States.
-- **(c)**
+- **(c)** Judicial enforcement; contempt proceedings; service of process
   - **(1)** In the case of contumacy, or refusal to obey a subpoena, by a person, the Secretary may invoke the aid of a court of the United States with jurisdiction over such investigation or proceeding, or where such person resides or does business, in requiring the attendance and testimony of such person and the production of such records.
   - **(2)** The court may issue an order requiring such person to appear before the Secretary to produce records or to give testimony touching the matter under investigation.
   - **(3)** A failure to obey an order issued under this section by the court may be punished by the court as a contempt thereof.
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XVI, § 1627](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1621](https://www.govinfo.gov/link/statute/99/1621).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1986, see section 1631 of Pub. L. 99–198, set out as a note under section 4801 of this title.

@@ -3,9 +3,9 @@ title: "Section 41 - Seal of the United States"
 usc_title: 4
 usc_section: "41"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 41"
-generated_at: "2026-11-23T21:25:19.972Z"
+generated_at: "2026-12-06T16:15:38.669Z"
 status: "active"
 ---
 

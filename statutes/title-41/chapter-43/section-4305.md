@@ -3,16 +3,16 @@ title: "Section 4305 - Required regulations"
 usc_title: 41
 usc_section: "4305"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 4305"
-generated_at: "2026-11-23T21:26:18.815Z"
+generated_at: "2026-12-06T16:16:34.070Z"
 status: "active"
 ---
 
 # § 4305. Required regulations
 
-- **(a)** The Federal Acquisition Regulation shall contain provisions on the allowability of contractor costs. Those provisions shall define in detail and in specific terms the costs that are unallowable, in whole or in part, under covered contracts.
-- **(b)** The regulations shall, at a minimum, clarify the cost principles applicable to contractor costs of the following:
+- **(a)** In General.— The Federal Acquisition Regulation shall contain provisions on the allowability of contractor costs. Those provisions shall define in detail and in specific terms the costs that are unallowable, in whole or in part, under covered contracts.
+- **(b)** Specific Items.— The regulations shall, at a minimum, clarify the cost principles applicable to contractor costs of the following:
   - **(1)** Air shows.
   - **(2)** Membership in civic, community, and professional organizations.
   - **(3)** Recruitment.
@@ -30,31 +30,19 @@ status: "active"
   - **(15)** Company-furnished automobiles.
   - **(16)** Advertising.
   - **(17)** Conventions.
-- **(c)**
-  - **(1)** The Federal Acquisition Regulation shall require that a contracting officer not resolve any questioned costs until the contracting officer has obtained—
+- **(c)** Additional Requirements.—
+  - **(1)** When questioned costs may be resolved.— The Federal Acquisition Regulation shall require that a contracting officer not resolve any questioned costs until the contracting officer has obtained—
     - **(A)** adequate documentation of those costs; and
     - **(B)** the opinion of the contract auditor on the allowability of those costs.
-  - **(2)** The Federal Acquisition Regulation shall provide that, to the maximum extent practicable, a contract auditor be present at any negotiation or meeting with the contractor regarding a determination of the allowability of indirect costs of the contractor.
-  - **(3)** The Federal Acquisition Regulation shall require that all categories of costs designated in the report of a contract auditor as questioned with respect to a proposal for settlement be resolved in a manner so that the amount of the individual questioned costs that are paid will be reflected in the settlement.
+  - **(2)** Presence of contract auditor.— The Federal Acquisition Regulation shall provide that, to the maximum extent practicable, a contract auditor be present at any negotiation or meeting with the contractor regarding a determination of the allowability of indirect costs of the contractor.
+  - **(3)** Settlement to reflect amount of individual questioned costs.— The Federal Acquisition Regulation shall require that all categories of costs designated in the report of a contract auditor as questioned with respect to a proposal for settlement be resolved in a manner so that the amount of the individual questioned costs that are paid will be reflected in the settlement.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4305(a) | 41:256(f)(1) (1st, 2d sentences). | June 30, 1949, ch. 288 , title III, § 306(f), as added Pub. L. 100–700, § 8(a)(1) , Nov. 19, 1988 , 102 Stat. 4634 ; Pub. L. 103–355, title II, § 2151 , Oct. 13, 1994 , 108 Stat. 3312 . |
+| 4305(a) | 41:256(f)(1) (1st, 2d sentences). | June 30, 1949, ch. 288, title III, § 306(f), as added Pub. L. 100–700, § 8(a)(1), Nov. 19, 1988, 102 Stat. 4634; Pub. L. 103–355, title II, § 2151, Oct. 13, 1994, 108 Stat. 3312. |
 | 4305(b) | 41:256(f)(1) (last sentence). |  |
 | 4305(c) | 41:256(f)(2)–(4). |  |
 
-
-In General
-
-Specific Items
-
-Additional Requirements.—
-
-When questioned costs may be resolved
-
-Presence of contract auditor
-
-Settlement to reflect amount of individual questioned costs
 
 Historical and Revision Notes
 
@@ -81,3 +69,7 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3787](https://www.govinfo.gov/link/statute/124/3787).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 4305(a) 41:256(f)(1) (1st, 2d sentences). June 30, 1949, ch. 288, title III, § 306(f), as added Pub. L. 100–700, § 8(a)(1), Nov. 19, 1988, 102 Stat. 4634; Pub. L. 103–355, title II, § 2151, Oct. 13, 1994, 108 Stat. 3312. 4305(b) 41:256(f)(1) (last sentence). 4305(c) 41:256(f)(2)–(4).

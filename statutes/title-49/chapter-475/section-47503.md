@@ -3,36 +3,28 @@ title: "Section 47503 - Noise exposure maps"
 usc_title: 49
 usc_section: "47503"
 chapter: 475
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47503"
-generated_at: "2026-11-23T21:26:40.994Z"
+generated_at: "2026-12-06T16:16:53.496Z"
 status: "active"
 ---
 
 # § 47503. Noise exposure maps
 
-- **(a)** An airport operator may submit to the Secretary of Transportation a noise exposure map showing the noncompatible uses in each area of the map on the date the map is submitted, a description of estimated aircraft operations during a forecast period that is at least 5 years in the future and how those operations will affect the map. The map shall—
+- **(a)** Submission and Preparation.— An airport operator may submit to the Secretary of Transportation a noise exposure map showing the noncompatible uses in each area of the map on the date the map is submitted, a description of estimated aircraft operations during a forecast period that is at least 5 years in the future and how those operations will affect the map. The map shall—
   - **(1)** be prepared in consultation with public agencies and planning authorities in the area surrounding the airport; and
-  - **(2)** comply with regulations prescribed under section 47502 of this title .
-- **(b)**
-  - **(1)** An airport operator that submits a noise exposure map under subsection (a) shall submit a revised map to the Secretary if, in an area surrounding an airport, a change in the operation of the airport would establish a substantial new noncompatible use, or would significantly reduce noise over existing noncompatible uses, that is not reflected in either the existing conditions map or forecast map currently on file with the Federal Aviation Administration.
-  - **(2)** A submission under paragraph (1) shall be required only if the relevant change in the operation of the airport occurs during—
+  - **(2)** comply with regulations prescribed under section 47502 of this title.
+- **(b)** Revised Maps.—
+  - **(1)** In general.— An airport operator that submits a noise exposure map under subsection (a) shall submit a revised map to the Secretary if, in an area surrounding an airport, a change in the operation of the airport would establish a substantial new noncompatible use, or would significantly reduce noise over existing noncompatible uses, that is not reflected in either the existing conditions map or forecast map currently on file with the Federal Aviation Administration.
+  - **(2)** Timing.— A submission under paragraph (1) shall be required only if the relevant change in the operation of the airport occurs during—
     - **(A)** the forecast period of the applicable noise exposure map submitted by an airport operator under subsection (a); or
     - **(B)** the implementation period of the airport operator’s noise compatibility program.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 47503(a) | 49 App.:2103(a)(1). | Feb. 18, 1980 , Pub. L. 96–193, § 103(a) , 94 Stat. 50 . |
+| 47503(a) | 49 App.:2103(a)(1). | Feb. 18, 1980, Pub. L. 96–193, § 103(a), 94 Stat. 50. |
 | 47503(b) | 49 App.:2103(a)(2). |  |
 
-
-Submission and Preparation
-
-Revised Maps.—
-
-In general
-
-Timing
 
 Historical and Revision Notes
 
@@ -46,12 +38,15 @@ Pub. L. 96–193, § 103(a)
 
 47503(b)
 
-Noise Disclosure System Implementation Study
-
-Public Availability of Noise Exposure Maps
-
-Noise Exposure Map
-
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1284](https://www.govinfo.gov/link/statute/108/1284); [Pub. L. 108–176, title III, § 324](https://www.govinfo.gov/link/plaw/108/public/176), Dec. 12, 2003, [117 Stat. 2542](https://www.govinfo.gov/link/statute/117/2542); [Pub. L. 115–254, div. B, title I, § 174](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3228](https://www.govinfo.gov/link/statute/132/3228).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 47503(a) 49 App.:2103(a)(1). Feb. 18, 1980, Pub. L. 96–193, § 103(a), 94 Stat. 50. 47503(b) 49 App.:2103(a)(2). In subsection (a), before clause (1), the words “After the effective date of the regulations promulgated in accordance with section 2102 of this Appendix” are omitted as executed. The words “of an airport” and “at such airport” are omitted as surplus. The word “how” is substituted for “the ways, if any, in which” to eliminate unnecessary words. In clause (1), the words “planning authorities” are substituted for “planning agencies” for consistency. In subsection (b), the words “to the Secretary” are added for clarity. The words “after the submission to the Secretary of a noise exposure map under paragraph (1)” are omitted as surplus.
+Editorial Notes
+Amendments 2018—Subsec. (b). Pub. L. 115–254 amended subsec. (b) generally. Prior to amendment, text read as follows: “If, in an area surrounding an airport, a change in the operation of the airport would establish a substantial new noncompatible use, or would significantly reduce noise over existing noncompatible uses, that is not reflected in either the existing conditions map or forecast map currently on file with the Federal Aviation Administration, the airport operator shall submit a revised noise exposure map to the Secretary showing the new noncompatible use or noise reduction.” 2003—Subsec. (a). Pub. L. 108–176, § 324(1), substituted “a forecast period that is at least 5 years in the future” for “1985,” in introductory provisions. Subsec. (b). Pub. L. 108–176, § 324(2), added subsec. (b) and struck out heading and text of former subsec. (b). Text read as follows: “If a change in the operation of an airport will establish a substantial new noncompatible use in an area surrounding the airport, the airport operator shall submit a revised noise exposure map to the Secretary showing the new noncompatible use.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–176 applicable only to fiscal years beginning after Sept. 30, 2003, except as otherwise specifically provided, see section 3 of Pub. L. 108–176, set out as a note under section 106 of this title.
+Noise Disclosure Pub. L. 108–176, title III, § 322, Dec. 12, 2003, 117 Stat. 2540, provided that: “(a) Noise Disclosure System Implementation Study.— The Administrator of the Federal Aviation Administration shall conduct a study to determine the feasibility of developing a program under which prospective home buyers of property located in the vicinity of an airport could be notified of information derived from noise exposure maps that may affect the use and enjoyment of the property. The study shall assess the scope, administration, usefulness, and burdensomeness of any such program, the costs and benefits of such a program, and whether participation in such a program should be voluntary or mandatory. “(b) Public Availability of Noise Exposure Maps.— The Administrator shall make noise exposure and land use information from noise exposure maps available to the public via the Internet on its website in an appropriate format. “(c) Noise Exposure Map.— In this section, the term ‘noise exposure map’ means a noise exposure map prepared under section 47503 of title 49, United States Code.”

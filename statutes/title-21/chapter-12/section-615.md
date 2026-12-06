@@ -3,9 +3,9 @@ title: "Section 615 - Inspection of carcasses, meat of which is intended for exp
 usc_title: 21
 usc_section: "615"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 615"
-generated_at: "2026-11-23T21:25:56.210Z"
+generated_at: "2026-12-06T16:16:11.342Z"
 status: "active"
 ---
 
@@ -16,4 +16,13 @@ The Secretary shall also cause to be made a careful inspection of the carcasses 
 
 ## Source Credit
 
-*(Mar. 4, 1907, ch. 2907, title I, § 15, formerly 13th par., [34 Stat. 1263](https://www.govinfo.gov/link/statute/34/1263); renumbered § 15 and amended [Pub. L. 90–201](https://www.govinfo.gov/link/plaw/90/public/201), §§ 1, 3(b), 12(a), Dec. 15, 1967, [81 Stat. 584](https://www.govinfo.gov/link/statute/81/584), 588, 592; [Pub. L. 109–97, title VII, § 798[(a)]](https://www.govinfo.gov/link/plaw/109/public/97) (1), Nov. 10, 2005, [119 Stat. 2166](https://www.govinfo.gov/link/statute/119/2166).)*
+*(Mar. 4, 1907, ch. 2907, title I, § 15, formerly 13th par., [34 Stat. 1263](https://www.govinfo.gov/link/statute/34/1263); renumbered § 15 and amended [Pub. L. 90–201](https://www.govinfo.gov/link/plaw/90/public/201), §§ 1, 3(b), 12(a), Dec. 15, 1967, [81 Stat. 584](https://www.govinfo.gov/link/statute/81/584), 588, 592; [Pub. L. 109–97, title VII, § 798\[(a)\]](https://www.govinfo.gov/link/plaw/109/public/97)(1), Nov. 10, 2005, [119 Stat. 2166](https://www.govinfo.gov/link/statute/119/2166).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 83 of this title.
+Amendments 2005—Pub. L. 109–97 substituted “amenable species” for “cattle, sheep, swine, goats, horses, mules, and other equines”. 1967—Pub. L. 90–201, §§ 3(b), 12(a), struck out “of Agriculture” after “Secretary” and included horses, mules, and other equines in the list of animals, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–97 effective the day after 120 days after Nov. 10, 2005, see section 798(b) of Pub. L. 109–97, set out as a note under section 601 of this title.
+Effective Date of 1967 Amendment Amendment by Pub. L. 90–201 effective Dec. 15, 1967, except that with respect to equines (other than horses) and their carcasses and parts thereof, meat, and meat food products thereof, amendment effective upon expiration of sixty days after Dec. 15, 1967, see section 20(b) of Pub. L. 90–201, set out as an Effective Date note under section 601 of this title.

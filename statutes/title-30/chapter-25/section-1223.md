@@ -3,9 +3,9 @@ title: "Section 1223 - Funding criteria"
 usc_title: 30
 usc_section: "1223"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1223"
-generated_at: "2026-11-23T21:26:00.416Z"
+generated_at: "2026-12-06T16:16:16.128Z"
 status: "active"
 ---
 
@@ -15,8 +15,17 @@ status: "active"
   - **(1)** set forth its plan to provide for the training of individuals as mineral engineers and scientists under a curriculum appropriate to the field of mineral resources and mineral engineering and related fields;
   - **(2)** set forth policies and procedures which assure that Federal funds made available under this subchapter for any fiscal year will supplement and, to the extent practicable, increase the level of funds that would, in the absence of such Federal funds, be made available for purposes of this subchapter, and in no case supplant such funds; and
   - **(3)** have an officer appointed by its governing authority who shall receive and account for all funds paid under the provisions of this subchapter and shall make an annual report to the Secretary on or before the first day of September of each year, on work accomplished and the status of projects underway, together with a detailed statement of the amounts received under any provisions of this subchapter during the preceding fiscal year, and of its disbursements on schedules prescribed by the Secretary.
+
+  If any of the funds received by the authorized receiving officer of any institute under the provisions of this subchapter shall by any action or contingency be found by the Secretary to have been improperly diminished, lost, or misapplied, such funds shall be replaced by the State concerned and until so replaced no subsequent appropriation shall be allotted or paid to any institute of such State.
+
 - **(b)** The institutes are authorized and encouraged to plan and conduct programs under this subchapter in cooperation with each other and with such other agencies and individuals as may contribute to the solution of the mining and mineral resources problems involved. Moneys appropriated pursuant to this subchapter shall be available for paying the necessary expenses of planning, coordinating, and conducting such cooperative research.
 
 ## Source Credit
 
 *([Pub. L. 98–409, § 3](https://www.govinfo.gov/link/plaw/98/public/409), Aug. 29, 1984, [98 Stat. 1538](https://www.govinfo.gov/link/statute/98/1538).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Mining and Mineral Resources Research Institute Act of 1984, and not as part of the Surface Mining Control and Reclamation Act of 1977 which comprises this chapter.
+Prior Provisions A prior section 1223, Pub. L. 95–87, title III, § 303, Aug. 3, 1977, 91 Stat. 453, contained provisions similar to this section covering fiscal years 1978 through 1984.

@@ -3,9 +3,9 @@ title: "Section 48 - Information and assistance from departments"
 usc_title: 15
 usc_section: "48"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 48"
-generated_at: "2026-11-23T21:25:39.484Z"
+generated_at: "2026-12-06T16:15:57.996Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The several departments and bureaus of the Government when directed by the Presi
 ## Source Credit
 
 *(Sept. 26, 1914, ch. 311, § 8, [38 Stat. 722](https://www.govinfo.gov/link/statute/38/722).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of Federal Trade Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 8 of 1950, § 1, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1264, set out under section 41 of this title.

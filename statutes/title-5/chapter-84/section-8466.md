@@ -3,9 +3,9 @@ title: "Section 8466 - Application for benefits"
 usc_title: 5
 usc_section: "8466"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8466"
-generated_at: "2026-11-23T21:25:23.433Z"
+generated_at: "2026-12-06T16:15:41.424Z"
 status: "active"
 ---
 
@@ -18,9 +18,17 @@ status: "active"
   - **(2)** If the Office determines that direct payment of a benefit to an individual mentally incompetent or under other legal disability would cause substantial harm to the individual, the Office may defer or suspend direct payment of the benefit until such time as the appointment of a representative payee is made. The Office shall resume payment as soon as practicable, including all amounts due.
 - **(d)** The Office may not authorize a person to receive payments on behalf of a minor or individual of legal disability under subsection (c) if that person has been convicted of a violation of—
   - **(1)** section 8345a or 8466a;
-  - **(2)** section 208 or 1632 of the Social Security Act ( 42 U.S.C. 408 , 1383a); or
-  - **(3)** section 6101 of title 38 .
+  - **(2)** section 208 or 1632 of the Social Security Act (42 U.S.C. 408, 1383a); or
+  - **(3)** section 6101 of title 38.
 
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 575](https://www.govinfo.gov/link/statute/100/575); amended [Pub. L. 116–126, § 2(c)(2)](https://www.govinfo.gov/link/plaw/116/public/126), (d)(2), Mar. 18, 2020, [134 Stat. 176](https://www.govinfo.gov/link/statute/134/176).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (c). Pub. L. 116–126, § 2(c)(2), designated existing provisions as par. (1), inserted “(including an organization)” after “to the person” and after “to any person”, inserted “and may appropriately receive such payments on behalf of the claimant” after “care of the claimant”, and added par. (2). Subsec. (d). Pub. L. 116–126, § 2(d)(2), added subsec. (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2020 Amendment Amendment by Pub. L. 116–126 effective on Mar. 18, 2020, and applicable on and after the effective date of regulations promulgated under section 3(b)(1) of Pub. L. 116–126, see sections 4 and 3(b) of Pub. L. 116–126, set out respectively as an Effective Date of 2020 Amendment note and a Regulations note under section 8331 of this title.
+Regulations Regulations to carry out amendment by Pub. L. 116–126 to be promulgated by Office of Personnel Management no later than 1 year after Mar. 18, 2020, with allowance for additional regulations relating to administration of representative payee program, see section 3(b) of Pub. L. 116–126, set out as a note under section 8331 of this title.

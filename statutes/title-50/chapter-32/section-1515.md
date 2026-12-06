@@ -3,17 +3,23 @@ title: "Section 1515 - Suspension; Presidential authorization"
 usc_title: 50
 usc_section: "1515"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1515"
-generated_at: "2026-11-23T21:26:38.912Z"
+generated_at: "2026-12-06T16:16:50.734Z"
 status: "active"
 ---
 
 # § 1515. Suspension; Presidential authorization
 
-After November 19, 1969 , the operation of this section 1 1 See References in Text note below. [ 50 U.S.C. 1512 , 1513–1515, 1517], or any portion thereof, may be suspended by the President during the period of any war declared by Congress and during the period of any national emergency declared by Congress or by the President.
+After November 19, 1969, the operation of this section 1 1 See References in Text note below. [50 U.S.C. 1512, 1513–1515, 1517], or any portion thereof, may be suspended by the President during the period of any war declared by Congress and during the period of any national emergency declared by Congress or by the President.
 
 
 ## Source Credit
 
 *([Pub. L. 91–121, title IV, § 409(e)](https://www.govinfo.gov/link/plaw/91/public/121), Nov. 19, 1969, [83 Stat. 210](https://www.govinfo.gov/link/statute/83/210).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This section, referred to in text, means section 409 of Pub. L. 91–121. Subsecs. (b), (c) to (e), and (g) of section 409 of Pub. L. 91–121 are classified to sections 1512, 1513 to 1515, and 1517 of this title, respectively. Section 409(a) of Pub. L. 91–121 was classified to section 1511 of this title, prior to repeal by Pub. L. 104–106, div. A, title X, § 1061(k), Feb. 10, 1996, 110 Stat. 443. Section 409(f) of Pub. L. 91–121 was classified to section 1516 of this title, prior to being eliminated upon the enactment of similar provisions by section 506(a) of Pub. L. 91–441.

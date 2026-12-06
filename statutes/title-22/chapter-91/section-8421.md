@@ -3,9 +3,9 @@ title: "Section 8421 - Purposes of assistance"
 usc_title: 22
 usc_section: "8421"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8421"
-generated_at: "2026-11-23T21:25:58.738Z"
+generated_at: "2026-12-06T16:16:14.381Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 The purposes of assistance under this subchapter are—
 
-  - **(1)** to support Pakistan’s paramount national security need to fight and win the ongoing counterinsurgency within its borders in accordance with its national security interests;
-  - **(2)** to work with the Government of Pakistan to improve Pakistan’s border security and control and help prevent any Pakistani territory from being used as a base or conduit for terrorist attacks in Pakistan, or elsewhere;
-  - **(3)** to work in close cooperation with the Government of Pakistan to coordinate action against extremist and terrorist targets; and
-  - **(4)** to help strengthen the institutions of democratic governance and promote control of military institutions by a democratically elected civilian government.
+- **(1)** to support Pakistan’s paramount national security need to fight and win the ongoing counterinsurgency within its borders in accordance with its national security interests;
+- **(2)** to work with the Government of Pakistan to improve Pakistan’s border security and control and help prevent any Pakistani territory from being used as a base or conduit for terrorist attacks in Pakistan, or elsewhere;
+- **(3)** to work in close cooperation with the Government of Pakistan to coordinate action against extremist and terrorist targets; and
+- **(4)** to help strengthen the institutions of democratic governance and promote control of military institutions by a democratically elected civilian government.
 
 ## Source Credit
 

@@ -1,13 +1,17 @@
 ---
-title: "Section 3043 - Repealed. Pub. L. 98–473, title II, § 204(c) , Oct. 12, 1984 , 98 Stat. 1986 ]"
+title: "Section 3043 - Repealed. Pub. L. 98–473, title II, § 204(c), Oct. 12, 1984, 98 Stat. 1986]"
 usc_title: 18
 usc_section: "3043"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3043"
-generated_at: "2026-11-23T21:25:44.173Z"
+generated_at: "2026-12-06T16:16:04.903Z"
 status: "repealed"
 ---
 
-# [§ 3043. Repealed. Pub. L. 98–473, title II, § 204(c) , Oct. 12, 1984 , 98 Stat. 1986 ]
+# [§ 3043. Repealed. Pub. L. 98–473, title II, § 204(c), Oct. 12, 1984, 98 Stat. 1986]
 
+
+## Notes
+
+Section, acts June 25, 1948, ch. 645, 62 Stat. 816; Oct. 17, 1968, Pub. L. 90–578, title III, § 301(a)(2), 82 Stat. 1115, related to authority of justices, judges, and magistrates to hold to security of the peace and for good behavior. See section 3142 of this title.

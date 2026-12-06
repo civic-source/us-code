@@ -3,9 +3,9 @@ title: "Section 363 - Automated ship distress and safety systems"
 usc_title: 47
 usc_section: "363"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 363"
-generated_at: "2026-11-23T21:26:36.012Z"
+generated_at: "2026-12-06T16:16:48.129Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Notwithstanding any provision of this chapter or any other provision of law or r
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 365, as added [Pub. L. 104–104, title II, § 206](https://www.govinfo.gov/link/plaw/104/public/104), Feb. 8, 1996, [110 Stat. 114](https://www.govinfo.gov/link/statute/110/114).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

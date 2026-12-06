@@ -3,9 +3,9 @@ title: "Section 214 - Offer for procurement of Federal Reserve bank loan and dis
 usc_title: 18
 usc_section: "214"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 214"
-generated_at: "2026-11-23T21:25:43.953Z"
+generated_at: "2026-12-06T16:16:04.675Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whoever stipulates for or gives or receives, or consents or agrees to give or re
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 695](https://www.govinfo.gov/link/statute/62/695), § 214, formerly § 219; renumbered § 214, [Pub. L. 87–849, § 1(d)](https://www.govinfo.gov/link/plaw/87/public/849), Oct. 23, 1962, [76 Stat. 1125](https://www.govinfo.gov/link/statute/76/1125); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 599 of title 12, U.S.C., 1940 ed., Banks and Banking (Dec. 23, 1913, ch. 6, § 22(k), as added by act June 19, 1934, ch. 653, § 3, 48 Stat. 1108). Final sentence of said section 599, imposing civil liability on violators, was omitted as unnecessary, being merely a declaration of that rule of common law which in the absence of statute fixes civil liability on the wrongdoer. Minor changes were made in phraseology.
+Editorial Notes
+Prior Provisions A prior section 214 of this title was renumbered section 210.
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

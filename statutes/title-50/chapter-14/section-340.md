@@ -1,13 +1,25 @@
 ---
-title: "Section 340 - Repealed. Apr. 19, 1946, ch. 142 , 60 Stat. 96"
+title: "Section 340 - Repealed. Apr. 19, 1946, ch. 142, 60 Stat. 96"
 usc_title: 50
 usc_section: "340"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 340"
-generated_at: "2026-11-23T21:26:38.902Z"
+generated_at: "2026-12-06T16:16:50.712Z"
 status: "repealed"
 ---
 
-# §§ 332 to 340. Repealed. Apr. 19, 1946, ch. 142 , 60 Stat. 96
+# §§ 332 to 340. Repealed. Apr. 19, 1946, ch. 142, 60 Stat. 96
 
+
+## Notes
+
+Section 332, act Sept. 16, 1942, ch. 561, title III, § 302, as added Apr. 1, 1944, ch. 150, 58 Stat. 140, related to persons subject to this subchapter.
+Section 333, act Sept. 16, 1942, ch. 561, title III, § 303, as added Apr. 1, 1944, ch. 150, 58 Stat. 141, related to Federal war ballots.
+Section 334, act Sept. 16, 1942, ch. 561, title III, § 304, as added Apr. 1, 1944, ch. 150, 58 Stat. 143, related to administration of oaths.
+Section 335, act Sept. 16, 1942, ch. 561, title III, § 305, as added Apr. 1, 1944, ch. 150, 58 Stat. 143, related to administration of this subchapter.
+Section 336, act Sept. 16, 1942, ch. 561, title III, § 306, as added Apr. 1, 1944, ch. 150, 58 Stat. 144, related to lists of candidates.
+Section 337, act Sept. 16, 1942, ch. 561, title III, § 307, as added Apr. 1, 1944, ch. 150, 58 Stat. 144, related to distribution and collection of ballots.
+Section 338, act Sept. 16, 1942, ch. 561, title III, § 308, as added Apr. 1, 1944, ch. 150, 58 Stat. 145, related to merchant marine ballots.
+Section 339, act Sept. 16, 1942, ch. 561, title III, § 309, as added Apr. 1, 1944, ch. 150, 58 Stat. 145, related to transmission of ballots.
+Section 340, act Sept. 16, 1942, ch. 561, title III, § 310, as added Apr. 1, 1944, ch. 150, 58 Stat. 145, related to reports on balloting.

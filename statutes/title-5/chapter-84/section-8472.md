@@ -3,9 +3,9 @@ title: "Section 8472 - Federal Retirement Thrift Investment Board"
 usc_title: 5
 usc_section: "8472"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8472"
-generated_at: "2026-11-23T21:25:23.434Z"
+generated_at: "2026-12-06T16:15:41.426Z"
 status: "active"
 ---
 
@@ -42,13 +42,19 @@ status: "active"
     - **(D)** take such other actions as may be necessary to carry out the functions of the Board.
   - **(2)** Except in the case of investments under section 8438(c)(2)(B), the Board may not direct the Executive Director to invest or to cause to be invested any sums in the Thrift Savings Fund in a specific asset or to dispose of or cause to be disposed of any specific asset of such Fund.
 - **(h)** The members of the Board shall discharge their responsibilities solely in the interest of participants and beneficiaries under this subchapter and subchapter III of this chapter.
-- **(i)** The Board shall prepare and submit to the President, and, at the same time, to the appropriate committees of Congress, an annual budget of the expenses and other items relating to the Board which shall be included as a separate item in the budget required to be transmitted to the Congress under section 1105 of title 31 .
+- **(i)** The Board shall prepare and submit to the President, and, at the same time, to the appropriate committees of Congress, an annual budget of the expenses and other items relating to the Board which shall be included as a separate item in the budget required to be transmitted to the Congress under section 1105 of title 31.
 - **(j)** The Board may submit to the President, and, at the same time, shall submit to each House of the Congress, any legislative recommendations of the Board relating to any of its functions under this title or any other provision of law.
-
-Initial Appointment of Members
-
-Terms of Service
 
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 578](https://www.govinfo.gov/link/statute/100/578); amended [Pub. L. 99–509, title VI, § 6001(e)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1931](https://www.govinfo.gov/link/statute/100/1931); [Pub. L. 113–255, § 2(c)](https://www.govinfo.gov/link/plaw/113/public/255), Dec. 18, 2014, [128 Stat. 2920](https://www.govinfo.gov/link/statute/128/2920).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 311 of the Federal Employees’ Retirement System Act of 1986 [Pub. L. 99–335], referred to in subsecs. (c) and (e)(1), is set out as a note below.
+Amendments 2014—Subsec. (g)(2). Pub. L. 113–255 substituted “under section 8438(c)(2)(B)” for “required by section 8438 of this title to be invested in securities of the Government”. 1986—Subsecs. (i), (j). Pub. L. 99–509 added subsecs. (i) and (j).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–509 effective Jan. 1, 1987, see section 6001(f) of Pub. L. 99–509, set out as a note under section 8432 of this title.
+Initial Appointments to Federal Retirement Thrift Investment Board Pub. L. 99–335, title III, § 311, June 6, 1986, 100 Stat. 608, provided that: “(a) Initial Appointment of Members.— Section 8472(c) of title 5, United States Code (as added by section 101(a) of this Act) shall not apply to the members of the Federal Retirement Thrift Investment Board first appointed to such Board. “(b) Terms of Service.— Notwithstanding subsection (e)(1) of section 8472 of title 5, United States Code (as added by section 101(a) of this Act), the term of service of each member of the Federal Retirement Thrift Investment Board appointed pursuant to subsection (a) shall be 1 year, except that such member shall continue to serve until his successor is appointed under subsection (b) of such section 8472 and confirmed under subsection (c) of such section.”
+Authorization of Appropriations for Certain Expenses of Federal Retirement Thrift Investment Management System Pub. L. 99–335, title VII, § 701, June 6, 1986, 100 Stat. 631, as amended by Pub. L. 99–500, § 101(m) [title IV, § 401], Oct. 18, 1986, 100 Stat. 1783–308, 1783–322, and Pub. L. 99–591, § 101(m) [title IV, § 401], Oct. 30, 1986, 100 Stat. 3341–308, 3341–322, provided for authorization of appropriations for expenses incurred in the administration of the Federal Retirement Thrift Investment Management System under this subchapter during fiscal years 1986 and 1987.

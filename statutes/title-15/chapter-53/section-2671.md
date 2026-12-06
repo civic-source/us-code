@@ -3,9 +3,9 @@ title: "Section 2671 - Additional authorizations"
 usc_title: 15
 usc_section: "2671"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2671"
-generated_at: "2026-11-23T21:25:39.950Z"
+generated_at: "2026-12-06T16:15:58.576Z"
 status: "active"
 ---
 

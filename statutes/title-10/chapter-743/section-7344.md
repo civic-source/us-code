@@ -3,9 +3,9 @@ title: "Section 7344 - Higher grade after 30 years of service: warrant officers 
 usc_title: 10
 usc_section: "7344"
 chapter: 743
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7344"
-generated_at: "2026-11-23T21:25:32.850Z"
+generated_at: "2026-12-06T16:15:51.555Z"
 status: "active"
 ---
 
@@ -19,12 +19,12 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3964 | 10:594 (1st proviso, less last 39 words; and last proviso). 10:1004 (less 30 words before proviso). | Aug. 21, 1941, ch. 384, § 5 (1st proviso, less last 39 words; and last proviso); restated June 29, 1948, ch. 708, § 203(c) (1st proviso, less last 39 words; and last proviso), 62 Stat. 1085 ; May 29, 1954, ch. 249, § 19(f) , 68 Stat. 167 . |
-|  |  | June 29, 1948, ch. 708, § 203(e) (less 30 words before proviso), 62 Stat. 1086 . |
+| 3964 | 10:594 (1st proviso, less last 39 words; and last proviso). 10:1004 (less 30 words before proviso). | Aug. 21, 1941, ch. 384, § 5 (1st proviso, less last 39 words; and last proviso); restated June 29, 1948, ch. 708, § 203(c) (1st proviso, less last 39 words; and last proviso), 62 Stat. 1085; May 29, 1954, ch. 249, § 19(f), 68 Stat. 167. |
+|  |  | June 29, 1948, ch. 708, § 203(e) (less 30 words before proviso), 62 Stat. 1086. |
 
 | 1958 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3964 | 10 App.:1004. | May 31, 1956, ch. 348, § 1 , 70 Stat. 222 . |
+| 3964 | 10 App.:1004. | May 31, 1956, ch. 348, § 1, 70 Stat. 222. |
 
 
 Historical and Revision Notes
@@ -58,3 +58,14 @@ May 31, 1956, ch. 348, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 231, § 3964; [Pub. L. 85–861, § 1(100)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1489](https://www.govinfo.gov/link/statute/72/1489); [Pub. L. 98–525, title V, § 533(c)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2528](https://www.govinfo.gov/link/statute/98/2528); [Pub. L. 100–180, div. A, title V, § 512(a)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1089](https://www.govinfo.gov/link/statute/101/1089); renumbered § 7344, [Pub. L. 115–232, div. A, title VIII, § 808(b)(13)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 3964 10:594 (1st proviso, less last 39 words; and last proviso). 10:1004 (less 30 words before proviso). Aug. 21, 1941, ch. 384, § 5 (1st proviso, less last 39 words; and last proviso); restated June 29, 1948, ch. 708, § 203(c) (1st proviso, less last 39 words; and last proviso), 62 Stat. 1085; May 29, 1954, ch. 249, § 19(f), 68 Stat. 167. June 29, 1948, ch. 708, § 203(e) (less 30 words before proviso), 62 Stat. 1086. The words “when his active service plus his service on the retired list totals 30 years” are substituted for the words “upon the completion of thirty years’ [years of] service, to include the sum of his active service and his service on the retired list”, in 10:594 and 1004. The words “under any provision of law”, in 10:594 and 1004; “officer, flight officer, or warrant officer”, in 10:594; and “commissioned, warrant, or enlisted”, in 10:1004; are omitted as surplusage. 10:594 (last proviso) and 1004 (proviso) are omitted as superseded by section 1372 of this title.
+1958 Act Revised section Source (U.S. Code) Source (Statutes at Large) 3964 10 App.:1004. May 31, 1956, ch. 348, § 1, 70 Stat. 222.
+Editorial Notes
+Prior Provisions A prior section 7344, act Aug. 10, 1956, ch. 1041, 70A Stat. 454, related to suspension of naval aircraft construction in case of treaty for limitation of naval armament, prior to repeal by Pub. L. 103–160, div. A, title VIII, § 824(a)(9), Nov. 30, 1993, 107 Stat. 1708.
+Amendments 2018—Pub. L. 115–232 renumbered section 3964 of this title as this section. 1987—Pub. L. 100–180 substituted “warrant officers and enlisted members” for “Army warrant officers; regular enlisted members” in section catchline and amended text generally. Prior to amendment, text read as follows: “Each warrant officer of the Army, and each enlisted member of the Regular Army, who is retired before or after this title is enacted is entitled, when his active service plus his service on the retired list totals 30 years, to be advanced on the retired list to the highest grade in which he served on active duty satisfactorily, as determined by the Secretary of the Army.” 1984—Pub. L. 98–525 substituted “highest grade” for “highest temporary grade”. 1958—Pub. L. 85–861 struck out “, after September 8, 1940 and before July 1, 1946” after “Secretary of the Army”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1987 Amendment Pub. L. 100–180, div. A, title V, § 512(f), Dec. 4, 1987, 101 Stat. 1091, provided that: “The amendments made by subsections (a) and (c) [amending this section and section 8964 of this title] shall apply to any reserve enlisted member who completes 30 years of service in the Armed Forces before, on, or after the date of the enactment of this Act [Dec. 4, 1987]. No person may be paid retired pay at a higher rate by reason of the enactment of this Act [Pub. L. 100–180, see Tables for classification] for any period before the date of the enactment of this Act.”

@@ -3,9 +3,9 @@ title: "Section 3221 - Congressional declaration of policy"
 usc_title: 22
 usc_section: "3221"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3221"
-generated_at: "2026-11-23T21:25:58.578Z"
+generated_at: "2026-12-06T16:16:14.135Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The United States, as a matter of national policy, shall take such actions and i
 ## Source Credit
 
 *([Pub. L. 95–242, title I, § 101](https://www.govinfo.gov/link/plaw/95/public/242), Mar. 10, 1978, [92 Stat. 121](https://www.govinfo.gov/link/statute/92/121).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 10, 1978, except as otherwise provided and regardless of any requirements for the promulgation of implementing regulations, see section 603(c) of Pub. L. 95–242, set out as a note under section 3201 of this title.

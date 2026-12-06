@@ -1,13 +1,17 @@
 ---
-title: "Section 16137 - Repealed. Pub. L. 112–81, div. A, title X, § 1061(29)(A) , Dec. 31, 2011 , 125 Stat. 1584 ]"
+title: "Section 16137 - Repealed. Pub. L. 112–81, div. A, title X, § 1061(29)(A), Dec. 31, 2011, 125 Stat. 1584]"
 usc_title: 10
 usc_section: "16137"
 chapter: 1606
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 16137"
-generated_at: "2026-11-23T21:25:33.073Z"
+generated_at: "2026-12-06T16:15:51.932Z"
 status: "repealed"
 ---
 
-# [§ 16137. Repealed. Pub. L. 112–81, div. A, title X, § 1061(29)(A) , Dec. 31, 2011 , 125 Stat. 1584 ]
+# [§ 16137. Repealed. Pub. L. 112–81, div. A, title X, § 1061(29)(A), Dec. 31, 2011, 125 Stat. 1584]
 
+
+## Notes
+
+Section, added Pub. L. 98–525, title VII, § 705(a)(1), Oct. 19, 1984, 98 Stat. 2567, § 2137; renumbered § 16137, Pub. L. 103–337, div. A, title XVI, § 1663(b)(2), Oct. 5, 1994, 108 Stat. 3006; amended Pub. L. 104–106, div. A, title X, § 1077, Feb. 10, 1996, 110 Stat. 451; Pub. L. 106–65, div. A, title V, § 548(a), Oct. 5, 1999, 113 Stat. 609, required biennial report on the operation of the educational assistance program.

@@ -3,9 +3,9 @@ title: "Section 3001 - Congressional statement of findings and purpose"
 usc_title: 12
 usc_section: "3001"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3001"
-generated_at: "2026-11-23T21:25:37.115Z"
+generated_at: "2026-12-06T16:15:56.076Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The economic and financial structure of this country in combination with the Nat
 ## Source Credit
 
 *([Pub. L. 95–351, § 2](https://www.govinfo.gov/link/plaw/95/public/351), Aug. 20, 1978, [92 Stat. 499](https://www.govinfo.gov/link/statute/92/499).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 1989 Amendment Pub. L. 101–206, § 1, Dec. 7, 1989, 103 Stat. 1832, provided that: “This Act [amending section 3014 of this title] may be cited as the ‘National Consumer Cooperative Bank Amendments of 1989’.”
+Short Title of 1981 Amendment Pub. L. 97–35, title III, § 390, Aug. 13, 1981, 95 Stat. 433, provided that: “This subtitle [subtitle C (§§ 390–396) of title III of Pub. L. 97–35, enacting sections 3017a, 3026, and 3051 of this title; amending sections 3011 to 3015, 3017, 3018, 3019, 3024, 3025, 3042, and 3043 of this title, section 5315 of Title 5, Government Organization and Employees, and sections 856, 867, and 868 of former Title 31, Money and Finance; and enacting provisions set out as notes under sections 3011 to 3015, 3017, 3017a, 3019, 3025, and 3026 of this title] may be cited as the ‘National Consumer Cooperative Bank Act Amendments of 1981’.”
+Short Title Pub. L. 95–351, § 1, Aug. 20, 1978, 92 Stat. 499, provided: “That this Act [enacting this chapter and amending section 5315 of Title 5, Government Organization and Employees, and sections 856, 867, and 868 of former Title 31, Money and Finance] may be cited as the ‘National Consumer Cooperative Bank Act’.”

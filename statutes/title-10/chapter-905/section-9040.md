@@ -3,26 +3,30 @@ title: "Section 9040 - Oversight of nuclear deterrence mission"
 usc_title: 10
 usc_section: "9040"
 chapter: 905
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9040"
-generated_at: "2026-11-23T21:25:32.974Z"
+generated_at: "2026-12-06T16:15:51.775Z"
 status: "active"
 ---
 
 # § 9040. Oversight of nuclear deterrence mission
 
-- **(a)** Subject to the authority, direction, and control of the Secretary of the Air Force, the Chief of Staff of the Air Force shall be responsible for overseeing the safety, security, reliability, effectiveness, and credibility of the nuclear deterrence mission of the Air Force.
-- **(b)** Not later than March 1, 2016 , the Chief of Staff shall designate a Deputy Chief of Staff to carry out the following duties in coordination with the Commander of Air Force Global Strike Command:
+- **(a)** Oversight of Nuclear Deterrence Mission.— Subject to the authority, direction, and control of the Secretary of the Air Force, the Chief of Staff of the Air Force shall be responsible for overseeing the safety, security, reliability, effectiveness, and credibility of the nuclear deterrence mission of the Air Force.
+- **(b)** Deputy Chief of Staff.— Not later than March 1, 2016, the Chief of Staff shall designate a Deputy Chief of Staff to carry out the following duties in coordination with the Commander of Air Force Global Strike Command:
   - **(1)** Provide direction, guidance, integration, and advocacy regarding the nuclear deterrence mission of the Air Force.
   - **(2)** Coordinate with and support the activities of Air Force Global Strike Command, the Air Force Nuclear Systems Center, and any other applicable Air Force organization in the sustainment and modernization of weapon systems associated with the nuclear deterrence mission of the Air Force.
   - **(3)** Conduct monitoring and oversight activities regarding the safety, security, reliability, effectiveness, and credibility of the nuclear deterrence mission of the Air Force.
   - **(4)** Conduct periodic comprehensive assessments of all aspects of the nuclear deterrence mission of the Air Force and provide such assessments to the Secretary of the Air Force 1 1 So in original. Probably should be followed by a comma. the Chief of Staff of the Air Force, and the Commander of Air Force Global Strike Command.
   - **(5)** Represent Air Force nuclear deterrence mission equities on behalf of the Chief of Staff of the Air Force and the Commander of Air Force Global Strike Command within the Nuclear Weapons Council processes and other Department of Defense fora, as appropriate.
 
-Oversight of Nuclear Deterrence Mission
-
-Deputy Chief of Staff
-
 ## Source Credit
 
 *(Added [Pub. L. 114–92, div. A, title XVI, § 1652(a)(1)](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 1121](https://www.govinfo.gov/link/statute/129/1121), § 8040; renumbered § 9040, [Pub. L. 115–232, div. A, title VIII, § 806(c)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1833](https://www.govinfo.gov/link/statute/132/1833); amended [Pub. L. 119–60, div. A, title XVI, § 1642(b)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1192](https://www.govinfo.gov/link/statute/139/1192).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a comma.
+Editorial Notes
+Amendments 2025—Subsec. (b). Pub. L. 119–60, § 1642(b)(1), inserted “in coordination with the Commander of Air Force Global Strike Command” after “duties” in introductory provisions. Subsec. (b)(2) to (4). Pub. L. 119–60, § 1642(b)(2)–(4), added par. (2), redesignated former pars. (2) and (3) as (3) and (4), respectively, and in par. (4), substituted “the Chief of Staff of the Air Force, and the Commander of Air Force Global Strike Command” for “and the Chief of Staff of the Air Force”. Subsec. (b)(5). Pub. L. 119–60, § 1642(b)(5), added par. (5). 2018—Pub. L. 115–232 renumbered section 8040 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

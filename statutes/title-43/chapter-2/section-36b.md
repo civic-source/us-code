@@ -3,17 +3,24 @@ title: "Section 36b - Acquisition of lands or interests therein for use in gagin
 usc_title: 43
 usc_section: "36b"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 36b"
-generated_at: "2026-11-23T21:26:19.741Z"
+generated_at: "2026-12-06T16:16:34.851Z"
 status: "active"
 ---
 
 # § 36b. Acquisition of lands or interests therein for use in gaging streams or underground water resources
 
-The Secretary of the Interior may, on behalf of the United States and for use by the United States Geological Survey in gaging streams and underground water resources, acquire lands by donation or when funds have been appropriated by Congress by purchase or condemnation, but not in excess of ten acres for any one stream gaging station or observation well site. For the same purpose the Secretary of the Interior may obtain easements, licenses, rights-of-way, and leases limited to run for such a period of time or term of years as may be required for the effective performance of the function of gaging streams and underground water resources: Provided , That nothing in this section shall be construed as affecting or intended to affect or in any way to interfere with the laws of any State or Territory relating to the control, appropriation, use, or distribution of water used in irrigation, or any vested right acquired thereunder, and the Secretary of the Interior, in carrying out the provisions of this section, shall proceed in conformity with such laws, and nothing in this section shall in any way affect any right of any State or of the Federal Government or of any landowner, appropriator, or user of water, in, to, or from any interstate stream or the waters thereof.
+The Secretary of the Interior may, on behalf of the United States and for use by the United States Geological Survey in gaging streams and underground water resources, acquire lands by donation or when funds have been appropriated by Congress by purchase or condemnation, but not in excess of ten acres for any one stream gaging station or observation well site. For the same purpose the Secretary of the Interior may obtain easements, licenses, rights-of-way, and leases limited to run for such a period of time or term of years as may be required for the effective performance of the function of gaging streams and underground water resources: Provided, That nothing in this section shall be construed as affecting or intended to affect or in any way to interfere with the laws of any State or Territory relating to the control, appropriation, use, or distribution of water used in irrigation, or any vested right acquired thereunder, and the Secretary of the Interior, in carrying out the provisions of this section, shall proceed in conformity with such laws, and nothing in this section shall in any way affect any right of any State or of the Federal Government or of any landowner, appropriator, or user of water, in, to, or from any interstate stream or the waters thereof.
 
 
 ## Source Credit
 
 *(Dec. 24, 1942, ch. 822, [56 Stat. 1086](https://www.govinfo.gov/link/statute/56/1086); [Pub. L. 86–406](https://www.govinfo.gov/link/plaw/86/public/406), Apr. 4, 1960, [74 Stat. 14](https://www.govinfo.gov/link/statute/74/14); [Pub. L. 102–154, title I](https://www.govinfo.gov/link/plaw/102/public/154), Nov. 13, 1991, [105 Stat. 1000](https://www.govinfo.gov/link/statute/105/1000).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1960—Pub. L. 86–406 authorized Secretary of the Interior to acquire lands and interests in lands for observation well sites to gage underground water resources.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Geological Survey” substituted in text for “Geological Survey” pursuant to provision of title I of Pub. L. 102–154, set out as a note under section 31 of this title.

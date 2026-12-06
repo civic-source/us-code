@@ -3,17 +3,22 @@ title: "Section 21131 - Transfer of functions of Office of Election Administrati
 usc_title: 52
 usc_section: "21131"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 21131"
-generated_at: "2026-11-23T21:26:42.339Z"
+generated_at: "2026-12-06T16:16:54.913Z"
 status: "active"
 ---
 
 # § 21131. Transfer of functions of Office of Election Administration of Federal Election Commission
 
-There are transferred to the Election Assistance Commission established under section 20921 of this title all functions which the Office of Election Administration, established within the Federal Election Commission, exercised before October 29, 2002 .
+There are transferred to the Election Assistance Commission established under section 20921 of this title all functions which the Office of Election Administration, established within the Federal Election Commission, exercised before October 29, 2002.
 
 
 ## Source Credit
 
 *([Pub. L. 107–252, title VIII, § 801(a)](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1725](https://www.govinfo.gov/link/statute/116/1725).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15531 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,20 +3,20 @@ title: "Section 949a - Rules"
 usc_title: 10
 usc_section: "949a"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 949a"
-generated_at: "2026-11-23T21:25:32.360Z"
+generated_at: "2026-12-06T16:15:50.669Z"
 status: "active"
 ---
 
 # § 949a. Rules
 
-- **(a)** Pretrial, trial, and post-trial procedures, including elements and modes of proof, for cases triable by military commission under this chapter may be prescribed by the Secretary of Defense. Such procedures may not be contrary to or inconsistent with this chapter. Except as otherwise provided in this chapter or chapter 47 of this title, the procedures and rules of evidence applicable in trials by general courts-martial of the United States shall apply in trials by military commission under this chapter.
-- **(b)**
+- **(a)** Procedures and Rules of Evidence.— Pretrial, trial, and post-trial procedures, including elements and modes of proof, for cases triable by military commission under this chapter may be prescribed by the Secretary of Defense. Such procedures may not be contrary to or inconsistent with this chapter. Except as otherwise provided in this chapter or chapter 47 of this title, the procedures and rules of evidence applicable in trials by general courts-martial of the United States shall apply in trials by military commission under this chapter.
+- **(b)** Exceptions.—
   - **(1)** In trials by military commission under this chapter, the Secretary of Defense, in consultation with the Attorney General, may make such exceptions in the applicability of the procedures and rules of evidence otherwise applicable in general courts-martial as may be required by the unique circumstances of the conduct of military and intelligence operations during hostilities or by other practical need consistent with this chapter.
   - **(2)** Notwithstanding any exceptions authorized by paragraph (1), the procedures and rules of evidence in trials by military commission under this chapter shall include, at a minimum, the following rights of the accused:
     - **(A)** To present evidence in the accused’s defense, to cross-examine the witnesses who testify against the accused, and to examine and respond to all evidence admitted against the accused on the issue of guilt or innocence and for sentencing, as provided for by this chapter.
-    - **(B)** To be present at all sessions of the military commission (other than those for deliberations or voting), except when excluded under section 949d of this title .
+    - **(B)** To be present at all sessions of the military commission (other than those for deliberations or voting), except when excluded under section 949d of this title.
     - **(C)**
       - **(i)** When none of the charges sworn against the accused are capital, to be represented before a military commission by civilian counsel if provided at no expense to the Government, and by either the defense counsel detailed or the military counsel of the accused’s own selection, if reasonably available.
       - **(ii)** When any of the charges sworn against the accused are capital, to be represented before a military commission in accordance with clause (i) and, to the greatest extent practicable, by at least one additional counsel who is learned in applicable law relating to capital cases and who, if necessary, may be a civilian and compensated in accordance with regulations prescribed by the Secretary of Defense.
@@ -27,7 +27,7 @@ status: "active"
       - **(ii)** considerations of undue delay, waste of time, or needless presentation of cumulative evidence.
   - **(3)** In making exceptions in the applicability in trials by military commission under this chapter from the procedures and rules otherwise applicable in general courts-martial, the Secretary of Defense may provide the following:
     - **(A)** Evidence seized outside the United States shall not be excluded from trial by military commission on the grounds that the evidence was not seized pursuant to a search warrant or authorization.
-    - **(B)** A statement of the accused that is otherwise admissible shall not be excluded from trial by military commission on grounds of alleged coercion or compulsory self-incrimination so long as the evidence complies with the provisions of section 948r of this title .
+    - **(B)** A statement of the accused that is otherwise admissible shall not be excluded from trial by military commission on grounds of alleged coercion or compulsory self-incrimination so long as the evidence complies with the provisions of section 948r of this title.
     - **(C)** Evidence shall be admitted as authentic so long as—
       - **(i)** the military judge of the military commission determines that there is sufficient evidence that the evidence is what it is claimed to be; and
       - **(ii)** the military judge instructs the members that they may consider any issue as to authentication or identification of evidence in determining the weight, if any, to be given to the evidence.
@@ -41,17 +41,15 @@ status: "active"
   - **(4)**
     - **(A)** The accused in a military commission under this chapter who exercises the right to self-representation under paragraph (2)(D) shall conform the accused’s deportment and the conduct of the defense to the rules of evidence, procedure, and decorum applicable to trials by military commission.
     - **(B)** Failure of the accused to conform to the rules described in subparagraph (A) may result in a partial or total revocation by the military judge of the right of self-representation under paragraph (2)(D). In such case, the military counsel of the accused or an appropriately authorized civilian counsel shall perform the functions necessary for the defense.
-- **(c)** The Secretary of Defense may delegate the authority of the Secretary to prescribe regulations under this chapter.
-- **(d)** Not later than 60 days before the date on which any proposed modification of the rules in effect for military commissions under this chapter goes into effect, the Secretary of Defense shall submit to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives a report describing the proposed modification.
-
-Procedures and Rules of Evidence
-
-Exceptions
-
-Delegation of Authority To Prescribe Regulations
-
-Notice to Congress of Modification of Rules
+- **(c)** Delegation of Authority To Prescribe Regulations.— The Secretary of Defense may delegate the authority of the Secretary to prescribe regulations under this chapter.
+- **(d)** Notice to Congress of Modification of Rules.— Not later than 60 days before the date on which any proposed modification of the rules in effect for military commissions under this chapter goes into effect, the Secretary of Defense shall submit to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives a report describing the proposed modification.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–84, div. A, title XVIII, § 1802](https://www.govinfo.gov/link/plaw/111/public/84), Oct. 28, 2009, [123 Stat. 2581](https://www.govinfo.gov/link/statute/123/2581); amended [Pub. L. 112–81, div. A, title X, § 1034(a)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1572](https://www.govinfo.gov/link/statute/125/1572).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 949a, added Pub. L. 109–366, § 3(a)(1), Oct. 17, 2006, 120 Stat. 2608, related to rules, prior to the general amendment of this chapter by Pub. L. 111–84.
+Amendments 2011—Subsec. (b)(2)(C)(i), (ii). Pub. L. 112–81 substituted “sworn” for “preferred”.

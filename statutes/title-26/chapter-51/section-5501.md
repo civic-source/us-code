@@ -3,9 +3,9 @@ title: "Section 5501 - Establishment"
 usc_title: 26
 usc_section: "5501"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5501"
-generated_at: "2026-11-23T21:26:06.726Z"
+generated_at: "2026-12-06T16:16:23.055Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Plants for the production of vinegar by the vaporizing process, where distilled 
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1390](https://www.govinfo.gov/link/statute/72/1390).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5501, act Aug. 16, 1954, ch. 736, 68A Stat. 677, made a cross reference to provisions pertaining to establishment and operation of vinegar factories, prior to the general revision of this chapter by Pub. L. 85–859. Provisions similar to those comprising this section were contained in prior section 5216(a)(1), act Aug. 16, 1954, ch. 736, 68A Stat. 640, prior to the general revision of this chapter by Pub. L. 85–859.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1959, see section 210(a)(1) of Pub. L. 85–859, set out as a note under section 5001 of this title.

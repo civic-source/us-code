@@ -3,19 +3,24 @@ title: "Section 10245 - Site characterization; licensing"
 usc_title: 42
 usc_section: "10245"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10245"
-generated_at: "2026-11-23T21:26:33.354Z"
+generated_at: "2026-12-06T16:16:45.689Z"
 status: "active"
 ---
 
 # § 10245. Site characterization; licensing
 
-- **(a)** Upon enactment of legislation to implement an agreement to site a repository negotiated under section 10243(a) of this title , the Secretary shall conduct appropriate site characterization activities for the site that is the subject of such agreement subject to the conditions and terms of such agreement. Any such site characterization activities shall be conducted in accordance with section 10133 of this title , except that references in such section to the Yucca Mountain site and the State of Nevada shall be deemed to refer to the site that is the subject of the agreement and the State or Indian tribe entering into the agreement.
-- **(b)**
+- **(a)** Site characterization Upon enactment of legislation to implement an agreement to site a repository negotiated under section 10243(a) of this title, the Secretary shall conduct appropriate site characterization activities for the site that is the subject of such agreement subject to the conditions and terms of such agreement. Any such site characterization activities shall be conducted in accordance with section 10133 of this title, except that references in such section to the Yucca Mountain site and the State of Nevada shall be deemed to refer to the site that is the subject of the agreement and the State or Indian tribe entering into the agreement.
+- **(b)** Licensing
   - **(1)** Upon the completion of site characterization activities carried out under subsection (a), the Secretary shall submit to the Nuclear Regulatory Commission an application for construction authorization for a repository at such site.
   - **(2)** The Nuclear Regulatory Commission shall consider an application for a construction authorization for a repository or monitored retrievable storage facility in accordance with the laws applicable to such applications, except that the Nuclear Regulatory Commission shall issue a final decision approving or disapproving the issuance of a construction authorization not later than 3 years after the date of the submission of such application.
 
 ## Source Credit
 
-*([Pub. L. 97–425, title IV, § 405](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) [title III]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5041](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–246](https://www.govinfo.gov/link/statute/101/1330).)*
+*([Pub. L. 97–425, title IV, § 405](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) \[title III\]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5041](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–246](https://www.govinfo.gov/link/statute/101/1330).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 100–202 and Pub. L. 100–203 added identical sections.

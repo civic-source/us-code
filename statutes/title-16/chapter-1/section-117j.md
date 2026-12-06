@@ -1,13 +1,22 @@
 ---
-title: "Section 117j - Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992 , eff. Sept. 1, 1948"
+title: "Section 117j - Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff. Sept. 1, 1948"
 usc_title: 16
 usc_section: "117j"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 117j"
-generated_at: "2026-11-23T21:25:51.381Z"
+generated_at: "2026-12-06T16:16:06.884Z"
 status: "repealed"
 ---
 
-# §§ 117e to 117j. Repealed. June 25, 1948, ch. 646, § 39 , 62 Stat. 992 , eff. Sept. 1, 1948
+# §§ 117e to 117j. Repealed. June 25, 1948, ch. 646, § 39, 62 Stat. 992, eff. Sept. 1, 1948
 
+
+## Notes
+
+Section 117e, acts Apr. 25, 1928, ch. 434, § 6, 45 Stat. 460; June 28, 1938, ch. 778, § 1, 52 Stat. 1213, related to appointment and jurisdiction of commissioner. See provisions covering United States magistrate judges in section 631 et seq. of Title 28, Judiciary and Judicial Procedure.
+Section 117f, act Apr. 25, 1928, ch. 434, § 7, 45 Stat. 460, related to criminal offenses. See sections 3041 and 3141 of Title 18, Crimes and Criminal Procedure, and rules 4, 5(c), and 9 of Federal Rules of Criminal Procedure, Title 18, Appendix.
+Section 117g, act Apr. 25, 1928, ch. 434, § 8, 45 Stat. 460, related to issuance of process.
+Section 117h, acts Apr. 25, 1928, ch. 434, § 9, 45 Stat. 461; June 28, 1938, ch. 778, § 1, 52 Stat. 1213, related to salary of commissioner [now magistrate judge].
+Section 117i, act Apr. 25, 1928, ch. 434, § 10, 45 Stat. 461, related to fees, costs, and expenses against the United States.
+Section 117j, act Apr. 25, 1928, ch. 434, § 11, 45 Stat. 461, related to disposition of fines and costs.

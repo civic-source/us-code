@@ -1,13 +1,17 @@
 ---
-title: "Section 5778 - Repealed. Pub. L. 104–235, title II, § 231(b) , Oct. 3, 1996 , 110 Stat. 3092"
+title: "Section 5778 - Repealed. Pub. L. 104–235, title II, § 231(b), Oct. 3, 1996, 110 Stat. 3092"
 usc_title: 42
 usc_section: "5778"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5778"
-generated_at: "2026-11-23T21:26:32.820Z"
+generated_at: "2026-12-06T16:16:45.221Z"
 status: "repealed"
 ---
 
-# § 5778. Repealed. Pub. L. 104–235, title II, § 231(b) , Oct. 3, 1996 , 110 Stat. 3092
+# § 5778. Repealed. Pub. L. 104–235, title II, § 231(b), Oct. 3, 1996, 110 Stat. 3092
 
+
+## Notes
+
+Section, Pub. L. 93–415, title IV, § 409, formerly § 408, as added Pub. L. 100–690, title VII, § 7291, Nov. 18, 1988, 102 Stat. 4461; renumbered § 409, Pub. L. 103–322, title XVII, § 170303(1), Sept. 13, 1994, 108 Stat. 2043, related to special study and report to determine obstacles that prevent or impede individuals who have legal custody of children from recovering children from parents who have removed children from such individuals in violation of law.

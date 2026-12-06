@@ -3,9 +3,9 @@ title: "Section 198c - Prohibited acts; rules and regulations; penalties for off
 usc_title: 16
 usc_section: "198c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 198c"
-generated_at: "2026-11-23T21:25:51.389Z"
+generated_at: "2026-12-06T16:16:06.893Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All hunting or the killing, wounding, or capturing at any time of any wild bird 
 ## Source Credit
 
 *(Mar. 2, 1929, ch. 583, § 4, [45 Stat. 1537](https://www.govinfo.gov/link/statute/45/1537).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Mar. 2, 1929, which is classified to sections 198 to 198j of this title. For complete classification of this Act to the Code, see Tables.

@@ -3,9 +3,9 @@ title: "Section 31501 - Orbital debris"
 usc_title: 51
 usc_section: "31501"
 chapter: 315
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 31501"
-generated_at: "2026-11-23T21:26:42.538Z"
+generated_at: "2026-12-06T16:16:55.132Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator, in conjunction with the heads of other Federal agencies, shal
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31501 | 42 U.S.C. 16781 . | Pub. L. 109–155, title VI, § 601 , Dec. 30, 2005 , 119 Stat. 2931 . |
+| 31501 | 42 U.S.C. 16781. | Pub. L. 109–155, title VI, § 601, Dec. 30, 2005, 119 Stat. 2931. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Dec. 30, 2005
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3377](https://www.govinfo.gov/link/statute/124/3377).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31501 42 U.S.C. 16781. Pub. L. 109–155, title VI, § 601, Dec. 30, 2005, 119 Stat. 2931.

@@ -1,13 +1,19 @@
 ---
-title: "Section 7231i - Repealed. Pub. L. 114–95, title IV, § 4001(b)(3)(D)(ii) , Dec. 10, 2015 , 129 Stat. 1967"
+title: "Section 7231i - Repealed. Pub. L. 114–95, title IV, § 4001(b)(3)(D)(ii), Dec. 10, 2015, 129 Stat. 1967"
 usc_title: 20
 usc_section: "7231i"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7231i"
-generated_at: "2026-11-23T21:25:47.565Z"
+generated_at: "2026-12-06T16:16:03.868Z"
 status: "repealed"
 ---
 
-# § 7231i. Repealed. Pub. L. 114–95, title IV, § 4001(b)(3)(D)(ii) , Dec. 10, 2015 , 129 Stat. 1967
+# § 7231i. Repealed. Pub. L. 114–95, title IV, § 4001(b)(3)(D)(ii), Dec. 10, 2015, 129 Stat. 1967
 
+
+## Notes
+
+Section, Pub. L. 89–10, title IV, § 5310, formerly title V, § 5310, as added Pub. L. 107–110, title V, § 501, Jan. 8, 2002, 115 Stat. 1810; renumbered title IV, § 5310, Pub. L. 114–95, title IV, § 4001(b)(3)(A), (B), Dec. 10, 2015, 129 Stat. 1967, related to evaluations.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

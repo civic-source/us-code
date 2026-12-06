@@ -3,9 +3,9 @@ title: "Section 2228 - CPR training"
 usc_title: 15
 usc_section: "2228"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2228"
-generated_at: "2026-11-23T21:25:39.922Z"
+generated_at: "2026-12-06T16:15:58.543Z"
 status: "active"
 ---
 

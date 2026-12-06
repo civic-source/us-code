@@ -3,9 +3,9 @@ title: "Section 3741 - Selection boards; appointment"
 usc_title: 14
 usc_section: "3741"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3741"
-generated_at: "2026-11-23T21:25:35.458Z"
+generated_at: "2026-12-06T16:15:53.732Z"
 status: "active"
 ---
 
@@ -19,3 +19,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–322, § 1](https://www.govinfo.gov/link/plaw/96/public/322), Aug. 4, 1980, [94 Stat. 1011](https://www.govinfo.gov/link/statute/94/1011), § 730; renumbered § 3741, [Pub. L. 115–282, title I, § 118(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4233](https://www.govinfo.gov/link/statute/132/4233).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 775 of this title prior to the complete revision of former chapter 21 of this chapter by Pub. L. 96–322.
+Amendments 2018—Pub. L. 115–282 renumbered section 730 of this title as this section.

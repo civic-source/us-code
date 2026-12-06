@@ -3,154 +3,31 @@ title: "Section 5329 - Contract or grant specifications"
 usc_title: 25
 usc_section: "5329"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5329"
-generated_at: "2026-11-23T21:25:54.725Z"
+generated_at: "2026-12-06T16:16:10.417Z"
 status: "active"
 ---
 
 # § 5329. Contract or grant specifications
 
-- **(a)** Each self-determination contract entered into under this chapter shall—
+- **(a)** Terms Each self-determination contract entered into under this chapter shall—
   - **(1)** contain, or incorporate by reference, the provisions of the model agreement described in subsection (c) of this section (with modifications where indicated and the blanks appropriately filled in), and
-  - **(2)** subject to subsections (a) and (b) of section 5321 of this title , contain such other provisions as are agreed to by the parties.
-- **(b)** Notwithstanding any other provision of law, the Secretary may make payments pursuant to section 1(b)(6) of such model agreement. As provided in section 1(b)(7) of the model agreement, the records of the tribal government or tribal organization specified in such section shall not be considered Federal records for purposes of chapter 5 of title 5.
-- **(c)** The model agreement referred to in subsection (a)(1) of this section reads as follows:
-
-Authority and Purpose.—
-
-Authority
-
-Purpose
-
-Terms, Provisions, and Conditions.—
-
-Term
-
-Effective date
-
-Program standard
-
-Funding amount
-
-Limitation of costs
-
-Payment.—
-
-In general
-
-Quarterly, semiannual, lump-sum, and other methods of payment.—
-
-In general
-
-Method of quarterly payment
-
-Applicability
-
-Records and monitoring.—
-
-In general
-
-Recordkeeping system
-
-Responsibilities of contractor
-
-Property.—
-
-In general
-
-Records
-
-Joint use agreements
-
-Acquisition of property
-
-Confiscated or excess property
-
-Screener identification card
-
-Capital equipment
-
-Availability of funds
-
-Transportation
-
-Federal program guidelines, manuals, or policy directives
-
-Disputes.—
-
-Third-party mediation defined
-
-Alternative procedures
-
-Effect of decisions
-
-Administrative procedures of contractor
-
-Successor annual funding agreement.—
-
-In general
-
-Information
-
-Contract requirements; approval by secretary.—
-
-In general
-
-Requirements
-
-Obligation of the Contractor.—
-
-Contract performance
-
-Amount of funds
-
-Contracted programs
-
-Trust services for individual indians.—
-
-In general
-
-Trust services to individual indians
-
-Fair and uniform services
-
-Obligation of the United States.—
-
-Trust responsibility.—
-
-In general
-
-Construction of contract
-
-Good faith
-
-Programs retained
-
-Other Provisions.—
-
-Designated officials
-
-Contract modifications or amendment.—
-
-In general
-
-Exception
-
-Officials not to benefit
-
-Covenant against contingent fees
-
-Attachments.—
-
-Approval of contract
-
-Annual funding agreement.—
-
-In general
-
-Incorporation by reference
+  - **(2)** subject to subsections (a) and (b) of section 5321 of this title, contain such other provisions as are agreed to by the parties.
+- **(b)** Payments; Federal records Notwithstanding any other provision of law, the Secretary may make payments pursuant to section 1(b)(6) of such model agreement. As provided in section 1(b)(7) of the model agreement, the records of the tribal government or tribal organization specified in such section shall not be considered Federal records for purposes of chapter 5 of title 5.
+- **(c)** Model agreement The model agreement referred to in subsection (a)(1) of this section reads as follows:
 
 ## Source Credit
 
 *([Pub. L. 93–638, title I, § 108](https://www.govinfo.gov/link/plaw/93/public/638), as added [Pub. L. 103–413, title I, § 103](https://www.govinfo.gov/link/plaw/103/public/413), Oct. 25, 1994, [108 Stat. 4260](https://www.govinfo.gov/link/statute/108/4260); amended [Pub. L. 106–568, title VIII, § 812(a)](https://www.govinfo.gov/link/plaw/106/public/568), Dec. 27, 2000, [114 Stat. 2917](https://www.govinfo.gov/link/statute/114/2917); [Pub. L. 116–180, title II, § 205](https://www.govinfo.gov/link/plaw/116/public/180), Oct. 21, 2020, [134 Stat. 881](https://www.govinfo.gov/link/statute/134/881).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, known as the Indian Self-Determination and Education Assistance Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables. The Indian Self-Determination and Education Assistance Act, referred to in the provisions of subsec. (c) setting out the model agreement, is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which was classified principally to subchapter II (§ 450 et seq.) of chapter 14 of this title prior to editorial reclassification as this chapter. Title I of the Act was classified principally to part A (§ 450f et seq.) of chapter 14 of this title prior to editorial reclassification as this subchapter. Sections 105, 106, and 110 of the Act were classified to sections 450j, 450j–1, and 450m–1, respectively, of this title prior to editorial reclassification as sections 5324, 5325, and 5331, respectively, of this title. Section 102(a) of the Act is classified to section 5321(a) of this title. Section 108(b) of the Act is classified to subsec. (b) of this section. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables. The Indian Civil Rights Act of 1968, referred to in section 1(b)(13) of the provisions of subsec. (c) setting out the model agreement, is title II of Pub. L. 90–284, Apr. 11, 1968, 82 Stat. 77, which is classified generally to subchapter I (§ 1301 et seq.) of chapter 15 of this title. For complete classification of this Act to the Code, see Tables. Section 16 of the Act of June 18, 1934, referred to in section 1(b)(15)(A) of the provisions of subsec. (c) setting out the model agreement, is section 16 of act June 18, 1934, ch. 576, 48 Stat. 987, which was classified to section 476 of this title prior to editorial reclassification as section 5123 of this title. The Act of July 3, 1952, referred to in section 1(b)(15)(A) of the provisions of subsec. (c) setting out the model agreement, is act July 3, 1952, ch. 549, 66 Stat. 323, which enacted section 82a of this title and provisions set out as a note under section 82a of this title. The Indian Health Care Improvement Act, referred to in section 1(d)(2) of the provisions of subsec. (c) setting out the model agreement, is Pub. L. 94–437, Sept. 30, 1976, 90 Stat. 1400, which is classified principally to chapter 18 (§ 1601 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of this title and Tables.
+Codification Section was formerly classified to section 450l of this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 108 of Pub. L. 93–638 was renumbered section 5(f) and was classified to section 450c(f) of this title prior to editorial reclassification as section 5305(f) of this title.
+Amendments 2020—Subsec. (a)(2). Pub. L. 116–180, § 205(1), inserted “subject to subsections (a) and (b) of section 5321 of this title,” before “contain”. Subsec. (c). Pub. L. 116–180, § 205(3), substituted “two performance monitoring visits” for “one performance monitoring visit” in the introductory provisions of section 1(b)(7)(C) of the provisions setting out the model agreement. Pub. L. 116–180, § 205(2), inserted “subject to subsections (a) and (b) of section 102 of the Indian Self-Determination and Education Assistance Act (25 U.S.C. 5321),” before “such other provisions” in section 1(f)(2)(A)(ii) of the provisions setting out the model agreement. 2000—Subsec. (c). Pub. L. 106–568 substituted “, section 16 of the Act of June 18, 1934” for “and section 16 of the Act of June 18, 1934” and “and the Act of July 3, 1952 (25 U.S.C. 82a), shall not apply” for “shall not apply” in section 1(b)(15)(A) of the provisions setting out the model agreement.
+Statutory Notes and Related Subsidiaries
+Quarterly Payments of Funds to Tribes Pub. L. 105–83, title III, § 311, Nov. 14, 1997, 111 Stat. 1590, provided that: “Notwithstanding Public Law 103–413 [see Short Title of 1994 Amendment note set out under section 5301 of this title], quarterly payments of funds to tribes and tribal organizations under annual funding agreements pursuant to section 108 of Public Law 93–638 [25 U.S.C. 5329], as amended, beginning in fiscal year 1998 and therafter [sic], may be made on the first business day following the first day of a fiscal quarter.” Similar provisions were contained in the following prior appropriation acts: Pub. L. 104–208, div. A, title I, § 101(d) [title III, § 311], Sept. 30, 1996, 110 Stat. 3009–181, 3009–221. Pub. L. 104–134, title I, § 101(c) [title III, § 311], Apr. 26, 1996, 110 Stat. 1321–156, 1321–197; renumbered title I, Pub. L. 104–140, § 1(a), May 2, 1996, 110 Stat. 1327.

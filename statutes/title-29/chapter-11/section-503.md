@@ -3,17 +3,17 @@ title: "Section 503 - Financial transactions between labor organization and offi
 usc_title: 29
 usc_section: "503"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 503"
-generated_at: "2026-11-23T21:26:02.183Z"
+generated_at: "2026-12-06T16:16:17.640Z"
 status: "active"
 ---
 
 # § 503. Financial transactions between labor organization and officers and employees
 
-- **(a)** No labor organization shall make directly or indirectly any loan or loans to any officer or employee of such organization which results in a total indebtedness on the part of such officer or employee to the labor organization in excess of $2,000.
-- **(b)** No labor organization or employer shall directly or indirectly pay the fine of any officer or employee convicted of any willful violation of this chapter.
-- **(c)** Any person who willfully violates this section shall be fined not more than $5,000 or imprisoned for not more than one year, or both.
+- **(a)** Direct and indirect loans No labor organization shall make directly or indirectly any loan or loans to any officer or employee of such organization which results in a total indebtedness on the part of such officer or employee to the labor organization in excess of $2,000.
+- **(b)** Direct or indirect payment of fines No labor organization or employer shall directly or indirectly pay the fine of any officer or employee convicted of any willful violation of this chapter.
+- **(c)** Penalty for violations Any person who willfully violates this section shall be fined not more than $5,000 or imprisoned for not more than one year, or both.
 
 ## Source Credit
 

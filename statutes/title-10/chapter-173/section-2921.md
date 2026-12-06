@@ -3,15 +3,15 @@ title: "Section 2921 - Energy efficiency targets for data centers"
 usc_title: 10
 usc_section: "2921"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2921"
-generated_at: "2026-11-23T21:25:32.707Z"
+generated_at: "2026-12-06T16:15:51.285Z"
 status: "active"
 ---
 
 # § 2921. Energy efficiency targets for data centers
 
-- **(a)**
+- **(a)** Covered Data Centers.—
   - **(1)** For each covered data center, the Secretary of Defense shall—
     - **(A)** develop a power usage effectiveness target for the data center, based on location, resiliency, industry standards, and best practices;
     - **(B)** develop a water usage effectiveness target for the data center, based on location, resiliency, industry standards, and best practices;
@@ -22,7 +22,7 @@ status: "active"
   - **(3)** In this subsection, the term “covered data center” means a data center of the Department of Defense that—
     - **(A)** is one of the 50 data centers of the Department with the highest annual power usage rates; and
     - **(B)** has been established before the date of the enactment of this section.
-- **(b)**
+- **(b)** New Data Centers.—
   - **(1)** Except as provided in paragraph (2), in the case of any Department of Defense data center established on or after the date of the enactment of this section, the Secretary of Defense shall establish energy, water usage, and resiliency-related standards that the data center shall be required to meet based on location, resiliency, industry and Federal standards, and best practices. Such standards shall include—
     - **(A)** power usage effectiveness standards;
     - **(B)** water usage effectiveness standards; and
@@ -31,10 +31,11 @@ status: "active"
     - **(A)** determines that such waiver is in the national security interest of the United States; and
     - **(B)** submits to the Committee on Armed Services of the House of Representatives notice of such waiver and the reasons for such waiver.
 
-Covered Data Centers.—
-
-New Data Centers
-
 ## Source Credit
 
 *(Added [Pub. L. 117–81, div. A, title III, § 312(a)(1)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1627](https://www.govinfo.gov/link/statute/135/1627).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this section, referred to in subsecs. (a)(3)(B) and (b), is the date of enactment of Pub. L. 117–81, which was approved Dec. 27, 2021.

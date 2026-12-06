@@ -3,15 +3,15 @@ title: "Section 1456c - Technical assistance"
 usc_title: 16
 usc_section: "1456c"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1456c"
-generated_at: "2026-11-23T21:25:51.888Z"
+generated_at: "2026-12-06T16:16:07.530Z"
 status: "active"
 ---
 
 # § 1456c. Technical assistance
 
-- **(a)** The Secretary shall conduct a program of technical assistance and management-oriented research necessary to support the development and implementation of State coastal management program amendments under section 1456b of this title , and appropriate to the furtherance of international cooperative efforts and technical assistance in coastal zone management. Each department, agency, and instrumentality of the executive branch of the Federal Government may assist the Secretary, on a reimbursable basis or otherwise, in carrying out the purposes of this section, including the furnishing of information to the extent permitted by law, the transfer of personnel with their consent and without prejudice to their position and rating, and the performance of any research, study, and technical assistance which does not interfere with the performance of the primary duties of such department, agency, or instrumentality. The Secretary may enter into contracts or other arrangements with any qualified person for the purposes of carrying out this subsection.
+- **(a)** The Secretary shall conduct a program of technical assistance and management-oriented research necessary to support the development and implementation of State coastal management program amendments under section 1456b of this title, and appropriate to the furtherance of international cooperative efforts and technical assistance in coastal zone management. Each department, agency, and instrumentality of the executive branch of the Federal Government may assist the Secretary, on a reimbursable basis or otherwise, in carrying out the purposes of this section, including the furnishing of information to the extent permitted by law, the transfer of personnel with their consent and without prejudice to their position and rating, and the performance of any research, study, and technical assistance which does not interfere with the performance of the primary duties of such department, agency, or instrumentality. The Secretary may enter into contracts or other arrangements with any qualified person for the purposes of carrying out this subsection.
 - **(b)**
   - **(1)** The Secretary shall provide for the coordination of technical assistance, studies, and research activities under this section with any other such activities that are conducted by or subject to the authority of the Secretary.
   - **(2)** The Secretary shall make the results of research and studies conducted pursuant to this section available to coastal states in the form of technical assistance publications, workshops, or other means appropriate.
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–454, title III, § 310](https://www.govinfo.gov/link/plaw/89/public/454), as added [Pub. L. 101–508, title VI, § 6211](https://www.govinfo.gov/link/plaw/101/public/508), Nov. 5, 1990, [104 Stat. 1388–311](https://www.govinfo.gov/link/statute/104/1388).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1456c, Pub. L. 89–454, title III, § 310, as added Pub. L. 94–370, § 9, July 26, 1976, 90 Stat. 1029, related to research and technical assistance for coastal zone management, prior to repeal by Pub. L. 99–272, title VI, § 6045(1), Apr. 7, 1986, 100 Stat. 127.

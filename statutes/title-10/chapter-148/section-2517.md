@@ -1,13 +1,18 @@
 ---
-title: "Section 2517 - Repealed. Pub. L. 115–232, div. A, title VIII, § 811(c)(1) , Aug. 13, 2018 , 132 Stat. 1845 ]"
+title: "Section 2517 - Repealed. Pub. L. 115–232, div. A, title VIII, § 811(c)(1), Aug. 13, 2018, 132 Stat. 1845]"
 usc_title: 10
 usc_section: "2517"
 chapter: 148
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2517"
-generated_at: "2026-11-23T21:25:32.623Z"
+generated_at: "2026-12-06T16:15:51.136Z"
 status: "repealed"
 ---
 
-# [§ 2517. Repealed. Pub. L. 115–232, div. A, title VIII, § 811(c)(1) , Aug. 13, 2018 , 132 Stat. 1845 ]
+# [§ 2517. Repealed. Pub. L. 115–232, div. A, title VIII, § 811(c)(1), Aug. 13, 2018, 132 Stat. 1845]
 
+
+## Notes
+
+Section, added Pub. L. 102–190, div. A, title VIII, § 821(a), Dec. 5, 1991, 105 Stat. 1430, § 2525; renumbered § 2517 and amended Pub. L. 102–484, div. D, title XLII, § 4227, Oct. 23, 1992, 106 Stat. 2685; Pub. L. 111–383, div. A, title IX, § 901(j)(4), Jan. 7, 2011, 124 Stat. 4324, established the Office for Foreign Defense Critical Technology Monitoring and Assessment and set out its responsibilities.
+A prior section 2517 was renumbered section 2523 of this title and subsequently repealed.

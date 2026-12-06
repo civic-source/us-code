@@ -3,16 +3,16 @@ title: "Section 8103 - Drug-free workplace requirements for Federal grant recipi
 usc_title: 41
 usc_section: "8103"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 8103"
-generated_at: "2026-11-23T21:26:18.835Z"
+generated_at: "2026-12-06T16:16:34.097Z"
 status: "active"
 ---
 
 # § 8103. Drug-free workplace requirements for Federal grant recipients
 
-- **(a)**
-  - **(1)** A person other than an individual shall not receive a grant from a Federal agency unless the person agrees to provide a drug-free workplace by—
+- **(a)** In General.—
+  - **(1)** Persons other than individuals.— A person other than an individual shall not receive a grant from a Federal agency unless the person agrees to provide a drug-free workplace by—
     - **(A)** publishing a statement notifying employees that the unlawful manufacture, distribution, dispensation, possession, or use of a controlled substance is prohibited in the grantee’s workplace and specifying the actions that will be taken against employees for violations of the prohibition;
     - **(B)** establishing a drug-free awareness program to inform employees about—
       - **(i)** the dangers of drug abuse in the workplace;
@@ -24,34 +24,20 @@ status: "active"
       - **(i)** abide by the terms of the statement; and
       - **(ii)** notify the employer of any criminal drug statute conviction for a violation occurring in the workplace no later than 5 days after the conviction;
     - **(E)** notifying the granting agency within 10 days after receiving notice under subparagraph (D)(ii) from an employee or otherwise receiving actual notice of a conviction;
-    - **(F)** imposing a sanction on, or requiring the satisfactory participation in a drug abuse assistance or rehabilitation program by, any employee who is convicted, as required by section 8104 of this title ; and
+    - **(F)** imposing a sanction on, or requiring the satisfactory participation in a drug abuse assistance or rehabilitation program by, any employee who is convicted, as required by section 8104 of this title; and
     - **(G)** making a good faith effort to continue to maintain a drug-free workplace through implementation of subparagraphs (A) to (F).
-  - **(2)** A Federal agency shall not make a grant to an individual unless the individual agrees not to engage in the unlawful manufacture, distribution, dispensation, possession, or use of a controlled substance in conducting an activity with the grant.
-- **(b)**
-  - **(1)** Payment under a grant awarded by a Federal agency may be suspended and the grant may be terminated, and the grantee may be suspended or debarred, in accordance with the requirements of this section, if the head of the agency or the official designee of the head of the agency determines in writing that—
+  - **(2)** Individuals.— A Federal agency shall not make a grant to an individual unless the individual agrees not to engage in the unlawful manufacture, distribution, dispensation, possession, or use of a controlled substance in conducting an activity with the grant.
+- **(b)** Suspension, Termination, or Debarment of Grantee.—
+  - **(1)** Grounds for suspension, termination, or debarment.— Payment under a grant awarded by a Federal agency may be suspended and the grant may be terminated, and the grantee may be suspended or debarred, in accordance with the requirements of this section, if the head of the agency or the official designee of the head of the agency determines in writing that—
     - **(A)** the grantee is violating, or has violated, the requirements of subparagraph (A), (B), (C), (D), (E), (F), or (G) of subsection (a)(1); or
     - **(B)** the number of employees of the grantee who have been convicted of violations of criminal drug statutes for violations occurring in the workplace indicates that the grantee has failed to make a good faith effort to provide a drug-free workplace as required by subsection (a)(1).
-  - **(2)** A suspension of payments, termination, or suspension or debarment proceeding subject to this subsection shall be conducted in accordance with applicable law, including Executive Order 12549 or any superseding executive order and any regulations prescribed to implement the law or executive order.
-  - **(3)** A grantee debarred by a final decision under this subsection is ineligible for award of a grant by a Federal agency, and for participation in a future grant by a Federal agency, for a period specified in the decision, not to exceed 5 years.
+  - **(2)** Conduct of suspension, termination, and debarment proceedings.— A suspension of payments, termination, or suspension or debarment proceeding subject to this subsection shall be conducted in accordance with applicable law, including Executive Order 12549 or any superseding executive order and any regulations prescribed to implement the law or executive order.
+  - **(3)** Effect of debarment.— A grantee debarred by a final decision under this subsection is ineligible for award of a grant by a Federal agency, and for participation in a future grant by a Federal agency, for a period specified in the decision, not to exceed 5 years.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8103 | 41:702. | Pub. L. 100–690, title V, § 5153 , Nov. 18, 1988 , 102 Stat. 4306 ; Pub. L. 105–85, div. A, title VIII, § 809 , Nov. 18, 1997 , 111 Stat. 1838 . |
+| 8103 | 41:702. | Pub. L. 100–690, title V, § 5153, Nov. 18, 1988, 102 Stat. 4306; Pub. L. 105–85, div. A, title VIII, § 809, Nov. 18, 1997, 111 Stat. 1838. |
 
-
-In General.—
-
-Persons other than individuals
-
-Individuals
-
-Suspension, Termination, or Debarment of Grantee.—
-
-Grounds for suspension, termination, or debarment
-
-Conduct of suspension, termination, and debarment proceedings
-
-Effect of debarment
 
 Historical and Revision Notes
 
@@ -72,3 +58,7 @@ Nov. 18, 1997
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3828](https://www.govinfo.gov/link/statute/124/3828).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 8103 41:702. Pub. L. 100–690, title V, § 5153, Nov. 18, 1988, 102 Stat. 4306; Pub. L. 105–85, div. A, title VIII, § 809, Nov. 18, 1997, 111 Stat. 1838.

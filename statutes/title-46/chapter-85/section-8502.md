@@ -3,9 +3,9 @@ title: "Section 8502 - Federal pilots required"
 usc_title: 46
 usc_section: "8502"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 8502"
-generated_at: "2026-11-23T21:26:37.099Z"
+generated_at: "2026-12-06T16:16:49.412Z"
 status: "active"
 ---
 
@@ -24,8 +24,8 @@ status: "active"
 - **(e)** The owner, charterer, managing operator, agent, master, or individual in charge of a vessel operated in violation of this section or a regulation prescribed under this section is liable to the United States Government for a civil penalty of $10,000. The vessel also is liable in rem for the penalty.
 - **(f)** An individual serving as a pilot without having a license required by this section or a regulation prescribed under this section is liable to the Government for a civil penalty of $10,000.
 - **(g)**
-  - **(1)** The Secretary shall designate by regulation the areas of the approaches to and waters of Prince William Sound, Alaska, if any, on which a vessel subject to this section is not required to be under the direction and control of a pilot licensed under section 7101 of this title .
-  - **(2)** In any area of Prince William Sound, Alaska, where a vessel subject to this section is required to be under the direction and control of a pilot licensed under section 7101 of this title , the pilot may not be a member of the crew of that vessel and shall be a pilot licensed by the State of Alaska who is operating under a Federal license, when the vessel is navigating waters between 60°49′ North latitude and the Port of Valdez, Alaska.
+  - **(1)** The Secretary shall designate by regulation the areas of the approaches to and waters of Prince William Sound, Alaska, if any, on which a vessel subject to this section is not required to be under the direction and control of a pilot licensed under section 7101 of this title.
+  - **(2)** In any area of Prince William Sound, Alaska, where a vessel subject to this section is required to be under the direction and control of a pilot licensed under section 7101 of this title, the pilot may not be a member of the crew of that vessel and shall be a pilot licensed by the State of Alaska who is operating under a Federal license, when the vessel is navigating waters between 60°49′ North latitude and the Port of Valdez, Alaska.
 - **(h)** The Secretary shall designate waters on which tankers over 1,600 gross tons subject to this section shall have on the bridge a master or mate licensed to direct and control the vessel under section 7101(c)(1) of this title who is separate and distinct from the pilot required under subsection (a) of this section.
 - **(i)**
   - **(1)** Except as provided in paragraph (2), a dredge to which this section would otherwise apply is exempt from the requirements of this section.
@@ -43,3 +43,13 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 553](https://www.govinfo.gov/link/statute/97/553); [Pub. L. 98–557, § 29(f)(1)](https://www.govinfo.gov/link/plaw/98/public/557), (2), Oct. 30, 1984, [98 Stat. 2874](https://www.govinfo.gov/link/statute/98/2874); [Pub. L. 99–307, § 1(13)](https://www.govinfo.gov/link/plaw/99/public/307), May 19, 1986, [100 Stat. 446](https://www.govinfo.gov/link/statute/100/446); [Pub. L. 101–380, title IV](https://www.govinfo.gov/link/plaw/101/public/380), §§ 4116(a), (b), 4302(g), Aug. 18, 1990, [104 Stat. 522](https://www.govinfo.gov/link/statute/104/522), 539; [Pub. L. 101–595, title III, § 307](https://www.govinfo.gov/link/plaw/101/public/595), Nov. 16, 1990, [104 Stat. 2985](https://www.govinfo.gov/link/statute/104/2985); [Pub. L. 105–383, title III, § 301(b)(7)](https://www.govinfo.gov/link/plaw/105/public/383), Nov. 13, 1998, [112 Stat. 3417](https://www.govinfo.gov/link/statute/112/3417).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 8502 46:215 46:364 46:391a 46:497 Section 8502 sets forth the provisions and requirements for pilots licensed under section 7101. It is an exception provided by law envisioned under section 8501(a). Subsection (a) applies the requirement for a Federal pilot to coastwise seagoing vessels if propelled by machinery and inspected under part B or if inspected under chapter 37, including a tank barge. The section has been carefully worded to clearly set out those vessels that are required at times to have a Federal pilot. Subsection (b) prohibits Federal pilot fees from being higher than those required for State pilots. Subsections (c) and (d) prohibit States from imposing impediments to the proper performance of, or levying charges related to, Federal pilotage. Subsections (e) and (f) prescribe civil penalties for violation of this section.
+Editorial Notes
+Amendments 1998—Subsec. (a)(3). Pub. L. 105–383 substituted “not beyond 3 nautical miles from the baselines from which the territorial sea of the United States is measured” for “not on the high seas”. 1990—Subsec. (a). Pub. L. 101–595, § 307(1), substituted “subsections (g) and (i)” for “subsection (g)” in introductory provisions. Subsecs. (e), (f). Pub. L. 101–380, § 4302(g), substituted “$10,000” for “$500”. Subsec. (g). Pub. L. 101–380, § 4116(a), amended subsec. (g) generally. Prior to amendment, subsec. (g) read as follows: “The Secretary shall designate by regulation the areas of the approaches to and waters of Prince William Sound, Alaska, on which a vessel subject to this section is not required to be under the direction and control of a pilot licensed under section 7101 of this title.” Subsec. (h). Pub. L. 101–380, § 4116(b), added subsec. (h). Subsec. (i). Pub. L. 101–595, § 307(2), added subsec. (i). 1986—Subsec. (a)(4)(A). Pub. L. 99–307 substituted “part” for “Part”. 1984—Subsec. (a). Pub. L. 98–557, § 29(f)(1), amended subsec. (a) generally, which prior to amendment read as follows: “A coastwise seagoing vessel, when not sailing on register and when underway (except on the high seas), shall be under the direction and control of a pilot licensed under section 7101 of this title if the vessel is— “(1) propelled by machinery and subject to inspection under part B of this subtitle; or “(2) subject to inspection under chapter 37 of this title.” Subsec. (g). Pub. L. 98–557, § 29(f)(2), added subsec. (g).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–380 applicable to incidents occurring after Aug. 18, 1990, see section 1020 of Pub. L. 101–380, set out as an Effective Date note under section 2701 of Title 33, Navigation and Navigable Waters.
+Executive Documents
+Territorial Sea of United States For extension of territorial sea of United States, see Proc. No. 5928, set out as a note under section 1331 of Title 43, Public Lands.

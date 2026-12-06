@@ -3,16 +3,16 @@ title: "Section 2712 - Refund of assessment from Egg Board"
 usc_title: 7
 usc_section: "2712"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2712"
-generated_at: "2026-11-23T21:25:28.306Z"
+generated_at: "2026-12-06T16:15:46.362Z"
 status: "active"
 ---
 
 # § 2712. Refund of assessment from Egg Board
 
-- **(a)** Notwithstanding any other provisions of this chapter except as provided in subsection (b), any egg producer against whose commercial eggs any assessment is made and collected from him under authority of this chapter and who is not in favor of supporting the programs as provided for herein shall have the right to demand and receive from the Egg Board a refund of such assessment: Provided , That such demand shall be made personally by such producer in accordance with regulations and on a form and within a time period prescribed by the Board and approved by the Secretary but in no event more than ninety days after the end of the month in which the assessments are due and collectable, and upon submission of proof satisfactory to the Board that the producer paid the assessment for which refund is sought, and any such refund shall be made within sixty days after demand is received therefor.
-- **(b)**
+- **(a)** Procedures Notwithstanding any other provisions of this chapter except as provided in subsection (b), any egg producer against whose commercial eggs any assessment is made and collected from him under authority of this chapter and who is not in favor of supporting the programs as provided for herein shall have the right to demand and receive from the Egg Board a refund of such assessment: Provided, That such demand shall be made personally by such producer in accordance with regulations and on a form and within a time period prescribed by the Board and approved by the Secretary but in no event more than ninety days after the end of the month in which the assessments are due and collectable, and upon submission of proof satisfactory to the Board that the producer paid the assessment for which refund is sought, and any such refund shall be made within sixty days after demand is received therefor.
+- **(b)** Amendment of order to eliminate producer refund: effective date; refund referendum; escrow account; requirements for one-time refund; proration of refunds
   - **(1)** With regard to each order issued under this chapter that provides for a producer refund, the Secretary shall amend such order to eliminate such refund.
   - **(2)** Notwithstanding sections 2708 and 2710 of this title, an amendment made by the Secretary pursuant to paragraph (1)—
     - **(A)** shall take effect on the date that the Secretary issues the amendment; and
@@ -32,3 +32,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–428, § 13](https://www.govinfo.gov/link/plaw/93/public/428), Oct. 1, 1974, [88 Stat. 1177](https://www.govinfo.gov/link/statute/88/1177); [Pub. L. 100–575, § 3](https://www.govinfo.gov/link/plaw/100/public/575), Oct. 31, 1988, [102 Stat. 2895](https://www.govinfo.gov/link/statute/102/2895).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a). Pub. L. 100–575 designated existing provisions as subsec. (a), inserted “except as provided in subsection (b) of this section”, and added subsec. (b).

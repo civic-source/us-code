@@ -3,9 +3,9 @@ title: "Section 651 - Congressional statement of findings and declaration of pur
 usc_title: 29
 usc_section: "651"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 651"
-generated_at: "2026-11-23T21:26:02.189Z"
+generated_at: "2026-12-06T16:16:17.651Z"
 status: "active"
 ---
 
@@ -30,3 +30,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–596, § 2](https://www.govinfo.gov/link/plaw/91/public/596), Dec. 29, 1970, [84 Stat. 1590](https://www.govinfo.gov/link/statute/84/1590).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b)(3), (11), and (12), was in the original “this Act”, meaning Pub. L. 91–596, Dec. 29, 1970, 84 Stat. 1590. For complete classification of this Act to the Code, see Short Title note set out under this section and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 91–596, § 34, Dec. 29, 1970, 84 Stat. 1620, provided that: “This Act [enacting this chapter and section 3142–1 of Title 42, The Public Health and Welfare, amending section 553 of this title, sections 5108, 5314, 5315, and 7902 of Title 5, Government Organization and Employees, sections 633 and 636 of Title 15, Commerce and Trade, section 1114 of Title 18, Crimes and Criminal Procedure, and section 1421 of former Title 49, Transportation, and enacting provisions set out as notes under this section and section 1114 of Title 18] shall take effect one hundred and twenty days after the date of its enactment [Dec. 29, 1970].”
+Short Title of 1998 Amendment Pub. L. 105–197, § 1, July 16, 1998, 112 Stat. 638, provided that: “This Act [amending section 670 of this title] may be cited as the ‘Occupational Safety and Health Administration Compliance Assistance Authorization Act of 1998’.”
+Short Title Pub. L. 91–596, § 1, Dec. 29, 1970, 84 Stat. 1590, provided: “That this Act [enacting this chapter and section 3142–1 of Title 42, The Public Health and Welfare, amending section 553 of this title, sections 5108, 5314, 5315, and 7902 of Title 5, Government Organization and Employees, sections 633 and 636 of Title 15, Commerce and Trade, section 1114 of Title 18, Crimes and Criminal Procedure, and section 1421 of former Title 49, Transportation, and enacting provisions set out as notes under this section and section 1114 of Title 18] may be cited as the ‘Occupational Safety and Health Act of 1970’.”

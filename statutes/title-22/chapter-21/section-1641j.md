@@ -3,9 +3,9 @@ title: "Section 1641j - Claims by corporations or other legal entities"
 usc_title: 22
 usc_section: "1641j"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1641j"
-generated_at: "2026-11-23T21:25:58.407Z"
+generated_at: "2026-12-06T16:16:13.803Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Mar. 10, 1950, ch. 54, title III, § 311, as added Aug. 9, 1955, ch. 645, § 3, [69 Stat. 573](https://www.govinfo.gov/link/statute/69/573); amended [Pub. L. 85–604, § 3(a)](https://www.govinfo.gov/link/plaw/85/public/604), Aug. 8, 1958, [72 Stat. 531](https://www.govinfo.gov/link/statute/72/531).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1958—Subsec. (b). Pub. L. 85–604 provided that it shall not be construed so as to exclude from eligibility a claim based upon a direct ownership interest in a corporation, association, or other entity, or the property thereof, for loss by reason of the nationalization, compulsory liquidation, or other taking, and permitted allowance of such claim without regard to the per centum of ownership vested in the claimant.
+Statutory Notes and Related Subsidiaries
+Reconsideration of Claims Pub. L. 85–604, § 3(b), Aug. 8, 1958, 72 Stat. 531, provided that any claim heretofore denied under subsec. (b) of this section, prior to Aug. 8, 1958, would be reconsidered by the Foreign Claims Settlement Commission solely to redetermine its validity and amount.

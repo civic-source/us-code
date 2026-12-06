@@ -3,27 +3,26 @@ title: "Section 1449 - Mental incompetency of member"
 usc_title: 10
 usc_section: "1449"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1449"
-generated_at: "2026-11-23T21:25:32.482Z"
+generated_at: "2026-12-06T16:15:50.897Z"
 status: "active"
 ---
 
 # § 1449. Mental incompetency of member
 
-- **(a)** If a person to whom section 1448 of this title applies is determined to be mentally incompetent by medical officers of the armed force concerned or of the Department of Veterans Affairs, or by a court of competent jurisdiction, an election described in subsection (a)(2) or (b) of section 1448 of this title may be made on behalf of that person by the Secretary concerned.
-- **(b)**
-  - **(1)** If a person for whom the Secretary has made an election under subsection (a) is later determined to be mentally competent by an authority named in that subsection, that person may, within 180 days after that determination, revoke that election.
-  - **(2)** Any deduction made from retired pay or combat-related special compensation by reason of such an election may not be refunded.
-
-Election by Secretary Concerned on Behalf of Mentally Incompetent Member
-
-Revocation of Election by Member.—
-
-Authority upon subsequent determination of mental competence
-
-Deductions from retired pay or CRSC not to be refunded
+- **(a)** Election by Secretary Concerned on Behalf of Mentally Incompetent Member.— If a person to whom section 1448 of this title applies is determined to be mentally incompetent by medical officers of the armed force concerned or of the Department of Veterans Affairs, or by a court of competent jurisdiction, an election described in subsection (a)(2) or (b) of section 1448 of this title may be made on behalf of that person by the Secretary concerned.
+- **(b)** Revocation of Election by Member.—
+  - **(1)** Authority upon subsequent determination of mental competence.— If a person for whom the Secretary has made an election under subsection (a) is later determined to be mentally competent by an authority named in that subsection, that person may, within 180 days after that determination, revoke that election.
+  - **(2)** Deductions from retired pay or CRSC not to be refunded.— Any deduction made from retired pay or combat-related special compensation by reason of such an election may not be refunded.
 
 ## Source Credit
 
 *(Added [Pub. L. 92–425, § 1(3)](https://www.govinfo.gov/link/plaw/92/public/425), Sept. 21, 1972, [86 Stat. 708](https://www.govinfo.gov/link/statute/86/708); amended [Pub. L. 95–397, title II, § 207(a)](https://www.govinfo.gov/link/plaw/95/public/397), Sept. 30, 1978, [92 Stat. 848](https://www.govinfo.gov/link/statute/92/848); [Pub. L. 101–189, div. A, title XIV, § 1407(a)(3)](https://www.govinfo.gov/link/plaw/101/public/189), title XVI, § 1621(a)(1), Nov. 29, 1989, [103 Stat. 1588](https://www.govinfo.gov/link/statute/103/1588), 1602; [Pub. L. 104–201, div. A, title VI, § 634](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2560](https://www.govinfo.gov/link/statute/110/2560); [Pub. L. 114–328, div. A, title VI, § 643(c)(1)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2166](https://www.govinfo.gov/link/statute/130/2166).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsec. (b)(2). Pub. L. 114–328 inserted “or CRSC” after “retired pay” in heading and “or combat-related special compensation” after “from retired pay” in text. 1996—Pub. L. 104–201 amended section generally. Prior to amendment, section read as follows: “If a person to whom section 1448 of this title applies is determined to be mentally incompetent by medical officers of the armed force concerned or of the Department of Veterans Affairs, or by a court of competent jurisdiction, any election described in subsection (a)(2) or (b) of section 1448 of this title may be made on behalf of that person by the Secretary concerned. If the person for whom the Secretary has made an election is later determined to be mentally competent by an authority named in the first sentence, he may, within 180 days after that determination revoke that election. Any deductions made from retired pay by reason of such an election will not be refunded.” 1989—Pub. L. 101–189 substituted “Department of Veterans Affairs” for “Veterans’ Administration” and struck out “or retainer” after “made from retired”. 1978—Pub. L. 95–397 substituted “subsection (a)(2) or (b)” for “the first sentence of subsection (a), or subsection (b)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–397 effective Oct. 1, 1978, and applicable to annuities payable by virtue of amendment for months beginning on or after such date, see section 210 of Pub. L. 95–397, set out as a note under section 1447 of this title.

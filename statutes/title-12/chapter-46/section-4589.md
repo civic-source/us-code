@@ -1,13 +1,17 @@
 ---
-title: "Section 4589 - Repealed. Pub. L. 110–289, div. A, title I, § 1122(a)(2) , July 30, 2008 , 122 Stat. 2689"
+title: "Section 4589 - Repealed. Pub. L. 110–289, div. A, title I, § 1122(a)(2), July 30, 2008, 122 Stat. 2689"
 usc_title: 12
 usc_section: "4589"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4589"
-generated_at: "2026-11-23T21:25:37.195Z"
+generated_at: "2026-12-06T16:15:56.142Z"
 status: "repealed"
 ---
 
-# § 4589. Repealed. Pub. L. 110–289, div. A, title I, § 1122(a)(2) , July 30, 2008 , 122 Stat. 2689
+# § 4589. Repealed. Pub. L. 110–289, div. A, title I, § 1122(a)(2), July 30, 2008, 122 Stat. 2689
 
+
+## Notes
+
+Section, Pub. L. 102–550, title XIII, § 1349, Oct. 28, 1992, 106 Stat. 3969, related to issuance by Secretary of final regulations to implement this part.

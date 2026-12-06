@@ -3,9 +3,9 @@ title: "Section 203 - Application for license; requirements; qualifications for 
 usc_title: 21
 usc_section: "203"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 203"
-generated_at: "2026-11-23T21:25:55.964Z"
+generated_at: "2026-12-06T16:16:11.119Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every person whose permanent allegiance is due to the United States desiring to 
 ## Source Credit
 
 *(Mar. 3, 1915, ch. 74, § 2, [38 Stat. 818](https://www.govinfo.gov/link/statute/38/818).)*
+
+## Notes
+
+Editorial Notes
+Codification The words “now practicing as a pharmacist or,” which preceded “desiring to practice” in the original text of this section, were omitted as obsolete.

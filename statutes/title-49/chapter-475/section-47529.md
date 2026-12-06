@@ -3,20 +3,20 @@ title: "Section 47529 - Nonaddition rule"
 usc_title: 49
 usc_section: "47529"
 chapter: 475
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47529"
-generated_at: "2026-11-23T21:26:40.998Z"
+generated_at: "2026-12-06T16:16:53.502Z"
 status: "active"
 ---
 
 # § 47529. Nonaddition rule
 
-- **(a)** Except as provided in subsection (b) of this section and section 47530 of this title , a person may operate a civil subsonic turbojet aircraft with a maximum weight of more than 75,000 pounds that is imported into the United States after November 4, 1990 , only if the aircraft—
+- **(a)** General Limitations.— Except as provided in subsection (b) of this section and section 47530 of this title, a person may operate a civil subsonic turbojet aircraft with a maximum weight of more than 75,000 pounds that is imported into the United States after November 4, 1990, only if the aircraft—
   - **(1)** complies with the stage 3 noise levels; or
-  - **(2)** was purchased by the person importing the aircraft into the United States under a legally binding contract made before November 5, 1990 .
-- **(b)** The Secretary of Transportation may provide an exemption from subsection (a) of this section to permit a person to obtain modifications to an aircraft to meet the stage 3 noise levels.
-- **(c)** In this section, an aircraft is deemed not to have been imported into the United States if the aircraft—
-  - **(1)** was owned on November 5, 1990 , by—
+  - **(2)** was purchased by the person importing the aircraft into the United States under a legally binding contract made before November 5, 1990.
+- **(b)** Exemptions.— The Secretary of Transportation may provide an exemption from subsection (a) of this section to permit a person to obtain modifications to an aircraft to meet the stage 3 noise levels.
+- **(c)** Aircraft Deemed Not Imported.— In this section, an aircraft is deemed not to have been imported into the United States if the aircraft—
+  - **(1)** was owned on November 5, 1990, by—
     - **(A)** a corporation, trust, or partnership organized under the laws of the United States or a State (including the District of Columbia);
     - **(B)** an individual who is a citizen of the United States; or
     - **(C)** an entity that is owned or controlled by a corporation, trust, partnership, or individual described in subclause (A) or (B) of this clause; and
@@ -24,14 +24,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 47529 | 49 App.:2158. | Nov. 5, 1990 , Pub. L. 101–508, § 9309 , 104 Stat. 1388–384 ; Oct. 31, 1992 , Pub. L. 102–581, § 136(b) , 106 Stat. 4889 . |
+| 47529 | 49 App.:2158. | Nov. 5, 1990, Pub. L. 101–508, § 9309, 104 Stat. 1388–384; Oct. 31, 1992, Pub. L. 102–581, § 136(b), 106 Stat. 4889. |
 
-
-General Limitations
-
-Exemptions
-
-Aircraft Deemed Not Imported
 
 Historical and Revision Notes
 
@@ -52,3 +46,7 @@ Pub. L. 102–581, § 136(b)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1292](https://www.govinfo.gov/link/statute/108/1292).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 47529 49 App.:2158. Nov. 5, 1990, Pub. L. 101–508, § 9309, 104 Stat. 1388–384; Oct. 31, 1992, Pub. L. 102–581, § 136(b), 106 Stat. 4889.

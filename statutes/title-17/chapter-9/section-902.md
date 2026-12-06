@@ -3,9 +3,9 @@ title: "Section 902 - Subject matter of protection"
 usc_title: 17
 usc_section: "902"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 902"
-generated_at: "2026-11-23T21:25:41.729Z"
+generated_at: "2026-12-06T16:16:00.412Z"
 status: "active"
 ---
 
@@ -27,3 +27,10 @@ Ronald Reagan.
 ## Source Credit
 
 *(Added [Pub. L. 98–620, title III, § 302](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3348](https://www.govinfo.gov/link/statute/98/3348); amended [Pub. L. 100–159, § 3](https://www.govinfo.gov/link/plaw/100/public/159), Nov. 9, 1987, [101 Stat. 900](https://www.govinfo.gov/link/statute/101/900).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1987—Subsec. (a)(2). Pub. L. 100–159 inserted provision at end permitting the President to revise, suspend, or revoke any such proclamation or impose any conditions or limitations on protection extended under any such proclamation.
+Executive Documents
+Ex. Ord. No. 12504. Protection of Semiconductor Chip Products Ex. Ord. No. 12504, Jan. 31, 1985, 50 F.R. 4849, provided: By the authority vested in me as President by the Constitution and laws of the United States of America, including the Semiconductor Chip Protection Act of 1984 (17 U.S.C. 901 et seq.) and in order to provide for the orderly implementation of that Act, it is hereby ordered that, subject to the authority of the Director of the Office of Management and Budget under Executive Order No. 11030, as amended [44 U.S.C. 1505 note], requests for issuance by the President of a proclamation extending the protection of Chapter 9 of title 17 of the United States Code against unauthorized duplication of semiconductor chip products to foreign nationals, domiciliaries, and sovereign authorities shall be presented to the President through the Secretary of Commerce in accordance with such regulations as the Secretary may, after consultation with the Secretary of State, prescribe and cause to be published in the Federal Register. Ronald Reagan.

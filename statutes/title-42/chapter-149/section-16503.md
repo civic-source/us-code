@@ -3,31 +3,37 @@ title: "Section 16503 - Sugar ethanol loan guarantee program"
 usc_title: 42
 usc_section: "16503"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16503"
-generated_at: "2026-11-23T21:26:33.745Z"
+generated_at: "2026-12-06T16:16:45.984Z"
 status: "active"
 ---
 
 # § 16503. Sugar ethanol loan guarantee program
 
-- **(a)** Funds may be provided for the cost (as defined in section 661a of title 2 ) of loan guarantees issued under title XIV 1 1 See References in Text note below. to carry out commercial demonstration projects for ethanol derived from sugarcane, bagasse, and other sugarcane byproducts.
-- **(b)** The Secretary may issue loan guarantees under this section to projects to demonstrate commercially the feasibility and viability of producing ethanol using sugarcane, sugarcane bagasse, and other sugarcane byproducts as a feedstock.
-- **(c)** An applicant for a loan guarantee under this section may provide assurances, satisfactory to the Secretary, that—
+- **(a)** In general Funds may be provided for the cost (as defined in section 661a of title 2) of loan guarantees issued under title XIV 1 1 See References in Text note below. to carry out commercial demonstration projects for ethanol derived from sugarcane, bagasse, and other sugarcane byproducts.
+- **(b)** Demonstration projects The Secretary may issue loan guarantees under this section to projects to demonstrate commercially the feasibility and viability of producing ethanol using sugarcane, sugarcane bagasse, and other sugarcane byproducts as a feedstock.
+- **(c)** Requirements An applicant for a loan guarantee under this section may provide assurances, satisfactory to the Secretary, that—
   - **(1)** the project design has been validated through the operation of a continuous process facility;
   - **(2)** the project has been subject to a full technical review;
   - **(3)** the project, with the loan guarantee, is economically viable; and
   - **(4)** there is a reasonable assurance of repayment of the guaranteed loan.
-- **(d)**
-  - **(1)** Except as provided in paragraph (2), a loan guarantee under this section—
+- **(d)** Limitations
+  - **(1)** Maximum guarantee Except as provided in paragraph (2), a loan guarantee under this section—
     - **(A)** may be issued for up to 80 percent of the estimated cost of a project; but
     - **(B)** shall not exceed $50,000,000 for any 1 project.
-  - **(2)**
-    - **(A)** The Secretary may issue additional loan guarantees for a project to cover—
+  - **(2)** Additional guarantees
+    - **(A)** In general The Secretary may issue additional loan guarantees for a project to cover—
       - **(i)** up to 80 percent of the excess of actual project costs; but
       - **(ii)** not to exceed 15 percent of the amount of the original loan guarantee.
-    - **(B)** Subject to subparagraph (A), the Secretary shall guarantee 100 percent of the principal and interest of a loan guarantee made under subparagraph (A).
+    - **(B)** Principal and interest Subject to subparagraph (A), the Secretary shall guarantee 100 percent of the principal and interest of a loan guarantee made under subparagraph (A).
 
 ## Source Credit
 
 *([Pub. L. 109–58, title XV, § 1516](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 1091](https://www.govinfo.gov/link/statute/119/1091).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Title XIV, referred to in subsec. (a), is title XIV of Pub. L. 109–58, Aug. 8, 2005, 119 Stat. 1061, which enacted subchapter XIII of this chapter and section 13557 of this title.

@@ -3,9 +3,9 @@ title: "Section 8213 - Pilot program assistance"
 usc_title: 38
 usc_section: "8213"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8213"
-generated_at: "2026-11-23T21:26:16.913Z"
+generated_at: "2026-12-06T16:16:31.841Z"
 status: "active"
 ---
 
@@ -33,6 +33,16 @@ status: "active"
   - **(2)** is accredited but fails substantially to carry out the terms of the agreement entered into under this chapter; or
   - **(3)** is no longer operated for the purpose for which such assistance was granted,
 
+  the Secretary shall be entitled to recover from the recipient of assistance under this chapter the facilities of such school which were established with assistance under this chapter. In order to recover such facilities the Secretary may bring an action in the district court of the United States for the district in which such facilities are situated.
+
+
 ## Source Credit
 
 *(Added [Pub. L. 92–541, § 2(a)](https://www.govinfo.gov/link/plaw/92/public/541), Oct. 24, 1972, [86 Stat. 1102](https://www.govinfo.gov/link/statute/86/1102), § 5073; amended [Pub. L. 94–581, title I, § 116(3)](https://www.govinfo.gov/link/plaw/94/public/581), (4), title II, § 210(f)(3), Oct. 21, 1976, [90 Stat. 2854](https://www.govinfo.gov/link/statute/90/2854), 2865; [Pub. L. 97–15](https://www.govinfo.gov/link/plaw/97/public/15), June 17, 1981, [95 Stat. 99](https://www.govinfo.gov/link/statute/95/99); [Pub. L. 97–295, § 4(95)(B)](https://www.govinfo.gov/link/plaw/97/public/295), Oct. 12, 1982, [96 Stat. 1313](https://www.govinfo.gov/link/statute/96/1313); [Pub. L. 99–576, title VII, § 702(16)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3302](https://www.govinfo.gov/link/statute/100/3302); renumbered § 8213 and amended [Pub. L. 102–40, title IV, § 402(b)(2)(B)](https://www.govinfo.gov/link/plaw/102/public/40), (d)(1), May 7, 1991, [105 Stat. 239](https://www.govinfo.gov/link/statute/105/239); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40, § 402(b)(2)(B), renumbered section 5073 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in introductory provisions. Subsec. (b)(1). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. Subsec. (b)(1)(C). Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration”. Subsec. (b)(2). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in two places. Pub. L. 102–40, § 402(d)(1), substituted “8201(e)” for “5070(e)”. Subsec. (c). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. 1986—Subsec. (a)(2). Pub. L. 99–576 substituted “12-month” for “twelve-month” wherever appearing in introductory provisions and in subpar. (A) and “percent” for “per centum” in subpars. (A) to (G). 1982—Subsec. (b)(1)(D). Pub. L. 97–295 substituted “Secretary of Education” for “Commissioner of Education of the Department of Health, Education, and Welfare”. 1981—Subsec. (a)(2)(G). Pub. L. 97–15 substituted “seventh and eighth such periods” for “seventh such period”. 1976—Subsec. (a). Pub. L. 94–581, § 116(3), redesignated pars. (2) and (3) as (1) and (2), respectively. Former par. (1), which authorized the leasing of such land, buildings, and structures under the control of the Veterans’ Administration as might be necessary for a new medical school, was struck out. See section 5070(e) of this title. Subsec. (b)(1). Pub. L. 94–581, § 210(f)(3)(A), substituted “the Administrator” for “he” in provisions preceding subpar. (A). Subsec. (b)(2). Pub. L. 94–581, §§ 116(4), 210(f)(3)(A), substituted “section 5070(e) of this title and subsection (b)(1) of this section” for “subsections (a)(1) and (b)(1) of this section” and “as the Administrator deems” for “as he deems”. Subsec. (c). Pub. L. 94–581, § 210(f)(3)(B), substituted “the Administrator” for “he” in provisions preceding par. (1) and in provisions following par. (3).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–581 effective Oct. 21, 1976, see section 211 of Pub. L. 94–581, set out as a note under section 111 of this title.

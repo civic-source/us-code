@@ -3,9 +3,9 @@ title: "Section 3971 - Temporary service as principal officer"
 usc_title: 22
 usc_section: "3971"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3971"
-generated_at: "2026-11-23T21:25:58.606Z"
+generated_at: "2026-12-06T16:16:14.179Z"
 status: "active"
 ---
 

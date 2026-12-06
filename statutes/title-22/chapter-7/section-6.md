@@ -3,9 +3,9 @@ title: "Section 6 - Effectiveness of Agreement"
 usc_title: 22
 usc_section: "6"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:58.380Z"
+generated_at: "2026-12-06T16:16:13.748Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ The Agreement shall have full force and effect in the United States, its territo
 
 ## Source Credit
 
-*([Pub. L. 104–208, div. A, title I, § 101(c) [title VII, § 708]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–121](https://www.govinfo.gov/link/statute/110/3009), 3009–180.)*
+*([Pub. L. 104–208, div. A, title I, § 101(c) \[title VII, § 708\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–121](https://www.govinfo.gov/link/statute/110/3009), 3009–180.)*

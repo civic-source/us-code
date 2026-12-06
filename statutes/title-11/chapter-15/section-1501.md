@@ -3,9 +3,9 @@ title: "Section 1501 - Purpose and scope of application"
 usc_title: 11
 usc_section: "1501"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1501"
-generated_at: "2026-11-23T21:25:34.975Z"
+generated_at: "2026-12-06T16:15:54.143Z"
 status: "active"
 ---
 
@@ -33,3 +33,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–8, title VIII, § 801(a)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 135](https://www.govinfo.gov/link/statute/119/135).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Securities Investor Protection Act of 1970, referred to in subsec. (c)(3), is Pub. L. 91–598, Dec. 30, 1970, 84 Stat. 1636, which is classified generally to chapter 2B–1 (§ 78aaa et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see section 78aaa of Title 15 and Tables.
+Prior Provisions A prior section 1501, Pub. L. 95–598, Nov. 6, 1978, 92 Stat. 2652, related to applicability of chapter which provided a pilot program for a United States trustee system, prior to repeal by Pub. L. 99–554, title II, § 231, Oct. 27, 1986, 100 Stat. 3103.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as an Effective Date of 2005 Amendment note under section 101 of this title.

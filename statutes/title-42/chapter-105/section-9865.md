@@ -1,13 +1,23 @@
 ---
-title: "Section 9865 - Repealed. Pub. L. 103–382, title III, § 391(w) , Oct. 20, 1994 , 108 Stat. 4025"
+title: "Section 9865 - Repealed. Pub. L. 103–382, title III, § 391(w), Oct. 20, 1994, 108 Stat. 4025"
 usc_title: 42
 usc_section: "9865"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9865"
-generated_at: "2026-11-23T21:26:33.320Z"
+generated_at: "2026-12-06T16:16:45.666Z"
 status: "repealed"
 ---
 
-# §§ 9863 to 9865. Repealed. Pub. L. 103–382, title III, § 391(w) , Oct. 20, 1994 , 108 Stat. 4025
+# §§ 9863 to 9865. Repealed. Pub. L. 103–382, title III, § 391(w), Oct. 20, 1994, 108 Stat. 4025
 
+
+## Notes
+
+Section 9863, Pub. L. 97–35, title VI, § 664, as added Pub. L. 101–501, title II, § 204(a), Nov. 3, 1990, 104 Stat. 1245, authorized financial assistance for research regarding Follow Through programs and approaches.
+A prior section 9863, Pub. L. 97–35, title VI, § 664, Aug. 13, 1981, 95 Stat. 509, related to grants or contracts for research, demonstration, and pilot projects, prior to repeal by Pub. L. 101–501, title II, § 204(a), Nov. 3, 1990, 104 Stat. 1245.
+Section 9863a, Pub. L. 97–35, title VI, § 664A, as added Pub. L. 101–501, title II, § 204(a), Nov. 3, 1990, 104 Stat. 1245, related to technical assistance and training.
+Section 9863b, Pub. L. 97–35, title VI, § 664B, as added Pub. L. 101–501, title II, § 204(a), Nov. 3, 1990, 104 Stat. 1246, authorized grants to entities which operate, or previously operated, effective Follow Through programs.
+Section 9863c, Pub. L. 97–35, title VI, § 664C, as added Pub. L. 101–501, title II, § 204(a), Nov. 3, 1990, 104 Stat. 1246, related to grant to establish national clearinghouse on Follow Through programs.
+Section 9864, Pub. L. 97–35, title VI, § 665, Aug. 13, 1981, 95 Stat. 510; Pub. L. 101–501, title II, § 205, Nov. 3, 1990, 104 Stat. 1246, related to announcement of research and evaluation contracts.
+Section 9865, Pub. L. 97–35, title VI, § 666, Aug. 13, 1981, 95 Stat. 510; Pub. L. 101–501, title II, § 206, Nov. 3, 1990, 104 Stat. 1247, related to continuing evaluation of programs under this subchapter.

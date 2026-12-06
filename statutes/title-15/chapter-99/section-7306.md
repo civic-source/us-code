@@ -3,21 +3,26 @@ title: "Section 7306 - Disclosure of information"
 usc_title: 15
 usc_section: "7306"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7306"
-generated_at: "2026-11-23T21:25:40.052Z"
+generated_at: "2026-12-06T16:15:58.707Z"
 status: "active"
 ---
 
 # § 7306. Disclosure of information
 
-- **(a)** Except as otherwise provided in this section, a copy of a record, information, or investigation submitted or received by a Team shall be made available to the public on request and at reasonable cost.
-- **(b)** Subsection (a) does not require the release of—
+- **(a)** General rule Except as otherwise provided in this section, a copy of a record, information, or investigation submitted or received by a Team shall be made available to the public on request and at reasonable cost.
+- **(b)** Exceptions Subsection (a) does not require the release of—
   - **(1)** information described by section 552(b) of title 5 or protected from disclosure by any other law of the United States; or
   - **(2)** information described in subsection (a) by the National Institute of Standards and Technology or by a Team until the report required by section 7307 of this title is issued.
-- **(c)** Notwithstanding any other provision of law, a Team, the National Institute of Standards and Technology, and any agency receiving information from a Team or the National Institute of Standards and Technology, shall not disclose voluntarily provided safety-related information if that information is not directly related to the building failure being investigated and the Director finds that the disclosure of the information would inhibit the voluntary provision of that type of information.
-- **(d)** A Team and the National Institute of Standards and Technology shall not publicly release any information it receives in the course of an investigation under this chapter if the Director finds that the disclosure of that information might jeopardize public safety.
+- **(c)** Protection of voluntary submission of information Notwithstanding any other provision of law, a Team, the National Institute of Standards and Technology, and any agency receiving information from a Team or the National Institute of Standards and Technology, shall not disclose voluntarily provided safety-related information if that information is not directly related to the building failure being investigated and the Director finds that the disclosure of the information would inhibit the voluntary provision of that type of information.
+- **(d)** Public safety information A Team and the National Institute of Standards and Technology shall not publicly release any information it receives in the course of an investigation under this chapter if the Director finds that the disclosure of that information might jeopardize public safety.
 
 ## Source Credit
 
 *([Pub. L. 107–231, § 7](https://www.govinfo.gov/link/plaw/107/public/231), Oct. 1, 2002, [116 Stat. 1475](https://www.govinfo.gov/link/statute/116/1475).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (d), was in the original “this Act”, meaning Pub. L. 107–231, Oct. 1, 2002, 116 Stat. 1471, known as the National Construction Safety Team Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7301 of this title and Tables.

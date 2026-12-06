@@ -3,51 +3,46 @@ title: "Section 5331 - Reports relating to coins and currency received in nonfin
 usc_title: 31
 usc_section: "5331"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 5331"
-generated_at: "2026-11-23T21:26:10.627Z"
+generated_at: "2026-12-06T16:16:25.754Z"
 status: "active"
 ---
 
 # § 5331. Reports relating to coins and currency received in nonfinancial trade or business
 
-- **(a)** Any person—
+- **(a)** Coin and Currency Receipts of More Than $10,000.— Any person—
   - **(1)**
     - **(A)** who is engaged in a trade or business, and
     - **(B)** who, in the course of such trade or business, receives more than $10,000 in coins or currency in 1 transaction (or 2 or more related transactions), or
   - **(2)** who is required to file a report under section 6050I(g) of the Internal Revenue Code of 1986,
-- **(b)** A report is described in this subsection if such report—
+
+  shall file a report described in subsection (b) with respect to such transaction (or related transactions) with the Financial Crimes Enforcement Network at such time and in such manner as the Secretary may, by regulation, prescribe.
+
+- **(b)** Form and Manner of Reports.— A report is described in this subsection if such report—
   - **(1)** is in such form as the Secretary may prescribe;
   - **(2)** contains—
     - **(A)** the name and address, and such other identification information as the Secretary may require, of the person from whom the coins or currency was received;
     - **(B)** the amount of coins or currency received;
     - **(C)** the date and nature of the transaction; and
     - **(D)** such other information, including the identification of the person filing the report, as the Secretary may prescribe.
-- **(c)**
-  - **(1)** Subsection (a) shall not apply to amounts received in a transaction reported under section 5313 and regulations prescribed under such section.
-  - **(2)** Except to the extent provided in regulations prescribed by the Secretary, subsection (a) shall not apply to any transaction if the entire transaction occurs outside the United States.
-- **(d)**
-  - **(1)** For purposes of this section, the term “currency” includes—
+- **(c)** Exceptions.—
+  - **(1)** Amounts received by financial institutions.— Subsection (a) shall not apply to amounts received in a transaction reported under section 5313 and regulations prescribed under such section.
+  - **(2)** Transactions occurring outside the united states.— Except to the extent provided in regulations prescribed by the Secretary, subsection (a) shall not apply to any transaction if the entire transaction occurs outside the United States.
+- **(d)** Currency Includes Foreign Currency and Certain Monetary Instruments.—
+  - **(1)** In general.— For purposes of this section, the term “currency” includes—
     - **(A)** foreign currency; and
     - **(B)** to the extent provided in regulations prescribed by the Secretary, any monetary instrument (whether or not in bearer form) with a face amount of not more than $10,000.
-  - **(2)** Paragraph (1)(B) shall not apply to any check drawn on the account of the writer in a financial institution referred to in subparagraph (A), (B), (C), (D), (E), (F), (G), (J), (K), (R), or (S) of section 5312(a)(2).
-
-Coin and Currency Receipts of More Than
-
-Form and Manner of Reports
-
-Exceptions.—
-
-Amounts received by financial institutions
-
-Transactions occurring outside the united states
-
-Currency Includes Foreign Currency and Certain Monetary Instruments.—
-
-In general
-
-Scope of application
+  - **(2)** Scope of application.— Paragraph (1)(B) shall not apply to any check drawn on the account of the writer in a financial institution referred to in subparagraph (A), (B), (C), (D), (E), (F), (G), (J), (K), (R), or (S) of section 5312(a)(2).
 
 ## Source Credit
 
 *(Added [Pub. L. 107–56, title III, § 365(a)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 333](https://www.govinfo.gov/link/statute/115/333); amended [Pub. L. 112–74, div. C, title I, § 120](https://www.govinfo.gov/link/plaw/112/public/74), Dec. 23, 2011, [125 Stat. 891](https://www.govinfo.gov/link/statute/125/891).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 6050I(g) of the Internal Revenue Code of 1986, referred to in subsec. (a)(2), is classified to section 6050I of Title 26, Internal Revenue Code.
+Amendments 2011—Subsec. (a). Pub. L. 112–74 redesignated pars. (1) and (2) as subpars. (A) and (B), respectively, of par. (1), substituted “, and” for “; and” in subpar. (A), inserted “or” at end of subpar. (B), and added par. (2).
+Statutory Notes and Related Subsidiaries
+Regulations Pub. L. 107–56, title III, § 365(e), formerly § 365(f), Oct. 26, 2001, 115 Stat. 335, renumbered § 365(e) by Pub. L. 108–458, title VI, § 6202(n)(2), Dec. 17, 2004, 118 Stat. 3746, provided that: “Regulations which the Secretary [of the Treasury] determines are necessary to implement this section [enacting this section and amending sections 5312, 5317, 5318, 5321, 5324, 5326, and former 5328 of this title] shall be published in final form before the end of the 6-month period beginning on the date of enactment of this Act [Oct. 26, 2001].”

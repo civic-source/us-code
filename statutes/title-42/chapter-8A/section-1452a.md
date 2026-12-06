@@ -1,13 +1,19 @@
 ---
-title: "Section 1452a - Repealed. Pub. L. 91–609, title V, § 503(2) , Dec. 31, 1970 , 84 Stat. 1785"
+title: "Section 1452a - Repealed. Pub. L. 91–609, title V, § 503(2), Dec. 31, 1970, 84 Stat. 1785"
 usc_title: 42
 usc_section: "1452a"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1452a"
-generated_at: "2026-11-23T21:26:32.045Z"
+generated_at: "2026-12-06T16:16:44.583Z"
 status: "repealed"
 ---
 
-# § 1452a. Repealed. Pub. L. 91–609, title V, § 503(2) , Dec. 31, 1970 , 84 Stat. 1785
+# § 1452a. Repealed. Pub. L. 91–609, title V, § 503(2), Dec. 31, 1970, 84 Stat. 1785
 
+
+## Notes
+
+Section, acts Aug. 2, 1954, ch. 649, title III, § 314, 68 Stat. 629; Sept. 2, 1964, Pub. L. 88–560, title III, § 313, 78 Stat. 792; May 25, 1967, Pub. L. 90–19, § 10(a), (c), 81 Stat. 22; Aug. 1, 1968, Pub. L. 90–448, title XVII, § 1702, 82 Stat. 603, provided for grants for preventing and eliminating slums and urban blight; preferences; reports, summaries, and information material; aggregate amount; and advance or progress payments. See sections 1701z–1 to 1701z–4 of Title 12, Banks and Banking.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 91–609, title V, § 503, Dec. 31, 1970, 84 Stat. 1785, provided that the repeal of this section is effective July 1, 1971, except that such repeal shall not affect contracts, commitments, reservations, or other obligations entered into pursuant to this section prior to that date.

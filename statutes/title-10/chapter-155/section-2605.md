@@ -3,9 +3,9 @@ title: "Section 2605 - Acceptance of gifts for defense dependents’ schools"
 usc_title: 10
 usc_section: "2605"
 chapter: 155
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2605"
-generated_at: "2026-11-23T21:25:32.635Z"
+generated_at: "2026-12-06T16:15:51.152Z"
 status: "active"
 ---
 
@@ -22,9 +22,15 @@ status: "active"
 - **(e)** In this section, the term “gift” includes a devise of real property or a bequest of personal property.
 - **(f)** The Secretary of Defense shall prescribe regulations to carry out this section.
 - **(g)** In this section, the term “defense dependents’ school” means the following:
-  - **(1)** A school established as part of the defense dependents’ education system provided for under the Defense Dependents’ Education Act of 1978 ( 20 U.S.C. 921 et seq.).
-  - **(2)** An elementary or secondary school established pursuant to section 2164 of this title .
+  - **(1)** A school established as part of the defense dependents’ education system provided for under the Defense Dependents’ Education Act of 1978 (20 U.S.C. 921 et seq.).
+  - **(2)** An elementary or secondary school established pursuant to section 2164 of this title.
 
 ## Source Credit
 
-*(Added [Pub. L. 99–661, div. A, title III, § 314(a)](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 3853](https://www.govinfo.gov/link/statute/100/3853); amended [Pub. L. 103–337, div. A, title III, § 353(a)](https://www.govinfo.gov/link/plaw/103/public/337) –(c)(1), Oct. 5, 1994, [108 Stat. 2731](https://www.govinfo.gov/link/statute/108/2731).)*
+*(Added [Pub. L. 99–661, div. A, title III, § 314(a)](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 3853](https://www.govinfo.gov/link/statute/100/3853); amended [Pub. L. 103–337, div. A, title III, § 353(a)](https://www.govinfo.gov/link/plaw/103/public/337)–(c)(1), Oct. 5, 1994, [108 Stat. 2731](https://www.govinfo.gov/link/statute/108/2731).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Defense Dependents’ Education Act of 1978, referred to in subsec. (g)(1), is title XIV of Pub. L. 95–561, Nov. 1, 1978, 92 Stat. 2365, as amended, which is classified principally to chapter 25A (§ 921 et seq.) of Title 20, Education. For complete classification of this Act to the Code, see Short Title note set out under section 921 of Title 20 and Tables.
+Amendments 1994—Pub. L. 103–337, § 353(c)(1), substituted “schools” for “education system” in section catchline. Subsec. (a). Pub. L. 103–337, § 353(a)(1), substituted “a defense dependents’ school” for “the defense dependents’ education system provided for under the Defense Dependents’ Education Act of 1978 (20 U.S.C. 921 et seq.)”. Subsec. (b). Pub. L. 103–337, § 353(a)(2), substituted “defense dependents’ schools” for “the defense dependent’s education system”. Subsec. (g). Pub. L. 103–337, § 353(b), added subsec. (g).

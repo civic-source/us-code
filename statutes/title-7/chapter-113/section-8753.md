@@ -1,13 +1,17 @@
 ---
-title: "Section 8753 - Repealed. Pub. L. 113–79, title I, § 1101 , Feb. 7, 2014 , 128 Stat. 658"
+title: "Section 8753 - Repealed. Pub. L. 113–79, title I, § 1101, Feb. 7, 2014, 128 Stat. 658"
 usc_title: 7
 usc_section: "8753"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8753"
-generated_at: "2026-11-23T21:25:28.482Z"
+generated_at: "2026-12-06T16:15:46.609Z"
 status: "repealed"
 ---
 
-# § 8753. Repealed. Pub. L. 113–79, title I, § 1101 , Feb. 7, 2014 , 128 Stat. 658
+# § 8753. Repealed. Pub. L. 113–79, title I, § 1101, Feb. 7, 2014, 128 Stat. 658
 
+
+## Notes
+
+Section, Pub. L. 110–234, title I, § 1303, May 22, 2008, 122 Stat. 970; Pub. L. 110–246, § 4(a), title I, § 1303, June 18, 2008, 122 Stat. 1664, 1698, related to availability of direct payments for peanuts for 2008 through 2012 crop years.

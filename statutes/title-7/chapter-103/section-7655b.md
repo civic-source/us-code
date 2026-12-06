@@ -3,16 +3,16 @@ title: "Section 7655b - Forestry products advanced utilization research"
 usc_title: 7
 usc_section: "7655b"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7655b"
-generated_at: "2026-11-23T21:25:28.442Z"
+generated_at: "2026-12-06T16:15:46.555Z"
 status: "active"
 ---
 
 # § 7655b. Forestry products advanced utilization research
 
-- **(a)** The Secretary shall establish a forestry and forestry products research and extension initiative to develop and disseminate science-based tools that address the needs of the forestry sector and their respective regions, forest and timberland owners and managers, and forestry products engineering, manufacturing, and related interests.
-- **(b)** The initiative described in subsection (a) shall include the following activities:
+- **(a)** Establishment The Secretary shall establish a forestry and forestry products research and extension initiative to develop and disseminate science-based tools that address the needs of the forestry sector and their respective regions, forest and timberland owners and managers, and forestry products engineering, manufacturing, and related interests.
+- **(b)** Activities The initiative described in subsection (a) shall include the following activities:
   - **(1)** Research conducted for purposes of—
     - **(A)** wood quality improvement with respect to lumber strength and grade yield;
     - **(B)** the development of novel engineered lumber products and renewable energy from wood; and
@@ -22,26 +22,32 @@ status: "active"
     - **(A)** forestry products, lumber, and evaluation standards and valuation techniques;
     - **(B)** lumber quality and value-based, on-forest management techniques; and
     - **(C)** forestry products conversion and manufacturing efficiency, productivity, and profitability over the long term (including forestry product marketing).
-- **(c)**
-  - **(1)** The Secretary shall make competitive grants to carry out the activities described in subsection (b).
-  - **(2)** In making grants under this section, the Secretary shall give higher priority to activities that are carried out by entities that—
+- **(c)** Grants
+  - **(1)** In general The Secretary shall make competitive grants to carry out the activities described in subsection (b).
+  - **(2)** Priorities In making grants under this section, the Secretary shall give higher priority to activities that are carried out by entities that—
     - **(A)** are multistate, multiinstitutional, or multidisciplinary;
     - **(B)** have explicit mechanisms to communicate results to producers, forestry industry stakeholders, policymakers, and the public; and
     - **(C)** have—
       - **(i)** extensive history and demonstrated experience in forestry and forestry products research;
       - **(ii)** existing capacity in forestry products research and dissemination; and
       - **(iii)** a demonstrated means of evaluating and responding to the needs of the related commercial sector.
-  - **(3)** In making grants under this section, the Secretary shall follow the requirements of paragraphs (4), (7), (8), and (11)(B) of subsection (b) of section 3157 of this title .
-  - **(4)** The term of a grant made under this section may not exceed 10 years.
-- **(d)** The Secretary shall ensure that any activities carried out under this section are carried out in coordination with the Forest Service, including the Forest Products Laboratory, and other appropriate agencies of the Department.
-- **(e)** The Secretary shall submit an annual report to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate describing, for the period covered by the report—
+  - **(3)** Administration In making grants under this section, the Secretary shall follow the requirements of paragraphs (4), (7), (8), and (11)(B) of subsection (b) of section 3157 of this title.
+  - **(4)** Term The term of a grant made under this section may not exceed 10 years.
+- **(d)** Coordination The Secretary shall ensure that any activities carried out under this section are carried out in coordination with the Forest Service, including the Forest Products Laboratory, and other appropriate agencies of the Department.
+- **(e)** Report The Secretary shall submit an annual report to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate describing, for the period covered by the report—
   - **(1)** the research that has been conducted under paragraph (2) of subsection (b);
   - **(2)** the number of buildings the Forest Service has built with wood as the primary structural material; and
   - **(3)** the investments made by the Forest Service in green building and wood promotion.
-- **(f)**
-  - **(1)** There are authorized to be appropriated to carry out this section $7,000,000 for each of fiscal years 2014 through 2023.
-  - **(2)** To the extent practicable, the Secretary shall match any funds made available under paragraph (1) with funds made available under section 1646 of title 16 .
+- **(f)** Authorization of appropriations
+  - **(1)** In general There are authorized to be appropriated to carry out this section $7,000,000 for each of fiscal years 2014 through 2023.
+  - **(2)** Matching funds To the extent practicable, the Secretary shall match any funds made available under paragraph (1) with funds made available under section 1646 of title 16.
 
 ## Source Credit
 
 *([Pub. L. 105–185, title VI, § 617](https://www.govinfo.gov/link/plaw/105/public/185), as added [Pub. L. 113–79, title VII, § 7310](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 892](https://www.govinfo.gov/link/statute/128/892); amended [Pub. L. 115–334, title VII, § 7308](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4816](https://www.govinfo.gov/link/statute/132/4816).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 617 of Pub. L. 105–185, title VI, June 23, 1998, 112 Stat. 607, which was not classified to the Code, was repealed by Pub. L. 107–171, title VII, § 7302, May 13, 2002, 116 Stat. 455.
+Amendments 2018—Subsec. (f)(1). Pub. L. 115–334 substituted “2023” for “2018”.

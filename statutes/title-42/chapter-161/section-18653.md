@@ -3,17 +3,17 @@ title: "Section 18653 - Office of Science Biological Threat Preparedness Researc
 usc_title: 42
 usc_section: "18653"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18653"
-generated_at: "2026-11-23T21:26:33.834Z"
+generated_at: "2026-12-06T16:16:46.071Z"
 status: "active"
 ---
 
 # § 18653. Office of Science Biological Threat Preparedness Research Initiative
 
-- **(a)** The Secretary shall establish within the Office of Science a cross-cutting research initiative, to be known as the “Biological Threat Preparedness Research Initiative”, to leverage the innovative analytical resources and tools, user facilities, and advanced computational and networking capabilities of the Department in order to support efforts that prevent, prepare for, predict, and respond to biological threats to national security, including infectious diseases.
-- **(b)** The Secretary shall carry out the initiative established under subsection (a) through a competitive, merit-reviewed process, and consider applications from National Laboratories, institutions of higher education, multi-institutional collaborations, industry partners and other appropriate entities.
-- **(c)** In carrying out the initiative established under subsection (a), the Secretary shall—
+- **(a)** In general The Secretary shall establish within the Office of Science a cross-cutting research initiative, to be known as the “Biological Threat Preparedness Research Initiative”, to leverage the innovative analytical resources and tools, user facilities, and advanced computational and networking capabilities of the Department in order to support efforts that prevent, prepare for, predict, and respond to biological threats to national security, including infectious diseases.
+- **(b)** Competitive, merit-reviewed process The Secretary shall carry out the initiative established under subsection (a) through a competitive, merit-reviewed process, and consider applications from National Laboratories, institutions of higher education, multi-institutional collaborations, industry partners and other appropriate entities.
+- **(c)** Activities In carrying out the initiative established under subsection (a), the Secretary shall—
   - **(1)** determine a comprehensive set of technical milestones for the research activities described in that subsection;
   - **(2)** prioritize the objectives of—
     - **(A)** supporting fundamental research and development in advanced analytics, experimental studies, materials synthesis, and high-performance computing technologies needed in order to more quickly and effectively characterize, model, simulate, and predict complex natural phenomena and biological materials related to emerging biological threats;
@@ -25,7 +25,7 @@ status: "active"
   - **(3)** leverage the research infrastructure of the Department, including scientific computing user facilities, x-ray light sources, neutron scattering facilities, nanoscale science research centers, and sequencing and biocharacterization facilities;
   - **(4)** leverage experience from existing modeling and simulation research and work sponsored by the Department and promote collaboration and data sharing between National Laboratories, research entities, and user facilities of the Department by providing necessary access and secure data transfer capabilities; and
   - **(5)** ensure that new experimental and computational tools are accessible to relevant research communities, including private sector entities, to address emerging biological threats.
-- **(d)** In carrying out the initiative established under subsection (a), the Secretary shall coordinate activities with—
+- **(d)** Coordination In carrying out the initiative established under subsection (a), the Secretary shall coordinate activities with—
   - **(1)** other relevant offices of the Department;
   - **(2)** the National Nuclear Security Administration;
   - **(3)** the National Laboratories;
@@ -36,10 +36,10 @@ status: "active"
   - **(8)** the heads of other relevant Federal agencies;
   - **(9)** institutions of higher education; and
   - **(10)** the private sector.
-- **(e)**
-  - **(1)** The Secretary, in coordination with the Director of the National Science Foundation and the Director of the Office of Science and Technology Policy, shall establish and operate an Emerging Infectious Diseases High Performance Computing Research Consortium (referred to in this section as the “Consortium”), to support the initiative established under subsection (a) by providing, to the extent practicable, a centralized entity for multidisciplinary, collaborative, emerging infectious disease and biosecurity research and development through high performance computing and advanced data analytics technologies and processes, in conjunction with the experimental research facilities and studies supported by the Department.
-  - **(2)** The members of the Consortium may include representatives from relevant Federal agencies, the National Laboratories, the private sector, and institutions of higher education, which can each contribute relevant compute time, capabilities, or other resources.
-  - **(3)** The Consortium shall—
+- **(e)** Infectious Diseases High Performance Computing Research Consortium
+  - **(1)** In general The Secretary, in coordination with the Director of the National Science Foundation and the Director of the Office of Science and Technology Policy, shall establish and operate an Emerging Infectious Diseases High Performance Computing Research Consortium (referred to in this section as the “Consortium”), to support the initiative established under subsection (a) by providing, to the extent practicable, a centralized entity for multidisciplinary, collaborative, emerging infectious disease and biosecurity research and development through high performance computing and advanced data analytics technologies and processes, in conjunction with the experimental research facilities and studies supported by the Department.
+  - **(2)** Membership The members of the Consortium may include representatives from relevant Federal agencies, the National Laboratories, the private sector, and institutions of higher education, which can each contribute relevant compute time, capabilities, or other resources.
+  - **(3)** Activities The Consortium shall—
     - **(A)** match applicants with available Federal and private sector computing resources;
     - **(B)** consider supplemental awards for computing partnerships with Consortium members to qualifying entities on a competitive merit-review basis;
     - **(C)** encourage collaboration and communication among member representatives of the Consortium and awardees;
@@ -48,12 +48,12 @@ status: "active"
       - **(i)** describing each project undertaken by the Consortium;
       - **(ii)** detailing organizational expenditures; and
       - **(iii)** evaluating contributions to the achievement of technical milestones as determined in subsection (a).
-  - **(4)** The Secretary shall ensure the coordination of, and avoid unnecessary duplication of, the activities of the Consortium with the activities of other research entities of the Department, other Federal research institutions, institutions of higher education, and the private sector.
-- **(f)** Not later than 2 years after August 9, 2022 , the Secretary shall submit to the Committee on Science, Space, and Technology and the Committee on Energy and Commerce of the House of Representatives, and the Committee on Energy and Natural Resources, the Committee on Commerce, Science, and Transportation, and the Committee on Health, Education, Labor, and Pensions of the Senate, a report detailing the effectiveness of—
+  - **(4)** Coordination The Secretary shall ensure the coordination of, and avoid unnecessary duplication of, the activities of the Consortium with the activities of other research entities of the Department, other Federal research institutions, institutions of higher education, and the private sector.
+- **(f)** Report Not later than 2 years after August 9, 2022, the Secretary shall submit to the Committee on Science, Space, and Technology and the Committee on Energy and Commerce of the House of Representatives, and the Committee on Energy and Natural Resources, the Committee on Commerce, Science, and Transportation, and the Committee on Health, Education, Labor, and Pensions of the Senate, a report detailing the effectiveness of—
   - **(1)** the interagency coordination among each Federal agency involved in the initiative established under subsection (a);
   - **(2)** the collaborative research achievements of that initiative, including the achievement of the technical milestones determined under that subsection; and
   - **(3)** potential opportunities to expand the technical capabilities of the Department.
-- **(g)** Out of funds authorized to be appropriated for the Office of Science in a fiscal year, there is authorized to be appropriated to the Secretary to carry out the activities under this section $50,000,000 for each of fiscal years 2023 through 2027.
+- **(g)** Funding Out of funds authorized to be appropriated for the Office of Science in a fiscal year, there is authorized to be appropriated to the Secretary to carry out the activities under this section $50,000,000 for each of fiscal years 2023 through 2027.
 
 ## Source Credit
 

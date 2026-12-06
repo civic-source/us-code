@@ -3,9 +3,9 @@ title: "Section 4333 - Training"
 usc_title: 19
 usc_section: "4333"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4333"
-generated_at: "2026-11-23T21:25:42.881Z"
+generated_at: "2026-12-06T16:16:01.826Z"
 status: "active"
 ---
 

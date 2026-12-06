@@ -3,9 +3,9 @@ title: "Section 555 - Donation of law enforcement canines to handlers"
 usc_title: 40
 usc_section: "555"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 555"
-generated_at: "2026-11-23T21:26:14.816Z"
+generated_at: "2026-12-06T16:16:32.224Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The head of a federal agency having control of a canine that has been used by a 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 555 | 40:484(r). | June 30, 1949, ch. 288 , title II, § 203(r), as added Pub. L. 105–27, § 1 , July 18, 1997 , 111 Stat. 244 . |
+| 555 | 40:484(r). | June 30, 1949, ch. 288, title II, § 203(r), as added Pub. L. 105–27, § 1, July 18, 1997, 111 Stat. 244. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ July 18, 1997
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1102](https://www.govinfo.gov/link/statute/116/1102).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 555 40:484(r). June 30, 1949, ch. 288, title II, § 203(r), as added Pub. L. 105–27, § 1, July 18, 1997, 111 Stat. 244.

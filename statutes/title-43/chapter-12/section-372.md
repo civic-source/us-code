@@ -3,9 +3,9 @@ title: "Section 372 - Water right as appurtenant to land and extent of right"
 usc_title: 43
 usc_section: "372"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 372"
-generated_at: "2026-11-23T21:26:19.756Z"
+generated_at: "2026-12-06T16:16:34.879Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The right to the use of water acquired under the provisions of this Act shall be
 ## Source Credit
 
 *(June 17, 1902, ch. 1093, § 8, [32 Stat. 390](https://www.govinfo.gov/link/statute/32/390).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act June 17, 1902, popularly known as the Reclamation Act, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 371 of this title and Tables.
+Codification Section is comprised of the proviso in section 8 of act June 17, 1902. Remainder of section 8 is classified to section 383 of this title.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.

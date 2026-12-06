@@ -3,9 +3,9 @@ title: "Section 3 - Vacancy in office of Chief Justice; disability"
 usc_title: 28
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:01.003Z"
+generated_at: "2026-12-06T16:16:16.683Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whenever the Chief Justice is unable to perform the duties of his office or the 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 869](https://www.govinfo.gov/link/statute/62/869).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 323 (Mar. 3, 1911, ch. 231, § 217, 36 Stat. 1152). The sentence, “This provision shall apply to every Associate Justice who succeeds to the office of Chief Justice”, was omitted as covered by last portion of revised section. Minor changes were made in phraseology. For seniority of commissions, see section 4 of this title.

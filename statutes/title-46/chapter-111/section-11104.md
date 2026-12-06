@@ -3,9 +3,9 @@ title: "Section 11104 - Destitute seamen"
 usc_title: 46
 usc_section: "11104"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11104"
-generated_at: "2026-11-23T21:26:37.121Z"
+generated_at: "2026-12-06T16:16:49.428Z"
 status: "active"
 ---
 
@@ -31,3 +31,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 578](https://www.govinfo.gov/link/statute/97/578).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 11104(a) 46:678 11104(b)–(d) 46:679 Section 11104 provides for the return to the United States of destitute seamen of the United States at the expense of the United States Government.

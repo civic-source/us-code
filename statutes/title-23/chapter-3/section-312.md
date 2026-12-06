@@ -3,9 +3,9 @@ title: "Section 312 - Detail of Army, Navy, and Air Force officers"
 usc_title: 23
 usc_section: "312"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 312"
-generated_at: "2026-11-23T21:25:53.919Z"
+generated_at: "2026-12-06T16:16:11.938Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Defense, upon request of the Secretary, is authorized to make t
 ## Source Credit
 
 *([Pub. L. 85–767](https://www.govinfo.gov/link/plaw/85/public/767), Aug. 27, 1958, [72 Stat. 915](https://www.govinfo.gov/link/statute/72/915); [Pub. L. 93–87, title I, § 152(5)](https://www.govinfo.gov/link/plaw/93/public/87), (6), Aug. 13, 1973, [87 Stat. 276](https://www.govinfo.gov/link/statute/87/276).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1973—Pub. L. 93–87 substituted “Federal Highway Administration” for “Bureau of Public Roads” and “Department of Transportation” for “Department of Commerce”.

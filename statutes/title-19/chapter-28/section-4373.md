@@ -3,9 +3,9 @@ title: "Section 4373 - Additional information"
 usc_title: 19
 usc_section: "4373"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4373"
-generated_at: "2026-11-23T21:25:42.883Z"
+generated_at: "2026-12-06T16:16:01.828Z"
 status: "active"
 ---
 

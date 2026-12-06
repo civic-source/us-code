@@ -1,13 +1,17 @@
 ---
-title: "Section 1961b - Repealed. Pub. L. 95–467, title IV, § 410(a) , Oct. 17, 1978 , 92 Stat. 1316"
+title: "Section 1961b - Repealed. Pub. L. 95–467, title IV, § 410(a), Oct. 17, 1978, 92 Stat. 1316"
 usc_title: 42
 usc_section: "1961b"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1961b"
-generated_at: "2026-11-23T21:26:32.240Z"
+generated_at: "2026-12-06T16:16:44.737Z"
 status: "repealed"
 ---
 
-# § 1961b. Repealed. Pub. L. 95–467, title IV, § 410(a) , Oct. 17, 1978 , 92 Stat. 1316
+# § 1961b. Repealed. Pub. L. 95–467, title IV, § 410(a), Oct. 17, 1978, 92 Stat. 1316
 
+
+## Notes
+
+Section, Pub. L. 88–379, title II, § 200, July 17, 1964, 78 Stat. 331; Pub. L. 89–404, § 1, Apr. 19, 1966, 80 Stat. 129; Pub. L. 92–175, § 5, Dec. 2, 1971, 85 Stat. 493; Pub. L. 93–608, § 1(17), Jan. 2, 1975, 88 Stat. 1970; Pub. L. 95–84, § 1(a)(1), Aug. 2, 1977, 91 Stat. 400, authorized appropriations for research into water problems related to the mission of the Department of the Interior and required that the Secretary’s annual report to the President and Congress identify each approved contract and grant award. See section 7815 of this title.

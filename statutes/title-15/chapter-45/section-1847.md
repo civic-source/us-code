@@ -3,9 +3,9 @@ title: "Section 1847 - Maximum obligation"
 usc_title: 15
 usc_section: "1847"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1847"
-generated_at: "2026-11-23T21:25:39.899Z"
+generated_at: "2026-12-06T16:15:58.506Z"
 status: "active"
 ---
 

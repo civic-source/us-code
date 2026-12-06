@@ -3,9 +3,9 @@ title: "Section 7371 - Mandatory removal from employment of law enforcement offi
 usc_title: 5
 usc_section: "7371"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7371"
-generated_at: "2026-11-23T21:25:23.341Z"
+generated_at: "2026-12-06T16:15:41.283Z"
 status: "active"
 ---
 
@@ -29,4 +29,9 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 106–554, § 1(a)(3) [title VI, § 639(a)]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–168.)*
+*(Added [Pub. L. 106–554, § 1(a)(3) \[title VI, § 639(a)\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–168.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 106–554, § 1(a)(3) [title VI, § 639(c)], Dec. 21, 2000, 114 Stat. 2763, 2763A–168, provided that: “The amendments made by this section [enacting this subchapter] shall take effect 30 days after the date of enactment of this Act [Dec. 21, 2000] and shall apply to any conviction of a felony entered by a Federal or State court on or after that date.”

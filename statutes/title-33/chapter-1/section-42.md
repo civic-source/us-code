@@ -3,9 +3,9 @@ title: "Section 42 - Platte River, Missouri"
 usc_title: 33
 usc_section: "42"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 42"
-generated_at: "2026-11-23T21:26:11.282Z"
+generated_at: "2026-12-06T16:16:27.270Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Platte River in the State of Missouri is declared to be a nonnavigable strea
 ## Source Credit
 
 *(Feb. 16, 1921, ch. 62, §§ 1, 2, [41 Stat. 1105](https://www.govinfo.gov/link/statute/41/1105).)*
+
+## Notes
+
+Editorial Notes
+Codification The two sentences of this section are, respectively, from sections 1 and 2 of act Feb. 16, 1921, entitled “An Act declaring the Platte River to be a nonnavigable stream”.

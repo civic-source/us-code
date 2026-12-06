@@ -3,30 +3,24 @@ title: "Section 44102 - Financial responsibility to indemnify passengers for non
 usc_title: 46
 usc_section: "44102"
 chapter: 441
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 44102"
-generated_at: "2026-11-23T21:26:37.205Z"
+generated_at: "2026-12-06T16:16:49.494Z"
 status: "active"
 ---
 
 # § 44102. Financial responsibility to indemnify passengers for nonperformance of transportation
 
-- **(a)** A person in the United States may not arrange, offer, advertise, or provide transportation on a vessel to which this chapter applies unless the person has filed with the Federal Maritime Commission evidence of financial responsibility to indemnify passengers for nonperformance of the transportation.
-- **(b)** To satisfy subsection (a), a person must file—
+- **(a)** Filing Requirement.— A person in the United States may not arrange, offer, advertise, or provide transportation on a vessel to which this chapter applies unless the person has filed with the Federal Maritime Commission evidence of financial responsibility to indemnify passengers for nonperformance of the transportation.
+- **(b)** Satisfactory Evidence.— To satisfy subsection (a), a person must file—
   - **(1)** information the Commission considers necessary; or
   - **(2)** a copy of a bond or other security, in such form as the Commission by regulation may require.
-- **(c)** If a bond is filed, it must be issued by a bonding company authorized to do business in the United States.
+- **(c)** Authorized Issuer of Bond.— If a bond is filed, it must be issued by a bonding company authorized to do business in the United States.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 44102 | 46 App.:817e(a) (1st–14th, 37th–last words), (b). | Pub. L. 89–777, § 3(a) (1st–14th, 37th–last words), (b), Nov. 6, 1966 , 80 Stat. 1357 ; Pub. L. 103–206, title III, § 320 , Dec. 20, 1993 , 107 Stat. 2427 . |
+| 44102 | 46 App.:817e(a) (1st–14th, 37th–last words), (b). | Pub. L. 89–777, § 3(a) (1st–14th, 37th–last words), (b), Nov. 6, 1966, 80 Stat. 1357; Pub. L. 103–206, title III, § 320, Dec. 20, 1993, 107 Stat. 2427. |
 
-
-Filing Requirement
-
-Satisfactory Evidence
-
-Authorized Issuer of Bond
 
 Historical and Revision Notes
 
@@ -47,3 +41,7 @@ Dec. 20, 1993
 ## Source Credit
 
 *([Pub. L. 109–304, § 7](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1554](https://www.govinfo.gov/link/statute/120/1554).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 44102 46 App.:817e(a) (1st–14th, 37th–last words), (b). Pub. L. 89–777, § 3(a) (1st–14th, 37th–last words), (b), Nov. 6, 1966, 80 Stat. 1357; Pub. L. 103–206, title III, § 320, Dec. 20, 1993, 107 Stat. 2427. In subsection (c), the words “or any State thereof, or the District of Columbia, the Commonwealth of Puerto Rico, the Virgin Islands or any territory or possession of the United States” are omitted as unnecessary because of the definition of “United States” in chapter 1 of the revised title.

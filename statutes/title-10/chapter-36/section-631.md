@@ -3,9 +3,9 @@ title: "Section 631 - Effect of failure of selection for promotion: first lieute
 usc_title: 10
 usc_section: "631"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 631"
-generated_at: "2026-11-23T21:25:32.303Z"
+generated_at: "2026-12-06T16:15:50.527Z"
 status: "active"
 ---
 
@@ -22,3 +22,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–513, title I, § 105](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2861](https://www.govinfo.gov/link/statute/94/2861); amended [Pub. L. 98–525, title V, § 525(c)](https://www.govinfo.gov/link/plaw/98/public/525), Oct. 19, 1984, [98 Stat. 2525](https://www.govinfo.gov/link/statute/98/2525); [Pub. L. 107–107, div. A, title V, § 505(a)(2)](https://www.govinfo.gov/link/plaw/107/public/107), (d)(3), (4)(B), Dec. 28, 2001, [115 Stat. 1086](https://www.govinfo.gov/link/statute/115/1086), 1088; [Pub. L. 108–136, div. A, title V, § 505(b)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1457](https://www.govinfo.gov/link/statute/117/1457); [Pub. L. 115–232, div. A, title VIII, § 809(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1840](https://www.govinfo.gov/link/statute/132/1840); [Pub. L. 116–283, div. A, title IX, § 924(b)(3)(I)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3821](https://www.govinfo.gov/link/statute/134/3821); [Pub. L. 118–159, div. A, title V, § 505(b)(1)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1869](https://www.govinfo.gov/link/statute/138/1869).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a)(1), (2). Pub. L. 118–159 substituted “the Secretary concerned releases the promotion results of the board which considered the officer for the second time to the public” for “the President approves the report of the board which considered him for the second time”. 2021—Subsecs. (a), (d). Pub. L. 116–283 substituted “Marine Corps, or Space Force” for “or Marine Corps” in introductory provisions in subsec. (a) and in subsec. (d). 2018—Subsec. (a). Pub. L. 115–232 substituted “section 8146(e) or 8372” for “section 5596(e) or 6383” in introductory provisions and “section 7311, 8323, or 9311” for “section 3911, 6323, or 8911” in par. (3). 2003—Subsec. (a)(3). Pub. L. 108–136 substituted “paragraph” for “clause”. 2001—Pub. L. 107–107, § 505(d)(4)(B), struck out “regular” before “first lieutenants” in section catchline. Subsec. (a). Pub. L. 107–107, § 505(d)(3), in introductory provisions, substituted “Army, Air Force, or Marine Corps on the active-duty list” for “Regular Army, Regular Air Force, or Regular Marine Corps” and “Navy on the active-duty list” for “Regular Navy” and struck out “regular” before “grade” wherever appearing. Subsec. (d). Pub. L. 107–107, § 505(a)(2), added subsec. (d). 1984—Subsec. (c). Pub. L. 98–525 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date Section effective Sept. 15, 1981, but the authority to prescribe regulations under this section effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as an Effective Date of 1980 Amendment note under section 101 of this title.

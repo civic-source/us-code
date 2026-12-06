@@ -3,15 +3,15 @@ title: "Section 603 - Initial regulatory flexibility analysis"
 usc_title: 5
 usc_section: "603"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 603"
-generated_at: "2026-11-23T21:25:23.081Z"
+generated_at: "2026-12-06T16:15:40.948Z"
 status: "active"
 ---
 
 # § 603. Initial regulatory flexibility analysis
 
-- **(a)** Whenever an agency is required by section 553 of this title , or any other law, to publish general notice of proposed rulemaking for any proposed rule, or publishes a notice of proposed rulemaking for an interpretative rule involving the internal revenue laws of the United States, the agency shall prepare and make available for public comment an initial regulatory flexibility analysis. Such analysis shall describe the impact of the proposed rule on small entities. The initial regulatory flexibility analysis or a summary shall be published in the Federal Register at the time of the publication of general notice of proposed rulemaking for the rule. The agency shall transmit a copy of the initial regulatory flexibility analysis to the Chief Counsel for Advocacy of the Small Business Administration. In the case of an interpretative rule involving the internal revenue laws of the United States, this chapter applies to interpretative rules published in the Federal Register for codification in the Code of Federal Regulations, but only to the extent that such interpretative rules impose on small entities a collection of information requirement.
+- **(a)** Whenever an agency is required by section 553 of this title, or any other law, to publish general notice of proposed rulemaking for any proposed rule, or publishes a notice of proposed rulemaking for an interpretative rule involving the internal revenue laws of the United States, the agency shall prepare and make available for public comment an initial regulatory flexibility analysis. Such analysis shall describe the impact of the proposed rule on small entities. The initial regulatory flexibility analysis or a summary shall be published in the Federal Register at the time of the publication of general notice of proposed rulemaking for the rule. The agency shall transmit a copy of the initial regulatory flexibility analysis to the Chief Counsel for Advocacy of the Small Business Administration. In the case of an interpretative rule involving the internal revenue laws of the United States, this chapter applies to interpretative rules published in the Federal Register for codification in the Code of Federal Regulations, but only to the extent that such interpretative rules impose on small entities a collection of information requirement.
 - **(b)** Each initial regulatory flexibility analysis required under this section shall contain—
   - **(1)** a description of the reasons why action by the agency is being considered;
   - **(2)** a succinct statement of the objectives of, and legal basis for, the proposed rule;
@@ -35,3 +35,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–354, § 3(a)](https://www.govinfo.gov/link/plaw/96/public/354), Sept. 19, 1980, [94 Stat. 1166](https://www.govinfo.gov/link/statute/94/1166); amended [Pub. L. 104–121, title II, § 241(a)(1)](https://www.govinfo.gov/link/plaw/104/public/121), Mar. 29, 1996, [110 Stat. 864](https://www.govinfo.gov/link/statute/110/864); [Pub. L. 111–203, title X, § 1100G(b)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2112](https://www.govinfo.gov/link/statute/124/2112).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (d). Pub. L. 111–203 added subsec. (d). 1996—Subsec. (a). Pub. L. 104–121, § 241(a)(1)(B), inserted at end “In the case of an interpretative rule involving the internal revenue laws of the United States, this chapter applies to interpretative rules published in the Federal Register for codification in the Code of Federal Regulations, but only to the extent that such interpretative rules impose on small entities a collection of information requirement.” Pub. L. 104–121, § 241(a)(1)(A), which directed the insertion of “, or publishes a notice of proposed rulemaking for an interpretative rule involving the internal revenue laws of the United States” after “proposed rule” was executed by making the insertion where those words appeared in first sentence to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of this title.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–121 effective on expiration of 90 days after Mar. 29, 1996, but inapplicable to interpretative rules for which a notice of proposed rulemaking was published prior to Mar. 29, 1996, see section 245 of Pub. L. 104–121, set out as a note under section 601 of this title.
+Effective Date Section effective Jan. 1, 1981, except that the requirements of this section applicable only to rules for which a notice of proposed rulemaking was issued on or after Jan. 1, 1981, see section 4 of Pub. L. 96–354, set out as a note under section 601 of this title.

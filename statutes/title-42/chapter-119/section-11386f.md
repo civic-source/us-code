@@ -3,17 +3,22 @@ title: "Section 11386f - Geographic areas"
 usc_title: 42
 usc_section: "11386f"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11386f"
-generated_at: "2026-11-23T21:26:33.422Z"
+generated_at: "2026-12-06T16:16:45.739Z"
 status: "active"
 ---
 
 # § 11386f. Geographic areas
 
-- **(a)** For purposes of this part, the term “geographic area” shall have such meaning as the Secretary shall by notice provide.
-- **(b)** Not later than the expiration of the 90-day period beginning on July 29, 2016 , the Secretary shall issue a notice setting forth the definition required by subsection (a).
+- **(a)** Requirement to define For purposes of this part, the term “geographic area” shall have such meaning as the Secretary shall by notice provide.
+- **(b)** Issuance of notice Not later than the expiration of the 90-day period beginning on July 29, 2016, the Secretary shall issue a notice setting forth the definition required by subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 100–77, title IV, § 432](https://www.govinfo.gov/link/plaw/100/public/77), as added [Pub. L. 114–201, title IV, § 401(a)(2)](https://www.govinfo.gov/link/plaw/114/public/201), July 29, 2016, [130 Stat. 807](https://www.govinfo.gov/link/statute/130/807).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 432 of Pub. L. 100–77 was renumbered section 433 and is classified to section 11387 of this title. Another prior section 432 of Pub. L. 100–77, as added Pub. L. 102–550, title XIV, § 1404, Oct. 28, 1992, 106 Stat. 4022, which defined terms for purposes of this part, was classified to section 11392 of this title, prior to repeal by Pub. L. 111–22, div. B, title V, § 1501, May 20, 2009, 123 Stat. 1701. Another prior section 432 of Pub. L. 100–77, July 22, 1987, 101 Stat. 505; Pub. L. 100–628, title IV, §§ 461–463(a), Nov. 7, 1988, 102 Stat. 3236, 3237; Pub. L. 101–625, title VIII, § 834(b)–(d), Nov. 28, 1990, 104 Stat. 4365, 4366, which provided for supplemental assistance for facilities to assist the homeless, was classified to section 11392 of this title, prior to repeal by Pub. L. 102–550, title XIV, § 1403(a), Oct. 28, 1992, 106 Stat. 4013.

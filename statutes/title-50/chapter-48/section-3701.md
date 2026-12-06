@@ -3,9 +3,9 @@ title: "Section 3701 - Definitions"
 usc_title: 50
 usc_section: "3701"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3701"
-generated_at: "2026-11-23T21:26:39.065Z"
+generated_at: "2026-12-06T16:16:51.008Z"
 status: "active"
 ---
 
@@ -13,10 +13,17 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “congressional defense committees” has the meaning given that term in section 101(a)(16) of title 10 .
-  - **(2)** The term “Cooperative Threat Reduction funds” means funds appropriated pursuant to an authorization of appropriations for the Program, or otherwise made available to the Program.
-  - **(3)** The term “Program” means the Cooperative Threat Reduction Program of the Department of Defense established under section 3711 of this title .
+- **(1)** The term “congressional defense committees” has the meaning given that term in section 101(a)(16) of title 10.
+- **(2)** The term “Cooperative Threat Reduction funds” means funds appropriated pursuant to an authorization of appropriations for the Program, or otherwise made available to the Program.
+- **(3)** The term “Program” means the Cooperative Threat Reduction Program of the Department of Defense established under section 3711 of this title.
 
 ## Source Credit
 
 *([Pub. L. 113–291, div. A, title XIII, § 1312](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3595](https://www.govinfo.gov/link/statute/128/3595).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this subtitle”, meaning subtitle B (§§ 1311–1352) of title XIII of div. A of Pub. L. 113–291, Dec. 19, 2014, 128 Stat. 3595, known as the Department of Defense Cooperative Threat Reduction Act, which is classified principally to this chapter. For complete classification of subtitle B to the Code, see Short Title note set out below and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 113–291, div. A, title XIII, § 1311, Dec. 19, 2014, 128 Stat. 3595, provided that: “This subtitle [subtitle B (§§ 1311–1352) of title XIII of div. A of Pub. L. 113–291, enacting this chapter, repealing sections 5902, 5921, 5952, 5953, 5955, 5957, 5959 to 5961, and 5962 to 5965 of Title 22, Foreign Relations and Intercourse, amending provisions set out as notes under sections 2551, 5952, and 5955 of Title 22, and repealing provisions set out as notes under section 2362 of this title and section 5952 of Title 22] may be cited as the ‘Department of Defense Cooperative Threat Reduction Act’.”

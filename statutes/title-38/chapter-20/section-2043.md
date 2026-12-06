@@ -3,21 +3,23 @@ title: "Section 2043 - Domiciliary care programs"
 usc_title: 38
 usc_section: "2043"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2043"
-generated_at: "2026-11-23T21:26:16.691Z"
+generated_at: "2026-12-06T16:16:31.545Z"
 status: "active"
 ---
 
 # § 2043. Domiciliary care programs
 
-- **(a)** The Secretary may establish up to 10 programs under section 1710(b) of this title (in addition to any program that is established as of the date of the enactment of this section) to provide domiciliary services under such section to homeless veterans.
-- **(b)** The Secretary shall take appropriate actions to ensure that the domiciliary care programs of the Department are adequate, with respect to capacity and with respect to safety, to meet the needs of veterans who are women.
-
-Authority
-
-Enhancement of Capacity of Domiciliary Care Programs for Female Veterans
+- **(a)** Authority.— The Secretary may establish up to 10 programs under section 1710(b) of this title (in addition to any program that is established as of the date of the enactment of this section) to provide domiciliary services under such section to homeless veterans.
+- **(b)** Enhancement of Capacity of Domiciliary Care Programs for Female Veterans.— The Secretary shall take appropriate actions to ensure that the domiciliary care programs of the Department are adequate, with respect to capacity and with respect to safety, to meet the needs of veterans who are women.
 
 ## Source Credit
 
 *(Added [Pub. L. 107–95, § 5(a)(1)](https://www.govinfo.gov/link/plaw/107/public/95), Dec. 21, 2001, [115 Stat. 913](https://www.govinfo.gov/link/statute/115/913); amended [Pub. L. 110–387, title VI, § 603](https://www.govinfo.gov/link/plaw/110/public/387), Oct. 10, 2008, [122 Stat. 4132](https://www.govinfo.gov/link/statute/122/4132).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this section, referred to in subsec. (a), is the date of enactment of Pub. L. 107–95, which was approved Dec. 21, 2001.
+Amendments 2008—Subsec. (b). Pub. L. 110–387 amended subsec. (b) generally. Prior to amendment, text read as follows: “There are authorized to be appropriated to the Secretary $5,000,000 for each of fiscal years 2003 and 2004 to establish the programs referred to in subsection (a).”

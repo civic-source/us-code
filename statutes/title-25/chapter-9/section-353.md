@@ -3,9 +3,9 @@ title: "Section 353 - Sections inapplicable to certain tribes"
 usc_title: 25
 usc_section: "353"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 353"
-generated_at: "2026-11-23T21:25:54.565Z"
+generated_at: "2026-12-06T16:16:10.023Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The provisions of this Act shall not apply to the Osage Indians, nor to the Five
 ## Source Credit
 
 *(June 25, 1910, ch. 431, §§ 32, 33, [36 Stat. 863](https://www.govinfo.gov/link/statute/36/863).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act June 25, 1910, ch. 431, 36 Stat. 855, which enacted sections 47, 93, 151, 202, 337, 344a, 351, 352, 353, 372, 403, 406, 407, and 408 of this title, section 6a–1 of former Title 41, Public Contracts, and section 148 of Title 43, Public Lands, and amended sections 191, 312, 331, 333, and 336 of this title and sections 104 and 107 of former Title 18, Criminal Code and Criminal Procedure. Sections 104 and 107 of former Title 18 were repealed and restated as sections 1853 and 1856 of Title 18, Crimes and Criminal Procedure, by act June 25, 1948, ch. 645, 62 Stat. 683. Section 6a–1 of former Title 41 was repealed and restated as section 6102(e) of Title 41, Public Contracts, by Pub. L. 111–350, §§ 3, 7(b), Jan. 4, 2011, 124 Stat. 3677, 3855. For complete classification of this Act to the Code, see Tables.
+Codification The first and second sentences are from sections 33 and 32, respectively of act June 25, 1910.

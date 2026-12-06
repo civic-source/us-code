@@ -3,9 +3,9 @@ title: "Section 5566 - Referrals for criminal proceedings"
 usc_title: 12
 usc_section: "5566"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5566"
-generated_at: "2026-11-23T21:25:37.292Z"
+generated_at: "2026-12-06T16:15:56.225Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If the Bureau obtains evidence that any person, domestic or foreign, has engaged
 ## Source Credit
 
 *([Pub. L. 111–203, title X, § 1056](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2031](https://www.govinfo.gov/link/statute/124/2031).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the designated transfer date, see section 1058 of Pub. L. 111–203, set out as a note under section 5561 of this title.

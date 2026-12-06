@@ -3,9 +3,9 @@ title: "Section 3500 - Purpose"
 usc_title: 38
 usc_section: "3500"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3500"
-generated_at: "2026-11-23T21:26:16.745Z"
+generated_at: "2026-12-06T16:16:31.615Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Congress hereby declares that the educational program established by this ch
 ## Source Credit
 
 *(Added [Pub. L. 90–631, § 2(a)(1)](https://www.govinfo.gov/link/plaw/90/public/631), Oct. 23, 1968, [82 Stat. 1331](https://www.govinfo.gov/link/statute/82/1331), § 1700; amended [Pub. L. 94–502, title III, § 310(1)](https://www.govinfo.gov/link/plaw/94/public/502), Oct. 15, 1976, [90 Stat. 2391](https://www.govinfo.gov/link/statute/90/2391); renumbered § 3500, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83 renumbered section 1700 of this title as this section. 1976—Pub. L. 94–502 substituted “surviving spouses” for “widows”, “spouses” for “wives”, and “the veteran’s” for “his” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–502 effective Oct. 15, 1976, see section 703(b) of Pub. L. 94–502, set out as an Effective Date note under section 3693 of this title.
+Effective Date Pub. L. 90–631, § 6(a), Oct. 23, 1968, 82 Stat. 1335, provided that: “The amendments made by the first section and sections 2, 3, and 5 of this Act [see Tables for classification] shall take effect on the first day of the second calendar month which begins after the date of the enactment of this Act [Oct. 23, 1968].”

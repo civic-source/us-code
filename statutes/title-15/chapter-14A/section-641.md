@@ -3,9 +3,9 @@ title: "Section 641 - Transfer to Administration of other functions, powers, and
 usc_title: 15
 usc_section: "641"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 641"
-generated_at: "2026-11-23T21:25:39.679Z"
+generated_at: "2026-12-06T16:15:58.270Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ The President may transfer to the Administration any functions, powers, and duti
 
 ## Source Credit
 
-*([Pub. L. 85–536, § 2[12]](https://www.govinfo.gov/link/plaw/85/public/536), July 18, 1958, [72 Stat. 394](https://www.govinfo.gov/link/statute/72/394).)*
+*([Pub. L. 85–536, § 2\[12\]](https://www.govinfo.gov/link/plaw/85/public/536), July 18, 1958, [72 Stat. 394](https://www.govinfo.gov/link/statute/72/394).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior similar provisions were contained in section 218 of act July 30, 1953, ch. 282, title II, 67 Stat. 239, as amended by act Aug. 9, 1955, ch. 628, § 12, 69 Stat. 551, which was previously classified to section 647 of this title. The provisions of section 212 of act July 30, 1953, formerly classified to this section, were transferred to section 2[8] of Pub. L. 85–536, and are classified to section 637(b) of this title. See Codification note set out under section 631 of this title.
+Executive Documents
+Executive Order No. 10504 Ex. Ord. No. 10504, Dec. 1, 1953, 18 F.R. 7667, which provided for the transfer of functions of the Small Defense Plants Administration to the Small Business Administrator, was revoked by Ex. Ord. No. 12553, Feb. 25, 1986, 51 F.R. 7237.
+Executive Order No. 11871 Ex. Ord. No. 11871, July 18, 1975, 40 F.R. 30915, which transferred the functions of ACTION Agency relating to the Service Corps of Retired Executives and Active Corps of Executives to the Small Business Administration, was revoked by Ex. Ord. No. 12553, Feb. 25, 1986, 51 F.R. 7237.

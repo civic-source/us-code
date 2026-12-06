@@ -3,9 +3,9 @@ title: "Section 1106 - Reports to Congress"
 usc_title: 33
 usc_section: "1106"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1106"
-generated_at: "2026-11-23T21:26:11.355Z"
+generated_at: "2026-12-06T16:16:27.392Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–454, title I, § 7](https://www.govinfo.gov/link/plaw/89/public/454), June 17, 1966, [80 Stat. 207](https://www.govinfo.gov/link/statute/80/207); [Pub. L. 99–386, title II, § 203(a)](https://www.govinfo.gov/link/plaw/99/public/386), Aug. 22, 1986, [100 Stat. 823](https://www.govinfo.gov/link/statute/100/823).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 89–454, June 17, 1966, 80 Stat. 203, which, at the time this section was enacted, consisted only of sections 1 to 9, which are classified generally to this subchapter. Pub. L. 89–688, § 2, Oct. 15, 1966, 80 Stat. 1001, redesignated the Act as title I and made conforming amendments, substituting references to title I for previous references to the Act as a whole, but not in this section. Pub. L. 89–454 was amended by Pub. L. 89–688 by adding title II, which is classified generally to subchapter II of this chapter, and later by Pub. L. 92–583 by adding title III, which is classified generally to chapter 33 (§ 1451 et seq.) of Title 16, Conservation. For complete classification of this Act to the Code, see Tables.
+Amendments 1986—Subsec. (a). Pub. L. 99–386 substituted “biennially in January” for “in January of each year”.

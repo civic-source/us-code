@@ -3,9 +3,9 @@ title: "Section 478 - Advisory groups"
 usc_title: 28
 usc_section: "478"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 478"
-generated_at: "2026-11-23T21:26:01.044Z"
+generated_at: "2026-12-06T16:16:16.754Z"
 status: "active"
 ---
 
@@ -21,3 +21,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–650, title I, § 103(a)](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5094](https://www.govinfo.gov/link/statute/104/5094).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this chapter, referred to in subsec. (a), is the date of enactment of Pub. L. 101–650, which was approved Dec. 1, 1990.

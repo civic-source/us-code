@@ -3,9 +3,9 @@ title: "Section 1907 - Disclosure of information by farm credit examiner"
 usc_title: 18
 usc_section: "1907"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1907"
-generated_at: "2026-11-23T21:25:44.102Z"
+generated_at: "2026-12-06T16:16:04.821Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whoever, being a farm credit examiner or any examiner, public or private, disclo
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 791](https://www.govinfo.gov/link/statute/62/791); [Pub. L. 86–168, title I, § 104(h)](https://www.govinfo.gov/link/plaw/86/public/168), Aug. 18, 1959, [73 Stat. 387](https://www.govinfo.gov/link/statute/73/387); [Pub. L. 97–297, § 4(c)](https://www.govinfo.gov/link/plaw/97/public/297), Oct. 12, 1982, [96 Stat. 1318](https://www.govinfo.gov/link/statute/96/1318); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 983 and 1124 of title 12, U.S.C., 1940 ed., Banks and Banking (July 17, 1916, ch. 245, § 31 [third and fourth sentences of third paragraph], 39 Stat. 383; July 17, 1916, ch. 245, § 211(d) [part of first sentence], as added Mar. 4, 1923, ch. 252, § 2, 42 Stat. 1460; June 16, 1933, ch. 98, § 80(a), 48 Stat. 273). Section 983 of title 12, U.S.C., 1940 ed., Banks and Banking, does not include the term “farm credit examiner,” as used in this section, but it relates thereto as is indicated by sections 951 and 952 of said title. Section 1124 of title 12, U.S.C., 1940 ed., Banks and Banking, which was taken from a chapter in that title dealing with Federal intermediate credit banks, also relates to farm credit examiners as is indicated by section 1093 thereof. Even so, it was deemed advisable to retain the reference to any examiner “public or private,” as used in said section 1124. For clarification, the types of associations, banks, and organizations to which section relates, were enumerated wherever referred to, and words “examined by him under the provisions of law relating to Federal intermediate credit banks” were inserted. In addition, changes were made in phraseology. The provisions relating to disqualification from holding office as an incident to violation were contained in section 1124 of title 12, U.S.C., 1940 ed., Banks and Banking. For bribery and other provisions of section 1124 of title 12, U.S.C., 1940 ed., Banks and Banking, see sections 218 and 1909 of this title. Other provisions of said section 983 of title 12, U.S.C., 1940 ed., were incorporated in section 221 of this title.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”. 1982—Pub. L. 97–297 substituted “or Federal land bank” for “, Federal land bank, or joint-stock land bank”. 1959—Pub. L. 86–168 substituted “Federal land bank associations” for “national farm loan association”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1959 Amendment Amendment by Pub. L. 86–168 effective Dec. 31, 1959, see section 104(k) of Pub. L. 86–168.
+Abolition of Office of Land Bank Commissioner The office of Land Bank Commissioner was abolished by section 636f of Title 12, Banks and Banking.

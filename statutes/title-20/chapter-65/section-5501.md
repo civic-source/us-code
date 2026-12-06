@@ -3,15 +3,15 @@ title: "Section 5501 - Findings and policy"
 usc_title: 20
 usc_section: "5501"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5501"
-generated_at: "2026-11-23T21:25:47.463Z"
+generated_at: "2026-12-06T16:16:03.792Z"
 status: "active"
 ---
 
 # § 5501. Findings and policy
 
-- **(a)** The Congress finds that—
+- **(a)** Findings The Congress finds that—
   - **(1)** Threats to human health and environmental quality are increasingly complex, involving a wide range of conventional and toxic contaminants in the air and water and on the land.
   - **(2)** There is growing evidence of international environmental problems, such as global warming, ocean pollution, and declines in species diversity, and that these problems pose serious threats to human health and the environment on a global scale.
   - **(3)** Environmental problems represent as significant a threat to the quality of life and the economic vitality of urban areas as they do the natural balance of rural areas.
@@ -22,8 +22,14 @@ status: "active"
   - **(8)** The Federal Government, acting through the Environmental Protection Agency, should work with local education institutions, State education agencies, not-for-profit educational and environmental organizations, noncommercial educational broadcasting entities, and private sector interests to support development of curricula, special projects, and other activities, to increase understanding of the natural and built environment and to improve awareness of environmental problems.
   - **(9)** The Federal Government, acting through the coordinated efforts of its agencies and with the leadership of the Environmental Protection Agency, should work with local education institutions, State education agencies, not-for-profit educational and environmental organizations, noncommercial educational broadcasting entities, and private sector interests to develop programs to provide increased emphasis and financial resources for the purpose of attracting students into environmental engineering and assisting them in pursuing the programs to complete the advanced technical education required to provide effective problem solving capabilities for complex environmental issues.
   - **(10)** Federal natural resource agencies such as the United States Forest Service have a wide range of environmental expertise and a long history of cooperation with educational institutions and technology transfer that can assist in furthering the purposes of the 1 1 So in original. Probably should be “this”. chapter.
-- **(b)** It is the policy of the United States to establish and support a program of education on the environment, for students and personnel working with students, through activities in schools, institutions of higher education, and related educational activities, and to encourage postsecondary students to pursue careers related to the environment.
+- **(b)** Policy It is the policy of the United States to establish and support a program of education on the environment, for students and personnel working with students, through activities in schools, institutions of higher education, and related educational activities, and to encourage postsecondary students to pursue careers related to the environment.
 
 ## Source Credit
 
 *([Pub. L. 101–619, § 2](https://www.govinfo.gov/link/plaw/101/public/619), Nov. 16, 1990, [104 Stat. 3325](https://www.govinfo.gov/link/statute/104/3325).)*
+
+## Notes
+
+1 So in original. Probably should be “this”.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–619, § 1(a), Nov. 16, 1990, 104 Stat. 3325, provided that: “This Act [enacting this chapter] may be cited as the ‘National Environmental Education Act’.”

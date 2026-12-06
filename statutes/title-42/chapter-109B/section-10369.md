@@ -3,9 +3,9 @@ title: "Section 10369 - Research agreement authority"
 usc_title: 42
 usc_section: "10369"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10369"
-generated_at: "2026-11-23T21:26:33.367Z"
+generated_at: "2026-12-06T16:16:45.701Z"
 status: "active"
 ---
 

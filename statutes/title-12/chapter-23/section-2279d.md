@@ -3,15 +3,15 @@ title: "Section 2279d - Termination of System institution status"
 usc_title: 12
 usc_section: "2279d"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2279d"
-generated_at: "2026-11-23T21:25:37.089Z"
+generated_at: "2026-12-06T16:15:56.052Z"
 status: "active"
 ---
 
 # § 2279d. Termination of System institution status
 
-- **(a)** A System institution may terminate the status of the institution as a System institution if—
+- **(a)** Conditions A System institution may terminate the status of the institution as a System institution if—
   - **(1)** the institution provides written notice to the Farm Credit Administration Board not later than 90 days prior to the proposed termination date;
   - **(2)** the termination is approved by the Farm Credit Administration Board;
   - **(3)** the appropriate Federal or State authority grants approval to charter the institution as a bank, savings and loan association, or other financial institution;
@@ -19,10 +19,15 @@ status: "active"
   - **(5)** the institution pays or makes adequate provision for payment of all outstanding debt obligations of the institution;
   - **(6)** the termination is approved by a majority of the stockholders of the institution voting, in person or by written proxy, at a duly authorized stockholders’ meeting, held prior to giving notice to the Farm Credit Administration Board; and
   - **(7)** the institution meets such other conditions as the Farm Credit Administration Board by regulation considers appropriate.
-- **(b)** On termination of its status as a System institution—
+- **(b)** Effect On termination of its status as a System institution—
   - **(1)** the Farm Credit Administration Board shall revoke the charter of the institution; and
   - **(2)** the institution shall no longer be an instrumentality of the United States under this chapter.
 
 ## Source Credit
 
 *([Pub. L. 92–181, title VII, § 7](https://www.govinfo.gov/link/plaw/92/public/181).10, as added [Pub. L. 100–233, title IV, § 416](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1650](https://www.govinfo.gov/link/statute/101/1650); amended [Pub. L. 115–334, title V, § 5411(41)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4683](https://www.govinfo.gov/link/statute/132/4683).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a)(4). Pub. L. 115–334 added par. (4) and struck out former par. (4) which read as follows: “the institution pays to the Farm Credit Assistance Fund, as created under section 2278b–5 of this title, if the termination is prior to January 1, 1992, or pays to the Farm Credit Insurance Fund, if the termination is after such date, the amount by which the total capital of the institution exceeds, 6 percent of the assets;”.

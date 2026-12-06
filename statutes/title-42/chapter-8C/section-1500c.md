@@ -1,13 +1,17 @@
 ---
-title: "Section 1500c - Repealed. Pub. L. 98–181, title I [title I, § 126(b)(3)], Nov. 30, 1983 , 97 Stat. 1175"
+title: "Section 1500c - Repealed. Pub. L. 98–181, title I [title I, § 126(b)(3)], Nov. 30, 1983, 97 Stat. 1175"
 usc_title: 42
 usc_section: "1500c"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1500c"
-generated_at: "2026-11-23T21:26:32.084Z"
+generated_at: "2026-12-06T16:16:44.612Z"
 status: "repealed"
 ---
 
-# § 1500c. Repealed. Pub. L. 98–181, title I [title I, § 126(b)(3)], Nov. 30, 1983 , 97 Stat. 1175
+# § 1500c. Repealed. Pub. L. 98–181, title I [title I, § 126(b)(3)], Nov. 30, 1983, 97 Stat. 1175
 
+
+## Notes
+
+Section, Pub. L. 87–70, title VII, § 704, June 30, 1961, 75 Stat. 185; Pub. L. 89–117, title IX, § 909(d), Aug. 10, 1965, 79 Stat. 497; Pub. L. 90–19, § 18(c), May 25, 1967, 81 Stat 25; Pub. L. 91–609, title IV, § 401, Dec. 31, 1970, 84 Stat. 1782, related to conversion to other uses.

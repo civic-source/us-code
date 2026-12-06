@@ -3,9 +3,9 @@ title: "Section 7304 - Regulations"
 usc_title: 38
 usc_section: "7304"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7304"
-generated_at: "2026-11-23T21:26:16.846Z"
+generated_at: "2026-12-06T16:16:31.762Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(a)(3)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 212](https://www.govinfo.gov/link/statute/105/212); amended [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director” in subsecs. (a) and (b).

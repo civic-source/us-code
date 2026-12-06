@@ -3,18 +3,25 @@ title: "Section 1462 - Policies governing information activities"
 usc_title: 22
 usc_section: "1462"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1462"
-generated_at: "2026-11-23T21:25:58.397Z"
+generated_at: "2026-12-06T16:16:13.783Z"
 status: "active"
 ---
 
 # § 1462. Policies governing information activities
 
-  - **(1)** that the Secretary and the Broadcasting Board of Governors shall reduce such Government information activities whenever corresponding private information dissemination is found to be adequate;
-  - **(2)** that nothing in this chapter shall be construed to give the Department or the Broadcasting Board of Governors a monopoly in the production or sponsorship on the air of short-wave broadcasting programs, or a monopoly in any other medium of information.
+In authorizing international information activities under this chapter, it is the sense of the Congress (1) that the Secretary and the Broadcasting Board of Governors shall reduce such Government information activities whenever corresponding private information dissemination is found to be adequate; (2) that nothing in this chapter shall be construed to give the Department or the Broadcasting Board of Governors a monopoly in the production or sponsorship on the air of short-wave broadcasting programs, or a monopoly in any other medium of information.
 
 
 ## Source Credit
 
 *(Jan. 27, 1948, ch. 36, title V, § 502, [62 Stat. 10](https://www.govinfo.gov/link/statute/62/10); [Pub. L. 112–239, div. A, title X, § 1078(d)(1)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1958](https://www.govinfo.gov/link/statute/126/1958).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2013—Pub. L. 112–239 inserted “and the Broadcasting Board of Governors” after “Secretary” and “or the Broadcasting Board of Governors” after “Department”.
+Statutory Notes and Related Subsidiaries
+Change of Name Broadcasting Board of Governors renamed United States Agency for Global Media pursuant to section 6204(a)(21) of this title. The renaming was effectuated by notice to congressional appropriations committees dated May 24, 2018, and became effective Aug. 22, 2018.
+Effective Date of 2013 Amendment Amendment by Pub. L. 112–239 effective and applicable on the date that is 180 days after Jan. 2, 2013, see section 1078(e) of Pub. L. 112–239, set out as a note under section 1437 of this title.

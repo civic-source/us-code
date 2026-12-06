@@ -3,19 +3,19 @@ title: "Section 3473 - Reorganization of Department"
 usc_title: 20
 usc_section: "3473"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3473"
-generated_at: "2026-11-23T21:25:47.412Z"
+generated_at: "2026-12-06T16:16:03.754Z"
 status: "active"
 ---
 
 # § 3473. Reorganization of Department
 
-- **(a)** The Secretary is authorized, subject to the requirements of section 3412(f) of this title , to allocate or reallocate functions among the officers of the Department, and to establish, consolidate, alter, or discontinue such organizational entities within the Department as may be necessary or appropriate, but the authority of the Secretary under this subsection does not extend to—
+- **(a)** Authorization; limitations The Secretary is authorized, subject to the requirements of section 3412(f) of this title, to allocate or reallocate functions among the officers of the Department, and to establish, consolidate, alter, or discontinue such organizational entities within the Department as may be necessary or appropriate, but the authority of the Secretary under this subsection does not extend to—
   - **(1)** any office, bureau, unit, or other entity transferred to the Department and established by statute or any function vested by statute in such an entity or officer of such an entity, except as provided in subsection (b);
   - **(2)** the abolition of organizational entities established by this chapter; or
   - **(3)** the alteration of the delegation of functions to any specific organizational entity required by this chapter.
-- **(b)**
+- **(b)** Alteration, consolidation, or discontinuance of statutory and organizational entities
   - **(1)** The Secretary may, in accordance with paragraph (2) of this subsection, consolidate, alter, or discontinue any of the following statutory entities, or reallocate any functions vested by statute in the following statutory entities:
     - **(A)** the Office of English Language Acquisition, Language Enhancement, and Academic Achievement for Limited English Proficient Students;
     - **(B)** the Teacher Corps;
@@ -33,4 +33,14 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 96–88, title IV, § 413](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 684](https://www.govinfo.gov/link/statute/93/684); [Pub. L. 96–496, title II, § 202](https://www.govinfo.gov/link/plaw/96/public/496), Dec. 4, 1980, [94 Stat. 2593](https://www.govinfo.gov/link/statute/94/2593); [Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 709(c)]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–233](https://www.govinfo.gov/link/statute/110/3009), 3009–313; [Pub. L. 107–110, title X, § 1072(b)](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 2089](https://www.govinfo.gov/link/statute/115/2089).)*
+*([Pub. L. 96–88, title IV, § 413](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 684](https://www.govinfo.gov/link/statute/93/684); [Pub. L. 96–496, title II, § 202](https://www.govinfo.gov/link/plaw/96/public/496), Dec. 4, 1980, [94 Stat. 2593](https://www.govinfo.gov/link/statute/94/2593); [Pub. L. 104–208, div. A, title I, § 101(e) \[title VII, § 709(c)\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–233](https://www.govinfo.gov/link/statute/110/3009), 3009–313; [Pub. L. 107–110, title X, § 1072(b)](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 2089](https://www.govinfo.gov/link/statute/115/2089).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (b)(1)(A). Pub. L. 107–110 substituted “Office of English Language Acquisition, Language Enhancement, and Academic Achievement for Limited English Proficient Students” for “Office of Bilingual Education”. 1996—Subsec. (b)(1)(H) to (M). Pub. L. 104–208 redesignated subpars. (I) to (M) as (H) to (L), respectively, and struck out former subpar. (H) which authorized Secretary to consolidate, alter, discontinue, or reallocate any functions vested by statute in Office of Libraries and Learning Resources. 1980—Subsec. (b)(1). Pub. L. 96–496 redesignated subpar. (N) as (M) and struck out former subpar. (M), which authorized the Secretary to reallocate the functions or to alter or discontinue the Institute of Museum Services.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Education and Labor of House of Representatives changed to Committee on Education and the Workforce of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on Labor and Human Resources of Senate changed to Committee on Health, Education, Labor, and Pensions of Senate by Senate Resolution No. 20, One Hundred Sixth Congress, Jan. 19, 1999.
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–110 effective Jan. 8, 2002, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 107–110, set out as an Effective Date note under section 6301 of this title.
+National Institute of Education The National Institute of Education was established by section 1221e of this title which as amended generally by Pub. L. 99–498, title XIV, § 1401(a), Oct. 17, 1986, 100 Stat. 1589, provided objectives and duties for the Office of Educational Research and Improvement and established the National Advisory Council on Educational Research and Improvement, and section 1401(b) of Pub. L. 99–498 transferred the property and records of the National Institute of Education to the Office of Educational Research and Improvement.
+Office of Migrant Education Pub. L. 98–511, title VII, § 701(b), Oct. 19, 1984, 98 Stat. 2405, provided that: “For the purposes of section 413(a) of the Department of Education Organization Act (20 U.S.C. 3473), the Office of Migrant Education shall be considered to be an organizational entity established by such Act [20 U.S.C. 3401 et seq.] and shall not be subject to the reorganizational authority of the Secretary of Education under that section or any other provision of law.”

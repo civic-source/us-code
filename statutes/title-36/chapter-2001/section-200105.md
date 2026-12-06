@@ -3,9 +3,9 @@ title: "Section 200105 - Principal office"
 usc_title: 36
 usc_section: "200105"
 chapter: 2001
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 200105"
-generated_at: "2026-11-23T21:26:13.729Z"
+generated_at: "2026-12-06T16:16:30.074Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The principal office of the corporation shall be located in the District of Colu
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 200105 | 36:5401 (last sentence words before proviso). | Mar. 3, 1901, ch. 876, § 1 (last sentence words before proviso), 31 Stat. 1453 ; June 29, 1938, ch. 796 , 52 Stat. 1226 . |
+| 200105 | 36:5401 (last sentence words before proviso). | Mar. 3, 1901, ch. 876, § 1 (last sentence words before proviso), 31 Stat. 1453; June 29, 1938, ch. 796, 52 Stat. 1226. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ June 29, 1938, ch. 796
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1452](https://www.govinfo.gov/link/statute/112/1452).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 200105 36:5401 (last sentence words before proviso). Mar. 3, 1901, ch. 876, § 1 (last sentence words before proviso), 31 Stat. 1453; June 29, 1938, ch. 796, 52 Stat. 1226. The words “wherever the corporation decides” are substituted for “such other places as the incorporators or their successors shall determine” for consistency in the revised title.

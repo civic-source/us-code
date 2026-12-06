@@ -3,17 +3,24 @@ title: "Section 50107 - Repayment"
 usc_title: 34
 usc_section: "50107"
 chapter: 501
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 50107"
-generated_at: "2026-11-23T21:26:09.851Z"
+generated_at: "2026-12-06T16:16:26.515Z"
 status: "active"
 ---
 
 # § 50107. Repayment
 
-- **(a)** If Federal law enforcement assistance provided under this chapter is used by the recipient of such assistance in violation of section 50104 1 1 See References in Text note below. of this title or for any purpose other than the purpose for which it is provided, then such recipient shall promptly repay to the Attorney General an amount equal to the value of such assistance.
-- **(b)** The Attorney General may bring a civil action in an appropriate United States district court to recover any amount required to be repaid under subsection (a).
+- **(a)** Violation of conditions; amount If Federal law enforcement assistance provided under this chapter is used by the recipient of such assistance in violation of section 50104 1 1 See References in Text note below. of this title or for any purpose other than the purpose for which it is provided, then such recipient shall promptly repay to the Attorney General an amount equal to the value of such assistance.
+- **(b)** Civil action The Attorney General may bring a civil action in an appropriate United States district court to recover any amount required to be repaid under subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 98–473, title II, § 609S](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2106](https://www.govinfo.gov/link/statute/98/2106).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 50104 of this title, referred to in subsec. (a), was in the original a reference to “section 554”, and was translated as if it had been a reference to section 609P of Pub. L. 98–473, which is classified to section 50104 of this title to reflect the probable intent of Congress as manifested in earlier versions of Emergency Federal Law Enforcement Assistance provisions introduced in the Congress. Pub. L. 98–473 does not contain a section 554.
+Codification Section was formerly classified to section 10507 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

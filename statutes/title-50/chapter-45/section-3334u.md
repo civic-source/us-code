@@ -3,9 +3,9 @@ title: "Section 3334u - Notification of referral to Department of Justice"
 usc_title: 50
 usc_section: "3334u"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3334u"
-generated_at: "2026-11-23T21:26:39.037Z"
+generated_at: "2026-12-06T16:16:50.965Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If a referral is made to the Department of Justice from any element of the intel
 ## Source Credit
 
 *([Pub. L. 118–159, div. F, title LXVI, § 6614(c)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2506](https://www.govinfo.gov/link/statute/138/2506).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of “intelligence community” and “congressional intelligence committees” as used in this section, see section 6002 of div. F of Pub. L. 118–159, set out as a note under section 3003 of this title.

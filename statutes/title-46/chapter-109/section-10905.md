@@ -3,9 +3,9 @@ title: "Section 10905 - Complaints in foreign ports"
 usc_title: 46
 usc_section: "10905"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10905"
-generated_at: "2026-11-23T21:26:37.119Z"
+generated_at: "2026-12-06T16:16:49.427Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 576](https://www.govinfo.gov/link/statute/97/576).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10905 46:656 46:657 Section 10905 provides that if a complaint of unfitness is made in a foreign port, a consular officer shall perform the duties of a judge or justice of the peace.

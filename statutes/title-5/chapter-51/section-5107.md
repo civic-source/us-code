@@ -3,9 +3,9 @@ title: "Section 5107 - Classification of positions"
 usc_title: 5
 usc_section: "5107"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5107"
-generated_at: "2026-11-23T21:25:23.202Z"
+generated_at: "2026-12-06T16:15:41.100Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Except as otherwise provided by this chapter, each agency shall place each posit
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1102(a) . | Oct. 28, 1949, ch. 782, § 502(a) , 63 Stat. 958 . |
+|  | 5 U.S.C. 1102(a). | Oct. 28, 1949, ch. 782, § 502(a), 63 Stat. 958. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ Oct. 28, 1949, ch. 782, § 502(a)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 453](https://www.govinfo.gov/link/statute/80/453); [Pub. L. 95–454, title VIII, § 801(a)(3)(E)](https://www.govinfo.gov/link/plaw/95/public/454), title IX, § 906(a)(2), (3), Oct. 13, 1978, [92 Stat. 1222](https://www.govinfo.gov/link/statute/92/1222), 1224.)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1102(a). Oct. 28, 1949, ch. 782, § 502(a), 63 Stat. 958. The words “to which this chapter applies” are omitted as unnecessary in view of section 5102. The words “Subject to section 5337 of this title” are added to reflect the qualification imposed by that section. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1978—Pub. L. 95–454 substituted “Office of Personnel Management” for “Civil Service Commission”, “Office” for “Commission”, and “subchapter VI of chapter 53” for “section 5337”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by section 803(a)(3)(E) of Pub. L. 95–454, substituting reference to subchapter VI of chapter 53 for reference to section 5337, effective on first day of first applicable pay period beginning on or after 90th day after Oct. 13, 1978, see section 801(a)(4) of Pub. L. 95–454, set out as an Effective Date note under section 5361 of this title. Amendment by section 906(a)(2), (3) of Pub. L. 95–454, substituting reference to Office of Personnel Management for reference to Civil Service Commission, effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

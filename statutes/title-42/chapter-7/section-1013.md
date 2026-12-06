@@ -3,9 +3,9 @@ title: "Section 1013 - Appropriations"
 usc_title: 42
 usc_section: "1013"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1013"
-generated_at: "2026-11-23T21:26:31.209Z"
+generated_at: "2026-12-06T16:16:43.810Z"
 status: "active"
 ---
 

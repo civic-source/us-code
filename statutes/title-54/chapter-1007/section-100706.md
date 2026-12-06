@@ -3,9 +3,9 @@ title: "Section 100706 - Integration of study results into management decisions"
 usc_title: 54
 usc_section: "100706"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100706"
-generated_at: "2026-11-23T21:26:42.757Z"
+generated_at: "2026-12-06T16:16:55.398Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary shall take such measures as are necessary to ensure the full and p
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 100706 | 16 U.S.C. 5936 . | Pub. L. 105–391, title II, § 206 , Nov. 13, 1998 , 112 Stat. 3500 . |
+| 100706 | 16 U.S.C. 5936. | Pub. L. 105–391, title II, § 206, Nov. 13, 1998, 112 Stat. 3500. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Nov. 13, 1998
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3106](https://www.govinfo.gov/link/statute/128/3106).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 100706 16 U.S.C. 5936. Pub. L. 105–391, title II, § 206, Nov. 13, 1998, 112 Stat. 3500.

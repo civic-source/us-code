@@ -3,9 +3,9 @@ title: "Section 1528 - Taxes not to be construed as duties"
 usc_title: 19
 usc_section: "1528"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1528"
-generated_at: "2026-11-23T21:25:42.724Z"
+generated_at: "2026-12-06T16:16:01.519Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ No tax or other charge imposed by or pursuant to any law of the United States sh
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 528, as added June 25, 1938, ch. 679, § 20, [52 Stat. 1087](https://www.govinfo.gov/link/statute/52/1087); amended [Pub. L. 96–417, title VI, § 601(8)](https://www.govinfo.gov/link/plaw/96/public/417), Oct. 10, 1980, [94 Stat. 1744](https://www.govinfo.gov/link/statute/94/1744); [Pub. L. 97–164, title I, § 163(a)(3)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 49](https://www.govinfo.gov/link/statute/96/49).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1982—Pub. L. 97–164 substituted “Court of Appeals for the Federal Circuit” for “Court of Customs and Patent Appeals”. 1980—Pub. L. 96–417 redesignated the United States Customs Court as the United States Court of International Trade.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–417 effective Nov. 1, 1980, and applicable with respect to civil actions pending on or commenced on or after such date, see section 701(a) of Pub. L. 96–417, set out as a note under section 251 of Title 28, Judiciary and Judicial Procedure.
+Effective Date Section effective on thirtieth day following June 25, 1938, except as otherwise specifically provided, see section 37 of act June 25, 1938, set out as an Effective Date of 1938 Amendment note under section 1401 of this title.

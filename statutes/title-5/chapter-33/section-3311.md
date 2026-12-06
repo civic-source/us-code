@@ -3,9 +3,9 @@ title: "Section 3311 - Preference eligibles; examinations; crediting experience"
 usc_title: 5
 usc_section: "3311"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3311"
-generated_at: "2026-11-23T21:25:23.148Z"
+generated_at: "2026-12-06T16:15:41.045Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 In examinations for the competitive service in which experience is an element of qualification, a preference eligible is entitled to credit—
 
-  - **(1)** for service in the armed forces when his employment in a similar vocation to that for which examined was interrupted by the service; and
-  - **(2)** for all experience material to the position for which examined, including experience gained in religious, civic, welfare, service, and organizational activities, regardless of whether he received pay therefor.
+- **(1)** for service in the armed forces when his employment in a similar vocation to that for which examined was interrupted by the service; and
+- **(2)** for all experience material to the position for which examined, including experience gained in religious, civic, welfare, service, and organizational activities, regardless of whether he received pay therefor.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 853 . | June 27, 1944, ch. 287, § 4 , 58 Stat. 388 . |
+|  | 5 U.S.C. 853. | June 27, 1944, ch. 287, § 4, 58 Stat. 388. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ June 27, 1944, ch. 287, § 4
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 420](https://www.govinfo.gov/link/statute/80/420).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 853. June 27, 1944, ch. 287, § 4, 58 Stat. 388. The words “for the competitive service” are added after “examinations” for clarity. Application of this section to the excepted service in the executive branch and to the government of the District of Columbia, as provided in former section 858, is carried into section 3320. In paragraph (1), the words “service in the armed forces” are substituted for “in the military or naval service of the United States” on authority of the Act of July 26, 1947, ch. 343, § 305(a), 61 Stat. 508. The word “actual” is omitted as surplusage. In paragraph (2), the words “material to the position for which examined” are substituted for “valuable” for clarity. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

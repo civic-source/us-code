@@ -3,19 +3,26 @@ title: "Section 1805 - Technical assistance contracts"
 usc_title: 25
 usc_section: "1805"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1805"
-generated_at: "2026-11-23T21:25:54.642Z"
+generated_at: "2026-12-06T16:16:10.278Z"
 status: "active"
 ---
 
 # § 1805. Technical assistance contracts
 
-- **(a)**
-  - **(1)** The Secretary shall provide, upon request from a tribally controlled college or university which is receiving funds under section 1808 of this title , technical assistance either directly or through contract.
-  - **(2)** The Secretary shall require that a contract for technical assistance under paragraph (1) shall be awarded to an organization designated by the tribally controlled college or university to be assisted.
-- **(b)** No authority to enter into contracts provided by this section shall be effective except to the extent authorized in advance by appropriations Acts.
+- **(a)** Technical assistance
+  - **(1)** In general The Secretary shall provide, upon request from a tribally controlled college or university which is receiving funds under section 1808 of this title, technical assistance either directly or through contract.
+  - **(2)** Designated organization The Secretary shall require that a contract for technical assistance under paragraph (1) shall be awarded to an organization designated by the tribally controlled college or university to be assisted.
+- **(b)** Effect of section No authority to enter into contracts provided by this section shall be effective except to the extent authorized in advance by appropriations Acts.
 
 ## Source Credit
 
 *([Pub. L. 95–471, title I, § 105](https://www.govinfo.gov/link/plaw/95/public/471), formerly § 104, Oct. 17, 1978, [92 Stat. 1326](https://www.govinfo.gov/link/statute/92/1326); renumbered § 105 and amended [Pub. L. 98–192](https://www.govinfo.gov/link/plaw/98/public/192), §§ 4(a)(1), 5, Dec. 1, 1983, [97 Stat. 1336](https://www.govinfo.gov/link/statute/97/1336); [Pub. L. 105–244, title IX, § 901(b)(5)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1828](https://www.govinfo.gov/link/statute/112/1828); [Pub. L. 110–315, title IX, § 941(e)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3461](https://www.govinfo.gov/link/statute/122/3461).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–315 inserted subsec. and par. designations and headings, designated first sentence as par. (1) of subsec. (a), designated second sentence as par. (2) of subsec. (a) and substituted “The Secretary shall require that a contract for technical assistance under paragraph (1) shall be awarded” for “In the awarding of contracts for technical assistance, preference shall be given”, and designated third sentence as subsec. (b). 1998—Pub. L. 105–244 substituted “college or university” for “community college” in two places. 1983—Pub. L. 98–192, § 5, inserted “from a tribally controlled community college which is receiving funds under section 1808 of this title” and struck out “to tribally controlled community colleges” before “either directly”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–244 effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as a note under section 1001 of Title 20, Education.

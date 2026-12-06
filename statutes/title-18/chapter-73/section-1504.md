@@ -3,9 +3,9 @@ title: "Section 1504 - Influencing juror by writing"
 usc_title: 18
 usc_section: "1504"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1504"
-generated_at: "2026-11-23T21:25:44.070Z"
+generated_at: "2026-12-06T16:16:04.793Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever attempts to influence the action or decision of any grand or petit juror
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 770](https://www.govinfo.gov/link/statute/62/770); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 243 (Mar. 4, 1909, ch. 321, § 137, 35 Stat. 1113). Last paragraph was added to remove the possibility that a proper request to appear before a grand jury might be construed as a technical violation of this section. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000” in first par.

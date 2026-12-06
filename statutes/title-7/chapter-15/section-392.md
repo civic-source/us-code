@@ -1,13 +1,17 @@
 ---
-title: "Section 392 - Repealed. Oct. 31, 1951, ch. 654, § 1(11) , 65 Stat. 701"
+title: "Section 392 - Repealed. Oct. 31, 1951, ch. 654, § 1(11), 65 Stat. 701"
 usc_title: 7
 usc_section: "392"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 392"
-generated_at: "2026-11-23T21:25:27.955Z"
+generated_at: "2026-12-06T16:15:45.947Z"
 status: "repealed"
 ---
 
-# § 392. Repealed. Oct. 31, 1951, ch. 654, § 1(11) , 65 Stat. 701
+# § 392. Repealed. Oct. 31, 1951, ch. 654, § 1(11), 65 Stat. 701
 
+
+## Notes
+
+Section, act Aug. 10, 1912, ch. 284, 37 Stat. 274, related to sale or exchange of animals not needed.

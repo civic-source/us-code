@@ -3,16 +3,16 @@ title: "Section 239l - Establishment"
 usc_title: 42
 usc_section: "239l"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 239l"
-generated_at: "2026-11-23T21:26:30.243Z"
+generated_at: "2026-12-06T16:16:42.358Z"
 status: "active"
 ---
 
 # § 239l. Establishment
 
-- **(a)**
-  - **(1)** There is hereby authorized to be established a United States Public Health Sciences Track (referred to in this part as the “Track”), at sites to be selected by the Secretary, with authority to grant appropriate advanced degrees in a manner that uniquely emphasizes team-based service, public health, epidemiology, and emergency preparedness and response. It shall be so organized as to graduate not less than—
+- **(a)** United States Public Health Services Track
+  - **(1)** In general There is hereby authorized to be established a United States Public Health Sciences Track (referred to in this part as the “Track”), at sites to be selected by the Secretary, with authority to grant appropriate advanced degrees in a manner that uniquely emphasizes team-based service, public health, epidemiology, and emergency preparedness and response. It shall be so organized as to graduate not less than—
     - **(A)** 150 medical students annually, 10 of whom shall be awarded studentships to the Uniformed Services University of Health Sciences;
     - **(B)** 100 dental students annually;
     - **(C)** 250 nursing students annually;
@@ -20,11 +20,11 @@ status: "active"
     - **(E)** 100 behavioral and mental health professional students annually;
     - **(F)** 100 physician assistant or nurse practitioner students annually; and
     - **(G)** 50 pharmacy students annually.
-  - **(2)** The Track shall be located at existing and accredited, affiliated health professions education training programs at academic health centers located in regions of the United States determined appropriate by the Surgeon General, in consultation with the National Health Care Workforce Commission established in section 294q of this title .
-- **(b)** Except as provided in subsection (a), the number of persons to be graduated from the Track shall be prescribed by the Secretary. In so prescribing the number of persons to be graduated from the Track, the Secretary shall institute actions necessary to ensure the maximum number of first-year enrollments in the Track consistent with the academic capacity of the affiliated sites and the needs of the United States for medical, dental, and nursing personnel.
-- **(c)** The development of the Track may be by such phases as the Secretary may prescribe subject to the requirements of subsection (a).
-- **(d)** The Surgeon General shall develop an integrated longitudinal plan for health professions continuing education throughout the continuum of health-related education, training, and practice. Training under such plan shall emphasize patient-centered, interdisciplinary, and care coordination skills. Experience with deployment of emergency response teams shall be included during the clinical experiences.
-- **(e)** The Surgeon General shall develop faculty development programs and curricula in decentralized venues of health care, to balance urban, tertiary, and inpatient venues.
+  - **(2)** Locations The Track shall be located at existing and accredited, affiliated health professions education training programs at academic health centers located in regions of the United States determined appropriate by the Surgeon General, in consultation with the National Health Care Workforce Commission established in section 294q of this title.
+- **(b)** Number of graduates Except as provided in subsection (a), the number of persons to be graduated from the Track shall be prescribed by the Secretary. In so prescribing the number of persons to be graduated from the Track, the Secretary shall institute actions necessary to ensure the maximum number of first-year enrollments in the Track consistent with the academic capacity of the affiliated sites and the needs of the United States for medical, dental, and nursing personnel.
+- **(c)** Development The development of the Track may be by such phases as the Secretary may prescribe subject to the requirements of subsection (a).
+- **(d)** Integrated longitudinal plan The Surgeon General shall develop an integrated longitudinal plan for health professions continuing education throughout the continuum of health-related education, training, and practice. Training under such plan shall emphasize patient-centered, interdisciplinary, and care coordination skills. Experience with deployment of emergency response teams shall be included during the clinical experiences.
+- **(e)** Faculty development The Surgeon General shall develop faculty development programs and curricula in decentralized venues of health care, to balance urban, tertiary, and inpatient venues.
 
 ## Source Credit
 

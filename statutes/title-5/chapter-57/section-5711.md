@@ -3,9 +3,9 @@ title: "Section 5711 - Authority for telework travel expenses programs"
 usc_title: 5
 usc_section: "5711"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5711"
-generated_at: "2026-11-23T21:25:23.294Z"
+generated_at: "2026-12-06T16:15:41.212Z"
 status: "active"
 ---
 
@@ -53,8 +53,15 @@ status: "active"
       - **(i)** the costs and benefits of the program; and
       - **(ii)** an analysis of the effectiveness of the program, as determined under criteria developed by the Director.
     - **(C)** With respect to an employee of the Patent and Trademark Office who voluntarily relocates from the pre-existing duty station of that employee, the operating procedures of the program may include a reasonable maximum number of occasional visits to the pre-existing duty station before that employee is eligible for payment of any accrued travel expenses by the Office.
-- **(g)** The authority to conduct test programs under subsection (b) shall expire on December 31, 2020 .
+- **(g)** The authority to conduct test programs under subsection (b) shall expire on December 31, 2020.
 
 ## Source Credit
 
 *(Added [Pub. L. 111–292, § 3(a)](https://www.govinfo.gov/link/plaw/111/public/292), Dec. 9, 2010, [124 Stat. 3171](https://www.govinfo.gov/link/statute/124/3171); amended [Pub. L. 115–232, div. A, title XI, § 1105(a)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2001](https://www.govinfo.gov/link/statute/132/2001); [Pub. L. 116–283, div. A, title XI, § 1112(a)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3893](https://www.govinfo.gov/link/statute/134/3893).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283, § 1112(a)(1), struck out “test” before “programs” in section catchline. Subsec. (f)(1). Pub. L. 116–283, § 1112(a)(2)(A)(i), substituted “appropriate committees” for “appropriate committee” in introductory provisions. Subsec. (f)(1)(B). Pub. L. 116–283, § 1112(a)(2)(A)(ii), struck out “Government” before “Reform”. Subsec. (f)(2). Pub. L. 116–283, § 1112(a)(2)(B), struck out “test” before “program” and substituted “subsection” for “section, including the provision of reports in accordance with subsection (d)(1)”. Subsec. (f)(4)(B). Pub. L. 116–283, § 1112(a)(2)(C), inserted “and maintain” after “develop” in introductory provisions. Subsec. (f)(5)(A). Pub. L. 116–283, § 1112(a)(2)(D)(i), struck out “test” before “program”. Subsec. (f)(5)(B). Pub. L. 116–283, § 1112(a)(2)(D)(ii), added subpar. (B) and struck out former subpar. (B) which read as follows: “(B) The Director of the Patent and Trademark Office shall— “(i) prepare an analysis of the expected costs and benefits and a set of criteria for evaluating the effectiveness of the program; and “(ii) before the test program is implemented, submit the analysis and criteria to the Administrator of General Services and to the appropriate committees of Congress.” Subsec. (g). Pub. L. 116–283, § 1112(a)(3), substituted “subsection (b)” for “this section”. 2018—Subsec. (g). Pub. L. 115–232 substituted “on December 31, 2020” for “7 years after the date of the enactment of the Telework Enhancement Act of 2010”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Pub. L. 115–232, div. A, title XI, § 1105(b), Aug. 13, 2018, 132 Stat. 2001, provided that: “The amendment made by subsection (a) [amending this section] shall take effect as though enacted on December 1, 2017.”

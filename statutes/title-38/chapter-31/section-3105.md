@@ -3,9 +3,9 @@ title: "Section 3105 - Duration of rehabilitation programs"
 usc_title: 38
 usc_section: "3105"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3105"
-generated_at: "2026-11-23T21:26:16.725Z"
+generated_at: "2026-12-06T16:16:31.586Z"
 status: "active"
 ---
 
@@ -27,7 +27,7 @@ status: "active"
     - **(A)** The period of a program of independent living services and assistance for a veteran under this chapter may exceed twenty-four months as follows:
       - **(i)** If the Secretary determines that a longer period is necessary and likely to result in a substantial increase in the veteran’s level of independence in daily living.
       - **(ii)** If the veteran served on active duty during the Post-9/11 Global Operations period and has a severe disability (as determined by the Secretary for purposes of this clause) incurred or aggravated in such service.
-    - **(B)** In this paragraph, the term “Post-9/11 Global Operations period” means the period of the Persian Gulf War beginning on September 11, 2001 , and ending on the date thereafter prescribed by Presidential proclamation or by law.
+    - **(B)** In this paragraph, the term “Post-9/11 Global Operations period” means the period of the Persian Gulf War beginning on September 11, 2001, and ending on the date thereafter prescribed by Presidential proclamation or by law.
 - **(e)**
   - **(1)** Notwithstanding any other provision of this chapter or chapter 36 of this title, any payment of a subsistence allowance and other assistance described in paragraph (2) shall not—
     - **(A)** be charged against any entitlement of any veteran under this chapter; or
@@ -38,3 +38,14 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–466, title I, § 101(a)](https://www.govinfo.gov/link/plaw/96/public/466), Oct. 17, 1980, [94 Stat. 2176](https://www.govinfo.gov/link/statute/94/2176), § 1505; amended [Pub. L. 99–576, title III, § 333(b)(3)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3279](https://www.govinfo.gov/link/statute/100/3279); [Pub. L. 101–237, title IV, § 423(b)(1)(A)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); renumbered § 3105 and amended [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), (c)(1), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 104–275, title I, § 101(e)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3324](https://www.govinfo.gov/link/statute/110/3324); [Pub. L. 107–103, title I, § 103(c)(1)](https://www.govinfo.gov/link/plaw/107/public/103), Dec. 27, 2001, [115 Stat. 979](https://www.govinfo.gov/link/statute/115/979); [Pub. L. 110–389, title III, § 331](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4170](https://www.govinfo.gov/link/statute/122/4170); [Pub. L. 112–56, title II, § 233(a)(2)](https://www.govinfo.gov/link/plaw/112/public/56), Nov. 21, 2011, [125 Stat. 720](https://www.govinfo.gov/link/statute/125/720); [Pub. L. 115–407, title I, § 101](https://www.govinfo.gov/link/plaw/115/public/407), Dec. 31, 2018, [132 Stat. 5369](https://www.govinfo.gov/link/statute/132/5369); [Pub. L. 117–333, § 3(c)(2)](https://www.govinfo.gov/link/plaw/117/public/333), Jan. 5, 2023, [136 Stat. 6127](https://www.govinfo.gov/link/statute/136/6127).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 3105 was renumbered section 5305 of this title.
+Amendments 2023—Subsec. (b)(1). Pub. L. 117–333, § 3(c)(2)(A), substituted “paragraphs (2) and (3)” for “paragraph (2)”. Subsec. (b)(3). Pub. L. 117–333, § 3(c)(2)(B), added par. (3). 2018—Subsec. (e)(2). Pub. L. 115–407 substituted “12304, 12304a, or 12304b” for “or 12304”. 2011—Subsec. (b). Pub. L. 112–56 designated existing provisions as par. (1), substituted “Except as provided in paragraph (2) and in subsection (c)” for “Except as provided in subsection (c) of this section”, and added par. (2). 2008—Subsec. (d). Pub. L. 110–389 substituted “(1) Except as provided in paragraph (2),” for “Unless the Secretary determines that a longer period is necessary and likely to result in a substantial increase in a veteran’s level of independence in daily living,” and added par. (2). 2001—Subsec. (e). Pub. L. 107–103 added subsec. (e). 1996—Subsec. (c)(1). Pub. L. 104–275 substituted “veteran’s current employment” for “veteran’s employment”. 1991—Pub. L. 102–83, § 5(a), renumbered section 1505 of this title as this section. Subsec. (a). Pub. L. 102–83, § 5(c)(1), substituted “3106(c)” for “1506(c)”. Subsec. (b). Pub. L. 102–83, § 5(c)(1), substituted “3104(a)(2)” for “1504(a)(2)”. 1989—Pub. L. 101–237 substituted “Secretary” for “Administrator” wherever appearing. 1986—Subsec. (a). Pub. L. 99–576, § 333(b)(3)(A), inserted “currently” after “it”. Subsec. (b). Pub. L. 99–576, § 333(b)(3)(B), inserted “current” after “of the”. Subsec. (d). Pub. L. 99–576, § 333(b)(3)(C), inserted “currently” after “goal”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–56 effective June 1, 2012, and applicable with respect to rehabilitation programs beginning after such date, see section 233(c) of Pub. L. 112–56, set out as a note under section 3102 of this title.
+Effective Date of 2001 Amendment Amendment by Pub. L. 107–103 effective Sept. 11, 2001, see section 103(e) of Pub. L. 107–103, set out as a note under section 3013 of this title.
+Effective Date Section effective Apr. 1, 1981, see section 802(a)(1) of Pub. L. 96–466, set out as a note under section 3100 of this title.
+Extension of Time Limitations for Use of Entitlement: Duration of Program Pub. L. 116–140, § 6(c)(2), Apr. 28, 2020, 134 Stat. 633, which temporarily provided for extended time to participate in counseling and placement and postplacement services and vocational rehabilitation programs, was repealed by Pub. L. 117–333, § 3(f), Jan. 5, 2023, 136 Stat. 6128. See subsec. (b)(3) of this section.

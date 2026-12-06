@@ -3,9 +3,9 @@ title: "Section 1485 - Dependents of members of armed forces"
 usc_title: 10
 usc_section: "1485"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1485"
-generated_at: "2026-11-23T21:25:32.491Z"
+generated_at: "2026-12-06T16:15:50.913Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1485(a) 1485(b) | 5:2157 (1st sentence, as applicable to armed forces). 5:2157 (2d sentence, as applicable to armed forces). | July 15, 1954, ch. 507, § 7(a) (as applicable to armed forces), 68 Stat. 479 . |
+| 1485(a) 1485(b) | 5:2157 (1st sentence, as applicable to armed forces). 5:2157 (2d sentence, as applicable to armed forces). | July 15, 1954, ch. 507, § 7(a) (as applicable to armed forces), 68 Stat. 479. |
 | 1485(c) | 5:2157 (less 1st and 2d sentences, as applicable to armed forces). |  |
 
 
@@ -36,3 +36,9 @@ July 15, 1954, ch. 507, § 7(a)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 114; [Pub. L. 89–150, § 1(1)](https://www.govinfo.gov/link/plaw/89/public/150), Aug. 28, 1965, [79 Stat. 585](https://www.govinfo.gov/link/statute/79/585).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1485(a) 1485(b) 5:2157 (1st sentence, as applicable to armed forces). 5:2157 (2d sentence, as applicable to armed forces). July 15, 1954, ch. 507, § 7(a) (as applicable to armed forces), 68 Stat. 479. 1485(c) 5:2157 (less 1st and 2d sentences, as applicable to armed forces). In subsection (a), the words “a member of an armed force” are substituted for the words “military personnel”. The words “the continental limits * * * or in Alaska” are omitted as covered by the definition of “United States” in section 101(1) of this title. The words “while traveling” are substituted for the words “while in transit”. In subsection (b), the word “services” is substituted for the word “facilities”. In subsection (c), the words “the authority of” and “the payments of” are omitted as surplusage. The words “at the time of reimbursement” are substituted for the word “current”.
+Editorial Notes
+Amendments 1965—Pub. L. 89–150 struck out “; death while outside United States” in section catchline. Subsec. (a). Pub. L. 89–150 substituted provision for payment of transportation expenses of remains of deceased dependent of a member of an armed force while the member is on active duty (other than for training), for former provision for payment of the expenses where the member of the armed force is on active duty at a place outside the United States and the dependent dies while residing with that member or while traveling to or from that place.

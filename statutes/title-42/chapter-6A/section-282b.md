@@ -3,9 +3,9 @@ title: "Section 282b - Electronic coding of grants and activities"
 usc_title: 42
 usc_section: "282b"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 282b"
-generated_at: "2026-11-23T21:26:30.459Z"
+generated_at: "2026-12-06T16:16:42.519Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary, acting through the Director of NIH, shall establish an electronic
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IV, § 402B, as added [Pub. L. 109–482, title I, § 104(a)(3)](https://www.govinfo.gov/link/plaw/109/public/482), Jan. 15, 2007, [120 Stat. 3689](https://www.govinfo.gov/link/statute/120/3689).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable only with respect to amounts appropriated for fiscal year 2007 or subsequent fiscal years, see section 109 of Pub. L. 109–482, set out as an Effective Date of 2007 Amendment note under section 281 of this title.

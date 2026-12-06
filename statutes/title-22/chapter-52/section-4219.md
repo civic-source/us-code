@@ -3,9 +3,9 @@ title: "Section 4219 - Regulation of fees by President"
 usc_title: 22
 usc_section: "4219"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4219"
-generated_at: "2026-11-23T21:25:58.637Z"
+generated_at: "2026-12-06T16:16:14.219Z"
 status: "active"
 ---
 
@@ -14,14 +14,15 @@ status: "active"
 The President is authorized to prescribe, from time to time, the rates or tariffs of fees to be charged for official services, and to designate what shall be regarded as official services, besides such as are expressly declared by law, in the business of the several embassies, legations, and consulates, and to adapt the same, by such differences as may be necessary or proper, to each embassy, legation, or consulate; and it shall be the duty of all officers and persons connected with such embassies, legations, and consulates to collect for such official services such and only such fees as may be prescribed for their respective embassies, legations, and consulates, and such rates or tariffs shall be reported annually to Congress.
 
 
-Section
-
-Sec
-
-Sec
-
 Dwight D. Eisenhower.
 
 ## Source Credit
 
 *(R.S. § 1745; Apr. 5, 1906, ch. 1366, § 3, [34 Stat. 100](https://www.govinfo.gov/link/statute/34/100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1745 derived from act Aug. 18, 1856, ch. 127, § 16, 11 Stat. 57. References to “commercial agencies” and “commercial agency” were omitted in view of the abolition of the grade of commercial agent by act Apr. 5, 1906. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1201 of this title, and prior thereto to section 127 of this title.
+Executive Documents
+Ex. Ord. No. 10718. Delegation of Authority to Secretary of State Ex. Ord. No. 10718, June 27, 1957, 22 F.R. 4632, provided: Section 1. There is hereby delegated to the Secretary of State the authority vested in the President by section 1745 of the Revised Statutes of the United States (22 U.S.C. 1201) [this section] to prescribe, from time to time, the rates or tariffs of fees to be charged for official services, and to designate what shall be regarded as official services, besides such as are expressly declared by law, in the business of the several embassies, legations, and consulates, and to adapt the same, by such differences as may be necessary or proper, to each embassy, legation, or consulate. Sec. 2. This order shall not operate to amend, supersede, or terminate any rates or tariffs of fees, designations, or adaptations prescribed or made under authority of the said section 1745 [this section] and in force immediately prior to the issuance of this order; but authority to amend, supersede, or terminate the same, and to prescribe regulations necessary or desirable for the implementation of rates or tariffs of fees, designations, or adaptions heretofore or hereafter prescribed or made, shall be deemed to be included within the authority delegated by section 1 of this order. Sec. 3. The rates or tariffs of fees and the regulations prescribed and any other actions taken by the Secretary of State under authority of this order shall be published in the Federal Register. Dwight D. Eisenhower.

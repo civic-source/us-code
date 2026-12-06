@@ -3,9 +3,9 @@ title: "Section 4001a - Consultation required"
 usc_title: 33
 usc_section: "4001a"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 4001a"
-generated_at: "2026-11-23T21:26:11.494Z"
+generated_at: "2026-12-06T16:16:27.623Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In developing the assessments, reports, and plans under the Harmful Algal Bloom 
 ## Source Credit
 
 *([Pub. L. 108–456, title I, § 102](https://www.govinfo.gov/link/plaw/108/public/456) (part), Dec. 10, 2004, [118 Stat. 3630](https://www.govinfo.gov/link/statute/118/3630); [Pub. L. 115–423, § 9(f)](https://www.govinfo.gov/link/plaw/115/public/423), Jan. 7, 2019, [132 Stat. 5463](https://www.govinfo.gov/link/statute/132/5463).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Harmful Algal Bloom and Hypoxia Research and Control Act of 1998, referred to in text, is title VI of Pub. L. 105–383, Nov. 13, 1998, 112 Stat. 3447, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note under section 4001 of this title and Tables.
+Codification Section is comprised of part of section 102 of Pub. L. 108–456. Remainder of section 102 amended section 4001 of this title. Section was enacted as part of the Harmful Algal Bloom and Hypoxia Amendments Act of 2004, and not as part of the Harmful Algal Bloom and Hypoxia Research and Control Act of 1998 which comprises this chapter. Section was formerly set out as a note under section 1451 of Title 16, Conservation.
+Amendments 2019—Pub. L. 115–423 substituted “the Harmful Algal Bloom and Hypoxia Research and Control Act of 1998” for “the amendments made by this title”.

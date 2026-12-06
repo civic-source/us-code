@@ -3,9 +3,9 @@ title: "Section 906 - Extension of enlistment: effect on pay and allowances"
 usc_title: 37
 usc_section: "906"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 906"
-generated_at: "2026-11-23T21:26:14.264Z"
+generated_at: "2026-12-06T16:16:29.365Z"
 status: "active"
 ---
 
@@ -30,3 +30,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 489](https://www.govinfo.gov/link/statute/76/489); [Pub. L. 90–235, § 2(c)](https://www.govinfo.gov/link/plaw/90/public/235), Jan. 2, 1968, [81 Stat. 757](https://www.govinfo.gov/link/statute/81/757); [Pub. L. 116–283, div. A, title IX, § 925(j)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3829](https://www.govinfo.gov/link/statute/134/3829).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 906(a) 10:3263(b). [None.] 10:8263(b). [None.] 906(b) 10:5539(b). [None.] In subsection (a), the words “who extends his enlistment” are substituted for the words “While serving under an enlistment extended”. The words “same pay and allowances as though he had reenlisted” are substituted for the last 31 words of section 3263(b) of title 10 and the last 31 words of section 8263(b) of title 10.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 inserted “Space Force,” after “Marine Corps,”. 1968—Pub. L. 90–235 struck out provisions formerly set out as subsec. (a) which provided that a member of the Army or Air Force who had extended his enlistment was entitled to the same pay as though he had reenlisted, redesignated as entire section provisions formerly set out as subsec. (b) and substituted “Army, Navy, Air Force, Marine Corps, or Coast Guard” for “Regular Navy or the Regular Marine Corps” and “section 509 of title 10” for “section 5539 of title 10”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

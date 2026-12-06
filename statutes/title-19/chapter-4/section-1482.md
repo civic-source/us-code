@@ -1,13 +1,17 @@
 ---
-title: "Section 1482 - Repealed. Pub. L. 103–182, title VI, § 690(b)(8) , Dec. 8, 1993 , 107 Stat. 2223"
+title: "Section 1482 - Repealed. Pub. L. 103–182, title VI, § 690(b)(8), Dec. 8, 1993, 107 Stat. 2223"
 usc_title: 19
 usc_section: "1482"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1482"
-generated_at: "2026-11-23T21:25:42.712Z"
+generated_at: "2026-12-06T16:16:01.492Z"
 status: "repealed"
 ---
 
-# § 1482. Repealed. Pub. L. 103–182, title VI, § 690(b)(8) , Dec. 8, 1993 , 107 Stat. 2223
+# § 1482. Repealed. Pub. L. 103–182, title VI, § 690(b)(8), Dec. 8, 1993, 107 Stat. 2223
 
+
+## Notes
+
+Section, acts June 17, 1930, ch. 497, title IV, § 482, 46 Stat. 720; Proc. No. 2695, July 4, 1946, 11 F.R. 7517, 60 Stat. 1352; Oct. 25, 1951, ch. 562, § 4(4), 65 Stat. 640; Aug. 8, 1953, ch. 397, § 16(a), 67 Stat. 517; June 2, 1970, Pub. L. 91–271, title III, § 301(h), 84 Stat. 288, set forth requirements for certified invoices including time of certification, declarations, number and destination of copies, and certification by other than an American consulate in remote areas.

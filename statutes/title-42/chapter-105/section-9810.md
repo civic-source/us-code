@@ -3,9 +3,9 @@ title: "Section 9810 - Financial assistance to low-income families, local cooper
 usc_title: 42
 usc_section: "9810"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9810"
-generated_at: "2026-11-23T21:26:33.278Z"
+generated_at: "2026-12-06T16:16:45.632Z"
 status: "active"
 ---
 
@@ -24,3 +24,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–35, title VI, § 621](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 493](https://www.govinfo.gov/link/statute/95/493).)*
+
+## Notes
+
+1 So in original. Probably should be “nonagricultural”.

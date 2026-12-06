@@ -3,9 +3,9 @@ title: "Section 1891c - United States catch history"
 usc_title: 16
 usc_section: "1891c"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1891c"
-generated_at: "2026-11-23T21:25:51.937Z"
+generated_at: "2026-12-06T16:16:07.606Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In establishing catch allocations under international fisheries agreements, the 
 ## Source Credit
 
 *([Pub. L. 109–479, title IV, § 407](https://www.govinfo.gov/link/plaw/109/public/479), Jan. 12, 2007, [120 Stat. 3634](https://www.govinfo.gov/link/statute/120/3634).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Magnuson-Stevens Fishery Conservation and Management Reauthorization Act of 2006, and not as part of the Magnuson-Stevens Fishery Conservation and Management Act which comprises this chapter.

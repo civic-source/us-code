@@ -3,9 +3,9 @@ title: "Section 13101 - Definitions"
 usc_title: 46
 usc_section: "13101"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 13101"
-generated_at: "2026-11-23T21:26:37.143Z"
+generated_at: "2026-12-06T16:16:49.445Z"
 status: "active"
 ---
 
@@ -13,13 +13,15 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “eligible State” means a State that has a State recreational boating safety program accepted by the Secretary.
-  - **(2)** The term “State recreational boating safety program” means education, assistance, and enforcement activities conducted for maritime casualty prevention, reduction, and reporting for recreational boating.
-
-Eligible State
-
-State Recreational Boating Safety Program
+- **(1)** Eligible State.— The term “eligible State” means a State that has a State recreational boating safety program accepted by the Secretary.
+- **(2)** State Recreational Boating Safety Program.— The term “State recreational boating safety program” means education, assistance, and enforcement activities conducted for maritime casualty prevention, reduction, and reporting for recreational boating.
 
 ## Source Credit
 
 *([Pub. L. 109–304, § 16(b)(2)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1705](https://www.govinfo.gov/link/statute/120/1705).)*
+
+## Notes
+
+Historical and Revision Notes Section 16 of the bill [H.R. 1442, which became Pub. L. 109–304] moves the definitions relating to the recreational boating safety program from section 2102(a)(1) and (3) to chapter 131 because the terms only appear in chapter 131. Section 16 of the bill also eliminates the special definitions of “State” and “United States” in section 2102(a)(2) as including the Trust Territory of the Pacific Islands because the Trust Territory has been terminated. See the definitions of “State” and “United States” in section 2101, which are being moved to chapter 1 and being made applicable title-wide. Those definitions already include the Northern Mariana Islands, the only component of the former Trust Territory still under United States sovereignty.
+Editorial Notes
+Prior Provisions A prior section 13101 was renumbered section 13102 of this title.

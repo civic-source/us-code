@@ -3,9 +3,9 @@ title: "Section 874 - Advisory committees"
 usc_title: 21
 usc_section: "874"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 874"
-generated_at: "2026-11-23T21:25:56.253Z"
+generated_at: "2026-12-06T16:16:11.385Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Attorney General may from time to time appoint committees to advise him with
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 504](https://www.govinfo.gov/link/plaw/91/public/513), Oct. 27, 1970, [84 Stat. 1272](https://www.govinfo.gov/link/statute/84/1272).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Committees Advisory committees in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, and advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.

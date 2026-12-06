@@ -3,9 +3,9 @@ title: "Section 2991d - Research, demonstration, and pilot projects"
 usc_title: 42
 usc_section: "2991d"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2991d"
-generated_at: "2026-11-23T21:26:32.442Z"
+generated_at: "2026-12-06T16:16:44.897Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 88–452, title VIII, § 805](https://www.govinfo.gov/link/plaw/88/public/452), as added [Pub. L. 93–644, § 11](https://www.govinfo.gov/link/plaw/93/public/644), Jan. 4, 1975, [88 Stat. 2324](https://www.govinfo.gov/link/statute/88/2324); amended [Pub. L. 102–375, title VIII, § 822(5)](https://www.govinfo.gov/link/plaw/102/public/375), Sept. 30, 1992, [106 Stat. 1298](https://www.govinfo.gov/link/statute/106/1298).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2991d, Pub. L. 88–452, title VIII, § 805, as added Pub. L. 89–794, title VIII, § 801, Nov. 8, 1966, 80 Stat. 1474, provided for special programs and projects and placing limitations on the use of appropriated funds, prior to the general amendment of this subchapter by Pub. L. 90–222, title I, § 110, Dec. 23, 1967, 81 Stat. 722.
+Amendments 1992—Subsecs. (a), (b). Pub. L. 102–375 substituted “Commissioner” for “Secretary”.

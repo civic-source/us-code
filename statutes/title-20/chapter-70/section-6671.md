@@ -3,21 +3,28 @@ title: "Section 6671 - Funding allotment"
 usc_title: 20
 usc_section: "6671"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6671"
-generated_at: "2026-11-23T21:25:47.531Z"
+generated_at: "2026-12-06T16:16:03.844Z"
 status: "active"
 ---
 
 # § 6671. Funding allotment
 
-From the funds reserved under section 6621(4) of this title , the Secretary—
+From the funds reserved under section 6621(4) of this title, the Secretary—
 
-  - **(1)** shall use not less than 74 percent to carry out activities under section 6672 of this title ;
-  - **(2)** shall use not less than 22 percent to carry out activities under section 6673 of this title ;
-  - **(3)** shall use not less than 2 percent to carry out activities under section 6674 of this title ; and
-  - **(4)** may reserve not more than 2 percent to carry out activities under section 6675 of this title .
+- **(1)** shall use not less than 74 percent to carry out activities under section 6672 of this title;
+- **(2)** shall use not less than 22 percent to carry out activities under section 6673 of this title;
+- **(3)** shall use not less than 2 percent to carry out activities under section 6674 of this title; and
+- **(4)** may reserve not more than 2 percent to carry out activities under section 6675 of this title.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title II, § 2241](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title II, § 2002](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 1948](https://www.govinfo.gov/link/statute/129/1948).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6671, Pub. L. 89–10, title II, § 2301, as added Pub. L. 107–110, title II, § 201, Jan. 8, 2002, 115 Stat. 1648; amended Pub. L. 107–296, title XVII, § 1704(e)(8), Nov. 25, 2002, 116 Stat. 2315; Pub. L. 109–163, div. A, title V, § 515(g)(1), Jan. 6, 2006, 119 Stat. 3236, defined terms for division A of subpart 1 of part C of former subchapter II of this chapter, prior to repeal by Pub. L. 112–239, div. A, title V, § 541(d)(1), Jan. 2, 2013, 126 Stat. 1735. Another prior section 6671, Pub. L. 89–10, title II, § 2301, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3633, set forth findings and purpose of former part relating to professional development demonstration project, prior to the general amendment of this subchapter by Pub. L. 107–110.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

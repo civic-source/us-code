@@ -3,15 +3,15 @@ title: "Section 6e - Overtime compensation based on standard or daylight saving 
 usc_title: 19
 usc_section: "6e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 6e"
-generated_at: "2026-11-23T21:25:42.680Z"
+generated_at: "2026-12-06T16:16:01.433Z"
 status: "active"
 ---
 
 # § 6e. Overtime compensation based on standard or daylight saving time
 
-On and after June 30, 1949 , overtime compensation of customs officers and employees, as authorized by law, shall be based either on standard or daylight saving time, whichever is observed where overtime services are performed.
+On and after June 30, 1949, overtime compensation of customs officers and employees, as authorized by law, shall be based either on standard or daylight saving time, whichever is observed where overtime services are performed.
 
 
 ## Source Credit

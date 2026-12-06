@@ -3,27 +3,26 @@ title: "Section 7418 - Drill sergeant trainees: human relations training"
 usc_title: 10
 usc_section: "7418"
 chapter: 751
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7418"
-generated_at: "2026-11-23T21:25:32.854Z"
+generated_at: "2026-12-06T16:15:51.561Z"
 status: "active"
 ---
 
 # § 7418. Drill sergeant trainees: human relations training
 
-- **(a)** The Secretary of the Army shall include as part of the training program for drill sergeants a course in human relations. The course shall be a minimum of two days in duration.
-- **(b)** In developing a human relations course under this section, the Secretary shall use the capabilities and expertise of the Defense Equal Opportunity Management Institute (DEOMI).
-
-Human Relations Training Required
-
-Resources
-
-In General
-
-Measures To Be Taken
-
-Report
+- **(a)** Human Relations Training Required.— The Secretary of the Army shall include as part of the training program for drill sergeants a course in human relations. The course shall be a minimum of two days in duration.
+- **(b)** Resources.— In developing a human relations course under this section, the Secretary shall use the capabilities and expertise of the Defense Equal Opportunity Management Institute (DEOMI).
 
 ## Source Credit
 
 *(Added [Pub. L. 105–85, div. A, title V, § 557(a)(1)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1750](https://www.govinfo.gov/link/statute/111/1750), § 4318; renumbered § 7418, [Pub. L. 115–232, div. A, title VIII, § 808(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4318 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date Pub. L. 105–85, div. A, title V, § 557(b), Nov. 18, 1997, 111 Stat. 1750, as amended by Pub. L. 106–65, div. A, title X, § 1066(c)(1), Oct. 5, 1999, 113 Stat. 773, provided that: “Section 4318 [now 7418] of title 10, United States Code, as added by subsection (a), shall apply with respect to drill sergeant trainee classes that begin after the end of the 90-day period beginning on the date of the enactment of this Act [Nov. 18, 1997].”
+Reform of Army Drill Sergeant Selection and Training Process Pub. L. 105–85, div. A, title V, § 556, Nov. 18, 1997, 111 Stat. 1749, provided that: “(a) In General.— The Secretary of the Army shall reform the process for selection and training of drill sergeants for the Army. “(b) Measures To Be Taken.— As part of such reform, the Secretary shall undertake the following measures (unless, in the case of any such measure, the Secretary determines that that measure would not result in improved effectiveness and efficiency in the drill sergeant selection and training process): “(1) Review the overall process used by the Department of the Army for selection of drill sergeants to determine— “(A) whether that process is providing drill sergeant candidates in sufficient quantity and quality to meet the needs of the training system; and “(B) whether duty as a drill sergeant is a career-enhancing assignment (or is seen by potential drill sergeant candidates as a career-enhancing assignment) and what steps could be taken to ensure that such duty is in fact a career-enhancing assignment. “(2) Incorporate into the selection process for all drill sergeants the views and recommendations of the officers and senior noncommissioned officers in the chain of command of each candidate for selection (particularly those of senior noncommissioned officers) regarding the candidate’s suitability and qualifications to be a drill sergeant. “(3) Establish a requirement for psychological screening for each drill sergeant candidate. “(4) Reform the psychological screening process for drill sergeant candidates to improve the quality, depth, and rigor of that screening process. “(5) Revise the evaluation system for drill sergeants in training to provide for a so-called ‘whole person’ assessment that gives insight into the qualifications and suitability of a drill sergeant candidate beyond the candidate’s ability to accomplish required performance tasks. “(6) Revise the Army military personnel records system so that, under conditions and circumstances to be specified in regulations prescribed by the Secretary, a drill sergeant trainee who fails to complete the training to be a drill sergeant and is denied graduation will not have the fact of that failure recorded in those personnel records. “(7) Provide each drill sergeant in training with the opportunity, before or during that training, to work with new recruits in initial entry training and to be evaluated on that opportunity. “(c) Report.— Not later than March 31, 1998, the Secretary shall submit to the Committee on National Security of the House of Representatives and the Committee on Armed Services of the Senate a report of the reforms adopted pursuant to this section or, in the case of any measure specified in any of paragraphs (1) through (7) of subsection (b) that was not adopted, the rationale why that measure was not adopted.”

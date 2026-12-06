@@ -3,9 +3,9 @@ title: "Section 939 - Alteration, amendment, or repeal"
 usc_title: 43
 usc_section: "939"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 939"
-generated_at: "2026-11-23T21:26:19.815Z"
+generated_at: "2026-12-06T16:16:34.957Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Congress reserves the right at any time to alter, amend, or repeal sections 934 
 ## Source Credit
 
 *(Mar. 3, 1875, ch. 152, § 6, [18 Stat. 483](https://www.govinfo.gov/link/statute/18/483).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Repeal; Savings Provision Section repealed by Pub. L. 94–579, title VII, § 706(a), Oct. 21, 1976, 90 Stat. 2793, effective on and after Oct. 21, 1976, insofar as applicable to the issuance of rights-of-way over, upon, under, and through the public lands and lands in the National Forest System. Such repeal not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701 of Pub. L. 94–579, set out as a note under section 1701 of this title.

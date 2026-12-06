@@ -3,9 +3,9 @@ title: "Section 310 - Payments for printing, binding, blank paper, and supplies"
 usc_title: 44
 usc_section: "310"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 310"
-generated_at: "2026-11-23T21:26:18.377Z"
+generated_at: "2026-12-06T16:16:34.280Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ An executive department or independent establishment of the Government ordering 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1241](https://www.govinfo.gov/link/statute/82/1241); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c)(1), (i)(6), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537), 2539.)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 230 (Aug. 1, 1953, ch. 304, title I, § 101, 67 Stat. 331).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235, § 1301(i)(6), substituted “the written request of the Director” for “his written request”. Pub. L. 113–235, § 1301(c)(1), substituted “Director of the Government Publishing Office” for “Public Printer” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of this title.

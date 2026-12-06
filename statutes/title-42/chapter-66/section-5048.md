@@ -3,9 +3,9 @@ title: "Section 5048 - Joint funding; single non-Federal share requirement; gran
 usc_title: 42
 usc_section: "5048"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5048"
-generated_at: "2026-11-23T21:26:32.713Z"
+generated_at: "2026-12-06T16:16:45.115Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Pursuant to regulations prescribed by the President, and to the extent consisten
 ## Source Credit
 
 *([Pub. L. 93–113, title IV, § 408](https://www.govinfo.gov/link/plaw/93/public/113), Oct. 1, 1973, [87 Stat. 410](https://www.govinfo.gov/link/statute/87/410); [Pub. L. 103–82, title IV, § 405(a)(8)](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 920](https://www.govinfo.gov/link/statute/107/920).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–113, Oct. 1, 1973, 87 Stat. 394, known as the Domestic Volunteer Service Act of 1973, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4950 of this title and Tables.
+Amendments 1993—Pub. L. 103–82 substituted “the Corporation” for “the ACTION Agency”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–82 effective Apr. 4, 1994, see section 406(b) of Pub. L. 103–82, set out as a note under section 8332 of Title 5, Government Organization and Employees.
+Executive Documents
+Delegation of Functions Authority of President under this section delegated to Director of Office of Management and Budget, see section 1 of Ex. Ord. No. 11893, eff. Dec. 31, 1975, 41 F.R. 1040, set out as a note under section 7103 of Title 31, Money and Finance.

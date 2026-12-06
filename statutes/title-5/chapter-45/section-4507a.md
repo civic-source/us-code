@@ -3,9 +3,9 @@ title: "Section 4507a - Awarding of ranks to other senior career employees"
 usc_title: 5
 usc_section: "4507a"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4507a"
-generated_at: "2026-11-23T21:25:23.193Z"
+generated_at: "2026-12-06T16:15:41.089Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–67, title VI, § 641(a)](https://www.govinfo.gov/link/plaw/107/public/67), Nov. 12, 2001, [115 Stat. 554](https://www.govinfo.gov/link/statute/115/554).)*
+
+## Notes
+
+Editorial Notes
+References in Text GS–15, referred to in subsec. (a), is contained in the General Schedule, which is set out under section 5332 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective for awards granted in 2003, see section 641(d) of Pub. L. 107–67, set out as an Effective Date of 2001 Amendment note under section 4506 of this title.

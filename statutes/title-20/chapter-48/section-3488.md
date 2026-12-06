@@ -3,9 +3,9 @@ title: "Section 3488 - Authorization of appropriations"
 usc_title: 20
 usc_section: "3488"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3488"
-generated_at: "2026-11-23T21:25:47.415Z"
+generated_at: "2026-12-06T16:16:03.755Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Subject to any limitation on appropriations applicable with respect to any funct
 ## Source Credit
 
 *([Pub. L. 96–88, title IV, § 427](https://www.govinfo.gov/link/plaw/96/public/88), formerly § 428, Oct. 17, 1979, [93 Stat. 689](https://www.govinfo.gov/link/statute/93/689); renumbered § 427, [Pub. L. 103–382, title II, § 271(a)(2)](https://www.govinfo.gov/link/plaw/103/public/382), Oct. 20, 1994, [108 Stat. 3929](https://www.govinfo.gov/link/statute/108/3929).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 427 of Pub. L. 96–88 was classified to section 3487 of this title prior to repeal by Pub. L. 103–382.

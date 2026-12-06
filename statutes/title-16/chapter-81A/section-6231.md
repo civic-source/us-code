@@ -3,15 +3,15 @@ title: "Section 6231 - Findings, purpose, and definitions"
 usc_title: 16
 usc_section: "6231"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6231"
-generated_at: "2026-11-23T21:25:52.036Z"
+generated_at: "2026-12-06T16:16:07.752Z"
 status: "active"
 ---
 
 # § 6231. Findings, purpose, and definitions
 
-- **(a)** Congress finds the following:
+- **(a)** Findings Congress finds the following:
   - **(1)** Organizational camps, such as those administered by the Boy Scouts, Girl Scouts, and faith-based and community-based organizations, provide a valuable service to young people, individuals with a disability, and their families by promoting physical, mental, and spiritual health through activities conducted in a natural environment.
   - **(2)** The 192,000,0000 1 1 So in original. acres of national forests and grasslands of the National Forest System managed for multiple uses by the Forest Service provides an ideal setting for such organizational camps.
   - **(3)** The Federal Government should charge land use fees for the occupancy and use of National Forest System lands by such organizational camps that, while based on the fair market value of the land in use, also recognize the benefits provided to society by such organizational camps, do not preclude the ability of such organizational camps from utilizing these lands, and permit capital investment in, and maintenance of, camp facilities by such organizational camps or their sponsoring organizations.
@@ -19,14 +19,14 @@ status: "active"
     - **(A)** ensure that their facilities meet applicable building and safety codes, including fire and health codes;
     - **(B)** have annual inspections as required by local law, including at a minimum inspections for fire and food safety; and
     - **(C)** have in place safety plans that address fire and medical emergencies and encounters with wildlife.
-- **(b)** It is the purpose of this chapter to establish a land use fee system that provides for an equitable return to the Federal Government for the occupancy and use of National Forest System lands by organizational camps that serve young people or individuals with a disability.
-- **(c)** In this chapter:
+- **(b)** Purpose It is the purpose of this chapter to establish a land use fee system that provides for an equitable return to the Federal Government for the occupancy and use of National Forest System lands by organizational camps that serve young people or individuals with a disability.
+- **(c)** Definitions In this chapter:
   - **(1)** The term “organizational camp” means a public or semipublic camp that—
     - **(A)** is developed on National Forest System lands by a nonprofit organization or governmental entity;
     - **(B)** provides a valuable service to the public by using such lands as a setting to introduce young people or individuals with a disability to activities that they may not otherwise experience and to educate them on natural resource issues; and
     - **(C)** does not have as its primary purpose raising revenue through commercial activities.
   - **(2)** The term “Secretary” means the Secretary of Agriculture, acting through the Chief of the Forest Service.
-  - **(3)** The term “individual with a disability” has the meaning given the term in section 705(20) of title 29 .
+  - **(3)** The term “individual with a disability” has the meaning given the term in section 705(20) of title 29.
   - **(4)** The term “children at risk” means children who are raised in poverty or in single-parent homes or are subject to such circumstances as parental drug abuse, homelessness, or child abuse.
   - **(5)** The term “change in control” means—
     - **(A)** for a corporation, the sale or transfer of a controlling interest in the corporation;
@@ -36,3 +36,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–7, div. F, title V, § 502](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 294](https://www.govinfo.gov/link/statute/117/294).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (b) and (c), was in the original “this Act”, which was translated as reading “this title”, meaning title V of div. F of Pub. L. 108–7, known as the National Forest Organizational Camp Fee Improvement Act of 2003, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 108–7, div. F, title V, § 501, Feb. 20, 2003, 117 Stat. 294, provided that: “This title [enacting this chapter] may be cited as the ‘National Forest Organizational Camp Fee Improvement Act of 2003’.”

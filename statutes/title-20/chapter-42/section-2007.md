@@ -3,9 +3,9 @@ title: "Section 2007 - Stipends"
 usc_title: 20
 usc_section: "2007"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2007"
-generated_at: "2026-11-23T21:25:47.365Z"
+generated_at: "2026-12-06T16:16:03.705Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Each student awarded a scholarship under this chapter shall receive a stipend wh
 ## Source Credit
 
 *([Pub. L. 93–642, § 8](https://www.govinfo.gov/link/plaw/93/public/642), Jan. 4, 1975, [88 Stat. 2278](https://www.govinfo.gov/link/statute/88/2278); [Pub. L. 99–159, title V, § 501](https://www.govinfo.gov/link/plaw/99/public/159), Nov. 22, 1985, [99 Stat. 904](https://www.govinfo.gov/link/statute/99/904).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1985—Pub. L. 99–159 increased amount from $5,000 to $10,000 with provision for annual adjustments.

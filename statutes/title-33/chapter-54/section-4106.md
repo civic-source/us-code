@@ -3,18 +3,18 @@ title: "Section 4106 - Funding and additional authorities"
 usc_title: 33
 usc_section: "4106"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 4106"
-generated_at: "2026-11-23T21:26:11.496Z"
+generated_at: "2026-12-06T16:16:27.626Z"
 status: "active"
 ---
 
 # § 4106. Funding and additional authorities
 
-- **(a)** The Administrator shall carry out this chapter using existing amounts appropriated or otherwise made available to the Administration.
-- **(b)** In carrying out this chapter, the Administrator may—
+- **(a)** Funding The Administrator shall carry out this chapter using existing amounts appropriated or otherwise made available to the Administration.
+- **(b)** Additional authorities In carrying out this chapter, the Administrator may—
   - **(1)** enter into contracts, cooperative agreements, and other transactions with any domestic or foreign government;
-  - **(2)** notwithstanding section 1342 of title 31 , accept donations and voluntary and uncompensated services;
+  - **(2)** notwithstanding section 1342 of title 31, accept donations and voluntary and uncompensated services;
   - **(3)** accept funds from other Federal departments and agencies;
   - **(4)** utilize the National Oceanographic Partnership Program established under chapter 665 of title 10 to accept funds from other Federal departments and agencies, to accept donations, and to enter into contracts and award grants;
   - **(5)** under an agreement entered into under paragraph (1), transfer funds appropriated to carry our this chapter to any organization; and

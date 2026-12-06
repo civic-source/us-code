@@ -3,15 +3,15 @@ title: "Section 705 - Determination of basis of partner’s interest"
 usc_title: 26
 usc_section: "705"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 705"
-generated_at: "2026-11-23T21:26:06.371Z"
+generated_at: "2026-12-06T16:16:22.536Z"
 status: "active"
 ---
 
 # § 705. Determination of basis of partner’s interest
 
-- **(a)** The adjusted basis of a partner’s interest in a partnership shall, except as provided in subsection (b), be the basis of such interest determined under section 722 (relating to contributions to a partnership) or section 742 (relating to transfers of partnership interests)—
+- **(a)** General rule The adjusted basis of a partner’s interest in a partnership shall, except as provided in subsection (b), be the basis of such interest determined under section 722 (relating to contributions to a partnership) or section 742 (relating to transfers of partnership interests)—
   - **(1)** increased by the sum of his distributive share for the taxable year and prior taxable years of—
     - **(A)** taxable income of the partnership as determined under section 703(a),
     - **(B)** income of the partnership exempt from tax under this title, and
@@ -20,8 +20,16 @@ status: "active"
     - **(A)** losses of the partnership, and
     - **(B)** expenditures of the partnership not deductible in computing its taxable income and not properly chargeable to capital account; and
   - **(3)** decreased (but not below zero) by the amount of the partner’s deduction for depletion for any partnership oil and gas property to the extent such deduction does not exceed the proportionate share of the adjusted basis of such property allocated to such partner under section 613A(c)(7)(D).
-- **(b)** The Secretary shall prescribe by regulations the circumstances under which the adjusted basis of a partner’s interest in a partnership may be determined by reference to his proportionate share of the adjusted basis of partnership property upon a termination of the partnership.
+- **(b)** Alternative rule The Secretary shall prescribe by regulations the circumstances under which the adjusted basis of a partner’s interest in a partnership may be determined by reference to his proportionate share of the adjusted basis of partnership property upon a termination of the partnership.
 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 242; [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), title XXI, § 2115(c)(3), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834), 1909; [Pub. L. 98–369, div. A, title VII, § 722(e)(1)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 974](https://www.govinfo.gov/link/statute/98/974).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (a)(3). Pub. L. 98–369 substituted “for any partnership oil and gas property to the extent such deduction does not exceed the proportionate share of the adjusted basis of such property allocated to such partner under section 613A(c)(7)(D)” for “under section 611 with respect to oil and gas wells”. 1976—Subsec. (a)(3). Pub. L. 94–455, § 2115(c)(3), added par. (3). Subsec. (b). Pub. L. 94–455, § 1906(b)(13)(A), struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Pub. L. 98–369, div. A, title VII, § 722(e)(3)(A), July 18, 1984, 98 Stat. 974, provided that: “The amendment made by paragraph (1) [amending this section] shall take effect on January 1, 1975.”
+Effective Date of 1976 Amendment Amendment by section 2115(c)(3) of Pub. L. 94–455 effective on Jan. 1, 1975, and applicable to taxable years ending after Dec. 31, 1974, see section 2115(f) of Pub. L. 94–455, set out as a note under section 613A of this title.

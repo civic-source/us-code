@@ -3,9 +3,9 @@ title: "Section 1013 - Basis of property included in inventory"
 usc_title: 26
 usc_section: "1013"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1013"
-generated_at: "2026-11-23T21:26:06.453Z"
+generated_at: "2026-12-06T16:16:22.665Z"
 status: "active"
 ---
 

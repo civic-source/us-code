@@ -3,9 +3,9 @@ title: "Section 286u - Dollar-Special Drawing Rights substitution account"
 usc_title: 22
 usc_section: "286u"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286u"
-generated_at: "2026-11-23T21:25:58.364Z"
+generated_at: "2026-12-06T16:16:13.712Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It is the sense of the Congress that the Secretary of the Treasury and the Unite
 ## Source Credit
 
 *(July 31, 1945, ch. 339, § 35, as added [Pub. L. 96–389, § 4(b)](https://www.govinfo.gov/link/plaw/96/public/389), Oct. 7, 1980, [94 Stat. 1554](https://www.govinfo.gov/link/statute/94/1554); amended [Pub. L. 97–35, title XIII, § 1371(a)(2)](https://www.govinfo.gov/link/plaw/97/public/35), Aug. 13, 1981, [95 Stat. 746](https://www.govinfo.gov/link/statute/95/746).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1981—Pub. L. 97–35 struck out reporting requirement on progress toward achieving account.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Amendment by Pub. L. 97–35 effective Aug. 13, 1981, see section 1372 of Pub. L. 97–35, set out as an Effective Date note under section 290i of this title.
+Effective Date Amendment by Pub. L. 96–389 effective Oct. 7, 1980, see section 12 of Pub. L. 96–389, set out as a note under section 286s of this title.

@@ -3,9 +3,9 @@ title: "Section 1465 - Modification of amount of loan and document securing loan
 usc_title: 25
 usc_section: "1465"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1465"
-generated_at: "2026-11-23T21:25:54.603Z"
+generated_at: "2026-12-06T16:16:10.119Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary may cancel, adjust, compromise, or reduce the amount of any loan o
 ## Source Credit
 
 *([Pub. L. 93–262, title I, § 105](https://www.govinfo.gov/link/plaw/93/public/262), Apr. 12, 1974, [88 Stat. 78](https://www.govinfo.gov/link/statute/88/78); [Pub. L. 98–449, § 3](https://www.govinfo.gov/link/plaw/98/public/449), Oct. 4, 1984, [98 Stat. 1725](https://www.govinfo.gov/link/statute/98/1725).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–449 struck out proviso at end of first sentence which provided that proceedings pursuant to this section would be effective only after following the procedure set out in section 386a of this title.

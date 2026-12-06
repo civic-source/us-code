@@ -3,9 +3,9 @@ title: "Section 8181 - Authorization of appropriations"
 usc_title: 22
 usc_section: "8181"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8181"
-generated_at: "2026-11-23T21:25:58.735Z"
+generated_at: "2026-12-06T16:16:14.375Z"
 status: "active"
 ---
 

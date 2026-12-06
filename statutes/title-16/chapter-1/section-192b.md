@@ -3,9 +3,9 @@ title: "Section 192b - Addition of lands"
 usc_title: 16
 usc_section: "192b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 192b"
-generated_at: "2026-11-23T21:25:51.387Z"
+generated_at: "2026-12-06T16:16:06.892Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The President of the United States is authorized, upon the recommendation of the
 ## Source Credit
 
 *(June 21, 1930, ch. 561, § 1, [46 Stat. 791](https://www.govinfo.gov/link/statute/46/791).)*
+
+## Notes
+
+Executive Documents
+Proc. No. 3144. Enlarging Rocky Mountain National Park Proc. No. 3144, June 27, 1956, 21 F.R. 4783, provided: NOW, THEREFORE, I, DWIGHT D. EISENHOWER, President of the United States of America, do proclaim that the lands hereinafter described are hereby added to the Rocky Mountain National Park, in the State of Colorado, and shall, upon acquisition of title thereto by the United States, become subject to the provisions of the act entitled “An Act to establish a National Park Service, and for other purposes,” approved August 25, 1916, 39 Stat. 535 ([former] 16 U.S.C. §§ 1–3) [see 18 U.S.C. 1865(a), 54 U.S.C. 100101(a), 100301 et seq., 100751(a), 100752, 100753, 102101], and all acts supplementary thereto and amendatory thereof, and all other laws and rules and regulations applicable to such park:
+Sixth Principal Meridian T. 5 N., R. 73 W., Sec. 33, S½NE¼, SE¼SE¼, and N½SE¼; Sec. 34, N½SW¼NE¼, N½SE¼NW¼, SW¼NW¼, and NW¼SW¼.
+Proc. No. 3374. Enlarging Rocky Mountain National Park Proc. No. 3374, Sept. 23, 1960, 25 F.R. 9284, provided: NOW, THEREFORE, I, DWIGHT D. EISENHOWER, President of the United States of America, under and by virtue of the authority vested in me by the said act of June 21, 1930 [this section], do proclaim that the lands hereinafter described shall be, and they are hereby, added to and reserved as a part of the Rocky Mountain National Park, in the State of Colorado; and such lands shall be subject to the provisions of the act entitled “An Act to establish a National Park Service, and for other purposes,” approved August 25, 1916, 39 Stat. 535 ([former] 16 U.S.C. 1–3) [see 18 U.S.C. 1865(a), 54 U.S.C. 100101(a), 100301 et seq., 100751(a), 100752, 100753, 102101], and all acts supplementary thereto and amendatory thereof, and all other laws and rules and regulations applicable to such park:
+Sixth Principal Meridian T. 4 N., R. 73 W., section 9, northwest quarter southwest quarter.

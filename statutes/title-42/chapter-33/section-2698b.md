@@ -1,13 +1,21 @@
 ---
-title: "Section 2698b - Repealed. Pub. L. 91–230, title VI, § 662(4) , Apr. 13, 1970 , 84 Stat. 188"
+title: "Section 2698b - Repealed. Pub. L. 91–230, title VI, § 662(4), Apr. 13, 1970, 84 Stat. 188"
 usc_title: 42
 usc_section: "2698b"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2698b"
-generated_at: "2026-11-23T21:26:32.431Z"
+generated_at: "2026-12-06T16:16:44.885Z"
 status: "repealed"
 ---
 
-# §§ 2698 to 2698b. Repealed. Pub. L. 91–230, title VI, § 662(4) , Apr. 13, 1970 , 84 Stat. 188
+# §§ 2698 to 2698b. Repealed. Pub. L. 91–230, title VI, § 662(4), Apr. 13, 1970, 84 Stat. 188
 
+
+## Notes
+
+Section 2698, Pub. L. 88–164, title V, § 501, as added Pub. L. 90–170, § 7, Dec. 4, 1967, 81 Stat. 530, related to appropriations and grants for training of personnel.
+Section 2698a, Pub. L. 88–164, title V, § 502, as added Pub. L. 90–170, § 7, Dec. 4, 1967, 81 Stat. 530, related to grants for research and demonstration projects, payment thereof, and evaluation of such projects.
+Section 2698b, Pub. L. 88–164, title V, § 503, as added Pub. L. 90–170, § 7, Dec. 4, 1967, 81 Stat. 531, related to appointment of an advisory committee and compensation of its members and appointees.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 91–230, title VI, § 662, Apr. 13, 1970, 84 Stat. 188, provided that the repeal by that section is effective July 1, 1971.

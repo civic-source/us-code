@@ -3,16 +3,16 @@ title: "Section 15961 - Authorization of appropriations"
 usc_title: 42
 usc_section: "15961"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15961"
-generated_at: "2026-11-23T21:26:33.688Z"
+generated_at: "2026-12-06T16:16:45.932Z"
 status: "active"
 ---
 
 # § 15961. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated to the Secretary to carry out the activities authorized by this part $200,000,000 for each of fiscal years 2006 through 2014, to remain available until expended.
-- **(b)** The Secretary shall submit to Congress the report required by this subsection not later than March 31, 2007 . The report shall include, with respect to subsection (a), a plan containing—
+- **(a)** Clean coal power initiative There are authorized to be appropriated to the Secretary to carry out the activities authorized by this part $200,000,000 for each of fiscal years 2006 through 2014, to remain available until expended.
+- **(b)** Report The Secretary shall submit to Congress the report required by this subsection not later than March 31, 2007. The report shall include, with respect to subsection (a), a plan containing—
   - **(1)** a detailed assessment of whether the aggregate funding levels provided under subsection (a) are the appropriate funding levels for that program;
   - **(2)** a detailed description of how proposals will be solicited and evaluated, including a list of all activities expected to be undertaken;
   - **(3)** a detailed list of technical milestones for each coal and related technology that will be pursued; and

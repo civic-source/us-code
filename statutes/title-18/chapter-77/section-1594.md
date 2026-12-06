@@ -3,9 +3,9 @@ title: "Section 1594 - General provisions"
 usc_title: 18
 usc_section: "1594"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1594"
-generated_at: "2026-11-23T21:25:44.080Z"
+generated_at: "2026-12-06T16:16:04.803Z"
 status: "active"
 ---
 
@@ -22,22 +22,17 @@ status: "active"
     - **(A)** Any property, real or personal, involved in, used, or intended to be used to commit or to facilitate the commission of any violation of this chapter, and any property traceable to such property.
     - **(B)** Any property, real or personal, which constitutes or is derived from proceeds traceable to any violation of this chapter.
   - **(2)** The provisions of chapter 46 of this title relating to civil forfeitures shall extend to any seizure or civil forfeiture under this subsection.
-- **(f)**
-  - **(1)** Notwithstanding any other provision of law, the Attorney General shall transfer assets forfeited pursuant to this section, or the proceeds derived from the sale thereof, to satisfy victim restitution orders arising from violations of this chapter.
-  - **(2)** Transfers pursuant to paragraph (1) shall have priority over any other claims to the assets or their proceeds.
-  - **(3)** Transfers pursuant to paragraph (1) shall not reduce or otherwise mitigate the obligation of a person convicted of a violation of this chapter to satisfy the full amount of a restitution order through the use of non-forfeited assets or to reimburse the Attorney General for the value of assets or proceeds transferred under this subsection through the use of nonforfeited assets.
-- **(g)** Any violation of this chapter shall be considered an organized criminal activity or other serious offense for the purposes of application of chapter 224 (relating to witness protection).
-
-Transfer of Forfeited Assets.—
-
-In general
-
-Priority
-
-Use of nonforfeited assets
-
-Witness Protection
+- **(f)** Transfer of Forfeited Assets.—
+  - **(1)** In general.— Notwithstanding any other provision of law, the Attorney General shall transfer assets forfeited pursuant to this section, or the proceeds derived from the sale thereof, to satisfy victim restitution orders arising from violations of this chapter.
+  - **(2)** Priority.— Transfers pursuant to paragraph (1) shall have priority over any other claims to the assets or their proceeds.
+  - **(3)** Use of nonforfeited assets.— Transfers pursuant to paragraph (1) shall not reduce or otherwise mitigate the obligation of a person convicted of a violation of this chapter to satisfy the full amount of a restitution order through the use of non-forfeited assets or to reimburse the Attorney General for the value of assets or proceeds transferred under this subsection through the use of nonforfeited assets.
+- **(g)** Witness Protection.— Any violation of this chapter shall be considered an organized criminal activity or other serious offense for the purposes of application of chapter 224 (relating to witness protection).
 
 ## Source Credit
 
 *(Added [Pub. L. 106–386, div. A, § 112(a)(2)](https://www.govinfo.gov/link/plaw/106/public/386), Oct. 28, 2000, [114 Stat. 1489](https://www.govinfo.gov/link/statute/114/1489); amended [Pub. L. 110–457, title II, § 222(c)](https://www.govinfo.gov/link/plaw/110/public/457), Dec. 23, 2008, [122 Stat. 5070](https://www.govinfo.gov/link/statute/122/5070); [Pub. L. 114–22, title I, § 105(a)](https://www.govinfo.gov/link/plaw/114/public/22), May 29, 2015, [129 Stat. 236](https://www.govinfo.gov/link/statute/129/236).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Subsec. (d)(1). Pub. L. 114–22, § 105(a)(1)(A), substituted “that was involved in, used, or” for “that was used or” and inserted “, and any property traceable to such property” after “such violation”. Subsec. (d)(2). Pub. L. 114–22, § 105(a)(1)(B), inserted “, or any property traceable to such property” after “such violation”. Subsec. (e)(1)(A). Pub. L. 114–22, § 105(a)(2), substituted “involved in, used, or” for “used or” and inserted “, and any property traceable to such property” after “any violation of this chapter”. Subsecs. (f), (g). Pub. L. 114–22, § 105(a)(3), (4), added subsec. (f) and redesignated former subsec. (f) as (g). 2008—Subsecs. (b) to (f). Pub. L. 110–457 added subsecs. (b) and (c) and redesignated former subsecs. (b) to (d) as (d) to (f), respectively.

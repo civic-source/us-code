@@ -3,22 +3,27 @@ title: "Section 8412 - Judicial review"
 usc_title: 42
 usc_section: "8412"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8412"
-generated_at: "2026-11-23T21:26:33.201Z"
+generated_at: "2026-12-06T16:16:45.570Z"
 status: "active"
 ---
 
 # § 8412. Judicial review
 
-- **(a)** Any final rule or order prescribed by the Secretary imposing a prohibition or granting an exemption (or permit) under this chapter shall be published in the Federal Register, and shall not take effect earlier than the 60th calendar day after such rule or order is published.
-- **(b)** Any final order issued by the Secretary denying any petition for an exemption or a permit under this chapter shall be published in the Federal Register, together with the reasons for such action.
-- **(c)**
-  - **(1)** Any person aggrieved by any final rule or order referred to in subsection (a) or in section 8374 of this title , or by the denial of a petition for an order granting an exemption (or permit) referred to in subsection (b), may at any time before the 60th day after the date such rule, order, or denial is published under subsection (a) or (b), file a petition with the United States court of appeals for the circuit wherein such person resides, or has his principal place of business, for judicial review thereof. A copy of the petition shall be forthwith transmitted by the clerk of the court to the Secretary. The Secretary thereupon shall file in the court the written submissions to, and transcript of, the written or oral proceedings on which the rule or order was based as provided in section 2112 of title 28 .
+- **(a)** Publication and delay of prohibition or exemption to allow for review Any final rule or order prescribed by the Secretary imposing a prohibition or granting an exemption (or permit) under this chapter shall be published in the Federal Register, and shall not take effect earlier than the 60th calendar day after such rule or order is published.
+- **(b)** Publication of denial of exemption or permit Any final order issued by the Secretary denying any petition for an exemption or a permit under this chapter shall be published in the Federal Register, together with the reasons for such action.
+- **(c)** Judicial review
+  - **(1)** Any person aggrieved by any final rule or order referred to in subsection (a) or in section 8374 of this title, or by the denial of a petition for an order granting an exemption (or permit) referred to in subsection (b), may at any time before the 60th day after the date such rule, order, or denial is published under subsection (a) or (b), file a petition with the United States court of appeals for the circuit wherein such person resides, or has his principal place of business, for judicial review thereof. A copy of the petition shall be forthwith transmitted by the clerk of the court to the Secretary. The Secretary thereupon shall file in the court the written submissions to, and transcript of, the written or oral proceedings on which the rule or order was based as provided in section 2112 of title 28.
   - **(2)** Upon the filing of the petition referred to in paragraph (1), the court shall have jurisdiction to review the rule, order, or denial in accordance with chapter 7 of title 5, and to grant appropriate relief as provided in such chapter. No rule or order (or denial thereof) may be affirmed unless supported by substantial evidence.
-  - **(3)** The judgment of the court affirming or setting aside, in whole or in part, any such rule, order, or denial shall be final, subject to review by the Supreme Court of the United States upon certiorari or certification as provided in section 1254 of title 28 .
-  - **(4)** Subject to the direction and control of the Attorney General, as provided in section 519 of title 28 , attorneys appointed by the Secretary may appear for and represent the Secretary in any proceeding instituted under this section in accordance with section 7192(c) of this title .
+  - **(3)** The judgment of the court affirming or setting aside, in whole or in part, any such rule, order, or denial shall be final, subject to review by the Supreme Court of the United States upon certiorari or certification as provided in section 1254 of title 28.
+  - **(4)** Subject to the direction and control of the Attorney General, as provided in section 519 of title 28, attorneys appointed by the Secretary may appear for and represent the Secretary in any proceeding instituted under this section in accordance with section 7192(c) of this title.
 
 ## Source Credit
 
 *([Pub. L. 95–620, title VII, § 702](https://www.govinfo.gov/link/plaw/95/public/620), Nov. 9, 1978, [92 Stat. 3331](https://www.govinfo.gov/link/statute/92/3331).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b), was in the original “this Act”, meaning Pub. L. 95–620, Nov. 9, 1978, 92 Stat. 3289, known as the Powerplant and Industrial Fuel Use Act of 1978, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 8301 of this title and Tables.

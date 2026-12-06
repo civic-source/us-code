@@ -3,19 +3,19 @@ title: "Section 6906 - Matching requirements"
 usc_title: 15
 usc_section: "6906"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6906"
-generated_at: "2026-11-23T21:25:40.036Z"
+generated_at: "2026-12-06T16:15:58.695Z"
 status: "active"
 ---
 
 # § 6906. Matching requirements
 
-- **(a)** Financial assistance under this chapter shall be matched with funds from sources other than the Federal Government on the basis of not less than 50 percent of each dollar provided by the Administration.
-- **(b)** Fees, grants, gifts, funds from loan sources, and in-kind resources of a grant recipient from public or private sources may be used to comply with the matching requirement in subsection (a).
-- **(c)**
-  - **(1)** In the case of an applicant for assistance under this chapter with severe constraints on available sources of matching funds, the Administrator may reduce or eliminate the matching requirements of subsection (a).
-  - **(2)** Not more than 10 percent of the total funds made available from the Administration in any fiscal year to carry out this chapter may be excepted from the matching requirements of subsection (a), as authorized by paragraph (1) of this subsection.
+- **(a)** In general Financial assistance under this chapter shall be matched with funds from sources other than the Federal Government on the basis of not less than 50 percent of each dollar provided by the Administration.
+- **(b)** Sources of matching funds Fees, grants, gifts, funds from loan sources, and in-kind resources of a grant recipient from public or private sources may be used to comply with the matching requirement in subsection (a).
+- **(c)** Exception
+  - **(1)** In general In the case of an applicant for assistance under this chapter with severe constraints on available sources of matching funds, the Administrator may reduce or eliminate the matching requirements of subsection (a).
+  - **(2)** Limitation Not more than 10 percent of the total funds made available from the Administration in any fiscal year to carry out this chapter may be excepted from the matching requirements of subsection (a), as authorized by paragraph (1) of this subsection.
 
 ## Source Credit
 

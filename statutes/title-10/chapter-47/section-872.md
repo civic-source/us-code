@@ -3,9 +3,9 @@ title: "Section 872 - Art. 72. Vacation of suspension"
 usc_title: 10
 usc_section: "872"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 872"
-generated_at: "2026-11-23T21:25:32.344Z"
+generated_at: "2026-12-06T16:15:50.634Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 872(a) 872(b) | 50:659(a). 50:659(b). | May 5, 1950, ch. 169, § 1 (Art. 72), 64 Stat. 131 . |
+| 872(a) 872(b) | 50:659(a). 50:659(b). | May 5, 1950, ch. 169, § 1 (Art. 72), 64 Stat. 131. |
 | 872(c) | 50:659(c). |  |
 
 
@@ -36,3 +36,11 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 63; [Pub. L. 114–328, div. E, title LIX, § 5335](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2936](https://www.govinfo.gov/link/statute/130/2936).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 872(a) 872(b) 50:659(a). 50:659(b). May 5, 1950, ch. 169, § 1 (Art. 72), 64 Stat. 131. 872(c) 50:659(c). In subsection (a), the word “Before” is substituted for the words “Prior to”. In subsection (b), the words “be effective * * * to” are omitted as surplusage. The second sentence is restated to make it clear that the execution of the rest of the court-martial sentence is not automatic. The word “is” is substituted for the words “shall * * * be” in the last sentence. The word “sent” is substituted for the word “forwarded”. The words “Secretary concerned” are substituted for the words “Secretary of the Department”.
+Editorial Notes
+Amendments 2016—Subsec. (a). Pub. L. 114–328, § 5335(a), (b)(1), inserted “The special court-martial convening authority may detail a judge advocate, who is certified under section 827(b) of this title (article 27(b)), to conduct the hearing.” after first sentence and substituted “if the probationer so desires” for “if he so desires” in last sentence. Subsec. (b). Pub. L. 114–328, § 5335(b)(2), substituted “If the officer exercising general court-martial jurisdiction” for “If he” and “section 857 of this title (article 57)” for “section 871(c) of this title (article 71(c))”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.

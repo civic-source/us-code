@@ -3,17 +3,22 @@ title: "Section 12602a - Certifications of successful completion of terms of ser
 usc_title: 42
 usc_section: "12602a"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12602a"
-generated_at: "2026-11-23T21:26:33.499Z"
+generated_at: "2026-12-06T16:16:45.797Z"
 status: "active"
 ---
 
 # § 12602a. Certifications of successful completion of terms of service
 
-- **(a)** In making any authorized disbursement from the National Service Trust in regard to an eligible individual (including disbursement for a designated individual, as defined in section 12604(f)(8) of this title , due to the service of an eligible individual) under section 12602 of this title who served in an approved national service position, an approved summer of service position, or an approved silver scholar position, the Corporation shall rely on a certification. The certification shall be made by the entity that selected the individual for and supervised the individual in the approved national service position in which such individual successfully completed a required term of service, in a national service program.
-- **(b)** If the Corporation determines that the certification under subsection (a) is erroneous or incorrect, the Corporation shall assess against the national service program a charge for the amount of any associated payment or potential payment from the National Service Trust. In assessing the amount of the charge, the Corporation shall consider the full facts and circumstances surrounding the erroneous or incorrect certification.
+- **(a)** Certifications In making any authorized disbursement from the National Service Trust in regard to an eligible individual (including disbursement for a designated individual, as defined in section 12604(f)(8) of this title, due to the service of an eligible individual) under section 12602 of this title who served in an approved national service position, an approved summer of service position, or an approved silver scholar position, the Corporation shall rely on a certification. The certification shall be made by the entity that selected the individual for and supervised the individual in the approved national service position in which such individual successfully completed a required term of service, in a national service program.
+- **(b)** Effect of erroneous certifications If the Corporation determines that the certification under subsection (a) is erroneous or incorrect, the Corporation shall assess against the national service program a charge for the amount of any associated payment or potential payment from the National Service Trust. In assessing the amount of the charge, the Corporation shall consider the full facts and circumstances surrounding the erroneous or incorrect certification.
 
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 146A](https://www.govinfo.gov/link/plaw/101/public/610), as added [Pub. L. 111–13, title I, § 1403](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1514](https://www.govinfo.gov/link/statute/123/1514).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

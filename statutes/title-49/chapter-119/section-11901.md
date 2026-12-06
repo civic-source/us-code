@@ -3,9 +3,9 @@ title: "Section 11901 - General civil penalties"
 usc_title: 49
 usc_section: "11901"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11901"
-generated_at: "2026-11-23T21:26:40.680Z"
+generated_at: "2026-12-06T16:16:52.928Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 - **(d)** A rail carrier, receiver, or operating trustee violating an order or direction of the Board under section 11123 or 11124(a)(1) of this title is liable to the United States Government for a civil penalty of at least $100 but not more than $500 for each violation and for $50 for each day the violation continues.
 - **(e)**
   - **(1)** A person required under subchapter III of chapter 111 of this title to make, prepare, preserve, or submit to the Board a record concerning transportation subject to the jurisdiction of the Board under this part that does not make, prepare, preserve, or submit that record as required under that subchapter, is liable to the United States Government for a civil penalty of $500 for each violation.
-  - **(2)** A rail carrier providing transportation subject to the jurisdiction of the Board under this part, and a lessor, receiver, or trustee of that rail carrier, violating section 11144(b)(1) of this title , is liable to the United States Government for a civil penalty of $100 for each violation.
+  - **(2)** A rail carrier providing transportation subject to the jurisdiction of the Board under this part, and a lessor, receiver, or trustee of that rail carrier, violating section 11144(b)(1) of this title, is liable to the United States Government for a civil penalty of $100 for each violation.
   - **(3)** A rail carrier providing transportation subject to the jurisdiction of the Board under this part, a lessor, receiver, or trustee of that rail carrier, a person furnishing cars, and an officer, agent, or employee of one of them, required to make a report to the Board or answer a question that does not make the report or does not specifically, completely, and truthfully answer the question, is liable to the United States Government for a civil penalty of $100 for each violation.
   - **(4)** A separate violation occurs for each day a violation under this subsection continues.
 - **(f)** Trial in a civil action under subsections (a) through (e) of this section is in the judicial district in which the rail carrier has its principal operating office or in a district through which the railroad of the rail carrier runs.
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 849](https://www.govinfo.gov/link/statute/109/849).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 11901, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1455; Pub. L. 96–454, § 8(a), Oct. 15, 1980, 94 Stat. 2019; Pub. L. 96–510, title III, § 306(c), Dec. 11, 1980, 94 Stat. 2810; Pub. L. 97–261, § 23, Sept. 20, 1982, 96 Stat. 1124; Pub. L. 98–554, title II, §§ 226(c)(6), 227(a)(1), Oct. 30, 1984, 98 Stat. 2852; Pub. L. 103–180, §§ 6(b), 7(c), Dec. 3, 1993, 107 Stat. 2051, 2052, related to general civil penalties, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See sections 11901, 14901, and 16101 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

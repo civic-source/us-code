@@ -3,15 +3,15 @@ title: "Section 12856 - Report"
 usc_title: 42
 usc_section: "12856"
 chapter: 130
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12856"
-generated_at: "2026-11-23T21:26:33.564Z"
+generated_at: "2026-12-06T16:16:45.845Z"
 status: "active"
 ---
 
 # § 12856. Report
 
-The Board of Directors shall submit to the Congress, not later than the expiration of the 90-day period beginning on the date of the termination of the Trust under section 12859 of this title , a report containing a description of the activities of the Trust and an analysis of the effectiveness of the Trust in assisting first-time homebuyers.
+The Board of Directors shall submit to the Congress, not later than the expiration of the 90-day period beginning on the date of the termination of the Trust under section 12859 of this title, a report containing a description of the activities of the Trust and an analysis of the effectiveness of the Trust in assisting first-time homebuyers.
 
 
 ## Source Credit

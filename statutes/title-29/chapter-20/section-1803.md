@@ -3,20 +3,20 @@ title: "Section 1803 - Applicability of chapter"
 usc_title: 29
 usc_section: "1803"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1803"
-generated_at: "2026-11-23T21:26:02.307Z"
+generated_at: "2026-12-06T16:16:17.846Z"
 status: "active"
 ---
 
 # § 1803. Applicability of chapter
 
 - **(a)** The following persons are not subject to this chapter:
-  - **(1)** Any individual who engages in a farm labor contracting activity on behalf of a farm, processing establishment, seed conditioning establishment, cannery, gin, packing shed, or nursery, which is owned or operated exclusively by such individual or an immediate family member of such individual, if such activities are performed only for such operation and exclusively by such individual or an immediate family member, but without regard to whether such individual has incorporated or otherwise organized for business purposes.
-  - **(2)** Any person, other than a farm labor contractor, for whom the man-days exemption for agricultural labor provided under section 13(a)(6)(A) of the Fair Labor Standards Act of 1938 ( 29 U.S.C. 213(a)(6)(A) ) is applicable.
-  - **(3)**
+  - **(1)** Family business exemption.— Any individual who engages in a farm labor contracting activity on behalf of a farm, processing establishment, seed conditioning establishment, cannery, gin, packing shed, or nursery, which is owned or operated exclusively by such individual or an immediate family member of such individual, if such activities are performed only for such operation and exclusively by such individual or an immediate family member, but without regard to whether such individual has incorporated or otherwise organized for business purposes.
+  - **(2)** Small business exemption.— Any person, other than a farm labor contractor, for whom the man-days exemption for agricultural labor provided under section 13(a)(6)(A) of the Fair Labor Standards Act of 1938 (29 U.S.C. 213(a)(6)(A)) is applicable.
+  - **(3)** Other exemptions.—
     - **(A)** Any common carrier which would be a farm labor contractor solely because the carrier is engaged in the farm labor contracting activity of transporting any migrant or seasonal agricultural worker.
-    - **(B)** Any labor organization, as defined in section 2(5) of the Labor Management Relations Act ( 29 U.S.C. 152(5) ) (without regard to the exclusion of agricultural employees in that Act [ 29 U.S.C. 141 et seq.]) or as defined under applicable State labor relations law.
+    - **(B)** Any labor organization, as defined in section 2(5) of the Labor Management Relations Act (29 U.S.C. 152(5)) (without regard to the exclusion of agricultural employees in that Act [29 U.S.C. 141 et seq.]) or as defined under applicable State labor relations law.
     - **(C)** Any nonprofit charitable organization or public or private nonprofit educational institution.
     - **(D)** Any person who engages in any farm labor contracting activity solely within a twenty-five mile intrastate radius of such person’s permanent place of residence and for not more than thirteen weeks per year.
     - **(E)** Any custom combine, hay harvesting, or sheep shearing operation.
@@ -30,12 +30,13 @@ status: "active"
     - **(I)** Any employee of any person described in subparagraphs (A) through (H) when performing farm labor contracting activities exclusively for such person.
 - **(b)** Subchapter I of this chapter does not apply to any agricultural employer or agricultural association or to any employee of such an employer or association.
 
-Family business exemption.—
-
-Small business exemption.—
-
-Other exemptions.—
-
 ## Source Credit
 
 *([Pub. L. 97–470, § 4](https://www.govinfo.gov/link/plaw/97/public/470), Jan. 14, 1983, [96 Stat. 2585](https://www.govinfo.gov/link/statute/96/2585).)*
+
+## Notes
+
+Editorial Notes
+References in Text That Act, referred to in subsec. (a)(3)(B), is act June 23, 1947, ch. 120, 61 Stat. 136, known as the Labor Management Relations Act, 1947, which is classified principally to chapter 7 (§ 141 et seq.) of this title. For complete classification of this Act to the Code, see section 141 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days from Jan. 14, 1983, see section 524 of Pub. L. 97–470, set out as a note under section 1801 of this title.

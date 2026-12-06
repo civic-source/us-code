@@ -3,23 +3,23 @@ title: "Section 2418 - Request for information"
 usc_title: 19
 usc_section: "2418"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2418"
-generated_at: "2026-11-23T21:25:42.803Z"
+generated_at: "2026-12-06T16:16:01.664Z"
 status: "active"
 ---
 
 # § 2418. Request for information
 
-- **(a)** Upon receipt of written request therefor from any person, the Trade Representative shall make available to that person information (other than that to which confidentiality applies) concerning—
+- **(a)** In general Upon receipt of written request therefor from any person, the Trade Representative shall make available to that person information (other than that to which confidentiality applies) concerning—
   - **(1)** the nature and extent of a specific trade policy or practice of a foreign country with respect to particular goods, services, investment, or intellectual property rights, to the extent that such information is available to the Trade Representative or other Federal agencies;
   - **(2)** United States rights under any trade agreement and the remedies which may be available under that agreement and under the laws of the United States; and
   - **(3)** past and present domestic and international proceedings or actions with respect to the policy or practice concerned.
-- **(b)** If information that is requested by a person under subsection (a) is not available to the Trade Representative or other Federal agencies, the Trade Representative shall, within 30 days after receipt of the request—
+- **(b)** If information not available If information that is requested by a person under subsection (a) is not available to the Trade Representative or other Federal agencies, the Trade Representative shall, within 30 days after receipt of the request—
   - **(1)** request the information from the foreign government; or
   - **(2)** decline to request the information and inform the person in writing of the reasons for refusal.
-- **(c)**
-  - **(1)** Except as provided in paragraph (2), and notwithstanding any other provision of law (including section 552 of title 5 ), no information requested and received by the Trade Representative in aid of any investigation under this subchapter shall be made available to any person if—
+- **(c)** Certain business information not made available
+  - **(1)** Except as provided in paragraph (2), and notwithstanding any other provision of law (including section 552 of title 5), no information requested and received by the Trade Representative in aid of any investigation under this subchapter shall be made available to any person if—
     - **(A)** the person providing such information certifies that—
       - **(i)** such information is business confidential,
       - **(ii)** the disclosure of such information would endanger trade secrets or profitability, and
@@ -33,3 +33,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–618, title III, § 308](https://www.govinfo.gov/link/plaw/93/public/618), as added [Pub. L. 100–418, title I, § 1301(a)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1175](https://www.govinfo.gov/link/statute/102/1175).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to petitions filed, and investigations initiated, under section 2412 of this title on or after Aug. 23, 1988, and petitions filed, and investigations initiated, before Aug. 23, 1988, if by such date no decision had been made under section 2414 of this title regarding the petition or investigation, see section 1301(c) of Pub. L. 100–418, set out as an Effective Date of 1988 Amendment note under section 2411 of this title.

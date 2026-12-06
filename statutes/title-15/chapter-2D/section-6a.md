@@ -3,9 +3,9 @@ title: "Section 6a - Exemptions"
 usc_title: 15
 usc_section: "6a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6a"
-generated_at: "2026-11-23T21:25:39.603Z"
+generated_at: "2026-12-06T16:15:58.147Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Commission, by rules and regulations, upon its own motion, or by order upon 
 ## Source Credit
 
 *(Aug. 22, 1940, ch. 686, title II, § 206A, as added [Pub. L. 91–547, § 26](https://www.govinfo.gov/link/plaw/91/public/547), Dec. 14, 1970, [84 Stat. 1433](https://www.govinfo.gov/link/statute/84/1433).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 14, 1970, see section 30 of Pub. L. 91–547, set out as a note under section 80a–2 of this title.

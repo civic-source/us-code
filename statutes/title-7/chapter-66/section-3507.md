@@ -3,15 +3,15 @@ title: "Section 3507 - Regulations"
 usc_title: 7
 usc_section: "3507"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 3507"
-generated_at: "2026-11-23T21:25:28.338Z"
+generated_at: "2026-12-06T16:15:46.408Z"
 status: "active"
 ---
 
 # § 3507. Regulations
 
-Not later than 90 days after October 14, 1978 , the Secretary shall prescribe regulations for purposes of carrying out the provisions of this chapter.
+Not later than 90 days after October 14, 1978, the Secretary shall prescribe regulations for purposes of carrying out the provisions of this chapter.
 
 
 ## Source Credit

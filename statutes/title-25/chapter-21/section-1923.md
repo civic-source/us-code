@@ -3,15 +3,15 @@ title: "Section 1923 - Effective date"
 usc_title: 25
 usc_section: "1923"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1923"
-generated_at: "2026-11-23T21:25:54.646Z"
+generated_at: "2026-12-06T16:16:10.285Z"
 status: "active"
 ---
 
 # § 1923. Effective date
 
-None of the provisions of this subchapter, except sections 1911(a), 1918, and 1919 of this title, shall affect a proceeding under State law for foster care placement, termination of parental rights, preadoptive placement, or adoptive placement which was initiated or completed prior to one hundred and eighty days after November 8, 1978 , but shall apply to any subsequent proceeding in the same matter or subsequent proceedings affecting the custody or placement of the same child.
+None of the provisions of this subchapter, except sections 1911(a), 1918, and 1919 of this title, shall affect a proceeding under State law for foster care placement, termination of parental rights, preadoptive placement, or adoptive placement which was initiated or completed prior to one hundred and eighty days after November 8, 1978, but shall apply to any subsequent proceeding in the same matter or subsequent proceedings affecting the custody or placement of the same child.
 
 
 ## Source Credit

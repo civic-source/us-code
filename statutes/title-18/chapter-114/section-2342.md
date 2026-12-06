@@ -3,9 +3,9 @@ title: "Section 2342 - Unlawful acts"
 usc_title: 18
 usc_section: "2342"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2342"
-generated_at: "2026-11-23T21:25:44.152Z"
+generated_at: "2026-12-06T16:16:04.875Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–575, § 1](https://www.govinfo.gov/link/plaw/95/public/575), Nov. 2, 1978, [92 Stat. 2464](https://www.govinfo.gov/link/statute/92/2464); amended [Pub. L. 109–177, title I, § 121(a)(2)](https://www.govinfo.gov/link/plaw/109/public/177), (b)(2), Mar. 9, 2006, [120 Stat. 221](https://www.govinfo.gov/link/statute/120/221), 222.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–177, § 121(b)(2), inserted “or contraband smokeless tobacco” after “contraband cigarettes”. Subsec. (b). Pub. L. 109–177, § 121(a)(2), substituted “10,000” for “60,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date Subsec. (a) of this section effective Nov. 2, 1978, and subsec. (b) of this section effective on first day of first month beginning more than 120 days after Nov. 2, 1978, see section 4 of Pub. L. 95–575, set out as a note under section 2341 of this title.

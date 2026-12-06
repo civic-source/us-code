@@ -3,9 +3,9 @@ title: "Section 100752 - Destruction of animals and plant life"
 usc_title: 54
 usc_section: "100752"
 chapter: 1007
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100752"
-generated_at: "2026-11-23T21:26:42.758Z"
+generated_at: "2026-12-06T16:16:55.402Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary may provide for the destruction of such animals and plant life as 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 100752 | 16 U.S.C. 3 (3d sentence). | Aug. 25, 1916, ch. 408, § 3 (3d sentence), 39 Stat. 535 . |
+| 100752 | 16 U.S.C. 3 (3d sentence). | Aug. 25, 1916, ch. 408, § 3 (3d sentence), 39 Stat. 535. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Aug. 25, 1916, ch. 408, § 3
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3111](https://www.govinfo.gov/link/statute/128/3111).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 100752 16 U.S.C. 3 (3d sentence). Aug. 25, 1916, ch. 408, § 3 (3d sentence), 39 Stat. 535.

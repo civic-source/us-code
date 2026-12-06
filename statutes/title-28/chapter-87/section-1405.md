@@ -3,9 +3,9 @@ title: "Section 1405 - Creation or alteration of district or division"
 usc_title: 28
 usc_section: "1405"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1405"
-generated_at: "2026-11-23T21:26:01.088Z"
+generated_at: "2026-12-06T16:16:16.843Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Actions or proceedings pending at the time of the creation of a new district or 
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 937](https://www.govinfo.gov/link/statute/62/937).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 121 (Mar. 3, 1911, ch. 231, § 59, 36 Stat. 1103). Enforcement of liens in like circumstances is provided by section 1656 of this title. Remainder of section 121 of title 28, U.S.C., 1940 ed., is incorporated in section 3240 of revised title 18, Crimes and Criminal Procedure (H.R. 1600, 80th Cong.). Changes were made in phraseology.

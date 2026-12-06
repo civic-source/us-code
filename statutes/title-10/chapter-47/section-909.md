@@ -3,9 +3,9 @@ title: "Section 909 - Art. 109. Property other than military property of United 
 usc_title: 10
 usc_section: "909"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 909"
-generated_at: "2026-11-23T21:25:32.349Z"
+generated_at: "2026-12-06T16:15:50.646Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any person subject to this chapter who willfully or recklessly wastes, spoils, o
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 909 | 50:703. | May 5, 1950, ch. 169, § 1 (Art. 109), 64 Stat. 139 . |
+| 909 | 50:703. | May 5, 1950, ch. 169, § 1 (Art. 109), 64 Stat. 139. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 71.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 909 50:703. May 5, 1950, ch. 169, § 1 (Art. 109), 64 Stat. 139.

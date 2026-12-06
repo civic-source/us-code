@@ -3,9 +3,9 @@ title: "Section 913 - Art. 113. Drunken or reckless operation of a vehicle, airc
 usc_title: 10
 usc_section: "913"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 913"
-generated_at: "2026-11-23T21:25:32.350Z"
+generated_at: "2026-12-06T16:15:50.647Z"
 status: "active"
 ---
 
@@ -14,6 +14,9 @@ status: "active"
 - **(a)** Any person subject to this chapter who—
   - **(1)** operates or physically controls any vehicle, aircraft, or vessel in a reckless or wanton manner or while impaired by a substance described in section 912a(b) of this title (article 112a(b)), or
   - **(2)** operates or is in actual physical control of any vehicle, aircraft, or vessel while drunk or when the alcohol concentration in the person’s blood or breath is equal to or exceeds the applicable limit under subsection (b),
+
+  shall be punished as a court-martial may direct.
+
 - **(b)**
   - **(1)** For purposes of subsection (a), the applicable limit on the alcohol concentration in a person’s blood or breath is as follows:
     - **(A)** In the case of the operation or control of a vehicle, aircraft, or vessel in the United States, such limit is the lesser of—
@@ -28,7 +31,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 911 | 50:705. | May 5, 1950, ch. 169, § 1 (Art. 111), 64 Stat. 139 . |
+| 911 | 50:705. | May 5, 1950, ch. 169, § 1 (Art. 111), 64 Stat. 139. |
 
 
 Historical and Revision Notes
@@ -42,3 +45,14 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 72, § 911; [Pub. L. 99–570, title III, § 3055](https://www.govinfo.gov/link/plaw/99/public/570), Oct. 27, 1986, [100 Stat. 3207–76](https://www.govinfo.gov/link/statute/100/3207); [Pub. L. 102–484, div. A, title X, § 1066(a)(1)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2506](https://www.govinfo.gov/link/statute/106/2506); [Pub. L. 103–160, div. A, title V, § 576(a)](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1677](https://www.govinfo.gov/link/statute/107/1677); [Pub. L. 107–107, div. A, title V, § 581](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1123](https://www.govinfo.gov/link/statute/115/1123); [Pub. L. 108–136, div. A, title V, § 552](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1481](https://www.govinfo.gov/link/statute/117/1481); renumbered § 913 and amended [Pub. L. 114–328, div. E, title LX](https://www.govinfo.gov/link/plaw/114/public/328), §§ 5401(9), 5425, Dec. 23, 2016, [130 Stat. 2939](https://www.govinfo.gov/link/statute/130/2939), 2948.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 911 50:705. May 5, 1950, ch. 169, § 1 (Art. 111), 64 Stat. 139.
+Editorial Notes
+Prior Provisions A prior section 913 was renumbered section 895 of this title.
+Amendments 2016—Pub. L. 114–328, § 5401(9), renumbered section 911 of this title as this section. Subsec. (b)(3). Pub. L. 114–328, § 5425, substituted “0.08 grams” for “0.10 grams” in two places and inserted at end “The Secretary may by regulation prescribe limits that are lower than the limits specified in the preceding sentence, if such lower limits are based on scientific developments, as reflected in Federal law of general applicability.” 2003—Subsec. (a)(2). Pub. L. 108–136, § 552(1), substituted “is equal to or exceeds” for “is in excess of”. Subsec. (b)(1)(A). Pub. L. 108–136, § 552(2)(A), amended subpar. (A) generally. Prior to amendment, subpar. (A) read as follows: “In the case of the operation or control of a vehicle, aircraft, or vessel in the United States, such limit is the blood alcohol content limit under the law of the State in which the conduct occurred, except as may be provided under paragraph (2) for conduct on a military installation that is in more than one State and subject to the maximum blood alcohol content limit specified in paragraph (3).” Subsec. (b)(1)(B), (3). Pub. L. 108–136, § 552(2)(B), struck out “maximum” before “blood alcohol content specified” in par. (1)(B) and before “blood alcohol content” in par. (3). Subsec. (b)(4)(A). Pub. L. 108–136, § 552(2)(C), substituted “amount of alcohol concentration in a person’s blood or breath at which operation or control of a vehicle, aircraft, or vessel is prohibited.” for “maximum permissible alcohol concentration in a person’s blood or breath for purposes of operation or control of a vehicle, aircraft, or vessel.” 2001—Pub. L. 107–107 designated existing provisions as subsec. (a), substituted “in excess of the applicable limit under subsection (b)” for “0.10 grams or more of alcohol per 100 milliliters of blood or 0.10 grams or more of alcohol per 210 liters of breath, as shown by chemical analysis” in par. (2), and added subsec. (b). 1993—Par. (2). Pub. L. 103–160 inserted “or more” after “0.10 grams” in two places. 1992—Pub. L. 102–484 substituted “operation of a vehicle, aircraft, or vessel” for “driving” in section catchline and amended text generally. Prior to amendment, text read as follows: “Any person subject to this chapter who operates any vehicle while drunk, or in a reckless or wanton manner, or while impaired by a substance described in section 912a(b) of this title (article 112a(b)), shall be punished as a court-martial may direct.” 1986—Pub. L. 99–570 inserted “or while impaired by a substance described in section 912a(b) of this title (article 112a(b)),”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 1993 Amendment Pub. L. 103–160, div. A, title V, § 576(b), Nov. 30, 1993, 107 Stat. 1677, provided that: “The amendments made by subsection (a) [amending this section] shall take effect as if included in the amendment to section 911 of title 10, United States Code, made by section 1066(a)(1) of Public Law 102–484 on October 23, 1992.”
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–484 effective Oct. 23, 1992, and applicable with respect to offenses committed on or after that date, see section 1067 of Pub. L. 102–484, set out as a note under section 803 of this title.

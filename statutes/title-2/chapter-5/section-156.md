@@ -3,9 +3,9 @@ title: "Section 156 - Gifts, etc., to Library of Congress Trust Fund Board"
 usc_title: 2
 usc_section: "156"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 156"
-generated_at: "2026-11-23T21:25:21.138Z"
+generated_at: "2026-12-06T16:15:39.468Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Board is authorized to accept, receive, hold, and administer such gifts, beq
 ## Source Credit
 
 *(Mar. 3, 1925, ch. 423, § 2, formerly § 1, [43 Stat. 1107](https://www.govinfo.gov/link/statute/43/1107), renumbered Apr. 13, 1936, ch. 213, [49 Stat. 1205](https://www.govinfo.gov/link/statute/49/1205).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of first par. of section 2 of act Mar. 3, 1925. Second, third, and fourth pars. of section 2 are classified to sections 157, 158, and 158a of this title, respectively.

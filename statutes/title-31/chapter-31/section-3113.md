@@ -3,9 +3,9 @@ title: "Section 3113 - Accepting gifts"
 usc_title: 31
 usc_section: "3113"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3113"
-generated_at: "2026-11-23T21:26:10.565Z"
+generated_at: "2026-12-06T16:16:25.646Z"
 status: "active"
 ---
 
@@ -29,11 +29,11 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3113(a) | 31:901(less (b)(proviso)). | June 27, 1961 , Pub. L. 87–58 , 75 Stat. 119 . |
+| 3113(a) | 31:901(less (b)(proviso)). | June 27, 1961, Pub. L. 87–58, 75 Stat. 119. |
 | 3113(b) | 31:901(b)(proviso). |  |
 | 3113(c) | 31:902, 903. |  |
 | 3113(d) | 31:904. |  |
-| 3113(e) | 31:757e. | Sept. 24, 1917, ch. 56 , 40 Stat. 288 , § 24; added Apr. 3, 1945, ch. 51, § 4 , 59 Stat. 48 . |
+| 3113(e) | 31:757e. | Sept. 24, 1917, ch. 56, 40 Stat. 288, § 24; added Apr. 3, 1945, ch. 51, § 4, 59 Stat. 48. |
 
 
 Historical and Revision Notes
@@ -65,3 +65,7 @@ Apr. 3, 1945, ch. 51, § 4
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 943](https://www.govinfo.gov/link/statute/96/943).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3113(a) 31:901(less (b)(proviso)). June 27, 1961, Pub. L. 87–58, 75 Stat. 119. 3113(b) 31:901(b)(proviso). 3113(c) 31:902, 903. 3113(d) 31:904. 3113(e) 31:757e. Sept. 24, 1917, ch. 56, 40 Stat. 288, § 24; added Apr. 3, 1945, ch. 51, § 4, 59 Stat. 48. In subsection (a), before clause (1), the words “In order” are omitted as surplus. The words “To provide” are substituted for “to afford” for clarity. The words “for the purpose” are omitted as unnecessary. In clauses (1) and (2), the word “for” is substituted for “on behalf of” for consistency. The word “realized” is omitted as surplus. In clause (2), the word “tangible” is substituted for “real or personal” to eliminate unnecessary words. In subsections (b) and (c), the words “as the case may be” are omitted as unnecessary. In subsection (c), the words “under applicable law” are omitted as surplus. In subsection (d), the words “on the books of” and “special” are omitted as surplus. The words “proceeds from the sale or redemption of gifts” are substituted for “all money received as a result of the conversion into money of gifts of property other than money received” for clarity and consistency. In subsection (e)(1), the word “Secretary” is substituted for “Treasurer of the United States” because of the source provisions restated in section 321(c) of the revised title. In clause (A), the word “given” is substituted for “is donated . . . is bequeathed by will” to eliminate unnecessary words. In clause (B), the word “conditions” is substituted for “terms” for consistency in the revised title and with other titles of the United States Code. In clause (C), the words “by its terms” are omitted as surplus. In subsection (e)(2), the words “under applicable law” and “bequest” are omitted as surplus. The words “and shall deposit the balance in the Treasury as miscellaneous receipts or as otherwise authorized by law” are omitted as surplus because of section 3302(a) of the revised title. The text of 31:757e(last sentence) is omitted because of the restatement.

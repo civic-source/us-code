@@ -3,9 +3,9 @@ title: "Section 1553 - Upper Colorado River Basin; rights to consumptive uses no
 usc_title: 43
 usc_section: "1553"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1553"
-generated_at: "2026-11-23T21:26:19.846Z"
+generated_at: "2026-12-06T16:16:35.002Z"
 status: "active"
 ---
 

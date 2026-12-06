@@ -3,33 +3,25 @@ title: "Section 523 - Excess real property located on Indian reservations"
 usc_title: 40
 usc_section: "523"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 523"
-generated_at: "2026-11-23T21:26:14.787Z"
+generated_at: "2026-12-06T16:16:32.216Z"
 status: "active"
 ---
 
 # § 523. Excess real property located on Indian reservations
 
-- **(a)** The Administrator of General Services shall prescribe procedures necessary to transfer to the Secretary of the Interior, without compensation, excess real property located within the reservation of any group, band, or tribe of Indians that is recognized as eligible for services by the Bureau of Indian Affairs.
-- **(b)**
-  - **(1)** Except as provided in paragraph (2), the Secretary shall hold excess real property transferred under this section in trust for the benefit and use of the group, band, or tribe of Indians, within whose reservation the excess real property is located.
-  - **(2)** The Secretary shall hold excess real property that is located in Oklahoma and transferred under this section in trust for Oklahoma Indian tribes recognized by the Secretary if the real property—
+- **(a)** Procedures for Transfer.— The Administrator of General Services shall prescribe procedures necessary to transfer to the Secretary of the Interior, without compensation, excess real property located within the reservation of any group, band, or tribe of Indians that is recognized as eligible for services by the Bureau of Indian Affairs.
+- **(b)** Property Held in Trust.—
+  - **(1)** In general.— Except as provided in paragraph (2), the Secretary shall hold excess real property transferred under this section in trust for the benefit and use of the group, band, or tribe of Indians, within whose reservation the excess real property is located.
+  - **(2)** Special requirement for oklahoma.— The Secretary shall hold excess real property that is located in Oklahoma and transferred under this section in trust for Oklahoma Indian tribes recognized by the Secretary if the real property—
     - **(A)** is located within boundaries of former reservations in Oklahoma, as defined by the Secretary, and was held in trust by the Federal Government for an Indian tribe when the Government acquired it; or
     - **(B)** is contiguous to real property presently held in trust by the Government for an Oklahoma Indian tribe and was held in trust by the Government for an Indian tribe at any time.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 523 | 40:483(a)(2). | June 30, 1949, ch. 288 , title II, § 202(a)(2), as added Pub. L. 93–599 , (2), Jan. 2, 1975 , 88 Stat. 1954 . |
+| 523 | 40:483(a)(2). | June 30, 1949, ch. 288, title II, § 202(a)(2), as added Pub. L. 93–599, (2), Jan. 2, 1975, 88 Stat. 1954. |
 
-
-Procedures for Transfer
-
-Property Held in Trust.—
-
-In general
-
-Special requirement for oklahoma
 
 Historical and Revision Notes
 
@@ -46,3 +38,7 @@ Jan. 2, 1975
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1083](https://www.govinfo.gov/link/statute/116/1083).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 523 40:483(a)(2). June 30, 1949, ch. 288, title II, § 202(a)(2), as added Pub. L. 93–599, (2), Jan. 2, 1975, 88 Stat. 1954.

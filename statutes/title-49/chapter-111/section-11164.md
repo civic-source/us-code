@@ -3,9 +3,9 @@ title: "Section 11164 - Accounting and cost reporting"
 usc_title: 49
 usc_section: "11164"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11164"
-generated_at: "2026-11-23T21:26:40.678Z"
+generated_at: "2026-12-06T16:16:52.924Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ To obtain expense and revenue information for regulatory purposes, the Board may
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 836](https://www.govinfo.gov/link/statute/109/836).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 11166 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). Prior sections 11164 to 11168 were omitted in the general amendment of this subtitle by Pub. L. 104–88, § 102(a). Section 11164, added Pub. L. 96–448, title III, § 302(a), Oct. 14, 1980, 94 Stat. 1936, related to certification of rail carrier cost accounting systems. See section 11162 of this title. Section 11165, added Pub. L. 96–448, title III, § 302(a), Oct. 14, 1980, 94 Stat. 1937, related to cost data availability. See section 11163 of this title. Section 11166, added Pub. L. 96–448, title III, § 302(a), Oct. 14, 1980, 94 Stat. 1937; amended Pub. L. 103–272, § 4(j)(32), July 5, 1994, 108 Stat. 1370, related to accounting and cost reporting. See section 11164 of this title. Section 11167, added Pub. L. 96–448, title III, § 302(a), Oct. 14, 1980, 94 Stat. 1938; amended Pub. L. 103–272, § 4(j)(33), July 5, 1994, 108 Stat. 1370, related to reports to Congress by Railroad Accounting Principles Board. Section 11168, added Pub. L. 96–448, title III, § 302(a), Oct. 14, 1980, 94 Stat. 1938, authorized appropriations for fiscal years 1981 to 1983.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

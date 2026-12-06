@@ -3,15 +3,15 @@ title: "Section 4691 - Transmission of reports"
 usc_title: 19
 usc_section: "4691"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4691"
-generated_at: "2026-11-23T21:25:42.897Z"
+generated_at: "2026-12-06T16:16:01.845Z"
 status: "active"
 ---
 
 # § 4691. Transmission of reports
 
-Each report issued by a rapid response labor panel constituted in accordance with Annex 31–A of the USMCA shall be immediately submitted to the appropriate congressional committees, the Labor Advisory Committee established under section 2155(c)(1) of this title (or successor advisory committee), and, as appropriate, the petitioner submitting information pursuant to section 4646 of this title . The Trade Representative shall also make each such report publicly available in a timely manner.
+Each report issued by a rapid response labor panel constituted in accordance with Annex 31–A of the USMCA shall be immediately submitted to the appropriate congressional committees, the Labor Advisory Committee established under section 2155(c)(1) of this title (or successor advisory committee), and, as appropriate, the petitioner submitting information pursuant to section 4646 of this title. The Trade Representative shall also make each such report publicly available in a timely manner.
 
 
 ## Source Credit

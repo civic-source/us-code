@@ -3,23 +3,23 @@ title: "Section 2158 - Protection of pets"
 usc_title: 7
 usc_section: "2158"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2158"
-generated_at: "2026-11-23T21:25:28.279Z"
+generated_at: "2026-12-06T16:15:46.318Z"
 status: "active"
 ---
 
 # § 2158. Protection of pets
 
-- **(a)**
-  - **(1)** In the case of each dog or cat acquired by an entity described in paragraph (2), such entity shall hold and care for such dog or cat for a period of not less than five days to enable such dog or cat to be recovered by its original owner or adopted by other individuals before such entity sells such dog or cat to a dealer.
-  - **(2)** An entity subject to paragraph (1) is—
+- **(a)** Holding period
+  - **(1)** Requirement In the case of each dog or cat acquired by an entity described in paragraph (2), such entity shall hold and care for such dog or cat for a period of not less than five days to enable such dog or cat to be recovered by its original owner or adopted by other individuals before such entity sells such dog or cat to a dealer.
+  - **(2)** Entities described An entity subject to paragraph (1) is—
     - **(A)** each State, county, or city owned and operated pound or shelter;
     - **(B)** each private entity established for the purpose of caring for animals, such as a humane society, or other organization that is under contract with a State, county, or city that operates as a pound or shelter and that releases animals on a voluntary basis; and
     - **(C)** each research facility licensed by the Department of Agriculture.
-- **(b)**
-  - **(1)** A dealer may not sell, provide, or make available to any individual or entity a random source dog or cat unless such dealer provides the recipient with a valid certification that meets the requirements of paragraph (2) and indicates compliance with subsection (a).
-  - **(2)** A valid certification shall contain—
+- **(b)** Certification
+  - **(1)** In general A dealer may not sell, provide, or make available to any individual or entity a random source dog or cat unless such dealer provides the recipient with a valid certification that meets the requirements of paragraph (2) and indicates compliance with subsection (a).
+  - **(2)** Requirements A valid certification shall contain—
     - **(A)** the name, address, and Department of Agriculture license or registration number (if such number exists) of the dealer;
     - **(B)** the name, address, Department of Agriculture license or registration number (if such number exists), and the signature of the recipient of the dog or cat;
     - **(C)** a description of the dog or cat being provided that shall include—
@@ -32,15 +32,20 @@ status: "active"
     - **(E)** the date of the purchase or acquisition referred to in subparagraph (D);
     - **(F)** a statement by the pound or shelter (if the dealer acquired the dog or cat from such) that it satisfied the requirements of subsection (a); and
     - **(G)** any other information that the Secretary of Agriculture by regulation shall determine appropriate.
-  - **(3)** The original certification required under paragraph (1) shall accompany the shipment of a dog or cat to be sold, provided, or otherwise made available by the dealer, and shall be kept and maintained by the research facility for a period of at least one year for enforcement purposes. The dealer shall retain one copy of the certification provided under this paragraph for a period of at least one year for enforcement purposes.
-  - **(4)** In instances where one research facility transfers animals to another research facility a copy of the certificate must accompany such transfer.
-  - **(5)** Certification requirements may be modified to reflect technological advances in identification techniques, such as microchip technology, if the Secretary determines that adequate information such as described in this section, will be collected, transferred, and maintained through such technology.
-- **(c)**
-  - **(1)** Dealers who fail to act according to the requirements of this section or who include false information in the certification required under subsection (b), shall be subject to the penalties provided for under section 2149 of this title .
-  - **(2)** Any dealer who violates this section more than one time shall be subject to a fine of $5,000 per dog or cat acquired or sold in violation of this section.
-  - **(3)** Any dealer who violates this section three or more times shall have such dealers license permanently revoked.
-- **(d)** Not later than 180 days after November 28, 1990 , the Secretary shall promulgate regulations to carry out this section.
+  - **(3)** Records The original certification required under paragraph (1) shall accompany the shipment of a dog or cat to be sold, provided, or otherwise made available by the dealer, and shall be kept and maintained by the research facility for a period of at least one year for enforcement purposes. The dealer shall retain one copy of the certification provided under this paragraph for a period of at least one year for enforcement purposes.
+  - **(4)** Transfers In instances where one research facility transfers animals to another research facility a copy of the certificate must accompany such transfer.
+  - **(5)** Modification Certification requirements may be modified to reflect technological advances in identification techniques, such as microchip technology, if the Secretary determines that adequate information such as described in this section, will be collected, transferred, and maintained through such technology.
+- **(c)** Enforcement
+  - **(1)** In general Dealers who fail to act according to the requirements of this section or who include false information in the certification required under subsection (b), shall be subject to the penalties provided for under section 2149 of this title.
+  - **(2)** Subsequent violations Any dealer who violates this section more than one time shall be subject to a fine of $5,000 per dog or cat acquired or sold in violation of this section.
+  - **(3)** Permanent revocations Any dealer who violates this section three or more times shall have such dealers license permanently revoked.
+- **(d)** Regulation Not later than 180 days after November 28, 1990, the Secretary shall promulgate regulations to carry out this section.
 
 ## Source Credit
 
 *([Pub. L. 89–544, § 28](https://www.govinfo.gov/link/plaw/89/public/544), as added [Pub. L. 101–624, title XXV, § 2503(2)](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 4066](https://www.govinfo.gov/link/statute/104/4066); amended [Pub. L. 102–237, title X, § 1004](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1894](https://www.govinfo.gov/link/statute/105/1894).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Subsec. (b)(2)(F). Pub. L. 102–237 substituted “subsection (a)” for “subsection (b)”.

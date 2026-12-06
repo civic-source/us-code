@@ -3,9 +3,9 @@ title: "Section 361 - Reimbursement of expenses"
 usc_title: 28
 usc_section: "361"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 361"
-generated_at: "2026-11-23T21:26:01.036Z"
+generated_at: "2026-12-06T16:16:16.739Z"
 status: "active"
 ---
 

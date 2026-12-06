@@ -3,9 +3,9 @@ title: "Section 3514 - Special account for grants of Department; reports"
 usc_title: 42
 usc_section: "3514"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3514"
-generated_at: "2026-11-23T21:26:32.566Z"
+generated_at: "2026-12-06T16:16:44.991Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is hereby established on the books of the Treasury an account or accounts 
 ## Source Credit
 
 *([Pub. L. 89–105, § 6](https://www.govinfo.gov/link/plaw/89/public/105), Aug. 4, 1965, [79 Stat. 430](https://www.govinfo.gov/link/statute/79/430); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 553 of former Title 31, Money and Finance.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” and “Department of Health and Human Services” substituted in text for “Secretary of Health, Education, and Welfare” and “Department of Health, Education, and Welfare”, respectively, pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.

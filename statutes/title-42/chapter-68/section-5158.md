@@ -3,9 +3,9 @@ title: "Section 5158 - Availability of materials"
 usc_title: 42
 usc_section: "5158"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5158"
-generated_at: "2026-11-23T21:26:32.749Z"
+generated_at: "2026-12-06T16:16:45.148Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ The President is authorized, at the request of the Governor of an affected State
 
 ## Source Credit
 
-*([Pub. L. 93–288, title III, § 315](https://www.govinfo.gov/link/plaw/93/public/288), formerly § 318, May 22, 1974, [88 Stat. 152](https://www.govinfo.gov/link/statute/88/152); renumbered § 315, [Pub. L. 100–707, title I, § 105](https://www.govinfo.gov/link/plaw/100/public/707) (l), Nov. 23, 1988, [102 Stat. 4694](https://www.govinfo.gov/link/statute/102/4694).)*
+*([Pub. L. 93–288, title III, § 315](https://www.govinfo.gov/link/plaw/93/public/288), formerly § 318, May 22, 1974, [88 Stat. 152](https://www.govinfo.gov/link/statute/88/152); renumbered § 315, [Pub. L. 100–707, title I, § 105](https://www.govinfo.gov/link/plaw/100/public/707)(l), Nov. 23, 1988, [102 Stat. 4694](https://www.govinfo.gov/link/statute/102/4694).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 315 of Pub. L. 93–288 was classified to section 5155 of this title prior to repeal by Pub. L. 100–707.

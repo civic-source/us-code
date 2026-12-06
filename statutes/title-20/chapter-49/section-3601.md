@@ -3,9 +3,9 @@ title: "Section 3601 - Congressional statement of findings and purposes"
 usc_title: 20
 usc_section: "3601"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3601"
-generated_at: "2026-11-23T21:25:47.418Z"
+generated_at: "2026-12-06T16:16:03.757Z"
 status: "active"
 ---
 
@@ -32,3 +32,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–270, § 2](https://www.govinfo.gov/link/plaw/96/public/270), June 14, 1980, [94 Stat. 487](https://www.govinfo.gov/link/statute/94/487).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1221 of this title, referred to in subsec. (b)(2), was amended generally by Pub. L. 103–382, title II, § 211, Oct. 20, 1994, 108 Stat. 3912, and, as so amended, no longer contains a subsec. (c)(1)(A). However, the term “applicable program” is defined in subsec. (c)(1) of that section.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 96–270, § 1, June 14, 1980, 94 Stat. 487, provided that: “This Act [enacting this chapter and amending section 1411 of this title] may be cited as the ‘Asbestos School Hazard Detection and Control Act of 1980’.”

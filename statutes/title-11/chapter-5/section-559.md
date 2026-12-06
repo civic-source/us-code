@@ -3,9 +3,9 @@ title: "Section 559 - Contractual right to liquidate, terminate, or accelerate a
 usc_title: 11
 usc_section: "559"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 559"
-generated_at: "2026-11-23T21:25:34.932Z"
+generated_at: "2026-12-06T16:15:54.093Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The exercise of a contractual right of a repo participant or financial participa
 ## Source Credit
 
 *(Added [Pub. L. 98–353, title III, § 396(a)](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 366](https://www.govinfo.gov/link/statute/98/366); amended [Pub. L. 103–394, title V, § 501(d)(21)](https://www.govinfo.gov/link/plaw/103/public/394), Oct. 22, 1994, [108 Stat. 4146](https://www.govinfo.gov/link/statute/108/4146); [Pub. L. 109–8, title IX, § 907(i)](https://www.govinfo.gov/link/plaw/109/public/8), (o)(9), Apr. 20, 2005, [119 Stat. 178](https://www.govinfo.gov/link/statute/119/178), 182.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Securities Investor Protection Act of 1970, referred to in text, is Pub. L. 91–598, Dec. 30, 1970, 84 Stat. 1636, which is classified generally to chapter 2B–1 (§ 78aaa et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see section 78aaa of Title 15 and Tables. The Commodity Exchange Act, referred to in text, is act Sept. 21, 1922, ch. 369, 42 Stat. 998, which is classified generally to chapter 1 (§ 1 et seq.) of Title 7, Agriculture. For complete classification of this Act to the Code, see section 1 of Title 7 and Tables. The Federal Deposit Insurance Corporation Improvement Act of 1991, referred to in text, is Pub. L. 102–242, Dec. 19, 1991, 105 Stat. 2236. For complete classification of this Act to the Code, see Short Title of 1991 Amendment note set out under section 1811 of Title 12, Banks and Banking, and Tables.
+Amendments 2005—Pub. L. 109–8, § 907(o)(9), inserted “or financial participant” after “repo participant” in two places. Pub. L. 109–8, § 907(i), substituted “Contractual right to liquidate, terminate, or accelerate a repurchase agreement” for “Contractual right to liquidate a repurchase agreement” in section catchline, “liquidation, termination, or acceleration” for “liquidation” in first sentence, and “As used in this section, the term ‘contractual right’ includes a right set forth in a rule or bylaw of a derivatives clearing organization (as defined in the Commodity Exchange Act), a multilateral clearing organization (as defined in the Federal Deposit Insurance Corporation Improvement Act of 1991), a national securities exchange, a national securities association, a securities clearing agency, a contract market designated under the Commodity Exchange Act, a derivatives transaction execution facility registered under the Commodity Exchange Act, or a board of trade (as defined in the Commodity Exchange Act) or in a resolution of the governing board thereof and a right,” for “As used in this section, the term ‘contractual right’ includes a right set forth in a rule or bylaw, applicable to each party to the repurchase agreement, of a national securities exchange, a national securities association, or a securities clearing agency, and a right,” in third sentence. 1994—Pub. L. 103–394 struck out “(15 U.S.C. 78aaa et seq.)” after “Act of 1970”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–394 effective Oct. 22, 1994, and not applicable with respect to cases commenced under this title before Oct. 22, 1994, see section 702 of Pub. L. 103–394, set out as a note under section 101 of this title.
+Effective Date Section effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as an Effective Date of 1984 Amendment note under section 101 of this title.

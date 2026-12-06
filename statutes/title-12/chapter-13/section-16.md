@@ -3,9 +3,9 @@ title: "Section 16 - Annual audited financial statements"
 usc_title: 12
 usc_section: "16"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 16"
-generated_at: "2026-11-23T21:25:36.921Z"
+generated_at: "2026-12-06T16:15:55.864Z"
 status: "active"
 ---
 

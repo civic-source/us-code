@@ -3,25 +3,32 @@ title: "Section 227a - Consumer education materials on how to avoid scams that r
 usc_title: 47
 usc_section: "227a"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 227a"
-generated_at: "2026-11-23T21:26:35.952Z"
+generated_at: "2026-12-06T16:16:48.083Z"
 status: "active"
 ---
 
 # § 227a. Consumer education materials on how to avoid scams that rely upon misleading or inaccurate caller identification information
 
-  - **(1)** Not later than 1 year after March 23, 2018 , the Commission, in coordination with the Federal Trade Commission, shall develop consumer education materials that provide information about—
-    - **(A)** ways for consumers to identify scams and other fraudulent activity that rely upon the use of misleading or inaccurate caller identification information; and
-    - **(B)** existing technologies, if any, that a consumer can use to protect against such scams and other fraudulent activity.
-  - **(2)** In developing the consumer education materials under paragraph (1), the Commission shall—
-    - **(A)** identify existing technologies, if any, that can help consumers guard themselves against scams and other fraudulent activity that rely upon the use of misleading or inaccurate caller identification information, including—
-      - **(i)** descriptions of how a consumer can use the technologies to protect against such scams and other fraudulent activity; and
-      - **(ii)** details on how consumers can access and use the technologies; and
-    - **(B)** provide other information that may help consumers identify and avoid scams and other fraudulent activity that rely upon the use of misleading or inaccurate caller identification information.
-  - **(3)** The Commission shall ensure that the consumer education materials required under paragraph (1) are updated on a regular basis.
-  - **(4)** The Commission shall include the consumer education materials developed under paragraph (1) on its website.
+- **(1)** Development of materials Not later than 1 year after March 23, 2018, the Commission, in coordination with the Federal Trade Commission, shall develop consumer education materials that provide information about—
+  - **(A)** ways for consumers to identify scams and other fraudulent activity that rely upon the use of misleading or inaccurate caller identification information; and
+  - **(B)** existing technologies, if any, that a consumer can use to protect against such scams and other fraudulent activity.
+- **(2)** Contents In developing the consumer education materials under paragraph (1), the Commission shall—
+  - **(A)** identify existing technologies, if any, that can help consumers guard themselves against scams and other fraudulent activity that rely upon the use of misleading or inaccurate caller identification information, including—
+    - **(i)** descriptions of how a consumer can use the technologies to protect against such scams and other fraudulent activity; and
+    - **(ii)** details on how consumers can access and use the technologies; and
+  - **(B)** provide other information that may help consumers identify and avoid scams and other fraudulent activity that rely upon the use of misleading or inaccurate caller identification information.
+- **(3)** Updates The Commission shall ensure that the consumer education materials required under paragraph (1) are updated on a regular basis.
+- **(4)** Website The Commission shall include the consumer education materials developed under paragraph (1) on its website.
 
 ## Source Credit
 
 *([Pub. L. 115–141, div. P, title V, § 503(b)](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1092](https://www.govinfo.gov/link/statute/132/1092).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Repack Airwaves Yielding Better Access for Users of Modern Services Act of 2018, also known as the RAY BAUM’S Act of 2018, and as part of the Consolidated Appropriations Act, 2018, and not as part of the Communications Act of 1934 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions For definition of “Commission” as used in this section, see section 2 of div. P of Pub. L. 115–141, set out as a note under section 155a of this title.

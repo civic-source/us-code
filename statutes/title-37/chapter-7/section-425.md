@@ -3,9 +3,9 @@ title: "Section 425 - United States Navy Band; United States Marine Corps Band: 
 usc_title: 37
 usc_section: "425"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 425"
-generated_at: "2026-11-23T21:26:14.239Z"
+generated_at: "2026-12-06T16:16:29.342Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 87–649](https://www.govinfo.gov/link/plaw/87/public/649), Sept. 7, 1962, [76 Stat. 480](https://www.govinfo.gov/link/statute/76/480).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 425 10:6224. [None.] The words “do not forfeit” are substituted for the words “lose no” for clarity.
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to Secretary of Defense, see section 1(14) of Ex. Ord. No. 11390, Jan. 22, 1968, 33 F.R. 841, set out as a note under section 301 of Title 3, The President.

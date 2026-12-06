@@ -3,9 +3,9 @@ title: "Section 392 - Payments into reclamation fund of moneys received from ent
 usc_title: 43
 usc_section: "392"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 392"
-generated_at: "2026-11-23T21:26:19.774Z"
+generated_at: "2026-12-06T16:16:34.896Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All moneys received from entrymen or applicants for water rights shall be paid i
 ## Source Credit
 
 *(June 17, 1902, ch. 1093, § 5, [32 Stat. 389](https://www.govinfo.gov/link/statute/32/389).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of fourth sentence of section 5 of act June 17, 1902. First, second and fifth sentences of such section 5 were classified to sections 439, 431 and 381 of this title, respectively; part of third sentence was classified to section 476 of this title.
+Statutory Notes and Related Subsidiaries
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.

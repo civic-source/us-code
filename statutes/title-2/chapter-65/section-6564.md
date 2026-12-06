@@ -3,9 +3,9 @@ title: "Section 6564 - Travel expenses of Secretary of Senate; advancement of tr
 usc_title: 2
 usc_section: "6564"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6564"
-generated_at: "2026-11-23T21:25:21.360Z"
+generated_at: "2026-12-06T16:15:39.710Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ For the purpose of carrying out his duties, the Secretary of the Senate is autho
 ## Source Credit
 
 *([Pub. L. 94–59, title I, § 101](https://www.govinfo.gov/link/plaw/94/public/59), July 25, 1975, [89 Stat. 273](https://www.govinfo.gov/link/statute/89/273); [Pub. L. 95–94, title I, § 106](https://www.govinfo.gov/link/plaw/95/public/94), Aug. 5, 1977, [91 Stat. 661](https://www.govinfo.gov/link/statute/91/661); [Pub. L. 95–355, title I, § 101](https://www.govinfo.gov/link/plaw/95/public/355), Sept. 8, 1978, [92 Stat. 533](https://www.govinfo.gov/link/statute/92/533); [Pub. L. 97–12, title I, § 102](https://www.govinfo.gov/link/plaw/97/public/12), June 5, 1981, [95 Stat. 61](https://www.govinfo.gov/link/statute/95/61); [Pub. L. 98–367, title I, § 1](https://www.govinfo.gov/link/plaw/98/public/367), July 17, 1984, [98 Stat. 474](https://www.govinfo.gov/link/statute/98/474).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 61a–9a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1984—Pub. L. 98–367 struck out provision that travel expenses could not exceed $10,000 during any fiscal year. 1981—Pub. L. 97–12 substituted “$10,000” for “$7,500”. 1978—Pub. L. 95–355 substituted “$7,500” for “$5,500”. 1977—Pub. L. 95–94 substituted “$5,500” for “$5,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Pub. L. 98–367, title I, § 1, July 17, 1984, 98 Stat. 474, provided that the amendment made by section 1 is effective with respect to fiscal years beginning on or after Oct. 1, 1983.
+Effective Date of 1981 Amendment Pub. L. 97–12, title I, § 102, June 5, 1981, 95 Stat. 61, provided that the amendment made by section 102 is effective with respect to fiscal years beginning on or after Oct. 1, 1980.
+Effective Date of 1978 Amendment Pub. L. 95–355, title I, § 101, Sept. 8, 1978, 92 Stat. 533, provided that the amendment made by section 101 is effective with the fiscal year ending Sept. 30, 1978.
+Effective Date of 1977 Amendment Pub. L. 95–94, title I, § 106, Aug. 5, 1977, 91 Stat. 661, provided that the amendment made by section 106 is effective Oct. 1, 1977.

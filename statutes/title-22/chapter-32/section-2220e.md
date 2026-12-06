@@ -3,9 +3,9 @@ title: "Section 2220e - Presidential report to Congress"
 usc_title: 22
 usc_section: "2220e"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2220e"
-generated_at: "2026-11-23T21:25:58.449Z"
+generated_at: "2026-12-06T16:16:13.905Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The President shall transmit to the Congress, not later than September 1 of each
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 300, as added [Pub. L. 94–161, title III, § 312](https://www.govinfo.gov/link/plaw/94/public/161), Dec. 20, 1975, [89 Stat. 866](https://www.govinfo.gov/link/statute/89/866); amended [Pub. L. 106–373, § 5](https://www.govinfo.gov/link/plaw/106/public/373), Oct. 27, 2000, [114 Stat. 1433](https://www.govinfo.gov/link/statute/114/1433).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Pub. L. 106–373 substituted “September 1” for “April 1”.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a report required under this section is listed on page 25), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

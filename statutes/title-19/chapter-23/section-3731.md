@@ -3,21 +3,21 @@ title: "Section 3731 - Sense of the Congress regarding comprehensive debt relief
 usc_title: 19
 usc_section: "3731"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3731"
-generated_at: "2026-11-23T21:25:42.851Z"
+generated_at: "2026-12-06T16:16:01.746Z"
 status: "active"
 ---
 
 # § 3731. Sense of the Congress regarding comprehensive debt relief for the world’s poorest countries
 
-- **(a)** Congress makes the following findings:
+- **(a)** Findings Congress makes the following findings:
   - **(1)** The burden of external debt has become a major impediment to economic growth and poverty reduction in many of the world’s poorest countries.
   - **(2)** Until recently, the United States Government and other official creditors sought to address this problem by rescheduling loans and in some cases providing limited debt reduction.
   - **(3)** Despite such efforts, the cumulative debt of many of the world’s poorest countries continued to grow beyond their capacity to repay.
   - **(4)** In 1997, the Group of Seven, the World Bank, and the International Monetary Fund adopted the Heavily Indebted Poor Countries Initiative (HIPC), a commitment by the international community that all multilateral and bilateral creditors, acting in a coordinated and concerted fashion, would reduce poor country debt to a sustainable level.
   - **(5)** The HIPC Initiative is currently undergoing reforms to address concerns raised about country conditionality, the amount of debt forgiven, and the allocation of savings realized through the debt forgiveness program to ensure that the Initiative accomplishes the goals of economic growth and poverty alleviation in the world’s poorest countries.
-- **(b)** It is the sense of the Congress that—
+- **(b)** Sense of the Congress It is the sense of the Congress that—
   - **(1)** Congress and the President should work together, without undue delay and in concert with the international community, to make comprehensive debt relief available to the world’s poorest countries in a manner that promotes economic growth and poverty alleviation;
   - **(2)** this program of bilateral and multilateral debt relief should be designed to strengthen and expand the private sector, encourage increased trade and investment, support the development of free markets, and promote broad-scale economic growth in beneficiary countries;
   - **(3)** this program of debt relief should also support the adoption of policies to alleviate poverty and to ensure that benefits are shared widely among the population, such as through initiatives to advance education, improve health, combat AIDS, and promote clean water and environmental protection;

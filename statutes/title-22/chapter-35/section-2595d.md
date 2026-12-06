@@ -3,24 +3,29 @@ title: "Section 2595d - Annual report on comprehensive nuclear-test-ban treaty s
 usc_title: 22
 usc_section: "2595d"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2595d"
-generated_at: "2026-11-23T21:25:58.512Z"
+generated_at: "2026-12-06T16:16:14.032Z"
 status: "active"
 ---
 
 # § 2595d. Annual report on comprehensive nuclear-test-ban treaty sensors
 
-- **(a)** Not later than 90 days after December 27, 2021 , and not later than September 1 of each subsequent year, the Secretary of State shall submit to the appropriate congressional committees a report on the sensors used in the international monitoring system of the Comprehensive Nuclear-Test-Ban Treaty Organization. Each such report shall include, with respect to the period covered by the report—
+- **(a)** Requirement Not later than 90 days after December 27, 2021, and not later than September 1 of each subsequent year, the Secretary of State shall submit to the appropriate congressional committees a report on the sensors used in the international monitoring system of the Comprehensive Nuclear-Test-Ban Treaty Organization. Each such report shall include, with respect to the period covered by the report—
   - **(1)** the number of incidents where such sensors are disabled, turned off, or experience “technical difficulties”; and
   - **(2)** with respect to each such incident—
     - **(A)** the location of the sensor;
     - **(B)** the duration of the incident; and
     - **(C)** whether the Secretary determines there is reason to believe that the incident was a deliberate act on the part of the host nation.
-- **(b)** In this section, the term “appropriate congressional committees” means—
+- **(b)** Appropriate congressional committees defined In this section, the term “appropriate congressional committees” means—
   - **(1)** the Committee on Foreign Affairs and the Committee on Armed Services of the House of Representatives; and
   - **(2)** the Committee on Foreign Relations and the Committee on Armed Services of the Senate.
 
 ## Source Credit
 
 *([Pub. L. 117–81, div. A, title XIII, § 1335](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2011](https://www.govinfo.gov/link/statute/135/2011).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the National Defense Authorization Act for Fiscal Year 2022, and not as part of the Arms Control and Disarmament Act which comprises this chapter.

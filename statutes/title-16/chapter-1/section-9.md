@@ -3,9 +3,9 @@ title: "Section 9 - No buffer zones"
 usc_title: 16
 usc_section: "9"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 9"
-generated_at: "2026-11-23T21:25:51.612Z"
+generated_at: "2026-12-06T16:16:07.139Z"
 status: "active"
 ---
 

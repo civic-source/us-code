@@ -3,9 +3,9 @@ title: "Section 30101 - Prior authorization of appropriations required"
 usc_title: 51
 usc_section: "30101"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 30101"
-generated_at: "2026-11-23T21:26:42.533Z"
+generated_at: "2026-12-06T16:16:55.119Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Notwithstanding the provisions of any other law, no appropriation may be made to
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30101 | 42 U.S.C. 2460 . | Pub. L. 86–45, § 4 , June 15, 1959 , 73 Stat. 75 . |
+| 30101 | 42 U.S.C. 2460. | Pub. L. 86–45, § 4, June 15, 1959, 73 Stat. 75. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ June 15, 1959
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3357](https://www.govinfo.gov/link/statute/124/3357).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30101 42 U.S.C. 2460. Pub. L. 86–45, § 4, June 15, 1959, 73 Stat. 75. The word “hereafter” is omitted as unnecessary.

@@ -1,13 +1,17 @@
 ---
-title: "Section 79o - Repealed. Pub. L. 97–258, § 5(b) , Sept. 13, 1982 , 96 Stat. 1068"
+title: "Section 79o - Repealed. Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068"
 usc_title: 16
 usc_section: "79o"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 79o"
-generated_at: "2026-11-23T21:25:51.374Z"
+generated_at: "2026-12-06T16:16:06.876Z"
 status: "repealed"
 ---
 
-# § 79o. Repealed. Pub. L. 97–258, § 5(b) , Sept. 13, 1982 , 96 Stat. 1068
+# § 79o. Repealed. Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068
 
+
+## Notes
+
+Section, Pub. L. 95–250, title I, § 106, Mar. 27, 1978, 92 Stat. 171, related to payments to local government units for entitlement lands within the Redwood National Park. See section 6905 of Title 31, Money and Finance.

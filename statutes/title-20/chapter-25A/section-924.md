@@ -3,16 +3,16 @@ title: "Section 924 - Annual educational assessment"
 usc_title: 20
 usc_section: "924"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 924"
-generated_at: "2026-11-23T21:25:46.973Z"
+generated_at: "2026-12-06T16:16:03.402Z"
 status: "active"
 ---
 
 # § 924. Annual educational assessment
 
-- **(a)** The Director shall assess each year the performance of the defense dependents’ education system in providing an education of high quality to children enrolled in the system. Such assessment may include the use of educational assessment measures and such other means as the Director determines to be suitable for assessing student performance.
-- **(b)** The results of each annual assessment under subsection (a) with respect to an individual enrolled in the defense dependents’ education system shall be made available to the sponsor of such individual, and summary results of each such annual assessment shall be made available to Members of Congress and to professional employees in the system.
+- **(a)** Contents The Director shall assess each year the performance of the defense dependents’ education system in providing an education of high quality to children enrolled in the system. Such assessment may include the use of educational assessment measures and such other means as the Director determines to be suitable for assessing student performance.
+- **(b)** Availability The results of each annual assessment under subsection (a) with respect to an individual enrolled in the defense dependents’ education system shall be made available to the sponsor of such individual, and summary results of each such annual assessment shall be made available to Members of Congress and to professional employees in the system.
 
 ## Source Credit
 

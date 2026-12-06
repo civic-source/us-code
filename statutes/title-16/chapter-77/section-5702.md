@@ -3,9 +3,9 @@ title: "Section 5702 - Definitions"
 usc_title: 16
 usc_section: "5702"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 5702"
-generated_at: "2026-11-23T21:25:52.033Z"
+generated_at: "2026-12-06T16:16:07.747Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 As used in this subchapter—
 
-  - **(1)** The term “Agreement” means the interim agreement for the conservation of salmon stocks originating from the Yukon River in Canada agreed to through an exchange of notes between the Government of the United States and the Government of Canada on February 3, 1995 .
-  - **(2)** The term “Panel” means the Yukon River Panel established by the Agreement.
-  - **(3)** The term “Yukon River Joint Technical Committee” means the technical committee established by paragraph C.2 of the Memorandum of Understanding concerning the Pacific Salmon Treaty between the Government of the United States and the Government of Canada recorded January 28, 1985 .
+- **(1)** The term “Agreement” means the interim agreement for the conservation of salmon stocks originating from the Yukon River in Canada agreed to through an exchange of notes between the Government of the United States and the Government of Canada on February 3, 1995.
+- **(2)** The term “Panel” means the Yukon River Panel established by the Agreement.
+- **(3)** The term “Yukon River Joint Technical Committee” means the technical committee established by paragraph C.2 of the Memorandum of Understanding concerning the Pacific Salmon Treaty between the Government of the United States and the Government of Canada recorded January 28, 1985.
 
 ## Source Credit
 

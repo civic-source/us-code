@@ -3,9 +3,9 @@ title: "Section 740 - Duties and taxes to constitute fund for benefit of Puerto 
 usc_title: 48
 usc_section: "740"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 740"
-generated_at: "2026-11-23T21:26:37.972Z"
+generated_at: "2026-12-06T16:16:48.525Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ The duties and taxes collected in Puerto Rico in pursuance of the provisions of 
 ## Source Credit
 
 *(Apr. 12, 1900, ch. 191, § 4, [31 Stat. 78](https://www.govinfo.gov/link/statute/31/78); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means act Apr. 12, 1900, ch. 191, 31 Stat. 77, popularly known as the Foraker Act, which, insofar as is classified to the Code, enacted sections 733, 736, 738 to 740, 743, 744, 755, 864, and 866 of this title and amended sections 1 and 11 of former Title 11, Bankruptcy. For complete classification of this Act to the Code, see Tables.
+Codification Additional provisions of act Apr. 12, 1900, § 4, directing the payment of duties and taxes into a separate fund in the Treasury of the United States until the organization of a local civil government, have been omitted. Section was not enacted as part of the Puerto Rican Federal Relations Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.
+Expenditures for Governmental and Public Purposes The amount of customs revenue received by the United States on importations from Puerto Rico since its evacuation by the Spanish forces together with all that should thereafter be collected under the existing law were placed at the disposal of the President to be used for governmental and public purposes in Puerto Rico, by act Mar. 24, 1900, ch. 91, 31 Stat. 51.
+Executive Documents
+Transfer of Functions All offices of collector of customs, comptroller of customs, surveyor of customs, and appraiser of merchandise of Bureau of Customs of Department of the Treasury to which appointments were required to be made by President with advice and consent of Senate ordered abolished, with such offices to be terminated not later than December 31, 1966, by Reorg. Plan No. 1, of 1965, eff. May 25, 1965, 30 F.R. 7035, 79 Stat. 1317, set out in the Appendix to Title 5, Government Organization and Employees. All functions of offices eliminated were already vested in Secretary of the Treasury by Reorg. Plan No. 26 of 1950, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, set out in the Appendix to Title 5.

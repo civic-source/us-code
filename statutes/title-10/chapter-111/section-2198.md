@@ -3,9 +3,9 @@ title: "Section 2198 - Management training program in Japanese language and cult
 usc_title: 10
 usc_section: "2198"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2198"
-generated_at: "2026-11-23T21:25:32.568Z"
+generated_at: "2026-12-06T16:15:51.031Z"
 status: "active"
 ---
 
@@ -18,8 +18,15 @@ status: "active"
     - **(A)** to improve the knowledge of such scientists, engineers, and managers in (i) Japanese language and culture, and (ii) the research and development and management practices of such laboratories; and
     - **(B)** to provide opportunities for the encouragement of technology transfer from Japan to the United States.
   - **(3)** Whether an appropriate share of the costs of such activities will be paid out of funds derived from non-Federal Government sources.
-- **(c)** In this section, the term “defense critical technology” means a technology that is identified under section 4816 of this title as critical for attaining the national security objectives set forth in section 4811(a) of this title .
+- **(c)** In this section, the term “defense critical technology” means a technology that is identified under section 4816 of this title as critical for attaining the national security objectives set forth in section 4811(a) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title VIII, § 828(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1444](https://www.govinfo.gov/link/statute/105/1444); amended [Pub. L. 103–35, title II, § 201(c)(3)](https://www.govinfo.gov/link/plaw/103/public/35), May 31, 1993, [107 Stat. 98](https://www.govinfo.gov/link/statute/107/98); [Pub. L. 105–85, div. A, title X, § 1073(a)(39)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1902](https://www.govinfo.gov/link/statute/111/1902); [Pub. L. 116–283, div. A, title XVIII, § 1867(e)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4282](https://www.govinfo.gov/link/statute/134/4282).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (c). Pub. L. 116–283 substituted “section 4816” for “section 2505” and “section 4811(a)” for “section 2501(a)”. 1997—Subsec. (c). Pub. L. 105–85 substituted “that is identified under section 2505 of this title as critical for attaining the national security objectives set forth in section 2501(a) of this title.” for “identified in a defense critical technologies plan submitted to the Congress under section 2506 of this title.” 1993—Subsec. (c). Pub. L. 103–35 substituted “a defense” for “an annual defense” and “section 2506” for “section 2522”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

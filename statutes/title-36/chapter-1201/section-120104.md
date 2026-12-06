@@ -3,20 +3,16 @@ title: "Section 120104 - Governing body"
 usc_title: 36
 usc_section: "120104"
 chapter: 1201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 120104"
-generated_at: "2026-11-23T21:26:13.622Z"
+generated_at: "2026-12-06T16:16:29.997Z"
 status: "active"
 ---
 
 # § 120104. Governing body
 
-- **(a)** The composition of the board of directors of the corporation, and the responsibilities of the board, are as provided in the articles of incorporation of the corporation.
-- **(b)** The positions of officers of the corporation, and the election of the officers, are as provided in the articles of incorporation.
-
-Board of Directors
-
-Officers
+- **(a)** Board of Directors.— The composition of the board of directors of the corporation, and the responsibilities of the board, are as provided in the articles of incorporation of the corporation.
+- **(b)** Officers.— The positions of officers of the corporation, and the election of the officers, are as provided in the articles of incorporation.
 
 ## Source Credit
 

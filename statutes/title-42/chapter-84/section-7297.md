@@ -3,17 +3,22 @@ title: "Section 7297 - Cross references"
 usc_title: 42
 usc_section: "7297"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7297"
-generated_at: "2026-11-23T21:26:33.062Z"
+generated_at: "2026-12-06T16:16:45.419Z"
 status: "active"
 ---
 
 # § 7297. Cross references
 
-With respect to any functions transferred by this chapter and exercised after October 1, 1977 , reference in any other Federal law to any department, commission, or agency or any officer or office the functions of which are so transferred shall be deemed to refer to the Secretary, the Federal Energy Regulatory Commission, or other official or component of the Department in which this chapter vests such functions.
+With respect to any functions transferred by this chapter and exercised after October 1, 1977, reference in any other Federal law to any department, commission, or agency or any officer or office the functions of which are so transferred shall be deemed to refer to the Secretary, the Federal Energy Regulatory Commission, or other official or component of the Department in which this chapter vests such functions.
 
 
 ## Source Credit
 
 *([Pub. L. 95–91, title VII, § 707](https://www.govinfo.gov/link/plaw/95/public/91), Aug. 4, 1977, [91 Stat. 607](https://www.govinfo.gov/link/statute/91/607).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 95–91, Aug. 4, 1977, 91 Stat. 565, known as the Department of Energy Organization Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7101 of this title and Tables.

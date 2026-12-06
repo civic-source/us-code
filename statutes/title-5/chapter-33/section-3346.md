@@ -3,9 +3,9 @@ title: "Section 3346 - Time limitation"
 usc_title: 5
 usc_section: "3346"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3346"
-generated_at: "2026-11-23T21:25:23.160Z"
+generated_at: "2026-12-06T16:15:41.057Z"
 status: "active"
 ---
 
@@ -24,3 +24,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–277, div. C, title I, § 151(b)](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–612](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3346, Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 426, provided for details to subordinate offices, prior to repeal by Pub. L. 105–277, div. C, title I, § 151(b), (d)(1), Oct. 21, 1998, 112 Stat. 2681–611, 2681–616, effective 30 days after Oct. 21, 1998. See section 3345 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 30 days after Oct. 21, 1998, and applicable to any office that becomes vacant after such effective date, with certain exceptions, see section 151(d) of Pub. L. 105–277, set out as a note under section 3345 of this title.

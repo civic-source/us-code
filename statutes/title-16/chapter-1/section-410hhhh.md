@@ -3,19 +3,19 @@ title: "Section 410hhhh - Establishment of Jimmy Carter National Historic Site 1
 usc_title: 16
 usc_section: "410hhhh"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 410hhhh"
-generated_at: "2026-11-23T21:25:51.497Z"
+generated_at: "2026-12-06T16:16:07.017Z"
 status: "active"
 ---
 
 # § 410hhhh. Establishment of Jimmy Carter National Historic Site 1 1 So in original. Probably should be “Historical Park”. See Codification note below.
 
-- **(a)** In order to provide for the benefit, inspiration, and education of the American people, there is hereby established the Jimmy Carter National Historical Park in the State of Georgia. In administering the historical park, the Secretary shall—
+- **(a)** Establishment In order to provide for the benefit, inspiration, and education of the American people, there is hereby established the Jimmy Carter National Historical Park in the State of Georgia. In administering the historical park, the Secretary shall—
   - **(1)** preserve the key sites and structures located within the historical park associated with Jimmy Carter during his lifespan;
   - **(2)** provide for the interpretation of the life and Presidency of Jimmy Carter; and
   - **(3)** present the history of a small rural southern town.
-- **(b)**
+- **(b)** Description of Jimmy Carter National Historic Site 1
   - **(1)** The historical park shall consist of the lands and interests in lands (including the real property described in paragraph (2)) as generally depicted on the map entitled “Jimmy Carter National Historical Park 2 2 So in original. Probably should be “Historic Site”. See Codification and 2021 Amendment notes below. and Preservation District Boundary Map”, numbered NHS–JC–80000, and dated April 1987. The map shall be on file and available for public inspection at appropriate offices of the National Park Service.
   - **(2)** The real property referred to in paragraph (1) is that real property which has significant historical association with the life of James Earl Carter, Jr., 39th President of the United States, located in the town of Plains and the County of Sumter, Georgia, and described more particularly as follows—
     - **(A)** the home of former President Carter on Woodland Drive in Plains, Georgia, including the residence and approximately 2.9 acres across Woodland Drive;
@@ -24,7 +24,7 @@ status: "active"
     - **(D)** the 100-foot wide scenic easements on either side of Old Plains Highway from the intersection of U.S. Highway 280 to the boyhood home referred to in subparagraph (C);
     - **(E)** the Plains High School and grounds of approximately 12 acres; and
     - **(F)** the Gnann House at 1 Woodland Drive, which is adjacent to the residence referred to in subparagraph (A) of former President Carter.
-- **(c)**
+- **(c)** Acquisition of real and personal property
   - **(1)** Except as otherwise provided in this subsection and subject to such terms, reservations, and conditions as the Secretary determines reasonable or necessary, the Secretary may acquire by donation, purchase with donated or appropriated funds, exchange, or otherwise—
     - **(A)** lands and interests in lands within the boundaries of the historical park; and
     - **(B)** personal property and artifacts for purposes of the historical park.
@@ -32,10 +32,17 @@ status: "active"
   - **(3)** Former President and Mrs. Carter may, as a condition of the acquisition of the Carter home (described in subsection (b)(2)(A)), reserve for themselves a right of use and occupancy of the home for a term of years or for a term ending at the deaths of President and Mrs. Carter.
   - **(4)** The Administrator of the General Services Administration shall acquire by purchase the Gnann House (described in subsection (b)(2)(F)) to be used for security purposes during the lives of former President and Mrs. Carter, or for such period as they may be entitled to security pursuant to Federal law, after which time the Gnann House shall be transferred to the Secretary of the Interior for administrative purposes by the National Park Service.
 
-In General
-
-References
-
 ## Source Credit
 
 *([Pub. L. 100–206, § 1](https://www.govinfo.gov/link/plaw/100/public/206), Dec. 23, 1987, [101 Stat. 1434](https://www.govinfo.gov/link/statute/101/1434); [Pub. L. 105–106, § 1](https://www.govinfo.gov/link/plaw/105/public/106), Nov. 20, 1997, [111 Stat. 2247](https://www.govinfo.gov/link/statute/111/2247); [Pub. L. 116–341, § 2(b)(1)](https://www.govinfo.gov/link/plaw/116/public/341), (4)–(6), Jan. 13, 2021, [134 Stat. 5132](https://www.govinfo.gov/link/statute/134/5132).)*
+
+## Notes
+
+1 So in original. Probably should be “Historical Park”. See Codification note below.
+2 So in original. Probably should be “Historic Site”. See Codification and 2021 Amendment notes below.
+Editorial Notes
+Codification As enacted, the amendment by section 2(b)(5) of Pub. L. 116–341 substituting “historical park” for “historic site” is identical to the one by section 2(b)(4), and the amendment by section 2(b)(6) substituting “Historical Park” for “Historic Site” effectively duplicates those by section 2(b)(1), (2)(B), and (3), applies where it probably should not, and does not apply in other cases where it probably should. A companion bill, S. 3098 of the 116th Congress, 1st Session, contained amendments similar to those by section 2(b)(5) and (6) of Pub. L. 116–341, but they were formatted such that section 2(b)(5) applied specifically to section catchlines and section 2(b)(6) applied specifically to subsection headings. Nevertheless, the amendments as enacted by Pub. L. 116–341 have been executed as written and formatted.
+Amendments 2021—Pub. L. 116–341, § 2(b)(4), (5), made identical amendments, substituting “historical park” for “historic site” wherever appearing. See Codification note above. Subsec. (a). Pub. L. 116–341, § 2(b)(1) substituted “National Historical Park” for “National Historic Site”. See Codification note above. Subsec. (b)(1). Pub. L. 116–341, § 2(b)(6), substituted “Historical Park” for “Historic Site”. Amendment was executed as directed, notwithstanding that it probably should not have applied to the quoted text. See Codification note above. 1997—Subsec. (c)(2). Pub. L. 105–106 struck out “, the Plains Railroad Depot (described in subsection (b)(2)(B)),” before “and the Plains High School”.
+Statutory Notes and Related Subsidiaries
+Short Title of 2021 Amendment Pub. L. 116–341, § 1, Jan. 13, 2021, 134 Stat. 5132, provided that: “This Act [amending this section and sections 410hhhh–2 to 410hhhh–6 of this title and enacting provisions set out as notes under this section] may be cited as the ‘Jimmy Carter National Historical Park Redesignation Act’.”
+Designation of Jimmy Carter National Historical Park; References Pub. L. 116–341, § 2(a), (c), Jan. 13, 2021, 134 Stat. 5132, provided that: “(a) In General.— The Jimmy Carter National Historic Site shall be known and designated as the ‘Jimmy Carter National Historical Park’.” “(c) References.—Any reference in any law, regulation, document, record, map, or other paper of the United States to the Jimmy Carter National Historic Site shall be considered to be a reference to the ‘Jimmy Carter National Historical Park’.”

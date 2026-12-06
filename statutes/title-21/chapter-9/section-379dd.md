@@ -3,17 +3,17 @@ title: "Section 379dd - Establishment and functions of the Foundation"
 usc_title: 21
 usc_section: "379dd"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 379dd"
-generated_at: "2026-11-23T21:25:56.167Z"
+generated_at: "2026-12-06T16:16:11.306Z"
 status: "active"
 ---
 
 # § 379dd. Establishment and functions of the Foundation
 
-- **(a)** A nonprofit corporation to be known as the Reagan-Udall Foundation for the Food and Drug Administration (referred to in this part as the “Foundation”) shall be established in accordance with this section. The Foundation shall be headed by an Executive Director, appointed by the members of the Board of Directors under subsection (e). 1 1 So in original. Probably should be “subsection (g).” The Foundation shall not be an agency or instrumentality of the United States Government.
-- **(b)** The purpose of the Foundation is to advance the mission of the Food and Drug Administration to modernize medical, veterinary, food, food ingredient, and cosmetic product development, accelerate innovation, and enhance product safety.
-- **(c)** The Foundation shall—
+- **(a)** In general A nonprofit corporation to be known as the Reagan-Udall Foundation for the Food and Drug Administration (referred to in this part as the “Foundation”) shall be established in accordance with this section. The Foundation shall be headed by an Executive Director, appointed by the members of the Board of Directors under subsection (e).1 1 So in original. Probably should be “subsection (g).” The Foundation shall not be an agency or instrumentality of the United States Government.
+- **(b)** Purpose of Foundation The purpose of the Foundation is to advance the mission of the Food and Drug Administration to modernize medical, veterinary, food, food ingredient, and cosmetic product development, accelerate innovation, and enhance product safety.
+- **(c)** Duties of the Foundation The Foundation shall—
   - **(1)** taking into consideration the Critical Path reports and priorities published by the Food and Drug Administration, identify unmet needs in the development, manufacture, and evaluation of the safety and effectiveness, including postapproval, of devices, including diagnostics, biologics, and drugs, and the safety of food, food ingredients, and cosmetics, and including the incorporation of more sensitive and predictive tools and devices to measure safety;
   - **(2)** establish goals and priorities in order to meet the unmet needs identified in paragraph (1);
   - **(3)** in consultation with the Secretary, identify existing and proposed Federal intramural and extramural research and development programs relating to the goals and priorities established under paragraph (2), coordinate Foundation activities with such programs, and minimize Foundation duplication of existing efforts;
@@ -27,39 +27,39 @@ status: "active"
   - **(8)** provide objective clinical and scientific information to the Food and Drug Administration and, upon request, to other Federal agencies to assist in agency determinations of how to ensure that regulatory policy accommodates scientific advances and meets the agency’s public health mission;
   - **(9)** conduct annual assessments of the unmet needs identified in paragraph (1); and
   - **(10)** carry out such other activities consistent with the purposes of the Foundation as the Board determines appropriate.
-- **(d)**
-  - **(1)**
-    - **(A)** The Foundation shall have a Board of Directors (referred to in this part as the “Board”), which shall be composed of ex officio and appointed members in accordance with this subsection. All appointed members of the Board shall be voting members.
-    - **(B)** The ex officio members of the Board shall be the following individuals or their designees:
+- **(d)** Board of Directors
+  - **(1)** Establishment
+    - **(A)** In general The Foundation shall have a Board of Directors (referred to in this part as the “Board”), which shall be composed of ex officio and appointed members in accordance with this subsection. All appointed members of the Board shall be voting members.
+    - **(B)** Ex officio members The ex officio members of the Board shall be the following individuals or their designees:
       - **(i)** The Commissioner.
       - **(ii)** The Director of the National Institutes of Health.
       - **(iii)** The Director of the Centers for Disease Control and Prevention.
       - **(iv)** The Director of the Agency for Healthcare Research and Quality.
-    - **(C)**
-      - **(i)** The ex officio members of the Board under subparagraph (B) shall, by majority vote, appoint to the Board 14 individuals, of which 9 shall be from a list of candidates to be provided by the National Academy of Sciences and 5 shall be from lists of candidates provided by patient and consumer advocacy groups, professional scientific and medical societies, and industry trade organizations. Of such appointed members—
+    - **(C)** Appointed members
+      - **(i)** In general The ex officio members of the Board under subparagraph (B) shall, by majority vote, appoint to the Board 14 individuals, of which 9 shall be from a list of candidates to be provided by the National Academy of Sciences and 5 shall be from lists of candidates provided by patient and consumer advocacy groups, professional scientific and medical societies, and industry trade organizations. Of such appointed members—
         - **(I)** 4 shall be representatives of the general pharmaceutical, device, food, cosmetic, and biotechnology industries;
         - **(II)** 3 shall be representatives of academic research organizations;
         - **(III)** 2 shall be representatives of patient or consumer advocacy organizations;
         - **(IV)** 1 shall be a representative of health care providers; and
         - **(V)** 4 shall be at-large members with expertise or experience relevant to the purpose of the Foundation.
-      - **(ii)** The Board, through amendments to the bylaws of the Foundation, may provide that the number of voting members of the Board shall be a number (to be specified in such amendment) greater than 14. Any Board positions that are established by any such amendment shall be appointed (by majority vote) by the individuals who, as of the date of such amendment, are voting members of the Board and persons so appointed may represent any of the categories specified in subclauses (I) through (V) of clause (i), so long as no more than 30 percent of the total voting members of the Board (including members whose positions are established by such amendment) are representatives of the general pharmaceutical, device, food, cosmetic, and biotechnology industries.
-      - **(iii)**
-        - **(I)** The ex officio members, acting pursuant to clause (i), and the Board, acting pursuant to clause (ii), shall ensure the Board membership includes individuals with expertise in areas including the sciences of developing, manufacturing, and evaluating the safety and effectiveness of devices, including diagnostics, biologics, and drugs, and the safety of food, food ingredients, and cosmetics.
-        - **(II)** No employee of the Federal Government shall be appointed as a member of the Board under this subparagraph or under paragraph (3)(B). For purposes of this section, the term “employee of the Federal Government” does not include a special Government employee, as that term is defined in section 202(a) of title 18 .
-    - **(D)**
-      - **(i)** Not later than 30 days after September 27, 2007 , the Secretary shall convene a meeting of the ex officio members of the Board to—
+      - **(ii)** Additional members The Board, through amendments to the bylaws of the Foundation, may provide that the number of voting members of the Board shall be a number (to be specified in such amendment) greater than 14. Any Board positions that are established by any such amendment shall be appointed (by majority vote) by the individuals who, as of the date of such amendment, are voting members of the Board and persons so appointed may represent any of the categories specified in subclauses (I) through (V) of clause (i), so long as no more than 30 percent of the total voting members of the Board (including members whose positions are established by such amendment) are representatives of the general pharmaceutical, device, food, cosmetic, and biotechnology industries.
+      - **(iii)** Requirements
+        - **(I)** Expertise The ex officio members, acting pursuant to clause (i), and the Board, acting pursuant to clause (ii), shall ensure the Board membership includes individuals with expertise in areas including the sciences of developing, manufacturing, and evaluating the safety and effectiveness of devices, including diagnostics, biologics, and drugs, and the safety of food, food ingredients, and cosmetics.
+        - **(II)** Federal employees No employee of the Federal Government shall be appointed as a member of the Board under this subparagraph or under paragraph (3)(B). For purposes of this section, the term “employee of the Federal Government” does not include a special Government employee, as that term is defined in section 202(a) of title 18.
+    - **(D)** Initial meeting
+      - **(i)** In general Not later than 30 days after September 27, 2007, the Secretary shall convene a meeting of the ex officio members of the Board to—
         - **(I)** incorporate the Foundation; and
         - **(II)** appoint the members of the Board in accordance with subparagraph (C).
-      - **(ii)** Upon the appointment of the members of the Board under clause (i)(II)—
+      - **(ii)** Service of ex officio members Upon the appointment of the members of the Board under clause (i)(II)—
         - **(I)** the terms of service of the Director of the Centers for Disease Control and Prevention and of the Director of the Agency for Healthcare Research and Quality as ex officio members of the Board shall terminate; and
         - **(II)** the Commissioner and the Director of the National Institutes of Health shall continue to serve as ex officio members of the Board, but shall be nonvoting members.
-      - **(iii)** The ex officio members of the Board under subparagraph (B) shall designate an appointed member of the Board to serve as the Chair of the Board.
-  - **(2)** The Board shall—
+      - **(iii)** Chair The ex officio members of the Board under subparagraph (B) shall designate an appointed member of the Board to serve as the Chair of the Board.
+  - **(2)** Duties of Board The Board shall—
     - **(A)** establish bylaws for the Foundation that—
       - **(i)** are published in the Federal Register and available for public comment;
       - **(ii)** establish policies for the selection of the officers, employees, agents, and contractors of the Foundation;
       - **(iii)** establish policies, including ethical standards, for the acceptance, solicitation, and disposition of donations and grants to the Foundation and for the disposition of the assets of the Foundation, including appropriate limits on the ability of donors to designate, by stipulation or restriction, the use or recipient of donated funds;
-      - **(iv)** establish policies that would subject all employees, fellows, and trainees of the Foundation to the conflict of interest standards under section 208 of title 18 ;
+      - **(iv)** establish policies that would subject all employees, fellows, and trainees of the Foundation to the conflict of interest standards under section 208 of title 18;
       - **(v)** establish licensing, distribution, and publication policies that support the widest and least restrictive use by the public of information and inventions developed by the Foundation or with Foundation funds to carry out the duties described in paragraphs (6) and (7) of subsection (c), and may include charging cost-based fees for published material produced by the Foundation;
       - **(vi)** specify principles for the review of proposals and awarding of grants and contracts that include peer review and that are consistent with those of the Foundation for the National Institutes of Health, to the extent determined practicable and appropriate by the Board;
       - **(vii)** specify a cap on administrative expenses for recipients of a grant, contract, or cooperative agreement from the Foundation;
@@ -70,24 +70,24 @@ status: "active"
     - **(B)** prioritize and provide overall direction to the activities of the Foundation;
     - **(C)** evaluate the performance of the Executive Director; and
     - **(D)** carry out any other necessary activities regarding the functioning of the Foundation.
-  - **(3)**
-    - **(A)** The term of office of each member of the Board appointed under paragraph (1)(C)(i), and the term of office of any member of the Board whose position is established pursuant to paragraph (1)(C)(ii), shall be 4 years, except that—
+  - **(3)** Terms and vacancies
+    - **(A)** Term The term of office of each member of the Board appointed under paragraph (1)(C)(i), and the term of office of any member of the Board whose position is established pursuant to paragraph (1)(C)(ii), shall be 4 years, except that—
       - **(i)** the terms of offices for the members of the Board initially appointed under paragraph (1)(C)(i) shall expire on a staggered basis as determined by the ex officio members; and
       - **(ii)** the terms of office for the persons initially appointed to positions established pursuant to paragraph (1)(C)(ii) may be made to expire on a staggered basis, as determined by the individuals who, as of the date of the amendment establishing such positions, are members of the Board.
-    - **(B)** Any vacancy in the membership of the Board—
+    - **(B)** Vacancy Any vacancy in the membership of the Board—
       - **(i)** shall not affect the power of the remaining members to execute the duties of the Board; and
       - **(ii)** shall be filled by appointment by the appointed members described in paragraph (1)(C) by majority vote.
-    - **(C)** If a member of the Board does not serve the full term applicable under subparagraph (A), the individual appointed under subparagraph (B) to fill the resulting vacancy shall be appointed for the remainder of the term of the predecessor of the individual.
-    - **(D)** A member of the Board may continue to serve after the expiration of the term of the member until a successor is appointed.
-  - **(4)** Members of the Board may not receive compensation for service on the Board. Such members may be reimbursed for travel, subsistence, and other necessary expenses incurred in carrying out the duties of the Board, as set forth in the bylaws issued by the Board.
-- **(e)** The ex officio members of the Board shall serve as incorporators and shall take whatever actions necessary to incorporate the Foundation.
-- **(f)** In carrying out subsection (b), the Board shall establish such policies and bylaws under subsection (d), and the Executive Director shall carry out such activities under subsection (g), as may be necessary to ensure that the Foundation maintains status as an organization that—
-  - **(1)** is described in subsection (c)(3) of section 501 of title 26 ; and
+    - **(C)** Partial term If a member of the Board does not serve the full term applicable under subparagraph (A), the individual appointed under subparagraph (B) to fill the resulting vacancy shall be appointed for the remainder of the term of the predecessor of the individual.
+    - **(D)** Serving past term A member of the Board may continue to serve after the expiration of the term of the member until a successor is appointed.
+  - **(4)** Compensation Members of the Board may not receive compensation for service on the Board. Such members may be reimbursed for travel, subsistence, and other necessary expenses incurred in carrying out the duties of the Board, as set forth in the bylaws issued by the Board.
+- **(e)** Incorporation The ex officio members of the Board shall serve as incorporators and shall take whatever actions necessary to incorporate the Foundation.
+- **(f)** Nonprofit status In carrying out subsection (b), the Board shall establish such policies and bylaws under subsection (d), and the Executive Director shall carry out such activities under subsection (g), as may be necessary to ensure that the Foundation maintains status as an organization that—
+  - **(1)** is described in subsection (c)(3) of section 501 of title 26; and
   - **(2)** is, under subsection (a) of such section, exempt from taxation.
-- **(g)**
-  - **(1)** The Board shall appoint an Executive Director who shall serve at the pleasure of the Board. The Executive Director shall be responsible for the day-to-day operations of the Foundation and shall have such specific duties and responsibilities as the Board shall prescribe.
-  - **(2)** The compensation of the Executive Director shall be fixed by the Board.
-- **(h)** In carrying out this part, the Board, acting through the Executive Director, may—
+- **(g)** Executive Director
+  - **(1)** In general The Board shall appoint an Executive Director who shall serve at the pleasure of the Board. The Executive Director shall be responsible for the day-to-day operations of the Foundation and shall have such specific duties and responsibilities as the Board shall prescribe.
+  - **(2)** Compensation The compensation of the Executive Director shall be fixed by the Board.
+- **(h)** Administrative powers In carrying out this part, the Board, acting through the Executive Director, may—
   - **(1)** adopt, alter, and use a corporate seal, which shall be judicially noticed;
   - **(2)** hire, promote, compensate, and discharge 1 or more officers, employees, and agents, as may be necessary, and define their duties;
   - **(3)** prescribe the manner in which—
@@ -103,22 +103,28 @@ status: "active"
   - **(10)** sue and be sued in its corporate name, and complain and defend in courts of competent jurisdiction;
   - **(11)** appoint other groups of advisors as may be determined necessary to carry out the functions of the Foundation; and
   - **(12)** exercise other powers as set forth in this section, and such other incidental powers as are necessary to carry out its powers, duties, and functions in accordance with this part.
-- **(i)** The Executive Director may solicit and accept on behalf of the Foundation, any funds, gifts, grants, devises, or bequests of real or personal property made to the Foundation, including from private entities, for the purposes of carrying out the duties of the Foundation.
-- **(j)** Federal Government employees may serve on committees advisory to the Foundation and otherwise cooperate with and assist the Foundation in carrying out its functions, so long as such employees do not direct or control Foundation activities.
-- **(k)**
-  - **(1)** Federal Government employees may be detailed from Federal agencies with or without reimbursement to those agencies to the Foundation at any time, and such detail shall be without interruption or loss of civil service status or privilege. Each such employee shall abide by the statutory, regulatory, ethical, and procedural standards applicable to the employees of the agency from which such employee is detailed and those of the Foundation.
-  - **(2)**
-    - **(A)** The Executive Director of the Foundation may accept the services of employees detailed from Federal agencies with or without reimbursement to those agencies.
-    - **(B)** The Commissioner may accept the uncompensated services of Foundation fellows or trainees. Such services shall be considered to be undertaking an activity under contract with the Secretary as described in section 379 of this title .
-- **(l)**
-  - **(1)** Any recipient of a grant, contract, fellowship, memorandum of understanding, or cooperative agreement from the Foundation under this section shall submit to the Foundation a report on an annual basis for the duration of such grant, contract, fellowship, memorandum of understanding, or cooperative agreement, that describes the activities carried out under such grant, contract, fellowship, memorandum of understanding, or cooperative agreement.
-  - **(2)** Beginning with fiscal year 2009, the Executive Director shall submit to Congress and the Commissioner an annual report that—
+- **(i)** Acceptance of funds from other sources The Executive Director may solicit and accept on behalf of the Foundation, any funds, gifts, grants, devises, or bequests of real or personal property made to the Foundation, including from private entities, for the purposes of carrying out the duties of the Foundation.
+- **(j)** Service of Federal employees Federal Government employees may serve on committees advisory to the Foundation and otherwise cooperate with and assist the Foundation in carrying out its functions, so long as such employees do not direct or control Foundation activities.
+- **(k)** Detail of Government employees; fellowships
+  - **(1)** Detail from Federal agencies Federal Government employees may be detailed from Federal agencies with or without reimbursement to those agencies to the Foundation at any time, and such detail shall be without interruption or loss of civil service status or privilege. Each such employee shall abide by the statutory, regulatory, ethical, and procedural standards applicable to the employees of the agency from which such employee is detailed and those of the Foundation.
+  - **(2)** Voluntary service; acceptance of Federal employees
+    - **(A)** Foundation The Executive Director of the Foundation may accept the services of employees detailed from Federal agencies with or without reimbursement to those agencies.
+    - **(B)** Food and Drug Administration The Commissioner may accept the uncompensated services of Foundation fellows or trainees. Such services shall be considered to be undertaking an activity under contract with the Secretary as described in section 379 of this title.
+- **(l)** Annual reports
+  - **(1)** Reports to Foundation Any recipient of a grant, contract, fellowship, memorandum of understanding, or cooperative agreement from the Foundation under this section shall submit to the Foundation a report on an annual basis for the duration of such grant, contract, fellowship, memorandum of understanding, or cooperative agreement, that describes the activities carried out under such grant, contract, fellowship, memorandum of understanding, or cooperative agreement.
+  - **(2)** Report to Congress and the FDA Beginning with fiscal year 2009, the Executive Director shall submit to Congress and the Commissioner an annual report that—
     - **(A)** describes the activities of the Foundation and the progress of the Foundation in furthering the goals and priorities established under subsection (c)(2), including the practical impact of the Foundation on regulated product development;
     - **(B)** provides a specific accounting of the source and use of all funds used by the Foundation to carry out such activities; and
     - **(C)** provides information on how the results of Foundation activities could be incorporated into the regulatory and product review activities of the Food and Drug Administration.
-- **(m)** The Executive Director shall ensure that the funds received from the Treasury are managed as individual programmatic funds under subsection (i), according to best accounting practices.
-- **(n)** From amounts appropriated to the Food and Drug Administration for each fiscal year, the Commissioner shall transfer not less than $1,250,000 and not more than $5,000,000, to the Foundation to carry out subsections (a), (b), and (d) through (m).
+- **(m)** Separation of funds The Executive Director shall ensure that the funds received from the Treasury are managed as individual programmatic funds under subsection (i), according to best accounting practices.
+- **(n)** Funding From amounts appropriated to the Food and Drug Administration for each fiscal year, the Commissioner shall transfer not less than $1,250,000 and not more than $5,000,000, to the Foundation to carry out subsections (a), (b), and (d) through (m).
 
 ## Source Credit
 
 *(June 25, 1938, ch. 675, § 770, as added [Pub. L. 110–85, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/110/public/85), Sept. 27, 2007, [121 Stat. 890](https://www.govinfo.gov/link/statute/121/890); amended [Pub. L. 114–255, div. A, title III, § 3076](https://www.govinfo.gov/link/plaw/114/public/255), Dec. 13, 2016, [130 Stat. 1139](https://www.govinfo.gov/link/statute/130/1139); [Pub. L. 117–101, § 2(a)](https://www.govinfo.gov/link/plaw/117/public/101), Mar. 15, 2022, [136 Stat. 47](https://www.govinfo.gov/link/statute/136/47).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection (g).”
+Editorial Notes
+Amendments 2022—Subsec. (n). Pub. L. 117–101 substituted “$1,250,000 and not more than $5,000,000” for “$500,000 and not more than $1,250,000”. 2016—Subsec. (d)(1)(C)(ii). Pub. L. 114–255, § 3076(a)(1)(B), added cl. (ii). Former cl. (ii) redesignated (iii). Subsec. (d)(1)(C)(iii). Pub. L. 114–255, § 3076(a)(1)(A), redesignated cl. (ii) as (iii). Subsec. (d)(1)(C)(iii)(I). Pub. L. 114–255, § 3076(a)(1)(C), substituted “The ex officio members, acting pursuant to clause (i), and the Board, acting pursuant to clause (ii), shall ensure” for “The ex officio members shall ensure”. Subsec. (d)(1)(C)(iii)(II). Pub. L. 114–255, § 3076(a)(2), inserted at end “For purposes of this section, the term ‘employee of the Federal Government’ does not include a special Government employee, as that term is defined in section 202(a) of title 18.” Subsec. (d)(3)(A). Pub. L. 114–255, § 3076(a)(3), amended subpar. (A) generally. Prior to amendment, text read as follows: “The term of office of each member of the Board appointed under paragraph (1)(C) shall be 4 years, except that the terms of offices for the initial appointed members of the Board shall expire on a staggered basis as determined by the ex officio members.” Subsec. (g)(2). Pub. L. 114–255, § 3076(b), struck out before period at end “but shall not be greater than the compensation of the Commissioner”. Subsec. (m). Pub. L. 114–255, § 3076(c), substituted “are managed as individual programmatic funds under subsection (i), according to best accounting practices” for “are held in separate accounts from funds received from entities under subsection (i)”.

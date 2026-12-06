@@ -3,9 +3,9 @@ title: "Section 5202 - Supervision of operations"
 usc_title: 26
 usc_section: "5202"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5202"
-generated_at: "2026-11-23T21:26:06.706Z"
+generated_at: "2026-12-06T16:16:23.037Z"
 status: "active"
 ---
 
@@ -42,3 +42,11 @@ All operations on the premises of a distilled spirits plant shall be conducted u
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1357](https://www.govinfo.gov/link/statute/72/1357); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 96–39, title VIII, § 806(a)](https://www.govinfo.gov/link/plaw/96/public/39), July 26, 1979, [93 Stat. 279](https://www.govinfo.gov/link/statute/93/279).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those comprising this section were contained in prior sections of act Aug. 16, 1954, prior to the general revision of this chapter by Pub. L. 85–859, as follows: Present subsecs.: Prior sections (a) 5192(a), (c), 5241(a), (b), 5282(b). (b) 5173(b), 5192(b), (c). (c) 5241(a), (b). (d) 5241(b). (e) 5331(a)(1). (f) 5193(a), 5250(a), (b). (g) 5243(b). The prior sections, act Aug. 16, 1954, ch. 736, are set out in 68A Stat. 628, 633, 644, 646, 649, 652, 661.
+Amendments 1979—Pub. L. 96–39 substituted provisions making on-site supervision and the use of government locks and seals optional at the discretion of the Secretary of the Treasury for provisions whereby bonded warehouses are required to be kept under government locks and certain activities are required to be conducted under government supervision. 1976—Subsecs. (a) to (g). Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–39 effective Jan. 1, 1980, see section 810 of Pub. L. 96–39, set out as a note under section 5001 of this title.

@@ -3,9 +3,9 @@ title: "Section 2829 - Multi-year contracts for supplies and services"
 usc_title: 10
 usc_section: "2829"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2829"
-generated_at: "2026-11-23T21:25:32.685Z"
+generated_at: "2026-12-06T16:15:51.251Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary concerned may make contracts for periods of up to four years for s
 ## Source Credit
 
 *(Added [Pub. L. 97–214, § 2(a)](https://www.govinfo.gov/link/plaw/97/public/214), July 12, 1982, [96 Stat. 162](https://www.govinfo.gov/link/statute/96/162).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date For effective date and applicability of section, see section 12(a) of Pub. L. 97–214, set out as a note under section 2801 of this title.

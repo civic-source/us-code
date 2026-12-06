@@ -3,16 +3,16 @@ title: "Section 5219b - Public availability of information of Making Home Afford
 usc_title: 12
 usc_section: "5219b"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5219b"
-generated_at: "2026-11-23T21:25:37.232Z"
+generated_at: "2026-12-06T16:15:56.177Z"
 status: "active"
 ---
 
 # § 5219b. Public availability of information of Making Home Affordable Program
 
-- **(a)** The Secretary of the Treasury (in this section referred to as the “Secretary”) shall revise the guidelines for the Home Affordable Modification Program of the Making Home Affordable initiative of the Secretary of the Treasury, authorized under the Emergency Economic Stabilization Act of 2008 ( Public Law 110–343 ) [ 12 U.S.C. 5201 et seq.], to provide that the data being collected by the Secretary from each mortgage servicer and lender participating in the Program is made public in accordance with subsection (b).
-- **(b)** Data shall be made available according to the following guidelines:
+- **(a)** Revisions to Program guidelines The Secretary of the Treasury (in this section referred to as the “Secretary”) shall revise the guidelines for the Home Affordable Modification Program of the Making Home Affordable initiative of the Secretary of the Treasury, authorized under the Emergency Economic Stabilization Act of 2008 (Public Law 110–343) [12 U.S.C. 5201 et seq.], to provide that the data being collected by the Secretary from each mortgage servicer and lender participating in the Program is made public in accordance with subsection (b).
+- **(b)** Public availability Data shall be made available according to the following guidelines:
   - **(1)** Not more than 14 days after each monthly deadline for submission of data by mortgage servicers and lenders participating in the Program, reports shall be made publicly available by means of a World Wide Web site of the Secretary, and by submitting a report to the Congress, that shall includes the following information:
     - **(A)** The number of requests for mortgage modifications under the Program that the servicer or lender has received.
     - **(B)** The number of requests for mortgage modifications under the Program that the servicer or lender has processed.
@@ -25,3 +25,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–203, title XIV, § 1483](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2203](https://www.govinfo.gov/link/statute/124/2203).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Emergency Economic Stabilization Act of 2008, referred to in subsec. (a), is div. A of Pub. L. 110–343, Oct. 3, 2008, 122 Stat. 3765, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5201 of this title and Tables.
+Codification Section was enacted as part of the Mortgage Reform and Anti-Predatory Lending Act, and also as part of the Dodd-Frank Wall Street Reform and Consumer Protection Act, and not as part of the Emergency Economic Stabilization Act of 2008 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date on which final regulations implementing such section take effect, or on the date that is 18 months after the designated transfer date if such regulations have not been issued by that date, see section 1400(c) of Pub. L. 111–203, set out as an Effective Date of 2010 Amendment note under section 1601 of Title 15, Commerce and Trade.

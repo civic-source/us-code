@@ -3,9 +3,9 @@ title: "Section 2700 - Use of vehicles"
 usc_title: 22
 usc_section: "2700"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2700"
-generated_at: "2026-11-23T21:25:58.530Z"
+generated_at: "2026-12-06T16:16:14.067Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State may authorize the principal officer of a Foreign Service 
 ## Source Credit
 
 *(Aug. 1, 1956, ch. 841, title I, § 28, as added [Pub. L. 96–465, title II, § 2201(a)](https://www.govinfo.gov/link/plaw/96/public/465), Oct. 17, 1980, [94 Stat. 2154](https://www.govinfo.gov/link/statute/94/2154); renumbered title I, [Pub. L. 97–241, title II, § 202(a)](https://www.govinfo.gov/link/plaw/97/public/241), Aug. 24, 1982, [96 Stat. 282](https://www.govinfo.gov/link/statute/96/282).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Feb. 15, 1981, except as otherwise provided, see section 2403 of Pub. L. 96–465, set out as a note under section 3901 of this title.

@@ -3,9 +3,9 @@ title: "Section 1098dd - Use of professional judgment"
 usc_title: 20
 usc_section: "1098dd"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1098dd"
-generated_at: "2026-11-23T21:25:47.223Z"
+generated_at: "2026-12-06T16:16:03.602Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A financial aid administrator shall be considered to be making a necessary adjus
 ## Source Credit
 
 *([Pub. L. 108–76, § 4](https://www.govinfo.gov/link/plaw/108/public/76), Aug. 18, 2003, [117 Stat. 906](https://www.govinfo.gov/link/statute/117/906).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly set out in a note under section 1070 of this title. Section was enacted as part of the Higher Education Relief Opportunities for Students Act of 2003, and not as part of title IV of the Higher Education Act of 1965 which comprises this subchapter.

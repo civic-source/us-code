@@ -3,9 +3,9 @@ title: "Section 674 - White Horse Hill National Game Preserve"
 usc_title: 16
 usc_section: "674"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 674"
-generated_at: "2026-11-23T21:25:51.721Z"
+generated_at: "2026-12-06T16:16:07.293Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ The Secretary of the Interior is authorized to inclose the Sullys Hill National 
 ## Source Credit
 
 *(June 30, 1914, ch. 131, [38 Stat. 434](https://www.govinfo.gov/link/statute/38/434); Mar. 3, 1931, ch. 439, § 1, [46 Stat. 1509](https://www.govinfo.gov/link/statute/46/1509); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+1 See Change of Name note below.
+Editorial Notes
+Codification This section was a provision of the agricultural appropriation act for the fiscal year 1915, act June 30, 1914, which, in the first sentence, made an appropriation of $5,000 for the improvement of a game preserve in Sullys Hill National Park, the same to be available until expended.
+Statutory Notes and Related Subsidiaries
+Change of Name Act Mar. 3, 1931, provided that the Sullys Hill National Park should be administered as a big-game preserve, refuge and breeding grounds for wild animals and birds, which should be known as the Sullys Hill National Game Preserve. Sullys Hill National Game Preserve was renamed White Horse Hill National Game Preserve by Pub. L. 116–94, div. P, title IV, § 402(a), Dec. 20, 2019, 133 Stat. 3191.
+Short Title of 2019 Amendment Pub. L. 116–94, div. P, title IV, § 401, Dec. 20, 2019, 133 Stat. 3191, provided that: “This title [amending sections 674a and 674b of this title and enacting provisions set out as a note under section 674a of this title] may be cited as the ‘White Horse Hill National Game Preserve Designation Act’.”
+Executive Documents
+Transfer of Functions Reorg. Plan No. II of 1939, set out in the Appendix to Title 5, Government Organization and Employees, transferred functions of Secretary of Agriculture relating to conservation of wildlife, game, and migratory birds to Secretary of the Interior.

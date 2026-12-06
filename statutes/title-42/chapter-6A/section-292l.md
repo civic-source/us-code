@@ -3,9 +3,9 @@ title: "Section 292l - Determination of eligible students"
 usc_title: 42
 usc_section: "292l"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 292l"
-generated_at: "2026-11-23T21:26:30.619Z"
+generated_at: "2026-12-06T16:16:42.665Z"
 status: "active"
 ---
 

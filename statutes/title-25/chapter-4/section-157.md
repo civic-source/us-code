@@ -3,9 +3,9 @@ title: "Section 157 - Investments of stock required by treaties"
 usc_title: 25
 usc_section: "157"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 157"
-generated_at: "2026-11-23T21:25:54.545Z"
+generated_at: "2026-12-06T16:16:09.996Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All investments of stock, that are or may be required by treaties with the India
 ## Source Credit
 
 *(R.S. § 2095.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2095 derived from act Jan. 9, 1837, ch. 1, § 3, 5 Stat. 135.

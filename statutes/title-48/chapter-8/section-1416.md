@@ -3,9 +3,9 @@ title: "Section 1416 - Regulation of trade"
 usc_title: 48
 usc_section: "1416"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1416"
-generated_at: "2026-11-23T21:26:37.991Z"
+generated_at: "2026-12-06T16:16:48.547Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The introduction of guano from such islands, rocks, or keys shall be regulated a
 ## Source Credit
 
 *(R.S. § 5575.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5575 derived from act Aug. 18, 1856, ch. 164, § 3, 11 Stat. 120.

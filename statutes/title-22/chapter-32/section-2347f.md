@@ -3,9 +3,9 @@ title: "Section 2347f - Consultation requirement"
 usc_title: 22
 usc_section: "2347f"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2347f"
-generated_at: "2026-11-23T21:25:58.472Z"
+generated_at: "2026-12-06T16:16:13.947Z"
 status: "active"
 ---
 

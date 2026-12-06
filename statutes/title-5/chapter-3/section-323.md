@@ -3,29 +3,30 @@ title: "Section 323 - Lead agency officials for Government service delivery"
 usc_title: 5
 usc_section: "323"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 323"
-generated_at: "2026-11-23T21:25:23.026Z"
+generated_at: "2026-12-06T16:15:40.868Z"
 status: "active"
 ---
 
 # § 323. Lead agency officials for Government service delivery
 
-- **(a)** The head of each agency shall be responsible for the Government service delivery of the agency which shall, at a minimum, include improving and enhancing Government services to better achieve the mission of the agency and build and maintain trust, transparency, and accountability.
-- **(b)** Not later than one year after the date of the enactment of this subchapter, the head of each agency shall designate or appoint a senior official of the agency (who may be the deputy head of the agency) to implement this subchapter who shall have the following duties and authorities:
+- **(a)** Responsibility for Government Service Delivery.— The head of each agency shall be responsible for the Government service delivery of the agency which shall, at a minimum, include improving and enhancing Government services to better achieve the mission of the agency and build and maintain trust, transparency, and accountability.
+- **(b)** Lead Agency Service Delivery Officials.— Not later than one year after the date of the enactment of this subchapter, the head of each agency shall designate or appoint a senior official of the agency (who may be the deputy head of the agency) to implement this subchapter who shall have the following duties and authorities:
   - **(1)** Report directly to the head or deputy head of the agency.
   - **(2)** Possess sufficient operational authority to effectuate implementation of Government service delivery improvements within the agency, particularly with respect to high impact service providers.
   - **(3)** Coordinate and execute, as appropriate, under the direction of the head of the agency, and in collaboration with relevant agency officials as appropriate, efforts to improve and enhance the Government service delivery and Government service delivery channels of the agency.
   - **(4)** At the direction of the Federal Government Service Delivery Lead, submit an implementation plan for improving agency Government service delivery.
   - **(5)** Coordinate the collection and reporting of the data and information required pursuant to section 322 and use such data and information to improve Government service delivery.
   - **(6)** Facilitate collaboration among and between offices, and components within the agency and with other agencies as appropriate, in coordination with the Federal Government Service Delivery Lead, to improve and enhance Government service delivery.
-  - **(7)** Assist with the implementation by the agency of the 21st Century Integrated Digital Experience Act ( 15 U.S.C. 3501 note; Public Law 115–336 ).
+  - **(7)** Assist with the implementation by the agency of the 21st Century Integrated Digital Experience Act (15 U.S.C. 3501 note; Public Law 115–336).
   - **(8)** Assist in the incorporation of the Government service delivery requirements established under this subchapter in agency plans (such as strategic plans or annual performance plans).
-
-Responsibility for Government Service Delivery
-
-Lead Agency Service Delivery Officials
 
 ## Source Credit
 
 *(Added [Pub. L. 118–231, § 2(a)](https://www.govinfo.gov/link/plaw/118/public/231), Jan. 4, 2025, [138 Stat. 2831](https://www.govinfo.gov/link/statute/138/2831).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this subchapter, referred to in subsec. (b), is the date of enactment of Pub. L. 118–231, which was approved Jan. 4, 2025.

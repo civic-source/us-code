@@ -3,9 +3,9 @@ title: "Section 60 - Penalty for extortion"
 usc_title: 19
 usc_section: "60"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 60"
-generated_at: "2026-11-23T21:25:42.685Z"
+generated_at: "2026-12-06T16:16:01.442Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every officer of the customs who demands or receives any other or greater fee, c
 ## Source Credit
 
 *(R.S. § 2636.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2636 derived from act Mar. 2, 1799, ch. 22, § 73, 1 Stat. 680.

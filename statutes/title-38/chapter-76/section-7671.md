@@ -3,9 +3,9 @@ title: "Section 7671 - Authority for program"
 usc_title: 38
 usc_section: "7671"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7671"
-generated_at: "2026-11-23T21:26:16.889Z"
+generated_at: "2026-12-06T16:16:31.802Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ As part of the Educational Assistance Program, the Secretary may carry out a sch
 ## Source Credit
 
 *(Added [Pub. L. 105–368, title VIII, § 802(a)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3352](https://www.govinfo.gov/link/statute/112/3352); amended [Pub. L. 107–14, § 8(a)(16)](https://www.govinfo.gov/link/plaw/107/public/14), June 5, 2001, [115 Stat. 35](https://www.govinfo.gov/link/statute/115/35).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2001—Pub. L. 107–14 substituted “hereinafter” for “hereafter”.

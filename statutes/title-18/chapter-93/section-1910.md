@@ -3,9 +3,9 @@ title: "Section 1910 - Nepotism in appointment of receiver or trustee"
 usc_title: 18
 usc_section: "1910"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1910"
-generated_at: "2026-11-23T21:25:44.102Z"
+generated_at: "2026-12-06T16:16:04.822Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being a judge of any court of the United States, appoints as receiver, 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 792](https://www.govinfo.gov/link/statute/62/792); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 531 of title 28, U.S.C., 1940 ed., Judicial Code and Judiciary (Aug. 25, 1937, ch. 777, 50 Stat. 810). Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000” in last par.

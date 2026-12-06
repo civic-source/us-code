@@ -3,9 +3,9 @@ title: "Section 3716 - Tank washings"
 usc_title: 46
 usc_section: "3716"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3716"
-generated_at: "2026-11-23T21:26:37.059Z"
+generated_at: "2026-12-06T16:16:49.376Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 527](https://www.govinfo.gov/link/statute/97/527).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3716 46:391a(18) Section 3716 requires the Secretary to establish effective control and supervisory measures to prohibit the discharge of tank washings by dumping at sea. The section also prohibits the dumping vessel from subsequently loading any cargo at a port or terminal subject to the jurisdiction of the United States. This section is intended to prohibit the practice of discharging a cargo of oil or hazardous substance, then going to sea to clean tanks by pumping tank washing mixtures overboard, and then returning to a port or terminal subject to the jurisdiction of the United States for the purpose of loading a cargo that was incompatible with the prior cargo.

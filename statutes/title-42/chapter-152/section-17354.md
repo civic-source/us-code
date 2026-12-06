@@ -3,17 +3,17 @@ title: "Section 17354 - Annual report"
 usc_title: 42
 usc_section: "17354"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17354"
-generated_at: "2026-11-23T21:26:33.789Z"
+generated_at: "2026-12-06T16:16:46.027Z"
 status: "active"
 ---
 
 # § 17354. Annual report
 
-- **(a)** Not later than March 31, 2008 , and each March 31 thereafter, the Foundation shall submit to the appropriate congressional committees a report on the implementation of this part during the prior fiscal year.
-- **(b)** The report required by subsection (a) shall include—
-  - **(1)** the total financial resources available to the Foundation during the year, including appropriated funds, the value and source of any gifts or donations accepted pursuant to section 17355(a)(6) of this title , and any other resources;
+- **(a)** Report required Not later than March 31, 2008, and each March 31 thereafter, the Foundation shall submit to the appropriate congressional committees a report on the implementation of this part during the prior fiscal year.
+- **(b)** Contents The report required by subsection (a) shall include—
+  - **(1)** the total financial resources available to the Foundation during the year, including appropriated funds, the value and source of any gifts or donations accepted pursuant to section 17355(a)(6) of this title, and any other resources;
   - **(2)** a description of the Board’s policy priorities for the year and the basis upon which competitive grant proposals were solicited and awarded to nongovernmental institutions and other organizations;
   - **(3)** a list of grants made to nongovernmental institutions and other organizations that includes the identity of the institutional recipient, the dollar amount, and the results of the program; and
   - **(4)** the total administrative and operating expenses of the Foundation for the year, as well as specific information on—
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 110–140, title IX, § 924](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1736](https://www.govinfo.gov/link/statute/121/1736).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

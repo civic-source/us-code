@@ -3,28 +3,34 @@ title: "Section 4201 - Major defense acquisition programs: definition; exception
 usc_title: 10
 usc_section: "4201"
 chapter: 321
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4201"
-generated_at: "2026-11-23T21:25:32.763Z"
+generated_at: "2026-12-06T16:15:51.401Z"
 status: "active"
 ---
 
 # § 4201. Major defense acquisition programs: definition; exceptions
 
-- **(a)** Except as provided under subsection (b), in this part, the term “major defense acquisition program” means a Department of Defense acquisition program that is not a highly sensitive classified program (as determined by the Secretary of Defense) and—
+- **(a)** Definition.— Except as provided under subsection (b), in this part, the term “major defense acquisition program” means a Department of Defense acquisition program that is not a highly sensitive classified program (as determined by the Secretary of Defense) and—
   - **(1)** that is designated by the Secretary of Defense as a major defense acquisition program; or
   - **(2)** in the case of a program that is not a program for the acquisition of an automated information system (either a product or a service), that is estimated by the Secretary of Defense to require—
     - **(A)** an eventual total expenditure for research, development, test, and evaluation of more than $1,000,000,000 (based on fiscal year 2024 constant dollars); or
     - **(B)** an eventual total expenditure for procurement, including all planned increments or spirals, of more than $4,500,000,000 (based on fiscal year 2024 constant dollars).
-- **(b)** In this part, the term “major defense acquisition program” does not include the following:
-  - **(1)** An acquisition program or project that is carried out using the rapid fielding or rapid prototyping acquisition pathway under section 3602 of this title .
-  - **(2)** An acquisition program for a defense business system (as defined in section 2222(i)(1) of this title ) carried out using the acquisition guidance issued pursuant to section 883(e) of the National Defense Authorization Act for Fiscal Year 2016 ( Public Law 114–92 ; 10 U.S.C. 2223a note). 1 1 See References in Text note below.
-  - **(3)** An acquisition program for software and covered hardware as described by section 3603 of this title .
-
-Definition
-
-Exceptions
+- **(b)** Exceptions.— In this part, the term “major defense acquisition program” does not include the following:
+  - **(1)** An acquisition program or project that is carried out using the rapid fielding or rapid prototyping acquisition pathway under section 3602 of this title.
+  - **(2)** An acquisition program for a defense business system (as defined in section 2222(i)(1) of this title) carried out using the acquisition guidance issued pursuant to section 883(e) of the National Defense Authorization Act for Fiscal Year 2016 (Public Law 114–92; 10 U.S.C. 2223a note).1 1 See References in Text note below.
+  - **(3)** An acquisition program for software and covered hardware as described by section 3603 of this title.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1846(b)](https://www.govinfo.gov/link/plaw/116/public/283), (c), Jan. 1, 2021, [134 Stat. 4248](https://www.govinfo.gov/link/statute/134/4248); [Pub. L. 118–159, div. A, title VIII, § 804(c)(2)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1968](https://www.govinfo.gov/link/statute/138/1968); [Pub. L. 119–60, div. A, title VIII, § 812(a)(9)](https://www.govinfo.gov/link/plaw/119/public/60), title XVIII, § 1804(d), Dec. 18, 2025, [139 Stat. 952](https://www.govinfo.gov/link/statute/139/952), 1235.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 883(e) of the National Defense Authorization Act for Fiscal Year 2016, referred to in subsec. (b)(2), is section 883(e) of Pub. L. 114–92, which is set out as a note preceding section 4571 of this title.
+Codification The text of subsec. (a) of section 2430 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1846(c)(1), was based on Pub. L. 100–26, § 7(b)(2)(A), Apr. 21, 1987, 101 Stat. 279; Pub. L. 102–484, div. A, title VIII, § 817(b)(1), (2), Oct. 23, 1992, 106 Stat. 2455; Pub. L. 111–23, title II, § 206(b)(1), May 22, 2009, 123 Stat. 1728; Pub. L. 114–328, div. A, title VIII, § 847(a), Dec. 23, 2016, 130 Stat. 2292; Pub. L. 115–91, div. A, title VIII, § 831, Dec. 12, 2017, 131 Stat. 1467.
+Amendments 2025—Subsec. (a)(2)(A). Pub. L. 119–60, § 1804(d)(1), substituted “$1,000,000,000 (based on fiscal year 2024 constant dollars)” for “$300,000,000 (based on fiscal year 1990 constant dollars)”. Subsec. (a)(2)(B). Pub. L. 119–60, § 1804(d)(2), substituted “$4,500,000,000 (based on fiscal year 2024 constant dollars)” for “$1,800,000,000 (based on fiscal year 1990 constant dollars)”. Subsec. (b)(3). Pub. L. 119–60, § 812(a)(9), added par. (3). 2024—Subsec. (b)(1). Pub. L. 118–159, which directed substitution of “section 3602 of this title” for “section 804 of the National Defense Authorization Act for Fiscal Year 2016 (Public Law 114–92; 10 U.S.C. 3201 note prec.)”, was executed by making the substitution for “section 804 of the National Defense Authorization Act for Fiscal Year 2016 (Public Law 114–92; 10 U.S.C. 2302 note)” to reflect the probable intent of Congress. 2021—Pub. L. 116–283, § 1846(c)(1), transferred subsec. (a) of section 2430 of this title to this section, struck out par. (1) designation, inserted subsec. (a) heading, substituted “under subsection (b), in this part” for “under paragraph (2), in this chapter”, redesignated par. (2) as subsec. (b) and subpars. (A) and (B) of subsecs. (a) and (b) as pars. (1) and (2) of subsecs. (a) and (b), respectively, inserted subsec. (b) heading, and substituted “In this part” for “In this chapter” in introductory provisions of subsec. (b). Subsec. (a)(2). Pub. L. 116–283, § 1846(c)(2), substituted “to require—” for “to require”, inserted subpar. (A) designation before “an eventual total expenditure for research” and subpar. (B) designation before “an eventual total expenditure for procurement” and substituted “dollars); or” for “dollars) or”. Subsec. (b). Pub. L. 116–283, § 1846(c)(3), in introductory provisions, substituted “include the following:” for “include—”, in par. (1), substituted “An” for “an” and period at end for “; or” and in par. (2), substituted “An” for “an”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

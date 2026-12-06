@@ -3,9 +3,9 @@ title: "Section 1736 - Definitions"
 usc_title: 12
 usc_section: "1736"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1736"
-generated_at: "2026-11-23T21:25:36.922Z"
+generated_at: "2026-12-06T16:15:55.865Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ As used in this subchapter—
 ## Source Credit
 
 *(June 27, 1934, ch. 847, title VI, § 601, as added Mar. 28, 1941, ch. 31, § 1, [55 Stat. 55](https://www.govinfo.gov/link/statute/55/55); amended Apr. 20, 1950, ch. 94, title I, § 122, [64 Stat. 59](https://www.govinfo.gov/link/statute/64/59); July 14, 1952, ch. 723, § 10(a)(2), [66 Stat. 603](https://www.govinfo.gov/link/statute/66/603); [Pub. L. 86–70, § 10(a)](https://www.govinfo.gov/link/plaw/86/public/70), June 25, 1959, [73 Stat. 142](https://www.govinfo.gov/link/statute/73/142); [Pub. L. 86–624, § 6](https://www.govinfo.gov/link/plaw/86/public/624), July 12, 1960, [74 Stat. 411](https://www.govinfo.gov/link/statute/74/411); [Pub. L. 90–19, § 1(a)(3)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 17](https://www.govinfo.gov/link/statute/81/17).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1967—Subsec. (b). Pub. L. 90–19 substituted “Secretary” for “Commissioner”. 1960—Subsec. (d). Pub. L. 88–624 struck out “Hawaii,” before “Puerto Rico”. 1959—Subsec. (d). Pub. L. 86–70 struck out “Alaska,” before “Hawaii”. 1952—Subsec. (d). Act July 14, 1952, inserted “Guam,” after “District of Columbia,”. 1950—Act Apr. 20, 1950, substituted “Commissioner” for “Administrator” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Separability Act Mar. 28, 1941, ch. 31, § 9, 55 Stat. 62, provided that: “If any provision of this Act [enacting sections 1736 to 1742 of this title, and section 609k of Title 15, Commerce and Trade, and amending sections 371, 1430, 1702, 1706, 1707, 1713, and 1715, 1716, 1717 of this title] or the application thereof to any person or circumstances, is held invalid, the remainder of the Act, and the application of such provision to other persons or circumstances, shall not be affected thereby.”

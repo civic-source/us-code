@@ -3,15 +3,15 @@ title: "Section 410ccc - Findings and purposes"
 usc_title: 16
 usc_section: "410ccc"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 410ccc"
-generated_at: "2026-11-23T21:25:51.469Z"
+generated_at: "2026-12-06T16:16:06.987Z"
 status: "active"
 ---
 
 # § 410ccc. Findings and purposes
 
-- **(a)** The Congress finds that—
+- **(a)** Findings The Congress finds that—
   - **(1)** the Natchitoches area along Cane River, established in 1714, is the oldest permanent settlement in the Louisiana Purchase territory;
   - **(2)** the Cane River area is the locale of the development of Creole culture, from French-Spanish interactions of the early 18th century of today’s living communities;
   - **(3)** the Cane River, historically a segment of the Red River, provided the focal point for early settlement, serving as a transportation route upon which commerce and communication reached all parts of the colony;
@@ -20,7 +20,7 @@ status: "active"
   - **(6)** the Cane River region includes the Natchitoches National Historic Landmark District, composed of approximately 300 publicly and privately owned properties, four other national historic landmarks, and other structures and sites that may meet criteria for landmark significance following further study;
   - **(7)** historic preservation within the Cane River area has greatly benefitted from individuals and organizations that have strived to protect their heritage and educate others about their rich history; and
   - **(8)** because of the complexity and magnitude of preservation needs in the Cane River area, and the vital need for a culturally sensitive approach, a partnership approach is desirable for addressing the many preservation and educational needs.
-- **(b)** The purposes of this subchapter are to—
+- **(b)** Purposes The purposes of this subchapter are to—
   - **(1)** recognize the importance of the Cane River Creole culture as a nationally significant element of the cultural heritage of the United States;
   - **(2)** establish a Cane River Creole National Historical Park to serve as the focus of interpretive and educational programs on the history of the Cane River area and to assist in the preservation of certain historic sites along the river; and
   - **(3)** establish a Cane River National Heritage Area and Commission to be undertaken in partnership with the State of Louisiana, the City of Natchitoches, local communities and settlements of the Cane River area, preservation organizations, and private landowners, with full recognition that programs must fully involve the local communities and landowners.
@@ -28,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 103–449, title III, § 302](https://www.govinfo.gov/link/plaw/103/public/449), Nov. 2, 1994, [108 Stat. 4757](https://www.govinfo.gov/link/statute/108/4757).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 103–449, title III, § 301, Nov. 2, 1994, 108 Stat. 4757, provided that: “Titles III and IV of this Act [enacting this subchapter] may be cited as the ‘Cane River Creole National Historical Park and National Heritage Area Act’.”

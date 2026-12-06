@@ -3,9 +3,9 @@ title: "Section 2005c - Payments"
 usc_title: 42
 usc_section: "2005c"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2005c"
-generated_at: "2026-11-23T21:26:32.312Z"
+generated_at: "2026-12-06T16:16:44.792Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Surgeon General shall make payments under section 2005 of this title in adva
 ## Source Credit
 
 *([Pub. L. 85–151, § 4](https://www.govinfo.gov/link/plaw/85/public/151), Aug. 16, 1957, [71 Stat. 371](https://www.govinfo.gov/link/statute/71/371).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Office of Surgeon General abolished by section 3 of Reorg. Plan No. 3 of 1966, eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, and functions thereof transferred to Secretary of Health, Education, and Welfare by section 1 of Reorg. Plan No. 3 of 1966, set out as a note under section 202 of this title. Secretary of Health, Education, and Welfare redesignated Secretary of Health and Human Services by section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education. Office of Surgeon General reestablished within the Office of the Assistant Secretary for Health, see Notice of Department of Health and Human Services, Office of the Assistant Secretary for Health, Mar. 30, 1987, 52 F.R. 11754.

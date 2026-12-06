@@ -3,9 +3,9 @@ title: "Section 1504 - “Federal Register”; publishing; contents; distributio
 usc_title: 44
 usc_section: "1504"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1504"
-generated_at: "2026-11-23T21:26:18.394Z"
+generated_at: "2026-12-06T16:16:34.301Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Documents required or authorized to be published by section 1505 shall be publis
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1274](https://www.govinfo.gov/link/statute/82/1274); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c)(1), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537); [Pub. L. 118–267, § 2(d)](https://www.govinfo.gov/link/plaw/118/public/267), Jan. 4, 2025, [138 Stat. 2984](https://www.govinfo.gov/link/statute/138/2984).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964, ed., § 303 (July 26, 1935, ch. 417, § 3, 49 Stat. 500).
+Editorial Notes
+Amendments 2025—Pub. L. 118–267 amended section generally. Prior to amendment, section required that the Government Publishing Office immediately print and distribute documents required or authorized to be published by section 1505 in a serial publication designated the “Federal Register”. 2014—Pub. L. 113–235, § 1301(c)(1), substituted “Director of the Government Publishing Office” for “Public Printer”.

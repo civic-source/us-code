@@ -3,15 +3,15 @@ title: "Section 592 - Responsibilities"
 usc_title: 6
 usc_section: "592"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 592"
-generated_at: "2026-11-23T21:25:25.808Z"
+generated_at: "2026-12-06T16:15:43.247Z"
 status: "active"
 ---
 
 # § 592. Responsibilities
 
-- **(a)** The Office shall be responsible for coordinating Federal efforts to detect and protect against the unauthorized importation, possession, storage, transportation, development, or use of a nuclear explosive device, fissile material, or radiological material in the United States, and to protect against attack using such devices or materials against the people, territory, or interests of the United States and, to this end, shall—
+- **(a)** Mission The Office shall be responsible for coordinating Federal efforts to detect and protect against the unauthorized importation, possession, storage, transportation, development, or use of a nuclear explosive device, fissile material, or radiological material in the United States, and to protect against attack using such devices or materials against the people, territory, or interests of the United States and, to this end, shall—
   - **(1)** serve as the primary entity of the United States Government to further develop, acquire, and support the deployment of an enhanced domestic system to detect and report on attempts to import, possess, store, transport, develop, or use an unauthorized nuclear explosive device, fissile material, or radiological material in the United States, and improve that system over time;
   - **(2)** enhance and coordinate the nuclear detection efforts of Federal, State, local, and tribal governments and the private sector to ensure a managed, coordinated response;
   - **(3)** establish, with the approval of the Secretary and in coordination with the Attorney General, the Secretary of Defense, and the Secretary of Energy, additional protocols and procedures for use within the United States to ensure that the detection of unauthorized nuclear explosive devices, fissile material, or radiological material is promptly reported to the Attorney General, the Secretary, the Secretary of Defense, the Secretary of Energy, and other appropriate officials or their respective designees for appropriate action by law enforcement, military, emergency response, or other authorities;
@@ -49,20 +49,27 @@ status: "active"
         - **(II)** a scholarship recipient who, for any reason except death or disability, fails to begin or complete the post-doctoral service requirements in a technical nuclear forensics-related specialty at a national laboratory or appropriate Federal agency after completion of academic training shall be liable to the United States for an amount equal to—
   - **(13)** provide an annual report to Congress on the activities carried out under paragraphs (10), (11), and (12); and
   - **(14)** perform other duties as assigned by the Secretary.
-- **(b)** In this section:
-  - **(1)** The term “Alaska Native-serving institution” has the meaning given the term in section 1059d of title 20 .
-  - **(2)** The term “Asian American and Native American Pacific Islander-serving institution” has the meaning given the term in section 1059g of title 20 .
-  - **(3)** The term “Hawaiian native-serving institution” 1 1 So in original. Section 1059d of title 20 defines “Native Hawaiian-serving institution”. has the meaning given the term in section 1059d of title 20 .
-  - **(4)** The term “Hispanic-serving institution” has the meaning given that term in section 1101a of title 20 .
-  - **(5)** The term “historically Black college or university” has the meaning given the term “part B institution” in section 1061(2) of title 20 .
-  - **(6)** The term “Tribal College or University” has the meaning given that term in section 1059c(b) of title 20 .
+- **(b)** Definitions In this section:
+  - **(1)** Alaska Native-serving institution The term “Alaska Native-serving institution” has the meaning given the term in section 1059d of title 20.
+  - **(2)** Asian American and Native American Pacific Islander-serving institution The term “Asian American and Native American Pacific Islander-serving institution” has the meaning given the term in section 1059g of title 20.
+  - **(3)** Hawaiian native-serving institution The term “Hawaiian native-serving institution” 1 1 So in original. Section 1059d of title 20 defines “Native Hawaiian-serving institution”. has the meaning given the term in section 1059d of title 20.
+  - **(4)** Hispanic-serving institution The term “Hispanic-serving institution” has the meaning given that term in section 1101a of title 20.
+  - **(5)** Historically Black college or university The term “historically Black college or university” has the meaning given the term “part B institution” in section 1061(2) of title 20.
+  - **(6)** Tribal College or University The term “Tribal College or University” has the meaning given that term in section 1059c(b) of title 20.
 
 (aa) the total amount of the scholarship received by such recipient under this section; and
 
 (bb) the interest on such amounts which would be payable if at the time the scholarship was received such scholarship was a loan bearing interest at the maximum legally prevailing rate;
 
-“Congress finds the following:
-
 ## Source Credit
 
 *([Pub. L. 107–296, title XIX, § 1923](https://www.govinfo.gov/link/plaw/107/public/296), formerly title XVIII, § 1802, as added [Pub. L. 109–347, title V, § 501(a)](https://www.govinfo.gov/link/plaw/109/public/347), Oct. 13, 2006, [120 Stat. 1932](https://www.govinfo.gov/link/statute/120/1932); renumbered title XIX, § 1902, [Pub. L. 110–53, title I, § 104(a)(1)](https://www.govinfo.gov/link/plaw/110/public/53), (2), Aug. 3, 2007, [121 Stat. 294](https://www.govinfo.gov/link/statute/121/294); amended [Pub. L. 111–140, § 4(a)](https://www.govinfo.gov/link/plaw/111/public/140), Feb. 16, 2010, [124 Stat. 32](https://www.govinfo.gov/link/statute/124/32); renumbered § 1923 and amended [Pub. L. 115–387, § 2(a)(5)](https://www.govinfo.gov/link/plaw/115/public/387), (6), Dec. 21, 2018, [132 Stat. 5163](https://www.govinfo.gov/link/statute/132/5163), 5164.)*
+
+## Notes
+
+1 So in original. Section 1059d of title 20 defines “Native Hawaiian-serving institution”.
+Editorial Notes
+References in Text Section 1036 of the National Defense Authorization Act for Fiscal Year 2010, referred to in subsec. (a)(10), is section 1036 of Pub. L. 111–84, Oct. 28, 2009, 123 Stat. 2190, which is not classified to the Code. For complete classification of this Act to the Code, see Tables.
+Amendments 2018—Pub. L. 115–387, § 2(a)(6)(A), substituted “Responsibilities” for “Mission of Office” in section catchline. Subsec. (a)(11). Pub. L. 115–387, § 2(a)(6)(B), substituted “Office” for “Domestic Nuclear Detection Office” in introductory provisions. 2010—Subsec. (a)(10) to (14). Pub. L. 111–140, § 4(a)(1), added pars. (10) to (13) and redesignated former par. (10) as (14). Subsec. (b). Pub. L. 111–140, § 4(a)(2), added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Findings Pub. L. 111–140, § 2, Feb. 16, 2010, 124 Stat. 31, provided that: “Congress finds the following: “(1) The threat of a nuclear terrorist attack on American interests, both domestic and abroad, is one of the most serious threats to the national security of the United States. In the wake of an attack, attribution of responsibility would be of utmost importance. Because of the destructive power of a nuclear weapon, there could be little forensic evidence except the radioactive material in the weapon itself. “(2) Through advanced nuclear forensics, using both existing techniques and those under development, it may be possible to identify the source and pathway of a weapon or material after it is interdicted or detonated. Though identifying intercepted smuggled material is now possible in some cases, pre-detonation forensics is a relatively undeveloped field. The post-detonation nuclear forensics field is also immature, and the challenges are compounded by the pressures and time constraints of performing forensics after a nuclear or radiological attack. “(3) A robust and well-known capability to identify the source of nuclear or radiological material intended for or used in an act of terror could also deter prospective proliferators. Furthermore, the threat of effective attribution could compel improved security at material storage facilities, preventing the unwitting transfer of nuclear or radiological materials. “(4) (A) In order to identify special nuclear material and other radioactive materials confidently, it is necessary to have a robust capability to acquire samples in a timely manner, analyze and characterize samples, and compare samples against known signatures of nuclear and radiological material. “(B) Many of the radioisotopes produced in the detonation of a nuclear device have short half-lives, so the timely acquisition of samples is of the utmost importance. Over the past several decades, the ability of the United States to gather atmospheric samples—often the preferred method of sample acquisition—has diminished. This ability must be restored and modern techniques that could complement or replace existing techniques should be pursued. “(C) The discipline of pre-detonation forensics is a relatively undeveloped field. The radiation associated with a nuclear or radiological device may affect traditional forensics techniques in unknown ways. In a post-detonation scenario, radiochemistry may provide the most useful tools for analysis and characterization of samples. The number of radiochemistry programs and radiochemists in United States National Laboratories and universities has dramatically declined over the past several decades. The narrowing pipeline of qualified people into this critical field is a serious impediment to maintaining a robust and credible nuclear forensics program. “(5) Once samples have been acquired and characterized, it is necessary to compare the results against samples of known material from reactors, weapons, and enrichment facilities, and from medical, academic, commercial, and other facilities containing such materials, throughout the world. Some of these samples are available to the International Atomic Energy Agency through safeguards agreements, and some countries maintain internal sample databases. Access to samples in many countries is limited by national security concerns. “(6) In order to create a sufficient deterrent, it is necessary to have the capability to positively identify the source of nuclear or radiological material, and potential traffickers in nuclear or radiological material must be aware of that capability. International cooperation may be essential to catalogue all existing sources of nuclear or radiological material.”

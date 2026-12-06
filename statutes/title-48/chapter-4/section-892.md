@@ -3,9 +3,9 @@ title: "Section 892 - Qualifications of Commissioner; appointment to fill vacanc
 usc_title: 48
 usc_section: "892"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 892"
-generated_at: "2026-11-23T21:26:37.976Z"
+generated_at: "2026-12-06T16:16:48.531Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No person shall be eligible to election as Resident Commissioner who is not a bo
 ## Source Credit
 
 *(Mar. 2, 1917, ch. 145, § 36, [39 Stat. 963](https://www.govinfo.gov/link/statute/39/963).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of fifth and sixth sentences of section 36 of act Mar. 2, 1917. For classification of the remainder of section 36, see Codification note set out under section 891 of this title.
+Prior Provisions Provisions similar to those in this section were contained in act Apr. 12, 1900, ch. 191, § 39, 31 Stat. 86.

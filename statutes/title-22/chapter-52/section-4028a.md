@@ -3,23 +3,28 @@ title: "Section 4028a - Per diem allowance for newly hired members of the Foreig
 usc_title: 22
 usc_section: "4028a"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4028a"
-generated_at: "2026-11-23T21:25:58.612Z"
+generated_at: "2026-12-06T16:16:14.188Z"
 status: "active"
 ---
 
 # § 4028a. Per diem allowance for newly hired members of the Foreign Service
 
-- **(a)**
-  - **(1)** Except as provided in paragraph (2), any newly hired Foreign Service employee who is in initial orientation training, or any other training expected to last less than 6 months in the Washington, D.C. area before transferring to the employee’s first assignment overseas or domestically outside the Washington, D.C. area shall, for the duration of such training, receive a per diem allowance at the levels prescribed under subchapter I of chapter 57 of title 5.
-  - **(2)** A newly hired Foreign Service employee may not receive any lodging expenses under the applicable per diem allowance pursuant to paragraph (1) if that employee—
+- **(a)** Per diem allowance
+  - **(1)** In general Except as provided in paragraph (2), any newly hired Foreign Service employee who is in initial orientation training, or any other training expected to last less than 6 months in the Washington, D.C. area before transferring to the employee’s first assignment overseas or domestically outside the Washington, D.C. area shall, for the duration of such training, receive a per diem allowance at the levels prescribed under subchapter I of chapter 57 of title 5.
+  - **(2)** Limitation on lodging expenses A newly hired Foreign Service employee may not receive any lodging expenses under the applicable per diem allowance pursuant to paragraph (1) if that employee—
     - **(A)** has a permanent residence in the Washington, D.C., area (not including government-supplied housing during such orientation training or other training); and
     - **(B)** does not vacate such residence during such orientation training or other training.
-- **(b)** In this section—
-  - **(1)** the term “per diem allowance” has the meaning given such term in section 5701 of title 5 ; and
+- **(b)** Definitions In this section—
+  - **(1)** the term “per diem allowance” has the meaning given such term in section 5701 of title 5; and
   - **(2)** the term “Washington, D.C., area” means the geographic area within a 50-mile radius of the Washington Monument.
 
 ## Source Credit
 
 *([Pub. L. 118–159, div. G, title LXXI, § 7109](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2525](https://www.govinfo.gov/link/statute/138/2525).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of State Authorization Act for Fiscal Year 2025, and also as part of the Servicemember Quality of Life Improvement and National Defense Authorization Act for Fiscal Year 2025, and not as part of the Foreign Service Act of 1980 which comprises this chapter.

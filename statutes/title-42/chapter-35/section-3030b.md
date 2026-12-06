@@ -3,9 +3,9 @@ title: "Section 3030b - Recapture of payments made for multipurpose senior cente
 usc_title: 42
 usc_section: "3030b"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3030b"
-generated_at: "2026-11-23T21:26:32.496Z"
+generated_at: "2026-12-06T16:16:44.934Z"
 status: "active"
 ---
 
@@ -13,9 +13,19 @@ status: "active"
 
 If, within 10 years after acquisition, or within 20 years after the completion of construction, of any facility for which funds have been paid under this subchapter—
 
-  - **(1)** the owner of the facility ceases to be a public or nonprofit private agency or organization; or
-  - **(2)** the facility ceases to be used for the purposes for which it was acquired (unless the Assistant Secretary determines, in accordance with regulations, that there is good cause for releasing the applicant or other owner from the obligation to do so);
+- **(1)** the owner of the facility ceases to be a public or nonprofit private agency or organization; or
+- **(2)** the facility ceases to be used for the purposes for which it was acquired (unless the Assistant Secretary determines, in accordance with regulations, that there is good cause for releasing the applicant or other owner from the obligation to do so);
+
+the United States shall be entitled to recover from the applicant or other owner of the facility an amount which bears to the then value of the facility (or so much thereof as constituted an approved project or projects) the same ratio as the amount of such Federal funds bore to the cost of the facility financed with the aid of such funds. Such value shall be determined by agreement of the parties or by action brought in the United States district court for the district in which such facility is situated.
+
 
 ## Source Credit
 
 *([Pub. L. 89–73, title III, § 312](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 95–478, title I, § 103(b)](https://www.govinfo.gov/link/plaw/95/public/478), Oct. 18, 1978, [92 Stat. 1534](https://www.govinfo.gov/link/statute/92/1534); amended [Pub. L. 103–171, § 3(a)(13)](https://www.govinfo.gov/link/plaw/103/public/171), Dec. 2, 1993, [107 Stat. 1990](https://www.govinfo.gov/link/statute/107/1990).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Par. (2). Pub. L. 103–171 substituted “Assistant Secretary” for “Commissioner”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective at close of Sept. 30, 1978, see section 504 of Pub. L. 95–478, set out as an Effective Date of 1978 Amendment note under section 3001 of this title.

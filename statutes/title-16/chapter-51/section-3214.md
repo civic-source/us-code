@@ -3,17 +3,22 @@ title: "Section 3214 - Alaska gas pipeline"
 usc_title: 16
 usc_section: "3214"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3214"
-generated_at: "2026-11-23T21:25:51.966Z"
+generated_at: "2026-12-06T16:16:07.650Z"
 status: "active"
 ---
 
 # § 3214. Alaska gas pipeline
 
-Nothing in this Act shall be construed as imposing any additional requirements in connection with the construction and operation of the transportation system designated by the President and approved by the Congress pursuant to the Alaska Natural Gas Transportation Act of 1976 ( Public Law 94–586 ; 90 Stat. 2903 ) [ 15 U.S.C. 719 et seq.], or as imposing any limitations upon the authority of the Secretary concerning such system.
+Nothing in this Act shall be construed as imposing any additional requirements in connection with the construction and operation of the transportation system designated by the President and approved by the Congress pursuant to the Alaska Natural Gas Transportation Act of 1976 (Public Law 94–586; 90 Stat. 2903) [15 U.S.C. 719 et seq.], or as imposing any limitations upon the authority of the Secretary concerning such system.
 
 
 ## Source Credit
 
 *([Pub. L. 96–487, title XIII, § 1327](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2489](https://www.govinfo.gov/link/statute/94/2489).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 96–487, Dec. 2, 1980, 94 Stat. 2371, known as the Alaska National Interest Lands Conservation Act. For complete classification of this Act to the Code, see Short Title note set out under section 3101 of this title and Tables. The Alaska Natural Gas Transportation Act of 1976 (Public Law 94–586; 90 Stat. 2903), referred to in text, is Pub. L. 94–586, Oct. 22, 1976, 90 Stat. 2903, which is classified generally to chapter 15C (§ 719 et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 719 of Title 15 and Tables.

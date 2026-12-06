@@ -3,9 +3,9 @@ title: "Section 426b - Applicability of existing laws; projects referred to Boar
 usc_title: 33
 usc_section: "426b"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 426b"
-generated_at: "2026-11-23T21:26:11.300Z"
+generated_at: "2026-12-06T16:16:27.289Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ All provisions of existing law relating to examinations and surveys and to works
 ## Source Credit
 
 *(July 31, 1945, ch. 334, § 2, [59 Stat. 508](https://www.govinfo.gov/link/statute/59/508); [Pub. L. 88–172, § 1](https://www.govinfo.gov/link/plaw/88/public/172), Nov. 7, 1963, [77 Stat. 304](https://www.govinfo.gov/link/statute/77/304).)*
+
+## Notes
+
+Editorial Notes
+Codification Provision for the referral of projects having to do with shore protection for consideration and recommendation to the Beach Erosion Board have been omitted as obsolete in view of the abolition of the Beach Erosion Board and the transfer of its review function to the Board of Engineers for Rivers and Harbors by Pub. L. 88–172, § 1. See section 426–3 of this title.
+Statutory Notes and Related Subsidiaries
+Termination of Board of Engineers for Rivers and Harbors and Reassignment of Duties and Responsibilities For termination of Board of Engineers for Rivers and Harbors 180 days after Oct. 31, 1992, and reassignment of duties and responsibilities by Secretary of Army, see section 223 of Pub. L. 102–580, set out as a note under section 541 of this title.

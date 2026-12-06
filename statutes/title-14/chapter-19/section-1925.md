@@ -3,9 +3,9 @@ title: "Section 1925 - Agreement"
 usc_title: 14
 usc_section: "1925"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1925"
-generated_at: "2026-11-23T21:25:35.407Z"
+generated_at: "2026-12-06T16:15:53.686Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
     - **(A)** will accept an appointment as a commissioned officer in the Coast Guard Reserve; and
     - **(B)** will remain in that reserve component until completion of the commissioned service obligation of the cadet.
 - **(b)**
-  - **(1)** The Secretary may transfer to the Coast Guard Reserve, and may order to active duty for such period of time as the Secretary prescribes (but not to exceed four years), a cadet who breaches an agreement under subsection (a). The period of time for which a cadet is ordered to active duty under this paragraph may be determined without regard to section 651(a) of title 10 .
+  - **(1)** The Secretary may transfer to the Coast Guard Reserve, and may order to active duty for such period of time as the Secretary prescribes (but not to exceed four years), a cadet who breaches an agreement under subsection (a). The period of time for which a cadet is ordered to active duty under this paragraph may be determined without regard to section 651(a) of title 10.
   - **(2)** A cadet who is transferred to the Coast Guard Reserve under paragraph (1) shall be transferred in an appropriate enlisted grade or rating, as determined by the Secretary.
   - **(3)** For the purposes of paragraph (1), a cadet shall be considered to have breached an agreement under subsection (a) if the cadet is separated from the Coast Guard Academy under circumstances which the Secretary determines constitute a breach by the cadet of the cadet’s agreement to complete the course of instruction at the Coast Guard Academy and accept an appointment as a commissioned officer upon graduation from the Coast Guard Academy.
 - **(c)** The Secretary shall prescribe regulations to carry out this section. Those regulations shall include—
@@ -31,7 +31,7 @@ status: "active"
 - **(e)**
   - **(1)** This section does not apply to a cadet who is not a citizen or national of the United States.
   - **(2)** In the case of a cadet who is a minor and who has parents or a guardian, the cadet may sign the agreement required by subsection (a) only with the consent of the parent or guardian.
-- **(f)** A cadet or former cadet who does not fulfill the terms of the obligation to serve as specified under section (a), or the alternative obligation imposed under subsection (b), shall be subject to the repayment provisions of section 303a(e) of title 37 .
+- **(f)** A cadet or former cadet who does not fulfill the terms of the obligation to serve as specified under section (a), or the alternative obligation imposed under subsection (b), shall be subject to the repayment provisions of section 303a(e) of title 37.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 2401 - Advisory Committee on Cemeteries and Memorials"
 usc_title: 38
 usc_section: "2401"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 2401"
-generated_at: "2026-11-23T21:26:16.703Z"
+generated_at: "2026-12-06T16:16:31.561Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ There shall be appointed by the Secretary an Advisory Committee on Cemeteries an
 ## Source Credit
 
 *(Added [Pub. L. 93–43, § 2(a)](https://www.govinfo.gov/link/plaw/93/public/43), June 18, 1973, [87 Stat. 75](https://www.govinfo.gov/link/statute/87/75), § 1001; amended [Pub. L. 99–576, title VII, § 701(53)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3295](https://www.govinfo.gov/link/statute/100/3295); [Pub. L. 101–237, title III, § 313(b)(1)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2077](https://www.govinfo.gov/link/statute/103/2077); renumbered § 2401, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83 renumbered section 1001 of this title as this section. 1989—Pub. L. 101–237 substituted “Secretary” for “Administrator” wherever appearing. 1986—Pub. L. 99–576 substituted “the Administrator” for “he” before “is responsible”.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which a periodic report to Congress on the Advisory Committee on Cemeteries and Memorials is listed on page 145), see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance.
+Termination of Advisory Committees Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided for by law. See section 1013 of Title 5, Government Organization and Employees.

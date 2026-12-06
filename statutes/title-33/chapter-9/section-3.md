@@ -3,9 +3,9 @@ title: "Section 3 - Coastal storm damage reduction contracts"
 usc_title: 33
 usc_section: "3"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:11.301Z"
+generated_at: "2026-12-06T16:16:27.290Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For any project for coastal storm damage reduction, the Secretary may seek input
 ## Source Credit
 
 *([Pub. L. 116–260, div. AA, title I, § 140](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2652](https://www.govinfo.gov/link/statute/134/2652).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of div. AA of Pub. L. 116–260, set out as a note under section 2201 of this title.

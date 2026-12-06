@@ -3,19 +3,24 @@ title: "Section 6742 - Prohibition relating to low concentrations of Schedules 2
 usc_title: 22
 usc_section: "6742"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6742"
-generated_at: "2026-11-23T21:25:58.697Z"
+generated_at: "2026-12-06T16:16:14.317Z"
 status: "active"
 ---
 
 # § 6742. Prohibition relating to low concentrations of Schedules 2 and 3 chemicals
 
-- **(a)** Notwithstanding any other provision of this chapter, no person located in the United States shall be required to report on, or to submit to, any routine inspection conducted for the purpose of verifying the production, possession, consumption, exportation, importation, or proposed production, possession, consumption, exportation, or importation of any substance that contains less than—
+- **(a)** Prohibition Notwithstanding any other provision of this chapter, no person located in the United States shall be required to report on, or to submit to, any routine inspection conducted for the purpose of verifying the production, possession, consumption, exportation, importation, or proposed production, possession, consumption, exportation, or importation of any substance that contains less than—
   - **(1)** 10 percent concentration of a Schedule 2 chemical; or
   - **(2)** 80 percent concentration of a Schedule 3 chemical.
-- **(b)** The percent concentration of a chemical in a substance shall be measured on the basis of volume or total weight, which measurement yields the lesser percent.
+- **(b)** Standard for measurement of concentration The percent concentration of a chemical in a substance shall be measured on the basis of volume or total weight, which measurement yields the lesser percent.
 
 ## Source Credit
 
 *([Pub. L. 105–277, div. I, title IV, § 402](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–881](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act” and was translated as reading “this division”, meaning div. I of Pub. L. 105–277, Oct. 21, 1998, 112 Stat. 2681–856, known as the Chemical Weapons Convention Implementation Act of 1998, to reflect the probable intent of Congress. For complete classification of division I to the Code, see Short Title note set out under section 6701 of this title and Tables.

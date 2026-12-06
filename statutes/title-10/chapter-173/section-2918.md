@@ -3,9 +3,9 @@ title: "Section 2918 - Fuel sources for heating systems; prohibition on converti
 usc_title: 10
 usc_section: "2918"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2918"
-generated_at: "2026-11-23T21:25:32.706Z"
+generated_at: "2026-12-06T16:15:51.284Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–214, § 6(c)(1)](https://www.govinfo.gov/link/plaw/97/public/214), July 12, 1982, [96 Stat. 173](https://www.govinfo.gov/link/statute/96/173), § 2690; amended [Pub. L. 99–661, div. A, title XII, § 1205(a)(1)](https://www.govinfo.gov/link/plaw/99/public/661), Nov. 14, 1986, [100 Stat. 3971](https://www.govinfo.gov/link/statute/100/3971); [Pub. L. 105–85, div. A, title X, § 1041(a)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1885](https://www.govinfo.gov/link/statute/111/1885); renumbered § 2918, [Pub. L. 109–364, div. B, title XXVIII, § 2851(b)(1)](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2494](https://www.govinfo.gov/link/statute/120/2494).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Pub. L. 109–364 renumbered section 2690 of this title as this section. 1997—Subsec. (b). Pub. L. 105–85 substituted “unless the Secretary determines that the conversion—” for “unless the Secretary—” in introductory provisions, added pars. (1) and (2), and struck out former pars. (1) and (2) which read as follows: “(1) determines that the conversion (A) is required by the government of the country in which the facility is located, or (B) is cost effective over the life cycle of the facility; and “(2) submits to Congress notification of the proposed conversion and a period of 30 days has elapsed following the date on which Congress receives the notice.” 1986—Pub. L. 99–661 substituted “Fuel sources for heating systems; prohibition on converting certain heating facilities” for “Restriction on fuel sources for new heating systems” in section catchline and amended text generally. Prior to amendment, text read as follows: “(a) Except as provided in subsection (b), a new heating system that requires a heat input rate of fifty million British thermal units per hour or more and that uses oil or gas (or a derivative of oil or gas) as fuel may not be constructed on lands under the jurisdiction of a military department. “(b) The Secretary of the military department concerned may waive the provisions of subsection (a) in rare and unusual cases, but such a waiver may not become effective until after the Secretary has notified the appropriate committees of Congress in writing of the waiver. “(c) The Secretary of the military department concerned may not provide service for a new heating system in increments in order to avoid the prohibition contained in subsection (a).”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1982, and applicable to military construction projects, and to construction and acquisition of military family housing authorized before, on, or after such date, see section 12(a) of Pub. L. 97–214, set out as a note under section 2801 of this title.

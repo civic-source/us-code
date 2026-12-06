@@ -3,9 +3,9 @@ title: "Section 4199 - Penalty for failure to give bond and for embezzlement"
 usc_title: 22
 usc_section: "4199"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4199"
-generated_at: "2026-11-23T21:25:58.635Z"
+generated_at: "2026-12-06T16:16:14.218Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every consular officer who accepts any appointment to any office of trust mentio
 ## Source Credit
 
 *(June 30, 1902, ch. 1331, § 2, [32 Stat. 547](https://www.govinfo.gov/link/statute/32/547).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1179 of this title, and prior thereto to section 79 of this title.

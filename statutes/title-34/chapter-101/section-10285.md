@@ -3,24 +3,24 @@ title: "Section 10285 - Administrative provisions"
 usc_title: 34
 usc_section: "10285"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10285"
-generated_at: "2026-11-23T21:26:09.639Z"
+generated_at: "2026-12-06T16:16:26.333Z"
 status: "active"
 ---
 
 # § 10285. Administrative provisions
 
-- **(a)** The Bureau is authorized to establish such rules, regulations, and procedures as may be necessary to carry out the purposes of this subchapter. Such rules, regulations, and procedures will be determinative of conflict of laws issues arising under this subchapter. Rules, regulations, and procedures issued under this subchapter may include regulations governing the recognition of agents or other persons representing claimants under this subchapter before the Bureau. Rules, regulations, and procedures issued under this subchapter may include regulations based on standards developed by another Federal agency for programs related to public safety officer death or disability claims. The Bureau may prescribe the maximum fees which may be charged for services performed in connection with any claim under this subchapter before the Bureau, and any agreement in violation of such rules and regulations shall be void.
-- **(b)**
-  - **(1)** In making determinations under section 10281 of this title , the Bureau may utilize such administrative and investigative assistance as may be available from State and local agencies. Responsibility for making final determinations shall rest with the Bureau.
-  - **(2)** In making a determination under section 10281 of this title , the Bureau shall give substantial weight to the evidence and all findings of fact presented by a State, local, or Federal administrative or investigative agency regarding eligibility for death or disability benefits.
+- **(a)** Rules, regulations, and procedures The Bureau is authorized to establish such rules, regulations, and procedures as may be necessary to carry out the purposes of this subchapter. Such rules, regulations, and procedures will be determinative of conflict of laws issues arising under this subchapter. Rules, regulations, and procedures issued under this subchapter may include regulations governing the recognition of agents or other persons representing claimants under this subchapter before the Bureau. Rules, regulations, and procedures issued under this subchapter may include regulations based on standards developed by another Federal agency for programs related to public safety officer death or disability claims. The Bureau may prescribe the maximum fees which may be charged for services performed in connection with any claim under this subchapter before the Bureau, and any agreement in violation of such rules and regulations shall be void.
+- **(b)** Use of State and local administrative and investigative assistance
+  - **(1)** In making determinations under section 10281 of this title, the Bureau may utilize such administrative and investigative assistance as may be available from State and local agencies. Responsibility for making final determinations shall rest with the Bureau.
+  - **(2)** In making a determination under section 10281 of this title, the Bureau shall give substantial weight to the evidence and all findings of fact presented by a State, local, or Federal administrative or investigative agency regarding eligibility for death or disability benefits.
   - **(3)** If the head of a State, local, or Federal administrative or investigative agency, in consultation with the principal legal officer of the agency, provides a certification of facts regarding eligibility for death or disability benefits, the Bureau shall adopt the factual findings, if the factual findings are supported by substantial evidence.
-- **(c)** Notwithstanding any other provision of law, the Bureau is authorized to use appropriated funds to conduct appeals of public safety officers’ death and disability claims.
-- **(d)** Unless expressly provided otherwise, any reference in this subchapter to any provision of law not in this subchapter shall be understood to constitute a general reference under the doctrine of incorporation by reference, and thus to include any subsequent amendments to the provision.
-- **(e)**
+- **(c)** Use of appropriated funds to conduct appeals Notwithstanding any other provision of law, the Bureau is authorized to use appropriated funds to conduct appeals of public safety officers’ death and disability claims.
+- **(d)** References to provisions outside this subchapter Unless expressly provided otherwise, any reference in this subchapter to any provision of law not in this subchapter shall be understood to constitute a general reference under the doctrine of incorporation by reference, and thus to include any subsequent amendments to the provision.
+- **(e)** Reports on claims under this subchapter
   - **(1)**
-    - **(A)** Not later than 30 days after June 2, 2017 , the Bureau shall make available on the public website of the Bureau information on all death, disability, and educational assistance claims submitted under this subchapter that are pending as of the date on which the information is made available.
+    - **(A)** Not later than 30 days after June 2, 2017, the Bureau shall make available on the public website of the Bureau information on all death, disability, and educational assistance claims submitted under this subchapter that are pending as of the date on which the information is made available.
     - **(B)** Not less frequently than once per week, the Bureau shall make available on the public website of the Bureau updated information with respect to all death, disability, and educational assistance claims submitted under this subchapter that are pending as of the date on which the information is made available.
     - **(C)** The information made available under this paragraph shall include—
       - **(i)** for each pending claim—
@@ -29,7 +29,7 @@ status: "active"
         - **(III)** an anonymized, identifying claim number; and
         - **(IV)** the nature of the claim; and
       - **(ii)** the total number of pending claims that were submitted to the Bureau more than 1 year before the date on which the information is made available.
-  - **(2)** Not later than 180 days after June 2, 2017 , the Bureau shall publish on the public website of the Bureau a report, and shall update such report on such website not less than once every 180 days thereafter, containing—
+  - **(2)** Not later than 180 days after June 2, 2017, the Bureau shall publish on the public website of the Bureau a report, and shall update such report on such website not less than once every 180 days thereafter, containing—
     - **(A)** the total number of claims for which a final determination has been made during the 180-day period preceding the report;
     - **(B)** the amount of time required to process each claim for which a final determination has been made during the 180-day period preceding the report;
     - **(C)** as of the last day of the 180-day period preceding the report, the total number of claims submitted to the Bureau on or before that date for which a final determination has not been made;
@@ -44,13 +44,13 @@ status: "active"
     - **(L)** the average number of claims processed per reviewer of the Bureau during the 180-day period preceding the report;
     - **(M)** for any claim submitted to the Bureau that required the submission of additional information from a public agency, and for which the public agency completed providing all of the required information during the 180-day period preceding the report, the average length of the period beginning on the date the public agency was contacted by the Bureau and ending on the date on which the public agency submitted all required information to the Bureau;
     - **(N)** for any claim submitted to the Bureau for which the Bureau issued a subpoena to a public agency during the 180-day period preceding the report in order to obtain information or documentation necessary to determine the claim, the name of the public agency, the date on which the subpoena was issued, and the dates on which the public agency was contacted by the Bureau before the issuance of the subpoena; and
-    - **(O)** information on the compliance of the Bureau with the obligation to offset award amounts under section 10281(f)(3) of this title , including—
-      - **(i)** the number of claims that are eligible for compensation under both this subchapter and the September 11th Victim Compensation Fund of 2001 ( 49 U.S.C. 40101 note; Public Law 107–42 ) (commonly referred to as the “VCF”);
+    - **(O)** information on the compliance of the Bureau with the obligation to offset award amounts under section 10281(f)(3) of this title, including—
+      - **(i)** the number of claims that are eligible for compensation under both this subchapter and the September 11th Victim Compensation Fund of 2001 (49 U.S.C. 40101 note; Public Law 107–42) (commonly referred to as the “VCF”);
       - **(ii)** for each claim described in clause (i) for which compensation has been paid under the VCF, the amount of compensation paid under the VCF;
       - **(iii)** the number of claims described in clause (i) for which the Bureau has made a final determination; and
       - **(iv)** the number of claims described in clause (i) for which the Bureau has not made a final determination.
-  - **(3)** Not later than 2 years after June 2, 2017 , and 2 years thereafter, the Comptroller General of the United States shall—
-    - **(A)** conduct a study on the compliance of the Bureau with the obligation to offset award amounts under section 10281(f)(3) of this title ; and
+  - **(3)** Not later than 2 years after June 2, 2017, and 2 years thereafter, the Comptroller General of the United States shall—
+    - **(A)** conduct a study on the compliance of the Bureau with the obligation to offset award amounts under section 10281(f)(3) of this title; and
     - **(B)** submit to Congress a report on the study conducted under subparagraph (A) that includes an assessment of whether the Bureau has provided the information required under subparagraph (I) of paragraph (2) of this subsection in each report required under that paragraph.
   - **(4)** In this subsection, the term “nature of the claim” means whether the claim is a claim for—
     - **(A)** benefits under this part with respect to the death of a public safety officer;
@@ -60,3 +60,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 1205](https://www.govinfo.gov/link/plaw/90/public/351), formerly § 1204, as added [Pub. L. 98–473, title II, § 609F](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2100](https://www.govinfo.gov/link/statute/98/2100); renumbered § 1205, [Pub. L. 100–690, title VI, § 6106(a)(1)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4341](https://www.govinfo.gov/link/statute/102/4341); amended [Pub. L. 105–180, § 2(b)](https://www.govinfo.gov/link/plaw/105/public/180), June 16, 1998, [112 Stat. 511](https://www.govinfo.gov/link/statute/112/511); [Pub. L. 112–239, div. A, title X, § 1086(b)(1)(F)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1967](https://www.govinfo.gov/link/statute/126/1967); [Pub. L. 115–36, § 2](https://www.govinfo.gov/link/plaw/115/public/36), June 2, 2017, [131 Stat. 849](https://www.govinfo.gov/link/statute/131/849); [Pub. L. 117–61, § 6](https://www.govinfo.gov/link/plaw/117/public/61), Nov. 18, 2021, [135 Stat. 1479](https://www.govinfo.gov/link/statute/135/1479).)*
+
+## Notes
+
+Editorial Notes
+References in Text The September 11th Victim Compensation Fund of 2001, referred to in subsec. (e)(2)(O)(i), is title IV of Pub. L. 107–42, Sept. 22, 2001, 115 Stat. 237, which is set out in a note under section 40101 of Title 49, Transportation.
+Codification Section was formerly classified to section 3796c of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2021—Subsec. (e)(3)(B). Pub. L. 117–61 substituted “subparagraph (I)” for “subparagraph (B)(ix)”. 2017—Subsec. (a). Pub. L. 115–36, § 2(1), inserted “Rules, regulations, and procedures issued under this subchapter may include regulations based on standards developed by another Federal agency for programs related to public safety officer death or disability claims.” before “The Bureau may prescribe”. Subsec. (b). Pub. L. 115–36, § 2(2), designated existing provisions as par. (1) and added pars. (2) and (3). Subsec. (e). Pub. L. 115–36, § 2(3), added subsec. (e). 2013—Subsec. (d). Pub. L. 112–239 added subsec. (d). 1998—Subsec. (c). Pub. L. 105–180 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–61 effective Nov. 18, 2021, and applicable to any matter pending, before the Bureau or otherwise, on Nov. 18, 2021, or filed (consistent with pre-existing effective dates) or accruing after that date, see section 8(a) and (b)(2) of Pub. L. 117–61, set out in a note under section 10281 of this title.
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–36 effective June 2, 2017, and applicable to any benefit claim or application under this subchapter pending before the Bureau of Justice Assistance on such date or received by the Bureau on or after such date, see section 6 of Pub. L. 115–36, set out as a note under section 10282 of this title.
+Effective Date of 2013 Amendment Amendment by Pub. L. 112–239 effective Jan. 2, 2013, and applicable to matters pending on Jan. 2, 2013, or filed or accruing after that date, with certain exceptions, see section 1086(d) of Pub. L. 112–239, set out as a note under section 10251 of this title.

@@ -3,9 +3,9 @@ title: "Section 1719 - Jurisdiction of offenses and suits"
 usc_title: 15
 usc_section: "1719"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1719"
-generated_at: "2026-11-23T21:25:39.894Z"
+generated_at: "2026-12-06T16:15:58.502Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The district courts of the United States, the United States courts of any territ
 ## Source Credit
 
 *([Pub. L. 90–448, title XIV, § 1420](https://www.govinfo.gov/link/plaw/90/public/448), Aug. 1, 1968, [82 Stat. 598](https://www.govinfo.gov/link/statute/82/598); [Pub. L. 100–628, title X, § 1089(b)](https://www.govinfo.gov/link/plaw/100/public/628), Nov. 7, 1988, [102 Stat. 3283](https://www.govinfo.gov/link/statute/102/3283); [Pub. L. 111–203, title X, § 1098A(1)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2105](https://www.govinfo.gov/link/statute/124/2105).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Pub. L. 111–203 substituted “Director” for “Secretary” in two places. 1988—Pub. L. 100–628 struck out “(a)” after section designation.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.
+Effective Date Section effective upon the expiration of two hundred and seventy days after Aug. 1, 1968, see section 1423 of Pub. L. 90–448, set out as a note under section 1701 of this title.

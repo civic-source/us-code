@@ -3,9 +3,9 @@ title: "Section 11303 - Penalties"
 usc_title: 46
 usc_section: "11303"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11303"
-generated_at: "2026-11-23T21:26:37.125Z"
+generated_at: "2026-12-06T16:16:49.431Z"
 status: "active"
 ---
 
@@ -29,3 +29,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 582](https://www.govinfo.gov/link/statute/97/582).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 11303 46:203 Section 11303 provides a penalty for violation of the provisions about logbooks in this part.

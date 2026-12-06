@@ -3,15 +3,15 @@ title: "Section 12513 - Demonstration program on trauma-informed, victim-centere
 usc_title: 34
 usc_section: "12513"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12513"
-generated_at: "2026-11-23T21:26:09.754Z"
+generated_at: "2026-12-06T16:16:26.432Z"
 status: "active"
 ---
 
 # § 12513. Demonstration program on trauma-informed, victim-centered training for law enforcement
 
-- **(a)** In this section—
+- **(a)** Definitions In this section—
   - **(1)** the term “Attorney General” means the Attorney General, acting through the Director of the Office on Violence Against Women;
   - **(2)** the term “covered individual” means an individual who interfaces with victims of domestic violence, dating violence, sexual assault, and stalking, including—
     - **(A)** an individual working for or on behalf of an eligible entity;
@@ -20,18 +20,18 @@ status: "active"
   - **(3)** the term “demonstration site”, with respect to an eligible entity that receives a grant under this section, means the area over which the eligible entity has jurisdiction;
   - **(4)** the term “eligible entity” means a State, local, territorial, or Tribal law enforcement agency; and
   - **(5)** the term “mandatory partner” means a national, regional, or local victim services organization or agency working in collaboration with a law enforcement agency described in paragraph (4).
-- **(b)**
-  - **(1)** The Attorney General shall award grants on a competitive basis to eligible entities to collaborate with their mandatory partners to carry out the demonstration program under this section by implementing evidence-based or promising investigative policies and practices to incorporate trauma-informed, victim-centered techniques designed to—
+- **(b)** Grants authorized
+  - **(1)** In general The Attorney General shall award grants on a competitive basis to eligible entities to collaborate with their mandatory partners to carry out the demonstration program under this section by implementing evidence-based or promising investigative policies and practices to incorporate trauma-informed, victim-centered techniques designed to—
     - **(A)** prevent re-traumatization of the victim;
     - **(B)** ensure that covered individuals use evidence-based practices to respond to and investigate cases of domestic violence, dating violence, sexual assault, and stalking;
     - **(C)** improve communication between victims and law enforcement officers in an effort to increase the likelihood of the successful investigation and prosecution of the reported crime in a manner that protects the victim to the greatest extent possible;
     - **(D)** increase collaboration among stakeholders who are part of the coordinated community response to domestic violence, dating violence, sexual assault, and stalking; and
     - **(E)** evaluate the effectiveness of the training process and content.
-  - **(2)** The Attorney General shall award grants under this section to multiple eligible entities for use in a variety of settings and communities, including—
+  - **(2)** Award basis The Attorney General shall award grants under this section to multiple eligible entities for use in a variety of settings and communities, including—
     - **(A)** urban, suburban, Tribal, remote, and rural areas;
     - **(B)** college campuses; or
     - **(C)** traditionally underserved communities.
-- **(c)** An eligible entity that receives a grant under this section shall use the grant to—
+- **(c)** Use of funds An eligible entity that receives a grant under this section shall use the grant to—
   - **(1)** train covered individuals within the demonstration site of the eligible entity to use evidence-based, trauma-informed, and victim-centered techniques and knowledge of crime victims’ rights throughout an investigation into domestic violence, dating violence, sexual assault, or stalking, including by—
     - **(A)** conducting victim interviews in a manner that—
       - **(i)** elicits valuable information about the domestic violence, dating violence, sexual assault, or stalking; and
@@ -51,25 +51,31 @@ status: "active"
       - **(ii)** the community being served; and
     - **(F)** developing an understanding of how to define, identify, and correctly classify a report of domestic violence, dating violence, sexual assault, or stalking; and
   - **(2)** promote the efforts of the eligible entity to improve the response of covered individuals to domestic violence, dating violence, sexual assault, and stalking through various communication channels, such as the website of the eligible entity, social media, print materials, and community meetings, in order to ensure that all covered individuals within the demonstration site of the eligible entity are aware of those efforts and included in trainings, to the extent practicable.
-- **(d)**
-  - **(1)**
-    - **(A)** The Attorney General shall identify trainings for law enforcement officers, in existence as of the date on which the Attorney General begins to solicit applications for grants under this section, that—
+- **(d)** Demonstration program trainings on trauma-informed, victim-centered approaches
+  - **(1)** Identification of existing trainings
+    - **(A)** In general The Attorney General shall identify trainings for law enforcement officers, in existence as of the date on which the Attorney General begins to solicit applications for grants under this section, that—
       - **(i)** employ a trauma-informed, victim-centered approach to domestic violence, dating violence, sexual assault, and stalking; and
       - **(ii)** focus on the fundamentals of—
         - **(I)** trauma responses;
         - **(II)** the impact of trauma on victims of domestic violence, dating violence, sexual assault, and stalking; and
         - **(III)** techniques for effectively investigating domestic violence, dating violence, sexual assault, and stalking.
-    - **(B)** An eligible entity that receives a grant under this section shall select one or more of the approaches employed by a training identified under subparagraph (A) to test within the demonstration site of the eligible entity.
-  - **(2)** In carrying out paragraph (1), the Attorney General shall consult with the Director of the Office for Victims of Crime in order to seek input from and cultivate consensus among outside practitioners and other stakeholders through facilitated discussions and focus groups on best practices in the field of trauma-informed, victim-centered care for victims of domestic violence, dating violence, sexual assault, and stalking.
-- **(e)** The Attorney General, in consultation with the Director of the National Institute of Justice, shall require each eligible entity that receives a grant under this section to identify a research partner, preferably a local research partner, to—
+    - **(B)** Selection An eligible entity that receives a grant under this section shall select one or more of the approaches employed by a training identified under subparagraph (A) to test within the demonstration site of the eligible entity.
+  - **(2)** Consultation In carrying out paragraph (1), the Attorney General shall consult with the Director of the Office for Victims of Crime in order to seek input from and cultivate consensus among outside practitioners and other stakeholders through facilitated discussions and focus groups on best practices in the field of trauma-informed, victim-centered care for victims of domestic violence, dating violence, sexual assault, and stalking.
+- **(e)** Evaluation The Attorney General, in consultation with the Director of the National Institute of Justice, shall require each eligible entity that receives a grant under this section to identify a research partner, preferably a local research partner, to—
   - **(1)** design a system for generating and collecting the appropriate data to facilitate an independent process or impact evaluation of the use of the grant funds;
   - **(2)** periodically conduct an evaluation described in paragraph (1); and
   - **(3)** periodically make publicly available, during the grant period—
     - **(A)** preliminary results of the evaluations conducted under paragraph (2); and
     - **(B)** recommendations for improving the use of the grant funds.
-- **(f)** There are authorized to be appropriated to the Attorney General $5,000,000 for each of fiscal years 2023 through 2027 to carry out this section.
-- **(g)** Nothing in this section shall be construed to interfere with the due process rights of any individual.
+- **(f)** Authorization of appropriations There are authorized to be appropriated to the Attorney General $5,000,000 for each of fiscal years 2023 through 2027 to carry out this section.
+- **(g)** Rule of construction Nothing in this section shall be construed to interfere with the due process rights of any individual.
 
 ## Source Credit
 
 *([Pub. L. 103–322, title IV, § 41701](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 117–103, div. W, title II, § 205(b)](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 859](https://www.govinfo.gov/link/statute/136/859).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as a note under section 6851 of Title 15, Commerce and Trade.
+Short Title For short title of section 205 of Pub. L. 117–103, which enacted this part, as the “Abby Honold Act”, see section 205(a) of Pub. L. 117–103, set out as a Short Title of 2022 Amendment note under section 10101 of this title.

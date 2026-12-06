@@ -3,9 +3,9 @@ title: "Section 1527 - Fees or charges for services or publications under existi
 usc_title: 15
 usc_section: "1527"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1527"
-generated_at: "2026-11-23T21:25:39.830Z"
+generated_at: "2026-12-06T16:15:58.429Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except as to those laws expressly repealed herein, nothing in this Act shall alt
 ## Source Credit
 
 *([Pub. L. 91–412, § 4](https://www.govinfo.gov/link/plaw/91/public/412), Sept. 25, 1970, [84 Stat. 865](https://www.govinfo.gov/link/statute/84/865).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means Pub. L. 91–412, which enacted sections 1525 to 1527, amended section 1153, and repealed sections 189, 189a, 192, 192a, 1153a, and 1520 of this title. Laws expressly repealed herein, referred to in text, means amendment of section 1153 and repeal of sections 189, 189a, 192, 192a, 1153a, and 1520 of this title, as heretofore noted.

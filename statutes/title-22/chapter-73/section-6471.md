@@ -3,9 +3,9 @@ title: "Section 6471 - Use of Annual Report"
 usc_title: 22
 usc_section: "6471"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6471"
-generated_at: "2026-11-23T21:25:58.690Z"
+generated_at: "2026-12-06T16:16:14.307Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Annual Report, together with other relevant documentation, shall serve as a 
 ## Source Credit
 
 *([Pub. L. 105–292, title VI, § 601](https://www.govinfo.gov/link/plaw/105/public/292), Oct. 27, 1998, [112 Stat. 2812](https://www.govinfo.gov/link/statute/112/2812).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of Title 8, Aliens and Nationality.

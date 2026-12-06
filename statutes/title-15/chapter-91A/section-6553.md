@@ -3,9 +3,9 @@ title: "Section 6553 - Annual reports"
 usc_title: 15
 usc_section: "6553"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6553"
-generated_at: "2026-11-23T21:25:40.024Z"
+generated_at: "2026-12-06T16:15:58.675Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Commission shall submit a report to the Committee on Commerce, Science, and 
 ## Source Credit
 
 *([Pub. L. 110–385, title II, § 213](https://www.govinfo.gov/link/plaw/110/public/385), Oct. 10, 2008, [122 Stat. 4103](https://www.govinfo.gov/link/statute/122/4103).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 6552 of this title, referred to in text, was in the original “section 103” and was translated as reading “section 212”, meaning section 212 of Pub. L. 110–385, to reflect the probable intent of Congress. See sections 102 and 103 of S. 1965 (110th Cong., 2d Sess.) as passed by the Senate on May 22, 2008.

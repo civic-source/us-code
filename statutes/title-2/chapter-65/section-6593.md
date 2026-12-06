@@ -3,9 +3,9 @@ title: "Section 6593 - Deputy Sergeant at Arms and Doorkeeper to act on death, r
 usc_title: 2
 usc_section: "6593"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6593"
-generated_at: "2026-11-23T21:25:21.363Z"
+generated_at: "2026-12-06T16:15:39.712Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In the event of the death, resignation, or disability of the Sergeant at Arms an
 ## Source Credit
 
 *([Pub. L. 97–51, § 128](https://www.govinfo.gov/link/plaw/97/public/51), Oct. 1, 1981, [95 Stat. 966](https://www.govinfo.gov/link/statute/95/966).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 61e–3 of this title prior to editorial reclassification and renumbering as this section.

@@ -3,9 +3,9 @@ title: "Section 1346 - Reports to trustee"
 usc_title: 29
 usc_section: "1346"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1346"
-generated_at: "2026-11-23T21:26:02.293Z"
+generated_at: "2026-12-06T16:16:17.825Z"
 status: "active"
 ---
 
@@ -13,13 +13,20 @@ status: "active"
 
 The corporation and the plan administrator of any plan to be terminated under this subtitle shall furnish to the trustee such information as the corporation or the plan administrator has and, to the extent practicable, can obtain regarding—
 
-  - **(1)** the amount of benefits payable with respect to each participant under a plan to be terminated,
-  - **(2)** the amount of basic benefits guaranteed under section 1322 or 1322a of this title which are payable with respect to each participant in the plan,
-  - **(3)** the present value, as of the time of termination, of the aggregate amount of basic benefits payable under section 1322 or 1322a of this title (determined without regard to section 1322b of this title ),
-  - **(4)** the fair market value of the assets of the plan at the time of termination,
-  - **(5)** the computations under section 1344 of this title , and all actuarial assumptions under which the items described in paragraphs (1) through (4) were computed, and
-  - **(6)** any other information with respect to the plan the trustee may require in order to terminate the plan.
+- **(1)** the amount of benefits payable with respect to each participant under a plan to be terminated,
+- **(2)** the amount of basic benefits guaranteed under section 1322 or 1322a of this title which are payable with respect to each participant in the plan,
+- **(3)** the present value, as of the time of termination, of the aggregate amount of basic benefits payable under section 1322 or 1322a of this title (determined without regard to section 1322b of this title),
+- **(4)** the fair market value of the assets of the plan at the time of termination,
+- **(5)** the computations under section 1344 of this title, and all actuarial assumptions under which the items described in paragraphs (1) through (4) were computed, and
+- **(6)** any other information with respect to the plan the trustee may require in order to terminate the plan.
 
 ## Source Credit
 
 *([Pub. L. 93–406, title IV, § 4046](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 1028](https://www.govinfo.gov/link/statute/88/1028); [Pub. L. 96–364, title IV, § 403(e)](https://www.govinfo.gov/link/plaw/96/public/364), Sept. 26, 1980, [94 Stat. 1301](https://www.govinfo.gov/link/statute/94/1301).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Par. (2). Pub. L. 96–364, § 403(e)(1), inserted “basic” before “benefits” and “or 1322a” after “1322”. Par. (3). Pub. L. 96–364, § 403(e), inserted “basic” before “benefits” and “or 1322a” after “1322”, and substituted “1322b” for “1322(b)(5)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–364 effective Sept. 26, 1980, except as specifically provided, see section 1461(e) of this title.

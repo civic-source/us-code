@@ -3,9 +3,9 @@ title: "Section 2485 - Correction of applicant’s mistake"
 usc_title: 7
 usc_section: "2485"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2485"
-generated_at: "2026-11-23T21:25:28.299Z"
+generated_at: "2026-12-06T16:15:46.352Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever a mistake of a clerical or typographical nature, or of minor character,
 ## Source Credit
 
 *([Pub. L. 91–577, title II, § 85](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1552](https://www.govinfo.gov/link/statute/84/1552); [Pub. L. 96–574, § 16](https://www.govinfo.gov/link/plaw/96/public/574), Dec. 22, 1980, [94 Stat. 3351](https://www.govinfo.gov/link/statute/94/3351).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Pub. L. 96–574 struck out applicability of section 2484 of this title to manner and form of certificate, and reference to trials of actions thereafter arising with respect to effect and operation in law of certificate.

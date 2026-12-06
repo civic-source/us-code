@@ -3,9 +3,9 @@ title: "Section 19061 - Unmanned aircraft systems technologies"
 usc_title: 42
 usc_section: "19061"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19061"
-generated_at: "2026-11-23T21:26:33.866Z"
+generated_at: "2026-12-06T16:16:46.099Z"
 status: "active"
 ---
 

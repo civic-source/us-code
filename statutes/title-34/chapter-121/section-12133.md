@@ -3,17 +3,24 @@ title: "Section 12133 - “Indian tribe” defined"
 usc_title: 34
 usc_section: "12133"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12133"
-generated_at: "2026-11-23T21:26:09.728Z"
+generated_at: "2026-12-06T16:16:26.412Z"
 status: "active"
 ---
 
 # § 12133. “Indian tribe” defined
 
-In this part, “Indian tribe” means a tribe, band, pueblo, nation, or other organized group or community of Indians, including an Alaska Native village (as defined in or established under the Alaska Native Claims Settlement Act ( 43 U.S.C. 1601 et seq.), 1 1 So in original. A closing parenthesis probably should precede the comma. that is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians.
+In this part, “Indian tribe” means a tribe, band, pueblo, nation, or other organized group or community of Indians, including an Alaska Native village (as defined in or established under the Alaska Native Claims Settlement Act (43 U.S.C. 1601 et seq.),1 1 So in original. A closing parenthesis probably should precede the comma. that is recognized as eligible for the special programs and services provided by the United States to Indians because of their status as Indians.
 
 
 ## Source Credit
 
 *([Pub. L. 103–322, title III, § 30103](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1838](https://www.govinfo.gov/link/statute/108/1838).)*
+
+## Notes
+
+1 So in original. A closing parenthesis probably should precede the comma.
+Editorial Notes
+References in Text The Alaska Native Claims Settlement Act, referred to in text, is Pub. L. 92–203, § 2, Dec. 18, 1971, 85 Stat. 688, which is classified generally to chapter 33 (§ 1601 et seq.) of Title 43, Public Lands. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of Title 43 and Tables.
+Codification Section was formerly classified to section 13743 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,9 +3,9 @@ title: "Section 56104 - Penalty for false statements"
 usc_title: 46
 usc_section: "56104"
 chapter: 561
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 56104"
-generated_at: "2026-11-23T21:26:37.315Z"
+generated_at: "2026-12-06T16:16:49.601Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A person that knowingly makes a false statement of a material fact to the Secret
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 56104 | 46 App.:839 (last par.). | Sept. 7, 1916, ch. 451, § 41 (last par.), as added July 15, 1918, ch. 152, § 4 , 40 Stat. 903 ; Exec. Order No. 6166, June 10, 1933 , § 12; June 29, 1936, ch. 858 , title II, § 204, title IX, § 904, 49 Stat. 1987 , 2016; Pub. L. 97–31, § 12(32) , Aug. 6, 1981 , 95 Stat. 156 . |
+| 56104 | 46 App.:839 (last par.). | Sept. 7, 1916, ch. 451, § 41 (last par.), as added July 15, 1918, ch. 152, § 4, 40 Stat. 903; Exec. Order No. 6166, June 10, 1933, § 12; June 29, 1936, ch. 858, title II, § 204, title IX, § 904, 49 Stat. 1987, 2016; Pub. L. 97–31, § 12(32), Aug. 6, 1981, 95 Stat. 156. |
 
 
 Historical and Revision Notes
@@ -44,3 +44,7 @@ Aug. 6, 1981
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1654](https://www.govinfo.gov/link/statute/120/1654).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 56104 46 App.:839 (last par.). Sept. 7, 1916, ch. 451, § 41 (last par.), as added July 15, 1918, ch. 152, § 4, 40 Stat. 903; Exec. Order No. 6166, June 10, 1933, § 12; June 29, 1936, ch. 858, title II, § 204, title IX, § 904, 49 Stat. 1987, 2016; Pub. L. 97–31, § 12(32), Aug. 6, 1981, 95 Stat. 156. The words “guilty of a misdemeanor” are omitted, and the words “fined under title 18” are substituted for “subject to a fine of not more than $5000”, because of chapter 227 of title 18.

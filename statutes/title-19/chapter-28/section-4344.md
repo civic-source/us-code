@@ -3,18 +3,18 @@ title: "Section 4344 - National Intellectual Property Rights Coordination Center
 usc_title: 19
 usc_section: "4344"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4344"
-generated_at: "2026-11-23T21:25:42.881Z"
+generated_at: "2026-12-06T16:16:01.827Z"
 status: "active"
 ---
 
 # § 4344. National Intellectual Property Rights Coordination Center
 
-- **(a)** The Secretary of Homeland Security shall—
+- **(a)** Establishment The Secretary of Homeland Security shall—
   - **(1)** establish within U.S. Immigration and Customs Enforcement a National Intellectual Property Rights Coordination Center; and
   - **(2)** appoint an Assistant Director to head the National Intellectual Property Rights Coordination Center.
-- **(b)** The Assistant Director of the National Intellectual Property Rights Coordination Center shall—
+- **(b)** Duties The Assistant Director of the National Intellectual Property Rights Coordination Center shall—
   - **(1)** coordinate the investigation of sources of merchandise that infringe intellectual property rights to identify organizations and individuals that produce, smuggle, or distribute such merchandise;
   - **(2)** conduct and coordinate training with other domestic and international law enforcement agencies on investigative best practices—
     - **(A)** to develop and expand the capability of such agencies to enforce intellectual property rights; and
@@ -27,7 +27,7 @@ status: "active"
   - **(8)** develop and implement risk-based alert systems, in coordination with U.S. Customs and Border Protection, to improve the targeting of persons that repeatedly infringe intellectual property rights;
   - **(9)** coordinate with the offices of United States attorneys in order to develop expertise in, and assist with the investigation and prosecution of, crimes relating to the infringement of intellectual property rights; and
   - **(10)** carry out such other duties as the Secretary of Homeland Security may assign.
-- **(c)** In carrying out the duties described in subsection (b), the Assistant Director of the National Intellectual Property Rights Coordination Center shall coordinate with—
+- **(c)** Coordination with other agencies In carrying out the duties described in subsection (b), the Assistant Director of the National Intellectual Property Rights Coordination Center shall coordinate with—
   - **(1)** U.S. Customs and Border Protection;
   - **(2)** the Food and Drug Administration;
   - **(3)** the Department of Justice;
@@ -36,9 +36,9 @@ status: "active"
   - **(6)** the Office of the United States Trade Representative;
   - **(7)** any Federal, State, local, or international law enforcement agencies that the Director of U.S. Immigration and Customs Enforcement considers appropriate; and
   - **(8)** any other entities that the Director considers appropriate.
-- **(d)**
-  - **(1)** The Assistant Director of the National Intellectual Property Rights Coordination Center shall work with U.S. Customs and Border Protection and other Federal agencies to conduct outreach to private sector entities in order to determine trends in and methods of infringing intellectual property rights.
-  - **(2)** The Assistant Director shall share information and best practices with respect to the enforcement of intellectual property rights with private sector entities, as appropriate, in order to coordinate public and private sector efforts to combat the infringement of intellectual property rights.
+- **(d)** Private sector outreach
+  - **(1)** In general The Assistant Director of the National Intellectual Property Rights Coordination Center shall work with U.S. Customs and Border Protection and other Federal agencies to conduct outreach to private sector entities in order to determine trends in and methods of infringing intellectual property rights.
+  - **(2)** Information sharing The Assistant Director shall share information and best practices with respect to the enforcement of intellectual property rights with private sector entities, as appropriate, in order to coordinate public and private sector efforts to combat the infringement of intellectual property rights.
 
 ## Source Credit
 

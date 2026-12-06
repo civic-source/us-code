@@ -3,22 +3,28 @@ title: "Section 20925 - Development and availability of registry management and 
 usc_title: 34
 usc_section: "20925"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20925"
-generated_at: "2026-11-23T21:26:09.798Z"
+generated_at: "2026-12-06T16:16:26.472Z"
 status: "active"
 ---
 
 # § 20925. Development and availability of registry management and website software
 
-- **(a)** The Attorney General shall, in consultation with the jurisdictions, develop and support software to enable jurisdictions to establish and operate uniform sex offender registries and Internet sites.
-- **(b)** The software should facilitate—
+- **(a)** Duty to develop and support The Attorney General shall, in consultation with the jurisdictions, develop and support software to enable jurisdictions to establish and operate uniform sex offender registries and Internet sites.
+- **(b)** Criteria The software should facilitate—
   - **(1)** immediate exchange of information among jurisdictions;
   - **(2)** public access over the Internet to appropriate information, including the number of registered sex offenders in each jurisdiction on a current basis;
   - **(3)** full compliance with the requirements of this subchapter; and
-  - **(4)** communication of information to community notification program participants as required under section 20923 of this title .
-- **(c)** The Attorney General shall make the first complete edition of this software available to jurisdictions within 2 years of July 27, 2006 .
+  - **(4)** communication of information to community notification program participants as required under section 20923 of this title.
+- **(c)** Deadline The Attorney General shall make the first complete edition of this software available to jurisdictions within 2 years of July 27, 2006.
 
 ## Source Credit
 
 *([Pub. L. 109–248, title I, § 123](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 598](https://www.govinfo.gov/link/statute/120/598).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsec. (b)(3), was in the original “this title”, meaning title I of Pub. L. 109–248, July 27, 2006, 120 Stat. 590, known as the Sex Offender Registration and Notification Act. For complete classification of title I to the Code, see Short Title of 2006 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 16923 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

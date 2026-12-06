@@ -3,9 +3,9 @@ title: "Section 5202 - Purchase of restricted Indian lands; preference to Secret
 usc_title: 25
 usc_section: "5202"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5202"
-generated_at: "2026-11-23T21:25:54.720Z"
+generated_at: "2026-12-06T16:16:10.404Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever any restricted Indian land or interests in land, other than sales or le
 ## Source Credit
 
 *(June 26, 1936, ch. 831, § 2, [49 Stat. 1967](https://www.govinfo.gov/link/statute/49/1967); Aug. 4, 1947, ch. 458, § 10, [61 Stat. 734](https://www.govinfo.gov/link/statute/61/734).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 502 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1947—Act Aug. 4, 1947, added second paragraph.

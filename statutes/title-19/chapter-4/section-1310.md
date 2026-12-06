@@ -3,9 +3,9 @@ title: "Section 1310 - Free importation of merchandise recovered from sunken and
 usc_title: 19
 usc_section: "1310"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1310"
-generated_at: "2026-11-23T21:25:42.689Z"
+generated_at: "2026-12-06T16:16:01.457Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever any vessel laden with merchandise, in whole or in part subject to duty,
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title III, § 310, [46 Stat. 691](https://www.govinfo.gov/link/statute/46/691).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Oct. 3, 1913, ch. 16, § IV, L, 38 Stat. 197, superseding similar provisions of previous tariff acts. That section was superseded by act Sept. 21, 1922, ch. 356, title III, § 310, 42 Stat. 938, and repealed by section 321 of that act. Section 310 of act Sept. 21, 1922, was superseded by section 310 of act June 17, 1930, and repealed by section 651(a)(1) of the 1930 act.

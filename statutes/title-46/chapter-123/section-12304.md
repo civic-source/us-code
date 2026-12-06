@@ -3,9 +3,9 @@ title: "Section 12304 - Certificates of numbers"
 usc_title: 46
 usc_section: "12304"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12304"
-generated_at: "2026-11-23T21:26:37.141Z"
+generated_at: "2026-12-06T16:16:49.442Z"
 status: "active"
 ---
 
@@ -28,3 +28,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 591](https://www.govinfo.gov/link/statute/97/591); [Pub. L. 117–263, div. K, title CXV, § 11506](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4136](https://www.govinfo.gov/link/statute/136/4136).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 12304 46:1469 Section 12304 describes a certificate of number and stipulates when it must be carried on board a vessel. It also requires that the number issuing authority be notified when a boat is sold, transferred, destroyed, or abandoned, or when the owner’s address changes.
+Editorial Notes
+Amendments 2022—Subsec. (a). Pub. L. 117–263 struck out “shall be pocketsized,” after “this chapter. The certificate” and inserted “in hard copy or digital form. Any certificate issued in hard copy under this section shall be pocketsized. The certificate shall be” after “operation, and may be”.

@@ -1,13 +1,19 @@
 ---
-title: "Section 2919 - Repealed. Pub. L. 113–128, title V, § 511(a) , July 22, 2014 , 128 Stat. 1705"
+title: "Section 2919 - Repealed. Pub. L. 113–128, title V, § 511(a), July 22, 2014, 128 Stat. 1705"
 usc_title: 29
 usc_section: "2919"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2919"
-generated_at: "2026-11-23T21:26:02.319Z"
+generated_at: "2026-12-06T16:16:17.867Z"
 status: "repealed"
 ---
 
-# § 2919. Repealed. Pub. L. 113–128, title V, § 511(a) , July 22, 2014 , 128 Stat. 1705
+# § 2919. Repealed. Pub. L. 113–128, title V, § 511(a), July 22, 2014, 128 Stat. 1705
 
+
+## Notes
+
+Section, Pub. L. 105–220, title I, § 174, Aug. 7, 1998, 112 Stat. 1037; Pub. L. 107–210, div. A, title II, § 203(c), Aug. 6, 2002, 116 Stat. 969; Pub. L. 111–5, div. B, title I, § 1899K(b), Feb. 17, 2009, 123 Stat. 435, related to authorization of appropriations for fiscal years 1999 through 2003.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see section 506 of Pub. L. 113–128, set out as an Effective Date note under section 3101 of this title.

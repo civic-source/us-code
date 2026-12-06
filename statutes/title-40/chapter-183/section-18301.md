@@ -3,15 +3,15 @@ title: "Section 18301 - Findings and purposes"
 usc_title: 40
 usc_section: "18301"
 chapter: 183
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 18301"
-generated_at: "2026-11-23T21:26:14.990Z"
+generated_at: "2026-12-06T16:16:32.354Z"
 status: "active"
 ---
 
 # § 18301. Findings and purposes
 
-- **(a)** Congress finds that—
+- **(a)** Findings.— Congress finds that—
   - **(1)** affordable public transportation is essential to the economic vitality of the national capital area and is an essential component of regional efforts to improve air quality to meet environmental requirements and to improve the health of both residents of and visitors to the national capital area as well as to preserve the beauty and dignity of the Nation’s capital;
   - **(2)** use of mass transit by both residents of and visitors to the national capital area is substantially affected by the prices charged for mass transit services, prices that are substantially affected by labor costs, since more than two-thirds of operating costs are attributable to labor costs;
   - **(3)** labor costs incurred in providing mass transit in the national capital area have increased at an alarming rate and wages and benefits of operators and mechanics currently are among the highest in the Nation;
@@ -19,16 +19,12 @@ status: "active"
   - **(5)** spiraling labor costs cannot be offset by the governmental entities that are responsible for subsidy payments for public transit services since local governments generally, and the District of Columbia government in particular, are operating under severe fiscal constraints;
   - **(6)** imposition of mandatory standards applicable to arbitrators resolving arbitration disputes involving interstate compact agencies operating in the national capital area will ensure that wage increases are justified and do not exceed the ability of transit patrons and taxpayers to fund the increase; and
   - **(7)** federal legislation is necessary under section 8 of Article I of the United States Constitution to balance the need to moderate and lower labor costs while maintaining industrial peace.
-- **(b)** The purpose of this chapter is to adopt standards governing arbitration that must be applied by arbitrators resolving disputes involving interstate compact agencies operating in the national capital area in order to lower operating costs for public transportation in the Washington metropolitan area.
+- **(b)** Purpose.— The purpose of this chapter is to adopt standards governing arbitration that must be applied by arbitrators resolving disputes involving interstate compact agencies operating in the national capital area in order to lower operating costs for public transportation in the Washington metropolitan area.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 18301 | 40:1301. | Pub. L. 104–50, title IV, § 402 , Nov. 15, 1995 , 109 Stat. 463 . |
+| 18301 | 40:1301. | Pub. L. 104–50, title IV, § 402, Nov. 15, 1995, 109 Stat. 463. |
 
-
-Findings
-
-Purpose
 
 Historical and Revision Notes
 
@@ -43,3 +39,7 @@ Nov. 15, 1995
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1291](https://www.govinfo.gov/link/statute/116/1291).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 18301 40:1301. Pub. L. 104–50, title IV, § 402, Nov. 15, 1995, 109 Stat. 463. In subsection (a)(7), the reference is to section 8 of article I of the United States Constitution to correct an error in the source provision.

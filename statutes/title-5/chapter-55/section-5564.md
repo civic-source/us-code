@@ -3,9 +3,9 @@ title: "Section 5564 - Travel and transportation; dependents; household and pers
 usc_title: 5
 usc_section: "5564"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5564"
-generated_at: "2026-11-23T21:25:23.286Z"
+generated_at: "2026-12-06T16:15:41.197Z"
 status: "active"
 ---
 
@@ -31,12 +31,12 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| (a) | 50A U.S.C. 1012 (14th sentence). | Mar. 7, 1942, ch. 166, § 12 , 56 Stat. 146 . Feb. 12, 1946, ch. 6, § 1(a) , 60 Stat. 5 . |
-|  |  | Aug. 29, 1951, ch. 356, § 1 , 65 Stat. 207 . |
-|  |  | Apr. 4, 1953, ch. 17, § 1(d) , 67 Stat. 21 . |
-|  |  | Aug. 29, 1957 , Pub. L. 85–217, § 1(d) , 71 Stat. 492 . |
-| (b) | 50A U.S.C. 1012 (1st sentence). | Aug. 14, 1964 , Pub. L. 88–428, § 1(8) , 78 Stat. 437 . |
-|  | 50A U.S.C. 1014 (as applicable to § 1012 (1st sentence)). | Mar. 7, 1942, ch. 166, § 14 (as applicable to § 12 (1st sentence)), 56 Stat. 147 . Apr. 4, 1953, ch. 17, § 1(e) , 67 Stat. 21 . |
+| (a) | 50A U.S.C. 1012 (14th sentence). | Mar. 7, 1942, ch. 166, § 12, 56 Stat. 146. Feb. 12, 1946, ch. 6, § 1(a), 60 Stat. 5. |
+|  |  | Aug. 29, 1951, ch. 356, § 1, 65 Stat. 207. |
+|  |  | Apr. 4, 1953, ch. 17, § 1(d), 67 Stat. 21. |
+|  |  | Aug. 29, 1957, Pub. L. 85–217, § 1(d), 71 Stat. 492. |
+| (b) | 50A U.S.C. 1012 (1st sentence). | Aug. 14, 1964, Pub. L. 88–428, § 1(8), 78 Stat. 437. |
+|  | 50A U.S.C. 1014 (as applicable to § 1012 (1st sentence)). | Mar. 7, 1942, ch. 166, § 14 (as applicable to § 12 (1st sentence)), 56 Stat. 147. Apr. 4, 1953, ch. 17, § 1(e), 67 Stat. 21. |
 | (c) | 50A U.S.C. 1012 (12th sentence). |  |
 | (d) | 50A U.S.C. 1012 (13th sentence). |  |
 | (e) | 50A U.S.C. 1012 (11th sentence). |  |
@@ -47,7 +47,7 @@ status: "active"
 
 | 1967 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5564(a) | 50 App.: 1012. | Oct. 19, 1965 , Pub. L. 89–271 , 79 Stat. 992 . |
+| 5564(a) | 50 App.: 1012. | Oct. 19, 1965, Pub. L. 89–271, 79 Stat. 992. |
 
 
 Historical and Revision Notes
@@ -121,3 +121,12 @@ Pub. L. 89–271
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 491](https://www.govinfo.gov/link/statute/80/491); [Pub. L. 90–83, § 1(33)](https://www.govinfo.gov/link/plaw/90/public/83), Sept. 11, 1967, [81 Stat. 201](https://www.govinfo.gov/link/statute/81/201); [Pub. L. 102–190, div. A, title X, § 1063(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1476](https://www.govinfo.gov/link/statute/105/1476); [Pub. L. 104–316, title II, § 202(a)](https://www.govinfo.gov/link/plaw/104/public/316), Oct. 19, 1996, [110 Stat. 3842](https://www.govinfo.gov/link/statute/110/3842).)*
+
+## Notes
+
+1 See References in Text note below.
+Historical and Revision Notes 1966 Act Derivation U.S. Code Revised Statutes and Statutes at Large (a) 50A U.S.C. 1012 (14th sentence). Mar. 7, 1942, ch. 166, § 12, 56 Stat. 146. Feb. 12, 1946, ch. 6, § 1(a), 60 Stat. 5. Aug. 29, 1951, ch. 356, § 1, 65 Stat. 207. Apr. 4, 1953, ch. 17, § 1(d), 67 Stat. 21. Aug. 29, 1957, Pub. L. 85–217, § 1(d), 71 Stat. 492. (b) 50A U.S.C. 1012 (1st sentence). Aug. 14, 1964, Pub. L. 88–428, § 1(8), 78 Stat. 437. 50A U.S.C. 1014 (as applicable to § 1012 (1st sentence)). Mar. 7, 1942, ch. 166, § 14 (as applicable to § 12 (1st sentence)), 56 Stat. 147. Apr. 4, 1953, ch. 17, § 1(e), 67 Stat. 21. (c) 50A U.S.C. 1012 (12th sentence). (d) 50A U.S.C. 1012 (13th sentence). (e) 50A U.S.C. 1012 (11th sentence). (f) 50A U.S.C. 1012 (9th and 10th sentences). (g) 50A U.S.C. 1012 (2d–4th sentences). (h) 50A U.S.C. 1012 (5th–7th sentences). (i) 50A U.S.C. 1012 (8th sentence). Only that portion of the source law which is applicable to civilian officers and employees and their dependents is codified in this section. In subsection (a), the words “Beginning June 25, 1950, and” are omitted as executed. The words “not to exceed” are omitted as unnecessary. The words “outside the United States, or in Alaska or Hawaii” are substituted for “outside the continental limits of the United States or in Alaska”. In subsection (b), the words “Transportation . . . may be provided” are substituted for “may be moved”. The words “an employee . . . for more than 28 days in a status listed in section 5561(5)(A)–(E) of this title” are substituted for “person . . . for a period of thirty days or more in any status listed in section 2 of this Act” for clarity and to conform to the definitions in section 5561(2) and (5). In paragraph (1), the words “the employee” are substituted for “any such person”. In paragraph (3), the words “head of the agency concerned or his designee” are substituted for “head of the department concerned or by such person as he may designate”. In subsection (c), the word “employee” is substituted for “person”. The words “transportation . . . may be provided under this section only when” are substituted for “movement . . . provided for herein may be authorized only in cases where”. In subsection (d), the words “on request of a dependent may be provided under . . . only” are substituted for “No . . . shall be authorized pursuant to . . . upon application by dependents unless”. The words “condition and” are omitted as surplusage. In subsection (e)(1), the words “reimbursement for” are substituted for “the payment in money of amounts equal to”. In subsection (f), the word “employee” is substituted for “person”. The words “such time as” are omitted as surplusage. In subsection (g), the words “United States” are substituted for “Government” to conform to the style of this title. The word “employee” is substituted for “person”. The words “under . . . prescribed” are substituted for “in accordance with . . . issued”. In subsection (h), the words “under subsection (g) of this section” are substituted for “under authority of this section”. In subsection (i), the words “the provisions of” are omitted as surplusage. Paragraph (3) is substituted for “the Federal Tort Claims Act (60 Stat. 842–847), as amended;” to reflect the correct citation of that Act. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+1967 Act Section of title 5 Source (U.S. Code) Source (Statutes at Large) 5564(a) 50 App.: 1012. Oct. 19, 1965, Pub. L. 89–271, 79 Stat. 992. Only that portion of the source law applicable to civilian officers and employees and their dependents is codified in this section. That portion of the source law applicable to members of the uniformed services and their dependents is codified in 37 U.S.C. 554(a) by section 5(2) of this bill.
+Editorial Notes
+References in Text Section 507 of title 14, referred to in subsec. (i)(2), was redesignated section 2710 of title 14 by Pub. L. 115–282, title I, § 116(b)(2), Dec. 4, 2018, 132 Stat. 4226, and references to section 507 of title 14 deemed to refer to such redesignated section, see section 123(b)(1) of Pub. L. 115–282, set out as a References to Sections of Title 14 as Redesignated by Pub. L. 115–282 note preceding section 101 of Title 14, Coast Guard.
+Amendments 1996—Subsec. (h). Pub. L. 104–316 substituted “Administrator of General Services” for “General Accounting Office” wherever appearing. 1991—Subsec. (i)(1). Pub. L. 102–190 substituted “6522, or 9712” for “4713, 6522, 9712, or 9713”.

@@ -3,9 +3,9 @@ title: "Section 1156 - Nuclear material and explosive detection technology"
 usc_title: 6
 usc_section: "1156"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1156"
-generated_at: "2026-11-23T21:25:25.871Z"
+generated_at: "2026-12-06T16:15:43.302Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary, in coordination with the Director of the National Institute of St
 ## Source Credit
 
 *([Pub. L. 115–254, div. K, title I, § 1984](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3621](https://www.govinfo.gov/link/statute/132/3621).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the TSA Modernization Act and also as part of the FAA Reauthorization Act of 2018, and not as part of the Implementing Recommendations of the 9/11 Commission Act of 2007 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definition For definition of “Secretary” as used in this section, see section 1902 of Pub. L. 115–254, set out as a note under section 101 of Title 49, Transportation.

@@ -3,9 +3,9 @@ title: "Section 1862g - Established Program to Stimulate Competitive Research"
 usc_title: 42
 usc_section: "1862g"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1862g"
-generated_at: "2026-11-23T21:26:32.201Z"
+generated_at: "2026-12-06T16:16:44.707Z"
 status: "active"
 ---
 
@@ -14,8 +14,16 @@ status: "active"
 - **(a)** The Director shall operate a program to stimulate competitive research (known as the “Established Program to Stimulate Competitive Research”), the purpose of which is to assist those States that—
   - **(1)** historically have received relatively little Federal research and development funding; and
   - **(2)** have demonstrated a commitment to develop their research bases and improve science and engineering research and education programs at their universities and colleges.
-- **(b)** A State which has received an initial award under such Program, whether or not the award was received before or after October 31, 1988 , shall be eligible for up to 5 years of additional support under the Program if that State provides assurances of new matching funds and submits an acceptable new plan for using Program funds and matching funds to build the research capabilities of the State.
+- **(b)** A State which has received an initial award under such Program, whether or not the award was received before or after October 31, 1988, shall be eligible for up to 5 years of additional support under the Program if that State provides assurances of new matching funds and submits an acceptable new plan for using Program funds and matching funds to build the research capabilities of the State.
 
 ## Source Credit
 
 *([Pub. L. 100–570, title I, § 113](https://www.govinfo.gov/link/plaw/100/public/570), Oct. 31, 1988, [102 Stat. 2870](https://www.govinfo.gov/link/statute/102/2870); [Pub. L. 114–329, title I, § 103(e)(2)](https://www.govinfo.gov/link/plaw/114/public/329), Jan. 6, 2017, [130 Stat. 2975](https://www.govinfo.gov/link/statute/130/2975).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the National Science Foundation Authorization Act of 1988, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.
+Amendments 2017—Pub. L. 114–329, § 103(e)(2)(A), substituted “Established” for “Experimental” in section catchline. Subsec. (a). Pub. L. 114–329, § 103(e)(2)(B), substituted “a program to stimulate competitive research (known as the ‘Established Program to Stimulate Competitive Research’)” for “an Experimental Program to Stimulate Competitive Research” in introductory provisions. Subsec. (b). Pub. L. 114–329, § 103(e)(2)(C), substituted “the Program” for “the program”.
+Statutory Notes and Related Subsidiaries
+Planning Grants Pub. L. 107–368, § 26, Dec. 19, 2002, 116 Stat. 3067, provided that: “The Director is authorized to accept planning proposals from applicants who are within .075 percentage points of the current eligibility level for the Experimental Program to Stimulate Competitive Research. Such proposals shall be reviewed by the Foundation to determine their merit for support under the Experimental Program to Stimulate Competitive Research or any other appropriate program.” [For definitions of terms used in section 26 of Pub. L. 107–368, set out above, see section 4 of Pub. L. 107–368, set out as a note under section 1862n of this title.]

@@ -3,23 +3,23 @@ title: "Section 5332 - GAO audit of Council"
 usc_title: 12
 usc_section: "5332"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5332"
-generated_at: "2026-11-23T21:25:37.240Z"
+generated_at: "2026-12-06T16:15:56.188Z"
 status: "active"
 ---
 
 # § 5332. GAO audit of Council
 
-- **(a)** The Comptroller General of the United States may audit the activities of—
+- **(a)** Authority to audit The Comptroller General of the United States may audit the activities of—
   - **(1)** the Council; and
   - **(2)** any person or entity acting on behalf of or under the authority of the Council, to the extent that such activities relate to work for the Council by such person or entity.
-- **(b)**
-  - **(1)** Notwithstanding any other provision of law, the Comptroller General shall, upon request and at such reasonable time and in such reasonable form as the Comptroller General may request, have access to—
+- **(b)** Access to information
+  - **(1)** In general Notwithstanding any other provision of law, the Comptroller General shall, upon request and at such reasonable time and in such reasonable form as the Comptroller General may request, have access to—
     - **(A)** any records or other information under the control of or used by the Council;
     - **(B)** any records or other information under the control of a person or entity acting on behalf of or under the authority of the Council, to the extent that such records or other information is relevant to an audit under subsection (a); and
     - **(C)** the officers, directors, employees, financial advisors, staff, working groups, and agents and representatives of the Council (as related to the activities on behalf of the Council of such agent or representative), at such reasonable times as the Comptroller General may request.
-  - **(2)** The Comptroller General may make and retain copies of such books, accounts, and other records, access to which is granted under this section, as the Comptroller General considers appropriate.
+  - **(2)** Copies The Comptroller General may make and retain copies of such books, accounts, and other records, access to which is granted under this section, as the Comptroller General considers appropriate.
 
 ## Source Credit
 

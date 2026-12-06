@@ -3,21 +3,21 @@ title: "Section 3207 - Multi-benefit projects to improve watershed health"
 usc_title: 43
 usc_section: "3207"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 3207"
-generated_at: "2026-11-23T21:26:19.906Z"
+generated_at: "2026-12-06T16:16:35.086Z"
 status: "active"
 ---
 
 # § 3207. Multi-benefit projects to improve watershed health
 
-- **(a)** In this section, the term “eligible applicant” means—
+- **(a)** Definition of eligible applicant In this section, the term “eligible applicant” means—
   - **(1)** a State;
   - **(2)** a Tribal or local government;
   - **(3)** an organization with power or water delivery authority;
   - **(4)** a regional authority; or
   - **(5)** a nonprofit conservation organization.
-- **(b)** Not later than 1 year after November 15, 2021 , the Secretary, in consultation with the heads of relevant agencies, shall establish a competitive grant program under which the Secretary shall award grants to eligible applicants for the design, implementation, and monitoring of conservation outcomes of habitat restoration projects that improve watershed health in a river basin that is adversely impacted by a Bureau of Reclamation water project by accomplishing 1 or more of the following:
+- **(b)** Establishment of competitive grant program Not later than 1 year after November 15, 2021, the Secretary, in consultation with the heads of relevant agencies, shall establish a competitive grant program under which the Secretary shall award grants to eligible applicants for the design, implementation, and monitoring of conservation outcomes of habitat restoration projects that improve watershed health in a river basin that is adversely impacted by a Bureau of Reclamation water project by accomplishing 1 or more of the following:
   - **(1)** Ecosystem benefits.
   - **(2)** Restoration of native species.
   - **(3)** Mitigation against the impacts of climate change to fish and wildlife habitats.
@@ -25,15 +25,20 @@ status: "active"
   - **(5)** Restoration of aspects of the natural ecosystem.
   - **(6)** Enhancement of commercial, recreational, subsistence, or Tribal ceremonial fishing.
   - **(7)** Enhancement of river-based recreation.
-- **(c)**
-  - **(1)** In awarding a grant to an eligible applicant under subsection (b), the Secretary—
+- **(c)** Requirements
+  - **(1)** In general In awarding a grant to an eligible applicant under subsection (b), the Secretary—
     - **(A)** shall give priority to an eligible applicant that would carry out a habitat restoration project that achieves more than 1 of the benefits described in that subsection; and
     - **(B)** may not provide a grant to carry out a habitat restoration project the purpose of which is to meet existing environmental mitigation or compliance obligations under Federal or State law.
-  - **(2)** A habitat restoration project awarded a grant under subsection (b) shall comply with all applicable Federal and State laws.
-- **(d)** The Federal share of the cost of any habitat restoration project that is awarded a grant under subsection (b)—
+  - **(2)** Compliance A habitat restoration project awarded a grant under subsection (b) shall comply with all applicable Federal and State laws.
+- **(d)** Cost-sharing requirement The Federal share of the cost of any habitat restoration project that is awarded a grant under subsection (b)—
   - **(1)** shall not exceed 50 percent of the cost of the habitat restoration project; or
   - **(2)** in the case of a habitat restoration project that provides benefits to ecological or recreational values in which the nonconsumptive water conservation benefit or habitat restoration benefit accounts for at least 75 percent of the cost of the habitat restoration project, as determined by the Secretary, shall not exceed 75 percent of the cost of the habitat restoration project.
 
 ## Source Credit
 
 *([Pub. L. 117–58, div. D, title IX, § 40907](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1125](https://www.govinfo.gov/link/statute/135/1125).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of Title 42, The Public Health and Welfare.

@@ -1,13 +1,19 @@
 ---
-title: "Section 903 - Repealed. June 27, 1952, ch. 477 , title IV, § 403(a)(42), 66 Stat. 280 , eff. Dec. 24, 1952"
+title: "Section 903 - Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(42), 66 Stat. 280, eff. Dec. 24, 1952"
 usc_title: 8
 usc_section: "903"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 903"
-generated_at: "2026-11-23T21:25:25.099Z"
+generated_at: "2026-12-06T16:15:43.803Z"
 status: "repealed"
 ---
 
-# §§ 901 to 903. Repealed. June 27, 1952, ch. 477 , title IV, § 403(a)(42), 66 Stat. 280 , eff. Dec. 24, 1952
+# §§ 901 to 903. Repealed. June 27, 1952, ch. 477, title IV, § 403(a)(42), 66 Stat. 280, eff. Dec. 24, 1952
 
+
+## Notes
+
+Section 901, act Oct. 14, 1940, ch. 876, title I, subchap. V, § 501, 54 Stat. 1171, related to procedure when diplomatic officials believe that persons in foreign state have lost American nationality. See section 1501 of this title.
+Section 902, act Oct. 14, 1940, ch. 876, title I, subchap. V, § 502, 54 Stat. 1171, related to certificates of nationality for non-naturalized United States nationals. See section 1502 of this title.
+Section 903, act Oct. 14, 1940, ch. 876, title I, subchap. V, § 503, 54 Stat. 1171, related to judicial proceedings for declaration of United States nationality in event of denial of rights and privileges as national. See section 1503 of this title.

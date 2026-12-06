@@ -3,9 +3,9 @@ title: "Section 2141 - Supervision of Botanic Garden"
 usc_title: 2
 usc_section: "2141"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2141"
-generated_at: "2026-11-23T21:25:21.283Z"
+generated_at: "2026-12-06T16:15:39.638Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The supervision of the Capitol police shall extend over the Botanical Garden.
 ## Source Credit
 
 *(R.S. § 1826.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 215 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. R.S. § 1826 derived from Res. July 15, 1870, No. 131, 16 Stat. 391.

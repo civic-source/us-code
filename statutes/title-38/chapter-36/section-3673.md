@@ -3,19 +3,19 @@ title: "Section 3673 - Approval activities: cooperation and coordination of acti
 usc_title: 38
 usc_section: "3673"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3673"
-generated_at: "2026-11-23T21:26:16.756Z"
+generated_at: "2026-12-06T16:16:31.631Z"
 status: "active"
 ---
 
 # § 3673. Approval activities: cooperation and coordination of activities
 
-- **(a)** The Secretary and each State approving agency shall take cognizance of the fact that definite duties, functions, and responsibilities are conferred upon the Secretary and each State approving agency under the educational programs established under this chapter and chapters 34 and 35 of this title. To assure that such programs are effectively and efficiently administered, the cooperation of the Secretary and the State approving agencies is essential. It is necessary to establish an exchange of information pertaining to activities of educational institutions, and particular attention should be given to the enforcement of approval standards, enforcement of enrollment restrictions, and fraudulent and other criminal activities on the part of persons connected with educational institutions in which eligible persons or veterans are enrolled under this chapter and chapters 34 and 35 of this title.
-- **(b)** The Secretary shall take appropriate actions to ensure the coordination of approval activities performed by State approving agencies under this chapter and chapters 34 and 35 of this title and approval activities performed by the Department of Labor, the Department of Education, and other entities in order to reduce overlap and improve efficiency in the performance of such activities.
-- **(c)** The Secretary will furnish the State approving agencies with copies of such Department of Veterans Affairs informational material as may aid them in carrying out chapters 34 and 35 of this title.
-- **(d)** The Secretary shall utilize the services of a State approving agency for conducting a risk-based survey developed under section 3673A of this title and other such oversight purposes as the Secretary, in consultation with the State approving agencies, considers appropriate without regard to whether the Secretary or the agency approved the courses offered in the State concerned.
-- **(e)**
+- **(a)** Cooperation in Activities.— The Secretary and each State approving agency shall take cognizance of the fact that definite duties, functions, and responsibilities are conferred upon the Secretary and each State approving agency under the educational programs established under this chapter and chapters 34 and 35 of this title. To assure that such programs are effectively and efficiently administered, the cooperation of the Secretary and the State approving agencies is essential. It is necessary to establish an exchange of information pertaining to activities of educational institutions, and particular attention should be given to the enforcement of approval standards, enforcement of enrollment restrictions, and fraudulent and other criminal activities on the part of persons connected with educational institutions in which eligible persons or veterans are enrolled under this chapter and chapters 34 and 35 of this title.
+- **(b)** Coordination of Activities.— The Secretary shall take appropriate actions to ensure the coordination of approval activities performed by State approving agencies under this chapter and chapters 34 and 35 of this title and approval activities performed by the Department of Labor, the Department of Education, and other entities in order to reduce overlap and improve efficiency in the performance of such activities.
+- **(c)** Availability of Information Material.— The Secretary will furnish the State approving agencies with copies of such Department of Veterans Affairs informational material as may aid them in carrying out chapters 34 and 35 of this title.
+- **(d)** Use of State Approving Agencies for Oversight Activities.— The Secretary shall utilize the services of a State approving agency for conducting a risk-based survey developed under section 3673A of this title and other such oversight purposes as the Secretary, in consultation with the State approving agencies, considers appropriate without regard to whether the Secretary or the agency approved the courses offered in the State concerned.
+- **(e)** Notice of Government Action.—
   - **(1)**
     - **(A)** If the Secretary receives notice described in paragraph (2), or otherwise becomes aware of an action or event described in paragraph (3), with respect to an educational institution, the Secretary shall transmit such notice or provide notice of such action or event to the State approving agency for the State where the educational institution is located by not later than 30 days after the date on which the Secretary receives such notice or becomes aware of such action or event.
     - **(B)** If a State approving agency receives notice as described in paragraph (2), or otherwise becomes aware of an action or event described in paragraph (3), with respect to an educational institution, other than from the Secretary pursuant to subparagraph (A) of this paragraph, the State approving agency shall immediately notify the Secretary.
@@ -31,7 +31,7 @@ status: "active"
     - **(D)** Notice provided by an accrediting agency or association of an action described in paragraph (3)(D) taken by that agency or association.
     - **(E)** Notice that the Secretary of Education has placed the educational institution on provisional certification status.
   - **(3)** An action or event under this paragraph is any of the following:
-    - **(A)** The receipt by an educational institution of payments under the heightened cash monitoring level 2 payment method pursuant to section 487(c)(1)(B) of the Higher Education Act of 1965 ( 20 U.S.C. 1094 ).
+    - **(A)** The receipt by an educational institution of payments under the heightened cash monitoring level 2 payment method pursuant to section 487(c)(1)(B) of the Higher Education Act of 1965 (20 U.S.C. 1094).
     - **(B)** Punitive action taken by the Attorney General, the Federal Trade Commission, or any other Federal department or agency for misconduct or misleading marketing practices that would violate the standards defined by the Secretary of Veterans Affairs.
     - **(C)** Punitive action taken by a State against an educational institution.
     - **(D)** The loss, or risk of loss, by an educational institution of an accreditation from an accrediting agency or association, including notice of probation, suspension, an order to show cause relating to the educational institution’s academic policies and practices or to its financial stability, or revocation of accreditation.
@@ -41,8 +41,8 @@ status: "active"
   - **(6)** For each notice transmitted or provided to a State approving agency under paragraph (1) with respect to an educational institution, the Secretary shall ensure the careful review of—
     - **(A)** to the extent possible, the action that gave rise to such notice; and
     - **(B)** any other action against the educational institution by any Federal or State government entity or by the educational institution’s accreditor.
-  - **(7)** In this subsection, the term “risk-based survey” means the risk-based survey developed under section 3673A of this title .
-- **(f)**
+  - **(7)** In this subsection, the term “risk-based survey” means the risk-based survey developed under section 3673A of this title.
+- **(f)** Outreach Activities.—
   - **(1)** A State approving agency may conduct outreach activities if—
     - **(A)** the State approving agency has properly conducted its enforcement and approval of courses and programs of education under this chapter; and
     - **(B)** funds are still available to do so.
@@ -51,18 +51,15 @@ status: "active"
     - **(B)** completed a risk-based survey of any course or program of education determined to be of questionable quality or at risk by any Federal or State agency or any accrediting agency.
   - **(3)** Outreach activities conducted under paragraph (1) shall be carried out using amounts derived from amounts not specifically appropriated to carry out this subsection.
 
-Cooperation in Activities
-
-Coordination of Activities
-
-Availability of Information Material
-
-Use of State Approving Agencies for Oversight Activities
-
-Notice of Government Action
-
-Outreach Activities
-
 ## Source Credit
 
 *(Added [Pub. L. 88–126, § 1](https://www.govinfo.gov/link/plaw/88/public/126), Sept. 23, 1963, [77 Stat. 158](https://www.govinfo.gov/link/statute/77/158), § 1773; amended [Pub. L. 89–358, § 3(a)(7)](https://www.govinfo.gov/link/plaw/89/public/358), (11), Mar. 3, 1966, [80 Stat. 20](https://www.govinfo.gov/link/statute/80/20), 21; [Pub. L. 92–540, title IV, § 403(6)](https://www.govinfo.gov/link/plaw/92/public/540), Oct. 24, 1972, [86 Stat. 1090](https://www.govinfo.gov/link/statute/86/1090); [Pub. L. 97–295, § 4(51)](https://www.govinfo.gov/link/plaw/97/public/295), Oct. 12, 1982, [96 Stat. 1308](https://www.govinfo.gov/link/statute/96/1308); [Pub. L. 101–237, title IV, § 423(b)(1)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); renumbered § 3673, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 110–389, title III, § 326(a)(1)](https://www.govinfo.gov/link/plaw/110/public/389), (2)(A), (3), Oct. 10, 2008, [122 Stat. 4169](https://www.govinfo.gov/link/statute/122/4169); [Pub. L. 111–377, title II, § 203(b)](https://www.govinfo.gov/link/plaw/111/public/377), Jan. 4, 2011, [124 Stat. 4125](https://www.govinfo.gov/link/statute/124/4125); [Pub. L. 115–48, title III, § 310](https://www.govinfo.gov/link/plaw/115/public/48), Aug. 16, 2017, [131 Stat. 994](https://www.govinfo.gov/link/statute/131/994); [Pub. L. 115–62, title V, § 501(a)](https://www.govinfo.gov/link/plaw/115/public/62), Sept. 29, 2017, [131 Stat. 1165](https://www.govinfo.gov/link/statute/131/1165); [Pub. L. 116–315, title I](https://www.govinfo.gov/link/plaw/116/public/315), §§ 1013(b)(1), 1014(a), 1023, Jan. 5, 2021, [134 Stat. 4943](https://www.govinfo.gov/link/statute/134/4943), 4959.)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Amendments 2021—Subsec. (d). Pub. L. 116–315, § 1013(b)(1), substituted “shall” for “may” and “a risk-based survey developed under section 3673A of this title” for “compliance and risk-based surveys”. Subsec. (e). Pub. L. 116–315, § 1014(a), added subsec. (e). Subsec. (f). Pub. L. 116–315, § 1023, added subsec. (f). 2017—Subsec. (d). Pub. L. 115–62 inserted “compliance and” before “risk-based surveys”. Pub. L. 115–48, in heading, struck out “Compliance and” before “Oversight” and, in text, substituted “conducting risk-based surveys and other such oversight” for “such compliance and oversight”, and inserted “, in consultation with the State approving agencies,” after “as the Secretary”. 2011—Subsec. (d). Pub. L. 111–377 added subsec. (d). 2008—Pub. L. 110–389, § 326(a)(2)(A), amended section catchline generally. Prior to amendment, catchline read as follows: “Cooperation”. Subsec. (a). Pub. L. 110–389, § 326(a)(3)(A), inserted heading. Subsecs. (b), (c). Pub. L. 110–389, § 326(a)(1), (3)(B), added subsec. (b), redesignated former subsec. (b) as (c), and inserted heading in subsec. (c). 1991—Pub. L. 102–83 renumbered section 1773 of this title as this section. 1989—Pub. L. 101–237 substituted “Secretary” for “Administrator” wherever appearing in subsecs. (a) and (b) and “Department of Veterans Affairs” for “Veterans’ Administration” in subsec. (b). 1982—Pub. L. 97–295 inserted “of this title” after “34 and 35” wherever appearing. 1972—Subsec. (a). Pub. L. 92–540 inserted “this chapter and” before “chapters 34 and 35” wherever appearing. 1966—Subsec. (a). Pub. L. 89–358, § 3(a)(7), (11), substituted “chapters 34 and 35” for “this chapter” twice and inserted “or veterans” after “eligible persons”. Subsec. (b). Pub. L. 89–358, § 3(a)(7), substituted “chapters 34 and 35” for “this chapter”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Pub. L. 116–315, title I, § 1013(b)(2), Jan. 5, 2021, 134 Stat. 4943, provided that: “The amendment made by paragraph (1) [amending this section] shall take effect on October 1, 2022.” Pub. L. 116–315, title I, § 1014(b), Jan. 5, 2021, 134 Stat. 4945, provided that: “The amendment made by subsection (a) [amending this section] shall take effect on August 1, 2021.”
+Effective Date of 2011 Amendment Amendment by Pub. L. 111–377 effective Aug. 1, 2011, see section 203(e) of Pub. L. 111–377, set out as a note under section 3034 of this title.

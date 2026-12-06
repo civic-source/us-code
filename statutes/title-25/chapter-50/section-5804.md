@@ -3,15 +3,15 @@ title: "Section 5804 - Regulations"
 usc_title: 25
 usc_section: "5804"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5804"
-generated_at: "2026-11-23T21:25:54.741Z"
+generated_at: "2026-12-06T16:16:10.438Z"
 status: "active"
 ---
 
 # § 5804. Regulations
 
-Not later than 180 days after October 20, 2020 , the Secretary shall promulgate regulations to implement the program.
+Not later than 180 days after October 20, 2020, the Secretary shall promulgate regulations to implement the program.
 
 
 ## Source Credit

@@ -3,28 +3,24 @@ title: "Section 32306 - Personnel"
 usc_title: 49
 usc_section: "32306"
 chapter: 323
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 32306"
-generated_at: "2026-11-23T21:26:40.801Z"
+generated_at: "2026-12-06T16:16:53.148Z"
 status: "active"
 ---
 
 # § 32306. Personnel
 
-- **(a)** In carrying out this chapter, the Secretary of Transportation may—
+- **(a)** General Authority.— In carrying out this chapter, the Secretary of Transportation may—
   - **(1)** appoint and fix the pay of employees without regard to the provisions of title 5 governing appointment in the competitive service and chapter 51 and subchapter III of chapter 53 of title 5; and
   - **(2)** make contracts with persons for research and preparation of reports.
-- **(b)** A member of an advisory committee appointed under section 325 of this title to carry out this chapter is a special United States Government employee under chapter 11 of title 18.
+- **(b)** Status of Advisory Committee Members.— A member of an advisory committee appointed under section 325 of this title to carry out this chapter is a special United States Government employee under chapter 11 of title 18.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 32306(a) | 15:1942 (1st, 2d sentences). | Oct. 20, 1972 , Pub. L. 92–513, § 202 , 86 Stat. 956 . |
+| 32306(a) | 15:1942 (1st, 2d sentences). | Oct. 20, 1972, Pub. L. 92–513, § 202, 86 Stat. 956. |
 | 32306(b) | 15:1942 (last sentence). |  |
 
-
-General Authority
-
-Status of Advisory Committee Members
 
 Historical and Revision Notes
 
@@ -41,3 +37,9 @@ Pub. L. 92–513, § 202
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1040](https://www.govinfo.gov/link/statute/108/1040).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 32306(a) 15:1942 (1st, 2d sentences). Oct. 20, 1972, Pub. L. 92–513, § 202, 86 Stat. 956. 32306(b) 15:1942 (last sentence). In subsection (a), before clause (1), the words “his functions under” are omitted as surplus. In clause (1), the words “as he deems necessary” are omitted as surplus. The words “chapter 51 and subchapter III of chapter 53 of title 5” are substituted for “the provisions of chapter 51 and subchapter III of chapter 53 of such title relating to classification and General Schedule pay rates” to eliminate unnecessary words. The text of 15:1942 (1st sentence cl. (2)) is omitted as surplus because of 49:323(b). The text of 15:1942 (1st sentence cl. (4), 2d sentence) is omitted as surplus because of 49:325.
+Editorial Notes
+References in Text The provisions of title 5 governing appointment in the competitive service, referred to in subsec. (a)(1), are classified generally to section 3301 et seq. of Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 17094 - Storm water runoff requirements for Federal development 
 usc_title: 42
 usc_section: "17094"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17094"
-generated_at: "2026-11-23T21:26:33.763Z"
+generated_at: "2026-12-06T16:16:46.003Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The sponsor of any development or redevelopment project involving a Federal faci
 ## Source Credit
 
 *([Pub. L. 110–140, title IV, § 438](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1620](https://www.govinfo.gov/link/statute/121/1620).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

@@ -3,9 +3,9 @@ title: "Section 1922 - Witness fees before United States magistrate judges"
 usc_title: 28
 usc_section: "1922"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1922"
-generated_at: "2026-11-23T21:26:01.115Z"
+generated_at: "2026-12-06T16:16:16.879Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The fees of more than four witnesses shall not be taxed against the United State
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 956](https://www.govinfo.gov/link/statute/62/956); [Pub. L. 90–578, title IV, § 402(b)(2)](https://www.govinfo.gov/link/plaw/90/public/578), Oct. 17, 1968, [82 Stat. 1118](https://www.govinfo.gov/link/statute/82/1118); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 828 (R.S. § 981; May 28, 1896, ch. 252, § 19, 29 Stat. 184). Last clause of section 828 of title 28, U.S.C., 1940 ed., providing “and such taxation shall be subject to revision, as in other cases” was omitted as unnecessary in view of the inherent power of the court to revise costs taxed. Changes were made in phraseology.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judges” substituted for “United States magistrates” in section catchline and “United States magistrate judge” substituted for “United States magistrate” in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of this title. Previously, “United States magistrates” and “United States magistrate” substituted for “United States commissioners” and “United States commissioner”, respectively, pursuant to Pub. L. 90–578. See chapter 43 (§ 631 et seq.) of this title.

@@ -3,9 +3,9 @@ title: "Section 824 - Art. 24. Who may convene summary courts-martial"
 usc_title: 10
 usc_section: "824"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 824"
-generated_at: "2026-11-23T21:25:32.329Z"
+generated_at: "2026-12-06T16:15:50.597Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 824(a) 824(b) | 50:588(a). 50:588(b). | May 5, 1950, ch. 169, § 1 (Art. 24), 64 Stat. 116 . |
+| 824(a) 824(b) | 50:588(a). 50:588(b). | May 5, 1950, ch. 169, § 1 (Art. 24), 64 Stat. 116. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,9 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 45; [Pub. L. 116–283, div. A, title IX, § 924(b)(21)(C)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3824](https://www.govinfo.gov/link/statute/134/3824).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 824(a) 824(b) 50:588(a). 50:588(b). May 5, 1950, ch. 169, § 1 (Art. 24), 64 Stat. 116. In subsection (a)(4), the words “Secretary concerned” are substituted for the words “Secretary of a Department”. In subsection (b), the words “only one commissioned” are substituted for the words “but one” for clarity. The word “considered” is substituted for the word “deemed”.
+Editorial Notes
+Amendments 2021—Subsec. (a)(3). Pub. L. 116–283 inserted “or a corresponding unit of the Space Force” after “Air Force”.

@@ -3,9 +3,9 @@ title: "Section 211 - Acceptance or solicitation to obtain appointive public off
 usc_title: 18
 usc_section: "211"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 211"
-generated_at: "2026-11-23T21:25:43.952Z"
+generated_at: "2026-12-06T16:16:04.674Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whoever solicits or receives, either as a political contribution, or for persona
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 694](https://www.govinfo.gov/link/statute/62/694), § 211, formerly § 215; Sept. 13, 1951, ch. 380, [65 Stat. 320](https://www.govinfo.gov/link/statute/65/320); renumbered § 211, [Pub. L. 87–849, § 1(b)](https://www.govinfo.gov/link/plaw/87/public/849), Oct. 23, 1962, [76 Stat. 1125](https://www.govinfo.gov/link/statute/76/1125); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 150 and 151 (Dec. 11, 1926, ch. 3, §§ 2, 3, 44 Stat. 918). Same changes of style and substance were made in this section as in section 214 of this title.
+Editorial Notes
+Prior Provisions A prior section 211, act June 25, 1948, ch. 645, 62 Stat. 693, related to an offer of a gratuity to a revenue officer, prior to the general amendment of this chapter by Pub. L. 87–849 and is substantially covered in revised section 201.
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000” in two places. 1951—Act Sept. 13, 1951, inserted second paragraph.

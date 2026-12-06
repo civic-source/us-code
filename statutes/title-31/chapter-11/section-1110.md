@@ -3,9 +3,9 @@ title: "Section 1110 - Year-ahead requests for authorizing legislation"
 usc_title: 31
 usc_section: "1110"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1110"
-generated_at: "2026-11-23T21:26:10.540Z"
+generated_at: "2026-12-06T16:16:25.605Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A request to enact legislation authorizing new budget authority to continue a pr
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1110 | 31:11c. | July 12, 1974 , Pub. L. 93–344, § 607 , 88 Stat. 325 . |
+| 1110 | 31:11c. | July 12, 1974, Pub. L. 93–344, § 607, 88 Stat. 325. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 93–344, § 607
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 913](https://www.govinfo.gov/link/statute/96/913).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1110 31:11c. July 12, 1974, Pub. L. 93–344, § 607, 88 Stat. 325. The words “Notwithstanding any other provision of law” are omitted as unnecessary. The words “the enactment of” before “new” are omitted as surplus. The words “(beginning with the fiscal year commencing October 1, 1976)” are omitted as executed. The words “a request for the enactment of legislation authorizing the enactment of new budget authority for” are omitted for consistency in the chapter.

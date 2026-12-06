@@ -3,20 +3,28 @@ title: "Section 12494 - Prohibition on retaliation"
 usc_title: 34
 usc_section: "12494"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12494"
-generated_at: "2026-11-23T21:26:09.752Z"
+generated_at: "2026-12-06T16:16:26.430Z"
 status: "active"
 ---
 
 # § 12494. Prohibition on retaliation
 
-- **(a)** No public housing agency or owner or manager of housing assisted under a covered housing program shall discriminate against any person because that person has opposed any act or practice made unlawful by this part, or because that person testified, assisted, or participated in any matter related to this subpart.
-- **(b)** No public housing agency or owner or manager of housing assisted under a covered housing program shall coerce, intimidate, threaten, or interfere with, or retaliate against, any person in the exercise or enjoyment of, on account of the person having exercised or enjoyed, or on account of the person having aided or encouraged any other person in the exercise or enjoyment of, any rights or protections under this subpart, including—
+- **(a)** Non-retaliation requirement No public housing agency or owner or manager of housing assisted under a covered housing program shall discriminate against any person because that person has opposed any act or practice made unlawful by this part, or because that person testified, assisted, or participated in any matter related to this subpart.
+- **(b)** Prohibition on coercion No public housing agency or owner or manager of housing assisted under a covered housing program shall coerce, intimidate, threaten, or interfere with, or retaliate against, any person in the exercise or enjoyment of, on account of the person having exercised or enjoyed, or on account of the person having aided or encouraged any other person in the exercise or enjoyment of, any rights or protections under this subpart, including—
   - **(1)** intimidating or threatening any person because that person is assisting or encouraging a person entitled to claim the rights or protections under this subpart; and
   - **(2)** retaliating against any person because that person has participated in any investigation or action to enforce this subpart.
-- **(c)** The Secretary of Housing and Urban Development and the Attorney General shall implement and enforce this subpart consistent with, and in a manner that provides, the rights and remedies provided for in title VIII of the Civil Rights Act of 1968 ( 42 U.S.C. 3601 et seq.).
+- **(c)** Implementation The Secretary of Housing and Urban Development and the Attorney General shall implement and enforce this subpart consistent with, and in a manner that provides, the rights and remedies provided for in title VIII of the Civil Rights Act of 1968 (42 U.S.C. 3601 et seq.).
 
 ## Source Credit
 
 *([Pub. L. 103–322, title IV, § 41414](https://www.govinfo.gov/link/plaw/103/public/322), as added [Pub. L. 117–103, div. W, title VI, § 602](https://www.govinfo.gov/link/plaw/117/public/103), Mar. 15, 2022, [136 Stat. 884](https://www.govinfo.gov/link/statute/136/884).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Civil Rights Act of 1968, referred to in subsec. (c), is Pub. L. 90–284, Apr. 11, 1968, 82 Stat. 73. Title VIII of the Act, known as the Fair Housing Act, is classified principally to subchapter I (§ 3601 et seq.) of chapter 45 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 3601 of Title 42 and Tables.
+Codification Pub. L. 117–103, div. W, title VI, § 602, which directed the addition of this section to chapter 2 of subtitle N of title IV of the Violence Against Women Act of 1994 (34 U.S.C. 12491 et seq.), was executed by adding this section to chapter 2 of subtitle N of title IV of the Violent Crime Control and Law Enforcement Act of 1994 to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Section not effective until Oct. 1 of the first fiscal year beginning after Mar. 15, 2022, see section 4(a) of div. W of Pub. L. 117–103, set out as a note under section 6851 of Title 15, Commerce and Trade.

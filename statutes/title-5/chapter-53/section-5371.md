@@ -3,9 +3,9 @@ title: "Section 5371 - Health care positions"
 usc_title: 5
 usc_section: "5371"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5371"
-generated_at: "2026-11-23T21:25:23.253Z"
+generated_at: "2026-12-06T16:15:41.158Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1162(b) . | Oct. 4, 1961 , Pub. L. 87–367, § 202 “Sec. 2(b)”, 75 Stat. 790 . Oct. 11, 1962 , Pub. L. 87–793, § 1001(a)(1) , 76 Stat. 863 . |
+|  | 5 U.S.C. 1162(b). | Oct. 4, 1961, Pub. L. 87–367, § 202 “Sec. 2(b)”, 75 Stat. 790. Oct. 11, 1962, Pub. L. 87–793, § 1001(a)(1), 76 Stat. 863. |
 
 
 Historical and Revision Notes
@@ -42,4 +42,13 @@ Pub. L. 87–793, § 1001(a)(1)
 
 ## Source Credit
 
-*([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 473](https://www.govinfo.gov/link/statute/80/473), § 5361; renumbered § 5371 and amended [Pub. L. 95–454, title VIII, § 801(a)(3)(A)(ii)](https://www.govinfo.gov/link/plaw/95/public/454), title IX, § 906(a)(2), Oct. 13, 1978, [92 Stat. 1221](https://www.govinfo.gov/link/statute/92/1221), 1224; [Pub. L. 101–509, title V, § 529 [title II, § 205(A)]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1456; [Pub. L. 102–378, § 2(31)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1350](https://www.govinfo.gov/link/statute/106/1350).)*
+*([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 473](https://www.govinfo.gov/link/statute/80/473), § 5361; renumbered § 5371 and amended [Pub. L. 95–454, title VIII, § 801(a)(3)(A)(ii)](https://www.govinfo.gov/link/plaw/95/public/454), title IX, § 906(a)(2), Oct. 13, 1978, [92 Stat. 1221](https://www.govinfo.gov/link/statute/92/1221), 1224; [Pub. L. 101–509, title V, § 529 \[title II, § 205(A)\]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1456; [Pub. L. 102–378, § 2(31)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1350](https://www.govinfo.gov/link/statute/106/1350).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1162(b). Oct. 4, 1961, Pub. L. 87–367, § 202 “Sec. 2(b)”, 75 Stat. 790. Oct. 11, 1962, Pub. L. 87–793, § 1001(a)(1), 76 Stat. 863. The authority to fix rates of pay is added on authority of former section 1161, which is carried into section 3104. For repeal of the Act of Aug. 1, 1947, ch. 433, 61 Stat. 715, as amended, see revision note for section 3104. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1992—Subsec. (b). Pub. L. 102–378 substituted “chapter 74” for “chapter 73” in introductory provisions and inserted “subchapter V of chapter 55,” after “61,” in pars. (1) and (2). 1990—Pub. L. 101–509 amended section generally, substituting designated provisions directing that Office of Personnel Management may provide that chapter 73 of title 38 provisions apply to certain health care professionals for undesignated text authorizing agency heads to fix pay rates for scientific and professional positions at between GS–16 and GS–18 rates. 1978—Pub. L. 95–454, § 906(a)(2), substituted “Office of Personnel Management” for “Civil Service Commission”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–509 effective on such date as the President shall determine, but not earlier than 90 days, and not later than 180 days, after Nov. 5, 1990, see section 529 [title III, § 305] of Pub. L. 101–509, set out as a note under section 5301 of this title.
+Effective Date of 1978 Amendment Amendment by section 906(a)(2) of Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

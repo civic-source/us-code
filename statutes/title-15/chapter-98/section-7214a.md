@@ -3,16 +3,16 @@ title: "Section 7214a - Additional disclosure"
 usc_title: 15
 usc_section: "7214a"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7214a"
-generated_at: "2026-11-23T21:25:40.044Z"
+generated_at: "2026-12-06T16:15:58.702Z"
 status: "active"
 ---
 
 # § 7214a. Additional disclosure
 
-- **(a)** In this section—
-  - **(1)** the term “audit report” has the meaning given the term in section 7201(a) of this title ;
+- **(a)** Definitions In this section—
+  - **(1)** the term “audit report” has the meaning given the term in section 7201(a) of this title;
   - **(2)** the term “Commission” means the Securities and Exchange Commission;
   - **(3)** the term “covered form”—
     - **(A)** means—
@@ -20,10 +20,10 @@ status: "active"
       - **(ii)** the form described in section 249.220f of title 17, Code of Federal Regulations, or any successor regulation; and
     - **(B)** includes a form that—
       - **(i)** is the equivalent of, or substantially similar to, the form described in clause (i) or (ii) of subparagraph (A); and
-      - **(ii)** a foreign issuer files with the Commission under the Securities Exchange Act of 1934 ( 15 U.S.C. 78a et seq.) or rules issued under that Act;
-  - **(4)** the terms “covered issuer” and “non-inspection year” have the meanings given the terms in subsection (i)(1) of section 7214 of this title , as added by section 2 of this Act; and
+      - **(ii)** a foreign issuer files with the Commission under the Securities Exchange Act of 1934 (15 U.S.C. 78a et seq.) or rules issued under that Act;
+  - **(4)** the terms “covered issuer” and “non-inspection year” have the meanings given the terms in subsection (i)(1) of section 7214 of this title, as added by section 2 of this Act; and
   - **(5)** the term “foreign issuer” has the meaning given the term in section 240.3b–4 of title 17, Code of Federal Regulations, or any successor regulation.
-- **(b)** Each covered issuer that is a foreign issuer and for which, during a non-inspection year with respect to the covered issuer, a registered public accounting firm described in subsection (i)(2)(A) of section 7214 of this title , as added by section 2 of this Act, has prepared an audit report shall disclose in each covered form filed by that issuer that covers such a non-inspection year—
+- **(b)** Requirement Each covered issuer that is a foreign issuer and for which, during a non-inspection year with respect to the covered issuer, a registered public accounting firm described in subsection (i)(2)(A) of section 7214 of this title, as added by section 2 of this Act, has prepared an audit report shall disclose in each covered form filed by that issuer that covers such a non-inspection year—
   - **(1)** that, during the period covered by the covered form, such a registered public accounting firm has prepared an audit report for the issuer;
   - **(2)** the percentage of the shares of the issuer owned by governmental entities in the foreign jurisdiction in which the issuer is incorporated or otherwise organized;
   - **(3)** whether governmental entities in the applicable foreign jurisdiction with respect to that registered public accounting firm have a controlling financial interest with respect to the issuer;
@@ -35,3 +35,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 116–222, § 3](https://www.govinfo.gov/link/plaw/116/public/222), Dec. 18, 2020, [134 Stat. 1064](https://www.govinfo.gov/link/statute/134/1064).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Securities Exchange Act of 1934, referred to in subsec. (a)(3)(B)(ii), is act June 6, 1934, ch. 404, 48 Stat. 881, which is classified principally to chapter 2B (§ 78a et seq.) of this title. For complete classification of this Act to the Code, see section 78a of this title and Tables. Section 2 of this Act, referred to in subsecs. (a)(4) and (b), means section 2 of Pub. L. 116–222.

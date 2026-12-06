@@ -3,9 +3,9 @@ title: "Section 200 - Policy and objective"
 usc_title: 35
 usc_section: "200"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 200"
-generated_at: "2026-11-23T21:26:08.616Z"
+generated_at: "2026-12-06T16:16:24.950Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It is the policy and objective of the Congress to use the patent system to promo
 ## Source Credit
 
 *(Added [Pub. L. 96–517, § 6(a)](https://www.govinfo.gov/link/plaw/96/public/517), Dec. 12, 1980, [94 Stat. 3018](https://www.govinfo.gov/link/statute/94/3018); amended [Pub. L. 106–404, § 5](https://www.govinfo.gov/link/plaw/106/public/404), Nov. 1, 2000, [114 Stat. 1745](https://www.govinfo.gov/link/statute/114/1745).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Pub. L. 106–404 substituted “enterprise without unduly encumbering future research and discovery;” for “enterprise;”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1981, but implementing regulations authorized to be issued earlier, see section 8(f) of Pub. L. 96–517, set out as an Effective Date of 1980 Amendment note under section 41 of this title.
+Short Title This chapter is popularly known as the Bayh-Dole Act. Section 6(a) of Pub. L. 96–517, Dec. 12, 1980, 94 Stat. 3018, which enacted this chapter, is also popularly known as the Bayh-Dole Act and also as the University and Small Business Patent Procedures Act of 1980. For complete classification of section 6(a) of Pub. L. 96–517 to the Code, see Tables.

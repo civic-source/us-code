@@ -3,9 +3,9 @@ title: "Section 825e - Complaints"
 usc_title: 16
 usc_section: "825e"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 825e"
-generated_at: "2026-11-23T21:25:51.768Z"
+generated_at: "2026-12-06T16:16:07.368Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any person, electric utility, State, municipality, or State commission complaini
 ## Source Credit
 
 *(June 10, 1920, ch. 285, pt. III, § 306, as added Aug. 26, 1935, ch. 687, title II, § 213, [49 Stat. 856](https://www.govinfo.gov/link/statute/49/856); amended [Pub. L. 109–58, title XII, § 1284(a)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 980](https://www.govinfo.gov/link/statute/119/980).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Pub. L. 109–58 inserted “electric utility,” after “Any person,” and “, transmitting utility,” after “licensee” wherever appearing.

@@ -3,9 +3,9 @@ title: "Section 4957 - Participation of younger and older persons"
 usc_title: 42
 usc_section: "4957"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4957"
-generated_at: "2026-11-23T21:26:32.705Z"
+generated_at: "2026-12-06T16:16:45.108Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In carrying out this part and part C, the Director shall take necessary steps, i
 ## Source Credit
 
 *([Pub. L. 93–113, title I, § 107](https://www.govinfo.gov/link/plaw/93/public/113), Oct. 1, 1973, [87 Stat. 399](https://www.govinfo.gov/link/statute/87/399); [Pub. L. 103–82, title III, § 326](https://www.govinfo.gov/link/plaw/103/public/82), Sept. 21, 1993, [107 Stat. 901](https://www.govinfo.gov/link/statute/107/901).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–82 amended section generally. Prior to amendment, section read as follows: “In carrying out this part and part C of this subchapter, the Director shall take necessary steps, including the development of special projects, where appropriate, to encourage the fullest participation of older persons and older persons membership groups as volunteers and participant agencies in the various programs and activities authorized under such parts and, because of the high proportion of older persons within the poverty group, shall encourage the development of a variety of volunteer services to older persons, including special projects, to assure that such persons are served in proportion to their need.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–82 effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as a note under section 4951 of this title.

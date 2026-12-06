@@ -3,9 +3,9 @@ title: "Section 2892b - Prohibition on requirement to disclose personally identi
 usc_title: 10
 usc_section: "2892b"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2892b"
-generated_at: "2026-11-23T21:25:32.701Z"
+generated_at: "2026-12-06T16:15:51.273Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A landlord responsible for a housing unit may not require the disclosure of pers
 ## Source Credit
 
 *(Added [Pub. L. 116–92, div. B, title XXX, § 3020(a)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1931](https://www.govinfo.gov/link/statute/133/1931).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date of 2019 Amendment Pub. L. 116–92, div. B, title XXX, § 3020(b), Dec. 20, 2019, 133 Stat. 1931, provided that: “The prohibition in section 2892b of title 10, United States Code, as added by subsection (a), shall take effect on the date that is one year after the date of the enactment of this Act [Dec. 20, 2019].”

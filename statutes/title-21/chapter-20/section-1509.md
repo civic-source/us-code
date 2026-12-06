@@ -1,13 +1,17 @@
 ---
-title: "Section 1509 - Repealed. Pub. L. 109–469, title XI, § 1101(b) , Dec. 29, 2006 , 120 Stat. 3539"
+title: "Section 1509 - Repealed. Pub. L. 109–469, title XI, § 1101(b), Dec. 29, 2006, 120 Stat. 3539"
 usc_title: 21
 usc_section: "1509"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1509"
-generated_at: "2026-11-23T21:25:56.276Z"
+generated_at: "2026-12-06T16:16:11.412Z"
 status: "repealed"
 ---
 
-# § 1509. Repealed. Pub. L. 109–469, title XI, § 1101(b) , Dec. 29, 2006 , 120 Stat. 3539
+# § 1509. Repealed. Pub. L. 109–469, title XI, § 1101(b), Dec. 29, 2006, 120 Stat. 3539
 
+
+## Notes
+
+Section, Pub. L. 100–690, title VI, § 6073, Nov. 18, 1988, 102 Stat. 4323; Pub. L. 101–647, title XX, § 2001(b), Nov. 29, 1990, 104 Stat. 4854; Pub. L. 102–393, title VI, § 638(c), Oct. 6, 1992, 106 Stat. 1788; Pub. L. 103–322, title IX, § 90205(a), (d), Sept. 13, 1994, 108 Stat. 1994, 1995; Pub. L. 105–277, div. C, title VII, § 712, Oct. 21, 1998, 112 Stat. 2681–692, related to establishment of Special Forfeiture Fund.

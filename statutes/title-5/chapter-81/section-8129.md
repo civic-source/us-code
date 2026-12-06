@@ -3,9 +3,9 @@ title: "Section 8129 - Recovery of overpayments"
 usc_title: 5
 usc_section: "8129"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8129"
-generated_at: "2026-11-23T21:25:23.355Z"
+generated_at: "2026-12-06T16:15:41.303Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 788 . | Sept. 7, 1916, ch. 458, § 38 , 39 Stat. 749 . Oct. 14, 1949, ch. 691, § 206 , 63 Stat. 864 . |
+|  | 5 U.S.C. 788. | Sept. 7, 1916, ch. 458, § 38, 39 Stat. 749. Oct. 14, 1949, ch. 691, § 206, 63 Stat. 864. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,7 @@ Oct. 14, 1949, ch. 691, § 206
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 546](https://www.govinfo.gov/link/statute/80/546).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 788. Sept. 7, 1916, ch. 458, § 38, 39 Stat. 749. Oct. 14, 1949, ch. 691, § 206, 63 Stat. 864. In subsection (a), the words “Subject to the provisions of sections 786 and 787 of this title” and “if any” are omitted as surplusage. In subsection (c), the word “official” is substituted for “officer” as the definition of “officer” in section 2104 excludes a member of a uniformed service. Administration of this subchapter was transferred to the Secretary of Labor by section 1 of 1950 Reorg. Plan No. 19, 64 Stat. 1271 (see section 8145). Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

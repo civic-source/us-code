@@ -3,9 +3,9 @@ title: "Section 278c - Acquisition of land for field sites"
 usc_title: 15
 usc_section: "278c"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 278c"
-generated_at: "2026-11-23T21:25:39.618Z"
+generated_at: "2026-12-06T16:15:58.171Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ To the extent that funds are specifically appropriated therefor, the Secretary o
 ## Source Credit
 
 *(Mar. 3, 1901, ch. 872, § 13, as added [Pub. L. 85–890, § 1](https://www.govinfo.gov/link/plaw/85/public/890), Sept. 2, 1958, [72 Stat. 1711](https://www.govinfo.gov/link/statute/72/1711).)*
+
+## Notes
+
+Editorial Notes
+References in Text “Herein”, referred to in text, refers to act Mar. 3, 1901, ch. 872, which is classified generally to this chapter.
+Prior Provisions A prior section 13 of act Mar. 3, 1901, ch. 872, as added July 22, 1950, ch. 486, § 2, 64 Stat. 373, related to acceptance of gifts and bequests, prior to repeal by act Aug. 3, 1956. See sections 1522 and 1523 of this title.

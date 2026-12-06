@@ -1,13 +1,17 @@
 ---
-title: "Section 102 - Repealed. Pub. L. 104–186, title II, § 204(52) , Aug. 20, 1996 , 110 Stat. 1737"
+title: "Section 102 - Repealed. Pub. L. 104–186, title II, § 204(52), Aug. 20, 1996, 110 Stat. 1737"
 usc_title: 2
 usc_section: "102"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 102"
-generated_at: "2026-11-23T21:25:21.129Z"
+generated_at: "2026-12-06T16:15:39.454Z"
 status: "repealed"
 ---
 
-# § 102. Repealed. Pub. L. 104–186, title II, § 204(52) , Aug. 20, 1996 , 110 Stat. 1737
+# § 102. Repealed. Pub. L. 104–186, title II, § 204(52), Aug. 20, 1996, 110 Stat. 1737
 
+
+## Notes
+
+Section, R.S. §§ 60, 61; Pub. L. 86–628, § 105(c), July 12, 1960, 74 Stat. 461, required submission by Secretary of Senate and Clerk of House to two Houses of statements as to persons employed and as to expenditures and balances on hand and providing for printing of such reports as Senate and House documents. See sections 4108 and 5535 of this title.

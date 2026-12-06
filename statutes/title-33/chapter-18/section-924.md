@@ -3,9 +3,9 @@ title: "Section 924 - Witnesses"
 usc_title: 33
 usc_section: "924"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 924"
-generated_at: "2026-11-23T21:26:11.351Z"
+generated_at: "2026-12-06T16:16:27.384Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No person shall be required to attend as a witness in any proceeding before a de
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 509, § 24, [44 Stat. 1437](https://www.govinfo.gov/link/statute/44/1437); June 25, 1936, ch. 804, [49 Stat. 1921](https://www.govinfo.gov/link/statute/49/1921); June 25, 1948, ch. 646, § 32(b), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107).)*
+
+## Notes
+
+Editorial Notes
+Codification As originally enacted, this section contained a reference to the Supreme Court of the District of Columbia. Act June 25, 1936, substituted “the district court of the United States for the District of Columbia” for “the Supreme Court of the District of Columbia”, and act June 25, 1948, as amended by act May 24, 1949, substituted “United States District Court for the District of Columbia” for “district court of the United States for the District of Columbia”.

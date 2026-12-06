@@ -3,25 +3,25 @@ title: "Section 13415 - Midcontinent Energy Research Center"
 usc_title: 42
 usc_section: "13415"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13415"
-generated_at: "2026-11-23T21:26:33.605Z"
+generated_at: "2026-12-06T16:16:45.874Z"
 status: "active"
 ---
 
 # § 13415. Midcontinent Energy Research Center
 
-- **(a)** Congress finds that petroleum resources in the midcontinent region of the United States are very large but are being prematurely abandoned.
-- **(b)** The purposes of this section are to—
+- **(a)** Finding Congress finds that petroleum resources in the midcontinent region of the United States are very large but are being prematurely abandoned.
+- **(b)** Purposes The purposes of this section are to—
   - **(1)** improve the efficiency of petroleum recovery;
   - **(2)** increase ultimate petroleum recovery; and
   - **(3)** delay the abandonment of resources.
-- **(c)** The Secretary may establish the Midcontinent Energy Research Center (referred to in this section as the “Center”) to—
+- **(c)** Establishment The Secretary may establish the Midcontinent Energy Research Center (referred to in this section as the “Center”) to—
   - **(1)** conduct research in petroleum geology and engineering focused on improving the recovery of petroleum from existing fields and established plays in the upper midcontinent region of the United States; and
   - **(2)** ensure that the results of the research described in paragraph (1) are transferred to users.
-- **(d)**
-  - **(1)** In conducting research under this section, the Center shall, to the extent practicable, cooperate with agencies of the Federal Government, the States in the midcontinent region of the United States, and the affected industry.
-  - **(2)** Research programs conducted by the Center may include—
+- **(d)** Research
+  - **(1)** In general In conducting research under this section, the Center shall, to the extent practicable, cooperate with agencies of the Federal Government, the States in the midcontinent region of the United States, and the affected industry.
+  - **(2)** Programs Research programs conducted by the Center may include—
     - **(A)** data base development and transfer of technology;
     - **(B)** reservoir management;
     - **(C)** reservoir characterization;

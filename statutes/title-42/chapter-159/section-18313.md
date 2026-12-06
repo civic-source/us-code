@@ -3,27 +3,30 @@ title: "Section 18313 - Assurance of core capabilities"
 usc_title: 42
 usc_section: "18313"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18313"
-generated_at: "2026-11-23T21:26:33.819Z"
+generated_at: "2026-12-06T16:16:46.058Z"
 status: "active"
 ---
 
 # § 18313. Assurance of core capabilities
 
-- **(a)** It is the sense of Congress that—
+- **(a)** Sense of Congress It is the sense of Congress that—
   - **(1)** the ISS, technology developments, the current Space Shuttle program, and follow-on transportation systems authorized by this chapter form the foundation of initial capabilities for missions beyond low-Earth orbit to a variety of lunar and Lagrangian orbital locations; and
   - **(2)** these initial missions and related capabilities should be utilized to provide operational experience, technology development, and the placement and assured use of in-space infrastructure and in-space servicing of existing and future assets.
-- **(b)** It is the sense of Congress that the Administrator shall proceed with the utilization of the ISS, technology development, and follow-on transportation systems (including the Space Launch System, multi-purpose crew vehicle, and commercial crew and cargo transportation capabilities) under subchapters II and III of this chapter in a manner that ensures—
+- **(b)** Sense of Congress regarding human space flight capability assurance It is the sense of Congress that the Administrator shall proceed with the utilization of the ISS, technology development, and follow-on transportation systems (including the Space Launch System, multi-purpose crew vehicle, and commercial crew and cargo transportation capabilities) under subchapters II and III of this chapter in a manner that ensures—
   - **(1)** that these capabilities remain inherently complementary and interrelated;
   - **(2)** a balance of the development, sustainment, and use of each of these capabilities, which are of critical importance to the viability and sustainability of the U.S. space program; and
   - **(3)** that resources required to support the timely and sustainable development of these capabilities authorized in either subchapter II or subchapter III of this chapter are not derived from a reduction in resources for the capabilities authorized in the other subchapter.
-- **(c)** Nothing in subsection (b) shall apply to or affect any capability authorized by any other subchapter of this chapter 1 1 So in original. Probably should be followed by a period.
-
-Development of follow-on space transportation systems
-
-Required actions
+- **(c)** Limitation Nothing in subsection (b) shall apply to or affect any capability authorized by any other subchapter of this chapter 1 1 So in original. Probably should be followed by a period.
 
 ## Source Credit
 
 *([Pub. L. 111–267, title II, § 203](https://www.govinfo.gov/link/plaw/111/public/267), Oct. 11, 2010, [124 Stat. 2812](https://www.govinfo.gov/link/statute/124/2812); [Pub. L. 112–273, § 2](https://www.govinfo.gov/link/plaw/112/public/273), Jan. 14, 2013, [126 Stat. 2454](https://www.govinfo.gov/link/statute/126/2454); [Pub. L. 115–10, title IV, § 416(a)](https://www.govinfo.gov/link/plaw/115/public/10), Mar. 21, 2017, [131 Stat. 34](https://www.govinfo.gov/link/statute/131/34).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a period.
+Editorial Notes
+References in Text Any other subchapter of this chapter, referred to in subsec. (d), was in the original “any other title of this Act”, meaning any other title of Pub.L. 111–267, Oct. 11, 2010, 124 Stat. 2805. In addition to title II which is classified generally to this subchapter, Pub. L. 111–267 contains titles III to XII which are classified generally to subchapters II to XI, respectively, of this chapter and titles I and XIII, 126 Stat. 2809, 2846, which are not classified to the Code.
+Amendments 2017—Subsec. (b). Pub. L. 115–10, § 416(a)(1), (3), redesignated subsec. (c) as (b) and struck out former subsec. (b). Prior to amendment, text of subsec. (b) read as follows: “(1) Development of follow-on space transportation systems.—The Administrator shall proceed with the development of follow-on space transportation systems in a manner that ensures that the national capability to restart and fly Space Shuttle missions can be initiated if required by the Congress, in an Act enacted after October 11, 2010, or by a Presidential determination transmitted to the Congress, before the last Space Shuttle mission authorized by this chapter is completed. “(2) Required actions.—In carrying out the requirement in paragraph (1), the Administrator shall authorize refurbishment of the manufactured external tank of the Space Shuttle, designated as ET–94, and take all actions necessary to enable its readiness for use in the Space Launch System development as a critical skills and capability retention effort or for test purposes, while preserving the ability to use this tank if needed for an ISS contingency if deemed necessary under paragraph (1).” Subsecs. (c), (d). Pub. L. 115–10, § 416(a)(2), (3), substituted “subsection (b)” for “subsection (c)” in subsec. (d) and redesignated subsec. (d) as (c). Former subsec. (c) redesignated (b). 2013—Subsecs. (c), (d). Pub. L. 112–273 added subsecs. (c) and (d).

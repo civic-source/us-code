@@ -1,13 +1,19 @@
 ---
-title: "Section 12655k - Repealed. Pub. L. 103–82, title I, § 101(e)(8)(A) , Sept. 21, 1993 , 107 Stat. 816"
+title: "Section 12655k - Repealed. Pub. L. 103–82, title I, § 101(e)(8)(A), Sept. 21, 1993, 107 Stat. 816"
 usc_title: 42
 usc_section: "12655k"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12655k"
-generated_at: "2026-11-23T21:26:33.533Z"
+generated_at: "2026-12-06T16:16:45.822Z"
 status: "repealed"
 ---
 
-# § 12655k. Repealed. Pub. L. 103–82, title I, § 101(e)(8)(A) , Sept. 21, 1993 , 107 Stat. 816
+# § 12655k. Repealed. Pub. L. 103–82, title I, § 101(e)(8)(A), Sept. 21, 1993, 107 Stat. 816
 
+
+## Notes
+
+Section, Pub. L. 101–610, title I, § 199L, formerly § 132, Nov. 16, 1990, 104 Stat. 3147; renumbered § 199L, Pub. L. 103–82, title I, § 101(a), Sept. 21, 1993, 107 Stat. 788, related to post-service benefits.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1993, see section 123 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 1701 of Title 16, Conservation.

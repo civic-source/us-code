@@ -3,9 +3,9 @@ title: "Section 2292b - Disaster assistance coordination through a Special Coord
 usc_title: 22
 usc_section: "2292b"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2292b"
-generated_at: "2026-11-23T21:25:58.458Z"
+generated_at: "2026-12-06T16:16:13.923Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President is authorized to appoint a Special Coordinator for International D
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 493, as added [Pub. L. 94–161, title I, § 101(3)](https://www.govinfo.gov/link/plaw/94/public/161), Dec. 20, 1975, [89 Stat. 849](https://www.govinfo.gov/link/statute/89/849).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

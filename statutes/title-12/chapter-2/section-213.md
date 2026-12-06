@@ -3,11 +3,16 @@ title: "Section 213 - Transferred"
 usc_title: 12
 usc_section: "213"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 213"
-generated_at: "2026-11-23T21:25:36.774Z"
+generated_at: "2026-12-06T16:15:55.591Z"
 status: "transferred"
 ---
 
 # § 213. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Jan. 30, 1934, ch. 6, § 13, 48 Stat. 343, relating to ratification of acts of the President and Secretary of the Treasury, was transferred to section 824 of former Title 31, and subsequently repealed by Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1068, the first section of which enacted Title 31, Money and Finance.

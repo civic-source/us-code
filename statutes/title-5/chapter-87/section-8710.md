@@ -3,9 +3,9 @@ title: "Section 8710 - Reinsurance"
 usc_title: 5
 usc_section: "8710"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8710"
-generated_at: "2026-11-23T21:25:23.444Z"
+generated_at: "2026-12-06T16:15:41.442Z"
 status: "active"
 ---
 
@@ -18,15 +18,21 @@ status: "active"
   - **(2)** 50 percent of the second $100,000,000 of the excess;
   - **(3)** 75 percent of the third $100,000,000 of the excess; and
   - **(4)** 95 percent of the remaining excess.
+
+  However, the amount retained by or ceded to a company may not exceed 25 percent of the amount of the company’s total life insurance in force in the United States on the determination date.
+
 - **(d)** A fraternal benefit association which is—
   - **(1)** licensed to transact life insurance under the laws of a State or the District of Columbia; and
   - **(2)** engaged in issuing insurance certificates on the lives of employees of the United States exclusively;
-- **(e)** An issuing company or reinsurer is entitled, as a minimum, to be allocated an amount of insurance under the policy equal to any reduction from December 31, 1953 , to the determination date, in the amount of the company’s group life insurance under policies issued to associations of employees of the United States. However, any increase under this subsection in the amount allocated is reduced by the amount in force on the determination date of any policy covering life insurance agreements assumed by the Office.
+
+  is eligible to act as a reinsuring company and may be allocated an amount of reinsurance equal to 25 percent of its total life insurance in force on employees of the United States on the determination date named by subsection (c) of this section.
+
+- **(e)** An issuing company or reinsurer is entitled, as a minimum, to be allocated an amount of insurance under the policy equal to any reduction from December 31, 1953, to the determination date, in the amount of the company’s group life insurance under policies issued to associations of employees of the United States. However, any increase under this subsection in the amount allocated is reduced by the amount in force on the determination date of any policy covering life insurance agreements assumed by the Office.
 - **(f)** The Office may modify the computations under this section as necessary to carry out the intent of this section.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2096(c) –(e). | Aug. 17, 1954, ch. 752, § 7(c) –(e), 68 Stat. 739 . Aug. 11, 1955, ch. 794, § 3 , 69 Stat. 677 . |
+|  | 5 U.S.C. 2096(c)–(e). | Aug. 17, 1954, ch. 752, § 7(c)–(e), 68 Stat. 739. Aug. 11, 1955, ch. 794, § 3, 69 Stat. 677. |
 
 
 Historical and Revision Notes
@@ -44,3 +50,11 @@ Aug. 11, 1955, ch. 794, § 3
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 596](https://www.govinfo.gov/link/statute/80/596); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), (3), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2096(c)–(e). Aug. 17, 1954, ch. 752, § 7(c)–(e), 68 Stat. 739. Aug. 11, 1955, ch. 794, § 3, 69 Stat. 677. The section is reorganized to clarify the steps in the computation of the insurance allocable to issuing and reinsuring companies. In subsections (c) and (d), references to the first determination date, December 31, 1953, are omitted as executed. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1978—Subsecs. (a) to (c), (e), (f). Pub. L. 95–454 substituted “Office of Personnel Management” and “Office” for “Civil Service Commission” and “Commission”, respectively, wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

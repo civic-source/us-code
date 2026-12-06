@@ -3,9 +3,9 @@ title: "Section 20 - Resignation or refusal of office"
 usc_title: 3
 usc_section: "20"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 20"
-generated_at: "2026-11-23T21:25:20.080Z"
+generated_at: "2026-12-06T16:15:38.787Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The only evidence of a refusal to accept, or of a resignation of the office of P
 ## Source Credit
 
 *(June 25, 1948, ch. 644, [62 Stat. 678](https://www.govinfo.gov/link/statute/62/678).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Presidential Recordings and Materials Preservation Act For protection and preservation of tape recordings of conversations involving former President Richard M. Nixon, see sections 101 to 106 of Pub. L. 93–526, set out as a note under section 2107 of Title 44, Public Printing and Documents.

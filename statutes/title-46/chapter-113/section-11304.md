@@ -3,15 +3,15 @@ title: "Section 11304 - Additional logbook and entry requirements"
 usc_title: 46
 usc_section: "11304"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11304"
-generated_at: "2026-11-23T21:26:37.125Z"
+generated_at: "2026-12-06T16:16:49.431Z"
 status: "active"
 ---
 
 # § 11304. Additional logbook and entry requirements
 
-- **(a)** A vessel of the United States that is subject to inspection under section 3301 of this title , except a vessel on a voyage from a port in the United States to a port in Canada, shall have a logbook, which may be in any form, including electronic, and shall be kept available for review by the Secretary on request.
+- **(a)** A vessel of the United States that is subject to inspection under section 3301 of this title, except a vessel on a voyage from a port in the United States to a port in Canada, shall have a logbook, which may be in any form, including electronic, and shall be kept available for review by the Secretary on request.
 - **(b)** The logbook required by subsection (a) shall include the following entries:
   - **(1)** The time when each seaman and each officer assumed or relieved the watch.
   - **(2)** The number of hours in service to the vessels of each seaman and each officer.
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 111–281, title VI, § 607(a)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2967](https://www.govinfo.gov/link/statute/124/2967); amended [Pub. L. 115–282, title V, § 511](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4274](https://www.govinfo.gov/link/statute/132/4274).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a). Pub. L. 115–282, § 511(a)(1), substituted “a logbook, which may be in any form, including electronic, and” for “an official logbook, which”. Subsec. (b). Pub. L. 115–282, § 511(b), which directed amendment of section 11304(b), without specifying the title to be amended, by substituting “logbook” for “log book”, was executed to this section in the introductory provisions of subsec. (b), to reflect the probable intent of Congress. Subsec. (b)(3). Pub. L. 115–282, § 511(a)(2), amended par. (3) generally. Prior to amendment, par. (3) read as follows: “An account of each accident, illness, and injury that occurs during each watch.”

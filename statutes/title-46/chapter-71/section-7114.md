@@ -3,9 +3,9 @@ title: "Section 7114 - Fees"
 usc_title: 46
 usc_section: "7114"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7114"
-generated_at: "2026-11-23T21:26:37.078Z"
+generated_at: "2026-12-06T16:16:49.393Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 541](https://www.govinfo.gov/link/statute/97/541).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7114 46:390a(b) Section 7114 allows the Secretary to prescribe reasonable fees for the issuance of a certificate of inspection, license, or registry, or permits related to small passenger vessels and sailing school vessels.

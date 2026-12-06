@@ -3,9 +3,9 @@ title: "Section 1009 - Authorization of appropriations"
 usc_title: 47
 usc_section: "1009"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1009"
-generated_at: "2026-11-23T21:26:36.086Z"
+generated_at: "2026-12-06T16:16:48.185Z"
 status: "active"
 ---
 

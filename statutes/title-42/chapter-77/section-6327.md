@@ -1,13 +1,17 @@
 ---
-title: "Section 6327 - Repealed. Pub. L. 101–440, § 4(c)(1) , Oct. 18, 1990 , 104 Stat. 1009"
+title: "Section 6327 - Repealed. Pub. L. 101–440, § 4(c)(1), Oct. 18, 1990, 104 Stat. 1009"
 usc_title: 42
 usc_section: "6327"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6327"
-generated_at: "2026-11-23T21:26:32.931Z"
+generated_at: "2026-12-06T16:16:45.318Z"
 status: "repealed"
 ---
 
-# § 6327. Repealed. Pub. L. 101–440, § 4(c)(1) , Oct. 18, 1990 , 104 Stat. 1009
+# § 6327. Repealed. Pub. L. 101–440, § 4(c)(1), Oct. 18, 1990, 104 Stat. 1009
 
+
+## Notes
+
+Section, Pub. L. 94–163, title III, § 367, as added Pub. L. 94–385, title IV, § 432(a), Aug. 14, 1976, 90 Stat. 1160; amended Pub. L. 95–91, title III, § 301(a), title VII, §§ 703, 707, Aug. 4, 1977, 91 Stat. 577, 606, 607; Pub. L. 95–619, title VI, §§ 622, 691(b)(2), Nov. 9, 1978, 92 Stat. 3283, 3288, related to supplemental State energy conservation plans.

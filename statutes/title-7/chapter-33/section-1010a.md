@@ -3,9 +3,9 @@ title: "Section 1010a - Soil, water, and related resource data"
 usc_title: 7
 usc_section: "1010a"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1010a"
-generated_at: "2026-11-23T21:25:28.020Z"
+generated_at: "2026-12-06T16:15:46.015Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In recognition of the increasing need for soil, water, and related source data f
 ## Source Credit
 
 *([Pub. L. 92–419, title III, § 302](https://www.govinfo.gov/link/plaw/92/public/419), Aug. 30, 1972, [86 Stat. 670](https://www.govinfo.gov/link/statute/86/670); [Pub. L. 96–470, title I, § 102(c)](https://www.govinfo.gov/link/plaw/96/public/470), Oct. 19, 1980, [94 Stat. 2237](https://www.govinfo.gov/link/statute/94/2237).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Bankhead-Jones Farm Tenant Act which constitutes a major part of this chapter.
+Amendments 1980—Pub. L. 96–470 struck out provision that the Secretary issue at not less than five-year intervals a land inventory report reflecting soil, water, and related resource conditions.

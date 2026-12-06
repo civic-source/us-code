@@ -1,13 +1,17 @@
 ---
-title: "Section 2512 - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 2512 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "2512"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2512"
-generated_at: "2026-11-23T21:25:51.950Z"
+generated_at: "2026-12-06T16:16:07.626Z"
 status: "repealed"
 ---
 
-# § 2512. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 2512. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, Pub. L. 95–625, title X, § 1013, Nov. 10, 1978, 92 Stat. 3544; Pub. L. 98–454, title VI, § 601(a), Oct. 5, 1984, 98 Stat. 1736; Pub. L. 103–322, title III, § 31505(a), Sept. 13, 1994, 108 Stat. 1889, related to authorization of appropriations. See sections 200510 and 200511(a) to (d) of Title 54, National Park Service and Related Programs.

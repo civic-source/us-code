@@ -3,9 +3,9 @@ title: "Section 1414 - Exclusive privileges of discoverer"
 usc_title: 48
 usc_section: "1414"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1414"
-generated_at: "2026-11-23T21:26:37.991Z"
+generated_at: "2026-12-06T16:16:48.547Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The discoverer, or his assigns, being citizens of the United States, may be allo
 ## Source Credit
 
 *(R.S. § 5573.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5573 derived from act Aug. 18, 1856, ch. 164, § 2, 11 Stat. 119.

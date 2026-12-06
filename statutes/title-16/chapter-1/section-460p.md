@@ -3,9 +3,9 @@ title: "Section 460p - Establishment"
 usc_title: 16
 usc_section: "460p"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 460p"
-generated_at: "2026-11-23T21:25:51.567Z"
+generated_at: "2026-12-06T16:16:07.091Z"
 status: "active"
 ---
 

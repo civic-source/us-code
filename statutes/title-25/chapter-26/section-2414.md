@@ -3,9 +3,9 @@ title: "Section 2414 - Congressional intent in construction of laws"
 usc_title: 25
 usc_section: "2414"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2414"
-generated_at: "2026-11-23T21:25:54.668Z"
+generated_at: "2026-12-06T16:16:10.314Z"
 status: "active"
 ---
 
@@ -13,8 +13,11 @@ status: "active"
 
 It is the intent of Congress that—
 
-  - **(1)** specific Federal laws, and administrative regulations promulgated thereunder, establishing programs of the Bureau of Indian Affairs, the Indian Health Service, and other Federal agencies, and
-  - **(2)** general Federal laws, including laws limiting augmentation of Federal appropriations or encouraging joint or cooperative funding,
+- **(1)** specific Federal laws, and administrative regulations promulgated thereunder, establishing programs of the Bureau of Indian Affairs, the Indian Health Service, and other Federal agencies, and
+- **(2)** general Federal laws, including laws limiting augmentation of Federal appropriations or encouraging joint or cooperative funding,
+
+shall be liberally construed and administered to achieve the purposes of this chapter.
+
 
 ## Source Credit
 

@@ -1,13 +1,21 @@
 ---
-title: "Section 9473 - Repealed. Pub. L. 97–35, title IX, § 902(e)(1) , Aug. 13, 1981 , 95 Stat. 560"
+title: "Section 9473 - Repealed. Pub. L. 97–35, title IX, § 902(e)(1), Aug. 13, 1981, 95 Stat. 560"
 usc_title: 42
 usc_section: "9473"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9473"
-generated_at: "2026-11-23T21:26:33.237Z"
+generated_at: "2026-12-06T16:16:45.599Z"
 status: "repealed"
 ---
 
-# §§ 9471 to 9473. Repealed. Pub. L. 97–35, title IX, § 902(e)(1) , Aug. 13, 1981 , 95 Stat. 560
+# §§ 9471 to 9473. Repealed. Pub. L. 97–35, title IX, § 902(e)(1), Aug. 13, 1981, 95 Stat. 560
 
+
+## Notes
+
+Section 9471, Pub. L. 96–398, title III, § 315, Oct. 7, 1980, 94 Stat. 1595, related to performance contracts.
+Section 9472, Pub. L. 96–398, title III, § 316, Oct. 7, 1980, 94 Stat. 1595, related to performance standards.
+Section 9473, Pub. L. 96–398, title III, § 317, Oct. 7, 1980, 94 Stat. 1595, related to evaluation and monitoring of projects and activities.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1981, see section 902(h) of Pub. L. 97–35, set out as an Effective Date of 1981 Amendment note under section 238l of this title.

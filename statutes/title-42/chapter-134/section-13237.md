@@ -3,9 +3,9 @@ title: "Section 13237 - Certification of training programs"
 usc_title: 42
 usc_section: "13237"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13237"
-generated_at: "2026-11-23T21:26:33.584Z"
+generated_at: "2026-12-06T16:16:45.860Z"
 status: "active"
 ---
 

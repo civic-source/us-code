@@ -3,9 +3,9 @@ title: "Section 474 - Plates, stones, or analog, digital, or electronic images f
 usc_title: 18
 usc_section: "474"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 474"
-generated_at: "2026-11-23T21:25:43.963Z"
+generated_at: "2026-12-06T16:16:04.692Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ status: "active"
 
 ## Source Credit
 
-*(June 25, 1948, ch. 645, [62 Stat. 706](https://www.govinfo.gov/link/statute/62/706); [Pub. L. 102–550, title XV, § 1552](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 4070](https://www.govinfo.gov/link/statute/106/4070); [Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 648(a)]](https://www.govinfo.gov/link/plaw/104/public/208), title II, § 2603(a), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–367, 3009–470; [Pub. L. 107–56, title III, § 374(e)(1)](https://www.govinfo.gov/link/plaw/107/public/56) –(3), Oct. 26, 2001, [115 Stat. 340](https://www.govinfo.gov/link/statute/115/340).)*
+*(June 25, 1948, ch. 645, [62 Stat. 706](https://www.govinfo.gov/link/statute/62/706); [Pub. L. 102–550, title XV, § 1552](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 4070](https://www.govinfo.gov/link/statute/106/4070); [Pub. L. 104–208, div. A, title I, § 101(f) \[title VI, § 648(a)\]](https://www.govinfo.gov/link/plaw/104/public/208), title II, § 2603(a), Sept. 30, 1996, [110 Stat. 3009–314](https://www.govinfo.gov/link/statute/110/3009), 3009–367, 3009–470; [Pub. L. 107–56, title III, § 374(e)(1)](https://www.govinfo.gov/link/plaw/107/public/56)–(3), Oct. 26, 2001, [115 Stat. 340](https://www.govinfo.gov/link/statute/115/340).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 264 (Mar. 4, 1909, ch. 321, § 150, 35 Stat. 1116). References to persons causing, procuring, assisting or aiding were omitted as unnecessary as such persons are made principals by section 2 of this title. Changes in phraseology were made.
+Editorial Notes
+Amendments 2001—Pub. L. 107–56, § 374(e)(3), substituted “, stones, or analog, digital, or electronic images” for “or stones” in section catchline. Subsec. (a). Pub. L. 107–56, § 374(e)(1), inserted after second par. “Whoever, with intent to defraud, makes, executes, acquires, scans, captures, records, receives, transmits, reproduces, sells, or has in such person’s control, custody, or possession, an analog, digital, or electronic image of any obligation or other security of the United States; or”. Subsec. (b). Pub. L. 107–56, § 374(e)(2), inserted first sentence and struck out former first sentence which read as follows: “For purposes of this section, the terms ‘plate’, ‘stone’, ‘thing’, or ‘other thing’ includes any electronic method used for the acquisition, recording, retrieval, transmission, or reproduction of any obligation or other security, unless such use is authorized by the Secretary of the Treasury.” 1996—Subsec. (a). Pub. L. 104–208, §§ 101(f) [title VI, § 648(a)] and 2603(a), amended subsec. (a) identically, substituting “class B felony” for “class C felony” in last par. 1992—Subsec. (a). Pub. L. 102–550, § 1552(1)–(4), designated existing provisions as subsec. (a), in sixth undesignated par., substituted “United States—” for “United States; or” at end, struck out seventh undesignated par. which read as follows: “Whoever has or retains in his control or possession, after a distinctive paper has been adopted by the Secretary of the Treasury for the obligations and other securities of the United States, any similar paper adapted to the making of any such obligation or other security, except under the authority of the Secretary of the Treasury or some other proper officer of the United States—”, and amended last undesignated par. generally. Prior to amendment, last par. read as follows: “Shall be fined not more than $5,000 or imprisoned not more than fifteen years, or both.” Subsec. (b). Pub. L. 102–550, § 1552(5), added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Pub. L. 104–208, div. A, title I, § 101(f) [title VI, § 648(c)], Sept. 30, 1996, 110 Stat. 3009–314, 3009–368, provided that: “This section [enacting section 514 of this title and amending this section and section 474A of this title] and the amendments made by this section shall become effective on the date of enactment of this Act [Sept. 30, 1996] and shall remain in effect during each fiscal year following that date of enactment.”

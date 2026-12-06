@@ -3,9 +3,9 @@ title: "Section 188 - Authorization of appropriations"
 usc_title: 45
 usc_section: "188"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 188"
-generated_at: "2026-11-23T21:26:19.188Z"
+generated_at: "2026-12-06T16:16:35.330Z"
 status: "active"
 ---
 

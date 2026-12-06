@@ -3,17 +3,25 @@ title: "Section 7514 - Incorporation of additional commodities"
 usc_title: 7
 usc_section: "7514"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7514"
-generated_at: "2026-11-23T21:25:28.435Z"
+generated_at: "2026-12-06T16:15:46.544Z"
 status: "active"
 ---
 
 # § 7514. Incorporation of additional commodities
 
-- **(a)** The Secretary shall administer the program authorized under this chapter in a manner that incorporates into the program additional commodities purchased by the Secretary under section 7515 of this title to be distributed to States for use in such States by emergency feeding organizations, as defined in section 7501(1) 1 1 See References in Text note below. of this title. Such additional commodities, to the extent practicable and appropriate, shall include commodities purchased within a given State for distribution within such State.
-- **(b)** The Secretary shall supplement the commodities made available to emergency feeding organizations under sections 7502 and 7507(a) of this title with nutritious and useful commodities purchased by the Secretary under section 7515 of this title .
+- **(a)** In general The Secretary shall administer the program authorized under this chapter in a manner that incorporates into the program additional commodities purchased by the Secretary under section 7515 of this title to be distributed to States for use in such States by emergency feeding organizations, as defined in section 7501(1) 1 1 See References in Text note below. of this title. Such additional commodities, to the extent practicable and appropriate, shall include commodities purchased within a given State for distribution within such State.
+- **(b)** Supplement commodities available The Secretary shall supplement the commodities made available to emergency feeding organizations under sections 7502 and 7507(a) of this title with nutritious and useful commodities purchased by the Secretary under section 7515 of this title.
 
 ## Source Credit
 
 *([Pub. L. 98–8, title II, § 213](https://www.govinfo.gov/link/plaw/98/public/8), as added [Pub. L. 100–435, title I, § 104](https://www.govinfo.gov/link/plaw/100/public/435), Sept. 19, 1988, [102 Stat. 1648](https://www.govinfo.gov/link/statute/102/1648).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 7501 of this title, referred to in subsec. (a), was subsequently amended, and section 7501(1) no longer defines the term “emergency feeding organization”. However, such term is defined elsewhere in that section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section to be effective and implemented on Oct. 1, 1988, see section 701(a) of Pub. L. 100–435, set out as an Effective Date of 1988 Amendment note under section 2012 of this title.

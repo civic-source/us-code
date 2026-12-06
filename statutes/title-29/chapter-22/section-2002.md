@@ -3,9 +3,9 @@ title: "Section 2002 - Prohibitions on lie detector use"
 usc_title: 29
 usc_section: "2002"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2002"
-generated_at: "2026-11-23T21:26:02.312Z"
+generated_at: "2026-12-06T16:16:17.852Z"
 status: "active"
 ---
 
@@ -13,16 +13,21 @@ status: "active"
 
 Except as provided in sections 2006 and 2007 of this title, it shall be unlawful for any employer engaged in or affecting commerce or in the production of goods for commerce—
 
-  - **(1)** directly or indirectly, to require, request, suggest, or cause any employee or prospective employee to take or submit to any lie detector test;
-  - **(2)** to use, accept, refer to, or inquire concerning the results of any lie detector test of any employee or prospective employee;
-  - **(3)** to discharge, discipline, discriminate against in any manner, or deny employment or promotion to, or threaten to take any such action against—
-    - **(A)** any employee or prospective employee who refuses, declines, or fails to take or submit to any lie detector test, or
-    - **(B)** any employee or prospective employee on the basis of the results of any lie detector test; or
-  - **(4)** to discharge, discipline, discriminate against in any manner, or deny employment or promotion to, or threaten to take any such action against, any employee or prospective employee because—
-    - **(A)** such employee or prospective employee has filed any complaint or instituted or caused to be instituted any proceeding under or related to this chapter,
-    - **(B)** such employee or prospective employee has testified or is about to testify in any such proceeding, or
-    - **(C)** of the exercise by such employee or prospective employee, on behalf of such employee or another person, of any right afforded by this chapter.
+- **(1)** directly or indirectly, to require, request, suggest, or cause any employee or prospective employee to take or submit to any lie detector test;
+- **(2)** to use, accept, refer to, or inquire concerning the results of any lie detector test of any employee or prospective employee;
+- **(3)** to discharge, discipline, discriminate against in any manner, or deny employment or promotion to, or threaten to take any such action against—
+  - **(A)** any employee or prospective employee who refuses, declines, or fails to take or submit to any lie detector test, or
+  - **(B)** any employee or prospective employee on the basis of the results of any lie detector test; or
+- **(4)** to discharge, discipline, discriminate against in any manner, or deny employment or promotion to, or threaten to take any such action against, any employee or prospective employee because—
+  - **(A)** such employee or prospective employee has filed any complaint or instituted or caused to be instituted any proceeding under or related to this chapter,
+  - **(B)** such employee or prospective employee has testified or is about to testify in any such proceeding, or
+  - **(C)** of the exercise by such employee or prospective employee, on behalf of such employee or another person, of any right afforded by this chapter.
 
 ## Source Credit
 
 *([Pub. L. 100–347, § 3](https://www.govinfo.gov/link/plaw/100/public/347), June 27, 1988, [102 Stat. 646](https://www.govinfo.gov/link/statute/102/646).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 6 months after June 27, 1988, except that rules and regulations shall be issued not later than 90 days after June 27, 1988, see section 11 of Pub. L. 100–347, set out as a note under section 2001 of this title.

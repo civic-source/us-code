@@ -3,9 +3,9 @@ title: "Section 1691 - Seal and teste of process"
 usc_title: 28
 usc_section: "1691"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1691"
-generated_at: "2026-11-23T21:26:01.100Z"
+generated_at: "2026-12-06T16:16:16.863Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ All writs and process issuing from a court of the United States shall be under t
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 945](https://www.govinfo.gov/link/statute/62/945).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 721 (R.S. § 911; Mar. 3, 1911, ch. 231, § 291, 36 Stat. 1167). Provisions as to teste of process issuing from the district courts were omitted as superseded by Rule 4 (b) of the Federal Rules of Civil Procedure. Provision for teste of the Chief Justice of writs and process was omitted as unnecessary. A provision requiring the United States to bear the expense of providing seals was omitted as unnecessary and obsolete. Changes were made in phraseology.
+Statutory Notes and Related Subsidiaries
+Immunity From Seizure Under Judicial Process of Cultural Objects Imported for Temporary Exhibition or Display Presidential determination of cultural significance of objects and exhibition or display thereof in the national interest, see section 2459 of Title 22, Foreign Relations and Intercourse.

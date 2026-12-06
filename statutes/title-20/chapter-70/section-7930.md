@@ -3,19 +3,24 @@ title: "Section 7930 - Sense of Congress"
 usc_title: 20
 usc_section: "7930"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7930"
-generated_at: "2026-11-23T21:25:47.627Z"
+generated_at: "2026-12-06T16:16:03.918Z"
 status: "active"
 ---
 
 # § 7930. Sense of Congress
 
-- **(a)** The Congress finds as follows:
+- **(a)** Findings The Congress finds as follows:
   - **(1)** This chapter prohibits the Federal Government from mandating, directing, or controlling a State, local educational agency, or school’s curriculum, program of instruction, or allocation of State and local resources, and from mandating a State or any subdivision thereof to spend any funds or incur any costs not paid for under this chapter.
   - **(2)** This chapter prohibits the Federal Government from funding the development, pilot testing, field testing, implementation, administration, or distribution of any federally sponsored national test in reading, mathematics, or any other subject, unless specifically and explicitly authorized by law.
-- **(b)** It is the sense of the Congress that States and local educational agencies retain the rights and responsibilities of determining educational curriculum, programs of instruction, and assessments for elementary and secondary education.
+- **(b)** Sense of Congress It is the sense of the Congress that States and local educational agencies retain the rights and responsibilities of determining educational curriculum, programs of instruction, and assessments for elementary and secondary education.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title VIII, § 8549A](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title VIII, § 8041](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2121](https://www.govinfo.gov/link/statute/129/2121).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

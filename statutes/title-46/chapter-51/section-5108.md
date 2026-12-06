@@ -3,9 +3,9 @@ title: "Section 5108 - Special exemptions"
 usc_title: 46
 usc_section: "5108"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 5108"
-generated_at: "2026-11-23T21:26:37.071Z"
+generated_at: "2026-12-06T16:16:49.387Z"
 status: "active"
 ---
 
@@ -20,3 +20,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1916](https://www.govinfo.gov/link/statute/100/1916).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 5108 Source: Section (U.S. Code) 46 App. U.S.C. 86e, 88a. Section 5108(a) authorizes the Secretary to exempt a vessel from load line requirements if the vessel is entitled to an exemption under an international agreement to which the United States is a party. It also provides the Secretary with the new authority to exempt a vessel from load line requirements if the Secretary finds that there is good reason for granting the exemption. A specific exemption from load line requirements was authorized in Public Law 98–557 for barges operating close to shore between Calumet Harbor, Illinois and Burns Harbor, Indiana, because the geographic area and type of operation in this case did not warrant a requirement for load lines. Additional exemptions currently must be made by an Act of Congress. Section 5108(a) authorizes the Secretary to make such exemptions through regulation, and the Committee expects the Secretary to continue the exemption under this provision for vessels operating close to shore between Calumet Harbor, Illinois and Burns Harbor, Indiana. Section 5108(b) authorizes the Secretary to issue a certificate of exemption when an exemption is granted. Section 5108(c) requires that the certificate of exemption be maintained as required by the Secretary in a similar manner as under section 5106(b).

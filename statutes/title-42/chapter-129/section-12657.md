@@ -3,20 +3,20 @@ title: "Section 12657 - Training and technical assistance"
 usc_title: 42
 usc_section: "12657"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12657"
-generated_at: "2026-11-23T21:26:33.535Z"
+generated_at: "2026-12-06T16:16:45.823Z"
 status: "active"
 ---
 
 # § 12657. Training and technical assistance
 
-- **(a)** The Corporation shall, directly or through grants, contracts, or cooperative agreements (including through State Commissions), conduct appropriate training for and provide technical assistance to—
+- **(a)** In general The Corporation shall, directly or through grants, contracts, or cooperative agreements (including through State Commissions), conduct appropriate training for and provide technical assistance to—
   - **(1)** programs receiving assistance under the national service laws; and
   - **(2)** entities (particularly entities in rural areas and underserved communities) that desire to—
     - **(A)** carry out or establish national service programs; or
     - **(B)** apply for assistance (including subgrants) under the national service laws.
-- **(b)** Such training and technical assistance activities may include—
+- **(b)** Activities included Such training and technical assistance activities may include—
   - **(1)** providing technical assistance to entities applying to carry out national service programs or entities carrying out national service programs;
   - **(2)** promoting leadership development in national service programs;
   - **(3)** improving the instructional and programmatic quality of national service programs;
@@ -28,9 +28,9 @@ status: "active"
     - **(B)** in program evaluation and performance measures to inform practices to augment the capacity and sustainability of the national service programs; or
     - **(C)** to effectively accommodate individuals with disabilities to increase the participation of individuals with disabilities in national service programs, which training may utilize funding from the reservation of funds under section 12581(k) of this title to increase the participation of individuals with disabilities;
   - **(8)** establishing networks and collaboration among employers, educators, and other key stakeholders in the community to further leverage resources to increase local participation in national service programs, and to coordinate community-wide planning and service with respect to national service programs;
-  - **(9)** providing training and technical assistance for the National Senior Service Corps, including providing such training and technical assistance to programs receiving assistance under section 5001 of this title ; and
+  - **(9)** providing training and technical assistance for the National Senior Service Corps, including providing such training and technical assistance to programs receiving assistance under section 5001 of this title; and
   - **(10)** carrying out such other activities as the Chief Executive Officer determines to be appropriate.
-- **(c)** In carrying out this section, the Corporation shall give priority to programs under the national service laws and entities eligible to establish such programs that seek training or technical assistance and that—
+- **(c)** Priority In carrying out this section, the Corporation shall give priority to programs under the national service laws and entities eligible to establish such programs that seek training or technical assistance and that—
   - **(1)** seek to carry out high-quality programs where the services are needed most;
   - **(2)** seek to carry out high-quality programs where national service programs do not exist or where the programs are too limited to meet community needs;
   - **(3)** seek to carry out high-quality programs that focus on and provide service opportunities for underserved rural and urban areas and populations; and
@@ -39,3 +39,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–610, title I, § 199N](https://www.govinfo.gov/link/plaw/101/public/610), as added [Pub. L. 111–13, title I, § 1821](https://www.govinfo.gov/link/plaw/111/public/13), Apr. 21, 2009, [123 Stat. 1577](https://www.govinfo.gov/link/statute/123/1577).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2009, see section 6101(a) of Pub. L. 111–13, set out as an Effective Date of 2009 Amendment note under section 4950 of this title.

@@ -3,36 +3,36 @@ title: "Section 2733a - Medical malpractice claims by members of the uniformed s
 usc_title: 10
 usc_section: "2733a"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2733a"
-generated_at: "2026-11-23T21:25:32.666Z"
+generated_at: "2026-12-06T16:15:51.220Z"
 status: "active"
 ---
 
 # § 2733a. Medical malpractice claims by members of the uniformed services
 
-- **(a)** Consistent with this section and under such regulations as the Secretary of Defense shall prescribe under subsection (h), the Secretary may allow, settle, and pay a claim against the United States for personal injury or death incident to the service of a member of the uniformed services that was caused by the medical malpractice of a Department of Defense health care provider.
-- **(b)** A claim may be allowed, settled, and paid under subsection (a) only if—
+- **(a)** In General.— Consistent with this section and under such regulations as the Secretary of Defense shall prescribe under subsection (h), the Secretary may allow, settle, and pay a claim against the United States for personal injury or death incident to the service of a member of the uniformed services that was caused by the medical malpractice of a Department of Defense health care provider.
+- **(b)** Requirement for Claims.— A claim may be allowed, settled, and paid under subsection (a) only if—
   - **(1)** the claim is filed by the member of the uniformed services who is the subject of the medical malpractice claimed, or by an authorized representative on behalf of such member who is deceased or otherwise unable to file the claim due to incapacitation;
   - **(2)** the claim is for personal injury or death caused by the negligent or wrongful act or omission of a Department of Defense health care provider in the performance of medical, dental, or related health care functions while such provider was acting within the scope of employment;
   - **(3)** the act or omission constituting medical malpractice occurred in a covered military medical treatment facility;
   - **(4)** the claim is presented to the Department in writing within two years after the claim accrues;
   - **(5)** the claim is not allowed to be settled and paid under any other provision of law; and
   - **(6)** the claim is substantiated as prescribed in regulations prescribed by the Secretary of Defense under subsection (h).
-- **(c)**
+- **(c)** Liability.—
   - **(1)** The Department of Defense is liable for only the portion of compensable injury, loss, or damages attributable to the medical malpractice of a Department of Defense health care provider.
   - **(2)** The Department of Defense shall not be liable for the attorney fees of a claimant under this section.
-- **(d)**
-  - **(1)** If the Secretary of Defense determines, pursuant to regulations prescribed by the Secretary under subsection (h), that a claim under this section in excess of $100,000 is meritorious, and the claim is otherwise payable under this section, the Secretary may pay the claimant $100,000 and report any meritorious amount in excess of $100,000 to the Secretary of the Treasury for payment under section 1304 of title 31 .
+- **(d)** Payment of Claims.—
+  - **(1)** If the Secretary of Defense determines, pursuant to regulations prescribed by the Secretary under subsection (h), that a claim under this section in excess of $100,000 is meritorious, and the claim is otherwise payable under this section, the Secretary may pay the claimant $100,000 and report any meritorious amount in excess of $100,000 to the Secretary of the Treasury for payment under section 1304 of title 31.
   - **(2)** Except as provided in paragraph (1), no claim may be paid under this section unless the amount tendered is accepted by the claimant in full satisfaction.
-- **(e)** Not later than 30 days after a determination of medical malpractice or the payment of all or part of a claim under this section, the Secretary of Defense shall submit to the Director of the Defense Health Agency a report documenting such determination or payment to be used by the Director for all necessary and appropriate purposes, including medical quality assurance.
-- **(f)** If a claim under this section is denied, the Secretary of Defense shall provide the claimant with detailed reasoning justifying the denial of the claim, including—
+- **(e)** Reporting Medical Malpractice.— Not later than 30 days after a determination of medical malpractice or the payment of all or part of a claim under this section, the Secretary of Defense shall submit to the Director of the Defense Health Agency a report documenting such determination or payment to be used by the Director for all necessary and appropriate purposes, including medical quality assurance.
+- **(f)** Justification of Denial.— If a claim under this section is denied, the Secretary of Defense shall provide the claimant with detailed reasoning justifying the denial of the claim, including—
   - **(1)** copies of any written reports prepared by any expert upon which the denial is based, and information regarding the qualifications of each such expert who provided an expert medical opinion; and
-  - **(2)** all records and documents relied upon in preparing such written reports, other than medical quality assurance records (as such term is defined in section 1102 of this title ).
-- **(g)** In using an expert medical opinion to evaluate a claim under this section, the Secretary of Defense shall use the opinion of—
+  - **(2)** all records and documents relied upon in preparing such written reports, other than medical quality assurance records (as such term is defined in section 1102 of this title).
+- **(g)** Expert Medical Opinions.— In using an expert medical opinion to evaluate a claim under this section, the Secretary of Defense shall use the opinion of—
   - **(1)** an individual who is board-certified in the medical specialty with respect to that claim; or
   - **(2)** if the claim involves medical, dental, or related health care functions for which board certification does not apply, an individual who is a highly qualified expert regarding the relevant medical, dental, or related health care function.
-- **(h)**
+- **(h)** Regulations.—
   - **(1)** The Secretary of Defense shall prescribe regulations to implement this section.
   - **(2)** Regulations prescribed by the Secretary under paragraph (1) shall include the following:
     - **(A)** Policies and procedures to ensure the timely, efficient, and effective processing and administration of claims under this section, including—
@@ -48,52 +48,27 @@ status: "active"
   - **(3)** In order to implement expeditiously the provisions of this section, the Secretary may prescribe the regulations under this subsection—
     - **(A)** by prescribing an interim final rule; and
     - **(B)** not later than one year after prescribing such interim final rule and considering public comments with respect to such interim final rule, by prescribing a final rule.
-- **(i)**
+- **(i)** Limitation on Attorney Fees.—
   - **(1)** No attorney shall charge, demand, receive, or collect for services rendered, fees in excess of 20 percent of any claim paid pursuant to this section.
   - **(2)** Any attorney who charges, demands, receives, or collects for services rendered in connection with a claim under this section any amount in excess of the amount allowed under paragraph (1), if recovery be had, shall be fined not more than $2,000, imprisoned not more than one year, or both.
-- **(j)** Not less frequently than annually until 2028, the Secretary of Defense shall submit to the Committees on Armed Services of the Senate and the House of Representatives a report on claims processed under this section that includes, with respect to the period covered by the report, the following:
+- **(j)** Annual Reports.— Not less frequently than annually until 2028, the Secretary of Defense shall submit to the Committees on Armed Services of the Senate and the House of Representatives a report on claims processed under this section that includes, with respect to the period covered by the report, the following:
   - **(1)** The number of claims processed under this section.
   - **(2)** The average timeline for resolving such claims.
   - **(3)** The resolution of each such claim.
   - **(4)** The number of claims that were denied based on the claim not meeting one or more requirement specified in subsection (b) (other than for not being substantiated pursuant to paragraph (6)), disaggregated by each such requirement.
   - **(5)** Any other information that the Secretary determines may enhance the effectiveness of the claims process under this section.
-- **(k)** In this section:
-  - **(1)** The term “covered military medical treatment facility” means a facility described in subsection (b), (c), or (d) of section 1073d of this title .
-  - **(2)** The term “Department of Defense health care provider” means a member of the uniformed services, civilian employee of the Department of Defense, or personal services contractor of the Department (under section 1091 of this title ) authorized by the Department to provide health care services and acting within the scope of employment of such individual.
-  - **(3)** The term “member of the uniformed services” includes a member of a reserve component of the armed forces if the claim by the member under this section is in connection with personal injury or death that occurred while the member was in Federal status.
-
-In General
-
-Requirement for Claims
-
-Liability
-
-Payment of Claims
-
-Reporting Medical Malpractice
-
-Justification of Denial
-
-Expert Medical Opinions
-
-Regulations
-
-Limitation on Attorney Fees
-
-Annual Reports
-
-Definitions
-
-Covered military medical treatment facility
-
-Department of defense health care provider
-
-Member of the uniformed services
-
-Effective date
-
-Transition
+- **(k)** Definitions.— In this section:
+  - **(1)** Covered military medical treatment facility.— The term “covered military medical treatment facility” means a facility described in subsection (b), (c), or (d) of section 1073d of this title.
+  - **(2)** Department of defense health care provider.— The term “Department of Defense health care provider” means a member of the uniformed services, civilian employee of the Department of Defense, or personal services contractor of the Department (under section 1091 of this title) authorized by the Department to provide health care services and acting within the scope of employment of such individual.
+  - **(3)** Member of the uniformed services.— The term “member of the uniformed services” includes a member of a reserve component of the armed forces if the claim by the member under this section is in connection with personal injury or death that occurred while the member was in Federal status.
 
 ## Source Credit
 
 *(Added [Pub. L. 116–92, div. A, title VII, § 731(a)(1)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1457](https://www.govinfo.gov/link/statute/133/1457); amended [Pub. L. 118–31, div. A, title VII, § 713](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 302](https://www.govinfo.gov/link/statute/137/302); [Pub. L. 118–159, div. A, title VII](https://www.govinfo.gov/link/plaw/118/public/159), §§ 731, 732, Dec. 23, 2024, [138 Stat. 1955](https://www.govinfo.gov/link/statute/138/1955), 1956.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsecs. (a), (b)(6), (d)(1). Pub. L. 118–159, § 731(1), substituted “subsection (h)” for “subsection (g)”. Subsec. (f)(1). Pub. L. 118–159, § 731(2), inserted “, and information regarding the qualifications of each such expert who provided an expert medical opinion” before the semicolon. Subsecs. (g) to (i). Pub. L. 118–159, § 731(3), (4), added subsec. (g) and redesignated former subsecs. (g) and (h) as (h) and (i), respectively. Former subsec. (i) redesignated (j). Subsec. (j). Pub. L. 118–159, §§ 731(3), 732, redesignated subsec. (i) as (j) and amended it generally. Prior to amendment, subsec. related to annual reports. Subsec. (k). Pub. L. 118–159, § 731(3), redesignated subsec. (j) as (k). 2023—Subsec. (a). Pub. L. 118–31, § 713(1), substituted “subsection (g)” for “subsection (f)”. Subsec. (b)(6). Pub. L. 118–31, § 713(2), substituted “subsection (g)” for “subsection (f)”. Subsec. (d)(1). Pub. L. 118–31, § 713(3), substituted “subsection (g)” for “subsection (f)”. Subsecs. (f) to (j). Pub. L. 118–31, § 713(4), (5), added subsec. (f) and redesignated former subsecs. (f) to (i) as (g) to (j), respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 116–92, div. A, title VII, § 731(d), Dec. 20, 2019, 133 Stat. 1460, provided that: “(1) Effective date.— The amendments made by this section [enacting this section and amending section 2735 of this title and section 1304 of Title 31, Money and Finance] shall apply to any claim filed under section 2733a of such title, as added by subsection (a)(1), on or after January 1, 2020. “(2) Transition.— Any claim filed in calendar year 2020 shall be deemed to be filed within the time period specified in section 2733a(b)(4) of such title, as so added, if it is filed within three years after it accrues.”

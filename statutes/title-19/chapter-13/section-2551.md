@@ -3,9 +3,9 @@ title: "Section 2551 - Right of action"
 usc_title: 19
 usc_section: "2551"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2551"
-generated_at: "2026-11-23T21:25:42.817Z"
+generated_at: "2026-12-06T16:16:01.691Z"
 status: "active"
 ---
 

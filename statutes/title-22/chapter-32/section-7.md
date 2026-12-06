@@ -3,18 +3,27 @@ title: "Section 7 - Coordination of all United States terrorism-related assistan
 usc_title: 22
 usc_section: "7"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7"
-generated_at: "2026-11-23T21:25:58.473Z"
+generated_at: "2026-12-06T16:16:13.950Z"
 status: "active"
 ---
 
 # § 2349aa–7. Coordination of all United States terrorism-related assistance to foreign countries
 
-- **(a)** The Secretary of State shall be responsible for coordinating all assistance related to international terrorism which is provided by the United States Government to foreign countries.
-- **(b)**
-- **(c)** Nothing contained in this section shall be construed to limit or impair the authority or responsibility of any other Federal agency with respect to law enforcement, domestic security operations, or intelligence activities as defined in Executive Order 12333.
+- **(a)** Responsibility The Secretary of State shall be responsible for coordinating all assistance related to international terrorism which is provided by the United States Government to foreign countries.
+- **(b)** Repealed. Pub. L. 117–81, div. E, title LI, § 5114(b)(6), Dec. 27, 2021, 135 Stat. 2352
+- **(c)** Rule of construction Nothing contained in this section shall be construed to limit or impair the authority or responsibility of any other Federal agency with respect to law enforcement, domestic security operations, or intelligence activities as defined in Executive Order 12333.
 
 ## Source Credit
 
 *([Pub. L. 99–83, title V, § 502](https://www.govinfo.gov/link/plaw/99/public/83), Aug. 8, 1985, [99 Stat. 220](https://www.govinfo.gov/link/statute/99/220); [Pub. L. 99–399, title V, § 503](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 871](https://www.govinfo.gov/link/statute/100/871); [Pub. L. 117–81, div. E, title LI, § 5114(b)(6)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2352](https://www.govinfo.gov/link/statute/135/2352).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Order 12333, referred to in subsec. (c), is set out as a note under section 3001 of Title 50, War and National Defense.
+Codification Section was enacted as part of the International Security and Development Cooperation Act of 1985, and not as part of the Foreign Assistance Act of 1961 which comprises this chapter.
+Amendments 2021—Subsec. (b). Pub. L. 117–81 struck out subsec. (b). Prior to amendment, text read as follows: “Not later than February 1 each year, the Secretary of State, in consultation with appropriate United States Government agencies, shall report to the appropriate committees of the Congress on the assistance related to international terrorism which was provided by the United States Government during the preceding fiscal year. Such reports may be provided on a classified basis to the extent necessary, and shall specify the amount and nature of the assistance provided.” 1986—Pub. L. 99–399, § 503(1), substituted “terrorism-related” for “anti-terrorism” in section catchline. Subsec. (a). Pub. L. 99–399, § 503(2), substituted “assistance related to international terrorism which is provided by the United States Government to foreign countries” for “anti-terrorism assistance to foreign countries provided by the United States Government”. Subsec. (b). Pub. L. 99–399, § 503(3), substituted “assistance related to international terrorism which was” for “anti-terrorism assistance”. Subsec. (c). Pub. L. 99–399, § 503(4), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1985, see section 1301 of Pub. L. 99–83, set out as an Effective Date of 1985 Amendment note under section 2151–1 of this title.

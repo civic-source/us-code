@@ -3,9 +3,9 @@ title: "Section 1019 - Property on which lessee has made improvements"
 usc_title: 26
 usc_section: "1019"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1019"
-generated_at: "2026-11-23T21:26:06.456Z"
+generated_at: "2026-12-06T16:16:22.673Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Neither the basis nor the adjusted basis of any portion of real property shall, 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 301; [Pub. L. 113–295, div. A, title II, § 221(a)(76)](https://www.govinfo.gov/link/plaw/113/public/295), Dec. 19, 2014, [128 Stat. 4049](https://www.govinfo.gov/link/statute/128/4049).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2014—Pub. L. 113–295 struck out last sentence which read as follows: “If an amount representing any part of the value of real property attributable to buildings erected or other improvements made by a lessee in respect of such property was included in gross income of the lessor for any taxable year beginning before January 1, 1942, the basis of each portion of such property shall be properly adjusted for the amount so included in gross income.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2014 Amendment Amendment by Pub. L. 113–295 effective Dec. 19, 2014, subject to a savings provision, see section 221(b) of Pub. L. 113–295, set out as a note under section 1 of this title.

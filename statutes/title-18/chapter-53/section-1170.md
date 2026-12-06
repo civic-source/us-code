@@ -3,9 +3,9 @@ title: "Section 1170 - Illegal trafficking in Native American human remains and 
 usc_title: 18
 usc_section: "1170"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1170"
-generated_at: "2026-11-23T21:25:44.051Z"
+generated_at: "2026-12-06T16:16:04.777Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–601, § 4(a)](https://www.govinfo.gov/link/plaw/101/public/601), Nov. 16, 1990, [104 Stat. 3052](https://www.govinfo.gov/link/statute/104/3052); amended [Pub. L. 103–322, title XXXIII, § 330010(4)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2143](https://www.govinfo.gov/link/statute/108/2143); [Pub. L. 117–258, § 4](https://www.govinfo.gov/link/plaw/117/public/258), Dec. 21, 2022, [136 Stat. 2374](https://www.govinfo.gov/link/statute/136/2374).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Native American Graves Protection and Repatriation Act, referred to in text, is Pub. L. 101–601, Nov. 16, 1990, 104 Stat. 3048, which is classified principally to chapter 32 (§ 3001 et seq.) of Title 25, Indians. For complete classification of this Act to the Code, see Short Title note set out under section 3001 of Title 25 and Tables.
+Amendments 2022—Subsec. (a). Pub. L. 117–258 substituted “1 year and 1 day” for “12 months” and “10 years” for “5 years”. Subsec. (b). Pub. L. 117–258, § 4(1), substituted “10 years” for “5 years”. 1994—Pub. L. 103–322 substituted “Illegal trafficking in Native American human remains and cultural items” for “Illegal Trafficking in Native American Human Remains and Cultural Items” in section catchline.

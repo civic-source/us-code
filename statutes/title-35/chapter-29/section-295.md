@@ -3,9 +3,9 @@ title: "Section 295 - Presumption: Product made by patented process"
 usc_title: 35
 usc_section: "295"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 295"
-generated_at: "2026-11-23T21:26:08.626Z"
+generated_at: "2026-12-06T16:16:24.961Z"
 status: "active"
 ---
 
@@ -13,9 +13,20 @@ status: "active"
 
 In actions alleging infringement of a process patent based on the importation, sale, offer for sale, or use of a product which is made from a process patented in the United States, if the court finds—
 
-  - **(1)** that a substantial likelihood exists that the product was made by the patented process, and
-  - **(2)** that the plaintiff has made a reasonable effort to determine the process actually used in the production of the product and was unable to so determine,
+- **(1)** that a substantial likelihood exists that the product was made by the patented process, and
+- **(2)** that the plaintiff has made a reasonable effort to determine the process actually used in the production of the product and was unable to so determine,
+
+the product shall be presumed to have been so made, and the burden of establishing that the product was not made by the process shall be on the party asserting that it was not so made.
+
 
 ## Source Credit
 
 *(Added [Pub. L. 100–418, title IX, § 9005(a)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1566](https://www.govinfo.gov/link/statute/102/1566); amended [Pub. L. 103–465, title V, § 533(b)(7)](https://www.govinfo.gov/link/plaw/103/public/465), Dec. 8, 1994, [108 Stat. 4990](https://www.govinfo.gov/link/statute/108/4990).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–465 substituted “sale, offer for sale, or use” for “sale, or use” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–465 effective on date that is one year after date on which the WTO Agreement enters into force with respect to the United States [Jan. 1, 1995], with provisions relating to earliest filed patent application, see section 534(a), (b)(3) of Pub. L. 103–465, set out as a note under section 154 of this title.
+Effective Date Section effective 6 months after Aug. 23, 1988, and, subject to enumerated exceptions, applicable only with respect to products made or imported after such effective date, see section 9006 of Pub. L. 100–418, set out as an Effective Date of 1988 Amendment note under section 271 of this title.

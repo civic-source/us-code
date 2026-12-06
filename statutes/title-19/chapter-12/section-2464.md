@@ -3,9 +3,9 @@ title: "Section 2464 - Review and report to Congress"
 usc_title: 19
 usc_section: "2464"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2464"
-generated_at: "2026-11-23T21:25:42.807Z"
+generated_at: "2026-12-06T16:16:01.676Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The President shall submit an annual report to the Congress on the status of int
 ## Source Credit
 
 *([Pub. L. 93–618, title V, § 504](https://www.govinfo.gov/link/plaw/93/public/618), as added [Pub. L. 104–188, title I, § 1952(a)](https://www.govinfo.gov/link/plaw/104/public/188), Aug. 20, 1996, [110 Stat. 1925](https://www.govinfo.gov/link/statute/110/1925); amended [Pub. L. 106–200, title IV, § 412(c)](https://www.govinfo.gov/link/plaw/106/public/200), May 18, 2000, [114 Stat. 299](https://www.govinfo.gov/link/statute/114/299).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2464, Pub. L. 93–618, title V, § 504, Jan. 3, 1975, 88 Stat. 2070; Pub. L. 96–39, title XI, §§ 1106(g)(3), 1111(a)(4), July 26, 1979, 93 Stat. 313, 315; Pub. L. 98–573, title V, § 505, Oct. 30, 1984, 98 Stat. 3020; Pub. L. 99–47, § 8(b)(2), June 11, 1985, 99 Stat. 85; Pub. L. 99–514, title XVIII, § 1887(a)(6), Oct. 22, 1986, 100 Stat. 2923, related to limitations on preferential treatment, prior to the general amendment of this subchapter by Pub. L. 104–188.
+Amendments 2000—Pub. L. 106–200 inserted before period at end “, including the findings of the Secretary of Labor with respect to the beneficiary country’s implementation of its international commitments to eliminate the worst forms of child labor”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to articles entered on or after Oct. 1, 1996, with provisions relating to retroactive application, see section 1953 of Pub. L. 104–188, set out as a note under section 2461 of this title.

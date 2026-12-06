@@ -3,16 +3,16 @@ title: "Section 2627 - State programs"
 usc_title: 15
 usc_section: "2627"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2627"
-generated_at: "2026-11-23T21:25:39.942Z"
+generated_at: "2026-12-06T16:15:58.570Z"
 status: "active"
 ---
 
 # § 2627. State programs
 
-- **(a)** For the purpose of complementing (but not reducing) the authority of, or actions taken by, the Administrator under this chapter, the Administrator may make grants to States for the establishment and operation of programs to prevent or eliminate unreasonable risks within the States to health or the environment which are associated with a chemical substance or mixture and with respect to which the Administrator is unable or is not likely to take action under this chapter for their prevention or elimination. The amount of a grant under this subsection shall be determined by the Administrator, except that no grant for any State program may exceed 75 per centum of the establishment and operation costs (as determined by the Administrator) of such program during the period for which the grant is made.
-- **(b)**
+- **(a)** In general For the purpose of complementing (but not reducing) the authority of, or actions taken by, the Administrator under this chapter, the Administrator may make grants to States for the establishment and operation of programs to prevent or eliminate unreasonable risks within the States to health or the environment which are associated with a chemical substance or mixture and with respect to which the Administrator is unable or is not likely to take action under this chapter for their prevention or elimination. The amount of a grant under this subsection shall be determined by the Administrator, except that no grant for any State program may exceed 75 per centum of the establishment and operation costs (as determined by the Administrator) of such program during the period for which the grant is made.
+- **(b)** Approval by Administrator
   - **(1)** No grant may be made under subsection (a) unless an application therefor is submitted to and approved by the Administrator. Such an application shall be submitted in such form and manner as the Administrator may require and shall—
     - **(A)** set forth the need of the applicant for a grant under subsection (a),
     - **(B)** identify the agency or agencies of the State which shall establish or operate, or both, the program for which the application is submitted,
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–469, title I, § 28](https://www.govinfo.gov/link/plaw/94/public/469), Oct. 11, 1976, [90 Stat. 2049](https://www.govinfo.gov/link/statute/90/2049); [Pub. L. 97–129, § 1(a)](https://www.govinfo.gov/link/plaw/97/public/129), Dec. 29, 1981, [95 Stat. 1686](https://www.govinfo.gov/link/statute/95/1686); renumbered title I, [Pub. L. 99–519, § 3(c)(1)](https://www.govinfo.gov/link/plaw/99/public/519), Oct. 22, 1986, [100 Stat. 2989](https://www.govinfo.gov/link/statute/100/2989); amended [Pub. L. 114–182, title I, § 18](https://www.govinfo.gov/link/plaw/114/public/182), June 22, 2016, [130 Stat. 505](https://www.govinfo.gov/link/statute/130/505).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsecs. (c), (d). Pub. L. 114–182 struck out subsecs. (c) and (d). Text read as follows: “(c) Not later than six months after the end of each of the fiscal years 1979, 1980, and 1981, the Administrator shall submit to the Congress a report respecting the programs assisted by grants under subsection (a) in the preceding fiscal year and the extent to which the Administrator has disseminated information respecting such programs. “(d) For the purpose of making grants under subsection (a), there are authorized to be appropriated $1,500,000 for each of the fiscal years 1982 and 1983. Sums appropriated under this subsection shall remain available until expended.” 1981—Subsec. (d). Pub. L. 97–129 substituted provisions relating to authorization of appropriations of $1,500,000 for each of the fiscal years 1982 and 1983 for provisions relating to such authorization for fiscal years ending Sept. 30, 1977, Sept. 30, 1978, and Sept. 30, 1979.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1977, see section 31 of Pub. L. 94–469, set out as a note under section 2601 of this title.

@@ -3,9 +3,9 @@ title: "Section 508 - Effect of distribution other than under this title"
 usc_title: 11
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 508"
-generated_at: "2026-11-23T21:25:34.910Z"
+generated_at: "2026-12-06T16:15:54.067Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ If a creditor of a partnership debtor receives, from a general partner that is n
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2585](https://www.govinfo.gov/link/statute/92/2585); [Pub. L. 109–8, title VIII, § 802(d)(7)](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 146](https://www.govinfo.gov/link/statute/119/146).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 508(b) of the House amendment is new and provides an identical rule with respect to a creditor of a partnership who receives payment from a partner, to that of a creditor of a debtor who receives a payment in a foreign proceeding involving the debtor.
+senate report no. 95–989 This section prohibits a creditor from receiving any distribution in the bankruptcy case if he has received payment of a portion of his claim in a foreign proceeding, until the other creditors in the bankruptcy case in this country that are entitled to share equally with that creditor have received as much as he has in the foreign proceeding.
+Editorial Notes
+Amendments 2005—Pub. L. 109–8 designated subsec. (b) as entire section and struck out subsec. (a) which read as follows: “If a creditor receives, in a foreign proceeding, payment of, or a transfer of property on account of, a claim that is allowed under this title, such creditor may not receive any payment under this title on account of such claim until each of the other holders of claims on account of which such holders are entitled to share equally with such creditor under this title has received payment under this title equal in value to the consideration received by such creditor in such foreign proceeding.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.

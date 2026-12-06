@@ -3,9 +3,9 @@ title: "Section 1660i - Deeming an Urban Indian organization and employees there
 usc_title: 25
 usc_section: "1660i"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1660i"
-generated_at: "2026-11-23T21:25:54.628Z"
+generated_at: "2026-12-06T16:16:10.244Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Section 5321(d) of this title shall apply—
 
-  - **(1)** to an Urban Indian organization to the same extent and in the same manner as such section applies to an Indian tribe, a tribal organization, and an Indian contractor; and
-  - **(2)** to the employees of an Urban Indian organization to the same extent and in the same manner as such section applies to employees of an Indian tribe, a tribal organization, or an Indian contractor.
+- **(1)** to an Urban Indian organization to the same extent and in the same manner as such section applies to an Indian tribe, a tribal organization, and an Indian contractor; and
+- **(2)** to the employees of an Urban Indian organization to the same extent and in the same manner as such section applies to employees of an Indian tribe, a tribal organization, or an Indian contractor.
 
 ## Source Credit
 

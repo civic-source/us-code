@@ -3,9 +3,9 @@ title: "Section 1862d - Set-aside for certain institutions"
 usc_title: 42
 usc_section: "1862d"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1862d"
-generated_at: "2026-11-23T21:26:32.201Z"
+generated_at: "2026-12-06T16:16:44.707Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Of the amounts appropriated to the Foundation for the Program, as authorized und
 ## Source Credit
 
 *([Pub. L. 100–570, title II, § 205](https://www.govinfo.gov/link/plaw/100/public/570), Oct. 31, 1988, [102 Stat. 2877](https://www.govinfo.gov/link/statute/102/2877).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 101 of this Act, referred to in text, is section 101 of Pub. L. 100–570, title I, Oct. 31, 1988, 102 Stat. 2865, which is not classified to the Code.
+Codification Section was enacted as part of the Academic Research Facilities Modernization Act of 1988, and also as part of the National Science Foundation Authorization Act of 1988, and not as part of the National Science Foundation Act of 1950 which comprises this chapter.

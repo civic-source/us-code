@@ -1,13 +1,19 @@
 ---
-title: "Section 2062 - Repealed. Pub. L. 97–35, title XII, § 1211(b) , Aug. 13, 1981 , 95 Stat. 721"
+title: "Section 2062 - Repealed. Pub. L. 97–35, title XII, § 1211(b), Aug. 13, 1981, 95 Stat. 721"
 usc_title: 15
 usc_section: "2062"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2062"
-generated_at: "2026-11-23T21:25:39.906Z"
+generated_at: "2026-12-06T16:15:58.520Z"
 status: "repealed"
 ---
 
-# § 2062. Repealed. Pub. L. 97–35, title XII, § 1211(b) , Aug. 13, 1981 , 95 Stat. 721
+# § 2062. Repealed. Pub. L. 97–35, title XII, § 1211(b), Aug. 13, 1981, 95 Stat. 721
 
+
+## Notes
+
+Section, Pub. L. 92–573, § 13, Oct. 27, 1972, 86 Stat. 1219, provided that Commission could prescribe procedures to insure that manufacturer of a new consumer product notify Commission of new product prior to its distribution.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Aug. 13, 1981, see section 1215 of Pub. L. 97–35, set out as an Effective Date of 1981 Amendment note under section 2052 of this title.

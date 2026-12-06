@@ -3,9 +3,9 @@ title: "Section 2411 - Limitation upon exercise of special authorities"
 usc_title: 22
 usc_section: "2411"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2411"
-generated_at: "2026-11-23T21:25:58.490Z"
+generated_at: "2026-12-06T16:16:13.990Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ The President shall not exercise any special authority granted to him under sect
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. III, § 652, as added [Pub. L. 91–652, § 8](https://www.govinfo.gov/link/plaw/91/public/652), Jan. 5, 1971, [84 Stat. 1943](https://www.govinfo.gov/link/statute/84/1943); amended [Pub. L. 92–226](https://www.govinfo.gov/link/plaw/92/public/226), pt. III, § 304(a)(1), Feb. 7, 1972, [86 Stat. 28](https://www.govinfo.gov/link/statute/86/28); [Pub. L. 96–533, title I, § 117(b)](https://www.govinfo.gov/link/plaw/96/public/533), Dec. 16, 1980, [94 Stat. 3141](https://www.govinfo.gov/link/statute/94/3141); [Pub. L. 99–83, title I, § 105(b)(2)](https://www.govinfo.gov/link/plaw/99/public/83), Aug. 8, 1985, [99 Stat. 196](https://www.govinfo.gov/link/statute/99/196); [Pub. L. 104–164, title I, § 103(c)](https://www.govinfo.gov/link/plaw/104/public/164), July 21, 1996, [110 Stat. 1424](https://www.govinfo.gov/link/statute/110/1424).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424, known as the Foreign Assistance Act of 1961. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.
+Amendments 1996—Pub. L. 104–164 substituted “before he intends” for “prior to the date he intends”. 1985—Pub. L. 99–83 inserted reference to section 2348a(c)(2) of this title. 1980—Pub. L. 96–533 struck out reference to section 2364(a) of this title. 1972—Pub. L. 92–226 struck out provision which limited exercise of special authority for purpose of providing additional assistance to Cambodia and which required thirty days notice to congressional committee (ten days in emergencies requiring immediate assistance) of intention to exercise such authority.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–83 effective Oct. 1, 1985, see section 1301 of Pub. L. 99–83, set out as a note under section 2151–1 of this title.
+Funds Not To Be Used To Finance Introduction of United States Ground Combat Troops Into Cambodia or Provide Advisers for Security or Intelligence Forces in Cambodia; Assistance to Cambodia Not To Be Construed as Commitment by United States to Cambodia for Its Defense Pub. L. 91–652, § 7, Jan. 5, 1971, 84 Stat. 1943, as amended by Pub. L. 92–226, pt. IV, § 408, Feb. 7, 1972, 86 Stat. 35, provided that: “(a) In line with the expressed intention of the President of the United States, none of the funds authorized or appropriated pursuant to this or any other Act may be used to finance the introduction of United States ground combat troops into Cambodia, or to provide United States advisers to or for military, paramilitary, police, or other security or intelligence forces in Cambodia. “(b) Military and economic assistance provided by the United States to Cambodia and authorized or appropriated pursuant to this or any other Act shall not be construed as a commitment by the United States to Cambodia for its defense.”
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

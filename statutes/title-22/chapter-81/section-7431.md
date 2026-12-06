@@ -3,9 +3,9 @@ title: "Section 7431 - Nondelegation"
 usc_title: 22
 usc_section: "7431"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7431"
-generated_at: "2026-11-23T21:25:58.716Z"
+generated_at: "2026-12-06T16:16:14.347Z"
 status: "active"
 ---
 

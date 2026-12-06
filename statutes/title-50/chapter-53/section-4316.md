@@ -3,9 +3,9 @@ title: "Section 4316 - Rules by district courts; appeals"
 usc_title: 50
 usc_section: "4316"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4316"
-generated_at: "2026-11-23T21:26:39.096Z"
+generated_at: "2026-12-06T16:16:51.055Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The district courts of the United States are given jurisdiction to make and ente
 ## Source Credit
 
 *(Oct. 6, 1917, ch. 106, § 17, [40 Stat. 425](https://www.govinfo.gov/link/statute/40/425).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Oct. 6, 1917, ch. 106, 40 Stat. 411, known as the Trading with the enemy Act, also known as the Trading with the Enemy Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 4301 of this title and Tables. Sections one hundred and twenty-eight and two hundred and thirty-eight of the Act of March third, nineteen hundred and eleven, entitled “An Act to codify, revise, and amend the laws relating to the judiciary”, referred to in text, enacted sections 225 and 345 of former Title 28, Judicial Code and Judiciary, respectively. Section 225 of former Title 28 was repealed by act June 25, 1948, ch. 646, § 39, 62 Stat. 992, and reenacted as sections 1291, 1292, 1293, and 1294 of Title 28, Judiciary and Judicial Procedure. Section 1293 of Title 28 was repealed by Pub. L. 87–189, § 3, Aug. 30, 1961, 75 Stat. 417. Section 345 of former Title 28 was repealed by act June 25, 1948, ch. 646, § 39, 62 Stat. 992.
+Codification Section was formerly classified to section 17 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.

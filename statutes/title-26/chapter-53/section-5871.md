@@ -3,9 +3,9 @@ title: "Section 5871 - Penalties"
 usc_title: 26
 usc_section: "5871"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5871"
-generated_at: "2026-11-23T21:26:06.749Z"
+generated_at: "2026-12-06T16:16:23.078Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Any person who violates or fails to comply with any provision of this chapter sh
 ## Source Credit
 
 *(Added [Pub. L. 90–618, title II, § 201](https://www.govinfo.gov/link/plaw/90/public/618), Oct. 22, 1968, [82 Stat. 1234](https://www.govinfo.gov/link/statute/82/1234); amended [Pub. L. 98–473, title II, § 227](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2030](https://www.govinfo.gov/link/statute/98/2030).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5871, act Aug. 16, 1954, ch. 736, 68A Stat. 729, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 90–618. Provisions similar to those comprising this section were contained in prior section 5861, act Aug. 16, 1954, ch. 736, 68A Stat. 729, prior to the general revision of this chapter by Pub. L. 90–618.
+Amendments 1984—Pub. L. 98–473 struck out “, and shall become eligible for parole as the Board of Parole shall determine” after “or both”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Pub. L. 98–473, title II, § 235(a)(1)(B)(ii)(IV), Oct. 12, 1984, 98 Stat. 2032, provided that the amendment made by section 227 of Pub. L. 98–473 is effective Oct. 12, 1984.
+Effective Date Section effective on first day of first month following October 1968, see section 207(a) of Pub. L. 90–618, set out as a note under section 5801 of this title.

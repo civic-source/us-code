@@ -3,9 +3,9 @@ title: "Section 7931 - Sense of Congress on early learning and child care"
 usc_title: 20
 usc_section: "7931"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7931"
-generated_at: "2026-11-23T21:25:47.627Z"
+generated_at: "2026-12-06T16:16:03.918Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It is the Sense of the Congress that a State retains the right to make decisions
 ## Source Credit
 
 *([Pub. L. 89–10, title VIII, § 8549B](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title VIII, § 8041](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2122](https://www.govinfo.gov/link/statute/129/2122).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 7931, Pub. L. 89–10, title IX, § 9301, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3805, set forth short title of the Alaska Native Educational Equity, Support and Assistance Act, prior to the general amendment of former subchapter IX of this chapter by Pub. L. 107–110.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

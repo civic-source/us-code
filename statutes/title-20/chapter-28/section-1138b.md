@@ -3,9 +3,9 @@ title: "Section 1138b - Administrative provisions"
 usc_title: 20
 usc_section: "1138b"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1138b"
-generated_at: "2026-11-23T21:25:47.254Z"
+generated_at: "2026-12-06T16:16:03.630Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary may appoint, for terms not to exceed 3 years, without regard to th
 ## Source Credit
 
 *([Pub. L. 89–329, title VII, § 743](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title VII, § 701](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1797](https://www.govinfo.gov/link/statute/112/1797); amended [Pub. L. 110–315, title VII, § 707(h)(2)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3360](https://www.govinfo.gov/link/statute/122/3360).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1135a–1 of this title, prior to repeal by Pub. L. 105–244. A prior section 1138b, Pub. L. 89–329, title XI, § 1143, as added Pub. L. 102–325, title XI, § 1101, July 23, 1992, 106 Stat. 789, related to use of funds, prior to repeal by Pub. L. 105–244, § 3, title VII, § 702, Oct. 7, 1998, 112 Stat. 1585, 1803, effective Oct. 1, 1998. Another prior section 1138b, Pub. L. 89–329, title XI, § 1123, as added Pub. L. 99–498, title XI, § 1101, Oct. 17, 1986, 100 Stat. 1571, defined terms, prior to the general amendment of subchapter XI of this chapter by Pub. L. 102–325. A prior section 743 of Pub. L. 89–329 was classified to section 1132c–2 of this title, prior to the general amendment of this subchapter by Pub. L. 96–374.
+Amendments 2008—Pub. L. 110–315 struck out subsec. (a) designation and heading before “The Secretary may appoint,” and struck out subsec. (b). Prior to amendment, text of subsec. (b) read as follows: “The Director shall establish procedures for reviewing and evaluating grants and contracts made or entered into under this part. Procedures for reviewing grant applications or contracts for financial assistance under this section may not be subject to any review outside of officials responsible for the administration of the Fund for the Improvement of Postsecondary Education.”

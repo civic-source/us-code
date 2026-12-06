@@ -3,9 +3,9 @@ title: "Section 7234 - Considerations by appropriate State regulatory authoritie
 usc_title: 15
 usc_section: "7234"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7234"
-generated_at: "2026-11-23T21:25:40.048Z"
+generated_at: "2026-12-06T16:15:58.704Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In supervising nonregistered public accounting firms and their associated person
 ## Source Credit
 
 *([Pub. L. 107–204, title II, § 209](https://www.govinfo.gov/link/plaw/107/public/204), July 30, 2002, [116 Stat. 775](https://www.govinfo.gov/link/statute/116/775).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 107–204, July 30, 2002, 116 Stat. 745, known as the Sarbanes-Oxley Act of 2002. For complete classification of this Act to the Code, see Tables.

@@ -3,9 +3,9 @@ title: "Section 10149 - Ready Reserve: continuous screening"
 usc_title: 10
 usc_section: "10149"
 chapter: 1005
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10149"
-generated_at: "2026-11-23T21:25:33.022Z"
+generated_at: "2026-12-06T16:15:51.846Z"
 status: "active"
 ---
 
@@ -28,10 +28,17 @@ status: "active"
   - **(2)** discharged; or
   - **(3)** if the member is eligible and applies therefor, transferred to the Retired Reserve.
 
-Section
-
-Sec
-
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2974](https://www.govinfo.gov/link/statute/108/2974); amended [Pub. L. 107–296, title XVII, § 1704(b)(1)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2314](https://www.govinfo.gov/link/statute/116/2314); [Pub. L. 114–92, div. A, title V, § 511](https://www.govinfo.gov/link/plaw/114/public/92), Nov. 25, 2015, [129 Stat. 808](https://www.govinfo.gov/link/statute/129/808).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 271 of this title, prior to repeal by Pub. L. 103–337, § 1661(a)(2)(A).
+Amendments 2015—Subsecs. (b), (c). Pub. L. 114–92 added subsec. (b) and redesignated former subsec. (b) as (c). 2002—Subsec. (b). Pub. L. 107–296 substituted “of Homeland Security” for “of Transportation”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective on the date of transfer of the Coast Guard to the Department of Homeland Security, see section 1704(g) of Pub. L. 107–296, set out as a note under section 101 of this title.
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.
+Executive Documents
+Ex. Ord. No. 11190. Screening of Ready Reserve Ex. Ord. No. 11190, Dec. 29, 1964, 29 F.R. 19183, as amended by Ex. Ord. No. 11382, Nov. 28, 1967, 32 F.R. 16247; Ex. Ord. No. 13286, § 67, Feb. 28, 2003, 68 F.R. 10630, provided: By virtue of the authority vested in me by section 301 of title 3 of the United States Code, and as President of the United States and Commander in Chief of the Armed Forces of the United States, it is ordered as follows: Section 1. There is delegated to the Secretary of Defense (and to the Secretary of Homeland Security with regard to the United States Coast Guard) the authority vested in the President by section 271 [see 10149] of title 10 of the United States Code to prescribe regulations for the screening of units and members of the Ready Reserve of the Armed Forces. Sec. 2. Executive Order No. 10651 of January 6, 1956, is revoked.

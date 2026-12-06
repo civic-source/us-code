@@ -3,9 +3,9 @@ title: "Section 14406 - Clarification with respect to advance directives"
 usc_title: 42
 usc_section: "14406"
 chapter: 138
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14406"
-generated_at: "2026-11-23T21:26:33.639Z"
+generated_at: "2026-12-06T16:16:45.896Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 Subject to section 14402(b) of this title (relating to construction and treatment of certain services), sections 1395cc(f) and 1396a(w) of this title shall not be construed—
 
-  - **(1)** to require any provider or organization, or any employee of such a provider or organization, to inform or counsel any individual regarding any right to obtain an item or service furnished for the purpose of causing, or the purpose of assisting in causing, the death of the individual, such as by assisted suicide, euthanasia, or mercy killing; or
-  - **(2)** to apply to or to affect any requirement with respect to a portion of an advance directive that directs the purposeful causing of, or the purposeful assisting in causing, the death of any individual, such as by assisted suicide, euthanasia, or mercy killing.
+- **(1)** to require any provider or organization, or any employee of such a provider or organization, to inform or counsel any individual regarding any right to obtain an item or service furnished for the purpose of causing, or the purpose of assisting in causing, the death of the individual, such as by assisted suicide, euthanasia, or mercy killing; or
+- **(2)** to apply to or to affect any requirement with respect to a portion of an advance directive that directs the purposeful causing of, or the purposeful assisting in causing, the death of any individual, such as by assisted suicide, euthanasia, or mercy killing.
 
 ## Source Credit
 

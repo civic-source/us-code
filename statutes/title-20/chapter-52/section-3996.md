@@ -3,9 +3,9 @@ title: "Section 3996 - Submission of applications"
 usc_title: 20
 usc_section: "3996"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3996"
-generated_at: "2026-11-23T21:25:47.428Z"
+generated_at: "2026-12-06T16:16:03.767Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ An applicant within a State that desires to receive a grant under this part 1 1 
 ## Source Credit
 
 *([Pub. L. 98–377, title III, § 326](https://www.govinfo.gov/link/plaw/98/public/377), as added [Pub. L. 100–418, title VI, § 6031(a)(2)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1482](https://www.govinfo.gov/link/statute/102/1482).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This part, referred to in text, was in the original “this chapter” and was translated as reading “this part” to reflect the probable intent of Congress because title III of Pub. L. 98–377, which comprises this subchapter, does not contain chapters.

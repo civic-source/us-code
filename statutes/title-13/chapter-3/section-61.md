@@ -3,9 +3,9 @@ title: "Section 61 - Collection and publication"
 usc_title: 13
 usc_section: "61"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 61"
-generated_at: "2026-11-23T21:25:34.405Z"
+generated_at: "2026-12-06T16:15:53.254Z"
 status: "active"
 ---
 
@@ -27,3 +27,7 @@ status: "active"
 ## Source Credit
 
 *(Aug. 31, 1954, ch. 1158, [68 Stat. 1017](https://www.govinfo.gov/link/statute/68/1017).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 13, U.S.C., 1952 ed., § 81 (Aug. 7, 1916, ch. 274, § 1, 39 Stat. 436; July 25, 1947, ch. 331, 61 Stat. 457). References to the Secretary (of Commerce) were substituted for references to the Director of the Census, to conform with 1950 Reorganization Plan No. 5, §§ 1, 2, effective May 24, 1950, 15 F.R. 3174, 64 Stat. 1263. See Revision Note to section 4 of this title. Changes were made in phraseology and arrangement.

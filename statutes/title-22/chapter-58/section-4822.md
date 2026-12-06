@@ -3,9 +3,9 @@ title: "Section 4822 - Director of Diplomatic Security Service"
 usc_title: 22
 usc_section: "4822"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4822"
-generated_at: "2026-11-23T21:25:58.651Z"
+generated_at: "2026-12-06T16:16:14.235Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any such Diplomatic Security Service should be headed by a Director designated b
 ## Source Credit
 
 *([Pub. L. 99–399, title II, § 202](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 858](https://www.govinfo.gov/link/statute/100/858); [Pub. L. 103–236, title I, § 162(g)(8)](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 407](https://www.govinfo.gov/link/statute/108/407).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–236 substituted “Any such” for “The” in first sentence, struck out last sentence which read as follows: “The Director shall act under the supervision and direction of the Assistant Secretary for Diplomatic Security.”, and directed the substitution of “should” for “shall” in first, third, and fourth sentences, which was executed to first, second, and third sentences to reflect the probable intent of Congress and the striking out of last sentence which also was the fourth sentence. See H.Rept. 103–126, pp. 168, 169.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–236 applicable with respect to officials, offices, and bureaus of Department of State when executive orders, regulations, or departmental directives implementing the amendments by sections 161 and 162 of Pub. L. 103–236 become effective, or 90 days after Apr. 30, 1994, whichever comes earlier, see section 161(b) of Pub. L. 103–236, as amended, set out as a note under section 2651a of this title.

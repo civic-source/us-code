@@ -3,32 +3,35 @@ title: "Section 2126 - Members of the program: service credit"
 usc_title: 10
 usc_section: "2126"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2126"
-generated_at: "2026-11-23T21:25:32.558Z"
+generated_at: "2026-12-06T16:15:51.016Z"
 status: "active"
 ---
 
 # § 2126. Members of the program: service credit
 
-- **(a)** Except as provided in subsection (b), service performed while a member of the program shall not be counted—
+- **(a)** Service Not Creditable.— Except as provided in subsection (b), service performed while a member of the program shall not be counted—
   - **(1)** in determining eligibility for retirement other than by reason of a physical disability incurred while on active duty as a member of the program; or
-  - **(2)** in computing years of service creditable under section 205 of title 37 .
-- **(b)**
+  - **(2)** in computing years of service creditable under section 205 of title 37.
+- **(b)** Service Creditable for Certain Purposes.—
   - **(1)** The Secretary concerned may authorize service performed by a member of the program in pursuit of a course of study under this subchapter to be counted in accordance with this subsection if the member—
     - **(A)** completes the course of study;
-    - **(B)** completes the active duty obligation imposed under section 2123(a) of this title ; and
+    - **(B)** completes the active duty obligation imposed under section 2123(a) of this title; and
     - **(C)** possesses a specialty designated by the Secretary concerned as critically needed in wartime.
-  - **(2)** Service credited under paragraph (1) counts only for the award of retirement points for computation of years of service under section 12732 of this title and for computation of retired pay under section 12733 of this title .
+  - **(2)** Service credited under paragraph (1) counts only for the award of retirement points for computation of years of service under section 12732 of this title and for computation of retired pay under section 12733 of this title.
   - **(3)** The number of points credited to a member under paragraph (1) for a year of participation in a course of study is 50. The points shall be credited to the member for one of the years of that participation at the end of each year after the completion of the course of study that the member serves in the Selected Reserve and is credited under section 12732(a)(2) of this title with at least 50 points. The points credited for the participation shall be recorded in the member’s records as having been earned in the year of the participation in the course of study.
   - **(4)** Service may not be counted under paragraph (1) for more than four years of participation in a course of study as a member of the program.
   - **(5)** A member of the Selected Reserve may be considered to be in an active status while pursuing a course of study under this subchapter only for purposes of sections 12732(a) and 12733(3) of this title.
   - **(6)** A member is not entitled to any retroactive award of, or increase in, pay or allowances under title 37 by reason of an award of service credit under paragraph (1).
 
-Service Not Creditable
-
-Service Creditable for Certain Purposes
-
 ## Source Credit
 
 *(Added [Pub. L. 92–426, § 2(a)](https://www.govinfo.gov/link/plaw/92/public/426), Sept. 21, 1972, [86 Stat. 718](https://www.govinfo.gov/link/statute/86/718); amended [Pub. L. 96–513, title V, § 501(22)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2908](https://www.govinfo.gov/link/statute/94/2908); [Pub. L. 104–201, div. A, title V, § 543(a)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2521](https://www.govinfo.gov/link/statute/110/2521); [Pub. L. 106–65, div. A, title V, § 544](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 608](https://www.govinfo.gov/link/statute/113/608).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Subsec. (b)(2). Pub. L. 106–65, § 544(1), added par. (2) and struck out former par. (2) which read as follows: “Service credited under paragraph (1) counts only for the following purposes: “(A) Award of retirement points for computation of years of service under section 12732 of this title and for computation of retired pay under section 12733 of this title. “(B) Computation of years of service creditable under section 205 of title 37.” Subsec. (b)(3). Pub. L. 106–65, § 544(1), added par. (3) and struck out former par. (3) which read as follows: “For purposes of paragraph (2)(A), a member may be credited in accordance with paragraph (1) with not more than 50 points for each year of participation in a course of study that the member satisfactorily completes as a member of the program.” Subsec. (b)(5), (6). Pub. L. 106–65, § 544(2), (3), added par. (5) and redesignated former par. (5) as (6). 1996—Pub. L. 104–201 designated existing provisions as subsec. (a), inserted heading, substituted “Except as provided in subsection (b), service performed” for “Service performed”, and added subsec. (b). 1980—Cl. (2). Pub. L. 96–513 struck out “, other than subsection (a)(7) and (8),” after “section 205”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Sept. 15, 1981, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title.

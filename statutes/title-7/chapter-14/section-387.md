@@ -3,9 +3,9 @@ title: "Section 387 - Station for semi-arid or dry-land regions; establishment"
 usc_title: 7
 usc_section: "387"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 387"
-generated_at: "2026-11-23T21:25:27.953Z"
+generated_at: "2026-12-06T16:15:45.944Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized and directed to cause such shade, orn
 ## Source Credit
 
 *(Mar. 19, 1928, ch. 228, § 1, [45 Stat. 323](https://www.govinfo.gov/link/statute/45/323).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions All functions of all officers, agencies and employees of the Department of Agriculture were transferred, with certain exceptions, to the Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

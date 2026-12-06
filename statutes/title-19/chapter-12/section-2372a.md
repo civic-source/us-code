@@ -3,11 +3,16 @@ title: "Section 2372a - Transferred"
 usc_title: 19
 usc_section: "2372a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2372a"
-generated_at: "2026-11-23T21:25:42.796Z"
+generated_at: "2026-12-06T16:16:01.655Z"
 status: "transferred"
 ---
 
 # § 2372a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 93–618, title II, § 272, formerly § 279, as added Pub. L. 111–5, div. B, title I, § 1872(a), Feb. 17, 2009, 123 Stat. 409; amended Pub. L. 111–152, title I, § 1501, Mar. 30, 2010, 124 Stat. 1070; as added and renumbered § 272, Pub. L. 112–40, title II, §§ 201(b), (c), 222(a)(3), Oct. 21, 2011, 125 Stat. 403, 411, which provided for appropriations for fiscal years 2009 to 2014, was transferred to section 2372 of this title.

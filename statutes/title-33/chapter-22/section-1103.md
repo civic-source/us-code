@@ -3,15 +3,15 @@ title: "Section 1103 - Executive responsibilities; utilization of staff, interag
 usc_title: 33
 usc_section: "1103"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1103"
-generated_at: "2026-11-23T21:26:11.355Z"
+generated_at: "2026-12-06T16:16:27.392Z"
 status: "active"
 ---
 
 # § 1103. Executive responsibilities; utilization of staff, interagency, and non-Government advisory arrangements; consultation with agencies; solicitation of views of non-Federal agencies
 
-- **(a)** In conformity with the provisions of section 1101 of this title , it shall be the duty of the President with the advice and assistance of the Council to—
+- **(a)** In conformity with the provisions of section 1101 of this title, it shall be the duty of the President with the advice and assistance of the Council to—
   - **(1)** survey all significant marine science activities, including the policies, plans, programs, and accomplishments of all departments and agencies of the United States engaged in such activities;
   - **(2)** develop a comprehensive program of marine science activities, including, but not limited to, exploration, description and prediction of the marine environment, exploitation and conservation of the resources of the marine environment, marine engineering, studies of air-sea interaction, transmission of energy, and communications, to be conducted by departments and agencies of the United States, independently or in cooperation with such non-Federal organizations as States, institutions and industry;
   - **(3)** designate and fix responsibility for the conduct of the foregoing marine science activities by departments and agencies of the United States;
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 89–454, title I, § 4](https://www.govinfo.gov/link/plaw/89/public/454), June 17, 1966, [80 Stat. 205](https://www.govinfo.gov/link/statute/80/205); [Pub. L. 89–688, § 2(b)](https://www.govinfo.gov/link/plaw/89/public/688), Oct. 15, 1966, [80 Stat. 1001](https://www.govinfo.gov/link/statute/80/1001).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (a)(7), is Pub. L. 89–454, June 17, 1966, 80 Stat. 203, which, at the time this section was enacted, consisted only of sections 1 to 9, which are classified generally to this subchapter. Pub. L. 89–688, § 2, Oct. 15, 1966, 80 Stat. 1001, redesignated the Act as title I and made conforming amendments, substituting references to title I for previous references to the Act as a whole, but not in subsec. (a)(7) of this section. Pub. L. 89–454 was amended by Pub. L. 89–688 by adding title II, which is classified generally to subchapter II of this chapter, and later by Pub. L. 92–583 by adding title III, which is classified generally to chapter 33 (§ 1451 et seq.) of Title 16, Conservation. For complete classification of this Act to the Code, see Tables.
+Amendments 1966—Subsec. (a). Pub. L. 89–688, in par. (4), substituted “this title” for “this Act”, which, for purposes of codification has been changed to “this subchapter”.
+Statutory Notes and Related Subsidiaries
+Termination of Council National Council on Marine Resources and Engineering, established under section 1102 of this title, terminated Apr. 30, 1971, for lack of funds. See Codification note set out under section 1102 of this title.

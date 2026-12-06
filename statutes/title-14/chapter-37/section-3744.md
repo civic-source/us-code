@@ -3,9 +3,9 @@ title: "Section 3744 - Recommendation for promotion of an officer previously rem
 usc_title: 14
 usc_section: "3744"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3744"
-generated_at: "2026-11-23T21:25:35.458Z"
+generated_at: "2026-12-06T16:15:53.733Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ A Reserve officer recommended for promotion by a selection board but not promote
 ## Source Credit
 
 *(Added [Pub. L. 96–322, § 1](https://www.govinfo.gov/link/plaw/96/public/322), Aug. 4, 1980, [94 Stat. 1012](https://www.govinfo.gov/link/statute/94/1012), § 733; renumbered § 3744, [Pub. L. 115–282, title I, § 118(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4233](https://www.govinfo.gov/link/statute/132/4233).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 777 of this title prior to the complete revision of former chapter 21 of this title by Pub. L. 96–322.
+Amendments 2018—Pub. L. 115–282 renumbered section 733 of this title as this section.

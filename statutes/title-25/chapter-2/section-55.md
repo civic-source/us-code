@@ -1,13 +1,18 @@
 ---
-title: "Section 55 - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632 , 634"
+title: "Section 55 - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632, 634"
 usc_title: 25
 usc_section: "55"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 55"
-generated_at: "2026-11-23T21:25:54.534Z"
+generated_at: "2026-12-06T16:16:09.988Z"
 status: "repealed"
 ---
 
-# §§ 54, 55. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 632 , 634
+# §§ 54, 55. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 632, 634
 
+
+## Notes
+
+Section 54, R.S. § 2077, related to traveling expenses.
+Section 55, act May 17, 1882, ch. 163, § 1, 22 Stat. 86, related to expenses of clerks detailed on special duty.

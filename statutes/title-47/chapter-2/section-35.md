@@ -3,9 +3,9 @@ title: "Section 35 - Withholding or revoking of licenses by President; terms and
 usc_title: 47
 usc_section: "35"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 35"
-generated_at: "2026-11-23T21:26:35.925Z"
+generated_at: "2026-12-06T16:16:48.052Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The President may withhold or revoke such license when he shall be satisfied aft
 ## Source Credit
 
 *(May 27, 1921, ch. 12, § 2, [42 Stat. 8](https://www.govinfo.gov/link/statute/42/8); June 19, 1934, ch. 652, title VII, § 702(c), formerly title VI, § 602(c), [48 Stat. 1102](https://www.govinfo.gov/link/statute/48/1102); renumbered [Pub. L. 98–549, § 6(a)](https://www.govinfo.gov/link/plaw/98/public/549), Oct. 30, 1984, [98 Stat. 2804](https://www.govinfo.gov/link/statute/98/2804).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Submarine Cable Act which comprises this chapter.
+Amendments 1934—Act June 19, 1934, substituted “of the Federal Communications Commission” for “heretofore granted the Interstate Commerce Commission”.
+Executive Documents
+Delegation of Functions For delegation of functions vested in President by this section to Federal Communications Commission, see note set out under section 34 of this title.

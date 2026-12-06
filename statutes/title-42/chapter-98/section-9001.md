@@ -3,9 +3,9 @@ title: "Section 9001 - Congressional findings and declaration of purpose"
 usc_title: 42
 usc_section: "9001"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9001"
-generated_at: "2026-11-23T21:26:33.224Z"
+generated_at: "2026-12-06T16:16:45.589Z"
 status: "active"
 ---
 
@@ -28,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–310, § 2](https://www.govinfo.gov/link/plaw/96/public/310), July 17, 1980, [94 Stat. 941](https://www.govinfo.gov/link/statute/94/941).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 96–310, § 1, July 17, 1980, 94 Stat. 941, provided: “That this Act [enacting this chapter] may be cited as the ‘Ocean Thermal Energy Conversion Research, Development, and Demonstration Act’.”

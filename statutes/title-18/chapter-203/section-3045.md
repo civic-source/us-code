@@ -3,9 +3,9 @@ title: "Section 3045 - Internal revenue violations"
 usc_title: 18
 usc_section: "3045"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3045"
-generated_at: "2026-11-23T21:25:44.173Z"
+generated_at: "2026-12-06T16:16:04.903Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ Warrants of arrest for violations of internal revenue laws may be issued by Unit
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 816](https://www.govinfo.gov/link/statute/62/816); [Pub. L. 90–578, title III, § 301(a)(2)](https://www.govinfo.gov/link/plaw/90/public/578), Oct. 17, 1968, [82 Stat. 1115](https://www.govinfo.gov/link/statute/82/1115); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 594 (May 28, 1896, ch. 252, § 19, 29 Stat. 184; Mar. 2, 1901, ch. 814, 31 Stat. 956). Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1968—Pub. L. 90–578 substituted “United States magistrates” for “United States commissioners”.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judges” substituted for “United States magistrates” in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–578 effective Oct. 17, 1968, except when a later effective date is applicable, which is the earlier of date when implementation of amendment by appointment of magistrates [now United States magistrate judges] and assumption of office takes place or third anniversary of enactment of Pub. L. 90–578 on Oct. 17, 1968, see section 403 of Pub. L. 90–578, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.
+Executive Documents
+Abolition of Offices of Collector and Deputy Collector of Internal Revenue Offices of Collector and Deputy Collector of Internal Revenue abolished by Reorg. Plan No. 1 of 1952, § 1, eff. Mar. 14, 1952, 17 F.R. 2243, 66 Stat. 823, set out in the Appendix to Title 5, Government Organization and Employees, and the offices of “district commissioner of internal revenue”, and so many other offices, with titles to be determined by Secretary of the Treasury, were established by section 2(a) of the Plan.

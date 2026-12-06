@@ -3,9 +3,9 @@ title: "Section 557 - Expedited determination of interests in, and abandonment o
 usc_title: 11
 usc_section: "557"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 557"
-generated_at: "2026-11-23T21:25:34.931Z"
+generated_at: "2026-12-06T16:15:54.092Z"
 status: "active"
 ---
 
@@ -32,7 +32,7 @@ status: "active"
     - **(A)** a claim of ownership;
     - **(B)** a proof of claim;
     - **(C)** a request for abandonment;
-    - **(D)** a request for relief from the stay of action against property under section 362(a) of this title ;
+    - **(D)** a request for relief from the stay of action against property under section 362(a) of this title;
     - **(E)** a request for determination of secured status;
     - **(F)** a request for determination of whether such grain or the proceeds of grain—
       - **(i)** is property of the estate;
@@ -58,9 +58,18 @@ status: "active"
   - **(2)** neither the court nor the trustee may delay, due to the appeal of such order, any proceeding in the case in which such order is issued.
 - **(h)**
   - **(1)** The trustee may recover from grain and the proceeds of grain the reasonable and necessary costs and expenses allowable under section 503(b) of this title attributable to preserving or disposing of grain or the proceeds of grain, but may not recover from such grain or the proceeds of grain any other costs or expenses.
-  - **(2)** Notwithstanding section 326(a) of this title , the dollar amounts of money specified in such section include the value, as of the date of disposition, of any grain that the trustee distributes in kind.
+  - **(2)** Notwithstanding section 326(a) of this title, the dollar amounts of money specified in such section include the value, as of the date of disposition, of any grain that the trustee distributes in kind.
 - **(i)** In all cases where the quantity of a specific type of grain held by a debtor operating a grain storage facility exceeds ten thousand bushels, such grain shall be sold by the trustee and the assets thereof distributed in accordance with the provisions of this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 98–353, title III, § 352(a)](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 359](https://www.govinfo.gov/link/statute/98/359); amended [Pub. L. 99–554, title II, § 257(p)](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3115](https://www.govinfo.gov/link/statute/100/3115); [Pub. L. 116–54, § 4(a)(10)](https://www.govinfo.gov/link/plaw/116/public/54), Aug. 23, 2019, [133 Stat. 1086](https://www.govinfo.gov/link/statute/133/1086).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Subsec. (d)(3). Pub. L. 116–54 inserted “1183,” after “1104,”. 1986—Subsec. (d)(3). Pub. L. 99–554 inserted reference to section 1202 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2019 Amendment Amendment by Pub. L. 116–54 effective 180 days after Aug. 23, 2019, see section 5 of Pub. L. 116–54, set out as a note under section 101 of this title.
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–554 effective 30 days after Oct. 27, 1986, but not applicable to cases commenced under this title before that date, see section 302(a), (c)(1) of Pub. L. 99–554, set out as a note under section 581 of Title 28, Judiciary and Judicial Procedure.
+Effective Date Section effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as an Effective Date of 1984 Amendment note under section 101 of this title.

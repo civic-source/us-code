@@ -3,9 +3,9 @@ title: "Section 8453 - Application"
 usc_title: 5
 usc_section: "8453"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8453"
-generated_at: "2026-11-23T21:25:23.431Z"
+generated_at: "2026-12-06T16:15:41.422Z"
 status: "active"
 ---
 

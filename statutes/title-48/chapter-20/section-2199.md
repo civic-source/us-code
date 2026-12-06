@@ -3,24 +3,32 @@ title: "Section 2199 - Expansion of HUBZones in Puerto Rico"
 usc_title: 48
 usc_section: "2199"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2199"
-generated_at: "2026-11-23T21:26:38.144Z"
+generated_at: "2026-12-06T16:16:48.657Z"
 status: "active"
 ---
 
 # § 2199. Expansion of HUBZones in Puerto Rico
 
-- **(a)**
-- **(b)**
-  - **(1)** Not later than 270 days after June 30, 2016 , the Administrator of the Small Business Administration shall develop and implement criteria and guidance on using a risk-based approach to requesting and verifying information from entities applying to be designated or recertified as qualified HUBZone small business concerns (as defined in section 632(p)(5) 1 1 See References in Text note below. of title 15).
-  - **(2)** Not later 1 year after the date on which the criteria and guidance described in paragraph (1) is implemented, the Comptroller General of the United States shall begin an assessment of such criteria and guidance. Not later than 6 months after beginning such an assessment, the Comptroller General shall submit a report to the Committee on Small Business and Entrepreneurship of the Senate and the Committee on Small Business of the House of Representatives that includes—
+- **(a)** Omitted
+- **(b)** Improving oversight
+  - **(1)** Guidance Not later than 270 days after June 30, 2016, the Administrator of the Small Business Administration shall develop and implement criteria and guidance on using a risk-based approach to requesting and verifying information from entities applying to be designated or recertified as qualified HUBZone small business concerns (as defined in section 632(p)(5) 1 1 See References in Text note below. of title 15).
+  - **(2)** Assessment Not later 1 year after the date on which the criteria and guidance described in paragraph (1) is implemented, the Comptroller General of the United States shall begin an assessment of such criteria and guidance. Not later than 6 months after beginning such an assessment, the Comptroller General shall submit a report to the Committee on Small Business and Entrepreneurship of the Senate and the Committee on Small Business of the House of Representatives that includes—
     - **(A)** an assessment of the criteria and guidance issued by the Administrator of the Small Business Administration in accordance with paragraph (1);
     - **(B)** an assessment of the implementation of the criteria and guidance issued by issued by 1 1 So in original. the Administrator of the Small Business Administration in accordance with paragraph (1);
-    - **(C)** an assessment as to whether these measures have successfully ensured that only qualified HUBZone small business concerns are participating in the HUBZone program under section 657a of title 15 ;
+    - **(C)** an assessment as to whether these measures have successfully ensured that only qualified HUBZone small business concerns are participating in the HUBZone program under section 657a of title 15;
     - **(D)** an assessment as to whether the reforms made by the criteria and guidance implemented under paragraph (1) have resulted in job creation in the Commonwealth of Puerto Rico; and
     - **(E)** recommendations on how to improve controls in the HUBZone program.
 
 ## Source Credit
 
 *([Pub. L. 114–187, title IV, § 412](https://www.govinfo.gov/link/plaw/114/public/187), June 30, 2016, [130 Stat. 595](https://www.govinfo.gov/link/statute/130/595).)*
+
+## Notes
+
+1 See References in Text note below.
+1 So in original.
+Editorial Notes
+References in Text Section 632(p)(5) of title 15, referred to in subsec. (b)(1), was redesignated as section 657a(b)(5) of Title 15, Commerce and Trade, by Pub. L. 115–91, div. A, title XVII, § 1701(a)(2), Dec. 12, 2017, 131 Stat. 1795.
+Codification Section is comprised of section 412 of Pub. L. 114–187. Subsec. (a)(1) of section 412 of Pub. L. 114–187 amended section 632 of Title 15, Commerce and Trade. Subsec. (a)(2) of section 412 of Pub. L. 114–187 enacted provisions set out as a note under section 632 of Title 15.

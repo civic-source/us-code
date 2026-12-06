@@ -3,9 +3,9 @@ title: "Section 30181 - Policy"
 usc_title: 49
 usc_section: "30181"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 30181"
-generated_at: "2026-11-23T21:26:40.767Z"
+generated_at: "2026-12-06T16:16:53.092Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Transportation shall conduct research, development, and testing
 ## Source Credit
 
 *(Added [Pub. L. 112–141, div. C, title I, § 31204(a)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 759](https://www.govinfo.gov/link/statute/126/759).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.

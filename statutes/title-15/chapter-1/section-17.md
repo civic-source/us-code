@@ -3,9 +3,9 @@ title: "Section 17 - Antitrust laws not applicable to labor organizations"
 usc_title: 15
 usc_section: "17"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 17"
-generated_at: "2026-11-23T21:25:39.469Z"
+generated_at: "2026-12-06T16:15:57.982Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The labor of a human being is not a commodity or article of commerce. Nothing co
 ## Source Credit
 
 *(Oct. 15, 1914, ch. 323, § 6, [38 Stat. 731](https://www.govinfo.gov/link/statute/38/731).)*
+
+## Notes
+
+Editorial Notes
+References in Text The antitrust laws, referred to in text, are defined in section 12 of this title.

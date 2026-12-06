@@ -3,9 +3,9 @@ title: "Section 8112 - Definition"
 usc_title: 15
 usc_section: "8112"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8112"
-generated_at: "2026-11-23T21:25:40.074Z"
+generated_at: "2026-12-06T16:15:58.723Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For purposes of this subchapter, the term “intellectual property enforcement�
 ## Source Credit
 
 *([Pub. L. 110–403, title III, § 302](https://www.govinfo.gov/link/plaw/110/public/403), Oct. 13, 2008, [122 Stat. 4266](https://www.govinfo.gov/link/statute/122/4266).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title III of Pub. L. 110–403, Oct. 13, 2008, 122 Stat. 4264, which is classified principally to this subchapter. For complete classification of title III to the Code, see Tables.

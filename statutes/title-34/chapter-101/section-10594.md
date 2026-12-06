@@ -3,17 +3,24 @@ title: "Section 10594 - Applications"
 usc_title: 34
 usc_section: "10594"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10594"
-generated_at: "2026-11-23T21:26:09.677Z"
+generated_at: "2026-12-06T16:16:26.365Z"
 status: "active"
 ---
 
 # § 10594. Applications
 
-- **(a)** An entity described in section 10591 of this title desiring a grant under this subchapter shall submit to the Attorney General an application in such form and manner and at such time as the Attorney General requires.
-- **(b)** An application under subsection (a) shall include a description of the methods and measurements the applicant will use for purposes of evaluating the program involved.
+- **(a)** In general An entity described in section 10591 of this title desiring a grant under this subchapter shall submit to the Attorney General an application in such form and manner and at such time as the Attorney General requires.
+- **(b)** Contents An application under subsection (a) shall include a description of the methods and measurements the applicant will use for purposes of evaluating the program involved.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2924](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 110–199, title I, § 113](https://www.govinfo.gov/link/plaw/110/public/199), Apr. 9, 2008, [122 Stat. 676](https://www.govinfo.gov/link/statute/122/676).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3797s–3 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Construction of 2008 Amendment For construction of amendments by Pub. L. 110–199 and requirements for grants made under such amendments, see section 60504 of this title.

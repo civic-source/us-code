@@ -3,9 +3,9 @@ title: "Section 49e - Annual labor or improvements on Alaskan mining claims; aff
 usc_title: 30
 usc_section: "49e"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 49e"
-generated_at: "2026-11-23T21:26:00.364Z"
+generated_at: "2026-12-06T16:16:16.061Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ During each year and until patent has been issued therefor, at least $100 worth 
 ## Source Credit
 
 *(Mar. 2, 1907, ch. 2559, § 1, [34 Stat. 1243](https://www.govinfo.gov/link/statute/34/1243).)*
+
+## Notes
+
+Editorial Notes
+Codification “Sections 1621 and 1622 of title 18” substituted in text for “sections fifty-three hundred and ninety-two and fifty-three hundred ninety-three of the Revised Statutes”, which had been classified to section 231 and 232 of former Title 18, Criminal Code and Criminal Procedure, on authority of act June 25, 1948, ch. 645, 62 Stat. 683, the first section of which enacted Title 18, Crimes and Criminal Procedure. Section was formerly classified to section 384 of Title 48, Territories and Insular Possessions.
+Executive Documents
+Admission of Alaska as State Admission of Alaska into the Union was accomplished Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, as required by sections 1 and 8(c) of Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as notes preceding section 21 of Title 48, Territories and Insular Possessions.

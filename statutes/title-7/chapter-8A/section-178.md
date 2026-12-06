@@ -3,9 +3,9 @@ title: "Section 178 - Congressional findings and declaration of policy"
 usc_title: 7
 usc_section: "178"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 178"
-generated_at: "2026-11-23T21:25:27.922Z"
+generated_at: "2026-12-06T16:15:45.918Z"
 status: "active"
 ---
 
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–592, § 2](https://www.govinfo.gov/link/plaw/95/public/592), Nov. 4, 1978, [92 Stat. 2529](https://www.govinfo.gov/link/statute/92/2529); [Pub. L. 98–284, § 2](https://www.govinfo.gov/link/plaw/98/public/284), May 16, 1984, [98 Stat. 181](https://www.govinfo.gov/link/statute/98/181).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Subsec. (a)(1). Pub. L. 98–284, § 2(1), redesignated existing provisions of subsec. (a) as par. (1). Subsec. (a)(2) to (4). Pub. L. 98–284, § 2(2), redesignated subsecs. (b), (c), and (d) as pars. (2), (3), and (4), respectively, of subsec. (a). Subsec. (a)(5). Pub. L. 98–284, § 2(2), (3), redesignated subsec. (e) as par. (5) of subsec. (a), and in par. (5), as so redesignated, substituted “development and commercialization of native latex has been conducted by the Department of Agriculture, the Department of Commerce, the National Science Foundation, and other public as well as private and industrial research groups,” for “commercialization of native latex has been conducted by the Department of Agriculture and by the Department of Commerce through the regional commissions”. Subsec. (b). Pub. L. 98–284, § 2(4), added subsec. (b). Former subsec. (b) redesignated (a)(2). Subsec. (c). Pub. L. 98–284, § 2(4), added subsec. (c). Former subsec. (c) redesignated (a)(3). Subsecs. (d) and (e). Pub. L. 98–284, § 2(2), redesignated subsecs. (d) and (e) as (a)(4) and (a)(5), respectively. Subsec. (f). Pub. L. 98–284, § 2(4), struck out subsec. (f) which provided: “It is the policy of the Congress, therefore, to provide for the development and demonstration of economically feasible means of culturing and manufacturing Parthenium and other hydrocarbon-containing plants for the extraction of natural rubber and other products to benefit the Nation and promote economic development”. See subsec. (c).
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 95–592, § 1, Nov. 4, 1978, 92 Stat. 2529, as amended by Pub. L. 98–284, § 1, May 16, 1984, 98 Stat. 181, provided: “That this Act [enacting this subchapter and amending section 1314f of this title] may be cited as the ‘Critical Agricultural Materials Act’.” As originally enacted Pub. L. 95–592 had been cited as the “Native Latex Commercialization and Economic Development Act of 1978”.

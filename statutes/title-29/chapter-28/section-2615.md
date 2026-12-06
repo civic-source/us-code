@@ -3,18 +3,18 @@ title: "Section 2615 - Prohibited acts"
 usc_title: 29
 usc_section: "2615"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2615"
-generated_at: "2026-11-23T21:26:02.316Z"
+generated_at: "2026-12-06T16:16:17.862Z"
 status: "active"
 ---
 
 # § 2615. Prohibited acts
 
-- **(a)**
-  - **(1)** It shall be unlawful for any employer to interfere with, restrain, or deny the exercise of or the attempt to exercise, any right provided under this subchapter.
-  - **(2)** It shall be unlawful for any employer to discharge or in any other manner discriminate against any individual for opposing any practice made unlawful by this subchapter.
-- **(b)** It shall be unlawful for any person to discharge or in any other manner discriminate against any individual because such individual—
+- **(a)** Interference with rights
+  - **(1)** Exercise of rights It shall be unlawful for any employer to interfere with, restrain, or deny the exercise of or the attempt to exercise, any right provided under this subchapter.
+  - **(2)** Discrimination It shall be unlawful for any employer to discharge or in any other manner discriminate against any individual for opposing any practice made unlawful by this subchapter.
+- **(b)** Interference with proceedings or inquiries It shall be unlawful for any person to discharge or in any other manner discriminate against any individual because such individual—
   - **(1)** has filed any charge, or has instituted or caused to be instituted any proceeding, under or related to this subchapter;
   - **(2)** has given, or is about to give, any information in connection with any inquiry or proceeding relating to any right provided under this subchapter; or
   - **(3)** has testified, or is about to testify, in any inquiry or proceeding relating to any right provided under this subchapter.
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 103–3, title I, § 105](https://www.govinfo.gov/link/plaw/103/public/3), Feb. 5, 1993, [107 Stat. 14](https://www.govinfo.gov/link/statute/107/14).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 6 months after Feb. 5, 1993, except that, in the case of collective bargaining agreements in effect on that effective date, section applicable on the earlier of (1) the date of termination of such agreement, or (2) the date that occurs 12 months after Feb. 5, 1993, see section 405(b) of Pub. L. 103–3, set out as a note under section 2601 of this title.

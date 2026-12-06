@@ -3,15 +3,15 @@ title: "Section 3 - Authorization of appropriations"
 usc_title: 22
 usc_section: "3"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:58.474Z"
+generated_at: "2026-12-06T16:16:13.953Z"
 status: "active"
 ---
 
 # § 2349cc–3. Authorization of appropriations
 
-There is authorized to be appropriated $150,000,000 during the 5-year period beginning on October 1, 2023 , to carry out the purposes of this part.
+There is authorized to be appropriated $150,000,000 during the 5-year period beginning on October 1, 2023, to carry out the purposes of this part.
 
 
 ## Source Credit

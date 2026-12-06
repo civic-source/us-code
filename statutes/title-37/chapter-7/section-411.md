@@ -3,9 +3,9 @@ title: "Section 411 - Renumbered § 481]"
 usc_title: 37
 usc_section: "411"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 411"
-generated_at: "2026-11-23T21:26:14.234Z"
+generated_at: "2026-12-06T16:16:29.337Z"
 status: "renumbered"
 ---
 

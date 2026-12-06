@@ -3,19 +3,26 @@ title: "Section 2238a - Estimate of harbor maintenance needs"
 usc_title: 33
 usc_section: "2238a"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2238a"
-generated_at: "2026-11-23T21:26:11.427Z"
+generated_at: "2026-12-06T16:16:27.524Z"
 status: "active"
 ---
 
 # § 2238a. Estimate of harbor maintenance needs
 
-For fiscal year 2014 and each fiscal year thereafter, the President’s budget request submitted pursuant to section 1105 of title 31 , United States Code, shall include—
+For fiscal year 2014 and each fiscal year thereafter, the President’s budget request submitted pursuant to section 1105 of title 31, United States Code, shall include—
 
-  - **(1)** an estimate of the nationwide average availability, expressed as a percentage, of the authorized depth and authorized width of all navigation channels authorized to be maintained using appropriations from the Harbor Maintenance Trust Fund that would result from harbor maintenance activities to be funded by the budget request; and
-  - **(2)** an estimate of the average annual amount of appropriations from the Harbor Maintenance Trust Fund that would be required to increase that average availability to 95 percent over a 3-year period.
+- **(1)** an estimate of the nationwide average availability, expressed as a percentage, of the authorized depth and authorized width of all navigation channels authorized to be maintained using appropriations from the Harbor Maintenance Trust Fund that would result from harbor maintenance activities to be funded by the budget request; and
+- **(2)** an estimate of the average annual amount of appropriations from the Harbor Maintenance Trust Fund that would be required to increase that average availability to 95 percent over a 3-year period.
 
 ## Source Credit
 
 *([Pub. L. 112–141, div. A, title I, § 1537](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 585](https://www.govinfo.gov/link/statute/126/585).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Moving Ahead for Progress in the 21st Century Act, also known as the MAP–21, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.

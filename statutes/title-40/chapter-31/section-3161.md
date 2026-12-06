@@ -3,9 +3,9 @@ title: "Section 3161 - Purpose"
 usc_title: 40
 usc_section: "3161"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 3161"
-generated_at: "2026-11-23T21:26:14.857Z"
+generated_at: "2026-12-06T16:16:32.254Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ It is the purpose of this subchapter to promote and provide opportunities for in
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3161 | 40:276d. | Pub. L. 103–355, title VII, § 7302 , Oct. 13, 1994 , 108 Stat. 3382 . |
+| 3161 | 40:276d. | Pub. L. 103–355, title VII, § 7302, Oct. 13, 1994, 108 Stat. 3382. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1153](https://www.govinfo.gov/link/statute/116/1153).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3161 40:276d. Pub. L. 103–355, title VII, § 7302, Oct. 13, 1994, 108 Stat. 3382.

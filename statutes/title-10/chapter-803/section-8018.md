@@ -3,9 +3,9 @@ title: "Section 8018 - Administrative Assistant"
 usc_title: 10
 usc_section: "8018"
 chapter: 803
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8018"
-generated_at: "2026-11-23T21:25:32.883Z"
+generated_at: "2026-12-06T16:15:51.625Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of the Navy may appoint an Administrative Assistant in the Office 
 ## Source Credit
 
 *(Added [Pub. L. 99–433, title V, § 511(c)(4)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1047](https://www.govinfo.gov/link/statute/100/1047), § 5018; renumbered § 8018, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 8018 was renumbered section 9018 of this title. Another prior section 8018, added Pub. L. 85–861, § 1(154)(A), Sept. 2, 1958, 72 Stat. 1513, prescribed compensation of General Counsel of Department of the Air Force, prior to repeal by Pub. L. 88–426, title III, § 305(40)(A), Aug. 14, 1964, 78 Stat. 427, eff. first day of first pay period beginning on or after July 1, 1964. See section 5316 of Title 5, Government Organization and Employees.
+Amendments 2018—Pub. L. 115–232 renumbered section 5018 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

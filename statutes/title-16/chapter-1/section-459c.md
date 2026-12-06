@@ -3,15 +3,15 @@ title: "Section 459c - Point Reyes National Seashore; purposes; authorization fo
 usc_title: 16
 usc_section: "459c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 459c"
-generated_at: "2026-11-23T21:25:51.546Z"
+generated_at: "2026-12-06T16:16:07.068Z"
 status: "active"
 ---
 
 # § 459c. Point Reyes National Seashore; purposes; authorization for establishment
 
-In order to save and preserve, for purposes of public recreation, benefit, and inspiration, a portion of the diminishing seashore of the United States that remains undeveloped, the Secretary of the Interior (hereinafter referred to as the “Secretary”) is authorized to take appropriate action in the public interest toward the establishment of the national seashore set forth in section 459c–1 of this title .
+In order to save and preserve, for purposes of public recreation, benefit, and inspiration, a portion of the diminishing seashore of the United States that remains undeveloped, the Secretary of the Interior (hereinafter referred to as the “Secretary”) is authorized to take appropriate action in the public interest toward the establishment of the national seashore set forth in section 459c–1 of this title.
 
 
 ## Source Credit

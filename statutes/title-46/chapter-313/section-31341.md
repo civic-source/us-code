@@ -3,9 +3,9 @@ title: "Section 31341 - Persons presumed to have authority to procure necessarie
 usc_title: 46
 usc_section: "31341"
 chapter: 313
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 31341"
-generated_at: "2026-11-23T21:26:37.176Z"
+generated_at: "2026-12-06T16:16:49.476Z"
 status: "active"
 ---
 
@@ -37,3 +37,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 100–710, title I, § 102(c)](https://www.govinfo.gov/link/plaw/100/public/710), Nov. 23, 1988, [102 Stat. 4748](https://www.govinfo.gov/link/statute/102/4748); [Pub. L. 101–225, title III, § 303(5)](https://www.govinfo.gov/link/plaw/101/public/225), Dec. 12, 1989, [103 Stat. 1924](https://www.govinfo.gov/link/statute/103/1924).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 31341(a) 46:972 (1st sentence), 973 31341(b) 46:972 (2d sentence) Section 31341(a) lists those persons who are presumed to have authority to procure necessaries for a vessel. These include the owner, master, or a manager at the port of supply; and an officer or agent appointed by the owner, charterer, owner pro hac vice, or buyer in possession of the vessel. This subsection makes no substantive change to law. Section 31341(b) provides that any person that is tortiously or unlawfully in possession of or in charge of a vessel has no authority to procure necessaries. This subsection makes no substantive change to law.
+Editorial Notes
+Amendments 1989—Subsec. (a)(3). Pub. L. 101–225 substituted “management” for “mangement”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1989, with certain exceptions and qualifications, see section 107 of Pub. L. 100–710, set out as a note under section 31301 of this title.

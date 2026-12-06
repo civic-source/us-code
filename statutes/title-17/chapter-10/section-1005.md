@@ -3,9 +3,9 @@ title: "Section 1005 - Deposit of royalty payments and deduction of expenses"
 usc_title: 17
 usc_section: "1005"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "17 U.S.C. § 1005"
-generated_at: "2026-11-23T21:25:41.733Z"
+generated_at: "2026-12-06T16:16:00.415Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Register of Copyrights shall receive all royalty payments deposited under th
 ## Source Credit
 
 *(Added [Pub. L. 102–563, § 2](https://www.govinfo.gov/link/plaw/102/public/563), Oct. 28, 1992, [106 Stat. 4242](https://www.govinfo.gov/link/statute/106/4242); amended [Pub. L. 103–198, § 6(b)(2)](https://www.govinfo.gov/link/plaw/103/public/198), Dec. 17, 1993, [107 Stat. 2312](https://www.govinfo.gov/link/statute/107/2312).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–198 struck out at end “The Register shall submit to the Copyright Royalty Tribunal, on a monthly basis, a financial statement reporting the amount of royalties under this chapter that are available for distribution.”

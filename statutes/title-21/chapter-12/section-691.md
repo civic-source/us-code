@@ -3,11 +3,16 @@ title: "Section 691 - Omitted"
 usc_title: 21
 usc_section: "691"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 691"
-generated_at: "2026-11-23T21:25:56.218Z"
+generated_at: "2026-12-06T16:16:11.347Z"
 status: "omitted"
 ---
 
 # § 691. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 90–201, § 17, Dec. 15, 1967, 81 Stat. 600; Pub. L. 103–437, § 8(3), Nov. 2, 1994, 108 Stat. 4588, which required the Secretary of Agriculture to report annually to the Committee on Agriculture of the House of Representatives and the Committee on Agriculture, Nutrition, and Forestry of the Senate on the slaughter of animals and the processing and distribution of carcasses and products, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 46 of House Document No. 103–7.

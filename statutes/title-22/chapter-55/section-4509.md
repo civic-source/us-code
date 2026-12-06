@@ -1,13 +1,17 @@
 ---
-title: "Section 4509 - Repealed. Pub. L. 102–138, title II, § 209 , Oct. 28, 1991 , 105 Stat. 694"
+title: "Section 4509 - Repealed. Pub. L. 102–138, title II, § 209, Oct. 28, 1991, 105 Stat. 694"
 usc_title: 22
 usc_section: "4509"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4509"
-generated_at: "2026-11-23T21:25:58.646Z"
+generated_at: "2026-12-06T16:16:14.229Z"
 status: "repealed"
 ---
 
-# § 4509. Repealed. Pub. L. 102–138, title II, § 209 , Oct. 28, 1991 , 105 Stat. 694
+# § 4509. Repealed. Pub. L. 102–138, title II, § 209, Oct. 28, 1991, 105 Stat. 694
 
+
+## Notes
+
+Section, Pub. L. 98–164, title VIII, § 810, Nov. 22, 1983, 97 Stat. 1051, provided that provisions of this chapter were to cease to be effective at end of ten-year period beginning on Nov. 22, 1983.

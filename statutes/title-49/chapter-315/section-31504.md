@@ -3,32 +3,28 @@ title: "Section 31504 - Identification of motor vehicles"
 usc_title: 49
 usc_section: "31504"
 chapter: 315
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 31504"
-generated_at: "2026-11-23T21:26:40.797Z"
+generated_at: "2026-12-06T16:16:53.143Z"
 status: "active"
 ---
 
 # § 31504. Identification of motor vehicles
 
-- **(a)** The Secretary of Transportation may—
-  - **(1)** issue and require the display of an identification plate on a motor vehicle used in transportation provided by a motor private carrier and a motor carrier of migrant workers subject to section 31502(c) of this title , except a motor contract carrier; and
+- **(a)** General Authority.— The Secretary of Transportation may—
+  - **(1)** issue and require the display of an identification plate on a motor vehicle used in transportation provided by a motor private carrier and a motor carrier of migrant workers subject to section 31502(c) of this title, except a motor contract carrier; and
   - **(2)** require each of those motor private carriers and motor carriers of migrant workers to pay the reasonable cost of the plate.
-- **(b)** A motor private carrier or a motor carrier of migrant workers may use an identification plate only as authorized by the Secretary.
+- **(b)** Limitation.— A motor private carrier or a motor carrier of migrant workers may use an identification plate only as authorized by the Secretary.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3104(a) | 49:304(a)(3) (last sentence) (related to “Sec. 324”). | Feb. 4, 1887, ch. 104 , 24 Stat. 379 , § 204(a)(3) (last sentence) (related to “Sec. 224”); added Aug. 9, 1935, ch. 498 , 49 Stat. 546 . |
-|  | 49:304(a)(3a) (last sentence) (related to “Sec. 324”). | Feb. 4, 1887, ch. 104 , 24 Stat. 379 , § 204(a)(3a) (last sentence) (related to “Sec. 224”); added Aug. 3, 1956, ch. 905, § 2 , 70 Stat. 958 . |
-|  | 49:1655(e)(6)(D) (related to “Sec. 324”). | Oct. 15, 1966 , Pub. L. 89–670, § 6(e)(6)(D) (related to “Sec. 224”), 80 Stat. 940 . |
+| 3104(a) | 49:304(a)(3) (last sentence) (related to “Sec. 324”). | Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3) (last sentence) (related to “Sec. 224”); added Aug. 9, 1935, ch. 498, 49 Stat. 546. |
+|  | 49:304(a)(3a) (last sentence) (related to “Sec. 324”). | Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3a) (last sentence) (related to “Sec. 224”); added Aug. 3, 1956, ch. 905, § 2, 70 Stat. 958. |
+|  | 49:1655(e)(6)(D) (related to “Sec. 324”). | Oct. 15, 1966, Pub. L. 89–670, § 6(e)(6)(D) (related to “Sec. 224”), 80 Stat. 940. |
 | 3104(b) | 49:304(a)(3) (last sentence) (related to “Sec. 324”). |  |
 |  | 49:304(a)(3a) (last sentence) (related to “Sec. 324”). |  |
 |  | 49:l655(e)(6)(D) (related to “Sec. 324”). |  |
 
-
-General Authority
-
-Limitation
 
 Historical and Revision Notes
 
@@ -61,3 +57,9 @@ Pub. L. 89–670, § 6(e)(6)(D)
 ## Source Credit
 
 *([Pub. L. 97–449](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2439](https://www.govinfo.gov/link/statute/96/2439), § 3104; renumbered § 31504 and amended [Pub. L. 103–272, § 1(c)](https://www.govinfo.gov/link/plaw/103/public/272), (e), July 5, 1994, [108 Stat. 745](https://www.govinfo.gov/link/statute/108/745), 1030.)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3104(a) 49:304(a)(3) (last sentence) (related to “Sec. 324”). Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3) (last sentence) (related to “Sec. 224”); added Aug. 9, 1935, ch. 498, 49 Stat. 546. 49:304(a)(3a) (last sentence) (related to “Sec. 324”). Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3a) (last sentence) (related to “Sec. 224”); added Aug. 3, 1956, ch. 905, § 2, 70 Stat. 958. 49:1655(e)(6)(D) (related to “Sec. 324”). Oct. 15, 1966, Pub. L. 89–670, § 6(e)(6)(D) (related to “Sec. 224”), 80 Stat. 940. 3104(b) 49:304(a)(3) (last sentence) (related to “Sec. 324”). 49:304(a)(3a) (last sentence) (related to “Sec. 324”). 49:l655(e)(6)(D) (related to “Sec. 324”). The section is included to reflect the text of former 49:324 (related to motor private carriers and motor carriers of migrant workers) which is incorporated in the revised title by cross-reference.
+Editorial Notes
+Amendments 1994—Pub. L. 103–272 renumbered section 3104 of this title as this section and amended it generally, restating it without substantive change.

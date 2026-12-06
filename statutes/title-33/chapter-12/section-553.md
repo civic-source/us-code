@@ -3,9 +3,9 @@ title: "Section 553 - Freight statistics"
 usc_title: 33
 usc_section: "553"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 553"
-generated_at: "2026-11-23T21:26:11.314Z"
+generated_at: "2026-12-06T16:16:27.316Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In the collection of statistics relating to traffic, the Corps of Engineers is d
 ## Source Credit
 
 *(July 25, 1912, ch. 253, § 1, [37 Stat. 223](https://www.govinfo.gov/link/statute/37/223).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from part of section 1 of act July 25, 1912, popularly known as the “Rivers and Harbors Appropriation Act of 1912”.

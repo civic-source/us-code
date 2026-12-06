@@ -3,21 +3,21 @@ title: "Section 8193 - Administration"
 usc_title: 5
 usc_section: "8193"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8193"
-generated_at: "2026-11-23T21:25:23.362Z"
+generated_at: "2026-12-06T16:15:41.313Z"
 status: "active"
 ---
 
 # § 8193. Administration
 
-- **(a)** For the purpose of this subchapter—
+- **(a)** Definitions and Rules of Construction.— For the purpose of this subchapter—
   - **(1)** The term “Attorney General” includes any person to whom the Attorney General has delegated any function pursuant to subsection (b) of this section.
   - **(2)** The term “Secretary of Labor” includes any person to whom the Secretary of Labor has delegated any function pursuant to subsection (b) of this section.
-- **(b)**
+- **(b)** Delegation.—
   - **(1)** The Attorney General may delegate to any division, officer, or employee of the Department of Justice any function conferred upon the Attorney General by this subchapter.
   - **(2)** The Secretary of Labor may delegate to any bureau, officer, or employee of the Department of Labor any function conferred upon the Secretary of Labor by this subchapter.
-- **(c)** An application for any benefit under this subchapter may be made only—
+- **(c)** Applications.— An application for any benefit under this subchapter may be made only—
   - **(1)** to the Secretary of Labor
   - **(2)** by
     - **(A)** any eligible officer or survivor of an eligible officer,
@@ -25,22 +25,17 @@ status: "active"
     - **(C)** any association of law enforcement officers which is acting on behalf of an eligible officer or any of his survivors;
   - **(3)** within five years after the injury or death; and
   - **(4)** in such form as the Secretary of Labor may require.
-- **(d)** The Secretary of Labor may refer any application received by him pursuant to this subchapter to the Attorney General for his assistance, comments and advice as to any determination required to be made pursuant to paragraph (1), (2), or (3) of section 8191. To insure that all Federal assistance under this subchapter is carried out in a coordinated manner, the Secretary of Labor is authorized to request any Federal department or agency to supply any statistics, data, or any other materials he deems necessary to carry out his functions under this subchapter. Each such department or agency is authorized to cooperate with the Secretary of Labor and, to the extent permitted by law, to furnish such materials to him.
-- **(e)** The Secretary of Labor shall cooperate fully with the appropriate State and local officials, and shall take all other practicable measures, to assure that the benefits of this subchapter are made available to eligible officers and their survivors with a minimum of delay and difficulty.
-- **(f)** There are authorized to be appropriated such sums as may be necessary to carry out this subchapter.
-
-Definitions and Rules of Construction
-
-Delegation.—
-
-Applications
-
-Consultation With Attorney General and Other Agencies
-
-Cooperation With State Agencies
-
-Appropriations
+- **(d)** Consultation With Attorney General and Other Agencies.— The Secretary of Labor may refer any application received by him pursuant to this subchapter to the Attorney General for his assistance, comments and advice as to any determination required to be made pursuant to paragraph (1), (2), or (3) of section 8191. To insure that all Federal assistance under this subchapter is carried out in a coordinated manner, the Secretary of Labor is authorized to request any Federal department or agency to supply any statistics, data, or any other materials he deems necessary to carry out his functions under this subchapter. Each such department or agency is authorized to cooperate with the Secretary of Labor and, to the extent permitted by law, to furnish such materials to him.
+- **(e)** Cooperation With State Agencies.— The Secretary of Labor shall cooperate fully with the appropriate State and local officials, and shall take all other practicable measures, to assure that the benefits of this subchapter are made available to eligible officers and their survivors with a minimum of delay and difficulty.
+- **(f)** Appropriations.— There are authorized to be appropriated such sums as may be necessary to carry out this subchapter.
 
 ## Source Credit
 
 *(Added [Pub. L. 90–291, § 1(a)](https://www.govinfo.gov/link/plaw/90/public/291), Apr. 19, 1968, [82 Stat. 99](https://www.govinfo.gov/link/statute/82/99); amended [Pub. L. 94–183, § 2(31)](https://www.govinfo.gov/link/plaw/94/public/183), Dec. 31, 1975, [89 Stat. 1058](https://www.govinfo.gov/link/statute/89/1058).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1975—Subsec. (f). Pub. L. 94–183 redesignated subsec. (e), relating to appropriations, as subsec. (f).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective only with respect to personal injuries sustained on or after Apr. 19, 1968, see section 2 of Pub. L. 90–291, set out as a note under section 8191 of this title.

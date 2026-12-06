@@ -3,9 +3,9 @@ title: "Section 543 - Advisory Committee on Prosthetics and Special-Disabilities
 usc_title: 38
 usc_section: "543"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 543"
-generated_at: "2026-11-23T21:26:16.559Z"
+generated_at: "2026-12-06T16:16:31.303Z"
 status: "active"
 ---
 
@@ -29,3 +29,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–405, title I, § 105(b)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1975](https://www.govinfo.gov/link/statute/106/1975).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 543 was renumbered section 1543 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Pub. L. 102–405, title I, § 105(a), Oct. 9, 1992, 106 Stat. 1975, provided that: “The Federal advisory committee established by the Secretary and known as the Prosthetics Service Advisory Committee shall after the date of the enactment of this Act [Oct. 9, 1992] be known as the Advisory Committee on Prosthetics and Special-Disabilities Programs and shall operate as though such committee had been established by law. Notwithstanding any other provision of law, the Committee may, upon the enactment of this Act, meet and act on any matter covered by subsection (b) of section 543 of title 38, United States Code, as added by subsection (b) of this section.”
+Termination of Advisory Committees Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.

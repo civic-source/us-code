@@ -3,9 +3,9 @@ title: "Section 8105 - Fishing vessel exemption"
 usc_title: 46
 usc_section: "8105"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 8105"
-generated_at: "2026-11-23T21:26:37.096Z"
+generated_at: "2026-12-06T16:16:49.410Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, neither the International Convention
 ## Source Credit
 
 *(Added [Pub. L. 104–324, title XI, § 1146(a)](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3992](https://www.govinfo.gov/link/statute/110/3992).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 8105, Pub. L. 98–89, Aug. 26, 1983, 97 Stat. 550, authorized Secretary to prescribe regulations to carry out this part prior to repeal by Pub. L. 101–595, title VI, § 603(7)(A), Nov. 16, 1990, 104 Stat. 2993.

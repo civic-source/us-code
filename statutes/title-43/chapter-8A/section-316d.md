@@ -3,9 +3,9 @@ title: "Section 316d - Notice of establishment and alteration of grazing distric
 usc_title: 43
 usc_section: "316d"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 316d"
-generated_at: "2026-11-23T21:26:19.753Z"
+generated_at: "2026-12-06T16:16:34.874Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Before establishing or altering a district the Secretary shall publish once a we
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 513, § 5, [44 Stat. 1453](https://www.govinfo.gov/link/statute/44/1453); [Pub. L. 90–403, § 1](https://www.govinfo.gov/link/plaw/90/public/403), July 18, 1968, [82 Stat. 358](https://www.govinfo.gov/link/statute/82/358).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 471d of Title 48, Territories and Insular Possessions.
+Amendments 1968—Pub. L. 90–403 required publication of notice of alteration of a grazing district in each judicial division in which the district proposed to be altered is located, the notice to describe the boundaries of the proposed alteration and location and date of requisite hearings, and also public hearings with respect to the alteration to be held in each such judicial division prior to making the alteration.

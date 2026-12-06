@@ -3,11 +3,16 @@ title: "Section 2 - Transferred"
 usc_title: 43
 usc_section: "2"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:19.825Z"
+generated_at: "2026-12-06T16:16:34.970Z"
 status: "transferred"
 ---
 
 # § 1181f–2. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 1181f–2 was editorially reclassified as section 2622 of this title.

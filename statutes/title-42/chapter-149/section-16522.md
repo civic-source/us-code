@@ -3,16 +3,16 @@ title: "Section 16522 - Low-volume gas reservoir study"
 usc_title: 42
 usc_section: "16522"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16522"
-generated_at: "2026-11-23T21:26:33.747Z"
+generated_at: "2026-12-06T16:16:45.986Z"
 status: "active"
 ---
 
 # § 16522. Low-volume gas reservoir study
 
-- **(a)** The Secretary shall make a grant to an organization of oil and gas producing States, specifically those containing significant numbers of marginal oil and natural gas wells, for conducting an annual study of low-volume natural gas reservoirs. Such organization shall work with the State geologist of each State being studied.
-- **(b)** The studies under this section shall—
+- **(a)** Study The Secretary shall make a grant to an organization of oil and gas producing States, specifically those containing significant numbers of marginal oil and natural gas wells, for conducting an annual study of low-volume natural gas reservoirs. Such organization shall work with the State geologist of each State being studied.
+- **(b)** Contents The studies under this section shall—
   - **(1)** determine the status and location of marginal wells and gas reservoirs;
   - **(2)** gather the production information of these marginal wells and reservoirs;
   - **(3)** estimate the remaining producible reserves based on variable pipeline pressures;
@@ -20,7 +20,7 @@ status: "active"
   - **(5)** recommend incentives which will enable the continued production of these resources;
   - **(6)** produce maps and literature to disseminate to States to promote conservation of natural gas reserves; and
   - **(7)** evaluate the amount of natural gas that is being wasted through the practice of venting or flaring of natural gas produced in association with crude oil well production.
-- **(c)** Data development and analysis under this section shall be performed by an institution of higher education with GIS capabilities. If the organization receiving the grant under subsection (a) does not have GIS capabilities, such organization shall contract with one or more entities with—
+- **(c)** Data analysis Data development and analysis under this section shall be performed by an institution of higher education with GIS capabilities. If the organization receiving the grant under subsection (a) does not have GIS capabilities, such organization shall contract with one or more entities with—
   - **(1)** technological capabilities and resources to perform advanced image processing, GIS programming, and data analysis; and
   - **(2)** the ability to—
     - **(A)** process remotely sensed imagery with high spatial resolution;
@@ -30,10 +30,10 @@ status: "active"
     - **(E)** write computer programs to customize relevant GIS software;
     - **(F)** generate maps, charts, and graphs which summarize findings from data research for presentation to different audiences; and
     - **(G)** deliver data in a variety of formats, including Internet Map Server for query and display, desktop computer display, and access through handheld personal digital assistants.
-- **(d)** There are authorized to be appropriated to the Secretary for carrying out this section—
+- **(d)** Authorization of appropriations There are authorized to be appropriated to the Secretary for carrying out this section—
   - **(1)** $1,500,000 for fiscal year 2006; and
   - **(2)** $450,000 for each of the fiscal years 2007 through 2010.
-- **(e)** For purposes of this section, the term “GIS” means geographic information systems technology that facilitates the organization and management of data with a geographic component.
+- **(e)** Definitions For purposes of this section, the term “GIS” means geographic information systems technology that facilitates the organization and management of data with a geographic component.
 
 ## Source Credit
 

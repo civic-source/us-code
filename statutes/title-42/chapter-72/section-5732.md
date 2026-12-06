@@ -3,11 +3,17 @@ title: "Section 5732 - Transferred"
 usc_title: 42
 usc_section: "5732"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5732"
-generated_at: "2026-11-23T21:26:32.820Z"
+generated_at: "2026-12-06T16:16:45.220Z"
 status: "transferred"
 ---
 
 # § 5732. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 5732 was editorially reclassified as section 11277 of Title 34, Crime Control and Law Enforcement.
+Prior Provisions A prior section 5732, Pub. L. 93–415, title III, § 322, Sept. 7, 1974, 88 Stat. 1132, set forth restrictions on disclosure and transfer of records, prior to repeal by Pub. L. 95–115, § 7(b), Oct. 3, 1977, 91 Stat. 1058, eff. Oct. 1, 1977.

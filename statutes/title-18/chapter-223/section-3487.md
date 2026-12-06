@@ -3,9 +3,9 @@ title: "Section 3487 - Refusal to pay as evidence of embezzlement"
 usc_title: 18
 usc_section: "3487"
 chapter: 223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3487"
-generated_at: "2026-11-23T21:25:44.201Z"
+generated_at: "2026-12-06T16:16:04.942Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The refusal of any person, whether in or out of office, charged with the safe-ke
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 833](https://www.govinfo.gov/link/statute/62/833); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 180 (Mar. 4, 1909, ch. 321, § 94, 35 Stat. 1106; June 10, 1921, ch. 18, § 304, 42 Stat. 24). “General Accounting Office” was substituted for “proper accounting officer of the Treasury”.
+Editorial Notes
+Amendments 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”.

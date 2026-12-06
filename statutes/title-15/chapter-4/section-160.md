@@ -3,9 +3,9 @@ title: "Section 160 - Maintenance of agent for service"
 usc_title: 15
 usc_section: "160"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 160"
-generated_at: "2026-11-23T21:25:39.608Z"
+generated_at: "2026-12-06T16:15:58.156Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Every China Trade Act corporation shall maintain in the District of Columbia a p
 ## Source Credit
 
 *(Sept. 19, 1922, ch. 346, § 20(b), as added Feb. 26, 1925, ch. 345, § 10, [43 Stat. 996](https://www.govinfo.gov/link/statute/43/996); June 25, 1936, ch. 804, [49 Stat. 1921](https://www.govinfo.gov/link/statute/49/1921); June 25, 1948, ch. 646, § 32(a), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107).)*
+
+## Notes
+
+Editorial Notes
+Codification Section comprises subsec. (b) of section 20 of act Sept. 19, 1922, as added by act Feb. 26, 1925. Subsec. (a) of section 20 is classified to section 146a of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, as amended by act May 24, 1949, substituted “United States District Court for the District of Columbia” for “district court of the United States for the District of Columbia.” Act June 25, 1936, changed name of “Supreme Court of the District of Columbia” to “district court of the United States for the District of Columbia”.

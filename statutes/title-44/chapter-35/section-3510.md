@@ -3,9 +3,9 @@ title: "Section 3510 - Cooperation of agencies in making information available"
 usc_title: 44
 usc_section: "3510"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3510"
-generated_at: "2026-11-23T21:26:18.431Z"
+generated_at: "2026-12-06T16:16:34.348Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 180](https://www.govinfo.gov/link/statute/109/180).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3510, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2822, related to cooperation of agencies in making information available prior to the general amendment of this chapter by Pub. L. 104–13. Another prior section 3510, Pub. L. 90–620, Oct. 22, 1968, 82 Stat. 1305, authorized promulgation of rules and regulations, prior to the general amendment of this chapter by Pub. L. 96–511. See section 3516 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.

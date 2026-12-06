@@ -3,9 +3,9 @@ title: "Section 3024 - Promotion by selection to permanent grades above lieutena
 usc_title: 33
 usc_section: "3024"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3024"
-generated_at: "2026-11-23T21:26:11.475Z"
+generated_at: "2026-12-06T16:16:27.592Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Promotion to fill vacancies in each permanent grade above the grade of lieutenan
 ## Source Credit
 
 *([Pub. L. 107–372, title II, § 224](https://www.govinfo.gov/link/plaw/107/public/372), Dec. 19, 2002, [116 Stat. 3085](https://www.govinfo.gov/link/statute/116/3085).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 853b of this title prior to repeal by Pub. L. 107–372.

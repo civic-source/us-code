@@ -3,47 +3,50 @@ title: "Section 318 - Constructive ownership of stock"
 usc_title: 26
 usc_section: "318"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 318"
-generated_at: "2026-11-23T21:26:06.139Z"
+generated_at: "2026-12-06T16:16:22.292Z"
 status: "active"
 ---
 
 # § 318. Constructive ownership of stock
 
-- **(a)** For purposes of those provisions of this subchapter to which the rules contained in this section are expressly made applicable—
-  - **(1)**
-    - **(A)** An individual shall be considered as owning the stock owned, directly or indirectly, by or for—
+- **(a)** General rule For purposes of those provisions of this subchapter to which the rules contained in this section are expressly made applicable—
+  - **(1)** Members of family
+    - **(A)** In general An individual shall be considered as owning the stock owned, directly or indirectly, by or for—
       - **(i)** his spouse (other than a spouse who is legally separated from the individual under a decree of divorce or separate maintenance), and
       - **(ii)** his children, grandchildren, and parents.
-    - **(B)** For purposes of subparagraph (A)(ii), a legally adopted child of an individual shall be treated as a child of such individual by blood.
-  - **(2)**
-    - **(A)** Stock owned, directly or indirectly, by or for a partnership or estate shall be considered as owned proportionately by its partners or beneficiaries.
-    - **(B)**
+    - **(B)** Effect of adoption For purposes of subparagraph (A)(ii), a legally adopted child of an individual shall be treated as a child of such individual by blood.
+  - **(2)** Attribution from partnerships, estates, trusts, and corporations
+    - **(A)** From partnerships and estates Stock owned, directly or indirectly, by or for a partnership or estate shall be considered as owned proportionately by its partners or beneficiaries.
+    - **(B)** From trusts
       - **(i)** Stock owned, directly or indirectly, by or for a trust (other than an employees’ trust described in section 401(a) which is exempt from tax under section 501(a)) shall be considered as owned by its beneficiaries in proportion to the actuarial interest of such beneficiaries in such trust.
       - **(ii)** Stock owned, directly or indirectly, by or for any portion of a trust of which a person is considered the owner under subpart E of part I of subchapter J (relating to grantors and others treated as substantial owners) shall be considered as owned by such person.
-    - **(C)** If 50 percent or more in value of the stock in a corporation is owned, directly or indirectly, by or for any person, such person shall be considered as owning the stock owned, directly or indirectly, by or for such corporation, in that proportion which the value of the stock which such person so owns bears to the value of all the stock in such corporation.
-  - **(3)**
-    - **(A)** Stock owned, directly or indirectly, by or for a partner or a beneficiary of an estate shall be considered as owned by the partnership or estate.
-    - **(B)**
+    - **(C)** From corporations If 50 percent or more in value of the stock in a corporation is owned, directly or indirectly, by or for any person, such person shall be considered as owning the stock owned, directly or indirectly, by or for such corporation, in that proportion which the value of the stock which such person so owns bears to the value of all the stock in such corporation.
+  - **(3)** Attribution to partnerships, estates, trusts, and corporations
+    - **(A)** To partnerships and estates Stock owned, directly or indirectly, by or for a partner or a beneficiary of an estate shall be considered as owned by the partnership or estate.
+    - **(B)** To trusts
       - **(i)** Stock owned, directly or indirectly, by or for a beneficiary of a trust (other than an employees’ trust described in section 401(a) which is exempt from tax under section 501(a)) shall be considered as owned by the trust, unless such beneficiary’s interest in the trust is a remote contingent interest. For purposes of this clause, a contingent interest of a beneficiary in a trust shall be considered remote if, under the maximum exercise of discretion by the trustee in favor of such beneficiary, the value of such interest, computed actuarially, is 5 percent or less of the value of the trust property.
       - **(ii)** Stock owned, directly or indirectly, by or for a person who is considered the owner of any portion of a trust under subpart E of part I of subchapter J (relating to grantors and others treated as substantial owners) shall be considered as owned by the trust.
-    - **(C)** If 50 percent or more in value of the stock in a corporation is owned, directly or indirectly, by or for any person, such corporation shall be considered as owning the stock owned, directly or indirectly, by or for such person.
-  - **(4)** If any person has an option to acquire stock, such stock shall be considered as owned by such person. For purposes of this paragraph, an option to acquire such an option, and each one of a series of such options, shall be considered as an option to acquire such stock.
-  - **(5)**
-    - **(A)** Except as provided in subparagraphs (B) and (C), stock constructively owned by a person by reason of the application of paragraph (1), (2), (3), or (4), shall, for purposes of applying paragraphs (1), (2), (3), and (4), be considered as actually owned by such person.
-    - **(B)** Stock constructively owned by an individual by reason of the application of paragraph (1) shall not be considered as owned by him for purposes of again applying paragraph (1) in order to make another the constructive owner of such stock.
-    - **(C)** Stock constructively owned by a partnership, estate, trust, or corporation by reason of the application of paragraph (3) shall not be considered as owned by it for purposes of applying paragraph (2) in order to make another the constructive owner of such stock.
-    - **(D)** For purposes of this paragraph, if stock may be considered as owned by an individual under paragraph (1) or (4), it shall be considered as owned by him under paragraph (4).
-    - **(E)** For purposes of this subsection—
+    - **(C)** To corporations If 50 percent or more in value of the stock in a corporation is owned, directly or indirectly, by or for any person, such corporation shall be considered as owning the stock owned, directly or indirectly, by or for such person.
+  - **(4)** Options If any person has an option to acquire stock, such stock shall be considered as owned by such person. For purposes of this paragraph, an option to acquire such an option, and each one of a series of such options, shall be considered as an option to acquire such stock.
+  - **(5)** Operating rules
+    - **(A)** In general Except as provided in subparagraphs (B) and (C), stock constructively owned by a person by reason of the application of paragraph (1), (2), (3), or (4), shall, for purposes of applying paragraphs (1), (2), (3), and (4), be considered as actually owned by such person.
+    - **(B)** Members of family Stock constructively owned by an individual by reason of the application of paragraph (1) shall not be considered as owned by him for purposes of again applying paragraph (1) in order to make another the constructive owner of such stock.
+    - **(C)** Partnerships, estates, trusts, and corporations Stock constructively owned by a partnership, estate, trust, or corporation by reason of the application of paragraph (3) shall not be considered as owned by it for purposes of applying paragraph (2) in order to make another the constructive owner of such stock.
+    - **(D)** Option rule in lieu of family rule For purposes of this paragraph, if stock may be considered as owned by an individual under paragraph (1) or (4), it shall be considered as owned by him under paragraph (4).
+    - **(E)** S corporation treated as partnership For purposes of this subsection—
       - **(i)** an S corporation shall be treated as a partnership, and
       - **(ii)** any shareholder of the S corporation shall be treated as a partner of such partnership.
-- **(b)** For provisions to which the rules contained in subsection (a) apply, see—
+
+      The preceding sentence shall not apply for purposes of determining whether stock in the S corporation is constructively owned by any person.
+
+- **(b)** Cross references For provisions to which the rules contained in subsection (a) apply, see—
   - **(1)** section 302 (relating to redemption of stock);
   - **(2)** section 304 (relating to redemption by related corporations);
   - **(3)** section 306(b)(1)(A) (relating to disposition of section 306 stock);
   - **(4)** section 338(h)(3) (defining purchase);
-  - **(5)** section 382( l )(3) (relating to special limitations on net operating loss carryovers);
+  - **(5)** section 382(l)(3) (relating to special limitations on net operating loss carryovers);
   - **(6)** section 856(d) (relating to definition of rents from real property in the case of real estate investment trusts);
   - **(7)** section 958(b) (relating to constructive ownership rules with respect to controlled foreign corporations); and
   - **(8)** section 6038(e)(2) (relating to information with respect to certain foreign corporations).
@@ -51,3 +54,15 @@ status: "active"
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 99; [Pub. L. 86–779, § 10(h)](https://www.govinfo.gov/link/plaw/86/public/779), Sept. 14, 1960, [74 Stat. 1009](https://www.govinfo.gov/link/statute/74/1009); [Pub. L. 87–834, § 20(d)(1)](https://www.govinfo.gov/link/plaw/87/public/834), Oct. 16, 1962, [76 Stat. 1063](https://www.govinfo.gov/link/statute/76/1063); [Pub. L. 88–554, § 4(a)](https://www.govinfo.gov/link/plaw/88/public/554), (b)(2), Aug. 31, 1964, [78 Stat. 762](https://www.govinfo.gov/link/statute/78/762), 763; [Pub. L. 97–248, title II, § 224(c)(3)](https://www.govinfo.gov/link/plaw/97/public/248), Sept. 3, 1982, [96 Stat. 489](https://www.govinfo.gov/link/statute/96/489); [Pub. L. 98–369, div. A, title VII](https://www.govinfo.gov/link/plaw/98/public/369), §§ 712(k)(5)(E), 721(j), July 18, 1984, [98 Stat. 950](https://www.govinfo.gov/link/statute/98/950), 969; [Pub. L. 99–514, title VI, § 621(c)(1)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2266](https://www.govinfo.gov/link/statute/100/2266); [Pub. L. 105–34, title XI, § 1142(e)(3)](https://www.govinfo.gov/link/plaw/105/public/34), Aug. 5, 1997, [111 Stat. 983](https://www.govinfo.gov/link/statute/111/983); [Pub. L. 109–135, title IV, § 412(u)](https://www.govinfo.gov/link/plaw/109/public/135), Dec. 21, 2005, [119 Stat. 2638](https://www.govinfo.gov/link/statute/119/2638).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Subsec. (b)(8). Pub. L. 109–135 substituted “section 6038(e)(2)” for “section 6038(d)(2)”. 1997—Subsec. (b)(8). Pub. L. 105–34 substituted “6038(d)(2)” for “6038(d)(1)”. 1986—Subsec. (b)(5). Pub. L. 99–514 substituted “382(l)(3)” for “382(a)(3)”. 1984—Subsec. (a)(5)(E). Pub. L. 98–369, § 721(j), added subpar. (E). Subsec. (b)(4). Pub. L. 98–369, § 712(k)(5)(E), substituted “section 338(h)(3) (defining purchase)” for “section 338(h)(3)(B) (relating to purchase of stock from subsidiaries, etc.)”. 1982—Subsec. (b)(4). Pub. L. 97–248 substituted “section 338(h)(3)(B) (relating to purchase of stock from subsidiaries, etc.)” for “section 334(b)(3)(C) (relating to basis of property received in certain liquidations of subsidiaries)”. 1964—Subsec. (a). Pub. L. 88–554, § 4(a), struck out sidewise attribution by providing that when stock is attributed to a partnership, estate, trust, or corporation from a partner, shareholder, or beneficiary, this stock is not to be attributed again to another partner, beneficiary, or shareholder. Subsec. (b)(7), (8). Pub. L. 88–554, § 4(b)(2), added par. (7) and redesignated former par. (7) as (8). 1962—Subsec. (b)(7). Pub. L. 87–834 added par. (7). 1960—Subsec. (b)(6). Pub. L. 86–779 added par. (6).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Pub. L. 105–34, title XI, § 1142(f), Aug. 5, 1997, 111 Stat. 983, provided that: “The amendments made by this section [amending this section and sections 901 and 6038 of this title] shall apply to annual accounting periods beginning after the date of the enactment of this Act [Aug. 5, 1997].”
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–514 applicable to any ownership change after Dec. 31, 1986, except as otherwise provided, see section 621(f) of Pub. L. 99–514, as amended, set out as a note under section 382 of this title.
+Effective Date of 1984 Amendment Amendment by section 712(k)(5)(E) of Pub. L. 98–369 not applicable to any qualified stock purchase where the acquisition date is before Sept. 1, 1982, see section 712(k)(9)(A) of Pub. L. 98–369, set out as a note under section 338 of this title. Amendment by section 712(k)(5)(E) of Pub. L. 98–369 effective as if included in the provision of the Tax Equity and Fiscal Responsibility Act of 1982, Pub. L. 97–248, to which such amendment relates, see section 715 of Pub. L. 98–369, set out as a note under section 31 of this title. Amendment by section 721(j) of Pub. L. 98–369 effective as if included in the Subchapter S Revision Act of 1982, Pub. L. 97–354, see section 721(y)(1) of Pub. L. 98–369, set out as a note under section 1361 of this title.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–248 applicable to any target corporation with respect to which the acquisition date occurs after Aug. 31, 1982, with special rules for certain acquisitions before Sept. 1, 1982, and certain acquisitions of financial institutions in which there was a binding contract on July 22, 1982, to acquire control, see section 224(d) of Pub. L. 97–248, set out as an Effective Date note under section 338 of this title.
+Effective Date of 1964 Amendment Pub. L. 88–554, § 4(c), Aug. 31, 1964, 78 Stat. 764, as amended by Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095, provided that: “The amendments made by this section [amending this section and sections 304, 382, 856, 958, and 6038 of this title] shall take effect on the date of the enactment of this Act, [Aug. 31, 1964], except that, for purposes of sections 302 and 304 of the Internal Revenue Code of 1986 [formerly I.R.C. 1954], such amendments shall not apply with respect to distributions in payment for stock acquisitions or redemptions, if such acquisitions or redemptions occurred before the date of the enactment of this Act.”
+Effective Date of 1960 Amendment Amendment by Pub. L. 86–779 applicable with respect to taxable years of real estate investment trusts beginning after Dec. 31, 1960, see section 10(k) of Pub. L. 86–779, set out as an Effective Date note under section 856 of this title.

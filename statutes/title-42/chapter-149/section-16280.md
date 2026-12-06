@@ -3,22 +3,22 @@ title: "Section 16280 - Advanced Nuclear Energy Licensing Cost-Share Grant Progr
 usc_title: 42
 usc_section: "16280"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16280"
-generated_at: "2026-11-23T21:26:33.717Z"
+generated_at: "2026-12-06T16:16:45.959Z"
 status: "active"
 ---
 
 # § 16280. Advanced Nuclear Energy Licensing Cost-Share Grant Program
 
-- **(a)** In this section:
-  - **(1)** The term “Commission” means the Nuclear Regulatory Commission.
-  - **(2)** The term “program” means the Advanced Nuclear Energy Cost-Share Grant Program established under subsection (b).
-  - **(3)** The term “Secretary” means the Secretary of Energy.
-- **(b)** The Secretary shall establish a grant program, to be known as the “Advanced Nuclear Energy Cost-Share Grant Program”, under which the Secretary shall make cost-share grants to applicants for the purpose of funding a portion of the Commission fees of the applicant for pre-application review activities and application review activities.
-- **(c)** The Secretary shall seek out technology diversity in making grants under the program.
-- **(d)** The Secretary shall determine the cost-share amount for each grant under the program in accordance with section 16352 of this title .
-- **(e)** A recipient of a grant under the program may use the grant funds to cover Commission fees, including those fees associated with—
+- **(a)** Definitions In this section:
+  - **(1)** Commission The term “Commission” means the Nuclear Regulatory Commission.
+  - **(2)** Program The term “program” means the Advanced Nuclear Energy Cost-Share Grant Program established under subsection (b).
+  - **(3)** Secretary The term “Secretary” means the Secretary of Energy.
+- **(b)** Establishment The Secretary shall establish a grant program, to be known as the “Advanced Nuclear Energy Cost-Share Grant Program”, under which the Secretary shall make cost-share grants to applicants for the purpose of funding a portion of the Commission fees of the applicant for pre-application review activities and application review activities.
+- **(c)** Requirement The Secretary shall seek out technology diversity in making grants under the program.
+- **(d)** Cost-share amount The Secretary shall determine the cost-share amount for each grant under the program in accordance with section 16352 of this title.
+- **(e)** Use of funds A recipient of a grant under the program may use the grant funds to cover Commission fees, including those fees associated with—
   - **(1)** developing a licensing project plan;
   - **(2)** obtaining a statement of licensing feasibility;
   - **(3)** reviewing topical reports; and
@@ -30,3 +30,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 115–248, § 3](https://www.govinfo.gov/link/plaw/115/public/248), Sept. 28, 2018, [132 Stat. 3160](https://www.govinfo.gov/link/statute/132/3160).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Nuclear Energy Innovation Capabilities Act of 2017, and not as part of the Energy Policy Act of 2005 which comprises this chapter.

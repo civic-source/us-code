@@ -3,16 +3,16 @@ title: "Section 4 - Educational and liaison programs"
 usc_title: 20
 usc_section: "4"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4"
-generated_at: "2026-11-23T21:25:46.942Z"
+generated_at: "2026-12-06T16:16:03.369Z"
 status: "active"
 ---
 
 # § 80t–4. Educational and liaison programs
 
-- **(a)** The Director of the Museum may carry out educational and liaison programs in support of the goals of the Museum.
-- **(b)** In carrying out this section, the Director shall carry out educational programs in collaboration with elementary schools, secondary schools, and postsecondary schools.
+- **(a)** Programs authorized The Director of the Museum may carry out educational and liaison programs in support of the goals of the Museum.
+- **(b)** Collaboration with schools In carrying out this section, the Director shall carry out educational programs in collaboration with elementary schools, secondary schools, and postsecondary schools.
 
 ## Source Credit
 

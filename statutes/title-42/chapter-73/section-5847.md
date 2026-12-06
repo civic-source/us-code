@@ -3,9 +3,9 @@ title: "Section 5847 - Nuclear energy center site survey"
 usc_title: 42
 usc_section: "5847"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5847"
-generated_at: "2026-11-23T21:26:32.831Z"
+generated_at: "2026-12-06T16:16:45.237Z"
 status: "active"
 ---
 
@@ -15,7 +15,7 @@ status: "active"
   - **(1)** 1 1 So in original. No subsec. (b) has been enacted. The Commission is authorized and directed to make or cause to be made under its direction, a national survey, which shall include consideration of each of the existing or future electric reliability regions, or other appropriate regional areas, to locate and identify possible nuclear energy center sites. This survey shall be conducted in cooperation with other interested Federal, State, and local agencies, and the views of interested persons, including electric utilities, citizens’ groups, and others, shall be solicited and considered.
   - **(2)** For purposes of this section, the term “nuclear energy center site” means any site, including a site not restricted to land, large enough to support utility operations or other elements of the total nuclear fuel cycle, or both including, if appropriate, nuclear fuel reprocessing facilities, nuclear fuel fabrication plants, retrievable nuclear waste storage facilities, and unranium 2 2 So in original. Probably should be “uranium”. enrichment facilities.
   - **(3)** The survey shall include—
-  - **(4)** A report of the results of the survey shall be published and transmitted to the Congress and the Council on Environmental Quality not later than one year from October 11, 1974 , and shall be made available to the public, and shall be updated from time to time thereafter as the Commission, in its discretion, deems advisable. The report shall include the Commission’s evaluation of the results of the survey and any conclusions and recommendations, including recommendations for legislation, which the Commission may have concerning the feasibility and practicality of locating nuclear power reactors and/or other elements of the nuclear fuel cycle on nuclear energy center sites. The Commission is authorized to adopt policies which will encourage the location of nuclear power reactors and related fuel cycle facilities on nuclear energy center sites insofar as practicable.
+  - **(4)** A report of the results of the survey shall be published and transmitted to the Congress and the Council on Environmental Quality not later than one year from October 11, 1974, and shall be made available to the public, and shall be updated from time to time thereafter as the Commission, in its discretion, deems advisable. The report shall include the Commission’s evaluation of the results of the survey and any conclusions and recommendations, including recommendations for legislation, which the Commission may have concerning the feasibility and practicality of locating nuclear power reactors and/or other elements of the nuclear fuel cycle on nuclear energy center sites. The Commission is authorized to adopt policies which will encourage the location of nuclear power reactors and related fuel cycle facilities on nuclear energy center sites insofar as practicable.
 
 (a) a regional evaluation of natural resources, including land, air, and water resources, available for use in connection with nuclear energy center sites; estimates of future electric power requirements that can be served by each nuclear energy center site; an assessment of the economic impact of each nuclear energy site; and consideration of any other relevant factors, including but not limited to population distribution, proximity to electric load centers and to other elements of the fuel cycle, transmission line rights-of-way, and the availability of other fuel resources;
 
@@ -26,3 +26,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–438, title II, § 207](https://www.govinfo.gov/link/plaw/93/public/438), Oct. 11, 1974, [88 Stat. 1247](https://www.govinfo.gov/link/statute/88/1247).)*
+
+## Notes
+
+1 So in original. No subsec. (b) has been enacted.
+2 So in original. Probably should be “uranium”.
+Executive Documents
+Transfer of Functions For transfer of certain functions from Nuclear Regulatory Commission to Chairman thereof, see Reorg. Plan No. 1 of 1980, 45 F.R. 40561, 94 Stat. 3585, set out as a note under section 5841 of this title.

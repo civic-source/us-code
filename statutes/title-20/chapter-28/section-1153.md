@@ -3,16 +3,16 @@ title: "Section 1153 - Underground Railroad educational and cultural program"
 usc_title: 20
 usc_section: "1153"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1153"
-generated_at: "2026-11-23T21:25:47.262Z"
+generated_at: "2026-12-06T16:16:03.636Z"
 status: "active"
 ---
 
 # § 1153. Underground Railroad educational and cultural program
 
-- **(a)** The Secretary of Education, in consultation and cooperation with the Secretary of the Interior, is authorized to make grants to 1 or more nonprofit educational organizations that are established to research, display, interpret, and collect artifacts relating to the history of the Underground Railroad, including the lessons to be drawn from such history.
-- **(b)** Each nonprofit educational organization awarded a grant under this section shall enter into an agreement with the Secretary of Education. Each such agreement shall require the organization—
+- **(a)** Program established The Secretary of Education, in consultation and cooperation with the Secretary of the Interior, is authorized to make grants to 1 or more nonprofit educational organizations that are established to research, display, interpret, and collect artifacts relating to the history of the Underground Railroad, including the lessons to be drawn from such history.
+- **(b)** Grant agreement Each nonprofit educational organization awarded a grant under this section shall enter into an agreement with the Secretary of Education. Each such agreement shall require the organization—
   - **(1)** to establish a facility to—
     - **(A)** house, display, interpret, and communicate information regarding the artifacts and other materials related to the history of the Underground Railroad, including the lessons to be drawn from such history;
     - **(B)** maintain such artifacts and materials; and
@@ -26,8 +26,16 @@ status: "active"
     - **(B)** the audited financial statement of the organization for the preceding fiscal year;
     - **(C)** a plan for the programs and activities to be supported by the funding as the Secretary may require; and
     - **(D)** an evaluation of the programs and activities supported by the funding as the Secretary may require.
-- **(c)** There are authorized to be appropriated to carry out this section $3,000,000 for fiscal year 2009 and each of the five succeeding fiscal years.
+- **(c)** Authorization of appropriations There are authorized to be appropriated to carry out this section $3,000,000 for fiscal year 2009 and each of the five succeeding fiscal years.
 
 ## Source Credit
 
 *([Pub. L. 105–244, title VIII, § 841](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1820](https://www.govinfo.gov/link/statute/112/1820); [Pub. L. 110–315, title IX, § 933](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3459](https://www.govinfo.gov/link/statute/122/3459); [Pub. L. 111–39, title VIII, § 802(a)(2)](https://www.govinfo.gov/link/plaw/111/public/39), July 1, 2009, [123 Stat. 1957](https://www.govinfo.gov/link/statute/123/1957).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Higher Education Amendments of 1998, and not as part of the Higher Education Act of 1965 which comprises this chapter.
+Amendments 2009—Subsec. (c). Pub. L. 111–39 inserted “this section” after “to carry out”. 2008—Subsec. (a). Pub. L. 110–315, § 933(1), inserted “, including the lessons to be drawn from such history” after “Underground Railroad”. Subsec. (b)(1), (2). Pub. L. 110–315, § 933(2)(A), added pars. (1) and (2) and struck out former pars. (1) and (2) which read as follows: “(1) to establish a facility to house, display, and interpret the artifacts related to the history of the Underground Railroad, and to make the interpretive efforts available to institutions of higher education that award a baccalaureate or graduate degree; “(2) to demonstrate substantial private support for the facility through the implementation of a public-private partnership between a State or local public entity and a private entity for the support of the facility, which private entity shall provide matching funds for the support of the facility in an amount equal to 4 times the amount of the contribution of the State or local public entity, except that not more than 20 percent of the matching funds may be provided by the Federal Government;”. Subsec. (b)(4). Pub. L. 110–315, § 933(2)(B), inserted “and maintain” after “establish” in two places and “including the lessons to be drawn from the history of the Underground Railroad,” after “United States,”. Subsec. (b)(5). Pub. L. 110–315, § 933(2)(C), inserted “and maintain” after “establish” and “, including the lessons to be drawn from such history” after “Underground Railroad”. Subsec. (c). Pub. L. 110–315, § 933(3), substituted “$3,000,000 for fiscal year 2009 and each of the five succeeding fiscal years” for “this section $6,000,000 for fiscal year 1999, $6,000,000 for fiscal year 2000, $6,000,000 for fiscal year 2001, $3,000,000 for fiscal year 2002, and $3,000,000 for fiscal year 2003”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–39 effective as if enacted on the date of enactment of Pub. L. 110–315 (Aug. 14, 2008), see section 3 of Pub. L. 111–39, set out as a note under section 1001 of this title.

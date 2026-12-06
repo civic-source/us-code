@@ -3,9 +3,9 @@ title: "Section 1031 - Conveyance of mineral rights with land"
 usc_title: 7
 usc_section: "1031"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1031"
-generated_at: "2026-11-23T21:25:28.021Z"
+generated_at: "2026-12-06T16:15:46.017Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Any conveyance of real estate by the Government or any Government agency under t
 ## Source Credit
 
 *(Aug. 14, 1946, ch. 964, § 9, [60 Stat. 1080](https://www.govinfo.gov/link/statute/60/1080).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Aug. 14, 1946, ch. 964, 60 Stat. 1062, known as the Farmers’ Home Administration Act of 1946. For complete classification of this Act to the Code, see Tables.
+Codification Section was enacted as part of the Farmers’ Home Administration Act of 1946, and not as part of the Bankhead-Jones Farm Tenant Act which constitutes a major part of this chapter.
+Executive Documents
+Transfer of Functions Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

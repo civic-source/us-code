@@ -3,19 +3,19 @@ title: "Section 3871 - Establishment and purposes"
 usc_title: 16
 usc_section: "3871"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3871"
-generated_at: "2026-11-23T21:25:52.004Z"
+generated_at: "2026-12-06T16:16:07.706Z"
 status: "active"
 ---
 
 # § 3871. Establishment and purposes
 
-- **(a)** The Secretary shall establish a regional conservation partnership program to implement eligible activities on eligible land through—
-  - **(1)** partnership agreements, including partnership agreements funded through alternative funding arrangements or grant agreements under section 3871c(d) of this title , with eligible partners; and
+- **(a)** Establishment The Secretary shall establish a regional conservation partnership program to implement eligible activities on eligible land through—
+  - **(1)** partnership agreements, including partnership agreements funded through alternative funding arrangements or grant agreements under section 3871c(d) of this title, with eligible partners; and
   - **(2)** program contracts with producers.
-- **(b)** The purposes of the program are as follows:
-  - **(1)** To carry out eligible activities to accomplish purposes and functions similar to those of the following programs, as in effect on the day before February 7, 2014 :
+- **(b)** Purposes The purposes of the program are as follows:
+  - **(1)** To carry out eligible activities to accomplish purposes and functions similar to those of the following programs, as in effect on the day before February 7, 2014:
     - **(A)** The agricultural water enhancement program established under section 3839aa–9 1 1 See References in Text note below. of this title.
     - **(B)** The Chesapeake Bay watershed program established under section 3839bb–4 1 of this title.
     - **(C)** The cooperative conservation partnership initiative established under section 3843 1 of this title.
@@ -30,3 +30,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XII, § 1271](https://www.govinfo.gov/link/plaw/99/public/198), as added [Pub. L. 113–79, title II, § 2401](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 744](https://www.govinfo.gov/link/statute/128/744); amended [Pub. L. 115–334, title II, § 2701](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4592](https://www.govinfo.gov/link/statute/132/4592).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Sections 3839aa–9, 3839bb–3, 3839bb–4, and 3843 of this title, referred to in subsec. (b)(1), were repealed by Pub. L. 113–79, title II, §§ 2706(a), 2708, 2709(a), 2710(a), Feb. 7, 2014, 128 Stat. 768, 770.
+Amendments 2018—Subsec. (a)(1). Pub. L. 115–334, § 2701(1)(A), inserted “, including partnership agreements funded through alternative funding arrangements or grant agreements under section 3871c(d) of this title,” after “partnership agreements”. Subsec. (a)(2). Pub. L. 115–334, § 2701(1)(B), substituted “program contracts with producers” for “contracts with producers”. Subsec. (b)(1). Pub. L. 115–334, § 2701(2)(A), substituted “To carry out eligible activities” for “To use covered programs” in introductory provisions. Subsec. (b)(2). Pub. L. 115–334, § 2701(2)(B), added par. (2) and struck out former par. (2) which read as follows: “To further the conservation, restoration, and sustainable use of soil, water, wildlife, and related natural resources on eligible land on a regional or watershed scale.” Subsec. (b)(3)(A). Pub. L. 115–334, § 2701(2)(C)(i), inserted “, including through alignment of partnership projects with other national, State, and local agencies and programs addressing similar natural resource or environmental concerns” after “production on eligible land”. Subsec. (b)(3)(B). Pub. L. 115–334, § 2701(2)(C)(ii), substituted “adoption, installation, and maintenance” for “installation and maintenance”. Subsec. (b)(4), (5). Pub. L. 115–334, § 2701(2)(D), added pars. (4) and (5).

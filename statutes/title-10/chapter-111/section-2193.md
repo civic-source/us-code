@@ -3,9 +3,9 @@ title: "Section 2193 - Improvement of education in technical fields: grants for 
 usc_title: 10
 usc_section: "2193"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2193"
-generated_at: "2026-11-23T21:25:32.567Z"
+generated_at: "2026-12-06T16:15:51.029Z"
 status: "active"
 ---
 
@@ -19,8 +19,16 @@ status: "active"
   - **(5)** The Secretary shall give priority to awarding grants under this subsection in a manner likely to stimulate the interest of women and members of minority groups in pursuing scientific and engineering careers. The Secretary may consider the financial need of applicants in making awards in accordance with such priority.
 - **(b)** In this section:
   - **(1)** The term “institution of higher education” has the meaning given such term in section 101 of the Higher Education Act of 1965.
-  - **(2)** The term “cost of attendance” has the meaning given such term in section 472 of the Higher Education Act of 1965 ( 20 U.S.C. 1087 ll ).
+  - **(2)** The term “cost of attendance” has the meaning given such term in section 472 of the Higher Education Act of 1965 (20 U.S.C. 1087ll).
 
 ## Source Credit
 
 *(Added [Pub. L. 101–510, div. A, title II, § 247(a)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1521](https://www.govinfo.gov/link/statute/104/1521); amended [Pub. L. 105–244, title I, § 102(a)(2)(A)](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1617](https://www.govinfo.gov/link/statute/112/1617); [Pub. L. 106–65, div. A, title V, § 580(c)(2)](https://www.govinfo.gov/link/plaw/106/public/65), (3), (d)(2), Oct. 5, 1999, [113 Stat. 633](https://www.govinfo.gov/link/statute/113/633).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 101 of the Higher Education Act of 1965, referred to in subsec. (b)(1), is classified to section 1001 of Title 20, Education.
+Amendments 1999—Pub. L. 106–65, § 580(d)(2), amended section catchline generally. Prior to amendment, catchline read as follows: “Science and mathematics education improvement program”. Subsec. (b). Pub. L. 106–65, § 580(c)(3), redesignated subsec. (c) as (b). Pub. L. 106–65, § 580(c)(2), redesignated subsec. (b) as section 2193a of this title. Subsec. (c). Pub. L. 106–65, § 580(c)(3), redesignated subsec. (c) as (b). 1998—Subsec. (c)(1). Pub. L. 105–244 substituted “section 101 of the Higher Education Act of 1965” for “section 1201(a) of the Higher Education Act of 1965 (20 U.S.C. 1141(a))”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–244 effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as a note under section 1001 of Title 20, Education.

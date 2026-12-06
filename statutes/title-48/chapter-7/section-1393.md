@@ -1,13 +1,17 @@
 ---
-title: "Section 1393 - Repealed. Pub. L. 97–357, title III, § 308(a) , Oct. 19, 1982 , 96 Stat. 1710"
+title: "Section 1393 - Repealed. Pub. L. 97–357, title III, § 308(a), Oct. 19, 1982, 96 Stat. 1710"
 usc_title: 48
 usc_section: "1393"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1393"
-generated_at: "2026-11-23T21:26:37.986Z"
+generated_at: "2026-12-06T16:16:48.543Z"
 status: "repealed"
 ---
 
-# § 1393. Repealed. Pub. L. 97–357, title III, § 308(a) , Oct. 19, 1982 , 96 Stat. 1710
+# § 1393. Repealed. Pub. L. 97–357, title III, § 308(a), Oct. 19, 1982, 96 Stat. 1710
 
+
+## Notes
+
+Section, act July 12, 1921, ch. 44, § 1, 42 Stat. 123, declared as ineligible to hold office as a member of colonial councils of Virgin Islands or any other public office under Virgin Islands government, anyone owing allegiance to any country other than United States.

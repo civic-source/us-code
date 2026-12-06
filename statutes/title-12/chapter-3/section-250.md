@@ -3,9 +3,9 @@ title: "Section 250 - Independence of financial regulatory agencies"
 usc_title: 12
 usc_section: "250"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 250"
-generated_at: "2026-11-23T21:25:36.780Z"
+generated_at: "2026-12-06T16:15:55.604Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No officer or agency of the United States shall have any authority to require th
 ## Source Credit
 
 *([Pub. L. 93–495, title I, § 111](https://www.govinfo.gov/link/plaw/93/public/495), Oct. 28, 1974, [88 Stat. 1506](https://www.govinfo.gov/link/statute/88/1506); [Pub. L. 103–325, title III, § 331(a)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2232](https://www.govinfo.gov/link/statute/108/2232); [Pub. L. 106–102, title VI, § 606(e)(2)](https://www.govinfo.gov/link/plaw/106/public/102), Nov. 12, 1999, [113 Stat. 1455](https://www.govinfo.gov/link/statute/113/1455); [Pub. L. 110–289, div. A, title I, § 1102(b)](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2664](https://www.govinfo.gov/link/statute/122/2664).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Federal Reserve Act which comprises this chapter.
+Amendments 2008—Pub. L. 110–289 substituted “the Director of the Federal Housing Finance Agency” for “the Federal Housing Finance Board”. 1999—Pub. L. 106–102 substituted “Director of the Office of Thrift Supervision, the Federal Housing Finance Board,” for “Federal Home Loan Bank Board,”. 1994—Pub. L. 103–325 inserted “the Comptroller of the Currency,” after “Federal Deposit Insurance Corporation,”.

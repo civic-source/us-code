@@ -3,9 +3,9 @@ title: "Section 60145 - Acquisition of equipment"
 usc_title: 51
 usc_section: "60145"
 chapter: 601
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 60145"
-generated_at: "2026-11-23T21:26:42.559Z"
+generated_at: "2026-12-06T16:16:55.166Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Landsat Program Management may, by means of a competitive process, allow a l
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60145 | 15 U.S.C. 5655 . | Pub. L. 102–555, title V, § 505 , Oct. 28, 1992 , 106 Stat. 4177 . |
+| 60145 | 15 U.S.C. 5655. | Pub. L. 102–555, title V, § 505, Oct. 28, 1992, 106 Stat. 4177. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 28, 1992
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3420](https://www.govinfo.gov/link/statute/124/3420).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60145 15 U.S.C. 5655. Pub. L. 102–555, title V, § 505, Oct. 28, 1992, 106 Stat. 4177.

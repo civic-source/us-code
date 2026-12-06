@@ -3,17 +3,22 @@ title: "Section 5891 - Sex discrimination prohibited"
 usc_title: 42
 usc_section: "5891"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5891"
-generated_at: "2026-11-23T21:26:32.836Z"
+generated_at: "2026-12-06T16:16:45.240Z"
 status: "active"
 ---
 
 # § 5891. Sex discrimination prohibited
 
-No person shall on the ground of sex be excluded from participation in, be denied a license under, be denied the benefits of, or be subjected to discrimination under any program or activity carried on or receiving Federal assistance under any subchapter of this chapter. This provision will be enforced through agency provisions and rules similar to those already established, with respect to racial and other discrimination, under title VI of the Civil Rights Act of 1964 [ 42 U.S.C. 2000d et seq.]. However, this remedy is not exclusive and will not prejudice or cut off any other legal remedies available to a discriminatee.
+No person shall on the ground of sex be excluded from participation in, be denied a license under, be denied the benefits of, or be subjected to discrimination under any program or activity carried on or receiving Federal assistance under any subchapter of this chapter. This provision will be enforced through agency provisions and rules similar to those already established, with respect to racial and other discrimination, under title VI of the Civil Rights Act of 1964 [42 U.S.C. 2000d et seq.]. However, this remedy is not exclusive and will not prejudice or cut off any other legal remedies available to a discriminatee.
 
 
 ## Source Credit
 
 *([Pub. L. 93–438, title IV, § 401](https://www.govinfo.gov/link/plaw/93/public/438), Oct. 11, 1974, [88 Stat. 1254](https://www.govinfo.gov/link/statute/88/1254).)*
+
+## Notes
+
+Editorial Notes
+References in Text Any subchapter of this chapter, referred to in text, was in the original “any title of this Act”, meaning Pub. L. 93–438, Oct. 11, 1974, 88 Stat. 1233, which enacted this chapter, amended sections 5313 to 5316 of Title 5, Government Organization and Employees, repealed sections 2031 and 2032 of this title, and enacted provisions set out as notes under section 5801 of this title. The Civil Rights Act of 1964, referred to in text, is Pub. L. 88–352, July 2, 1964, 78 Stat. 241. Title VI of the Civil Rights Act of 1964 is classified generally to subchapter V (§ 2000d et seq.) of chapter 21 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2000a of this title and Tables.

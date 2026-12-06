@@ -3,9 +3,9 @@ title: "Section 71 - Entry of unappropriated or unreserved Federal coal lands; e
 usc_title: 30
 usc_section: "71"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 71"
-generated_at: "2026-11-23T21:26:00.364Z"
+generated_at: "2026-12-06T16:16:16.061Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Every person above the age of twenty-one years, who is a citizen of the United S
 ## Source Credit
 
 *(R.S. § 2347; Mar. 3, 1925, ch. 462, [43 Stat. 1145](https://www.govinfo.gov/link/statute/43/1145).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2347 derived from act Mar. 3, 1873, ch. 279, § 1, 17 Stat. 607.
+Amendments 1925—Act Mar. 3, 1925, affected words which now read “upon payment to the register of not less than.” Such words originally read “upon payment to the receiver of not less than.” Such act consolidated the offices of receiver and register.
+Executive Documents
+Transfer of Functions Office of register of district land office abolished and all functions of register transferred to Secretary of the Interior, or to officers and agencies of Department of the Interior as Secretary may designate, by Reorg. Plan No. 3 of 1946, § 403, eff. July 16, 1946, 11 F.R. 7876, 60 Stat. 1100, set out in the Appendix to Title 5, Government Organization and Employees. See also note set out under section 1 of this title.
+Indian Lands Excepted Commenting on this section and sections 72 to 76 of this title the Department of the Interior says: “While there may be some Indian lands still subject to coal entry by virtue of the provisions of law opening such lands to entry, the coal land laws generally were superseded by the leasing Act of Feb. 25, 1920, 41 Stat. 437 [section 181 et seq. of this title], and it is at least questionable whether the coal land laws should be carried into the Code.”

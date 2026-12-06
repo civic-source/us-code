@@ -3,35 +3,36 @@ title: "Section 198 - Office of Local Defense Community Cooperation"
 usc_title: 10
 usc_section: "198"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 198"
-generated_at: "2026-11-23T21:25:32.237Z"
+generated_at: "2026-12-06T16:15:50.371Z"
 status: "active"
 ---
 
 # § 198. Office of Local Defense Community Cooperation
 
-- **(a)** There is in the Department of Defense an Office of Local Defense Community Cooperation (in this section referred to as the “Office”). The Secretary shall designate the Office as a Department of Defense Field Activity pursuant to section 191, effective as of the date of the enactment of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 ( Public Law 116–283 ).
-- **(b)** The Office shall be headed by the Director of the Office of Local Defense Community Cooperation, who shall be appointed by the Secretary of Defense from among civilian employees of the Federal Government or private individuals who have the following:
+- **(a)** In General.— There is in the Department of Defense an Office of Local Defense Community Cooperation (in this section referred to as the “Office”). The Secretary shall designate the Office as a Department of Defense Field Activity pursuant to section 191, effective as of the date of the enactment of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (Public Law 116–283).
+- **(b)** Director.— The Office shall be headed by the Director of the Office of Local Defense Community Cooperation, who shall be appointed by the Secretary of Defense from among civilian employees of the Federal Government or private individuals who have the following:
   - **(1)** Experience in the interagency in the Executive Branch.
   - **(2)** Experience in the administration and management of Federal grants programs.
-- **(c)** The Office shall—
+- **(c)** Duties.— The Office shall—
   - **(1)** serve as the office in the Department of Defense with primary responsibility for—
     - **(A)** providing assistance to States, counties, municipalities, regions, and other communities to foster cooperation with military installations to enhance the military mission, achieve facility and infrastructure savings and reduced operating costs, address encroachment and compatible land use issues, support military families, and increase military, civilian, and industrial readiness and resiliency; and
     - **(B)** providing adjustment and diversification assistance to State and local governments under section 2391(b) of this title to achieve the objectives described in subparagraph (A);
   - **(2)** coordinate the provision of such assistance with other organizations and elements of the Department;
   - **(3)** provide support to the Economic Adjustment Committee established under Executive Order No. 12788 (57 Fed. Reg. 2213; 10 U.S.C. 2391 note) or any successor to such Committee; and
   - **(4)** carry out such other activities as the Secretary considers appropriate.
-- **(d)** Not later than June 1 each year, the Director of the Office of Local Defense Community Cooperation shall submit to the congressional defense committees a report on the activities of the Office during the preceding year, including the assistance provided pursuant to subsection (c)(1) during such year.
-
-In General
-
-Director
-
-Duties
-
-Annual Report to Congress
+- **(d)** Annual Report to Congress.— Not later than June 1 each year, the Director of the Office of Local Defense Community Cooperation shall submit to the congressional defense committees a report on the activities of the Office during the preceding year, including the assistance provided pursuant to subsection (c)(1) during such year.
 
 ## Source Credit
 
-*(Added [Pub. L. 116–283, div. A, title IX, § 905(a)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3798](https://www.govinfo.gov/link/statute/134/3798), § 146; renumbered § 198 and amended [Pub. L. 117–81, div. A, title IX, § 902(a)(1)](https://www.govinfo.gov/link/plaw/117/public/81) –(3), Dec. 27, 2021, [135 Stat. 1868](https://www.govinfo.gov/link/statute/135/1868), 1869.)*
+*(Added [Pub. L. 116–283, div. A, title IX, § 905(a)(1)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3798](https://www.govinfo.gov/link/statute/134/3798), § 146; renumbered § 198 and amended [Pub. L. 117–81, div. A, title IX, § 902(a)(1)](https://www.govinfo.gov/link/plaw/117/public/81)–(3), Dec. 27, 2021, [135 Stat. 1868](https://www.govinfo.gov/link/statute/135/1868), 1869.)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021, referred to in subsec. (a), is the date of enactment of Pub. L. 116–283, which was approved Jan. 1, 2021.
+Amendments 2021—Pub. L. 117–81, § 902(a)(1), renumbered section 146 of this title as this section. Subsec. (a). Pub. L. 117–81, § 902(a)(2), substituted “in the Department of Defense an” for “in the Office of the Secretary of Defense an office to be known as the” and inserted at end “The Secretary shall designate the Office as a Department of Defense Field Activity pursuant to section 191, effective as of the date of the enactment of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (Public Law 116–283).” Subsec. (b). Pub. L. 117–81, § 902(a)(3)(A), substituted “Secretary of Defense” for “Under Secretary of Defense for Acquisition and Sustainment” in introductory provisions. Subsec. (c)(4). Pub. L. 117–81, § 902(a)(3)(B), substituted “Secretary” for “Under Secretary of Defense for Acquisition and Sustainment”.
+Statutory Notes and Related Subsidiaries
+Limitation on Involuntary Separation of Personnel Pub. L. 117–81, div. A, title IX, § 902(b), Dec. 27, 2021, 135 Stat. 1869, provided that: “No personnel of the Office of Local Defense Community Cooperation under section 198 of title 10, United States Code (as added by subsection (a)), may be involuntarily separated from service with that Office during the one-year period beginning on the date of the enactment of this Act [Dec. 27, 2021], except for cause.”
+Administration of Programs Pub. L. 117–81, div. A, title IX, § 902(c), Dec. 27, 2021, 135 Stat. 1869, provided that: “Any program, project, or other activity administered by the Office of Economic Adjustment of the Department of Defense as of the date of the enactment of the William M. (Mac) Thornberry National Defense Authorization Act for Fiscal Year 2021 (Public Law 116–283) [Jan. 1, 2021] shall be administered by the Office of Local Defense Community Cooperation under section 198 of title 10, United States Code (as added by subsection (a)).”

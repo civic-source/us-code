@@ -3,15 +3,15 @@ title: "Section 1448 - Price support levels for storable nonbasic agricultural c
 usc_title: 7
 usc_section: "1448"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1448"
-generated_at: "2026-11-23T21:25:28.087Z"
+generated_at: "2026-12-06T16:15:46.093Z"
 status: "active"
 ---
 
 # § 1448. Price support levels for storable nonbasic agricultural commodities
 
-Without restricting price support to those commodities for which a marketing quota or marketing agreement or order program is in effect, price support shall, insofar as feasible, be made available to producers of any storable nonbasic agricultural commodity for which such a program is in effect and who are complying with such program. The level of such support shall not be in excess of 90 per centum of the parity price of such commodity nor less than the level provided in the following table: If the supply percentage as of the beginning of the marketing year is: The level of support shall be not less than the following percentage of the parity price: Provided , That the level of price support may be less than the minimum level provided in the foregoing table if the Secretary, after examination of the availability of funds for mandatory price support programs and consideration of the other factors specified in section 1421(b) of this title , determines that such lower level is desirable and proper.
+Without restricting price support to those commodities for which a marketing quota or marketing agreement or order program is in effect, price support shall, insofar as feasible, be made available to producers of any storable nonbasic agricultural commodity for which such a program is in effect and who are complying with such program. The level of such support shall not be in excess of 90 per centum of the parity price of such commodity nor less than the level provided in the following table: If the supply percentage as of the beginning of the marketing year is: The level of support shall be not less than the following percentage of the parity price: Provided, That the level of price support may be less than the minimum level provided in the foregoing table if the Secretary, after examination of the availability of funds for mandatory price support programs and consideration of the other factors specified in section 1421(b) of this title, determines that such lower level is desirable and proper.
 
 
 |  | Col 2 |
@@ -73,3 +73,8 @@ More than 130
 ## Source Credit
 
 *(Oct. 31, 1949, ch. 792, title III, § 302, [63 Stat. 1053](https://www.govinfo.gov/link/statute/63/1053).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Inapplicability of Section Section inapplicable to 2014 through 2018 crops of covered commodities, cotton, and sugar and inapplicable to milk during period beginning Feb. 7, 2014, through Dec. 31, 2018, see section 9092(b)(9) of this title. Section inapplicable to 2008 through 2012 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning June 18, 2008, through Dec. 31, 2012, see section 8782(b)(9) of this title. Section inapplicable to 2002 through 2007 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning May 13, 2002, through Dec. 31, 2007, see section 7992(b)(9) of this title. Section inapplicable to 1996 through 2002 crops of loan commodities, peanuts, and sugar and inapplicable to milk during period beginning Apr. 4, 1996, and ending Dec. 31, 2002, see section 7301(b)(1)(I) of this title.

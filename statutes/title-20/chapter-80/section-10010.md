@@ -3,9 +3,9 @@ title: "Section 10010 - Secretary’s report to Congress"
 usc_title: 20
 usc_section: "10010"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 10010"
-generated_at: "2026-11-23T21:25:47.686Z"
+generated_at: "2026-12-06T16:16:03.959Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall submit a report to the Committee on Education and Labor of t
 ## Source Credit
 
 *([Pub. L. 111–5, div. A, title XIV, § 14010](https://www.govinfo.gov/link/plaw/111/public/5), Feb. 17, 2009, [123 Stat. 285](https://www.govinfo.gov/link/statute/123/285).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Education and Labor of House of Representatives changed to Committee on Education and the Workforce of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.

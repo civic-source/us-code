@@ -3,9 +3,9 @@ title: "Section 671b - Members: service extension when Congress is not in sessio
 usc_title: 10
 usc_section: "671b"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 671b"
-generated_at: "2026-11-23T21:25:32.310Z"
+generated_at: "2026-12-06T16:15:50.548Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 90–235, § 1(a)(1)(A)](https://www.govinfo.gov/link/plaw/90/public/235), Jan. 2, 1968, [81 Stat. 753](https://www.govinfo.gov/link/statute/81/753); amended [Pub. L. 101–189, div. A, title VI, § 653(a)(3)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1462](https://www.govinfo.gov/link/statute/103/1462).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Subsec. (a). Pub. L. 101–189 substituted “armed forces” for “Armed Forces of the United States”.

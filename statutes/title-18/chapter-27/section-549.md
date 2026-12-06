@@ -3,9 +3,9 @@ title: "Section 549 - Removing goods from customs custody; breaking seals"
 usc_title: 18
 usc_section: "549"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 549"
-generated_at: "2026-11-23T21:25:43.971Z"
+generated_at: "2026-12-06T16:16:04.701Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, without authority, affixes or attaches a customs seal, fastening, or ma
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 717](https://www.govinfo.gov/link/statute/62/717); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 109–177, title III, § 311(e)](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 242](https://www.govinfo.gov/link/statute/120/242).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 1598 of title 19, U.S.C., 1940 ed., Customs Duties (June 17, 1930, ch. 497, title IV, § 598, 46 Stat. 752; June 25, 1938, ch. 679, § 26, 52 Stat. 1089). Reference to persons causing, procuring, aiding or assisting was omitted as unnecessary in view of definition of “principal” in section 2 of this title. In view of definition of felony in section 1 of this title words “guilty of a felony” were omitted. (See reviser’s note under section 550 of this title.) The punishment prescribed by section 545 of this title was inserted to make this section complete without reference to another section. In doing so it was necessary to rephrase the punishment provision of section 545 of this title, as originally enacted, without change of substance. Forfeiture provision was omitted to conform with current administrative practice. Changes were made in phraseology.
+Editorial Notes
+Amendments 2006—Pub. L. 109–177 substituted “10 years” for “two years” in last par. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in last par.

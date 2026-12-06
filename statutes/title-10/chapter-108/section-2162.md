@@ -3,21 +3,21 @@ title: "Section 2162 - Preparation of budget requests for operation of professio
 usc_title: 10
 usc_section: "2162"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2162"
-generated_at: "2026-11-23T21:25:32.561Z"
+generated_at: "2026-12-06T16:15:51.021Z"
 status: "active"
 ---
 
 # § 2162. Preparation of budget requests for operation of professional military education schools
 
-- **(a)** The Secretary of Defense, with the advice and assistance of the Chairman of the Joint Chiefs of Staff, shall promulgate a uniform cost accounting system for use by the Secretaries of the military departments in preparing budget requests for the operation of professional military education schools.
-- **(b)**
+- **(a)** Uniform Cost Accounting.— The Secretary of Defense, with the advice and assistance of the Chairman of the Joint Chiefs of Staff, shall promulgate a uniform cost accounting system for use by the Secretaries of the military departments in preparing budget requests for the operation of professional military education schools.
+- **(b)** Preparation of Budget Requests.—
   - **(1)** Amounts requested for a fiscal year for the operation of each professional military education school shall be set forth as a separate budget request in the materials submitted by the Secretary of Defense to Congress in support of the budget request for the Department of Defense.
-  - **(2)** As executive agent for funding professional development education at the National Defense University, including the Joint Forces Staff College, the Secretary of Defense, with the advice of the Chairman of the Joint Chiefs of Staff, shall prepare the annual budget for professional development education operations at the National Defense University and set forth that request as a separate budget request in the materials submitted to Congress in support of the budget request for the Department of Defense. Nothing in the preceding sentence affects policies in effect on December 28, 2001 , with respect to budgeting for the funding of logistical and base operations support for components of the National Defense University through the military departments.
+  - **(2)** As executive agent for funding professional development education at the National Defense University, including the Joint Forces Staff College, the Secretary of Defense, with the advice of the Chairman of the Joint Chiefs of Staff, shall prepare the annual budget for professional development education operations at the National Defense University and set forth that request as a separate budget request in the materials submitted to Congress in support of the budget request for the Department of Defense. Nothing in the preceding sentence affects policies in effect on December 28, 2001, with respect to budgeting for the funding of logistical and base operations support for components of the National Defense University through the military departments.
   - **(3)** The Secretary of a military department preparing a budget request for a professional military education school shall carefully consider the views of the Chairman of the Joint Chiefs of Staff, particularly with respect to the amount of the request for the operation of the schools of the National Defense University and the joint professional military education curricula of the other professional military education schools.
-- **(c)** Materials prepared in support of the budget request for a professional military education school shall describe whether the amount requested for that school is comparable to the amounts requested for other professional military education schools, taking into consideration the size and activities of the schools.
-- **(d)** This section applies to each of the following professional military education schools:
+- **(c)** Comparison of Budget Requests.— Materials prepared in support of the budget request for a professional military education school shall describe whether the amount requested for that school is comparable to the amounts requested for other professional military education schools, taking into consideration the size and activities of the schools.
+- **(d)** Professional Military Education Schools.— This section applies to each of the following professional military education schools:
   - **(1)** The National Defense University.
   - **(2)** The Army War College.
   - **(3)** The College of Naval Warfare.
@@ -29,16 +29,14 @@ status: "active"
   - **(9)** The Space Force Senior Level Education Program.
   - **(10)** The Space Force Intermediate Level Education Program.
 
-Uniform Cost Accounting
-
-Preparation of Budget Requests
-
-Comparison of Budget Requests
-
-Professional Military Education Schools
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 101–510, div. A, title IX, § 911(a)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1625](https://www.govinfo.gov/link/statute/104/1625); amended [Pub. L. 105–85, div. A, title IX, § 921(b)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1862](https://www.govinfo.gov/link/statute/111/1862); [Pub. L. 107–107, div. A, title V, § 527(b)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1102](https://www.govinfo.gov/link/statute/115/1102); [Pub. L. 107–314, div. A, title X, § 1062(a)(7)](https://www.govinfo.gov/link/plaw/107/public/314), Dec. 2, 2002, [116 Stat. 2650](https://www.govinfo.gov/link/statute/116/2650); [Pub. L. 119–60, div. A, title V, § 552(b)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 877](https://www.govinfo.gov/link/statute/139/877).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (d)(9), (10). Pub. L. 119–60 added pars. (9) and (10). 2002—Subsec. (b)(2). Pub. L. 107–314 substituted “December 28, 2001,” for “the date of the enactment of this paragraph”. 2001—Subsec. (b)(2), (3). Pub. L. 107–107 added par. (2) and redesignated former par. (2) as (3). 1997—Subsec. (d). Pub. L. 105–85 amended subsec. (d) generally. Prior to amendment, subsec. (d) read as follows: “(d) Definitions.—In this section: “(1) The term ‘professional military education school’ means— “(A) the National Defense University; “(B) the Army War College; “(C) the College of Naval Warfare; “(D) the Air War College; “(E) the United States Army Command and General Staff College; “(F) the College of Naval Command and Staff; “(G) the Air Command and Staff College; or “(H) the Marine Corps Command and Staff College. “(2) The term ‘National Defense University’ means the National War College, the Armed Forces Staff College, and the Industrial College of the Armed Forces.”
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 101–510, div. A, title IX, § 911(b)[(c)], Nov. 5, 1990, 104 Stat. 1626, provided that: “Section 2162 of title 10, United States Code, as added by subsection (a), shall apply with respect to fiscal years after fiscal year 1991.”
+Executive Agent for Funding Professional Development Education Pub. L. 107–107, div. A, title V, § 527(a), Dec. 28, 2001, 115 Stat. 1101, provided that: “(1) Effective beginning with fiscal year 2003, the Secretary of Defense shall be the executive agent for funding professional development education operations of all components of the National Defense University, including the Joint Forces Staff College. The Secretary may not delegate the Secretary’s functions and responsibilities under the preceding sentence to the Secretary of a military department. “(2) Nothing in this subsection affects policies in effect on the date of the enactment of this Act [Dec. 28, 2001] with respect to— “(A) the reporting of the President of the National Defense University to the Chairman of the Joint Chiefs of Staff; or “(B) provision of logistical and base operations support for components of the National Defense University by the military departments.”

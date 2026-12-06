@@ -3,19 +3,19 @@ title: "Section 2254 - Assessment of operation and maintenance needs of the Atla
 usc_title: 33
 usc_section: "2254"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2254"
-generated_at: "2026-11-23T21:26:11.430Z"
+generated_at: "2026-12-06T16:16:27.530Z"
 status: "active"
 ---
 
 # § 2254. Assessment of operation and maintenance needs of the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway
 
-- **(a)** Not later than 90 days after June 10, 2014 , the Secretary shall assess the operation and maintenance needs of the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway.
-- **(b)** In carrying out subsection (a), the Secretary shall assess the operation and maintenance needs of the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway as used for the following purposes:
+- **(a)** In general Not later than 90 days after June 10, 2014, the Secretary shall assess the operation and maintenance needs of the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway.
+- **(b)** Types of activities In carrying out subsection (a), the Secretary shall assess the operation and maintenance needs of the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway as used for the following purposes:
   - **(1)** Commercial navigation.
   - **(2)** Commercial fishing.
-  - **(3)** Subsistence, including utilization by Indian tribes (as defined in section 5304 of title 25 ) for subsistence and ceremonial purposes.
+  - **(3)** Subsistence, including utilization by Indian tribes (as defined in section 5304 of title 25) for subsistence and ceremonial purposes.
   - **(4)** Use as ingress and egress to harbors of refuge.
   - **(5)** Transportation of persons.
   - **(6)** Purposes relating to domestic energy production, including fabrication, servicing, and supply of domestic offshore energy production facilities.
@@ -23,7 +23,7 @@ status: "active"
   - **(8)** Public health and safety related equipment for responding to coastal and inland emergencies.
   - **(9)** Recreation purposes.
   - **(10)** Any other authorized purpose.
-- **(c)** For fiscal year 2015, and biennially thereafter, in conjunction with the annual budget submission by the President to Congress under section 1105(a) of title 31 , the Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives and make publicly available a report that, with respect to the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway—
+- **(c)** Report to Congress For fiscal year 2015, and biennially thereafter, in conjunction with the annual budget submission by the President to Congress under section 1105(a) of title 31, the Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives and make publicly available a report that, with respect to the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway—
   - **(1)** identifies the operation and maintenance costs required to achieve the authorized length, width, and depth;
   - **(2)** identifies the amount of funding requested in the President’s budget for operation and maintenance costs; and
   - **(3)** identifies the unmet operation and maintenance needs of the Atlantic Intracoastal Waterway and the Gulf Intracoastal Waterway.
@@ -31,3 +31,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 113–121, title II, § 2008](https://www.govinfo.gov/link/plaw/113/public/121), June 10, 2014, [128 Stat. 1268](https://www.govinfo.gov/link/statute/128/1268).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Reform and Development Act of 2014, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of Pub. L. 113–121, set out as a note under section 2201 of this title.

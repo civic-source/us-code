@@ -3,9 +3,9 @@ title: "Section 102 - Construction; severability"
 usc_title: 6
 usc_section: "102"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 102"
-generated_at: "2026-11-23T21:25:25.737Z"
+generated_at: "2026-12-06T16:15:43.154Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any provision of this chapter held to be invalid or unenforceable by its terms, 
 ## Source Credit
 
 *([Pub. L. 107–296, § 3](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2141](https://www.govinfo.gov/link/statute/116/2141).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 107–296, Nov. 25, 2002, 116 Stat. 2135, known as the Homeland Security Act of 2002, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 101 of this title and Tables.

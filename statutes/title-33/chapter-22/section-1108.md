@@ -3,9 +3,9 @@ title: "Section 1108 - Authorization of appropriations"
 usc_title: 33
 usc_section: "1108"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1108"
-generated_at: "2026-11-23T21:26:11.355Z"
+generated_at: "2026-12-06T16:16:27.392Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are hereby authorized to be appropriated such sums as may be necessary to 
 ## Source Credit
 
 *([Pub. L. 89–454, title I, § 9](https://www.govinfo.gov/link/plaw/89/public/454), June 17, 1966, [80 Stat. 208](https://www.govinfo.gov/link/statute/80/208); [Pub. L. 89–688, § 2(b)](https://www.govinfo.gov/link/plaw/89/public/688), Oct. 15, 1966, [80 Stat. 1001](https://www.govinfo.gov/link/statute/80/1001); [Pub. L. 91–15, § 2](https://www.govinfo.gov/link/plaw/91/public/15), May 23, 1969, [83 Stat. 10](https://www.govinfo.gov/link/statute/83/10).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1969—Pub. L. 91–15 substituted “$1,200,000” for “$1,500,000”. 1966—Pub. L. 89–688 substituted “this title” for “this Act”, which, for purposes of codification, has been changed to “this subchapter”.

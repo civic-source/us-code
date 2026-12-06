@@ -3,32 +3,32 @@ title: "Section 4032 - Additional duties on certain agricultural goods"
 usc_title: 19
 usc_section: "4032"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4032"
-generated_at: "2026-11-23T21:25:42.870Z"
+generated_at: "2026-12-06T16:16:01.809Z"
 status: "active"
 ---
 
 # § 4032. Additional duties on certain agricultural goods
 
-- **(a)**
-  - **(1)** This subsection applies to additional duties assessed under subsection (b).
-  - **(2)** For purposes of subsection (b), the term “applicable NTR (MFN) rate of duty” means, with respect to a safeguard good, a rate of duty that is the lesser of—
+- **(a)** General provisions
+  - **(1)** Applicability of subsection This subsection applies to additional duties assessed under subsection (b).
+  - **(2)** Applicable NTR (MFN) rate of duty For purposes of subsection (b), the term “applicable NTR (MFN) rate of duty” means, with respect to a safeguard good, a rate of duty that is the lesser of—
     - **(A)** the column 1 general rate of duty that would, at the time the additional duty is imposed under subsection (b), apply to a good classifiable in the same 8-digit subheading of the HTS as the safeguard good; or
     - **(B)** the column 1 general rate of duty that would, on the day before the date on which the Agreement enters into force, apply to a good classifiable in the same 8-digit subheading of the HTS as the safeguard good.
-  - **(3)** For purposes of subsection (b), the term “schedule rate of duty” means, with respect to a safeguard good, the rate of duty for that good that is set out in the Schedule of the United States to Annex 3.3 of the Agreement.
-  - **(4)** In this section, the term “safeguard good” means a good—
+  - **(3)** Schedule rate of duty For purposes of subsection (b), the term “schedule rate of duty” means, with respect to a safeguard good, the rate of duty for that good that is set out in the Schedule of the United States to Annex 3.3 of the Agreement.
+  - **(4)** Safeguard good In this section, the term “safeguard good” means a good—
     - **(A)** that is included in the Schedule of the United States to Annex 3.15 of the Agreement;
-    - **(B)** that qualifies as an originating good under section 4033 of this title , except that operations performed in or material obtained from the United States shall be considered as if the operations were performed in, and the material was obtained from, a country that is not a party to the Agreement; and
+    - **(B)** that qualifies as an originating good under section 4033 of this title, except that operations performed in or material obtained from the United States shall be considered as if the operations were performed in, and the material was obtained from, a country that is not a party to the Agreement; and
     - **(C)** for which a claim for preferential tariff treatment under the Agreement has been made.
-  - **(5)** No additional duty shall be assessed on a good under subsection (b) if, at the time of entry, the good is subject to import relief under—
+  - **(5)** Exceptions No additional duty shall be assessed on a good under subsection (b) if, at the time of entry, the good is subject to import relief under—
     - **(A)** part A of subchapter III of this chapter; or
-    - **(B)** chapter 1 of title II of the Trade Act of 1974 ( 19 U.S.C. 2251 et seq.).
-  - **(6)** The assessment of an additional duty on a good under subsection (b) shall cease to apply to that good on the date on which duty-free treatment must be provided to that good under the Schedule of the United States to Annex 3.3 of the Agreement.
-  - **(7)** Not later than 60 days after the Secretary of the Treasury first assesses an additional duty in a calendar year on a good under subsection (b), the Secretary shall notify the country whose good is subject to the additional duty in writing of such action and shall provide to that country data supporting the assessment of the additional duty.
-- **(b)**
-  - **(1)** In addition to any duty proclaimed under subsection (a) or (b) of section 4031 of this title , and subject to subsection (a), the Secretary of the Treasury shall assess a duty, in the amount determined under paragraph (2), on a safeguard good of a CAFTA–DR country imported into the United States in a calendar year if the Secretary determines that, prior to such importation, the total volume of that safeguard good of such country that is imported into the United States in that calendar year exceeds 130 percent of the volume that is set out for that safeguard good in the corresponding year in the table for that country contained in Appendix I of the General Notes to the Schedule of the United States to Annex 3.3 of the Agreement. For purposes of this subsection, year 1 in that table corresponds to the calendar year in which the Agreement enters into force.
-  - **(2)** The additional duty on a safeguard good under this subsection shall be—
+    - **(B)** chapter 1 of title II of the Trade Act of 1974 (19 U.S.C. 2251 et seq.).
+  - **(6)** Termination The assessment of an additional duty on a good under subsection (b) shall cease to apply to that good on the date on which duty-free treatment must be provided to that good under the Schedule of the United States to Annex 3.3 of the Agreement.
+  - **(7)** Notice Not later than 60 days after the Secretary of the Treasury first assesses an additional duty in a calendar year on a good under subsection (b), the Secretary shall notify the country whose good is subject to the additional duty in writing of such action and shall provide to that country data supporting the assessment of the additional duty.
+- **(b)** Additional duties on safeguard goods
+  - **(1)** In general In addition to any duty proclaimed under subsection (a) or (b) of section 4031 of this title, and subject to subsection (a), the Secretary of the Treasury shall assess a duty, in the amount determined under paragraph (2), on a safeguard good of a CAFTA–DR country imported into the United States in a calendar year if the Secretary determines that, prior to such importation, the total volume of that safeguard good of such country that is imported into the United States in that calendar year exceeds 130 percent of the volume that is set out for that safeguard good in the corresponding year in the table for that country contained in Appendix I of the General Notes to the Schedule of the United States to Annex 3.3 of the Agreement. For purposes of this subsection, year 1 in that table corresponds to the calendar year in which the Agreement enters into force.
+  - **(2)** Calculation of additional duty The additional duty on a safeguard good under this subsection shall be—
     - **(A)** in the case of a good classified under subheading 1202.10.80, 1202.20.80, 2008.11.15, 2008.11.35, or 2008.11.60 of the HTS—
       - **(i)** in years 1 through 5, an amount equal to 100 percent of the excess of the applicable NTR (MFN) rate of duty over the schedule rate of duty;
       - **(ii)** in years 6 through 10, an amount equal to 75 percent of the excess of the applicable NTR (MFN) rate of duty over the schedule rate of duty; and
@@ -41,3 +41,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–53, title II, § 202](https://www.govinfo.gov/link/plaw/109/public/53), Aug. 2, 2005, [119 Stat. 468](https://www.govinfo.gov/link/statute/119/468).)*
+
+## Notes
+
+Termination of Section For termination of section by section 107(d) of Pub. L. 109–53, see Effective and Termination Dates note below.
+Editorial Notes
+References in Text Part A of subchapter III of this chapter, referred to in subsec. (a)(5)(A), was in the original “subtitle A of title III of this Act”, meaning subtitle A (§§ 311–316) of title III of Pub. L. 109–53, Aug. 2, 2005, 119 Stat. 488, which enacted part A of subchapter III (§ 4061 et seq.) of this chapter and amended section 2252 of this title. For complete classification of subtitle A to the Code, see Tables. The Trade Act of 1974, referred to in subsec. (a)(5)(B), is Pub. L. 93–618, Jan. 3, 1975, 88 Stat. 1978. Chapter 1 of title II of the Act is classified generally to part 1 (§ 2251 et seq.) of subchapter II of chapter 12 of this title. For complete classification of this Act to the Code, see section 2101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates Section effective on the date the Dominican Republic-Central America-United States Free Trade Agreement enters into force (Mar. 1, 2006) and to cease to have effect on the date the Agreement ceases to be in force with respect to the United States, and, during any period in which a country ceases to be a CAFTA–DR country, to cease to have effect with respect to such country, see section 107 of Pub. L. 109–53, set out as a note under section 4001 of this title.

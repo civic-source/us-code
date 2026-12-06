@@ -3,9 +3,9 @@ title: "Section 891 - Abandoned railroad lands; reentry"
 usc_title: 43
 usc_section: "891"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 891"
-generated_at: "2026-11-23T21:26:19.813Z"
+generated_at: "2026-12-06T16:16:34.955Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When at the time of such withdrawal as aforesaid, valid preemption or homestead 
 ## Source Credit
 
 *(Apr. 21, 1876, ch. 72, § 2, [19 Stat. 35](https://www.govinfo.gov/link/statute/19/35).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title.

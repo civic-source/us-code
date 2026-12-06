@@ -1,13 +1,19 @@
 ---
-title: "Section 3505c - Repealed. Pub. L. 94–63, title II, § 203(b) , July 29, 1975 , 89 Stat. 307"
+title: "Section 3505c - Repealed. Pub. L. 94–63, title II, § 203(b), July 29, 1975, 89 Stat. 307"
 usc_title: 42
 usc_section: "3505c"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3505c"
-generated_at: "2026-11-23T21:26:32.564Z"
+generated_at: "2026-12-06T16:16:44.989Z"
 status: "repealed"
 ---
 
-# § 3505c. Repealed. Pub. L. 94–63, title II, § 203(b) , July 29, 1975 , 89 Stat. 307
+# § 3505c. Repealed. Pub. L. 94–63, title II, § 203(b), July 29, 1975, 89 Stat. 307
 
+
+## Notes
+
+Section, Pub. L. 91–572, § 5, Dec. 24, 1970, 84 Stat. 1505, required the Secretary to submit a report to Congress not later than six months after Dec. 24, 1970, setting forth a plan for the implementation of family planning and population research programs under section 300 et seq. of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective July 1, 1975, see section 608 of Pub. L. 94–63, set out as an Effective Date of 1975 Amendment note under section 247b of this title.

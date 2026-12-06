@@ -3,16 +3,16 @@ title: "Section 2604 - Suspension, revocation, and injunctions"
 usc_title: 33
 usc_section: "2604"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2604"
-generated_at: "2026-11-23T21:26:11.460Z"
+generated_at: "2026-12-06T16:16:27.571Z"
 status: "active"
 ---
 
 # § 2604. Suspension, revocation, and injunctions
 
-- **(a)** After notice and opportunity for a hearing, the Secretary of Transportation may, and at the request of the Administrator shall, suspend or revoke a permit issued to a vessel under this chapter for a violation of this chapter or a regulation prescribed under this chapter.
-- **(b)** The Secretary or the Administrator may bring a civil action to enjoin any operation in violation of this chapter or a regulation prescribed under this chapter in the district court of the United States for the district in which the violation occurred.
+- **(a)** Suspension and revocation After notice and opportunity for a hearing, the Secretary of Transportation may, and at the request of the Administrator shall, suspend or revoke a permit issued to a vessel under this chapter for a violation of this chapter or a regulation prescribed under this chapter.
+- **(b)** Injunctions The Secretary or the Administrator may bring a civil action to enjoin any operation in violation of this chapter or a regulation prescribed under this chapter in the district court of the United States for the district in which the violation occurred.
 
 ## Source Credit
 

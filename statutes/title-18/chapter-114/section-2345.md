@@ -3,9 +3,9 @@ title: "Section 2345 - Effect on State and local law"
 usc_title: 18
 usc_section: "2345"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2345"
-generated_at: "2026-11-23T21:25:44.152Z"
+generated_at: "2026-12-06T16:16:04.876Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–575, § 1](https://www.govinfo.gov/link/plaw/95/public/575), Nov. 2, 1978, [92 Stat. 2465](https://www.govinfo.gov/link/statute/92/2465); amended [Pub. L. 109–177, title I, § 121(b)(5)](https://www.govinfo.gov/link/plaw/109/public/177), (e), (g)(2), Mar. 9, 2006, [120 Stat. 222–224](https://www.govinfo.gov/link/statute/120/222).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Pub. L. 109–177, § 121(g)(2), substituted “Effect on State and local law” for “Effect on State law” in section catchline. Subsec. (a). Pub. L. 109–177, § 121(b)(5), (e)(1), substituted “a State or local government to enact and enforce its own” for “a State to enact and enforce” and inserted “or smokeless tobacco” after “cigarettes”. Subsec. (b). Pub. L. 109–177, § 121(b)(5), (e)(2), substituted “of State or local governments, through interstate compact or otherwise, to provide for the administration of State or local” for “of States, through interstate compact or otherwise, to provide for the administration of State” and inserted “or smokeless tobacco” after “cigarettes”.

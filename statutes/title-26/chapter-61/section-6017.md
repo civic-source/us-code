@@ -3,9 +3,9 @@ title: "Section 6017 - Self-employment tax returns"
 usc_title: 26
 usc_section: "6017"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6017"
-generated_at: "2026-11-23T21:26:06.756Z"
+generated_at: "2026-12-06T16:16:23.088Z"
 status: "active"
 ---
 

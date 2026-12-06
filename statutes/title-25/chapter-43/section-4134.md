@@ -3,19 +3,26 @@ title: "Section 4134 - Types of investments"
 usc_title: 25
 usc_section: "4134"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 4134"
-generated_at: "2026-11-23T21:25:54.708Z"
+generated_at: "2026-12-06T16:16:10.383Z"
 status: "active"
 ---
 
 # § 4134. Types of investments
 
-- **(a)** Subject to section 4133 of this title and the Indian housing plan for an Indian tribe, the recipient for that tribe shall have—
+- **(a)** In general Subject to section 4133 of this title and the Indian housing plan for an Indian tribe, the recipient for that tribe shall have—
   - **(1)** the discretion to use grant amounts for affordable housing activities through equity investments, interest-bearing loans or advances, noninterest-bearing loans or advances, interest subsidies, leveraging of private investments, or any other form of assistance that the Secretary has determined to be consistent with the purposes of this chapter; and
   - **(2)** the right to establish the terms of assistance.
-- **(b)** A recipient may invest grant amounts for the purposes of carrying out affordable housing activities in investment securities and other obligations as approved by the Secretary.
+- **(b)** Investments A recipient may invest grant amounts for the purposes of carrying out affordable housing activities in investment securities and other obligations as approved by the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 104–330, title II, § 204](https://www.govinfo.gov/link/plaw/104/public/330), Oct. 26, 1996, [110 Stat. 4033](https://www.govinfo.gov/link/statute/110/4033).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a)(1), was in the original “this Act”, meaning Pub. L. 104–330, Oct. 26, 1996, 110 Stat. 4016, known as the Native American Housing Assistance and Self-Determination Act of 1996. For complete classification of this Act to the Code, see Short Title note set out under section 4101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1997, except as otherwise expressly provided, see section 107 of Pub. L. 104–330, set out as a note under section 4101 of this title.

@@ -3,9 +3,9 @@ title: "Section 212 - Prescribing rates and practices to prevent discrimination 
 usc_title: 7
 usc_section: "212"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 212"
-generated_at: "2026-11-23T21:25:27.931Z"
+generated_at: "2026-12-06T16:15:45.925Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever in any investigation under the provisions of this subchapter, or in any
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title III, § 311, [42 Stat. 167](https://www.govinfo.gov/link/statute/42/167); [Pub. L. 85–909, § 2(4)](https://www.govinfo.gov/link/plaw/85/public/909), Sept. 2, 1958, [72 Stat. 1750](https://www.govinfo.gov/link/statute/72/1750); [Pub. L. 94–410, § 3(c)](https://www.govinfo.gov/link/plaw/94/public/410), Sept. 13, 1976, [90 Stat. 1249](https://www.govinfo.gov/link/statute/90/1249).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–410 substituted “livestock” for “live stock” wherever appearing. 1958—Pub. L. 85–909 substituted “stockyard owner, market agency, or dealer” for “stockyard owner or market agency” wherever occurring, and “stockyard owners, market agencies, or dealers” for “stockyard owners or market agencies”.

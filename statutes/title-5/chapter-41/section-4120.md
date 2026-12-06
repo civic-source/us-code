@@ -3,9 +3,9 @@ title: "Section 4120 - Training for employees of the Capitol Police"
 usc_title: 5
 usc_section: "4120"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 4120"
-generated_at: "2026-11-23T21:25:23.187Z"
+generated_at: "2026-12-06T16:15:41.083Z"
 status: "active"
 ---
 
@@ -18,3 +18,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–7, div. H, title I, § 1010(a)](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 360](https://www.govinfo.gov/link/statute/117/360); amended [Pub. L. 119–37, div. C, title I, § 118(a)](https://www.govinfo.gov/link/plaw/119/public/37), Nov. 12, 2025, [139 Stat. 573](https://www.govinfo.gov/link/statute/139/573).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (c). Pub. L. 119–37 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2025 Amendment Pub. L. 119–37, div. C, title I, § 118(b), Nov. 12, 2025, 139 Stat. 573, provided that: “The amendment made by subsection (a) [amending this section] shall apply with respect to fiscal year 2026 and each succeeding fiscal year.”

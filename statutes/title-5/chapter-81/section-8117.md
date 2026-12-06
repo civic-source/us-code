@@ -3,9 +3,9 @@ title: "Section 8117 - Time of accrual of right"
 usc_title: 5
 usc_section: "8117"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8117"
-generated_at: "2026-11-23T21:25:23.352Z"
+generated_at: "2026-12-06T16:15:41.300Z"
 status: "active"
 ---
 
@@ -19,8 +19,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 752 . | Sept. 7, 1916, ch. 458, § 2 , 39 Stat. 743 . |
-|  |  | Oct. 14, 1949, ch. 691, § 101(a) , 63 Stat. 854 . |
+|  | 5 U.S.C. 752. | Sept. 7, 1916, ch. 458, § 2, 39 Stat. 743. |
+|  |  | Oct. 14, 1949, ch. 691, § 101(a), 63 Stat. 854. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,11 @@ Oct. 14, 1949, ch. 691, § 101(a)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 543](https://www.govinfo.gov/link/statute/80/543); [Pub. L. 93–416, § 10](https://www.govinfo.gov/link/plaw/93/public/416), Sept. 7, 1974, [88 Stat. 1145](https://www.govinfo.gov/link/statute/88/1145); [Pub. L. 109–435, title IX, § 901(a)](https://www.govinfo.gov/link/plaw/109/public/435), Dec. 20, 2006, [120 Stat. 3253](https://www.govinfo.gov/link/statute/120/3253).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 752. Sept. 7, 1916, ch. 458, § 2, 39 Stat. 743. Oct. 14, 1949, ch. 691, § 101(a), 63 Stat. 854. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2006—Pub. L. 109–435 designated existing provisions as subsec. (a), substituted “An employee other than a Postal Service employee” for “An employee”, and added subsec. (b). 1974—Pub. L. 93–416 substituted “14 days” for “21 days”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1974 Amendment Amendment by Pub. L. 93–416 effective Sept. 7, 1974, and applicable to any injury or death occurring on or after Sept. 7, 1974, see section 28(a) of Pub. L. 93–416, set out as a note under section 8101 of this title.

@@ -3,9 +3,9 @@ title: "Section 9265 - Notification of termination or suspension of sanctions"
 usc_title: 22
 usc_section: "9265"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9265"
-generated_at: "2026-11-23T21:25:58.769Z"
+generated_at: "2026-12-06T16:16:14.428Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Before taking any action to terminate or suspend the application of sanctions un
 ## Source Credit
 
 *([Pub. L. 116–92, div. F, title LXXI, § 7131](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2252](https://www.govinfo.gov/link/statute/133/2252).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This subtitle, referred to in text, is subtitle A of title LXXI of div. F of Pub. L. 116–92, Dec. 20, 2019, 133 Stat. 2244, which enacted this subchapter and sections 262p–13, 286yy, 9221b, and 9221c of this title, amended sections 9202, 9212, 9214, 9223, 9224, 9228, 9241, and 9251 of this title, repealed sections 262p–13 and 286yy of this title, and enacted provisions set out as notes under sections 262p–13 and 286yy of this title. For complete classification of this subtitle to the Code, see Tables.
+Codification Section was enacted as part of the Otto Warmbier North Korea Nuclear Sanctions and Enforcement Act of 2019, and also as part of the National Defense Authorization Act for Fiscal Year 2020, and not as part of the North Korea Sanctions and Policy Enhancement Act of 2016 which comprises this chapter.
+Executive Documents
+Delegation of Functions Functions and authorities of President under this section delegated to Secretary of State, in consultation with the Secretary of the Treasury, by section 1(a)(v) of Memorandum of President of the United States, Feb. 21, 2020, 85 F.R. 13717, set out as a note under section 286yy of this title.

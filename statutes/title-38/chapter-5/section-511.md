@@ -3,9 +3,9 @@ title: "Section 511 - Decisions of the Secretary; finality"
 usc_title: 38
 usc_section: "511"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 511"
-generated_at: "2026-11-23T21:26:16.555Z"
+generated_at: "2026-12-06T16:16:31.296Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** The Secretary shall decide all questions of law and fact necessary to a decision by the Secretary under a law that affects the provision of benefits by the Secretary to veterans or the dependents or survivors of veterans. Subject to subsection (b), the decision of the Secretary as to any such question shall be final and conclusive and may not be reviewed by any other official or by any court, whether by an action in the nature of mandamus or otherwise.
 - **(b)** The second sentence of subsection (a) does not apply to—
-  - **(1)** matters subject to section 502 of this title ;
+  - **(1)** matters subject to section 502 of this title;
   - **(2)** matters covered by sections 1975 and 1984 of this title;
   - **(3)** matters arising under chapter 37 of this title; and
   - **(4)** matters covered by chapter 72 of this title.
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 388](https://www.govinfo.gov/link/statute/105/388).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 511 was renumbered section 1511 of this title. Provisions similar to those in this section were contained in section 211(a) of this title prior to repeal by Pub. L. 102–83, § 2(a).
+Court Rules
+Federal Rules of Civil Procedure Writ of mandamus abolished in United States district courts, but relief available by appropriate action or motion, see rule 81, Title 28, Appendix, Judiciary and Judicial Procedure.

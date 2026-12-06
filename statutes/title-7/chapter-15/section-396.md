@@ -3,9 +3,9 @@ title: "Section 396 - Inspection of livestock, hides, animal products, etc.; pla
 usc_title: 7
 usc_section: "396"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 396"
-generated_at: "2026-11-23T21:25:27.955Z"
+generated_at: "2026-12-06T16:15:45.947Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of Agriculture upon application of any exporter, importer, packer,
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title I, § 101(c), [58 Stat. 734](https://www.govinfo.gov/link/statute/58/734).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 228a of this title.
+Prior Provisions Provisions similar to those in this section were carried in the following prior Department of Agriculture Appropriation Acts: June 28, 1944, ch. 296, 58 Stat. 433. July 12, 1943, ch. 215, 57 Stat. 400. July 22, 1942, ch. 516, 56 Stat. 673. July 1, 1941, ch. 267, 55 Stat. 415. June 25, 1940, ch. 421, 54 Stat. 539. June 30, 1939, ch. 253, title I, 53 Stat. 948. June 16, 1938, ch. 464, title I, 52 Stat. 719. June 29, 1937, ch. 404, 50 Stat. 403. June 4, 1936, ch. 489, 49 Stat. 1429.
+Statutory Notes and Related Subsidiaries
+Authorization of Appropriation Authorization of appropriation of sums necessary for the purposes of this section, see note under section 395 of this title.

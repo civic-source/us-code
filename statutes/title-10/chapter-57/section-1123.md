@@ -3,9 +3,9 @@ title: "Section 1123 - Right to wear badges of military societies"
 usc_title: 10
 usc_section: "1123"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1123"
-generated_at: "2026-11-23T21:25:32.428Z"
+generated_at: "2026-12-06T16:15:50.817Z"
 status: "active"
 ---
 
@@ -16,11 +16,11 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1123(a) | 10:1427 (1st sentence). 34:371 (1st sentence). | Sept. 25, 1890 , J. Res. 50, 26 Stat. 681 . |
-| 1123(b) | 10:1427 (less 1st sentence). | May 11, 1894 , J. Res. 26, 28 Stat. 583 . |
-|  | 34:371 (less 1st sentence). | Feb. 2, 1901, ch. 192, § 41 , 31 Stat. 758 . |
-|  |  | Jan. 12, 1903 , J. Res. 2, 32 Stat. 1229 . |
-|  |  | Mar. 2, 1907 , J. Res. 18, 34 Stat. 1423 . |
+| 1123(a) | 10:1427 (1st sentence). 34:371 (1st sentence). | Sept. 25, 1890, J. Res. 50, 26 Stat. 681. |
+| 1123(b) | 10:1427 (less 1st sentence). | May 11, 1894, J. Res. 26, 28 Stat. 583. |
+|  | 34:371 (less 1st sentence). | Feb. 2, 1901, ch. 192, § 41, 31 Stat. 758. |
+|  |  | Jan. 12, 1903, J. Res. 2, 32 Stat. 1229. |
+|  |  | Mar. 2, 1907, J. Res. 18, 34 Stat. 1423. |
 
 
 Historical and Revision Notes
@@ -52,3 +52,9 @@ Mar. 2, 1907
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 88; [Pub. L. 116–283, div. A, title IX, § 924(b)(3)(Q)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3821](https://www.govinfo.gov/link/statute/134/3821).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1123(a) 10:1427 (1st sentence). 34:371 (1st sentence). Sept. 25, 1890, J. Res. 50, 26 Stat. 681. 1123(b) 10:1427 (less 1st sentence). May 11, 1894, J. Res. 26, 28 Stat. 583. 34:371 (less 1st sentence). Feb. 2, 1901, ch. 192, § 41, 31 Stat. 758. Jan. 12, 1903, J. Res. 2, 32 Stat. 1229. Mar. 2, 1907, J. Res. 18, 34 Stat. 1423. In subsection (a), the words “an armed force” are substituted for the words “armies and navies”. The words “Revolutionary War”, “Civil War”, and “Philippine Insurrection” are substituted for the words “War of the Revolution”, “War of the Rebellion”, and “incident insurrection in the Philippines”, respectively, to reflect present terminology. The words “originally composed” are substituted for the words “in their own right”, to reflect an opinion of the Attorney General (see 23 Op. Atty. Gen. 454). In subsections (a) and (b), the word “member” is substituted for the words “officers and enlisted men”. The words “Navy * * * or Marine Corps” are substituted for the word “Navy”, since the word “Navy” in the source statute has, by long-standing administrative interpretation, been construed to include the Marine Corps. In subsection (b), the words “in their own right” are omitted as surplusage.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “Marine Corps, or Space Force” for “or Marine Corps” in subsecs. (a) and (b).

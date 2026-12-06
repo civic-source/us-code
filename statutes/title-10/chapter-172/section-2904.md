@@ -3,9 +3,9 @@ title: "Section 2904 - Strategic Environmental Research and Development Program 
 usc_title: 10
 usc_section: "2904"
 chapter: 172
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2904"
-generated_at: "2026-11-23T21:25:32.702Z"
+generated_at: "2026-12-06T16:15:51.275Z"
 status: "active"
 ---
 
@@ -26,9 +26,18 @@ status: "active"
 - **(d)** The Advisory Board shall prescribe procedures for carrying out its responsibilities. Such procedures shall define a quorum as a majority of the members, provide for annual election of the Chairman by the members of the Advisory Board, and require at least four meetings of the Advisory Board each year.
 - **(e)** The Council shall refer to the Advisory Board, and the Advisory Board shall review, each proposed research project including its estimated cost, for research in and development of technologies related to environmental activities in excess of $1,000,000. The Advisory Board shall make any recommendations to the Council that the Advisory Board considers appropriate regarding such project or proposal.
 - **(f)** The Advisory Board may make recommendations to the Council regarding technologies, research, projects, programs, activities, and, if appropriate, funding within the scope of the Strategic Environmental Research and Development Program.
-- **(g)** The Advisory Board shall assist and advise the Council in identifying the environmental data and analytical assistance activities that should be covered by the policies and procedures prescribed pursuant to section 2902(d)(1) of this title .
+- **(g)** The Advisory Board shall assist and advise the Council in identifying the environmental data and analytical assistance activities that should be covered by the policies and procedures prescribed pursuant to section 2902(d)(1) of this title.
 - **(h)** Each member of the Advisory Board shall be required to file a financial disclosure report under subchapter I of chapter 131 of title 5.
 
 ## Source Credit
 
-*(Added [Pub. L. 101–510, div. A, title XVIII, § 1801(a)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1756](https://www.govinfo.gov/link/statute/104/1756); amended [Pub. L. 102–190, div. A, title II, § 257(b)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1331](https://www.govinfo.gov/link/statute/105/1331); [Pub. L. 105–85, div. A, title III, § 341](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1686](https://www.govinfo.gov/link/statute/111/1686); [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 313(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–55; [Pub. L. 117–286, § 4(c)(21)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4356](https://www.govinfo.gov/link/statute/136/4356).)*
+*(Added [Pub. L. 101–510, div. A, title XVIII, § 1801(a)(1)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1756](https://www.govinfo.gov/link/statute/104/1756); amended [Pub. L. 102–190, div. A, title II, § 257(b)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1331](https://www.govinfo.gov/link/statute/105/1331); [Pub. L. 105–85, div. A, title III, § 341](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1686](https://www.govinfo.gov/link/statute/111/1686); [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 313(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–55; [Pub. L. 117–286, § 4(c)(21)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4356](https://www.govinfo.gov/link/statute/136/4356).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (h). Pub. L. 117–286 substituted “subchapter I of chapter 131 of title 5.” for “title I of the Ethics in Government Act of 1978 (5 U.S.C. App.).” 2000—Subsecs. (h), (i). Pub. L. 106–398 redesignated subsec. (i) as (h) and struck out former subsec. (h) which read as follows: “Not later than March 15 of each year, the Advisory Board shall submit to the Congress an annual report setting forth its actions during the year preceding the year in which the report is submitted and any recommendations, including recommendations on projects, programs, and information exchange and recommendations for legislation, that the Advisory Board considers appropriate regarding the Strategic Environmental Research and Development Program.” 1997—Subsec. (b)(4). Pub. L. 105–85 substituted “not less than two and not more than four” for “three years”. 1991—Subsec. (a). Pub. L. 102–190, § 257(b)(1), substituted “14 members” for “13 members”. Subsec. (b)(1). Pub. L. 102–190, § 257(b)(2), added par. (1) and struck out former par. (1) which read as follows: “The Science Advisor to the President, or his designee, shall be a permanent member of the Advisory Board.”
+Statutory Notes and Related Subsidiaries
+Initial Appointments of Advisory Board Members Pub. L. 101–510, div. A, title XVIII, § 1801(b), Nov. 5, 1990, 104 Stat. 1757, directed Secretary of Defense and Secretary of Energy to make the appointments required by 10 U.S.C. 2904(a) not later than 60 days after Nov. 5, 1990, and provided that up to one-half of the members originally appointed to the Strategic Environmental Research and Development Program Scientific Advisory Board could be appointed for terms of not more than six and not less than two years in order to provide for staggered expiration of the terms of members.
+First Annual Report of Advisory Board Pub. L. 101–510, div. A, title XVIII, § 1801(d), Nov. 5, 1990, 104 Stat. 1758, directed that first annual report of the Strategic Environmental Research and Development Program Scientific Advisory Board be submitted not later than Mar. 15, 1992.
+Termination of Advisory Boards Advisory boards established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a board established by the President or an officer of the Federal Government, such board is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a board established by the Congress, its duration is otherwise provided for by law. See sections 1001(2) and 1013 of Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 2217 - Oaths, affirmations, and affidavits taken by officers, ag
 usc_title: 7
 usc_section: "2217"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2217"
-generated_at: "2026-11-23T21:25:28.285Z"
+generated_at: "2026-12-06T16:15:46.330Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Such officers, agents, or employees of the Department of Agriculture of the Unit
 ## Source Credit
 
 *(Jan. 31, 1925, ch. 124, § 1, [43 Stat. 803](https://www.govinfo.gov/link/statute/43/803).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 521 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Executive Documents
+Department of the Interior Personnel Provisions of this section were made applicable to such officers, agents, or employees of Department of the Interior performing functions of former Bureau of Biological Survey as are designated by Secretary of the Interior for purposes named herein by 1939 Reorg. Plan No. II, § 4(g), eff. July 1, 1939, 4 F.R. 2731, 53 Stat. 1433, set out in the Appendix to Title 5, Government Organization and Employees. See also sections 401 to 404 of said plan for provisions relating to transfer of functions, records, property, personnel, and funds. Bureau of Biological Survey was subsequently consolidated with Bureau of Fisheries into Fish and Wildlife Service in Department of the Interior by 1940 Reorg. Plan No. III, § 3, eff. June 30, 1940, 5 F.R. 2107, 54 Stat. 1232, also set out in the Appendix to Title 5.

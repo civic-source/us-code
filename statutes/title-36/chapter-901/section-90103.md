@@ -3,16 +3,16 @@ title: "Section 90103 - Board of directors"
 usc_title: 36
 usc_section: "90103"
 chapter: 901
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 90103"
-generated_at: "2026-11-23T21:26:13.605Z"
+generated_at: "2026-12-06T16:16:29.991Z"
 status: "active"
 ---
 
 # § 90103. Board of directors
 
-- **(a)** The board of directors is the governing body of the foundation.
-- **(b)**
+- **(a)** General.— The board of directors is the governing body of the foundation.
+- **(b)** Members and Appointment.—
   - **(1)** The board consists of 12 directors, who shall be appointed not later than 60 days after the date of the enactment of this chapter as follows:
     - **(A)** Four directors (of whom not more than two may be members of the same political party) shall be appointed by the President.
     - **(B)** Two directors shall be appointed by the Speaker of the House of Representatives.
@@ -23,26 +23,18 @@ status: "active"
   - **(3)** A director is not an employee of the Federal Government and appointment to the board does not constitute appointment as an officer or employee of the United States Government for the purpose of any law of the United States (except as may otherwise be provided in this chapter).
   - **(4)** The terms of office of the directors are 4 years.
   - **(5)** A vacancy on the board shall be filled in the manner in which the original appointment was made.
-- **(c)** The directors shall select one of the directors as the chair of the board. The individual selected may not be a current or former holder of any partisan elected office or a current or former officer of any national committee of a political party.
-- **(d)** The number of directors constituting a quorum of the board shall be established under the bylaws of the foundation.
-- **(e)** The board shall meet at the call of the chair of the board for regularly scheduled meetings, except that the board shall meet not less often than annually.
-- **(f)** Directors shall serve without compensation but may receive travel expenses, including per diem in lieu of subsistence, in accordance with sections 5702 and 5703 of title 5.
-- **(g)** Directors are not personally liable, except for gross negligence.
-
-General
-
-Members and Appointment
-
-Chair
-
-Quorum
-
-Meetings
-
-Reimbursement of Expenses
-
-Liability of Directors
+- **(c)** Chair.— The directors shall select one of the directors as the chair of the board. The individual selected may not be a current or former holder of any partisan elected office or a current or former officer of any national committee of a political party.
+- **(d)** Quorum.— The number of directors constituting a quorum of the board shall be established under the bylaws of the foundation.
+- **(e)** Meetings.— The board shall meet at the call of the chair of the board for regularly scheduled meetings, except that the board shall meet not less often than annually.
+- **(f)** Reimbursement of Expenses.— Directors shall serve without compensation but may receive travel expenses, including per diem in lieu of subsistence, in accordance with sections 5702 and 5703 of title 5.
+- **(g)** Liability of Directors.— Directors are not personally liable, except for gross negligence.
 
 ## Source Credit
 
 *(Added [Pub. L. 107–252, title VI, § 601(a)](https://www.govinfo.gov/link/plaw/107/public/252), Oct. 29, 2002, [116 Stat. 1718](https://www.govinfo.gov/link/statute/116/1718), § 152603; renumbered § 90103, [Pub. L. 113–237, § 3(c)(6)(B)](https://www.govinfo.gov/link/plaw/113/public/237), Dec. 18, 2014, [128 Stat. 2840](https://www.govinfo.gov/link/statute/128/2840).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of this chapter, referred to in subsec. (b), is the date of enactment of Pub. L. 107–252, which was approved Oct. 29, 2002.
+Amendments 2014—Pub. L. 113–237 renumbered section 152603 of this title as this section.

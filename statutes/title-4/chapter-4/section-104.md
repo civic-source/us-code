@@ -3,9 +3,9 @@ title: "Section 104 - Tax on motor fuel sold on military or other reservation 1 
 usc_title: 4
 usc_section: "104"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "4 U.S.C. § 104"
-generated_at: "2026-11-23T21:25:19.972Z"
+generated_at: "2026-12-06T16:15:38.670Z"
 status: "active"
 ---
 
@@ -15,10 +15,14 @@ status: "active"
 - **(b)** The officer in charge of such reservation shall, on or before the fifteenth day of each month, submit a written statement to the proper taxing authorities of the State, Territory, or the District of Columbia within whose borders the reservation is located, showing the amount of such motor fuel with respect to which taxes are payable under subsection (a) for the preceding month.
 - **(c)** As used in this section, the term “Territory” shall include Guam.
 
-to
-
-Sales or Use Taxes: Fuels for Aircraft or Other Servicing of Aircraft; Landing or Taking Off Charges; Leases
-
 ## Source Credit
 
 *(July 30, 1947, ch. 389, [61 Stat. 644](https://www.govinfo.gov/link/statute/61/644); Aug. 1, 1956, ch. 827, [70 Stat. 799](https://www.govinfo.gov/link/statute/70/799).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a semicolon.
+Editorial Notes
+Amendments 1956—Subsec. (c) added by act Aug. 1, 1956.
+Statutory Notes and Related Subsidiaries
+Civil Airports Owned by United States Subject to Sections 104 to 110; Sales or Use Taxes: Fuels for Aircraft or Other Servicing of Aircraft; Landing or Taking Off Charges; Leases Pub. L. 91–258, title II, § 210, May 21, 1970, 84 Stat. 253, provided that: “(a) Nothing in this title or in any other law of the United States shall prevent the application of sections 104 through 110 of title 4 of the United States Code to civil airports owned by the United States. “(b) Subsection (a) shall not apply to— “(1) sales or use taxes in respect of fuels for aircraft or in respect of other servicing of aircraft, or “(2) taxes, fees, head charges, or other charges in respect of the landing or taking off of aircraft or aircraft passengers or freight. “(c) In the case of any lease in effect on September 28, 1969, subsection (a) shall not authorize the levy or collection of any tax in respect of any transaction occurring, or any service performed, pursuant to such lease before the expiration of such lease (determined without regard to any renewal or extension of such lease made after September 28, 1969). For purposes of the preceding sentence, the term ‘lease’ includes a contract.”

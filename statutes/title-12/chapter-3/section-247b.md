@@ -3,9 +3,9 @@ title: "Section 247b - Appearances before Congress"
 usc_title: 12
 usc_section: "247b"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 247b"
-generated_at: "2026-11-23T21:25:36.778Z"
+generated_at: "2026-12-06T16:15:55.601Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Vice Chairman for Supervision shall appear before the Committee on Banking, 
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 10(12), as added [Pub. L. 111–203, title XI, § 1108(b)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2126](https://www.govinfo.gov/link/statute/124/2126).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of par. (12) of section 10 of act Dec. 23, 1913. No par. between pars. (10) and (12) has been enacted. For classification to this title of other pars. of section 10, see Codification note set out under section 241 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.

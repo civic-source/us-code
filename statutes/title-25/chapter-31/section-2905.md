@@ -3,9 +3,9 @@ title: "Section 2905 - Evaluations"
 usc_title: 25
 usc_section: "2905"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2905"
-generated_at: "2026-11-23T21:25:54.679Z"
+generated_at: "2026-12-06T16:16:10.332Z"
 status: "active"
 ---
 
@@ -15,8 +15,8 @@ status: "active"
   - **(1)** evaluate their policies and procedures in consultation with Indian tribes and other Native American governing bodies as well as traditional leaders and educators in order to determine and implement changes needed to bring the policies and procedures into compliance with the provisions of this chapter;
   - **(2)** give the greatest effect possible in making such evaluations, absent a clear specific Federal statutory requirement to the contrary, to the policies and procedures which will give the broadest effect to the provisions of this chapter; and
   - **(3)** evaluate the laws which they administer and make recommendations to the President on amendments needed to bring such laws into compliance with the provisions of this chapter.
-- **(b)** By no later than the date that is 1 year after October 30, 1990 , the President shall submit to the Congress a report containing recommendations for amendments to Federal laws that are needed to bring such laws into compliance with the provisions of this chapter.
-- **(c)** Not later than 1 year after January 5, 2023 , the President shall—
+- **(b)** By no later than the date that is 1 year after October 30, 1990, the President shall submit to the Congress a report containing recommendations for amendments to Federal laws that are needed to bring such laws into compliance with the provisions of this chapter.
+- **(c)** Evaluation; report Not later than 1 year after January 5, 2023, the President shall—
   - **(1)** require the heads of the various Federal departments, agencies, and instrumentalities to carry out an evaluation described in subsection (a)(1); and
   - **(2)** submit to Congress a report that describes—
     - **(A)** the results of the evaluations; and
@@ -28,3 +28,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–477, title I, § 106](https://www.govinfo.gov/link/plaw/101/public/477), Oct. 30, 1990, [104 Stat. 1156](https://www.govinfo.gov/link/statute/104/1156); [Pub. L. 117–337, § 2(a)](https://www.govinfo.gov/link/plaw/117/public/337), Jan. 5, 2023, [136 Stat. 6153](https://www.govinfo.gov/link/statute/136/6153).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (c)(2)(B)(i), was in the original “this Act” and was translated as reading “this title”, meaning title I of Pub. L. 101–477, known as the Native American Languages Act, which is classified generally to this chapter, to reflect the probable intent of Congress.
+Amendments 2023—Subsec. (c). Pub. L. 117–337 added subsec. (c).

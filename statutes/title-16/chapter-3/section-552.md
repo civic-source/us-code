@@ -3,9 +3,9 @@ title: "Section 552 - Consent to agreement by States for conservation of forests
 usc_title: 16
 usc_section: "552"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 552"
-generated_at: "2026-11-23T21:25:51.673Z"
+generated_at: "2026-12-06T16:16:07.227Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Consent of the Congress of the United States is given to each of the several Sta
 ## Source Credit
 
 *(Mar. 1, 1911, ch. 186, § 1, [36 Stat. 961](https://www.govinfo.gov/link/statute/36/961).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act Mar. 1, 1911, ch. 186, 36 Stat. 961, which enacted this section, former sections 513 and 514 of this title, and sections 515 to 519, 521, and 563 of this title and amended sections 480 and 500 of this title, is popularly known as the Weeks Law.

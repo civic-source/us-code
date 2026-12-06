@@ -3,9 +3,9 @@ title: "Section 2 - Fish and game"
 usc_title: 16
 usc_section: "2"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:51.672Z"
+generated_at: "2026-12-06T16:16:07.225Z"
 status: "active"
 ---
 

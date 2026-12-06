@@ -3,19 +3,19 @@ title: "Section 2695c - Environmental health program"
 usc_title: 15
 usc_section: "2695c"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2695c"
-generated_at: "2026-11-23T21:25:39.952Z"
+generated_at: "2026-12-06T16:15:58.578Z"
 status: "active"
 ---
 
 # § 2695c. Environmental health program
 
-- **(a)** Not later than 2 years after December 19, 2007 , the Administrator, in consultation with the Secretary of Education, the Secretary of Health and Human Services, and other relevant agencies, shall issue voluntary guidelines for use by the State in developing and implementing an environmental health program for schools that—
-  - **(1)** takes into account the status and findings of Federal initiatives established under this subchapter or subtitle C of title IV of the Energy Independence and Security Act of 2007 [ 42 U.S.C. 17091 et seq.] and other relevant Federal law with respect to school facilities, including relevant updates on trends in the field, such as the impact of school facility environments on student and staff—
+- **(a)** In general Not later than 2 years after December 19, 2007, the Administrator, in consultation with the Secretary of Education, the Secretary of Health and Human Services, and other relevant agencies, shall issue voluntary guidelines for use by the State in developing and implementing an environmental health program for schools that—
+  - **(1)** takes into account the status and findings of Federal initiatives established under this subchapter or subtitle C of title IV of the Energy Independence and Security Act of 2007 [42 U.S.C. 17091 et seq.] and other relevant Federal law with respect to school facilities, including relevant updates on trends in the field, such as the impact of school facility environments on student and staff—
     - **(A)** health, safety, and productivity; and
     - **(B)** disabilities or special needs;
-  - **(2)** takes into account studies using relevant tools identified or developed in accordance with section 492 of the Energy Independence and Security Act of 2007 [ 42 U.S.C. 17122 ];
+  - **(2)** takes into account studies using relevant tools identified or developed in accordance with section 492 of the Energy Independence and Security Act of 2007 [42 U.S.C. 17122];
   - **(3)** takes into account, with respect to school facilities, each of—
     - **(A)** environmental problems, contaminants, hazardous substances, and pollutant emissions, including—
       - **(i)** lead from drinking water;
@@ -36,10 +36,15 @@ status: "active"
   - **(5)** collaborates with federally funded pediatric environmental health centers to assist in on-site school environmental investigations;
   - **(6)** assists States and the public in better understanding and improving the environmental health of children; and
   - **(7)** takes into account the special vulnerability of children in low-income and minority communities to exposures from contaminants, hazardous substances, and pollutant emissions.
-- **(b)** The Federal Director and Commercial Director shall ensure, to the maximum extent practicable, that the public clearinghouse established under section 423 of the Energy Independence and Security Act of 2007 [ 42 U.S.C. 17083 ] receives and makes available—
-  - **(1)** information from the Administrator that is contained in the report described in section 2695b(a) of this title ; and
+- **(b)** Public outreach The Federal Director and Commercial Director shall ensure, to the maximum extent practicable, that the public clearinghouse established under section 423 of the Energy Independence and Security Act of 2007 [42 U.S.C. 17083] receives and makes available—
+  - **(1)** information from the Administrator that is contained in the report described in section 2695b(a) of this title; and
   - **(2)** information on the exposure of children to environmental hazards in school facilities, as provided by the Administrator.
 
 ## Source Credit
 
 *([Pub. L. 94–469, title V, § 504](https://www.govinfo.gov/link/plaw/94/public/469), as added [Pub. L. 110–140, title IV, § 461(a)](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1641](https://www.govinfo.gov/link/statute/121/1641).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Energy Independence and Security Act of 2007, referred to in subsec. (a)(1), is Pub. L. 110–140, Dec. 19, 2007, 121 Stat. 1492. Subtitle C of title IV of the Act enacted part C (§ 17091 et seq.) of subchapter III of chapter 152 of Title 42, The Public Health and Welfare, amended sections 6832, 6834, 8253, and 8254 of Title 42, and enacted provisions set out as a note under section 6834 of Title 42. For complete classification of this Act to the Code, see Short Title note set out under section 17001 of Title 42 and Tables.

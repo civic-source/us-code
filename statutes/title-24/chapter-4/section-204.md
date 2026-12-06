@@ -1,13 +1,19 @@
 ---
-title: "Section 204 - Repealed. Pub. L. 98–621, § 10(a) , Nov. 8, 1984 , 98 Stat. 3379"
+title: "Section 204 - Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Stat. 3379"
 usc_title: 24
 usc_section: "204"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 204"
-generated_at: "2026-11-23T21:25:53.408Z"
+generated_at: "2026-12-06T16:16:09.165Z"
 status: "repealed"
 ---
 
-# § 204. Repealed. Pub. L. 98–621, § 10(a) , Nov. 8, 1984 , 98 Stat. 3379
+# § 204. Repealed. Pub. L. 98–621, § 10(a), Nov. 8, 1984, 98 Stat. 3379
 
+
+## Notes
+
+Section, R.S. §§ 4853, 4854; act July 1, 1916, ch. 209, 39 Stat. 309, related to private patients from the District of Columbia.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1987, see section 12(b) of Pub. L. 98–621, set out as an Effective Date note under section 225 of this title.

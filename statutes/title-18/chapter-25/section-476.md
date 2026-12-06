@@ -3,9 +3,9 @@ title: "Section 476 - Taking impressions of tools used for obligations or securi
 usc_title: 18
 usc_section: "476"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 476"
-generated_at: "2026-11-23T21:25:43.964Z"
+generated_at: "2026-12-06T16:16:04.693Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, without authority from the United States, takes, procures, or makes an 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 707](https://www.govinfo.gov/link/statute/62/707); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 107–56, title III, § 374(f)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 341](https://www.govinfo.gov/link/statute/115/341).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 266 (Mar. 4, 1909, ch. 321, § 152, 35 Stat. 1117). Enumeration of substances on which impressions could be made and enumeration of various kinds of tools to be used were omitted as unnecessary. Reference to circulating note or evidence of debt was omitted in view of definition of obligations and securities in section 8 of this title. Changes in phraseology were also made.
+Editorial Notes
+Amendments 2001—Pub. L. 107–56 inserted “analog, digital, or electronic image,” after “impression, stamp,” and substituted “25 years” for “ten years”. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”.

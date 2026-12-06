@@ -3,9 +3,9 @@ title: "Section 1733 - Mailing periodical publications without prepayment of pos
 usc_title: 18
 usc_section: "1733"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1733"
-generated_at: "2026-11-23T21:25:44.092Z"
+generated_at: "2026-12-06T16:16:04.812Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever, except as permitted by law, knowingly mails any periodical publication 
 ## Source Credit
 
 *(Added [Pub. L. 86–682, § 7](https://www.govinfo.gov/link/plaw/86/public/682), Sept. 2, 1960, [74 Stat. 705](https://www.govinfo.gov/link/statute/74/705); amended [Pub. L. 91–375, § 6(j)(36)(A)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 780](https://www.govinfo.gov/link/statute/84/780); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”. 1970—Pub. L. 91–375 substituted “Mailing periodical publications without prepayment of postage” for “Affidavits relating to second class mail” as section catchline, struck out subsec. (a) penalty provision for fine of not more than $1,000 for each refusal to make affidavits relating to second class mail when tendering for mailing such mail without any affidavits, and reenacted subsec. (b) as the section without any subsection designation, inserting “, except as permitted by law,” and substituting “periodical publication” for “second class mail” in two places, “prepayment of postage” for “payment of postage” where first appearing, and “officer or employee of the Postal Service” for “postmaster or postal official”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.
+Effective Date Section effective Sept. 1, 1960, see section 11 of Pub. L. 86–682, Sept. 2, 1960, 74 Stat. 708.

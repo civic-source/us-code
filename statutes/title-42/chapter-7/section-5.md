@@ -3,15 +3,15 @@ title: "Section 5 - Federal Interagency Council on Social Impact Partnerships"
 usc_title: 42
 usc_section: "5"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5"
-generated_at: "2026-11-23T21:26:31.939Z"
+generated_at: "2026-12-06T16:16:44.490Z"
 status: "active"
 ---
 
 # § 1397n–5. Federal Interagency Council on Social Impact Partnerships
 
-- **(a)** There is established the Federal Interagency Council on Social Impact Partnerships (in this section referred to as the “Council”) to—
+- **(a)** Establishment There is established the Federal Interagency Council on Social Impact Partnerships (in this section referred to as the “Council”) to—
   - **(1)** coordinate with the Secretary on the efforts of social impact partnership projects funded under this division;
   - **(2)** advise and assist the Secretary in the development and implementation of the projects;
   - **(3)** advise the Secretary on specific programmatic and policy matter related to the projects;
@@ -22,9 +22,9 @@ status: "active"
   - **(8)** prior to approval by the Secretary, certify that each State and local government application for a social impact partnership contains rigorous, independent data and reliable, evidence-based research methodologies to support the conclusion that the project will yield savings to the State or local government or the Federal Government if the project outcomes are achieved;
   - **(9)** certify to the Secretary, in the case of each approved social impact partnership that is expected to yield savings to the Federal Government, that the project will yield a projected savings to the Federal Government if the project outcomes are achieved, and coordinate with the relevant Federal agency to produce an after-action accounting once the project is complete to determine the actual Federal savings realized, and the extent to which actual savings aligned with projected savings; and
   - **(10)** provide periodic reports to the Secretary and make available reports periodically to Congress and the public on the implementation of this division.
-- **(b)** The Council shall have 11 members, as follows:
-  - **(1)** The Chair of the Council shall be the Director of the Office of Management and Budget.
-  - **(2)** The head of each of the following entities shall designate one officer or employee of the entity to be a Council member:
+- **(b)** Composition of Council The Council shall have 11 members, as follows:
+  - **(1)** Chair The Chair of the Council shall be the Director of the Office of Management and Budget.
+  - **(2)** Other members The head of each of the following entities shall designate one officer or employee of the entity to be a Council member:
     - **(A)** The Department of Labor.
     - **(B)** The Department of Health and Human Services.
     - **(C)** The Social Security Administration.

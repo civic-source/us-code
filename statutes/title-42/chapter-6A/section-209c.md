@@ -1,13 +1,17 @@
 ---
-title: "Section 209c - Repealed. Pub. L. 87–649, § 14b , Sept. 7, 1962 , 76 Stat. 499"
+title: "Section 209c - Repealed. Pub. L. 87–649, § 14b, Sept. 7, 1962, 76 Stat. 499"
 usc_title: 42
 usc_section: "209c"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 209c"
-generated_at: "2026-11-23T21:26:30.206Z"
+generated_at: "2026-12-06T16:16:42.331Z"
 status: "repealed"
 ---
 
-# § 209c. Repealed. Pub. L. 87–649, § 14b , Sept. 7, 1962 , 76 Stat. 499
+# § 209c. Repealed. Pub. L. 87–649, § 14b, Sept. 7, 1962, 76 Stat. 499
 
+
+## Notes
+
+Section, act July 3, 1945, ch. 263, title II, 59 Stat. 370, provided that for purposes of pay and pay period officers appointed to grades above that of senior assistant pursuant to section 209b of this title shall be considered as having had on date of appointment service equal to that of junior officer of grade to which appointed.

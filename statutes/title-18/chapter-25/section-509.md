@@ -3,9 +3,9 @@ title: "Section 509 - Possessing and making plates or stones for Government tran
 usc_title: 18
 usc_section: "509"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 509"
-generated_at: "2026-11-23T21:25:43.968Z"
+generated_at: "2026-12-06T16:16:04.698Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, except by lawful authority, controls, holds or possesses any plate, sto
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 715](https://www.govinfo.gov/link/statute/62/715); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 147 (Dec. 11, 1926, ch. 2, § 2, 44 Stat. 918). References to persons causing, procuring, aiding or assisting were omitted as unnecessary as such persons are made principals by section 2 of this title. Words “upon conviction” in last paragraph were omitted as surplusage since punishment cannot be imposed until a conviction is secured. Minor changes in phraseology were also made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in last par.

@@ -3,16 +3,16 @@ title: "Section 11923 - Regional training program on drug abuse in public housin
 usc_title: 42
 usc_section: "11923"
 chapter: 124
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11923"
-generated_at: "2026-11-23T21:26:33.446Z"
+generated_at: "2026-12-06T16:16:45.760Z"
 status: "active"
 ---
 
 # § 11923. Regional training program on drug abuse in public housing
 
-- **(a)** The Secretary shall establish a regional training program for the training of public housing officials, to better prepare and educate the officials to confront the widespread abuse of controlled substances in the communities in which the officials work.
-- **(b)** The regional training program established under subsection (a) shall be conducted within 12 months after November 18, 1988 , by a national training unit established by the Secretary.
+- **(a)** Establishment The Secretary shall establish a regional training program for the training of public housing officials, to better prepare and educate the officials to confront the widespread abuse of controlled substances in the communities in which the officials work.
+- **(b)** Operation The regional training program established under subsection (a) shall be conducted within 12 months after November 18, 1988, by a national training unit established by the Secretary.
 
 ## Source Credit
 

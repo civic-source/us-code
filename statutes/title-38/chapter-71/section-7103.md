@@ -3,9 +3,9 @@ title: "Section 7103 - Reconsideration; correction of obvious errors"
 usc_title: 38
 usc_section: "7103"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7103"
-generated_at: "2026-11-23T21:26:16.833Z"
+generated_at: "2026-12-06T16:16:31.746Z"
 status: "active"
 ---
 
@@ -22,4 +22,12 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1241](https://www.govinfo.gov/link/statute/72/1241), § 4003; [Pub. L. 100–687, div. A, title II, § 202(a)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4110](https://www.govinfo.gov/link/statute/102/4110); renumbered § 7103, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 103–271, § 6(a)](https://www.govinfo.gov/link/plaw/103/public/271), July 1, 1994, [108 Stat. 741](https://www.govinfo.gov/link/statute/108/741); [Pub. L. 115–55, § 2](https://www.govinfo.gov/link/plaw/115/public/55) (o), Aug. 23, 2017, [131 Stat. 1111](https://www.govinfo.gov/link/statute/131/1111).)*
+*([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1241](https://www.govinfo.gov/link/statute/72/1241), § 4003; [Pub. L. 100–687, div. A, title II, § 202(a)](https://www.govinfo.gov/link/plaw/100/public/687), Nov. 18, 1988, [102 Stat. 4110](https://www.govinfo.gov/link/statute/102/4110); renumbered § 7103, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 103–271, § 6(a)](https://www.govinfo.gov/link/plaw/103/public/271), July 1, 1994, [108 Stat. 741](https://www.govinfo.gov/link/statute/108/741); [Pub. L. 115–55, § 2](https://www.govinfo.gov/link/plaw/115/public/55)(o), Aug. 23, 2017, [131 Stat. 1111](https://www.govinfo.gov/link/statute/131/1111).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (b)(1). Pub. L. 115–55 substituted “decided” for “heard” in subpars. (A) and (B). 1994—Pub. L. 103–271 amended section generally. Prior to amendment, text read as follows: “(a) Decisions by a section of the Board shall be made by a majority of the members of the section. The decision of the section is final unless the Chairman orders reconsideration of the case. “(b) If the Chairman orders reconsideration in a case, the case shall upon reconsideration be heard by an expanded section of the Board. When a case is heard by an expanded section of the Board after such a motion for reconsideration, the decision of a majority of the members of the expanded section shall constitute the final decision of the Board. “(c) Notwithstanding subsections (a) and (b) of this section, the Board on its own motion may correct an obvious error in the record.” 1991—Pub. L. 102–40 renumbered section 4003 of this title as this section. 1988—Pub. L. 100–687, in amending section generally, added subsec. (a), struck out former subsec. (a) which provided that determination of section, when unanimous, be final determination of Board, added subsec. (b), struck out former subsec. (b) which provided that when there is disagreement among members of section, concurrence of Chairman with majority of members of section shall constitute final determination of Board, and added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–55 applicable to all claims for which the Secretary of Veterans Affairs provides notice of a decision under section 5104 of this title on or after the later of 540 days after Aug. 23, 2017, or 30 days after the date on which the Secretary submits to Congress a certification of certain capabilities of the Department of Veterans Affairs to carry out the new appeals system established by Pub. L. 115–55 and to address appeals of decisions on legacy claims, with provision for early applicability of the new appeals system to certain claims, see section 2(x) of Pub. L. 115–55, set out as a note under section 101 of this title, and bracketed note thereunder.
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–687 effective Jan. 1, 1989, see section 401(d) of Pub. L. 100–687, set out as an Effective Date note under section 7251 of this title.

@@ -1,13 +1,19 @@
 ---
-title: "Section 4192 - Repealed. Pub. L. 101–246, title I, § 123 , Feb. 16, 1990 , 104 Stat. 27"
+title: "Section 4192 - Repealed. Pub. L. 101–246, title I, § 123, Feb. 16, 1990, 104 Stat. 27"
 usc_title: 22
 usc_section: "4192"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4192"
-generated_at: "2026-11-23T21:25:58.635Z"
+generated_at: "2026-12-06T16:16:14.217Z"
 status: "repealed"
 ---
 
-# § 4192. Repealed. Pub. L. 101–246, title I, § 123 , Feb. 16, 1990 , 104 Stat. 27
+# § 4192. Repealed. Pub. L. 101–246, title I, § 123, Feb. 16, 1990, 104 Stat. 27
 
+
+## Notes
+
+Section, R.S. § 4082, related to solemnization of marriages by consular officers of the United States in a foreign country.
+Editorial Notes
+Codification Pub. L. 101–246, § 123, which directed the repeal of section 31 of the Act of June 22, 1860 (12 Stat. 79; 22 U.S.C. 4192), was executed as though repealing section 4082 of the Revised Statutes, which is classified to this section, to reflect the probable intent of Congress. Section 31 of the Act of June 22, 1860, was restated in section 4082 of the Revised Statutes and repealed by section 5596 of the Revised Statutes.

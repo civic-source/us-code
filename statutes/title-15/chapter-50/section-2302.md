@@ -3,15 +3,15 @@ title: "Section 2302 - Rules governing contents of warranties"
 usc_title: 15
 usc_section: "2302"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2302"
-generated_at: "2026-11-23T21:25:39.925Z"
+generated_at: "2026-12-06T16:15:58.547Z"
 status: "active"
 ---
 
 # § 2302. Rules governing contents of warranties
 
-- **(a)** In order to improve the adequacy of information available to consumers, prevent deception, and improve competition in the marketing of consumer products, any warrantor warranting a consumer product to a consumer by means of a written warranty shall, to the extent required by rules of the Commission, fully and conspicuously disclose in simple and readily understood language the terms and conditions of such warranty. Such rules may require inclusion in the written warranty of any of the following items among others:
+- **(a)** Full and conspicuous disclosure of terms and conditions; additional requirements for contents In order to improve the adequacy of information available to consumers, prevent deception, and improve competition in the marketing of consumer products, any warrantor warranting a consumer product to a consumer by means of a written warranty shall, to the extent required by rules of the Commission, fully and conspicuously disclose in simple and readily understood language the terms and conditions of such warranty. Such rules may require inclusion in the written warranty of any of the following items among others:
   - **(1)** The clear identification of the names and addresses of the warrantors.
   - **(2)** The identity of the party or parties to whom the warranty is extended.
   - **(3)** The products or parts covered.
@@ -25,7 +25,7 @@ status: "active"
   - **(11)** The period of time within which, after notice of a defect, malfunction, or failure to conform with the warranty, the warrantor will perform any obligations under the warranty.
   - **(12)** The characteristics or properties of the products, or parts thereof, that are not covered by the warranty.
   - **(13)** The elements of the warranty in words or phrases which would not mislead a reasonable, average consumer as to the nature or scope of the warranty.
-- **(b)**
+- **(b)** Availability of terms to consumer; manner and form for presentation and display of information; duration; extension of period for written warranty or service contract; electronic display of terms of warranty
   - **(1)**
     - **(A)** The Commission shall prescribe rules requiring that the terms of any written warranty on a consumer product be made available to the consumer (or prospective consumer) prior to the sale of the product to him.
     - **(B)** The Commission may prescribe rules for determining the manner and form in which information with respect to any written warranty of a consumer product shall be clearly and conspicuously presented or displayed so as not to mislead the reasonable, average consumer, when such information is contained in advertising, labeling, point-of-sale material, or other representations in writing.
@@ -38,18 +38,23 @@ status: "active"
         - **(I)** the Internet website of the manufacturer where such terms can be obtained and reviewed; and
         - **(II)** the phone number of the manufacturer, the postal mailing address of the manufacturer, or another reasonable non-Internet based means of contacting the manufacturer to obtain and review such terms.
     - **(B)** With respect to any requirement that the terms of any written warranty for a consumer product be made available to the consumer (or prospective consumer) prior to sale of the product, in a case in which a consumer product is offered for sale in a retail location, by catalog, or through door-to-door sales, subparagraph (A) shall only apply if the seller makes available, through electronic or other means, at the location of the sale to the consumer purchasing the consumer product the terms of the warranty for the consumer product before the purchase.
-- **(c)** No warrantor of a consumer product may condition his written or implied warranty of such product on the consumer’s using, in connection with such product, any article or service (other than article or service provided without charge under the terms of the warranty) which is identified by brand, trade, or corporate name; except that the prohibition of this subsection may be waived by the Commission if—
+- **(c)** Prohibition on conditions for written or implied warranty; waiver by Commission No warrantor of a consumer product may condition his written or implied warranty of such product on the consumer’s using, in connection with such product, any article or service (other than article or service provided without charge under the terms of the warranty) which is identified by brand, trade, or corporate name; except that the prohibition of this subsection may be waived by the Commission if—
   - **(1)** the warrantor satisfies the Commission that the warranted product will function properly only if the article or service so identified is used in connection with the warranted product, and
   - **(2)** the Commission finds that such a waiver is in the public interest.
-- **(d)** The Commission may by rule devise detailed substantive warranty provisions which warrantors may incorporate by reference in their warranties.
-- **(e)** The provisions of this section apply only to warranties which pertain to consumer products actually costing the consumer more than $5.
 
-“Congress makes the following findings:
+  The Commission shall identify in the Federal Register, and permit public comment on, all applications for waiver of the prohibition of this subsection, and shall publish in the Federal Register its disposition of any such application, including the reasons therefor.
 
-In general
-
-Authority to waive requirement for oral presentation
+- **(d)** Incorporation by reference of detailed substantive warranty provisions The Commission may by rule devise detailed substantive warranty provisions which warrantors may incorporate by reference in their warranties.
+- **(e)** Applicability to consumer products costing more than $5 The provisions of this section apply only to warranties which pertain to consumer products actually costing the consumer more than $5.
 
 ## Source Credit
 
 *([Pub. L. 93–637, title I, § 102](https://www.govinfo.gov/link/plaw/93/public/637), Jan. 4, 1975, [88 Stat. 2185](https://www.govinfo.gov/link/statute/88/2185); [Pub. L. 114–51, § 3(a)](https://www.govinfo.gov/link/plaw/114/public/51), Sept. 24, 2015, [129 Stat. 494](https://www.govinfo.gov/link/statute/129/494).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Subsec. (b)(4). Pub. L. 114–51 added par. (4).
+Statutory Notes and Related Subsidiaries
+Findings Pub. L. 114–51, § 2, Sept. 24, 2015, 129 Stat. 494, provided that: “Congress makes the following findings: “(1) Many manufacturers and consumers prefer to have the option to provide or receive warranty information online. “(2) Modernizing warranty notification rules is necessary to allow the United States to continue to compete globally in manufacturing, trade, and the development of consumer products connected to the Internet. “(3) Allowing an electronic warranty option would expand consumer access to relevant consumer information in an environmentally friendly way, and would provide additional flexibility to manufacturers to meet their labeling and warranty requirements.”
+Revision of Rules Pub. L. 114–51, § 3(b), Sept. 24, 2015, 129 Stat. 495, provided that: “(1) In general.— Not later than 1 year after the date of the enactment of this Act [Sept. 24, 2015], the Federal Trade Commission shall revise the rules prescribed under such section [meaning section 102(b) of Pub. L. 93–637, which is classified to subsec. (b) of this section] to comply with the requirements of paragraph (4) of such section, as added by subsection (a) of this section [amending this section]. “(2) Authority to waive requirement for oral presentation.— In revising rules under paragraph (1), the Federal Trade Commission may waive the requirement of section 109(a) of such Act (15 U.S.C. 2309(a)) to give interested persons an opportunity for oral presentation if the Commission determines that giving interested persons such opportunity would interfere with the ability of the Commission to revise rules under paragraph (1) in a timely manner.”

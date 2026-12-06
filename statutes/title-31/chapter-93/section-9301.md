@@ -3,9 +3,9 @@ title: "Section 9301 - Definitions"
 usc_title: 31
 usc_section: "9301"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 9301"
-generated_at: "2026-11-23T21:26:10.657Z"
+generated_at: "2026-12-06T16:16:25.796Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 In this chapter—
 
-  - **(1)** “person” means an individual, a trust, an estate, a partnership, and a corporation.
-  - **(2)** “eligible obligation” means any security designated as acceptable in lieu of a surety bond by the Secretary of the Treasury.
+- **(1)** “person” means an individual, a trust, an estate, a partnership, and a corporation.
+- **(2)** “eligible obligation” means any security designated as acceptable in lieu of a surety bond by the Secretary of the Treasury.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
@@ -28,3 +28,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1046](https://www.govinfo.gov/link/statute/96/1046); [Pub. L. 109–351, title IX, § 901(a)](https://www.govinfo.gov/link/plaw/109/public/351), Oct. 13, 2006, [120 Stat. 2007](https://www.govinfo.gov/link/statute/120/2007).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 9301 6:15(10th, last sentences). In clause (1), the words after the semicolon are omitted as unnecessary because of the restatement. Clause (2) is substituted for 6:15(last sentence) for consistency and to eliminate unnecessary words.
+Editorial Notes
+Amendments 2006—Par. (2). Pub. L. 109–351 amended par. (2) generally. Prior to amendment, par. (2) read as follows: “ ‘Government obligation’ means a public debt obligation of the United States Government and an obligation whose principal and interest is unconditionally guaranteed by the Government.”

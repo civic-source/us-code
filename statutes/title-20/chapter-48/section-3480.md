@@ -3,9 +3,9 @@ title: "Section 3480 - Copyrights and patents"
 usc_title: 20
 usc_section: "3480"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3480"
-generated_at: "2026-11-23T21:25:47.414Z"
+generated_at: "2026-12-06T16:16:03.755Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The Secretary is authorized to acquire any of the following described rights if the property acquired thereby is for use by or for, or useful to, the Department:
 
-  - **(1)** copyrights, patents, and applications for patents, designs, processes, and manufacturing data;
-  - **(2)** licenses under copyrights, patents, and applications for patents; and
-  - **(3)** releases, before suit is brought, for past infringement of patents or copyrights.
+- **(1)** copyrights, patents, and applications for patents, designs, processes, and manufacturing data;
+- **(2)** licenses under copyrights, patents, and applications for patents; and
+- **(3)** releases, before suit is brought, for past infringement of patents or copyrights.
 
 ## Source Credit
 

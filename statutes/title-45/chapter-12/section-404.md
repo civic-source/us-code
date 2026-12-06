@@ -3,17 +3,23 @@ title: "Section 404 - Temporary increase in employers’ contribution rate"
 usc_title: 45
 usc_section: "404"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 404"
-generated_at: "2026-11-23T21:26:19.213Z"
+generated_at: "2026-12-06T16:16:35.366Z"
 status: "active"
 ---
 
 # § 404. Temporary increase in employers’ contribution rate
 
-Notwithstanding the provisions of section 358(a)2 1 1 See References in Text note below. of this title, the rate of contribution required to be paid under the Railroad Unemployment Insurance Act [ 45 U.S.C. 351 et seq.] by every employer as defined in such Act shall be 4 per centum with respect to compensation as defined in such Act, paid after December 31, 1961 , and before January 1, 1964 .
+Notwithstanding the provisions of section 358(a)2 1 1 See References in Text note below. of this title, the rate of contribution required to be paid under the Railroad Unemployment Insurance Act [45 U.S.C. 351 et seq.] by every employer as defined in such Act shall be 4 per centum with respect to compensation as defined in such Act, paid after December 31, 1961, and before January 1, 1964.
 
 
 ## Source Credit
 
 *([Pub. L. 87–7, § 5](https://www.govinfo.gov/link/plaw/87/public/7), Mar. 24, 1961, [75 Stat. 17](https://www.govinfo.gov/link/statute/75/17).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 358(a) of this title, referred to in text, was amended generally by Pub. L. 100–647, title VII, § 7102(a), Nov. 10, 1988, 102 Stat. 3759, and, as so amended, does not contain a cl. “2”. The Railroad Unemployment Insurance Act, referred to in text, is act June 25, 1938, ch. 680, 52 Stat. 1094, which is classified principally to chapter 11 (§ 351 et seq.) of this title. For complete classification of this Act to the Code, see section 367 of this title and Tables.

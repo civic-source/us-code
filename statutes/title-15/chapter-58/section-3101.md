@@ -3,9 +3,9 @@ title: "Section 3101 - Congressional findings"
 usc_title: 15
 usc_section: "3101"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3101"
-generated_at: "2026-11-23T21:25:39.963Z"
+generated_at: "2026-12-06T16:15:58.591Z"
 status: "active"
 ---
 
@@ -30,3 +30,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–523, § 2](https://www.govinfo.gov/link/plaw/95/public/523), Oct. 27, 1978, [92 Stat. 1888](https://www.govinfo.gov/link/statute/92/1888).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 95–523, § 1, Oct. 27, 1978, 92 Stat. 1887, provided in part that this Act [enacting this chapter and sections 1022a to 1022f of this title, amending sections 1021, 1022, 1023, and 1024 of this title, sections 632 and 636 of Title 2, The Congress, and section 225a of Title 12, Banks and Banking, and enacting provisions set out as notes under section 1021 of title and section 225a of Title 12] may be cited as the “Full Employment and Balanced Growth Act of 1978”.

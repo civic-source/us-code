@@ -3,16 +3,16 @@ title: "Section 9544 - Report on media organizations controlled and funded by th
 usc_title: 22
 usc_section: "9544"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9544"
-generated_at: "2026-11-23T21:25:58.778Z"
+generated_at: "2026-12-06T16:16:14.444Z"
 status: "active"
 ---
 
 # § 9544. Report on media organizations controlled and funded by the Government of the Russian Federation
 
-- **(a)** Not later than 90 days after August 2, 2017 , and annually thereafter, the President shall submit to the appropriate congressional committees a report that includes a description of media organizations that are controlled and funded by the Government of the Russian Federation, and any affiliated entities, whether operating within or outside the Russian Federation, including broadcast and satellite-based television, radio, Internet, and print media organizations.
-- **(b)** The report required by subsection (a) shall be submitted in unclassified form but may include a classified annex.
+- **(a)** In general Not later than 90 days after August 2, 2017, and annually thereafter, the President shall submit to the appropriate congressional committees a report that includes a description of media organizations that are controlled and funded by the Government of the Russian Federation, and any affiliated entities, whether operating within or outside the Russian Federation, including broadcast and satellite-based television, radio, Internet, and print media organizations.
+- **(b)** Form of report The report required by subsection (a) shall be submitted in unclassified form but may include a classified annex.
 
 ## Source Credit
 

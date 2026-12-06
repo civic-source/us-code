@@ -3,9 +3,9 @@ title: "Section 31107 - Principal office"
 usc_title: 36
 usc_section: "31107"
 chapter: 311
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 31107"
-generated_at: "2026-11-23T21:26:13.561Z"
+generated_at: "2026-12-06T16:16:29.959Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The principal office of the corporation shall be in New York, New York, or anoth
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31107 | 36:695(a). | Aug. 6, 1956, ch. 976, § 5(a) , 70 Stat. 1053 . |
+| 31107 | 36:695(a). | Aug. 6, 1956, ch. 976, § 5(a), 70 Stat. 1053. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Aug. 6, 1956, ch. 976, § 5(a)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1328](https://www.govinfo.gov/link/statute/112/1328).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31107 36:695(a). Aug. 6, 1956, ch. 976, § 5(a), 70 Stat. 1053. The word “various” is omitted as unnecessary.

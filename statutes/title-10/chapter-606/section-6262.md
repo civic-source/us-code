@@ -3,9 +3,9 @@ title: "Section 6262 - Safety oversight and enforcement at defense nuclear facil
 usc_title: 10
 usc_section: "6262"
 chapter: 606
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6262"
-generated_at: "2026-11-23T21:25:32.824Z"
+generated_at: "2026-12-06T16:15:51.509Z"
 status: "active"
 ---
 
@@ -13,17 +13,22 @@ status: "active"
 
 The Secretary of Energy shall take appropriate actions to ensure that—
 
-  - **(1)** officials of the Department of Energy who are responsible for independent oversight of matters relating to nuclear safety at defense nuclear facilities and enforcement of nuclear safety standards at such facilities maintain independence from officials who are engaged in, or who are advising persons who are engaged in, management of such facilities;
-  - **(2)** the independent, internal oversight functions carried out by the Department include activities relating to—
-    - **(A)** the assessment of the safety of defense nuclear facilities;
-    - **(B)** the assessment of the effectiveness of Department program offices in carrying out programs relating to the environment, safety, health, and security at defense nuclear facilities;
-    - **(C)** the provision to the Secretary of oversight reports that—
-      - **(i)** contain validated technical information; and
-      - **(ii)** provide a clear analysis of the extent to which line programs governing defense nuclear facilities meet applicable goals for the environment, safety, health, and security at such facilities; and
-    - **(D)** the development of clear performance standards to be used in assessing the adequacy of the programs referred to in subparagraph (C)(ii);
-  - **(3)** the Department has a system for bringing issues relating to nuclear safety at defense nuclear facilities to the attention of the officials of the Department (including the Secretary of Energy) who have authority to resolve such issues in an adequate and timely manner; and
-  - **(4)** an adequate number of qualified personnel of the Department are assigned to oversee matters relating to nuclear safety at defense nuclear facilities and enforce nuclear safety standards at such facilities.
+- **(1)** officials of the Department of Energy who are responsible for independent oversight of matters relating to nuclear safety at defense nuclear facilities and enforcement of nuclear safety standards at such facilities maintain independence from officials who are engaged in, or who are advising persons who are engaged in, management of such facilities;
+- **(2)** the independent, internal oversight functions carried out by the Department include activities relating to—
+  - **(A)** the assessment of the safety of defense nuclear facilities;
+  - **(B)** the assessment of the effectiveness of Department program offices in carrying out programs relating to the environment, safety, health, and security at defense nuclear facilities;
+  - **(C)** the provision to the Secretary of oversight reports that—
+    - **(i)** contain validated technical information; and
+    - **(ii)** provide a clear analysis of the extent to which line programs governing defense nuclear facilities meet applicable goals for the environment, safety, health, and security at such facilities; and
+  - **(D)** the development of clear performance standards to be used in assessing the adequacy of the programs referred to in subparagraph (C)(ii);
+- **(3)** the Department has a system for bringing issues relating to nuclear safety at defense nuclear facilities to the attention of the officials of the Department (including the Secretary of Energy) who have authority to resolve such issues in an adequate and timely manner; and
+- **(4)** an adequate number of qualified personnel of the Department are assigned to oversee matters relating to nuclear safety at defense nuclear facilities and enforce nuclear safety standards at such facilities.
 
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1420](https://www.govinfo.gov/link/statute/139/1420).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2732 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).

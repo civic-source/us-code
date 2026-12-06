@@ -1,13 +1,17 @@
 ---
-title: "Section 216 - Repealed. Pub. L. 86–634, § 4 , July 12, 1960 , 74 Stat. 469"
+title: "Section 216 - Repealed. Pub. L. 86–634, § 4, July 12, 1960, 74 Stat. 469"
 usc_title: 25
 usc_section: "216"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 216"
-generated_at: "2026-11-23T21:25:54.550Z"
+generated_at: "2026-12-06T16:16:10.000Z"
 status: "repealed"
 ---
 
-# § 216. Repealed. Pub. L. 86–634, § 4 , July 12, 1960 , 74 Stat. 469
+# § 216. Repealed. Pub. L. 86–634, § 4, July 12, 1960, 74 Stat. 469
 
+
+## Notes
+
+Section, R.S. § 2137, prohibited hunting by non-Indians on Indian lands except for subsistence. See section 1165 of Title 18, Crimes and Criminal Procedure.

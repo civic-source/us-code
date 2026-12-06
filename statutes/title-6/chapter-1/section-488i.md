@@ -3,9 +3,9 @@ title: "Section 488i - Authorization of appropriations"
 usc_title: 6
 usc_section: "488i"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 488i"
-generated_at: "2026-11-23T21:25:25.802Z"
+generated_at: "2026-12-06T16:15:43.238Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 There are authorized to be appropriated to the Secretary—
 
-  - **(1)** $2,000,000 for fiscal year 2008; and
-  - **(2)** $10,750,000 for each of fiscal years 2009 through 2012.
+- **(1)** $2,000,000 for fiscal year 2008; and
+- **(2)** $10,750,000 for each of fiscal years 2009 through 2012.
 
 ## Source Credit
 

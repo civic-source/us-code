@@ -3,9 +3,9 @@ title: "Section 2205 - Reimbursement out of estate"
 usc_title: 26
 usc_section: "2205"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2205"
-generated_at: "2026-11-23T21:26:06.535Z"
+generated_at: "2026-12-06T16:16:22.802Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 331 - Certifying checks on State banks admitted as members"
 usc_title: 12
 usc_section: "331"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 331"
-generated_at: "2026-11-23T21:25:36.784Z"
+generated_at: "2026-12-06T16:15:55.609Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It shall be unlawful for any officer, clerk, or agent of any bank admitted to me
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 9 (par.), as added June 21, 1917, ch. 32, § 3, [40 Stat. 234](https://www.govinfo.gov/link/statute/40/234); amended Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this section”, meaning section 9 of act Dec. 23, 1913, which is classified generally to this subchapter (§ 321 et seq.).
+Codification Section is comprised of the fourteenth par. of section 9 of act Dec. 23, 1913, as amended. The fourteenth par. constituted the eleventh par. of section 9 in 1917 (40 Stat. 232), became the twelfth par. in 1927 (44 Stat. 1229), became the thirteenth par. in 1935 (49 Stat. 704), and became the fourteenth par. in 1950 (64 Stat. 458). For further details, see Codification notes set out under sections 321 and 329a of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

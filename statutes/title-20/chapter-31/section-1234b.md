@@ -3,18 +3,18 @@ title: "Section 1234b - Measure of recovery"
 usc_title: 20
 usc_section: "1234b"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1234b"
-generated_at: "2026-11-23T21:25:47.308Z"
+generated_at: "2026-12-06T16:16:03.666Z"
 status: "active"
 ---
 
 # § 1234b. Measure of recovery
 
-- **(a)**
+- **(a)** Amount returned proportionate to extent of harm violation caused to an identifiable Federal interest; reduction; determination of identifiable Federal interest
   - **(1)** A recipient determined to have made an unallowable expenditure, or to have otherwise failed to discharge its responsibility to account properly for funds, shall be required to return funds in an amount that is proportionate to the extent of the harm its violation caused to an identifiable Federal interest associated with the program under which the recipient received the award. Such amount shall be reduced in whole or in part by an amount that is proportionate to the extent the mitigating circumstances caused the violation.
   - **(2)** For the purpose of paragraph (1), an identifiable Federal interest includes, but is not limited to, serving only eligible beneficiaries; providing only authorized services or benefits; complying with expenditure requirements and conditions (such as set-aside, excess cost, maintenance of effort, comparability, supplement-not-supplant, and matching requirements); preserving the integrity of planning, application, recordkeeping, and reporting requirements; and maintaining accountability for the use of funds.
-- **(b)**
+- **(b)** Reduction or waiver of amount based on mitigating circumstances; burden of proof; determination of mitigating circumstances; weight, etc., of written request for guidance
   - **(1)** When a State or local educational agency is determined to have made an unallowable expenditure, or to have otherwise failed to discharge its responsibility to account properly for funds, and mitigating circumstances exist, as described in paragraph (2), the judge shall reduce such amount by an amount that is proportionate to the extent the mitigating circumstances caused the violation. Furthermore, the judge is authorized to determine that no recovery is justified when mitigating circumstances warrant. The burden of demonstrating the existence of mitigating circumstances shall be upon the State or local educational agency.
   - **(2)** For the purpose of paragraph (1), mitigating circumstances exist only when it would be unjust to compel the recovery of funds because the State or local educational agency—
     - **(A)** actually and reasonably relied upon erroneous written guidance provided by the Department;
@@ -29,8 +29,15 @@ status: "active"
     - **(B)** the written request for guidance contained a certification by the chief legal officer of the State educational agency that such officer had examined the proposed expenditure or practice and believed the proposed expenditure or practice was permissible under then applicable State and Federal law; and
     - **(C)** the State or local educational agency reasonably believed that the proposed expenditure or practice was permissible under then applicable State and Federal law.
   - **(6)** The Secretary shall disseminate to State educational agencies responses to written requests for guidance, described in paragraph (5), that reflect significant interpretations of applicable law or policy.
-- **(c)** The Secretary shall periodically review the written requests for guidance submitted under this section to determine the need for new or supplementary regulatory or other guidance under applicable programs.
+- **(c)** Review of written requests for guidance on periodic basis The Secretary shall periodically review the written requests for guidance submitted under this section to determine the need for new or supplementary regulatory or other guidance under applicable programs.
 
 ## Source Credit
 
 *([Pub. L. 90–247, title IV, § 453](https://www.govinfo.gov/link/plaw/90/public/247), as added [Pub. L. 95–561, title XII, § 1232](https://www.govinfo.gov/link/plaw/95/public/561), Nov. 1, 1978, [92 Stat. 2349](https://www.govinfo.gov/link/statute/92/2349); amended [Pub. L. 100–297, title III, § 3501(a)](https://www.govinfo.gov/link/plaw/100/public/297), Apr. 28, 1988, [102 Stat. 353](https://www.govinfo.gov/link/statute/102/353).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–297 amended section generally, substituting provisions relating to measure of recovery for provisions relating to withholdings. See section 1234d of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–297 effective 180 days after Apr. 28, 1988, but not applicable to recipients receiving written notice to return funds prior to that date, see section 3501(b) of Pub. L. 100–297, set out as a note under section 1234 of this title.

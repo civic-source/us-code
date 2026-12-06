@@ -3,15 +3,15 @@ title: "Section 10201 - Judicial review"
 usc_title: 42
 usc_section: "10201"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10201"
-generated_at: "2026-11-23T21:26:33.350Z"
+generated_at: "2026-12-06T16:16:45.687Z"
 status: "active"
 ---
 
 # § 10201. Judicial review
 
-Judicial review of research and development activities under this subchapter shall be in accordance with the provisions of section 10139 of this title .
+Judicial review of research and development activities under this subchapter shall be in accordance with the provisions of section 10139 of this title.
 
 
 ## Source Credit

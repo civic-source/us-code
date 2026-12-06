@@ -3,9 +3,9 @@ title: "Section 8432a - Payment of lost earnings"
 usc_title: 5
 usc_section: "8432a"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8432a"
-generated_at: "2026-11-23T21:25:23.422Z"
+generated_at: "2026-12-06T16:15:41.410Z"
 status: "active"
 ---
 
@@ -28,3 +28,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–335, § 2(a)(1)](https://www.govinfo.gov/link/plaw/101/public/335), July 17, 1990, [104 Stat. 319](https://www.govinfo.gov/link/statute/104/319); amended [Pub. L. 104–186, title II, § 215(17)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1746](https://www.govinfo.gov/link/statute/110/1746).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (c). Pub. L. 104–186 substituted “Chief Administrative Officer of the House of Representatives, the Chief Administrative Officer may pay from the applicable accounts” for “Clerk of the House of Representatives, the Clerk may pay from the contingent fund”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 101–335, § 2(b), July 17, 1990, 104 Stat. 320, provided that: “The amendments made by this section [enacting this section] shall apply with respect to lost earnings attributable to errors made before, on, or after the date of enactment of this Act [July 17, 1990].”

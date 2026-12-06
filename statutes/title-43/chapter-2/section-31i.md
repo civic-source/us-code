@@ -3,9 +3,9 @@ title: "Section 31i - Report on resource research activities"
 usc_title: 43
 usc_section: "31i"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 31i"
-generated_at: "2026-11-23T21:26:19.740Z"
+generated_at: "2026-12-06T16:16:34.850Z"
 status: "active"
 ---
 
@@ -16,4 +16,4 @@ Once every five years the National Academy of Sciences shall review and report o
 
 ## Source Credit
 
-*([Pub. L. 104–134, title I, § 101(c) [title I]](https://www.govinfo.gov/link/plaw/104/public/134), Apr. 26, 1996, [110 Stat. 1321–156](https://www.govinfo.gov/link/statute/110/1321), 1321–165; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*
+*([Pub. L. 104–134, title I, § 101(c) \[title I\]](https://www.govinfo.gov/link/plaw/104/public/134), Apr. 26, 1996, [110 Stat. 1321–156](https://www.govinfo.gov/link/statute/110/1321), 1321–165; renumbered title I, [Pub. L. 104–140, § 1(a)](https://www.govinfo.gov/link/plaw/104/public/140), May 2, 1996, [110 Stat. 1327](https://www.govinfo.gov/link/statute/110/1327).)*

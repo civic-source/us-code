@@ -3,9 +3,9 @@ title: "Section 728 - United States Statutes at Large: distribution"
 usc_title: 44
 usc_section: "728"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 728"
-generated_at: "2026-11-23T21:26:18.381Z"
+generated_at: "2026-12-06T16:16:34.291Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Director of the Government Publishing Office, after the final adjournment of
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1252](https://www.govinfo.gov/link/statute/82/1252); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 196a (Jan. 12, 1895, ch. 23, § 73, 28 Stat. 615; June 20, 1936, ch. 630, title VI, § 9, 49 Stat. 1551; June 16, 1938, ch. 477, § 2, 52 Stat. 761; Sept. 23, 1950, ch. 1001, § 4, 64 Stat. 980; July 10, 1952, ch. 632, § 2, 66 Stat. 540).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer” in two places.
+Statutory Notes and Related Subsidiaries
+Written Requests for Copies of United States Statutes at Large Pub. L. 94–440, title X, Oct. 1, 1976, 90 Stat. 1459, provided that: “Hereafter, notwithstanding any other provisions of law, appropriations for the automatic distribution to Senators and Representatives (including Delegates to Congress and the Resident Commissioner from Puerto Rico) of copies of the United States Statutes at Large shall not be available with respect to any Senator or Representative unless such Senator or Representative specifically, in writing, requests that he receive copies of such document.”

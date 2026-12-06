@@ -3,22 +3,31 @@ title: "Section 4902 - Fellowship Board"
 usc_title: 22
 usc_section: "4902"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4902"
-generated_at: "2026-11-23T21:25:58.655Z"
+generated_at: "2026-12-06T16:16:14.243Z"
 status: "active"
 ---
 
 # § 4902. Fellowship Board
 
-- **(a)** There is hereby established a Fellowship Board (hereafter in this chapter referred to as the “Board”), which shall select the individuals who will be eligible to serve as Fellows.
-- **(b)** The Board shall consist of 7 members as follows:
+- **(a)** Establishment and function There is hereby established a Fellowship Board (hereafter in this chapter referred to as the “Board”), which shall select the individuals who will be eligible to serve as Fellows.
+- **(b)** Membership The Board shall consist of 7 members as follows:
   - **(1)** A senior official of the Department of State (who shall be the chair of the Board), designated by the Secretary of State.
   - **(2)** An officer or employee of the Department of Commerce, designated by the Secretary of Commerce.
   - **(3)** Five academic specialists in international affairs or foreign languages, appointed by the Secretary of State (in consultation with the chairman and ranking minority member of the Committee on Foreign Affairs of the House of Representatives and the chairman and ranking minority 1 1 So in original. Probably should be followed by “member”. of the Committee on Foreign Relations of the Senate).
-- **(c)** The Board shall meet at least once each year to select the individuals who will be eligible to serve as Fellows.
-- **(d)** Members of the Board shall receive no compensation on account of their service on the Board, but while away from their homes or regular places of business in the performance of their duties under this chapter, may be allowed travel expenses, including per diem in lieu of subsistence, in the same manner as persons employed intermittently in the Government service are allowed expenses under section 5703 of title 5 .
+- **(c)** Meetings The Board shall meet at least once each year to select the individuals who will be eligible to serve as Fellows.
+- **(d)** Compensation and per diem Members of the Board shall receive no compensation on account of their service on the Board, but while away from their homes or regular places of business in the performance of their duties under this chapter, may be allowed travel expenses, including per diem in lieu of subsistence, in the same manner as persons employed intermittently in the Government service are allowed expenses under section 5703 of title 5.
 
 ## Source Credit
 
 *([Pub. L. 99–399, title X, § 1003](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 893](https://www.govinfo.gov/link/statute/100/893); [Pub. L. 101–454, § 9(c)(1)](https://www.govinfo.gov/link/plaw/101/public/454), Oct. 24, 1990, [104 Stat. 1066](https://www.govinfo.gov/link/statute/104/1066); [Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. A, title XIII, § 1335(f), Oct. 21, 1998, [112 Stat. 2681–788](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “member”.
+Editorial Notes
+Amendments 1998—Subsec. (b). Pub. L. 105–277, § 1335(f)(1), substituted “7 members” for “9 members” in introductory provisions. Subsec. (b)(3), (4). Pub. L. 105–277, § 1335(f)(2)–(4), redesignated par. (4) as (3), substituted “Five” for “Six”, and struck out former par. (3) which read as follows: “An officer or employee of the United States Information Agency, designated by the Director of that Agency.” 1990—Subsec. (b)(4). Pub. L. 101–454 substituted “international affairs or foreign languages,” for “Soviet or Eastern European area studies or languages,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–277 effective Oct. 1, 1999, see section 1301 of Pub. L. 105–277, set out as an Effective Date note under section 6531 of this title.
+Effective Date of 1990 Amendment Pub. L. 101–454, § 9(c)(2), Oct. 24, 1990, 104 Stat. 1066, provided that: “The amendment made by paragraph (1) [amending this section] shall apply only to appointments to the Fascell Fellowship Board after the date of the enactment of this section [Oct. 24, 1990] and shall not affect the service of members of such board on the date of the enactment of this section.”

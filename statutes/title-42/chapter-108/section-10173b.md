@@ -3,32 +3,39 @@ title: "Section 10173b - Review Panel"
 usc_title: 42
 usc_section: "10173b"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10173b"
-generated_at: "2026-11-23T21:26:33.347Z"
+generated_at: "2026-12-06T16:16:45.685Z"
 status: "active"
 ---
 
 # § 10173b. Review Panel
 
-- **(a)** The Review Panel required to be established by section 10173a(b)(1) of this title shall consist of a Chairman selected by the Secretary in consultation with the Governor of the State or governing body of the Indian tribe, as appropriate, that is party to such agreement and 6 other members as follows:
+- **(a)** In general The Review Panel required to be established by section 10173a(b)(1) of this title shall consist of a Chairman selected by the Secretary in consultation with the Governor of the State or governing body of the Indian tribe, as appropriate, that is party to such agreement and 6 other members as follows:
   - **(1)** 2 members selected by the Governor of such State or governing body of such Indian tribe;
   - **(2)** 2 members selected by units of local government affected by the repository or monitored retrievable storage facility;
   - **(3)** 1 member to represent persons making payments into the Waste Fund, to be selected by the Secretary; and
   - **(4)** 1 member to represent other public interests, to be selected by the Secretary.
-- **(b)**
+- **(b)** Terms
   - **(1)** The members of the Review Panel shall serve for terms of 4 years each.
   - **(2)** Members of the Review Panel who are not full-time employees of the Federal Government, shall receive a per diem compensation for each day spent conducting work of the Review Panel, including their necessary travel or other expenses while engaged in the work of the Review Panel.
   - **(3)** Expenses of the Panel shall be paid by the Secretary from the Waste Fund.
-- **(c)** The Review Panel shall—
+- **(c)** Duties The Review Panel shall—
   - **(1)** advise the Secretary on matters relating to the proposed repository or monitored retrievable storage facility, including issues relating to design, construction, operation, and decommissioning of the facility;
   - **(2)** evaluate performance of the repository or monitored retrievable storage facility, as it considers appropriate;
   - **(3)** recommend corrective actions to the Secretary;
   - **(4)** assist in the presentation of State or affected Indian tribe and local perspectives to the Secretary; and
   - **(5)** participate in the planning for and the review of preoperational data on environmental, demographic, and socioeconomic conditions of the site and the local community.
-- **(d)** The Secretary shall promptly 1 1 So in original. make available promptly 1 any information in the Secretary’s possession requested by the Panel or its Chairman.
-- **(e)** The requirements of chapter 10 of title 5 shall not apply to a Review Panel established under this subchapter.
+- **(d)** Information The Secretary shall promptly 1 1 So in original. make available promptly 1 any information in the Secretary’s possession requested by the Panel or its Chairman.
+- **(e)** Chapter 10 of title 5 The requirements of chapter 10 of title 5 shall not apply to a Review Panel established under this subchapter.
 
 ## Source Credit
 
-*([Pub. L. 97–425, title I, § 172](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) [title III, § 300]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5031](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–239](https://www.govinfo.gov/link/statute/101/1330); amended [Pub. L. 117–286, § 4(a)(272)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4335](https://www.govinfo.gov/link/statute/136/4335).)*
+*([Pub. L. 97–425, title I, § 172](https://www.govinfo.gov/link/plaw/97/public/425), as added [Pub. L. 100–202, § 101(d) \[title III, § 300\]](https://www.govinfo.gov/link/plaw/100/public/202), Dec. 22, 1987, [101 Stat. 1329–104](https://www.govinfo.gov/link/statute/101/1329), 1329–121; [Pub. L. 100–203, title V, § 5031](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–239](https://www.govinfo.gov/link/statute/101/1330); amended [Pub. L. 117–286, § 4(a)(272)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4335](https://www.govinfo.gov/link/statute/136/4335).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Codification Pub. L. 100–202 and Pub. L. 100–203 added identical sections.
+Amendments 2022—Subsec. (e). Pub. L. 117–286 substituted “Chapter 10 of title 5” for “Federal Advisory Committee Act” in heading and “chapter 10 of title 5” for “the Federal Advisory Committee Act” in text.

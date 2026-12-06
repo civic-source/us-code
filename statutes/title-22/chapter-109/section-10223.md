@@ -3,16 +3,16 @@ title: "Section 10223 - Sanctions and policy coordination for Burma"
 usc_title: 22
 usc_section: "10223"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10223"
-generated_at: "2026-11-23T21:25:58.795Z"
+generated_at: "2026-12-06T16:16:14.465Z"
 status: "active"
 ---
 
 # § 10223. Sanctions and policy coordination for Burma
 
-- **(a)** The head of the Office of Sanctions Coordination in the Department of State should develop a comprehensive strategy for the implementation of the full range of United States diplomatic capabilities to implement Burma-related sanctions in order to promote human rights and the restoration of civilian government in Burma.
-- **(b)** The strategy described in subsection (a) should include plans and steps to—
+- **(a)** In general The head of the Office of Sanctions Coordination in the Department of State should develop a comprehensive strategy for the implementation of the full range of United States diplomatic capabilities to implement Burma-related sanctions in order to promote human rights and the restoration of civilian government in Burma.
+- **(b)** Matters to be included The strategy described in subsection (a) should include plans and steps to—
   - **(1)** coordinate the sanctions policies of the United States with relevant bureaus and offices in the Department of State and other relevant United States Government agencies;
   - **(2)** conduct relevant research and vetting of entities and individuals that may be subject to sanctions and coordinate with other United States Government agencies and international financial intelligence units to assist in efforts to enforce anti-money laundering and anti-corruption laws and regulations;
   - **(3)** promote a comprehensive international effort to impose and enforce multilateral sanctions with respect to Burma;

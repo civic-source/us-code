@@ -3,9 +3,9 @@ title: "Section 2651 - Passengers and merchandise to Guam: sea transport"
 usc_title: 10
 usc_section: "2651"
 chapter: 157
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2651"
-generated_at: "2026-11-23T21:25:32.641Z"
+generated_at: "2026-12-06T16:15:51.163Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ Whenever space is available, passengers, and merchandise produced in the United 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4747 | 10:1368. 10:1371 (last 29 words). | Mar. 3, 1911, ch. 209 (4th proviso under “Transportation of the Army and Its Supplies”), 36 Stat. 1051 . |
-|  |  | Mar. 2, 1907, ch. 2511 (last 29 words of 6th proviso under “Transportation of the Army and Its Supplies”), 34 Stat. 1171 . |
+| 4747 | 10:1368. 10:1371 (last 29 words). | Mar. 3, 1911, ch. 209 (4th proviso under “Transportation of the Army and Its Supplies”), 36 Stat. 1051. |
+|  |  | Mar. 2, 1907, ch. 2511 (last 29 words of 6th proviso under “Transportation of the Army and Its Supplies”), 34 Stat. 1171. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,11 @@ Mar. 2, 1907, ch. 2511
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 267, § 4747; renumbered § 2651 and amended [Pub. L. 108–375, div. A, title X, § 1072(a)](https://www.govinfo.gov/link/plaw/108/public/375), (b)(4), Oct. 28, 2004, [118 Stat. 2057](https://www.govinfo.gov/link/statute/118/2057), 2058; [Pub. L. 109–163, div. A, title X, § 1057(a)(6)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3441](https://www.govinfo.gov/link/statute/119/3441); [Pub. L. 111–383, div. A, title X, § 1075(h)(4)(A)(ii)](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4377](https://www.govinfo.gov/link/statute/124/4377).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4747 10:1368. 10:1371 (last 29 words). Mar. 3, 1911, ch. 209 (4th proviso under “Transportation of the Army and Its Supplies”), 36 Stat. 1051. Mar. 2, 1907, ch. 2511 (last 29 words of 6th proviso under “Transportation of the Army and Its Supplies”), 34 Stat. 1171. The words “without displacing military supplies” and “of the island of”, in 10:1368 and 1371, are omitted as surplusage. The words “produced in the United States, or the Territories, Commonwealths, and possessions” are substituted for the words “of American production”.
+Editorial Notes
+Amendments 2011—Pub. L. 111–383 made technical amendment to directory language of Pub. L. 109–163, § 1057(a)(6). See 2006 Amendment note below. 2006—Pub. L. 109–163, § 1057(a)(6), as amended by Pub. L. 111–383, substituted “Commonwealths and possessions” for “Territories, Commonwealths, and possessions”. 2004—Pub. L. 108–375, § 1072(b)(4), substituted “the Department of Defense, under regulations and at rates to be prescribed by the Secretary of Defense” for “Army transport agencies or, within bulk space allocations made to the Department of the Army, on vessels operated by any transport agency of the Department of Defense, under regulations and at rates to be prescribed by the Secretary of the Army”. Pub. L. 108–375, § 1072(a), renumbered section 4747 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Pub. L. 111–383, div. A, title X, § 1075(h), Jan. 7, 2011, 124 Stat. 4377, provided that amendment by section 1075(h)(4)(A)(ii) is effective as of Jan. 6, 2006, and as if included in Pub. L. 109–163 as enacted.

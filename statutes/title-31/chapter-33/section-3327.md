@@ -3,9 +3,9 @@ title: "Section 3327 - General authority to issue checks and other drafts"
 usc_title: 31
 usc_section: "3327"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3327"
-generated_at: "2026-11-23T21:26:10.570Z"
+generated_at: "2026-12-06T16:16:25.656Z"
 status: "active"
 ---
 
@@ -23,10 +23,14 @@ Historical and Revision Notes
 
 3327
 
-In General
-
-Phase-in of Amendments
-
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 952](https://www.govinfo.gov/link/statute/96/952); [Pub. L. 106–433, § 2](https://www.govinfo.gov/link/plaw/106/public/433), Nov. 6, 2000, [114 Stat. 1910](https://www.govinfo.gov/link/statute/114/1910).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3327 31:526. R.S. § 3644. The words “Secretary of the Treasury” are substituted for “Treasurer” because of the source provisions restated in section 321(c) of the revised title. The words “may issue a check or other draft” are substituted for “shall be subject to the draft of” for consistency in the revised title. The words “public money” are substituted for “moneys” because section 10 of the Act of August 6, 1846 (ch. 90, 9 Stat. 61), from which section 3644 of the Revised Statutes is derived, used the term “public money”. The words “obligation of the United States Government” are substituted for “on the public account”, and the words “may designate a depositary to issue a check or draft on public money held by the depositary to pay an obligation of the Government” are substituted for “is authorized to draw upon any of the depositaries” for clarity and consistency. The words “at such times and in such forms . . . shall be” are omitted as surplus. The words “United States Postal Service” and “Postmaster General” are omitted because of 39:410. The words “report to the Secretary on public money paid and received by the depositary” are substituted for “so drawn upon shall make returns to the Treasury Department” for clarity and consistency.
+Editorial Notes
+Amendments 2000—Pub. L. 106–433 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment and Transitional Rule Pub. L. 106–433, § 3, Nov. 6, 2000, 114 Stat. 1910, provided that: “(a) In General.— The amendments made by this Act [amending this section] shall apply with respect to all mailings of checks or other drafts issued on or after the date which is 3 years after the date of the enactment of this Act [Nov. 6, 2000]. “(b) Phase-in of Amendments.— Effective on the date of the enactment of this Act, the Secretary of the Treasury shall commence procedures to gradually implement the amendments made by this Act in advance of the effective date described in subsection (a). Not later than 1 year after the date of the enactment of this Act, and annually thereafter for each of the next 2 years, the Secretary shall transmit to each House of the Congress a report describing the manner and extent to which the requirements of the preceding sentence have been carried out.”

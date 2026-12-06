@@ -3,9 +3,9 @@ title: "Section 74a - Permanent loan of funds by Board of Trustees to Treasury; 
 usc_title: 20
 usc_section: "74a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 74a"
-generated_at: "2026-11-23T21:25:46.917Z"
+generated_at: "2026-12-06T16:16:03.342Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Treasury is authorized and directed to receive into the Tre
 ## Source Credit
 
 *(Apr. 10, 1943, ch. 46, [57 Stat. 62](https://www.govinfo.gov/link/statute/57/62); [Pub. L. 94–418](https://www.govinfo.gov/link/plaw/94/public/418), Sept. 21, 1976, [90 Stat. 1278](https://www.govinfo.gov/link/statute/90/1278).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Mar. 24, 1937, ch. 50, 50 Stat. 51, which comprises this subchapter.
+Amendments 1976—Pub. L. 94–418 inserted provision authorizing alternate interest rate to existing interest rate of 4 per centum per annum.

@@ -3,9 +3,9 @@ title: "Section 953 - Private correspondence with foreign governments"
 usc_title: 18
 usc_section: "953"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 953"
-generated_at: "2026-11-23T21:25:44.019Z"
+generated_at: "2026-12-06T16:16:04.748Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any citizen of the United States, wherever he may be, who, without authority of 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 744](https://www.govinfo.gov/link/statute/62/744); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 5 (Mar. 4, 1909, ch. 321, § 5, 35 Stat. 1088; Apr. 22, 1932, ch. 126, 47 Stat. 132). The reference to any citizen or resident within the jurisdiction of the United States not duly authorized “who counsels, advises or assists in such correspondence with such intent” was omitted as unnecessary in view of definition of principal in section 2. Mandatory punishment provision was rephrased in the alternative. Minor changes of arrangement and in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in first par.

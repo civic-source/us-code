@@ -3,28 +3,31 @@ title: "Section 1396 - Special rules for plans under section 404(c) of title 26"
 usc_title: 29
 usc_section: "1396"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1396"
-generated_at: "2026-11-23T21:26:02.300Z"
+generated_at: "2026-12-06T16:16:17.834Z"
 status: "active"
 ---
 
 # § 1396. Special rules for plans under section 404(c) of title 26
 
-- **(a)** In the case of a plan described in subsection (b)—
-  - **(1)** if an employer withdraws prior to a termination described in section 1341a(a)(2) of this title , the amount of withdrawal liability to be paid in any year by such employer shall be an amount equal to the greater of—
-    - **(A)** the amount determined under section 1399(c)(1)(C)(i) of this title , or
+- **(a)** Amount of withdrawal liability; determinative factors In the case of a plan described in subsection (b)—
+  - **(1)** if an employer withdraws prior to a termination described in section 1341a(a)(2) of this title, the amount of withdrawal liability to be paid in any year by such employer shall be an amount equal to the greater of—
+    - **(A)** the amount determined under section 1399(c)(1)(C)(i) of this title, or
     - **(B)** the product of—
       - **(i)** the number of contribution base units for which the employer would have been required to make contributions for the prior plan year if the employer had not withdrawn, multiplied by
       - **(ii)** the contribution rate for the plan year which would be required to meet the amortization schedules contained in section 1423(d)(3)(B)(ii) 1 1 See References in Text note below. of this title (determined without regard to any limitation on such rate otherwise provided by this subchapter)
-  - **(2)** the withdrawal liability of an employer who withdraws after December 31, 1983 , as a result of a termination described in section 1341a(a)(2) of this title which is agreed to by the labor organization that appoints the employee representative on the joint board of trustees which sponsors the plan, shall be determined under subsection (c) if—
-    - **(A)** as a result of prior employer withdrawals in any plan year commencing after January 1, 1980 , the number of contribution base units is reduced to less than 67 percent of the average number of such units for the calendar years 1974 through 1979; and
+
+    except that an employer shall not be required to pay an amount in excess of the withdrawal liability computed with interest; and
+
+  - **(2)** the withdrawal liability of an employer who withdraws after December 31, 1983, as a result of a termination described in section 1341a(a)(2) of this title which is agreed to by the labor organization that appoints the employee representative on the joint board of trustees which sponsors the plan, shall be determined under subsection (c) if—
+    - **(A)** as a result of prior employer withdrawals in any plan year commencing after January 1, 1980, the number of contribution base units is reduced to less than 67 percent of the average number of such units for the calendar years 1974 through 1979; and
     - **(B)** at least 50 percent of the withdrawal liability attributable to the first 33 percent decline described in subparagraph (A) has been determined by the plan sponsor to be uncollectible within the meaning of regulations of the corporation of general applicability; and
     - **(C)** the rate of employer contributions under the plan for each plan year following the first plan year beginning after September 26, 1980 and preceding the termination date equals or exceeds the rate described in section 1423(d)(3) 1 of this title.
-- **(b)** A plan is described in this subsection if—
+- **(b)** Covered plans A plan is described in this subsection if—
   - **(1)** it is a plan described in section 404(c) of title 26 or a continuation thereof; and
-  - **(2)** participation in the plan is substantially limited to individuals who retired prior to January 1, 1976 .
-- **(c)**
+  - **(2)** participation in the plan is substantially limited to individuals who retired prior to January 1, 1976.
+- **(c)** Amount of liability of employer; “a year of signatory service” defined
   - **(1)** The amount of an employer’s liability under this paragraph is the product of—
     - **(A)** the amount of the employer’s withdrawal liability determined without regard to this section, and
     - **(B)** the greater of 90 percent, or a fraction—
@@ -35,3 +38,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–406, title IV, § 4216](https://www.govinfo.gov/link/plaw/93/public/406), as added [Pub. L. 96–364, title I, § 104(2)](https://www.govinfo.gov/link/plaw/96/public/364), Sept. 26, 1980, [94 Stat. 1234](https://www.govinfo.gov/link/statute/94/1234).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1423 of this title, referred to in subsec. (a)(1)(B)(ii), (2)(C), was repealed by Pub. L. 113–235, div. O, title I, § 108(a)(1), Dec. 16, 2014, 128 Stat. 2786.

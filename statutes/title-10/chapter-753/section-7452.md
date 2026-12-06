@@ -3,9 +3,9 @@ title: "Section 7452 - Cadets: hazing"
 usc_title: 10
 usc_section: "7452"
 chapter: 753
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7452"
-generated_at: "2026-11-23T21:25:32.860Z"
+generated_at: "2026-12-06T16:15:51.593Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4352(a) 4352(b) 4352(c) | 10:1163 (1st par.). 10:1163 (1st 32 words of last par.). 10:1163 (last par., less 1st 32 words). | Mar. 2, 1901, ch. 804 (2d proviso under “Permanent Establishment”); restated Apr. 19, 1910, ch. 174 (38th par. under “Buildings and Grounds”), 36 Stat. 323 . |
+| 4352(a) 4352(b) 4352(c) | 10:1163 (1st par.). 10:1163 (1st 32 words of last par.). 10:1163 (last par., less 1st 32 words). | Mar. 2, 1901, ch. 804 (2d proviso under “Permanent Establishment”); restated Apr. 19, 1910, ch. 174 (38th par. under “Buildings and Grounds”), 36 Stat. 323. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,11 @@ Apr. 19, 1910, ch. 174
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 244, § 4352; renumbered § 7452, [Pub. L. 115–232, div. A, title VIII, § 808(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839); amended [Pub. L. 116–283, div. A, title IX, § 924(c)(1)(A)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3826](https://www.govinfo.gov/link/statute/134/3826).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4352(a) 4352(b) 4352(c) 10:1163 (1st par.). 10:1163 (1st 32 words of last par.). 10:1163 (last par., less 1st 32 words). Mar. 2, 1901, ch. 804 (2d proviso under “Permanent Establishment”); restated Apr. 19, 1910, ch. 174 (38th par. under “Buildings and Grounds”), 36 Stat. 323. In subsection (a), the word “violations” is substituted for the words “infractions of the same”. The words “to embody a clear” are omitted as surplusage. In subsection (b), the words “the penalty for which is or may be” are substituted for the words “which would involve”. The words “may not be dismissed for that offense except under sentence of such a court” are substituted for the words “shall be granted”. In subsection (c), the words “a regular component” are inserted, since the source statute historically applied only to the regular components.
+Editorial Notes
+Amendments 2021—Subsec. (c). Pub. L. 116–283 substituted “Marine Corps, or Space Force” for “or Marine Corps”. 2018—Pub. L. 115–232 renumbered section 4352 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

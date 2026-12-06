@@ -1,13 +1,19 @@
 ---
-title: "Section 3795 - Repealed. Pub. L. 104–201, div. C, title XXXV, § 3546(a)(1) , Sept. 23, 1996 , 110 Stat. 2867"
+title: "Section 3795 - Repealed. Pub. L. 104–201, div. C, title XXXV, § 3546(a)(1), Sept. 23, 1996, 110 Stat. 2867"
 usc_title: 22
 usc_section: "3795"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3795"
-generated_at: "2026-11-23T21:25:58.598Z"
+generated_at: "2026-12-06T16:16:14.167Z"
 status: "repealed"
 ---
 
-# § 3795. Repealed. Pub. L. 104–201, div. C, title XXXV, § 3546(a)(1) , Sept. 23, 1996 , 110 Stat. 2867
+# § 3795. Repealed. Pub. L. 104–201, div. C, title XXXV, § 3546(a)(1), Sept. 23, 1996, 110 Stat. 2867
 
+
+## Notes
+
+Section, Pub. L. 96–70, title I, § 1605(a), Sept. 27, 1979, 93 Stat. 491, related to change in tolls for fiscal year beginning Oct. 1, 1979.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 96–70, title I, § 1605(b), Sept. 27, 1979, 93 Stat. 492, provided that this section was to take effect on Sept. 27, 1979, prior to repeal by Pub. L. 104–201, div. C, title XXXV, § 3546(a)(1), Sept. 23, 1996, 110 Stat. 2867.

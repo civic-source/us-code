@@ -3,15 +3,15 @@ title: "Section 19132 - National Engineering Biology Research and Development In
 usc_title: 42
 usc_section: "19132"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19132"
-generated_at: "2026-11-23T21:26:33.873Z"
+generated_at: "2026-12-06T16:16:46.105Z"
 status: "active"
 ---
 
 # § 19132. National Engineering Biology Research and Development Initiative
 
-- **(a)** The President, acting through the Office of Science and Technology Policy, shall implement a National Engineering Biology Research and Development Initiative to advance societal well-being, national security, sustainability, and economic productivity and competitiveness through the following:
+- **(a)** In general The President, acting through the Office of Science and Technology Policy, shall implement a National Engineering Biology Research and Development Initiative to advance societal well-being, national security, sustainability, and economic productivity and competitiveness through the following:
   - **(1)** Advancing areas of research at the intersection of the biological, physical, chemical, data, and computational and information sciences and engineering to accelerate scientific understanding and technological innovation in engineering biology.
   - **(2)** Advancing areas of biomanufacturing research to optimize, standardize, scale, and deliver new products and solutions.
   - **(3)** Supporting social and behavioral sciences and economics research that advances the field of engineering biology and contributes to the development and public understanding of new products, processes, and technologies.
@@ -21,7 +21,7 @@ status: "active"
   - **(7)** Expanding the number of researchers, educators, and students and a retooled workforce with engineering biology training, including from traditionally underrepresented and underserved populations.
   - **(8)** Accelerating the translation and commercialization of engineering biology and biomanufacturing research and development by the private sector.
   - **(9)** Improving the interagency planning and coordination of Federal Government activities related to engineering biology.
-- **(b)** The activities of the Initiative shall include the following:
+- **(b)** Initiative activities The activities of the Initiative shall include the following:
   - **(1)** Sustained support for engineering biology research and development through the following:
     - **(A)** Grants to fund the work of individual investigators and teams of investigators, including interdisciplinary teams.
     - **(B)** Projects funded under joint solicitations by a collaboration of not fewer than two agencies participating in the Initiative.
@@ -35,7 +35,7 @@ status: "active"
     - **(A)** Research conducted at Federal laboratories.
     - **(B)** Grants to fund the work of investigators at institutions of higher education and other nonprofit research institutions.
     - **(C)** Incentivized development of retooled industrial sites across the country that foster a pivot to modernized engineering biology initiatives.
-    - **(D)** Awards under the Small Business Innovation Research Program and the Small Business Technology Transfer Program (as described in section 638 of title 15 ).
+    - **(D)** Awards under the Small Business Innovation Research Program and the Small Business Technology Transfer Program (as described in section 638 of title 15).
   - **(4)** Support for education and training of undergraduate and graduate students in engineering biology, biomanufacturing, bioprocess engineering, and computational science applied to engineering biology and in the related ethical, legal, environmental, safety, security, and other societal domains.
   - **(5)** Support for a national network of testbeds based on open standards, interfaces, and processes, including by repurposing existing facilities such as those specified in paragraph (3)(C), that would enable scale up of laboratory engineering biology research.
   - **(6)** Activities to develop robust mechanisms for documenting and quantifying the outputs and economic benefits of engineering biology.
@@ -44,8 +44,8 @@ status: "active"
     - **(B)** Facilitating public-private partnerships in engineering biology research and development, including to address barriers to scaling up innovations in engineering biology.
     - **(C)** Connecting researchers, graduate students, and postdoctoral fellows with entrepreneurship education and training opportunities.
     - **(D)** Supporting proof of concept activities and the formation of startup companies including through programs such as the Small Business Innovation Research Program and the Small Business Technology Transfer Program.
-- **(c)** The Initiative shall include, to the maximum extent practicable, outreach to primarily undergraduate and historically Black colleges and universities, Tribal Colleges or Universities, and minority-serving institutions about Initiative opportunities, and shall encourage the development of research collaborations between research-intensive universities and primarily undergraduate and historically Black colleges and universities, Tribal Colleges or Universities, and minority-serving institutions.
-- **(d)** Initiative activities shall take into account ethical, legal, environmental, safety, security, and other appropriate societal issues by carrying out the following:
+- **(c)** Expanding participation The Initiative shall include, to the maximum extent practicable, outreach to primarily undergraduate and historically Black colleges and universities, Tribal Colleges or Universities, and minority-serving institutions about Initiative opportunities, and shall encourage the development of research collaborations between research-intensive universities and primarily undergraduate and historically Black colleges and universities, Tribal Colleges or Universities, and minority-serving institutions.
+- **(d)** Ethical, legal, environmental, safety, security, and societal issues Initiative activities shall take into account ethical, legal, environmental, safety, security, and other appropriate societal issues by carrying out the following:
   - **(1)** Supporting research, including in the social sciences, and other activities addressing ethical, legal, environmental, and other appropriate societal issues related to engineering biology, including integrating research on such topics with the research and development in engineering biology, and encouraging the dissemination of the results of such research, including through interdisciplinary engineering biology research centers described in subsection (b)(1)(C).
   - **(2)** Supporting research and other activities related to the safety and security implications of engineering biology, including outreach to increase awareness among Federal researchers and federally-funded researchers at institutions of higher education about potential safety and security implications of engineering biology research, as appropriate.
   - **(3)** Ensuring that input from Federal and non-Federal experts on the ethical, legal, environmental, safety, security, and other appropriate societal issues related to engineering biology is integrated into the Initiative.

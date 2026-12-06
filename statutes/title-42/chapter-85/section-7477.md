@@ -3,9 +3,9 @@ title: "Section 7477 - Enforcement"
 usc_title: 42
 usc_section: "7477"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7477"
-generated_at: "2026-11-23T21:26:33.102Z"
+generated_at: "2026-12-06T16:16:45.466Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Administrator shall, and a State may, take such measures, including issuance
 ## Source Credit
 
 *(July 14, 1955, ch. 360, title I, § 167, as added [Pub. L. 95–95, title I, § 127(a)](https://www.govinfo.gov/link/plaw/95/public/95), Aug. 7, 1977, [91 Stat. 740](https://www.govinfo.gov/link/statute/91/740); amended [Pub. L. 101–549, title I, § 110(3)](https://www.govinfo.gov/link/plaw/101/public/549), title VII, § 708, Nov. 15, 1990, [104 Stat. 2470](https://www.govinfo.gov/link/statute/104/2470), 2684.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–549, § 708, substituted “construction or modification of a major emitting facility” for “construction of a major emitting facility”. Pub. L. 101–549, § 110(3), substituted “designated pursuant to section 7407(d) as attainment or unclassifiable” for “included in the list promulgated pursuant to paragraph (1)(D) or (E) of subsection (d) of section 7407 of this title”.

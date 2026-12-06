@@ -3,9 +3,9 @@ title: "Section 3603 - Chief Information Officers Council"
 usc_title: 44
 usc_section: "3603"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3603"
-generated_at: "2026-11-23T21:26:18.442Z"
+generated_at: "2026-12-06T16:16:34.361Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
   - **(1)** The Deputy Director for Management of the Office of Management and Budget, who shall act as chairperson of the Council.
   - **(2)** The Administrator of the Office of Electronic Government.
   - **(3)** The Administrator of the Office of Information and Regulatory Affairs.
-  - **(4)** The chief information officer of each agency described under section 901(b) of title 31 .
+  - **(4)** The chief information officer of each agency described under section 901(b) of title 31.
   - **(5)** The chief information officer of the Central Intelligence Agency.
   - **(6)** The chief information officer of the Department of the Army, the Department of the Navy, and the Department of the Air Force, if chief information officers have been designated for such departments under section 3506(a)(2)(B).
   - **(7)** Any other officer or employee of the United States designated by the chairperson.
@@ -33,7 +33,7 @@ status: "active"
   - **(2)** Share experiences, ideas, best practices, and innovative approaches related to information resources management.
   - **(3)** Assist the Administrator in the identification, development, and coordination of multiagency projects and other innovative initiatives to improve Government performance through the use of information technology.
   - **(4)** Promote the development and use of common performance measures for agency information resources management under this chapter and title II of the E-Government Act of 2002.
-  - **(5)** Work as appropriate with the National Institute of Standards and Technology and the Administrator to develop recommendations on information technology standards developed under section 20 of the National Institute of Standards and Technology Act ( 15 U.S.C. 278g–3 ) and promulgated under section 11331 of title 40 , and maximize the use of commercial standards as appropriate, including the following:
+  - **(5)** Work as appropriate with the National Institute of Standards and Technology and the Administrator to develop recommendations on information technology standards developed under section 20 of the National Institute of Standards and Technology Act (15 U.S.C. 278g–3) and promulgated under section 11331 of title 40, and maximize the use of commercial standards as appropriate, including the following:
     - **(A)** Standards and guidelines for interconnectivity and interoperability as described under section 3504.
     - **(B)** Consistent with the process under section 207(d) of the E-Government Act of 2002, standards and guidelines for categorizing Federal Government electronic information to enable efficient use of technologies, such as through the use of extensible markup language.
     - **(C)** Standards and guidelines for Federal Government computer system efficiency and security.
@@ -43,3 +43,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–347, title I, § 101(a)](https://www.govinfo.gov/link/plaw/107/public/347), Dec. 17, 2002, [116 Stat. 2905](https://www.govinfo.gov/link/statute/116/2905).)*
+
+## Notes
+
+Editorial Notes
+References in Text The E-Government Act of 2002, referred to in subsec. (f)(4), is Pub. L. 107–347, Dec. 17, 2002, 116 Stat. 2899. Title II of the Act, including section 207(d) of the Act, is set out as a note under section 3501 of this title. For complete classification of this Act to the Code, see Tables. No act with the name the “Federal Records Act”, referred to in subsec. (f)(7), has been enacted. The Federal Records Act of 1950, which has a similar name, was title V of act June 30, 1949, ch. 288, as added Sept. 5, 1950, ch. 849, § 6(d), 64 Stat. 583, which was classified generally to sections 392 to 396 and 397 to 401 of former Title 44, Public Printing and Documents. Section 6(d) of act Sept. 5, 1950, was repealed by Pub. L. 90–620, Oct. 22, 1968, 82 Stat. 1238, the first section of which enacted this title. For disposition of sections of former Title 44, see Table at the beginning of this title. Title V of act June 30, 1949, was repealed by Pub. L. 107–217, § 4, Aug. 21, 2002, 116 Stat. 1303.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 120 days after Dec. 17, 2002, see section 402(a) of Pub. L. 107–347, set out as a note under section 3601 of this title.

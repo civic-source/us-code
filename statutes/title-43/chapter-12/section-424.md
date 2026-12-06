@@ -3,9 +3,9 @@ title: "Section 424 - Disposal of lands classified as temporarily or permanently
 usc_title: 43
 usc_section: "424"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 424"
-generated_at: "2026-11-23T21:26:19.779Z"
+generated_at: "2026-12-06T16:16:34.905Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior, hereinafter styled the Secretary, is authorized i
 ## Source Credit
 
 *(May 16, 1930, ch. 292, § 1, [46 Stat. 367](https://www.govinfo.gov/link/statute/46/367).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 423 to 423g and 610 of this title, referred to in text, was in the original “the Act of May 25, 1926”, meaning act of May 25, 1926, ch. 383, 44 Stat. 636, which enacted sections 423 to 423g and 610 of this title. Section 610 of this title has been omitted from the Code. For complete classification of this Act to the Code, see Tables. Hereinafter, referred to in text, means in sections 424a to 424d of this title.

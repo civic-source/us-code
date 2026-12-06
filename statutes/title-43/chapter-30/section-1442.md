@@ -3,9 +3,9 @@ title: "Section 1442 - Terms of lease; public lands for public airports"
 usc_title: 43
 usc_section: "1442"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1442"
-generated_at: "2026-11-23T21:26:19.837Z"
+generated_at: "2026-12-06T16:16:34.987Z"
 status: "active"
 ---
 
@@ -22,3 +22,14 @@ Any lease under section 1441 of this title shall be for a period not to exceed t
 ## Source Credit
 
 *(May 24, 1928, ch. 728, § 2, [45 Stat. 728](https://www.govinfo.gov/link/statute/45/728); June 23, 1938, ch. 601, § 1107(b), [52 Stat. 1027](https://www.govinfo.gov/link/statute/52/1027); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501); [Pub. L. 85–726, title XIV](https://www.govinfo.gov/link/plaw/85/public/726), §§ 1401(b), 1402(a), Aug. 23, 1958, [72 Stat. 806](https://www.govinfo.gov/link/statute/72/806).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was previously classified to section 212 of former Title 49, Transportation.
+Amendments 1958—Subsecs. (b), (c). Pub. L. 85–726, § 1402(a), substituted “Administrator of the Federal Aviation Agency” for “Civil Aeronautics Authority”. 1938—Subsecs. (b), (c). Act June 23, 1938, substituted “Civil Aeronautics Authority” for “Secretary of Commerce”.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of a Secretary of the Army.
+Effective Date of 1958 Amendment Pub. L. 85–726, title XV, § 1505(2), Aug. 23, 1958, 72 Stat. 811, provided that the amendment made by Pub. L. 85–726 is effective on 60th day following date on which Administrator of Federal Aviation Agency first appointed under Pub. L. 85–726 qualifies and takes office. Administrator appointed, qualified, and took office Oct. 31, 1958.
+Executive Documents
+Transfer of Functions For transfer of certain real property and functions relating to real property, insofar as they pertain to Air Force, from Secretary of the Army and Department of the Army to Secretary of the Air Force and Department of the Air Force, see Secretary of Defense Transfer Order No. 14 [§ 2(17)], eff. July 1, 1948.

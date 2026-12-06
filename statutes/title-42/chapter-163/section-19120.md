@@ -3,22 +3,22 @@ title: "Section 19120 - Evaluation"
 usc_title: 42
 usc_section: "19120"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19120"
-generated_at: "2026-11-23T21:26:33.873Z"
+generated_at: "2026-12-06T16:16:46.105Z"
 status: "active"
 ---
 
 # § 19120. Evaluation
 
-- **(a)** After the Directorate has been in operation for 6 years, the Director shall enter into an agreement with the National Academies to provide an evaluation of how well the Directorate is achieving the purposes identified in section 19102 of this title .
-- **(b)** The evaluation shall include—
+- **(a)** In general After the Directorate has been in operation for 6 years, the Director shall enter into an agreement with the National Academies to provide an evaluation of how well the Directorate is achieving the purposes identified in section 19102 of this title.
+- **(b)** Inclusions The evaluation shall include—
   - **(1)** an assessment of the impact of Directorate activities on the Foundation’s primary science mission;
-  - **(2)** an assessment of the Directorate’s impact on the challenges and key technology focus areas under section 19107 of this title ;
+  - **(2)** an assessment of the Directorate’s impact on the challenges and key technology focus areas under section 19107 of this title;
   - **(3)** an assessment of efforts to ensure coordination between the Directorate and other Federal agencies, and with external entities;
   - **(4)** a description of lessons learned from operation of the Directorate; and
   - **(5)** recommended funding levels for the Directorate;
-- **(c)** On completion of the evaluation, the evaluation shall be made available to Congress and the public.
+- **(c)** Availability On completion of the evaluation, the evaluation shall be made available to Congress and the public.
 
 ## Source Credit
 

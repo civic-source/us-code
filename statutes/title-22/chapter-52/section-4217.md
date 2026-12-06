@@ -3,9 +3,9 @@ title: "Section 4217 - Embezzlement of fees or of effects of American citizens"
 usc_title: 22
 usc_section: "4217"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4217"
-generated_at: "2026-11-23T21:25:58.637Z"
+generated_at: "2026-12-06T16:16:14.219Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Every consular officer who willfully neglects to render true and just quarterly 
 ## Source Credit
 
 *(R.S. § 1734; Dec. 21, 1898, ch. 36, § 3, [30 Stat. 771](https://www.govinfo.gov/link/statute/30/771).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 1734 derived from act Mar. 3, 1869, ch. 125, § 5, 15 Stat. 322. Section was not enacted as part of the Foreign Service Act of 1980 which comprises this chapter. Section was formerly classified to section 1198 of this title, and prior thereto to section 102 of this title.

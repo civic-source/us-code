@@ -3,9 +3,9 @@ title: "Section 486 - Waiver of requirements as to reports from or examinations 
 usc_title: 12
 usc_section: "486"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 486"
-generated_at: "2026-11-23T21:25:36.797Z"
+generated_at: "2026-12-06T16:15:55.631Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever member banks are required to obtain reports from affiliates, or wheneve
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 21 (par.), as added Aug. 23, 1935, ch. 614, title III, § 325, [49 Stat. 715](https://www.govinfo.gov/link/statute/49/715).)*
+
+## Notes
+
+Editorial Notes
+Codification This section was not enacted as part of R.S. § 5240 which comprises this subchapter. Act Dec. 23, 1913, derived from R.S. § 5240.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

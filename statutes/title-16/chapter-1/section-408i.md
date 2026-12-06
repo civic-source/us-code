@@ -3,9 +3,9 @@ title: "Section 408i - Acceptance of territory ceded by Michigan; jurisdiction"
 usc_title: 16
 usc_section: "408i"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 408i"
-generated_at: "2026-11-23T21:25:51.431Z"
+generated_at: "2026-12-06T16:16:06.941Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Sole and exclusive jurisdiction over and within all the territory that is as of 
 ## Source Credit
 
 *(Mar. 6, 1942, ch. 150, § 1, [56 Stat. 133](https://www.govinfo.gov/link/statute/56/133).)*
+
+## Notes
+
+Editorial Notes
+Codification A provision accepting the act of the Michigan Legislature which ceded to the United States exclusive jurisdiction over the territory referred to in this section has been omitted as executed.
+Statutory Notes and Related Subsidiaries
+Notice to Michigan of Sections 408i to 408q Act Mar. 6, 1942, ch. 150, § 10, 56 Stat. 135, which act affected sections 408i to 408q of this title, provided: “That the Secretary of the Interior shall notify in writing the Governor of the State of Michigan of the passage and approval of this Act, and of the fact that the United States assumes police jurisdiction over said park as specified in said act of the State of Michigan.”

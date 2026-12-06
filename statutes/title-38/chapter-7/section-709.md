@@ -3,16 +3,16 @@ title: "Section 709 - Employment restrictions"
 usc_title: 38
 usc_section: "709"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 709"
-generated_at: "2026-11-23T21:26:16.562Z"
+generated_at: "2026-12-06T16:16:31.313Z"
 status: "active"
 ---
 
 # § 709. Employment restrictions
 
 - **(a)**
-  - **(1)** Notwithstanding section 3134(d) of title 5 , the number of Senior Executive Service positions in the Department which are filled by noncareer appointees in any fiscal year may not at any time exceed 5 percent of the average number of senior executives employed in Senior Executive Service positions in the Department during the preceding fiscal year.
+  - **(1)** Notwithstanding section 3134(d) of title 5, the number of Senior Executive Service positions in the Department which are filled by noncareer appointees in any fiscal year may not at any time exceed 5 percent of the average number of senior executives employed in Senior Executive Service positions in the Department during the preceding fiscal year.
   - **(2)** For purposes of this subsection, the average number of senior executives employed in Senior Executive Service positions in the Department during a fiscal year shall be equal to 25 percent of the sum of the total number of senior executives employed in Senior Executive Service positions in the Department on the last day of each quarter of such fiscal year.
 - **(b)** The number of positions in the Department which may be excepted from the competitive service, on a temporary or permanent basis, because of their confidential or policy-determining character may not at any time exceed the equivalent of 15 positions.
 - **(c)**
@@ -24,3 +24,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 395](https://www.govinfo.gov/link/statute/105/395); amended [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 709 and 710 were renumbered sections 1909 and 1910 of this title, respectively. Provisions similar to those in this section were contained in section 12 of Pub. L. 100–527, known as the Department of Veterans Affairs Act, prior to repeal by Pub. L. 102–83, § 3(3).
+Amendments 1992—Subsec. (c)(2)(A). Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director” and “Under Secretary for Benefits” for “Chief Benefits Director”.

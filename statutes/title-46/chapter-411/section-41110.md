@@ -3,9 +3,9 @@ title: "Section 41110 - Data collection"
 usc_title: 46
 usc_section: "41110"
 chapter: 411
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 41110"
-generated_at: "2026-11-23T21:26:37.196Z"
+generated_at: "2026-12-06T16:16:49.487Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Federal Maritime Commission shall publish on its website a calendar quarterl
 ## Source Credit
 
 *(Added [Pub. L. 117–146, § 9(a)](https://www.govinfo.gov/link/plaw/117/public/146), June 16, 2022, [136 Stat. 1277](https://www.govinfo.gov/link/statute/136/1277).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Rule of Construction Pub. L. 117–146, § 9(b), June 16, 2022, 136 Stat. 1277, provided that: “Nothing in this section [enacting this section], and the amendment made by this section, shall be construed to compel the public disclosure of any confidential or proprietary data, in accordance with section 552(b)(4) of title 5, United States Code.”

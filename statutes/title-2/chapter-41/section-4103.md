@@ -3,9 +3,9 @@ title: "Section 4103 - Contracts to furnish property, supplies, or services to C
 usc_title: 2
 usc_section: "4103"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4103"
-generated_at: "2026-11-23T21:25:21.293Z"
+generated_at: "2026-12-06T16:15:39.645Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Notwithstanding any provision to the contrary in any contract which is entered i
 ## Source Credit
 
 *([Pub. L. 98–63, title I, § 903(a)](https://www.govinfo.gov/link/plaw/98/public/63), July 30, 1983, [97 Stat. 336](https://www.govinfo.gov/link/statute/97/336).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 111b of this title prior to editorial reclassification and renumbering as this section. Section is from the Supplemental Appropriations Act, 1983.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 98–63, title I, § 903(b), July 30, 1983, 97 Stat. 336, provided that: “The provisions of this section [enacting this section] shall take effect with respect to sales or leases of property, supplies, or services to the Congress after the date of enactment of this section [July 30, 1983].”
+Sale or Lease of Property, Supplies, or Services to Congressional Budget Office Deemed Sale or Lease to Congress Sale or lease of property, supplies, or services to the Congressional Budget Office deemed a sale or lease of such property, supplies, or services to the Congress, see section 605 of this title.

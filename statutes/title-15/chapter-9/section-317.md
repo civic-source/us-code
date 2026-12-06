@@ -3,9 +3,9 @@ title: "Section 317 - Appropriations and estimates"
 usc_title: 15
 usc_section: "317"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 317"
-generated_at: "2026-11-23T21:25:39.630Z"
+generated_at: "2026-12-06T16:15:58.189Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The appropriations for the support of the National Weather Service shall be made
 ## Source Credit
 
 *(Oct. 1, 1890, ch. 1266, § 9, [26 Stat. 653](https://www.govinfo.gov/link/statute/26/653); 1940 Reorg. Plan No. IV, § 8, eff. June 30, 1940, 5 F.R. 2421, [54 Stat. 1236](https://www.govinfo.gov/link/statute/54/1236); 1965 Reorg. Plan No. 2, eff. July 13, 1965, 30 F.R. 8819, [79 Stat. 1318](https://www.govinfo.gov/link/statute/79/1318); 1970 Reorg. Plan No. 4, eff. Oct. 3, 1970, 35 F.R. 15627, [84 Stat. 2090](https://www.govinfo.gov/link/statute/84/2090).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 9 (less 1st 35 words) of act Oct. 1890. Remainder of such section 9 was classified to section 215 of former title 10, and was repealed by act Aug. 10, 1956, ch. 1041, 68A Stat. 648.
+Executive Documents
+Transfer of Functions Weather Bureau consolidated with Coast and Geodetic Survey to form new agency in Department of Commerce known as Environmental Science Services Administration by Reorg. Plan No. 2, of 1965, eff. July 13, 1965, 30 F.R. 8819, 79 Stat. 1318, set out as a note under section 311 of this title. Functions of Bureau and Chief of Bureau transferred to Secretary of Commerce by Reorg. Plan. Subsequently, Environmental Science Services Administration abolished and National Oceanic and Atmospheric Administration established. By Department Organization Order 25–5A, Secretary delegated to NOAA his functions under this chapter of the Code. By order of Acting Associate Administrator of NOAA, organizational name of Weather Bureau changed to National Weather Service. For further details, see Codification note set out under section 311 of this title. Reorg. Plan No. IV of 1940 transferred Weather Bureau from Department of Agriculture to Department of Commerce.

@@ -1,13 +1,19 @@
 ---
-title: "Section 232 - Repealed. Pub. L. 96–591, § 8(a) , Dec. 24, 1980 , 94 Stat. 3435"
+title: "Section 232 - Repealed. Pub. L. 96–591, § 8(a), Dec. 24, 1980, 94 Stat. 3435"
 usc_title: 33
 usc_section: "232"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 232"
-generated_at: "2026-11-23T21:26:11.290Z"
+generated_at: "2026-12-06T16:16:27.280Z"
 status: "repealed"
 ---
 
-# § 232. Repealed. Pub. L. 96–591, § 8(a) , Dec. 24, 1980 , 94 Stat. 3435
+# § 232. Repealed. Pub. L. 96–591, § 8(a), Dec. 24, 1980, 94 Stat. 3435
 
+
+## Notes
+
+Section, act June 7, 1897, ch. 4, § 1, as added Aug. 21, 1935, ch. 595, § 2, 49 Stat. 669, related to orders to helmsmen.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Dec. 24, 1981, see section 7 of Pub. L. 96–591, set out as an Effective Date of 1980 Amendment note under section 1604 of this title.

@@ -3,9 +3,9 @@ title: "Section 251d - Applicability to privately owned lands"
 usc_title: 16
 usc_section: "251d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 251d"
-generated_at: "2026-11-23T21:25:51.399Z"
+generated_at: "2026-12-06T16:16:06.903Z"
 status: "active"
 ---
 

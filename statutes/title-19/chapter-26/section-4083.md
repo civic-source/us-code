@@ -3,19 +3,25 @@ title: "Section 4083 - Period of relief"
 usc_title: 19
 usc_section: "4083"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4083"
-generated_at: "2026-11-23T21:25:42.873Z"
+generated_at: "2026-12-06T16:16:01.814Z"
 status: "active"
 ---
 
 # § 4083. Period of relief
 
-- **(a)** Subject to subsection (b), any import relief that the President provides under subsection (b) of section 4082 of this title may not, in the aggregate, be in effect for more than 3 years.
-- **(b)** If the initial period for any import relief provided under section 4082 of this title is less than 3 years, the President may extend the effective period of any import relief provided under that section, subject to the limitation set forth in subsection (a), if the President determines that—
+- **(a)** In general Subject to subsection (b), any import relief that the President provides under subsection (b) of section 4082 of this title may not, in the aggregate, be in effect for more than 3 years.
+- **(b)** Extension If the initial period for any import relief provided under section 4082 of this title is less than 3 years, the President may extend the effective period of any import relief provided under that section, subject to the limitation set forth in subsection (a), if the President determines that—
   - **(1)** the import relief continues to be necessary to remedy or prevent serious damage and to facilitate adjustment by the domestic industry to import competition; and
   - **(2)** there is evidence that the industry is making a positive adjustment to import competition.
 
 ## Source Credit
 
 *([Pub. L. 109–53, title III, § 323](https://www.govinfo.gov/link/plaw/109/public/53), Aug. 2, 2005, [119 Stat. 493](https://www.govinfo.gov/link/statute/119/493).)*
+
+## Notes
+
+Termination of Section For termination of section by section 107(d) of Pub. L. 109–53, see Effective and Termination Dates note below.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates Section effective on the date the Dominican Republic-Central America-United States Free Trade Agreement enters into force (Mar. 1, 2006) and to cease to have effect on the date the Agreement ceases to be in force with respect to the United States, and, during any period in which a country ceases to be a CAFTA–DR country, to cease to have effect with respect to such country, see section 107 of Pub. L. 109–53, set out as a note under section 4001 of this title.

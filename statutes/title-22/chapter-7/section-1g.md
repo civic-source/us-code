@@ -3,9 +3,9 @@ title: "Section 1g - Additional increase in quota of United States; condition"
 usc_title: 22
 usc_section: "1g"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1g"
-generated_at: "2026-11-23T21:25:58.361Z"
+generated_at: "2026-12-06T16:16:13.707Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The United States Governor of the Fund is authorized to consent to an increase i
 ## Source Credit
 
 *(July 31, 1945, ch. 339, § 32, as added and amended [Pub. L. 96–389](https://www.govinfo.gov/link/plaw/96/public/389), §§ 1, 11, Oct. 7, 1980, [94 Stat. 1551](https://www.govinfo.gov/link/statute/94/1551), 1555.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1980—Pub. L. 96–389, § 11, substituted “limited to such amounts as are appropriated in advance in appropriation Acts” for “to such extent or in such amounts as are provided in appropriations Acts”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 7, 1980, see section 12 of Pub. L. 96–389, set out as a note under section 286s of this title.

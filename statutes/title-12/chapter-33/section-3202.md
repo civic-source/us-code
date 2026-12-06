@@ -3,9 +3,9 @@ title: "Section 3202 - Dual service of management official as management officia
 usc_title: 12
 usc_section: "3202"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3202"
-generated_at: "2026-11-23T21:25:37.126Z"
+generated_at: "2026-12-06T16:15:56.086Z"
 status: "active"
 ---
 
@@ -13,9 +13,16 @@ status: "active"
 
 A management official of a depository institution or a depository holding company may not serve as a management official of any other depository institution or depository holding company not affiliated therewith if an office of one of the institutions or any depository institution that is an affiliate of such institutions is located within either—
 
-  - **(1)** the same primary metropolitan statistical area, the same metropolitan statistical area, or the same consolidated metropolitan statistical area that is not comprised of designated primary metropolitan statistical areas as defined by the Office of Management and Budget, except in the case of depository institutions with less than $50,000,000 in assets in which case the provision of paragraph (2) shall apply, as that in which an office of the other institution or any depository institution that is an affiliate of such other institution is located, or
-  - **(2)** the same city, town, or village as that in which an office of the other institution or any depository institution that is an affiliate of such other institution is located, or in any city, town, or village contiguous or adjacent thereto.
+- **(1)** the same primary metropolitan statistical area, the same metropolitan statistical area, or the same consolidated metropolitan statistical area that is not comprised of designated primary metropolitan statistical areas as defined by the Office of Management and Budget, except in the case of depository institutions with less than $50,000,000 in assets in which case the provision of paragraph (2) shall apply, as that in which an office of the other institution or any depository institution that is an affiliate of such other institution is located, or
+- **(2)** the same city, town, or village as that in which an office of the other institution or any depository institution that is an affiliate of such other institution is located, or in any city, town, or village contiguous or adjacent thereto.
 
 ## Source Credit
 
 *([Pub. L. 95–630, title II, § 203](https://www.govinfo.gov/link/plaw/95/public/630), Nov. 10, 1978, [92 Stat. 3673](https://www.govinfo.gov/link/statute/92/3673); [Pub. L. 98–181, title I](https://www.govinfo.gov/link/plaw/98/public/181) [title VII, § 701(c)], Nov. 30, 1983, [97 Stat. 1267](https://www.govinfo.gov/link/statute/97/1267); [Pub. L. 109–351, title VI, § 610](https://www.govinfo.gov/link/plaw/109/public/351), Oct. 13, 2006, [120 Stat. 1984](https://www.govinfo.gov/link/statute/120/1984).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Par. (1). Pub. L. 109–351 substituted “$50,000,000” for “$20,000,000”. 1983—Par. (1). Pub. L. 98–181 substituted “primary metropolitan statistical area, the same metropolitan statistical area, or the same consolidated metropolitan statistical area that is not comprised of designated primary metropolitan statistical areas” for “standard metropolitan statistical area”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of 120 days after Nov. 10, 1978, see section 2101 of Pub. L. 95–630, set out as a note under section 375b of this title.

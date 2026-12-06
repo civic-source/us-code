@@ -3,24 +3,29 @@ title: "Section 4601 - Findings, purposes, and definitions"
 usc_title: 15
 usc_section: "4601"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4601"
-generated_at: "2026-11-23T21:25:39.995Z"
+generated_at: "2026-12-06T16:15:58.635Z"
 status: "active"
 ---
 
 # § 4601. Findings, purposes, and definitions
 
-- **(a)** The Congress finds that it is in the national economic and security interests of the United States for the Department of Defense to provide financial assistance to the industry consortium known as Sematech for research and development activities in the field of semiconductor manufacturing technology.
-- **(b)** The purposes of this subchapter are—
+- **(a)** Findings The Congress finds that it is in the national economic and security interests of the United States for the Department of Defense to provide financial assistance to the industry consortium known as Sematech for research and development activities in the field of semiconductor manufacturing technology.
+- **(b)** Purposes The purposes of this subchapter are—
   - **(1)** to encourage the semiconductor industry in the United States—
     - **(A)** to conduct research on advanced semiconductor manufacturing techniques; and
     - **(B)** to develop techniques to use manufacturing expertise for the manufacture of a variety of semiconductor products; and
   - **(2)** in order to achieve the purpose set out in paragraph (1), to provide a grant program for the financial support of semiconductor research activities conducted by Sematech.
-- **(c)** In this subchapter:
-  - **(1)** The terms “Semiconductor Technology Council” and “Council” mean the advisory council established by section 4603 of this title .
+- **(c)** Definitions In this subchapter:
+  - **(1)** The terms “Semiconductor Technology Council” and “Council” mean the advisory council established by section 4603 of this title.
   - **(2)** The term “Sematech” means a consortium of firms in the United States semiconductor industry established for the purposes of (A) conducting research concerning advanced semiconductor manufacturing techniques, and (B) developing techniques to adapt manufacturing expertise to a variety of semiconductor products.
 
 ## Source Credit
 
 *([Pub. L. 100–180, div. A, title II, § 271](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1068](https://www.govinfo.gov/link/statute/101/1068); [Pub. L. 103–160, div. A, title II, § 263(c)(1)](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1610](https://www.govinfo.gov/link/statute/107/1610).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsec. (c)(1). Pub. L. 103–160 substituted “Semiconductor Technology Council” for “Advisory Council on Federal Participation in Sematech”.

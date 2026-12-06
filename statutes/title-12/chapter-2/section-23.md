@@ -3,9 +3,9 @@ title: "Section 23 - Acknowledgment and filing of certificate"
 usc_title: 12
 usc_section: "23"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 23"
-generated_at: "2026-11-23T21:25:36.760Z"
+generated_at: "2026-12-06T16:15:55.569Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The organization certificate shall be acknowledged before a judge of some court 
 ## Source Credit
 
 *(R.S. § 5135.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5135 derived from act June 3, 1864, ch. 106, § 6, 13 Stat. 101, which was the National Bank Act. See section 38 of this title.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

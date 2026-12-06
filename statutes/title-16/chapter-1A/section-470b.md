@@ -1,13 +1,17 @@
 ---
-title: "Section 470b - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 470b - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "470b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 470b"
-generated_at: "2026-11-23T21:25:51.637Z"
+generated_at: "2026-12-06T16:16:07.174Z"
 status: "repealed"
 ---
 
-# § 470b. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 470b. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, Pub. L. 89–665, title I, § 102, Oct. 15, 1966, 80 Stat. 916; Pub. L. 94–422, title II, § 201(1), Sept. 28, 1976, 90 Stat. 1319; Pub. L. 96–515, title IV, § 202, Dec. 12, 1980, 94 Stat. 2993; Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095; Pub. L. 102–575, title XL, § 4009, Oct. 30, 1992, 106 Stat. 4759; Pub. L. 106–208, § 5(a)(5), May 26, 2000, 114 Stat. 318, related to requirements for awarding of grant funds. See sections 302901 and 302902 of Title 54, National Park Service and Related Programs.

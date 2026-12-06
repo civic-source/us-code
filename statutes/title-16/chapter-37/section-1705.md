@@ -1,13 +1,17 @@
 ---
-title: "Section 1705 - Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d)(1)(N) , Nov. 12, 1996 , 110 Stat. 4196"
+title: "Section 1705 - Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d)(1)(N), Nov. 12, 1996, 110 Stat. 4196"
 usc_title: 16
 usc_section: "1705"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1705"
-generated_at: "2026-11-23T21:25:51.910Z"
+generated_at: "2026-12-06T16:16:07.556Z"
 status: "repealed"
 ---
 
-# § 1705. Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d)(1)(N) , Nov. 12, 1996 , 110 Stat. 4196
+# § 1705. Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d)(1)(N), Nov. 12, 1996, 110 Stat. 4196
 
+
+## Notes
+
+Section, Pub. L. 91–378, title I, § 105, formerly § 5, Aug. 13, 1970, 84 Stat. 796; Pub. L. 92–597, Oct. 27, 1972, 86 Stat. 1321; Pub. L. 93–408, Sept. 3, 1974, 88 Stat. 1068; renumbered title I, § 105, and amended Pub. L. 103–82, title I, § 105(1)–(3), Sept. 21, 1993, 107 Stat. 848, directed Secretaries of the Interior and Agriculture to annually prepare joint report detailing activities carried out under this subchapter to President and Congress.

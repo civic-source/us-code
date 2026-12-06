@@ -1,13 +1,17 @@
 ---
-title: "Section 455c - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 455c - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "455c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 455c"
-generated_at: "2026-11-23T21:25:51.543Z"
+generated_at: "2026-12-06T16:16:07.065Z"
 status: "repealed"
 ---
 
-# § 455c. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 455c. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, act June 11, 1926, ch. 555, § 4, 44 Stat. 727; July 26, 1947, ch. 343, title II, § 205(a), 61 Stat. 501, related to purchase of real estate for military park. See section 103306(c) of Title 54, National Park Service and Related Programs.

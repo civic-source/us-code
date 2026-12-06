@@ -3,35 +3,35 @@ title: "Section 19351 - Advanced nuclear technologies Federal research, developm
 usc_title: 42
 usc_section: "19351"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19351"
-generated_at: "2026-11-23T21:26:33.886Z"
+generated_at: "2026-12-06T16:16:46.116Z"
 status: "active"
 ---
 
 # § 19351. Advanced nuclear technologies Federal research, development, and demonstration program
 
-- **(a)** In this section:
-  - **(1)** The term “advanced nuclear reactor” has the meaning given the term in section 16271(b) of this title .
-  - **(2)** The term “eligible entity” means each of—
+- **(a)** Definitions In this section:
+  - **(1)** Advanced nuclear reactor The term “advanced nuclear reactor” has the meaning given the term in section 16271(b) of this title.
+  - **(2)** Eligible entity The term “eligible entity” means each of—
     - **(A)** a State;
-    - **(B)** an Indian Tribe (as defined in section 5304 of title 25 );
-    - **(C)** a Tribal organization (as defined in section 5304 of title 25 );
+    - **(B)** an Indian Tribe (as defined in section 5304 of title 25);
+    - **(C)** a Tribal organization (as defined in section 5304 of title 25);
     - **(D)** a unit of local government;
-    - **(E)** an electric utility (as defined in section 796 of title 16 );
-    - **(F)** a National Laboratory (as defined in section 15801 of this title );
-    - **(G)** an institution of higher education (as defined in section 1001(a) of title 20 ); and
+    - **(E)** an electric utility (as defined in section 796 of title 16);
+    - **(F)** a National Laboratory (as defined in section 15801 of this title);
+    - **(G)** an institution of higher education (as defined in section 1001(a) of title 20); and
     - **(H)** a private entity specializing in—
       - **(i)** advanced nuclear technology development;
       - **(ii)** nuclear supply chains; or
       - **(iii)** with respect to nuclear technologies and nonelectric applications of nuclear technologies, construction, project financing, contract structuring and risk allocation, or regulatory and licensing processes.
-  - **(3)** The term “program” means the program established under subsection (b)(1).
-  - **(4)** The term “Secretary” means the Secretary of Energy.
-- **(b)**
-  - **(1)** The Secretary shall establish a program to provide Federal financial assistance to eligible entities to support the research, development, demonstration, and deployment of advanced nuclear reactors and associated supply chain infrastructure.
-  - **(2)** To the maximum extent practicable, the Secretary shall carry out the program using a competitive, merit-based review process that is consistent with section 16353 of this title .
-- **(c)** An eligible entity desiring Federal financial assistance under the program shall submit to the Secretary an application at such time, in such manner, and containing such information as the Secretary may require.
-- **(d)** In selecting eligible entities to receive Federal financial assistance under the program, the Secretary shall give priority to eligible entities that—
+  - **(3)** Program The term “program” means the program established under subsection (b)(1).
+  - **(4)** Secretary The term “Secretary” means the Secretary of Energy.
+- **(b)** Establishment of program
+  - **(1)** In general The Secretary shall establish a program to provide Federal financial assistance to eligible entities to support the research, development, demonstration, and deployment of advanced nuclear reactors and associated supply chain infrastructure.
+  - **(2)** Competitive procedures To the maximum extent practicable, the Secretary shall carry out the program using a competitive, merit-based review process that is consistent with section 16353 of this title.
+- **(c)** Applications An eligible entity desiring Federal financial assistance under the program shall submit to the Secretary an application at such time, in such manner, and containing such information as the Secretary may require.
+- **(d)** Priority In selecting eligible entities to receive Federal financial assistance under the program, the Secretary shall give priority to eligible entities that—
   - **(1)** plan to carry out projects at or near the site of 1 or more fossil fuel electric generation facilities that are retired or scheduled to retire, including multi-unit facilities that are partially shut down—
     - **(A)** to support the productive reuse of fossil fuel electric generation facilities that are retired or scheduled to retire; and
     - **(B)** to sustain and revitalize communities impacted by the closure of fossil fuel electric generation facilities;
@@ -44,8 +44,8 @@ status: "active"
     - **(F)** district heating; and
     - **(G)** other applications, as the Secretary determines to be appropriate; and
   - **(3)** have implemented or demonstrated the ability to successfully implement workforce training or retraining programs to train workers to perform activities relating to the research, development, and demonstration of advanced nuclear reactors.
-- **(e)** Section 16352 of this title shall apply to Federal financial assistance provided under the program.
-- **(f)** In addition to amounts otherwise available, there are authorized to be appropriated to the Secretary to carry out the program—
+- **(e)** Cost share Section 16352 of this title shall apply to Federal financial assistance provided under the program.
+- **(f)** Authorization of appropriations In addition to amounts otherwise available, there are authorized to be appropriated to the Secretary to carry out the program—
   - **(1)** $75,000,000 for fiscal year 2023;
   - **(2)** $100,000,000 for fiscal year 2024;
   - **(3)** $150,000,000 for fiscal year 2025;
@@ -55,3 +55,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–167, div. B, title VI, § 10781](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1728](https://www.govinfo.gov/link/statute/136/1728); [Pub. L. 118–31, div. C, title XXXI, § 3131(p)(1)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 803](https://www.govinfo.gov/link/statute/137/803).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (b)(1). Pub. L. 118–31 substituted “demonstration, and deployment of advanced nuclear reactors and associated supply chain infrastructure” for “and demonstration of advanced nuclear reactors”.

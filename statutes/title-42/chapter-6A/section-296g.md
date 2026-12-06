@@ -3,9 +3,9 @@ title: "Section 296g - Prohibition against discrimination by schools on basis of
 usc_title: 42
 usc_section: "296g"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 296g"
-generated_at: "2026-11-23T21:26:30.659Z"
+generated_at: "2026-12-06T16:16:42.720Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary may not make a grant, loan guarantee, or interest subsidy payment 
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title VIII, § 809, formerly § 845, as added [Pub. L. 92–158, § 11](https://www.govinfo.gov/link/plaw/92/public/158), Nov. 18, 1971, [85 Stat. 479](https://www.govinfo.gov/link/statute/85/479); renumbered § 855, [Pub. L. 94–63, title IX, § 941(k)(1)](https://www.govinfo.gov/link/plaw/94/public/63), July 29, 1975, [89 Stat. 366](https://www.govinfo.gov/link/statute/89/366); renumbered § 810, [Pub. L. 105–392, title I, § 123(6)](https://www.govinfo.gov/link/plaw/105/public/392), Nov. 13, 1998, [112 Stat. 3574](https://www.govinfo.gov/link/statute/112/3574); renumbered § 809, [Pub. L. 111–148, title V, § 5310(b)(1)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 631](https://www.govinfo.gov/link/statute/124/631).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 298b–2 of this title prior to renumbering by Pub. L. 105–392.
+Prior Provisions A prior section 296g, act July 1, 1944, ch. 373, title VIII, § 808, as added Aug. 16, 1968, Pub. L. 90–490, title II § 212, 82 Stat. 783; amended Nov. 18, 1971, Pub. L. 92–158, § 3(a), 85 Stat. 469; July 29, 1975, Pub. L. 94–63, title IX, § 902(c), 89 Stat. 354, authorized appropriations for special project grants and contracts and financial distress grants from the fiscal year ending June 30, 1972 through the fiscal year ending June 30, 1975, prior to repeal by Pub. L. 94–63, title IX, §§ 905, 922, July 29, 1975, 89 Stat. 355, 359, effective July 1, 1975. A prior section 296h, act July 1, 1944, ch. 373, title VIII, § 809, as added Nov. 18, 1971, Pub. L. 92–158, § 2(c), 85 Stat. 465, which related to loan guarantees and interest subsidies for construction of training facilities by nonprofit nursing schools, was renumbered section 805 of act July 1, 1944, by Pub. L. 94–63 and transferred to section 296d of this title. A prior section 296i, act July 1, 1944, ch. 373, title VIII, § 810, as added Nov. 18, 1971, Pub. L. 92–158, § 4(b), 85 Stat. 474; amended July 29, 1975, Pub. L. 94–63, title IX, § 902(e), 89 Stat. 355, authorized grants for start-up programs for new nurse training programs, and set out prerequisites, etc., prior to repeal by Pub. L. 94–63, title IX, §§ 905, 931(b), July 29, 1975, 89 Stat. 355, 362, effective July 1, 1975.

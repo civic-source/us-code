@@ -3,34 +3,33 @@ title: "Section 7696 - Term of obligated service"
 usc_title: 38
 usc_section: "7696"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7696"
-generated_at: "2026-11-23T21:26:16.891Z"
+generated_at: "2026-12-06T16:16:31.805Z"
 status: "active"
 ---
 
 # § 7696. Term of obligated service
 
-- **(a)** In addition to any requirements under section 5379(c) of title 5 , a participant in the Specialty Education Loan Repayment Program must agree, in writing and before the Secretary may make any payment to or for the participant, to—
+- **(a)** In General.— In addition to any requirements under section 5379(c) of title 5, a participant in the Specialty Education Loan Repayment Program must agree, in writing and before the Secretary may make any payment to or for the participant, to—
   - **(1)** obtain a license to practice medicine in a State;
   - **(2)** successfully complete post-graduate training leading to eligibility for board certification in a specialty;
   - **(3)** serve as a full-time clinical practice employee of the Veterans Health Administration for 12 months for every $40,000 in such benefits that the employee receives, but in no case for fewer than 24 months; and
   - **(4)** except as provided in subsection (b), to begin such service as a full-time practice employee by not later than 60 days after completing a residency.
-- **(b)** In the case of a participant who receives an accredited fellowship in a medical specialty other than a medical specialty described in section 7692 of this title , the Secretary, on written request of the participant, may delay the term of obligated service under subsection (a) for the participant until after the participant completes the fellowship, but in no case later than 60 days after completion of such fellowship.
-- **(c)**
-  - **(1)** An employee who does not complete a period of obligated service under this section shall owe the Federal Government an amount determined in accordance with the following formula: A = B × ((T − S) ÷ T) .
+- **(b)** Fellowship.— In the case of a participant who receives an accredited fellowship in a medical specialty other than a medical specialty described in section 7692 of this title, the Secretary, on written request of the participant, may delay the term of obligated service under subsection (a) for the participant until after the participant completes the fellowship, but in no case later than 60 days after completion of such fellowship.
+- **(c)** Penalty.—
+  - **(1)** An employee who does not complete a period of obligated service under this section shall owe the Federal Government an amount determined in accordance with the following formula: A = B × ((T − S) ÷ T).
   - **(2)** In the formula in paragraph (1):
-    - **(A)** “ A ” is the amount the employee owes the Federal Government.
-    - **(B)** “ B ” is the sum of all payments to or for the participant under the Specialty Education Loan Repayment Program.
-    - **(C)** “ T ” is the number of months in the period of obligated service of the employee.
-    - **(D)** “ S ” is the number of whole months of such period of obligated service served by the employee.
-
-In General
-
-Fellowship
-
-Penalty
+    - **(A)** “A” is the amount the employee owes the Federal Government.
+    - **(B)** “B” is the sum of all payments to or for the participant under the Specialty Education Loan Repayment Program.
+    - **(C)** “T” is the number of months in the period of obligated service of the employee.
+    - **(D)** “S” is the number of whole months of such period of obligated service served by the employee.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–182, title III, § 303(a)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1465](https://www.govinfo.gov/link/statute/132/1465); amended [Pub. L. 116–61, § 6(8)](https://www.govinfo.gov/link/plaw/116/public/61), Sept. 30, 2019, [133 Stat. 1117](https://www.govinfo.gov/link/statute/133/1117).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2019—Subsec. (c)(1). Pub. L. 116–61 struck out second closing parenthesis before period at end.

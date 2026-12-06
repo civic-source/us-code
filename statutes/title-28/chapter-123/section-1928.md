@@ -3,9 +3,9 @@ title: "Section 1928 - Patent infringement action; disclaimer not filed"
 usc_title: 28
 usc_section: "1928"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1928"
-generated_at: "2026-11-23T21:26:01.115Z"
+generated_at: "2026-12-06T16:16:16.879Z"
 status: "active"
 ---
 
@@ -16,4 +16,12 @@ Whenever a judgment is rendered for the plaintiff in any patent infringement act
 
 ## Source Credit
 
-*(June 25, 1948, ch. 646, [62 Stat. 957](https://www.govinfo.gov/link/statute/62/957); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(b)(17)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–585.)*
+*(June 25, 1948, ch. 646, [62 Stat. 957](https://www.govinfo.gov/link/statute/62/957); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(b)(17)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–585.)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 821 (R.S. § 973). Word “action” was substituted for “any suit at law or in equity” to conform with Rule 2 of the Federal Rules of Civil Procedure. Words “or decree” were omitted after “judgment,” because a judgment under Rule 54(a) of the Federal Rules of Civil Procedure by definition includes a decree. Changes were made in phraseology.
+Editorial Notes
+Amendments 1999—Pub. L. 106–113 substituted “United States Patent and Trademark Office” for “Patent Office”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of Title 35, Patents.

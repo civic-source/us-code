@@ -3,9 +3,9 @@ title: "Section 82 - Payments under contracts; aiding in making prohibited contr
 usc_title: 25
 usc_section: "82"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 82"
-generated_at: "2026-11-23T21:25:54.535Z"
+generated_at: "2026-12-06T16:16:09.990Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ No money shall be paid to any agent or attorney by an officer of the United Stat
 ## Source Credit
 
 *(R.S. § 2104.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2104 derived from act May 21, 1872, ch. 177, § 3, 17 Stat. 137.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

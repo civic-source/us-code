@@ -3,20 +3,20 @@ title: "Section 1534 - Technical assistance and training"
 usc_title: 21
 usc_section: "1534"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1534"
-generated_at: "2026-11-23T21:25:56.279Z"
+generated_at: "2026-12-06T16:16:11.415Z"
 status: "active"
 ---
 
 # § 1534. Technical assistance and training
 
-- **(a)**
-  - **(1)** With respect to any grant recipient or other organization, the Administrator may—
+- **(a)** In general
+  - **(1)** Technical assistance and agreements With respect to any grant recipient or other organization, the Administrator may—
     - **(A)** offer technical assistance and training; and
     - **(B)** enter into contracts and cooperative agreements.
-  - **(2)** The Administrator may facilitate the coordination of programs between a grant recipient and other organizations and entities.
-- **(b)** The Administrator may provide training to any representative designated by a grant recipient in—
+  - **(2)** Coordination of programs The Administrator may facilitate the coordination of programs between a grant recipient and other organizations and entities.
+- **(b)** Training The Administrator may provide training to any representative designated by a grant recipient in—
   - **(1)** coalition building;
   - **(2)** task force development;
   - **(3)** mediation and facilitation, direct service, assessment and evaluation; or

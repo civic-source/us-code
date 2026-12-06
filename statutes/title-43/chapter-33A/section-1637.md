@@ -3,17 +3,22 @@ title: "Section 1637 - Use of protraction diagrams"
 usc_title: 43
 usc_section: "1637"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1637"
-generated_at: "2026-11-23T21:26:19.868Z"
+generated_at: "2026-12-06T16:16:35.036Z"
 status: "active"
 ---
 
 # § 1637. Use of protraction diagrams
 
-With the agreement of the party to whom a patent is to be issued under this chapter, or the Alaska Native Claims Settlement Act [ 43 U.S.C. 1601 et seq.], the Secretary, in his discretion, may base such patent on protraction diagrams in lieu of field surveys. Any person or corporation receiving a patent under this chapter or the Alaska Native Claims Settlement Act [ 43 U.S.C. 1601 et seq.] on the basis of a protraction diagram shall receive any gain or bear any loss of acreage due to errors, if any, in such protraction diagram.
+With the agreement of the party to whom a patent is to be issued under this chapter, or the Alaska Native Claims Settlement Act [43 U.S.C. 1601 et seq.], the Secretary, in his discretion, may base such patent on protraction diagrams in lieu of field surveys. Any person or corporation receiving a patent under this chapter or the Alaska Native Claims Settlement Act [43 U.S.C. 1601 et seq.] on the basis of a protraction diagram shall receive any gain or bear any loss of acreage due to errors, if any, in such protraction diagram.
 
 
 ## Source Credit
 
 *([Pub. L. 96–487, title IX, § 909](https://www.govinfo.gov/link/plaw/96/public/487), Dec. 2, 1980, [94 Stat. 2447](https://www.govinfo.gov/link/statute/94/2447).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Alaska Native Claims Settlement Act, referred to in text, is Pub. L. 92–203, Dec. 18, 1971, 85 Stat. 688, which is classified generally to chapter 33 (§ 1601 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of this title and Tables.

@@ -3,15 +3,15 @@ title: "Section 1102 - Joint United States-Canadian Commission; establishment; f
 usc_title: 16
 usc_section: "1102"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1102"
-generated_at: "2026-11-23T21:25:51.807Z"
+generated_at: "2026-12-06T16:16:07.422Z"
 status: "active"
 ---
 
 # § 1102. Joint United States-Canadian Commission; establishment; functions
 
-There shall be established, in accordance with the agreement between the Governments of the United States and Canada, signed January 22, 1964 , a joint United States-Canadian Commission, to be called the “Roosevelt Campobello International Park Commission,” which shall have as its functions—
+There shall be established, in accordance with the agreement between the Governments of the United States and Canada, signed January 22, 1964, a joint United States-Canadian Commission, to be called the “Roosevelt Campobello International Park Commission,” which shall have as its functions—
 
 - **(a)** to accept title from the Hammer family to the former Roosevelt estate comprising the Roosevelt home and other grounds on Campobello Island;
 - **(b)** to take the necessary measures to restore the Roosevelt home as closely as possible to its condition when it was occupied by President Franklin Delano Roosevelt;

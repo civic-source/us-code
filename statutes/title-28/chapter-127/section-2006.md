@@ -3,9 +3,9 @@ title: "Section 2006 - Execution against revenue officer"
 usc_title: 28
 usc_section: "2006"
 chapter: 127
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2006"
-generated_at: "2026-11-23T21:26:01.117Z"
+generated_at: "2026-12-06T16:16:16.883Z"
 status: "active"
 ---
 
@@ -13,9 +13,20 @@ status: "active"
 
 Execution shall not issue against a collector or other revenue officer on a final judgment in any proceeding against him for any of his acts, or for the recovery of any money exacted by or paid to him and subsequently paid into the Treasury, in performing his official duties, if the court certifies that:
 
-  - **(1)** probable cause existed; or
-  - **(2)** the officer acted under the directions of the Secretary of the Treasury, the Director, Bureau of Alcohol, Tobacco, Firearms, and Explosives, Department of Justice, or other proper Government officer.
+- **(1)** probable cause existed; or
+- **(2)** the officer acted under the directions of the Secretary of the Treasury, the Director, Bureau of Alcohol, Tobacco, Firearms, and Explosives, Department of Justice, or other proper Government officer.
+
+When such certificate has been issued, the amount of the judgment shall be paid out of the proper appropriation by the Treasury.
+
 
 ## Source Credit
 
-*(June 25, 1948, ch. 646, [62 Stat. 960](https://www.govinfo.gov/link/statute/62/960); [Pub. L. 107–296, title XI, § 1112](https://www.govinfo.gov/link/plaw/107/public/296) (l), Nov. 25, 2002, [116 Stat. 2277](https://www.govinfo.gov/link/statute/116/2277).)*
+*(June 25, 1948, ch. 646, [62 Stat. 960](https://www.govinfo.gov/link/statute/62/960); [Pub. L. 107–296, title XI, § 1112](https://www.govinfo.gov/link/plaw/107/public/296)(l), Nov. 25, 2002, [116 Stat. 2277](https://www.govinfo.gov/link/statute/116/2277).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 842 (R.S. § 989). Changes were made in phraseology.
+Editorial Notes
+Amendments 2002—Par. (2). Pub. L. 107–296 inserted “, the Director, Bureau of Alcohol, Tobacco, Firearms, and Explosives, Department of Justice,” after “the Secretary of the Treasury”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.

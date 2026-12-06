@@ -3,9 +3,9 @@ title: "Section 3352 - Preference in transfers for employees making certain disc
 usc_title: 5
 usc_section: "3352"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3352"
-generated_at: "2026-11-23T21:25:23.161Z"
+generated_at: "2026-12-06T16:15:41.059Z"
 status: "active"
 ---
 
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–12, § 5(a)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 32](https://www.govinfo.gov/link/statute/103/32).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days following Apr. 10, 1989, see section 11 of Pub. L. 101–12, set out as an Effective Date of 1989 Amendment note under section 1201 of this title.

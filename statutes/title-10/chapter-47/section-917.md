@@ -3,9 +3,9 @@ title: "Section 917 - Art. 117. Provoking speeches or gestures"
 usc_title: 10
 usc_section: "917"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 917"
-generated_at: "2026-11-23T21:25:32.350Z"
+generated_at: "2026-12-06T16:15:50.648Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any person subject to this chapter who uses provoking or reproachful words or ge
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 917 | 50:711. | May 5, 1950, ch. 169, § 1 (Art. 117), 64 Stat. 139 . |
+| 917 | 50:711. | May 5, 1950, ch. 169, § 1 (Art. 117), 64 Stat. 139. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 72.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 917 50:711. May 5, 1950, ch. 169, § 1 (Art. 117), 64 Stat. 139.

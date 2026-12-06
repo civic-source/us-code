@@ -3,9 +3,9 @@ title: "Section 595 - Consideration of benefits in assessing compensation"
 usc_title: 33
 usc_section: "595"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 595"
-generated_at: "2026-11-23T21:26:11.320Z"
+generated_at: "2026-12-06T16:16:27.325Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In all cases where private property shall be taken by the United States for the 
 ## Source Credit
 
 *(July 18, 1918, ch. 155, § 6, [40 Stat. 911](https://www.govinfo.gov/link/statute/40/911).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from act July 18, 1918, popularly known as the “Rivers and Harbors Appropriation Act of 1918”.

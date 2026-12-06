@@ -3,9 +3,9 @@ title: "Section 2802 - Definitions"
 usc_title: 12
 usc_section: "2802"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2802"
-generated_at: "2026-11-23T21:25:37.109Z"
+generated_at: "2026-12-06T16:15:56.071Z"
 status: "active"
 ---
 
@@ -13,19 +13,32 @@ status: "active"
 
 For purposes of this chapter—
 
-  - **(1)** the term “Bureau” means the Bureau of Consumer Financial Protection;
-  - **(2)** the term “mortgage loan” means a loan which is secured by residential real property or a home improvement loan;
-  - **(3)** the term “depository institution”—
-    - **(A)** means—
-      - **(i)** any bank (as defined in section 1813(a)(1) of this title );
-      - **(ii)** any savings association (as defined in section 1813(b)(1) of this title ); and
-      - **(iii)** any credit union,
-    - **(B)** includes any other lending institution (as defined in paragraph (4) 1 1 So in original. Probably should be “paragraph (5)”. ) other than any institution described in subparagraph (A);
-  - **(4)** the term “completed application” means an application in which the creditor has received the information that is regularly obtained in evaluating applications for the amount and type of credit requested;
-  - **(5)** the term “other lending institutions” means any person engaged for profit in the business of mortgage lending;
-  - **(6)** the term “Board” means the Board of Governors of the Federal Reserve System; and
-  - **(7)** the term “Secretary” means the Secretary of Housing and Urban Development.
+- **(1)** the term “Bureau” means the Bureau of Consumer Financial Protection;
+- **(2)** the term “mortgage loan” means a loan which is secured by residential real property or a home improvement loan;
+- **(3)** the term “depository institution”—
+  - **(A)** means—
+    - **(i)** any bank (as defined in section 1813(a)(1) of this title);
+    - **(ii)** any savings association (as defined in section 1813(b)(1) of this title); and
+    - **(iii)** any credit union,
+
+    which makes federally related mortgage loans as determined by the Board; and
+
+  - **(B)** includes any other lending institution (as defined in paragraph (4) 1 1 So in original. Probably should be “paragraph (5)”. ) other than any institution described in subparagraph (A);
+- **(4)** the term “completed application” means an application in which the creditor has received the information that is regularly obtained in evaluating applications for the amount and type of credit requested;
+- **(5)** the term “other lending institutions” means any person engaged for profit in the business of mortgage lending;
+- **(6)** the term “Board” means the Board of Governors of the Federal Reserve System; and
+- **(7)** the term “Secretary” means the Secretary of Housing and Urban Development.
 
 ## Source Credit
 
 *([Pub. L. 94–200, title III, § 303](https://www.govinfo.gov/link/plaw/94/public/200), Dec. 31, 1975, [89 Stat. 1125](https://www.govinfo.gov/link/statute/89/1125); [Pub. L. 100–242, title V, § 565(a)(1)](https://www.govinfo.gov/link/plaw/100/public/242), Feb. 5, 1988, [101 Stat. 1945](https://www.govinfo.gov/link/statute/101/1945); [Pub. L. 101–73, title XII, § 1211(d)](https://www.govinfo.gov/link/plaw/101/public/73), (e), Aug. 9, 1989, [103 Stat. 525](https://www.govinfo.gov/link/statute/103/525); [Pub. L. 111–203, title X, § 1094(2)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2097](https://www.govinfo.gov/link/statute/124/2097).)*
+
+## Notes
+
+1 So in original. Probably should be “paragraph (5)”.
+Editorial Notes
+Amendments 2010—Pub. L. 111–203 added par. (1) and redesignated former pars. (1) to (6) as (2) to (7), respectively. 1989—Par. (2). Pub. L. 101–73, § 1211(d), amended par. (2) generally. Prior to amendment, par. (2) read as follows: “the term ‘depository institution’ means any commercial bank, savings bank, savings and loan association, building and loan association, homestead association (including cooperative banks) or credit union which makes federally related mortgage loans as determined by the Board, mortgage banking subsidiary of a bank holding company or savings and loan holding company, or savings and loan service corporation that originates or purchases mortgage loans;”. Pars. (3) to (6). Pub. L. 101–73, § 1211(e), added pars. (3) and (4) and redesignated former pars. (3) and (4) as (5) and (6), respectively. 1988—Par. (2). Pub. L. 100–242 struck out “or” before “homestead association” and inserted before semicolon at end “, mortgage banking subsidiary of a bank holding company or savings and loan holding company, or savings and loan service corporation that originates or purchases mortgage loans”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.
+Effective Date of 1989 Amendment Pub. L. 101–73, title XII, § 1211(k), Aug. 9, 1989, 103 Stat. 526, provided that: “The amendments made by this section [amending this section and sections 2803, 2804, 2807, and 2810 of this title] shall apply to each calendar year beginning after December 31, 1989.”
+Effective Date of 1988 Amendment Pub. L. 100–242, title V, § 565(a)(4), Feb. 5, 1988, 101 Stat. 1945, as amended by Pub. L. 100–628, title X, § 1087(a), Nov. 7, 1988, 102 Stat. 3280, provided that: “The amendments made by this subsection [amending sections 2802, 2803, and 2810 of this title] shall be applicable to the portion of calendar year 1988 that begins August 19, 1988, and to each calendar year beginning after December 31, 1988.”

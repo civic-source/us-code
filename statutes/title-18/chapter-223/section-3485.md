@@ -3,16 +3,14 @@ title: "Section 3485 - Expert witnesses—(Rule)"
 usc_title: 18
 usc_section: "3485"
 chapter: 223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3485"
-generated_at: "2026-11-23T21:25:44.201Z"
+generated_at: "2026-12-06T16:16:04.941Z"
 status: "active"
 ---
 
 # § 3485. Expert witnesses—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,5 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Selection and appointment of expert witnesses by court or parties; compensation, Rule 28.
+Editorial Notes
+References in Text Rule 28 of the Federal Rules of Criminal Procedure, referred to in text, was amended in 1972. The subject matter of this reference is covered by Federal Rules of Evidence, set out in the Appendix to Title 28, Judiciary and Judicial Procedure.

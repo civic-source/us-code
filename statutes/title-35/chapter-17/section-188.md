@@ -3,9 +3,9 @@ title: "Section 188 - Rules and regulations, delegation of power"
 usc_title: 35
 usc_section: "188"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 188"
-generated_at: "2026-11-23T21:26:08.616Z"
+generated_at: "2026-12-06T16:16:24.950Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Atomic Energy Commission, the Secretary of a defense department, the chief o
 ## Source Credit
 
 *(July 19, 1952, ch. 950, [66 Stat. 808](https://www.govinfo.gov/link/statute/66/808).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., § 158 (Feb. 1, 1952, ch. 4, § 8, 66 Stat. 6). Language is changed.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of Title 42, The Public Health and Welfare. See, also, Transfer of Functions notes set out under those sections.
+Executive Documents
+Defense Agencies Department of Justice designated as a defense agency of United States for purposes of this chapter by Executive Order No. 10457, May 27, 1953, 18 F.R. 3083.

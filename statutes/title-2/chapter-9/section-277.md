@@ -1,13 +1,19 @@
 ---
-title: "Section 277 - Repealed. Pub. L. 93–191, § 13 , Dec. 18, 1973 , 87 Stat. 746"
+title: "Section 277 - Repealed. Pub. L. 93–191, § 13, Dec. 18, 1973, 87 Stat. 746"
 usc_title: 2
 usc_section: "277"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 277"
-generated_at: "2026-11-23T21:25:21.152Z"
+generated_at: "2026-12-06T16:15:39.486Z"
 status: "repealed"
 ---
 
-# § 277. Repealed. Pub. L. 93–191, § 13 , Dec. 18, 1973 , 87 Stat. 746
+# § 277. Repealed. Pub. L. 93–191, § 13, Dec. 18, 1973, 87 Stat. 746
 
+
+## Notes
+
+Section, act Feb. 24, 1919, ch. 18, title XIII, § 1303(d), as added June 2, 1924, ch. 234, title XI, § 1101, 43 Stat. 353, provided for free transmission of official mail matter of legislative counsel. Official mail matter of Legislative Counsel of House of Representatives is covered by section 282d of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Dec. 18, 1973, see section 14 of Pub. L. 93–191, set out as an Effective Date of 1973 Amendment note under section 3210 of Title 39, Postal Service.

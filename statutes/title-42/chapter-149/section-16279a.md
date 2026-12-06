@@ -3,18 +3,18 @@ title: "Section 16279a - Advanced reactor demonstration program"
 usc_title: 42
 usc_section: "16279a"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16279a"
-generated_at: "2026-11-23T21:26:33.716Z"
+generated_at: "2026-12-06T16:16:45.958Z"
 status: "active"
 ---
 
 # § 16279a. Advanced reactor demonstration program
 
-- **(a)** For the purposes of this section, the term “demonstration project” means an advanced nuclear reactor operated in any manner, including as part of the power generation facilities of an electric utility system, for the purpose of demonstrating the suitability for commercial application of the advanced nuclear reactor.
-- **(b)** The Secretary shall establish a program to advance the research, development, demonstration, and commercial application of domestic advanced, affordable, nuclear energy technologies by—
+- **(a)** Demonstration project defined For the purposes of this section, the term “demonstration project” means an advanced nuclear reactor operated in any manner, including as part of the power generation facilities of an electric utility system, for the purpose of demonstrating the suitability for commercial application of the advanced nuclear reactor.
+- **(b)** Establishment The Secretary shall establish a program to advance the research, development, demonstration, and commercial application of domestic advanced, affordable, nuclear energy technologies by—
   - **(1)** demonstrating a variety of advanced nuclear reactor technologies, including those that could be used to produce—
-    - **(A)** safer, emissions-free power at a competitive cost of electricity compared to other new energy generation technologies on December 27, 2020 ;
+    - **(A)** safer, emissions-free power at a competitive cost of electricity compared to other new energy generation technologies on December 27, 2020;
     - **(B)** heat for community heating, industrial purposes, heat storage, or synthetic fuel production;
     - **(C)** remote or off-grid energy supply; or
     - **(D)** backup or mission-critical power supplies;
@@ -22,13 +22,13 @@ status: "active"
   - **(3)** facilitating the access of the private sector—
     - **(A)** to Federal research facilities and personnel; and
     - **(B)** to the results of research relating to civil nuclear technology funded by the Federal Government.
-- **(c)** In carrying out demonstration projects under the program established in subsection (b), the Secretary shall—
+- **(c)** Demonstration projects In carrying out demonstration projects under the program established in subsection (b), the Secretary shall—
   - **(1)** include, as an evaluation criterion, diversity in designs for the advanced nuclear reactors demonstrated under this section, including designs using various—
     - **(A)** primary coolants;
     - **(B)** fuel types and compositions; and
     - **(C)** neutron spectra;
   - **(2)** consider, as evaluation criterions—
-    - **(A)** the likelihood that the operating cost for future commercial units for each design implemented through a demonstration project under this subsection is cost-competitive in the applicable market, including those designs configured as integrated energy systems as described in section 16272(c) of this title ;
+    - **(A)** the likelihood that the operating cost for future commercial units for each design implemented through a demonstration project under this subsection is cost-competitive in the applicable market, including those designs configured as integrated energy systems as described in section 16272(c) of this title;
     - **(B)** the technology readiness level of a proposed advanced nuclear reactor technology;
     - **(C)** the technical abilities and qualifications of teams desiring to demonstrate a proposed advanced nuclear reactor technology; and
     - **(D)** the capacity to meet cost-share requirements of the Department;
@@ -49,13 +49,13 @@ status: "active"
     - **(E)** developers of advanced nuclear reactor technology;
     - **(F)** environmental and public health and safety experts; and
     - **(G)** non-proliferation experts;
-  - **(6)** seek to ensure that the demonstration projects carried out under this section do not cause any delay in the progress of an advanced reactor project by private industry and the Department of Energy that is underway as of December 27, 2020 ;
+  - **(6)** seek to ensure that the demonstration projects carried out under this section do not cause any delay in the progress of an advanced reactor project by private industry and the Department of Energy that is underway as of December 27, 2020;
   - **(7)** establish a streamlined approval process for expedited contracting between awardees and the Department;
   - **(8)** identify technical challenges to candidate technologies;
   - **(9)** support near-term research and development to address the highest risk technical challenges to the successful demonstration of a selected advanced reactor technology, in accordance with—
     - **(A)** paragraph (8);
-    - **(B)** the research and development activities under section 16272(b) of this title ; and
-    - **(C)** the research and development activities under section 16278 of this title ; and
+    - **(B)** the research and development activities under section 16272(b) of this title; and
+    - **(C)** the research and development activities under section 16278 of this title; and
   - **(10)** establish such technology advisory working groups as the Secretary determines to be appropriate to advise the Secretary regarding the technical challenges identified under paragraph (8) and the scope of research and development programs to address the challenges, in accordance with paragraph (9), to be comprised of—
     - **(A)** private sector advanced nuclear reactor technology developers;
     - **(B)** technical experts with respect to the relevant technologies at institutions of higher education;
@@ -63,9 +63,9 @@ status: "active"
     - **(D)** environmental and public health and safety experts;
     - **(E)** non-proliferation experts; and
     - **(F)** any other entities the Secretary determines appropriate.
-- **(d)** The Secretary may carry out demonstration projects under subsection (c) as a milestone-based demonstration project under section 7256c of this title .
-- **(e)** Entities may not receive funds under this program if receiving funds from another reactor demonstration program at the Department in the same fiscal year.
-- **(f)** There are authorized to be appropriated to the Secretary to carry out the program under this subsection—
+- **(d)** Milestone-based demonstration projects The Secretary may carry out demonstration projects under subsection (c) as a milestone-based demonstration project under section 7256c of this title.
+- **(e)** Nonduplication Entities may not receive funds under this program if receiving funds from another reactor demonstration program at the Department in the same fiscal year.
+- **(f)** Authorization of appropriations There are authorized to be appropriated to the Secretary to carry out the program under this subsection—
   - **(1)** $405,000,000 for fiscal year 2021;
   - **(2)** $405,000,000 for fiscal year 2022;
   - **(3)** $420,000,000 for fiscal year 2023;

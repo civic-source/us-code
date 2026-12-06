@@ -3,9 +3,9 @@ title: "Section 335 - Circulation of obligations of expired corporations"
 usc_title: 18
 usc_section: "335"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 335"
-generated_at: "2026-11-23T21:25:43.960Z"
+generated_at: "2026-12-06T16:16:04.684Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, being a director, officer, or agent of a corporation created by Act of 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 700](https://www.govinfo.gov/link/statute/62/700); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 289 (Mar. 4, 1909, ch. 321, § 174, 35 Stat. 1122). The reference to persons aiding was omitted as unnecessary, since such persons are made principals by section 2 of this title. The last sentence excepting bona fide holders in due course was omitted as surplusage. Other changes in phraseology also were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.

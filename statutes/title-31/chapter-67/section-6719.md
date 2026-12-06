@@ -3,36 +3,33 @@ title: "Section 6719 - Reports"
 usc_title: 31
 usc_section: "6719"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6719"
-generated_at: "2026-11-23T21:26:10.649Z"
+generated_at: "2026-12-06T16:16:25.780Z"
 status: "active"
 ---
 
 # § 6719. Reports
 
-- **(a)** Before June 2 of each year prior to 2002, the Secretary personally shall report to the Congress on—
+- **(a)** Reports by Secretary to Congress.— Before June 2 of each year prior to 2002, the Secretary personally shall report to the Congress on—
   - **(1)** the status and operation of the Local Government Fiscal Assistance Fund during the prior fiscal year; and
   - **(2)** the administration of this chapter, including a complete and detailed analysis of—
     - **(A)** actions taken to comply with sections 6711 through 6715, including a description of the kind and extent of noncompliance and the status of pending complaints;
     - **(B)** the extent to which units of general local government receiving payments under this chapter have complied with the requirements of this chapter;
     - **(C)** the way in which payments under this chapter have been distributed in the jurisdictions receiving payments; and
     - **(D)** significant problems in carrying out this chapter and recommendations for legislation to remedy the problems.
-- **(b)**
-  - **(1)** At the end of each fiscal year, each unit of general local government which received a payment under this chapter for the fiscal year shall submit a report to the Secretary. The report shall be submitted in the form and at a time prescribed by the Secretary and shall be available to the public for inspection. The report shall state—
+- **(b)** Reports by Units of General Local Government to Secretary.—
+  - **(1)** In general.— At the end of each fiscal year, each unit of general local government which received a payment under this chapter for the fiscal year shall submit a report to the Secretary. The report shall be submitted in the form and at a time prescribed by the Secretary and shall be available to the public for inspection. The report shall state—
     - **(A)** the amounts and purposes for which the payment has been appropriated, expended, or obligated in the fiscal year;
     - **(B)** the relationship of the payment to the relevant functional items in the budget of the government; and
     - **(C)** the differences between the actual and proposed use of the payment.
-  - **(2)** The Secretary shall provide a copy of a report submitted under paragraph (1) by a unit of general local government to the chief executive officer of the State in which the government is located. The Secretary shall provide the report in the manner and form prescribed by the Secretary.
-
-Reports by Secretary to Congress
-
-Reports by Units of General Local Government to Secretary.—
-
-In general
-
-Availability of report
+  - **(2)** Availability of report.— The Secretary shall provide a copy of a report submitted under paragraph (1) by a unit of general local government to the chief executive officer of the State in which the government is located. The Secretary shall provide the report in the manner and form prescribed by the Secretary.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–322, title III, § 31001(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1879](https://www.govinfo.gov/link/statute/108/1879).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6719, Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1027, related to compliance agreements, prior to repeal by Pub. L. 99–272, title XIV, § 14001(a)(1), (e), Apr. 7, 1986, 100 Stat. 327, 329, eff. Oct. 18, 1986.

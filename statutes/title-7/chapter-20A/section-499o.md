@@ -3,9 +3,9 @@ title: "Section 499o - Rules, regulations, and orders; appointment, removal, and
 usc_title: 7
 usc_section: "499o"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 499o"
-generated_at: "2026-11-23T21:25:27.968Z"
+generated_at: "2026-12-06T16:15:45.963Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary may make such rules, regulations, and orders as may be necessary t
 ## Source Credit
 
 *(June 10, 1930, ch. 436, § 15, [46 Stat. 537](https://www.govinfo.gov/link/statute/46/537); June 15, 1950, ch. 254, § 3, [64 Stat. 218](https://www.govinfo.gov/link/statute/64/218).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 565 of this title.
+Amendments 1950—Act June 15, 1950, provided for payment of administrative costs out of fund and any supplements thereto as well as by Congressional appropriations.

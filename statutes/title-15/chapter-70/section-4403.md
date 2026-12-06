@@ -3,20 +3,20 @@ title: "Section 4403 - Ingredient reporting"
 usc_title: 15
 usc_section: "4403"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4403"
-generated_at: "2026-11-23T21:25:39.991Z"
+generated_at: "2026-12-06T16:15:58.633Z"
 status: "active"
 ---
 
 # § 4403. Ingredient reporting
 
-- **(a)**
+- **(a)** In general
   - **(1)** Each person who manufactures, packages, or imports smokeless tobacco products shall annually provide the Secretary with—
     - **(A)** a list of the ingredients added to tobacco in the manufacture of smokeless tobacco products which does not identify the company which uses the ingredients or the brand of smokeless tobacco which contains the ingredients; and
     - **(B)** a specification of the quantity of nicotine contained in each such product.
   - **(2)** A person or group of persons required to provide information by this subsection may designate an individual or entity to provide the information required by this subsection.
-- **(b)**
+- **(b)** Report
   - **(1)** At such times as the Secretary considers appropriate, the Secretary shall transmit to the Congress a report, based on the information provided under subsection (a), respecting—
     - **(A)** a summary of research activities and proposed research activities on the health effects of ingredients added to tobacco in the manufacture of smokeless tobacco products and the findings of such research;
     - **(B)** information pertaining to any such ingredient which in the judgment of the Secretary poses a health risk to users of smokeless tobacco; and
@@ -28,6 +28,14 @@ status: "active"
       - **(i)** shall take physical possession of the information and, when not in use by any person authorized to have access to such information, shall store it in a locked cabinet or file; and
       - **(ii)** shall maintain a complete record of any person who inspects or uses the information.
 
+      Such procedures shall require that any person permitted access to the information shall be instructed in writing not to disclose the information to anyone who is not entitled to have access to the information.
+
+
 ## Source Credit
 
 *([Pub. L. 99–252, § 4](https://www.govinfo.gov/link/plaw/99/public/252), Feb. 27, 1986, [100 Stat. 32](https://www.govinfo.gov/link/statute/100/32).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Subsec. (a) effective one year after Feb. 27, 1986, and subsec. (b) effective Feb. 27, 1986, see section 11 of Pub. L. 99–252, set out as a note under section 4401 of this title.

@@ -3,9 +3,9 @@ title: "Section 3602 - Definitions"
 usc_title: 42
 usc_section: "3602"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3602"
-generated_at: "2026-11-23T21:26:32.581Z"
+generated_at: "2026-12-06T16:16:45.002Z"
 status: "active"
 ---
 
@@ -24,20 +24,35 @@ As used in this subchapter—
   - **(1)** a physical or mental impairment which substantially limits one or more of such person’s major life activities,
   - **(2)** a record of having such an impairment, or
   - **(3)** being regarded as having such an impairment,
+
+  but such term does not include current, illegal use of or addiction to a controlled substance (as defined in section 802 of title 21).
+
 - **(i)** “Aggrieved person” includes any person who—
   - **(1)** claims to have been injured by a discriminatory housing practice; or
   - **(2)** believes that such person will be injured by a discriminatory housing practice that is about to occur.
-- **(j)** “Complainant” means the person (including the Secretary) who files a complaint under section 3610 of this title .
+- **(j)** “Complainant” means the person (including the Secretary) who files a complaint under section 3610 of this title.
 - **(k)** “Familial status” means one or more individuals (who have not attained the age of 18 years) being domiciled with—
   - **(1)** a parent or another person having legal custody of such individual or individuals; or
   - **(2)** the designee of such parent or other person having such custody, with the written permission of such parent or other person.
+
+  The protections afforded against discrimination on the basis of familial status shall apply to any person who is pregnant or is in the process of securing legal custody of any individual who has not attained the age of 18 years.
+
 - **(l)** “Conciliation” means the attempted resolution of issues raised by a complaint, or by the investigation of such complaint, through informal negotiations involving the aggrieved person, the respondent, and the Secretary.
 - **(m)** “Conciliation agreement” means a written agreement setting forth the resolution of the issues in conciliation.
 - **(n)** “Respondent” means—
   - **(1)** the person or other entity accused in a complaint of an unfair housing practice; and
-  - **(2)** any other person or entity identified in the course of investigation and notified as required with respect to respondents so identified under section 3610(a) of this title .
-- **(o)** “Prevailing party” has the same meaning as such term has in section 1988 of this title .
+  - **(2)** any other person or entity identified in the course of investigation and notified as required with respect to respondents so identified under section 3610(a) of this title.
+- **(o)** “Prevailing party” has the same meaning as such term has in section 1988 of this title.
 
 ## Source Credit
 
 *([Pub. L. 90–284, title VIII, § 802](https://www.govinfo.gov/link/plaw/90/public/284), Apr. 11, 1968, [82 Stat. 81](https://www.govinfo.gov/link/statute/82/81); [Pub. L. 95–598, title III, § 331](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2679](https://www.govinfo.gov/link/statute/92/2679); [Pub. L. 100–430, § 5](https://www.govinfo.gov/link/plaw/100/public/430), Sept. 13, 1988, [102 Stat. 1619](https://www.govinfo.gov/link/statute/102/1619).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (f). Pub. L. 100–430, § 5(a), substituted “3606, or 3617” for “or 3606”. Subsecs. (h) to (o). Pub. L. 100–430, § 5(b), added subsecs. (h) to (o). 1978—Subsec. (d). Pub. L. 95–598 substituted “trustees in cases under title 11” for “trustees in bankruptcy”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–430 effective on 180th day beginning after Sept. 13, 1988, see section 13(a) of Pub. L. 100–430, set out as a note under section 3601 of this title.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–598 effective Oct. 1, 1979, see section 402(a) of Pub. L. 95–598, set out as an Effective Date note preceding section 101 of Title 11, Bankruptcy.
+Transvestism Section 6(b)(3) of Pub. L. 100–430 provided that: “For the purposes of this Act [see Short Title of 1988 Amendment note set out under section 3601 of this title] as well as chapter 16 of title 29 of the United States Code [29 U.S.C. 701 et seq.], neither the term ‘individual with handicaps’ nor the term ‘handicap’ shall apply to an individual solely because that individual is a transvestite.”

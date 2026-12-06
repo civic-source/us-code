@@ -3,9 +3,9 @@ title: "Section 6552 - Definitions"
 usc_title: 16
 usc_section: "6552"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6552"
-generated_at: "2026-11-23T21:25:52.044Z"
+generated_at: "2026-12-06T16:16:07.765Z"
 status: "active"
 ---
 
@@ -13,26 +13,31 @@ status: "active"
 
 In this subchapter:
 
-  - **(1)**
-    - **(A)** The term “applied silvicultural assessment” means any vegetative or other treatment carried out for information gathering and research purposes.
-    - **(B)** The term “applied silvicultural assessment” includes timber harvesting, thinning, prescribed burning, pruning, and any combination of those activities.
-  - **(2)**
-    - **(A)** The term “1890 Institution” means a college or university that is eligible to receive funds under the Act of August 30, 1890 ( 7 U.S.C. 321 et seq.).
-    - **(B)** The term “1890 Institution” includes Tuskegee University.
-  - **(3)** The term “forest-damaging insect” means—
-    - **(A)** a Southern pine beetle;
-    - **(B)** a mountain pine beetle;
-    - **(C)** a spruce bark beetle;
-    - **(D)** a gypsy moth;
-    - **(E)** a hemlock woolly adelgid;
-    - **(F)** an emerald ash borer;
-    - **(G)** a red oak borer;
-    - **(H)** a white oak borer; and
-    - **(I)** such other insects as may be identified by the Secretary.
-  - **(4)** The term “Secretary” means—
-    - **(A)** the Secretary of Agriculture, acting through the Forest Service, with respect to National Forest System land; and
-    - **(B)** the Secretary of the Interior, acting through appropriate offices of the United States Geological Survey, with respect to federally owned land administered by the Secretary of the Interior.
+- **(1)** Applied silvicultural assessment
+  - **(A)** In general The term “applied silvicultural assessment” means any vegetative or other treatment carried out for information gathering and research purposes.
+  - **(B)** Inclusions The term “applied silvicultural assessment” includes timber harvesting, thinning, prescribed burning, pruning, and any combination of those activities.
+- **(2)** 1890 Institution
+  - **(A)** In general The term “1890 Institution” means a college or university that is eligible to receive funds under the Act of August 30, 1890 (7 U.S.C. 321 et seq.).
+  - **(B)** Inclusion The term “1890 Institution” includes Tuskegee University.
+- **(3)** Forest-damaging insect The term “forest-damaging insect” means—
+  - **(A)** a Southern pine beetle;
+  - **(B)** a mountain pine beetle;
+  - **(C)** a spruce bark beetle;
+  - **(D)** a gypsy moth;
+  - **(E)** a hemlock woolly adelgid;
+  - **(F)** an emerald ash borer;
+  - **(G)** a red oak borer;
+  - **(H)** a white oak borer; and
+  - **(I)** such other insects as may be identified by the Secretary.
+- **(4)** Secretary The term “Secretary” means—
+  - **(A)** the Secretary of Agriculture, acting through the Forest Service, with respect to National Forest System land; and
+  - **(B)** the Secretary of the Interior, acting through appropriate offices of the United States Geological Survey, with respect to federally owned land administered by the Secretary of the Interior.
 
 ## Source Credit
 
 *([Pub. L. 108–148, title IV, § 402](https://www.govinfo.gov/link/plaw/108/public/148), Dec. 3, 2003, [117 Stat. 1908](https://www.govinfo.gov/link/statute/117/1908).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Act of August 30, 1890, referred to in par. (2)(A), is act Aug. 30, 1890, ch. 841, 26 Stat. 417, popularly known as the Agricultural College Act of 1890 and also as the Second Morrill Act, which is classified generally to subchapter II (§ 321 et seq.) of chapter 13 of Title 7, Agriculture. For complete classification of this Act to the Code, see Short Title note set out under section 321 of Title 7 and Tables.

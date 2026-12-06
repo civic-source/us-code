@@ -1,13 +1,17 @@
 ---
-title: "Section 2403 - Repealed. Pub. L. 105–85, div. A, title VIII, § 847(a) , Nov. 18, 1997 , 111 Stat. 1845 ]"
+title: "Section 2403 - Repealed. Pub. L. 105–85, div. A, title VIII, § 847(a), Nov. 18, 1997, 111 Stat. 1845]"
 usc_title: 10
 usc_section: "2403"
 chapter: 141
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2403"
-generated_at: "2026-11-23T21:25:32.609Z"
+generated_at: "2026-12-06T16:15:51.112Z"
 status: "repealed"
 ---
 
-# [§ 2403. Repealed. Pub. L. 105–85, div. A, title VIII, § 847(a) , Nov. 18, 1997 , 111 Stat. 1845 ]
+# [§ 2403. Repealed. Pub. L. 105–85, div. A, title VIII, § 847(a), Nov. 18, 1997, 111 Stat. 1845]
 
+
+## Notes
+
+Section, added Pub. L. 98–525, title XII, § 1234(a), Oct. 19, 1984, 98 Stat. 2601; amended Pub. L. 99–433, title I, § 110(g)(5), Oct. 1, 1986, 100 Stat. 1004; Pub. L. 100–26, § 7(k)(2), Apr. 21, 1987, 101 Stat. 284; Pub. L. 103–355, title II, § 2402, Oct. 13, 1994, 108 Stat. 3324; Pub. L. 104–106, div. A, title XV, § 1502(a)(21), Feb. 10, 1996, 110 Stat. 505, related to major weapon systems and contractor guarantees.

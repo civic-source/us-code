@@ -3,9 +3,9 @@ title: "Section 10157 - Transportation"
 usc_title: 42
 usc_section: "10157"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10157"
-generated_at: "2026-11-23T21:26:33.343Z"
+generated_at: "2026-12-06T16:16:45.683Z"
 status: "active"
 ---
 
@@ -18,3 +18,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–425, title I, § 137](https://www.govinfo.gov/link/plaw/97/public/425), Jan. 7, 1983, [96 Stat. 2241](https://www.govinfo.gov/link/statute/96/2241).)*
+
+## Notes
+
+1 So in original. No subsec. (b) has been enacted.

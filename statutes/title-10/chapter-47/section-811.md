@@ -3,9 +3,9 @@ title: "Section 811 - Art. 11. Reports and receiving of prisoners"
 usc_title: 10
 usc_section: "811"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 811"
-generated_at: "2026-11-23T21:25:32.326Z"
+generated_at: "2026-12-06T16:15:50.592Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 811(a) 811(b) | 50:565(a). 50:565(b). | May 5, 1950, ch. 169, § 1 (Art. 11), 64 Stat. 112 . |
+| 811(a) 811(b) | 50:565(a). 50:565(b). | May 5, 1950, ch. 169, § 1 (Art. 11), 64 Stat. 112. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 40.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 811(a) 811(b) 50:565(a). 50:565(b). May 5, 1950, ch. 169, § 1 (Art. 11), 64 Stat. 112. In subsection (a), the word “may” is substituted for the word “shall”. The words “a commissioned” are substituted for the word “an” for clarity.
