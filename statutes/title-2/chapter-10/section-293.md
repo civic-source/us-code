@@ -3,9 +3,9 @@ title: "Section 293 - Compensation schedules"
 usc_title: 2
 usc_section: "293"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 293"
-generated_at: "2026-11-23T21:25:21.156Z"
+generated_at: "2026-12-06T16:15:39.491Z"
 status: "active"
 ---
 
@@ -22,3 +22,14 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 88–652, § 4](https://www.govinfo.gov/link/plaw/88/public/652), Oct. 13, 1964, [78 Stat. 1079](https://www.govinfo.gov/link/statute/78/1079); [Pub. L. 104–53, title I, § 108(2)](https://www.govinfo.gov/link/plaw/104/public/53), Nov. 19, 1995, [109 Stat. 522](https://www.govinfo.gov/link/statute/109/522); [Pub. L. 104–186, title II, § 209(1)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1743](https://www.govinfo.gov/link/statute/110/1743); [Pub. L. 107–68, title III, § 310](https://www.govinfo.gov/link/plaw/107/public/68), Nov. 12, 2001, [115 Stat. 592](https://www.govinfo.gov/link/statute/115/592); [Pub. L. 108–447, div. G, title II, § 215(d)](https://www.govinfo.gov/link/plaw/108/public/447), Dec. 8, 2004, [118 Stat. 3198](https://www.govinfo.gov/link/statute/118/3198).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 88–652, Oct. 13, 1964, 78 Stat. 1079, known as the House Employees Position Classification Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 291 of this title and Tables.
+Amendments 2004—Subsec. (b). Pub. L. 108–447 in last sentence substituted “succeeding year (other than any period during which a memorandum of understanding described in section 2168(a) of this title is in effect),” for “succeeding year,”. 2001—Subsec. (b). Pub. L. 107–68 inserted at end “Notwithstanding any other provision of this chapter, for purposes of applying the adjustment made by the committee under this subsection for 2002 and each succeeding year, positions under the Chief Administrative Officer shall include positions of the United States Capitol telephone exchange under the Chief Administrative Officer.” 1996—Subsec. (a)(1). Pub. L. 104–186 substituted “House Oversight” for “House Administration”. 1995—Subsec. (b). Pub. L. 104–53 substituted “Chief Administrative Officer, and the Inspector General” for “Doorkeeper, and the Postmaster,”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999.
+Effective Date of 2004 Amendment Amendment by Pub. L. 108–447 applicable with respect to fiscal year 2005 and each succeeding fiscal year, see section 2168(f) of this title.
+Effective Date Section effective Jan. 1, 1965, see section 17 of Pub. L. 88–652, set out as a note under section 291 of this title.
+Increases in Compensation Increases in compensation for House officers and employees under authority of Federal Salary Act of 1967 (Pub. L. 90–206), Federal Pay Comparability Act of 1970 (Pub. L. 91–656), and Legislative Branch Appropriations Act, 1988 (Pub. L. 100–202), see sections 4531 and 4532 of this title, and Salary Directives of Speaker of the House, set out as notes under those sections.

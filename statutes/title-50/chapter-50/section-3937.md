@@ -3,37 +3,46 @@ title: "Section 3937 - Maximum rate of interest on debts incurred before militar
 usc_title: 50
 usc_section: "3937"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3937"
-generated_at: "2026-11-23T21:26:39.078Z"
+generated_at: "2026-12-06T16:16:51.026Z"
 status: "active"
 ---
 
 # § 3937. Maximum rate of interest on debts incurred before military service
 
-- **(a)**
-  - **(1)** An obligation or liability bearing interest at a rate in excess of 6 percent per year that is incurred by a servicemember, or the servicemember and the servicemember’s spouse jointly, before the servicemember enters military service shall not bear interest at a rate in excess of 6 percent—
+- **(a)** Interest rate limitation
+  - **(1)** Limitation to 6 percent An obligation or liability bearing interest at a rate in excess of 6 percent per year that is incurred by a servicemember, or the servicemember and the servicemember’s spouse jointly, before the servicemember enters military service shall not bear interest at a rate in excess of 6 percent—
     - **(A)** during the period of military service and one year thereafter, in the case of an obligation or liability consisting of a mortgage, trust deed, or other security in the nature of a mortgage; or
     - **(B)** during the period of military service, in the case of any other obligation or liability.
-  - **(2)** Interest at a rate in excess of 6 percent per year that would otherwise be incurred but for the prohibition in paragraph (1) is forgiven.
-  - **(3)** The amount of any periodic payment due from a servicemember under the terms of the instrument that created an obligation or liability covered by this section shall be reduced by the amount of the interest forgiven under paragraph (2) that is allocable to the period for which such payment is made.
-- **(b)**
-  - **(1)**
-    - **(A)** Not later than 180 days after the date of a servicemember’s termination or release from military service, in order for an obligation or liability of the servicemember to be subject to the interest rate limitation in subsection (a), the servicemember shall provide to the creditor written notice and a copy of—
+  - **(2)** Forgiveness of interest in excess of 6 percent Interest at a rate in excess of 6 percent per year that would otherwise be incurred but for the prohibition in paragraph (1) is forgiven.
+  - **(3)** Prevention of acceleration of principal The amount of any periodic payment due from a servicemember under the terms of the instrument that created an obligation or liability covered by this section shall be reduced by the amount of the interest forgiven under paragraph (2) that is allocable to the period for which such payment is made.
+- **(b)** Implementation of limitation
+  - **(1)** Proof of military service
+    - **(A)** In general Not later than 180 days after the date of a servicemember’s termination or release from military service, in order for an obligation or liability of the servicemember to be subject to the interest rate limitation in subsection (a), the servicemember shall provide to the creditor written notice and a copy of—
       - **(i)** the military orders calling the servicemember to military service and any orders further extending military service; or
       - **(ii)** any other appropriate indicator of military service, including a certified letter from a commanding officer.
-    - **(B)**
-      - **(i)** A creditor may use, in lieu of notice and documentation under subparagraph (A), information retrieved from the Defense Manpower Data Center through the creditor’s normal business reviews of such Center for purposes of obtaining information indicating that the servicemember is on active duty.
-      - **(ii)** A creditor that uses the information retrieved from the Defense Manpower Data Center under clause (i) with respect to a servicemember has not failed to treat the debt of the servicemember in accordance with subsection (a) if—
+    - **(B)** Independent verification by creditor
+      - **(i)** In general A creditor may use, in lieu of notice and documentation under subparagraph (A), information retrieved from the Defense Manpower Data Center through the creditor’s normal business reviews of such Center for purposes of obtaining information indicating that the servicemember is on active duty.
+      - **(ii)** Safe harbor A creditor that uses the information retrieved from the Defense Manpower Data Center under clause (i) with respect to a servicemember has not failed to treat the debt of the servicemember in accordance with subsection (a) if—
         - **(I)** such information indicates that, on the date the creditor retrieves such information, the servicemember is not on active duty; and
         - **(II)** the creditor has not, by the end of the 180-day period under subparagraph (A), received the written notice and documentation required under that subparagraph with respect to the servicemember.
-  - **(2)** Upon receipt of written notice and a copy of orders calling a servicemember to military service, the creditor shall treat the debt in accordance with subsection (a), effective as of the date on which the servicemember is called to military service.
-- **(c)** A court may grant a creditor relief from the limitations of this section if, in the opinion of the court, the ability of the servicemember to pay interest upon the obligation or liability at a rate in excess of 6 percent per year is not materially affected by reason of the servicemember’s military service.
-- **(d)** In this section:
-  - **(1)** The term “interest” includes service charges, renewal charges, fees, or any other charges (except bona fide insurance) with respect to an obligation or liability.
-  - **(2)** The term “obligation or liability” includes an obligation or liability consisting of a mortgage, trust deed, or other security in the nature of a mortgage.
-- **(e)** Whoever knowingly violates subsection (a) shall be fined as provided in title 18, imprisoned for not more than one year, or both.
+  - **(2)** Limitation effective as of date of order to active duty Upon receipt of written notice and a copy of orders calling a servicemember to military service, the creditor shall treat the debt in accordance with subsection (a), effective as of the date on which the servicemember is called to military service.
+- **(c)** Creditor protection A court may grant a creditor relief from the limitations of this section if, in the opinion of the court, the ability of the servicemember to pay interest upon the obligation or liability at a rate in excess of 6 percent per year is not materially affected by reason of the servicemember’s military service.
+- **(d)** Definitions In this section:
+  - **(1)** Interest The term “interest” includes service charges, renewal charges, fees, or any other charges (except bona fide insurance) with respect to an obligation or liability.
+  - **(2)** Obligation or liability The term “obligation or liability” includes an obligation or liability consisting of a mortgage, trust deed, or other security in the nature of a mortgage.
+- **(e)** Penalty Whoever knowingly violates subsection (a) shall be fined as provided in title 18, imprisoned for not more than one year, or both.
 
 ## Source Credit
 
 *(Oct. 17, 1940, ch. 888, title II, § 207, as added [Pub. L. 108–189, § 1](https://www.govinfo.gov/link/plaw/108/public/189), Dec. 19, 2003, [117 Stat. 2844](https://www.govinfo.gov/link/statute/117/2844); amended [Pub. L. 110–289, div. B, title II, § 2203(b)](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2849](https://www.govinfo.gov/link/statute/122/2849); [Pub. L. 110–389, title VIII, § 807](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4189](https://www.govinfo.gov/link/statute/122/4189); [Pub. L. 111–275, title III, § 303(b)(1)](https://www.govinfo.gov/link/plaw/111/public/275), Oct. 13, 2010, [124 Stat. 2877](https://www.govinfo.gov/link/statute/124/2877); [Pub. L. 115–232, div. A, title V, § 600](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1793](https://www.govinfo.gov/link/statute/132/1793).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 527 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 207 of act Oct. 17, 1940, ch. 888, art. II, as added Oct. 21, 1942, ch. 619, title V, § 507(b)(2)(B), 56 Stat. 964, related to limitations prescribed by internal revenue laws as affected by period of service, prior to the general amendment of this Act by Pub. L. 108–189. See section 3936 of this title.
+Amendments 2018—Subsec. (b)(1). Pub. L. 115–232 amended par. (1) generally. Prior to amendment, text read as follows: “In order for an obligation or liability of a servicemember to be subject to the interest rate limitation in subsection (a), the servicemember shall provide to the creditor written notice and a copy of the military orders calling the servicemember to military service and any orders further extending military service, not later than 180 days after the date of the servicemember’s termination or release from military service.” 2010—Subsec. (f). Pub. L. 111–275 struck out subsec. (f). Text read as follows: “The penalties provided under subsection (e) are in addition to and do not preclude any other remedy available under law to a person claiming relief under this section, including any award for consequential or punitive damages.” 2008—Subsec. (a)(1). Pub. L. 110–289, § 2203(b)(1), substituted “in excess of 6 percent—” for “in excess of 6 percent per year during the period of military service.” and added subpars. (A) and (B). Subsec. (d). Pub. L. 110–289, § 2203(b)(2), added subsec. (d) and struck out former subsec. (d). Prior to amendment, text read as follows: “As used in this section, the term ‘interest’ includes service charges, renewal charges, fees, or any other charges (except bona fide insurance) with respect to an obligation or liability.” Subsecs. (e), (f). Pub. L. 110–389 added subsecs. (e) and (f).
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to any case not final before Dec. 19, 2003, see section 3 of Pub. L. 108–189, set out as a note under section 3901 of this title.

@@ -1,13 +1,20 @@
 ---
-title: "Section 1a - Repealed. Pub. L. 90–57, § 105(i)(4) , (5), July 28, 1967 , 81 Stat. 144"
+title: "Section 1a - Repealed. Pub. L. 90–57, § 105(i)(4), (5), July 28, 1967, 81 Stat. 144"
 usc_title: 2
 usc_section: "1a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1a"
-generated_at: "2026-11-23T21:25:21.126Z"
+generated_at: "2026-12-06T16:15:39.442Z"
 status: "repealed"
 ---
 
-# §§ 72a–1, 72a–1a. Repealed. Pub. L. 90–57, § 105(i)(4) , (5), July 28, 1967 , 81 Stat. 144
+# §§ 72a–1, 72a–1a. Repealed. Pub. L. 90–57, § 105(i)(4), (5), July 28, 1967, 81 Stat. 144
 
+
+## Notes
+
+Section 72a–1, acts Feb. 19, 1947, ch. 4, 61 Stat. 5; June 14, 1948, ch. 467, 62 Stat. 423, provided for compensation of clerical employees of Senate standing committees. See section 4575(e) of this title.
+Section 72a–1a, acts Aug. 5, 1955, ch. 568, § 1, 69 Stat. 505; June 20, 1958, Pub. L. 85–462, § 4(h), 72 Stat. 208; Aug. 27, 1966, Pub. L. 89–545, 80 Stat. 357, limited compensation of committee staff employees. See section 4575(e) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Aug. 1, 1967, see section 105(k) of Pub. L. 90–57, set out as an Effective Date note under section 4575 of this title.

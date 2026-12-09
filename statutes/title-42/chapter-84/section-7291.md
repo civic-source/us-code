@@ -3,17 +3,24 @@ title: "Section 7291 - Transfer and allocations of appropriations and personnel"
 usc_title: 42
 usc_section: "7291"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7291"
-generated_at: "2026-11-23T21:26:33.062Z"
+generated_at: "2026-12-06T16:16:45.418Z"
 status: "active"
 ---
 
 # § 7291. Transfer and allocations of appropriations and personnel
 
-- **(a)** Except as otherwise provided in this chapter, the personnel employed in connection with, and the assets, liabilities, contracts, property, records, and unexpended balance of appropriations authorizations, allocations, and other funds employed, held, used, arising from, available to or to be made available in connection with the functions transferred by this chapter, subject to section 1531 of title 31 , are hereby transferred to the Secretary for appropriate allocation. Unexpended funds transferred pursuant to this subsection shall only be used for the purposes for which the funds were originally authorized and appropriated.
-- **(b)** Positions expressly specified by statute or reorganization plan to carry out function 1 1 So in original. Probably should be “functions”. transferred by this chapter, personnel occupying those positions on October 1, 1977 , and personnel authorized to receive compensation in such positions at the rate prescribed for offices and positions at level I, II, III, IV, or V of the executive schedule ( 5 U.S.C. 5312–531 6) on October 1, 1977 , shall be subject to the provisions of section 7293 of this title .
+- **(a)** Except as otherwise provided in this chapter, the personnel employed in connection with, and the assets, liabilities, contracts, property, records, and unexpended balance of appropriations authorizations, allocations, and other funds employed, held, used, arising from, available to or to be made available in connection with the functions transferred by this chapter, subject to section 1531 of title 31, are hereby transferred to the Secretary for appropriate allocation. Unexpended funds transferred pursuant to this subsection shall only be used for the purposes for which the funds were originally authorized and appropriated.
+- **(b)** Positions expressly specified by statute or reorganization plan to carry out function 1 1 So in original. Probably should be “functions”. transferred by this chapter, personnel occupying those positions on October 1, 1977, and personnel authorized to receive compensation in such positions at the rate prescribed for offices and positions at level I, II, III, IV, or V of the executive schedule (5 U.S.C. 5312–5316) on October 1, 1977, shall be subject to the provisions of section 7293 of this title.
 
 ## Source Credit
 
 *([Pub. L. 95–91, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/91), Aug. 4, 1977, [91 Stat. 605](https://www.govinfo.gov/link/statute/91/605).)*
+
+## Notes
+
+1 So in original. Probably should be “functions”.
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b), was in the original “this Act”, meaning Pub. L. 95–91, Aug. 4, 1977, 91 Stat. 565, known as the Department of Energy Organization Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 7101 of this title and Tables.
+Codification In subsec. (a), “section 1531 of title 31” substituted for “section 202 of the Budget and Accounting Procedures Act of 1950 [31 U.S.C. 581c]” on authority of Pub. L. 97–258, § 4(b), Sept. 13, 1982, 96 Stat. 1067, the first section of which enacted Title 31, Money and Finance.

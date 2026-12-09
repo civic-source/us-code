@@ -3,21 +3,21 @@ title: "Section 2866a - Risk-based approach to water management and water securi
 usc_title: 10
 usc_section: "2866a"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2866a"
-generated_at: "2026-11-23T21:25:32.694Z"
+generated_at: "2026-12-06T16:15:51.261Z"
 status: "active"
 ---
 
 # § 2866a. Risk-based approach to water management and water security at military installations
 
-- **(a)**
+- **(a)** In General.—
   - **(1)** The Secretary of Defense shall adopt a risk-based approach to water management and water security for each military installation.
   - **(2)** In implementing paragraph (1), the Secretary shall prioritize those military installations that the Secretary determines—
     - **(A)** are experiencing the greatest risks to water management and water security; and
     - **(B)** face, or potentially face, the most severe adverse effects on mission assurance because of such risks.
   - **(3)** Determinations under paragraph (2) shall be made on the basis of the water management and water security assessments made by the Secretary concerned under subsection (b).
-- **(b)**
+- **(b)** Water Management and Water Security Assessments.—
   - **(1)** The Secretary of Defense, in coordination with each Secretary of a military department, shall develop a methodology to assess, for each military installation—
     - **(A)** risks to water management and water security; and
     - **(B)** adverse effects on mission assurance because of such risks.
@@ -47,8 +47,8 @@ status: "active"
       - **(ii)** by fluctuations in consumption, including peak consumption by quarter.
     - **(H)** A determination of the appropriate frequency for reassessment of military installations with the highest water security risk.
   - **(3)** The Secretary of Defense, in coordination with each Secretary of a military department, shall update the methodology under paragraph (1) not less frequently than once every ten years.
-- **(c)** The Secretary of Defense shall update assessments of the military installations with the highest water security risk not less frequently than as determined under subsection (b)(2)(H).
-- **(d)**
+- **(c)** Reassessment of Water Security Risk.— The Secretary of Defense shall update assessments of the military installations with the highest water security risk not less frequently than as determined under subsection (b)(2)(H).
+- **(d)** Mitigation of Highest Water Security Risk Installations.—
   - **(1)** Each Secretary of a military department shall—
     - **(A)** identify the three military installations under the jurisdiction of the Secretary with the highest water security risk; and
     - **(B)** develop, for each military installation identified, a plan of action and milestones to address—
@@ -65,21 +65,21 @@ status: "active"
       - **(ii)** the corresponding requirements for water infrastructure serving the military installation.
     - **(E)** A list of infrastructure projects to mitigate loss of available water supply to leakage, including new construction, recapitalization, required maintenance, and modernization of existing infrastructure.
     - **(F)** A cost-benefit analysis of using “no dig” technologies to mitigate infrastructure degradation that leads to water loss.
-- **(e)**
+- **(e)** Evaluation of Installations for Nonpotable Water Reuse.—
   - **(1)** The Secretary of Defense shall evaluate each military installation identified under subsection (d) to determine the potential to mitigate risks to water security for such installation through the reuse of nonpotable water for nondrinking water uses.
   - **(2)** Such evaluation shall include the following:
     - **(A)** An evaluation of alternative water sources to offset use of freshwater, including water recycling and harvested rainwater for use as nonpotable water.
     - **(B)** An assessment of the feasibility of incorporating, when practicable, water-efficient technologies and systems to minimize water consumption and wastewater discharge on the installation.
     - **(C)** An evaluation of the practicality of implementing water reuse systems and other water-saving infrastructure into new construction in water-constrained areas, as determined pursuant to the applicable water management and security assessment under subsection (b).
-- **(f)**
+- **(f)** Cost Effective Landscaping Management Practices.—
   - **(1)** The Secretary of Defense shall, to the maximum extent practicable, implement, at each military installation identified under subsection (d), landscaping management practices that mitigate risks to water management and water security and enhance mission assurance by enabling greater quantities of water availability for operational, training, and maintenance requirements.
   - **(2)** For military installations located in arid or semi-arid regions, such landscaping management practices shall, to the extent practicable, include practices that avoid the cost of irrigation.
   - **(3)** To the extent practicable, each Secretary of a military department shall institute landscaping management practices that include plants native to, or appropriate for, the region in which the installation is located and native grass and plants that decrease water consumption requirements.
-- **(g)**
+- **(g)** Briefings Required.—
   - **(1)** Not later than 180 days after the date of the enactment of this section, the Secretary of Defense shall provide to the Committees of the Armed Services of the House of Representatives and the Senate a briefing that includes—
     - **(A)** an identification, in ranked order, of the military installations identified under subsection (d) with the highest water security risk; and
     - **(B)** a description of the schedule for developing each plan of action required by subsection (d).
-  - **(2)** Not later than one year after the date of the enactment of this section, and annually thereafter not later than the date of President’s budget for a fiscal year under section 1105 of title 31 , the Secretary of Defense shall provide to the Committees of the Armed Services of the House of Representatives and the Senate a briefing that includes, with respect to the period covered by the briefing—
+  - **(2)** Not later than one year after the date of the enactment of this section, and annually thereafter not later than the date of President’s budget for a fiscal year under section 1105 of title 31, the Secretary of Defense shall provide to the Committees of the Armed Services of the House of Representatives and the Senate a briefing that includes, with respect to the period covered by the briefing—
     - **(A)** an update on the progress of the Secretary concerned toward completing the water security assessment required by subsection (b);
     - **(B)** updated cost estimates for infrastructure projects to mitigate loss of available water supply to leakage identified pursuant to subsection (d)(1)(E); 1 1 So in original. Probably should be “subsection (d)(2)(E);”. and
     - **(C)** a description of—
@@ -89,11 +89,7 @@ status: "active"
       - **(ii)** any change to—
         - **(I)** the water supply of a military installation under the jurisdiction such Secretary; or
         - **(II)** the demand for water of such military installation.
-- **(h)** Nothing in this section shall be construed to require the repetition or replacement of any prior water assessment or evaluation conducted before the date of the enactment of section 2827 of the Military Construction Authorization Act for Fiscal Year 2021 (division B of Public Law 118–159 ; 10 U.S.C. 2866 note) 2 2 See References in Text note below. that is accurate and reflects current mission requirements.
-
-In General
-
-Water Management and Water Security Assessments
+- **(h)** Rule of Construction.— Nothing in this section shall be construed to require the repetition or replacement of any prior water assessment or evaluation conducted before the date of the enactment of section 2827 of the Military Construction Authorization Act for Fiscal Year 2021 (division B of Public Law 118–159; 10 U.S.C. 2866 note) 2 2 See References in Text note below. that is accurate and reflects current mission requirements.
 
 (aa) cooling;
 
@@ -103,18 +99,13 @@ Water Management and Water Security Assessments
 
 (dd) other industrial and agricultural uses.
 
-Reassessment of Water Security Risk
-
-Mitigation of Highest Water Security Risk Installations
-
-Evaluation of Installations for Nonpotable Water Reuse
-
-Cost Effective Landscaping Management Practices
-
-Briefings Required
-
-Rule of Construction
-
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. B, title XXVIII, § 2804(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1294](https://www.govinfo.gov/link/statute/139/1294).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection (d)(2)(E);”.
+2 See References in Text note below.
+Editorial Notes
+References in Text The date of the enactment of this section, referred to in subsec. (g), is the date of enactment of Pub. L. 119–60, which was approved on Dec. 18, 2025. Section 2827 of the Military Construction Authorization Act for Fiscal Year 2021, referred to in subsec. (h), is section 2827 of div. B of Pub. L. 116–283, which was formerly set out as a note under section 2866 of this title, prior to repeal by Pub. L. 119–60, div. B, title XXVIII, § 2804(b), Dec. 18, 2025, 139 Stat. 1297.

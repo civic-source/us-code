@@ -3,16 +3,16 @@ title: "Section 1101b - Authorized activities"
 usc_title: 20
 usc_section: "1101b"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1101b"
-generated_at: "2026-11-23T21:25:47.230Z"
+generated_at: "2026-12-06T16:16:03.608Z"
 status: "active"
 ---
 
 # § 1101b. Authorized activities
 
-- **(a)** Grants awarded under this subchapter shall be used by Hispanic-serving institutions of higher education to assist the institutions to plan, develop, undertake, and carry out programs to improve and expand the institutions’ capacity to serve Hispanic students and other low-income students.
-- **(b)** Grants awarded under this section shall be used for one or more of the following activities:
+- **(a)** Types of activities authorized Grants awarded under this subchapter shall be used by Hispanic-serving institutions of higher education to assist the institutions to plan, develop, undertake, and carry out programs to improve and expand the institutions’ capacity to serve Hispanic students and other low-income students.
+- **(b)** Authorized activities Grants awarded under this section shall be used for one or more of the following activities:
   - **(1)** Purchase, rental, or lease of scientific or laboratory equipment for educational purposes, including instructional and research purposes.
   - **(2)** Construction, maintenance, renovation, and improvement in classrooms, libraries, laboratories, and other instructional facilities.
   - **(3)** Support of faculty exchanges, faculty development, curriculum development, academic instruction, and faculty fellowships to assist in attaining advanced degrees in the fellow’s field of instruction.
@@ -31,11 +31,17 @@ status: "active"
   - **(16)** Other activities proposed in the application submitted pursuant to section 1101c of this title that—
     - **(A)** contribute to carrying out the purposes of this subchapter; and
     - **(B)** are approved by the Secretary as part of the review and acceptance of such application.
-- **(c)**
-  - **(1)** A Hispanic-serving institution may not use more than 20 percent of the grant funds provided under this subchapter for any fiscal year for establishing or improving an endowment fund.
-  - **(2)** A Hispanic-serving institution that uses any portion of the grant funds provided under this subchapter for any fiscal year for establishing or improving an endowment fund shall provide from non-Federal funds an amount equal to or greater than the portion.
-  - **(3)** The provisions of part C of subchapter III regarding the establishment or increase of an endowment fund, that the Secretary determines are not inconsistent with this subsection, shall apply to funds used under paragraph (1).
+- **(c)** Endowment fund limitations
+  - **(1)** Portion of grant A Hispanic-serving institution may not use more than 20 percent of the grant funds provided under this subchapter for any fiscal year for establishing or improving an endowment fund.
+  - **(2)** Matching required A Hispanic-serving institution that uses any portion of the grant funds provided under this subchapter for any fiscal year for establishing or improving an endowment fund shall provide from non-Federal funds an amount equal to or greater than the portion.
+  - **(3)** Comparability The provisions of part C of subchapter III regarding the establishment or increase of an endowment fund, that the Secretary determines are not inconsistent with this subsection, shall apply to funds used under paragraph (1).
 
 ## Source Credit
 
 *([Pub. L. 89–329, title V, § 503](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title V, § 501](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1768](https://www.govinfo.gov/link/statute/112/1768); amended [Pub. L. 110–315, title V, § 501](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3331](https://www.govinfo.gov/link/statute/122/3331).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 503 of Pub. L. 89–329 was classified to section 1102b of this title prior to the general amendment of this subchapter by Pub. L. 105–244. Another prior section 503 of Pub. L. 89–329 was classified to section 1091b of this title prior to repeal by Pub. L. 94–482.
+Amendments 2008—Subsec. (b)(5). Pub. L. 110–315, § 501(2), inserted “, including innovative and customized instruction courses (which may include remedial education and English language instruction) designed to help retain students and move the students rapidly into core courses and through program completion” before period at end. Subsec. (b)(6) to (16). Pub. L. 110–315, § 501(1), (3)–(5), added pars. (6) and (15), redesignated former pars. (6), (7), (8), (9), (10), (11), (12), (13), and (14) as pars. (7), (8), (9), (10), (11), (12), (13), (14), and (16), respectively, and in par. (11), substituted “distance education technologies” for “distance learning academic instruction capabilities”.

@@ -3,17 +3,25 @@ title: "Section 2214 - State laws"
 usc_title: 12
 usc_section: "2214"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2214"
-generated_at: "2026-11-23T21:25:37.061Z"
+generated_at: "2026-12-06T16:15:56.032Z"
 status: "active"
 ---
 
 # § 2214. State laws
 
-State and other laws shall apply to corporations organized pursuant to this part to the same extent such laws would apply to the organizing banks engaged in the same activity in the same jurisdiction: Provided, however , That to the extent that sections 2023, 2098, and 2134 of this title may exempt banks or associations of the Farm Credit System from taxation, such exemptions, other than with respect to franchise taxes, shall not extend to corporations organized pursuant to this part.
+State and other laws shall apply to corporations organized pursuant to this part to the same extent such laws would apply to the organizing banks engaged in the same activity in the same jurisdiction: Provided, however, That to the extent that sections 2023, 2098, and 2134 of this title may exempt banks or associations of the Farm Credit System from taxation, such exemptions, other than with respect to franchise taxes, shall not extend to corporations organized pursuant to this part.
 
 
 ## Source Credit
 
 *([Pub. L. 92–181, title IV, § 4](https://www.govinfo.gov/link/plaw/92/public/181).28, as added [Pub. L. 96–592, title IV, § 404](https://www.govinfo.gov/link/plaw/96/public/592), Dec. 24, 1980, [94 Stat. 3448](https://www.govinfo.gov/link/statute/94/3448); amended [Pub. L. 100–399, title IX, § 901(k)](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 1007](https://www.govinfo.gov/link/statute/102/1007); [Pub. L. 102–237, title V, § 502(g)](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1869](https://www.govinfo.gov/link/statute/105/1869).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–237 made technical amendment to reference to section 2098 of this title to reflect change in reference to corresponding section of original act. 1988—Pub. L. 100–399 inserted “or associations” and substituted “2023, 2098,” for “2055, 2079,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1991 Amendment Amendment by Pub. L. 102–237 effective as if included in the provision of the Food, Agriculture, Conservation, and Trade Act of 1990, Pub. L. 101–624, to which the amendment relates, see section 1101(b)(4) of Pub. L. 102–237, set out as a note under section 1421 of Title 7, Agriculture.
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–399 effective immediately after amendment made by section 401 of Pub. L. 100–233, which was effective 6 months after Jan. 6, 1988, see section 1001(b) of Pub. L. 100–399, set out as a note under section 2002 of this title.

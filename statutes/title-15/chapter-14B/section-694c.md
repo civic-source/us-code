@@ -3,9 +3,9 @@ title: "Section 694c - Revolving fund for surety bond guarantees"
 usc_title: 15
 usc_section: "694c"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 694c"
-generated_at: "2026-11-23T21:25:39.726Z"
+generated_at: "2026-12-06T16:15:58.320Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–699, title IV, § 412](https://www.govinfo.gov/link/plaw/85/public/699), as added [Pub. L. 93–386, § 6(a)(4)](https://www.govinfo.gov/link/plaw/93/public/386), Aug. 23, 1974, [88 Stat. 747](https://www.govinfo.gov/link/statute/88/747); amended [Pub. L. 94–305, title I, § 113](https://www.govinfo.gov/link/plaw/94/public/305), June 4, 1976, [90 Stat. 667](https://www.govinfo.gov/link/statute/90/667); [Pub. L. 95–14, § 4](https://www.govinfo.gov/link/plaw/95/public/14), Mar. 24, 1977, [91 Stat. 25](https://www.govinfo.gov/link/statute/91/25); [Pub. L. 95–89, title I, § 105](https://www.govinfo.gov/link/plaw/95/public/89), Aug. 4, 1977, [91 Stat. 556](https://www.govinfo.gov/link/statute/91/556); [Pub. L. 96–302, title I, § 111](https://www.govinfo.gov/link/plaw/96/public/302), July 2, 1980, [94 Stat. 837](https://www.govinfo.gov/link/statute/94/837); [Pub. L. 100–590, title II, § 208](https://www.govinfo.gov/link/plaw/100/public/590), Nov. 3, 1988, [102 Stat. 3009](https://www.govinfo.gov/link/statute/102/3009).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–590 designated existing provisions as subsec. (a) and added subsec. (b). 1980—Pub. L. 96–302 repealed investment of idle funds provision, which is covered in section 694–2 of this title. 1977—Pub. L. 95–89 prohibited payment of administrative expenses from the fund and deleted provisions which authorized: a $110,000,000 appropriation of capital for the fund; and payment during the fiscal year into the Treasury as miscellaneous receipts, from the fund, of interest on the cumulative amount of appropriations available as capital to the fund less the average undisbursed cash balance in the fund during the year. Pub. L. 95–14 substituted “$110,000,000” for “$56,500,000”. 1976—Pub. L. 94–305 substituted “$56,500,000” for “$35,000,000”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–590 effective on expiration of 180 days after Nov. 3, 1988, see section 209 of Pub. L. 100–590, set out as an Effective and Termination Dates of 1988 Amendment note under section 694b of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–302 effective Oct. 1, 1980, see section 507 of Pub. L. 96–302, set out as a note under section 631 of this title.
+Effective Date of 1977 Amendment Amendment by Pub. L. 95–89 effective Oct. 1, 1977, see section 106 of Pub. L. 95–89, set out as a note under section 633 of this title.

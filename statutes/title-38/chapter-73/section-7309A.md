@@ -3,19 +3,19 @@ title: "Section 7309A - Office of Patient Advocacy"
 usc_title: 38
 usc_section: "7309A"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7309A"
-generated_at: "2026-11-23T21:26:16.849Z"
+generated_at: "2026-12-06T16:16:31.764Z"
 status: "active"
 ---
 
 # § 7309A. Office of Patient Advocacy
 
-- **(a)** There is established in the Department within the Office of the Under Secretary for Health an office to be known as the “Office of Patient Advocacy” (in this section referred to as the “Office”).
-- **(b)**
+- **(a)** Establishment.— There is established in the Department within the Office of the Under Secretary for Health an office to be known as the “Office of Patient Advocacy” (in this section referred to as the “Office”).
+- **(b)** Head.—
   - **(1)** The Director of the Office of Patient Advocacy shall be the head of the Office.
   - **(2)** The Director of the Office of Patient Advocacy shall be appointed by the Under Secretary for Health from among individuals qualified to perform the duties of the position and shall report directly to the Under Secretary for Health.
-- **(c)**
+- **(c)** Function.—
   - **(1)** The function of the Office is to carry out the Patient Advocacy Program of the Department.
   - **(2)** In carrying out the Patient Advocacy Program of the Department, the Director shall ensure that patient advocates of the Department—
     - **(A)** advocate on behalf of veterans with respect to health care received and sought by veterans under the laws administered by the Secretary;
@@ -24,7 +24,7 @@ status: "active"
   - **(3)** Beginning not later than 18 months after the date of the enactment of this paragraph, the Director shall establish an information technology system that will allow a veteran (or the designated representative of a veteran) to electronically—
     - **(A)** file a complaint that will be received by the appropriate patient advocate; and
     - **(B)** at any time view the status of the complaint, including interim and final actions that have been taken to address the complaint.
-- **(d)** The responsibilities of each patient advocate at a medical facility of the Department are the following:
+- **(d)** Patient Advocacy Responsibilities.— The responsibilities of each patient advocate at a medical facility of the Department are the following:
   - **(1)** To resolve complaints by veterans with respect to health care furnished under the laws administered by the Secretary that cannot be resolved at the point of service or at a higher level easily accessible to the veteran.
   - **(2)** To present at various meetings and to various committees the issues experienced by veterans in receiving such health care at such medical facility.
   - **(3)** To express to veterans their rights and responsibilities as patients in receiving such health care.
@@ -36,24 +36,21 @@ status: "active"
   - **(9)** To support any patient advocacy programs carried out by the Department.
   - **(10)** To ensure that all appeals and final decisions with respect to the receipt of such health care are entered into the Patient Advocate Tracking System of the Department.
   - **(11)** To understand all laws, directives, and other rules with respect to the rights and responsibilities of veterans in receiving such health care, including the appeals processes available to veterans.
-  - **(12)** To ensure that veterans receiving mental health care, or the surrogate decision-makers for such veterans, are aware of the rights of veterans to seek representation from systems established under section 103 of the Protection and Advocacy for Mentally Ill Individuals Act of 1986 1 1 See References in Text note below. ( 42 U.S.C. 10803 ) to protect and advocate the rights of individuals with mental illness and to investigate incidents of abuse and neglect of such individuals.
+  - **(12)** To ensure that veterans receiving mental health care, or the surrogate decision-makers for such veterans, are aware of the rights of veterans to seek representation from systems established under section 103 of the Protection and Advocacy for Mentally Ill Individuals Act of 1986 1 1 See References in Text note below. (42 U.S.C. 10803) to protect and advocate the rights of individuals with mental illness and to investigate incidents of abuse and neglect of such individuals.
   - **(13)** To fulfill requirements established by the Secretary with respect to the inspection of controlled substances.
   - **(14)** To document potentially threatening behavior and report such behavior to appropriate authorities.
-- **(e)** In providing training to patient advocates under subsection (c)(2)(C), the Director shall ensure that such training is consistent throughout the Department.
-- **(f)** In this section, the term “controlled substance” has the meaning given that term in section 102 of the Controlled Substances Act ( 21 U.S.C. 802 ).
-
-Establishment
-
-Head
-
-Function
-
-Patient Advocacy Responsibilities
-
-Training
-
-Controlled Substance Defined
+- **(e)** Training.— In providing training to patient advocates under subsection (c)(2)(C), the Director shall ensure that such training is consistent throughout the Department.
+- **(f)** Controlled Substance Defined.— In this section, the term “controlled substance” has the meaning given that term in section 102 of the Controlled Substances Act (21 U.S.C. 802).
 
 ## Source Credit
 
 *(Added [Pub. L. 114–198, title IX, § 924(a)](https://www.govinfo.gov/link/plaw/114/public/198), July 22, 2016, [130 Stat. 767](https://www.govinfo.gov/link/statute/130/767); amended [Pub. L. 117–175, § 2](https://www.govinfo.gov/link/plaw/117/public/175), Sept. 16, 2022, [136 Stat. 2107](https://www.govinfo.gov/link/statute/136/2107).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The date of the enactment of this paragraph, referred to in subsec. (c)(3), is the date of enactment of Pub. L. 117–175, which was approved Sept. 16, 2022. The Protection and Advocacy for Mentally Ill Individuals Act of 1986, referred to in subsec. (d)(12), was renamed the Protection and Advocacy for Individuals with Mental Illness Act by Pub. L. 106–310, div. B, title XXXII, § 3206(a), Oct. 17, 2000, 114 Stat. 1193.
+Amendments 2022—Subsec. (c)(3). Pub. L. 117–175 added par. (3).
+Statutory Notes and Related Subsidiaries
+Date Fully Operational Pub. L. 114–198, title IX, § 924(c), July 22, 2016, 130 Stat. 769, provided that: “The Secretary of Veterans Affairs shall ensure that the Office of Patient Advocacy established under section 7309A of title 38, United States Code, as added by subsection (a), is fully operational not later than the date that is one year after the date of the enactment of this Act [July 22, 2016].”

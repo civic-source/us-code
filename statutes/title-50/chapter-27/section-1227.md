@@ -1,13 +1,23 @@
 ---
-title: "Section 1227 - Repealed. Pub. L. 85–861, § 36A , Sept. 2, 1958 , 72 Stat. 1569"
+title: "Section 1227 - Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Stat. 1569"
 usc_title: 50
 usc_section: "1227"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1227"
-generated_at: "2026-11-23T21:26:38.910Z"
+generated_at: "2026-12-06T16:16:50.729Z"
 status: "repealed"
 ---
 
-# §§ 1221 to 1227. Repealed. Pub. L. 85–861, § 36A , Sept. 2, 1958 , 72 Stat. 1569
+# §§ 1221 to 1227. Repealed. Pub. L. 85–861, § 36A, Sept. 2, 1958, 72 Stat. 1569
 
+
+## Notes
+
+Section 1221, act Sept. 3, 1954, ch. 1257, title III, § 301, 68 Stat. 1153, provided that sections 1221 to 1281 should apply only to Reserve officers of the Army.
+Section 1222, acts Sept. 3, 1954, ch. 1257, title III, § 302, 68 Stat. 1153; June 30, 1955, ch. 247, § 6, 69 Stat. 221, defined terms used in sections 1221 to 1281 of this title. See section 12007 of Title 10, Armed Forces.
+Section 1223, acts Sept. 3, 1954, ch. 1257, title III, § 303, 68 Stat. 1154; June 30, 1955, ch. 247, § 7, 69 Stat. 221, provided for promotion procedures. See sections 14101 et seq. and 14301 et seq. of Title 10.
+Section 1224, act Sept. 3, 1954, ch. 1257, title III, § 304, 68 Stat. 1154, related to maximum grades for female officers.
+Section 1225, act Sept. 3, 1954, ch. 1257, title III, § 305, 68 Stat. 1154, related to constructive service credit. See section 12201 et seq. of Title 10, Armed Forces.
+Section 1226, act Sept. 3, 1954, ch. 1257, title III, § 306, 68 Stat. 1155, related to minimum service in grade. See section 14303 of Title 10.
+Section 1227, act Sept. 3, 1954, ch. 1257, title III, § 307, 68 Stat. 1155, prescribed the authorized number of officers and for distribution in grade. See sections 12003 to 12005, 12007, and 12646 of Title 10.

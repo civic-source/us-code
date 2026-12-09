@@ -3,9 +3,9 @@ title: "Section 2634 - Appropriations to carry out sections 2632 and 2633"
 usc_title: 43
 usc_section: "2634"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 2634"
-generated_at: "2026-11-23T21:26:19.899Z"
+generated_at: "2026-12-06T16:16:35.078Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of carrying out the provisions of sections 2632 and 2633 of this
 ## Source Credit
 
 *(June 24, 1954, ch. 357, § 4, [68 Stat. 272](https://www.govinfo.gov/link/statute/68/272).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1181j of this title prior to editorial reclassification and renumbering as this section.

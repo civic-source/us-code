@@ -3,11 +3,15 @@ title: "Section 2916a - Transferred"
 usc_title: 29
 usc_section: "2916a"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2916a"
-generated_at: "2026-11-23T21:26:02.319Z"
+generated_at: "2026-12-06T16:16:17.867Z"
 status: "transferred"
 ---
 
 # § 2916a. Transferred
 
+
+## Notes
+
+Section, Pub. L. 105–277, div. C, title IV, § 414(c), Oct. 21, 1998, 112 Stat. 2681–653; Pub. L. 106–313, title I, § 111, Oct. 17, 2000, 114 Stat. 1257; Pub. L. 108–447, div. J, title IV, § 428, Dec. 8, 2004, 118 Stat. 3358; Pub. L. 113–128, title V, § 512(a), July 22, 2014, 128 Stat. 1705, which related to job training grants, was transferred to section 3224a of this title.

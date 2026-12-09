@@ -3,29 +3,32 @@ title: "Section 1416 - Permits"
 usc_title: 16
 usc_section: "1416"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1416"
-generated_at: "2026-11-23T21:25:51.872Z"
+generated_at: "2026-12-06T16:16:07.507Z"
 status: "active"
 ---
 
 # § 1416. Permits
 
-- **(a)**
-  - **(1)** Consistent with the regulations issued pursuant to section 1413 of this title , the Secretary shall issue a permit to a vessel of the United States authorizing participation in the International Dolphin Conservation Program and may require a permit for the person actually in charge of and controlling the fishing operation of the vessel. The Secretary shall prescribe such procedures as are necessary to carry out this subsection, including requiring the submission of—
+- **(a)** In general
+  - **(1)** Consistent with the regulations issued pursuant to section 1413 of this title, the Secretary shall issue a permit to a vessel of the United States authorizing participation in the International Dolphin Conservation Program and may require a permit for the person actually in charge of and controlling the fishing operation of the vessel. The Secretary shall prescribe such procedures as are necessary to carry out this subsection, including requiring the submission of—
     - **(A)** the name and official number or other identification of each fishing vessel for which a permit is sought, together with the name and address of the owner thereof; and
-    - **(B)** the tonnage, hold capacity, speed, processing equipment, and type and quantity of gear, including an inventory of special equipment required under section 1413 of this title , with respect to each vessel.
+    - **(B)** the tonnage, hold capacity, speed, processing equipment, and type and quantity of gear, including an inventory of special equipment required under section 1413 of this title, with respect to each vessel.
   - **(2)** The Secretary is authorized to charge a fee for granting an authorization and issuing a permit under this section. The level of fees charged under this paragraph may not exceed the administrative cost incurred in granting an authorization and issuing a permit. Fees collected under this paragraph shall be available to the Under Secretary of Commerce for Oceans and Atmosphere for expenses incurred in granting authorizations and issuing permits under this section.
   - **(3)** After the effective date of the International Dolphin Conservation Program Act, no vessel of the United States shall operate in the yellowfin tuna fishery in the eastern tropical Pacific Ocean without a valid permit issued under this section.
-- **(b)**
+- **(b)** Permit sanctions
   - **(1)** In any case in which—
-    - **(A)** a vessel for which a permit has been issued under this section has been used in the commission of an act prohibited under section 1417 of this title ;
-    - **(B)** the owner or operator of any such vessel or any other person who has applied for or been issued a permit under this section has acted in violation of section 1417 of this title ; or
+    - **(A)** a vessel for which a permit has been issued under this section has been used in the commission of an act prohibited under section 1417 of this title;
+    - **(B)** the owner or operator of any such vessel or any other person who has applied for or been issued a permit under this section has acted in violation of section 1417 of this title; or
     - **(C)** any civil penalty or criminal fine imposed on a vessel, owner or operator of a vessel, or other person who has applied for or been issued a permit under this section has not been paid or is overdue,
-      - **(i)** revoke any permit with respect to such vessel, with or without prejudice to the issuance of subsequent permits;
-      - **(ii)** suspend such permit for a period of time considered by the Secretary to be appropriate;
-      - **(iii)** deny such permit; or
-      - **(iv)** impose additional conditions or restrictions on any permit issued to, or applied for by, any such vessel or person under this section.
+
+    the Secretary may—
+
+    - **(i)** revoke any permit with respect to such vessel, with or without prejudice to the issuance of subsequent permits;
+    - **(ii)** suspend such permit for a period of time considered by the Secretary to be appropriate;
+    - **(iii)** deny such permit; or
+    - **(iv)** impose additional conditions or restrictions on any permit issued to, or applied for by, any such vessel or person under this section.
   - **(2)** In imposing a sanction under this subsection, the Secretary shall take into account—
     - **(A)** the nature, circumstances, extent, and gravity of the prohibited acts for which the sanction is imposed; and
     - **(B)** with respect to the violator, the degree of culpability, any history of prior offenses, and other such matters as justice requires.
@@ -36,3 +39,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–522, title III, § 306](https://www.govinfo.gov/link/plaw/92/public/522), as added [Pub. L. 105–42, § 6(c)](https://www.govinfo.gov/link/plaw/105/public/42), Aug. 15, 1997, [111 Stat. 1135](https://www.govinfo.gov/link/statute/111/1135).)*
+
+## Notes
+
+Editorial Notes
+References in Text For effective date of the International Dolphin Conservation Program Act [Pub. L. 105–42], referred to in subsec. (a)(3), see section 8 of Pub. L. 105–42, set out as an Effective Date of 1997 Amendment note under section 1362 of this title.
+Prior Provisions A prior section 1416, Pub. L. 92–522, title III, § 306, as added Pub. L. 102–523, § 2(a), Oct. 26, 1992, 106 Stat. 3430, related to permits for taking dolphins, prior to repeal by Pub. L. 105–42, § 6(c), Aug. 15, 1997, 111 Stat. 1130. A prior section 306 of Pub. L. 92–522 was renumbered section 406 and is classified to section 1421e of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date For effective date of section, see section 8 of Pub. L. 105–42, set out as an Effective Date of 1997 Amendment note under section 1362 of this title.

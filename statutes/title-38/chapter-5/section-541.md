@@ -3,9 +3,9 @@ title: "Section 541 - Advisory Committee on Former Prisoners of War"
 usc_title: 38
 usc_section: "541"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 541"
-generated_at: "2026-11-23T21:26:16.558Z"
+generated_at: "2026-12-06T16:16:31.303Z"
 status: "active"
 ---
 
@@ -33,3 +33,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 392](https://www.govinfo.gov/link/statute/105/392); amended [Pub. L. 102–405, title III, § 302(c)(1)](https://www.govinfo.gov/link/plaw/102/public/405), Oct. 9, 1992, [106 Stat. 1984](https://www.govinfo.gov/link/statute/106/1984); [Pub. L. 106–419, title IV, § 403(c)(2)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1864](https://www.govinfo.gov/link/statute/114/1864); [Pub. L. 108–454, title VIII, § 803](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3626](https://www.govinfo.gov/link/statute/118/3626).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 541 was renumbered section 1541 of this title. Provisions similar to those in this section were contained in section 221 of this title prior to repeal by Pub. L. 102–83, § 2(a).
+Amendments 2004—Subsec. (c)(1). Pub. L. 108–454 substituted “2009” for “2003”. 2000—Subsec. (c)(1). Pub. L. 106–419 inserted “through 2003” after “each odd-numbered year” in introductory provisions. 1992—Subsec. (a)(2)(B). Pub. L. 102–405 substituted “Under Secretary for Health” for “Chief Medical Director” and “Under Secretary for Benefits” for “Chief Benefits Director”.
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Committees Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.

@@ -3,11 +3,16 @@ title: "Section 298 - Omitted"
 usc_title: 8
 usc_section: "298"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 298"
-generated_at: "2026-11-23T21:25:25.098Z"
+generated_at: "2026-12-06T16:15:43.799Z"
 status: "omitted"
 ---
 
 # § 298. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts Mar. 17, 1894, Art. III, 28 Stat. 1211; Apr. 28, 1904, ch. 1762, § 1, 33 Stat. 478, provided for the Bertillon system of identification at the various ports of entry, to prevent unlawful entry of Chinese into the United States. It is obsolete in view of the repeal of sections 262 to 297 of this title by act Dec. 17, 1943, ch. 344, § 1, 57 Stat. 600. For some years prior to such act, no moneys had been appropriated to prevent unlawful entry of Chinese, referred to in this section.

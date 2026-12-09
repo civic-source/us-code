@@ -3,9 +3,9 @@ title: "Section 1013a - Benefits extended to Puerto Rico and Virgin Islands; “
 usc_title: 7
 usc_section: "1013a"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1013a"
-generated_at: "2026-11-23T21:25:28.021Z"
+generated_at: "2026-12-06T16:15:46.016Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The provisions of this subchapter shall extend to Puerto Rico and the Virgin Isl
 ## Source Credit
 
 *(July 22, 1937, ch. 517, title III, § 35, as added [Pub. L. 87–128, title III, § 342](https://www.govinfo.gov/link/plaw/87/public/128), Aug. 8, 1961, [75 Stat. 318](https://www.govinfo.gov/link/statute/75/318).)*
+
+## Notes
+
+Editorial Notes
+Codification Another section 342 of Pub. L. 87–128 is classified to section 1990a of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 15, 1961, by former section 300.1 of Title 6, Code of Federal Regulations, see Effective Date note set out under section 1921 of this title.

@@ -3,18 +3,18 @@ title: "Section 2292a - National coastal mapping program"
 usc_title: 33
 usc_section: "2292a"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2292a"
-generated_at: "2026-11-23T21:26:11.439Z"
+generated_at: "2026-12-06T16:16:27.544Z"
 status: "active"
 ---
 
 # § 2292a. National coastal mapping program
 
-- **(a)** The Secretary is authorized to carry out a national coastal mapping program to provide recurring national coastal mapping along the coasts of the United States to support Corps of Engineers navigation, flood risk management, environmental restoration, and emergency operations missions.
-- **(b)** In carrying out the program under subsection (a), the Secretary—
+- **(a)** In general The Secretary is authorized to carry out a national coastal mapping program to provide recurring national coastal mapping along the coasts of the United States to support Corps of Engineers navigation, flood risk management, environmental restoration, and emergency operations missions.
+- **(b)** Scope In carrying out the program under subsection (a), the Secretary—
   - **(1)** shall disseminate coastal mapping data and new or advanced geospatial information and remote sensing tools for coastal mapping derived from the analysis of such data to the Corps of Engineers, other Federal agencies, States, and other stakeholders;
-  - **(2)** shall implement coastal surveying based on findings of the national coastal mapping study carried out under section 8110 of the Water Resources Development Act of 2022 ( 136 Stat. 3702 );
+  - **(2)** shall implement coastal surveying based on findings of the national coastal mapping study carried out under section 8110 of the Water Resources Development Act of 2022 (136 Stat. 3702);
   - **(3)** shall conduct research and development on bathymetric liDAR and ancillary technologies necessary to advance coastal mapping capabilities in order to exploit data with increased efficiently and greater accuracy;
   - **(4)** with respect to any region affected by a hurricane rated category 3 or higher, shall—
     - **(A)** conduct coastal mapping of such region;
@@ -27,8 +27,16 @@ status: "active"
   - **(7)** shall coordinate with representatives of the Naval Meteorology and Oceanography Command, the National Oceanic and Atmospheric Administration, United States Geological Survey, and any other representative of a Federal agency that the Secretary determines necessary, to support any relevant Federal, State, or local agency through participation in working groups, committees, and organizations;
   - **(8)** may maintain the panel of senior leaders established under section 8110(e) of the Water Resources Development Act of 2022; and
   - **(9)** may convene an annual coastal mapping community of practice meeting to discuss and identify technical topics and challenges to inform such panel in carrying out the duties of such panel.
-- **(c)** There is authorized to be appropriated to carry out this section for each fiscal year $15,000,000, to remain available until expended.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to carry out this section for each fiscal year $15,000,000, to remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 118–272, div. A, title I, § 1123](https://www.govinfo.gov/link/plaw/118/public/272), Jan. 4, 2025, [138 Stat. 3015](https://www.govinfo.gov/link/statute/138/3015).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 8110 of the Water Resources Development Act of 2022, referred to in subsec. (b)(2), (8), is section 8110 of title LXXXI of div. H of Pub. L. 117–263, Dec. 23, 2022, 136 Stat. 3702, which is not classified to the Code.
+Codification Section was enacted as part of the Water Resources Development Act of 2024, and also as part of the Thomas R. Carper Water Resources Development Act of 2024, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 1002 of div. A of Pub. L. 118–272, set out as a note under section 2201 of this title.

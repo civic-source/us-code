@@ -3,9 +3,9 @@ title: "Section 1927 - Authority for higher monthly installments payable to cert
 usc_title: 38
 usc_section: "1927"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1927"
-generated_at: "2026-11-23T21:26:16.675Z"
+generated_at: "2026-12-06T16:16:31.520Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–322, title III, § 331(a)(1)](https://www.govinfo.gov/link/plaw/100/public/322), May 20, 1988, [102 Stat. 536](https://www.govinfo.gov/link/statute/102/536), § 727; renumbered § 1927 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), (c)(1), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 727 of this title as this section. Subsec. (a). Pub. L. 102–83, § 5(c)(1), substituted “1902, 1923, and 1925” for “702, 723, and 725”. Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” wherever appearing. Subsec. (b). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator”. Subsec. (c). Pub. L. 102–83, § 5(c)(1), substituted “1902, 1923, and 1925” for “702, 723, and 725”.

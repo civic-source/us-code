@@ -3,19 +3,26 @@ title: "Section 123 - Amounts received under insurance contracts for certain liv
 usc_title: 26
 usc_section: "123"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 123"
-generated_at: "2026-11-23T21:26:06.007Z"
+generated_at: "2026-12-06T16:16:22.104Z"
 status: "active"
 ---
 
 # § 123. Amounts received under insurance contracts for certain living expenses
 
-- **(a)** In the case of an individual whose principal residence is damaged or destroyed by fire, storm, or other casualty, or who is denied access to his principal residence by governmental authorities because of the occurrence or threat of occurrence of such a casualty, gross income does not include amounts received by such individual under an insurance contract which are paid to compensate or reimburse such individual for living expenses incurred for himself and members of his household resulting from the loss of use or occupancy of such residence.
-- **(b)** Subsection (a) shall apply to amounts received by the taxpayer for living expenses incurred during any period only to the extent the amounts received do not exceed the amount by which—
+- **(a)** General rule In the case of an individual whose principal residence is damaged or destroyed by fire, storm, or other casualty, or who is denied access to his principal residence by governmental authorities because of the occurrence or threat of occurrence of such a casualty, gross income does not include amounts received by such individual under an insurance contract which are paid to compensate or reimburse such individual for living expenses incurred for himself and members of his household resulting from the loss of use or occupancy of such residence.
+- **(b)** Limitation Subsection (a) shall apply to amounts received by the taxpayer for living expenses incurred during any period only to the extent the amounts received do not exceed the amount by which—
   - **(1)** the actual living expenses incurred during such period for himself and members of his household resulting from the loss of use or occupancy of their residence, exceed
   - **(2)** the normal living expenses which would have been incurred for himself and members of his household during such period.
 
 ## Source Credit
 
 *(Added [Pub. L. 91–172, title IX, § 901(a)](https://www.govinfo.gov/link/plaw/91/public/172), Dec. 30, 1969, [83 Stat. 709](https://www.govinfo.gov/link/statute/83/709).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 123 was renumbered section 140 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 91–172, title IX, § 901(c), Dec. 30, 1969, 83 Stat. 709, provided that: “The amendments made by this section [enacting this section] shall apply with respect to amounts received on or after January 1, 1969.”

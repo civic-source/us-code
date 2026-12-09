@@ -3,9 +3,9 @@ title: "Section 1512 - Corporation as fiscal agent of Government"
 usc_title: 7
 usc_section: "1512"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1512"
-generated_at: "2026-11-23T21:25:28.107Z"
+generated_at: "2026-12-06T16:15:46.113Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When designated for that purpose by the Secretary of the Treasury, the Corporati
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title V, § 512, [52 Stat. 75](https://www.govinfo.gov/link/statute/52/75).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Administration of program of Federal Crop Insurance Corporation transferred to Secretary of Agriculture by 1946 Reorg. Plan No. 3, § 501, eff. July 16, 1946, 11 F.R. 7877, 60 Stat. 1100. See note set out under section 1503 of this title. Wartime consolidation of Federal Crop Insurance Corporation into Agricultural Conservation and Adjustment Administration, see note set out under section 1503 of this title.

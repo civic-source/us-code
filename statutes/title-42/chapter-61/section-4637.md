@@ -1,13 +1,19 @@
 ---
-title: "Section 4637 - Repealed. Pub. L. 100–17, title IV, § 415 , Apr. 2, 1987 , 101 Stat. 255"
+title: "Section 4637 - Repealed. Pub. L. 100–17, title IV, § 415, Apr. 2, 1987, 101 Stat. 255"
 usc_title: 42
 usc_section: "4637"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4637"
-generated_at: "2026-11-23T21:26:32.683Z"
+generated_at: "2026-12-06T16:16:45.090Z"
 status: "repealed"
 ---
 
-# § 4637. Repealed. Pub. L. 100–17, title IV, § 415 , Apr. 2, 1987 , 101 Stat. 255
+# § 4637. Repealed. Pub. L. 100–17, title IV, § 415, Apr. 2, 1987, 101 Stat. 255
 
+
+## Notes
+
+Section, Pub. L. 91–646, title II, § 217, Jan. 2, 1971, 84 Stat. 1902, related to displacement by code enforcement, rehabilitation, and demolition programs receiving Federal assistance.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on effective date provided in regulations promulgated under section 4633 of this title (as amended by section 412 of Pub. L. 100–17), but not later than 2 years after Apr. 2, 1987, see section 418 of Pub. L. 100–17, set out as an Effective Date of 1987 Amendment note under section 4601 of this title.

@@ -3,9 +3,9 @@ title: "Section 67 - Right of repeal"
 usc_title: 20
 usc_section: "67"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 67"
-generated_at: "2026-11-23T21:25:46.915Z"
+generated_at: "2026-12-06T16:16:03.341Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Congress may alter, amend, add to, or repeal any of the provisions of sections 4
 ## Source Credit
 
 *(R.S. § 5594.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5594 derived from act Aug. 10, 1846, ch. 178, § 11, 9 Stat. 106.

@@ -1,13 +1,19 @@
 ---
-title: "Section 4310 - Repealed. Pub. L. 104–208, div. A, title II, § 2604(a) , Sept. 30, 1996 , 110 Stat. 3009–470"
+title: "Section 4310 - Repealed. Pub. L. 104–208, div. A, title II, § 2604(a), Sept. 30, 1996, 110 Stat. 3009–470"
 usc_title: 12
 usc_section: "4310"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4310"
-generated_at: "2026-11-23T21:25:37.175Z"
+generated_at: "2026-12-06T16:15:56.125Z"
 status: "repealed"
 ---
 
-# § 4310. Repealed. Pub. L. 104–208, div. A, title II, § 2604(a) , Sept. 30, 1996 , 110 Stat. 3009–470
+# § 4310. Repealed. Pub. L. 104–208, div. A, title II, § 2604(a), Sept. 30, 1996, 110 Stat. 3009–470
 
+
+## Notes
+
+Section, Pub. L. 102–242, title II, § 271, Dec. 19, 1991, 105 Stat. 2340; Pub. L. 102–550, title XVI, § 1604(e)(2)(L)–(O), Oct. 28, 1992, 106 Stat. 4084, related to civil liability for depository institutions which failed to comply with any requirements of chapter or regulations with respect to account holders.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 104–208, div. A, title II, § 2604(a), Sept. 30, 1996, 110 Stat. 3009–470, provided that: “Effective as of the end of the 5-year period beginning on the date of the enactment of this Act [Sept. 30, 1996], section 271 of the Truth in Savings Act (12 U.S.C. 4310) is repealed.”

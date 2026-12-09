@@ -3,9 +3,9 @@ title: "Section 8164 - Authority for disposition of leased property"
 usc_title: 38
 usc_section: "8164"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8164"
-generated_at: "2026-11-23T21:26:16.911Z"
+generated_at: "2026-12-06T16:16:31.838Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–86, title IV, § 401(a)](https://www.govinfo.gov/link/plaw/102/public/86), Aug. 14, 1991, [105 Stat. 420](https://www.govinfo.gov/link/statute/105/420); amended [Pub. L. 108–170, title II, § 202(b)](https://www.govinfo.gov/link/plaw/108/public/170), Dec. 6, 2003, [117 Stat. 2047](https://www.govinfo.gov/link/statute/117/2047); [Pub. L. 108–422, title IV, § 411(e)(3)](https://www.govinfo.gov/link/plaw/108/public/422), Nov. 30, 2004, [118 Stat. 2390](https://www.govinfo.gov/link/statute/118/2390); Pub. L. 112—154, title II, § 211(e), Aug. 6, 2012, [126 Stat. 1181](https://www.govinfo.gov/link/statute/126/1181).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Subsec. (b). Pub. L. 112–154 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “A disposition under this section may be made for such consideration as the Secretary determines is in the best interest of the United States and upon such other terms and conditions as the Secretary considers appropriate.” 2004—Subsec. (a). Pub. L. 108–422 inserted “8118 or” after “rather than under section”. 2003—Subsec. (a). Pub. L. 108–170, § 202(b)(1), struck out “by requesting the Administrator of General Services to dispose of the property pursuant to subsection (b)” after “in the property” in first sentence and struck out at end “The Administrator, upon request of the Secretary, shall take appropriate action under this section to dispose of property of the Department that is or has been subject to an enhanced-use lease.” Subsec. (b). Pub. L. 108–170, § 202(b)(2), substituted “Secretary determines” for “Secretary and the Administrator of General Services jointly determine” and “Secretary considers” for “Secretary and the Administrator consider”. Subsec. (c). Pub. L. 108–170, § 202(b)(3), substituted “45 days” for “90 days”.

@@ -3,9 +3,9 @@ title: "Section 78z - Unlawful representations"
 usc_title: 15
 usc_section: "78z"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 78z"
-generated_at: "2026-11-23T21:25:39.569Z"
+generated_at: "2026-12-06T16:15:58.101Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ No action or failure to act by the Commission or the Board of Governors of the F
 ## Source Credit
 
 *(June 6, 1934, ch. 404, title I, § 26, [48 Stat. 902](https://www.govinfo.gov/link/statute/48/902); [Pub. L. 105–353, title III, § 301(b)(5)](https://www.govinfo.gov/link/plaw/105/public/353), Nov. 3, 1998, [112 Stat. 3236](https://www.govinfo.gov/link/statute/112/3236).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”. See References in Text note set out under section 78a of this title.
+Amendments 1998—Pub. L. 105–353 substituted “Board of Governors of the Federal Reserve System” for “Federal Reserve Board”.
+Executive Documents
+Transfer of Functions For transfer of functions of Securities and Exchange Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 10 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1265, set out under section 78d of this title.

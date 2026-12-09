@@ -3,16 +3,16 @@ title: "Section 6194 - Plan for deactivation and decommissioning of nonoperation
 usc_title: 10
 usc_section: "6194"
 chapter: 604
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6194"
-generated_at: "2026-11-23T21:25:32.821Z"
+generated_at: "2026-12-06T16:15:51.504Z"
 status: "active"
 ---
 
 # § 6194. Plan for deactivation and decommissioning of nonoperational defense nuclear facilities
 
-- **(a)** The Secretary of Energy shall, every four years beginning in 2025, develop and subsequently carry out a plan for the activities of the Department of Energy relating to the deactivation and decommissioning of nonoperational defense nuclear facilities.
-- **(b)** The plan required by subsection (a) shall include the following:
+- **(a)** In General.— The Secretary of Energy shall, every four years beginning in 2025, develop and subsequently carry out a plan for the activities of the Department of Energy relating to the deactivation and decommissioning of nonoperational defense nuclear facilities.
+- **(b)** Elements.— The plan required by subsection (a) shall include the following:
   - **(1)** A list of nonoperational defense nuclear facilities, prioritized for deactivation and decommissioning based on the potential to reduce risks to human health, property, or the environment and to maximize cost savings.
   - **(2)** An assessment of the life cycle costs of each nonoperational defense nuclear facility during the period beginning on the date on which the plan is submitted under subsection (d) and ending on the earlier of—
     - **(A)** the date that is 25 years after the date on which the plan is submitted; or
@@ -22,34 +22,27 @@ status: "active"
   - **(5)** An estimate of costs that could be avoided by—
     - **(A)** accelerating the cleanup of nonoperational defense nuclear facilities; or
     - **(B)** other means, such as reusing such facilities for another purpose.
-- **(c)** The Secretary shall, during 2025, develop and subsequently carry out a plan under which the Administrator shall transfer, by March 31, 2029 , to the Assistant Secretary for Environmental Management the responsibility for decontaminating and decommissioning facilities of the Administration that the Secretary determines are nonoperational as of September 30, 2024 .
-- **(d)** Not later than March 31, 2025 , and every four years thereafter, the Secretary shall submit to the appropriate congressional committees a report that includes—
+- **(c)** Plan for Transfer of Responsibility for Certain Facilities.— The Secretary shall, during 2025, develop and subsequently carry out a plan under which the Administrator shall transfer, by March 31, 2029, to the Assistant Secretary for Environmental Management the responsibility for decontaminating and decommissioning facilities of the Administration that the Secretary determines are nonoperational as of September 30, 2024.
+- **(d)** Submission to Congress.— Not later than March 31, 2025, and every four years thereafter, the Secretary shall submit to the appropriate congressional committees a report that includes—
   - **(1)** the plan required by subsection (a);
   - **(2)** a description of the deactivation and decommissioning actions expected to be taken during the following fiscal year pursuant to the plan;
   - **(3)** in the case of the report submitted during 2025, the plan required by subsection (c); and
   - **(4)** a description of the deactivation and decommissioning actions taken at each nonoperational defense nuclear facility during the period following the date on which the previous report required by this section was submitted.
-- **(e)** The requirements of this section shall terminate after the submission to the appropriate congressional committees of the report required by subsection (d) to be submitted not later than March 31, 2033 .
-- **(f)** In this section:
+- **(e)** Termination.— The requirements of this section shall terminate after the submission to the appropriate congressional committees of the report required by subsection (d) to be submitted not later than March 31, 2033.
+- **(f)** Definitions.— In this section:
   - **(1)** The term “appropriate congressional committees” means—
     - **(A)** the congressional defense committees; and
     - **(B)** the Committee on Energy and Natural Resources of the Senate and the Committee on Energy and Commerce of the House of Representatives.
   - **(2)** The term “life cycle costs”, with respect to a facility, means—
     - **(A)** the present and future costs of all resources and associated cost elements required to develop, produce, deploy, or sustain the facility; and
     - **(B)** the present and future costs to deactivate, decommission, and deconstruct the facility.
-  - **(3)** The term “nonoperational defense nuclear facility” means a production facility or utilization facility (as those terms are defined in section 11 of the Atomic Energy Act of 1954 ( 42 U.S.C. 2014 )) under the control or jurisdiction of the Secretary of Energy and operated for national security purposes that is no longer needed for the mission of the Department of Energy, including the National Nuclear Security Administration.
-
-In General
-
-Elements
-
-Plan for Transfer of Responsibility for Certain Facilities
-
-Submission to Congress
-
-Termination
-
-Definitions
+  - **(3)** The term “nonoperational defense nuclear facility” means a production facility or utilization facility (as those terms are defined in section 11 of the Atomic Energy Act of 1954 (42 U.S.C. 2014)) under the control or jurisdiction of the Secretary of Energy and operated for national security purposes that is no longer needed for the mission of the Department of Energy, including the National Nuclear Security Administration.
 
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1397](https://www.govinfo.gov/link/statute/139/1397).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2603 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).

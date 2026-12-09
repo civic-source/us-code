@@ -3,16 +3,16 @@ title: "Section 727 - Reassignment of senior executives"
 usc_title: 38
 usc_section: "727"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 727"
-generated_at: "2026-11-23T21:26:16.564Z"
+generated_at: "2026-12-06T16:16:31.316Z"
 status: "active"
 ---
 
 # § 727. Reassignment of senior executives
 
-- **(a)** No individual employed in a senior executive position at the Department may be reassigned to another such position at the Department unless such reassignment is approved in writing and signed by the Secretary.
-- **(b)**
+- **(a)** Approval of Reassignments.— No individual employed in a senior executive position at the Department may be reassigned to another such position at the Department unless such reassignment is approved in writing and signed by the Secretary.
+- **(b)** Semiannual Reports Required.—
   - **(1)** Not later than June 30 and December 31 of each year, the Secretary shall submit to Congress a report on the reassignment of individuals employed in senior executive positions at the Department to other such positions at the Department during the period covered by the report.
   - **(2)** Each report submitted under paragraph (1) shall describe the purpose of each reassignment and the costs associated with such reassignment.
   - **(3)** For purposes of paragraph (2), costs associated with a reassignment may only include the following:
@@ -20,13 +20,7 @@ status: "active"
     - **(B)** Temporary travel expenses for the individual or the family of the individual.
     - **(C)** Moving expenses.
     - **(D)** A paid incentive.
-- **(c)** In this section, the term “senior executive position” has the meaning given such term in section 713(d) of this title .
-
-Approval of Reassignments
-
-Semiannual Reports Required
-
-Senior Executive Position Defined
+- **(c)** Senior Executive Position Defined.— In this section, the term “senior executive position” has the meaning given such term in section 713(d) of this title.
 
 ## Source Credit
 

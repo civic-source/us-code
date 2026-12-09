@@ -3,9 +3,9 @@ title: "Section 5733 - Expeditious travel"
 usc_title: 5
 usc_section: "5733"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5733"
-generated_at: "2026-11-23T21:25:23.298Z"
+generated_at: "2026-12-06T16:15:41.220Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The travel of an employee shall be by the most expeditious means of transportati
 ## Source Credit
 
 *(Added [Pub. L. 90–206, title II, § 222(c)(1)](https://www.govinfo.gov/link/plaw/90/public/206), Dec. 16, 1967, [81 Stat. 641](https://www.govinfo.gov/link/statute/81/641).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective thirty days after Dec. 16, 1967, see section 220(a)(4) of Pub. L. 90–206, set out as an Effective Date of 1967 Amendment note under section 5542 of this title.

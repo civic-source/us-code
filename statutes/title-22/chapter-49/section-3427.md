@@ -3,9 +3,9 @@ title: "Section 3427 - Definitions"
 usc_title: 22
 usc_section: "3427"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3427"
-generated_at: "2026-11-23T21:25:58.588Z"
+generated_at: "2026-12-06T16:16:14.149Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 As used in this subchapter—
 
-  - **(1)** the term “Multinational Force and Observers” means the Multinational Force and Observers established in accordance with the Protocol between Egypt and Israel signed on August 3, 1981 , relating to the implementation of the security arrangements of the Treaty of Peace; and
-  - **(2)** the term “Treaty of Peace” means the Treaty of Peace between the Arab Republic of Egypt and the State of Israel signed on March 26, 1979 , including the Annexes thereto.
+- **(1)** the term “Multinational Force and Observers” means the Multinational Force and Observers established in accordance with the Protocol between Egypt and Israel signed on August 3, 1981, relating to the implementation of the security arrangements of the Treaty of Peace; and
+- **(2)** the term “Treaty of Peace” means the Treaty of Peace between the Arab Republic of Egypt and the State of Israel signed on March 26, 1979, including the Annexes thereto.
 
 ## Source Credit
 

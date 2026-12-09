@@ -3,9 +3,9 @@ title: "Section 5135 - Mortgages and deeds of trust by individual Indian owners;
 usc_title: 25
 usc_section: "5135"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5135"
-generated_at: "2026-11-23T21:25:54.719Z"
+generated_at: "2026-12-06T16:16:10.403Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(Mar. 29, 1956, ch. 107, [70 Stat. 62](https://www.govinfo.gov/link/statute/70/62); [Pub. L. 98–608, § 2](https://www.govinfo.gov/link/plaw/98/public/608), Oct. 30, 1984, [98 Stat. 3173](https://www.govinfo.gov/link/statute/98/3173); [Pub. L. 101–644, title III, § 301(c)](https://www.govinfo.gov/link/plaw/101/public/644), Nov. 29, 1990, [104 Stat. 4667](https://www.govinfo.gov/link/statute/104/4667).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 483a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1990—Subsec. (a). Pub. L. 101–644 inserted “tribe which has jurisdiction over such land or, in the case where no tribal foreclosure law exists, in accordance with the laws of the” before “State” in second sentence. 1984—Pub. L. 98–608 designated existing provisions as subsec. (a) and added subsec. (b).

@@ -3,17 +3,22 @@ title: "Section 7924 - State control over standards"
 usc_title: 20
 usc_section: "7924"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7924"
-generated_at: "2026-11-23T21:25:47.626Z"
+generated_at: "2026-12-06T16:16:03.917Z"
 status: "active"
 ---
 
 # § 7924. State control over standards
 
-- **(a)** Nothing in this chapter shall be construed to prohibit a State from withdrawing from the Common Core State Standards or from otherwise revising their standards.
-- **(b)** No officer or employee of the Federal Government shall, directly or indirectly, through grants, contracts or other cooperative agreements, through waiver granted under section 7861 of this title or through any other authority, take any action against a State that exercises its rights under subsection (a).
+- **(a)** In general Nothing in this chapter shall be construed to prohibit a State from withdrawing from the Common Core State Standards or from otherwise revising their standards.
+- **(b)** Prohibition No officer or employee of the Federal Government shall, directly or indirectly, through grants, contracts or other cooperative agreements, through waiver granted under section 7861 of this title or through any other authority, take any action against a State that exercises its rights under subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 89–10, title VIII, § 8544](https://www.govinfo.gov/link/plaw/89/public/10), as added [Pub. L. 114–95, title VIII, § 8036](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2119](https://www.govinfo.gov/link/statute/129/2119).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as an Effective Date of 2015 Amendment note under section 6301 of this title.

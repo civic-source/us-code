@@ -3,9 +3,9 @@ title: "Section 108 - Forfeiture of Federal benefits"
 usc_title: 32
 usc_section: "108"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 108"
-generated_at: "2026-11-23T21:26:08.280Z"
+generated_at: "2026-12-06T16:16:24.780Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ If, within a time fixed by the President, a State fails to comply with a require
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 108 | 32:24. | June 3, 1916, ch. 134, § 116 , 39 Stat. 212 . |
+| 108 | 32:24. | June 3, 1916, ch. 134, § 116, 39 Stat. 212. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ June 3, 1916, ch. 134, § 116
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 600; [Pub. L. 103–337, div. A, title IX, § 904(c)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2827](https://www.govinfo.gov/link/statute/108/2827).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 108 32:24. June 3, 1916, ch. 134, § 116, 39 Stat. 212. The words “does not comply” are substituted for the words “shall * * * have failed or refused to comply”. The words “a requirement of, or regulation prescribed under, this title” are substituted for the words “any requirement of this title, or any regulation promulgated thereunder and in aid thereof by the President or the Secretary of the Army”. The words “money or any other aid” are substituted for the words “pecuniary or other aid”. The words “or provided by this title or any other” are omitted as surplusage.
+Editorial Notes
+Amendments 1994—Pub. L. 103–337 amended section generally. Prior to amendment, section read as follows: “If, within a time to be fixed by the President, a State does not comply with or enforce a requirement of, or regulation prescribed under, this title its National Guard is barred, wholly or partly as the President may prescribe, from receiving money or any other aid, benefit, or privilege authorized by law.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective at end of 90-day period beginning on Oct. 5, 1994, see section 904(d) of Pub. L. 103–337, set out as an Effective Date note under section 10501 of Title 10, Armed Forces.

@@ -3,9 +3,9 @@ title: "Section 4721 - Referral of ethics violations by Senate Ethics Committee 
 usc_title: 2
 usc_section: "4721"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 4721"
-generated_at: "2026-11-23T21:25:21.318Z"
+generated_at: "2026-12-06T16:15:39.675Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ If the Committee on Ethics of the Senate determines that there is a reasonable b
 ## Source Credit
 
 *([Pub. L. 101–194, title V, § 501](https://www.govinfo.gov/link/plaw/101/public/194), Nov. 30, 1989, [103 Stat. 1753](https://www.govinfo.gov/link/statute/103/1753); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 72a–1g of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office” in section catchline and text.

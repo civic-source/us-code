@@ -3,9 +3,9 @@ title: "Section 11242 - Grants for technical assistance and training"
 usc_title: 34
 usc_section: "11242"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 11242"
-generated_at: "2026-11-23T21:26:09.707Z"
+generated_at: "2026-12-06T16:16:26.395Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary may make grants to statewide and regional nonprofit organizations 
 ## Source Credit
 
 *([Pub. L. 93–415, title III, § 342](https://www.govinfo.gov/link/plaw/93/public/415), as added [Pub. L. 102–586, § 3(g)(1)(C)](https://www.govinfo.gov/link/plaw/102/public/586), Nov. 4, 1992, [106 Stat. 5023](https://www.govinfo.gov/link/statute/106/5023).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 5714–22 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 342 of Pub. L. 93–415 was renumbered section 381 and is classified to section 11272 of this title.

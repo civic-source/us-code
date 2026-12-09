@@ -3,9 +3,9 @@ title: "Section 728 - Expenditures"
 usc_title: 16
 usc_section: "728"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 728"
-generated_at: "2026-11-23T21:25:51.738Z"
+generated_at: "2026-12-06T16:16:07.318Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior is authorized to make such expenditures for constr
 ## Source Credit
 
 *(June 7, 1924, ch. 346, § 9, [43 Stat. 652](https://www.govinfo.gov/link/statute/43/652); 1939 Reorg. Plan No. II, § 4(e), (f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+Editorial Notes
+Codification As originally enacted, this section contained an additional paragraph which appropriated a sum half of which was to be available, until expended, for the expenditures mentioned herein.
+Executive Documents
+Transfer of Functions Transfer of functions of Secretary of Agriculture and Secretary of Commerce to Secretary of the Interior, by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 723 of this title.

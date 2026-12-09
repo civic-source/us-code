@@ -3,9 +3,9 @@ title: "Section 3205 - Advisory committees"
 usc_title: 29
 usc_section: "3205"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 3205"
-generated_at: "2026-11-23T21:26:02.343Z"
+generated_at: "2026-12-06T16:16:17.895Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary may establish and use advisory committees in connection with the o
 ## Source Credit
 
 *([Pub. L. 113–128, title I, § 155](https://www.govinfo.gov/link/plaw/113/public/128), July 22, 2014, [128 Stat. 1552](https://www.govinfo.gov/link/statute/128/1552).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see section 506 of Pub. L. 113–128, set out as a note under section 3101 of this title.

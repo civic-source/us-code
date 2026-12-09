@@ -3,9 +3,9 @@ title: "Section 31302 - Availability of instruments, copies, and information"
 usc_title: 46
 usc_section: "31302"
 chapter: 313
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 31302"
-generated_at: "2026-11-23T21:26:37.170Z"
+generated_at: "2026-12-06T16:16:49.471Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The Secretary shall—
 
-  - **(1)** make any instrument filed or recorded with the Secretary under this chapter available for public inspection;
-  - **(2)** on request, provide a copy, including a certified copy, of any instrument made available for public inspection under this chapter; and
-  - **(3)** on request, provide a certificate containing information included in an instrument filed or recorded under this chapter.
+- **(1)** make any instrument filed or recorded with the Secretary under this chapter available for public inspection;
+- **(2)** on request, provide a copy, including a certified copy, of any instrument made available for public inspection under this chapter; and
+- **(3)** on request, provide a certificate containing information included in an instrument filed or recorded under this chapter.
 
 | Historical and Revision Notes | Col 2 |
 | --- | --- |
@@ -35,3 +35,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 100–710, title I, § 102(c)](https://www.govinfo.gov/link/plaw/100/public/710), Nov. 23, 1988, [102 Stat. 4740](https://www.govinfo.gov/link/statute/102/4740); [Pub. L. 111–281, title IX, § 913(a)(1)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 3017](https://www.govinfo.gov/link/statute/124/3017).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 31302(1) 46:927 (1st sentence) 31302(2) 46:927 (2d sentence) 31302(3) New Section 31302(1) makes all instruments filed for recording or recorded with the Secretary of Transportation available for public inspection. The only substantive change to law made by this subsection is the inclusion of instruments filed for recording, which is in keeping with the new requirements on filing of instruments made in section 31321. Section 31302(2) requires the Secretary to provide the public with a certified copy of the material made available to the public under subsection (a). This subsection makes no substantive change to law. Section 31302(3) requires the Secretary, on request, to issue a certificate containing the information included in instruments on file, such as certificates of ownership.
+Editorial Notes
+Amendments 2010—Pub. L. 111–281 struck out “of Transportation” after “Secretary” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1989, with certain exceptions and qualifications, see section 107 of Pub. L. 100–710, set out as a note under section 31301 of this title.

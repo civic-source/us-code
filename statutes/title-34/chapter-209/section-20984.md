@@ -3,26 +3,31 @@ title: "Section 20984 - Grants for fingerprinting programs for children"
 usc_title: 34
 usc_section: "20984"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20984"
-generated_at: "2026-11-23T21:26:09.805Z"
+generated_at: "2026-12-06T16:16:26.475Z"
 status: "active"
 ---
 
 # § 20984. Grants for fingerprinting programs for children
 
-- **(a)** The Attorney General shall establish and implement a program under which the Attorney General may make grants to States, units of local government, and Indian tribal governments in accordance with this section.
-- **(b)** A grant made to a State, unit of local government, or Indian tribal government under subsection (a) shall be distributed to law enforcement agencies within the jurisdiction of such State, unit, or tribal government to be used for any of the following activities:
+- **(a)** In general The Attorney General shall establish and implement a program under which the Attorney General may make grants to States, units of local government, and Indian tribal governments in accordance with this section.
+- **(b)** Use of grant amounts A grant made to a State, unit of local government, or Indian tribal government under subsection (a) shall be distributed to law enforcement agencies within the jurisdiction of such State, unit, or tribal government to be used for any of the following activities:
   - **(1)** To establish a voluntary fingerprinting program for children, which may include the taking of palm prints of children.
   - **(2)** To hire additional law enforcement personnel, or train existing law enforcement personnel, to take fingerprints of children.
   - **(3)** To provide information within the community involved about the existence of such a fingerprinting program.
   - **(4)** To provide for computer hardware, computer software, or other materials necessary to carry out such a fingerprinting program.
-- **(c)** Fingerprints of a child derived from a program funded under this section—
+- **(c)** Limitation Fingerprints of a child derived from a program funded under this section—
   - **(1)** may be released only to a parent or guardian of the child; and
   - **(2)** may not be copied or retained by any Federal, State, local, or tribal law enforcement officer unless written permission is given by the parent or guardian.
-- **(d)** Any person who uses the fingerprints of a child derived from a program funded under this section for any purpose other than the purpose described in subsection (c)(1) shall be subject to imprisonment for not more than 1 year, a fine under title 18, or both.
-- **(e)** There is authorized to be appropriated $20,000,000 to carry out this section for the 5-year period beginning on the first day of fiscal year 2007.
+- **(d)** Criminal penalty Any person who uses the fingerprints of a child derived from a program funded under this section for any purpose other than the purpose described in subsection (c)(1) shall be subject to imprisonment for not more than 1 year, a fine under title 18, or both.
+- **(e)** Authorization of appropriations There is authorized to be appropriated $20,000,000 to carry out this section for the 5-year period beginning on the first day of fiscal year 2007.
 
 ## Source Credit
 
 *([Pub. L. 109–248, title VI, § 627](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 637](https://www.govinfo.gov/link/statute/120/637).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 16984 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

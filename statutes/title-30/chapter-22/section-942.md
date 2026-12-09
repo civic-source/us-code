@@ -3,9 +3,9 @@ title: "Section 942 - Miner benefit entitlement reports; penalty for failure or 
 usc_title: 30
 usc_section: "942"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 942"
-generated_at: "2026-11-23T21:26:00.408Z"
+generated_at: "2026-12-06T16:16:16.116Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–173, title IV, § 432](https://www.govinfo.gov/link/plaw/91/public/173), as added [Pub. L. 95–239, § 12(b)](https://www.govinfo.gov/link/plaw/95/public/239), Mar. 1, 1978, [92 Stat. 101](https://www.govinfo.gov/link/statute/92/101).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 1, 1978, see section 20(a) of Pub. L. 95–239, set out as an Effective Date of 1978 Amendment note under section 901 of this title.

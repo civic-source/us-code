@@ -3,9 +3,9 @@ title: "Section 821 - Art. 21. Jurisdiction of courts-martial not exclusive"
 usc_title: 10
 usc_section: "821"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 821"
-generated_at: "2026-11-23T21:25:32.329Z"
+generated_at: "2026-12-06T16:15:50.596Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The provisions of this chapter conferring jurisdiction upon courts-martial do no
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 821 | 50:581. | May 5, 1950, ch. 169, § 1 (Art. 21), 64 Stat. 115 . |
+| 821 | 50:581. | May 5, 1950, ch. 169, § 1 (Art. 21), 64 Stat. 115. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,9 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 44; [Pub. L. 109–366, § 4(a)(2)](https://www.govinfo.gov/link/plaw/109/public/366), Oct. 17, 2006, [120 Stat. 2631](https://www.govinfo.gov/link/statute/120/2631).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 821 50:581. May 5, 1950, ch. 169, § 1 (Art. 21), 64 Stat. 115. The words “do not deprive” are substituted for the words “shall not be construed as depriving”. The words “with respect to” are substituted for the words “in respect of”.
+Editorial Notes
+Amendments 2006—Pub. L. 109–366 inserted last sentence.

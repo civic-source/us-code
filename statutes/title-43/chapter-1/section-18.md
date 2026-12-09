@@ -3,9 +3,9 @@ title: "Section 18 - Copies of papers filed"
 usc_title: 43
 usc_section: "18"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 18"
-generated_at: "2026-11-23T21:26:19.738Z"
+generated_at: "2026-12-06T16:16:34.846Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever any person claiming to be interested in or entitled to land, under any 
 ## Source Credit
 
 *(R.S. § 460; 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 460 derived from acts Jan. 23, 1823, ch. 6, 3 Stat. 721; July 4, 1836, ch. 352, § 7, 5 Stat. 111.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Bureau of Land Management” substituted for “General Land Office” on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

@@ -3,16 +3,16 @@ title: "Section 6417 - Authorization of appropriations"
 usc_title: 7
 usc_section: "6417"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6417"
-generated_at: "2026-11-23T21:25:28.390Z"
+generated_at: "2026-12-06T16:15:46.487Z"
 status: "active"
 ---
 
 # § 6417. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated for each fiscal year such funds as are necessary to carry out this chapter.
-- **(b)** The funds so appropriated shall not be available for payment of the expenses or expenditures of the Board in administering any provision of any order issued under this chapter.
+- **(a)** In general There are authorized to be appropriated for each fiscal year such funds as are necessary to carry out this chapter.
+- **(b)** Administrative expenses The funds so appropriated shall not be available for payment of the expenses or expenditures of the Board in administering any provision of any order issued under this chapter.
 
 ## Source Credit
 

@@ -3,23 +3,23 @@ title: "Section 1757a - Limitation on member business loans"
 usc_title: 12
 usc_section: "1757a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1757a"
-generated_at: "2026-11-23T21:25:36.935Z"
+generated_at: "2026-12-06T16:15:55.886Z"
 status: "active"
 ---
 
 # § 1757a. Limitation on member business loans
 
-- **(a)** On and after August 7, 1998 , no insured credit union may make any member business loan that would result in a total amount of such loans outstanding at that credit union at any one time equal to more than the lesser of—
+- **(a)** In general On and after August 7, 1998, no insured credit union may make any member business loan that would result in a total amount of such loans outstanding at that credit union at any one time equal to more than the lesser of—
   - **(1)** 1.75 times the actual net worth of the credit union; or
   - **(2)** 1.75 times the minimum net worth required under section 1790d(c)(1)(A) of this title for a credit union to be well capitalized.
-- **(b)** Subsection (a) does not apply in the case of—
+- **(b)** Exceptions Subsection (a) does not apply in the case of—
   - **(1)** an insured credit union chartered for the purpose of making, or that has a history of primarily making, member business loans to its members, as determined by the Board; or
   - **(2)** an insured credit union that—
     - **(A)** serves predominantly low-income members, as defined by the Board; or
-    - **(B)** is a community development financial institution, as defined in section 4702 of this title .
-- **(c)** As used in this section—
+    - **(B)** is a community development financial institution, as defined in section 4702 of this title.
+- **(c)** Definitions As used in this section—
   - **(1)** the term “member business loan”—
     - **(A)** means any loan, line of credit, or letter of credit, the proceeds of which will be used for a commercial, corporate or other business investment property or venture, or agricultural purpose; and
     - **(B)** does not include an extension of credit—
@@ -34,9 +34,17 @@ status: "active"
       - **(i)** uninsured; and
       - **(ii)** subordinate to all other claims against the credit union, including the claims of creditors, shareholders, and the Fund; and
   - **(3)** the term “associated member” means any member having a shared ownership, investment, or other pecuniary interest in a business or commercial endeavor with the borrower.
-- **(d)** An insured credit union that has, on August 7, 1998 , a total amount of outstanding member business loans that exceeds the amount permitted under subsection (a) shall, not later than 3 years after August 7, 1998 , reduce the total amount of outstanding member business loans to an amount that is not greater than the amount permitted under subsection (a).
-- **(e)** In implementing this section, the Board shall consult and seek to work cooperatively with State officials having jurisdiction over State-chartered insured credit unions.
+- **(d)** Effect on existing loans An insured credit union that has, on August 7, 1998, a total amount of outstanding member business loans that exceeds the amount permitted under subsection (a) shall, not later than 3 years after August 7, 1998, reduce the total amount of outstanding member business loans to an amount that is not greater than the amount permitted under subsection (a).
+- **(e)** Consultation and cooperation with State credit union supervisors In implementing this section, the Board shall consult and seek to work cooperatively with State officials having jurisdiction over State-chartered insured credit unions.
 
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title I, § 107A, as added [Pub. L. 105–219, title II, § 203(a)](https://www.govinfo.gov/link/plaw/105/public/219), Aug. 7, 1998, [112 Stat. 920](https://www.govinfo.gov/link/statute/112/920); amended [Pub. L. 115–174, title I, § 105(a)](https://www.govinfo.gov/link/plaw/115/public/174), May 24, 2018, [132 Stat. 1301](https://www.govinfo.gov/link/statute/132/1301).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (c)(1)(B)(i). Pub. L. 115–174 struck out “that is the primary residence of a member” after “dwelling”.
+Statutory Notes and Related Subsidiaries
+Rule of Construction Pub. L. 115–174, title I, § 105(b), May 24, 2018, 132 Stat. 1301, provided that: “Nothing in this section [amending this section] or the amendment made by this section shall preclude the National Credit Union Administration from treating an extension of credit that is fully secured by a lien on a 1- to 4-family dwelling that is not the primary residence of a member as a member business loan for purposes other than the member business loan limitation requirements under section 107A of the Federal Credit Union Act (12 U.S.C. 1757a).”
+Study and Report Pub. L. 105–219, title II, § 203(b), Aug. 7, 1998, 112 Stat. 922, required the Secretary to conduct a study of member business lending by insured credit unions, with a final report to be sent to Congress not later than 12 months after Aug. 7, 1998.

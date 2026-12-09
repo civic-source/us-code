@@ -3,21 +3,21 @@ title: "Section 1136 - Security exercises"
 usc_title: 6
 usc_section: "1136"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1136"
-generated_at: "2026-11-23T21:25:25.867Z"
+generated_at: "2026-12-06T16:15:43.299Z"
 status: "active"
 ---
 
 # § 1136. Security exercises
 
-- **(a)** The Secretary shall establish a program for conducting security exercises for public transportation agencies for the purpose of assessing and improving the capabilities of entities described in subsection (b) to prevent, prepare for, mitigate against, respond to, and recover from acts of terrorism.
-- **(b)** Entities to be assessed under the program shall include—
+- **(a)** In general The Secretary shall establish a program for conducting security exercises for public transportation agencies for the purpose of assessing and improving the capabilities of entities described in subsection (b) to prevent, prepare for, mitigate against, respond to, and recover from acts of terrorism.
+- **(b)** Covered entities Entities to be assessed under the program shall include—
   - **(1)** Federal, State, and local agencies and tribal governments;
   - **(2)** public transportation agencies;
   - **(3)** governmental and nongovernmental emergency response providers and law enforcement personnel, including transit police; and
   - **(4)** any other organization or entity that the Secretary determines appropriate.
-- **(c)** The Secretary shall ensure that the program—
+- **(c)** Requirements The Secretary shall ensure that the program—
   - **(1)** requires, for public transportation agencies which the Secretary deems appropriate, exercises to be conducted that are—
     - **(A)** scaled and tailored to the needs of specific public transportation systems, and include taking into account the needs of the elderly and individuals with disabilities;
     - **(B)** live;
@@ -31,8 +31,8 @@ status: "active"
     - **(C)** followed by remedial action by covered entities in response to lessons learned;
   - **(3)** involves individuals in neighborhoods around the infrastructure of a public transportation system; and
   - **(4)** assists State, local, and tribal governments and public transportation agencies in designing, implementing, and evaluating exercises that conform to the requirements of paragraph (2).
-- **(d)** The Secretary shall ensure that the exercise program developed under subsection (a) is a component of the National Exercise Program established under section 748 of this title .
-- **(e)** This section does not apply to any ferry system for which drills are required to be conducted pursuant to section 70103 of title 46 .
+- **(d)** National Exercise Program The Secretary shall ensure that the exercise program developed under subsection (a) is a component of the National Exercise Program established under section 748 of this title.
+- **(e)** Ferry system exemption This section does not apply to any ferry system for which drills are required to be conducted pursuant to section 70103 of title 46.
 
 ## Source Credit
 

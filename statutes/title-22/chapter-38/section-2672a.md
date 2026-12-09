@@ -3,9 +3,9 @@ title: "Section 2672a - Alternate United States Commissioners for international 
 usc_title: 22
 usc_section: "2672a"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2672a"
-generated_at: "2026-11-23T21:25:58.525Z"
+generated_at: "2026-12-06T16:16:14.060Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to insure appropriate representation at meetings of international fishe
 ## Source Credit
 
 *([Pub. L. 92–471, title II, § 201](https://www.govinfo.gov/link/plaw/92/public/471), Oct. 9, 1972, [86 Stat. 787](https://www.govinfo.gov/link/statute/86/787); [Pub. L. 99–659, title IV, § 405(c)](https://www.govinfo.gov/link/plaw/99/public/659), Nov. 14, 1986, [100 Stat. 3738](https://www.govinfo.gov/link/statute/100/3738).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Pub. L. 99–659 struck out “the Great Lakes Fishery Commission,” after “the International Pacific Halibut Commission,”.

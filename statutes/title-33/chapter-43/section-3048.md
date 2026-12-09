@@ -3,9 +3,9 @@ title: "Section 3048 - Continuation on active duty; deferral of retirement"
 usc_title: 33
 usc_section: "3048"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3048"
-generated_at: "2026-11-23T21:26:11.477Z"
+generated_at: "2026-12-06T16:16:27.595Z"
 status: "active"
 ---
 

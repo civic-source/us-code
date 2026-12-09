@@ -3,9 +3,9 @@ title: "Section 1621i - Managed care feasibility study"
 usc_title: 25
 usc_section: "1621i"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1621i"
-generated_at: "2026-11-23T21:25:54.619Z"
+generated_at: "2026-12-06T16:16:10.146Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)** The Secretary, acting through the Service, shall conduct a study to assess the feasibility of allowing an Indian tribe to purchase, directly or through the Service, managed care coverage for all members of the tribe from—
   - **(1)** a tribally owned and operated managed care plan; or
   - **(2)** a State licensed managed care plan.
-- **(b)** Not later than the date which is 12 months after October 29, 1992 , the Secretary shall transmit to the Congress a report containing—
+- **(b)** Not later than the date which is 12 months after October 29, 1992, the Secretary shall transmit to the Congress a report containing—
   - **(1)** a detailed description of the study conducted pursuant to this section; and
   - **(2)** a discussion of the findings and conclusions of such study.
 

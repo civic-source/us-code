@@ -3,9 +3,9 @@ title: "Section 986 - Policy regarding identification of gender or personal pron
 usc_title: 10
 usc_section: "986"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 986"
-generated_at: "2026-11-23T21:25:32.370Z"
+generated_at: "2026-12-06T16:15:50.687Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Defense may not require or prohibit a member of the armed force
 ## Source Credit
 
 *(Added [Pub. L. 118–31, div. A, title V, § 522(b)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 249](https://www.govinfo.gov/link/statute/137/249).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 986, added Pub. L. 106–398, § 1 [[div. A], title X, § 1071(a)], Oct. 30, 2000, 114 Stat. 1654, 1654A–275; amended Pub. L. 107–107, div. A, title X, § 1048(c)(3), Dec. 28, 2001, 115 Stat. 1226; Pub. L. 108–375, div. A, title X, § 1062, Oct. 28, 2004, 118 Stat. 2056, prohibited the Department of Defense from granting or renewing security clearances for certain persons, prior to repeal by Pub. L. 110–181, div. A, title X, § 1072(b)(1), (3), Jan. 28, 2008, 122 Stat. 329, 330, effective Jan. 1, 2008.

@@ -3,9 +3,9 @@ title: "Section 2228 - Emergency subsistence for employees"
 usc_title: 7
 usc_section: "2228"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2228"
-generated_at: "2026-11-23T21:25:28.286Z"
+generated_at: "2026-12-06T16:15:46.332Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Department of Agriculture is authorized to furnish subsistence to employees 
 ## Source Credit
 
 *(Aug. 3, 1956, ch. 950, § 5, [70 Stat. 1033](https://www.govinfo.gov/link/statute/70/1033).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 541d of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

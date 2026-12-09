@@ -3,9 +3,9 @@ title: "Section 274a - Scientific registry"
 usc_title: 42
 usc_section: "274a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 274a"
-generated_at: "2026-11-23T21:26:30.399Z"
+generated_at: "2026-12-06T16:16:42.474Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary shall, by grant or contract, develop and maintain a scientific reg
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title III, § 373, as added [Pub. L. 98–507, title II, § 201](https://www.govinfo.gov/link/plaw/98/public/507), Oct. 19, 1984, [98 Stat. 2345](https://www.govinfo.gov/link/statute/98/2345); amended [Pub. L. 100–607, title IV, § 404](https://www.govinfo.gov/link/plaw/100/public/607), Nov. 4, 1988, [102 Stat. 3116](https://www.govinfo.gov/link/statute/102/3116); [Pub. L. 101–616, title I, § 101(b)](https://www.govinfo.gov/link/plaw/101/public/616), Nov. 16, 1990, [104 Stat. 3282](https://www.govinfo.gov/link/statute/104/3282).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 373 of act July 1, 1944, added by act Aug. 3, 1956, ch. 907, § 1, 70 Stat. 960, which related to a Board of Regents of National Library of Medicine, was renumbered section 383 and classified to section 277 of this title, prior to repeal by Pub. L. 99–158, § 3(b), Nov. 20, 1985, 99 Stat. 879.
+Amendments 1990—Pub. L. 101–616 struck out “and bone marrow registry” after “Scientific registry” in section catchline and struck out subsec. (a) designation and subsec. (b) which directed establishment of bone marrow registry and authorized appropriations for fiscal years 1989 and 1990 for such purpose. 1988—Pub. L. 100–607 inserted “and bone marrow registry” in section catchline, designated existing text as subsec. (a), and added subsec. (b).

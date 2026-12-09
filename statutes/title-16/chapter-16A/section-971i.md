@@ -3,17 +3,17 @@ title: "Section 971i - Research on Atlantic highly migratory species"
 usc_title: 16
 usc_section: "971i"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 971i"
-generated_at: "2026-11-23T21:25:51.799Z"
+generated_at: "2026-12-06T16:16:07.411Z"
 status: "active"
 ---
 
 # § 971i. Research on Atlantic highly migratory species
 
-- **(a)**
-- **(b)**
-  - **(1)** Within 6 months after November 3, 1995 , the Secretary of Commerce, in cooperation with the advisory committee established under section 4 of the Atlantic Tunas Convention Act of 1975 ( 16 U.S.C. 971b ) and in consultation with the United States Commissioners on the International Commission for the Conservation of Atlantic Tunas (referred to elsewhere in this section as the “Commission”) and the Secretary of State, shall develop and implement a comprehensive research and monitoring program to support the conservation and management of Atlantic bluefin tuna and other highly migratory species that shall—
+- **(a)** Omitted
+- **(b)** Highly migratory species research and monitoring
+  - **(1)** Within 6 months after November 3, 1995, the Secretary of Commerce, in cooperation with the advisory committee established under section 4 of the Atlantic Tunas Convention Act of 1975 (16 U.S.C. 971b) and in consultation with the United States Commissioners on the International Commission for the Conservation of Atlantic Tunas (referred to elsewhere in this section as the “Commission”) and the Secretary of State, shall develop and implement a comprehensive research and monitoring program to support the conservation and management of Atlantic bluefin tuna and other highly migratory species that shall—
     - **(A)** identify and define the range of stocks of highly migratory species in the Atlantic Ocean, including Atlantic bluefin tuna; and
     - **(B)** provide for appropriate participation by nations which are members of the Commission.
   - **(2)** The program shall provide for, but not be limited to—
@@ -35,3 +35,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–339, § 3](https://www.govinfo.gov/link/plaw/96/public/339), Sept. 4, 1980, [94 Stat. 1070](https://www.govinfo.gov/link/statute/94/1070); [Pub. L. 104–43, title III, § 302(b)](https://www.govinfo.gov/link/plaw/104/public/43), Nov. 3, 1995, [109 Stat. 382](https://www.govinfo.gov/link/statute/109/382); [Pub. L. 105–384, title II, § 202(b)(2)](https://www.govinfo.gov/link/plaw/105/public/384), Nov. 13, 1998, [112 Stat. 3453](https://www.govinfo.gov/link/statute/112/3453); [Pub. L. 109–479, title IV, § 405(b)](https://www.govinfo.gov/link/plaw/109/public/479), Jan. 12, 2007, [120 Stat. 3633](https://www.govinfo.gov/link/statute/120/3633).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Atlantic Tunas Convention Act of 1975, referred to in subsec. (b)(3)(B), is Pub. L. 94–70, Aug. 5, 1975, 89 Stat. 385, which is classified generally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 971 of this title and Tables.
+Codification Subsection (a), which required the Secretary of Commerce to prepare and submit to Congress a biennial report on the level of taking of bluefin tuna by United States fishermen in the Convention area as defined in Article I of the International Convention for the Conservation of Atlantic Tunas, the status of bluefin tuna stocks within the Convention area and the trends in their population level, and related information resulting from implementation of the observer program under section 1827 of this title, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 50 of House Document No. 103–7. Section was not enacted as part of the Atlantic Tunas Convention Act of 1975 which comprises this chapter.
+Amendments 2007—Subsec. (b)(2)(H), (I). Pub. L. 109–479 added subpar. (H) and redesignated former subpar. (H) as (I). 1998—Subsec. (b)(3)(B). Pub. L. 105–384 inserted “of 1975” after “Act”. 1995—Pub. L. 104–43 amended section catchline generally, designated existing provisions as subsec. (a), inserted heading, struck out last sentence which read as follows: “There are authorized to be appropriated such sums as may be necessary to carry out this section.”, and added subsec. (b).

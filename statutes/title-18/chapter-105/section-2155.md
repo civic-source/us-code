@@ -3,9 +3,9 @@ title: "Section 2155 - Destruction of national-defense materials, national-defen
 usc_title: 18
 usc_section: "2155"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2155"
-generated_at: "2026-11-23T21:25:44.116Z"
+generated_at: "2026-12-06T16:16:04.839Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 799](https://www.govinfo.gov/link/statute/62/799); Sept. 3, 1954, ch. 1261, title I, § 104, [68 Stat. 1218](https://www.govinfo.gov/link/statute/68/1218); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 104–294, title VI, § 601(f)(12)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3500](https://www.govinfo.gov/link/statute/110/3500); [Pub. L. 107–56, title VIII, § 810(e)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 380](https://www.govinfo.gov/link/statute/115/380).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 105 of title 50, U.S.C., 1940 ed., War and National Defense (Apr. 20, 1918, ch. 59, § 5, as added Nov. 30, 1940, ch. 926, 54 Stat. 1221). Words “upon conviction thereof” were omitted as unnecessary, since punishment cannot be imposed until a conviction is secured. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 2001—Subsec. (a). Pub. L. 107–56 substituted “20 years” for “ten years” and inserted “, and, if death results to any person, shall be imprisoned for any term of years or for life” before period at end. 1996—Pub. L. 104–294 substituted “, or” for “or” in section catchline. 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”. 1954—Act Sept. 3, 1954, inserted conspiracy provisions.

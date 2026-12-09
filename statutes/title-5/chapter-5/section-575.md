@@ -3,9 +3,9 @@ title: "Section 575 - Authorization of arbitration"
 usc_title: 5
 usc_section: "575"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 575"
-generated_at: "2026-11-23T21:25:23.073Z"
+generated_at: "2026-12-06T16:15:40.927Z"
 status: "active"
 ---
 
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–552, § 4(b)](https://www.govinfo.gov/link/plaw/101/public/552), Nov. 15, 1990, [104 Stat. 2742](https://www.govinfo.gov/link/statute/104/2742), § 585; renumbered § 575, [Pub. L. 102–354, § 3(b)(2)](https://www.govinfo.gov/link/plaw/102/public/354), Aug. 26, 1992, [106 Stat. 944](https://www.govinfo.gov/link/statute/106/944); amended [Pub. L. 104–320, § 8(c)](https://www.govinfo.gov/link/plaw/104/public/320), Oct. 19, 1996, [110 Stat. 3872](https://www.govinfo.gov/link/statute/110/3872).)*
+
+## Notes
+
+Editorial Notes
+Codification Section 575 of former Title 5, Executive Departments and Government Officers and Employees, was transferred to section 2259 of Title 7, Agriculture.
+Prior Provisions A prior section 575 was renumbered section 595 of this title.
+Amendments 1996—Subsec. (a)(2). Pub. L. 104–320, § 8(c)(1), (2), substituted “The” for “Any” and inserted at end “Each such arbitration agreement shall specify a maximum award that may be issued by the arbitrator and may specify other conditions limiting the range of possible outcomes.” Subsec. (b). Pub. L. 104–320, § 8(c)(3), in introductory provisions substituted “shall not offer to use arbitration for the resolution of issues in controversy unless” for “may offer to use arbitration for the resolution of issues in controversy, if”, and in par. (1) substituted “would otherwise have authority” for “has authority”. Subsec. (c). Pub. L. 104–320, § 8(c)(4), added subsec. (c). 1992—Pub. L. 102–354 renumbered section 585 of this title as this section.

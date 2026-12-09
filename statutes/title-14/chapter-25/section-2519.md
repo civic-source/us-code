@@ -3,17 +3,17 @@ title: "Section 2519 - Prevention of and response to hazing and bullying"
 usc_title: 14
 usc_section: "2519"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2519"
-generated_at: "2026-11-23T21:25:35.433Z"
+generated_at: "2026-12-06T16:15:53.712Z"
 status: "active"
 ---
 
 # § 2519. Prevention of and response to hazing and bullying
 
-- **(a)** The Secretary of the department in which the Coast Guard is operating, in consultation with the Secretary of Defense, shall cooperate in the establishment and use of a comprehensive and consistent data-collection system described in section 549 of the National Defense Authorization Act for Fiscal Year 2017 ( 10 U.S.C. 113 note) for the collection of reports, including anonymous reports, of incidents of hazing or bullying.
-- **(b)** The Commandant shall seek to improve training to assist members of the Coast Guard to better recognize, prevent, and respond to hazing and bullying at all command levels.
-- **(c)** Not later than May 31, 2026 , and annually thereafter for 5 years, the Secretary of the department in which the Coast Guard is operating shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report containing the following:
+- **(a)** Anti-hazing and Anti-bullying Database.— The Secretary of the department in which the Coast Guard is operating, in consultation with the Secretary of Defense, shall cooperate in the establishment and use of a comprehensive and consistent data-collection system described in section 549 of the National Defense Authorization Act for Fiscal Year 2017 (10 U.S.C. 113 note) for the collection of reports, including anonymous reports, of incidents of hazing or bullying.
+- **(b)** Improved Training.— The Commandant shall seek to improve training to assist members of the Coast Guard to better recognize, prevent, and respond to hazing and bullying at all command levels.
+- **(c)** Annual Reports on Hazing and Bullying.— Not later than May 31, 2026, and annually thereafter for 5 years, the Secretary of the department in which the Coast Guard is operating shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report containing the following:
   - **(1)** a description of efforts during the previous fiscal year—
     - **(A)** to prevent and to respond to incidents of hazing or bullying involving members of the Coast Guard;
     - **(B)** to track and encourage reporting, including reporting anonymously, incidents of hazing in the Coast Guard; and
@@ -43,12 +43,15 @@ status: "active"
   - **(11)** Data on allegations of hazing and bullying in the Coast Guard, including final disposition of investigations.
   - **(12)** Plans of the Commandant to improve hazing and bullying prevention and response during the next reporting year.
 
-Anti-hazing and Anti-bullying Database
-
-Improved Training
-
-Annual Reports on Hazing and Bullying
-
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. G, title LXXII, § 7228(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1708](https://www.govinfo.gov/link/statute/139/1708).)*
+
+## Notes
+
+1 So in original. Probably should be “paragraph (2)”.
+2 So in original. Probably should be “paragraph (3)”.
+3 So in original. Probably should be “paragraph (4)”.
+4 So in original. Probably should be “paragraph (5)”.
+Editorial Notes
+References in Text Section 549 of the National Defense Authorization Act for Fiscal Year 2017, referred to in subsec. (a), is section 549 of Pub. L. 114–328, which is set out as a note under section 113 of Title 10, Armed Forces. The Uniform Code of Military Justice, referred to in subsec. (c)(9)(E), is chapter 47 (§ 801 et seq.) of Title 10, Armed Forces.

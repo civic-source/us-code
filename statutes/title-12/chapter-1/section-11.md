@@ -3,9 +3,9 @@ title: "Section 11 - Interest in national banks"
 usc_title: 12
 usc_section: "11"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 11"
-generated_at: "2026-11-23T21:25:36.759Z"
+generated_at: "2026-12-06T16:15:55.568Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ It shall not be lawful for the Comptroller or the Deputy Comptroller of the Curr
 ## Source Credit
 
 *(R.S. § 329; [Pub. L. 106–569, title XII, § 1233(b)](https://www.govinfo.gov/link/plaw/106/public/569), Dec. 27, 2000, [114 Stat. 3037](https://www.govinfo.gov/link/statute/114/3037); [Pub. L. 111–203, title III, § 314(c)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1524](https://www.govinfo.gov/link/statute/124/1524).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 329 derived from act June 3, 1864, ch. 106, § 1, 13 Stat. 99, which was the National Bank Act. See section 38 of this title.
+Amendments 2010—Pub. L. 111–203 inserted “or any Federal savings association” before the period. 2000—Pub. L. 106–569 substituted “to hold an interest in any national bank” for “to be interested in any association issuing national currency under the laws of the United States”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the transfer date, see section 314(d) of Pub. L. 111–203, set out as a note under section 1 of this title.

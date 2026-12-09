@@ -3,9 +3,9 @@ title: "Section 3299 - Child abduction and sex offenses"
 usc_title: 18
 usc_section: "3299"
 chapter: 213
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3299"
-generated_at: "2026-11-23T21:25:44.198Z"
+generated_at: "2026-12-06T16:16:04.937Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Notwithstanding any other law, an indictment may be found or an information inst
 ## Source Credit
 
 *(Added [Pub. L. 109–248, title II, § 211(1)](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 616](https://www.govinfo.gov/link/statute/120/616).)*
+
+## Notes
+
+1 So in original. Probably should be “sections”.

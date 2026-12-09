@@ -3,9 +3,9 @@ title: "Section 545 - Smuggling goods into the United States"
 usc_title: 18
 usc_section: "545"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 545"
-generated_at: "2026-11-23T21:25:43.970Z"
+generated_at: "2026-12-06T16:16:04.700Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Whoever knowingly and willfully, with intent to defraud the United States, smugg
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 716](https://www.govinfo.gov/link/statute/62/716); Aug. 24, 1954, ch. 890, § 1, [68 Stat. 782](https://www.govinfo.gov/link/statute/68/782); Sept. 1, 1954, ch. 1213, title V, § 507, [68 Stat. 1141](https://www.govinfo.gov/link/statute/68/1141); June 30, 1955, ch. 258, § 2(c), [69 Stat. 242](https://www.govinfo.gov/link/statute/69/242); [Pub. L. 103–322, title XXXII, § 320903(c)](https://www.govinfo.gov/link/plaw/103/public/322), title XXXIII, §§ 330004(18), 330016(1)(L), Sept. 13, 1994, [108 Stat. 2125](https://www.govinfo.gov/link/statute/108/2125), 2142, 2147; [Pub. L. 104–294, title VI, § 604(b)(23)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3508](https://www.govinfo.gov/link/statute/110/3508); [Pub. L. 109–177, title III, § 310](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 242](https://www.govinfo.gov/link/statute/120/242).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 1593 of title 19, U.S.C., 1940 ed., Customs Duties (June 17, 1930, ch. 497, title IV, § 593, 46 Stat. 751). Reference in first paragraph to aiders, contained in words “his, her, or their aiders and abettors” was omitted as unnecessary since such persons are made principals by section 2 of this title. For the same reason words “or assists in so doing” in second paragraph were deleted. Words “shall be deemed guilty of a misdemeanor,” in first paragraph were omitted in view of definition of misdemeanor in section 1 of this title. Conviction provision in first paragraph reading “and on conviction thereof” was deleted as surplusage since punishment cannot be imposed until a conviction is secured. Minimum punishment provision “nor less than $50” in second paragraph was deleted. Forfeiture provision was rephrased to make it clear that forfeiture was not dependent upon conviction. The final paragraph was added to conform with section 1709 of title 19, U.S.C., 1940 ed. Changes were made in phraseology.
+Editorial Notes
+Amendments 2006—Pub. L. 109–177, which directed amendment of third par. by substituting “20 years” for “5 years”, was executed by making the substitution for “five years”, to reflect the probable intent of Congress. 1996—Pub. L. 104–294 amended Pub. L. 103–322, § 330004(18). See 1994 Amendment note below. 1994—Pub. L. 103–322, § 330016(1)(L), substituted “fined under this title” for “fined not more than $10,000” in third par. Pub. L. 103–322, § 330004(18), as amended by Pub. L. 104–294, § 604(b)(23), struck out “Philippine Islands,” before “Virgin Islands” in last par. Pub. L. 103–322, § 320903(c), inserted “or attempts to smuggle or clandestinely introduce” after “clandestinely introduces” in first par. 1955—Act June 30, 1955, inserted reference to Johnston Island. 1954—Act Sept. 1, 1954, permitted forfeiture of value of merchandise imported in violation of section. Act Aug. 24, 1954, increased fine from $5,000 to $10,000 and imprisonment from two years to five years.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–294 effective Sept. 13, 1994, see section 604(d) of Pub. L. 104–294, set out as a note under section 13 of this title.
+Effective Date of 1955 Amendment Amendment by act June 30, 1955, effective July 1, 1955, see section 2(d) of act June 30, 1955, set out as a note under section 1401 of Title 19, Customs Duties.
+Effective Date of 1954 Amendment Act Aug. 24, 1954, ch. 890, § 2, 68 Stat. 783, provided that: “The amendments made by the first section of this Act [amending this section] shall apply only with respect to offenses committed on and after the date of the enactment of this Act [Aug. 24, 1954].”

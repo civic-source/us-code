@@ -3,22 +3,22 @@ title: "Section 13506 - Miscellaneous motor carrier transportation exemptions"
 usc_title: 49
 usc_section: "13506"
 chapter: 135
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 13506"
-generated_at: "2026-11-23T21:26:40.682Z"
+generated_at: "2026-12-06T16:16:52.932Z"
 status: "active"
 ---
 
 # § 13506. Miscellaneous motor carrier transportation exemptions
 
-- **(a)** Neither the Secretary nor the Board has jurisdiction under this part over—
+- **(a)** In General.— Neither the Secretary nor the Board has jurisdiction under this part over—
   - **(1)** a motor vehicle transporting only school children and teachers to or from school;
   - **(2)** a motor vehicle providing taxicab service;
   - **(3)** a motor vehicle owned or operated by or for a hotel and only transporting hotel patrons between the hotel and the local station of a carrier;
   - **(4)** a motor vehicle controlled and operated by a farmer and transporting—
     - **(A)** the farmer’s agricultural or horticultural commodities and products; or
     - **(B)** supplies to the farm of the farmer;
-  - **(5)** a motor vehicle controlled and operated by a cooperative association (as defined by section 15(a) of the Agricultural Marketing Act ( 12 U.S.C. 1141j(a) )) or by a federation of cooperative associations if the federation has no greater power or purposes than a cooperative association, except that if the cooperative association or federation provides transportation for compensation between a place in a State and a place in another State, or between a place in a State and another place in the same State through another State—
+  - **(5)** a motor vehicle controlled and operated by a cooperative association (as defined by section 15(a) of the Agricultural Marketing Act (12 U.S.C. 1141j(a))) or by a federation of cooperative associations if the federation has no greater power or purposes than a cooperative association, except that if the cooperative association or federation provides transportation for compensation between a place in a State and a place in another State, or between a place in a State and another place in the same State through another State—
     - **(A)** for a nonmember that is not a farmer, cooperative association, federation, or the United States Government, the transportation (except for transportation otherwise exempt under this subchapter)—
       - **(i)** shall be limited to transportation incidental to the primary transportation operation of the cooperative association or federation and necessary for its effective performance; and
       - **(ii)** may not exceed in each fiscal year 25 percent of the total transportation of the cooperative association or federation between those places, measured by tonnage; and
@@ -26,7 +26,7 @@ status: "active"
   - **(6)** transportation by motor vehicle of—
     - **(A)** ordinary livestock;
     - **(B)** agricultural or horticultural commodities (other than manufactured products thereof);
-    - **(C)** commodities listed as exempt in the Commodity List incorporated in ruling numbered 107, March 19, 1958 , Bureau of Motor Carriers, Interstate Commerce Commission, other than frozen fruits, frozen berries, frozen vegetables, cocoa beans, coffee beans, tea, bananas, or hemp, or wool imported from a foreign country, wool tops and noils, or wool waste (carded, spun, woven, or knitted);
+    - **(C)** commodities listed as exempt in the Commodity List incorporated in ruling numbered 107, March 19, 1958, Bureau of Motor Carriers, Interstate Commerce Commission, other than frozen fruits, frozen berries, frozen vegetables, cocoa beans, coffee beans, tea, bananas, or hemp, or wool imported from a foreign country, wool tops and noils, or wool waste (carded, spun, woven, or knitted);
     - **(D)** cooked or uncooked fish, whether breaded or not, or frozen or fresh shellfish, or byproducts thereof not intended for human consumption, other than fish or shellfish that have been treated for preserving, such as canned, smoked, pickled, spiced, corned, or kippered products; and
     - **(E)** livestock and poultry feed and agricultural seeds and plants, if such products (excluding products otherwise exempt under this paragraph) are transported to a site of agricultural production or to a business enterprise engaged in the sale to agricultural producers of goods used in agricultural production;
   - **(7)** a motor vehicle used only to distribute newspapers;
@@ -42,7 +42,7 @@ status: "active"
   - **(14)** brokers for motor carriers of passengers, except as provided in section 13904(d); 1 1 See References in Text note below.
   - **(15)** transportation of broken, crushed, or powdered glass; or
   - **(16)** the transportation of passengers by 9 to 15 passenger motor vehicles operated by youth or family camps that provide recreational or educational activities.
-- **(b)** Except to the extent the Secretary or Board, as applicable, finds it necessary to exercise jurisdiction to carry out the transportation policy of section 13101, neither the Secretary nor the Board has jurisdiction under this part over—
+- **(b)** Exempt Unless Otherwise Necessary.— Except to the extent the Secretary or Board, as applicable, finds it necessary to exercise jurisdiction to carry out the transportation policy of section 13101, neither the Secretary nor the Board has jurisdiction under this part over—
   - **(1)** transportation provided entirely in a municipality, in contiguous municipalities, or in a zone that is adjacent to, and commercially a part of, the municipality or municipalities, except—
     - **(A)** when the transportation is under common control, management, or arrangement for a continuous carriage or shipment to or from a place outside the municipality, municipalities, or zone; or
     - **(B)** that in transporting passengers over a route between a place in a State and a place in another State, or between a place in a State and another place in the same State through another State, the transportation is exempt from jurisdiction under this part only if the motor carrier operating the motor vehicle also is lawfully providing intrastate transportation of passengers over the entire route under the laws of each State through which the route runs;
@@ -53,10 +53,19 @@ status: "active"
     - **(B)** the transportation is provided within a 150 air-mile radius of the location at which passengers initially boarded the motor vehicle at the outset of the trip; and
     - **(C)** in the case of a motor vehicle transporting passengers over a route between a place in a State and a place in another State, the person operating the motor vehicle is lawfully providing transportation of passengers over the entire route in accordance with applicable State law.
 
-In General
-
-Exempt Unless Otherwise Necessary
-
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 103](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 861](https://www.govinfo.gov/link/statute/109/861); amended [Pub. L. 105–102, § 2(8)](https://www.govinfo.gov/link/plaw/105/public/102), Nov. 20, 1997, [111 Stat. 2204](https://www.govinfo.gov/link/statute/111/2204); [Pub. L. 107–298, § 3(b)(1)](https://www.govinfo.gov/link/plaw/107/public/298), Nov. 26, 2002, [116 Stat. 2343](https://www.govinfo.gov/link/statute/116/2343); [Pub. L. 114–113, div. L, title I, § 136](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2851](https://www.govinfo.gov/link/statute/129/2851); [Pub. L. 117–58, div. B, title III, § 23012](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 771](https://www.govinfo.gov/link/statute/135/771).)*
+
+## Notes
+
+1 See References in Text note below.
+Historical and Revision Notes
+Pub. L. 105–102 This amends 49:13506(a)(5) to correct a grammatical error.
+Editorial Notes
+References in Text Section 13904(d), referred to in subsec. (a)(14), was redesignated section 13904(f) by Pub. L. 112–141, div. C, title II, § 32916(b)(2), July 6, 2012, 126 Stat. 821.
+Prior Provisions Provisions similar to those in this section were contained in section 10526 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a).
+Amendments 2021—Subsec. (b)(4). Pub. L. 117–58 added par. (4). 2015—Subsec. (a)(16). Pub. L. 114–113 added par. (16). 2002—Subsec. (a)(2). Pub. L. 107–298 amended par. (2) generally. Prior to amendment, par. (2) read as follows: “a motor vehicle providing taxicab service and having a capacity of not more than 6 passengers and not operated on a regular route or between specified places;”. 1997—Subsec. (a)(5). Pub. L. 105–102 substituted “1141j(a)))” for “1141j(a))”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.
+Abolition of Interstate Commerce Commission Interstate Commerce Commission abolished by section 101 of Pub. L. 104–88, set out as a note under section 1301 of this title.

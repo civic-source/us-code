@@ -1,13 +1,20 @@
 ---
-title: "Section 11 - Repealed. Pub. L. 94–579, title VII, § 703(a) , Oct. 21, 1976 , 90 Stat. 2789"
+title: "Section 11 - Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 21, 1976, 90 Stat. 2789"
 usc_title: 43
 usc_section: "11"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 11"
-generated_at: "2026-11-23T21:26:19.749Z"
+generated_at: "2026-12-06T16:16:34.869Z"
 status: "repealed"
 ---
 
-# § 270–11. Repealed. Pub. L. 94–579, title VII, § 703(a) , Oct. 21, 1976 , 90 Stat. 2789
+# § 270–11. Repealed. Pub. L. 94–579, title VII, § 703(a), Oct. 21, 1976, 90 Stat. 2789
 
+
+## Notes
+
+Section, acts Mar. 8, 1922, ch. 96, § 1, 42 Stat. 415; Aug. 23, 1958, Pub. L. 85–725, § 1, 72 Stat. 730, related to entry on land containing coal, oil, or gas.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 94–579, title VII, § 703(a), Oct. 21, 1976, 90 Stat. 2789, provided that the repeal made by section 703(a) is effective on and after tenth anniversary of date of approval of this Act, Oct. 21, 1976.
+Savings Provision Repeal by Pub. L. 94–579 not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701 of Pub. L. 94–579, set out as a note under section 1701 of this title.

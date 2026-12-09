@@ -3,9 +3,9 @@ title: "Section 333 - Mutual savings banks; application and admission to members
 usc_title: 12
 usc_section: "333"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 333"
-generated_at: "2026-11-23T21:25:36.784Z"
+generated_at: "2026-12-06T16:15:55.610Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Any mutual savings bank having no capital stock (including any other banking ins
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 9 (par.), as added June 16, 1933, ch. 89, § 5(c), [48 Stat. 164](https://www.govinfo.gov/link/statute/48/164); amended Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this section”, meaning section 9 of act Dec. 23, 1913, which is classified generally to this subchapter (§ 321 et seq.).
+Codification Section is comprised of the sixteenth par. of section 9 of act Dec. 23, 1913, as amended. The sixteenth par. constituted the fourteenth par. of section 9 in 1933 (48 Stat. 164), became the fifteenth par. in 1935 (49 Stat. 704), and became the sixteenth par. in 1950 (64 Stat. 458). For further details, see Codification notes set out under sections 321 and 329a of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

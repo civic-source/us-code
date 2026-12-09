@@ -3,22 +3,22 @@ title: "Section 44518 - Advanced Materials Center of Excellence"
 usc_title: 49
 usc_section: "44518"
 chapter: 445
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44518"
-generated_at: "2026-11-23T21:26:40.889Z"
+generated_at: "2026-12-06T16:16:53.316Z"
 status: "active"
 ---
 
 # § 44518. Advanced Materials Center of Excellence
 
-- **(a)**
-  - **(1)** The Administrator shall—
+- **(a)** In General.—
+  - **(1)** Continued operations.— The Administrator shall—
     - **(A)** continue operation of the Advanced Materials Center of Excellence (referred to in this section as the “Center”); and
     - **(B)** make a determination on whether to award a grant to the Center not later than 90 days after the date on which the grants officer of the Federal Aviation Administration recommends a proposal for award of such grant to the Administrator.
-  - **(2)** The Center shall—
+  - **(2)** Purposes.— The Center shall—
     - **(A)** focus on applied research and training on the safe use of composites and advanced materials, and related manufacturing practices, in airframe structures; and
     - **(B)** conduct research and development into aircraft structure crash worthiness and passenger safety, as well as address safe and accessible air travel of individuals with a disability (as defined in section 382.3 of title 14, Code of Federal Regulations (or any successor regulation)), including materials required to facilitate safe wheelchair restraint systems on commercial aircraft.
-- **(b)** The Center shall—
+- **(b)** Responsibilities.— The Center shall—
   - **(1)** promote and facilitate collaboration among member universities, academia, the Administration, the commercial aircraft industry, including manufacturers, commercial air carriers, and suppliers, and other appropriate stakeholders for the purposes under subsection (a) and the activities described in paragraphs (2) through (4);
   - **(2)** carry out research and development activities to advance technology, improve engineering practices, and facilitate continuing education in relevant areas of study, which shall include—
     - **(A)** all structural materials, including—
@@ -28,18 +28,13 @@ status: "active"
     - **(B)** structural technologies, such as additive manufacturing, to be used in applications within the commercial aircraft industry, including traditional fixed-wing aircraft, rotorcraft, and emerging aircraft types such as advanced air mobility aircraft; and
   - **(3)** conduct research activities for the purpose of improving the safety and certification of aviation structures, materials, and additively manufactured aviation products and components; and
   - **(4)** conducting 1 1 So in original. Probably should be “conduct”. research activities to advance the safe movement of all passengers, including individuals with a disability (as defined in section 382.3 of title 14, Code of Federal Regulations (or any successor regulation)), and individuals using personal wheelchairs in flight, that takes into account the modeling, engineering, testing, operating, and training issues significant to all passengers and relevant stakeholders.
-- **(c)** Out of amounts appropriated under section 48102(a), the Administrator may expend not more than $10,000,000 for each of fiscal years 2021 through 2023 to carry out this section. Amounts appropriated under the preceding sentence for each fiscal year shall remain available until expended.
-
-In General.—
-
-Continued operations
-
-Purposes
-
-Responsibilities
-
-Authorization of Appropriations
+- **(c)** Authorization of Appropriations.— Out of amounts appropriated under section 48102(a), the Administrator may expend not more than $10,000,000 for each of fiscal years 2021 through 2023 to carry out this section. Amounts appropriated under the preceding sentence for each fiscal year shall remain available until expended.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–254, div. B, title VII, § 762(a)](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3428](https://www.govinfo.gov/link/statute/132/3428); amended [Pub. L. 116–260, div. V, title I, § 134](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2356](https://www.govinfo.gov/link/statute/134/2356); [Pub. L. 118–63, title X, § 1005](https://www.govinfo.gov/link/plaw/118/public/63), May 16, 2024, [138 Stat. 1387](https://www.govinfo.gov/link/statute/138/1387).)*
+
+## Notes
+
+1 So in original. Probably should be “conduct”.
+Amendments 2024—Subsec. (a). Pub. L. 118–63, § 1005(1), added subsec. (a) and struck out former subsec. (a). Prior to amendment, text read as follows: “The Administrator of the Federal Aviation Administration shall continue operation of the Advanced Materials Center of Excellence (referred to in this section as the “Center”) under its structure as in effect on March 1, 2016, which shall focus on applied research and training on the durability and maintainability of advanced materials in transport airframe structures.” Subsec. (b). Pub. L. 118–63, § 1005(2), added subsec. (b) and struck out former subsec. (b). Prior to amendment, text read as follows: “The Center shall— “(1) promote and facilitate collaboration among academia, the Transportation Division of the Federal Aviation Administration, and the commercial aircraft industry, including manufacturers, commercial air carriers, and suppliers; and “(2) establish goals set to advance technology, improve engineering practices, and facilitate continuing education in relevant areas of study.” 2020—Subsec. (c). Pub. L. 116–260 added subsec. (c).

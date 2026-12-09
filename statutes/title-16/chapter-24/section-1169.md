@@ -3,9 +3,9 @@ title: "Section 1169 - Regulations"
 usc_title: 16
 usc_section: "1169"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1169"
-generated_at: "2026-11-23T21:25:51.836Z"
+generated_at: "2026-12-06T16:16:07.453Z"
 status: "active"
 ---
 

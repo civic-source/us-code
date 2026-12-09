@@ -3,9 +3,9 @@ title: "Section 690n - Removal or suspension of directors or officers"
 usc_title: 15
 usc_section: "690n"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 690n"
-generated_at: "2026-11-23T21:25:39.724Z"
+generated_at: "2026-12-06T16:15:58.317Z"
 status: "active"
 ---
 

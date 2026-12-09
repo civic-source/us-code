@@ -3,9 +3,9 @@ title: "Section 8222 - Indebtedness to Marine Corps Exchanges: payment from appr
 usc_title: 10
 usc_section: "8222"
 chapter: 825
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8222"
-generated_at: "2026-11-23T21:25:32.898Z"
+generated_at: "2026-12-06T16:15:51.653Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Under regulations prescribed by the Secretary of the Navy, appropriations for th
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6032 | 34 U.S.C. 725 . | Aug. 2, 1946, ch. 756, § 28 , 60 Stat. 857 . |
+| 6032 | 34 U.S.C. 725. | Aug. 2, 1946, ch. 756, § 28, 60 Stat. 857. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,12 @@ Aug. 2, 1946, ch. 756, § 28
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 378, § 6032; renumbered § 8222, [Pub. L. 115–232, div. A, title VIII, § 807(b)(7)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6032 34 U.S.C. 725. Aug. 2, 1946, ch. 756, § 28, 60 Stat. 857. The words “while in debt to the United States” are omitted as surplusage and to avoid the erroneous interpretation that the provision authorizes the payment, out of appropriations, of debts other than to Marine Corps Exchanges.
+Editorial Notes
+Prior Provisions Prior sections 8222 to 8224 were repealed by Pub. L. 103–337, div. A, title XVI, § 1662(a)(3), Oct. 5, 1994, 108 Stat. 2988. Section 8222, acts Aug. 10, 1956, ch. 1041, 70A Stat. 502; Dec. 12, 1980, Pub. L. 96–513, title V, § 504(9), 94 Stat. 2916, related to authorized strength of Air Force Reserve, exclusive of members on active duty. See section 12002(a) of this title. Section 8223, act Aug. 10, 1956, ch. 1041, 70A Stat. 502, related to authorized strength of Air Force Reserve in warrant officers. See section 12008 of this title. Section 8224, act Aug. 10, 1956. ch. 1041, 70A Stat. 502, related to authorized strength of Air National Guard of United States. See section 12001 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 6032 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

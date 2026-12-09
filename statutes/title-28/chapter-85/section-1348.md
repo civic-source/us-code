@@ -3,9 +3,9 @@ title: "Section 1348 - Banking association as party"
 usc_title: 28
 usc_section: "1348"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1348"
-generated_at: "2026-11-23T21:26:01.085Z"
+generated_at: "2026-12-06T16:16:16.837Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The district courts shall have original jurisdiction of any civil action commenc
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 933](https://www.govinfo.gov/link/statute/62/933).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 41(16) (Mar. 3, 1911, ch. 231, § 24, par. 16, 36 Stat. 1092). Words “any civil action” were substituted for “all cases,” in view of Rule 2 of the Federal Rules of Civil Procedure. Words “real, personal, or mixed, and all suits in equity,” after “all other actions by or against them,” were omitted as superfluous.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in the Comptroller of the Currency, referred to in this section, were not included in the transfer of functions of officers, agencies and employees of the Department of the Treasury to the Secretary of the Treasury, made by Reorg. Plan No. 26 of 1950, § 1, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280. See section 321(c)(2) of Title 31, Money and Finance.

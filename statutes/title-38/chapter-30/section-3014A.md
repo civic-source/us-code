@@ -3,18 +3,18 @@ title: "Section 3014A - Accelerated payment of basic educational assistance for 
 usc_title: 38
 usc_section: "3014A"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3014A"
-generated_at: "2026-11-23T21:26:16.714Z"
+generated_at: "2026-12-06T16:16:31.573Z"
 status: "active"
 ---
 
 # § 3014A. Accelerated payment of basic educational assistance for education leading to employment in high technology occupation in high technology industry
 
-- **(a)** An individual described in subsection (b) who is entitled to basic educational assistance under this subchapter may elect to receive an accelerated payment of the basic educational assistance allowance otherwise payable to the individual under section 3015 of this title .
+- **(a)** An individual described in subsection (b) who is entitled to basic educational assistance under this subchapter may elect to receive an accelerated payment of the basic educational assistance allowance otherwise payable to the individual under section 3015 of this title.
 - **(b)** An individual described in this subsection is an individual who is—
   - **(1)** enrolled in an approved program of education that leads to employment in a high technology occupation in a high technology industry (as determined pursuant to regulations prescribed by the Secretary); and
-  - **(2)** charged tuition and fees for the program of education that, when divided by the number of months (and fractions thereof) in the enrollment period, exceeds the amount equal to 200 percent of the monthly rate of basic educational assistance allowance otherwise payable to the individual under section 3015 of this title .
+  - **(2)** charged tuition and fees for the program of education that, when divided by the number of months (and fractions thereof) in the enrollment period, exceeds the amount equal to 200 percent of the monthly rate of basic educational assistance allowance otherwise payable to the individual under section 3015 of this title.
 - **(c)**
   - **(1)** The amount of the accelerated payment of basic educational assistance made to an individual making an election under subsection (a) for a program of education shall be the lesser of—
     - **(A)** the amount equal to 60 percent of the established charges for the program of education; or
@@ -35,3 +35,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 107–103, title I, § 104(a)(1)](https://www.govinfo.gov/link/plaw/107/public/103), Dec. 27, 2001, [115 Stat. 980](https://www.govinfo.gov/link/statute/115/980); amended [Pub. L. 107–330, title III, § 308(b)(1)](https://www.govinfo.gov/link/plaw/107/public/330), (2)(A), Dec. 6, 2002, [116 Stat. 2827](https://www.govinfo.gov/link/statute/116/2827).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Pub. L. 107–330, § 308(b)(2)(A), amended section catchline generally. Prior to amendment, catchline read as follows: “Accelerated payment of basic educational assistance for education leading to employment in high technology industry”. Subsec. (b)(1). Pub. L. 107–330, § 308(b)(1), substituted “employment in a high technology occupation in a high technology industry” for “employment in a high technology industry”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 107–103, title I, § 104(c), Dec. 27, 2001, 115 Stat. 982, provided that: “The amendments made by this section [enacting this section and amending section 3680 of this title] shall take effect October 1, 2002, and shall apply with respect to enrollments in courses or programs of education or training beginning on or after that date.”

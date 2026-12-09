@@ -3,9 +3,9 @@ title: "Section 1140f - Purpose"
 usc_title: 20
 usc_section: "1140f"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1140f"
-generated_at: "2026-11-23T21:25:47.256Z"
+generated_at: "2026-12-06T16:16:03.632Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is the purpose of this subpart to support model demonstration programs that p
 ## Source Credit
 
 *([Pub. L. 89–329, title VII, § 766](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title VII, § 709(2)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3365](https://www.govinfo.gov/link/statute/122/3365).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 766 of Pub. L. 89–329 was classified to section 1132d–5 of this title, prior to the general amendment of this subchapter by Pub. L. 96–374.

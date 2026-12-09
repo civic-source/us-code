@@ -3,9 +3,9 @@ title: "Section 319 - Office of Employment Discrimination Complaint Adjudication
 usc_title: 38
 usc_section: "319"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 319"
-generated_at: "2026-11-23T21:26:16.553Z"
+generated_at: "2026-12-06T16:16:31.293Z"
 status: "active"
 ---
 
@@ -27,3 +27,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–114, title I, § 102(a)(1)](https://www.govinfo.gov/link/plaw/105/public/114), Nov. 21, 1997, [111 Stat. 2280](https://www.govinfo.gov/link/statute/111/2280).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 105–114, title I, § 102(c), Nov. 21, 1997, 111 Stat. 2281, provided that: “Section 319 of title 38, United States Code, as added by subsection (a), shall take effect 90 days after the date of enactment of this Act [Nov. 21, 1997].”
+Reports on Implementation Pub. L. 105–114, title I, § 102(b), Nov. 21, 1997, 111 Stat. 2281, required the Director of the Office of Employment Discrimination Complaint Adjudication of the Department of Veterans Affairs to submit to the Secretary of Veterans Affairs and to Congress reports on the implementation and the operation of the office, with the first report due not later than Apr. 1, 1998, and subsequent reports due not later than Jan. 1, 1999, and Jan. 1, 2000.

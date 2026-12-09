@@ -3,9 +3,9 @@ title: "Section 2466 - Agricultural exports of beneficiary developing countries"
 usc_title: 19
 usc_section: "2466"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2466"
-generated_at: "2026-11-23T21:25:42.808Z"
+generated_at: "2026-12-06T16:16:01.678Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The appropriate agencies of the United States shall assist beneficiary developin
 ## Source Credit
 
 *([Pub. L. 93–618, title V, § 506](https://www.govinfo.gov/link/plaw/93/public/618), as added [Pub. L. 104–188, title I, § 1952(a)](https://www.govinfo.gov/link/plaw/104/public/188), Aug. 20, 1996, [110 Stat. 1925](https://www.govinfo.gov/link/statute/110/1925).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2466, Pub. L. 93–618, title V, § 506, as added Pub. L. 98–573, title V, § 507(a), Oct. 30, 1984, 98 Stat. 3023, related to agricultural exports of beneficiary developing countries, prior to the general amendment of this subchapter by Pub. L. 104–188.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to articles entered on or after Oct. 1, 1996, with provisions relating to retroactive application, see section 1953 of Pub. L. 104–188, set out as a note under section 2461 of this title.

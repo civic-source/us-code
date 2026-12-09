@@ -3,9 +3,9 @@ title: "Section 582 - Receipt of United States or bank notes as collateral"
 usc_title: 12
 usc_section: "582"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 582"
-generated_at: "2026-11-23T21:25:36.799Z"
+generated_at: "2026-12-06T16:15:55.634Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No national banking association shall hereafter offer or receive United States n
 ## Source Credit
 
 *(R.S. § 5207.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5207 derived from act Feb. 19, 1869, ch. 32, 15 Stat. 270.

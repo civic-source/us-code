@@ -3,9 +3,9 @@ title: "Section 1039 - Crediting of minority service"
 usc_title: 10
 usc_section: "1039"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1039"
-generated_at: "2026-11-23T21:25:32.376Z"
+generated_at: "2026-12-06T16:15:50.701Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of determining eligibility for retirement or transfer to the Fle
 ## Source Credit
 
 *(Added [Pub. L. 87–165, § 1(1)](https://www.govinfo.gov/link/plaw/87/public/165), Aug. 25, 1961, [75 Stat. 401](https://www.govinfo.gov/link/statute/75/401).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 87–165, § 2, Aug. 25, 1961, 75 Stat. 401, provided that: “Section 1 [enacting this section] applies to service performed, and retirements or transfers to the Fleet Reserve or the Fleet Marine Corps Reserve effected, before and after this Act takes effect [Aug. 25, 1961].”

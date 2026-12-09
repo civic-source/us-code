@@ -3,21 +3,21 @@ title: "Section 8425 - Motorized and nonmotorized access"
 usc_title: 16
 usc_section: "8425"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8425"
-generated_at: "2026-11-23T21:25:52.078Z"
+generated_at: "2026-12-06T16:16:07.812Z"
 status: "active"
 ---
 
 # § 8425. Motorized and nonmotorized access
 
-- **(a)** The Secretary concerned shall seek to have, not later than 5 years after January 4, 2025 , in a printed and publicly available format that is compliant with the format for geographic information systems—
+- **(a)** In general The Secretary concerned shall seek to have, not later than 5 years after January 4, 2025, in a printed and publicly available format that is compliant with the format for geographic information systems—
   - **(1)** for each district administered by the Director of the Bureau of Land Management, a ground transportation linear feature map authorized for public use or administrative use; and
   - **(2)** for each unit of the National Forest System, a motor vehicle use map, in accordance with existing law.
-- **(b)** The Secretary concerned shall seek to have, not later than 10 years after January 4, 2025 , in a printed and publicly available format that is compliant with the format for geographic information systems, an over-snow vehicle-use map for each unit of Federal recreational lands and waters administered by the Chief of the Forest Service or Director of the Bureau of Land Management on which over-snow vehicle-use occurs, in accordance with existing law.
-- **(c)** Not later than 20 years after the date on which the Secretary concerned adopted or reviewed, through public notice and comment, a map described in subsection (a) or (b), the Secretary concerned shall seek to review, through public notice and comment, and update, as necessary, the applicable map.
-- **(d)** The Secretaries shall seek to create additional opportunities, as appropriate, and in accordance with existing law, for motorized and nonmotorized access and opportunities on Federal recreational lands and waters administered by the Chief of the Forest Service or the Director of the Bureau of Land Management.
-- **(e)** Nothing in this section prohibits a lawful use, including authorized motorized or nonmotorized uses, on Federal recreational lands and waters administered by the Chief of the Forest Service or the Director of the Bureau of Land Management, if the Secretary concerned fails to meet a timeline established under this section.
+- **(b)** Over-snow vehicle-use maps The Secretary concerned shall seek to have, not later than 10 years after January 4, 2025, in a printed and publicly available format that is compliant with the format for geographic information systems, an over-snow vehicle-use map for each unit of Federal recreational lands and waters administered by the Chief of the Forest Service or Director of the Bureau of Land Management on which over-snow vehicle-use occurs, in accordance with existing law.
+- **(c)** Out-of-date maps Not later than 20 years after the date on which the Secretary concerned adopted or reviewed, through public notice and comment, a map described in subsection (a) or (b), the Secretary concerned shall seek to review, through public notice and comment, and update, as necessary, the applicable map.
+- **(d)** Motorized and nonmotorized access The Secretaries shall seek to create additional opportunities, as appropriate, and in accordance with existing law, for motorized and nonmotorized access and opportunities on Federal recreational lands and waters administered by the Chief of the Forest Service or the Director of the Bureau of Land Management.
+- **(e)** Savings clause Nothing in this section prohibits a lawful use, including authorized motorized or nonmotorized uses, on Federal recreational lands and waters administered by the Chief of the Forest Service or the Director of the Bureau of Land Management, if the Secretary concerned fails to meet a timeline established under this section.
 
 ## Source Credit
 

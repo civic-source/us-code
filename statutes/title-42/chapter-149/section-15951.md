@@ -3,24 +3,24 @@ title: "Section 15951 - Findings and definitions"
 usc_title: 42
 usc_section: "15951"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15951"
-generated_at: "2026-11-23T21:26:33.688Z"
+generated_at: "2026-12-06T16:16:45.931Z"
 status: "active"
 ---
 
 # § 15951. Findings and definitions
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** it serves the national interest to increase petroleum refining capacity for gasoline, heating oil, diesel fuel, jet fuel, kerosene, and petrochemical feedstocks wherever located within the United States, to bring more supply to the markets for the use of the American people;
   - **(2)** United States demand for refined petroleum products currently exceeds the country’s petroleum refining capacity to produce such products;
   - **(3)** this excess demand has been met with increased imports;
   - **(4)** due to lack of capacity, refined petroleum product imports are expected to grow from 7.9 percent to 10.7 percent of total refined product by 2025;
-  - **(5)** refiners are still subject to significant environmental and other regulations and face several new requirements under the Clean Air Act ( 42 U.S.C. 7401 et seq.) over the next decade; and
+  - **(5)** refiners are still subject to significant environmental and other regulations and face several new requirements under the Clean Air Act (42 U.S.C. 7401 et seq.) over the next decade; and
   - **(6)** better coordination of Federal and State regulatory reviews may help facilitate siting and construction of new refineries to meet the demand in the United States for refined products.
-- **(b)** In this part:
-  - **(1)** The term “Administrator” means the Administrator of the Environmental Protection Agency.
-  - **(2)** The term “State” means—
+- **(b)** Definitions In this part:
+  - **(1)** Administrator The term “Administrator” means the Administrator of the Environmental Protection Agency.
+  - **(2)** State The term “State” means—
     - **(A)** a State;
     - **(B)** the Commonwealth of Puerto Rico; and
     - **(C)** any other territory or possession of the United States.
@@ -28,3 +28,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–58, title III, § 391](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 748](https://www.govinfo.gov/link/statute/119/748).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Clean Air Act, referred to in subsec. (a)(5), is act July 14, 1955, ch. 360, 69 Stat. 322, which is classified generally to chapter 85 (§ 7401 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 7401 of this title and Tables.

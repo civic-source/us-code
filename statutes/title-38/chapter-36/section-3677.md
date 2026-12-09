@@ -3,9 +3,9 @@ title: "Section 3677 - Approval of training on the job"
 usc_title: 38
 usc_section: "3677"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3677"
-generated_at: "2026-11-23T21:26:16.758Z"
+generated_at: "2026-12-06T16:16:31.635Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
     - **(A)** the wages to be paid the eligible veteran or person (i) upon entrance into training, are not less than wages paid nonveterans in the same training position and are at least 50 per centum of the wages paid for the job for which the veteran or person is to be trained, and (ii) such wages will be increased in regular periodic increments until, not later than the last full month of the training period, they will be at least 85 per centum of the wages paid for the job for which such eligible veteran or person is being trained; and
     - **(B)** there is reasonable certainty that the job for which the eligible veteran or person is to be trained will be available to the veteran or person at the end of the training period.
   - **(2)** The requirement under paragraph (1)(A)(ii) shall not apply with respect to a training establishment operated by the United States or by a State or local government.
-  - **(3)** The requirement for certification under paragraph (1) shall not apply to training described in section 3452(e)(2) of this title .
+  - **(3)** The requirement for certification under paragraph (1) shall not apply to training described in section 3452(e)(2) of this title.
 - **(c)** As a condition for approving a program of training on the job (other than a program of apprenticeship) the State approving agency must find upon investigation that the following criteria are met:
   - **(1)** The training content of the course is adequate to qualify the eligible veteran or person for appointment to the job for which the veteran or person is to be trained.
   - **(2)** The job customarily requires full-time training for a period of not less than six months and not more than two years.
@@ -37,3 +37,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 90–77, title III, § 304(d)](https://www.govinfo.gov/link/plaw/90/public/77), Aug. 31, 1967, [81 Stat. 186](https://www.govinfo.gov/link/statute/81/186), § 1777; amended [Pub. L. 91–219, title II, § 212](https://www.govinfo.gov/link/plaw/91/public/219), Mar. 26, 1970, [84 Stat. 83](https://www.govinfo.gov/link/statute/84/83); [Pub. L. 92–540, title III, § 314](https://www.govinfo.gov/link/plaw/92/public/540), Oct. 24, 1972, [86 Stat. 1084](https://www.govinfo.gov/link/statute/86/1084); [Pub. L. 94–502, title V, § 513(a)(3)](https://www.govinfo.gov/link/plaw/94/public/502), Oct. 15, 1976, [90 Stat. 2402](https://www.govinfo.gov/link/statute/90/2402); [Pub. L. 101–237, title IV, § 423(b)(1)(A)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2092](https://www.govinfo.gov/link/statute/103/2092); renumbered § 3677, [Pub. L. 102–83, § 5(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 406](https://www.govinfo.gov/link/statute/105/406); [Pub. L. 105–368, title II, § 205(a)](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3327](https://www.govinfo.gov/link/statute/112/3327); [Pub. L. 108–454, title I, § 108](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3604](https://www.govinfo.gov/link/statute/118/3604); [Pub. L. 110–389, title III, § 325](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4169](https://www.govinfo.gov/link/statute/122/4169).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (b)(3). Pub. L. 110–389 added par. (3). 2004—Subsec. (d). Pub. L. 108–454 added subsec. (d). 1998—Subsec. (b). Pub. L. 105–368 designated existing provisions as par. (1), redesignated former pars. (1) and (2) as subpars. (A) and (B), respectively, of par. (1), redesignated former cls. (A) and (B) of par. (1) as cls. (i) and (ii), respectively, of subpar. (A), and added par. (2). 1991—Pub. L. 102–83 renumbered section 1777 of this title as this section. 1989—Subsec. (c)(8). Pub. L. 101–237 substituted “Secretary” for “Administrator”. 1976—Subsec. (b). Pub. L. 94–502 substituted “the veteran or person” for “he” and “him”. Subsec. (c). Pub. L. 94–502 substituted “the veteran or person” for “he” in two places, and “such veteran’s or person’s” for “his”. 1972—Subsecs. (b), (c). Pub. L. 92–540 inserted “or person” after “veteran” wherever appearing. 1970—Subsec. (a). Pub. L. 91–219 inserted “and supervised”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Pub. L. 105–368, title II, § 205(b), Nov. 11, 1998, 112 Stat. 3327, provided that: “The amendments made by subsection (a) [amending this section] shall apply with respect to approval of programs of training on the job under section 3677 of title 38, United States Code, on or after October 1, 1998.”
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–502 effective Oct. 15, 1976, see section 703(b) of Pub. L. 94–502, set out as an Effective Date note under section 3693 of this title.
+Effective Date Section effective first day of first calendar month which begins more than ten days after Aug. 31, 1967, see section 405 of Pub. L. 90–77, set out as an Effective Date of 1967 Amendment note under section 101 of this title.

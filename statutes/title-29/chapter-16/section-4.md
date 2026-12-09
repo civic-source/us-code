@@ -3,33 +3,33 @@ title: "Section 4 - Standards and assurances for centers for independent living"
 usc_title: 29
 usc_section: "4"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 4"
-generated_at: "2026-11-23T21:26:02.219Z"
+generated_at: "2026-12-06T16:16:17.701Z"
 status: "active"
 ---
 
 # § 796f–4. Standards and assurances for centers for independent living
 
-- **(a)** Each center for independent living that receives assistance under this subpart shall comply with the standards set out in subsection (b) and provide and comply with the assurances set out in subsection (c) in order to ensure that all programs and activities under this subpart are planned, conducted, administered, and evaluated in a manner consistent with the purposes of this part and the objective of providing assistance effectively and efficiently.
-- **(b)**
-  - **(1)** The center shall promote and practice the independent living philosophy of—
+- **(a)** In general Each center for independent living that receives assistance under this subpart shall comply with the standards set out in subsection (b) and provide and comply with the assurances set out in subsection (c) in order to ensure that all programs and activities under this subpart are planned, conducted, administered, and evaluated in a manner consistent with the purposes of this part and the objective of providing assistance effectively and efficiently.
+- **(b)** Standards
+  - **(1)** Philosophy The center shall promote and practice the independent living philosophy of—
     - **(A)** consumer control of the center regarding decisionmaking, service delivery, management, and establishment of the policy and direction of the center;
     - **(B)** self-help and self-advocacy;
     - **(C)** development of peer relationships and peer role models; and
     - **(D)** equal access for individuals with significant disabilities, within their communities, to all services, programs, activities, resources, and facilities, whether public or private and regardless of the funding source.
-  - **(2)** The center shall provide services to individuals with a range of significant disabilities. The center shall provide services on a cross-disability basis (for individuals with all different types of significant disabilities, including individuals with significant disabilities who are members of populations that are unserved or underserved by programs under this subchapter). Eligibility for services at any center for independent living shall be determined by the center, and shall not be based on the presence of any one or more specific significant disabilities.
-  - **(3)** The center shall facilitate the development and achievement of independent living goals selected by individuals with significant disabilities who seek such assistance by the center.
-  - **(4)** The center shall work to increase the availability and improve the quality of community options for independent living in order to facilitate the development and achievement of independent living goals by individuals with significant disabilities.
-  - **(5)** The center shall provide independent living core services and, as appropriate, a combination of any other independent living services.
-  - **(6)** The center shall conduct activities to increase the capacity of communities within the service area of the center to meet the needs of individuals with significant disabilities.
-  - **(7)** The center shall conduct resource development activities to obtain funding from sources other than this part.
-- **(c)** The eligible agency shall provide at such time and in such manner as the Administrator may require, such satisfactory assurances as the Administrator may require, including satisfactory assurances that—
+  - **(2)** Provision of services The center shall provide services to individuals with a range of significant disabilities. The center shall provide services on a cross-disability basis (for individuals with all different types of significant disabilities, including individuals with significant disabilities who are members of populations that are unserved or underserved by programs under this subchapter). Eligibility for services at any center for independent living shall be determined by the center, and shall not be based on the presence of any one or more specific significant disabilities.
+  - **(3)** Independent living goals The center shall facilitate the development and achievement of independent living goals selected by individuals with significant disabilities who seek such assistance by the center.
+  - **(4)** Community options The center shall work to increase the availability and improve the quality of community options for independent living in order to facilitate the development and achievement of independent living goals by individuals with significant disabilities.
+  - **(5)** Independent living core services The center shall provide independent living core services and, as appropriate, a combination of any other independent living services.
+  - **(6)** Activities to increase community capacity The center shall conduct activities to increase the capacity of communities within the service area of the center to meet the needs of individuals with significant disabilities.
+  - **(7)** Resource development activities The center shall conduct resource development activities to obtain funding from sources other than this part.
+- **(c)** Assurances The eligible agency shall provide at such time and in such manner as the Administrator may require, such satisfactory assurances as the Administrator may require, including satisfactory assurances that—
   - **(1)** the applicant is an eligible agency;
   - **(2)** the center will be designed and operated within local communities by individuals with disabilities, including an assurance that the center will have a Board that is the principal governing body of the center and a majority of which shall be composed of individuals with significant disabilities;
   - **(3)** the applicant will comply with the standards set forth in subsection (b);
-  - **(4)** the applicant will establish clear priorities through annual and 3-year program and financial planning objectives for the center, including overall goals or a mission for the center, a work plan for achieving the goals or mission, specific objectives, service priorities, and types of services to be provided, and a description that shall demonstrate how the proposed activities of the applicant are consistent with the most recent 3-year State plan under section 796c of this title ;
-  - **(5)** the applicant will use sound organizational and personnel assignment practices, including taking affirmative action to employ and advance in employment qualified individuals with significant disabilities on the same terms and conditions required with respect to the employment of individuals with disabilities under section 793 of this title ;
+  - **(4)** the applicant will establish clear priorities through annual and 3-year program and financial planning objectives for the center, including overall goals or a mission for the center, a work plan for achieving the goals or mission, specific objectives, service priorities, and types of services to be provided, and a description that shall demonstrate how the proposed activities of the applicant are consistent with the most recent 3-year State plan under section 796c of this title;
+  - **(5)** the applicant will use sound organizational and personnel assignment practices, including taking affirmative action to employ and advance in employment qualified individuals with significant disabilities on the same terms and conditions required with respect to the employment of individuals with disabilities under section 793 of this title;
   - **(6)** the applicant will ensure that the majority of the staff, and individuals in decisionmaking positions, of the applicant are individuals with disabilities;
   - **(7)** the applicant will practice sound fiscal management;
   - **(8)** the applicant will conduct annual self-evaluations, prepare an annual report, and maintain records adequate to measure performance with respect to the standards, containing information regarding, at a minimum—
@@ -49,3 +49,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–112, title VII, § 725](https://www.govinfo.gov/link/plaw/93/public/112), as added [Pub. L. 105–220, title IV, § 410](https://www.govinfo.gov/link/plaw/105/public/220), Aug. 7, 1998, [112 Stat. 1234](https://www.govinfo.gov/link/statute/112/1234); amended [Pub. L. 105–332, § 5(c)](https://www.govinfo.gov/link/plaw/105/public/332), Oct. 31, 1998, [112 Stat. 3127](https://www.govinfo.gov/link/statute/112/3127); [Pub. L. 113–128, title IV, § 483](https://www.govinfo.gov/link/plaw/113/public/128), July 22, 2014, [128 Stat. 1693](https://www.govinfo.gov/link/statute/128/1693).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 796f–4, Pub. L. 93–112, title VII, § 725, as added Pub. L. 102–569, title VII, § 701(2), Oct. 29, 1992, 106 Stat. 4462; amended Pub. L. 103–73, title I, § 114(l), Aug. 11, 1993, 107 Stat. 731, related to standards and assurances for centers for independent living, prior to the general amendment of this subchapter by Pub. L. 105–220.
+Amendments 2014—Subsec. (b)(1)(D). Pub. L. 113–128, § 483(1), substituted “access for” for “access of” and “, within their communities,” for “to society and”. Subsec. (c). Pub. L. 113–128, § 483(2), substituted “Administrator” for “Commissioner” wherever appearing. 1998—Subsec. (c)(7). Pub. L. 105–332 substituted “management;” for “management, including making arrangements for an annual independent fiscal audit, notwithstanding section 7502(a)(2)(A) of title 31;”.

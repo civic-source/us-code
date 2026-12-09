@@ -3,9 +3,9 @@ title: "Section 45 - Production and sale of copies of photographs and records; d
 usc_title: 43
 usc_section: "45"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 45"
-generated_at: "2026-11-23T21:26:19.742Z"
+generated_at: "2026-12-06T16:16:34.852Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Director of the United States Geological Survey on and after March 4, 1909 m
 ## Source Credit
 
 *(Mar. 4, 1909, ch. 299, [35 Stat. 989](https://www.govinfo.gov/link/statute/35/989); July 21, 1947, ch. 273, [61 Stat. 398](https://www.govinfo.gov/link/statute/61/398).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1947—Act July 21, 1947, authorized production and sale of aerial or other photographs and reproductions of records on a reimbursement of appropriations basis.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title.

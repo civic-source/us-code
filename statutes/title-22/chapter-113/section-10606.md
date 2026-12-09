@@ -3,24 +3,24 @@ title: "Section 10606 - Projects and grants"
 usc_title: 22
 usc_section: "10606"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10606"
-generated_at: "2026-11-23T21:25:58.801Z"
+generated_at: "2026-12-06T16:16:14.473Z"
 status: "active"
 ---
 
 # § 10606. Projects and grants
 
-- **(a)**
-  - **(1)** The Foundation shall—
+- **(a)** Project funding requirements
+  - **(1)** In general The Foundation shall—
     - **(A)** provide grants to support eligible projects described in paragraph (3) that advance its mission to enable effective management of primarily protected and conserved areas and their contiguous buffer zones in eligible countries;
     - **(B)** advance effective landscape or seascape approaches to conservation that include buffer zones, wildlife dispersal and corridor areas, and other effective area-based conservation measures; and
     - **(C)** not purchase, own, or lease land, including conservation easements, in eligible countries.
-  - **(2)** Eligible entities shall include—
+  - **(2)** Eligible entities Eligible entities shall include—
     - **(A)** not-for-profit organizations with demonstrated expertise in protected and conserved area management and economic development;
-    - **(B)** governments of eligible partner countries, as determined by subsection (b), with the exception of governments and government entities that are prohibited from receiving grants from the Foundation pursuant to section 10607 of this title ; and
+    - **(B)** governments of eligible partner countries, as determined by subsection (b), with the exception of governments and government entities that are prohibited from receiving grants from the Foundation pursuant to section 10607 of this title; and
     - **(C)** Indigenous and local communities in such eligible countries.
-  - **(3)** Eligible projects shall include projects that—
+  - **(3)** Eligible projects Eligible projects shall include projects that—
     - **(A)** focus on supporting—
       - **(i)** transparent and effective long-term management of primarily protected or conserved areas and their contiguous buffer zones in countries described in subsection (b), including terrestrial, coastal, and marine protected or conserved areas, parks, community conservancies, Indigenous reserves, conservation easements, and biological reserves; and
       - **(ii)** other effective area-based conservation measures;
@@ -42,15 +42,15 @@ status: "active"
     - **(H)** to the extent possible—
       - **(i)** are viable and prepared for implementation; and
       - **(ii)** demonstrate a plan to strengthen the capacity of, and transfer skills to, local institutions to manage the primarily protected or conserved area before or after grant funding is exhausted.
-- **(b)**
-  - **(1)** Pursuant to the Plan of Action required under section 10602(c) of this title , and before awarding any grants or entering into any project agreements for any fiscal year, the Board shall conduct a review to identify eligible countries in which the Foundation may fund projects. Such review shall consider countries that—
+- **(b)** Eligible countries
+  - **(1)** In general Pursuant to the Plan of Action required under section 10602(c) of this title, and before awarding any grants or entering into any project agreements for any fiscal year, the Board shall conduct a review to identify eligible countries in which the Foundation may fund projects. Such review shall consider countries that—
     - **(A)** are low-income, lower middle-income, or upper-middle-income economies (as defined by the International Bank for Reconstruction and Development and the International Development Association);
     - **(B)** have—
       - **(i)** a high degree of threatened or at-risk biological diversity; or
       - **(ii)** species or ecosystems of significant importance, including threatened or endangered species or ecosystems at risk of degradation or destruction;
     - **(C)** have demonstrated a commitment to conservation through verifiable actions, such as protecting lands and waters through the gazettement of national parks, community conservancies, marine reserves and protected areas, forest reserves, or other legally recognized forms of place-based conservation; and
-    - **(D)** are not ineligible to receive United States foreign assistance pursuant to any other provision of law, including laws identified in section 10607 of this title .
-  - **(2)** Not later than 5 days after the date on which the Board determines which countries are eligible to receive assistance under this chapter for a fiscal year, the Executive Director shall—
+    - **(D)** are not ineligible to receive United States foreign assistance pursuant to any other provision of law, including laws identified in section 10607 of this title.
+  - **(2)** Identification of eligible countries Not later than 5 days after the date on which the Board determines which countries are eligible to receive assistance under this chapter for a fiscal year, the Executive Director shall—
     - **(A)** submit a report to the appropriate congressional committees that includes—
       - **(i)** a list of all such eligible countries, as determined through the review process described in paragraph (1); and
       - **(ii)** a detailed justification for each such eligibility determination, including—
@@ -59,14 +59,14 @@ status: "active"
         - **(III)** an estimation of each such eligible partner country’s commitment to conservation; and
         - **(IV)** an assessment of the capacity and willingness of the eligible country to enact or implement reforms that might be necessary to maximize the impact and effectiveness of Foundation support; and
     - **(B)** publish the information contained in the report described in subparagraph (A) in the Federal Register.
-- **(c)**
-  - **(1)** In order to maximize program effectiveness, the Foundation shall—
+- **(c)** Grantmaking
+  - **(1)** In general In order to maximize program effectiveness, the Foundation shall—
     - **(A)** coordinate with other international public and private donors to the greatest extent practicable and appropriate;
     - **(B)** seek additional financial and nonfinancial contributions and commitments for its projects from governments in eligible countries;
     - **(C)** strive to generate a partnership mentality among all participants, including public and private funders, host governments, local protected areas authorities, and private and nongovernmental organization partners;
     - **(D)** prioritize investments in communities with low levels of economic development to the greatest extent practicable and appropriate; and
     - **(E)** consider the eligible partner country’s planned and dedicated resources to the proposed project and the eligible entity’s ability to successfully implement the project.
-  - **(2)** Foundation grants—
+  - **(2)** Grant criteria Foundation grants—
     - **(A)** shall fund eligible projects that enhance the management of well-defined primarily protected or conserved areas and the systems of such conservation areas in eligible countries;
     - **(B)** should support adequate baseline funding for eligible projects in eligible countries to be sustained for not less than 10 years;
     - **(C)** should, during the grant period, demonstrate progress in achieving clearly defined key performance indicators (as defined in the grant agreement), which may include—
@@ -82,3 +82,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 118–159, div. E, title LI, § 5106](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2417](https://www.govinfo.gov/link/statute/138/2417).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (b)(2) and (c)(2)(D)(i), was in the original “this title” and was translated as reading “this subtitle”, meaning subtitle A (§§ 5101–5109) of title LI of div. E of Pub. L. 118–159, Dec. 23, 2024, 138 Stat. 2410, known as the United States Foundation for International Conservation Act of 2024, which is classified generally to this chapter.

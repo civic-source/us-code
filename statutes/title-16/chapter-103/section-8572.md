@@ -3,16 +3,16 @@ title: "Section 8572 - Permit relief for picnic areas"
 usc_title: 16
 usc_section: "8572"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8572"
-generated_at: "2026-11-23T21:25:52.084Z"
+generated_at: "2026-12-06T16:16:07.820Z"
 status: "active"
 ---
 
 # § 8572. Permit relief for picnic areas
 
-- **(a)** If the Secretary concerned does not require the public to obtain a permit or reservation to access a picnic area on Federal recreational lands and waters administered by the Forest Service or the Bureau of Land Management, the Secretary concerned shall not require a covered person to obtain a permit solely to access the picnic area.
-- **(b)** In this section, the term “covered person” means a person (including an educational group) that provides outfitting and guiding services to fewer than 40 customers per year at a picnic area described in subsection (a).
+- **(a)** In general If the Secretary concerned does not require the public to obtain a permit or reservation to access a picnic area on Federal recreational lands and waters administered by the Forest Service or the Bureau of Land Management, the Secretary concerned shall not require a covered person to obtain a permit solely to access the picnic area.
+- **(b)** Covered person defined In this section, the term “covered person” means a person (including an educational group) that provides outfitting and guiding services to fewer than 40 customers per year at a picnic area described in subsection (a).
 
 ## Source Credit
 

@@ -3,16 +3,16 @@ title: "Section 3111 - Assessment of Indian forest land and management programs"
 usc_title: 25
 usc_section: "3111"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3111"
-generated_at: "2026-11-23T21:25:54.685Z"
+generated_at: "2026-12-06T16:16:10.344Z"
 status: "active"
 ---
 
 # § 3111. Assessment of Indian forest land and management programs
 
-- **(a)**
-  - **(1)** Within 1 year after November 28, 1990 , the Secretary, in consultation with affected Indian tribes, shall enter into a contract with a non-Federal entity knowledgeable in forest management practices on Federal and private lands to conduct an independent assessment of Indian forest lands and Indian forest land management practices.
+- **(a)** Initial assessment
+  - **(1)** Within 1 year after November 28, 1990, the Secretary, in consultation with affected Indian tribes, shall enter into a contract with a non-Federal entity knowledgeable in forest management practices on Federal and private lands to conduct an independent assessment of Indian forest lands and Indian forest land management practices.
   - **(2)** Such assessment shall be national in scope and shall include—
     - **(A)** an in-depth analysis of management practices on, and the level of funding for, specific Indian forest land compared with similar Federal and private forest lands,
     - **(B)** a survey of the condition of Indian forest lands, including health and productivity levels,
@@ -23,11 +23,16 @@ status: "active"
     - **(G)** an evaluation of the feasibility and desirability of establishing minimum standards against which the adequacy of the forestry programs of the Bureau of Indian Affairs in fulfilling its trust responsibility to Indian tribes can be measured, and
     - **(H)** a recommendation of any reforms and increased funding levels necessary to bring Indian forest land management programs to a state-of-the-art condition.
   - **(3)** Such assessment shall include specific examples and comparisons from each of the regions of the United States where Indian forest lands are located.
-  - **(4)** The initial assessment required by this subsection shall be completed no later than 36 months following November 28, 1990 . Upon completion, the assessment shall be submitted to the Committee on Natural Resources of the United States House of Representatives and the Committee on Indian Affairs of the United States Senate and shall be made available to Indian tribes.
-- **(b)** On each 10-year anniversary of November 28, 1990 , the Secretary shall provide for an independent assessment of Indian forest lands and Indian forest land management practices under the criteria established in subsection (a) which shall include analyses measured against findings in previous assessments.
-- **(c)** The Secretary shall submit, within 1 year of the first full fiscal year after November 28, 1990 , and within 6 months of the end of each succeeding fiscal year, a report to the Committee on Natural Resources of the United States House of Representatives, the Committee on Indian Affairs of the United States Senate, and to the affected Indian tribes a report on the status of Indian forest lands with respect to standards, goals and objectives set forth in approved forest management plans for each Indian tribe with Indian forest lands. The report shall identify the amount of Indian forest land in need of forestation or other silviculture treatment and the quantity of timber available for sale, offered for sale, and sold for each Indian tribe.
-- **(d)** The Secretary of Agriculture, through the Forest Service, is authorized to provide, upon the request of the Secretary of the Interior, on a nonreimbursable basis, technical assistance in the conduct of such research and evaluation activities as may be necessary for the completion of any reports or assessments required by this chapter.
+  - **(4)** The initial assessment required by this subsection shall be completed no later than 36 months following November 28, 1990. Upon completion, the assessment shall be submitted to the Committee on Natural Resources of the United States House of Representatives and the Committee on Indian Affairs of the United States Senate and shall be made available to Indian tribes.
+- **(b)** Periodic assessments On each 10-year anniversary of November 28, 1990, the Secretary shall provide for an independent assessment of Indian forest lands and Indian forest land management practices under the criteria established in subsection (a) which shall include analyses measured against findings in previous assessments.
+- **(c)** Status report to Congress The Secretary shall submit, within 1 year of the first full fiscal year after November 28, 1990, and within 6 months of the end of each succeeding fiscal year, a report to the Committee on Natural Resources of the United States House of Representatives, the Committee on Indian Affairs of the United States Senate, and to the affected Indian tribes a report on the status of Indian forest lands with respect to standards, goals and objectives set forth in approved forest management plans for each Indian tribe with Indian forest lands. The report shall identify the amount of Indian forest land in need of forestation or other silviculture treatment and the quantity of timber available for sale, offered for sale, and sold for each Indian tribe.
+- **(d)** Assistance from Secretary of Agriculture The Secretary of Agriculture, through the Forest Service, is authorized to provide, upon the request of the Secretary of the Interior, on a nonreimbursable basis, technical assistance in the conduct of such research and evaluation activities as may be necessary for the completion of any reports or assessments required by this chapter.
 
 ## Source Credit
 
 *([Pub. L. 101–630, title III, § 312](https://www.govinfo.gov/link/plaw/101/public/630), Nov. 28, 1990, [104 Stat. 4539](https://www.govinfo.gov/link/statute/104/4539); [Pub. L. 103–437, § 10(f)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4589](https://www.govinfo.gov/link/statute/108/4589).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a)(4). Pub. L. 103–437, § 10(f)(1), substituted “Committee on Indian” for “Select Committee on Indian” and “Natural Resources” for “Interior and Insular Affairs”. Subsec. (c). Pub. L. 103–437, inserted “the” after “report to” and substituted “Committee on Indian” for “Select Committee on Indian” and “Natural Resources” for “Interior and Insular Affairs”.

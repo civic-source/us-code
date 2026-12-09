@@ -3,9 +3,9 @@ title: "Section 286g - Jurisdiction and venue of actions"
 usc_title: 22
 usc_section: "286g"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286g"
-generated_at: "2026-11-23T21:25:58.363Z"
+generated_at: "2026-12-06T16:16:13.710Z"
 status: "active"
 ---
 

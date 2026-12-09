@@ -3,9 +3,9 @@ title: "Section 2013 - Revolving fund for House gymnasium; deposit of receipts; 
 usc_title: 2
 usc_section: "2013"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2013"
-generated_at: "2026-11-23T21:25:21.271Z"
+generated_at: "2026-12-06T16:15:39.628Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There is established in the Treasury a revolving fund for the House of Represent
 ## Source Credit
 
 *([Pub. L. 102–392, title I, § 106](https://www.govinfo.gov/link/plaw/102/public/392), Oct. 6, 1992, [106 Stat. 1715](https://www.govinfo.gov/link/statute/106/1715).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 117i of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1993, which is title I of the Legislative Branch Appropriations Act, 1993.

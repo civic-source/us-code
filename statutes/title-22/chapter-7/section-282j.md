@@ -3,9 +3,9 @@ title: "Section 282j - Increase in capital stock of Corporation; subscription to
 usc_title: 22
 usc_section: "282j"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 282j"
-generated_at: "2026-11-23T21:25:58.352Z"
+generated_at: "2026-12-06T16:16:13.694Z"
 status: "active"
 ---
 
@@ -18,4 +18,9 @@ status: "active"
 
 ## Source Credit
 
-*(Aug. 11, 1955, ch. 788, § 12, as added [Pub. L. 99–190, § 101(i) [title I, (a)]](https://www.govinfo.gov/link/plaw/99/public/190), Dec. 19, 1985, [99 Stat. 1291](https://www.govinfo.gov/link/statute/99/1291), 1294.)*
+*(Aug. 11, 1955, ch. 788, § 12, as added [Pub. L. 99–190, § 101(i) \[title I, (a)\]](https://www.govinfo.gov/link/plaw/99/public/190), Dec. 19, 1985, [99 Stat. 1291](https://www.govinfo.gov/link/statute/99/1291), 1294.)*
+
+## Notes
+
+Editorial Notes
+Codification Section 12 of act Aug. 11, 1955, is based on section 3 of H.R. 1948, Ninety-ninth Congress, as introduced Apr. 3, 1985, and enacted into law by Pub. L. 99–190.

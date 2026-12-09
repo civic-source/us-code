@@ -3,9 +3,9 @@ title: "Section 1734 - Territorial government; determination of election procedu
 usc_title: 48
 usc_section: "1734"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1734"
-generated_at: "2026-11-23T21:26:38.023Z"
+generated_at: "2026-12-06T16:16:48.577Z"
 status: "active"
 ---
 

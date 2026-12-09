@@ -3,9 +3,9 @@ title: "Section 1329 - Mint: reports of Director"
 usc_title: 44
 usc_section: "1329"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1329"
-generated_at: "2026-11-23T21:26:18.391Z"
+generated_at: "2026-12-06T16:16:34.300Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ There may be printed, in the discretion of the Secretary of the Treasury, for di
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1270](https://www.govinfo.gov/link/statute/82/1270).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 273 (Mar. 4, 1907, No. 24, 34 Stat. 1424).

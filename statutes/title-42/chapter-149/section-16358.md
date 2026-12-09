@@ -3,21 +3,21 @@ title: "Section 16358 - Strategic research portfolio analysis and coordination p
 usc_title: 42
 usc_section: "16358"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16358"
-generated_at: "2026-11-23T21:26:33.736Z"
+generated_at: "2026-12-06T16:16:45.974Z"
 status: "active"
 ---
 
 # § 16358. Strategic research portfolio analysis and coordination plan
 
-- **(a)** The Secretary shall periodically review all of the science and technology activities of the Department in a strategic framework that takes into account—
+- **(a)** In general The Secretary shall periodically review all of the science and technology activities of the Department in a strategic framework that takes into account—
   - **(1)** the frontiers of science to which the Department can contribute;
   - **(2)** the national needs relevant to the statutory missions of the Department; and
   - **(3)** global energy dynamics.
-- **(b)**
-  - **(1)** As part of the review under subsection (a), the Secretary shall develop a plan to improve coordination and collaboration in research, development, demonstration, and commercial application activities across organizational boundaries of the Department.
-  - **(2)** The plan developed under paragraph (1) shall describe—
+- **(b)** Coordination analysis and plan
+  - **(1)** In general As part of the review under subsection (a), the Secretary shall develop a plan to improve coordination and collaboration in research, development, demonstration, and commercial application activities across organizational boundaries of the Department.
+  - **(2)** Plan contents The plan developed under paragraph (1) shall describe—
     - **(A)** crosscutting scientific and technical issues and research questions that span more than one program or major office of the Department;
     - **(B)** ways in which the applied technology programs of the Department are coordinating activities and addressing the questions referred to in subparagraph (A);
     - **(C)** ways in which the technical interchange within the Department, particularly between the Office of Science and the applied technology programs, could be enhanced, including ways in which the research agendas of the Office of Science and the applied programs could better interact and assist each other;
@@ -28,11 +28,16 @@ status: "active"
       - **(i)** an affirmation that the hubs, institutes, and research centers will—
         - **(I)** advance the mission of the Department; and
         - **(II)** prioritize research, development, and demonstration; and
-      - **(ii)** an affirmation that any hubs, institutes, or research centers that are established or renewed within the Office of Science are consistent with the mission of the Office of Science described in subsection (c) of section 7139 of this title .
-- **(c)** Every 4 years, the Secretary shall submit to Congress—
+      - **(ii)** an affirmation that any hubs, institutes, or research centers that are established or renewed within the Office of Science are consistent with the mission of the Office of Science described in subsection (c) of section 7139 of this title.
+- **(c)** Submission to Congress Every 4 years, the Secretary shall submit to Congress—
   - **(1)** the results of the review under subsection (a); and
   - **(2)** the coordination plan under subsection (b).
 
 ## Source Credit
 
 *([Pub. L. 109–58, title IX, § 994](https://www.govinfo.gov/link/plaw/109/public/58), as added [Pub. L. 115–246, title II, § 204](https://www.govinfo.gov/link/plaw/115/public/246), Sept. 28, 2018, [132 Stat. 3136](https://www.govinfo.gov/link/statute/132/3136).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 16358, Pub. L. 109–58, title IX, § 994, Aug. 8, 2005, 119 Stat. 914, which required the Secretary to periodically review Department of Energy science and technology activities taking into account the frontiers of science to which the Department can contribute and the national needs relevant to the Department’s statutory missions, was repealed by Pub. L. 115–246, title II, § 204, Sept. 28, 2018, 132 Stat. 3135.

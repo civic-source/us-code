@@ -3,9 +3,9 @@ title: "Section 8283 - Emergency medical treatment: reimbursement for expense"
 usc_title: 10
 usc_section: "8283"
 chapter: 833
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8283"
-generated_at: "2026-11-23T21:25:32.901Z"
+generated_at: "2026-12-06T16:15:51.659Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ The Secretary of the Navy shall prescribe regulations for reimbursing members of
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6203 | 34 U.S.C. 921a . | May 4, 1948, ch. 254, § 2 , 62 Stat. 208 . |
-|  | 34 U.S.C. 921b . | May 4, 1948, ch. 254, § 3 , 62 Stat. 208 . |
+| 6203 | 34 U.S.C. 921a. | May 4, 1948, ch. 254, § 2, 62 Stat. 208. |
+|  | 34 U.S.C. 921b. | May 4, 1948, ch. 254, § 3, 62 Stat. 208. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,12 @@ May 4, 1948, ch. 254, § 3
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 387, § 6203; renumbered § 8283, [Pub. L. 115–232, div. A, title VIII, § 807(b)(11)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1835](https://www.govinfo.gov/link/statute/132/1835).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6203 34 U.S.C. 921a. May 4, 1948, ch. 254, § 2, 62 Stat. 208. 34 U.S.C. 921b. May 4, 1948, ch. 254, § 3, 62 Stat. 208. The word “shall” is substituted for the words “authorized and directed to”. The word “members” is substituted for the word “persons”. The words “from civilian sources” are omitted as surplusage. The word “hospitalization” is substituted for the words “hospital service”. In the second sentence, the word “authorized” is omitted as surplusage.
+Editorial Notes
+Prior Provisions Prior sections 8284 and 8285 were repealed by Pub. L. 96–513, title II, § 204, Dec. 12, 1980, 94 Stat. 2880, effective Sept. 15, 1981. Section 8284, act Aug. 10, 1956, ch. 1041, 70A Stat. 507, provided that appointments in commissioned grades in Regular Air Force be made by President, by and with advice and consent of Senate. See section 531 of this title. Section 8285, acts Aug. 10, 1956, ch. 1041, 70A Stat. 507; Aug. 21, 1957, Pub. L. 85–155, title III, § 301(4), 71 Stat. 386; Sept. 2, 1958, Pub. L. 85–861, § 1(167), 72 Stat. 1516, prescribed eligibility requirements for original appointment in a commissioned grade in Regular Air Force, except designation as a medical or dental officer and except a graduating cadet. See section 532 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 6203 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

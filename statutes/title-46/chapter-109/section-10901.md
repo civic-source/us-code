@@ -3,9 +3,9 @@ title: "Section 10901 - Application"
 usc_title: 46
 usc_section: "10901"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10901"
-generated_at: "2026-11-23T21:26:37.118Z"
+generated_at: "2026-12-06T16:16:49.426Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 575](https://www.govinfo.gov/link/statute/97/575).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10901 46:653 46:654 46:655 46:656 46:658 Section 10901 provides that chapter 109 applies to all vessels of the United States except fishing vessels, whaling vessels or yachts.

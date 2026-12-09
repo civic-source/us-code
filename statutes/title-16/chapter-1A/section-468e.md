@@ -1,13 +1,17 @@
 ---
-title: "Section 468e - Repealed. Pub. L. 86–533, § 1(19) , June 29, 1960 , 74 Stat. 248"
+title: "Section 468e - Repealed. Pub. L. 86–533, § 1(19), June 29, 1960, 74 Stat. 248"
 usc_title: 16
 usc_section: "468e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 468e"
-generated_at: "2026-11-23T21:25:51.636Z"
+generated_at: "2026-12-06T16:16:07.172Z"
 status: "repealed"
 ---
 
-# § 468e. Repealed. Pub. L. 86–533, § 1(19) , June 29, 1960 , 74 Stat. 248
+# § 468e. Repealed. Pub. L. 86–533, § 1(19), June 29, 1960, 74 Stat. 248
 
+
+## Notes
+
+Section, act Oct. 26, 1949, ch. 755, § 6, 63 Stat. 929, required the National Trust to report to the Congress its proceedings and activities.

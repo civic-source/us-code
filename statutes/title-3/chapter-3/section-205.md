@@ -1,13 +1,17 @@
 ---
-title: "Section 205 - Repealed. Pub. L. 91–217, § 1(7) , Mar. 19, 1970 , 84 Stat. 75 ]"
+title: "Section 205 - Repealed. Pub. L. 91–217, § 1(7), Mar. 19, 1970, 84 Stat. 75]"
 usc_title: 3
 usc_section: "205"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 205"
-generated_at: "2026-11-23T21:25:20.108Z"
+generated_at: "2026-12-06T16:15:38.806Z"
 status: "repealed"
 ---
 
-# [§ 205. Repealed. Pub. L. 91–217, § 1(7) , Mar. 19, 1970 , 84 Stat. 75 ]
+# [§ 205. Repealed. Pub. L. 91–217, § 1(7), Mar. 19, 1970, 84 Stat. 75]
 
+
+## Notes
+
+Section, act June 25, 1948, ch. 644, 62 Stat. 680, provided for appointment of members of White House Police force in accordance with civil service laws.

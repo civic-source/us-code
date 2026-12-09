@@ -3,16 +3,16 @@ title: "Section 4602 - Grants to Sematech"
 usc_title: 15
 usc_section: "4602"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4602"
-generated_at: "2026-11-23T21:25:39.995Z"
+generated_at: "2026-12-06T16:15:58.635Z"
 status: "active"
 ---
 
 # § 4602. Grants to Sematech
 
-- **(a)** The Secretary of Defense shall make grants, in accordance with section 6304 of title 31 , to Sematech in order to defray expenses incurred by Sematech in conducting research on and development of semiconductor manufacturing technology. The grants shall be made in accordance with a memorandum of understanding entered into under subsection (b).
-- **(b)** The Secretary of Defense shall enter into a memorandum of understanding with Sematech for the purposes of this subchapter. The memorandum of understanding shall require the following:
+- **(a)** Authority to make grants The Secretary of Defense shall make grants, in accordance with section 6304 of title 31, to Sematech in order to defray expenses incurred by Sematech in conducting research on and development of semiconductor manufacturing technology. The grants shall be made in accordance with a memorandum of understanding entered into under subsection (b).
+- **(b)** Memorandum of understanding The Secretary of Defense shall enter into a memorandum of understanding with Sematech for the purposes of this subchapter. The memorandum of understanding shall require the following:
   - **(1)** That Sematech have—
     - **(A)** a charter agreed to by all representatives of the semiconductor industry that are participating members of Sematech; and
     - **(B)** an annual operating plan that is developed in consultation with the Secretary of Defense and the Semiconductor Technology Council.
@@ -21,9 +21,16 @@ status: "active"
   - **(4)** That an independent, commercial auditor be retained (A) to determine the extent to which the funds made available to Sematech by the United States for the research and development activities of Sematech have been expended in a manner that is consistent with the purposes of this subchapter, the charter of Sematech, and the annual operating plan of Sematech, and (B) to submit to the Secretary of Defense, Sematech, and the Comptroller General of the United States an annual report containing the findings and determinations of such auditor.
   - **(5)** That (A) the Secretary of Defense be permitted to use intellectual property, trade secrets, and technical data owned and developed by Sematech in the same manner as a participant in Sematech and to transfer such intellectual property, trade secrets, and technical data to Department of Defense contractors for use in connection with Department of Defense requirements, and (B) the Secretary not be permitted to transfer such property to any person for commercial use.
   - **(6)** That Sematech take all steps necessary to maximize the expeditious and timely transfer of technology developed and owned by Sematech to the participants in Sematech in accordance with the agreement between Sematech and those participants and for the purpose of improving manufacturing productivity of United States semiconductor firms.
-- **(c)** The memorandum of understanding entered into under subsection (b) shall not be considered to be a contract for the purpose of any law or regulation relating to the formation, content, and administration of contracts awarded by the Federal Government and subcontracts under such contracts, including chapter 271 of title 10, section 719 of the Defense Production Act of 1950 (50 U.S.C. App. 2168), 1 1 See References in Text note below. and the Federal Acquisition Regulations, and such provisions of law and regulation shall not apply with respect to the memorandum of understanding.
-- **(d)** Of the amounts appropriated to the Defense Agencies for fiscal year 1988 for research, development, test, and evaluation, $100,000,000 may be obligated only to make grants under this section.
+- **(c)** Construction of memorandum of understanding The memorandum of understanding entered into under subsection (b) shall not be considered to be a contract for the purpose of any law or regulation relating to the formation, content, and administration of contracts awarded by the Federal Government and subcontracts under such contracts, including chapter 271 of title 10, section 719 of the Defense Production Act of 1950 (50 U.S.C. App. 2168),1 1 See References in Text note below. and the Federal Acquisition Regulations, and such provisions of law and regulation shall not apply with respect to the memorandum of understanding.
+- **(d)** Funding for FY88 Of the amounts appropriated to the Defense Agencies for fiscal year 1988 for research, development, test, and evaluation, $100,000,000 may be obligated only to make grants under this section.
 
 ## Source Credit
 
 *([Pub. L. 100–180, div. A, title II, § 272](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1068](https://www.govinfo.gov/link/statute/101/1068); [Pub. L. 103–160, div. A, title II, § 263(c)(2)](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1610](https://www.govinfo.gov/link/statute/107/1610); [Pub. L. 117–81, div. A, title XVII, § 1702(e)(7)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2157](https://www.govinfo.gov/link/statute/135/2157).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 719 of the Defense Production Act of 1950, referred to in subsec. (c), is section 719 of act Sept. 8, 1950, ch. 932, title VII, as added Pub. L. 91–379, title I, § 103, Aug. 15, 1970, 84 Stat. 796, which was formerly classified to section 2168 of the former Appendix to Title 50, War and National Defense, prior to repeal by Pub. L. 100–679, § 5(b), Nov. 17, 1988, 102 Stat. 4063.
+Amendments 2021—Subsec. (c). Pub. L. 117–81 substituted “chapter 271” for “section 2306a”. 1993—Subsec. (b)(1)(B). Pub. L. 103–160 substituted “Semiconductor Technology Council” for “Advisory Council on Federal Participation in Sematech”.

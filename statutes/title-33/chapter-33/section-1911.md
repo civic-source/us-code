@@ -3,9 +3,9 @@ title: "Section 1911 - Effect on other laws"
 usc_title: 33
 usc_section: "1911"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1911"
-generated_at: "2026-11-23T21:26:11.416Z"
+generated_at: "2026-12-06T16:16:27.502Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Authorities, requirements, and remedies of this chapter supplement and neither a
 ## Source Credit
 
 *([Pub. L. 96–478, § 15](https://www.govinfo.gov/link/plaw/96/public/478), Oct. 21, 1980, [94 Stat. 2303](https://www.govinfo.gov/link/statute/94/2303); [Pub. L. 110–280, § 11](https://www.govinfo.gov/link/plaw/110/public/280), July 21, 2008, [122 Stat. 2615](https://www.govinfo.gov/link/statute/122/2615).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–280 amended section generally. Prior to amendment, section read as follows: “Nothing in this chapter shall be construed as limiting, diminishing, or otherwise restricting any of the authority of the Secretary under the Port and Tanker Safety Act of 1978.”

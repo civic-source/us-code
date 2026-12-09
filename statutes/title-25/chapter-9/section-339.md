@@ -3,9 +3,9 @@ title: "Section 339 - Tribes excepted from certain provisions"
 usc_title: 25
 usc_section: "339"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 339"
-generated_at: "2026-11-23T21:25:54.563Z"
+generated_at: "2026-12-06T16:16:10.021Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The provisions of this act shall not extend to the territory occupied by the Che
 ## Source Credit
 
 *(Feb. 8, 1887, ch. 119, § 8, [24 Stat. 391](https://www.govinfo.gov/link/statute/24/391).)*
+
+## Notes
+
+Editorial Notes
+References in Text This act, referred to in text, is act Feb. 8, 1887, ch. 119, 24 Stat. 388, and is popularly known as the Indian General Allotment Act. For classification of this act to the Code, see Short Title note set out under section 331 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Sacs and Foxes; Missouri Indians No allotment of lands was to be made or annuities of money to be paid to any of the Sacs and Foxes of the Missouri Indians who were not enrolled as members of the tribe on Jan. 1, 1890, by a proviso annexed to act Feb. 28, 1891, ch. 383, § 5, 26 Stat. 796.

@@ -3,9 +3,9 @@ title: "Section 246 - Deprivation of relief benefits"
 usc_title: 18
 usc_section: "246"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 246"
-generated_at: "2026-11-23T21:25:43.957Z"
+generated_at: "2026-12-06T16:16:04.680Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whoever directly or indirectly deprives, attempts to deprive, or threatens to de
 ## Source Credit
 
 *(Added [Pub. L. 94–453, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/453), Oct. 2, 1976, [90 Stat. 1517](https://www.govinfo.gov/link/statute/90/1517); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.

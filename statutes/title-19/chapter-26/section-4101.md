@@ -3,17 +3,25 @@ title: "Section 4101 - Findings and action on goods of CAFTA–DR countries"
 usc_title: 19
 usc_section: "4101"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4101"
-generated_at: "2026-11-23T21:25:42.874Z"
+generated_at: "2026-12-06T16:16:01.815Z"
 status: "active"
 ---
 
 # § 4101. Findings and action on goods of CAFTA–DR countries
 
-- **(a)** If, in any investigation initiated under chapter 1 of title II of the Trade Act of 1974 [ 19 U.S.C. 2251 et seq.], the Commission makes an affirmative determination (or a determination which the President may treat as an affirmative determination under such chapter by reason of section 1330(d) of this title ), the Commission shall also find (and report to the President at the time such injury determination is submitted to the President) whether imports of the article of each CAFTA–DR country that qualify as originating goods under section 4033(b) of this title are a substantial cause of serious injury or threat thereof.
-- **(b)** In determining the nature and extent of action to be taken under chapter 1 of title II of the Trade Act of 1974 [ 19 U.S.C. 2251 et seq.], the President may exclude from the action goods of a CAFTA–DR country with respect to which the Commission has made a negative finding under subsection (a).
+- **(a)** Effect of imports If, in any investigation initiated under chapter 1 of title II of the Trade Act of 1974 [19 U.S.C. 2251 et seq.], the Commission makes an affirmative determination (or a determination which the President may treat as an affirmative determination under such chapter by reason of section 1330(d) of this title), the Commission shall also find (and report to the President at the time such injury determination is submitted to the President) whether imports of the article of each CAFTA–DR country that qualify as originating goods under section 4033(b) of this title are a substantial cause of serious injury or threat thereof.
+- **(b)** Presidential determination regarding imports of CAFTA–DR countries In determining the nature and extent of action to be taken under chapter 1 of title II of the Trade Act of 1974 [19 U.S.C. 2251 et seq.], the President may exclude from the action goods of a CAFTA–DR country with respect to which the Commission has made a negative finding under subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 109–53, title III, § 331](https://www.govinfo.gov/link/plaw/109/public/53), Aug. 2, 2005, [119 Stat. 494](https://www.govinfo.gov/link/statute/119/494).)*
+
+## Notes
+
+Termination of Section For termination of section by section 107(d) of Pub. L. 109–53, see Effective and Termination Dates note below.
+Editorial Notes
+References in Text The Trade Act of 1974, referred to in text, is Pub. L. 93–618, Jan. 3, 1975, 88 Stat. 1978. Chapter 1 of title II of the Act is classified generally to part 1 (§ 2251 et seq.) of subchapter II of chapter 12 of this title. For complete classification of this Act to the Code, see section 2101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates Section effective on the date the Dominican Republic-Central America-United States Free Trade Agreement enters into force (Mar. 1, 2006) and to cease to have effect on the date the Agreement ceases to be in force with respect to the United States, and, during any period in which a country ceases to be a CAFTA–DR country, to cease to have effect with respect to such country, see section 107 of Pub. L. 109–53, set out as a note under section 4001 of this title.

@@ -3,9 +3,9 @@ title: "Section 4626 - Housing replacement by Federal agency as last resort"
 usc_title: 42
 usc_section: "4626"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4626"
-generated_at: "2026-11-23T21:26:32.681Z"
+generated_at: "2026-12-06T16:16:45.088Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–646, title II, § 206](https://www.govinfo.gov/link/plaw/91/public/646), Jan. 2, 1971, [84 Stat. 1898](https://www.govinfo.gov/link/statute/84/1898); [Pub. L. 100–17, title IV, § 409](https://www.govinfo.gov/link/plaw/100/public/17), Apr. 2, 1987, [101 Stat. 253](https://www.govinfo.gov/link/statute/101/253).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1987—Subsec. (a). Pub. L. 100–17 amended subsec. (a) generally. Prior to amendment, subsec. (a) read as follows: “If a Federal project cannot proceed to actual construction because comparable replacement sale or rental housing is not available, and the head of the Federal agency determines that such housing cannot otherwise be made available he may take such action as is necessary or appropriate to provide such housing by use of funds authorized for such project.” Subsec. (b). Pub. L. 100–17 amended subsec. (b) generally. Prior to amendment, subsec. (b) read as follows: “No person shall be required to move from his dwelling on or after January 2, 1971, on account of any Federal project, unless the Federal agency head is satisfied that replacement housing, in accordance with section 4625(c)(3) of this title, is available to such person.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1987 Amendment Amendment by Pub. L. 100–17 effective on effective date provided in regulations promulgated under section 4633 of this title (as amended by section 412 of Pub. L. 100–17), but not later than 2 years after Apr. 2, 1987, see section 418 of Pub. L. 100–17, set out as a note under section 4601 of this title.

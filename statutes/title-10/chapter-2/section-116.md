@@ -3,9 +3,9 @@ title: "Section 116 - Annual operations and maintenance report"
 usc_title: 10
 usc_section: "116"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 116"
-generated_at: "2026-11-23T21:25:32.206Z"
+generated_at: "2026-12-06T16:15:50.288Z"
 status: "active"
 ---
 
@@ -25,3 +25,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–342, title X, § 1001(b)(3)](https://www.govinfo.gov/link/plaw/96/public/342), (c)(2), Sept. 8, 1980, [94 Stat. 1118](https://www.govinfo.gov/link/statute/94/1118), 1119, § 138(e), (f)(2); amended [Pub. L. 96–513, title V, § 511(4)(B)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2920](https://www.govinfo.gov/link/statute/94/2920); [Pub. L. 97–86, title III, § 302](https://www.govinfo.gov/link/plaw/97/public/86), Dec. 1, 1981, [95 Stat. 1104](https://www.govinfo.gov/link/statute/95/1104); renumbered § 116 and amended [Pub. L. 99–433, title I](https://www.govinfo.gov/link/plaw/99/public/433), §§ 101(a)(2), 110(b)(6), (7), (9), (10), Oct. 1, 1986, [100 Stat. 994](https://www.govinfo.gov/link/statute/100/994), 1002; [Pub. L. 105–85, div. A, title X, § 1073(a)(3)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1900](https://www.govinfo.gov/link/statute/111/1900); [Pub. L. 112–81, div. A, title X, § 1064(2)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1586](https://www.govinfo.gov/link/statute/125/1586); [Pub. L. 116–283, div. A, title IX, § 924(b)(1)(A)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3820](https://www.govinfo.gov/link/statute/134/3820).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a)(1). Pub. L. 116–283 substituted “Marine Corps, and Space Force” for “and Marine Corps” in introductory provisions. 2011—Subsecs. (b), (c). Pub. L. 112–81 added subsec. (b) and redesignated former subsec. (b) as (c). 1997—Subsec. (b)(2). Pub. L. 105–85 substituted “subsection (a)” for “such subsection”. 1986—Pub. L. 99–433 successively redesignated subsecs. (e) and (f)(2) of section 138 of this title as subsecs. (e) and (f)(2) of section 114 of this title and then as subsecs. (a) and (b), respectively, of this section, added section catchline, and made minor conforming changes in text. 1981—Subsec. (a)(3), (4), formerly § 138(e)(3), (4). Pub. L. 97–86 struck out pars. (3) and (4) which required the Secretary to include in each report a projection of the combat readiness of specified military units proposed to be maintained during the next fiscal year. 1980—Subsec. (b), formerly § 138(f)(2). Pub. L. 96–513 substituted “In subsection (e)” for “In subsection (f)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513.
+Termination of Reporting Requirements For termination, effective Dec. 31, 2021, of provisions in this section requiring submittal of reports to Congress, see section 1051(x) of Pub. L. 115–91, set out as a note under section 111 of this title.

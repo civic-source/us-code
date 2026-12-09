@@ -3,16 +3,16 @@ title: "Section 538a - Forest Service Legacy Road and Trail Remediation Program"
 usc_title: 16
 usc_section: "538a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 538a"
-generated_at: "2026-11-23T21:25:51.655Z"
+generated_at: "2026-12-06T16:16:07.200Z"
 status: "active"
 ---
 
 # § 538a. Forest Service Legacy Road and Trail Remediation Program
 
-- **(a)** The Secretary shall establish the Forest Service Legacy Road and Trail Remediation Program (referred to in this section as the “Program”).
-- **(b)** In carrying out the Program, the Secretary shall, taking into account foreseeable changes in weather and hydrology—
+- **(a)** Establishment The Secretary shall establish the Forest Service Legacy Road and Trail Remediation Program (referred to in this section as the “Program”).
+- **(b)** Activities In carrying out the Program, the Secretary shall, taking into account foreseeable changes in weather and hydrology—
   - **(1)** restore passages for fish and other aquatic species by—
     - **(A)** improving, repairing, or replacing culverts and other infrastructure; and
     - **(B)** removing barriers, as the Secretary determines appropriate, from the passages;
@@ -30,25 +30,25 @@ status: "active"
     - **(B)** to respond to changing resource conditions and public input;
   - **(6)** convert National Forest System roads to National Forest System trails, while allowing for continued use for motorized and nonmotorized recreation, to the extent the use is compatible with the management status of the road or trail;
   - **(7)** decommission temporary roads—
-    - **(A)** that were constructed before November 15, 2021 —
+    - **(A)** that were constructed before November 15, 2021—
       - **(i)** for emergency operations; or
       - **(ii)** to facilitate a resource extraction project;
     - **(B)** that were designated as a temporary road by the Secretary; and
     - **(C)**
-      - **(i)** in violation of section 1608(b) of this title , on which vegetation cover has not been reestablished; or
+      - **(i)** in violation of section 1608(b) of this title, on which vegetation cover has not been reestablished; or
       - **(ii)** that have not been fully decommissioned; and
   - **(8)** carry out projects on National Forest System roads, trails, and bridges to improve resilience to extreme weather events, flooding, or other natural disasters.
-- **(c)**
-  - **(1)**
-    - **(A)** The Secretary may only fund under the Program a project described in paragraph (3) or (4) of subsection (b) if the Secretary previously and separately—
+- **(c)** Project selection
+  - **(1)** Project eligibility
+    - **(A)** In general The Secretary may only fund under the Program a project described in paragraph (3) or (4) of subsection (b) if the Secretary previously and separately—
       - **(i)** solicited public comment for changing the management status of the applicable National Forest System road or trail—
         - **(I)** to close the road or trail to access; and
         - **(II)** to minimize impacts to natural resources; and
       - **(ii)** has closed the road or trail to access as described in clause (i)(I).
-    - **(B)** Each project carried out under the Program shall be on a National Forest System road or trail, except with respect to—
+    - **(B)** Requirement Each project carried out under the Program shall be on a National Forest System road or trail, except with respect to—
       - **(i)** a project described in subsection (b)(2); or
-      - **(ii)** a project carried out on a watershed for which the Secretary has entered into a cooperative agreement under section 1011a of this title .
-  - **(2)** The Secretary shall—
+      - **(ii)** a project carried out on a watershed for which the Secretary has entered into a cooperative agreement under section 1011a of this title.
+  - **(2)** Annual selection of projects for funding The Secretary shall—
     - **(A)** establish a process for annually selecting projects for funding under the Program, consistent with the requirements of this section;
     - **(B)** solicit and consider public input regionally in the ranking of projects for funding under the Program;
     - **(C)** give priority for funding under the Program to projects that would—
@@ -58,7 +58,7 @@ status: "active"
     - **(D)** publish on the website of the Forest Service—
       - **(i)** the selection process established under subparagraph (A); and
       - **(ii)** a list that includes a description and the proposed outcome of each project funded under the Program in each fiscal year.
-- **(d)** In implementing the Program, the Secretary shall ensure that—
+- **(d)** Implementation In implementing the Program, the Secretary shall ensure that—
   - **(1)** the system of roads and trails on the applicable unit of the National Forest System—
     - **(A)** is adequate to meet any increasing demands for timber, recreation, and other uses;
     - **(B)** provides for intensive use, protection, development, and management of the land under principles of multiple use and sustained yield of products and services;
@@ -66,8 +66,13 @@ status: "active"
     - **(D)** reflects long-term funding expectations; and
     - **(E)** is adequate for supporting emergency operations, such as evacuation routes during wildfires, floods, and other natural disasters; and
   - **(2)** all projects funded under the Program are consistent with any applicable forest plan or travel management plan.
-- **(e)** A decision to fund a project under the Program shall not affect any determination made previously or to be made in the future by the Secretary with regard to road or trail closures.
+- **(e)** Savings clause A decision to fund a project under the Program shall not affect any determination made previously or to be made in the future by the Secretary with regard to road or trail closures.
 
 ## Source Credit
 
 *([Pub. L. 88–657, § 8](https://www.govinfo.gov/link/plaw/88/public/657), as added [Pub. L. 117–58, div. D, title VIII, § 40801(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1094](https://www.govinfo.gov/link/statute/135/1094).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of Title 42, The Public Health and Welfare.

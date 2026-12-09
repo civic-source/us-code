@@ -1,13 +1,20 @@
 ---
-title: "Section 1517 - Repealed. Pub. L. 101–380, title II, § 2003(a)(2) , Aug. 18, 1990 , 104 Stat. 507"
+title: "Section 1517 - Repealed. Pub. L. 101–380, title II, § 2003(a)(2), Aug. 18, 1990, 104 Stat. 507"
 usc_title: 33
 usc_section: "1517"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1517"
-generated_at: "2026-11-23T21:26:11.410Z"
+generated_at: "2026-12-06T16:16:27.493Z"
 status: "repealed"
 ---
 
-# § 1517. Repealed. Pub. L. 101–380, title II, § 2003(a)(2) , Aug. 18, 1990 , 104 Stat. 507
+# § 1517. Repealed. Pub. L. 101–380, title II, § 2003(a)(2), Aug. 18, 1990, 104 Stat. 507
 
+
+## Notes
+
+Section, Pub. L. 93–627, § 18, Jan. 3, 1975, 88 Stat. 2141; Pub. L. 98–419, § 4(a), Sept. 25, 1984, 98 Stat. 1608, set penalties for discharge of oil into marine environment and provided for creation and maintenance of a Deepwater Port Liability Fund.
+Statutory Notes and Related Subsidiaries
+Deepwater Port Liability Fund Amounts remaining in Deepwater Port Liability Fund established under former subsec. (f) of this section to be deposited in Oil Spill Liability Trust Fund established under section 9509 of Title 26, Internal Revenue Code, with that Fund to assume all liability incurred by the Deepwater Port Liability Fund, see section 2003(b) of Pub. L. 101–380, set out as a note under section 9509 of Title 26.
+Effective Date of Repeal Repeal applicable to incidents occurring after Aug. 18, 1990, see section 1020 of Pub. L. 101–380, set out as an Effective Date note under section 2701 of this title.

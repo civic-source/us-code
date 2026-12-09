@@ -3,9 +3,9 @@ title: "Section 2001 - Sale of realty generally"
 usc_title: 28
 usc_section: "2001"
 chapter: 127
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2001"
-generated_at: "2026-11-23T21:26:01.117Z"
+generated_at: "2026-12-06T16:16:16.883Z"
 status: "active"
 ---
 
@@ -15,10 +15,14 @@ status: "active"
 - **(b)** After a hearing, of which notice to all interested parties shall be given by publication or otherwise as the court directs, the court may order the sale of such realty or interest or any part thereof at private sale for cash or other consideration and upon such terms and conditions as the court approves, if it finds that the best interests of the estate will be conserved thereby. Before confirmation of any private sale, the court shall appoint three disinterested persons to appraise such property or different groups of three appraisers each to appraise properties of different classes or situated in different localities. No private sale shall be confirmed at a price less than two-thirds of the appraised value. Before confirmation of any private sale, the terms thereof shall be published in such newspaper or newspapers of general circulation as the court directs at least ten days before confirmation. The private sale shall not be confirmed if a bona fide offer is made, under conditions prescribed by the court, which guarantees at least a 10 per centum increase over the price offered in the private sale.
 - **(c)** This section shall not apply to sales and proceedings under Title 11 or by receivers or conservators of banks appointed by the Comptroller of the Currency.
 
-Act
-
-Act
-
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 958](https://www.govinfo.gov/link/statute/62/958); May 24, 1949, ch. 139, § 99, [63 Stat. 104](https://www.govinfo.gov/link/statute/63/104).)*
+
+## Notes
+
+Historical and Revision Notes
+1948 Act Based on title 28, U.S.C., 1940 ed., § 847 (Mar. 3, 1893, ch. 225, § 1, 27 Stat. 751; June 19, 1934, ch. 662, 48 Stat. 1119; Apr. 24, 1935, ch. 77, § 1, 49 Stat. 159; June 19, 1935, ch. 276, 49 Stat. 390). A provision making the section applicable to pending proceedings was deleted as obsolete. The term “court of the United States” is defined in section 451 of this title. Changes were made in phraseology.
+1949 Act This section corrects a typographical error in subsection (a) of section 2001 of title 28, U.S.C.
+Editorial Notes
+Amendments 1949—Subsec. (a). Act May 24, 1949, corrected spelling of “ancillary” in second par.

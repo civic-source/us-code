@@ -3,9 +3,9 @@ title: "Section 229c - Separability"
 usc_title: 7
 usc_section: "229c"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 229c"
-generated_at: "2026-11-23T21:25:27.937Z"
+generated_at: "2026-12-06T16:15:45.929Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any provision of this chapter or the application thereof to any person or cir
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title IV, § 417, formerly § 408, [42 Stat. 169](https://www.govinfo.gov/link/statute/42/169); renumbered § 411, [Pub. L. 94–410, § 5](https://www.govinfo.gov/link/plaw/94/public/410), Sept. 13, 1976, [90 Stat. 1250](https://www.govinfo.gov/link/statute/90/1250); renumbered § 415, [Pub. L. 100–173, § 9(1)](https://www.govinfo.gov/link/plaw/100/public/173), Nov. 23, 1987, [101 Stat. 919](https://www.govinfo.gov/link/statute/101/919); renumbered § 416, [Pub. L. 106–472, title III, § 312(e)(1)](https://www.govinfo.gov/link/plaw/106/public/472), Nov. 9, 2000, [114 Stat. 2077](https://www.govinfo.gov/link/statute/114/2077); renumbered § 417, [Pub. L. 110–234, title XI, § 11004(a)(1)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1355](https://www.govinfo.gov/link/statute/122/1355), and [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title XI, § 11004(a)(1), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2117.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 both renumbered this section as section 417 of act Aug. 15, 1921. Pub. L. 110–234 was repealed by section 4(a) of Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234. Section was formerly classified to section 229 of this title.

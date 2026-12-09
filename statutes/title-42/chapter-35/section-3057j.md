@@ -3,15 +3,15 @@ title: "Section 3057j - Application"
 usc_title: 42
 usc_section: "3057j"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3057j"
-generated_at: "2026-11-23T21:26:32.520Z"
+generated_at: "2026-12-06T16:16:44.953Z"
 status: "active"
 ---
 
 # § 3057j. Application
 
-- **(a)** No grant may be made under this part unless the public or nonprofit private organization submits an application to the Assistant Secretary which meets such criteria as the Assistant Secretary may by regulation prescribe. Each such application shall—
+- **(a)** Approval criteria; provisions and assurances No grant may be made under this part unless the public or nonprofit private organization submits an application to the Assistant Secretary which meets such criteria as the Assistant Secretary may by regulation prescribe. Each such application shall—
   - **(1)** provide that the organization will evaluate the need for supportive and nutrition services among older Native Hawaiians to be represented by the organization;
   - **(2)** provide for the use of such methods of administration as are necessary for the proper and efficient administration of the program to be assisted;
   - **(3)** provide assurances that the organization will coordinate its activities with the State agency on aging and with the activities carried out under subchapter III in the same geographical area;
@@ -22,13 +22,21 @@ status: "active"
   - **(8)** provide a preference for Native Hawaiians 60 years of age and older for full or part-time staff positions wherever feasible;
   - **(9)** provide that any legal or ombudsman services made available to older Native Hawaiians represented by the nonprofit private organization will be substantially in compliance with the provisions of subchapter III relating to the furnishing and similar services; and
   - **(10)** provide satisfactory assurances that the fiscal control and fund accounting procedures will be adopted as may be necessary to assure proper disbursement of, and accounting for, Federal funds paid under this part to the nonprofit private organization, including any funds paid by the organization to a recipient of a grant or contract.
-- **(b)** The Assistant Secretary shall approve any application which complies with the provisions of subsection (a).
-- **(c)** Whenever the Assistant Secretary determines not to approve an application submitted under subsection (a) the Assistant Secretary shall—
+- **(b)** Approval by Assistant Secretary The Assistant Secretary shall approve any application which complies with the provisions of subsection (a).
+- **(c)** Disapproval by Assistant Secretary Whenever the Assistant Secretary determines not to approve an application submitted under subsection (a) the Assistant Secretary shall—
   - **(1)** state objections in writing to the nonprofit private organization within 60 days after such decision;
   - **(2)** provide to the extent practicable technical assistance to the nonprofit private organization to overcome such stated objections; and
   - **(3)** provide the organization with a hearing under such rules and regulations as the Assistant Secretary may prescribe.
-- **(d)** Whenever the Assistant Secretary approves an application of a nonprofit private or public organization under this part funds shall be awarded for not less than 12 months.
+- **(d)** Funds per year Whenever the Assistant Secretary approves an application of a nonprofit private or public organization under this part funds shall be awarded for not less than 12 months.
 
 ## Source Credit
 
 *([Pub. L. 89–73, title VI, § 624](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 100–175, title I, § 171](https://www.govinfo.gov/link/plaw/100/public/175), Nov. 29, 1987, [101 Stat. 962](https://www.govinfo.gov/link/statute/101/962); amended [Pub. L. 102–375, title I, § 102(b)(4)](https://www.govinfo.gov/link/plaw/102/public/375), title VI, § 603, Sept. 30, 1992, [106 Stat. 1201](https://www.govinfo.gov/link/statute/106/1201), 1270; [Pub. L. 103–171, § 3(a)(13)](https://www.govinfo.gov/link/plaw/103/public/171), Dec. 2, 1993, [107 Stat. 1990](https://www.govinfo.gov/link/statute/107/1990).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–171 substituted “Assistant Secretary” for “Commissioner” wherever appearing. 1992—Subsec. (a)(3). Pub. L. 102–375, § 603, inserted before semicolon at end “and with the activities carried out under subchapter III in the same geographical area”. Subsec. (a)(7). Pub. L. 102–375, § 102(b)(4), substituted “information and assistance” for “information and referral”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by section 603 of Pub. L. 102–375 inapplicable to fiscal year 1992, see section 905(b)(5) of Pub. L. 102–375, set out as a note under section 3001 of this title.
+Effective Date Section effective Oct. 1, 1987, except not applicable with respect to any area plan submitted under section 3026(a) of this title or any State plan submitted under section 3027(a) of this title and approved for any fiscal year beginning before Nov. 29, 1987, see section 701(a), (b) of Pub. L. 100–175, set out as an Effective Date of 1987 Amendment note under section 3001 of this title.

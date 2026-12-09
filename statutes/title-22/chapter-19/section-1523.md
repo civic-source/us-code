@@ -1,13 +1,17 @@
 ---
-title: "Section 1523 - Repealed. Oct. 26, 1951, ch. 575 , title III, § 305, 65 Stat. 647"
+title: "Section 1523 - Repealed. Oct. 26, 1951, ch. 575, title III, § 305, 65 Stat. 647"
 usc_title: 22
 usc_section: "1523"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1523"
-generated_at: "2026-11-23T21:25:58.402Z"
+generated_at: "2026-12-06T16:16:13.792Z"
 status: "repealed"
 ---
 
-# § 1523. Repealed. Oct. 26, 1951, ch. 575 , title III, § 305, 65 Stat. 647
+# § 1523. Repealed. Oct. 26, 1951, ch. 575, title III, § 305, 65 Stat. 647
 
+
+## Notes
+
+Section, act June 2, 1951, ch. 121, Ch. XIII, § 1302(a), 65 Stat. 63, related to assistance denied countries trading with Russia or satellite countries. See section 1611 et seq. of this title. Section 1302(b) of that act repealed section 1304 of act Sept. 27, 1950, ch. 1052, Ch. XIII, 64 Stat. 1066, which contained similar provisions.

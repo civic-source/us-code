@@ -3,16 +3,16 @@ title: "Section 3581 - Sentence of imprisonment"
 usc_title: 18
 usc_section: "3581"
 chapter: 227
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3581"
-generated_at: "2026-11-23T21:25:44.210Z"
+generated_at: "2026-12-06T16:16:04.957Z"
 status: "active"
 ---
 
 # § 3581. Sentence of imprisonment
 
-- **(a)** A defendant who has been found guilty of an offense may be sentenced to a term of imprisonment.
-- **(b)** The authorized terms of imprisonment are—
+- **(a)** In General.— A defendant who has been found guilty of an offense may be sentenced to a term of imprisonment.
+- **(b)** Authorized Terms.— The authorized terms of imprisonment are—
   - **(1)** for a Class A felony, the duration of the defendant’s life or any period of time;
   - **(2)** for a Class B felony, not more than twenty-five years;
   - **(3)** for a Class C felony, not more than twelve years;
@@ -23,10 +23,11 @@ status: "active"
   - **(8)** for a Class C misdemeanor, not more than thirty days; and
   - **(9)** for an infraction, not more than five days.
 
-In General
-
-Authorized Terms
-
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 212(a)(2)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1998](https://www.govinfo.gov/link/statute/98/1998).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 1, 1987, and applicable only to offenses committed after the taking effect of this section, see section 235(a)(1) of Pub. L. 98–473, set out as a note under section 3551 of this title.

@@ -3,9 +3,9 @@ title: "Section 321 - Definitions"
 usc_title: 24
 usc_section: "321"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 321"
-generated_at: "2026-11-23T21:25:53.411Z"
+generated_at: "2026-12-06T16:16:09.175Z"
 status: "active"
 ---
 
@@ -24,3 +24,9 @@ For the purposes of this chapter except as the context may otherwise require—
 ## Source Credit
 
 *([Pub. L. 86–571, § 1](https://www.govinfo.gov/link/plaw/86/public/571), July 5, 1960, [74 Stat. 308](https://www.govinfo.gov/link/statute/74/308); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Department of Health and Human Services” substituted for “Department of Health, Education, and Welfare” in subsec. (a) and “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” in subsecs. (b) and (d)(2), pursuant to section 509(b) of Pub. L. 96–88 which is classified to section 3508(b) of Title 20, Education.
+Effective Date Pub. L. 86–571, § 11, July 5, 1960, 74 Stat. 310, provided that: “This Act [enacting this chapter and repealing sections 191a and 196a of this title] shall, except as otherwise specified, take effect on the date of its enactment [July 5, 1960].”

@@ -3,9 +3,9 @@ title: "Section 529 - Prohibition on certain discipline by labor organization"
 usc_title: 29
 usc_section: "529"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 529"
-generated_at: "2026-11-23T21:26:02.183Z"
+generated_at: "2026-12-06T16:16:17.641Z"
 status: "active"
 ---
 

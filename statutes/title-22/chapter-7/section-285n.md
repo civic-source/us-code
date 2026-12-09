@@ -3,9 +3,9 @@ title: "Section 285n - Authorization of appropriations to provide United States 
 usc_title: 22
 usc_section: "285n"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 285n"
-generated_at: "2026-11-23T21:25:58.358Z"
+generated_at: "2026-12-06T16:16:13.703Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of providing United States Special Resources to the Bank there i
 ## Source Credit
 
 *([Pub. L. 89–369, § 17](https://www.govinfo.gov/link/plaw/89/public/369), as added [Pub. L. 92–245, § 1](https://www.govinfo.gov/link/plaw/92/public/245), Mar. 10, 1972, [86 Stat. 58](https://www.govinfo.gov/link/statute/86/58); amended [Pub. L. 93–189, § 28](https://www.govinfo.gov/link/plaw/93/public/189), Dec. 17, 1973, [87 Stat. 732](https://www.govinfo.gov/link/statute/87/732).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1973—Pub. L. 93–189 substituted “$100,000,000” for “$60,000,000 for the fiscal year 1972 and $40,000,000 for the fiscal year 1973”.

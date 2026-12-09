@@ -3,9 +3,9 @@ title: "Section 1112 - Manslaughter"
 usc_title: 18
 usc_section: "1112"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1112"
-generated_at: "2026-11-23T21:25:44.043Z"
+generated_at: "2026-12-06T16:16:04.770Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 756](https://www.govinfo.gov/link/statute/62/756); [Pub. L. 103–322, title XXXII, § 320102](https://www.govinfo.gov/link/plaw/103/public/322), title XXXIII, § 330016(1)(H), Sept. 13, 1994, [108 Stat. 2109](https://www.govinfo.gov/link/statute/108/2109), 2147; [Pub. L. 104–294, title VI, § 604(b)(13)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3507](https://www.govinfo.gov/link/statute/110/3507); [Pub. L. 110–177, title II, § 207](https://www.govinfo.gov/link/plaw/110/public/177), Jan. 7, 2008, [121 Stat. 2538](https://www.govinfo.gov/link/statute/121/2538).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 453, 454 (Mar. 4, 1909, ch. 321, §§ 274, 275, 35 Stat. 1143). Section consolidates punishment provisions of sections 453 and 454 of title 18, U.S.C., 1940 ed. The special maritime and territorial jurisdiction provision was added in view of definitive section 7 this title. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 2008—Subsec. (b). Pub. L. 110–177 substituted “15 years” for “ten years” in second par. and “8 years” for “six years” in last par. 1996—Subsec. (b). Pub. L. 104–294 repealed Pub. L. 103–322, § 320102(2). See 1994 Amendment note below. 1994—Subsec. (b). Pub. L. 103–322, § 330016(1)(H), substituted “fined under this title” for “fined not more than $1,000” in last par. Pub. L. 103–322, § 320102(3), substituted “six years” for “three years” in last par. Pub. L. 103–322, § 320102(2), which provided for amendment identical to Pub. L. 103–322, § 330016(1)(H), above, was repealed by Pub. L. 104–294, § 604(b)(13). Pub. L. 103–322, § 320102(1)(B), which directed the amendment of subsec. (b) by inserting “, or both” after “years”, was executed by inserting the material after “years” in second par., which was the first place the word appeared in text, to reflect the probable intent of Congress. Pub. L. 103–322, § 320102(1)(A), inserted “fined under this title or” after “shall be” in second par.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–294 effective Sept. 13, 1994, see section 604(d) of Pub. L. 104–294, set out as a note under section 13 of this title.

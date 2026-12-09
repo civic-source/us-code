@@ -3,9 +3,9 @@ title: "Section 3512 - Public protection"
 usc_title: 44
 usc_section: "3512"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3512"
-generated_at: "2026-11-23T21:26:18.431Z"
+generated_at: "2026-12-06T16:16:34.349Z"
 status: "active"
 ---
 
@@ -18,4 +18,13 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 181](https://www.govinfo.gov/link/statute/109/181); amended [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+*(Added [Pub. L. 104–13, § 2](https://www.govinfo.gov/link/plaw/104/public/13), May 22, 1995, [109 Stat. 181](https://www.govinfo.gov/link/statute/109/181); amended [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1064(b)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–275.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3512, added Pub. L. 96–511, § 2(a), Dec. 11, 1980, 94 Stat. 2822, related to protection of persons failing to maintain or provide information if information collection request did not display current control number prior to the general amendment of this chapter by Pub. L. 104–13. Another prior section 3512, added Pub. L. 93–153, title IV, § 409(b), Nov. 16, 1973, 87 Stat. 593, related to information for independent regulatory agencies, prior to the general amendment of this chapter by Pub. L. 96–511.
+Amendments 2000—Subsec. (a). Pub. L. 106–398 substituted “subchapter” for “chapter” in introductory provisions and par. (1).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–398 effective 30 days after Oct. 30, 2000, see section 1 [[div. A], title X, § 1065] of Pub. L. 106–398, Oct. 30, 2000, 114 Stat. 1654, formerly set out as an Effective Date note under former section 3531 of this title.
+Effective Date Section effective Oct. 1, 1995, except as otherwise provided, see section 4(a) of Pub. L. 104–13, set out as a note under section 3501 of this title.

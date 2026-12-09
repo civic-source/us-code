@@ -3,9 +3,9 @@ title: "Section 170103 - Membership"
 usc_title: 36
 usc_section: "170103"
 chapter: 1701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 170103"
-generated_at: "2026-11-23T21:26:13.710Z"
+generated_at: "2026-12-06T16:16:30.064Z"
 status: "active"
 ---
 
@@ -13,16 +13,16 @@ status: "active"
 
 An individual is eligible for membership in the corporation if the individual—
 
-  - **(1)** is a citizen of the United States;
-  - **(2)** was regularly enlisted, inducted, or commissioned, and was accepted for or on active duty, in the Army, Navy, Marine Corps, Air Force, or Coast Guard of the United States or an ally of the United States;
-  - **(3)**
-    - **(A)** was separated from service in the Armed Forces under conditions other than dishonorable; or
-    - **(B)** is on active duty or must continue to serve after the cessation of hostilities; and
-  - **(4)** has suffered a spinal cord injury or disease, whether or not service connected in origin.
+- **(1)** is a citizen of the United States;
+- **(2)** was regularly enlisted, inducted, or commissioned, and was accepted for or on active duty, in the Army, Navy, Marine Corps, Air Force, or Coast Guard of the United States or an ally of the United States;
+- **(3)**
+  - **(A)** was separated from service in the Armed Forces under conditions other than dishonorable; or
+  - **(B)** is on active duty or must continue to serve after the cessation of hostilities; and
+- **(4)** has suffered a spinal cord injury or disease, whether or not service connected in origin.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 170103 | 36:1157. | Aug. 11, 1971 , Pub. L. 92–93, § 7 , 85 Stat. 318 . |
+| 170103 | 36:1157. | Aug. 11, 1971, Pub. L. 92–93, § 7, 85 Stat. 318. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,9 @@ Pub. L. 92–93, § 7
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1440](https://www.govinfo.gov/link/statute/112/1440).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 170103 36:1157. Aug. 11, 1971, Pub. L. 92–93, § 7, 85 Stat. 318. In clause (1), the words “citizen of the United States” are substituted for “American citizen” for consistency in the revised title and with other titles of the United States Code. Clause (3)(A) is substituted for “Service with the Armed Forces must have been terminated by discharge or separation from service under conditions other than dishonorable” to eliminate unnecessary words. Clause (3)(B) is substituted for “Provided, however, That persons otherwise eligible for membership who are on active duty or who must continue to serve after the cessation of hostilities are also eligible for membership” to eliminate unnecessary words.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

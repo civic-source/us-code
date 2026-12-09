@@ -1,13 +1,19 @@
 ---
-title: "Section 184 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(12) , Nov. 5, 1990 , 104 Stat. 1388–520 ]"
+title: "Section 184 - Repealed. Pub. L. 101–508, title XI, § 11801(a)(12), Nov. 5, 1990, 104 Stat. 1388–520]"
 usc_title: 26
 usc_section: "184"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 184"
-generated_at: "2026-11-23T21:26:06.082Z"
+generated_at: "2026-12-06T16:16:22.226Z"
 status: "repealed"
 ---
 
-# [§ 184. Repealed. Pub. L. 101–508, title XI, § 11801(a)(12) , Nov. 5, 1990 , 104 Stat. 1388–520 ]
+# [§ 184. Repealed. Pub. L. 101–508, title XI, § 11801(a)(12), Nov. 5, 1990, 104 Stat. 1388–520]
 
+
+## Notes
+
+Section, added Pub. L. 91–172, title VII, § 705(a), Dec. 30, 1969, 83 Stat. 670; amended Pub. L. 93–625, § 3(b), Jan. 3, 1975, 88 Stat. 2109; Pub. L. 94–455, title XIX, § 1906(b)(13)(A), Oct. 4, 1976, 90 Stat. 1834, related to amortization of certain railroad rolling stock.
+Statutory Notes and Related Subsidiaries
+Savings Provision For provisions that nothing in repeal by Pub. L. 101–508 be construed to affect treatment of certain transactions occurring, property acquired, or items of income, loss, deduction, or credit taken into account prior to Nov. 5, 1990, for purposes of determining liability for tax for periods ending after Nov. 5, 1990, see section 11821(b) of Pub. L. 101–508, set out as a note under section 45K of this title.

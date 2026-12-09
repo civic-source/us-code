@@ -3,9 +3,9 @@ title: "Section 251k - Economic dislocation in land acquisition; exchange of lan
 usc_title: 16
 usc_section: "251k"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 251k"
-generated_at: "2026-11-23T21:25:51.400Z"
+generated_at: "2026-12-06T16:16:06.904Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In order to minimize economic dislocation in acquiring property within the park,
 ## Source Credit
 
 *([Pub. L. 94–578, title III, § 320(h)](https://www.govinfo.gov/link/plaw/94/public/578), Oct. 21, 1976, [90 Stat. 2741](https://www.govinfo.gov/link/statute/90/2741).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Land Exchanges Pub. L. 100–71, title I, July 11, 1987, 101 Stat. 415, provided in part: “That pursuant to 16 U.S.C. 251k, the Secretary may acquire the 270-acre parcel known as Keystone Spit on Whidbey Island, Washington, and convey such parcel to the State of Washington in exchange for the approximately 1,000 acres of tidelands owned by such State within the boundary of Olympic National Park: Provided further, That if recreational uses of these tidelands must be regulated, the National Park Service shall consult with the State of Washington prior to the implementation of any such regulations: Provided further, That the exchange must include the mineral rights of the tidelands.”

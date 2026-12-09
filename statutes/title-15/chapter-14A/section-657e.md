@@ -3,20 +3,20 @@ title: "Section 657e - Mentoring Networks"
 usc_title: 15
 usc_section: "657e"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 657e"
-generated_at: "2026-11-23T21:25:39.700Z"
+generated_at: "2026-12-06T16:15:58.297Z"
 status: "active"
 ---
 
 # § 657e. Mentoring Networks
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** the SBIR and STTR programs create jobs, increase capacity for technological innovation, and boost international competitiveness;
   - **(2)** increasing the quantity of applications from all States to the SBIR and STTR programs would enhance competition for such awards and the quality of the completed projects; and
   - **(3)** mentoring is a natural complement to the FAST program of reaching out to new companies regarding the SBIR and STTR programs as an effective and low-cost way to improve the likelihood that such companies will succeed in such programs in developing and commercializing their research.
-- **(b)** The recipient of an award or participant in a cooperative agreement under section 657d of this title may use a reasonable amount of such assistance for the establishment of a Mentoring Network under this section.
-- **(c)** A Mentoring Network established using assistance under section 657d of this title shall—
+- **(b)** Authorization for Mentoring Networks The recipient of an award or participant in a cooperative agreement under section 657d of this title may use a reasonable amount of such assistance for the establishment of a Mentoring Network under this section.
+- **(c)** Criteria for Mentoring Networks A Mentoring Network established using assistance under section 657d of this title shall—
   - **(1)** provide business advice and counseling to high technology small business concerns located in the State or region served by the Mentoring Network and identified under section 657d(c)(1)(E)(ii) of this title as potential candidates for the SBIR or STTR programs;
   - **(2)** identify volunteer mentors who—
     - **(A)** are persons associated with a small business concern that has successfully completed one or more SBIR or STTR funding agreements; and
@@ -34,12 +34,12 @@ status: "active"
   - **(3)** have experience working with small business concerns participating in the SBIR and STTR programs;
   - **(4)** contribute information to the national database referred to in subsection (d); and
   - **(5)** agree to reimburse volunteer mentors for out-of-pocket expenses related to service as a mentor under this section.
-- **(d)** The Administrator shall—
-  - **(1)** include in the database required by section 638(k)(1) of this title , in cooperation with the SBIR, STTR, and FAST programs, information on Mentoring Networks and mentors participating under this section, including a description of their areas of expertise;
+- **(d)** Mentoring database The Administrator shall—
+  - **(1)** include in the database required by section 638(k)(1) of this title, in cooperation with the SBIR, STTR, and FAST programs, information on Mentoring Networks and mentors participating under this section, including a description of their areas of expertise;
   - **(2)** work cooperatively with Mentoring Networks to maintain and update the database;
   - **(3)** take such action as may be necessary to aggressively promote Mentoring Networks under this section; and
   - **(4)** fulfill the requirements of this subsection either directly or by contract.
 
 ## Source Credit
 
-*([Pub. L. 85–536, § 2[35]](https://www.govinfo.gov/link/plaw/85/public/536), as added [Pub. L. 106–554, § 1(a)(9) [title I, § 112]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–680.)*
+*([Pub. L. 85–536, § 2\[35\]](https://www.govinfo.gov/link/plaw/85/public/536), as added [Pub. L. 106–554, § 1(a)(9) \[title I, § 112\]](https://www.govinfo.gov/link/plaw/106/public/554), Dec. 21, 2000, [114 Stat. 2763](https://www.govinfo.gov/link/statute/114/2763), 2763A–680.)*

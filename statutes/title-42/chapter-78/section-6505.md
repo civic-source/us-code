@@ -3,9 +3,9 @@ title: "Section 6505 - Executive department responsibility for studies to determ
 usc_title: 42
 usc_section: "6505"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6505"
-generated_at: "2026-11-23T21:26:32.958Z"
+generated_at: "2026-12-06T16:16:45.331Z"
 status: "active"
 ---
 
@@ -16,12 +16,19 @@ status: "active"
   - **(1)** The President shall direct such Executive departments and/or agencies as he may deem appropriate to conduct a study, in consultation with representatives of the State of Alaska, to determine the best overall procedures to be used in the development, production, transportation, and distribution of petroleum resources in the reserve. Such study shall include, but shall not be limited to, a consideration of—
     - **(A)** the alternative procedures for accomplishing the development, production, transportation, and distribution of the petroleum resources from the reserve, and
     - **(B)** the economic and environmental consequences of such alternative procedures.
-  - **(2)** The President shall make semiannual progress reports on the implementation of this subsection to the Committees on Interior and Insular Affairs of the Senate and the House of Representatives beginning not later than six months after April 5, 1976 , and shall, not later than one year after the transfer of jurisdiction of the reserve, and annually thereafter, report any findings or conclusions developed as a result of such study together with appropriate supporting data and such recommendations as he deems desirable. The study shall be completed and submitted to such committees, together with recommended procedures and any proposed legislation necessary to implement such procedures not later than January 1, 1980 .
+  - **(2)** The President shall make semiannual progress reports on the implementation of this subsection to the Committees on Interior and Insular Affairs of the Senate and the House of Representatives beginning not later than six months after April 5, 1976, and shall, not later than one year after the transfer of jurisdiction of the reserve, and annually thereafter, report any findings or conclusions developed as a result of such study together with appropriate supporting data and such recommendations as he deems desirable. The study shall be completed and submitted to such committees, together with recommended procedures and any proposed legislation necessary to implement such procedures not later than January 1, 1980.
 - **(c)**
   - **(1)** The Secretary of the Interior shall establish a task force to conduct a study to determine the values of, and best uses for, the lands contained in the reserve, taking into consideration (A) the natives who live or depend upon such lands, (B) the scenic, historical, recreational, fish and wildlife, and wilderness values, (C) mineral potential, and (D) other values of such lands.
   - **(2)** Such task force shall be composed of representatives from the government of Alaska, the Arctic slope native community, and such offices and bureaus of the Department of the Interior as the Secretary of the Interior deems appropriate, including, but not limited to, the Bureau of Land Management, the United States Fish and Wildlife Service, the United States Geological Survey, and the United States Bureau of Mines.
-  - **(3)** The Secretary of the Interior shall submit a report, together with the concurring or dissenting views, if any, of any non-Federal representatives of the task force, of the results of such study to the Committees on Interior and Insular Affairs of the Senate and the House of Representatives within three years after April 5, 1976 , and shall include in such report his recommendations with respect to the value, best use, and appropriate designation of the lands referred to in paragraph (1).
+  - **(3)** The Secretary of the Interior shall submit a report, together with the concurring or dissenting views, if any, of any non-Federal representatives of the task force, of the results of such study to the Committees on Interior and Insular Affairs of the Senate and the House of Representatives within three years after April 5, 1976, and shall include in such report his recommendations with respect to the value, best use, and appropriate designation of the lands referred to in paragraph (1).
 
 ## Source Credit
 
 *([Pub. L. 94–258, title I, § 105](https://www.govinfo.gov/link/plaw/94/public/258), Apr. 5, 1976, [90 Stat. 305](https://www.govinfo.gov/link/statute/90/305); [Pub. L. 102–285, § 10(b)](https://www.govinfo.gov/link/plaw/102/public/285), May 18, 1992, [106 Stat. 172](https://www.govinfo.gov/link/statute/106/172).)*
+
+## Notes
+
+Editorial Notes
+Codification Subsec. (a) of this section amended former section 6244 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States Bureau of Mines” substituted for “Bureau of Mines” in subsec. (c)(2) pursuant to section 10(b) of Pub. L. 102–285, set out as a note under section 1 of Title 30, Mineral Lands and Mining. For provisions relating to closure and transfer of functions of the United States Bureau of Mines, see note set out under section 1 of Title 30, Mineral Lands and Mining. Committee on Interior and Insular Affairs of Senate abolished and replaced by Committee on Energy and Natural Resources of Senate, effective Feb. 11, 1977. See Rule XXV of Standing Rules of Senate, as amended by Senate Resolution No. 4 (popularly cited as the “Committee System Reorganization Amendments of 1977”), approved Feb. 4, 1977. Committee on Interior and Insular Affairs of the House of Representatives changed to Committee on Natural Resources of the House of Representatives on Jan. 5, 1993, by House Resolution No. 5, One Hundred Third Congress.

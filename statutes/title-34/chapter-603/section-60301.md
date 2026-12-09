@@ -3,32 +3,32 @@ title: "Section 60301 - Capital representation improvement grants"
 usc_title: 34
 usc_section: "60301"
 chapter: 603
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 60301"
-generated_at: "2026-11-23T21:26:09.858Z"
+generated_at: "2026-12-06T16:16:26.520Z"
 status: "active"
 ---
 
 # § 60301. Capital representation improvement grants
 
-- **(a)** The Attorney General shall award grants to States for the purpose of improving the quality of legal representation provided to indigent defendants in State capital cases.
-- **(b)** In this section, the term “legal representation” means legal counsel and investigative, expert, and other services necessary for competent representation.
-- **(c)** Grants awarded under subsection (a)—
+- **(a)** In general The Attorney General shall award grants to States for the purpose of improving the quality of legal representation provided to indigent defendants in State capital cases.
+- **(b)** Defined term In this section, the term “legal representation” means legal counsel and investigative, expert, and other services necessary for competent representation.
+- **(c)** Use of funds Grants awarded under subsection (a)—
   - **(1)** shall be used to establish, implement, or improve an effective system for providing competent legal representation to—
     - **(A)** indigents charged with an offense subject to capital punishment;
     - **(B)** indigents who have been sentenced to death and who seek appellate or collateral relief in State court; and
     - **(C)** indigents who have been sentenced to death and who seek review in the Supreme Court of the United States; and
   - **(2)** shall not be used to fund, directly or indirectly, representation in specific capital cases.
-- **(d)**
-  - **(1)** Of the funds awarded under subsection (a)—
+- **(d)** Apportionment of funds
+  - **(1)** In general Of the funds awarded under subsection (a)—
     - **(A)** not less than 75 percent shall be used to carry out the purpose described in subsection (c)(1)(A); and
     - **(B)** not more than 25 percent shall be used to carry out the purpose described in subsection (c)(1)(B).
-  - **(2)** The Attorney General may waive the requirement under this subsection for good cause shown.
-- **(e)** As used in subsection (c)(1), an effective system for providing competent legal representation is a system that—
+  - **(2)** Waiver The Attorney General may waive the requirement under this subsection for good cause shown.
+- **(e)** Effective system As used in subsection (c)(1), an effective system for providing competent legal representation is a system that—
   - **(1)** invests the responsibility for appointing qualified attorneys to represent indigents in capital cases—
     - **(A)** in a public defender program that relies on staff attorneys, members of the private bar, or both, to provide representation in capital cases;
     - **(B)** in an entity established by statute or by the highest State court with jurisdiction in criminal cases, which is composed of individuals with demonstrated knowledge and expertise in capital cases, except for individuals currently employed as prosecutors; or
-    - **(C)** pursuant to a statutory procedure enacted before October 30, 2004 , under which the trial judge is required to appoint qualified attorneys from a roster maintained by a State or regional selection committee or similar entity; and
+    - **(C)** pursuant to a statutory procedure enacted before October 30, 2004, under which the trial judge is required to appoint qualified attorneys from a roster maintained by a State or regional selection committee or similar entity; and
   - **(2)** requires the program described in paragraph (1)(A), the entity described in paragraph (1)(B), or an appropriate entity designated pursuant to the statutory procedure described in paragraph (1)(C), as applicable, to—
     - **(A)** establish qualifications for attorneys who may be appointed to represent indigents in capital cases;
     - **(B)** establish and maintain a roster of qualified attorneys;
@@ -51,3 +51,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–405, title IV, § 421](https://www.govinfo.gov/link/plaw/108/public/405), Oct. 30, 2004, [118 Stat. 2286](https://www.govinfo.gov/link/statute/118/2286).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14163 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

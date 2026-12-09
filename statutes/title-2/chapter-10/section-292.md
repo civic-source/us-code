@@ -3,9 +3,9 @@ title: "Section 292 - Positions affected"
 usc_title: 2
 usc_section: "292"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 292"
-generated_at: "2026-11-23T21:25:21.156Z"
+generated_at: "2026-12-06T16:15:39.491Z"
 status: "active"
 ---
 
@@ -13,11 +13,19 @@ status: "active"
 
 This chapter shall apply to—
 
-  - **(1)** all positions under the Clerk, the Sergeant at Arms, the Chief Administrative Officer, and the Inspector General of the House of Representatives, except the positions of telephone operator and positions on the United States Capitol Police force;
-  - **(2)** the position of minority pair clerk in the House;
-  - **(3)** all positions under the House Recording Studio; and
-  - **(4)** all positions under the House Radio and Television Correspondents’ Gallery and the House Periodical Press Gallery.
+- **(1)** all positions under the Clerk, the Sergeant at Arms, the Chief Administrative Officer, and the Inspector General of the House of Representatives, except the positions of telephone operator and positions on the United States Capitol Police force;
+- **(2)** the position of minority pair clerk in the House;
+- **(3)** all positions under the House Recording Studio; and
+- **(4)** all positions under the House Radio and Television Correspondents’ Gallery and the House Periodical Press Gallery.
 
 ## Source Credit
 
 *([Pub. L. 88–652, § 3](https://www.govinfo.gov/link/plaw/88/public/652), Oct. 13, 1964, [78 Stat. 1079](https://www.govinfo.gov/link/statute/78/1079); [Pub. L. 104–53, title I, § 108(1)](https://www.govinfo.gov/link/plaw/104/public/53), Nov. 19, 1995, [109 Stat. 522](https://www.govinfo.gov/link/statute/109/522).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 88–652, Oct. 13, 1964, 78 Stat. 1079, known as the House Employees Position Classification Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 291 of this title and Tables.
+Amendments 1995—Par. (1). Pub. L. 104–53 substituted “Chief Administrative Officer, and the Inspector General” for “Doorkeeper, and the Postmaster,”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1965, see section 17 of Pub. L. 88–652, set out as a note under section 291 of this title.

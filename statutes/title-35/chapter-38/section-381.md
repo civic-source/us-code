@@ -3,16 +3,16 @@ title: "Section 381 - Definitions"
 usc_title: 35
 usc_section: "381"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 381"
-generated_at: "2026-11-23T21:26:08.641Z"
+generated_at: "2026-12-06T16:16:24.971Z"
 status: "active"
 ---
 
 # § 381. Definitions
 
-- **(a)** When used in this part, unless the context otherwise indicates—
-  - **(1)** the term “treaty” means the Geneva Act of the Hague Agreement Concerning the International Registration of Industrial Designs adopted at Geneva on July 2, 1999 ;
+- **(a)** In General.— When used in this part, unless the context otherwise indicates—
+  - **(1)** the term “treaty” means the Geneva Act of the Hague Agreement Concerning the International Registration of Industrial Designs adopted at Geneva on July 2, 1999;
   - **(2)** the term “regulations”—
     - **(A)** when capitalized, means the Common Regulations under the treaty; and
     - **(B)** when not capitalized, means the regulations established by the Director under this title;
@@ -21,12 +21,13 @@ status: "active"
   - **(5)** the term “effective registration date” means the date of international registration determined by the International Bureau under the treaty;
   - **(6)** the term “international design application” means an application for international registration; and
   - **(7)** the term “international registration” means the international registration of an industrial design filed under the treaty.
-- **(b)** Terms and expressions not defined in this part are to be taken in the sense indicated by the treaty and the Regulations.
-
-In General
-
-Rule of Construction
+- **(b)** Rule of Construction.— Terms and expressions not defined in this part are to be taken in the sense indicated by the treaty and the Regulations.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–211, title I, § 101(a)](https://www.govinfo.gov/link/plaw/112/public/211), Dec. 18, 2012, [126 Stat. 1527](https://www.govinfo.gov/link/statute/126/1527).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the later of the date that is 1 year after Dec. 18, 2012, or the date that the Geneva Act of the Hague Agreement Concerning the International Registration of Industrial Designs enters into force with respect to the United States (May 13, 2015), and applicable only to certain applications filed on and after that effective date and patents issuing thereon, see section 103 of Pub. L. 112–211, set out as an Effective Date of 2012 Amendment note under section 100 of this title.

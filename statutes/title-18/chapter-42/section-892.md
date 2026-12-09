@@ -3,9 +3,9 @@ title: "Section 892 - Making extortionate extensions of credit"
 usc_title: 18
 usc_section: "892"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 892"
-generated_at: "2026-11-23T21:25:44.001Z"
+generated_at: "2026-12-06T16:16:04.728Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(1)** The repayment of the extension of credit, or the performance of any promise given in consideration thereof, would be unenforceable, through civil judicial processes against the debtor
     - **(A)** in the jurisdiction within which the debtor, if a natural person, resided or
     - **(B)** in every jurisdiction within which the debtor, if other than a natural person, was incorporated or qualified to do business
+
+    at the time the extension of credit was made.
+
   - **(2)** The extension of credit was made at a rate of interest in excess of an annual rate of 45 per centum calculated according to the actuarial method of allocating payments made on a debt between principal and interest, pursuant to which a payment is applied first to the accumulated interest and the balance is applied to the unpaid principal.
   - **(3)** At the time the extension of credit was made, the debtor reasonably believed that either
     - **(A)** one or more extensions of credit by the creditor had been collected or attempted to be collected by extortionate means, or the nonrepayment thereof had been punished by extortionate means; or
@@ -26,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 90–321, title II, § 202(a)](https://www.govinfo.gov/link/plaw/90/public/321), May 29, 1968, [82 Stat. 160](https://www.govinfo.gov/link/statute/82/160); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.

@@ -3,9 +3,9 @@ title: "Section 6613 - Appointment of special masters or magistrate judges for Y
 usc_title: 15
 usc_section: "6613"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6613"
-generated_at: "2026-11-23T21:25:40.027Z"
+generated_at: "2026-12-06T16:15:58.678Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any district court of the United States in which a Y2K action is pending may app
 ## Source Credit
 
 *([Pub. L. 106–37, § 14](https://www.govinfo.gov/link/plaw/106/public/37), July 20, 1999, [113 Stat. 201](https://www.govinfo.gov/link/statute/113/201).)*
+
+## Notes
+
+Editorial Notes
+References in Text Rule 53 of the Federal Rules of Civil Procedure, referred to in text, is set out in the Appendix to Title 28, Judiciary and Judicial Procedure.

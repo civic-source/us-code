@@ -3,18 +3,18 @@ title: "Section 713 - Senior executives: removal, demotion, or suspension based 
 usc_title: 38
 usc_section: "713"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 713"
-generated_at: "2026-11-23T21:26:16.562Z"
+generated_at: "2026-12-06T16:16:31.314Z"
 status: "active"
 ---
 
 # § 713. Senior executives: removal, demotion, or suspension based on performance or misconduct
 
-- **(a)**
+- **(a)** Authority.—
   - **(1)** The Secretary may, as provided in this section, reprimand or suspend, involuntarily reassign, demote, or remove a covered individual from a senior executive position at the Department if the Secretary determines that the misconduct or performance of the covered individual warrants such action.
-  - **(2)** If the Secretary so removes such an individual, the Secretary may remove the individual from the civil service (as defined in section 2101 of title 5 ).
-- **(b)**
+  - **(2)** If the Secretary so removes such an individual, the Secretary may remove the individual from the civil service (as defined in section 2101 of title 5).
+- **(b)** Rights and Procedures.—
   - **(1)** A covered individual who is the subject of an action under subsection (a) is entitled to—
     - **(A)** advance notice of the action and a file containing all evidence in support of the proposed action;
     - **(B)** be represented by an attorney or other representative of the covered individual’s choice; and
@@ -30,24 +30,26 @@ status: "active"
     - **(A)** arbitrary, capricious, an abuse of discretion, or otherwise not in accordance with a provision of law;
     - **(B)** obtained without procedures required by a provision of law having been followed; or
     - **(C)** unsupported by substantial evidence.
-- **(c)** Section 3592(b)(1) of title 5 and the procedures under section 7543(b) of such title do not apply to an action under subsection (a).
-- **(d)** In this section:
+- **(c)** Relation to Other Provisions of Law.— Section 3592(b)(1) of title 5 and the procedures under section 7543(b) of such title do not apply to an action under subsection (a).
+- **(d)** Definitions.— In this section:
   - **(1)** The term “covered individual” means—
-    - **(A)** a career appointee (as that term is defined in section 3132(a)(4) of title 5 ); or
-    - **(B)** any individual who occupies an administrative or executive position and who was appointed under section 7306(a), section 7401(1), or section 7401(4) of this title .
+    - **(A)** a career appointee (as that term is defined in section 3132(a)(4) of title 5); or
+    - **(B)** any individual who occupies an administrative or executive position and who was appointed under section 7306(a), section 7401(1), or section 7401(4) of this title.
   - **(2)** The term “misconduct” includes neglect of duty, malfeasance, or failure to accept a directed reassignment or to accompany a position in a transfer of function.
   - **(3)** The term “senior executive position” means—
-    - **(A)** with respect to a career appointee (as that term is defined in section 3132(a) of title 5 ), a Senior Executive Service position (as such term is defined in such section); and
-    - **(B)** with respect to a covered individual appointed under section 7306(a) or section 7401(1) of this title , an administrative or executive position.
-
-Authority
-
-Rights and Procedures
-
-Relation to Other Provisions of Law
-
-Definitions
+    - **(A)** with respect to a career appointee (as that term is defined in section 3132(a) of title 5), a Senior Executive Service position (as such term is defined in such section); and
+    - **(B)** with respect to a covered individual appointed under section 7306(a) or section 7401(1) of this title, an administrative or executive position.
 
 ## Source Credit
 
 *(Added [Pub. L. 113–146, title VII, § 707(a)(1)](https://www.govinfo.gov/link/plaw/113/public/146), Aug. 7, 2014, [128 Stat. 1798](https://www.govinfo.gov/link/statute/128/1798); amended [Pub. L. 115–41, title II, § 201(a)](https://www.govinfo.gov/link/plaw/115/public/41), June 23, 2017, [131 Stat. 868](https://www.govinfo.gov/link/statute/131/868).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 713 was renumbered section 1913 of this title.
+Amendments 2017—Pub. L. 115–41 amended section generally. Prior to amendment, section related to removal of senior executives based on performance or misconduct.
+Statutory Notes and Related Subsidiaries
+Construction Pub. L. 113–146, title VII, § 707(d), Aug. 7, 2014, 128 Stat. 1801, provided a rule of construction related to appeal of a removal, transfer, or other personnel action that was pending before Aug. 7, 2014, and provided that the authority provided by former section 713 of this title would be in addition to the authority provided by section 3592 or subchapter V of chapter 75 of title 5.
+Establishment of Expedited Review Process Pub. L. 113–146, title VII, § 707(b), Aug. 7, 2014, 128 Stat. 1800, related to the establishment by the Merit Systems Protection Board of a process to conduct expedited reviews in accordance with former subsec. (d) of this section.
+Temporary Exemption From Certain Limitation on Initiation of Removal From Senior Executive Service Pub. L. 113–146, title VII, § 707(c), Aug. 7, 2014, 128 Stat. 1800, provided for a 120-day exemption, starting on Aug. 7, 2014, from certain limitations on the initiation of removals from the Senior Executive Service.

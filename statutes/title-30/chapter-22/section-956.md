@@ -3,9 +3,9 @@ title: "Section 956 - Applicability of administrative procedure provisions"
 usc_title: 30
 usc_section: "956"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 956"
-generated_at: "2026-11-23T21:26:00.409Z"
+generated_at: "2026-12-06T16:16:16.118Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except as otherwise provided in this chapter, the provisions of sections 551 to 
 ## Source Credit
 
 *([Pub. L. 91–173, title V, § 507](https://www.govinfo.gov/link/plaw/91/public/173), Dec. 30, 1969, [83 Stat. 803](https://www.govinfo.gov/link/statute/83/803).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 91–173, Dec. 30, 1969, 83 Stat. 742, known as the Federal Mine Safety and Health Act of 1977, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 801 of this title and Tables.

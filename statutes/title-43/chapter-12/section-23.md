@@ -3,22 +3,25 @@ title: "Section 23 - Southern California desert region integrated water and econ
 usc_title: 43
 usc_section: "23"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 23"
-generated_at: "2026-11-23T21:26:19.766Z"
+generated_at: "2026-12-06T16:16:34.892Z"
 status: "active"
 ---
 
 # § 390h–23. Southern California desert region integrated water and economic sustainability plan
 
-- **(a)** The Secretary, in cooperation with the Mojave Water Agency is authorized to participate in the design, planning, and construction of projects to implement the “Mojave Water Agency’s Integrated Regional Water Management Plan”.
-- **(b)** The Federal share of the costs of the projects authorized by this section shall not exceed 25 percent of the total cost.
-- **(c)** There is authorized to be appropriated to carry out this section, $20,000,000.
-
-Limitation
-
-Credits Toward Non-Federal Share
+- **(a)** Authorization The Secretary, in cooperation with the Mojave Water Agency is authorized to participate in the design, planning, and construction of projects to implement the “Mojave Water Agency’s Integrated Regional Water Management Plan”.
+- **(b)** Cost share The Federal share of the costs of the projects authorized by this section shall not exceed 25 percent of the total cost.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to carry out this section, $20,000,000.
 
 ## Source Credit
 
-*([Pub. L. 102–575, title XVI, § 16](https://www.govinfo.gov/link/plaw/102/public/575) ——, as added [Pub. L. 110–161, div. C, title II, § 214(a)](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 1955](https://www.govinfo.gov/link/statute/121/1955).)*
+*([Pub. L. 102–575, title XVI, § 16](https://www.govinfo.gov/link/plaw/102/public/575)——, as added [Pub. L. 110–161, div. C, title II, § 214(a)](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 1955](https://www.govinfo.gov/link/statute/121/1955).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section “16——” of Pub. L. 102–575. Two other sections “16——” of Pub. L. 102–575 have been enacted and are classified to sections 390h–21 and 390h–22 of this title.
+Statutory Notes and Related Subsidiaries
+Limitation on Funds; Credits Toward Non-Federal Share Pub. L. 110–161, div. C, title II, § 214(c), (d), Dec. 26, 2007, 121 Stat. 1956, provided that: “(c) Limitation.— The Secretary [of the Interior] shall not provide funds for the operation or maintenance of a project authorized by this section [enacting this section]. “(d) Credits Toward Non-Federal Share.— For purposes of subsection (b) [probably means subsec. (b) of this section] the Secretary shall credit the Mojave Water Agency with the value of all expenditures made prior to the date of the enactment of this Act [Dec. 26, 2007] that are used toward completion of projects that are compatible with this section.”

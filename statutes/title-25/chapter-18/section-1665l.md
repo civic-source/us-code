@@ -3,24 +3,31 @@ title: "Section 1665l - Child sexual abuse prevention and treatment programs"
 usc_title: 25
 usc_section: "1665l"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1665l"
-generated_at: "2026-11-23T21:25:54.631Z"
+generated_at: "2026-12-06T16:16:10.251Z"
 status: "active"
 ---
 
 # § 1665l. Child sexual abuse prevention and treatment programs
 
-- **(a)** The Secretary, acting through the Service, shall establish, consistent with section 1665a of this title , in every Service area, programs involving treatment for—
+- **(a)** Establishment The Secretary, acting through the Service, shall establish, consistent with section 1665a of this title, in every Service area, programs involving treatment for—
   - **(1)** victims of sexual abuse who are Indian children or children in an Indian household; and
   - **(2)** other members of the household or family of the victims described in paragraph (1).
-- **(b)** Funding provided pursuant to this section shall be used for the following:
+- **(b)** Use of funds Funding provided pursuant to this section shall be used for the following:
   - **(1)** To develop and provide community education and prevention programs related to sexual abuse of Indian children or children in an Indian household.
   - **(2)** To identify and provide behavioral health treatment to victims of sexual abuse who are Indian children or children in an Indian household, and to their family members who are affected by sexual abuse.
   - **(3)** To develop prevention and intervention models which incorporate traditional health care practices, cultural values, and community involvement.
   - **(4)** To develop and implement culturally sensitive assessment and diagnostic tools for use in Indian communities and urban centers.
-- **(c)** The programs established under subsection (a) shall be carried out in coordination with programs and services authorized under the Indian Child Protection and Family Violence Prevention Act ( 25 U.S.C. 3201 et seq.).
+- **(c)** Coordination The programs established under subsection (a) shall be carried out in coordination with programs and services authorized under the Indian Child Protection and Family Violence Prevention Act (25 U.S.C. 3201 et seq.).
 
 ## Source Credit
 
 *([Pub. L. 94–437, title VII, § 713](https://www.govinfo.gov/link/plaw/94/public/437), as added [Pub. L. 111–148, title X, § 10221(a)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 935](https://www.govinfo.gov/link/statute/124/935).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Indian Child Protection and Family Violence Prevention Act, referred to in subsec. (c), is title IV of Pub. L. 101–630, Nov. 28, 1990, 104 Stat. 4544, which is classified principally to chapter 34 (§ 3201 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 3201 of this title and Tables.
+Codification Section 713 of Pub. L. 94–437 is based on section 181 of title I of S. 1790, One Hundred Eleventh Congress, as reported by the Committee on Indian Affairs of the Senate in Dec. 2009, which was enacted into law by section 10221(a) of Pub. L. 111–148.
+Prior Provisions A prior section 1665l, Pub. L. 94–437, title VII, § 713, as added Pub. L. 102–573, title VII, § 702(a), Oct. 29, 1992, 106 Stat. 4581, provided for the conduct of the Alaska Native drug and alcohol abuse demonstration project, prior to the general amendment of this subchapter by Pub. L. 111–148.

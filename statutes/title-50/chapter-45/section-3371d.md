@@ -3,16 +3,16 @@ title: "Section 3371d - Designation of counterintelligence officer to lead elect
 usc_title: 50
 usc_section: "3371d"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3371d"
-generated_at: "2026-11-23T21:26:39.048Z"
+generated_at: "2026-12-06T16:16:50.980Z"
 status: "active"
 ---
 
 # § 3371d. Designation of counterintelligence officer to lead election security matters
 
-- **(a)** The Director of National Intelligence shall designate a national counterintelligence officer within the National Counterintelligence and Security Center to lead, manage, and coordinate counterintelligence matters relating to election security.
-- **(b)** The person designated under subsection (a) shall also lead, manage, and coordinate counterintelligence matters relating to risks posed by interference from foreign powers (as defined in section 1801 of this title ) to the following:
+- **(a)** In general The Director of National Intelligence shall designate a national counterintelligence officer within the National Counterintelligence and Security Center to lead, manage, and coordinate counterintelligence matters relating to election security.
+- **(b)** Additional responsibilities The person designated under subsection (a) shall also lead, manage, and coordinate counterintelligence matters relating to risks posed by interference from foreign powers (as defined in section 1801 of this title) to the following:
   - **(1)** The Federal Government election security supply chain.
   - **(2)** Election voting systems and software.
   - **(3)** Voter registration databases.

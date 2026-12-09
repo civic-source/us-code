@@ -1,13 +1,20 @@
 ---
-title: "Section 3342 - Repealed. Pub. L. 102–378, § 2(13)(A) , Oct. 2, 1992 , 106 Stat. 1347 ]"
+title: "Section 3342 - Repealed. Pub. L. 102–378, § 2(13)(A), Oct. 2, 1992, 106 Stat. 1347]"
 usc_title: 5
 usc_section: "3342"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3342"
-generated_at: "2026-11-23T21:25:23.158Z"
+generated_at: "2026-12-06T16:15:41.055Z"
 status: "repealed"
 ---
 
-# [§ 3342. Repealed. Pub. L. 102–378, § 2(13)(A) , Oct. 2, 1992 , 106 Stat. 1347 ]
+# [§ 3342. Repealed. Pub. L. 102–378, § 2(13)(A), Oct. 2, 1992, 106 Stat. 1347]
 
+
+## Notes
+
+Section, added Pub. L. 101–416, § 2(a)(1), Oct. 12, 1990, 104 Stat. 902, related to Federal participants in executive exchange programs.
+A prior section 3342, Pub. L. 89–554, Sept. 6, 1966, 80 Stat. 425, which prohibited details of employees from field service to Executive department in District of Columbia except for temporary duty, details specifically provided for by law, or detailing of one employee from Bureau of Customs for duty in District of Columbia, was repealed by Pub. L. 89–762, § 1(a), Nov. 5, 1966, 80 Stat. 1312.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Section repealed effective Oct. 1, 1991, see section 9(b)(3) of Pub. L. 102–378, set out as an Effective Date of 1992 Amendment note under section 6303 of this title.

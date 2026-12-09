@@ -3,15 +3,15 @@ title: "Section 4801 - Findings and purpose"
 usc_title: 15
 usc_section: "4801"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4801"
-generated_at: "2026-11-23T21:25:40.006Z"
+generated_at: "2026-12-06T16:15:58.650Z"
 status: "active"
 ---
 
 # § 4801. Findings and purpose
 
-- **(a)** The Congress finds that—
+- **(a)** Findings The Congress finds that—
   - **(1)** efforts to reverse the decline of United States industry has been hindered by—
     - **(A)** a serious erosion in the institutions and policies which foster United States competitiveness including a lack of high quality domestic and international economic and scientific data needed to—
       - **(i)** reveal sectoral strengths and weaknesses;
@@ -29,7 +29,7 @@ status: "active"
   - **(4)** the world is moving rapidly toward the creation of an integrated and interdependent economy, a world economy in which the policies of one nation have a major impact on other nations;
   - **(5)** integrated solutions to such issues as trade and investment research, science, and technology, education, and labor retraining and adjustments help the United States compete more effectively in the world economy; and
   - **(6)** government, business, labor, academia, and public interest groups shall cooperate to develop and coordinate long-range strategies to help assure the international competitiveness of the United States economy.
-- **(b)** It is the purpose of this chapter—
+- **(b)** Purpose It is the purpose of this chapter—
   - **(1)** to develop recommendations for long-range strategies for promoting the international competitiveness of the United States industries; and
   - **(2)** to establish the Competitiveness Policy Council which shall—
     - **(A)** analyze information regarding the competitiveness of United States industries and business and trade policy;
@@ -42,3 +42,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 100–418, title V, § 5202](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1455](https://www.govinfo.gov/link/statute/102/1455).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 100–418, title V, § 5201, Aug. 23, 1988, 102 Stat. 1454, provided that: “This subtitle [subtitle C (§§ 5201–5210) of title V of Pub. L. 100–418, enacting this chapter] may be cited as the ‘Competitiveness Policy Council Act’.”

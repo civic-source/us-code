@@ -3,16 +3,16 @@ title: "Section 286xx - Quota increase"
 usc_title: 22
 usc_section: "286xx"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286xx"
-generated_at: "2026-11-23T21:25:58.367Z"
+generated_at: "2026-12-06T16:16:13.717Z"
 status: "active"
 ---
 
 # § 286xx. Quota increase
 
-- **(a)** The United States Governor of the Fund may consent to an increase in the quota of the United States in the Fund equivalent to 40,871,800,000 Special Drawing Rights.
-- **(b)** The authority provided by subsection (a) shall be effective only to such extent or in such amounts as are provided in advance in appropriations Acts.
+- **(a)** In general The United States Governor of the Fund may consent to an increase in the quota of the United States in the Fund equivalent to 40,871,800,000 Special Drawing Rights.
+- **(b)** Subject to appropriations The authority provided by subsection (a) shall be effective only to such extent or in such amounts as are provided in advance in appropriations Acts.
 
 ## Source Credit
 

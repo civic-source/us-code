@@ -3,15 +3,15 @@ title: "Section 8320 - Expansion of Animal and Plant Health Inspection Service a
 usc_title: 7
 usc_section: "8320"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8320"
-generated_at: "2026-11-23T21:25:28.474Z"
+generated_at: "2026-12-06T16:15:46.595Z"
 status: "active"
 ---
 
 # § 8320. Expansion of Animal and Plant Health Inspection Service activities
 
-- **(a)** The Secretary of Agriculture (referred to in this section as the “Secretary”) may utilize existing authorities to give high priority to enhancing and expanding the capacity of the Animal and Plant Health Inspection Service to conduct activities to—
+- **(a)** In general The Secretary of Agriculture (referred to in this section as the “Secretary”) may utilize existing authorities to give high priority to enhancing and expanding the capacity of the Animal and Plant Health Inspection Service to conduct activities to—
   - **(1)** increase the inspection capacity of the Service at international points of origin;
   - **(2)** improve surveillance at ports of entry and customs;
   - **(3)** enhance methods of protecting against the introduction of plant and animal disease organisms by terrorists;
@@ -21,9 +21,14 @@ status: "active"
       - **(i)** State animal health commissions and regulatory agencies for livestock and poultry health; and
       - **(ii)** State agriculture departments; and
   - **(5)** otherwise improve the capacity of the Service to protect against the threat of bioterrorism.
-- **(b)** The Administrator of the Animal and Plant Health Inspection Service may implement a central automated recordkeeping system to provide for the reliable tracking of the status of animal and plant shipments, including those shipments on hold at ports of entry and customs. The Secretary shall ensure that such a system shall be fully accessible to or fully integrated with the Food Safety Inspection Service.
-- **(c)** There is authorized to be appropriated to carry out this section, $30,000,000 for fiscal year 2002, and such sums as may be necessary for each subsequent fiscal year.
+- **(b)** Automated recordkeeping system The Administrator of the Animal and Plant Health Inspection Service may implement a central automated recordkeeping system to provide for the reliable tracking of the status of animal and plant shipments, including those shipments on hold at ports of entry and customs. The Secretary shall ensure that such a system shall be fully accessible to or fully integrated with the Food Safety Inspection Service.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to carry out this section, $30,000,000 for fiscal year 2002, and such sums as may be necessary for each subsequent fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 107–188, title III, § 331](https://www.govinfo.gov/link/plaw/107/public/188), June 12, 2002, [116 Stat. 678](https://www.govinfo.gov/link/statute/116/678).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Public Health Security and Bioterrorism Preparedness and Response Act of 2002, and not as part of the Animal Health Protection Act which comprises this chapter.

@@ -3,9 +3,9 @@ title: "Section 7101 - Issuing and classifying licenses and certificates of regi
 usc_title: 46
 usc_section: "7101"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 7101"
-generated_at: "2026-11-23T21:26:37.075Z"
+generated_at: "2026-12-06T16:16:49.391Z"
 status: "active"
 ---
 
@@ -27,7 +27,7 @@ status: "active"
 - **(e)** An individual may be issued a license under subsection (c)(2) of this section only if the applicant—
   - **(1)** is at least 21 years of age;
   - **(2)** is of sound health and has no physical limitations that would hinder or prevent the performance of a pilot’s duties;
-  - **(3)** has a thorough physical examination each year while holding the license, except that this requirement does not apply to an individual who will serve as a pilot only on a vessel of less than 1,600 gross tons as measured under section 14502 of this title , or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title ;
+  - **(3)** has a thorough physical examination each year while holding the license, except that this requirement does not apply to an individual who will serve as a pilot only on a vessel of less than 1,600 gross tons as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title;
   - **(4)** demonstrates, to the satisfaction of the Secretary, that the applicant has the requisite general knowledge and skill to hold the license;
   - **(5)** demonstrates proficiency in the use of electronic aids to navigation;
   - **(6)** maintains adequate knowledge of the waters to be navigated and knowledge of regulations for the prevention of collisions in those waters;
@@ -37,11 +37,11 @@ status: "active"
   - **(1)** pursers.
   - **(2)** medical doctors.
   - **(3)** professional nurses.
-- **(g)** The Secretary may not issue a license or certificate of registry under this section unless an individual applying for the license or certificate makes available to the Secretary, under section 206(b)(7) of the National Driver Register Act of 1982 ( 23 U.S.C. 401 note), any information contained in the National Driver Register related to an offense described in section 205(a)(3)(A) or (B) of that Act committed by the individual.
+- **(g)** The Secretary may not issue a license or certificate of registry under this section unless an individual applying for the license or certificate makes available to the Secretary, under section 206(b)(7) of the National Driver Register Act of 1982 (23 U.S.C. 401 note), any information contained in the National Driver Register related to an offense described in section 205(a)(3)(A) or (B) of that Act committed by the individual.
 - **(h)** The Secretary may review the criminal record of an individual who applies for a license or certificate of registry under this section.
 - **(i)** The Secretary shall require the testing of an individual who applies for issuance or renewal of a license or certificate of registry under this chapter for use of a dangerous drug in violation of law or Federal regulation.
 - **(j)** The Secretary may issue a license under this section in a class under subsection (c) to an applicant that—
-  - **(1)** has at least 3 months of qualifying service on vessels of the uniformed services (as that term is defined in section 101(a) of title 10 ) of appropriate tonnage or horsepower within the 7-year period immediately preceding the date of application; and
+  - **(1)** has at least 3 months of qualifying service on vessels of the uniformed services (as that term is defined in section 101(a) of title 10) of appropriate tonnage or horsepower within the 7-year period immediately preceding the date of application; and
   - **(2)** satisfies all other requirements for such a license.
 
 | Historical and Revision Notes | Col 2 |
@@ -66,3 +66,13 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 539](https://www.govinfo.gov/link/statute/97/539); [Pub. L. 98–557, § 29(a)](https://www.govinfo.gov/link/plaw/98/public/557), Oct. 30, 1984, [98 Stat. 2873](https://www.govinfo.gov/link/statute/98/2873); [Pub. L. 101–380, title IV, § 4101(a)](https://www.govinfo.gov/link/plaw/101/public/380), Aug. 18, 1990, [104 Stat. 509](https://www.govinfo.gov/link/statute/104/509); [Pub. L. 104–324, title VII, § 720](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3938](https://www.govinfo.gov/link/statute/110/3938); [Pub. L. 113–281, title III, § 305(a)](https://www.govinfo.gov/link/plaw/113/public/281), Dec. 18, 2014, [128 Stat. 3043](https://www.govinfo.gov/link/statute/128/3043).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 7101 46:214 46:224 46:226 46:228 46:229 46:229a 46:229b 46:242 46:243 46:244 46:247 Section 7101(a) provides the authority for the establishment of licenses and certificates of registry for officers and individuals operating vessels who are required to hold them under Subtitle II. Subsection (b) authorizes the Secretary to issue licenses and certificates of registry based on tonnage, means of propulsion, horsepower, vessel operating area, and other reasonable standards. Subsection (c) authorizes the Secretary to issue licenses to masters, mates, engineers, pilots, operators, and radio officers when found qualified as to age, character, habits of life, experience, professional qualifications, and physical fitness. These qualifying standards must by necessity be reasonable and related to the rigors of the profession. Subsection (d) requires the Secretary to establish, when possible, suitable career patterns and service for and other qualifying requirements appropriate to the particular service or industry for the individuals so engaged. Subsection (e) sets forth the requirements that pilots must meet before being issued a license. Subsection (f) authorizes the Secretary to issue certificates of registry to qualified individuals as pursers, medical doctors, and professional nurses.
+Editorial Notes
+References in Text Sections 205(a)(3)(A) or (B) and 206(b)(7) of the National Driver Register Act of 1982, referred to in subsec. (g), are sections 205(a)(3)(A), (B) and 206(b)(7) of Pub. L. 97–364, which are set out as a note under section 401 of Title 23, Highways.
+Amendments 2014—Subsec. (j). Pub. L. 113–281 added subsec. (j). 1996—Subsec. (e)(3). Pub. L. 104–324 inserted “as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title” after “1,600 gross tons”. 1990—Subsecs. (g) to (i). Pub. L. 101–380 added subsecs. (g) to (i). 1984—Subsec. (e)(3). Pub. L. 98–557 inserted exemption for pilots on a vessel of less than 1,600 gross tons.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–380 applicable to incidents occurring after Aug. 18, 1990, see section 1020 of Pub. L. 101–380, set out as an Effective Date note under section 2701 of Title 33, Navigation and Navigable Waters.
+Plan for Licensing Operators of Fishing Industry Vessels Pub. L. 100–424, § 3, Sept. 9, 1988, 102 Stat. 1590, required the Secretary of the department in which the Coast Guard is operating, within two years after Sept. 9, 1988, to prepare and submit to the Congress a plan for the licensing of operators of documented fishing, fish processing, and fish tender vessels.

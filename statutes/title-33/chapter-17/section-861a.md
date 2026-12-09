@@ -1,13 +1,17 @@
 ---
-title: "Section 861a - Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641"
+title: "Section 861a - Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641"
 usc_title: 33
 usc_section: "861a"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 861a"
-generated_at: "2026-11-23T21:26:11.343Z"
+generated_at: "2026-12-06T16:16:27.367Z"
 status: "repealed"
 ---
 
-# § 861a. Repealed. Aug. 10, 1956, ch. 1041, § 53 , 70A Stat. 641
+# § 861a. Repealed. Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641
 
+
+## Notes
+
+Section, act May 18, 1920, ch. 190, § 12, 41 Stat. 604, related to transportation for families of officers and enlisted men on permanent change of station.

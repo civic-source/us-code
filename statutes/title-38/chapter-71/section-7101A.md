@@ -3,9 +3,9 @@ title: "Section 7101A - Members of Board: appointment; pay; performance review"
 usc_title: 38
 usc_section: "7101A"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7101A"
-generated_at: "2026-11-23T21:26:16.833Z"
+generated_at: "2026-12-06T16:16:31.745Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)**
   - **(1)** The members of the Board of Veterans’ Appeals other than the Chairman (and including the Vice Chairman) shall be appointed by the Secretary, with the approval of the President, based upon recommendations of the Chairman.
   - **(2)** Each member of the Board shall be a member in good standing of the bar of a State.
-- **(b)** Members of the Board (other than the Chairman and any member of the Board who is a member of the Senior Executive Service) shall, in accordance with regulations prescribed by the Secretary, be paid basic pay at rates equivalent to the rates payable under section 5372 of title 5 .
+- **(b)** Members of the Board (other than the Chairman and any member of the Board who is a member of the Senior Executive Service) shall, in accordance with regulations prescribed by the Secretary, be paid basic pay at rates equivalent to the rates payable under section 5372 of title 5.
 - **(c)**
   - **(1)**
     - **(A)** The Chairman shall establish a panel to review the performance of members of the Board. The panel shall be comprised of the Chairman and two other members of the Board (other than the Vice Chairman). The Chairman shall periodically rotate membership on the panel so as to ensure that each member of the Board (other than the Vice Chairman) serves as a member of the panel for and within a reasonable period.
@@ -38,10 +38,15 @@ status: "active"
 - **(f)** The Chairman, subject to the approval of the Secretary, shall establish standards for the performance of the job of a member of the Board (other than the Chairman or a member of the Senior Executive Service). Those standards shall establish objective and fair criteria for evaluation of the job performance of a member of the Board.
 - **(g)** The Secretary shall prescribe procedures for the administration of this section, including deadlines and time schedules for different actions under this section.
 
-Deadline
-
-Submission to Congressional Committees
-
 ## Source Credit
 
 *(Added [Pub. L. 103–446, title II, § 201(a)(1)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4655](https://www.govinfo.gov/link/statute/108/4655); amended [Pub. L. 105–368, title X, § 1002](https://www.govinfo.gov/link/plaw/105/public/368), Nov. 11, 1998, [112 Stat. 3363](https://www.govinfo.gov/link/statute/112/3363).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1998—Subsec. (a). Pub. L. 105–368, § 1002(a), designated existing provisions as par. (1) and added par. (2). Subsec. (d)(2). Pub. L. 105–368, § 1002(b), amended par. (2) generally. Prior to amendment, par. (2) read as follows: “Upon removal from the Board under paragraph (1), a member of the Board (other than the Chairman) who was a career or career-conditional employee in the civil service before commencement of service as a member of the Board shall revert to the civil service grade and series held by the member immediately before the appointment of the member to the Board.”
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 103–446, title II, § 201(c), Nov. 2, 1994, 108 Stat. 4657, provided that: “Section 7101A(b) of title 38, United States Code, as added by subsection (a), shall take effect on the first day of the first pay period beginning after December 31, 1994.”
+Save Pay Provision Pub. L. 103–446, title II, § 201(b), Nov. 2, 1994, 108 Stat. 4656, provided that: “The rate of basic pay payable to an individual who is a member of the Board of Veterans’ Appeals on the date of the enactment of this Act [Nov. 2, 1994] may not be reduced by reason of the amendments made by this section [enacting this section and amending section 7101 of this title] to a rate below the rate payable to such individual on the day before such date.”
+Deadline for Establishment of Performance Evaluation Criteria for Board Members Pub. L. 103–446, title II, § 202, Nov. 2, 1994, 108 Stat. 4657, provided that: “(a) Deadline.— The job performance standards required to be established by section 7101A(f) of title 38, United States Code, as added by section 201(a), shall be established not later than 90 days after the date of the enactment of this Act [Nov. 2, 1994]. “(b) Submission to Congressional Committees.— Not later than the date on which the standards referred to in subsection (a) take effect, the Secretary of Veterans Affairs shall submit to the Committees on Veterans’ Affairs of the Senate and House of Representatives a report describing the standards established by the Chairman of the Board of Veterans’ Appeals.”

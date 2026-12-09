@@ -3,31 +3,21 @@ title: "Section 1599b - Employees abroad: travel expenses; health care"
 usc_title: 10
 usc_section: "1599b"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1599b"
-generated_at: "2026-11-23T21:25:32.522Z"
+generated_at: "2026-12-06T16:15:50.953Z"
 status: "active"
 ---
 
 # § 1599b. Employees abroad: travel expenses; health care
 
-- **(a)** The Secretary of Defense may provide civilian employees, and members of their families, abroad with benefits that are comparable to certain benefits that are provided by the Secretary of State to members of the Foreign Service and their families abroad as described in subsections (b) and (c). The Secretary may designate the employees and members of families who are eligible to receive the benefits.
-- **(b)** The Secretary of Defense may pay travel expenses and related expenses for purposes and in amounts that are comparable to the purposes for which, and the amounts in which, travel and related expenses are paid by the Secretary of State under section 901 of the Foreign Service Act of 1980 ( 22 U.S.C. 4081 ).
-- **(c)** The Secretary of Defense may establish a health care program that is comparable to the health care program established by the Secretary of State under section 904 of the Foreign Service Act of 1980 ( 22 U.S.C. 4084 ).
-- **(d)** The Secretary of Defense may enter into agreements with the heads of other departments and agencies of the Government in order to facilitate the payment of expenses authorized by subsection (b) and to carry out a health care program authorized by subsection (c).
-- **(e)** In this section, the term “abroad” means outside—
+- **(a)** In General.— The Secretary of Defense may provide civilian employees, and members of their families, abroad with benefits that are comparable to certain benefits that are provided by the Secretary of State to members of the Foreign Service and their families abroad as described in subsections (b) and (c). The Secretary may designate the employees and members of families who are eligible to receive the benefits.
+- **(b)** Travel and Related Expenses.— The Secretary of Defense may pay travel expenses and related expenses for purposes and in amounts that are comparable to the purposes for which, and the amounts in which, travel and related expenses are paid by the Secretary of State under section 901 of the Foreign Service Act of 1980 (22 U.S.C. 4081).
+- **(c)** Health Care Program.— The Secretary of Defense may establish a health care program that is comparable to the health care program established by the Secretary of State under section 904 of the Foreign Service Act of 1980 (22 U.S.C. 4084).
+- **(d)** Assistance.— The Secretary of Defense may enter into agreements with the heads of other departments and agencies of the Government in order to facilitate the payment of expenses authorized by subsection (b) and to carry out a health care program authorized by subsection (c).
+- **(e)** Abroad Defined.— In this section, the term “abroad” means outside—
   - **(1)** the United States; and
   - **(2)** the territories and possessions of the United States.
-
-In General
-
-Travel and Related Expenses
-
-Health Care Program
-
-Assistance
-
-Abroad Defined
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 508 - Vacancies"
 usc_title: 28
 usc_section: "508"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 508"
-generated_at: "2026-11-23T21:26:01.046Z"
+generated_at: "2026-12-06T16:16:16.756Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 |  | [Uncodified]. | R.S. § 347 (last sentence). |
-|  |  | 1953 Reorg. Plan No. 4, § 1, eff. June 20, 1953 , 67 Stat. 636 . |
+|  |  | 1953 Reorg. Plan No. 4, § 1, eff. June 20, 1953, 67 Stat. 636. |
 
 
 Historical and Revision Notes
@@ -29,3 +29,10 @@ June 20, 1953
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 612](https://www.govinfo.gov/link/statute/80/612); amended [Pub. L. 95–139, § 2](https://www.govinfo.gov/link/plaw/95/public/139), Oct. 19, 1977, [91 Stat. 1171](https://www.govinfo.gov/link/statute/91/1171).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large [Uncodified]. R.S. § 347 (last sentence). 1953 Reorg. Plan No. 4, § 1, eff. June 20, 1953, 67 Stat. 636. The last sentence of R.S. § 347 is cited as authority inasmuch as the function contained therein was the function transferred to the Deputy Attorney General by 1953 Reorg. Plan No. 4. The word “may” is substituted for “have the power”. The words “During any period of time” are omitted as unnecessary.
+Editorial Notes
+Prior Provisions A prior section 508, acts June 25, 1948, ch. 646, 62 Stat. 910; Mar. 2, 1955, ch. 9, § 2(a), 69 Stat. 10; Oct. 11, 1962, Pub. L. 87–793, § 1003(a), 76 Stat. 865; Aug. 14, 1964, Pub. L. 88–426, title III, § 306(a)(1), 78 Stat. 428; Oct. 6, 1964, Pub. L. 88–631, § 3(b), 78 Stat. 1008, related to salaries of United States attorneys, assistant United States attorneys, and special attorneys, prior to repeal by Pub. L. 89–554, § 8(a), and reenactment in section 548 of this title by section 4(c) of Pub. L. 89–554.
+Amendments 1977—Subsec. (b). Pub. L. 95–139 substituted “the Associate Attorney General shall act as Attorney General. The Attorney General may designate the Solicitor General and the Assistant Attorneys General, in further order of succession, to act as Attorney General” for “the Assistant Attorneys General and the Solicitor General, in such order of succession as the Attorney General may from time to time prescribe, shall act as Attorney General”.

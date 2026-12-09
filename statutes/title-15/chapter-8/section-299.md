@@ -3,9 +3,9 @@ title: "Section 299 - Definitions"
 usc_title: 15
 usc_section: "299"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 299"
-generated_at: "2026-11-23T21:25:39.628Z"
+generated_at: "2026-12-06T16:15:58.185Z"
 status: "active"
 ---
 
@@ -18,3 +18,12 @@ status: "active"
 ## Source Credit
 
 *(June 13, 1906, ch. 3289, § 6, [34 Stat. 262](https://www.govinfo.gov/link/statute/34/262); [Pub. L. 91–366, § 1(c)](https://www.govinfo.gov/link/plaw/91/public/366), (d), July 31, 1970, [84 Stat. 690](https://www.govinfo.gov/link/statute/84/690).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1970—Pub. L. 91–366 designated existing provisions as subsec. (a) and added subsecs. (b) and (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendments Amendment by Pub. L. 91–366 effective three months after July 31, 1970, see section 4 of Pub. L. 91–366, set out as a note under section 297 of this title.
+Separability For separability provision of Pub. L. 91–366, see section 2 of Pub. L. 91–366, set out as a note under section 297 of this title.
+Construction of 1970 Amendment Amendment by Pub. L. 91–366 to be held to be in addition to and not in substitution for or limitation of the provisions of any other Act of the United States, see section 3 of Pub. L. 91–366, set out as a note under section 297 of this title.

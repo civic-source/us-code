@@ -1,13 +1,19 @@
 ---
-title: "Section 10581 - Repealed. Pub. L. 115–391, title V, § 504(g)(2) , Dec. 21, 2018 , 132 Stat. 5234"
+title: "Section 10581 - Repealed. Pub. L. 115–391, title V, § 504(g)(2), Dec. 21, 2018, 132 Stat. 5234"
 usc_title: 34
 usc_section: "10581"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10581"
-generated_at: "2026-11-23T21:26:09.676Z"
+generated_at: "2026-12-06T16:16:26.365Z"
 status: "repealed"
 ---
 
-# § 10581. Repealed. Pub. L. 115–391, title V, § 504(g)(2) , Dec. 21, 2018 , 132 Stat. 5234
+# § 10581. Repealed. Pub. L. 115–391, title V, § 504(g)(2), Dec. 21, 2018, 132 Stat. 5234
 
+
+## Notes
+
+Section, Pub. L. 90–351, title I, § 2901, as added Pub. L. 114–255, div. B, title XIV, § 14013, Dec. 13, 2016, 130 Stat. 1298, related to mental health and drug treatment alternatives to incarceration programs.
+Section was formerly classified to section 3797q of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+A prior section 2901 of title I of Pub. L. 90–351, as added Pub. L. 110–199, title I, § 112(a), Apr. 9, 2008, 122 Stat. 672, authorized the Attorney General to make grants for qualified drug treatment programs as alternatives to imprisonment, prior to repeal by Pub. L. 114–255, div. B, title XIV, § 14013, Dec. 13, 2016, 130 Stat. 1298.

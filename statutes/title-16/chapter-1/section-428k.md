@@ -3,9 +3,9 @@ title: "Section 428k - Addition of lands"
 usc_title: 16
 usc_section: "428k"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 428k"
-generated_at: "2026-11-23T21:25:51.511Z"
+generated_at: "2026-12-06T16:16:07.031Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In furtherance of the purposes of sections 428 to 428d and 428e to 428i of this 
 ## Source Credit
 
 *([Pub. L. 86–738](https://www.govinfo.gov/link/plaw/86/public/738), §§ 1, 4, Sept. 8, 1960, [74 Stat. 875](https://www.govinfo.gov/link/statute/74/875), 876; [Pub. L. 108–367, § 6](https://www.govinfo.gov/link/plaw/108/public/367), Oct. 25, 2004, [118 Stat. 1745](https://www.govinfo.gov/link/statute/118/1745).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–367 substituted “Tennessee” for “Tennessee, but the total area commemorating the battle of Fort Donelson shall not exceed 600 acres”.
+Statutory Notes and Related Subsidiaries
+Change of Name “Fort Donelson National Battlefield” and “battlefield” substituted in text for “Fort Donelson National Military Park” and “park”, respectively, in view of redesignation of Fort Donelson National Military Park as Fort Donelson National Battlefield by Pub. L. 86–738, § 4, set out as section 428n of this title.

@@ -3,19 +3,24 @@ title: "Section 1737 - Tracking system for stolen passports"
 usc_title: 8
 usc_section: "1737"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1737"
-generated_at: "2026-11-23T21:25:25.217Z"
+generated_at: "2026-12-06T16:15:44.020Z"
 status: "active"
 ---
 
 # § 1737. Tracking system for stolen passports
 
-- **(a)**
-  - **(1)** Beginning with implementation under section 1722 of this title of the law enforcement and intelligence data system, not later than 72 hours after receiving notification of the loss or theft of a United States or foreign passport, the Attorney General and the Secretary of State, as appropriate, shall enter into such system the corresponding identification number for the lost or stolen passport.
-  - **(2)** To the extent practicable, the Attorney General, in consultation with the Secretary of State, shall enter into such system the corresponding identification numbers for the United States and foreign passports lost or stolen prior to the implementation of such system.
-- **(b)** Until such time as the law enforcement and intelligence data system described in section 1722 of this title is fully implemented, the Attorney General shall enter the data described in subsection (a) into an existing data system being used to determine the admissibility or deportability of aliens.
+- **(a)** Entering stolen passport identification numbers in the interoperable data system
+  - **(1)** In general Beginning with implementation under section 1722 of this title of the law enforcement and intelligence data system, not later than 72 hours after receiving notification of the loss or theft of a United States or foreign passport, the Attorney General and the Secretary of State, as appropriate, shall enter into such system the corresponding identification number for the lost or stolen passport.
+  - **(2)** Entry of information on previously lost or stolen passports To the extent practicable, the Attorney General, in consultation with the Secretary of State, shall enter into such system the corresponding identification numbers for the United States and foreign passports lost or stolen prior to the implementation of such system.
+- **(b)** Transition period Until such time as the law enforcement and intelligence data system described in section 1722 of this title is fully implemented, the Attorney General shall enter the data described in subsection (a) into an existing data system being used to determine the admissibility or deportability of aliens.
 
 ## Source Credit
 
 *([Pub. L. 107–173, title III, § 308](https://www.govinfo.gov/link/plaw/107/public/173), May 14, 2002, [116 Stat. 556](https://www.govinfo.gov/link/statute/116/556).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

@@ -3,9 +3,9 @@ title: "Section 4855 - Cost overruns"
 usc_title: 22
 usc_section: "4855"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4855"
-generated_at: "2026-11-23T21:25:58.652Z"
+generated_at: "2026-12-06T16:16:14.239Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any amount required to complete any capital project described in the Department 
 ## Source Credit
 
 *([Pub. L. 99–399, title IV, § 405](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 865](https://www.govinfo.gov/link/statute/100/865).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 4851(a)(3) of this title, referred to in text, was repealed by Pub. L. 103–236, title I, § 101(c), Apr. 30, 1994, 108 Stat. 388.

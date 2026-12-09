@@ -3,15 +3,15 @@ title: "Section 20120 - Enforcement report"
 usc_title: 49
 usc_section: "20120"
 chapter: 201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20120"
-generated_at: "2026-11-23T21:26:40.705Z"
+generated_at: "2026-12-06T16:16:52.970Z"
 status: "active"
 ---
 
 # § 20120. Enforcement report
 
-- **(a)** Beginning not later than December 31, 2009 , the Secretary of Transportation shall make available to the public and publish on its public Web site an annual report that—
+- **(a)** 1 1 So in original. No subsec. (b) has been enacted. In General.— Beginning not later than December 31, 2009, the Secretary of Transportation shall make available to the public and publish on its public Web site an annual report that—
   - **(1)** provides a summary of railroad safety and hazardous materials compliance inspections and audits that Federal or State inspectors conducted in the prior fiscal year organized by type of alleged violation, including track, motive power and equipment, signal, grade crossing, operating practices, accident and incident reporting, and hazardous materials;
   - **(2)** provides a summary of all enforcement actions taken by the Secretary or the Federal Railroad Administration during the prior fiscal year, including—
     - **(A)** the number of civil penalties assessed;
@@ -37,8 +37,15 @@ status: "active"
   - **(6)** provides an explanation regarding any changes in the Secretary’s or the Federal Railroad Administration’s enforcement programs or policies that may substantially affect the information reported; and
   - **(7)** includes any additional information that the Secretary determines is useful to improve the transparency of its enforcement program.
 
-In General
-
 ## Source Credit
 
 *(Added [Pub. L. 110–432, div. A, title III, § 303(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4878](https://www.govinfo.gov/link/statute/122/4878); amended [Pub. L. 114–94, div. A, title XI, § 11316(d)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1676](https://www.govinfo.gov/link/statute/129/1676).)*
+
+## Notes
+
+1 So in original. No subsec. (b) has been enacted.
+2 So in original. Probably should be “provides”.
+Editorial Notes
+Amendments 2015—Subsec. (a). Pub. L. 114–94, § 11316(d)(1), substituted “Web site” for “website” in introductory provisions. Subsec. (a)(1). Pub. L. 114–94, § 11316(d)(2), substituted “accident and incident reporting” for “accident and incidence reporting”. Subsec. (a)(2)(G). Pub. L. 114–94, § 11316(d)(3), inserted “and” at end. Subsec. (a)(5)(B). Pub. L. 114–94, § 11316(d)(4), substituted “administrative hearing officer or administrative law judge” for “Administrative Hearing Officer or Administrative Law Judge”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.

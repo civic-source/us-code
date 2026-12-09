@@ -3,15 +3,15 @@ title: "Section 194 - Lands held in private, municipal, or State ownership not a
 usc_title: 16
 usc_section: "194"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 194"
-generated_at: "2026-11-23T21:25:51.389Z"
+generated_at: "2026-12-06T16:16:06.893Z"
 status: "active"
 ---
 
 # § 194. Lands held in private, municipal, or State ownership not affected
 
-No lands located within the park boundaries held in private, municipal, or State ownership on January 26, 1915 , shall be affected by or subject to the provisions of sections 191, 193, 195, and 195a of this title.
+No lands located within the park boundaries held in private, municipal, or State ownership on January 26, 1915, shall be affected by or subject to the provisions of sections 191, 193, 195, and 195a of this title.
 
 
 ## Source Credit

@@ -3,16 +3,16 @@ title: "Section 4906 - Establishment of Data Bank"
 usc_title: 15
 usc_section: "4906"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4906"
-generated_at: "2026-11-23T21:25:40.008Z"
+generated_at: "2026-12-06T16:15:58.652Z"
 status: "active"
 ---
 
 # § 4906. Establishment of Data Bank
 
-- **(a)** Within 2 years after August 23, 1988 , the Secretary of Commerce shall establish the Data Bank. The Secretary shall manage the Data Bank. The Data Bank shall consist of two data systems, to be designated the International Economic Data System, as described in subsection (b) and the Export Promotion Data System, as described in subsection (c).
-- **(b)** The International Economic Data System shall include current and historical information determined by the Secretary to be useful (after the consultation required by section 4904 of this title ) to policymakers and analysts concerned with international economics and trade and which shall include data compiled or obtained by appropriate executive agencies. Such information shall not identify parties to transactions. Such information may include data for the United States and countries with which the United States has important economic relations including—
+- **(a)** Establishment Within 2 years after August 23, 1988, the Secretary of Commerce shall establish the Data Bank. The Secretary shall manage the Data Bank. The Data Bank shall consist of two data systems, to be designated the International Economic Data System, as described in subsection (b) and the Export Promotion Data System, as described in subsection (c).
+- **(b)** International Economic Data System The International Economic Data System shall include current and historical information determined by the Secretary to be useful (after the consultation required by section 4904 of this title) to policymakers and analysts concerned with international economics and trade and which shall include data compiled or obtained by appropriate executive agencies. Such information shall not identify parties to transactions. Such information may include data for the United States and countries with which the United States has important economic relations including—
   - **(1)** data on imports and exports, including—
     - **(A)** aggregate import and export data for the United States and for each foreign country;
     - **(B)** industry-specific import and export data for each foreign country;
@@ -35,7 +35,7 @@ status: "active"
     - **(A)** data concerning the country shipping the import, the State of first destination, and the original part 1 1 So in original. Probably should be “port”. of entry for imports of goods and, to the extent possible, services; and
     - **(B)** data concerning the State of the exporter, the port of departure, and the country of first destination for export of goods and, to the extent possible, services; and
   - **(8)** any other economic and trade data collected by the Federal Government that the Secretary determines to be useful in carrying out the purposes of this chapter.
-- **(c)** The export promotion data system shall include data and information collected by the Federal Government on the industrial sectors and markets of foreign countries which are determined by the Secretary (after consultation required by section 4904 of this title ) to be of the greatest interest to United States business firms that are engaged in export-related activities and to Federal and State agencies that promote exports, while providing for the confidentiality of proprietary business information, and shall be designed to use the most effective means of disseminating data and information electronically through the Department, or Department-designated offices, or through other available data bases in an accurate and timely manner. Such data system shall monitor, organize, and disseminate selected information on—
+- **(c)** Export Promotion Data System The export promotion data system shall include data and information collected by the Federal Government on the industrial sectors and markets of foreign countries which are determined by the Secretary (after consultation required by section 4904 of this title) to be of the greatest interest to United States business firms that are engaged in export-related activities and to Federal and State agencies that promote exports, while providing for the confidentiality of proprietary business information, and shall be designed to use the most effective means of disseminating data and information electronically through the Department, or Department-designated offices, or through other available data bases in an accurate and timely manner. Such data system shall monitor, organize, and disseminate selected information on—
   - **(1)** specific business opportunities in foreign countries;
   - **(2)** specific industrial sectors within foreign countries with high export potential such as—
     - **(A)** size of the market;
@@ -56,3 +56,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 100–418, title V, § 5406](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1464](https://www.govinfo.gov/link/statute/102/1464).)*
+
+## Notes
+
+1 So in original. Probably should be “port”.

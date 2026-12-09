@@ -3,9 +3,9 @@ title: "Section 8524 - Disposal of remaining assets"
 usc_title: 38
 usc_section: "8524"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8524"
-generated_at: "2026-11-23T21:26:16.916Z"
+generated_at: "2026-12-06T16:16:31.846Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The remainder of such assets or their proceeds shall become assets of the United
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1261](https://www.govinfo.gov/link/statute/72/1261), § 5224; [Pub. L. 99–576, title VII, § 701(103)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3300](https://www.govinfo.gov/link/statute/100/3300); renumbered § 8524, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(b)(1)](https://www.govinfo.gov/link/plaw/102/public/83), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 5224 of this title as this section. Pub. L. 102–83 substituted “Secretary” for “Administrator” and “Secretary’s” for “Administrator’s” wherever appearing. 1986—Pub. L. 99–576 substituted “the Administrator’s” for “his” in two places, and “the Administrator” for “him”.

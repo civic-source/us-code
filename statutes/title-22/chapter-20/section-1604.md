@@ -1,13 +1,21 @@
 ---
-title: "Section 1604 - Repealed. Aug. 26, 1954, ch. 937 , title V, § 542(a)(5), 68 Stat. 861"
+title: "Section 1604 - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(5), 68 Stat. 861"
 usc_title: 22
 usc_section: "1604"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1604"
-generated_at: "2026-11-23T21:25:58.403Z"
+generated_at: "2026-12-06T16:16:13.794Z"
 status: "repealed"
 ---
 
-# §§ 1601 to 1604. Repealed. Aug. 26, 1954, ch. 937 , title V, § 542(a)(5), 68 Stat. 861
+# §§ 1601 to 1604. Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(5), 68 Stat. 861
 
+
+## Notes
+
+Section 1601, acts Oct. 6, 1949, ch. 626, title II, § 201, 63 Stat. 716; July 26, 1950, ch. 491, § 5, 64 Stat. 375, related to appropriations for Greece, Turkey, and Iran.
+Section 1602, acts Oct. 6, 1949, ch. 626, title III, § 301, 63 Stat. 716; July 26, 1950, ch. 491, § 6, 64 Stat. 375, related to military assistance to Republics of Korea and Philippines.
+Section 1603, acts Oct. 6, 1949, ch. 626, title III, § 302, 63 Stat. 716; July 26, 1950, ch. 491, § 7, 64 Stat. 375, related to appropriations for military assistance to Republics of Korea and Philippines.
+Section 1604, acts Oct. 6, 1949, ch. 626, title III, § 303, 63 Stat. 716; July 26, 1950, ch. 491, § 8, 64 Stat. 375, related to appropriations for general area of China.
+See section 2151 et seq. of this title.

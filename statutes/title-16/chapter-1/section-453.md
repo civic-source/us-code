@@ -3,9 +3,9 @@ title: "Section 453 - Donations of land for park purposes near or adjacent to Na
 usc_title: 16
 usc_section: "453"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 453"
-generated_at: "2026-11-23T21:25:51.543Z"
+generated_at: "2026-12-06T16:16:07.065Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized to accept for park purposes any land
 ## Source Credit
 
 *(June 12, 1917, ch. 27, § 1, [40 Stat. 152](https://www.govinfo.gov/link/statute/40/152).)*
+
+## Notes
+
+Editorial Notes
+Codification “Government national forest” substituted in text for “Government forest reserve” on authority of act Mar. 4, 1907, ch. 2907, 34 Stat. 1269, which provided that forest reserves shall hereafter be known as national forests.

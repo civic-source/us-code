@@ -3,9 +3,9 @@ title: "Section 5653 - Equitable treatment of high-value and value-added United 
 usc_title: 7
 usc_section: "5653"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5653"
-generated_at: "2026-11-23T21:25:28.364Z"
+generated_at: "2026-12-06T16:15:46.451Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In the case of any program operated by the Secretary or the Commodity Credit Cor
 ## Source Credit
 
 *([Pub. L. 95–501, title III, § 302](https://www.govinfo.gov/link/plaw/95/public/501), formerly § 303, as added [Pub. L. 101–624, title XV, § 1531](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3680](https://www.govinfo.gov/link/statute/104/3680); renumbered § 302 and amended [Pub. L. 110–246, title III, § 3103(b)(2)](https://www.govinfo.gov/link/plaw/110/public/246), (3), June 18, 2008, [122 Stat. 1832](https://www.govinfo.gov/link/statute/122/1832).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 302 of Pub. L. 95–501 was renumbered section 301 and is classified to section 5652 of this title.
+Amendments 2008—Pub. L. 110–246, § 3103(b)(3), struck out “, such as that established under section 5651 of this title,” after “any program”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment by Pub. L. 110–246 effective May 22, 2008, see section 4(b) of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.

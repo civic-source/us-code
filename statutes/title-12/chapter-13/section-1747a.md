@@ -3,9 +3,9 @@ title: "Section 1747a - Eligibility for insurance"
 usc_title: 12
 usc_section: "1747a"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1747a"
-generated_at: "2026-11-23T21:25:36.925Z"
+generated_at: "2026-12-06T16:15:55.869Z"
 status: "active"
 ---
 
@@ -20,3 +20,8 @@ status: "active"
 ## Source Credit
 
 *(June 27, 1934, ch. 847, title VII, § 702, as added Aug. 10, 1948, ch. 832, title IV, § 401, [62 Stat. 1276](https://www.govinfo.gov/link/statute/62/1276); amended Apr. 20, 1950, ch. 94, title I, § 122, [64 Stat. 59](https://www.govinfo.gov/link/statute/64/59); Sept. 1, 1951, ch. 378, title VI, § 609(a), [65 Stat. 316](https://www.govinfo.gov/link/statute/65/316); [Pub. L. 90–19, § 1(a)(3)](https://www.govinfo.gov/link/plaw/90/public/19), May 25, 1967, [81 Stat. 17](https://www.govinfo.gov/link/statute/81/17).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1967—Pub. L. 90–19 substituted “Secretary” for “Commissioner” wherever appearing in subsecs. (a)(1), (2), (b), and (c). 1951—Subsec. (c). Act Sept. 1, 1951, added subsec. (c). 1950—Act Apr. 20, 1950, substituted “Commissioner” for “Administrator” wherever appearing.

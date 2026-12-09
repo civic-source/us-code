@@ -3,9 +3,9 @@ title: "Section 481 - Plates, stones, or analog, digital, or electronic images f
 usc_title: 18
 usc_section: "481"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 481"
-generated_at: "2026-11-23T21:25:43.965Z"
+generated_at: "2026-12-06T16:16:04.693Z"
 status: "active"
 ---
 
@@ -16,4 +16,10 @@ Whoever, within the United States except by lawful authority, controls, holds, o
 
 ## Source Credit
 
-*(June 25, 1948, ch. 645, [62 Stat. 708](https://www.govinfo.gov/link/statute/62/708); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 107–56, title III, § 375(d)(1)](https://www.govinfo.gov/link/plaw/107/public/56) –(3), Oct. 26, 2001, [115 Stat. 341](https://www.govinfo.gov/link/statute/115/341).)*
+*(June 25, 1948, ch. 645, [62 Stat. 708](https://www.govinfo.gov/link/statute/62/708); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 107–56, title III, § 375(d)(1)](https://www.govinfo.gov/link/plaw/107/public/56)–(3), Oct. 26, 2001, [115 Stat. 341](https://www.govinfo.gov/link/statute/115/341).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 275 (Mar. 4, 1909, ch. 321, § 161, 35 Stat. 1118). References to persons causing, procuring, assisting or aiding were omitted as unnecessary as such persons are made principals by section 2 of this title. Changes in phraseology were made.
+Editorial Notes
+Amendments 2001—Pub. L. 107–56 substituted “, stones, or analog, digital, or electronic images” for “or stones” in section catchline and “25 years” for “five years” in last par. and inserted after second par. “Whoever, with intent to defraud, makes, executes, acquires, scans, captures, records, receives, transmits, reproduces, sells, or has in such person’s control, custody, or possession, an analog, digital, or electronic image of any bond, certificate, obligation, or other security of any foreign government, or of any treasury note, bill, or promise to pay, lawfully issued by such foreign government and intended to circulate as money; or”. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000” in last par.

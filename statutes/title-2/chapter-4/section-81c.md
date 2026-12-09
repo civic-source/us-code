@@ -1,13 +1,19 @@
 ---
-title: "Section 81c - Repealed. Pub. L. 104–186, title II, § 204(27) –(29), Aug. 20, 1996 , 110 Stat. 1734"
+title: "Section 81c - Repealed. Pub. L. 104–186, title II, § 204(27)–(29), Aug. 20, 1996, 110 Stat. 1734"
 usc_title: 2
 usc_section: "81c"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 81c"
-generated_at: "2026-11-23T21:25:21.128Z"
+generated_at: "2026-12-06T16:15:39.446Z"
 status: "repealed"
 ---
 
-# §§ 81a to 81c. Repealed. Pub. L. 104–186, title II, § 204(27) –(29), Aug. 20, 1996 , 110 Stat. 1734
+# §§ 81a to 81c. Repealed. Pub. L. 104–186, title II, § 204(27)–(29), Aug. 20, 1996, 110 Stat. 1734
 
+
+## Notes
+
+Section 81a, act July 26, 1949, ch. 366, 63 Stat. 482, related to audits and reports of fiscal records of Sergeant at Arms of House.
+Section 81b, based on H. Res. No. 465, Eighty-fourth Congress, Apr. 11, 1956, enacted into permanent law by act June 27, 1956, ch. 453, title I, § 103, 70 Stat. 370, related to payment from House contingent fund for restoration or adjustment of trust fund account of Sergeant at Arms.
+Section 81c, based on H. Res. No. 144, Eighty-fifth Congress, Feb. 7, 1957, enacted into permanent law by Pub. L. 85–75, title I, § 103, July 1, 1957, 71 Stat. 256, related to purchase of and payment for insurance of office funds of Sergeant at Arms of House.

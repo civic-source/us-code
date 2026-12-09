@@ -3,9 +3,9 @@ title: "Section 396d - Rules and regulations governing operations; limitations o
 usc_title: 25
 usc_section: "396d"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 396d"
-generated_at: "2026-11-23T21:25:54.571Z"
+generated_at: "2026-12-06T16:16:10.029Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All operations under any oil, gas, or other mineral lease issued pursuant to the
 ## Source Credit
 
 *(May 11, 1938, ch. 198, § 4, [52 Stat. 348](https://www.govinfo.gov/link/statute/52/348).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Repeal of Inconsistent Acts For repeal of inconsistent acts, see section 7 of act May 11, 1938, set out as a note under section 396a of this title.

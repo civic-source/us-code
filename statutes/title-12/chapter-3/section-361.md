@@ -3,9 +3,9 @@ title: "Section 361 - Bills receivable, bills of exchange, acceptances; regulati
 usc_title: 12
 usc_section: "361"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 361"
-generated_at: "2026-11-23T21:25:36.788Z"
+generated_at: "2026-12-06T16:15:55.616Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The discount and rediscount and the purchase and sale by any Federal reserve ban
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 13 (par.), [38 Stat. 264](https://www.govinfo.gov/link/statute/38/264); Sept. 7, 1916, ch. 461, [39 Stat. 753](https://www.govinfo.gov/link/statute/39/753); Aug. 23, 1935, ch. 614, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is based on the tenth par. of section 13 of act Dec. 23, 1913, as amended. The tenth par. constituted the eighth par. of section 13 in 1916 (39 Stat. 753), became the ninth par. in 1923 (42 Stat. 1478), and became the tenth par. in 1932 (47 Stat. 715). For further details, see Codification notes under sections 342 to 344 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed the name of the Federal Reserve Board to Board of Governors of the Federal Reserve System.

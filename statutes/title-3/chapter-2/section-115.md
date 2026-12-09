@@ -3,9 +3,9 @@ title: "Section 115 - Veterans’ preference"
 usc_title: 3
 usc_section: "115"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 115"
-generated_at: "2026-11-23T21:25:20.107Z"
+generated_at: "2026-12-06T16:15:38.805Z"
 status: "active"
 ---
 
@@ -17,6 +17,9 @@ status: "active"
     - **(A)** a confidential or policy-making position; or
     - **(B)** a position for which political affiliation or political philosophy is otherwise an important qualification; and
   - **(2)** that any individual selected for such position is expected to vacate the position at or before the end of the President’s term (or terms) of office.
+
+  Each individual appointed to a position described in the preceding sentence as to which the expectation described in paragraph (2) applies shall be notified as to such expectation, in writing, at the time of appointment to such position.
+
 
 ## Source Credit
 

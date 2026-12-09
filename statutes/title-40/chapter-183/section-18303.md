@@ -3,18 +3,18 @@ title: "Section 18303 - Standards for arbitrators"
 usc_title: 40
 usc_section: "18303"
 chapter: 183
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 18303"
-generated_at: "2026-11-23T21:26:14.991Z"
+generated_at: "2026-12-06T16:16:32.355Z"
 status: "active"
 ---
 
 # § 18303. Standards for arbitrators
 
-- **(a)** In this section, the term “public welfare” includes, with respect to arbitration under an interstate compact—
+- **(a)** Definition.— In this section, the term “public welfare” includes, with respect to arbitration under an interstate compact—
   - **(1)** the financial ability of the individual jurisdictions participating in the compact to pay for the costs of providing public transit services; and
   - **(2)** the average per capita tax burden, during the term of the collective bargaining agreement to which the arbitration relates, of the residents of the Washington metropolitan area, and the effect of an arbitration award rendered under that arbitration on the respective income or property tax rates of the jurisdictions that provide subsidy payments to the interstate compact agency established under the compact.
-- **(b)** An arbitrator rendering an arbitration award involving the employees of an interstate compact agency operating in the national capital area may not make a finding or a decision for inclusion in a collective bargaining agreement governing conditions of employment without considering the following factors:
+- **(b)** Factors in Making Arbitration Award.— An arbitrator rendering an arbitration award involving the employees of an interstate compact agency operating in the national capital area may not make a finding or a decision for inclusion in a collective bargaining agreement governing conditions of employment without considering the following factors:
   - **(1)** The existing terms and conditions of employment of the employees in the bargaining unit.
   - **(2)** All available financial resources of the interstate compact agency.
   - **(3)** The annual increase or decrease in consumer prices for goods and services as reflected in the most recent consumer price index for the Washington metropolitan area, published by the Bureau of Labor Statistics.
@@ -25,32 +25,18 @@ status: "active"
     - **(B)** all benefits received by the employees, including previous bonuses, insurance, and pensions; and
     - **(C)** the continuity and stability of employment.
   - **(7)** The public welfare.
-- **(c)** An arbitrator rendering an arbitration award involving the employees of an interstate compact agency operating in the national capital area may not, with respect to a collective bargaining agreement governing conditions of employment, provide for salaries and other benefits that exceed the ability of the interstate compact agency, or of any governmental jurisdiction that provides subsidy payments or budgetary assistance to the interstate compact agency, to obtain the necessary financial resources to pay for wage and benefit increases for employees of the interstate compact agency.
-- **(d)**
-  - **(1)** In resolving a dispute submitted to arbitration involving the employees of an interstate compact agency operating in the national capital area, the arbitrator shall issue a written award that demonstrates that all the factors set forth in subsections (b) and (c) have been considered and applied.
-  - **(2)** An award may grant an increase in pay rates or benefits (including insurance and pension benefits), or reduce hours of work, only if the arbitrator concludes that any costs to the agency do not adversely affect the public welfare.
-  - **(3)** The arbitrator’s conclusion regarding the public welfare must be supported by substantial evidence.
+- **(c)** Ability To Finance Salaries and Benefits Provided in Award.— An arbitrator rendering an arbitration award involving the employees of an interstate compact agency operating in the national capital area may not, with respect to a collective bargaining agreement governing conditions of employment, provide for salaries and other benefits that exceed the ability of the interstate compact agency, or of any governmental jurisdiction that provides subsidy payments or budgetary assistance to the interstate compact agency, to obtain the necessary financial resources to pay for wage and benefit increases for employees of the interstate compact agency.
+- **(d)** Requirements for Final Award.—
+  - **(1)** Written award.— In resolving a dispute submitted to arbitration involving the employees of an interstate compact agency operating in the national capital area, the arbitrator shall issue a written award that demonstrates that all the factors set forth in subsections (b) and (c) have been considered and applied.
+  - **(2)** Prerequisites.— An award may grant an increase in pay rates or benefits (including insurance and pension benefits), or reduce hours of work, only if the arbitrator concludes that any costs to the agency do not adversely affect the public welfare.
+  - **(3)** Substantial evidence.— The arbitrator’s conclusion regarding the public welfare must be supported by substantial evidence.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 18303(a) | 40:1302(6). | Pub. L. 104–50, title IV , §§ 403(3), (6), 404, Nov. 15, 1995 , 109 Stat. 464 . |
+| 18303(a) | 40:1302(6). | Pub. L. 104–50, title IV, §§ 403(3), (6), 404, Nov. 15, 1995, 109 Stat. 464. |
 | 18303(b)–(d) | 40:1302(3). |  |
 |  | 40:1303. |  |
 
-
-Definition
-
-Factors in Making Arbitration Award
-
-Ability To Finance Salaries and Benefits Provided in Award
-
-Requirements for Final Award.—
-
-Written award
-
-Prerequisites
-
-Substantial evidence
 
 Historical and Revision Notes
 
@@ -67,3 +53,7 @@ Nov. 15, 1995
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1292](https://www.govinfo.gov/link/statute/116/1292).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 18303(a) 40:1302(6). Pub. L. 104–50, title IV, §§ 403(3), (6), 404, Nov. 15, 1995, 109 Stat. 464. 18303(b)–(d) 40:1302(3). 40:1303. The text of 40:1302(3) and 1303(b) is combined because 40:1303(b) is the only place the definition of “funding ability” is used in the revised chapter.

@@ -3,9 +3,9 @@ title: "Section 3349d - Notification of intent to nominate during certain recess
 usc_title: 5
 usc_section: "3349d"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3349d"
-generated_at: "2026-11-23T21:25:23.161Z"
+generated_at: "2026-12-06T16:15:41.058Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–277, div. C, title I, § 151(b)](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–615](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 30 days after Oct. 21, 1998, and applicable to any office that becomes vacant after such effective date, with certain exceptions, see section 151(d) of Pub. L. 105–277, set out as a note under section 3345 of this title.

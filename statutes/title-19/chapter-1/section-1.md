@@ -3,9 +3,9 @@ title: "Section 1 - Expenses from fees collected"
 usc_title: 19
 usc_section: "1"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:42.681Z"
+generated_at: "2026-12-06T16:16:01.435Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Beginning in fiscal year 1998 and thereafter, such sums as may be necessary for 
 ## Source Credit
 
 *([Pub. L. 105–61, title I](https://www.govinfo.gov/link/plaw/105/public/61), Oct. 10, 1997, [111 Stat. 1279](https://www.govinfo.gov/link/statute/111/1279).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions, personnel, assets, and liabilities of the United States Customs Service of the Department of the Treasury, including functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 203(1), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For establishment of U.S. Customs and Border Protection in the Department of Homeland Security, treated as if included in Pub. L. 107–296 as of Nov. 25, 2002, see section 211 of Title 6, as amended generally by Pub. L. 114–125, and section 802(b) of Pub. L. 114–125, set out as a note under section 211 of Title 6.

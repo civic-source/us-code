@@ -3,9 +3,9 @@ title: "Section 1103 - Budget ceiling"
 usc_title: 31
 usc_section: "1103"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1103"
-generated_at: "2026-11-23T21:26:10.536Z"
+generated_at: "2026-12-06T16:16:25.592Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Congress reaffirms its commitment that budget outlays of the United States Gover
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1103 | 31:27. | Oct. 10, 1978 , Pub. L. 95–435, § 7 , 92 Stat. 1053 ; restated Oct. 7, 1980 , Pub. L. 96–389, § 3 , 94 Stat. 1553 . |
+| 1103 | 31:27. | Oct. 10, 1978, Pub. L. 95–435, § 7, 92 Stat. 1053; restated Oct. 7, 1980, Pub. L. 96–389, § 3, 94 Stat. 1553. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Pub. L. 96–389, § 3
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 908](https://www.govinfo.gov/link/statute/96/908).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1103 31:27. Oct. 10, 1978, Pub. L. 95–435, § 7, 92 Stat. 1053; restated Oct. 7, 1980, Pub. L. 96–389, § 3, 94 Stat. 1553. The word “total” is omitted as surplus. The words “for a fiscal year” are substituted for “beginning with Fiscal Year 1981” because of the restatement and to eliminate executed words. The words “for that year” are added because of the restatement.

@@ -3,9 +3,9 @@ title: "Section 3330a - Preference eligibles; administrative redress"
 usc_title: 5
 usc_section: "3330a"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3330a"
-generated_at: "2026-11-23T21:25:23.154Z"
+generated_at: "2026-12-06T16:15:41.050Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)**
   - **(1)**
     - **(A)** A preference eligible who alleges that an agency has violated such individual’s rights under any statute or regulation relating to veterans’ preference may file a complaint with the Secretary of Labor.
-    - **(B)** A veteran described in section 3304( l )(1) who alleges that an agency has violated such section with respect to such veteran may file a complaint with the Secretary of Labor.
+    - **(B)** A veteran described in section 3304(l)(1) who alleges that an agency has violated such section with respect to such veteran may file a complaint with the Secretary of Labor.
   - **(2)**
     - **(A)** A complaint under this subsection must be filed within 60 days after the date of the alleged violation.
     - **(B)** Such complaint shall be in writing, be in such form as the Secretary may prescribe, specify the agency against which the complaint is filed, and contain a summary of the allegations that form the basis for the complaint.
@@ -44,3 +44,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–339, § 3(a)](https://www.govinfo.gov/link/plaw/105/public/339), Oct. 31, 1998, [112 Stat. 3182](https://www.govinfo.gov/link/statute/112/3182); amended [Pub. L. 108–454, title VIII, § 804(a)](https://www.govinfo.gov/link/plaw/108/public/454), Dec. 10, 2004, [118 Stat. 3626](https://www.govinfo.gov/link/statute/118/3626); [Pub. L. 118–188, § 2(a)(2)(A)(i)(II)](https://www.govinfo.gov/link/plaw/118/public/188), Dec. 23, 2024, [138 Stat. 2645](https://www.govinfo.gov/link/statute/138/2645).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a)(1)(B). Pub. L. 118–188 substituted “3304(l)(1)” for “3304(f)(1)”. 2004—Subsec. (a)(1). Pub. L. 108–454 designated existing provisions as subpar. (A) and added subpar. (B).

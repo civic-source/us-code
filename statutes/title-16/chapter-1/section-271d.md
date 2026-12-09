@@ -3,17 +3,23 @@ title: "Section 271d - Administration, protection, and development"
 usc_title: 16
 usc_section: "271d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 271d"
-generated_at: "2026-11-23T21:25:51.403Z"
+generated_at: "2026-12-06T16:16:06.911Z"
 status: "active"
 ---
 
 # § 271d. Administration, protection, and development
 
-Subject to the provisions of this subchapter, the administration, protection, and development of the Canyonlands National Park, as established pursuant to this subchapter, shall be exercised by the Secretary of the Interior in accordance with the provisions of the Act of August 25, 1916 ( 39 Stat. 535 ; 16 U.S.C. 1 and the following), 1 1 See References in Text note below. as amended and supplemented.
+Subject to the provisions of this subchapter, the administration, protection, and development of the Canyonlands National Park, as established pursuant to this subchapter, shall be exercised by the Secretary of the Interior in accordance with the provisions of the Act of August 25, 1916 (39 Stat. 535; 16 U.S.C. 1 and the following),1 1 See References in Text note below. as amended and supplemented.
 
 
 ## Source Credit
 
 *([Pub. L. 88–590, § 5](https://www.govinfo.gov/link/plaw/88/public/590), Sept. 12, 1964, [78 Stat. 939](https://www.govinfo.gov/link/statute/78/939).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Act of August 25, 1916 (39 Stat. 535; 16 U.S.C. 1 and the following), referred to in text, is act Aug. 25, 1916, ch. 408, 39 Stat. 535, known as the National Park Service Organic Act, which enacted sections 1, 2, 3, and 4 of this title and provisions set out as a note under section 100101 of Title 54, National Park Service and Related Programs. Sections 1 to 4 of the Act were repealed and restated as section 1865(a) of Title 18, Crimes and Criminal Procedure, and section 100101(a), chapter 1003, and sections 100751(a), 100752, 100753, and 102101 of Title 54 by Pub. L. 113–287, §§ 3, 4(a)(1), 7, Dec. 19, 2014, 128 Stat. 3094, 3260, 3272. For complete classification of this Act to the Code, see Tables. For disposition of former sections of this title, see Disposition Table preceding section 100101 of Title 54.

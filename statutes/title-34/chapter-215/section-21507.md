@@ -3,17 +3,17 @@ title: "Section 21507 - Implementation plan"
 usc_title: 34
 usc_section: "21507"
 chapter: 215
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 21507"
-generated_at: "2026-11-23T21:26:09.813Z"
+generated_at: "2026-12-06T16:16:26.482Z"
 status: "active"
 ---
 
 # § 21507. Implementation plan
 
-- **(a)** Not later than 90 days after February 8, 2016 , the Secretary of Homeland Security, the Secretary of State, and the Attorney General shall develop a process by which to implement section 21503(e)(5) of this title and the provisions of section 212b of title 22 .
-- **(b)** Not later than 90 days after February 8, 2016 , the Secretary of Homeland Security, the Secretary of State, and the Attorney General shall jointly submit a report to, and shall consult with, the appropriate congressional committees on the process developed under subsection (a), which shall include a description of the proposed process and a timeline and plan for implementation of that process, and shall identify the resources required to effectively implement that process.
-- **(c)** In this section, the term “appropriate congressional committees” means—
+- **(a)** In general Not later than 90 days after February 8, 2016, the Secretary of Homeland Security, the Secretary of State, and the Attorney General shall develop a process by which to implement section 21503(e)(5) of this title and the provisions of section 212b of title 22.
+- **(b)** Reporting requirement Not later than 90 days after February 8, 2016, the Secretary of Homeland Security, the Secretary of State, and the Attorney General shall jointly submit a report to, and shall consult with, the appropriate congressional committees on the process developed under subsection (a), which shall include a description of the proposed process and a timeline and plan for implementation of that process, and shall identify the resources required to effectively implement that process.
+- **(c)** “Appropriate congressional committees” defined In this section, the term “appropriate congressional committees” means—
   - **(1)** the Committee on Foreign Relations of the Senate;
   - **(2)** the Committee on Foreign Affairs of the House of Representatives;
   - **(3)** the Committee on Homeland Security and Governmental Affairs of the Senate;
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 114–119, § 9](https://www.govinfo.gov/link/plaw/114/public/119), Feb. 8, 2016, [130 Stat. 25](https://www.govinfo.gov/link/statute/130/25).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 16935f of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

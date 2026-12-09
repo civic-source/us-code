@@ -3,9 +3,9 @@ title: "Section 3737 - Running mates"
 usc_title: 14
 usc_section: "3737"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3737"
-generated_at: "2026-11-23T21:25:35.457Z"
+generated_at: "2026-12-06T16:15:53.731Z"
 status: "active"
 ---
 
@@ -23,3 +23,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–322, § 1](https://www.govinfo.gov/link/plaw/96/public/322), Aug. 4, 1980, [94 Stat. 1008](https://www.govinfo.gov/link/statute/94/1008), § 726; renumbered § 3737 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 118(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4233](https://www.govinfo.gov/link/statute/132/4233), 4240.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 782 of this title prior to the complete revision of former chapter 21 of this title by Pub. L. 96–322.
+Amendments 2018—Pub. L. 115–282, § 118(b), renumbered section 726 of this title as this section. Subsec. (a). Pub. L. 115–282, § 123(b)(2), substituted “section 2150” for “section 289”.

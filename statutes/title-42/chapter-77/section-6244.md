@@ -1,13 +1,17 @@
 ---
-title: "Section 6244 - Repealed. Pub. L. 106–469, title I, § 103(16) , Nov. 9, 2000 , 114 Stat. 2032"
+title: "Section 6244 - Repealed. Pub. L. 106–469, title I, § 103(16), Nov. 9, 2000, 114 Stat. 2032"
 usc_title: 42
 usc_section: "6244"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6244"
-generated_at: "2026-11-23T21:26:32.855Z"
+generated_at: "2026-12-06T16:16:45.281Z"
 status: "repealed"
 ---
 
-# § 6244. Repealed. Pub. L. 106–469, title I, § 103(16) , Nov. 9, 2000 , 114 Stat. 2032
+# § 6244. Repealed. Pub. L. 106–469, title I, § 103(16), Nov. 9, 2000, 114 Stat. 2032
 
+
+## Notes
+
+Section, Pub. L. 94–163, title I, § 164, Dec. 22, 1975, 89 Stat. 889; Pub. L. 94–258, title I, § 105(a), Apr. 5, 1976, 90 Stat. 305; Pub. L. 95–619, title VI, § 691(b)(2), Nov. 9, 1978, 92 Stat. 3288, required a report on development of Naval Petroleum Reserve Number 4.

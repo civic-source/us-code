@@ -3,9 +3,9 @@ title: "Section 1232 - Label and entry requirements"
 usc_title: 15
 usc_section: "1232"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1232"
-generated_at: "2026-11-23T21:25:39.803Z"
+generated_at: "2026-12-06T16:15:58.399Z"
 status: "active"
 ---
 
@@ -35,3 +35,13 @@ Every manufacturer of new automobiles distributed in commerce shall, prior to th
 ## Source Credit
 
 *([Pub. L. 85–506, § 3](https://www.govinfo.gov/link/plaw/85/public/506), July 7, 1958, [72 Stat. 326](https://www.govinfo.gov/link/statute/72/326); [Pub. L. 109–59, title X, § 10307(a)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1941](https://www.govinfo.gov/link/statute/119/1941); [Pub. L. 112–141, div. C, title I, § 31314](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 772](https://www.govinfo.gov/link/statute/126/772).)*
+
+## Notes
+
+1 So in original. Probably should be “http://www.safercar.gov;”.
+Editorial Notes
+Amendments 2012—Subsec. (g)(2). Pub. L. 112–141 inserted “safety rating categories that may include” after “refers to”. 2005—Subsec. (f)(3). Pub. L. 109–59, § 10307(a)(2), inserted “and” at end. Subsecs. (g), (h). Pub. L. 109–59, § 10307(a)(1), (3), (4), added subsecs. (g) and (h).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.
+Effective Date Section effective on the later of Oct. 1, 1958, or the first day of the introduction of any new model of automobile in any line of automobile beginning after July 7, 1958, see section 5 of Pub. L. 85–506, set out as a note under section 1231 of this title.
+Regulations Pub. L. 109–59, title X, § 10307(b), Aug. 10, 2005, 119 Stat. 1942, provided that: “The Secretary of Transportation shall issue regulations to ensure that the labeling requirements under subsections (g) and (h) of section 3 of the Automobile Information Disclosure Act [15 U.S.C. 1232(g), (h)], as added by subsection (a), are implemented by September 1, 2007.”

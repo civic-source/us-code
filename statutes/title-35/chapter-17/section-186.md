@@ -3,9 +3,9 @@ title: "Section 186 - Penalty"
 usc_title: 35
 usc_section: "186"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 186"
-generated_at: "2026-11-23T21:26:08.616Z"
+generated_at: "2026-12-06T16:16:24.950Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whoever, during the period or periods of time an invention has been ordered to b
 ## Source Credit
 
 *(July 19, 1952, ch. 950, [66 Stat. 807](https://www.govinfo.gov/link/statute/66/807); [Pub. L. 100–418, title IX, § 9101(b)(3)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1568](https://www.govinfo.gov/link/statute/102/1568); [Pub. L. 112–29, § 20(j)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 335](https://www.govinfo.gov/link/statute/125/335).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., § 156 (Feb. 1, 1952, ch. 4, § 6, 66 Stat. 5, 6). Language is changed.
+Editorial Notes
+Amendments 2011—Pub. L. 112–29 struck out “of this title” after “181” and after “184”. 1988—Pub. L. 100–418, which directed the insertion of “willfully” after second reference to “whoever”, was executed by making the insertion after “or whoever”, as the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to proceedings commenced on or after that effective date, see section 20(l) of Pub. L. 112–29, set out as a note under section 2 of this title.
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–418 applicable, subject to certain qualifications and exceptions, to all United States patents, and to all licenses under section 184 of this title, regardless of the date such patents or licenses are granted, and to all applications for such patents pending on or filed after Aug. 23, 1988, see section 9101(d) of Pub. L. 100–418, set out as a note under section 184 of this title.

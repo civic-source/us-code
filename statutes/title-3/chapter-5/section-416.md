@@ -3,48 +3,39 @@ title: "Section 416 - Rights and protections relating to veterans’ employment 
 usc_title: 3
 usc_section: "416"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "3 U.S.C. § 416"
-generated_at: "2026-11-23T21:25:20.110Z"
+generated_at: "2026-12-06T16:15:38.822Z"
 status: "active"
 ---
 
 # § 416. Rights and protections relating to veterans’ employment and reemployment
 
-- **(a)**
-  - **(1)** It shall be unlawful for an employing office to—
-    - **(A)** discriminate, within the meaning of subsections (a) and (b) of section 4311 of title 38 , against an eligible employee;
+- **(a)** Employment and Reemployment Rights of Members of the Uniformed Services.—
+  - **(1)** In general.— It shall be unlawful for an employing office to—
+    - **(A)** discriminate, within the meaning of subsections (a) and (b) of section 4311 of title 38, against an eligible employee;
     - **(B)** deny to an eligible employee reemployment rights within the meaning of sections 4312 and 4313 of title 38; or
     - **(C)** deny to an eligible employee benefits within the meaning of sections 4316, 4317, and 4318 of title 38.
-  - **(2)** For purposes of this section, the term “eligible employee” means a covered employee performing service in the uniformed services, within the meaning of section 4303(13) of title 38 , whose service has not been terminated upon the occurrence of any of the events enumerated in section 4304 of such title.
-- **(b)** The remedy for a violation of subsection (a) shall be such damages as would be appropriate if awarded under section 4323(d) of title 38 .
-- **(c)**
-  - **(1)** The President, or the designee of the President, shall issue regulations to implement this section.
-  - **(2)** The regulations issued under paragraph (1) shall be the same as substantive regulations promulgated by the Secretary of Labor to implement the statutory provisions referred to in subsections (a) and (b)—
+  - **(2)** Definition.— For purposes of this section, the term “eligible employee” means a covered employee performing service in the uniformed services, within the meaning of section 4303(13) of title 38, whose service has not been terminated upon the occurrence of any of the events enumerated in section 4304 of such title.
+- **(b)** Remedy.— The remedy for a violation of subsection (a) shall be such damages as would be appropriate if awarded under section 4323(d) of title 38.
+- **(c)** Regulations To Implement Section.—
+  - **(1)** In general.— The President, or the designee of the President, shall issue regulations to implement this section.
+  - **(2)** Agency regulations.— The regulations issued under paragraph (1) shall be the same as substantive regulations promulgated by the Secretary of Labor to implement the statutory provisions referred to in subsections (a) and (b)—
     - **(A)** except to the extent that the President or designee may determine, for good cause shown and stated together with the regulation, that a modification of such regulations would be more effective for the implementation of the rights and protections under this section; and
     - **(B)** except that the President or designee may, at the discretion of the President or designee, issue regulations to implement a provision of section 4314 or 4324 of title 38, United States Code, that applies to employees in the executive branch of the Federal Government in lieu of an analogous statutory provision referred to in subsection (a) or (b), if the issuance of such regulations—
       - **(i)** would be equally effective for the implementation of the rights and protections under this section; and
       - **(ii)** would promote uniformity in the application of Federal law to employees in the executive branch of the Federal Government.
-- **(d)** Subsections (a) and (b) shall take effect on the earlier of—
+- **(d)** Effective Date.— Subsections (a) and (b) shall take effect on the earlier of—
   - **(1)** the effective date of regulations issued under subsection (c); or
-  - **(2)** October 1, 1998 .
-
-Employment and Reemployment Rights of Members of the Uniformed Services.—
-
-In general
-
-Definition
-
-Remedy
-
-Regulations To Implement Section.—
-
-In general
-
-Agency regulations
-
-Effective Date
+  - **(2)** October 1, 1998.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–331, § 2(a)](https://www.govinfo.gov/link/plaw/104/public/331), Oct. 26, 1996, [110 Stat. 4060](https://www.govinfo.gov/link/statute/110/4060); amended [Pub. L. 111–275, title VII, § 703(c)](https://www.govinfo.gov/link/plaw/111/public/275), Oct. 13, 2010, [124 Stat. 2888](https://www.govinfo.gov/link/statute/124/2888).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (b). Pub. L. 111–275 substituted “under section 4323(d) of title 38” for “under paragraphs (1) and (2)(A) of section 4323(c) of title 38”.
+Statutory Notes and Related Subsidiaries
+Effective Date Subsec. (c) of this section effective Oct. 26, 1996, see section 471(b) of this title.

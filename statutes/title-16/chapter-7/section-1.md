@@ -3,9 +3,9 @@ title: "Section 1 - Definition of State"
 usc_title: 16
 usc_section: "1"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:51.738Z"
+generated_at: "2026-12-06T16:16:07.317Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purposes of this subchapter, the term “State” includes the District 
 ## Source Credit
 
 *([Pub. L. 103–340, § 5](https://www.govinfo.gov/link/plaw/103/public/340), as added [Pub. L. 106–316, § 2(3)](https://www.govinfo.gov/link/plaw/106/public/316), Oct. 19, 2000, [114 Stat. 1276](https://www.govinfo.gov/link/statute/114/1276).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5 of Pub. L. 103–340 was renumbered section 6 and is classified to section 719c of this title.

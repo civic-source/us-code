@@ -3,9 +3,9 @@ title: "Section 618 - Existing contracts; imposition of tax on vendee; collectio
 usc_title: 7
 usc_section: "618"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 618"
-generated_at: "2026-11-23T21:25:27.992Z"
+generated_at: "2026-12-06T16:15:45.988Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ status: "active"
 ## Source Credit
 
 *(May 12, 1933, ch. 25, title I, § 18, [48 Stat. 41](https://www.govinfo.gov/link/statute/48/41).)*
+
+## Notes
+
+Editorial Notes
+Constitutionality Unconstitutionality of processing and floor stock taxes, see note set out under section 616 of this title.
+Separability Validity of remainder of this chapter as not affected should any of the provisions of this chapter be declared unconstitutional, see section 614 of this title.
+Executive Documents
+Transfer of Functions Functions of all officers of Department of the Treasury, and functions of all agencies and employees of such Department, transferred, with certain exceptions, to Secretary of the Treasury, with power vested in him to authorize their performance or performance of any of his functions, by any of such officers, agencies, and employees, by 1950 Reorg. Plan No. 26, §§ 1, 2, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, set out in the Appendix to Title 5, Government Organization and Employees. Commissioner of Internal Revenue, referred to in this section, is an officer of Department of the Treasury.

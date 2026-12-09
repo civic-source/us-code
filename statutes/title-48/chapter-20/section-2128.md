@@ -3,19 +3,24 @@ title: "Section 2128 - Autonomy of Oversight Board"
 usc_title: 48
 usc_section: "2128"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2128"
-generated_at: "2026-11-23T21:26:38.138Z"
+generated_at: "2026-12-06T16:16:48.652Z"
 status: "active"
 ---
 
 # § 2128. Autonomy of Oversight Board
 
-- **(a)** Neither the Governor nor the Legislature may—
+- **(a)** In general Neither the Governor nor the Legislature may—
   - **(1)** exercise any control, supervision, oversight, or review over the Oversight Board or its activities; or
   - **(2)** enact, implement, or enforce any statute, resolution, policy, or rule that would impair or defeat the purposes of this chapter, as determined by the Oversight Board.
-- **(b)** In any action brought by, on behalf of, or against the Oversight Board, the Oversight Board shall be represented by such counsel as it may hire or retain so long as the representation complies with the applicable professional rules of conduct governing conflicts of interests.
+- **(b)** Oversight Board legal representation In any action brought by, on behalf of, or against the Oversight Board, the Oversight Board shall be represented by such counsel as it may hire or retain so long as the representation complies with the applicable professional rules of conduct governing conflicts of interests.
 
 ## Source Credit
 
 *([Pub. L. 114–187, title I, § 108](https://www.govinfo.gov/link/plaw/114/public/187), June 30, 2016, [130 Stat. 563](https://www.govinfo.gov/link/statute/130/563).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a)(2), was in the original “this Act”, meaning Pub. L. 114–187, June 30, 2016, 130 Stat. 549, known as the Puerto Rico Oversight, Management, and Economic Stability Act and also as PROMESA, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2101 of this title and Tables.

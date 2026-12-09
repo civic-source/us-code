@@ -3,18 +3,18 @@ title: "Section 1465 - Interim alternative educational settings, behavioral supp
 usc_title: 20
 usc_section: "1465"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1465"
-generated_at: "2026-11-23T21:25:47.347Z"
+generated_at: "2026-12-06T16:16:03.693Z"
 status: "active"
 ---
 
 # § 1465. Interim alternative educational settings, behavioral supports, and systemic school interventions
 
-- **(a)** The Secretary may award grants, and enter into contracts and cooperative agreements, to support safe learning environments that support academic achievement for all students by—
+- **(a)** Program authorized The Secretary may award grants, and enter into contracts and cooperative agreements, to support safe learning environments that support academic achievement for all students by—
   - **(1)** improving the quality of interim alternative educational settings; and
   - **(2)** providing increased behavioral supports and research-based, systemic interventions in schools.
-- **(b)** In carrying out this section, the Secretary may support activities to—
+- **(b)** Authorized activities In carrying out this section, the Secretary may support activities to—
   - **(1)** establish, expand, or increase the scope of behavioral supports and systemic interventions by providing for effective, research-based practices, including—
     - **(A)** training for school staff on early identification, prereferral, and referral procedures;
     - **(B)** training for administrators, teachers, related services personnel, behavioral specialists, and other school staff in positive behavioral interventions and supports, behavioral intervention planning, and classroom and student management techniques;
@@ -32,7 +32,7 @@ status: "active"
     - **(G)** promoting effective case management and collaboration among parents, teachers, physicians, related services personnel, behavioral specialists, principals, administrators, and other school staff;
     - **(H)** promoting interagency coordination and coordinated service delivery among schools, juvenile courts, child welfare agencies, community mental health providers, primary care providers, public recreation agencies, and community-based organizations; or
     - **(I)** providing for behavioral specialists to help students transitioning from interim alternative educational settings reintegrate into their regular classrooms.
-- **(c)** In this section, the term “eligible entity” means—
+- **(c)** Definition of eligible entity In this section, the term “eligible entity” means—
   - **(1)** a local educational agency; or
   - **(2)** a consortium consisting of a local educational agency and 1 or more of the following entities:
     - **(A)** Another local educational agency.
@@ -40,10 +40,10 @@ status: "active"
     - **(C)** An institution of higher education.
     - **(D)** A community mental health provider.
     - **(E)** An educational service agency.
-- **(d)** Any eligible entity that wishes to receive a grant, or enter into a contract or cooperative agreement, under this section shall—
+- **(d)** Applications Any eligible entity that wishes to receive a grant, or enter into a contract or cooperative agreement, under this section shall—
   - **(1)** submit an application to the Secretary at such time, in such manner, and containing such information as the Secretary may require; and
   - **(2)** involve parents of participating students in the design and implementation of the activities funded under this section.
-- **(e)** Each eligible entity receiving a grant under this section shall prepare and submit annually to the Secretary a report on the outcomes of the activities assisted under the grant.
+- **(e)** Report and evaluation Each eligible entity receiving a grant under this section shall prepare and submit annually to the Secretary a report on the outcomes of the activities assisted under the grant.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 5327 - Termination of service of Members of House"
 usc_title: 2
 usc_section: "5327"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5327"
-generated_at: "2026-11-23T21:25:21.328Z"
+generated_at: "2026-12-06T16:15:39.684Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 97–51, § 101(c)](https://www.govinfo.gov/link/plaw/97/public/51), Oct. 1, 1981, [95 Stat. 959](https://www.govinfo.gov/link/statute/95/959).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 92b–1 of this title prior to editorial reclassification and renumbering as this section. Section is based on section 1 of House Resolution 804, Ninety-sixth Congress, Oct. 2, 1980, as enacted into permanent law by H.R. 4120, as reported July 9, 1981, which was enacted into permanent law by section 101(c) of Pub. L. 97–51.

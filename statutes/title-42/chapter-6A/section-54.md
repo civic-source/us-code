@@ -3,9 +3,9 @@ title: "Section 54 - Coverage of dependent students on medically necessary leave
 usc_title: 42
 usc_section: "54"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 54"
-generated_at: "2026-11-23T21:26:30.907Z"
+generated_at: "2026-12-06T16:16:43.536Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The provisions of section 2707 1 1 See References in Text note below. shall appl
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title XXVII, § 2753, as added [Pub. L. 110–381, § 2(b)(2)](https://www.govinfo.gov/link/plaw/110/public/381), Oct. 9, 2008, [122 Stat. 4084](https://www.govinfo.gov/link/statute/122/4084).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 2707, referred to in text, is a reference to section 2707 of act July 1, 1944. Section 2707, which was classified to section 300gg–7 of this title, was renumbered section 2728 and amended by Pub. L. 111–148, title I, §§ 1001(2), 1563(c)(6), formerly § 1562(c)(6), title X, § 10107(b)(1), Mar. 23, 2010, 124 Stat. 130, 266, 911, and was transferred to section 300gg–28 of this title. A new section 2707 of act July 1, 1944, related to comprehensive health insurance coverage, was added, effective for plan years beginning on or after Jan. 1, 2014, by Pub. L. 111–148, title I, § 1201(4), Mar. 23, 2010, 124 Stat. 161, and is classified to section 300gg–6 of this title.
+Codification Section 2(b)(2) of Pub. L. 110–381, which directed amendment of subpart 3 of part B of title XXVII of act July 1, 1944, by adding this section at the end, was executed in this subpart, which is subpart 2 of part B of title XXVII of act July 1, 1944, to reflect the probable intent of Congress and the redesignation of subpart 3 as subpart 2 by Pub. L. 110–233, title I, § 102(b)(1)(A), May 21, 2008, 122 Stat. 893. Another section 2753 of act July 1, 1944, is classified to section 300gg–53 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to plan years beginning on or after the date that is one year after Oct. 9, 2008, and to medically necessary leaves of absence beginning during such plan years, see section 2(d) of Pub. L. 110–381, set out as a note under section 9813 of Title 26, Internal Revenue Code.

@@ -3,9 +3,9 @@ title: "Section 441 - Postal supply contracts"
 usc_title: 18
 usc_section: "441"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 441"
-generated_at: "2026-11-23T21:25:43.963Z"
+generated_at: "2026-12-06T16:16:04.687Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ No contract for furnishing supplies to the Postal Service shall be made with any
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 704](https://www.govinfo.gov/link/statute/62/704); [Pub. L. 91–375, § 6(j)(4)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 777](https://www.govinfo.gov/link/statute/84/777); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+1 See 1994 Amendment note below.
+Historical and Revision Notes Based on section 808 of title 39, U.S.C., 1940 ed., The Postal Service (Aug. 24, 1912, ch. 389, § 2, 37 Stat. 553). Minimum punishment provisions “less than $100 nor” and “less than three months nor” were omitted to conform to policy followed by codifiers of 1909 Criminal Code. Changes in phraseology were also made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322, which directed the amendment of this section by substituting “fined under this title” for “fined not more than $10,000”, was executed by making the substitution for “fined not more than $5,000” in second par., to reflect the probable intent of Congress. 1970—Pub. L. 91–375 struck out “Post Office Department or the” before “Postal Service”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by the Board of Governors of the United States Postal Service and published by it in the Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.

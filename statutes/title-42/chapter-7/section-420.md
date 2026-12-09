@@ -3,9 +3,9 @@ title: "Section 420 - Disability provisions inapplicable if benefit rights impai
 usc_title: 42
 usc_section: "420"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 420"
-generated_at: "2026-11-23T21:26:31.044Z"
+generated_at: "2026-12-06T16:16:43.666Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ None of the provisions of this subchapter relating to periods of disability shal
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title II, § 220, as added Sept. 1, 1954, ch. 1206, title I, § 106(g), [68 Stat. 1081](https://www.govinfo.gov/link/statute/68/1081).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 420, act Aug. 14, 1935, ch. 531, title II, § 220, as added July 18, 1952, ch. 945, § 3(e), 66 Stat. 772, relating to inapplicability of disability provisions if benefits were reduced, ceased to be in effect at the close of June 30, 1953. See Effective and Termination Date of 1952 Amendment note set out under section 413 of this title.

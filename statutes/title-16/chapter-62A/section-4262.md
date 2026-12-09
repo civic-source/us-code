@@ -3,9 +3,9 @@ title: "Section 4262 - Purposes"
 usc_title: 16
 usc_section: "4262"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4262"
-generated_at: "2026-11-23T21:25:52.013Z"
+generated_at: "2026-12-06T16:16:07.718Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The purposes of this chapter are the following:
 
-  - **(1)** To perpetuate healthy populations of Asian elephants.
-  - **(2)** To assist in the conservation and protection of Asian elephants by supporting the conservation programs of Asian elephant range states and the CITES Secretariat.
-  - **(3)** To provide financial resources for those programs.
+- **(1)** To perpetuate healthy populations of Asian elephants.
+- **(2)** To assist in the conservation and protection of Asian elephants by supporting the conservation programs of Asian elephant range states and the CITES Secretariat.
+- **(3)** To provide financial resources for those programs.
 
 ## Source Credit
 

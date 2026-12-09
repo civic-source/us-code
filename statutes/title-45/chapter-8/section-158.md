@@ -3,9 +3,9 @@ title: "Section 158 - Agreement to arbitrate; form and contents; signatures and 
 usc_title: 45
 usc_section: "158"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 158"
-generated_at: "2026-11-23T21:26:19.186Z"
+generated_at: "2026-12-06T16:16:35.328Z"
 status: "active"
 ---
 
@@ -21,13 +21,19 @@ The agreement to arbitrate—
 - **(f)** Shall provide that the questions, or any one or more of them, submitted by the parties to the board of arbitration may be withdrawn from arbitration on notice to that effect signed by the duly accredited representatives of all the parties and served on the board of arbitration;
 - **(g)** Shall stipulate that the signatures of a majority of said board of arbitration affixed to their award shall be competent to constitute a valid and binding award;
 - **(h)** Shall fix a period from the date of the appointment of the arbitrator or arbitrators necessary to complete the board (as provided for in the agreement) within which the said board shall commence its hearings;
-- **(i)** Shall fix a period from the beginning of the hearings within which the said board shall make and file its award: Provided , That the parties may agree at any time upon an extension of this period;
+- **(i)** Shall fix a period from the beginning of the hearings within which the said board shall make and file its award: Provided, That the parties may agree at any time upon an extension of this period;
 - **(j)** Shall provide for the date from which the award shall become effective and shall fix the period during which the award shall continue in force;
 - **(k)** Shall provide that the award of the board of arbitration and the evidence of the proceedings before the board relating thereto, when certified under the hands of at least a majority of the arbitrators, shall be filed in the clerk’s office of the district court of the United States for the district wherein the controversy arose or the arbitration was entered into, which district shall be designated in the agreement; and, when so filed, such award and proceedings shall constitute the full and complete record of the arbitration;
 - **(l)** Shall provide that the award, when so filed, shall be final and conclusive upon the parties as to the facts determined by said award and as to the merits of the controversy decided;
 - **(m)** Shall provide that any difference arising as to the meaning, or the application of the provisions, of an award made by a board of arbitration shall be referred back for a ruling to the same board, or, by agreement, to a subcommittee of such board; and that such ruling, when acknowledged in the same manner, and filed in the same district court clerk’s office, as the original award, shall be a part of and shall have the same force and effect as such original award; and
-- **(n)** Shall provide that the respective parties to the award will each faithfully execute the same. The said agreement to arbitrate, when properly signed and acknowledged as herein provided, shall not be revoked by a party to such agreement: Provided, however , That such agreement to arbitrate may at any time be revoked and canceled by the written agreement of both parties, signed by their duly accredited representatives, and (if no board of arbitration has yet been constituted under the agreement) delivered to the Mediation Board or any member thereof; or, if the board of arbitration has been constituted as provided by this chapter, delivered to such board of arbitration.
+- **(n)** Shall provide that the respective parties to the award will each faithfully execute the same. The said agreement to arbitrate, when properly signed and acknowledged as herein provided, shall not be revoked by a party to such agreement: Provided, however, That such agreement to arbitrate may at any time be revoked and canceled by the written agreement of both parties, signed by their duly accredited representatives, and (if no board of arbitration has yet been constituted under the agreement) delivered to the Mediation Board or any member thereof; or, if the board of arbitration has been constituted as provided by this chapter, delivered to such board of arbitration.
 
 ## Source Credit
 
 *(May 20, 1926, ch. 347, § 8, [44 Stat. 584](https://www.govinfo.gov/link/statute/44/584); June 21, 1934, ch. 691, § 7, [48 Stat. 1197](https://www.govinfo.gov/link/statute/48/1197); June 25, 1948, ch. 646, § 32(a), [62 Stat. 991](https://www.govinfo.gov/link/statute/62/991); May 24, 1949, ch. 139, § 127, [63 Stat. 107](https://www.govinfo.gov/link/statute/63/107).)*
+
+## Notes
+
+Editorial Notes
+Codification As originally enacted, par. (d) contained a reference to the “circuit court of appeals”. Act June 25, 1948, as amended by act May 24, 1949, substituted “court of appeals” for “circuit court of appeals”.
+Amendments 1934—Act June 21, 1934, substituted “Mediation Board” for “Board of Mediation” wherever appearing.

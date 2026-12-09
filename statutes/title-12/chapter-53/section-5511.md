@@ -3,22 +3,22 @@ title: "Section 5511 - Purpose, objectives, and functions"
 usc_title: 12
 usc_section: "5511"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5511"
-generated_at: "2026-11-23T21:25:37.277Z"
+generated_at: "2026-12-06T16:15:56.217Z"
 status: "active"
 ---
 
 # § 5511. Purpose, objectives, and functions
 
-- **(a)** The Bureau shall seek to implement and, where applicable, enforce Federal consumer financial law consistently for the purpose of ensuring that all consumers have access to markets for consumer financial products and services and that markets for consumer financial products and services are fair, transparent, and competitive.
-- **(b)** The Bureau is authorized to exercise its authorities under Federal consumer financial law for the purposes of ensuring that, with respect to consumer financial products and services—
+- **(a)** Purpose The Bureau shall seek to implement and, where applicable, enforce Federal consumer financial law consistently for the purpose of ensuring that all consumers have access to markets for consumer financial products and services and that markets for consumer financial products and services are fair, transparent, and competitive.
+- **(b)** Objectives The Bureau is authorized to exercise its authorities under Federal consumer financial law for the purposes of ensuring that, with respect to consumer financial products and services—
   - **(1)** consumers are provided with timely and understandable information to make responsible decisions about financial transactions;
   - **(2)** consumers are protected from unfair, deceptive, or abusive acts and practices and from discrimination;
   - **(3)** outdated, unnecessary, or unduly burdensome regulations are regularly identified and addressed in order to reduce unwarranted regulatory burdens;
   - **(4)** Federal consumer financial law is enforced consistently, without regard to the status of a person as a depository institution, in order to promote fair competition; and
   - **(5)** markets for consumer financial products and services operate transparently and efficiently to facilitate access and innovation.
-- **(c)** The primary functions of the Bureau are—
+- **(c)** Functions The primary functions of the Bureau are—
   - **(1)** conducting financial education programs;
   - **(2)** collecting, investigating, and responding to consumer complaints;
   - **(3)** collecting, researching, monitoring, and publishing information relevant to the functioning of markets for consumer financial products and services to identify risks to consumers and the proper functioning of such markets;
@@ -29,3 +29,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 111–203, title X, § 1021](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1979](https://www.govinfo.gov/link/statute/124/1979).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 111–203, title X, § 1029A, July 21, 2010, 124 Stat. 2005, provided that: “This subtitle [subtitle B (§§ 1021–1029A), enacting this part] shall become effective on the designated transfer date, except that sections 1022, 1024, and 1025(e) [12 U.S.C. 5512, 5514, and 5515(e)] shall become effective on the date of enactment of this Act [July 21, 2010].” [The term “designated transfer date” is defined in section 5481(9) of this title as the date established under section 5582 of this title.]

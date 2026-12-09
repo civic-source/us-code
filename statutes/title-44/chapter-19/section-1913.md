@@ -3,9 +3,9 @@ title: "Section 1913 - Appropriations for supplying depository libraries; restri
 usc_title: 44
 usc_section: "1913"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1913"
-generated_at: "2026-11-23T21:26:18.401Z"
+generated_at: "2026-12-06T16:16:34.307Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Appropriations available for the Office of Superintendent of Documents may not b
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1286](https://www.govinfo.gov/link/statute/82/1286).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 85a (June 27, 1956, ch. 453, § 101, 70 Stat. 369).

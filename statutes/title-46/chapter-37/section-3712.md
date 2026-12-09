@@ -3,9 +3,9 @@ title: "Section 3712 - Notification of noncompliance"
 usc_title: 46
 usc_section: "3712"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3712"
-generated_at: "2026-11-23T21:26:37.057Z"
+generated_at: "2026-12-06T16:16:49.375Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 525](https://www.govinfo.gov/link/statute/97/525).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3712 46:391a(8)(A) 46:391a(8)(B) Section 3712 requires the Secretary to notify appropriate parties when a vessel is found not to be in compliance with applicable requirements, standards, or regulations and what remedial steps must be taken in order to comply with them.

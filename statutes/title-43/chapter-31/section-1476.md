@@ -3,9 +3,9 @@ title: "Section 1476 - Elimination of oaths for written statements; discretion o
 usc_title: 43
 usc_section: "1476"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1476"
-generated_at: "2026-11-23T21:26:19.842Z"
+generated_at: "2026-12-06T16:16:34.998Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Written statement in public land matters within the jurisdiction of the Departme
 ## Source Credit
 
 *(June 3, 1948, ch. 392, § 1, [62 Stat. 301](https://www.govinfo.gov/link/statute/62/301).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1211 of this title prior to editorial reclassification and renumbering as this section.

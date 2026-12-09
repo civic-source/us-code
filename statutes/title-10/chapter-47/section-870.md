@@ -3,9 +3,9 @@ title: "Section 870 - Art. 70. Appellate counsel"
 usc_title: 10
 usc_section: "870"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 870"
-generated_at: "2026-11-23T21:25:32.344Z"
+generated_at: "2026-12-06T16:15:50.633Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 870(a) 870(b) | 50:657(a). 50:657(b). | May 5, 1950, ch. 169, § 1 (Art. 70), 64 Stat. 130 . |
+| 870(a) 870(b) | 50:657(a). 50:657(b). | May 5, 1950, ch. 169, § 1 (Art. 70), 64 Stat. 130. |
 | 870(c) | 50:657(c). |  |
 | 870(d) | 50:657(d). |  |
 | 870(e) | 50:657(e). |  |
@@ -48,3 +48,13 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 62; [Pub. L. 90–632, § 2(31)](https://www.govinfo.gov/link/plaw/90/public/632), Oct. 24, 1968, [82 Stat. 1342](https://www.govinfo.gov/link/statute/82/1342); [Pub. L. 98–209, § 10(c)(3)](https://www.govinfo.gov/link/plaw/98/public/209), Dec. 6, 1983, [97 Stat. 1406](https://www.govinfo.gov/link/statute/97/1406); [Pub. L. 103–337, div. A, title IX, § 924(c)(1)](https://www.govinfo.gov/link/plaw/103/public/337), (2), Oct. 5, 1994, [108 Stat. 2831](https://www.govinfo.gov/link/statute/108/2831); [Pub. L. 114–328, div. E, title LIX, § 5334](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2936](https://www.govinfo.gov/link/statute/130/2936).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 870(a) 870(b) 50:657(a). 50:657(b). May 5, 1950, ch. 169, § 1 (Art. 70), 64 Stat. 130. 870(c) 50:657(c). 870(d) 50:657(d). 870(e) 50:657(e). In subsection (a), the word “detail” is substituted for the word “appoint”, since the filling of the position involved is not appointment to an office in the constitutional sense. The word “commissioned” is inserted for clarity. The word “are” is substituted for the words “shall be”. The words “the provisions of” are omitted as surplusage. In subsections (b) and (c), the word “shall” is substituted for the words “It shall be the duty of * * * to”. In subsection (c)(3), the word “sent” is substituted for the word “transmitted”. In subsection (d), the word “has” is substituted for the words “shall have”. In subsection (e), the word “directs” is substituted for the words “shall direct”.
+Editorial Notes
+Amendments 2016—Subsec. (f). Pub. L. 114–328 added subsec. (f). 1994—Subsecs. (b) to (d). Pub. L. 103–337 substituted “Court of Criminal Appeals” for “Court of Military Review” and “Court of Appeals for the Armed Forces” for “Court of Military Appeals” wherever appearing. 1983—Subsec. (b). Pub. L. 98–209, § 10(c)(3)(A), inserted provision that Appellate Government counsel may represent the United States before the Supreme Court in cases arising under this chapter when requested to do so by the Attorney General. Subsecs. (c), (d). Pub. L. 98–209, § 10(c)(3)(B), amended subsecs. (c) and (d) generally, inserting references to the Supreme Court. 1968—Subsecs. (b) to (d). Pub. L. 90–632 substituted “Court of Military Review” for “board of review” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 1983 Amendment Amendment by Pub. L. 98–209 effective first day of eighth calendar month beginning after Dec. 6, 1983, see section 12(a)(1) of Pub. L. 98–209, set out as a note under section 801 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–632 effective first day of tenth month following October 1968, see section 4 of Pub. L. 90–632, set out as a note under section 801 of this title.

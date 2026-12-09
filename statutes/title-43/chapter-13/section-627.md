@@ -3,9 +3,9 @@ title: "Section 627 - Sale of unpatented and unentered land prohibited; suspensi
 usc_title: 43
 usc_section: "627"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 627"
-generated_at: "2026-11-23T21:26:19.804Z"
+generated_at: "2026-12-06T16:16:34.941Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No public lands which were unentered at the time any tax or assessment was levie
 ## Source Credit
 
 *(Aug. 11, 1916, ch. 319, § 5, [39 Stat. 508](https://www.govinfo.gov/link/statute/39/508).)*
+
+## Notes
+
+Editorial Notes
+References in Text The desert-land laws of the United States, referred to in text, are classified generally to chapter 9 (§ 321 et seq.) of this title.

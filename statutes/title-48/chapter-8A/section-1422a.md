@@ -3,9 +3,9 @@ title: "Section 1422a - Removal of Governor, Lieutenant Governor, or member of l
 usc_title: 48
 usc_section: "1422a"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1422a"
-generated_at: "2026-11-23T21:26:37.996Z"
+generated_at: "2026-12-06T16:16:48.552Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 1, 1950, ch. 512, § 7, [64 Stat. 387](https://www.govinfo.gov/link/statute/64/387); [Pub. L. 90–497, § 2](https://www.govinfo.gov/link/plaw/90/public/497), Sept. 11, 1968, [82 Stat. 844](https://www.govinfo.gov/link/statute/82/844); [Pub. L. 97–357, title I, § 101](https://www.govinfo.gov/link/plaw/97/public/357), Oct. 19, 1982, [96 Stat. 1705](https://www.govinfo.gov/link/statute/96/1705).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1982—Subsec. (a). Pub. L. 97–357 added subsec. (a). Subsec. (b). Pub. L. 97–357 redesignated existing provisions as subsec. (b) and inserted provisions relating to the removal of a Lieutenant Governor or member of the legislature of Guam. 1968—Pub. L. 90–497 substituted provisions for the removal of the Governor of Guam through a referendum election for provisions for the appointment, tenure, powers, and duties of the Secretary of Guam.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–497 necessary to authorize the holding of an election for Governor and Lieutenant Governor on Nov. 3, 1970, effective Jan. 1, 1970, and all other amendments unless otherwise provided effective Jan. 4, 1971, see section 13 of Pub. L. 90–497, set out as a note under section 1422 of this title.

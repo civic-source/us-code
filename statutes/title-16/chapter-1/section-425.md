@@ -3,9 +3,9 @@ title: "Section 425 - Fredericksburg and Spotsylvania County Battle Fields Memor
 usc_title: 16
 usc_section: "425"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 425"
-generated_at: "2026-11-23T21:25:51.505Z"
+generated_at: "2026-12-06T16:16:07.026Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In order to commemorate the Civil War battles of Fredericksburg, Spotsylvania Co
 ## Source Credit
 
 *(Feb. 14, 1927, ch. 127, § 1, [44 Stat. 1091](https://www.govinfo.gov/link/statute/44/1091); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933.)*
+
+## Notes
+
+Editorial Notes
+References in Text Act June 7, 1924, ch. 339, 43 Stat. 646, referred to in text, was temporary and was not classified to the Code.
+Executive Documents
+Transfer of Functions Administrative functions of Fredericksburg and Spotsylvania County Battle Fields Memorial transferred to Department of the Interior by Ex. Ord. Nos. 6166 and 6228, set out as notes under section 901 of Title 5, Government Organization and Employees. National Park Service substituted for Office of National Parks, Buildings, and Reservations referred to in Ex. Ord. No. 6166, § 2, by act Mar. 2, 1934, ch. 38, § 1, 48 Stat. 389.

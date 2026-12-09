@@ -3,9 +3,9 @@ title: "Section 1918 - District courts; fines, forfeitures and criminal proceedi
 usc_title: 28
 usc_section: "1918"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1918"
-generated_at: "2026-11-23T21:26:01.114Z"
+generated_at: "2026-12-06T16:16:16.878Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 955](https://www.govinfo.gov/link/statute/62/955).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 822 (R.S. § 974). Changes were made in phraseology.

@@ -3,16 +3,16 @@ title: "Section 4331 - Interagency Import Safety Working Group"
 usc_title: 19
 usc_section: "4331"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4331"
-generated_at: "2026-11-23T21:25:42.881Z"
+generated_at: "2026-12-06T16:16:01.826Z"
 status: "active"
 ---
 
 # § 4331. Interagency Import Safety Working Group
 
-- **(a)** There is established an interagency Import Safety Working Group.
-- **(b)** The interagency Import Safety Working Group shall consist of the following officials or their designees:
+- **(a)** Establishment There is established an interagency Import Safety Working Group.
+- **(b)** Membership The interagency Import Safety Working Group shall consist of the following officials or their designees:
   - **(1)** The Secretary of Homeland Security, who shall serve as the Chair.
   - **(2)** The Secretary of Health and Human Services, who shall serve as the Vice Chair.
   - **(3)** The Secretary of the Treasury.
@@ -25,8 +25,8 @@ status: "active"
   - **(10)** The Chairman of the Consumer Product Safety Commission.
   - **(11)** The Director of U.S. Immigration and Customs Enforcement.
   - **(12)** The head of any other Federal agency designated by the President to participate in the interagency Import Safety Working Group, as appropriate.
-- **(c)** The duties of the interagency Import Safety Working Group shall include—
-  - **(1)** consulting on the development of the joint import safety rapid response plan required by section 4332 of this title ;
+- **(c)** Duties The duties of the interagency Import Safety Working Group shall include—
+  - **(1)** consulting on the development of the joint import safety rapid response plan required by section 4332 of this title;
   - **(2)** periodically evaluating the adequacy of the plans, practices, and resources of the Federal Government dedicated to ensuring the safety of merchandise imported into the United States and the expeditious entry of such merchandise, including—
     - **(A)** minimizing the duplication of efforts among Federal agencies the heads of which are members of the interagency Import Safety Working Group and ensuring the compatibility of the policies and regulations of those agencies; and
     - **(B)** recommending additional administrative actions, as appropriate, designed to ensure the safety of merchandise imported into the United States and the expeditious entry of such merchandise and considering the impact of those actions on private sector entities;
@@ -34,7 +34,7 @@ status: "active"
   - **(4)** identifying best practices, in consultation with private sector entities as appropriate, to assist United States importers in taking all appropriate steps to ensure the safety of merchandise imported into the United States, including with respect to—
     - **(A)** the inspection of manufacturing facilities in foreign countries;
     - **(B)** the inspection of merchandise destined for the United States before exportation from a foreign country or before distribution in the United States; and
-    - **(C)** the protection of the international supply chain (as defined in section 901 of title 6 );
+    - **(C)** the protection of the international supply chain (as defined in section 901 of title 6);
   - **(5)** identifying best practices to assist Federal, State, and local governments and agencies, and port authorities, to improve communication and coordination among such agencies and authorities with respect to ensuring the safety of merchandise imported into the United States and the expeditious entry of such merchandise; and
   - **(6)** otherwise identifying appropriate steps to increase the accountability of United States importers and the engagement of foreign government agencies with respect to ensuring the safety of merchandise imported into the United States and the expeditious entry of such merchandise.
 

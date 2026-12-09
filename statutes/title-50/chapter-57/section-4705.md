@@ -3,9 +3,9 @@ title: "Section 4705 - Termination of section 4701(a); authority of United State
 usc_title: 50
 usc_section: "4705"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 4705"
-generated_at: "2026-11-23T21:26:39.120Z"
+generated_at: "2026-12-06T16:16:51.098Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ The provisions of section 4701(a) of this title shall remain in force until the 
 ## Source Credit
 
 *(Mar. 24, 1943, ch. 26, § 5, [57 Stat. 51](https://www.govinfo.gov/link/statute/57/51).)*
+
+## Notes
+
+1 See Transfer of Functions note below.
+Editorial Notes
+References in Text Title 1 of the First War Powers Act, 1941, referred to in text, is title I of act Dec. 18, 1941, ch. 593, 55 Stat. 838, which was classified to former sections 601 to 605 of the former Appendix to this title prior to repeal by Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 651.
+Codification Section was formerly classified to section 1295 of the former Appendix to this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions War Shipping Administration terminated as of Sept. 1, 1946, and functions, powers, duties, etc., transferred to United States Maritime Commission for period Sept. 1, 1946, to Dec. 31, 1946, for purpose of liquidating Administration, by act July 8, 1946, ch. 543, title II, § 202, 60 Stat. 501. Maritime Administration transferred from Department of Commerce to Department of Transportation by Maritime Act of 1981, Pub. L. 97–31, Aug. 6, 1981, 95 Stat. 151, which was repealed in part by Pub. L. 109–304, § 19, Oct. 6, 2006, 120 Stat. 1710. See section 109 of Title 49, Transportation.
+Executive Documents
+Transfer of Functions United States Maritime Commission abolished by Reorg. Plan No. 21, 1950, eff. May 24, 1950, 15 F.R. 3178, 64 Stat. 1273, set out in the Appendix to Title 5, Government Organization and Employees, which transferred part of its functions and part of functions of its Chairman to Federal Maritime Board and Chairman thereof, that Board having been created by that Plan as an agency within Department of Commerce with an independent status in some respects, and transferred remainder of Commission’s functions and functions of its Chairman to Secretary of Commerce, with power vested in Secretary to authorize their performance by Maritime Administrator, the head of Maritime Administration, which likewise was established by the Plan in Department of Commerce with provision that Chairman of Federal Maritime Board should, ex officio, be that Administrator. Federal Maritime Board, including offices of members of Board, abolished by section 304 of Reorg. Plan No. 7 of 1961, eff. Aug. 12, 1961, 26 F.R. 7315, 75 Stat. 843, set out in the Appendix to Title 5, Government Organization and Employees. Functions of Board transferred either to Federal Maritime Commission or to Secretary of Commerce by sections 103 and 202 of Reorg. Plan No. 7 of 1961.

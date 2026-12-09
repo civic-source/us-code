@@ -3,9 +3,9 @@ title: "Section 13106 - Computation decisions about State amounts expended"
 usc_title: 46
 usc_section: "13106"
 chapter: 131
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 13106"
-generated_at: "2026-11-23T21:26:37.145Z"
+generated_at: "2026-12-06T16:16:49.447Z"
 status: "active"
 ---
 
@@ -32,3 +32,12 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 596](https://www.govinfo.gov/link/statute/97/596), § 13105; [Pub. L. 98–369, div. A, title X, § 1011(e)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 1013](https://www.govinfo.gov/link/statute/98/1013); [Pub. L. 101–595, title III, § 312(c)](https://www.govinfo.gov/link/plaw/101/public/595), Nov. 16, 1990, [104 Stat. 2987](https://www.govinfo.gov/link/statute/104/2987); renumbered § 13106, [Pub. L. 109–304, § 16(b)(1)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1705](https://www.govinfo.gov/link/statute/120/1705).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 13105 46:1478 Section 13105 prescribes what amounts expended or obligated by a State will be counted toward the State’s share. This section also authorizes the Secretary to settle any dispute over the computations required by this section.
+Editorial Notes
+Prior Provisions A prior section 13106 was renumbered section 13107 of this title.
+Amendments 2006—Pub. L. 109–304 renumbered section 13105 of this title as this section. 1990—Subsec. (a). Pub. L. 101–595 struck out “or obligated” after “expended” in provisions preceding par. (1). 1984—Subsec. (a). Pub. L. 98–369 struck out “and facilities improvement” after “boating safety” in provisions preceding par. (1).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 effective Oct. 1, 1984, to apply with respect to fiscal years beginning after Sept. 30, 1984, see section 1013 of Pub. L. 98–369, set out as a note under section 13101 of this title.

@@ -3,9 +3,9 @@ title: "Section 2191 - Rules of construction"
 usc_title: 48
 usc_section: "2191"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2191"
-generated_at: "2026-11-23T21:26:38.142Z"
+generated_at: "2026-12-06T16:16:48.656Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 Nothing in this chapter is intended, or may be construed—
 
-  - **(1)** to limit the authority of Congress to exercise legislative authority over the territories pursuant to Article IV, section 3 of the Constitution of the United States;
-  - **(2)** to authorize the application of section 2124(f) of this title (relating to issuance of subpoenas) to judicial officers or employees of territory courts;
-  - **(3)** to alter, amend, or abrogate any provision of the Covenant To Establish a Commonwealth of the Northern Mariana Islands in Political Union With the United States of America ( 48 U.S.C. 1801 et seq.); or
-  - **(4)** to alter, amend, or abrogate the treaties of cession regarding certain islands of American Samoa ( 48 U.S.C. 1661 ).
+- **(1)** to limit the authority of Congress to exercise legislative authority over the territories pursuant to Article IV, section 3 of the Constitution of the United States;
+- **(2)** to authorize the application of section 2124(f) of this title (relating to issuance of subpoenas) to judicial officers or employees of territory courts;
+- **(3)** to alter, amend, or abrogate any provision of the Covenant To Establish a Commonwealth of the Northern Mariana Islands in Political Union With the United States of America (48 U.S.C. 1801 et seq.); or
+- **(4)** to alter, amend, or abrogate the treaties of cession regarding certain islands of American Samoa (48 U.S.C. 1661).
 
 ## Source Credit
 
 *([Pub. L. 114–187, title IV, § 401](https://www.govinfo.gov/link/plaw/114/public/187), June 30, 2016, [130 Stat. 585](https://www.govinfo.gov/link/statute/130/585).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 114–187, June 30, 2016, 130 Stat. 549, known as the Puerto Rico Oversight, Management, and Economic Stability Act and also as PROMESA, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2101 of this title and Tables. The Covenant to Establish a Commonwealth of the Northern Mariana Islands in Political Union with the United States of America, referred to in par. (3), is contained in section 1 of Pub. L. 94–241, set out as a note under section 1801 of this title.

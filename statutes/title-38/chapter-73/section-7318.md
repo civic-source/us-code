@@ -3,9 +3,9 @@ title: "Section 7318 - National Center for Preventive Health"
 usc_title: 38
 usc_section: "7318"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7318"
-generated_at: "2026-11-23T21:26:16.853Z"
+generated_at: "2026-12-06T16:16:31.768Z"
 status: "active"
 ---
 
@@ -29,8 +29,15 @@ status: "active"
   - **(4)** Facilitate the optimal use of the unique resources of the Department for cooperative research into health outcomes by initiating recommendations, and responding to requests of the Under Secretary for Health and the Director of the Medical and Prosthetic Research Service, for such research into preventive health services.
   - **(5)** Provide advisory services to personnel of Department health-care facilities with respect to the planning or furnishing of preventive health services by such personnel.
 - **(d)** There is authorized to be appropriated $1,500,000 to the Medical Care General and Special Fund of the Department of Veterans Affairs for each fiscal year for the purpose of permitting the National Center for Preventive Health to carry out research, clinical, educational, and administrative activities under this section. Such activities shall be considered to be part of the operation of health-care facilities of the Department without regard to the location at which such activities are carried out.
-- **(e)** In this section, the term “preventive health services” has the meaning given such term in section 1701(9) of this title .
+- **(e)** In this section, the term “preventive health services” has the meaning given such term in section 1701(9) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 102–585, title V, § 511(a)(1)](https://www.govinfo.gov/link/plaw/102/public/585), Nov. 4, 1992, [106 Stat. 4955](https://www.govinfo.gov/link/statute/106/4955); amended [Pub. L. 103–446, title XII, § 1201(c)(5)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4683](https://www.govinfo.gov/link/statute/108/4683).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsecs. (a)(1), (3), (c)(4). Pub. L. 103–446 substituted “Under Secretary for Health” for “Chief Medical Director”.
+Statutory Notes and Related Subsidiaries
+Selection of Facility at Which Center To Be Established Pub. L. 102–585, title V, § 511(c), Nov. 4, 1992, 106 Stat. 4956, as amended by Pub. L. 103–446, title XII, § 1202(e)(2), Nov. 2, 1994, 108 Stat. 4689, provided that: “In order to establish the National Center for Preventive Health pursuant to section 7318 of title 38, United States Code, as added by subsection (a), the Under Secretary for Health of the Department of Veterans Affairs shall solicit proposals from Department health care facilities to establish the center. The Under Secretary for Health shall establish such center at the facility or facilities which the Under Secretary for Health determines, on the basis of a review and analysis of such proposals, would most effectively carry out the purposes set forth in subsection (b) of such section.”

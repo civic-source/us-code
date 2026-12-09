@@ -3,21 +3,23 @@ title: "Section 4527 - Data standards"
 usc_title: 12
 usc_section: "4527"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4527"
-generated_at: "2026-11-23T21:25:37.185Z"
+generated_at: "2026-12-06T16:15:56.135Z"
 status: "active"
 ---
 
 # § 4527. Data standards
 
-- **(a)** The Agency shall, by rule, adopt data standards for all collections of information that are regularly filed with or submitted to the Agency.
-- **(b)** The data standards required under subsection (a) shall incorporate, and ensure compatibility with (to the extent feasible), all applicable data standards established in the rules promulgated under section 5334 of this title , including, to the extent practicable, by having the characteristics described in clauses (i) through (vi) of subsection (c)(1)(B) of such section 5334.
-
-In General
-
-Minimizing Disruption
+- **(a)** Requirement The Agency shall, by rule, adopt data standards for all collections of information that are regularly filed with or submitted to the Agency.
+- **(b)** Consistency The data standards required under subsection (a) shall incorporate, and ensure compatibility with (to the extent feasible), all applicable data standards established in the rules promulgated under section 5334 of this title, including, to the extent practicable, by having the characteristics described in clauses (i) through (vi) of subsection (c)(1)(B) of such section 5334.
 
 ## Source Credit
 
 *([Pub. L. 102–550, title XIII, § 1319H](https://www.govinfo.gov/link/plaw/102/public/550), as added [Pub. L. 117–263, div. E, title LVIII, § 5881](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3437](https://www.govinfo.gov/link/statute/136/3437).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Rulemaking Pub. L. 117–263, div. E, title LVIII, § 5883, Dec. 23, 2022, 136 Stat. 3437, provided that: “(a) In General.— The Director of the Federal Housing Finance Agency shall issue rules to carry out the amendments made by this subtitle [subtitle H (§§ 5881–5884) of title LVIII of div. E of Pub. L. 117–263, enacting this section and section 4528 of this title], which shall take effect not later than 2 years after the date on which final rules are promulgated under section 124(b)(2) of the Financial Stability Act of 2010 [12 U.S.C. 5334(b)(2)], as added by section 5811(a) of this title. “(b) Minimizing Disruption.— In issuing the regulations required under subsection (a), the Director of the Federal Housing Finance Agency shall seek to minimize disruptive changes to the persons affected by those rules.”
+Rule of Construction Regarding No New Disclosure Requirements Pub. L. 117–263, div. E, title LVIII, § 5884, Dec. 23, 2022, 136 Stat. 3438, provided that: “Nothing in this subtitle [subtitle H (§§ 5881–5884) of title LVIII of div. E of Pub. L. 117–263, enacting this section, section 4528 of this title, and provisions set out as a note under this section], or the amendments made by this subtitle, shall be construed to require the Federal Housing Finance Agency to collect or make publicly available additional information under the Federal Housing Enterprises Financial Safety and Soundness Act of 1992 (12 U.S.C. 4501 et seq.), beyond information that was collected or made publicly available under that Act, as of the day before the date of enactment of this Act [Dec. 23, 2022].”

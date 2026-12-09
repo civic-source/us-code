@@ -1,13 +1,18 @@
 ---
-title: "Section 8109 - Repealed. Pub. L. 115–334, title IX, § 9008 , Dec. 20, 2018 , 132 Stat. 4886"
+title: "Section 8109 - Repealed. Pub. L. 115–334, title IX, § 9008, Dec. 20, 2018, 132 Stat. 4886"
 usc_title: 7
 usc_section: "8109"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8109"
-generated_at: "2026-11-23T21:25:28.468Z"
+generated_at: "2026-12-06T16:15:46.586Z"
 status: "repealed"
 ---
 
-# § 8109. Repealed. Pub. L. 115–334, title IX, § 9008 , Dec. 20, 2018 , 132 Stat. 4886
+# § 8109. Repealed. Pub. L. 115–334, title IX, § 9008, Dec. 20, 2018, 132 Stat. 4886
 
+
+## Notes
+
+Section, Pub. L. 107–171, title IX, § 9009, as added Pub. L. 110–234, title IX, § 9001(a), May 22, 2008, 122 Stat. 1324, and Pub. L. 110–246, § 4(a), title IX, § 9001(a), June 18, 2008, 122 Stat. 1664, 2085; amended Pub. L. 112–240, title VII, § 701(f)(8), Jan. 2, 2013, 126 Stat. 2365, established the Rural Energy Self-Sufficiency Initiative.
+A prior section 8109, Pub. L. 107–171, title IX, § 9011, as added Pub. L. 108–199, div. A, title VII, § 778(b), Jan. 23, 2004, 118 Stat. 41, related to research, extension, and educational programs on biobased energy technologies and products, prior to the general amendment of this chapter by Pub. L. 110–246. See section 8114 of this title.

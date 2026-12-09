@@ -3,9 +3,9 @@ title: "Section 3261 - Criminal offenses committed by certain members of the Arm
 usc_title: 18
 usc_section: "3261"
 chapter: 212
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3261"
-generated_at: "2026-11-23T21:25:44.193Z"
+generated_at: "2026-12-06T16:16:04.933Z"
 status: "active"
 ---
 
@@ -14,6 +14,9 @@ status: "active"
 - **(a)** Whoever engages in conduct outside the United States that would constitute an offense punishable by imprisonment for more than 1 year if the conduct had been engaged in within the special maritime and territorial jurisdiction of the United States—
   - **(1)** while employed by or accompanying the Armed Forces outside the United States; or
   - **(2)** while a member of the Armed Forces subject to chapter 47 of title 10 (the Uniform Code of Military Justice),
+
+  shall be punished as provided for that offense.
+
 - **(b)** No prosecution may be commenced against a person under this section if a foreign government, in accordance with jurisdiction recognized by the United States, has prosecuted or is prosecuting such person for the conduct constituting such offense, except upon the approval of the Attorney General or the Deputy Attorney General (or a person acting in either such capacity), which function of approval may not be delegated.
 - **(c)** Nothing in this chapter may be construed to deprive a court-martial, military commission, provost court, or other military tribunal of concurrent jurisdiction with respect to offenders or offenses that by statute or by the law of war may be tried by a court-martial, military commission, provost court, or other military tribunal.
 - **(d)** No prosecution may be commenced against a member of the Armed Forces subject to chapter 47 of title 10 (the Uniform Code of Military Justice) under this section unless—
@@ -23,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 106–523, § 2(a)](https://www.govinfo.gov/link/plaw/106/public/523), Nov. 22, 2000, [114 Stat. 2488](https://www.govinfo.gov/link/statute/114/2488).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2000 Amendment Pub. L. 106–523, § 1, Nov. 22, 2000, 114 Stat. 2488, provided that: “This Act [enacting this chapter] may be cited as the ‘Military Extraterritorial Jurisdiction Act of 2000’.”

@@ -3,9 +3,9 @@ title: "Section 105 - Line of duty and misconduct"
 usc_title: 38
 usc_section: "105"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 105"
-generated_at: "2026-11-23T21:26:16.545Z"
+generated_at: "2026-12-06T16:16:31.279Z"
 status: "active"
 ---
 
@@ -18,3 +18,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1110](https://www.govinfo.gov/link/statute/72/1110); [Pub. L. 99–576, title VII, § 701(4)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3290](https://www.govinfo.gov/link/statute/100/3290); [Pub. L. 100–689, title I, § 109](https://www.govinfo.gov/link/plaw/100/public/689), Nov. 18, 1988, [102 Stat. 4170](https://www.govinfo.gov/link/statute/102/4170); [Pub. L. 101–508, title VIII, § 8052(a)(1)](https://www.govinfo.gov/link/plaw/101/public/508), Nov. 5, 1990, [104 Stat. 1388–351](https://www.govinfo.gov/link/statute/104/1388); [Pub. L. 102–83, § 4(a)(1)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 403](https://www.govinfo.gov/link/statute/105/403); [Pub. L. 116–283, div. A, title IX, § 926(a)(2)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3829](https://www.govinfo.gov/link/statute/134/3829).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 116–283 substituted “air, or space service” for “or air service” in two places. 1991—Subsec. (c). Pub. L. 102–83 substituted “administered by the Secretary” for “administered by the Veterans’ Administration”. 1990—Subsec. (a). Pub. L. 101–508 substituted “a result of the person’s own willful misconduct or abuse of alcohol or drugs” for “the result of the person’s own willful misconduct”. 1988—Subsec. (c). Pub. L. 100–689 added subsec. (c). 1986—Subsec. (a). Pub. L. 99–576, § 701(4)(A), substituted “result of the person’s” for “result of his” and “requiring the person” for “requiring him”. Subsec. (b)(1). Pub. L. 99–576, § 701(4)(B), substituted “service or by absenting himself or herself” for “service, or by absenting himself”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–508, title VIII, § 8052(b), Nov. 5, 1990, 104 Stat. 1388–351, provided that: “The amendments made by subsection (a) [amending this section and sections 310 and 331 [now 1110 and 1131] of this title] shall take effect with respect to claims filed after October 31, 1990.”

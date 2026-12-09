@@ -3,33 +3,33 @@ title: "Section 609 - Reports to Congress"
 usc_title: 23
 usc_section: "609"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 609"
-generated_at: "2026-11-23T21:25:53.944Z"
+generated_at: "2026-12-06T16:16:11.987Z"
 status: "active"
 ---
 
 # § 609. Reports to Congress
 
-- **(a)** On June 1, 2012 , and every 2 years thereafter, the Secretary shall submit to Congress a report summarizing the financial performance of the projects that are receiving, or have received, assistance under the TIFIA program, including a recommendation as to whether the objectives of the TIFIA program are best served by—
+- **(a)** In General.— On June 1, 2012, and every 2 years thereafter, the Secretary shall submit to Congress a report summarizing the financial performance of the projects that are receiving, or have received, assistance under the TIFIA program, including a recommendation as to whether the objectives of the TIFIA program are best served by—
   - **(1)** continuing the program under the authority of the Secretary;
   - **(2)** establishing a Federal corporation or federally sponsored enterprise to administer the program; or
   - **(3)** phasing out the program and relying on the capital markets to fund the types of infrastructure investments assisted by the TIFIA program without Federal participation.
-- **(b)**
-  - **(1)** Not later than December 1, 2012 , and annually thereafter, the Secretary shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Environment and Public Works of the Senate a report that includes a list of all of the letters of interest and applications received from project sponsors for assistance under the TIFIA program during the preceding fiscal year.
-  - **(2)**
-    - **(A)** Each report under paragraph (1) shall include, at a minimum, a description of, with respect to each letter of interest and application included in the report—
+- **(b)** Application Process Report.—
+  - **(1)** In general.— Not later than December 1, 2012, and annually thereafter, the Secretary shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Environment and Public Works of the Senate a report that includes a list of all of the letters of interest and applications received from project sponsors for assistance under the TIFIA program during the preceding fiscal year.
+  - **(2)** Inclusions.—
+    - **(A)** In general.— Each report under paragraph (1) shall include, at a minimum, a description of, with respect to each letter of interest and application included in the report—
       - **(i)** the date on which the letter of interest or application was received;
       - **(ii)** the date on which a notification was provided to the project sponsor regarding whether the application was complete or incomplete;
       - **(iii)** the date on which a revised and completed application was submitted (if applicable);
       - **(iv)** the date on which a notification was provided to the project sponsor regarding whether the project was approved or disapproved; and
       - **(v)** if the project was not approved, the reason for the disapproval.
-    - **(B)** Each report under paragraph (1) shall include copies of any correspondence provided to the project sponsor in accordance with section 602(d).
-- **(c)**
-  - **(1)** The Secretary shall publish on the website for the TIFIA program—
+    - **(B)** Correspondence.— Each report under paragraph (1) shall include copies of any correspondence provided to the project sponsor in accordance with section 602(d).
+- **(c)** Status Reports.—
+  - **(1)** In general.— The Secretary shall publish on the website for the TIFIA program—
     - **(A)** on a monthly basis, a current status report on all submitted letters of interest and applications received for assistance under the TIFIA program; and
     - **(B)** on a quarterly basis, a current status report on all approved applications for assistance under the TIFIA program.
-  - **(2)** Each monthly and quarterly status report under paragraph (1) shall include, at a minimum, with respect to each project included in the status report—
+  - **(2)** Inclusions.— Each monthly and quarterly status report under paragraph (1) shall include, at a minimum, with respect to each project included in the status report—
     - **(A)** the name of the party submitting the letter of interest or application;
     - **(B)** the name of the project;
     - **(C)** the date on which the letter of interest or application was received;
@@ -37,24 +37,15 @@ status: "active"
     - **(E)** the type of credit assistance sought; and
     - **(F)** the anticipated fiscal year and quarter for closing of the credit assistance.
 
-In General
-
-Application Process Report.—
-
-In general
-
-Inclusions.—
-
-In general
-
-Correspondence
-
-Status Reports.—
-
-In general
-
-Inclusions
-
 ## Source Credit
 
 *(Added [Pub. L. 105–178, title I, § 1503(a)](https://www.govinfo.gov/link/plaw/105/public/178), June 9, 1998, [112 Stat. 250](https://www.govinfo.gov/link/statute/112/250), § 189; renumbered § 609 and amended [Pub. L. 109–59, title I](https://www.govinfo.gov/link/plaw/109/public/59), §§ 1601(h), 1602(d), Aug. 10, 2005, [119 Stat. 1242](https://www.govinfo.gov/link/statute/119/1242), 1247; [Pub. L. 112–141, div. A, title II, § 2002](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 621](https://www.govinfo.gov/link/statute/126/621); [Pub. L. 114–94, div. A, title II, § 2001(h)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1444](https://www.govinfo.gov/link/statute/129/1444); [Pub. L. 117–58, div. A, title II, § 12001(j)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 621](https://www.govinfo.gov/link/statute/135/621).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (c). Pub. L. 117–58 added subsec. (c). 2015—Pub. L. 114–94 substituted “the TIFIA program” for “this chapter (other than section 610)” wherever appearing. 2012—Pub. L. 112–141 amended section generally. Prior to amendment, section read as follows: “On June 1, 2006, and every 2 years thereafter, the Secretary shall submit to Congress a report summarizing the financial performance of the projects that are receiving, or have received, assistance under this chapter (other than section 610), including a recommendation as to whether the objectives of this chapter (other than section 610) are best served— “(1) by continuing the program under the authority of the Secretary; “(2) by establishing a Government corporation or Government-sponsored enterprise to administer the program; or “(3) by phasing out the program and relying on the capital markets to fund the types of infrastructure investments assisted by this chapter (other than section 610) without Federal participation.” 2005—Pub. L. 109–59, § 1602(d), renumbered section 189 of this title as this section. Pub. L. 109–59, § 1601(h), substituted “Reports” for “Report” in section catchline, “On June 1, 2006, and every 2 years thereafter,” for “Not later than 4 years after the date of enactment of this subchapter,” in introductory provisions, and “chapter (other than section 610)” for “subchapter” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–58 effective Oct. 1, 2021, see section 10003 of Pub. L. 117–58, set out as a note under section 101 of this title.
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of this title.

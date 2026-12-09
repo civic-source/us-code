@@ -3,9 +3,9 @@ title: "Section 4086 - Temporary safe-keeping of federal offenders by marshals"
 usc_title: 18
 usc_section: "4086"
 chapter: 305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 4086"
-generated_at: "2026-11-23T21:25:44.238Z"
+generated_at: "2026-12-06T16:16:04.991Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ United States marshals shall provide for the safe-keeping of any person arrested
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 851](https://www.govinfo.gov/link/statute/62/851).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 691, 692, (R.S. §§ 5537, 5538). Said section 691 of title 18, U.S.C., 1940 ed., is superseded by sections 753b and 753c of title 18, U.S.C., 1940 ed., which are incorporated in sections 4002, 4003 and 4042 of this title. This section is rewritten to retain the intent of section 692 of title 18, U.S.C., 1940 ed., which was to insure a safekeeping of United States prisoners until their commitment or confinement in Federal penal institutions. The language conforms with that of said sections 692 and 753b. Minor changes were made in phraseology.

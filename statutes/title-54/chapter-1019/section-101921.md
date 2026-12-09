@@ -3,9 +3,9 @@ title: "Section 101921 - Multiple contracts within a System unit"
 usc_title: 54
 usc_section: "101921"
 chapter: 1019
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101921"
-generated_at: "2026-11-23T21:26:42.770Z"
+generated_at: "2026-12-06T16:16:55.424Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ If multiple concession contracts are awarded to authorize concessioners to provi
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 101921 | 16 U.S.C. 5960 . | Pub. L. 105–391, title IV, § 411 , Nov. 13, 1998 , 112 Stat. 3514 . |
+| 101921 | 16 U.S.C. 5960. | Pub. L. 105–391, title IV, § 411, Nov. 13, 1998, 112 Stat. 3514. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Nov. 13, 1998
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3149](https://www.govinfo.gov/link/statute/128/3149).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101921 16 U.S.C. 5960. Pub. L. 105–391, title IV, § 411, Nov. 13, 1998, 112 Stat. 3514.

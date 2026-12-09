@@ -3,27 +3,23 @@ title: "Section 153513 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "153513"
 chapter: 1535
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 153513"
-generated_at: "2026-11-23T21:26:13.695Z"
+generated_at: "2026-12-06T16:16:30.049Z"
 status: "active"
 ---
 
 # § 153513. Distribution of assets on dissolution or final liquidation
 
-- **(a)** On dissolution or final liquidation of the corporation, any assets remaining after the discharge of all liabilities shall be distributed, as decided by the board of trustees, to—
+- **(a)** Allowable Recipients.— On dissolution or final liquidation of the corporation, any assets remaining after the discharge of all liabilities shall be distributed, as decided by the board of trustees, to—
   - **(1)** the United States Government, to be administered by the Secretary of the Interior under section 100101(a), chapter 1003, and sections 100751(a), 100752, 100753, and 102101 of title 54, United States Code; or
   - **(2)** a State or local government to be used for a public purpose.
-- **(b)** A distribution under subsection (a) of this section shall be consistent with the purposes of the corporation and in compliance with the charter and bylaws.
+- **(b)** Restriction.— A distribution under subsection (a) of this section shall be consistent with the purposes of the corporation and in compliance with the charter and bylaws.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 153513 | 36:4614. | Aug. 19, 1964 , Pub. L. 88–449, § 14 , 78 Stat. 499 . |
+| 153513 | 36:4614. | Aug. 19, 1964, Pub. L. 88–449, § 14, 78 Stat. 499. |
 
-
-Allowable Recipients
-
-Restriction
 
 Historical and Revision Notes
 
@@ -38,3 +34,9 @@ Pub. L. 88–449, § 14
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1427](https://www.govinfo.gov/link/statute/112/1427); [Pub. L. 109–284, § 5(10)](https://www.govinfo.gov/link/plaw/109/public/284), Sept. 27, 2006, [120 Stat. 1212](https://www.govinfo.gov/link/statute/120/1212); [Pub. L. 113–287, § 5(i)](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3269](https://www.govinfo.gov/link/statute/128/3269).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 153513 36:4614. Aug. 19, 1964, Pub. L. 88–449, § 14, 78 Stat. 499. In subsection (a), the words “the discharge of all liabilities” are substituted for “the corporation’s liabilities have been satisfied” for consistency in the revised title. In clause (1), the words “as amended and supplemented” are omitted as unnecessary. In subsection (b), the words “and Federal and State laws” are omitted as unnecessary.
+Editorial Notes
+Amendments 2014—Subsec. (a)(1). Pub. L. 113–287 substituted “section 100101(a), chapter 1003, and sections 100751(a), 100752, 100753, and 102101 of title 54, United States Code” for “the Act of August 25, 1916 (16 U.S.C. 1 et seq.) (known as the National Park Service Organic Act)”. 2006—Subsec. (a)(1). Pub. L. 109–284 substituted “(16 U.S.C. 1 et seq.) (known as the National Park Service Organic Act)” for “(16 U.S.C. 1 et seq.), known as the National Park Service Organic Act))”.

@@ -3,9 +3,9 @@ title: "Section 3522 - Making and submitting accounts"
 usc_title: 31
 usc_section: "3522"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3522"
-generated_at: "2026-11-23T21:26:10.578Z"
+generated_at: "2026-12-06T16:16:25.671Z"
 status: "active"
 ---
 
@@ -27,21 +27,21 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3522(a)(1) | 31:44(1st sentence). | June 10, 1921, ch. 18, § 304 (1st par. 1st sentence), 42 Stat. 24 . |
-|  | 31:496(1st sentence). | R.S. § 3622; Feb. 27, 1877, ch. 69 (8th complete par. on p. 249), 19 Stat. 249 ; July 31, 1894, ch. 174, § 12 (last par.), 28 Stat. 209 . |
-|  | 31:497. | Aug. 30, 1890, ch. 837, § 4 , 26 Stat. 413 . |
+| 3522(a)(1) | 31:44(1st sentence). | June 10, 1921, ch. 18, § 304(1st par. 1st sentence), 42 Stat. 24. |
+|  | 31:496(1st sentence). | R.S. § 3622; Feb. 27, 1877, ch. 69(8th complete par. on p. 249), 19 Stat. 249; July 31, 1894, ch. 174, § 12(last par.), 28 Stat. 209. |
+|  | 31:497. | Aug. 30, 1890, ch. 837, § 4, 26 Stat. 413. |
 | 3522(a)(2) | 31:498. | R.S. § 3623. |
 | 3522(b)(1), (2) | 31:44(1st sentence). |  |
-|  | 31:78(1st, last sentences). | July 31, 1894, ch. 174, § 12 (1st par.), 28 Stat. 209 ; Mar. 2, 1895, ch. 177, § 4 , 28 Stat. 807 . |
+|  | 31:78(1st, last sentences). | July 31, 1894, ch. 174, § 12(1st par.), 28 Stat. 209; Mar. 2, 1895, ch. 177, § 4, 28 Stat. 807. |
 |  | 31:496(2d sentence). |  |
-| 3522(b)(3) | 31:44(1st sentence). | June 10, 1921, ch. 18, § 304 (1st par. 1st sentence), 42 Stat. 24 . |
-|  | 31:80. | Mar. 2, 1901, ch. 803 (3d par. on p. 910), 31 Stat. 910 ; July 9, 1918, ch. 143 , ch. XVIII(last par.), 40 Stat. 892 . |
-|  | 31:80a. | Nov. 21, 1941, ch. 499 , 55 Stat. 781 . |
-|  | 31:80b. | Dec. 26, 1941, ch. 629 , 55 Stat. 862 ; Dec. 23, 1944, ch. 720 , 58 Stat. 923 . |
-|  | 31:80c. | Feb. 20, 1942, ch. 95 , 56 Stat. 94 . |
+| 3522(b)(3) | 31:44(1st sentence). | June 10, 1921, ch. 18, § 304(1st par. 1st sentence), 42 Stat. 24. |
+|  | 31:80. | Mar. 2, 1901, ch. 803(3d par. on p. 910), 31 Stat. 910; July 9, 1918, ch. 143, ch. XVIII(last par.), 40 Stat. 892. |
+|  | 31:80a. | Nov. 21, 1941, ch. 499, 55 Stat. 781. |
+|  | 31:80b. | Dec. 26, 1941, ch. 629, 55 Stat. 862; Dec. 23, 1944, ch. 720, 58 Stat. 923. |
+|  | 31:80c. | Feb. 20, 1942, ch. 95, 56 Stat. 94. |
 |  | 31:496(3d sentence). |  |
 | 3522(b)(4) | 31:44(1st sentence). |  |
-|  | 31:81. | Mar. 4, 1907, ch. 2918, § 1 (3d par. under heading “United States Courts”), 34 Stat. 1360 . |
+|  | 31:81. | Mar. 4, 1907, ch. 2918, § 1(3d par. under heading “United States Courts”), 34 Stat. 1360. |
 | 3522(c) | 31:496(4th sentence). |  |
 | 3522(d) | 31:496(last sentence). |  |
 | 3522(e)(1) | 31:44(1st sentence). |  |
@@ -127,3 +127,7 @@ Mar. 4, 1907, ch. 2918, § 1
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 961](https://www.govinfo.gov/link/statute/96/961).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3522(a)(1) 31:44(1st sentence). June 10, 1921, ch. 18, § 304(1st par. 1st sentence), 42 Stat. 24. 31:496(1st sentence). R.S. § 3622; Feb. 27, 1877, ch. 69(8th complete par. on p. 249), 19 Stat. 249; July 31, 1894, ch. 174, § 12(last par.), 28 Stat. 209. 31:497. Aug. 30, 1890, ch. 837, § 4, 26 Stat. 413. 3522(a)(2) 31:498. R.S. § 3623. 3522(b)(1), (2) 31:44(1st sentence). 31:78(1st, last sentences). July 31, 1894, ch. 174, § 12(1st par.), 28 Stat. 209; Mar. 2, 1895, ch. 177, § 4, 28 Stat. 807. 31:496(2d sentence). 3522(b)(3) 31:44(1st sentence). June 10, 1921, ch. 18, § 304(1st par. 1st sentence), 42 Stat. 24. 31:80. Mar. 2, 1901, ch. 803(3d par. on p. 910), 31 Stat. 910; July 9, 1918, ch. 143, ch. XVIII(last par.), 40 Stat. 892. 31:80a. Nov. 21, 1941, ch. 499, 55 Stat. 781. 31:80b. Dec. 26, 1941, ch. 629, 55 Stat. 862; Dec. 23, 1944, ch. 720, 58 Stat. 923. 31:80c. Feb. 20, 1942, ch. 95, 56 Stat. 94. 31:496(3d sentence). 3522(b)(4) 31:44(1st sentence). 31:81. Mar. 4, 1907, ch. 2918, § 1(3d par. under heading “United States Courts”), 34 Stat. 1360. 3522(c) 31:496(4th sentence). 3522(d) 31:496(last sentence). 3522(e)(1) 31:44(1st sentence). 31:78(2d sentence). 3522(e)(2) 31:44(1st sentence). 31:78(3d, 4th sentences). In the section, the words “Comptroller General” are substituted for “General Accounting Office” for consistency. In subsection (a)(1), the words “of the United States” and “and the Secretary of the Senate shall render his accounts as otherwise provided” in 31:497 are omitted as unnecessary. The words “Except as otherwise provided” in 31:496 are omitted as unnecessary. The words “official or agent of the United States Government” are substituted for “officer or agent of the United States” for consistency in the revised title and with other titles of the United States Code. The word “pay” is substituted for “salary, pay, or emolument” for consistency and to eliminate unnecessary words. In subsection (a)(2), the words “official or agent of the Government” are substituted for “officers, agents, or other persons” for consistency in the revised title and with other titles of the Code. The word “distinct” is omitted as surplus. The word “received” is substituted for “application” for consistency in the revised title. In subsection (b)(1), the text of 31:496(2d sentence) is omitted as surplus. The text of 31:78(last sentence) is omitted as unnecessary because of 39:410. The words “Except as otherwise provided by law” are omitted as unnecessary. The words “mailed or otherwise” are omitted as surplus. The words “District of Columbia” are substituted for “Washington” for consistency. The words “The official shall submit the account” are substituted for “and shall be transmitted” for clarity. The words “and received by” are omitted as surplus. The words “receiving the account” are substituted for “of their actual receipt at the proper office in Washington” to eliminate unnecessary words. Subsection (b)(2) is substituted for “and quarterly and other accounts within twenty days after the period to which they relate” and “and sixty days in the case of quarterly and other accounts” because of the restatement. In subsection (b)(3), the source provisions are combined to eliminate unnecessary words. The words “Notwithstanding paragraphs (1) and (2) of this subsection” are added for clarity. The words “monthly” in 31:80 and “quarterly” in 31:80c are omitted as unnecessary. The words “armed forces” are substituted for “Army” in 31:80 and 80a and “United States Navy, United States Marine Corps, and United States Coast Guard” in 31:80b for consistency with title 10. The Air Force is included because of sections 205(a) and 207(a) and (f) of the National Security Act of 1947 (ch. 343, 61 Stat. 501, 502) and sections 1 and 53 of the Act of August 10, 1956 (ch. 1041, 70A Stat. 488, 676). In subsection (b)(4), the words “Notwithstanding paragraphs (1) and (2) of this subsection” are added for clarity. The words “United States marshals and other” are omitted as surplus. The words “in the Department of Justice at Washington, District of Columbia” are omitted because of the restatement. In subsection (c), the words “whose accounts are in default”, “be required to”, “satisfactory”, “at the General Accounting Office or proper bureau”, and “proper” are omitted as surplus. The words “after the time required by subsection (b) of this section” are substituted for “thereafter” for clarity. In subsection (d), the word “agency” is substituted for “departments” because of the definition of “agency” in section 102 of the revised title. The word “may” is substituted for “Nothing contained in this section shall, however, be construed to restrain . . . from” to eliminate unnecessary words. The words “about the agency” are substituted for “from the officer or agent, subject to the control of such heads of departments” for clarity. In subsection (e)(1), the words “if an account from which the advance is to be made is not submitted to the Comptroller General within the time required by subsection (b) of this section” are substituted for “Should there by any delinquency in this regard” for clarity. In subsection (e)(2), the 1st sentence is substituted for 31:78(3d sentence), and the words “If an account is not submitted to the Comptroller General on time under subsection (b)” are substituted for “Should there be a delay by the administrative departments beyond the aforesaid twenty or sixty days in transmitting accounts”, for clarity and to eliminate unnecessary words. The words “District of Columbia” are substituted for “seat of Government” for consistency. The words “in the particular case” and “of money requested” are omitted as surplus.

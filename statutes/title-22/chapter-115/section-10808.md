@@ -3,20 +3,20 @@ title: "Section 10808 - Prohibition on energy exports to, and investment in ener
 usc_title: 22
 usc_section: "10808"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10808"
-generated_at: "2026-11-23T21:25:58.805Z"
+generated_at: "2026-12-06T16:16:14.478Z"
 status: "active"
 ---
 
 # § 10808. Prohibition on energy exports to, and investment in energy sector of, the Russian Federation
 
-- **(a)**
-  - **(1)** Effective on the date that is 30 days after September 18, 2026 , the following are prohibited:
+- **(a)** Prohibitions on investment and exports
+  - **(1)** In general Effective on the date that is 30 days after September 18, 2026, the following are prohibited:
     - **(A)** Any new investment in the energy sector of the Russian Federation by a United States person.
     - **(B)** The export, reexport, or in-country transfer to or in the Russian Federation of any energy or energy product produced in the United States.
-  - **(2)** In this subsection, the terms “export”, “in-country transfer”, and “reexport” have the meanings given those terms in section 4801 of title 50 .
-- **(b)** The President shall impose the sanctions described in section 10802(e) of this title with respect to any foreign person that the President determines knowingly sells, supplies, transfers, markets, or otherwise provides goods, services, technology, or other support that facilitates the maintenance or expansion of the production of oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, or coal products for use by any person subject to sanctions under section 10802 or 10803 of this title.
+  - **(2)** Definitions In this subsection, the terms “export”, “in-country transfer”, and “reexport” have the meanings given those terms in section 4801 of title 50.
+- **(b)** Sanctions The President shall impose the sanctions described in section 10802(e) of this title with respect to any foreign person that the President determines knowingly sells, supplies, transfers, markets, or otherwise provides goods, services, technology, or other support that facilitates the maintenance or expansion of the production of oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, or coal products for use by any person subject to sanctions under section 10802 or 10803 of this title.
 
 ## Source Credit
 

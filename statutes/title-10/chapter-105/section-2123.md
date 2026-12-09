@@ -3,9 +3,9 @@ title: "Section 2123 - Members of the program: active duty obligation; failure t
 usc_title: 10
 usc_section: "2123"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2123"
-generated_at: "2026-11-23T21:25:32.557Z"
+generated_at: "2026-12-06T16:15:51.015Z"
 status: "active"
 ---
 
@@ -26,3 +26,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 92–426, § 2(a)](https://www.govinfo.gov/link/plaw/92/public/426), Sept. 21, 1972, [86 Stat. 718](https://www.govinfo.gov/link/statute/86/718); amended [Pub. L. 96–513, title V, § 511(67)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2926](https://www.govinfo.gov/link/statute/94/2926); [Pub. L. 100–180, div. A, title VII, § 711(a)(2)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1108](https://www.govinfo.gov/link/statute/101/1108); [Pub. L. 101–597, title IV, § 401(b)](https://www.govinfo.gov/link/plaw/101/public/597), Nov. 16, 1990, [104 Stat. 3035](https://www.govinfo.gov/link/statute/104/3035); [Pub. L. 104–201, div. A, title VII, § 741(a)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2599](https://www.govinfo.gov/link/statute/110/2599); [Pub. L. 109–163, div. A, title VI, § 687(c)(5)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3334](https://www.govinfo.gov/link/statute/119/3334); [Pub. L. 115–91, div. A, title VI, § 618(a)(1)(E)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1426](https://www.govinfo.gov/link/statute/131/1426).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (e)(1)(C). Pub. L. 115–91 inserted “or 373” before “of title 37”. 2006—Subsec. (e)(1)(C). Pub. L. 109–163 substituted “pursuant to the repayment provisions of section 303a(e) of title 37.” for “equal to the percentage of the member’s total active duty service obligation being relieved, plus interest.” 1996—Subsec. (e). Pub. L. 104–201 amended subsec. (e) generally. Prior to amendment, subsec. (e) read as follows: “Any member of the program relieved of his active duty obligation under this subchapter before the completion of such obligation may, under regulations prescribed by the Secretary of Defense, be assigned to a health professional shortage area designated by the Secretary of Health and Human Services for a period equal to the period of obligation from which he was relieved.” 1990—Subsec. (e). Pub. L. 101–597 substituted “a health professional shortage area” for “an area of health manpower shortage”. 1987—Subsec. (e). Pub. L. 100–180 substituted “subchapter” for “chapter”. 1980—Subsec. (e). Pub. L. 96–513 substituted “Secretary of Health and Human Services” for “Secretary of Health, Education, and Welfare”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–201 applicable with respect to individuals who first become members of Armed Forces Health Professions Scholarship and Financial Assistance program or students of Uniformed Services University of the Health Sciences on or after Oct. 1, 1996, see section 741(c) of Pub. L. 104–201, set out as a note under section 2114 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.
+Savings Provision For savings provision relating to payment or repayment of any bonus, incentive pay, special pay, or similar pay obligated to be paid before Apr. 1, 2006, under a provision of this section amended by section 687(c) of Pub. L. 109–163, see section 687(f) of Pub. L. 109–163, set out as a note under section 510 of this title.
+Transition Provisions Pub. L. 104–201, div. A, title VII, § 741(d)(1), Sept. 23, 1996, 110 Stat. 2600, provided that: “In the case of any member of the Armed Forces Health Professions Scholarship and Financial Assistance program who, as of October 1, 1996, is serving an active duty obligation under the program or is incurring an active duty obligation as a participant in the program, and who is subsequently relieved of the active duty obligation before the completion of the obligation, the alternative obligations authorized by the amendment made by subsection (a) [amending this section] may be used by the Secretary of the military department concerned with the agreement of the member.”

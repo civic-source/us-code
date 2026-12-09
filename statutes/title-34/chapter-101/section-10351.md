@@ -3,9 +3,9 @@ title: "Section 10351 - Rural drug enforcement assistance"
 usc_title: 34
 usc_section: "10351"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10351"
-generated_at: "2026-11-23T21:26:09.644Z"
+generated_at: "2026-12-06T16:16:26.337Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 1501](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 101–647, title VIII, § 801(a)(3)](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4825](https://www.govinfo.gov/link/statute/104/4825); amended [Pub. L. 103–322, title XVIII, § 180101(b)](https://www.govinfo.gov/link/plaw/103/public/322), (c), Sept. 13, 1994, [108 Stat. 2045](https://www.govinfo.gov/link/statute/108/2045).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796bb of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 1501 of Pub. L. 90–351 was renumbered section 2601 and is classified to section 10541 of this title. Another prior section 1501 of Pub. L. 90–351, title X, June 19, 1968, 82 Stat. 238, was not classified to the Code.
+Amendments 1994—Subsec. (a)(2)(A). Pub. L. 103–322, § 180101(b), substituted “$250,000” for “$100,000”. Subsec. (b). Pub. L. 103–322, § 180101(c), inserted before period at end “, based on the decennial census of 1990 through fiscal year 1997”.

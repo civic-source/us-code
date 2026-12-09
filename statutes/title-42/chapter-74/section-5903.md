@@ -3,9 +3,9 @@ title: "Section 5903 - Duties and authorities of the Secretary"
 usc_title: 42
 usc_section: "5903"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5903"
-generated_at: "2026-11-23T21:26:32.836Z"
+generated_at: "2026-12-06T16:16:45.241Z"
 status: "active"
 ---
 
@@ -22,3 +22,10 @@ The Secretary shall—
 ## Source Credit
 
 *([Pub. L. 93–577, § 4](https://www.govinfo.gov/link/plaw/93/public/577), Dec. 31, 1974, [88 Stat. 1880](https://www.govinfo.gov/link/statute/88/1880); [Pub. L. 109–58, title X, § 1009(b)(3)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 934](https://www.govinfo.gov/link/statute/119/934).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Pub. L. 109–58 added section catchline, struck out former catchline, and substituted “Secretary” for “Administrator” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Classification of Recipients of Awards, Contracts, or Other Financial Arrangements; Reporting Requirement Pub. L. 95–39, title I, § 111, June 3, 1977, 91 Stat. 186, provided that: “(a) The Administrator [now Secretary of Energy] shall classify each recipient of any award, contract, or other financial arrangement in any nonnuclear research, development, or demonstration category as— “(1) a Federal agency, “(2) a non-Federal governmental entity, “(3) a profitmaking enterprise (indicating whether or not it is a small business concern), “(4) a nonprofit enterprise other than an educational institution, or “(5) a nonprofit educational institution. “(b) The information required by subsection (a), along with the dollar amount of each award, contract, or other financial arrangement made, shall be included as an appendix to the annual report required by section 15(a) of the Federal Nonnuclear Energy Research and Development Act of 1974 ([former] 42 U.S.C. 5914): Provided, That small purchases or contracts of less than $10,000, which are excepted from the requirements of advertising by section 252(c)(3) of [former] title 41, United States Code, shall be exempt from the reporting requirements of this section.”

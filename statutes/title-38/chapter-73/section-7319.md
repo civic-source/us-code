@@ -3,15 +3,15 @@ title: "Section 7319 - Mammography quality standards"
 usc_title: 38
 usc_section: "7319"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7319"
-generated_at: "2026-11-23T21:26:16.854Z"
+generated_at: "2026-12-06T16:16:31.768Z"
 status: "active"
 ---
 
 # § 7319. Mammography quality standards
 
-- **(a)** A mammogram may not be performed at a Department facility unless that facility is accredited for that purpose by a private nonprofit organization designated by the Secretary. An organization designated by the Secretary under this subsection shall meet the standards for accrediting bodies established under subsection (e) of section 354 of the Public Health Service Act ( 42 U.S.C. 263b ).
+- **(a)** A mammogram may not be performed at a Department facility unless that facility is accredited for that purpose by a private nonprofit organization designated by the Secretary. An organization designated by the Secretary under this subsection shall meet the standards for accrediting bodies established under subsection (e) of section 354 of the Public Health Service Act (42 U.S.C. 263b).
 - **(b)** The Secretary, in consultation with the Secretary of Health and Human Services, shall prescribe quality assurance and quality control standards relating to the performance and interpretation of mammograms and use of mammogram equipment and facilities of the Department of Veterans Affairs consistent with the requirements of section 354(f)(1) of the Public Health Service Act. Such standards shall be no less stringent than the standards prescribed by the Secretary of Health and Human Services under section 354(f) of the Public Health Service Act.
 - **(c)**
   - **(1)** The Secretary, to ensure compliance with the standards prescribed under subsection (b), shall provide for an annual inspection of the equipment and facilities used by and in Department health care facilities for the performance of mammograms. Such inspections shall be carried out in a manner consistent with the inspection of certified facilities by the Secretary of Health and Human Services under section 354(g) of the Public Health Service Act.
@@ -22,3 +22,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–262, title III, § 321(a)(1)](https://www.govinfo.gov/link/plaw/104/public/262), Oct. 9, 1996, [110 Stat. 3195](https://www.govinfo.gov/link/statute/110/3195).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 354 of the Public Health Service Act, referred to in text, is section 354 of act July 1, 1944, ch. 373, which is classified to section 263b of Title 42, The Public Health and Welfare.
+Statutory Notes and Related Subsidiaries
+Deadline for Prescribing Standards Pub. L. 104–262, title III, § 321(b), Oct. 9, 1996, 110 Stat. 3195, required the Secretary of Veterans Affairs to prescribe standards under subsection (b) of this section not later than the end of the 120-day period beginning on Oct. 9, 1996.
+Implementation Report Pub. L. 104–262, title III, § 321(c), Oct. 9, 1996, 110 Stat. 3195, required the Secretary to submit to Congress a report on the Secretary’s implementation of this section not later than 120 days after Oct. 9, 1996.

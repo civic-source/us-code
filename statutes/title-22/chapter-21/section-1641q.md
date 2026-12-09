@@ -3,16 +3,15 @@ title: "Section 1641q - Applicability of administrative provisions of subchapter
 usc_title: 22
 usc_section: "1641q"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1641q"
-generated_at: "2026-11-23T21:25:58.408Z"
+generated_at: "2026-12-06T16:16:13.804Z"
 status: "active"
 ---
 
 # § 1641q. Applicability of administrative provisions of subchapter I
 
-- **(j)** of section 1623 of this title ; and subsections (c), (d), (e), and
-- **(f)** of section 1626 of this title .
+The following provisions of subchapter I shall be applicable to this subchapter: Subsections (b), (c), (d), (e), (h), and (j) of section 1623 of this title; and subsections (c), (d), (e), and (f) of section 1626 of this title.
 
 
 ## Source Credit

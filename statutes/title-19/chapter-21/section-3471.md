@@ -1,13 +1,19 @@
 ---
-title: "Section 3471 - Repealed. Pub. L. 116–113, title VI, § 601 , Jan. 29, 2020 , 134 Stat. 78"
+title: "Section 3471 - Repealed. Pub. L. 116–113, title VI, § 601, Jan. 29, 2020, 134 Stat. 78"
 usc_title: 19
 usc_section: "3471"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3471"
-generated_at: "2026-11-23T21:25:42.838Z"
+generated_at: "2026-12-06T16:16:01.728Z"
 status: "repealed"
 ---
 
-# § 3471. Repealed. Pub. L. 116–113, title VI, § 601 , Jan. 29, 2020 , 134 Stat. 78
+# § 3471. Repealed. Pub. L. 116–113, title VI, § 601, Jan. 29, 2020, 134 Stat. 78
 
+
+## Notes
+
+Section, Pub. L. 103–182, title V, § 531, Dec. 8, 1993, 107 Stat. 2163, authorized the United States to participate in the Commission for Labor Cooperation.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on the date on which the USMCA entered into force (July 1, 2020), see section 601 of Pub. L. 116–113, set out as a note under former section 3301 of this title.

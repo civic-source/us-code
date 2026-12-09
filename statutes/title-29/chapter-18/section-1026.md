@@ -3,17 +3,25 @@ title: "Section 1026 - Reports made public information"
 usc_title: 29
 usc_section: "1026"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1026"
-generated_at: "2026-11-23T21:26:02.231Z"
+generated_at: "2026-12-06T16:16:17.741Z"
 status: "active"
 ---
 
 # § 1026. Reports made public information
 
 - **(a)** Except as provided in subsection (b), the contents of the annual reports, statements, and other documents filed with the Secretary pursuant to this part shall be public information and the Secretary shall make any such information and data available for inspection in the public document room of the Department of Labor. The Secretary may use the information and data for statistical and research purposes, and compile and publish such studies, analyses, reports, and surveys based thereon as he may deem appropriate.
-- **(b)** Information described in sections 1025(a) and 1025(c) of this title with respect to a participant may be disclosed only to the extent that information respecting that participant’s benefits under title II of the Social Security Act [ 42 U.S.C. 401 et seq.] may be disclosed under such Act.
+- **(b)** Information described in sections 1025(a) and 1025(c) of this title with respect to a participant may be disclosed only to the extent that information respecting that participant’s benefits under title II of the Social Security Act [42 U.S.C. 401 et seq.] may be disclosed under such Act.
 
 ## Source Credit
 
 *([Pub. L. 93–406, title I, § 106](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 850](https://www.govinfo.gov/link/statute/88/850); [Pub. L. 101–239, title VII, § 7894(b)(6)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2448](https://www.govinfo.gov/link/statute/103/2448); [Pub. L. 105–34, title XV, § 1503(d)(4)](https://www.govinfo.gov/link/plaw/105/public/34), Aug. 5, 1997, [111 Stat. 1062](https://www.govinfo.gov/link/statute/111/1062).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (b), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title II of the Social Security Act is classified generally to subchapter II (§ 401 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Amendments 1997—Subsec. (a). Pub. L. 105–34 struck out “descriptions,” before “annual reports,”. 1989—Subsec. (b). Pub. L. 101–239 substituted “sections” for “section”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1989 Amendment Amendment by Pub. L. 101–239 effective, except as otherwise provided, as if originally included in the provision of the Employee Retirement Income Security Act of 1974, Pub. L. 93–406, to which such amendment relates, see section 7894(i) of Pub. L. 101–239, set out as a note under section 1002 of this title.

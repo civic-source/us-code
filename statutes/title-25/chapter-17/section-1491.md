@@ -3,9 +3,9 @@ title: "Section 1491 - Defaults; written notification; pro rata payments; subrog
 usc_title: 25
 usc_section: "1491"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1491"
-generated_at: "2026-11-23T21:25:54.608Z"
+generated_at: "2026-12-06T16:16:10.122Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In the event of a default of a loan guaranteed hereunder, the holder of the guar
 ## Source Credit
 
 *([Pub. L. 93–262, title II, § 211](https://www.govinfo.gov/link/plaw/93/public/262), Apr. 12, 1974, [88 Stat. 80](https://www.govinfo.gov/link/statute/88/80); [Pub. L. 98–449, § 6](https://www.govinfo.gov/link/plaw/98/public/449), Oct. 4, 1984, [98 Stat. 1725](https://www.govinfo.gov/link/statute/98/1725).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–449 struck out proviso at end of second sentence which provided that proceedings pursuant to this section shall be effective only after following the procedure set out in section 386a of this title.

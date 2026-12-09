@@ -3,11 +3,16 @@ title: "Section 444 - Transferred"
 usc_title: 7
 usc_section: "444"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 444"
-generated_at: "2026-11-23T21:25:27.959Z"
+generated_at: "2026-12-06T16:15:45.952Z"
 status: "transferred"
 ---
 
 # § 444. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 444 was editorially reclassified as section 667f–2 of Title 16, Conservation.

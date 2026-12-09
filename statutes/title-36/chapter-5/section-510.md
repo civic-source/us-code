@@ -3,33 +3,32 @@ title: "Section 510 - Disclosure of and prohibition on certain donations"
 usc_title: 36
 usc_section: "510"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 510"
-generated_at: "2026-11-23T21:26:13.483Z"
+generated_at: "2026-12-06T16:16:29.899Z"
 status: "active"
 ---
 
 # § 510. Disclosure of and prohibition on certain donations
 
-- **(a)** A committee shall not be considered to be the Inaugural Committee for purposes of this chapter unless the committee agrees to, and meets, the requirements of subsections (b) and (c).
-- **(b)**
-  - **(1)** Not later than the date that is 90 days after the date of the Presidential inaugural ceremony, the committee shall file a report with the Federal Election Commission disclosing any donation of money or anything of value made to the committee in an aggregate amount equal to or greater than $200.
-  - **(2)** A report filed under paragraph (1) shall contain—
+- **(a)** In General.— A committee shall not be considered to be the Inaugural Committee for purposes of this chapter unless the committee agrees to, and meets, the requirements of subsections (b) and (c).
+- **(b)** Disclosure.—
+  - **(1)** In general.— Not later than the date that is 90 days after the date of the Presidential inaugural ceremony, the committee shall file a report with the Federal Election Commission disclosing any donation of money or anything of value made to the committee in an aggregate amount equal to or greater than $200.
+  - **(2)** Contents of report.— A report filed under paragraph (1) shall contain—
     - **(A)** the amount of the donation;
     - **(B)** the date the donation is received; and
     - **(C)** the name and address of the person making the donation.
-- **(c)** The committee shall not accept any donation from a foreign national (as defined in section 319(b) of the Federal Election Campaign Act of 1971 ( 2 U.S.C. 441e(b) )). 1 1 See References in Text note below.
-
-In General
-
-Disclosure.—
-
-In general
-
-Contents of report
-
-Limitation
+- **(c)** Limitation.— The committee shall not accept any donation from a foreign national (as defined in section 319(b) of the Federal Election Campaign Act of 1971 (2 U.S.C. 441e(b))).1 1 See References in Text note below.
 
 ## Source Credit
 
 *(Added [Pub. L. 107–155, title III, § 308(a)(2)](https://www.govinfo.gov/link/plaw/107/public/155), Mar. 27, 2002, [116 Stat. 103](https://www.govinfo.gov/link/statute/116/103).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Federal Election Campaign Act of 1971, referred to in subsec. (c), is Pub. L. 92–225, Feb. 7, 1972, 86 Stat. 3, which was formerly classified principally to chapter 14 (§ 431 et seq.) of Title 2, The Congress, prior to editorial reclassification and renumbering in Title 52, Voting and Elections, and is now classified principally to chapter 301 (§ 30101 et seq.) of Title 52. Section 319 of this Act is classified to section 30121 of Title 52. For complete classification of this Act to the Code, see Tables.
+Prior Provisions A prior section 510 was renumbered section 511 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Nov. 6, 2002, see section 402 of Pub. L. 107–155, set out as an Effective Date of 2002 Amendment; Regulations note under section 30101 of Title 52, Voting and Elections.

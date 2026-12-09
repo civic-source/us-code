@@ -3,9 +3,9 @@ title: "Section 2041 - Deposit of moneys in pending or adjudicated cases"
 usc_title: 28
 usc_section: "2041"
 chapter: 129
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2041"
-generated_at: "2026-11-23T21:26:01.117Z"
+generated_at: "2026-12-06T16:16:16.884Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All moneys paid into any court of the United States, or received by the officers
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 960](https://www.govinfo.gov/link/statute/62/960); [Pub. L. 97–258, § 2(g)(4)(C)](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1061](https://www.govinfo.gov/link/statute/96/1061).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 851 (R.S. § 995; May 29, 1920, ch. 214, § 1, 41 Stat. 654). Changes were made in phraseology.
+Editorial Notes
+Amendments 1982—Pub. L. 97–258 substituted “Deposit of moneys in pending or adjudicated cases” for “Deposit” in section catchline.
+Statutory Notes and Related Subsidiaries
+Registry Administration Account Pub. L. 100–459, title IV, § 400, Oct. 1, 1988, 102 Stat. 2211, provided: “That any funds hereafter collected by the Judiciary as a charge for services rendered in administering accounts kept in a court’s registry shall be deposited into a separate account entitled ‘Registry Administration Account’ in the Treasury of the United States. Such funds shall remain available to the Judiciary until expended to reimburse any appropriation for the amount paid out of such appropriation for expenses of the Courts of Appeals, District Courts and Other Judicial Services and the Administrative Office of the United States Courts”.

@@ -3,9 +3,9 @@ title: "Section 3261 - Congressional declaration of policy; Presidential report 
 usc_title: 22
 usc_section: "3261"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3261"
-generated_at: "2026-11-23T21:25:58.579Z"
+generated_at: "2026-12-06T16:16:14.136Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The United States shall endeavor to cooperate with other nations, international 
 ## Source Credit
 
 *([Pub. L. 95–242, title V, § 501](https://www.govinfo.gov/link/plaw/95/public/242), Mar. 10, 1978, [92 Stat. 148](https://www.govinfo.gov/link/statute/92/148).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Mar. 10, 1978, except as otherwise provided and regardless of any requirements for the promulgation of implementing regulations, see section 603(c) of Pub. L. 95–242, set out as a note under section 3201 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section requiring the President to report annually to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 126 of House Document No. 103–7.
+Executive Documents
+Delegation of Functions Secretary of State responsible for performing functions vested in President under this section, see section 2(a) of Ex. Ord. No. 12058, May 11, 1978, 43 F.R. 20947, set out as a note under section 3201 of this title.

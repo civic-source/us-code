@@ -3,9 +3,9 @@ title: "Section 30 - Adverse claims; oath of claimants; requisites; waiver; stay
 usc_title: 30
 usc_section: "30"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 30"
-generated_at: "2026-11-23T21:26:00.362Z"
+generated_at: "2026-12-06T16:16:16.058Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Where an adverse claim is filed during the period of publication, it shall be up
 ## Source Credit
 
 *(R.S. § 2326; Mar. 3, 1925, ch. 462, [43 Stat. 1144](https://www.govinfo.gov/link/statute/43/1144), 1145; 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2326 derived from act May 10, 1872, ch. 152, § 7, 17 Stat. 93.
+Amendments 1925—Act Mar. 3, 1925, affected words, in third and fourth sentences of text, now reading “United States supervisor of surveys”, and words, in third sentence of text, now reading “pay to the register $5 per acre.” Such words formerly read “surveyor-general”, and “pay to the receiver five dollars per acre”, respectively. Such act is treated more fully in notes under section 29 of this title.
+Executive Documents
+Transfer of Functions Director of the Bureau of Land Management substituted for United States Supervisor of Surveys following the words “certificate of the” in sentence beginning “After such judgment” and following the words “description by the” in sentence beginning “If it appears”. In the establishment of the Bureau of Land Management by Reorg. Plan No. 3 of 1946, § 403, eff. July 16, 1946, 11 F.R. 7876, 60 Stat. 1100, set out in the Appendix to Title 5, Government Organization and Employees, the office of Supervisor of Surveys was abolished and the functions and powers were transferred to the Secretary of the Interior, to be performed by such officers or agencies of the Department as might be designated by the Secretary. Under that authority, the functions and powers formerly exercised by the Supervisor of Surveys were delegated to the Chief Cadastral Engineer, subject to the supervision of the Director of the Bureau of Land Management. In the general reorganization and realignment of functions of the Bureau, the office of the Chief Cadastral Engineer was abolished, and the functions of that office have been delegated to the Director of the Bureau of Land Management. See 43 C.F.R. § 9180.0–3(a)(1). “Director of the Bureau of Land Management” was substituted for “Commissioner of the General Land Office” following the words “register to the” in sentence beginning “After such judgment” and in sentence beginning “If it appears” following the words “judgment roll to the” on authority of Reorg. Plan No. 3 of 1946, set § 403, set out in the Appendix to Title 5. Section 403 of Reorg. Plan No. 3 of 1946, abolished the office of the Commissioner of the General Land Office and consolidated the functions of the General Land Office with the Grazing Service to form the Bureau of Land Management. Office of register of district land office abolished and all functions of register transferred to Secretary of the Interior, or to officers and agencies of Department of the Interior as Secretary may designate, by Reorg. Plan No. 3 of 1946, § 403, set out in the Appendix to Title 5.

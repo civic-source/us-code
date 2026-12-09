@@ -3,9 +3,9 @@ title: "Section 2556 - Shelter for homeless; incidental services"
 usc_title: 10
 usc_section: "2556"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2556"
-generated_at: "2026-11-23T21:25:32.625Z"
+generated_at: "2026-12-06T16:15:51.141Z"
 status: "active"
 ---
 
@@ -28,4 +28,12 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 98–94, title III, § 305(a)(1)](https://www.govinfo.gov/link/plaw/98/public/94), Sept. 24, 1983, [97 Stat. 628](https://www.govinfo.gov/link/statute/97/628), § 2546; amended [Pub. L. 99–167, title VIII, § 825](https://www.govinfo.gov/link/plaw/99/public/167), Dec. 3, 1985, [99 Stat. 992](https://www.govinfo.gov/link/statute/99/992); renumbered § 2556, [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1033(b)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–260.)*
+*(Added [Pub. L. 98–94, title III, § 305(a)(1)](https://www.govinfo.gov/link/plaw/98/public/94), Sept. 24, 1983, [97 Stat. 628](https://www.govinfo.gov/link/statute/97/628), § 2546; amended [Pub. L. 99–167, title VIII, § 825](https://www.govinfo.gov/link/plaw/99/public/167), Dec. 3, 1985, [99 Stat. 992](https://www.govinfo.gov/link/statute/99/992); renumbered § 2556, [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title X, § 1033(b)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–260.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2000—Pub. L. 106–398 renumbered section 2546 of this title as this section. 1985—Subsecs. (d), (e). Pub. L. 99–167 added subsec. (d) and redesignated former subsec. (d) as (e).
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 98–94, title III, § 305(b), Sept. 24, 1983, 97 Stat. 629, provided that: “Section 2546 [now 2556] of title 10, United States Code, as added by subsection (a), shall take effect on October 1, 1983.”
+Prior Certification Required for Use of Department of Defense Facilities by Other Federal Agencies for Temporary Housing Support Pub. L. 114–328, div. B, title XXVIII, § 2815, Dec. 23, 2016, 130 Stat. 2718, as amended by Pub. L. 118–31, div. B, title XXVIII, § 2840, Dec. 22, 2023, 137 Stat. 761, provided that: “The Secretary of Defense shall not sign a memorandum of agreement with another Federal agency to provide the agency with a vacant facility for purposes of temporary housing support unless the Secretary first submits to the Committees on Armed Services of the House of Representatives and Senate a certification that the provision of the facility to the agency for such purpose will not negatively affect military training, operations, readiness, or other military requirements, including National Guard and Reserve readiness. Upon granting such certification, the Secretary of Defense shall notify each Member of Congress representing the area in which such facility is located of such grant of certification.”

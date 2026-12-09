@@ -3,9 +3,9 @@ title: "Section 9532 - Factories, arsenals, and depots: manufacture at"
 usc_title: 10
 usc_section: "9532"
 chapter: 963
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9532"
-generated_at: "2026-11-23T21:25:33.007Z"
+generated_at: "2026-12-06T16:15:51.826Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of the Air Force may have supplies needed for the Department of th
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9532 | 5:626–2(e). | Sept. 19, 1951, ch. 407, § 101(e) , 65 Stat. 327 . |
+| 9532 | 5:626–2(e). | Sept. 19, 1951, ch. 407, § 101(e), 65 Stat. 327. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Sept. 19, 1951, ch. 407, § 101(e)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 576.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9532 5:626–2(e). Sept. 19, 1951, ch. 407, § 101(e), 65 Stat. 327. The word “made” is substituted for the words “manufactured or produced”. The words “United States” are substituted for the word “Government”.

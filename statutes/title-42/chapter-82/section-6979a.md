@@ -3,11 +3,16 @@ title: "Section 6979a - Transferred"
 usc_title: 42
 usc_section: "6979a"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6979a"
-generated_at: "2026-11-23T21:26:33.025Z"
+generated_at: "2026-12-06T16:16:45.387Z"
 status: "transferred"
 ---
 
 # § 6979a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 89–272, title II, § 7010, as added Pub. L. 98–616, title IV, § 405(a), Nov. 8, 1984, 98 Stat. 3273; Pub. L. 99–339, title II, § 201(c)(1), June 19, 1986, 100 Stat. 654, relating to interim control of hazardous waste injection, was renumbered section 3020 of Pub. L. 89–272 by Pub. L. 99–339, title II, § 201(c)(2), June 19, 1986, 100 Stat. 654, and transferred to section 6939b of this title.

@@ -3,9 +3,9 @@ title: "Section 1856 - Fires left unattended and unextinguished"
 usc_title: 18
 usc_section: "1856"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1856"
-generated_at: "2026-11-23T21:25:44.099Z"
+generated_at: "2026-12-06T16:16:04.818Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, having kindled or caused to be kindled, a fire in or near any forest, t
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 788](https://www.govinfo.gov/link/statute/62/788); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 107 (Mar. 4, 1909, ch. 321, § 53, 35 Stat. 1908; June 25, 1910, ch. 431, § 6, 36 Stat. 857; Nov. 15, 1941, ch. 472, § 2, 55 Stat. 764). Words “without hard labor” which followed “six months” and preceded “or both” were omitted as unnecessary. (See reviser’s note under section 1 of this title.) Enumeration of applicable condemnation statutes was deleted and section extended and made applicable to all lands in process of condemnation by the government. This does no violence to the intent of Congress and clarifies the section considerably. Other changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

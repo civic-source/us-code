@@ -3,22 +3,33 @@ title: "Section 60306 - Authorization of appropriations"
 usc_title: 34
 usc_section: "60306"
 chapter: 603
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 60306"
-generated_at: "2026-11-23T21:26:09.859Z"
+generated_at: "2026-12-06T16:16:26.521Z"
 status: "active"
 ---
 
 # § 60306. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated 1 1 So in original. Probably should be followed by a dash.
+- **(a)** Authorization for grants There are authorized to be appropriated 1 1 So in original. Probably should be followed by a dash.
   - **(1)** $2,500,000 for fiscal year 2017;
   - **(2)** $7,500,000 for fiscal year 2018;
   - **(3)** $12,500,000 for fiscal year 2019;
   - **(4)** $17,500,000 for fiscal year 2020; and
-  - **(5)** $22,500,000 for fiscal year 2021. 2 2 So in original.
-- **(b)** Each State receiving a grant under this chapter shall allocate the funds equally between the uses described in section 60301 of this title and the uses described in section 60302 of this title , except as provided in section 60305(f) of this title , or upon a showing of good cause, and at the discretion of the Attorney General, the State may determine a fair allocation of funds across the uses described in sections 60301 and 60302 of this title.
+  - **(5)** $22,500,000 for fiscal year 2021.2 2 So in original.
+
+  to carry out this chapter.
+
+- **(b)** Restriction on use of funds to ensure equal allocation Each State receiving a grant under this chapter shall allocate the funds equally between the uses described in section 60301 of this title and the uses described in section 60302 of this title, except as provided in section 60305(f) of this title, or upon a showing of good cause, and at the discretion of the Attorney General, the State may determine a fair allocation of funds across the uses described in sections 60301 and 60302 of this title.
 
 ## Source Credit
 
 *([Pub. L. 108–405, title IV, § 426](https://www.govinfo.gov/link/plaw/108/public/405), Oct. 30, 2004, [118 Stat. 2292](https://www.govinfo.gov/link/statute/118/2292); [Pub. L. 114–324, § 10](https://www.govinfo.gov/link/plaw/114/public/324), Dec. 16, 2016, [130 Stat. 1956](https://www.govinfo.gov/link/statute/130/1956).)*
+
+## Notes
+
+1 So in original. Probably should be followed by a dash.
+2 So in original.
+Editorial Notes
+Codification Section was formerly classified to section 14163e of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Some section numbers or references in amendment notes below reflect the classification of such sections or references prior to editorial reclassification.
+Amendments 2016—Subsec. (a). Pub. L. 114–324, § 10(1), which directed substitution of pars. (1) to (5) for “$75,000,000 for each of fiscal years 2005 through 2009”, was executed by making the substitution and setting out the remaining phrase “to carry out this part.”, which was not directed to be struck out, as concluding provisions. Subsec. (b). Pub. L. 114–324, § 10(2), inserted before period at end “, or upon a showing of good cause, and at the discretion of the Attorney General, the State may determine a fair allocation of funds across the uses described in sections 14163 and 14163a of this title”.

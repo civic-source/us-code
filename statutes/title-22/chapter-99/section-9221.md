@@ -3,15 +3,15 @@ title: "Section 9221 - Determinations with respect to North Korea as a jurisdict
 usc_title: 22
 usc_section: "9221"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9221"
-generated_at: "2026-11-23T21:25:58.766Z"
+generated_at: "2026-12-06T16:16:14.424Z"
 status: "active"
 ---
 
 # § 9221. Determinations with respect to North Korea as a jurisdiction of primary money laundering concern
 
-- **(a)** Congress makes the following findings:
+- **(a)** Findings Congress makes the following findings:
   - **(1)** The Under Secretary of the Treasury for Terrorism and Financial Intelligence, who is responsible for safeguarding the financial system against illicit use, money laundering, terrorist financing, and the proliferation of weapons of mass destruction, and has repeatedly expressed concern about North Korea’s misuse of the international financial system—
     - **(A)** in 2006—
       - **(i)** stated, “Given [North Korea’s] counterfeiting of U.S. currency, narcotics trafficking and use of accounts world-wide to conduct proliferation-related transactions, the line between illicit and licit North Korean money is nearly invisible.”; and
@@ -30,7 +30,7 @@ status: "active"
     - **(E)** called on all jurisdictions—
       - **(i)** to protect against correspondent relationships being used to bypass or evade countermeasures and risk mitigation practices; and
       - **(ii)** to take into account money laundering and terrorist financing risks when considering requests by North Korean financial institutions to open branches and subsidiaries in their respective jurisdictions.
-  - **(3)** On March 7, 2013 , the United Nations Security Council unanimously adopted Resolution 2094, which—
+  - **(3)** On March 7, 2013, the United Nations Security Council unanimously adopted Resolution 2094, which—
     - **(A)** welcomed the Financial Action Task Force’s—
       - **(i)** recommendation on financial sanctions related to proliferation; and
       - **(ii)** guidance on the implementation of such sanctions;
@@ -38,7 +38,7 @@ status: "active"
     - **(C)** called upon United Nations member states to prohibit North Korean financial institutions from establishing or maintaining correspondent relationships with financial institutions in their respective jurisdictions to prevent the provision of financial services if such member states have information that provides reasonable grounds to believe that such activities could contribute to—
       - **(i)** activities prohibited by an applicable United Nations Security Council resolution; or
       - **(ii)** the evasion of such prohibitions.
-- **(b)** Congress—
+- **(b)** Sense of Congress regarding the designation of North Korea as a jurisdiction of primary money laundering concern Congress—
   - **(1)** acknowledges the efforts of the United Nations Security Council to impose limitations on, and to require the enhanced monitoring of, transactions involving North Korean financial institutions that could contribute to sanctioned activities;
   - **(2)** urges the President, in the strongest terms—
     - **(A)** to immediately designate North Korea as a jurisdiction of primary money laundering concern; and
@@ -46,12 +46,12 @@ status: "active"
   - **(3)** urges the President to seek the prompt implementation by other countries of enhanced monitoring and due diligence to prevent North Korea’s misuse of the international financial system, including by sharing information about activities, transactions, and property that could contribute to—
     - **(A)** activities sanctioned by applicable United Nations Security Council resolutions; or
     - **(B)** the evasion of such sanctions.
-- **(c)**
-  - **(1)** Not later than 180 days after February 18, 2016 , the Secretary of the Treasury, in consultation with the Secretary of State and the Attorney General, and in accordance with section 5318A of title 31 , shall determine whether reasonable grounds exist for concluding that North Korea is a jurisdiction of primary money laundering concern.
-  - **(2)** If the Secretary of the Treasury determines under paragraph (1) that reasonable grounds exist for concluding that North Korea is a jurisdiction of primary money laundering concern, the Secretary, in consultation with the Federal functional regulators (as defined in section 6809 of title 15 ), shall impose 1 or more of the special measures described in section 5318A(b) of title 31 with respect to the jurisdiction of North Korea.
-  - **(3)**
-    - **(A)** Not later than 90 days after the date on which the Secretary of the Treasury makes a determination under paragraph (1), the Secretary shall submit to the appropriate congressional committees a report that contains the reasons for such determination.
-    - **(B)** The report submitted under subparagraph (A) shall be submitted in unclassified form, but may include a classified annex.
+- **(c)** Determinations regarding North Korea
+  - **(1)** In general Not later than 180 days after February 18, 2016, the Secretary of the Treasury, in consultation with the Secretary of State and the Attorney General, and in accordance with section 5318A of title 31, shall determine whether reasonable grounds exist for concluding that North Korea is a jurisdiction of primary money laundering concern.
+  - **(2)** Enhanced due diligence and reporting requirements If the Secretary of the Treasury determines under paragraph (1) that reasonable grounds exist for concluding that North Korea is a jurisdiction of primary money laundering concern, the Secretary, in consultation with the Federal functional regulators (as defined in section 6809 of title 15), shall impose 1 or more of the special measures described in section 5318A(b) of title 31 with respect to the jurisdiction of North Korea.
+  - **(3)** Report required
+    - **(A)** In general Not later than 90 days after the date on which the Secretary of the Treasury makes a determination under paragraph (1), the Secretary shall submit to the appropriate congressional committees a report that contains the reasons for such determination.
+    - **(B)** Form The report submitted under subparagraph (A) shall be submitted in unclassified form, but may include a classified annex.
 
 ## Source Credit
 

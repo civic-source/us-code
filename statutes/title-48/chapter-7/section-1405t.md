@@ -1,13 +1,20 @@
 ---
-title: "Section 1405t - Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 649 , 651, 655"
+title: "Section 1405t - Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 649, 651, 655"
 usc_title: 48
 usc_section: "1405t"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1405t"
-generated_at: "2026-11-23T21:26:37.989Z"
+generated_at: "2026-12-06T16:16:48.545Z"
 status: "repealed"
 ---
 
-# §§ 1405s to 1405t. Repealed. Pub. L. 89–554, § 8(a) , Sept. 6, 1966 , 80 Stat. 649 , 651, 655
+# §§ 1405s to 1405t. Repealed. Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 649, 651, 655
 
+
+## Notes
+
+Section 1405s, acts June 22, 1936, ch. 699, § 20, 49 Stat. 1812; Dec. 26, 1941, ch. 637, 55 Stat. 872, related to executive branch of Government, and to appointment, powers and duties of Governor.
+Section 1405s–1, act Oct. 15, 1949, ch. 695, § 5(a), 63 Stat. 880, prescribed compensation of Governor.
+This section was not enacted as part of the Organic Act of the Virgin Islands of the United States which comprises this subchapter.
+Section 1405t, act June 22, 1936, ch. 699, § 21, 49 Stat. 1812, related to appointment, powers and duties of Government Secretary.

@@ -3,24 +3,33 @@ title: "Section 1475e - Use of English-teaching program fees"
 usc_title: 22
 usc_section: "1475e"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1475e"
-generated_at: "2026-11-23T21:25:58.401Z"
+generated_at: "2026-12-06T16:16:13.790Z"
 status: "active"
 ---
 
 # § 1475e. Use of English-teaching program fees
 
-- **(a)** Notwithstanding section 3302 of title 31 or any other law or limitation of authority, fees and receipts described in subsection (b) are authorized to be credited each fiscal year for authorized purposes to the appropriate appropriations of the United States Information Agency to such extent as may be provided in advance in appropriations acts.
-- **(b)** The fees and receipts described in this subsection are fees and payments received by or for the use of the United States Information Agency from or in connection with—
+- **(a)** In general Notwithstanding section 3302 of title 31 or any other law or limitation of authority, fees and receipts described in subsection (b) are authorized to be credited each fiscal year for authorized purposes to the appropriate appropriations of the United States Information Agency to such extent as may be provided in advance in appropriations acts.
+- **(b)** Fees and receipts described The fees and receipts described in this subsection are fees and payments received by or for the use of the United States Information Agency from or in connection with—
   - **(1)** English-teaching and library services,
   - **(2)** educational advising and counseling,
   - **(3)** Exchange Visitor Program Services,
   - **(4)** advertising and business ventures of the Voice of America and the International Broadcasting Bureau,
   - **(5)** cooperating international organizations, and 1 1 So in original. The word “and” probably should appear at end of par. (6).
-  - **(6)** Agency-produced publications, 1
-  - **(7)** an amount not to exceed $100,000 of the payments from motion picture and television programs produced or conducted by or on behalf of the Agency under the authority of this chapter or the Mutual Education and Cultural Exchange Act of 1961 [ 22 U.S.C. 2451 et seq.].
+  - **(6)** Agency-produced publications,1
+  - **(7)** an amount not to exceed $100,000 of the payments from motion picture and television programs produced or conducted by or on behalf of the Agency under the authority of this chapter or the Mutual Education and Cultural Exchange Act of 1961 [22 U.S.C. 2451 et seq.].
 
 ## Source Credit
 
 *(Jan. 27, 1948, ch. 36, title VIII, § 810, as added [Pub. L. 97–241, title III, § 304(e)](https://www.govinfo.gov/link/plaw/97/public/241), Aug. 24, 1982, [96 Stat. 293](https://www.govinfo.gov/link/statute/96/293); amended [Pub. L. 100–204, title II, § 203](https://www.govinfo.gov/link/plaw/100/public/204), Dec. 22, 1987, [101 Stat. 1373](https://www.govinfo.gov/link/statute/101/1373); [Pub. L. 101–246, title II, § 208](https://www.govinfo.gov/link/plaw/101/public/246), Feb. 16, 1990, [104 Stat. 53](https://www.govinfo.gov/link/statute/104/53); [Pub. L. 105–277, div. G](https://www.govinfo.gov/link/plaw/105/public/277), subdiv. B, title XXIV, § 2412, Oct. 21, 1998, [112 Stat. 2681–832](https://www.govinfo.gov/link/statute/112/2681).)*
+
+## Notes
+
+1 So in original. The word “and” probably should appear at end of par. (6).
+Editorial Notes
+References in Text The Mutual Education and Cultural Exchange Act of 1961, referred to in subsec. (b)(7), probably means the Mutual Educational and Cultural Exchange Act of 1961, Pub. L. 87–256, Sept. 21, 1961, 75 Stat. 527, which is classified principally to chapter 33 (§ 2451 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2451 of this title and Tables.
+Amendments 1998—Pub. L. 105–277 amended section catchline and text generally. Prior to amendment, text read as follows: “(a) Notwithstanding section 3302 of title 31 or any other law or limitation of authority, fees received by or for the use of the United States Information Agency from or in connection with English-teaching and library services, and Agency-produced publications, and not to exceed $100,000 of payments from motion picture and television programs, produced or conducted by or on behalf of the Agency under the authority of this chapter or the Mutual Educational and Cultural Exchange Act of 1961 is authorized to be credited each fiscal year to the appropriate appropriation of the United States Information Agency to such extent as may be provided in advance in an appropriation Act.” 1990—Pub. L. 101–246 amended section catchline and text generally. Prior to amendment, section read as follows: “Notwithstanding the provisions of section 3302(b) of title 31 or any other law or limitation of authority, all payments received by or for the use of the United States Information Agency from or in connection with English-teaching and library services conducted by or on behalf of the Agency under the authority of this chapter or the Mutual Educational and Cultural Exchange Act of 1961 may be credited to the Agency’s applicable appropriation to such extent as may be provided in advance in an appropriation Act.” 1987—Pub. L. 100–204 amended section generally, changing structure of section from one consisting of subsecs. (a) and (b) to one consisting of one paragraph.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions United States Information Agency (other than Broadcasting Board of Governors and International Broadcasting Bureau) abolished and functions transferred to Secretary of State, see sections 6531 and 6532 of this title.

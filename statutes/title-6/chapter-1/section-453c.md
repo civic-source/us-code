@@ -3,9 +3,9 @@ title: "Section 453c - Disposition of equines unfit for service"
 usc_title: 6
 usc_section: "453c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 453c"
-generated_at: "2026-11-23T21:25:25.794Z"
+generated_at: "2026-12-06T16:15:43.225Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ None of the funds made available in this or any other Act for fiscal year 2012 a
 ## Source Credit
 
 *([Pub. L. 112–74, div. D, title V, § 526](https://www.govinfo.gov/link/plaw/112/public/74), Dec. 23, 2011, [125 Stat. 974](https://www.govinfo.gov/link/statute/125/974).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means div. D of Pub. L. 112–74, Dec. 23, 2011, 125 Stat. 943, known as the Department of Homeland Security Appropriations Act, 2012. For complete classification of this Act to the Code, see Tables.
+Codification Section was enacted as part of the Department of Homeland Security Appropriations Act, 2012, and also as part of the Consolidated Appropriations Act, 2012, and not as part of the Homeland Security Act of 2002 which comprises this chapter.

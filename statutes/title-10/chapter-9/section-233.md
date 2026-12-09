@@ -3,26 +3,20 @@ title: "Section 233 - Operation and maintenance budget presentation"
 usc_title: 10
 usc_section: "233"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 233"
-generated_at: "2026-11-23T21:25:32.244Z"
+generated_at: "2026-12-06T16:15:50.388Z"
 status: "active"
 ---
 
 # § 233. Operation and maintenance budget presentation
 
-- **(a)** In any case in which the amount requested in the President’s budget for a fiscal year for a Department of Defense operation and maintenance program, project, or activity is different from the amount appropriated for that program, project, or activity for the current year, the O&M justification documents supporting that budget shall identify that appropriated amount and the difference between that amount and the amount requested in the budget, stated as an amount and as a percentage.
-- **(b)** In the O&M justification documents for the Navy for any fiscal year, amounts requested for ship depot maintenance and amounts requested for intermediate ship maintenance shall be identified and distinguished.
-- **(c)** In this section:
+- **(a)** Identification of Baseline Amounts in O&M Justification Documents.— In any case in which the amount requested in the President’s budget for a fiscal year for a Department of Defense operation and maintenance program, project, or activity is different from the amount appropriated for that program, project, or activity for the current year, the O&M justification documents supporting that budget shall identify that appropriated amount and the difference between that amount and the amount requested in the budget, stated as an amount and as a percentage.
+- **(b)** Navy for Ship Depot Maintenance and for Intermediate Ship Maintenance.— In the O&M justification documents for the Navy for any fiscal year, amounts requested for ship depot maintenance and amounts requested for intermediate ship maintenance shall be identified and distinguished.
+- **(c)** Definitions.— In this section:
   - **(1)** The term “O&M justification documents” means Department of Defense budget justification documents with respect to accounts for operation and maintenance submitted to the congressional defense committees in support of the Department of Defense component of the President’s budget for any fiscal year.
   - **(2)** The term “President’s budget” means the budget of the President submitted to Congress under section 1105 of title 31 for any fiscal year.
   - **(3)** The term “current year” means the fiscal year during which the President’s budget is submitted in any year.
-
-Identification of Baseline Amounts in O&M Justification Documents
-
-Navy for Ship Depot Maintenance and for Intermediate Ship Maintenance
-
-Definitions
 
 ## Source Credit
 

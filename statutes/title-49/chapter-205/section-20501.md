@@ -3,9 +3,9 @@ title: "Section 20501 - Definition"
 usc_title: 49
 usc_section: "20501"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 20501"
-generated_at: "2026-11-23T21:26:40.713Z"
+generated_at: "2026-12-06T16:16:52.985Z"
 status: "active"
 ---
 
@@ -23,10 +23,12 @@ Historical and Revision Notes
 
 20501
 
-In General
-
-Alternative Safety Measures
-
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 883](https://www.govinfo.gov/link/statute/108/883).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 20501 (no source). This section is added to eliminate the unnecessary repetition of the words used in the definition. The definition is derived from 49 App.:26(b)–(f).
+Statutory Notes and Related Subsidiaries
+Signal Protection Pub. L. 114–94, div. A, title XI, § 11408, Dec. 4, 2015, 129 Stat. 1684, provided that: “(a) In General.— Not later than 18 months after the date of enactment of this Act [Dec. 4, 2015], the Secretary [of Transportation] shall initiate a rulemaking to require that on-track safety regulations, whenever practicable and consistent with other safety requirements and operational considerations, include requiring implementation of redundant signal protection for maintenance-of-way work crews who depend on a train dispatcher to provide signal protection. “(b) Alternative Safety Measures.— The Secretary shall consider exempting from any final requirements of this section each segment of track for which operations are governed by a positive train control system certified under section 20157 of title 49, United States Code, or any other safety technology or practice that would achieve an equivalent or greater level of safety in providing additional signal protection.”

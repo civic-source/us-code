@@ -3,34 +3,34 @@ title: "Section 10413 - Reporting related to the AUKUS partnership"
 usc_title: 22
 usc_section: "10413"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10413"
-generated_at: "2026-11-23T21:25:58.798Z"
+generated_at: "2026-12-06T16:16:14.469Z"
 status: "active"
 ---
 
 # § 10413. Reporting related to the AUKUS partnership
 
-- **(a)**
-  - **(1)** Not later than 30 days after the signature, conclusion, or other finalization of any non-binding instrument related to the AUKUS partnership, the President shall submit to the appropriate congressional committees the text of such instrument.
-  - **(2)** To the extent the text of a non-binding instrument is submitted to the appropriate congressional committees pursuant to paragraph (1), such text does not need to be submitted to Congress pursuant to section 112b(a)(1)(A)(ii) of title 1 , as amended by section 5947 of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023 ( Public Law 117–263 ; 136 Stat. 3476 ). Paragraph (1) shall not be construed to relieve the executive branch of any other requirement of section 112b of title 1 , as so amended, or any other provision of law.
-  - **(3)** In this subsection:
-    - **(A)** The term “text”, with respect to a non-binding instrument, includes—
+- **(a)** Report on instruments
+  - **(1)** In general Not later than 30 days after the signature, conclusion, or other finalization of any non-binding instrument related to the AUKUS partnership, the President shall submit to the appropriate congressional committees the text of such instrument.
+  - **(2)** Non-duplication of efforts; rule of construction To the extent the text of a non-binding instrument is submitted to the appropriate congressional committees pursuant to paragraph (1), such text does not need to be submitted to Congress pursuant to section 112b(a)(1)(A)(ii) of title 1, as amended by section 5947 of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023 (Public Law 117–263; 136 Stat. 3476). Paragraph (1) shall not be construed to relieve the executive branch of any other requirement of section 112b of title 1, as so amended, or any other provision of law.
+  - **(3)** Definitions In this subsection:
+    - **(A)** In general The term “text”, with respect to a non-binding instrument, includes—
       - **(i)** any annex, appendix, codicil, side agreement, side letter, or any document of similar purpose or function to the aforementioned, regardless of the title of the document, that is entered into contemporaneously and in conjunction with the non-binding instrument; and
       - **(ii)** any implementing agreement or arrangement, or any document of similar purpose or function to the aforementioned, regardless of the title of the document, that is entered into contemporaneously and in conjunction with the non-binding instrument.
-    - **(B)** As used in subparagraph (A), the term “contemporaneously and in conjunction with”—
+    - **(B)** Contemporaneously and in conjunction with As used in subparagraph (A), the term “contemporaneously and in conjunction with”—
       - **(i)** shall be construed liberally; and
       - **(ii)** may not be interpreted to require any action to have occurred simultaneously or on the same day.
-- **(b)**
-  - **(1)** Not later than one year after December 22, 2023 , and biennially thereafter, the Secretary of State, in coordination with the Secretary of Defense and other appropriate heads of agencies, shall submit to the appropriate congressional committees a report on the AUKUS partnership.
-  - **(2)** Each report required under paragraph (1) shall include the following elements:
-    - **(A)**
+- **(b)** Report on AUKUS partnership
+  - **(1)** In general Not later than one year after December 22, 2023, and biennially thereafter, the Secretary of State, in coordination with the Secretary of Defense and other appropriate heads of agencies, shall submit to the appropriate congressional committees a report on the AUKUS partnership.
+  - **(2)** Elements Each report required under paragraph (1) shall include the following elements:
+    - **(A)** Strategy
       - **(i)** An identification of the defensive military capability gaps and capacity shortfalls that the AUKUS partnership seeks to offset.
       - **(ii)** An explanation of the total cost to the United States associated with Pillar One of the AUKUS partnership.
       - **(iii)** A detailed explanation of how enhanced access to the industrial base of Australia is contributing to strengthening the United States strategic position in Asia.
       - **(iv)** A detailed explanation of the military and strategic benefit provided by the improved access provided by naval bases of Australia.
       - **(v)** A detailed assessment of how Australia’s sovereign conventionally armed nuclear attack submarines contribute to United States defense and deterrence objectives in the Indo-Pacific region.
-    - **(B)**
+    - **(B)** Implement the AUKUS partnership
       - **(i)** Progress made on achieving the Optimal Pathway established for Australia’s development of conventionally armed, nuclear-powered submarines, including the following elements:
         - **(I)** A description of progress made by Australia, the United Kingdom, and the United States to conclude an Article 14 arrangement with the International Atomic Energy Agency.
         - **(II)** A description of the status of efforts of Australia, the United Kingdom, and the United States to build the supporting infrastructure to base conventionally armed, nuclear-powered attack submarines.
@@ -61,14 +61,13 @@ status: "active"
 
 (hh) Information sharing.
 
-Section
-
-Sec.
-
-Sec.
-
 J.R. Biden, Jr.
 
 ## Source Credit
 
 *([Pub. L. 118–31, div. A, title XIII, § 1333](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 506](https://www.govinfo.gov/link/statute/137/506).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions and Authorities Under Sections 1333, 1342, 1352, and 1353 of the National Defense Authorization Act for Fiscal Year 2024 Memorandum of President of the United States, July 9, 2024, 89 F.R. 57337, provided: Memorandum for the Secretary of State[,] the Secretary of Defense[,] the Secretary of Energy[, and] the Director of the Office of Management and Budget By the authority vested in me as President by the Constitution and the laws of the United States of America, including section 301 of title 3, United States Code: Section 1. (a) I hereby delegate to the Secretary of Defense, in consultation with the Secretary of Energy, the functions and authorities vested in the President by section 1352(g) of the National Defense Authorization Act for Fiscal Year 2024 (Public Law 118–31) (the “Act”) [22 U.S.C. 10431(g)]. (b) I hereby delegate to the Secretary of Defense, in consultation with the Secretaries of State and Energy, the functions and authorities vested in the President by sections 1352(h)(4), 1352(d)(1), and 1352(e)(2)(A) of the Act. (c) I hereby delegate the functions and authorities vested in the President by the following provisions of the Act as follows: (i) to the Secretary of State, in consultation with the Secretaries of Defense and Energy, as appropriate, section 1333 of the Act [22 U.S.C. 10413]; (ii) to the Secretary of State, in consultation with the Secretaries of Defense and Energy, section 1342 of the Act [22 U.S.C. 10422]; (iii) to the Secretary of Defense, in consultation with the Secretary of Energy, section 1352(e)(2)(B) of the Act; (iv) to the Secretary of Defense, in consultation with the Secretary of Energy, section 1352(e)(2)(C) of the Act; (v) to the Secretary of Defense, in consultation with the Secretaries of State and Energy, section 1352(i) of the Act; and (vi) to the Secretary of Defense for funds allocated to the Department of Defense account and to the Secretary of Energy for funds allocated to the Department of Energy account, in coordination with the Director of the Office of Management and Budget, section 1353(d), (h), and (i) of the Act [22 U.S.C. 10432(d), (h), (i)]. Sec. 2. The delegation in this memorandum shall apply to any provision of any future public law that is the same or substantially the same as the provision referenced in this memorandum. Sec. 3. The Secretary of Defense is authorized and directed to publish this memorandum in the Federal Register. J.R. Biden, Jr.

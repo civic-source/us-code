@@ -3,9 +3,9 @@ title: "Section 3682 - Notice to victims of order of special forfeiture"
 usc_title: 18
 usc_section: "3682"
 chapter: 232
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3682"
-generated_at: "2026-11-23T21:25:44.227Z"
+generated_at: "2026-12-06T16:16:04.978Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The United States attorney shall, within thirty days after the imposition of an order under this chapter and at such other times as the Attorney General may require, publish in a newspaper of general circulation in the district in which the offense for which a defendant was convicted occurred, a notice that states—
 
-  - **(1)** the name of, and other identifying information about, the defendant;
-  - **(2)** the offense for which the defendant was convicted; and
-  - **(3)** that the court has ordered a special forfeiture of certain proceeds that may be used to satisfy a judgment obtained against the defendant by a victim of an offense for which the defendant has been convicted.
+- **(1)** the name of, and other identifying information about, the defendant;
+- **(2)** the offense for which the defendant was convicted; and
+- **(3)** that the court has ordered a special forfeiture of certain proceeds that may be used to satisfy a judgment obtained against the defendant by a victim of an offense for which the defendant has been convicted.
 
 ## Source Credit
 

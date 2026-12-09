@@ -3,9 +3,9 @@ title: "Section 1162 - State jurisdiction over offenses committed by or against 
 usc_title: 18
 usc_section: "1162"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1162"
-generated_at: "2026-11-23T21:25:44.049Z"
+generated_at: "2026-12-06T16:16:04.776Z"
 status: "active"
 ---
 
@@ -43,3 +43,10 @@ Wisconsin
 ## Source Credit
 
 *(Added Aug. 15, 1953, ch. 505, § 2, [67 Stat. 588](https://www.govinfo.gov/link/statute/67/588); amended Aug. 24, 1954, ch. 910, § 1, [68 Stat. 795](https://www.govinfo.gov/link/statute/68/795); [Pub. L. 85–615, § 1](https://www.govinfo.gov/link/plaw/85/public/615), Aug. 8, 1958, [72 Stat. 545](https://www.govinfo.gov/link/statute/72/545); [Pub. L. 91–523](https://www.govinfo.gov/link/plaw/91/public/523), §§ 1, 2, Nov. 25, 1970, [84 Stat. 1358](https://www.govinfo.gov/link/statute/84/1358); [Pub. L. 111–211, title II, § 221(b)](https://www.govinfo.gov/link/plaw/111/public/211), July 29, 2010, [124 Stat. 2272](https://www.govinfo.gov/link/statute/124/2272).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (d). Pub. L. 111–211 added subsec. (d). 1970—Subsec. (a). Pub. L. 91–523, § 1, substituted provisions relating to the jurisdiction of the State of Alaska over offenses by or against Indians in the Indian country, and certain excepted areas, for provisions relating to the jurisdiction of the Territory of Alaska over offenses by or against Indians in the Indian country. Subsec. (c). Pub. L. 91–523, § 2, inserted “as areas over which the several States have exclusive jurisdiction” after “subsection (a) of this section”. 1958—Subsec. (a). Pub. L. 85–615 gave Alaska jurisdiction over offenses committed by or against Indians in all Indian country within the Territory of Alaska. 1954—Subsec. (a). Act Aug. 24, 1954, brought the Menominee Tribe within the provisions of this section.
+Executive Documents
+Admission of Alaska as State Admission of Alaska into the Union was accomplished Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959 24 F.R. 81, 73 Stat. c16, as required by sections 1 and 8(c) of Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as notes preceding section 21 of Title 48, Territories and Insular Possessions.

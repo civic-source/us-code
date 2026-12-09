@@ -3,16 +3,16 @@ title: "Section 3503 - Indian tribal energy resource regulation"
 usc_title: 25
 usc_section: "3503"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3503"
-generated_at: "2026-11-23T21:25:54.693Z"
+generated_at: "2026-12-06T16:16:10.364Z"
 status: "active"
 ---
 
 # § 3503. Indian tribal energy resource regulation
 
-- **(a)** The Secretary may provide to Indian tribes, on an annual basis, grants for use in accordance with subsection (b).
-- **(b)** Funds from a grant provided under this section may be used—
+- **(a)** Grants The Secretary may provide to Indian tribes, on an annual basis, grants for use in accordance with subsection (b).
+- **(b)** Use of funds Funds from a grant provided under this section may be used—
   - **(1)**
     - **(A)** by an Indian tribe for the development of a tribal energy resource inventory or tribal energy resource on Indian land;
     - **(B)** by an Indian tribe for the development of a feasibility study or other report necessary to the development of energy resources on Indian land;
@@ -23,7 +23,7 @@ status: "active"
   - **(2)** by an Indian tribe for the training of employees that—
     - **(A)** are engaged in the development of energy resources on Indian land; or
     - **(B)** are responsible for protecting the environment.
-- **(c)**
+- **(c)** Other assistance
   - **(1)** In carrying out the obligations of the United States under this chapter, the Secretary shall ensure, to the maximum extent practicable and to the extent of available resources, that on the request of an Indian tribe or a tribal energy development organization, the Indian tribe or tribal energy development organization shall have available scientific and technical information and expertise, for use in the regulation, development, and management of energy resources of the Indian tribe on Indian land.
   - **(2)** The Secretary may carry out paragraph (1)—
     - **(A)** directly, through the use of Federal officials; or
@@ -32,3 +32,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–486, title XXVI, § 2603](https://www.govinfo.gov/link/plaw/102/public/486), as added [Pub. L. 109–58, title V, § 503(a)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 768](https://www.govinfo.gov/link/statute/119/768); amended [Pub. L. 115–325, title I, § 102](https://www.govinfo.gov/link/plaw/115/public/325), Dec. 18, 2018, [132 Stat. 4447](https://www.govinfo.gov/link/statute/132/4447).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3503, Pub. L. 102–486, title XXVI, § 2603, Oct. 24, 1992, 106 Stat. 3114; Pub. L. 105–388, § 10, Nov. 13, 1998, 112 Stat. 3484, related to promotion of energy resource development and energy vertical integration on Indian reservations, prior to the general amendment of this chapter by Pub. L. 109–58.
+Amendments 2018—Subsec. (c)(1). Pub. L. 115–325, § 102(1), substituted “on the request of an Indian tribe or a tribal energy development organization, the Indian tribe or tribal energy development organization” for “on the request of an Indian tribe, the Indian tribe”. Subsec. (c)(2)(B). Pub. L. 115–325, § 102(2), inserted “or tribal energy development organization” after “Indian tribe”.

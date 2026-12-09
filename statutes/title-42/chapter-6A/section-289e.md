@@ -3,9 +3,9 @@ title: "Section 289e - Use of appropriations"
 usc_title: 42
 usc_section: "289e"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 289e"
-generated_at: "2026-11-23T21:26:30.534Z"
+generated_at: "2026-12-06T16:16:42.574Z"
 status: "active"
 ---
 
@@ -21,6 +21,9 @@ status: "active"
   - **(7)** purchase, operation, and maintenance of passenger motor vehicles;
   - **(8)** printing and binding (in addition to that otherwise provided by law); and
   - **(9)** all other necessary expenses in carrying out this subchapter.
+
+  Such appropriations may be expended by contract if deemed necessary, without regard to section 6101 of title 41.
+
 - **(b)**
   - **(1)** None of the amounts appropriated under this chapter for the purposes of this subchapter may be obligated for the construction of facilities (including the acquisition of land) unless a provision of this subchapter establishes express authority for such purpose and unless the Act making appropriations under such provision specifies that the amounts appropriated are available for such purpose.
   - **(2)** Any grants, cooperative agreements, or contracts authorized in this subchapter for the construction of facilities may be awarded only on a competitive basis.
@@ -28,3 +31,11 @@ status: "active"
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IV, § 496, as added [Pub. L. 99–158, § 2](https://www.govinfo.gov/link/plaw/99/public/158), Nov. 20, 1985, [99 Stat. 877](https://www.govinfo.gov/link/statute/99/877); amended [Pub. L. 101–190, § 8](https://www.govinfo.gov/link/plaw/101/public/190), Nov. 29, 1989, [103 Stat. 1695](https://www.govinfo.gov/link/statute/103/1695); [Pub. L. 103–43, title XX, § 2008(b)(15)](https://www.govinfo.gov/link/plaw/103/public/43), June 10, 1993, [107 Stat. 211](https://www.govinfo.gov/link/statute/107/211).)*
+
+## Notes
+
+Editorial Notes
+Codification In subsec. (a), “section 6101 of title 41” substituted for “section 3709 of the Revised Statutes (41 U.S.C. 5)” on authority of Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.
+Amendments 1993—Subsec. (a). Pub. L. 103–43 substituted “Appropriations to carry out the purposes of this subchapter” for “Such appropriations”. 1989—Subsec. (a). Pub. L. 101–190 designated existing provisions as subsec. (a), struck out first sentence which read as follows: “Appropriations to carry out the purposes of this subchapter shall be available for the acquisition of land or the erection of buildings only if so specified.”, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Construction of Biomedical Facilities for Development and Breeding of Specialized Strains of Mice Pub. L. 101–190, §§ 1–7, Nov. 29, 1989, 103 Stat. 1691–1695, as amended by Pub. L. 101–374, § 4(a), (c)(1), Aug. 15, 1990, 104 Stat. 458, 459, authorized a reservation of funds for making a grant to construct facilities for development and breeding of specialized strains of mice for use in biomedical research, provided for a competitive grant award process, required applicant for the grant to agree to a twenty-year transferable obligation, restricted grant applicant to public or nonprofit private status, with assurances of sufficient financial resources, set forth other grant requirements, and specified consequences of failure to comply with agreements and violation of the twenty-year obligation.

@@ -3,19 +3,19 @@ title: "Section 7005 - United States representation on advisory panel"
 usc_title: 16
 usc_section: "7005"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 7005"
-generated_at: "2026-11-23T21:25:52.060Z"
+generated_at: "2026-12-06T16:16:07.787Z"
 status: "active"
 ---
 
 # § 7005. United States representation on advisory panel
 
-- **(a)**
-  - **(1)** The Secretary, in consultation with the Secretary of State, shall appoint at least 6 but not more than 12 individuals to serve as members of the advisory panel, selected from among individuals who are—
+- **(a)** In general
+  - **(1)** Appointment The Secretary, in consultation with the Secretary of State, shall appoint at least 6 but not more than 12 individuals to serve as members of the advisory panel, selected from among individuals who are—
     - **(A)** knowledgeable or experienced in the harvesting, processing, marketing, management, conservation, or research of the offshore whiting resource; and
     - **(B)** not employees of the United States.
-  - **(2)** An individual appointed under paragraph (1) shall be appointed for a term of not to exceed 4 years, but shall be eligible for reappointment. An individual appointed to fill a vacancy occurring prior to the expiration of the term of office of that individual’s predecessor shall be appointed for the remainder of that term.
+  - **(2)** Term of office An individual appointed under paragraph (1) shall be appointed for a term of not to exceed 4 years, but shall be eligible for reappointment. An individual appointed to fill a vacancy occurring prior to the expiration of the term of office of that individual’s predecessor shall be appointed for the remainder of that term.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 9167 - Severability"
 usc_title: 42
 usc_section: "9167"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9167"
-generated_at: "2026-11-23T21:26:33.232Z"
+generated_at: "2026-12-06T16:16:45.595Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If any provision of this chapter or any application thereof is held invalid, the
 ## Source Credit
 
 *([Pub. L. 96–320, title IV, § 407](https://www.govinfo.gov/link/plaw/96/public/320), Aug. 3, 1980, [94 Stat. 1000](https://www.govinfo.gov/link/statute/94/1000).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 96–320, Aug. 3, 1980, 94 Stat. 974, known as the Ocean Thermal Energy Conversion Act of 1980, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 9101 of this title and Tables.

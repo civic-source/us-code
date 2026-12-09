@@ -3,9 +3,9 @@ title: "Section 1318 - Geological Survey: classes and sizes of publications; rep
 usc_title: 44
 usc_section: "1318"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1318"
-generated_at: "2026-11-23T21:26:18.390Z"
+generated_at: "2026-12-06T16:16:34.299Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The publications of the Geological Survey shall consist of the annual report of 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1268](https://www.govinfo.gov/link/statute/82/1268).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 260 (Jan. 12, 1895, ch. 23, § 73, 28 Stat. 614; Mar. 2, 1895, ch. 189, § 1, 28 Stat. 960; June 11, 1896, ch. 420, § 1, 29 Stat. 453; June 4, 1897, ch. 2, § 1, 30 Stat. 61; Mar. 2, 1901, No. 17, 31 Stat. 1465; May 16, 1902, No. 22, 32 Stat. 741; Mar. 4, 1909, ch. 299, § 1, 35 Stat. 988).
+Statutory Notes and Related Subsidiaries
+Change of Name Geological Survey redesignated United States Geological Survey by provision of title I of Pub. L. 102–154, set out as a note under section 31 of Title 43, Public Lands.

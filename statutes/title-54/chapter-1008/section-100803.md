@@ -3,9 +3,9 @@ title: "Section 100803 - Interpretation and education evaluation and quality imp
 usc_title: 54
 usc_section: "100803"
 chapter: 1008
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 100803"
-generated_at: "2026-11-23T21:26:42.759Z"
+generated_at: "2026-12-06T16:16:55.403Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 The Secretary may undertake a program of regular evaluation of interpretation and education programs to ensure that they—
 
-  - **(1)** adjust to how people learn and engage with the natural world and shared heritage as embodied in the System;
-  - **(2)** reflect different cultural backgrounds, ages, education, gender, abilities, ethnicity, and needs;
-  - **(3)** demonstrate innovative approaches to management and appropriately incorporate emerging learning and communications technology; and
-  - **(4)** reflect current scientific and academic research, content, methods, and audience analysis.
+- **(1)** adjust to how people learn and engage with the natural world and shared heritage as embodied in the System;
+- **(2)** reflect different cultural backgrounds, ages, education, gender, abilities, ethnicity, and needs;
+- **(3)** demonstrate innovative approaches to management and appropriately incorporate emerging learning and communications technology; and
+- **(4)** reflect current scientific and academic research, content, methods, and audience analysis.
 
 ## Source Credit
 

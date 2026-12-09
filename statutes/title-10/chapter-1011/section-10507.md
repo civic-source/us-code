@@ -3,17 +3,26 @@ title: "Section 10507 - National Guard Bureau: assignment of officers of regular
 usc_title: 10
 usc_section: "10507"
 chapter: 1011
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10507"
-generated_at: "2026-11-23T21:25:33.028Z"
+generated_at: "2026-12-06T16:15:51.856Z"
 status: "active"
 ---
 
 # § 10507. National Guard Bureau: assignment of officers of regular or reserve components
 
-Except as provided in section 12402(b) of this title , the President may assign to duty in the National Guard Bureau as many regular or reserve officers of the Army or Air Force as he considers necessary.
+Except as provided in section 12402(b) of this title, the President may assign to duty in the National Guard Bureau as many regular or reserve officers of the Army or Air Force as he considers necessary.
 
 
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(c)(1)(A)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2982](https://www.govinfo.gov/link/statute/108/2982); amended [Pub. L. 104–106, div. A, title XV, § 1501(b)(6)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 496](https://www.govinfo.gov/link/statute/110/496).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in sections 3541 and 8541 of this title, prior to repeal by Pub. L. 103–337, § 1661(c)(2).
+Amendments 1996—Pub. L. 104–106 substituted “12402(b)” for “124402(b)” and “Air Force” for “Air Forces”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective as if included in the Reserve Officer Personnel Management Act, title XVI of Pub. L. 103–337, as enacted on Oct. 5, 1994, see section 1501(f)(3) of Pub. L. 104–106, set out as a note under section 113 of this title.
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

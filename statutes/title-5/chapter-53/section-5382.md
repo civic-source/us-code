@@ -3,9 +3,9 @@ title: "Section 5382 - Establishment of rates of pay for the Senior Executive Se
 usc_title: 5
 usc_section: "5382"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5382"
-generated_at: "2026-11-23T21:25:23.257Z"
+generated_at: "2026-12-06T16:15:41.162Z"
 status: "active"
 ---
 
@@ -17,4 +17,17 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 95–454, title IV, § 407(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1171](https://www.govinfo.gov/link/statute/92/1171); amended [Pub. L. 101–509, title V, § 529 [title I, § 101(b)(4)(B), (6)(A), (9)(I)]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1439, 1440, 1442; [Pub. L. 108–136, div. A, title XI, § 1125(a)(2)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1638](https://www.govinfo.gov/link/statute/117/1638).)*
+*(Added [Pub. L. 95–454, title IV, § 407(a)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1171](https://www.govinfo.gov/link/statute/92/1171); amended [Pub. L. 101–509, title V, § 529 \[title I, § 101(b)(4)(B), (6)(A), (9)(I)\]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1439, 1440, 1442; [Pub. L. 108–136, div. A, title XI, § 1125(a)(2)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1638](https://www.govinfo.gov/link/statute/117/1638).)*
+
+## Notes
+
+Editorial Notes
+References in Text Level III of the Executive Schedule, referred to in subsec. (a), is set out in section 5314 of this title. Level II of the Executive Schedule, referred to in subsec. (b), is set out in section 5313 of this title.
+Amendments 2003—Pub. L. 108–136 substituted “Establishment of rates of pay for the Senior Executive Service” for “Establishment and adjustment of rates of pay for the Senior Executive Service” in section catchline and amended text generally. Prior to amendment, text read as follows: “(a) There shall be 5 or more rates of basic pay for the Senior Executive Service, and each senior executive shall be paid at one of the rates. The rates of basic pay shall be initially established and thereafter adjusted by the President subject to subsection (b) of this section. “(b) In setting rates of basic pay, the lowest rate for the Senior Executive Service shall not be less than the minimum rate of basic pay payable under section 5376 and the highest rate shall not exceed the rate for level IV of the Executive Schedule. The payment of the rates shall not be subject to the pay limitation of section 5306(e) or 5373 of this title. “(c) Subject to subsection (b) of this section, effective at the beginning of the first applicable pay period commencing on or after the first day of the month in which an adjustment takes effect under section 5303 of this title in the rates of pay under the General Schedule, each rate of basic pay for the Senior Executive Service shall be adjusted by an amount determined by the President to be appropriate. “(d) The rates of basic pay that are established and adjusted under this section shall be printed in the Federal Register and shall supersede any prior rates of basic pay for the Senior Executive Service.” 1990—Subsec. (b). Pub. L. 101–509, § 529 [title I, § 101(b)(6)(A), (9)(I)], substituted “under section 5376” for “for GS–16 of the General Schedule” and “5306(e)” for “5308”. Subsec. (c). Pub. L. 101–509, § 529 [title I, § 101(b)(4)(B)], substituted “5303” for “5305” and struck out at end “The adjusted rates of basic pay for the Senior Executive Service shall be included in the report transmitted to the Congress by the President under section 5305(a)(3) or (c)(1) of this title.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–136 effective on first day of first pay period beginning on or after Jan. 1, 2004, but not to result in reduction in rate of basic pay for any senior executive during first year after effective date, see section 1125(c) of Pub. L. 108–136, set out as a note under section 5304 of this title.
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–509 effective on such date as the President shall determine, but not earlier than 90 days, and not later than 180 days, after Nov. 5, 1990, see section 529 [title III, § 305] of Pub. L. 101–509, set out as a note under section 5301 of this title.
+Effective Date Section effective 9 months after Oct. 13, 1978, and congressional review of provisions of sections 401 through 412 of Pub. L. 95–454, see section 415(a)(1), (b) of Pub. L. 95–454, set out as a note under section 3131 of this title.
+Pay Increases For adjustment of rates of basic pay for the Senior Executive Service under this section, see the executive order detailing the adjustment of certain rates of pay set out as a note under section 5332 of this title. For miscellaneous provisions dealing with adjustments of pay and limitations on use of funds to pay salaries in prior years, see notes under section 5318 of this title.
+Executive Documents
+Executive Order No. 12592 Ex. Ord. No. 12592, Apr. 10, 1987, 52 F.R. 13417, as amended by Ex. Ord. No. 12609, Sept. 23, 1987, 52 F.R. 36211, which related to the establishment, functions, administration, and termination of the President’s Commission on Compensation of Career Federal Executives, was revoked by Ex. Ord. No. 12692, Sept. 29, 1989, 54 F.R. 40627, formerly set out as a note under section 1013 of this title.

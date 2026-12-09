@@ -3,31 +3,23 @@ title: "Section 150411 - Records and inspection"
 usc_title: 36
 usc_section: "150411"
 chapter: 1504
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150411"
-generated_at: "2026-11-23T21:26:13.649Z"
+generated_at: "2026-12-06T16:16:30.018Z"
 status: "active"
 ---
 
 # § 150411. Records and inspection
 
-- **(a)** The corporation shall keep—
+- **(a)** Records.— The corporation shall keep—
   - **(1)** correct and complete books and records of accounts;
   - **(2)** minutes of any proceeding of the corporation involving any member of the corporation, the board of directors, or any committee having authority under the board of directors; and
   - **(3)** at the principal office of the corporation, a record of the names and addresses of all members of the corporation having the right to vote.
-- **(b)**
-  - **(1)** All books and records of the corporation may be inspected by any member having the right to vote, or by any agent or attorney of such a member, for any proper purpose, at any reasonable time.
-  - **(2)** Nothing in this section contravenes—
+- **(b)** Inspection.—
+  - **(1)** In general.— All books and records of the corporation may be inspected by any member having the right to vote, or by any agent or attorney of such a member, for any proper purpose, at any reasonable time.
+  - **(2)** Effect.— Nothing in this section contravenes—
     - **(A)** the laws of the jurisdiction under which the corporation is incorporated; or
     - **(B)** the laws of those jurisdictions within the United States and its territories within which the corporation carries out activities in furtherance of the purposes of the corporation.
-
-Records
-
-Inspection
-
-In general
-
-Effect
 
 ## Source Credit
 

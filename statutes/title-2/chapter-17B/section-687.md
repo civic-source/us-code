@@ -3,9 +3,9 @@ title: "Section 687 - Suits by Comptroller General"
 usc_title: 2
 usc_section: "687"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 687"
-generated_at: "2026-11-23T21:25:21.185Z"
+generated_at: "2026-12-06T16:15:39.539Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ If, under this chapter, budget authority is required to be made available for ob
 ## Source Credit
 
 *([Pub. L. 93–344, title X, § 1016](https://www.govinfo.gov/link/plaw/93/public/344), July 12, 1974, [88 Stat. 336](https://www.govinfo.gov/link/statute/88/336); [Pub. L. 98–620, title IV, § 402(35)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3360](https://www.govinfo.gov/link/statute/98/3360); [Pub. L. 100–119, title II, § 206(b)](https://www.govinfo.gov/link/plaw/100/public/119), Sept. 29, 1987, [101 Stat. 786](https://www.govinfo.gov/link/statute/101/786).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1406 of Title 31 prior to the general revision and enactment of Title 31, Money and Finance, by Pub. L. 97–258, § 1, Sept. 13, 1982, 96 Stat. 877.
+Amendments 1987—Pub. L. 100–119 substituted “If, under this chapter” for “If, under section 683(b) or 684(b) of this title”. 1984—Pub. L. 98–620 struck out provision requiring that the courts give precedence to civil actions brought under this section, and to appeals and writs from decisions in such actions, over all other civil actions, appeals, and writs.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–620 not applicable to cases pending on Nov. 8, 1984, see section 403 of Pub. L. 98–620, set out as an Effective Date note under section 1657 of Title 28, Judiciary and Judicial Procedure.
+Reaffirmation For provision reaffirming this section, see section 206(c) of Pub. L. 100–119, set out as a note under section 686 of this title.

@@ -3,9 +3,9 @@ title: "Section 1651 - Piracy under law of nations"
 usc_title: 18
 usc_section: "1651"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1651"
-generated_at: "2026-11-23T21:25:44.082Z"
+generated_at: "2026-12-06T16:16:04.804Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Whoever, on the high seas, commits the crime of piracy as defined by the law of 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 774](https://www.govinfo.gov/link/statute/62/774).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 481 (Mar. 4, 1909, ch. 321, § 290, 35 Stat. 1145).

@@ -3,23 +3,28 @@ title: "Section 17034 - Cellulosic ethanol and biofuels research"
 usc_title: 42
 usc_section: "17034"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17034"
-generated_at: "2026-11-23T21:26:33.758Z"
+generated_at: "2026-12-06T16:16:45.997Z"
 status: "active"
 ---
 
 # § 17034. Cellulosic ethanol and biofuels research
 
-- **(a)** In this section, the term “eligible entity” means—
-  - **(1)** an 1890 Institution (as defined in section 7601 of title 7 );
-  - **(2)** a part B institution (as defined in section 1061 of title 20 ) (commonly referred to as “Historically Black Colleges and Universities”);
-  - **(3)** a tribal college or university (as defined in section 1059c(b) of title 20 ); or
-  - **(4)** a Hispanic-serving institution (as defined in section 1101a(a) of title 20 ).
-- **(b)** The Secretary shall make cellulosic ethanol and biofuels research and development grants to 10 eligible entities selected by the Secretary to receive a grant under this section through a peer-reviewed competitive process.
-- **(c)** An eligible entity that is selected to receive a grant under subsection (b) shall collaborate with 1 of the Bioenergy Research Centers of the Office of Science of the Department.
-- **(d)** There is authorized to be appropriated to the Secretary to make grants described in subsection (b) $50,000,000 for fiscal year 2008, to remain available until expended.
+- **(a)** Definition of eligible entity In this section, the term “eligible entity” means—
+  - **(1)** an 1890 Institution (as defined in section 7601 of title 7);
+  - **(2)** a part B institution (as defined in section 1061 of title 20) (commonly referred to as “Historically Black Colleges and Universities”);
+  - **(3)** a tribal college or university (as defined in section 1059c(b) of title 20); or
+  - **(4)** a Hispanic-serving institution (as defined in section 1101a(a) of title 20).
+- **(b)** Grants The Secretary shall make cellulosic ethanol and biofuels research and development grants to 10 eligible entities selected by the Secretary to receive a grant under this section through a peer-reviewed competitive process.
+- **(c)** Collaboration An eligible entity that is selected to receive a grant under subsection (b) shall collaborate with 1 of the Bioenergy Research Centers of the Office of Science of the Department.
+- **(d)** Authorization of appropriations There is authorized to be appropriated to the Secretary to make grants described in subsection (b) $50,000,000 for fiscal year 2008, to remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title II, § 230](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1536](https://www.govinfo.gov/link/statute/121/1536).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

@@ -3,43 +3,34 @@ title: "Section 5109 - Report on gender diversity in the Coast Guard"
 usc_title: 14
 usc_section: "5109"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 5109"
-generated_at: "2026-11-23T21:25:35.464Z"
+generated_at: "2026-12-06T16:15:53.744Z"
 status: "active"
 ---
 
 # § 5109. Report on gender diversity in the Coast Guard
 
-- **(a)** Not later than January 15, 2022 , and biennially thereafter, the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a report on gender diversity in the Coast Guard.
-- **(b)** The report required under subsection (a) shall contain the following:
-  - **(1)** An overview of Coast Guard active duty and reserve members, including the number of officers and enlisted members and the percentages of men and women in each.
-  - **(2)**
+- **(a)** In General.— Not later than January 15, 2022, and biennially thereafter, the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a report on gender diversity in the Coast Guard.
+- **(b)** Contents.— The report required under subsection (a) shall contain the following:
+  - **(1)** Gender diversity overview.— An overview of Coast Guard active duty and reserve members, including the number of officers and enlisted members and the percentages of men and women in each.
+  - **(2)** Recruitment and retention.—
     - **(A)** An analysis of the changes in the recruitment and retention of women over the previous 2 years.
     - **(B)** A discussion of any changes to Coast Guard recruitment and retention over the previous 2 years that were aimed at increasing the recruitment and retention of female members.
-  - **(3)**
+  - **(3)** Parental leave.—
     - **(A)** The number of men and women who took parental leave during each year covered by the report, including the average length of such leave periods.
     - **(B)** A discussion of the ways in which the Coast Guard worked to mitigate the impacts of parental leave on Coast Guard operations and on the careers of the members taking such leave.
-  - **(4)** An analysis of current gender-based limitations on Coast Guard career opportunities, including discussion of—
+  - **(4)** Limitations.— An analysis of current gender-based limitations on Coast Guard career opportunities, including discussion of—
     - **(A)** shipboard opportunities;
     - **(B)** opportunities to serve at remote units; and
     - **(C)** any other limitations on the opportunities of female members.
-  - **(5)** An update on the Coast Guard’s progress on the implementation of the action plan required under subsection (a) of section 8215 of the Elijah E. Cummings Coast Guard Authorization Act of 2020.
-
-In General
-
-Contents
-
-Gender diversity overview
-
-Recruitment and retention.—
-
-Parental leave.—
-
-Limitations
-
-Progress update
+  - **(5)** Progress update.— An update on the Coast Guard’s progress on the implementation of the action plan required under subsection (a) of section 8215 of the Elijah E. Cummings Coast Guard Authorization Act of 2020.
 
 ## Source Credit
 
 *(Added [Pub. L. 116–283, div. G, title LVXXXII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXII], § 8215(d)(1), Jan. 1, 2021, [134 Stat. 4652](https://www.govinfo.gov/link/statute/134/4652).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subsection (a) of section 8215 of the Elijah E. Cummings Coast Guard Authorization Act of 2020, referred to in subsec. (b)(5), is section 8215(a) of Pub. L. 116–283, div. G, title LVXXXII [LXXXII], Jan. 1, 2021, 134 Stat. 4650, which is set out as a note under section 504 of this title.

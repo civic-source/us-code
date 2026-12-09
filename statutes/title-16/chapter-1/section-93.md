@@ -3,9 +3,9 @@ title: "Section 93 - Grant of prior lands to Northern Pacific Railroad; lieu lan
 usc_title: 16
 usc_section: "93"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 93"
-generated_at: "2026-11-23T21:25:51.378Z"
+generated_at: "2026-12-06T16:16:06.882Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon execution and filing with the Secretary of the Interior, by the Northern Pa
 ## Source Credit
 
 *(Mar. 2, 1899, ch. 377, § 3, [30 Stat. 994](https://www.govinfo.gov/link/statute/30/994).)*
+
+## Notes
+
+Editorial Notes
+Codification “Pacific National Forest” and “national forests” substituted in text for “Pacific Forest Reserve” and “forest reserves”, respectively, on authority of act Mar. 4, 1907, ch. 2907, 34 Stat. 1269, which provided that forest reserves shall hereafter be known as national forests.

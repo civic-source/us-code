@@ -1,13 +1,22 @@
 ---
-title: "Section 23 - Repealed. Pub. L. 86–649, title II, § 202(b) , July 14, 1960 , 74 Stat. 507"
+title: "Section 23 - Repealed. Pub. L. 86–649, title II, § 202(b), July 14, 1960, 74 Stat. 507"
 usc_title: 43
 usc_section: "23"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 23"
-generated_at: "2026-11-23T21:26:19.738Z"
+generated_at: "2026-12-06T16:16:34.846Z"
 status: "repealed"
 ---
 
-# § 23. Repealed. Pub. L. 86–649, title II, § 202(b) , July 14, 1960 , 74 Stat. 507
+# § 23. Repealed. Pub. L. 86–649, title II, § 202(b), July 14, 1960, 74 Stat. 507
 
+
+## Notes
+
+Section, act Feb. 14, 1931, ch. 187, 46 Stat. 1118, prescribed fees for depositions in hearings in Bureau of Land Management. See section 1371 of this title. Similar provisions were contained in the following prior appropriation acts:
+Mar. 3, 1925, ch. 462, 43 Stat. 1145.
+June 5, 1924, ch. 264, 43 Stat. 395.
+Jan. 24, 1923, ch. 42, 42 Stat. 1179.
+May 24, 1922, ch. 199, 42 Stat. 558.
+Mar. 3, 1915, ch. 75, 38 Stat. 855.

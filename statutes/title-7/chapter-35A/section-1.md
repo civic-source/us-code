@@ -1,13 +1,19 @@
 ---
-title: "Section 1 - Repealed. Pub. L. 104–127, title I, § 145(e) , Apr. 4, 1996 , 110 Stat. 918"
+title: "Section 1 - Repealed. Pub. L. 104–127, title I, § 145(e), Apr. 4, 1996, 110 Stat. 918"
 usc_title: 7
 usc_section: "1"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:28.087Z"
+generated_at: "2026-12-06T16:15:46.093Z"
 status: "repealed"
 ---
 
-# § 1446e–1. Repealed. Pub. L. 104–127, title I, § 145(e) , Apr. 4, 1996 , 110 Stat. 918
+# § 1446e–1. Repealed. Pub. L. 104–127, title I, § 145(e), Apr. 4, 1996, 110 Stat. 918
 
+
+## Notes
+
+Section, Pub. L. 101–624, title I, § 102, Nov. 28, 1990, 104 Stat. 3378; Pub. L. 102–237, title I, § 118(e), Dec. 13, 1991, 105 Stat. 1842, related to milk manufacturing marketing adjustment.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 104–127, title I, § 145(e), Apr. 4, 1996, 110 Stat. 918, provided that the repeal of this section is effective on the first day of the first month beginning after Apr. 4, 1996.

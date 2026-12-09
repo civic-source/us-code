@@ -1,13 +1,19 @@
 ---
-title: "Section 2593 - Repealed. Pub. L. 105–277, div. G , subdiv. A, title XII, § 1222, Oct. 21, 1998 , 112 Stat. 2681–768"
+title: "Section 2593 - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII, § 1222, Oct. 21, 1998, 112 Stat. 2681–768"
 usc_title: 22
 usc_section: "2593"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2593"
-generated_at: "2026-11-23T21:25:58.510Z"
+generated_at: "2026-12-06T16:16:14.027Z"
 status: "repealed"
 ---
 
-# § 2593. Repealed. Pub. L. 105–277, div. G , subdiv. A, title XII, § 1222, Oct. 21, 1998 , 112 Stat. 2681–768
+# § 2593. Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII, § 1222, Oct. 21, 1998, 112 Stat. 2681–768
 
+
+## Notes
+
+Section, Pub. L. 87–297, title IV, § 50, formerly § 53, as added Pub. L. 100–213, § 6(a), Dec. 24, 1987, 101 Stat. 1446; renumbered § 50 Pub. L. 103–236, title VII, § 717(a)(2), Apr. 30, 1994, 108 Stat. 498, related to Inspector General of the Arms Control and Disarmament Agency.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Apr. 1, 1999, see section 1201 of Pub. L. 105–277, set out as an Effective Date note under section 6511 of this title.

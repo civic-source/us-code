@@ -3,9 +3,9 @@ title: "Section 1351 - Declaration of purpose"
 usc_title: 15
 usc_section: "1351"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1351"
-generated_at: "2026-11-23T21:25:39.818Z"
+generated_at: "2026-12-06T16:15:58.412Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Congress finds that wider diffusion and more effective application of science an
 ## Source Credit
 
 *([Pub. L. 89–182, § 1](https://www.govinfo.gov/link/plaw/89/public/182), Sept. 14, 1965, [79 Stat. 679](https://www.govinfo.gov/link/statute/79/679).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 89–182, § 19, Sept. 14, 1965, 79 Stat. 684, provided that: “This Act [this chapter] may be cited as the ‘State Technical Services Act of 1965’.”

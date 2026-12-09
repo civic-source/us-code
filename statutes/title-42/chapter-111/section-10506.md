@@ -3,11 +3,16 @@ title: "Section 10506 - Transferred"
 usc_title: 42
 usc_section: "10506"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10506"
-generated_at: "2026-11-23T21:26:33.375Z"
+generated_at: "2026-12-06T16:16:45.707Z"
 status: "transferred"
 ---
 
 # § 10506. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 10506 was editorially reclassified as section 50106 of Title 34, Crime Control and Law Enforcement.

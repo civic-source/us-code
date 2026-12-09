@@ -3,23 +3,17 @@ title: "Section 150415 - Annual report"
 usc_title: 36
 usc_section: "150415"
 chapter: 1504
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150415"
-generated_at: "2026-11-23T21:26:13.649Z"
+generated_at: "2026-12-06T16:16:30.019Z"
 status: "active"
 ---
 
 # § 150415. Annual report
 
-- **(a)** The corporation shall submit to Congress an annual report describing the activities of the corporation during the preceding fiscal year.
-- **(b)** Each annual report under this section shall be submitted at the same time as the report of the audit of the corporation required by section 10101(b).
-- **(c)** No annual report under this section shall be printed as a public document.
-
-In General
-
-Submittal Date
-
-Report Not Public Document
+- **(a)** In General.— The corporation shall submit to Congress an annual report describing the activities of the corporation during the preceding fiscal year.
+- **(b)** Submittal Date.— Each annual report under this section shall be submitted at the same time as the report of the audit of the corporation required by section 10101(b).
+- **(c)** Report Not Public Document.— No annual report under this section shall be printed as a public document.
 
 ## Source Credit
 

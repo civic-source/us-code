@@ -3,9 +3,9 @@ title: "Section 5102 - Appointment of consultants by Speaker, Majority Leader, a
 usc_title: 2
 usc_section: "5102"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5102"
-generated_at: "2026-11-23T21:25:21.322Z"
+generated_at: "2026-12-06T16:15:39.679Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 105–275, title I, § 107](https://www.govinfo.gov/link/plaw/105/public/275), Oct. 21, 1998, [112 Stat. 2439](https://www.govinfo.gov/link/statute/112/2439).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 74a–9 of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1999, which is title I of the Legislative Branch Appropriations Act, 1999.

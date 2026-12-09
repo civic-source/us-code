@@ -3,11 +3,16 @@ title: "Section 632 - Omitted"
 usc_title: 33
 usc_section: "632"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 632"
-generated_at: "2026-11-23T21:26:11.323Z"
+generated_at: "2026-12-06T16:16:27.331Z"
 status: "omitted"
 ---
 
 # § 632. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act June 25, 1910, ch. 382, § 5, 36 Stat. 676, provided that the requirements of R.S. § 3744, section 16 of former Title 41, Public Contracts, should not apply to the lease of certain property or hire of vessels for use in connection with river and harbor improvements where the period of the lease or hire did not exceed three months. R.S. § 3744, which required contracts by the Secretaries of War, Navy, and Interior to be in writing and filed in the returns office of the Interior Department, was repealed by act Oct. 21, 1941, ch. 452, 55 Stat. 743.

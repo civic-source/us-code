@@ -1,13 +1,19 @@
 ---
-title: "Section 3512 - Repealed. Pub. L. 105–277, div. G , subdiv. A, title XIV, § 1422(b)(5), Oct. 21, 1998 , 112 Stat. 2681–793"
+title: "Section 3512 - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XIV, § 1422(b)(5), Oct. 21, 1998, 112 Stat. 2681–793"
 usc_title: 22
 usc_section: "3512"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3512"
-generated_at: "2026-11-23T21:25:58.588Z"
+generated_at: "2026-12-06T16:16:14.150Z"
 status: "repealed"
 ---
 
-# § 3512. Repealed. Pub. L. 105–277, div. G , subdiv. A, title XIV, § 1422(b)(5), Oct. 21, 1998 , 112 Stat. 2681–793
+# § 3512. Repealed. Pub. L. 105–277, div. G, subdiv. A, title XIV, § 1422(b)(5), Oct. 21, 1998, 112 Stat. 2681–793
 
+
+## Notes
+
+Section, Pub. L. 96–53, title IV, § 413, Aug. 14, 1979, 93 Stat. 377, related to establishment of Institute within International Development Cooperation Agency.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Apr. 1, 1999, see section 1401 of Pub. L. 105–277, set out as an Effective Date note under section 6561 of this title.

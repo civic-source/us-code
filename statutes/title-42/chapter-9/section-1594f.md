@@ -3,17 +3,23 @@ title: "Section 1594f - Net floor area limitations"
 usc_title: 42
 usc_section: "1594f"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1594f"
-generated_at: "2026-11-23T21:26:32.106Z"
+generated_at: "2026-12-06T16:16:44.628Z"
 status: "active"
 ---
 
 # § 1594f. Net floor area limitations
 
-In the construction of housing under the authority of this title and title VIII of the National Housing Act, as amended [ 12 U.S.C. 1748 et seq.], the maximum limitations on net floor area for each unit shall be the same as the net floor area limitations prescribed by law (at the time plans and specifications for such construction are begun) for public quarters built with appropriated funds under military construction authority.
+In the construction of housing under the authority of this title and title VIII of the National Housing Act, as amended [12 U.S.C. 1748 et seq.], the maximum limitations on net floor area for each unit shall be the same as the net floor area limitations prescribed by law (at the time plans and specifications for such construction are begun) for public quarters built with appropriated funds under military construction authority.
 
 
 ## Source Credit
 
 *(Aug. 11, 1955, ch. 783, title IV, § 410, as added Aug. 7, 1956, ch. 1029, title V, § 510, [70 Stat. 1110](https://www.govinfo.gov/link/statute/70/1110); amended [Pub. L. 85–104, title V, § 503](https://www.govinfo.gov/link/plaw/85/public/104), July 12, 1957, [71 Stat. 303](https://www.govinfo.gov/link/statute/71/303).)*
+
+## Notes
+
+Editorial Notes
+References in Text This title, referred to in text, means title IV of act Aug. 11, 1955, ch. 783, 69 Stat. 646, which enacted sections 1594 and 1594a, 1594b to 1594f of this title, amended sections 1720, 1748, and 1748a to 1748g of Title 12, Banks and Banking, and enacted provisions set out as a note under section 1748 of Title 12. The National Housing Act, referred to in text, is act June 27, 1934, ch. 847, 48 Stat. 1246. Title VIII of the National Housing Act is classified generally to subchapter VIII (§ 1748 et seq.) of chapter 13 of Title 12, Banks and Banking. For complete classification of this Act to the Code, see section 1701 of Title 12 and Tables.
+Amendments 1957—Pub. L. 85–104 substituted “limitations prescribed by law (at the time plans and specifications for such construction are begun) for public quarters built with appropriated funds under military construction authority” for “permanent limitations prescribed in the second, third, and fourth provisos of section 3 of the act of June 12, 1948 (62 Stat. 375), or section 3 of the act of June 16, 1948 (62 Stat. 459), other than the first, second, and third provisos thereof”.

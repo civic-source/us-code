@@ -3,15 +3,15 @@ title: "Section 3985 - Application"
 usc_title: 20
 usc_section: "3985"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3985"
-generated_at: "2026-11-23T21:25:47.426Z"
+generated_at: "2026-12-06T16:16:03.766Z"
 status: "active"
 ---
 
 # § 3985. Application
 
-- **(a)** Any applicant which desires to receive a grant under this part shall submit an application approved under section 3986 of this title to the Secretary, at such time, in such manner, and accompanied by such additional information as the Secretary may reasonably require. Each such application shall—
+- **(a)** Requirements; terms, assurances, and conditions Any applicant which desires to receive a grant under this part shall submit an application approved under section 3986 of this title to the Secretary, at such time, in such manner, and accompanied by such additional information as the Secretary may reasonably require. Each such application shall—
   - **(1)** describe the activities for which assistance under this part is sought;
   - **(2)** provide assurances that not more than 5 per centum of the amount received by the applicant in any fiscal year may be expended on administrative expenses;
   - **(3)** with respect to each program for which assistance is sought, provide assurances that—
@@ -27,8 +27,13 @@ status: "active"
   - **(6)** provide assurances that consideration is given to programs and activities designed to meet the needs of underrepresented and underserved populations;
   - **(7)** provide assurances that in the consideration of applications submitted under section 3986(a) of this title that equitable consideration is given to applications submitted by private and public institutions of higher education; and
   - **(8)** provide such additional assurances as the Secretary determines essential to ensure compliance with the requirements of this part.
-- **(b)** A regional consortium of applicants in two or more States may file a joint application under the provisions of subsection (a) of this section.
+- **(b)** Regional joint application A regional consortium of applicants in two or more States may file a joint application under the provisions of subsection (a) of this section.
 
 ## Source Credit
 
 *([Pub. L. 98–377, title III, § 306](https://www.govinfo.gov/link/plaw/98/public/377), Aug. 11, 1984, [98 Stat. 1285](https://www.govinfo.gov/link/statute/98/1285); [Pub. L. 99–159, title II, § 231](https://www.govinfo.gov/link/plaw/99/public/159), Nov. 22, 1985, [99 Stat. 900](https://www.govinfo.gov/link/statute/99/900); [Pub. L. 100–418, title VI, § 6031(b)(2)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1483](https://www.govinfo.gov/link/statute/102/1483).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsec. (a). Pub. L. 100–418 substituted “part” for “subchapter” wherever appearing. 1985—Subsec. (a). Pub. L. 99–159 substituted “Secretary” for “Foundation” in two places in provisions preceding par. (1) and in par. (8).

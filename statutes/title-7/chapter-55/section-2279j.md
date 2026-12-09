@@ -3,9 +3,9 @@ title: "Section 2279j - Conversion authority"
 usc_title: 7
 usc_section: "2279j"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2279j"
-generated_at: "2026-11-23T21:25:28.295Z"
+generated_at: "2026-12-06T16:15:46.345Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary may, notwithstanding subchapter I of chapter 33 of title 5, govern
 ## Source Credit
 
 *([Pub. L. 115–334, title XII, § 12519](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 5001](https://www.govinfo.gov/link/statute/132/5001).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definition of “Secretary” “Secretary” means the Secretary of Agriculture, see section 2 of Pub. L. 115–334, set out as a note under section 9001 of this title.

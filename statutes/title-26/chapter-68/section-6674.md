@@ -3,9 +3,9 @@ title: "Section 6674 - Fraudulent statement or failure to furnish statement to e
 usc_title: 26
 usc_section: "6674"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6674"
-generated_at: "2026-11-23T21:26:06.916Z"
+generated_at: "2026-12-06T16:16:23.259Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In addition to the criminal penalty provided by section 7204, any person require
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 828; [Pub. L. 89–97, title III, § 313(e)(2)(C)](https://www.govinfo.gov/link/plaw/89/public/97), July 30, 1965, [79 Stat. 385](https://www.govinfo.gov/link/statute/79/385).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1965—Pub. L. 89–97 substituted “6051 or 6053(b)” for “6051” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1965 Amendment Amendment by section 313 of Pub. L. 89–97 applicable only with respect to tips received by employees after 1965, see section 313(f) of Pub. L. 89–97, set out as a note under section 6053 of this title.

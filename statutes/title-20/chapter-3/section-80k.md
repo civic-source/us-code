@@ -3,9 +3,9 @@ title: "Section 80k - Donation and transfer of lands and improvements, works of 
 usc_title: 20
 usc_section: "80k"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 80k"
-generated_at: "2026-11-23T21:25:46.931Z"
+generated_at: "2026-12-06T16:16:03.362Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Board of Regents of the Smithsonian Institution (hereinafter in this subchap
 ## Source Credit
 
 *([Pub. L. 95–414, § 1](https://www.govinfo.gov/link/plaw/95/public/414), Oct. 5, 1978, [92 Stat. 911](https://www.govinfo.gov/link/statute/92/911).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 95–414, § 7, Oct. 5, 1978, 92 Stat. 913, provided that: “Except for the provisions in sections 1 and 6(b) [this section and section 80p(b) of this title], the provisions of this Act [this subchapter] shall take effect on the date of transfer of a deed or other instrument under the provisions of section 1 [this section].”

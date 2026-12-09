@@ -3,23 +3,30 @@ title: "Section 933 - Advisory Committee"
 usc_title: 16
 usc_section: "933"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 933"
-generated_at: "2026-11-23T21:25:51.793Z"
+generated_at: "2026-12-06T16:16:07.402Z"
 status: "active"
 ---
 
 # § 933. Advisory Committee
 
-- **(a)** The United States Section shall appoint an advisory committee for each of the Great Lakes, upon which committee each State bordering on the lake may be represented by not more than four members. In making such appointments, the United States Section shall make its selection for each State from a list proposed by the Governor of that State; and shall give due consideration to the interests of—
+- **(a)** Appointment and number of members; factors in selection The United States Section shall appoint an advisory committee for each of the Great Lakes, upon which committee each State bordering on the lake may be represented by not more than four members. In making such appointments, the United States Section shall make its selection for each State from a list proposed by the Governor of that State; and shall give due consideration to the interests of—
   - **(1)** State agencies having jurisdiction over fisheries;
   - **(2)** the commercial fishing industry of the lake;
   - **(3)** the sports fishing of the lake; and
   - **(4)** the public at large.
-- **(b)** A member of the advisory committee for one lake may also be a member of the advisory committee for one or more other lakes.
-- **(c)** The members of the advisory committee shall receive no compensation from the Government of the United States for their services as such members. Not more than ten members of all the committees, designated by the committees and approved by the United States Section, may be paid by the Government of the United States for transportation expenses and per diem incident to attendance at the annual meeting of the Commission or of the United States Section.
-- **(d)** The members of the advisory committee for each lake shall be invited to attend all nonexecutive meetings of the United States Section relating to that lake and at such meetings shall be granted opportunity to examine and be heard on all proposed recommendations, programs, and activities relating to that lake.
+- **(b)** Membership on other committees A member of the advisory committee for one lake may also be a member of the advisory committee for one or more other lakes.
+- **(c)** Compensation The members of the advisory committee shall receive no compensation from the Government of the United States for their services as such members. Not more than ten members of all the committees, designated by the committees and approved by the United States Section, may be paid by the Government of the United States for transportation expenses and per diem incident to attendance at the annual meeting of the Commission or of the United States Section.
+- **(d)** Meetings The members of the advisory committee for each lake shall be invited to attend all nonexecutive meetings of the United States Section relating to that lake and at such meetings shall be granted opportunity to examine and be heard on all proposed recommendations, programs, and activities relating to that lake.
 
 ## Source Credit
 
 *(June 4, 1956, ch. 358, § 4, [70 Stat. 242](https://www.govinfo.gov/link/statute/70/242); [Pub. L. 107–228, div. A, title II, § 208](https://www.govinfo.gov/link/plaw/107/public/228), Sept. 30, 2002, [116 Stat. 1364](https://www.govinfo.gov/link/statute/116/1364).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (c). Pub. L. 107–228, which directed the substitution of “ten” for “five” and “the annual” for “each” in subsec. (c) of section 4 of the Great Lakes Fisheries Act of 1956, was executed by making the substitutions in subsec. (c) of this section, which is section 4 of the Great Lakes Fishery Act of 1956, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Committees Advisory committees in existence on Jan. 5, 1973, to terminate not later than the expiration of the 2-year period following Jan. 5, 1973, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided by law. See section 1013 of Title 5, Government Organization and Employees.

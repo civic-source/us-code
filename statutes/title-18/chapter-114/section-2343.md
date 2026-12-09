@@ -3,9 +3,9 @@ title: "Section 2343 - Recordkeeping, reporting, and inspection"
 usc_title: 18
 usc_section: "2343"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2343"
-generated_at: "2026-11-23T21:25:44.152Z"
+generated_at: "2026-12-06T16:16:04.875Z"
 status: "active"
 ---
 
@@ -15,6 +15,9 @@ status: "active"
   - **(1)** the name, address, destination (including street address), vehicle license number, driver’s license number, signature of the person receiving such cigarettes, and the name of the purchaser;
   - **(2)** a declaration of the specific purpose of the receipt (personal use, resale, or delivery to another); and
   - **(3)** a declaration of the name and address of the recipient’s principal in all cases when the recipient is acting as an agent.
+
+  Such information shall be contained on business records kept in the normal course of business.
+
 - **(b)** Any person, except for a tribal government, who engages in a delivery sale, and who ships, sells, or distributes any quantity in excess of 10,000 cigarettes, or any quantity in excess of 500 single-unit consumer-sized cans or packages of smokeless tobacco, or their equivalent, within a single month, shall submit to the Attorney General, pursuant to rules or regulations prescribed by the Attorney General, a report that sets forth the following:
   - **(1)** The person’s beginning and ending inventory of cigarettes and cans or packages of smokeless tobacco (in total) for such month.
   - **(2)** The total quantity of cigarettes and cans or packages of smokeless tobacco that the person received within such month from each other person (itemized by name and address).
@@ -34,3 +37,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–575, § 1](https://www.govinfo.gov/link/plaw/95/public/575), Nov. 2, 1978, [92 Stat. 2464](https://www.govinfo.gov/link/statute/92/2464); amended [Pub. L. 107–296, title XI, § 1112(i)(2)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2277](https://www.govinfo.gov/link/statute/116/2277); [Pub. L. 109–177, title I, § 121(a)(3)](https://www.govinfo.gov/link/plaw/109/public/177), (b)(3), (c), (g)(1), Mar. 9, 2006, [120 Stat. 221](https://www.govinfo.gov/link/statute/120/221), 222, 224; [Pub. L. 111–154, § 4](https://www.govinfo.gov/link/plaw/111/public/154), Mar. 31, 2010, [124 Stat. 1109](https://www.govinfo.gov/link/statute/124/1109).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (c). Pub. L. 111–154 amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “Upon the consent of any person who ships, sells, or distributes any quantity of cigarettes in excess of 10,000 in a single transaction, or pursuant to a duly issued search warrant, the Attorney General may enter the premises (including places of storage) of such person for the purpose of inspecting any records or information required to be maintained by such person under this chapter, and any cigarettes kept or stored by such person at such premises.” 2006—Pub. L. 109–177, § 121(g)(1), substituted “Recordkeeping, reporting, and inspection” for “Recordkeeping and inspection” in section catchline. Subsec. (a). Pub. L. 109–177, § 121(a)(3)(A), (b)(3), (c)(1), in introductory provisions, substituted “10,000, or any quantity of smokeless tobacco in excess of 500 single-unit consumer-sized cans or packages,” for “60,000” and “such information as the Attorney General considers appropriate for purposes of enforcement of this chapter, including—” for “only—” and, in concluding provisions, struck out “Nothing contained herein shall authorize the Attorney General to require reporting under this section.” at end. Subsec. (b). Pub. L. 109–177, § 121(c)(3), added subsec. (b). Former subsec. (b) redesignated (c). Pub. L. 109–177, § 121(a)(3)(B), substituted “10,000” for “60,000”. Subsec. (c). Pub. L. 109–177, § 121(c)(2), redesignated subsec. (b) as (c). Subsecs. (d) to (f). Pub. L. 109–177, § 121(c)(4), added subsecs. (d) to (f). 2002—Pub. L. 107–296 substituted “Attorney General” for “Secretary” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.
+Effective Date Section effective on first day of first month beginning more than 120 days after Nov. 2, 1978, see section 4 of Pub. L. 95–575, set out as a note under section 2341 of this title.

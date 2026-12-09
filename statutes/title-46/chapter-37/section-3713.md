@@ -3,9 +3,9 @@ title: "Section 3713 - Prohibited acts"
 usc_title: 46
 usc_section: "3713"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 3713"
-generated_at: "2026-11-23T21:26:37.058Z"
+generated_at: "2026-12-06T16:16:49.375Z"
 status: "active"
 ---
 
@@ -32,3 +32,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 525](https://www.govinfo.gov/link/statute/97/525).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 3713 46:391a(13) Section 3713(a) prohibits any person from violating any provision of this chapter or a regulation prescribed under its authority. It prohibits the refusal to permit authorized officials to board a vessel or to enter a shore area for the purposes of inspection of the vessel or premises. It also prohibits the refusal to obey any lawful directive issued under this chapter. Section 3713(b) prohibits any vessel, subject to the provisions of this chapter from operating on the navigable waters of the United States, or from using any port or place subject to the jurisdiction of the United States while not in compliance with any provision of applicable law or regulation. It further prohibits any vessel from failing to comply with a lawful directive issued pursuant to the authority of this chapter. It also prohibits the vessel from carrying oil or hazardous material as cargo or cargo residue unless its certificate is so endorsed to permit its carriage.

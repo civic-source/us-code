@@ -3,9 +3,9 @@ title: "Section 5108 - Audit of private organizations"
 usc_title: 40
 usc_section: "5108"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 5108"
-generated_at: "2026-11-23T21:26:14.878Z"
+generated_at: "2026-12-06T16:16:32.277Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A private organization (except a political party or committee constituted for th
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5108 | 40:193m–1. | Pub. L. 91–510, title IV, § 451(a) , Oct. 26, 1970 , 84 Stat. 1193 . |
+| 5108 | 40:193m–1. | Pub. L. 91–510, title IV, § 451(a), Oct. 26, 1970, 84 Stat. 1193. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Oct. 26, 1970
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1178](https://www.govinfo.gov/link/statute/116/1178).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5108 40:193m–1. Pub. L. 91–510, title IV, § 451(a), Oct. 26, 1970, 84 Stat. 1193. The words “as defined by or pursuant to law” are omitted as unnecessary because of sections 5101 and 5102 of the revised title. The words “Comptroller General” are substituted for “General Accounting Office” because of 31:702 and for consistency in the revised title.

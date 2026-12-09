@@ -3,9 +3,9 @@ title: "Section 154 - Unlawful intrusion, or violation of rules and regulations"
 usc_title: 24
 usc_section: "154"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 154"
-generated_at: "2026-11-23T21:25:53.406Z"
+generated_at: "2026-12-06T16:16:09.160Z"
 status: "active"
 ---
 

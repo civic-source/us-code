@@ -1,13 +1,17 @@
 ---
-title: "Section 7613 - Repealed. Pub. L. 101–549, title VIII, § 803 , Nov. 15, 1990 , 104 Stat. 2689"
+title: "Section 7613 - Repealed. Pub. L. 101–549, title VIII, § 803, Nov. 15, 1990, 104 Stat. 2689"
 usc_title: 42
 usc_section: "7613"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7613"
-generated_at: "2026-11-23T21:26:33.137Z"
+generated_at: "2026-12-06T16:16:45.504Z"
 status: "repealed"
 ---
 
-# § 7613. Repealed. Pub. L. 101–549, title VIII, § 803 , Nov. 15, 1990 , 104 Stat. 2689
+# § 7613. Repealed. Pub. L. 101–549, title VIII, § 803, Nov. 15, 1990, 104 Stat. 2689
 
+
+## Notes
+
+Section, act July 14, 1955, ch. 360, title III, § 313, formerly § 306, as added Nov. 21, 1967, Pub. L. 90–148, § 2, 81 Stat. 506; renumbered § 313 and amended Dec. 31, 1970, Pub. L. 91–604, §§ 12(a), 15(c)(2), 84 Stat. 1705, 1713; Aug. 7, 1977, Pub. L. 95–95, title III, § 302(b), 91 Stat. 771, required annual report to Congress on progress of programs under this chapter.

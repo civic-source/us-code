@@ -3,21 +3,20 @@ title: "Section 30304 - Award of contracts to small businesses and disadvantaged
 usc_title: 51
 usc_section: "30304"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 30304"
-generated_at: "2026-11-23T21:26:42.535Z"
+generated_at: "2026-12-06T16:16:55.126Z"
 status: "active"
 ---
 
 # § 30304. Award of contracts to small businesses and disadvantaged individuals
 
-  - **(5)** and
-  - **(6)** of section 8(a) of the Small Business Act ( 15 U.S.C. 637(a) )), including Historically Black Colleges and Universities that are part B institutions (as defined in section 322(2) of the Higher Education Act of 1965 ( 20 U.S.C. 1061(2) )), Hispanic-serving institutions (as defined in section 502(a)(5) of that Act ( 20 U.S.C. 1101a(a)(5) )), Tribal Colleges or Universities (as defined in section 316(b)(3) of that Act ( 20 U.S.C. 1059c(b)(3) )), Alaska Native-serving institutions (as defined in section 317(b)(2) of that Act ( 20 U.S.C. 1059d(b)(2) )), Native Hawaiian-serving institutions (as defined in section 317(b)(4) of that Act ( 20 U.S.C. 1059d(b)(4) )), and minority educational institutions (as defined by the Secretary of Education pursuant to the General Education Provisions Act ( 20 U.S.C. 1221 et seq.)).
+The Administrator shall annually establish a goal of at least 8 percent of the total value of prime and subcontracts awarded in support of authorized programs, including the space station by the time operational status is obtained, which funds will be made available to small business concerns or other organizations owned or controlled by socially and economically disadvantaged individuals (within the meaning of paragraphs (5) and (6) of section 8(a) of the Small Business Act (15 U.S.C. 637(a))), including Historically Black Colleges and Universities that are part B institutions (as defined in section 322(2) of the Higher Education Act of 1965 (20 U.S.C. 1061(2))), Hispanic-serving institutions (as defined in section 502(a)(5) of that Act (20 U.S.C. 1101a(a)(5))), Tribal Colleges or Universities (as defined in section 316(b)(3) of that Act (20 U.S.C. 1059c(b)(3))), Alaska Native-serving institutions (as defined in section 317(b)(2) of that Act (20 U.S.C. 1059d(b)(2))), Native Hawaiian-serving institutions (as defined in section 317(b)(4) of that Act (20 U.S.C. 1059d(b)(4))), and minority educational institutions (as defined by the Secretary of Education pursuant to the General Education Provisions Act (20 U.S.C. 1221 et seq.)).
 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30304 | 42 U.S.C. 2473b (1st par.). | Pub. L. 101–144, title III , (1st par. under heading “Small and Disadvantaged Business”, at 103 Stat. 863 ), Nov. 9, 1989 , 103 Stat. 863 ; Pub. L. 109–155, title VI, § 611 , Dec. 30, 2005 , 119 Stat. 2932 . |
+| 30304 | 42 U.S.C. 2473b (1st par.). | Pub. L. 101–144, title III, (1st par. under heading “Small and Disadvantaged Business”, at 103 Stat. 863), Nov. 9, 1989, 103 Stat. 863; Pub. L. 109–155, title VI, § 611, Dec. 30, 2005, 119 Stat. 2932. |
 
 
 Historical and Revision Notes
@@ -43,3 +42,9 @@ Dec. 30, 2005
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3364](https://www.govinfo.gov/link/statute/124/3364).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30304 42 U.S.C. 2473b (1st par.). Pub. L. 101–144, title III, (1st par. under heading “Small and Disadvantaged Business”, at 103 Stat. 863), Nov. 9, 1989, 103 Stat. 863; Pub. L. 109–155, title VI, § 611, Dec. 30, 2005, 119 Stat. 2932. The word “Alaska” is substituted for “Alaskan” in the phrase “Alaska Native-serving institutions (as defined in section 317(b)(2) of that Act (20 U.S.C. 1059d(b)(2)))” for consistency with the term defined in section 317(b)(2) of the Higher Education Act of 1965 (20 U.S.C. 1059d(b)(2)).
+Editorial Notes
+References in Text The General Education Provisions Act, referred to in text, is title IV of Pub. L. 90–247, Jan. 2, 1968, 81 Stat. 814, which is classified generally to chapter 31 (§ 1221 et seq.) of Title 20, Education. For complete classification of this Act to the Code, see section 1221 of Title 20 and Tables.

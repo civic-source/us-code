@@ -1,13 +1,17 @@
 ---
-title: "Section 7156a - Repealed. Pub. L. 105–85, div. C, title XXXIV, § 3403 , Nov. 18, 1997 , 111 Stat. 2059"
+title: "Section 7156a - Repealed. Pub. L. 105–85, div. C, title XXXIV, § 3403, Nov. 18, 1997, 111 Stat. 2059"
 usc_title: 42
 usc_section: "7156a"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7156a"
-generated_at: "2026-11-23T21:26:33.052Z"
+generated_at: "2026-12-06T16:16:45.404Z"
 status: "repealed"
 ---
 
-# § 7156a. Repealed. Pub. L. 105–85, div. C, title XXXIV, § 3403 , Nov. 18, 1997 , 111 Stat. 2059
+# § 7156a. Repealed. Pub. L. 105–85, div. C, title XXXIV, § 3403, Nov. 18, 1997, 111 Stat. 2059
 
+
+## Notes
+
+Section, Pub. L. 96–137, § 2, Dec. 12, 1979, 93 Stat. 1061, related to assignment of naval officers to key management positions within Office of Naval Petroleum and Oil Shale Reserves in Department of Energy and to position of Director.

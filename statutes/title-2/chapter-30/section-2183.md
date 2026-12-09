@@ -3,9 +3,9 @@ title: "Section 2183 - Protection of buildings and property"
 usc_title: 2
 usc_section: "2183"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2183"
-generated_at: "2026-11-23T21:25:21.288Z"
+generated_at: "2026-12-06T16:15:39.642Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Sergeants at Arms of the Senate and of the House of Representatives are auth
 ## Source Credit
 
 *(R.S. § 1820.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 193 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. R.S. § 1820 derived from acts Mar. 30, 1867, ch. 20, § 2, 15 Stat. 12; Apr. 29, 1876, ch. 86, 19 Stat. 41.

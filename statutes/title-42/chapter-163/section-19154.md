@@ -3,17 +3,17 @@ title: "Section 19154 - Collection of data on demographics of faculty"
 usc_title: 42
 usc_section: "19154"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 19154"
-generated_at: "2026-11-23T21:26:33.875Z"
+generated_at: "2026-12-06T16:16:46.106Z"
 status: "active"
 ---
 
 # § 19154. Collection of data on demographics of faculty
 
-- **(a)**
-  - **(1)** Not later than 5 years after August 9, 2022 , and at least every five years thereafter, the Director of the National Science Foundation shall carry out a survey to collect data from award recipients on the demographics of STEM faculty, by broad fields of STEM, at different types of institutions of higher education that receive Federal research funding.
-  - **(2)** To the extent practicable, the Director of the National Science Foundation shall survey, by sex, race, socioeconomic indicators, which may include employment status, occupation, educational attainment, parental education, and income, geographic location, ethnicity, citizenship status, and years since completion of doctoral degree—
+- **(a)** Collection of data
+  - **(1)** In general Not later than 5 years after August 9, 2022, and at least every five years thereafter, the Director of the National Science Foundation shall carry out a survey to collect data from award recipients on the demographics of STEM faculty, by broad fields of STEM, at different types of institutions of higher education that receive Federal research funding.
+  - **(2)** Survey considerations To the extent practicable, the Director of the National Science Foundation shall survey, by sex, race, socioeconomic indicators, which may include employment status, occupation, educational attainment, parental education, and income, geographic location, ethnicity, citizenship status, and years since completion of doctoral degree—
     - **(A)** the number and percentage of faculty;
     - **(B)** the number and percentage of faculty at each rank;
     - **(C)** the number and percentage of faculty who are in nontenure-track positions, including teaching and research;
@@ -22,11 +22,11 @@ status: "active"
     - **(F)** the number and percentage of faculty to leave tenure-track positions;
     - **(G)** the number and percentage of faculty hired, by rank; and
     - **(H)** the number and percentage of faculty in leadership positions.
-- **(b)** The Director of the National Science Foundation, may, in modifying or expanding existing Federal surveys of higher education (as necessary)—
+- **(b)** Existing surveys The Director of the National Science Foundation, may, in modifying or expanding existing Federal surveys of higher education (as necessary)—
   - **(1)** take into account the considerations under subsection (a)(2) by collaborating with statistical centers at other Federal agencies; or
   - **(2)** make an award to an institution of higher education or nonprofit organization (or consortia thereof) to take such considerations into account.
-- **(c)** The Director of the National Science Foundation shall publish statistical summary data collected under this section, including as part of the National Science Foundation’s report required by section 1885d of this title .
-- **(d)** There are authorized to be appropriated to the Director of the National Science Foundation $4,000,000 in each of fiscal years 2023 through 2025 to develop and carry out the initial survey required under subsection (a).
+- **(c)** Reporting data The Director of the National Science Foundation shall publish statistical summary data collected under this section, including as part of the National Science Foundation’s report required by section 1885d of this title.
+- **(d)** Authorization of appropriations There are authorized to be appropriated to the Director of the National Science Foundation $4,000,000 in each of fiscal years 2023 through 2025 to develop and carry out the initial survey required under subsection (a).
 
 ## Source Credit
 

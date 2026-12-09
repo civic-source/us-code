@@ -3,9 +3,9 @@ title: "Section 1413 - Venue of cases under chapter 5 of title 3"
 usc_title: 28
 usc_section: "1413"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1413"
-generated_at: "2026-11-23T21:26:01.089Z"
+generated_at: "2026-12-06T16:16:16.844Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Notwithstanding the preceding provisions of this chapter, a civil action under s
 ## Source Credit
 
 *(Added [Pub. L. 104–331, § 3(b)(2)(A)](https://www.govinfo.gov/link/plaw/104/public/331), Oct. 26, 1996, [110 Stat. 4069](https://www.govinfo.gov/link/statute/110/4069).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 104–331, § 3(b)(2)(A), which directed the amendment of chapter 37 of this title by adding this section at end, was executed by adding this section at the end of chapter 87 of this title to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1997, see section 3(d) of Pub. L. 104–331, set out as a note under section 1296 of this title.

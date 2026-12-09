@@ -3,9 +3,9 @@ title: "Section 21705 - Exclusive right to name, emblems, and badges"
 usc_title: 36
 usc_section: "21705"
 chapter: 217
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 21705"
-generated_at: "2026-11-23T21:26:13.528Z"
+generated_at: "2026-12-06T16:16:29.928Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation and its State and local subdivisions have the exclusive right to
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 21705 | 36:44 (words between 4th and 5th semicolons). | Sept. 16, 1919, ch. 59 , §§ 4 (words between 4th and 5th semicolons), 8, 41 Stat. 285 ; June 26, 1953, ch. 153 , 67 Stat. 82 . |
+| 21705 | 36:44 (words between 4th and 5th semicolons). | Sept. 16, 1919, ch. 59, §§ 4 (words between 4th and 5th semicolons), 8, 41 Stat. 285; June 26, 1953, ch. 153, 67 Stat. 82. |
 |  | 36:48. |  |
 
 
@@ -35,3 +35,7 @@ June 26, 1953, ch. 153
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1298](https://www.govinfo.gov/link/statute/112/1298).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 21705 36:44 (words between 4th and 5th semicolons). Sept. 16, 1919, ch. 59, §§ 4 (words between 4th and 5th semicolons), 8, 41 Stat. 285; June 26, 1953, ch. 153, 67 Stat. 82. 36:48. The word “sole” is omitted as included in “exclusive”. The words “to have and”, “in carrying out its purposes”, and “in carrying out the purposes of the corporation” are omitted as unnecessary.

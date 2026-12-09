@@ -1,13 +1,20 @@
 ---
-title: "Section 730 - Repealed. Aug. 4, 1949, ch. 393, § 20 , 63 Stat. 561"
+title: "Section 730 - Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561"
 usc_title: 33
 usc_section: "730"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 730"
-generated_at: "2026-11-23T21:26:11.340Z"
+generated_at: "2026-12-06T16:16:27.358Z"
 status: "repealed"
 ---
 
-# §§ 729, 730. Repealed. Aug. 4, 1949, ch. 393, § 20 , 63 Stat. 561
+# §§ 729, 730. Repealed. Aug. 4, 1949, ch. 393, § 20, 63 Stat. 561
 
+
+## Notes
+
+Section 729, acts June 17, 1910, ch. 301, § 9, 36 Stat. 538; Mar. 4, 1913, ch. 141, § 1, 37 Stat. 736, related to purchase by Commandant of sites for lighthouses. See sections 501(f) and 902 of Title 14, Coast Guard.
+Section 730, acts Mar. 4, 1913, ch. 168, 37 Stat. 1018; Mar. 4, 1913, ch. 141, § 1, 37 Stat. 736; Oct. 22, 1913, ch. 32, 38 Stat. 225, related to purchase of additional land for lighthouses and depots. See section 501(f) of Title 14.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective first day of third month after approval by President [Aug. 4, 1949], see section 19 of act Aug. 19, 1949, set out as an Effective Date note preceding chapter 1 of Title 14, Coast Guard.

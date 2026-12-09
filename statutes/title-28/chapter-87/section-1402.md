@@ -3,9 +3,9 @@ title: "Section 1402 - United States as defendant"
 usc_title: 28
 usc_section: "1402"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1402"
-generated_at: "2026-11-23T21:26:01.088Z"
+generated_at: "2026-12-06T16:16:16.842Z"
 status: "active"
 ---
 
@@ -21,3 +21,12 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 937](https://www.govinfo.gov/link/statute/62/937); [Pub. L. 85–920](https://www.govinfo.gov/link/plaw/85/public/920), Sept. 2, 1958, [72 Stat. 1770](https://www.govinfo.gov/link/statute/72/1770); [Pub. L. 89–719, title II, § 202(b)](https://www.govinfo.gov/link/plaw/89/public/719), Nov. 2, 1966, [80 Stat. 1149](https://www.govinfo.gov/link/statute/80/1149); [Pub. L. 92–562, § 2](https://www.govinfo.gov/link/plaw/92/public/562), Oct. 25, 1972, [86 Stat. 1176](https://www.govinfo.gov/link/statute/86/1176); [Pub. L. 97–164, title I, § 131](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 39](https://www.govinfo.gov/link/statute/96/39).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 762, 931(a) (Mar. 3, 1887, ch. 359, § 5, 24 Stat. 506; Aug. 2, 1946, ch. 753, § 410(a), 60 Stat. 843). Section consolidates the venue provisions of section 762 of title 28, U.S.C., 1940 ed., with the venue provisions of section 931(a) of such title, the latter provisions relating to tort claims cases. The jurisdictional provisions of such section 931(a) are incorporated in section 1346(b) of this title. For other provisions thereof, see Distribution Table. Provisions of section 762 of title 28, U.S.C., 1940 ed., relating to the verification and contents of a petition filed against the United States were omitted as unnecessary. Section 265 of title 28, U.S.C., 1940 ed., relative to the petition in cases filed in the Court of Claims was also omitted from the revised title. (See, also, Rule 11 of the Federal Rules of Civil Procedure.) Words “civil action” were substituted for “suit” in view of Rule 2 of the Federal Rules of Civil Procedure. Changes were made in phraseology.
+Editorial Notes
+Amendments 1982—Subsec. (a). Pub. L. 97–164 inserted “in a district court” after “civil action” in introductory provisions preceding par. (1). The phrase “civil action” also appeared in par. (2), but no change was made to reflect the probable intent of Congress as indicated on page 79 of House Report No. 97–312. 1972—Subsec. (d). Pub. L. 92–562 added subsec. (d). 1966—Subsec. (c). Pub. L. 89–719 added subsec. (c). 1958—Subsec. (a). Pub. L. 85–920 provided for venue and change of venue in tax refund suits by corporation.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of this title.
+Effective Date of 1966 Amendment Amendment by Pub. L. 89–719 applicable after Nov. 2, 1966, see section 203 of Pub. L. 89–719, set out as a note under section 1346 of this title.

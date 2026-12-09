@@ -3,9 +3,9 @@ title: "Section 202 - Certain classes of persons and corporations excepted; inse
 usc_title: 21
 usc_section: "202"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 202"
-generated_at: "2026-11-23T21:25:55.964Z"
+generated_at: "2026-12-06T16:16:11.119Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in section 201 of this title shall be construed to interfere with any re
 ## Source Credit
 
 *(Mar. 3, 1915, ch. 74, § 1, [38 Stat. 818](https://www.govinfo.gov/link/statute/38/818).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of part of section 1 of act Mar. 3, 1915. Remainder of such section 1 is classified to section 201 of this title.

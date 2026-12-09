@@ -3,9 +3,9 @@ title: "Section 1108 - Authorization to operate business"
 usc_title: 11
 usc_section: "1108"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1108"
-generated_at: "2026-11-23T21:25:34.949Z"
+generated_at: "2026-12-06T16:15:54.112Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ Unless the court, on request of a party in interest and after notice and a heari
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2629](https://www.govinfo.gov/link/statute/92/2629); [Pub. L. 98–353, title III, § 504](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 384](https://www.govinfo.gov/link/statute/98/384).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements The House amendment adopts section 1108 of the House bill in preference to the style of an identical substantive provision contained in the Senate amendment. Throughout title 11 references to a “trustee” is read to include other parties under various sections of the bill. For example, section 1107 applies to give the debtor in possession all the rights and powers of a trustee in a case under chapter 11; this includes the power of the trustee to operate the debtor’s business under section 1108.
+senate report no. 95–989 This section permits the debtor’s business to continue to be operated, unless the court orders otherwise. Thus, in a reorganization case, operation of the business will be the rule, and it will not be necessary to go to the court to obtain an order authorizing operation.
+house report no. 95–595 This section does not presume that a trustee will be appointed to operate the business of the debtor. Rather, the power granted to trustee under this section is one of the powers that a debtor in possession acquires by virtue of proposed 11 U.S.C. 1107.
+Editorial Notes
+Amendments 1984—Pub. L. 98–353 inserted “, on request of a party in interest and after notice and a hearing,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

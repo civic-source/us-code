@@ -3,19 +3,26 @@ title: "Section 9040 - Participation by Commission in judicial proceedings"
 usc_title: 26
 usc_section: "9040"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 9040"
-generated_at: "2026-11-23T21:26:07.031Z"
+generated_at: "2026-12-06T16:16:23.375Z"
 status: "active"
 ---
 
 # § 9040. Participation by Commission in judicial proceedings
 
-- **(a)** The Commission is authorized to appear in and defend against any action instituted under this section, either by attorneys employed in its office or by counsel whom it may appoint without regard to the provisions of title 5, United States Code, governing appointments in the competitive service, and whose compensation it may fix without regard to the provisions of chapter 51 and subchapter III of chapter 53 of such title.
-- **(b)** The Commission is authorized, through attorneys and counsel described in subsection (a), to institute actions in the district courts of the United States to seek recovery of any amounts determined to be payable to the Secretary as a result of an examination and audit made pursuant to section 9038.
-- **(c)** The Commission is authorized, through attorneys and counsel described in subsection (a), to petition the courts of the United States for such injunctive relief as is appropriate to implement any provision of this chapter.
-- **(d)** The Commission is authorized on behalf of the United States to appeal from, and to petition the Supreme Court for certiorari to review, judgments or decrees entered with respect to actions in which it appears pursuant to the authority provided in this section.
+- **(a)** Appearance by counsel The Commission is authorized to appear in and defend against any action instituted under this section, either by attorneys employed in its office or by counsel whom it may appoint without regard to the provisions of title 5, United States Code, governing appointments in the competitive service, and whose compensation it may fix without regard to the provisions of chapter 51 and subchapter III of chapter 53 of such title.
+- **(b)** Recovery of certain payments The Commission is authorized, through attorneys and counsel described in subsection (a), to institute actions in the district courts of the United States to seek recovery of any amounts determined to be payable to the Secretary as a result of an examination and audit made pursuant to section 9038.
+- **(c)** Injunctive relief The Commission is authorized, through attorneys and counsel described in subsection (a), to petition the courts of the United States for such injunctive relief as is appropriate to implement any provision of this chapter.
+- **(d)** Appeal The Commission is authorized on behalf of the United States to appeal from, and to petition the Supreme Court for certiorari to review, judgments or decrees entered with respect to actions in which it appears pursuant to the authority provided in this section.
 
 ## Source Credit
 
 *(Added [Pub. L. 93–443, title IV, § 408(c)](https://www.govinfo.gov/link/plaw/93/public/443), Oct. 15, 1974, [88 Stat. 1302](https://www.govinfo.gov/link/statute/88/1302); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Subsec. (b). Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to taxable years beginning after Dec. 31, 1974, see section 410(c)(1) of Pub. L. 93–443, set out as an Effective Date of 1974 Amendment note under section 30101 of Title 52, Voting and Elections.

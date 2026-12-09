@@ -3,9 +3,9 @@ title: "Section 2306 - Investment of funds"
 usc_title: 44
 usc_section: "2306"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2306"
-generated_at: "2026-11-23T21:26:18.413Z"
+generated_at: "2026-12-06T16:16:34.323Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Secretary of the Treasury shall receipt for moneys or securities composing t
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1292](https://www.govinfo.gov/link/statute/82/1292).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 300dd (July 9, 1941, ch. 284, § 4, 55 Stat. 581).

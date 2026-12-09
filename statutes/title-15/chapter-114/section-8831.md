@@ -3,15 +3,15 @@ title: "Section 8831 - National Institute of Standards and Technology activities
 usc_title: 15
 usc_section: "8831"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8831"
-generated_at: "2026-11-23T21:25:40.097Z"
+generated_at: "2026-12-06T16:15:58.742Z"
 status: "active"
 ---
 
 # § 8831. National Institute of Standards and Technology activities and quantum consortium
 
-- **(a)** As part of the Program, the Director of the National Institute of Standards and Technology—
+- **(a)** National Institute of Standards and Technology activities As part of the Program, the Director of the National Institute of Standards and Technology—
   - **(1)** shall continue to support and expand basic and applied quantum information science and technology research and development of measurement and standards infrastructure necessary to advance commercial development of quantum applications;
   - **(2)** shall use the existing programs of the National Institute of Standards and Technology, in collaboration with other Federal departments and agencies, as appropriate, to train scientists in quantum information science and technology to increase participation in the quantum fields;
   - **(3)** shall carry out research to facilitate the development and standardization of quantum cryptography and post-quantum classical cryptography;
@@ -19,15 +19,20 @@ status: "active"
   - **(5)** for quantum technologies determined by the Director of the National Institute of Standards and Technology to be at a readiness level sufficient for standardization, shall provide technical review and assistance to such other Federal agencies as the Director considers appropriate for the development of quantum networking infrastructure standards;
   - **(6)** shall establish or expand collaborative ventures or consortia with other public or private sector entities, including industry, universities, and Federal laboratories for the purpose of advancing the field of quantum information science and engineering; and
   - **(7)** may enter into and perform such contracts, including cooperative research and development arrangements and grants and cooperative agreements or other transactions, as may be necessary in the conduct of the work of the National Institute of Standards and Technology and on such terms as the Director considers appropriate, in furtherance of the purposes of this chapter.
-- **(b)**
-  - **(1)** Not later than 1 year after December 21, 2018 , the Director of the National Institute of Standards and Technology shall convene a consortium of stakeholders to identify the future measurement, standards, cybersecurity, and other appropriate needs for supporting the development of a robust quantum information science and technology industry in the United States.
-  - **(2)** The goals of the consortium shall be—
+- **(b)** Quantum consortium
+  - **(1)** In general Not later than 1 year after December 21, 2018, the Director of the National Institute of Standards and Technology shall convene a consortium of stakeholders to identify the future measurement, standards, cybersecurity, and other appropriate needs for supporting the development of a robust quantum information science and technology industry in the United States.
+  - **(2)** Goals The goals of the consortium shall be—
     - **(A)** to assess the current research on the needs identified in paragraph (1);
     - **(B)** to identify any gaps in the research necessary to meet the needs identified in paragraph (1); and
     - **(C)** to provide recommendations on how the National Institute of Standards and Technology and the Program can address the gaps in the necessary research identified in subparagraph (B).
-  - **(3)** Not later than 2 years after December 21, 2018 , the Director of the National Institute of Standards and Technology shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Science, Space, and Technology of the House of Representatives a report summarizing the findings of the consortium.
-- **(c)** The Director of the National Institute of Standards and Technology shall allocate up to $80,000,000 to carry out the activities under this section for each of fiscal years 2019 through 2023, subject to the availability of appropriations. Amounts made available to carry out this section shall be derived from amounts appropriated or otherwise made available to the National Institute of Standards and Technology.
+  - **(3)** Report to Congress Not later than 2 years after December 21, 2018, the Director of the National Institute of Standards and Technology shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Science, Space, and Technology of the House of Representatives a report summarizing the findings of the consortium.
+- **(c)** Funding The Director of the National Institute of Standards and Technology shall allocate up to $80,000,000 to carry out the activities under this section for each of fiscal years 2019 through 2023, subject to the availability of appropriations. Amounts made available to carry out this section shall be derived from amounts appropriated or otherwise made available to the National Institute of Standards and Technology.
 
 ## Source Credit
 
 *([Pub. L. 115–368, title II, § 201](https://www.govinfo.gov/link/plaw/115/public/368), Dec. 21, 2018, [132 Stat. 5098](https://www.govinfo.gov/link/statute/132/5098); [Pub. L. 117–167, div. B, title VI, § 10661(c)(1)](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1684](https://www.govinfo.gov/link/statute/136/1684).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (a)(3) to (7). Pub. L. 117–167 added pars. (3) to (5) and redesignated former pars. (3) and (4) as (6) and (7), respectively.

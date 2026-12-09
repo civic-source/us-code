@@ -3,28 +3,33 @@ title: "Section 17374 - Transparency in extractive industries resource payments"
 usc_title: 42
 usc_section: "17374"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17374"
-generated_at: "2026-11-23T21:26:33.791Z"
+generated_at: "2026-12-06T16:16:46.028Z"
 status: "active"
 ---
 
 # § 17374. Transparency in extractive industries resource payments
 
-- **(a)** The purpose of this section is to—
+- **(a)** Purpose The purpose of this section is to—
   - **(1)** ensure greater United States energy security by combating corruption in the governments of foreign countries that receive revenues from the sale of their natural resources; and
   - **(2)** enhance the development of democracy and increase political and economic stability in such resource rich foreign countries.
-- **(b)** It is the policy of the United States—
+- **(b)** Statement of policy It is the policy of the United States—
   - **(1)** to increase energy security by promoting anti-corruption initiatives in oil and natural gas rich countries; and
   - **(2)** to promote global energy security through promotion of programs such as the Extractive Industries Transparency Initiative (EITI) that seek to instill transparency and accountability into extractive industries resource payments.
-- **(c)** It is the sense of Congress that the United States should further global energy security and promote democratic development in resource-rich foreign countries by—
+- **(c)** Sense of Congress It is the sense of Congress that the United States should further global energy security and promote democratic development in resource-rich foreign countries by—
   - **(1)** encouraging further participation in the EITI by eligible countries and companies; and
   - **(2)** promoting the efficacy of the EITI program by ensuring a robust and candid review mechanism.
-- **(d)**
-  - **(1)** Not later than 180 days after December 19, 2007 , and annually thereafter, the Secretary of State, in consultation with the Secretary of Energy, shall submit to the appropriate congressional committees a report on progress made in promoting transparency in extractive industries resource payments.
-  - **(2)** The report required by paragraph (1) shall include a detailed description of United States participation in the EITI, bilateral and multilateral diplomatic efforts to further participation in the EITI, and other United States initiatives to strengthen energy security, deter energy kleptocracy, and promote transparency in the extractive industries.
-- **(e)** There is authorized to be appropriated $3,000,000 for the purposes of United States contributions to the Multi-Donor Trust Fund of the EITI.
+- **(d)** Report
+  - **(1)** Report required Not later than 180 days after December 19, 2007, and annually thereafter, the Secretary of State, in consultation with the Secretary of Energy, shall submit to the appropriate congressional committees a report on progress made in promoting transparency in extractive industries resource payments.
+  - **(2)** Matters to be included The report required by paragraph (1) shall include a detailed description of United States participation in the EITI, bilateral and multilateral diplomatic efforts to further participation in the EITI, and other United States initiatives to strengthen energy security, deter energy kleptocracy, and promote transparency in the extractive industries.
+- **(e)** Authorization of appropriations There is authorized to be appropriated $3,000,000 for the purposes of United States contributions to the Multi-Donor Trust Fund of the EITI.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title IX, § 935](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1748](https://www.govinfo.gov/link/statute/121/1748).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

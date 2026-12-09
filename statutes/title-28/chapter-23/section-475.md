@@ -3,15 +3,15 @@ title: "Section 475 - Periodic district court assessment"
 usc_title: 28
 usc_section: "475"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 475"
-generated_at: "2026-11-23T21:26:01.044Z"
+generated_at: "2026-12-06T16:16:16.754Z"
 status: "active"
 ---
 
 # § 475. Periodic district court assessment
 
-After developing or selecting a civil justice expense and delay reduction plan, each United States district court shall assess annually the condition of the court’s civil and criminal dockets with a view to determining appropriate additional actions that may be taken by the court to reduce cost and delay in civil litigation and to improve the litigation management practices of the court. In performing such assessment, the court shall consult with an advisory group appointed in accordance with section 478 of this title .
+After developing or selecting a civil justice expense and delay reduction plan, each United States district court shall assess annually the condition of the court’s civil and criminal dockets with a view to determining appropriate additional actions that may be taken by the court to reduce cost and delay in civil litigation and to improve the litigation management practices of the court. In performing such assessment, the court shall consult with an advisory group appointed in accordance with section 478 of this title.
 
 
 ## Source Credit

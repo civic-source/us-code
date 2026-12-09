@@ -1,13 +1,19 @@
 ---
-title: "Section 122a - Repealed. Pub. L. 104–186, title II, § 204(66) , Aug. 20, 1996 , 110 Stat. 1740"
+title: "Section 122a - Repealed. Pub. L. 104–186, title II, § 204(66), Aug. 20, 1996, 110 Stat. 1740"
 usc_title: 2
 usc_section: "122a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 122a"
-generated_at: "2026-11-23T21:25:21.131Z"
+generated_at: "2026-12-06T16:15:39.458Z"
 status: "repealed"
 ---
 
-# § 122a. Repealed. Pub. L. 104–186, title II, § 204(66) , Aug. 20, 1996 , 110 Stat. 1740
+# § 122a. Repealed. Pub. L. 104–186, title II, § 204(66), Aug. 20, 1996, 110 Stat. 1740
 
+
+## Notes
+
+Section, acts July 2, 1954, ch. 455, title I, 68 Stat. 403; June 13, 1957, Pub. L. 85–54, 71 Stat. 82; H. Res. No. 831, Eighty-eighth Congress, Aug. 14, 1964, enacted into permanent law by act July 27, 1965, Pub. L. 89–90, § 103, 79 Stat. 281, related to reimbursement of House Members for office expenses outside District of Columbia.
+Statutory Notes and Related Subsidiaries
+Reimbursement of Expenses of House Members; Member of House of Representatives and Member Defined Section 302(a), (b), and (d) of H. Res. No. 287, Ninety-fifth Congress, Mar. 2, 1977, enacted into permanent law by Pub. L. 95–94, title I, § 115, Aug. 5, 1977, 91 Stat. 668, which related to reimbursement to Members of House of Representatives for official expenses incurred in United States, was repealed by Pub. L. 104–186, title II, § 203(20)(B), Aug. 20, 1996, 110 Stat. 1728.

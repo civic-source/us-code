@@ -3,9 +3,9 @@ title: "Section 2130 - Ownership of stock by borrowers"
 usc_title: 12
 usc_section: "2130"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2130"
-generated_at: "2026-11-23T21:25:37.056Z"
+generated_at: "2026-12-06T16:15:56.021Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 92–181](https://www.govinfo.gov/link/plaw/92/public/181) title III, § 3.9, Dec. 10, 1971, [85 Stat. 605](https://www.govinfo.gov/link/statute/85/605); [Pub. L. 96–592, title III, § 306](https://www.govinfo.gov/link/plaw/96/public/592), Dec. 24, 1980, [94 Stat. 3445](https://www.govinfo.gov/link/statute/94/3445); [Pub. L. 100–233, title VIII, § 802(q)](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1712](https://www.govinfo.gov/link/statute/101/1712); [Pub. L. 115–334, title V, § 5411(9)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4680](https://www.govinfo.gov/link/statute/132/4680).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a). Pub. L. 115–334 struck out at end “In the case of a direct loan by the Central Bank, the borrower shall be required to own or invest in the necessary stock in a district bank or banks and such district bank shall be required to own a corresponding amount of stock in the Central Bank, but voting stock shall be in the one district bank, designated by the Farm Credit Administration.” 1988—Subsec. (a). Pub. L. 100–233 substituted “by the bank to invest” for “by the bank with the approval of the Farm Credit Administration to invest”, “or upon such other basis as the bank determines” for “or upon such other basis as the bank, with the approval of the Farm Credit Administration, determines”, and “in a district bank or banks and such district bank shall be required” for “in a district bank or banks as may be approved by the Farm Credit Administration and such district bank shall be required”. 1980—Subsec. (a). Pub. L. 96–592 inserted provisions respecting entitlement to hold voting stock.

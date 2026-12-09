@@ -3,9 +3,9 @@ title: "Section 706 - Secretary of Commerce; current precipitation information; 
 usc_title: 33
 usc_section: "706"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 706"
-generated_at: "2026-11-23T21:26:11.336Z"
+generated_at: "2026-12-06T16:16:27.355Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ There is authorized an expenditure as required, from any appropriations heretofo
 ## Source Credit
 
 *(June 28, 1938, ch. 795, § 8, [52 Stat. 1226](https://www.govinfo.gov/link/statute/52/1226); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501); Sept. 3, 1954, ch. 1264, title II, § 207, [68 Stat. 1266](https://www.govinfo.gov/link/statute/68/1266).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1954—Act Sept. 3, 1954, struck out $375,000 limitation on transfers to Weather Bureau for providing basic hydrologic and climatic information; inserted references to “rivers and harbors, and related purposes” after “flood control,” in two places; and substituted “network of recording and nonrecording precipitation stations, known as the Hydroclimatic Network” for “current information service on precipitation, flood forecasts, and flood warnings”.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Executive Documents
+Transfer of Functions Weather Bureau of Department of Commerce consolidated with Coast and Geodetic Survey to form a new agency in Department of Commerce to be known as Environmental Science Services Administration and office of Chief of Weather Bureau abolished by Reorg. Plan No. 2 of 1965, eff. July 13, 1965, 30 F.R. 8819, 79 Stat. 1318, set out in the Appendix to Title 5, Government Organization and Employees. All functions of Bureau and Chief of Bureau transferred to Secretary of Commerce by Reorg. Plan. Subsequently, Environmental Science Services Administration abolished by Reorg. Plan No. 4 of 1970, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090, set out in the Appendix to Title 5, which created National Oceanic and Atmospheric Administration in Department of Commerce. By Department Organization Order 25–5A, republished 39 F.R. 27486, Secretary of Commerce delegated to NOAA his functions relating to Weather Bureau. By order of Acting Associate Administrator of NOAA, organization name of Weather Bureau changed to National Weather Service. For further details, see Codification note set out under section 311 of Title 15, Commerce and Trade.

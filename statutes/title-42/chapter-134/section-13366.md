@@ -3,15 +3,15 @@ title: "Section 13366 - National clearinghouse"
 usc_title: 42
 usc_section: "13366"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13366"
-generated_at: "2026-11-23T21:26:33.598Z"
+generated_at: "2026-12-06T16:16:45.868Z"
 status: "active"
 ---
 
 # § 13366. National clearinghouse
 
-- **(a)**
+- **(a)** Feasibility
   - **(1)** The Secretary shall assess the feasibility of establishing a national clearinghouse for the exchange and dissemination of technical information on technology relating to coal and coal-derived fuels.
   - **(2)** In assessing the feasibility, the Secretary shall consider whether such a clearinghouse would be appropriate for purposes of—
     - **(A)** collecting information and data on technology relating to coal, and coal-derived fuels, which can be utilized to improve environmental quality and increase energy independence;
@@ -23,7 +23,7 @@ status: "active"
     - **(G)** encouraging, during the testing of technologies, the use of coal from a variety of domestic sources, and collecting or developing, or both, complete listings of test results using coals from all sources;
     - **(H)** establishing and maintaining an index or compilation of research projects relating to clean coal technology carried out throughout the world; and
     - **(I)** conducting economic modeling for feasibility of projects.
-- **(b)** Based upon the assessment under subsection (a), the Secretary may establish a clearinghouse.
+- **(b)** Authority to establish clearinghouse Based upon the assessment under subsection (a), the Secretary may establish a clearinghouse.
 
 ## Source Credit
 

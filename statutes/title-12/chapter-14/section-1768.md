@@ -3,9 +3,9 @@ title: "Section 1768 - Taxation"
 usc_title: 12
 usc_section: "1768"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1768"
-generated_at: "2026-11-23T21:25:36.938Z"
+generated_at: "2026-12-06T16:15:55.891Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Federal credit unions organized hereunder, their property, their franchises,
 ## Source Credit
 
 *(June 26, 1934, ch. 750, title I, § 122, formerly § 18, [48 Stat. 1222](https://www.govinfo.gov/link/statute/48/1222); Dec. 6, 1937, ch. 3, § 4, [51 Stat. 4](https://www.govinfo.gov/link/statute/51/4); renumbered § 23 and amended [Pub. L. 86–354, § 1](https://www.govinfo.gov/link/plaw/86/public/354), Sept. 22, 1959, [73 Stat. 637](https://www.govinfo.gov/link/statute/73/637); renumbered title I, § 122, [Pub. L. 91–468, § 1(2)](https://www.govinfo.gov/link/plaw/91/public/468), Oct. 19, 1970, [84 Stat. 994](https://www.govinfo.gov/link/statute/84/994).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1959—Pub. L. 86–354 substituted “but” for “Provided, however, That” and inserted “a” before “tax”. 1937—Act Dec. 6, 1937, inserted tax exemption provision, the real and tangible personal property proviso, provided that responsibility of tax collection would not be imposed upon Federal credit unions, and that tax rate would not exceed that of domestic credit unions.

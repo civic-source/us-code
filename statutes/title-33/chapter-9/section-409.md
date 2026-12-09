@@ -3,9 +3,9 @@ title: "Section 409 - Obstruction of navigable waters by vessels; floating timbe
 usc_title: 33
 usc_section: "409"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 409"
-generated_at: "2026-11-23T21:26:11.298Z"
+generated_at: "2026-12-06T16:16:27.285Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ It shall not be lawful to tie up or anchor vessels or other craft in navigable c
 ## Source Credit
 
 *(Mar. 3, 1899, ch. 425, § 15, [30 Stat. 1152](https://www.govinfo.gov/link/statute/30/1152); [Pub. L. 99–662, title IX, § 939(a)](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4199](https://www.govinfo.gov/link/statute/100/4199); [Pub. L. 108–293, title III, § 301](https://www.govinfo.gov/link/plaw/108/public/293), Aug. 9, 2004, [118 Stat. 1041](https://www.govinfo.gov/link/statute/118/1041).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from act Mar. 3, 1899, popularly known as the “Rivers and Harbors Appropriation Act of 1899”.
+Amendments 2004—Pub. L. 108–293 substituted “day and, unless otherwise granted a waiver by the Commandant of the Coast Guard, a light” for “day and a lighted lantern” in second sentence and inserted at end “The Commandant of the Coast Guard may waive the requirement to mark a wrecked vessel, raft, or other craft with a light at night if the Commandant determines that placing a light would be impractical and granting such a waiver would not create an undue hazard to navigation.” 1986—Pub. L. 99–662 substituted “or to sink” for “or to voluntarily or carelessly sink”, struck out “accidentally or otherwise,” after “navigable channel,”, and inserted “, lessee, or operator” after “owner” in three places.

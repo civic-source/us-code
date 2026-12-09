@@ -3,9 +3,9 @@ title: "Section 1306a - Public access to State disbursement records"
 usc_title: 42
 usc_section: "1306a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1306a"
-generated_at: "2026-11-23T21:26:31.229Z"
+generated_at: "2026-12-06T16:16:43.826Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ No State or any agency or political subdivision thereof shall be deprived of any
 ## Source Credit
 
 *(Oct. 20, 1951, ch. 521, title VI, § 618, [65 Stat. 569](https://www.govinfo.gov/link/statute/65/569); [Pub. L. 86–778, title VI, § 603(a)](https://www.govinfo.gov/link/plaw/86/public/778), Sept. 13, 1960, [74 Stat. 992](https://www.govinfo.gov/link/statute/74/992); [Pub. L. 87–543, title I, § 141(e)](https://www.govinfo.gov/link/plaw/87/public/543), July 25, 1962, [76 Stat. 205](https://www.govinfo.gov/link/statute/76/205).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 303(a)(3), referred to in text, was repealed by Pub. L. 97–35, title XXI, § 2184(a)(4)(A), Aug. 13, 1981, 95 Stat. 816. Section 1383(a)(3), referred to in text, was in the original a reference to section 1603(a)(3) of the Social Security Act as added July 25, 1962, Pub. L. 87–543, title I, § 141(a), 76 Stat. 200, and amended. That section was amended generally by Pub. L. 92–603, § 301, Oct. 30, 1972, 86 Stat. 1478. However, the amendment by Pub. L. 92–603 was inapplicable to Puerto Rico, Guam, and the Virgin Islands, so that the prior section (which is set out as a note under section 1383 of this title) continues in effect for Puerto Rico, Guam, and the Virgin Islands.
+Codification Section was enacted as part of act Oct. 20, 1951, popularly known as the Revenue Act of 1951, and not as part of the Social Security Act which comprises this chapter.
+Amendments 1962—Pub. L. 87–543 substituted “XIV, or XVI (other than section 1383(a)(3) thereof)” for “or XIV”. 1960—Pub. L. 86–778 inserted “(other than section 303(a)(3) thereof)” after “pursuant to subchapter I”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1960 Amendment Pub. L. 86–778, title VI, § 603(b), Sept. 13, 1960, 74 Stat. 992, provided that: “The amendment made by subsection (a) [amending this section] shall take effect October 1, 1960.”

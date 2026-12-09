@@ -3,20 +3,20 @@ title: "Section 3576 - Designated statistical agencies"
 usc_title: 44
 usc_section: "3576"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3576"
-generated_at: "2026-11-23T21:26:18.439Z"
+generated_at: "2026-12-06T16:16:34.358Z"
 status: "active"
 ---
 
 # § 3576. Designated statistical agencies
 
-- **(a)** The purposes of this section are the following:
+- **(a)** Purposes.— The purposes of this section are the following:
   - **(1)** To authorize the sharing of business data among the Bureau of the Census, the Bureau of Economic Analysis, and the Bureau of Labor Statistics for exclusively statistical purposes.
   - **(2)** To reduce the paperwork burdens imposed on businesses that provide requested information to the Federal Government.
   - **(3)** To improve the comparability and accuracy of Federal economic statistics by allowing the Bureau of the Census, the Bureau of Economic Analysis, and the Bureau of Labor Statistics to update sample frames, develop consistent classifications of establishments and companies into industries, improve coverage, and reconcile significant differences in data produced by the three agencies.
   - **(4)** To increase understanding of the United States economy, especially for key industry and regional statistics, to develop more accurate measures of the impact of technology on productivity growth, and to enhance the reliability of the Nation’s most important economic indicators, such as the National Income and Product Accounts.
-- **(b)** The head of each of the Designated Statistical Agencies shall—
+- **(b)** Responsibilities of Designated Statistical Agencies.— The head of each of the Designated Statistical Agencies shall—
   - **(1)** identify opportunities to eliminate duplication and otherwise reduce reporting burden and cost imposed on the public in providing information for statistical purposes;
   - **(2)** enter into joint statistical projects to improve the quality and reduce the cost of statistical programs; and
   - **(3)** protect the confidentiality of individually identifiable information acquired for statistical purposes by adhering to safeguard principles, including—
@@ -25,47 +25,30 @@ status: "active"
     - **(C)** implementing appropriate measures to assure the physical and electronic security of confidential data;
     - **(D)** establishing a system of records that identifies individuals accessing confidential data and the project for which the data were required; and
     - **(E)** being prepared to document their compliance with safeguard principles to other agencies authorized by law to monitor such compliance.
-- **(c)**
-  - **(1)** A Designated Statistical Agency may provide business data in an identifiable form to another Designated Statistical Agency under the terms of a written agreement among the agencies sharing the business data that specifies—
+- **(c)** Sharing of Business Data Among Designated Statistical Agencies.—
+  - **(1)** In general.— A Designated Statistical Agency may provide business data in an identifiable form to another Designated Statistical Agency under the terms of a written agreement among the agencies sharing the business data that specifies—
     - **(A)** the business data to be shared;
     - **(B)** the statistical purposes for which the business data are to be used;
     - **(C)** the officers, employees, and agents authorized to examine the business data to be shared; and
     - **(D)** appropriate security procedures to safeguard the confidentiality of the business data.
-  - **(2)** The provision of business data by an agency to a Designated Statistical Agency under this section shall in no way alter the responsibility of the agency providing the data under other statutes (including sections 552 and 552b of title 5) with respect to the provision or withholding of such information by the agency providing the data.
-  - **(3)** Examination of business data in identifiable form shall be limited to the officers, employees, and agents authorized to examine the individual reports in accordance with written agreements pursuant to this section. Officers, employees, and agents of a Designated Statistical Agency who receive data pursuant to this section shall be subject to all provisions of law, including penalties, that relate—
+  - **(2)** Responsibilities of agencies under other laws.— The provision of business data by an agency to a Designated Statistical Agency under this section shall in no way alter the responsibility of the agency providing the data under other statutes (including sections 552 and 552b of title 5) with respect to the provision or withholding of such information by the agency providing the data.
+  - **(3)** Responsibilities of officers, employees, and agents.— Examination of business data in identifiable form shall be limited to the officers, employees, and agents authorized to examine the individual reports in accordance with written agreements pursuant to this section. Officers, employees, and agents of a Designated Statistical Agency who receive data pursuant to this section shall be subject to all provisions of law, including penalties, that relate—
     - **(A)** to the unlawful provision of the business data that would apply to the officers, employees, and agents of the agency that originally obtained the information; and
     - **(B)** to the unlawful disclosure of the business data that would apply to officers, employees, and agents of the agency that originally obtained the information.
-  - **(4)** Whenever a written agreement concerns data that respondents were required by law to report and the respondents were not informed that the data could be shared among the Designated Statistical Agencies, for exclusively statistical purposes, the terms of such agreement shall be described in a public notice issued by the agency that intends to provide the data. Such notice shall allow a minimum of 60 days for public comment.
-- **(d)**
-  - **(1)** Business data provided by a Designated Statistical Agency pursuant to this section shall be used exclusively for statistical purposes.
-  - **(2)** Publication of business data acquired by a Designated Statistical Agency shall occur in a manner whereby the data furnished by any particular respondent are not in identifiable form.
-- **(e)** In this section, the term “Designated Statistical Agency” means each of the following:
+  - **(4)** Notice.— Whenever a written agreement concerns data that respondents were required by law to report and the respondents were not informed that the data could be shared among the Designated Statistical Agencies, for exclusively statistical purposes, the terms of such agreement shall be described in a public notice issued by the agency that intends to provide the data. Such notice shall allow a minimum of 60 days for public comment.
+- **(d)** Limitations on Use of Business Data Provided by Designated Statistical Agencies.—
+  - **(1)** General use.— Business data provided by a Designated Statistical Agency pursuant to this section shall be used exclusively for statistical purposes.
+  - **(2)** Publication.— Publication of business data acquired by a Designated Statistical Agency shall occur in a manner whereby the data furnished by any particular respondent are not in identifiable form.
+- **(e)** Designated Statistical Agency Defined.— In this section, the term “Designated Statistical Agency” means each of the following:
   - **(1)** The Census Bureau of the Department of Commerce.
   - **(2)** The Bureau of Economic Analysis of the Department of Commerce.
   - **(3)** The Bureau of Labor Statistics of the Department of Labor.
 
-Purposes
-
-Responsibilities of Designated Statistical Agencies
-
-Sharing of Business Data Among Designated Statistical Agencies.—
-
-In general
-
-Responsibilities of agencies under other laws
-
-Responsibilities of officers, employees, and agents
-
-Notice
-
-Limitations on Use of Business Data Provided by Designated Statistical Agencies.—
-
-General use
-
-Publication
-
-Designated Statistical Agency Defined
-
 ## Source Credit
 
 *(Added [Pub. L. 115–435, title III, § 302(a)](https://www.govinfo.gov/link/plaw/115/public/435), Jan. 14, 2019, [132 Stat. 5550](https://www.govinfo.gov/link/statute/132/5550).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Jan. 14, 2019, see section 403 of Pub. L. 115–435, set out as an Effective Date of 2019 Amendment note under section 306 of Title 5, Government Organization and Employees.

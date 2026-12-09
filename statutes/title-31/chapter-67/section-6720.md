@@ -3,15 +3,15 @@ title: "Section 6720 - Definitions, application, and administration"
 usc_title: 31
 usc_section: "6720"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6720"
-generated_at: "2026-11-23T21:26:10.649Z"
+generated_at: "2026-12-06T16:16:25.780Z"
 status: "active"
 ---
 
 # § 6720. Definitions, application, and administration
 
-- **(a)** In this chapter—
+- **(a)** Definitions.— In this chapter—
   - **(1)** “unit of general local government” means—
     - **(A)** a county, township, city, or political subdivision of a county, township, or city, that is a unit of general local government as determined by the Secretary of Commerce for general statistical purposes; and
     - **(B)** the District of Columbia and the recognized governing body of an Indian tribe or Alaskan Native village that carries out substantial governmental duties and powers;
@@ -24,22 +24,19 @@ status: "active"
     - **(B)** in the case of a State, the income of that State, divided by the population of that State; and
     - **(C)** in the case of a unit of general local government, the income of that unit of general local government divided by the population of the unit of general local government;
   - **(7)** “finding of discrimination” means a decision by the Secretary about a complaint described in section 6716(b), a decision by a State or local administrative agency, or other information (under regulations prescribed by the Secretary) that it is more likely than not that a unit of general local government has not complied with section 6711(a) or (b);
-  - **(8)** “holding of discrimination” means a holding by a United States court, a State court, or an administrative law judge appointed under section 3105 of title 5 , United States Code, that a unit of general local government expending amounts received under this chapter has—
+  - **(8)** “holding of discrimination” means a holding by a United States court, a State court, or an administrative law judge appointed under section 3105 of title 5, United States Code, that a unit of general local government expending amounts received under this chapter has—
     - **(A)** excluded a person in the United States from participating in, denied the person the benefits of, or subjected the person to discrimination under, a program or activity because of race, color, national origin, or sex; or
     - **(B)** violated a prohibition against discrimination described in section 6711(b); and
   - **(9)** “Secretary” means the Secretary of Housing and Urban Development.
-- **(b)** The Secretary may enter into agreements with other executive branch departments and agencies to delegate to that department or agency all or part of the Secretary’s responsibility for administering this chapter.
-- **(c)** If the entire geographic area of a unit of general local government is located in a larger entity, the unit of general local government is deemed to be located in the larger entity. If only part of the geographic area of a unit is located in a larger entity, each part is deemed to be located in the larger entity and to be a separate unit of general local government in determining allocations under this chapter. Except as provided in regulations prescribed by the Secretary, the Secretary shall make all data computations based on the ratio of the estimated population of the part to the population of the entire unit of general local government.
-- **(d)** If a boundary line change, a State statutory or constitutional change, annexation, a governmental reorganization, or other circumstance results in the application of sections 6704 through 6708 in a way that does not carry out the purposes of sections 6701 through 6708, the Secretary shall apply sections 6701 through 6708 under regulations of the Secretary in a way that is consistent with those purposes.
-
-Definitions
-
-Delegation of Administration
-
-Treatment of Subsumed Areas
-
-Boundary and Other Changes
+- **(b)** Delegation of Administration.— The Secretary may enter into agreements with other executive branch departments and agencies to delegate to that department or agency all or part of the Secretary’s responsibility for administering this chapter.
+- **(c)** Treatment of Subsumed Areas.— If the entire geographic area of a unit of general local government is located in a larger entity, the unit of general local government is deemed to be located in the larger entity. If only part of the geographic area of a unit is located in a larger entity, each part is deemed to be located in the larger entity and to be a separate unit of general local government in determining allocations under this chapter. Except as provided in regulations prescribed by the Secretary, the Secretary shall make all data computations based on the ratio of the estimated population of the part to the population of the entire unit of general local government.
+- **(d)** Boundary and Other Changes.— If a boundary line change, a State statutory or constitutional change, annexation, a governmental reorganization, or other circumstance results in the application of sections 6704 through 6708 in a way that does not carry out the purposes of sections 6701 through 6708, the Secretary shall apply sections 6701 through 6708 under regulations of the Secretary in a way that is consistent with those purposes.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–322, title III, § 31001(a)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1880](https://www.govinfo.gov/link/statute/108/1880).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 6720 to 6724 were repealed by Pub. L. 99–272, title XIV, § 14001(a)(1), (e), Apr. 7, 1986, 100 Stat. 327, 329, eff. Oct. 18, 1986. Section 6720, Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1027, related to enforcement by Attorney General of prohibitions on discrimination. Section 6721, Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1028, related to civil action by person adversely affected. Section 6722, Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1028, related to judicial review. Section 6723, Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1029; Pub. L. 98–185, § 8, Nov. 30, 1983, 97 Stat. 1310, related to audits, investigations, and reviews. Section 6724, Pub. L. 97–258, Sept. 13, 1982, 96 Stat. 1030, related to reports to Congress.

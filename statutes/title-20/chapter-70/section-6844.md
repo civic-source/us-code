@@ -3,9 +3,9 @@ title: "Section 6844 - Coordination with related programs"
 usc_title: 20
 usc_section: "6844"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 6844"
-generated_at: "2026-11-23T21:25:47.539Z"
+generated_at: "2026-12-06T16:16:03.850Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In order to maximize Federal efforts aimed at serving the educational needs of E
 ## Source Credit
 
 *([Pub. L. 89–10, title III, § 3123](https://www.govinfo.gov/link/plaw/89/public/10), formerly § 3124, as added [Pub. L. 107–110, title III, § 301](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1705](https://www.govinfo.gov/link/statute/115/1705); renumbered § 3123 and amended [Pub. L. 114–95, title III](https://www.govinfo.gov/link/plaw/114/public/95), §§ 3001(2)(B), 3003(j), Dec. 10, 2015, [129 Stat. 1953](https://www.govinfo.gov/link/statute/129/1953), 1963.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6844, Pub. L. 89–10, title III, § 3134, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3646, related to local uses of funds, prior to the general amendment of this subchapter by Pub. L. 107–110. A prior section 3123 of Pub. L. 89–10 was renumbered section 3122 and is classified to section 6843 of this title. Another prior section 3123 of Pub. L. 89–10 was classified to section 6833 of this title, prior to the general amendment of this subchapter by Pub. L. 107–110.
+Amendments 2015—Pub. L. 114–95, § 3003(j), substituted “needs of English learners” for “needs of children of limited English proficiency” and “and English learners” for “and limited English proficient children” and inserted at end “The Secretary shall report to the Congress on parallel Federal programs in other agencies and departments.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

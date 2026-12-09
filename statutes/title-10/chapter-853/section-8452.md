@@ -3,9 +3,9 @@ title: "Section 8452 - Civilian teachers: number; compensation"
 usc_title: 10
 usc_section: "8452"
 chapter: 853
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8452"
-generated_at: "2026-11-23T21:25:32.917Z"
+generated_at: "2026-12-06T16:15:51.685Z"
 status: "active"
 ---
 
@@ -20,8 +20,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6952 | 34 U.S.C. 1071 (as applicable to Naval Academy). | Aug. 2, 1946, ch. 756, § 7(a) (as applicable to Naval Academy), 60 Stat. 854 . |
-|  | 5 U.S.C. 412a . | Aug. 2, 1946, ch. 756, § 39 , 60 Stat. 858 . |
+| 6952 | 34 U.S.C. 1071 (as applicable to Naval Academy). | Aug. 2, 1946, ch. 756, § 7(a) (as applicable to Naval Academy), 60 Stat. 854. |
+|  | 5 U.S.C. 412a. | Aug. 2, 1946, ch. 756, § 39, 60 Stat. 858. |
 
 
 Historical and Revision Notes
@@ -43,3 +43,12 @@ Aug. 2, 1946, ch. 756, § 39
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 428, § 6952; [Pub. L. 106–65, div. A, title XI, § 1107(b)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 778](https://www.govinfo.gov/link/statute/113/778); renumbered § 8452, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6952 34 U.S.C. 1071 (as applicable to Naval Academy). Aug. 2, 1946, ch. 756, § 7(a) (as applicable to Naval Academy), 60 Stat. 854. 5 U.S.C. 412a. Aug. 2, 1946, ch. 756, § 39, 60 Stat. 858. The words “for the proper instruction of naval personnel” and the words “be paid out of naval appropriations” are omitted as surplusage. In subsection (c) the words “except the authority to prescribe regulations” are omitted, since 34 U.S.C. 1071 contains no authority for the Secretary of the Navy to prescribe regulations for the administration of that section.
+Editorial Notes
+Prior Provisions A prior section 8452, added Pub. L. 85–861, § 1(180)(E), Sept. 2, 1958, 72 Stat. 1532, provided that, notwithstanding any other provision of law, a medical or dental officer may be promoted to temporary grade of captain at any time after first anniversary of date upon which he graduated from a medical, osteopathic, or dental school, prior to repeal by Pub. L. 96–513, title II, § 207, Dec. 12, 1980, 94 Stat. 2884, effective Sept. 15, 1981.
+Amendments 2018—Pub. L. 115–232 renumbered section 6952 of this title as this section. 1999—Subsecs. (c), (d). Pub. L. 106–65 added subsec. (c) and redesignated former subsec. (c) as (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

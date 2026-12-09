@@ -3,9 +3,9 @@ title: "Section 3528 - Responsibilities and relief from liability of certifying 
 usc_title: 31
 usc_section: "3528"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3528"
-generated_at: "2026-11-23T21:26:10.580Z"
+generated_at: "2026-12-06T16:16:25.674Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** A certifying official certifying a voucher is responsible for—
   - **(1)** information stated in the certificate, voucher, and supporting records;
-  - **(2)** the computation of a certified voucher under this section and section 3325 of this title ;
+  - **(2)** the computation of a certified voucher under this section and section 3325 of this title;
   - **(3)** the legality of a proposed payment under the appropriation or fund involved;
   - **(4)** repaying a payment—
     - **(A)** illegal, improper, or incorrect because of an inaccurate or misleading certificate;
@@ -34,12 +34,12 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3528(a) | 31:82c(less provisos). | Dec. 29, 1941, ch. 641, § 2 , 55 Stat. 875 ; June 6, 1972 , Pub. L. 92–310, § 231(cc) , 86 Stat. 213 . |
-|  | 31:82f(related to certifying officers). | Apr. 28, 1942, ch. 247, § 301 (1st par. proviso under heading “Bureau of Accounts” related to certifying officers), 56 Stat. 244 . |
+| 3528(a) | 31:82c(less provisos). | Dec. 29, 1941, ch. 641, § 2, 55 Stat. 875; June 6, 1972, Pub. L. 92–310, § 231(cc), 86 Stat. 213. |
+|  | 31:82f(related to certifying officers). | Apr. 28, 1942, ch. 247, § 301(1st par. proviso under heading “Bureau of Accounts” related to certifying officers), 56 Stat. 244. |
 | 3528(b) | 31:82c(1st proviso). |  |
 | 3528(c) | 31:82c(last proviso). |  |
-|  | 31:82g(related to certifying officers). | June 1, 1942, ch. 320 (related to certifying officers), 56 Stat. 306 . |
-| 3528(d) | 31:82e(related to 31:82c). | Dec. 29, 1941, ch. 641, § 4 (related to § 2), 55 Stat. 876 . |
+|  | 31:82g(related to certifying officers). | June 1, 1942, ch. 320(related to certifying officers), 56 Stat. 306. |
+| 3528(d) | 31:82e(related to 31:82c). | Dec. 29, 1941, ch. 641, § 4(related to § 2), 55 Stat. 876. |
 
 
 Historical and Revision Notes
@@ -76,8 +76,16 @@ Dec. 29, 1941, ch. 641, § 4
 
 55 Stat. 876
 
-Act
-
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 966](https://www.govinfo.gov/link/statute/96/966); [Pub. L. 98–216, § 1(4)](https://www.govinfo.gov/link/plaw/98/public/216), Feb. 14, 1984, [98 Stat. 4](https://www.govinfo.gov/link/statute/98/4); [Pub. L. 104–106, div. A, title IX, § 913(c)(5)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 412](https://www.govinfo.gov/link/statute/110/412); [Pub. L. 105–264, § 3(a)(2)](https://www.govinfo.gov/link/plaw/105/public/264), Oct. 19, 1998, [112 Stat. 2352](https://www.govinfo.gov/link/statute/112/2352).)*
+
+## Notes
+
+Historical and Revision Notes 1982 Act Revised Section Source (U.S. Code) Source (Statutes at Large) 3528(a) 31:82c(less provisos). Dec. 29, 1941, ch. 641, § 2, 55 Stat. 875; June 6, 1972, Pub. L. 92–310, § 231(cc), 86 Stat. 213. 31:82f(related to certifying officers). Apr. 28, 1942, ch. 247, § 301(1st par. proviso under heading “Bureau of Accounts” related to certifying officers), 56 Stat. 244. 3528(b) 31:82c(1st proviso). 3528(c) 31:82c(last proviso). 31:82g(related to certifying officers). June 1, 1942, ch. 320(related to certifying officers), 56 Stat. 306. 3528(d) 31:82e(related to 31:82c). Dec. 29, 1941, ch. 641, § 4(related to § 2), 55 Stat. 876. In the section, the word “official” is substituted for “officer or employee” and “officer” for consistency in the revised title and with other titles of the United States Code. In subsection (a), before clause (1), the words “the existence and correctness of” are omitted as surplus. In clause (1), the words “or otherwise stated on” are omitted as surplus. The word “records” is substituted for “papers” for consistency. Clause (2) is substituted for 31:82f(related to certifying officers) because of the restatement. In clause (4), before subclause (A), the word “repaying” is substituted for “and required to make good to the United States” to eliminate unnecessary words. The words “the amount of” are omitted as surplus. In subclause (A), the word “inaccurate” is substituted for “false, inaccurate” to eliminate an unnecessary word. The words “made by him” are omitted as surplus. In subsection (b), before clause (1), the words “in his discretion” and “for any payment otherwise proper” are omitted as surplus. Clause (2)(B) is substituted for “the payment was not contrary to any statutory provision specifically prohibiting payments of the character involved” to eliminate unnecessary words. In subsection (c), before clause (1), the word “services” in 31:82c(last proviso) is omitted as surplus. The words “On and after June 1, 1942” in 31:82g(related to certifying officers) are omitted as executed. The word “audit” is substituted for “examination” for consistency in the revised title and with other titles of the Code. The words “of the transportation bill” are omitted as surplus. In clause (2), the words “equalization and other” in 31:82g are omitted as surplus. In subsection (d), the words “under the jurisdiction” are omitted as surplus. The words “a military department of the Department of Defense” are substituted for “the Department of the Army, the Navy Department (including the Marine Corps)” for consistency with title 10. The words “and the Panama Canal” (subsequently changed to “the Canal Zone Government” by section 2(a)(1) of the Act of September 26, 1950 (ch. 1049, 64 Stat. 1038)) are omitted because of the Panama Canal Act of 1979 (Pub. L. 96–70, 93 Stat. 452). The word “pay” is substituted for “salaries” for consistency in the revised title and with other titles of the Code.
+1984 Act This clarifies section 3528(b) by restoring the authority of the Comptroller General to deny relief to certifying officials in the same way relief may be denied to disbursing officials.
+Editorial Notes
+Amendments 1998—Subsec. (a)(5). Pub. L. 105–264, § 3(a)(2)(A), added par. (5). Subsec. (c)(1). Pub. L. 105–264, § 3(a)(2)(B), inserted “and the Administrator of General Services has determined that verification by a prepayment audit conducted pursuant to section 3726(a) of this title for a particular mode or modes of transportation, or for an agency or subagency, will not adequately protect the interests of the Government” after “deductions”. Subsec. (c)(2). Pub. L. 105–264, § 3(a)(2)(C), inserted “and the Administrator of General Services has determined that verification by a prepayment audit conducted pursuant to section 3726(a) of this title for a particular mode or modes of transportation, or for an agency or subagency, will not adequately protect the interests of the Government” after “agreement”. 1996—Subsec. (d). Pub. L. 104–106 struck out subsec. (d) which read as follows: “This section does not apply to disbursements of a military department of the Department of Defense, except disbursements for departmental pay and expenses in the District of Columbia.” 1984—Subsec. (b). Pub. L. 98–216 designated existing provisions as par. (1), substituted designations of subpars. (A) and (B) and cls. (i), (ii), and (iii) for former designations of pars. (1) and (2) and subpars. (A), (B), and (C), respectively, and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–264 effective 18 months after Oct. 19, 1998, see section 3(b) of Pub. L. 105–264, set out as a note under section 3322 of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–216 effective Sept. 13, 1982, see section 4(c) of Pub. L. 98–216, set out as a note under section 490 of Title 18, Crimes and Criminal Procedure.

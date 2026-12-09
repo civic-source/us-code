@@ -3,9 +3,9 @@ title: "Section 1842 - Confirmation of registration"
 usc_title: 29
 usc_section: "1842"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1842"
-generated_at: "2026-11-23T21:26:02.309Z"
+generated_at: "2026-12-06T16:16:17.848Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No person shall utilize the services of any farm labor contractor to supply any 
 ## Source Credit
 
 *([Pub. L. 97–470, title IV, § 402](https://www.govinfo.gov/link/plaw/97/public/470), Jan. 14, 1983, [96 Stat. 2595](https://www.govinfo.gov/link/statute/96/2595).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days from Jan. 14, 1983, see section 524 of Pub. L. 97–470, set out as a note under section 1801 of this title.

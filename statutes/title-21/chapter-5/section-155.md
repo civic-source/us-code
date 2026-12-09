@@ -3,9 +3,9 @@ title: "Section 155 - Permits for importation"
 usc_title: 21
 usc_section: "155"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 155"
-generated_at: "2026-11-23T21:25:55.963Z"
+generated_at: "2026-12-06T16:16:11.118Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Agriculture is authorized to issue permits for the importation 
 ## Source Credit
 
 *(Mar. 4, 1913, ch. 145, § 1 (part), [37 Stat. 833](https://www.govinfo.gov/link/statute/37/833).)*
+
+## Notes
+
+Editorial Notes
+Codification See note set out under section 151 of this title.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions of the Secretary of Agriculture relating to agricultural import and entry inspection activities under this chapter to the Secretary of Homeland Security, and for treatment of related references, see sections 231, 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

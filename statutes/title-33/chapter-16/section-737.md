@@ -1,13 +1,17 @@
 ---
-title: "Section 737 - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(8) , Dec. 23, 2022 , 136 Stat. 4165"
+title: "Section 737 - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(8), Dec. 23, 2022, 136 Stat. 4165"
 usc_title: 33
 usc_section: "737"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 737"
-generated_at: "2026-11-23T21:26:11.340Z"
+generated_at: "2026-12-06T16:16:27.358Z"
 status: "repealed"
 ---
 
-# § 737. Repealed. Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(8) , Dec. 23, 2022 , 136 Stat. 4165
+# § 737. Repealed. Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(8), Dec. 23, 2022, 136 Stat. 4165
 
+
+## Notes
+
+Section, act May 14, 1908, ch. 168, § 4, 35 Stat. 162, as affected by act June 17, 1910, ch. 301, § 6, 36 Stat. 538, related to maintenance of anchorage buoys in New York and Philadelphia harbors. See section 548 of Title 14, Coast Guard.

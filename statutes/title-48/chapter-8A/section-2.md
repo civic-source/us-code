@@ -3,9 +3,9 @@ title: "Section 2 - Relations between courts of United States and courts of Guam
 usc_title: 48
 usc_section: "2"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:37.999Z"
+generated_at: "2026-12-06T16:16:48.554Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The relations between the courts established by the Constitution or laws of the 
 ## Source Credit
 
 *(Aug. 1, 1950, ch. 512, § 22B, as added [Pub. L. 98–454, title VIII, § 801](https://www.govinfo.gov/link/plaw/98/public/454), Oct. 5, 1984, [98 Stat. 1742](https://www.govinfo.gov/link/statute/98/1742); amended [Pub. L. 103–437, § 17(a)(1)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4595](https://www.govinfo.gov/link/statute/108/4595); [Pub. L. 108–378, § 2](https://www.govinfo.gov/link/plaw/108/public/378), Oct. 30, 2004, [118 Stat. 2208](https://www.govinfo.gov/link/statute/118/2208).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–378 struck out before period at end “: Provided, That for the first fifteen years following the establishment of the appellate court authorized by section 1424–1(a) of this title, the United States Court of Appeals for the Ninth Circuit shall have jurisdiction to review by writ of certiorari all final decisions of the highest court of Guam from which a decision could be had. The Judicial Council of the Ninth Circuit shall submit reports to the Committee on Energy and Natural Resources of the Senate and the Committee on Natural Resources of the House of Representatives at intervals of five years following the establishment of such appellate court as to whether it has developed sufficient institutional traditions to justify direct review by the Supreme Court of the United States from all such final decisions. The United States Court of Appeals for the Ninth Circuit shall have jurisdiction to promulgate rules necessary to carry out the provisions of this subsection”. 1994—Pub. L. 103–437 substituted “Natural Resources” for “Interior and Insular Affairs” before “of the House”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on ninetieth day following Oct. 5, 1984, see section 1005 of Pub. L. 98–454, set out as an Effective Date of 1984 Amendment note under section 1424 of this title.

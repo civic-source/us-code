@@ -3,9 +3,9 @@ title: "Section 3302 - Regulations covering lists of records for disposal, proce
 usc_title: 44
 usc_section: "3302"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3302"
-generated_at: "2026-11-23T21:26:18.420Z"
+generated_at: "2026-12-06T16:16:34.334Z"
 status: "active"
 ---
 
@@ -13,10 +13,18 @@ status: "active"
 
 The Archivist shall promulgate regulations, not inconsistent with this chapter, establishing—
 
-  - **(1)** procedures for the compiling and submitting to the Archivist of lists and schedules of records proposed for disposal,
-  - **(2)** procedures for the disposal of records authorized for disposal, and
-  - **(3)** standards for the reproduction of records by photographic, microphotographic, or digital processes with a view to the disposal of the original records.
+- **(1)** procedures for the compiling and submitting to the Archivist of lists and schedules of records proposed for disposal,
+- **(2)** procedures for the disposal of records authorized for disposal, and
+- **(3)** standards for the reproduction of records by photographic, microphotographic, or digital processes with a view to the disposal of the original records.
 
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1299](https://www.govinfo.gov/link/statute/82/1299); [Pub. L. 94–575, § 4(c)(1)](https://www.govinfo.gov/link/plaw/94/public/575), Oct. 21, 1976, [90 Stat. 2727](https://www.govinfo.gov/link/statute/90/2727); [Pub. L. 98–497, title I, § 107(b)(23)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2290](https://www.govinfo.gov/link/statute/98/2290); [Pub. L. 113–187](https://www.govinfo.gov/link/plaw/113/public/187), §§ 5(b), 8(12), Nov. 26, 2014, [128 Stat. 2010](https://www.govinfo.gov/link/statute/128/2010), 2012.)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 367 (July 7, 1943, ch. 192, § 2, 57 Stat. 381; June 30, 1949, ch. 288, title I, § 104, 63 Stat. 381).
+Editorial Notes
+Amendments 2014—Par. (1). Pub. L. 113–187, § 8(12), substituted “the Archivist” for “him”. Par. (3). Pub. L. 113–187, § 5(b), substituted “photographic, microphotographic, or digital processes” for “photographic or microphotographic processes”. 1984—Pub. L. 98–497 substituted “Archivist” for “Administrator of General Services”. 1976—Pub. L. 94–575 struck out “; approval by President” after “standards for reproduction” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.

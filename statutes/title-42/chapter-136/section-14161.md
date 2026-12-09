@@ -1,13 +1,17 @@
 ---
-title: "Section 14161 - Repealed. Pub. L. 109–162, title XI, § 1154(b)(4) , Jan. 5, 2006 , 119 Stat. 3113"
+title: "Section 14161 - Repealed. Pub. L. 109–162, title XI, § 1154(b)(4), Jan. 5, 2006, 119 Stat. 3113"
 usc_title: 42
 usc_section: "14161"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14161"
-generated_at: "2026-11-23T21:26:33.634Z"
+generated_at: "2026-12-06T16:16:45.893Z"
 status: "repealed"
 ---
 
-# § 14161. Repealed. Pub. L. 109–162, title XI, § 1154(b)(4) , Jan. 5, 2006 , 119 Stat. 3113
+# § 14161. Repealed. Pub. L. 109–162, title XI, § 1154(b)(4), Jan. 5, 2006, 119 Stat. 3113
 
+
+## Notes
+
+Section, Pub. L. 103–322, title XXI, § 210602, Sept. 13, 1994, 108 Stat. 2073, related to federal assistance to ease increased burdens on State court systems and authorized appropriations.

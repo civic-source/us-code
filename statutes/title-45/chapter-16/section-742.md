@@ -3,9 +3,9 @@ title: "Section 742 - Powers and duties of Corporation"
 usc_title: 45
 usc_section: "742"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 742"
-generated_at: "2026-11-23T21:26:19.226Z"
+generated_at: "2026-12-06T16:16:35.383Z"
 status: "active"
 ---
 
@@ -18,6 +18,14 @@ The Corporation shall have all of the powers and is subject to all of the duties
 - **(c)** rehabilitate, improve, and modernize such rail properties; and
 - **(d)** maintain adequate and efficient rail services.
 
+So long as 50 per centum or more, as determined by the Secretary of the Treasury, of the outstanding indebtedness of the Corporation consists of obligations of the Association or other debts owing to or guaranteed by the United States, the Corporation shall not engage in activities which are not related to transportation.
+
+
 ## Source Credit
 
 *([Pub. L. 93–236, title III, § 302](https://www.govinfo.gov/link/plaw/93/public/236), Jan. 2, 1974, [87 Stat. 1005](https://www.govinfo.gov/link/statute/87/1005).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of United States Railway Association and Transfer of Functions and Securities See section 1341 of this title.

@@ -3,9 +3,9 @@ title: "Section 1034 - Persons to whom mineral interests sold; conveyances"
 usc_title: 7
 usc_section: "1034"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1034"
-generated_at: "2026-11-23T21:25:28.022Z"
+generated_at: "2026-12-06T16:15:46.018Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Such mineral interests shall be sold only to private persons who shall apply the
 ## Source Credit
 
 *(Sept. 6, 1950, ch. 897, § 2, [64 Stat. 769](https://www.govinfo.gov/link/statute/64/769).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Bankhead-Jones Farm Tenant Act which constitutes a major part of this chapter.

@@ -3,9 +3,9 @@ title: "Section 4726 - Coordination of Federal programs"
 usc_title: 42
 usc_section: "4726"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4726"
-generated_at: "2026-11-23T21:26:32.686Z"
+generated_at: "2026-12-06T16:16:45.091Z"
 status: "active"
 ---
 
@@ -13,9 +13,16 @@ status: "active"
 
 The Office, after consultation with other agencies concerned, shall—
 
-  - **(1)** coordinate the personnel administration support and technical assistance given to State and local governments and the support given State programs or projects to strengthen local government personnel administration, including the furnishing of needed personnel administration services and technical assistance, under authority of this chapter with any such support given under other Federal programs; and
-  - **(2)** make such arrangements, including the collection, maintenance, and dissemination of data on grants for strengthening State and local government personnel administration and on grants to States for furnishing needed personnel administration services and technical assistance to local governments, as needed to avoid duplication and insure consistent administration of related Federal activities.
+- **(1)** coordinate the personnel administration support and technical assistance given to State and local governments and the support given State programs or projects to strengthen local government personnel administration, including the furnishing of needed personnel administration services and technical assistance, under authority of this chapter with any such support given under other Federal programs; and
+- **(2)** make such arrangements, including the collection, maintenance, and dissemination of data on grants for strengthening State and local government personnel administration and on grants to States for furnishing needed personnel administration services and technical assistance to local governments, as needed to avoid duplication and insure consistent administration of related Federal activities.
 
 ## Source Credit
 
 *([Pub. L. 91–648, title II, § 206](https://www.govinfo.gov/link/plaw/91/public/648), Jan. 5, 1971, [84 Stat. 1914](https://www.govinfo.gov/link/statute/84/1914); 1978 Reorg. Plan No. 2, § 102, eff. Jan. 1, 1979, 43 F.R. 36037, [92 Stat. 3783](https://www.govinfo.gov/link/statute/92/3783).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in par. (1), was in the original “this Act”, meaning Pub. L. 91–648, Jan. 5, 1971, 84 Stat. 1909, known as the Intergovernmental Personnel Act of 1970, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4701 of this title and Tables.
+Executive Documents
+Transfer of Functions “Office”, meaning Office of Personnel Management, substituted in text for “Commission”, meaning Civil Service Commission, pursuant to Reorg. Plan No. 2 of 1978, § 102, 43 F.R. 36037, 92 Stat. 3783, set out under section 1101 of Title 5, Government Organization and Employees, which transferred functions vested by statute in Civil Service Commission and Chairman thereof to Director of Office of Personnel Management (except as otherwise specified), effective Jan. 1, 1979, as provided by section 1–102 of Ex. Ord. No. 12107, Dec. 28, 1978, 44 F.R. 1055, set out under section 1101 of Title 5.

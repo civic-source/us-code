@@ -3,9 +3,9 @@ title: "Section 5349 - Limitation on printed copies of U.S. Code to House"
 usc_title: 2
 usc_section: "5349"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5349"
-generated_at: "2026-11-23T21:25:21.329Z"
+generated_at: "2026-12-06T16:15:39.685Z"
 status: "active"
 ---
 

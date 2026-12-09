@@ -3,30 +3,28 @@ title: "Section 13901 - Requirements for registration"
 usc_title: 49
 usc_section: "13901"
 chapter: 139
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 13901"
-generated_at: "2026-11-23T21:26:40.685Z"
+generated_at: "2026-12-06T16:16:52.937Z"
 status: "active"
 ---
 
 # § 13901. Requirements for registration
 
-- **(a)** A person may provide transportation as a motor carrier subject to jurisdiction under subchapter I of chapter 135 or service as a freight forwarder subject to jurisdiction under subchapter III of such chapter, or service as a broker for transportation subject to jurisdiction under subchapter I of such chapter only if the person is registered under this chapter to provide such transportation or service.
-- **(b)**
-  - **(1)** If the Secretary registers a person under this chapter to provide transportation or service, including as a motor carrier, freight forwarder, or broker, the Secretary shall issue a distinctive registration number to the person for each such authority to provide transportation or service for which the person is registered.
-  - **(2)** A number issued under paragraph (1) shall include an indicator of the type of transportation or service for which the registration number is issued, including whether the registration number is issued for registration of a motor carrier, freight forwarder, or broker.
-- **(c)** For each agreement to provide transportation or service for which registration is required under this chapter, the registrant shall specify, in writing, the authority under which the person is providing such transportation or service.
-
-In General
-
-Registration Numbers.—
-
-In general
-
-Transportation or service type indicator
-
-Specification of Authority
+- **(a)** In General.— A person may provide transportation as a motor carrier subject to jurisdiction under subchapter I of chapter 135 or service as a freight forwarder subject to jurisdiction under subchapter III of such chapter, or service as a broker for transportation subject to jurisdiction under subchapter I of such chapter only if the person is registered under this chapter to provide such transportation or service.
+- **(b)** Registration Numbers.—
+  - **(1)** In general.— If the Secretary registers a person under this chapter to provide transportation or service, including as a motor carrier, freight forwarder, or broker, the Secretary shall issue a distinctive registration number to the person for each such authority to provide transportation or service for which the person is registered.
+  - **(2)** Transportation or service type indicator.— A number issued under paragraph (1) shall include an indicator of the type of transportation or service for which the registration number is issued, including whether the registration number is issued for registration of a motor carrier, freight forwarder, or broker.
+- **(c)** Specification of Authority.— For each agreement to provide transportation or service for which registration is required under this chapter, the registrant shall specify, in writing, the authority under which the person is providing such transportation or service.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 103](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 879](https://www.govinfo.gov/link/statute/109/879); amended [Pub. L. 112–141, div. C, title II, § 32914(a)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 819](https://www.govinfo.gov/link/statute/126/819).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2012—Pub. L. 112–141 amended section generally. Prior to amendment, section read as follows: “A person may provide transportation or service subject to jurisdiction under subchapter I or III of chapter 135 or be a broker for transportation subject to jurisdiction under subchapter I of that chapter, only if the person is registered under this chapter to provide the transportation or service.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

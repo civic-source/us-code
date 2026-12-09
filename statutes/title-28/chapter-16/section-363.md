@@ -3,9 +3,9 @@ title: "Section 363 - Court of Federal Claims, Court of International Trade, Cou
 usc_title: 28
 usc_section: "363"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 363"
-generated_at: "2026-11-23T21:26:01.036Z"
+generated_at: "2026-12-06T16:16:16.739Z"
 status: "active"
 ---
 

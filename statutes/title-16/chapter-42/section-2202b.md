@@ -3,9 +3,9 @@ title: "Section 2202b - Payment limitation"
 usc_title: 16
 usc_section: "2202b"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2202b"
-generated_at: "2026-11-23T21:25:51.945Z"
+generated_at: "2026-12-06T16:16:07.619Z"
 status: "active"
 ---
 

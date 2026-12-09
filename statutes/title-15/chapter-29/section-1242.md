@@ -3,9 +3,9 @@ title: "Section 1242 - Introduction, manufacture for introduction, transportatio
 usc_title: 15
 usc_section: "1242"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1242"
-generated_at: "2026-11-23T21:25:39.804Z"
+generated_at: "2026-12-06T16:15:58.400Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whoever knowingly introduces, or manufactures for introduction, into interstate 
 ## Source Credit
 
 *([Pub. L. 85–623, § 2](https://www.govinfo.gov/link/plaw/85/public/623), Aug. 12, 1958, [72 Stat. 562](https://www.govinfo.gov/link/statute/72/562).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the sixtieth day after Aug. 12, 1958, see section 6 of Pub. L. 85–623, set out as a note under section 1241 of this title.

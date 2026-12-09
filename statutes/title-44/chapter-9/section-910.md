@@ -3,9 +3,9 @@ title: "Section 910 - Congressional Record: subscriptions; sale of current, indi
 usc_title: 44
 usc_section: "910"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 910"
-generated_at: "2026-11-23T21:26:18.384Z"
+generated_at: "2026-12-06T16:16:34.294Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1260](https://www.govinfo.gov/link/statute/82/1260); [Pub. L. 93–314, § 1(a)](https://www.govinfo.gov/link/plaw/93/public/314), June 8, 1974, [88 Stat. 239](https://www.govinfo.gov/link/statute/88/239); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+1 So in original. Probably should be “Director of the Government Publishing Office’s”.
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 188 (Jan. 12, 1895, ch. 23, § 40, 28 Stat. 607).
+Editorial Notes
+Amendments 2014—Subsecs. (a), (b). Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer”. 1974—Pub. L. 93–314 included subscriptions and postage rate in section catchline, and inserted provisions in text authorizing sale of subscriptions, requiring price for subscriptions to be paid in advance, and directing that the Congressional Record shall be entitled to be mailed at the same rates of postage at which any newspaper or other periodical publication, with a legitimate list of paid subscribers, is entitled to be mailed.

@@ -3,18 +3,18 @@ title: "Section 7218 - Planting flexibility"
 usc_title: 7
 usc_section: "7218"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7218"
-generated_at: "2026-11-23T21:25:28.417Z"
+generated_at: "2026-12-06T16:15:46.521Z"
 status: "active"
 ---
 
 # § 7218. Planting flexibility
 
-- **(a)** Subject to subsection (b), any commodity or crop may be planted on contract acreage on a farm.
-- **(b)**
-  - **(1)** The planting of fruits and vegetables (other than lentils, mung beans, and dry peas) shall be prohibited on contract acreage.
-  - **(2)** Paragraph (1) shall not limit the planting of a fruit or vegetable—
+- **(a)** Permitted crops Subject to subsection (b), any commodity or crop may be planted on contract acreage on a farm.
+- **(b)** Limitations and exceptions regarding fruits and vegetables
+  - **(1)** Limitations The planting of fruits and vegetables (other than lentils, mung beans, and dry peas) shall be prohibited on contract acreage.
+  - **(2)** Exceptions Paragraph (1) shall not limit the planting of a fruit or vegetable—
     - **(A)** in any region in which there is a history of double-cropping of contract commodities with fruits or vegetables, as determined by the Secretary, in which case the double-cropping shall be permitted;
     - **(B)** on a farm that the Secretary determines has a history of planting fruits or vegetables on contract acreage, except that a contract payment shall be reduced by an acre for each acre planted to the fruit or vegetable; or
     - **(C)** by a producer who the Secretary determines has an established planting history of a specific fruit or vegetable, except that—
@@ -24,3 +24,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 104–127, title I, § 118](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 904](https://www.govinfo.gov/link/statute/110/904).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Contract Payments for Wild Rice Acreage Pub. L. 106–78, title VII, § 727, Oct. 22, 1999, 113 Stat. 1164, provided that: “None of the funds appropriated or otherwise available to the Department of Agriculture in fiscal year 2000 or thereafter may be used to administer the provision of contract payments to a producer under the Agricultural Market Transition Act (7 U.S.C. 7201 et seq.) for contract acreage on which wild rice is planted unless the contract payment is reduced by an acre for each contract acre planted to wild rice.” Similar provisions were contained in the following prior appropriations acts: Pub. L. 105–277, div. A, § 101(a) [title VII, § 727], Oct. 21, 1998, 112 Stat. 2681, 2681–28. Pub. L. 105–86, title VII, § 734, Nov. 18, 1997, 111 Stat. 2110.

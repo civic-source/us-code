@@ -3,9 +3,9 @@ title: "Section 48 - Penalties"
 usc_title: 15
 usc_section: "48"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 48"
-generated_at: "2026-11-23T21:25:39.595Z"
+generated_at: "2026-12-06T16:15:58.137Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Any person who willfully violates any provision of this subchapter or of any rul
 ## Source Credit
 
 *(Aug. 22, 1940, ch. 686, title I, § 49, [54 Stat. 846](https://www.govinfo.gov/link/statute/54/846); [Pub. L. 94–29, § 27(e)](https://www.govinfo.gov/link/plaw/94/public/29), June 4, 1975, [89 Stat. 163](https://www.govinfo.gov/link/statute/89/163).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1975—Pub. L. 94–29 substituted “or imprisoned not more than five years” for “or imprisoned not more than two years”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1975 Amendment Amendment by Pub. L. 94–29 effective June 4, 1975, see section 31(a) of Pub. L. 94–29, set out as a note under section 78b of this title.

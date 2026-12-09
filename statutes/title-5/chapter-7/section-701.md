@@ -3,9 +3,9 @@ title: "Section 701 - Application; definitions"
 usc_title: 5
 usc_section: "701"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 701"
-generated_at: "2026-11-23T21:25:23.084Z"
+generated_at: "2026-12-06T16:15:40.950Z"
 status: "active"
 ---
 
@@ -24,11 +24,11 @@ status: "active"
     - **(F)** courts martial and military commissions;
     - **(G)** military authority exercised in the field in time of war or in occupied territory; or
     - **(H)** functions conferred by sections 1738, 1739, 1743, and 1744 of title 12; subchapter II of chapter 471 of title 49; or sections 1884, 1891–1902, and former section 1641(b)(2), of title 50, appendix; 1 1 See References in Text note below. and
-  - **(2)** “person”, “rule”, “order”, “license”, “sanction”, “relief”, and “agency action” have the meanings given them by section 551 of this title .
+  - **(2)** “person”, “rule”, “order”, “license”, “sanction”, “relief”, and “agency action” have the meanings given them by section 551 of this title.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| (a) | 5 U.S.C. 1009 (introductory clause). | June 11, 1946, ch. 324, § 10 (introductory clause), 60 Stat. 243 . |
+| (a) | 5 U.S.C. 1009 (introductory clause). | June 11, 1946, ch. 324, § 10 (introductory clause), 60 Stat. 243. |
 
 
 Historical and Revision Notes
@@ -44,3 +44,11 @@ June 11, 1946, ch. 324, § 10
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 392](https://www.govinfo.gov/link/statute/80/392); [Pub. L. 103–272, § 5(a)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1373](https://www.govinfo.gov/link/statute/108/1373); [Pub. L. 111–350, § 5(a)(3)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3841](https://www.govinfo.gov/link/statute/124/3841).)*
+
+## Notes
+
+1 See References in Text note below.
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large (a) 5 U.S.C. 1009 (introductory clause). June 11, 1946, ch. 324, § 10 (introductory clause), 60 Stat. 243. In subsection (a), the words “This chapter applies, according to the provisions thereof,” are added to avoid the necessity of repeating the introductory clause of former section 1009 in sections 702–706. Subsection (b) is added on authority of section 2 of the Act of June 11, 1946, ch. 324, 60 Stat. 237, as amended, which is carried into section 551 of this title. In subsection (b)(1)(G), the words “or naval” are omitted as included in “military”. In subsection (b)(1)(H), the words “functions which by law expire on the termination of present hostilities, within any fixed period thereafter, or before July 1, 1947” are omitted as executed. Reference to the “Selective Training and Service Act of 1940” is omitted as that Act expired on Mar. 31, 1947. Reference to the “Sugar Control Extension Act of 1947” is omitted as that Act expired on Mar. 31, 1948. References to the “Housing and Rent Act of 1947, as amended” and the “Veterans’ Emergency Housing Act of 1946” have been consolidated as they are related. The reference to former section 1641(b)(2) of title 50, appendix, is retained notwithstanding its repeal by § 111(a)(1) of the Act of Sept. 21, 1961, Pub. L. 87–256, 75 Stat. 538, since § 111(c) of the Act provides that a reference in other Acts to a provision of law repealed by § 111(a) shall be considered to be a reference to the appropriate provisions of Pub. L. 87–256. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+References in Text Sections 1884 and 1891–1902 of title 50, appendix, referred to in subsec. (b)(1)(H), were a part of the various Housing and Rent Acts which were classified to section 1881 et seq. of the former Appendix to Title 50, War and National Defense, and had been repealed or omitted from the Code as executed prior to the elimination of the Appendix to Title 50. See Elimination of Title 50, Appendix note preceding section 1 of Title 50. Section 1641 of title 50, appendix, referred to in subsec. (b)(1)(H), was repealed by Pub. L. 87–256, § 111(a)(1), Sept. 21, 1961, 75 Stat. 538.
+Amendments 2011—Subsec. (b)(1)(H). Pub. L. 111–350 struck out “chapter 2 of title 41;” after “title 12;”. 1994—Subsec. (b)(1)(H). Pub. L. 103–272 substituted “subchapter II of chapter 471 of title 49; or sections” for “or sections 1622,”.

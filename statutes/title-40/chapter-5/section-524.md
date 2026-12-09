@@ -3,15 +3,15 @@ title: "Section 524 - Duties of executive agencies"
 usc_title: 40
 usc_section: "524"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 524"
-generated_at: "2026-11-23T21:26:14.787Z"
+generated_at: "2026-12-06T16:16:32.217Z"
 status: "active"
 ---
 
 # § 524. Duties of executive agencies
 
-- **(a)** Each executive agency shall—
+- **(a)** Required.— Each executive agency shall—
   - **(1)** maintain adequate inventory controls and accountability systems for property under its control;
   - **(2)** continuously survey property under its control to identify excess property;
   - **(3)** promptly report excess property to the Administrator of General Services;
@@ -50,23 +50,17 @@ status: "active"
       - **(ii)** the extent to which the executive agency utilizes the personal property;
       - **(iii)** the extent to which the mission of the executive agency is dependent on the personal property; and
       - **(iv)** any other aspect of the personal property that the Administrator determines is useful or necessary for the executive agency to evaluate.
-- **(b)** Each executive agency, as far as practicable, shall—
+- **(b)** Required as Far as Practicable.— Each executive agency, as far as practicable, shall—
   - **(1)** reassign property to another activity within the agency when the property is no longer required for the purposes of the appropriation used to make the purchase;
-  - **(2)** transfer excess property under its control to other federal agencies and to organizations specified in section 321(c)(2) of this title ; and
+  - **(2)** transfer excess property under its control to other federal agencies and to organizations specified in section 321(c)(2) of this title; and
   - **(3)** obtain excess property from other federal agencies.
-- **(c)** For the purpose of paragraphs (6) through (12) of subsection (a), the term “executive agency” shall have the meaning given the term “Federal agency” in section 621.
+- **(c)** Definition of Executive Agency.— For the purpose of paragraphs (6) through (12) of subsection (a), the term “executive agency” shall have the meaning given the term “Federal agency” in section 621.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 524(a) | 40:483(b). | June 30, 1949, ch. 288 , title II, § 202(b), 63 Stat. 384 . |
-| 524(b) | 40:483(c). | June 30, 1949, ch. 288 , title II, § 202(c), 63 Stat. 384 ; July 12, 1952, ch. 703, § 1(g) , 66 Stat. 593 . |
+| 524(a) | 40:483(b). | June 30, 1949, ch. 288, title II, § 202(b), 63 Stat. 384. |
+| 524(b) | 40:483(c). | June 30, 1949, ch. 288, title II, § 202(c), 63 Stat. 384; July 12, 1952, ch. 703, § 1(g), 66 Stat. 593. |
 
-
-Required
-
-Required as Far as Practicable
-
-Definition of Executive Agency
 
 Historical and Revision Notes
 
@@ -89,3 +83,12 @@ July 12, 1952, ch. 703, § 1(g)
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1084](https://www.govinfo.gov/link/statute/116/1084); [Pub. L. 114–318, § 6](https://www.govinfo.gov/link/plaw/114/public/318), Dec. 16, 2016, [130 Stat. 1615](https://www.govinfo.gov/link/statute/130/1615); [Pub. L. 115–419, § 2(a)](https://www.govinfo.gov/link/plaw/115/public/419), Jan. 3, 2019, [132 Stat. 5442](https://www.govinfo.gov/link/statute/132/5442).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 524(a) 40:483(b). June 30, 1949, ch. 288, title II, § 202(b), 63 Stat. 384. 524(b) 40:483(c). June 30, 1949, ch. 288, title II, § 202(c), 63 Stat. 384; July 12, 1952, ch. 703, § 1(g), 66 Stat. 593. In clause (a)(2), the word “identify” is substituted for “determine which is” to eliminate unnecessary words. In clause (b)(1), the words “determined to be” are omitted as unnecessary.
+Editorial Notes
+References in Text The date of enactment of this paragraph, referred to in subsec. (a)(11)(B)(x), is the date of enactment of Pub. L. 114–318, which was approved Dec. 16, 2016. Section 21 of the Federal Assets Sale and Transfer Act of 2016, referred to in subsec. (a)(12), is section 21 of Pub. L. 114–287, which is set out in a note under section 1303 of this title.
+Amendments 2019—Subsec. (a)(13). Pub. L. 115–419 added par. (13). 2016—Subsec. (a)(6) to (12). Pub. L. 114–318, § 6(a), added pars. (6) to (12). Subsec. (c). Pub. L. 114–318, § 6(b), added subsec. (c).
+Statutory Notes and Related Subsidiaries
+OMB Report Pub. L. 109–396, title IV, § 408, Dec. 15, 2006, 120 Stat. 2720, provided that the Director of the Office of Management and Budget was to submit, not later than 6 months after Dec. 15, 2006, a report on surplus and excess government property to Congress and, by such date, to develop, implement, and report to Congress on procedures requiring Federal agencies to share data on surplus and excess Federal real property under the jurisdiction of each agency.

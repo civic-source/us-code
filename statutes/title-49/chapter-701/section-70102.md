@@ -3,18 +3,18 @@ title: "Section 70102 - National freight strategic plan"
 usc_title: 49
 usc_section: "70102"
 chapter: 701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 70102"
-generated_at: "2026-11-23T21:26:41.037Z"
+generated_at: "2026-12-06T16:16:53.554Z"
 status: "active"
 ---
 
 # § 70102. National freight strategic plan
 
-- **(a)** The Assistant Secretary for Multimodal Freight (referred to in this section as the “Assistant Secretary”) shall—
+- **(a)** In General.— The Assistant Secretary for Multimodal Freight (referred to in this section as the “Assistant Secretary”) shall—
   - **(1)** develop a national freight strategic plan in accordance with this section; and
   - **(2)** publish the plan on the public Internet Web site of the Department of Transportation.
-- **(b)** The national freight strategic plan shall include—
+- **(b)** Contents.— The national freight strategic plan shall include—
   - **(1)** an assessment of the condition and performance of the National Multimodal Freight Network established under section 70103;
   - **(2)** forecasts of freight volumes for the succeeding 5-, 10-, and 20-year periods;
   - **(3)** an identification of major trade gateways and national freight corridors that connect major population centers, trade gateways, and other major freight generators;
@@ -34,19 +34,19 @@ status: "active"
   - **(15)** consideration of any potential unique impacts of the national freight system on rural and other underserved and historically disadvantaged communities;
   - **(16)** strategies for decarbonizing freight movement, as appropriate; and
   - **(17)** consideration of the impacts of e-commerce on the national multimodal freight system.
-- **(c)** Not later than 5 years after the date of completion of the national freight strategic plan under subsection (a), and every 5 years thereafter, the Assistant Secretary shall update the plan and publish the updated plan on the public Internet Web site of the Department of Transportation.
-- **(d)** The Assistant Secretary shall develop and update the national freight strategic plan—
+- **(c)** Updates.— Not later than 5 years after the date of completion of the national freight strategic plan under subsection (a), and every 5 years thereafter, the Assistant Secretary shall update the plan and publish the updated plan on the public Internet Web site of the Department of Transportation.
+- **(d)** Consultation.— The Assistant Secretary shall develop and update the national freight strategic plan—
   - **(1)** after providing notice and an opportunity for public comment; and
   - **(2)** in consultation with State departments of transportation, metropolitan planning organizations, and other appropriate public and private transportation stakeholders.
-
-In General
-
-Contents
-
-Updates
-
-Consultation
 
 ## Source Credit
 
 *(Added [Pub. L. 114–94, div. A, title VIII, § 8001(a)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1606](https://www.govinfo.gov/link/statute/129/1606); amended [Pub. L. 117–58, div. B, title I](https://www.govinfo.gov/link/plaw/117/public/58), §§ 21101(d)(2), 21102, Nov. 15, 2021, [135 Stat. 656](https://www.govinfo.gov/link/statute/135/656), 657.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 70102 was transferred and renumbered as section 50902 of Title 51, National and Commercial Space Programs.
+Amendments 2021—Subsec. (a). Pub. L. 117–58, § 21101(d)(2)(A), substituted “The Assistant Secretary for Multimodal Freight (referred to in this section as the ‘Assistant Secretary’)” for “Not later than 2 years after the date of enactment of this section, the Under Secretary of Transportation for Policy” in introductory provisions. Subsec. (b)(4). Pub. L. 117–58, § 21101(d)(2)(B), substituted “Assistant Secretary” for “Under Secretary” in introductory provisions. Subsec. (b)(12) to (17). Pub. L. 117–58, § 21102, added pars. (12) to (17). Subsec. (c). Pub. L. 117–58, § 21101(d)(2)(C), substituted “Assistant Secretary” for “Under Secretary”. Subsec. (d). Pub. L. 117–58, § 21101(d)(2)(D), substituted “Assistant Secretary” for “Under Secretary” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as an Effective Date of 2015 Amendment note under section 5313 of Title 5, Government Organization and Employees.

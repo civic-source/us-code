@@ -3,9 +3,9 @@ title: "Section 2254c - Research"
 usc_title: 7
 usc_section: "2254c"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2254c"
-generated_at: "2026-11-23T21:25:28.288Z"
+generated_at: "2026-12-06T16:15:46.336Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There is appropriated, out of any funds in the Treasury not otherwise appropriat
 ## Source Credit
 
 *([Pub. L. 116–260, div. N, title VII, § 756](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2109](https://www.govinfo.gov/link/statute/134/2109); [Pub. L. 117–158, § 4(c)](https://www.govinfo.gov/link/plaw/117/public/158), June 25, 2022, [136 Stat. 1312](https://www.govinfo.gov/link/statute/136/1312).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–158 substituted “for each of fiscal years 2021 and 2022” for “for fiscal year 2021 and each fiscal year thereafter”.

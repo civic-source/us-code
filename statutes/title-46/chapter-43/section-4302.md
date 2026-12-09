@@ -3,9 +3,9 @@ title: "Section 4302 - Regulations"
 usc_title: 46
 usc_section: "4302"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 4302"
-generated_at: "2026-11-23T21:26:37.061Z"
+generated_at: "2026-12-06T16:16:49.378Z"
 status: "active"
 ---
 
@@ -39,30 +39,18 @@ Historical and Revision Notes
 
 4302
 
-“Not later than one year after the date of enactment of this Act [ Dec. 4, 2018 ], the Secretary of the department in which the Coast Guard is operating shall—
-
-In General
-
-Regulations
-
-In General.—
-
-Issuance
-
-Scope and content of regulations
-
-Deadline
-
-Interim compliance
-
-Definitions.—
-
-Beneficial owner
-
-Owner
-
-“The Secretary of Transportation, through the Coast Guard and in consultation with the National Transportation Safety Board and recreational boating organizations, shall, within 24 months of the date of the enactment of this Act [ Nov. 13, 1998 ], assess and report to Congress on the use of emergency position indicating beacons (EPIRBs) and similar devices by operators of recreational vessels on the Intracoastal Waterway and operators of recreational vessels beyond the Boundary Line. The assessment shall at a minimum—
-
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 530](https://www.govinfo.gov/link/statute/97/530); [Pub. L. 114–120, title III, § 303(a)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 53](https://www.govinfo.gov/link/statute/130/53); [Pub. L. 115–282, title VI, § 601(c)(4)(B)(i)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4290](https://www.govinfo.gov/link/statute/132/4290).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 4302 46:1454 46:1455 46:1456 46:1464(g) 46:1488 Section 4302 authorizes the Secretary to prescribe regulations to carry out the provisions of this chapter. In lieu of establishing specific statutory safety requirements, subsection (a) provides flexible regulatory authority to establish uniform standards for the design, construction, materials, and performance of the boats themselves and all associated equipment. It also provides for the display of seals and other devices for certifying or evidencing compliance with applicable safety regulations or standards. Section 4302(b) requires a regulation prescribed under this section to have an effective date that is not earlier than 180 days from publication. However, in those instances where a safety hazard may be critical an earlier effective date is authorized. Section 4302(c) requires the Secretary to consider certain objectives in developing regulatory controls and regulations or standards and that there must be an effective consultation process. Section 4302(d) exempts dealer demonstration boats from the requirement of having to be named by a licensed individual when demonstrating boats to prospective purchasers or other business invitees when no fees are charged. The Secretary may require that boats so used be under control of a licensed individual.
+Editorial Notes
+Amendments 2018—Subsec. (c)(4). Pub. L. 115–282 substituted “Committee established under section 15105 of this title” for “Council established under section 13110 of this title”. 2016—Subsec. (e). Pub. L. 114–120 added subsec. (e).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Pub. L. 114–120, title III, § 303(b), Feb. 8, 2016, 130 Stat. 53, provided that: “This section [amending this section] shall only apply with respect to recreational vessels and associated equipment constructed or manufactured, respectively, on or after the date of enactment of this Act [Feb. 8, 2016].”
+Equipment Requirements; Exemption From Throwable Personal Flotation Devices Requirement Pub. L. 115–282, title VIII, § 827, Dec. 4, 2018, 132 Stat. 4314, provided that: “Not later than one year after the date of enactment of this Act [Dec. 4, 2018], the Secretary of the department in which the Coast Guard is operating shall— “(1) prescribe regulations in part 160 of title 46, Code of Federal Regulations, that treat a marine throw bag, as that term is commonly used in the commercial whitewater rafting industry, as a type of lifesaving equipment; and “(2) revise section 175.17 of title 33, Code of Federal Regulations, to exempt rafts that are 16 feet or more overall in length from the requirement to carry an additional throwable personal flotation device when such a marine throw bag is onboard and accessible.”
+Visual Distress Signals and Alternative Use Pub. L. 115–282, title VIII, § 828, Dec. 4, 2018, 132 Stat. 4314, provided that: “(a) In General.— The Secretary of the department in which the Coast Guard is operating shall develop a performance standard for the alternative use and possession of visual distress alerting and locating signals as mandated by carriage requirements for recreational boats in subpart C of part 175 of title 33, Code of Federal Regulations. “(b) Regulations.— Not later than 180 days after the performance standard for alternative use and possession of visual distress alerting and locating signals is finalized, the Secretary shall revise part 175 of title 33, Code of Federal Regulations, to allow for carriage of such alternative signal devices.”
+Large Recreational Vessel Regulations Pub. L. 115–232, div. C, title XXXV, § 3529(a), Aug. 13, 2018, 132 Stat. 2318, provided that: “(a) In General.— “(1) Issuance.— The Secretary of the department in which the Coast Guard is operating shall issue large recreational vessel regulations applicable to any recreational vessel (as defined in section 2101 of title 46, United States Code) over 300 gross tons as measured under section 14502 of such title, or an alternate tonnage measured under section 14302 of such title as prescribed by the Secretary under section 14104 of such title, that does not carry any cargo or passengers for hire. “(2) Scope and content of regulations.— The regulations issued under this subsection— “(A) subject to subparagraph (B), shall be comparable to the code set forth in Merchant Shipping Notice 1851(M) (commonly referred to as the ‘Large Commercial Yacht Code (LY3)’), as published by the Maritime and Coastguard Agency of the United Kingdom on August 20, 2013, or an equivalent code, regulation, or standard that is acceptable to the Secretary; and “(B) shall require that, as part of the review of an application for documentation of a vessel that is subject to the regulations, the owner shall disclose to the Coast Guard— “(i) the identification and place of residence of such owner; and “(ii) if the owner is an entity described in paragraph (2), (3), or (4) of section 12103(b) of title 46, United States Code, the beneficial owners of such entity. “(3) Deadline.— The Secretary shall issue regulations required by paragraph (1) by not later than one year after the date of the enactment of this Act [Aug. 13, 2018]. “(4) Interim compliance.— Until the effective date of regulations issued under paragraph (1), a recreational vessel described in paragraph (1) shall not be subject to inspection under section 3301(7) of title 46, United States Code, if the Secretary determines, as part of the review of the application for documentation submitted for the vessel by the owner of the vessel and other materials as considered necessary by the Secretary, that the vessel complies with the code set forth in Merchant Shipping Notice 1851(M) (commonly referred to as the ‘Large Commercial Yacht Code (LY3)’), as published by the Maritime and Coastguard Agency of the United Kingdom on August 20, 2013, or an equivalent code, regulation, or standard that is acceptable to the Secretary. “(5) Definitions.— “(A) Beneficial owner.— In this subsection the term ‘beneficial owner’— “(i) means, with respect to an entity, each natural person who, directly or indirectly— “(I) exercises control over the entity through ownership interests, voting rights, agreements, or otherwise; or “(II) has an interest in or receives substantial economic benefits from the assets of the entity; and “(ii) does not include, with respect to an entity— “(I) a minor child; “(II) a person acting as a nominee, intermediary, custodian, or agent on behalf of another person; “(III) a person acting solely as an employee of the entity and whose control over or economic benefits from the entity derives solely from the employment status of the person; “(IV) a person whose only interest in the entity is through a right of inheritance, unless the person otherwise meets the definition of ‘beneficial owner’ under this subparagraph; and “(V) a creditor of the entity, unless the creditor otherwise meets the requirements of ‘beneficial owner’ under this subparagraph. “(B) Owner.— In this subsection, other than in subparagraph (A) of this paragraph, the term ‘owner’ means the person who is the eligible owner of the vessel for purposes of section 12103(b) of title 46, United States Code.”
+Availability and Use of EPIRBs for Recreational Vessels Pub. L. 105–383, title III, § 309, Nov. 13, 1998, 112 Stat. 3422, provided that: “The Secretary of Transportation, through the Coast Guard and in consultation with the National Transportation Safety Board and recreational boating organizations, shall, within 24 months of the date of the enactment of this Act [Nov. 13, 1998], assess and report to Congress on the use of emergency position indicating beacons (EPIRBs) and similar devices by operators of recreational vessels on the Intracoastal Waterway and operators of recreational vessels beyond the Boundary Line. The assessment shall at a minimum— “(1) evaluate the current availability and use of EPIRBs and similar devices by the operators of recreational vessels and the actual and potential contribution of such devices to recreational boating safety; and “(2) provide recommendations on policies and programs to encourage the availability and use of EPIRBS [sic] and similar devices by the operators of recreational vessels.”

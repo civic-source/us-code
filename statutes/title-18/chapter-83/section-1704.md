@@ -3,9 +3,9 @@ title: "Section 1704 - Keys or locks stolen or reproduced"
 usc_title: 18
 usc_section: "1704"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1704"
-generated_at: "2026-11-23T21:25:44.085Z"
+generated_at: "2026-12-06T16:16:04.806Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever steals, purloins, embezzles, or obtains by false pretense any key suited
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 778](https://www.govinfo.gov/link/statute/62/778); [Pub. L. 91–375, § 6(j)(17)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 778](https://www.govinfo.gov/link/statute/84/778); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 314 (Mar. 4, 1909, ch. 321, § 191, 35 Stat. 1125). Reference to persons aiding, causing or assisting was omitted. Such persons are principals under section 2 of this title. Mandatory punishment provision was rephrased in the alternative. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500” in last par. 1970—Pub. L. 91–375 inserted “or the Postal Service” after “Post Office Department” in first and third pars.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.

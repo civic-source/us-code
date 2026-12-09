@@ -3,9 +3,9 @@ title: "Section 277 - International Boundary Commission, United States and Mexic
 usc_title: 22
 usc_section: "277"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 277"
-generated_at: "2026-11-23T21:25:58.343Z"
+generated_at: "2026-12-06T16:16:13.684Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The President is authorized to designate the American Commissioner on the Intern
 ## Source Credit
 
 *(May 13, 1924, ch. 153, § 1, [43 Stat. 118](https://www.govinfo.gov/link/statute/43/118); Mar. 3, 1927, ch. 381, § 1, [44 Stat. 1403](https://www.govinfo.gov/link/statute/44/1403); Aug. 19, 1935, ch. 561, [49 Stat. 660](https://www.govinfo.gov/link/statute/49/660).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1935—Act Aug. 19, 1935, created the International Boundary Commission to take the place of the three special commissioners. 1927—Act Mar. 3, 1927, provided for a study of Tia Juana River in addition to the lower Rio Grande and Colorado Rivers.
+Statutory Notes and Related Subsidiaries
+Change of Name International Boundary Commission, United States and Mexico, American section, to which powers, duties, and functions of International Water Commission, United States and Mexico, American section, were transferred by act June 30, 1932, ch. 314, pt. II, title V, § 510, 47 Stat. 417, reconstituted as International Boundary and Water Commission by Water Treaty of 1944.
+Short Title Pub. L. 100–465, Oct. 3, 1988, 102 Stat. 2272, which enacted sections 277g to 277g–3 of this title, is known as the Rio Grande Pollution Correction Act of 1987. For complete classification of this Act to the Code, see Short Title note set out under section 277g of this title and Tables. Pub. L. 92–549, Oct. 25, 1972, 86 Stat. 1161, which enacted sections 277d–34 to 277d–42 of this title, is known as the American-Mexican Boundary Treaty Act of 1972. For complete classification of this Act to the Code, see Short Title note set out under section 277d–34 of this title and Tables. Pub. L. 88–300, Apr. 29, 1964, 78 Stat. 184, which enacted sections 277d–17 to 277d–25 of this title, is known as the American-Mexican Chamizal Convention Act of 1964. For complete classification of this Act to the Code, see Short Title note set out under section 277d–17 of this title and Tables. Act Sept. 13, 1950, ch. 948, 64 Stat. 846, which enacted sections 277d–1 to 277d–9 of this title, is known as the American-Mexican Treaty Act of 1950. For complete classification of this Act to the Code, see Short Title note set out under section 277d–1 of this title and Tables.
+Repeals Act Mar. 3, 1927, cited as a credit to this section, was repealed by Pub. L. 89–554, § 8(a), Sept. 6, 1966, 80 Stat. 647.
+Annual Appropriations Annual appropriations to meet the obligations of membership in various international organizations were contained in acts listed in a note set out under section 269a of this title.

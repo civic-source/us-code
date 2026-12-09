@@ -1,13 +1,20 @@
 ---
-title: "Section 186 - Repealed. Pub. L. 103–325, title VI, § 602(e)(32) –(35), Sept. 23, 1994 , 108 Stat. 2292"
+title: "Section 186 - Repealed. Pub. L. 103–325, title VI, § 602(e)(32)–(35), Sept. 23, 1994, 108 Stat. 2292"
 usc_title: 12
 usc_section: "186"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 186"
-generated_at: "2026-11-23T21:25:36.772Z"
+generated_at: "2026-12-06T16:15:55.587Z"
 status: "repealed"
 ---
 
-# §§ 183 to 186. Repealed. Pub. L. 103–325, title VI, § 602(e)(32) –(35), Sept. 23, 1994 , 108 Stat. 2292
+# §§ 183 to 186. Repealed. Pub. L. 103–325, title VI, § 602(e)(32)–(35), Sept. 23, 1994, 108 Stat. 2292
 
+
+## Notes
+
+Section 183, R.S. § 5222, provided that, within six months of voting to liquidate, an association was to deposit with Treasurer of United States money sufficient to redeem all outstanding circulation.
+Section 184, R.S. § 5223, exempted associations which wound up business for purpose of consolidating with another association from requirement to deposit money to redeem all outstanding circulation.
+Section 185, R.S. § 5224; Feb. 18, 1875, ch. 80, § 1, 18 Stat. 320, related to reassignment of bonds to association and redemption of notes.
+Section 186, R.S. § 5225; Feb. 27, 1877, ch. 69, § 1, 19 Stat. 252, related to destruction of redeemed notes by Treasurer.

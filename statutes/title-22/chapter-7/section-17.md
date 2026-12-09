@@ -3,9 +3,9 @@ title: "Section 17 - Tenth replenishment"
 usc_title: 22
 usc_section: "17"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 17"
-generated_at: "2026-11-23T21:25:58.374Z"
+generated_at: "2026-12-06T16:16:13.739Z"
 status: "active"
 ---
 

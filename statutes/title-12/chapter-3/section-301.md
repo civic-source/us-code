@@ -3,9 +3,9 @@ title: "Section 301 - Powers and duties of board of directors; suspension of mem
 usc_title: 12
 usc_section: "301"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 301"
-generated_at: "2026-11-23T21:25:36.782Z"
+generated_at: "2026-12-06T16:15:55.606Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Every Federal reserve bank shall be conducted under the supervision and control 
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 4 (pars.), [38 Stat. 255](https://www.govinfo.gov/link/statute/38/255); June 16, 1933, ch. 89, § 3(a), [48 Stat. 163](https://www.govinfo.gov/link/statute/48/163); Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning act Dec. 23, 1913, ch. 6, 38 Stat. 251, known as the Federal Reserve Act. For complete classification of this Act to the Code, see References in Text note set out under section 226 of this title and Tables.
+Codification Section is comprised of pars. 6 to 8 of section 4 of act Dec. 23, 1913. Pars. 1 to 3 and 25 of section 4 were omitted from the code as executed. Pars. 4 and 5, 9 to 12, 13 to 15, 16 to 21, 22, 24, and 26 of section 4, and par. 23 of section 4 as added June 21, 1917, ch. 32, § 2, 40, Stat. 232, are classified to sections 341, 302, 303, 304, 305, 307, 308, and 306, respectively, of this title.
+Amendments 1933—Act June 16, 1933, among other changes, added all after first sentence in third par.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

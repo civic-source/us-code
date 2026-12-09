@@ -3,9 +3,9 @@ title: "Section 265 - Suspension of entries and imports from designated places t
 usc_title: 42
 usc_section: "265"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 265"
-generated_at: "2026-11-23T21:26:30.395Z"
+generated_at: "2026-12-06T16:16:42.471Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whenever the Surgeon General determines that by reason of the existence of any c
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title III, § 362, [58 Stat. 704](https://www.govinfo.gov/link/statute/58/704).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Executive Documents
+Transfer of Functions Office of Surgeon General abolished by section 3 of Reorg. Plan No. 3 of 1966, eff. June 25, 1966, 31 F.R. 8855, 80 Stat. 1610, and functions thereof transferred to Secretary of Health, Education, and Welfare by section 1 of Reorg. Plan No. 3 of 1966, set out as a note under section 202 of this title. Office of Surgeon General reestablished within the Office of the Assistant Secretary for Health, see Notice of Department of Health and Human Services, Office of the Assistant Secretary for Health, Mar. 30, 1987, 52 F.R. 11754.
+Delegation of Functions For assignment of functions of President under this section, see section 3 of Ex. Ord. No. 13295, Apr. 4, 2003, 68 F.R. 17255, set out as a note under section 264 of this title.

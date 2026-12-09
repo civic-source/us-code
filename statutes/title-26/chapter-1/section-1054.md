@@ -3,9 +3,9 @@ title: "Section 1054 - Certain stock of Federal National Mortgage Association"
 usc_title: 26
 usc_section: "1054"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 1054"
-generated_at: "2026-11-23T21:26:06.462Z"
+generated_at: "2026-12-06T16:16:22.682Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In the case of a share of stock issued pursuant to section 303(c) of the Federal
 ## Source Credit
 
 *(Added [Pub. L. 86–779, § 8(b)](https://www.govinfo.gov/link/plaw/86/public/779), Sept. 14, 1960, [74 Stat. 1003](https://www.govinfo.gov/link/statute/74/1003).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1054 was renumbered section 1063 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to taxable years beginning after Dec. 31, 1959, see section 8(d) of Pub. L. 86–779, set out as an Effective Date of 1960 Amendment note under section 162 of this title.

@@ -3,15 +3,15 @@ title: "Section 8701 - Findings and purposes"
 usc_title: 40
 usc_section: "8701"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 8701"
-generated_at: "2026-11-23T21:26:14.917Z"
+generated_at: "2026-12-06T16:16:32.302Z"
 status: "active"
 ---
 
 # § 8701. Findings and purposes
 
-- **(a)** Congress finds that—
+- **(a)** Findings.— Congress finds that—
   - **(1)** the location of the seat of government in the District of Columbia has brought about the development of a metropolitan region extending well into adjoining territory in Maryland and Virginia;
   - **(2)** effective comprehensive planning is necessary on a regional basis and of continuing importance to the federal establishment;
   - **(3)** the distribution of federal installations throughout the region has been and will continue to be a major influence in determining the extent and character of development;
@@ -19,29 +19,21 @@ status: "active"
   - **(5)** there is an increasing mutuality of interest and responsibility between the various levels of government that calls for coordinate and unified policies in planning both federal and local development in the interest of order and economy;
   - **(6)** there are developmental problems of an interstate character, the planning of which requires collaboration between federal, state, and local governments in the interest of equity and constructive action; and
   - **(7)** the instrumentalities and procedures provided in this chapter will aid in providing Congress with information and advice requisite to legislation.
-- **(b)**
-  - **(1)** The purposes of this chapter (except sections 8733–8736) are—
+- **(b)** Purposes.—
+  - **(1)** In general.— The purposes of this chapter (except sections 8733–8736) are—
     - **(A)** to secure comprehensive planning for the physical development of the National Capital and its environs;
     - **(B)** to provide for the participation of the appropriate planning agencies of the environs in the planning; and
     - **(C)** to establish the agency and procedures requisite to the administration of the functions of the Federal and District Governments related to the planning.
-  - **(2)** The general objective of this chapter (except sections 8733–8736) is to enable appropriate agencies to plan for the development of the federal establishment at the seat of government in a manner—
+  - **(2)** Objective.— The general objective of this chapter (except sections 8733–8736) is to enable appropriate agencies to plan for the development of the federal establishment at the seat of government in a manner—
     - **(A)** consistent with the nature and function of the National Capital and with due regard for the rights and prerogatives of the adjoining States and local governments to exercise control appropriate to their functions; and
     - **(B)** which will, in accordance with present and future needs, best promote public health, safety, morals, order, convenience, prosperity, and the general welfare, as well as efficiency and economy in the process of development.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8701(a) | 40:71(a) (2d sentence). | June 6, 1924, ch. 270, § 1(a) , 43 Stat. 463 ; Apr. 30, 1926, ch. 198 , 44 Stat. 374 ; May 24, 1928, ch. 726 , 45 Stat. 726 ; July 19, 1952, ch. 949, § 1 , 66 Stat. 781 . |
+| 8701(a) | 40:71(a) (2d sentence). | June 6, 1924, ch. 270, § 1(a), 43 Stat. 463; Apr. 30, 1926, ch. 198, 44 Stat. 374; May 24, 1928, ch. 726, 45 Stat. 726; July 19, 1952, ch. 949, § 1, 66 Stat. 781. |
 | 8701(b)(1) | 40:71(a) (1st sentence). |  |
 | 8701(b)(2) | 40:71(a) (last sentence). |  |
 
-
-Findings
-
-Purposes.—
-
-In general
-
-Objective
 
 Historical and Revision Notes
 
@@ -70,3 +62,7 @@ July 19, 1952, ch. 949, § 1
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1216](https://www.govinfo.gov/link/statute/116/1216).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 8701(a) 40:71(a) (2d sentence). June 6, 1924, ch. 270, § 1(a), 43 Stat. 463; Apr. 30, 1926, ch. 198, 44 Stat. 374; May 24, 1928, ch. 726, 45 Stat. 726; July 19, 1952, ch. 949, § 1, 66 Stat. 781. 8701(b)(1) 40:71(a) (1st sentence). 8701(b)(2) 40:71(a) (last sentence). In subsection (a)(7), the words “from time to time” are omitted as unnecessary. In subsection (b), the text of 40:72a, restated as section 8732 of the revised title, is included in the purposes and objectives of this chapter because by its terms, the authority of the National Capital Planning Commission is enlarged as provided in that section.

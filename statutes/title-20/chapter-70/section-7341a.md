@@ -3,9 +3,9 @@ title: "Section 7341a - Purpose"
 usc_title: 20
 usc_section: "7341a"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7341a"
-generated_at: "2026-11-23T21:25:47.574Z"
+generated_at: "2026-12-06T16:16:03.875Z"
 status: "active"
 ---
 
@@ -13,13 +13,16 @@ status: "active"
 
 It is the purpose of this part to address the unique needs of rural school districts that frequently—
 
-  - **(1)** lack the personnel and resources needed to compete effectively for Federal competitive grants; and
-  - **(2)** receive formula grant allocations in amounts too small to be effective in meeting their intended purposes.
-
-Review and Report
-
-Implementation
+- **(1)** lack the personnel and resources needed to compete effectively for Federal competitive grants; and
+- **(2)** receive formula grant allocations in amounts too small to be effective in meeting their intended purposes.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title V, § 5202](https://www.govinfo.gov/link/plaw/89/public/10), formerly title VI, § 6202, as added [Pub. L. 107–110, title VI, § 601](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1891](https://www.govinfo.gov/link/statute/115/1891); renumbered title V, § 5202, [Pub. L. 114–95, title V, § 5001(a)(2)](https://www.govinfo.gov/link/plaw/114/public/95), Dec. 10, 2015, [129 Stat. 2039](https://www.govinfo.gov/link/statute/129/2039), 2040.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5202 of Pub. L. 89–10 was renumbered section 4302 and was classified to section 7221a of this title, prior to repeal by Pub. L. 114–95. Another prior section 5202 of Pub. L. 89–10 was classified to section 7232 of this title, prior to the general amendment of former subchapter V of this chapter by Pub. L. 107–110.
+Statutory Notes and Related Subsidiaries
+Review Relating to Rural Local Educational Agencies Pub. L. 114–95, title V, § 5005, Dec. 10, 2015, 129 Stat. 2045, provided that: “(a) Review and Report.— Not later than 18 months after the date of enactment of this Act [Dec. 10, 2015], the Secretary of Education shall— “(1) review the organization, structure, and process and procedures of the Department of Education for administering its programs and developing policy and regulations, in order to— “(A) assess the methods and manner through which, and the extent to which, the Department of Education takes into account, considers input from, and addresses the unique needs and characteristics of rural schools and rural local educational agencies; and “(B) determine actions that the Department of Education can take to meaningfully increase the consideration and participation of rural schools and rural local educational agencies in the development and execution of the processes, procedures, policies, and regulations of the Department of Education; “(2) make public a preliminary report containing the information described in paragraph (1) and provide Congress and the public with 60 days to comment on the proposed actions described in paragraph (1)(B); and “(3) issue a final report to the Committee on Health, Education, Labor, and Pensions of the Senate, and the Committee on Education and the Workforce of the House of Representatives, which shall describe the final actions developed pursuant to paragraph (1)(B) after taking into account the comments submitted under paragraph (2). “(b) Implementation.— Not later than 2 years after the date of enactment of this Act [Dec. 10, 2015], the Secretary of Education shall— “(1) carry out each action described in the report under subsection (a)(3); or “(2) in a case in which an action is not carried out, provide a written explanation to the Committee on Health, Education, Labor, and Pensions of the Senate and the Committee on Education and the Workforce of the House of Representatives of why the action was not carried out.”

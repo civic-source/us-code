@@ -3,17 +3,17 @@ title: "Section 313 - Nontraditional and Emerging Transportation Technology Coun
 usc_title: 49
 usc_section: "313"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 313"
-generated_at: "2026-11-23T21:26:40.590Z"
+generated_at: "2026-12-06T16:16:52.779Z"
 status: "active"
 ---
 
 # § 313. Nontraditional and Emerging Transportation Technology Council
 
-- **(a)** Not later than 180 days after the date of enactment of this section, the Secretary of Transportation (referred to in this section as the “Secretary”) shall establish a council, to be known as the “Nontraditional and Emerging Transportation Technology Council” (referred to in this section as the “Council”), to address coordination on emerging technology issues across all modes of transportation.
-- **(b)**
-  - **(1)** The Council shall be composed of—
+- **(a)** Establishment.— Not later than 180 days after the date of enactment of this section, the Secretary of Transportation (referred to in this section as the “Secretary”) shall establish a council, to be known as the “Nontraditional and Emerging Transportation Technology Council” (referred to in this section as the “Council”), to address coordination on emerging technology issues across all modes of transportation.
+- **(b)** Membership.—
+  - **(1)** In general.— The Council shall be composed of—
     - **(A)** the Secretary, who shall serve as an ex officio member of the Council;
     - **(B)** the Deputy Secretary of Transportation;
     - **(C)** the Under Secretary of Transportation for Policy;
@@ -30,10 +30,10 @@ status: "active"
     - **(N)** the Administrator of the National Highway Traffic Safety Administration;
     - **(O)** the Administrator of the Pipeline and Hazardous Materials Safety Administration; and
     - **(P)** any other official of the Department of Transportation, as determined by the Secretary.
-  - **(2)**
-    - **(A)** The Deputy Secretary of Transportation (or a designee) shall serve as Chair of the Council.
-    - **(B)** The Under Secretary of Transportation for Policy (or a designee) shall serve as Vice Chair of the Council.
-- **(c)** The Council shall—
+  - **(2)** Chair and vice chair.—
+    - **(A)** Chair.— The Deputy Secretary of Transportation (or a designee) shall serve as Chair of the Council.
+    - **(B)** Vice chair.— The Under Secretary of Transportation for Policy (or a designee) shall serve as Vice Chair of the Council.
+- **(c)** Duties.— The Council shall—
   - **(1)** identify and resolve jurisdictional and regulatory gaps or inconsistencies associated with nontraditional and emerging transportation technologies, modes, or projects pending or brought before the Department of Transportation to reduce, to the maximum extent practicable, impediments to the prompt and safe deployment of new and innovative transportation technology, including with respect to—
     - **(A)** safety oversight;
     - **(B)** environmental review; and
@@ -41,40 +41,21 @@ status: "active"
   - **(2)** coordinate the response of the Department of Transportation to nontraditional and emerging transportation technology projects;
   - **(3)** engage with stakeholders in nontraditional and emerging transportation technology projects; and
   - **(4)** develop and establish Department of Transportation-wide processes, solutions, and best practices for identifying and managing nontraditional and emerging transportation technology projects.
-- **(d)** Not later than 1 year after the date of enactment of this section, the Council shall—
+- **(d)** Best Practices.— Not later than 1 year after the date of enactment of this section, the Council shall—
   - **(1)** publish initial guidelines to achieve the purposes described in subsection (c)(4); and
   - **(2)** promote each modal administration within the Department of Transportation to further test and support the advancement of nontraditional and emerging transportation technologies not specifically considered by the Council.
-- **(e)** The Office of the Secretary shall provide support for the Council.
-- **(f)** The Council shall meet not less frequently than 4 times per year, at the call of the Chair.
-- **(g)** For each nontraditional or emerging transportation technology, mode, or project associated with a jurisdictional or regulatory gap or inconsistency identified under subsection (c)(1), the Chair of the Council shall—
+- **(e)** Support.— The Office of the Secretary shall provide support for the Council.
+- **(f)** Meetings.— The Council shall meet not less frequently than 4 times per year, at the call of the Chair.
+- **(g)** Lead Modal Administration.— For each nontraditional or emerging transportation technology, mode, or project associated with a jurisdictional or regulatory gap or inconsistency identified under subsection (c)(1), the Chair of the Council shall—
   - **(1)** designate a lead modal administration of the Department of Transportation for review of the technology, mode, or project; and
   - **(2)** arrange for the detailing of staff between modal administrations or offices of the Department of Transportation as needed to maximize the sharing of experience and expertise.
-- **(h)** Not later than 1 year after the date of establishment of the Council, and not less frequently than annually thereafter until December 31, 2026 , the Council shall post on a publicly accessible website a report describing the activities of the Council during the preceding calendar year.
-
-Establishment
-
-Membership.—
-
-In general
-
-Chair and vice chair.—
-
-Chair
-
-Vice chair
-
-Duties
-
-Best Practices
-
-Support
-
-Meetings
-
-Lead Modal Administration
-
-Transparency
+- **(h)** Transparency.— Not later than 1 year after the date of establishment of the Council, and not less frequently than annually thereafter until December 31, 2026, the Council shall post on a publicly accessible website a report describing the activities of the Council during the preceding calendar year.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–58, div. B, title V, § 25008(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 850](https://www.govinfo.gov/link/statute/135/850).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsecs. (a) and (d), is the date of enactment of Pub. L. 117–58, which was approved Nov. 15, 2021.

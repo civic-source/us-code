@@ -1,13 +1,17 @@
 ---
-title: "Section 451 - Repealed. Pub. L. 104–333, div. I, title VIII, § 801 , Nov. 12, 1996 , 110 Stat. 4186"
+title: "Section 451 - Repealed. Pub. L. 104–333, div. I, title VIII, § 801, Nov. 12, 1996, 110 Stat. 4186"
 usc_title: 16
 usc_section: "451"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 451"
-generated_at: "2026-11-23T21:25:51.543Z"
+generated_at: "2026-12-06T16:16:07.064Z"
 status: "repealed"
 ---
 
-# § 451. Repealed. Pub. L. 104–333, div. I, title VIII, § 801 , Nov. 12, 1996 , 110 Stat. 4186
+# § 451. Repealed. Pub. L. 104–333, div. I, title VIII, § 801, Nov. 12, 1996, 110 Stat. 4186
 
+
+## Notes
+
+Section, acts Aug. 24, 1912, ch. 355, § 1, 37 Stat. 460; July 1, 1918, ch. 113, § 1, 40 Stat. 677; Feb. 13, 1940, ch. 30, 54 Stat. 36, related to limit on cost of buildings erected in national parks.

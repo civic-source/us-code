@@ -3,9 +3,9 @@ title: "Section 9801 - Definitions"
 usc_title: 5
 usc_section: "9801"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9801"
-generated_at: "2026-11-23T21:25:23.463Z"
+generated_at: "2026-12-06T16:15:41.475Z"
 status: "active"
 ---
 
@@ -13,20 +13,25 @@ status: "active"
 
 For purposes of this chapter—
 
-  - **(1)** the term “Administration” means the National Aeronautics and Space Administration;
-  - **(2)** the term “Administrator” means the Administrator of the National Aeronautics and Space Administration;
-  - **(3)** the term “critical need” means a specific and important safety, management, engineering, science, research, or operations requirement of the Administration’s mission that the Administration is unable to fulfill because the Administration lacks the appropriate employees because—
-    - **(A)** of the inability to fill positions; or
-    - **(B)** employees do not possess the requisite skills;
-  - **(4)** the term “employee” means an individual employed in or under the Administration;
-  - **(5)** the term “workforce plan” means the plan required under section 9802(a);
-  - **(6)** the term “appropriate committees of Congress” means—
-    - **(A)** the Committees on Government Reform, Science, and Appropriations of the House of Representatives; and
-    - **(B)** the Committees on Governmental Affairs, Commerce, Science, and Transportation, and Appropriations of the Senate;
-  - **(7)** the term “redesignation bonus” means a bonus under section 9804 paid to an individual described in subsection (a)(2) thereof;
-  - **(8)** the term “supervisor” has the meaning given such term by section 7103(a)(10); and
-  - **(9)** the term “management official” has the meaning given such term by section 7103(a)(11).
+- **(1)** the term “Administration” means the National Aeronautics and Space Administration;
+- **(2)** the term “Administrator” means the Administrator of the National Aeronautics and Space Administration;
+- **(3)** the term “critical need” means a specific and important safety, management, engineering, science, research, or operations requirement of the Administration’s mission that the Administration is unable to fulfill because the Administration lacks the appropriate employees because—
+  - **(A)** of the inability to fill positions; or
+  - **(B)** employees do not possess the requisite skills;
+- **(4)** the term “employee” means an individual employed in or under the Administration;
+- **(5)** the term “workforce plan” means the plan required under section 9802(a);
+- **(6)** the term “appropriate committees of Congress” means—
+  - **(A)** the Committees on Government Reform, Science, and Appropriations of the House of Representatives; and
+  - **(B)** the Committees on Governmental Affairs, Commerce, Science, and Transportation, and Appropriations of the Senate;
+- **(7)** the term “redesignation bonus” means a bonus under section 9804 paid to an individual described in subsection (a)(2) thereof;
+- **(8)** the term “supervisor” has the meaning given such term by section 7103(a)(10); and
+- **(9)** the term “management official” has the meaning given such term by section 7103(a)(11).
 
 ## Source Credit
 
 *(Added [Pub. L. 108–201, § 3(a)](https://www.govinfo.gov/link/plaw/108/public/201), Feb. 24, 2004, [118 Stat. 461](https://www.govinfo.gov/link/statute/118/461).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on Oversight and Accountability of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 5, One Hundred Nineteenth Congress, Jan. 3, 2025. Committee on Science of House of Representatives changed to Committee on Science and Technology of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Science and Technology of House of Representatives changed to Committee on Science, Space, and Technology of House of Representatives by House Resolution No. 5, One Hundred Twelfth Congress, Jan. 5, 2011. Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004.

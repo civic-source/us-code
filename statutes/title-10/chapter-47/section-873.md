@@ -3,9 +3,9 @@ title: "Section 873 - Art. 73. Petition for a new trial"
 usc_title: 10
 usc_section: "873"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 873"
-generated_at: "2026-11-23T21:25:32.344Z"
+generated_at: "2026-12-06T16:15:50.634Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ At any time within three years after the date of the entry of judgment under sec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 873 | 50:660. | May 5, 1950, ch. 169, § 1 (Art. 73), 64 Stat. 132 . |
+| 873 | 50:660. | May 5, 1950, ch. 169, § 1 (Art. 73), 64 Stat. 132. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,12 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 63; [Pub. L. 90–632, § 2(33)](https://www.govinfo.gov/link/plaw/90/public/632), Oct. 24, 1968, [82 Stat. 1342](https://www.govinfo.gov/link/statute/82/1342); [Pub. L. 103–337, div. A, title IX, § 924(c)(1)](https://www.govinfo.gov/link/plaw/103/public/337), (2), Oct. 5, 1994, [108 Stat. 2831](https://www.govinfo.gov/link/statute/108/2831); [Pub. L. 114–328, div. E, title LIX, § 5336](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2937](https://www.govinfo.gov/link/statute/130/2937).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 873 50:660. May 5, 1950, ch. 169, § 1 (Art. 73), 64 Stat. 132. The words “the ground” are substituted for the word “grounds”. The words “as the case may be” are substituted for the word “respectively”, since the prescribed action is alternative, not distributive.
+Editorial Notes
+Amendments 2016—Pub. L. 114–328 substituted “three years after the date of the entry of judgment under section 860c of this title (article 60c)” for “two years after approval by the convening authority of a court-martial sentence”. 1994—Pub. L. 103–337 substituted “Court of Criminal Appeals” for “Court of Military Review” and “Court of Appeals for the Armed Forces” for “Court of Military Appeals”. 1968—Pub. L. 90–632 extended time during which accused may petition Judge Advocate General for a new trial from 1 to 2 years and struck out provisions which limited right to petition for a new trial to cases of death, dismissal, a punitive discharge, or a year or more in confinement.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2016 Amendment Amendment by Pub. L. 114–328 effective on Jan. 1, 2019, as designated by the President, with implementing regulations and provisions relating to applicability to various situations, see section 5542 of Pub. L. 114–328 and Ex. Ord. No. 13825, set out as notes under section 801 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–632 to apply in the case of all court-martial sentences approved by the convening authority on or after, or not more than two years before Oct. 24, 1968, see section 4(c) of Pub. L. 90–632, set out as a note under section 801 of this title.

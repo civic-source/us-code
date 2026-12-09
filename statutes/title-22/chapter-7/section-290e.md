@@ -3,9 +3,9 @@ title: "Section 290e - Congressional declaration of policy"
 usc_title: 22
 usc_section: "290e"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 290e"
-generated_at: "2026-11-23T21:25:58.373Z"
+generated_at: "2026-12-06T16:16:13.736Z"
 status: "active"
 ---
 

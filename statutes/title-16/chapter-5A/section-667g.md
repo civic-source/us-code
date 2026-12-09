@@ -3,9 +3,9 @@ title: "Section 667g - Requisition of surplus grain; prevention of starvation of
 usc_title: 16
 usc_section: "667g"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 667g"
-generated_at: "2026-11-23T21:25:51.708Z"
+generated_at: "2026-12-06T16:16:07.270Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For the purpose of meeting emergency situations caused by adverse weather condit
 ## Source Credit
 
 *([Pub. L. 87–152, § 1](https://www.govinfo.gov/link/plaw/87/public/152), Aug. 17, 1961, [75 Stat. 389](https://www.govinfo.gov/link/statute/75/389).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 447 of Title 7, Agriculture, prior to editorial reclassification and renumbering as this section.

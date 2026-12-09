@@ -3,9 +3,9 @@ title: "Section 504 - National Guard schools and small arms competitions"
 usc_title: 32
 usc_section: "504"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 504"
-generated_at: "2026-11-23T21:26:08.294Z"
+generated_at: "2026-12-06T16:16:24.793Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 504(a) 504(b) | 32:64 (1st sentence). 32:64 (less 1st sentence). | June 3, 1916, ch. 134, § 97 (less last sentence); restated May 28, 1926, ch. 417, § 2 (less last sentence), 44 Stat. 674 . |
+| 504(a) 504(b) | 32:64 (1st sentence). 32:64 (less 1st sentence). | June 3, 1916, ch. 134, § 97 (less last sentence); restated May 28, 1926, ch. 417, § 2 (less last sentence), 44 Stat. 674. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,9 @@ May 28, 1926, ch. 417, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 611; [Pub. L. 88–621, § 1(2)](https://www.govinfo.gov/link/plaw/88/public/621), Oct. 3, 1964, [78 Stat. 999](https://www.govinfo.gov/link/statute/78/999); [Pub. L. 100–456, div. A, title XII, § 1234(b)(1)](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 2059](https://www.govinfo.gov/link/statute/102/2059).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 504(a) 504(b) 32:64 (1st sentence). 32:64 (less 1st sentence). June 3, 1916, ch. 134, § 97 (less last sentence); restated May 28, 1926, ch. 417, § 2 (less last sentence), 44 Stat. 674. In subsection (a), the word “members” is substituted for the words “officers, warrant officers, and enlisted men”. The words “for the purpose” and “for that purpose” are omitted as surplusage. In subsection (b), the words “Assemblies under subsection (a)” are substituted for the words “such assemblages”. The words “for members of the National Guard of a State or Territory, Puerto Rico, the Canal Zone, or the District of Columbia * * * inside or outside of its boundaries” are substituted for the words “either within or without the State, Territory, or District of Columbia, to which the members of the National Guard designated to attend them shall belong”.
+Editorial Notes
+Amendments 1988—Subsec. (b). Pub. L. 100–456 struck out “the Canal Zone,” after “Puerto Rico,”. 1964—Pub. L. 88–621 substituted provisions authorizing the Secretaries of the Army and of the Air Force to issue regulations, for provisions authorizing the President to issue regulations, and provided that members of the National Guard may conduct or attend schools conducted by the National Guard.

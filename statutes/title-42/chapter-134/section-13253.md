@@ -3,20 +3,20 @@ title: "Section 13253 - Replacement fuel demand estimates and supply information
 usc_title: 42
 usc_section: "13253"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13253"
-generated_at: "2026-11-23T21:26:33.585Z"
+generated_at: "2026-12-06T16:16:45.861Z"
 status: "active"
 ---
 
 # § 13253. Replacement fuel demand estimates and supply information
 
-- **(a)** Not later than October 1, 1993 , and annually thereafter, the Secretary, in consultation with the Administrator, the Secretary of Transportation, and other appropriate State and Federal officials, shall estimate for the following calendar year—
+- **(a)** Estimates Not later than October 1, 1993, and annually thereafter, the Secretary, in consultation with the Administrator, the Secretary of Transportation, and other appropriate State and Federal officials, shall estimate for the following calendar year—
   - **(1)** the number of each type of alternative fueled vehicle likely to be in use in the United States;
   - **(2)** the probable geographic distribution of such vehicles;
   - **(3)** the amount and distribution of each type of replacement fuel; and
   - **(4)** the greenhouse gas emissions likely to result from replacement fuel use.
-- **(b)** Beginning on October 1, 1994 , the Secretary shall annually require—
+- **(b)** Information Beginning on October 1, 1994, the Secretary shall annually require—
   - **(1)** fuel suppliers to report to the Secretary on the amount of each type of replacement fuel that such supplier—
     - **(A)** has supplied in the previous calendar year; and
     - **(B)** plans to supply for the following calendar year;
@@ -24,7 +24,7 @@ status: "active"
     - **(A)** has made available in the previous calendar year; and
     - **(B)** plans to make available for the following calendar year; and
   - **(3)** such fuel suppliers to provide the Secretary information necessary to determine the greenhouse gas emissions from the replacement fuels used, taking into account the entire fuel cycle.
-- **(c)** Information provided to the Secretary under subsection (b) shall be subject to applicable provisions of law protecting the confidentiality of trade secrets and business and financial information, including section 1905 of title 18 .
+- **(c)** Protection of information Information provided to the Secretary under subsection (b) shall be subject to applicable provisions of law protecting the confidentiality of trade secrets and business and financial information, including section 1905 of title 18.
 
 ## Source Credit
 

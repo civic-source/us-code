@@ -3,11 +3,16 @@ title: "Section 888 - Omitted"
 usc_title: 33
 usc_section: "888"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 888"
-generated_at: "2026-11-23T21:26:11.344Z"
+generated_at: "2026-12-06T16:16:27.371Z"
 status: "omitted"
 ---
 
 # § 888. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, R.S. §§ 264, 4690; acts Feb. 14, 1903, ch. 552, §§ 4, 10, 32 Stat. 826, 829; Mar. 4, 1913, ch. 141, § 1, 37 Stat. 736; June 5, 1920, ch. 235, § 1, 41 Stat. 929, relating to an annual statement on coast surveys by the Coast and Geodetic Survey [now the National Ocean Survey], was partially repealed by acts May 29, 1928, ch. 901, § 1(104), 45 Stat. 994; Aug. 7, 1946, ch. 770, § 1(5), 60 Stat. 866; and Aug. 30, 1954, ch. 1076, § 1(13), 68 Stat. 967.

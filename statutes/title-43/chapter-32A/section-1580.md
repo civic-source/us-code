@@ -3,9 +3,9 @@ title: "Section 1580 - Definitions"
 usc_title: 43
 usc_section: "1580"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1580"
-generated_at: "2026-11-23T21:26:19.847Z"
+generated_at: "2026-12-06T16:16:35.004Z"
 status: "active"
 ---
 

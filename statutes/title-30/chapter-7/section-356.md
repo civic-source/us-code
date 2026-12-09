@@ -3,9 +3,9 @@ title: "Section 356 - Furnishing description of lands and title documents; recor
 usc_title: 30
 usc_section: "356"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 356"
-generated_at: "2026-11-23T21:26:00.381Z"
+generated_at: "2026-12-06T16:16:16.084Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon request by the Secretary, the heads of all executive departments, independe
 ## Source Credit
 
 *(Aug. 7, 1947, ch. 513, § 7, [61 Stat. 915](https://www.govinfo.gov/link/statute/61/915).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions See note set out under section 1 of this title.

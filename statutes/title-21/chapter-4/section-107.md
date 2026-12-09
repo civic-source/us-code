@@ -3,11 +3,16 @@ title: "Section 107 - Omitted"
 usc_title: 21
 usc_section: "107"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 107"
-generated_at: "2026-11-23T21:25:55.956Z"
+generated_at: "2026-12-06T16:16:11.113Z"
 status: "omitted"
 ---
 
 # §§ 106, 107. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Sections, acts Aug. 10, 1917, ch. 52, § 9, 40 Stat. 275; Nov. 21, 1918, ch. 212, § 3, 40 Stat. 1048, related to slaughter of tick-infested cattle. Section 12 of act Aug. 10, 1917, provided that the act should cease to be in effect when the national emergency resulting from World War I had passed.

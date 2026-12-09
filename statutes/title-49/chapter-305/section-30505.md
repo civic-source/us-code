@@ -3,27 +3,23 @@ title: "Section 30505 - Penalties and enforcement"
 usc_title: 49
 usc_section: "30505"
 chapter: 305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 30505"
-generated_at: "2026-11-23T21:26:40.771Z"
+generated_at: "2026-12-06T16:16:53.098Z"
 status: "active"
 ---
 
 # § 30505. Penalties and enforcement
 
-- **(a)** An individual or entity violating this chapter is liable to the United States Government for a civil penalty of not more than $1,000 for each violation.
-- **(b)**
+- **(a)** Penalty.— An individual or entity violating this chapter is liable to the United States Government for a civil penalty of not more than $1,000 for each violation.
+- **(b)** Collection and Compromise.—
   - **(1)** The Attorney General shall impose a civil penalty under this section. The Attorney General shall bring a civil action to collect the penalty. The Attorney General may compromise the amount of the penalty. In determining the amount of the penalty or compromise, the Attorney General shall consider the appropriateness of the penalty to the size of the business of the individual or entity charged and the gravity of the violation.
   - **(2)** The Government may deduct the amount of a civil penalty imposed or compromised under this section from amounts it owes the individual or entity liable for the penalty.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30505 | 15:2044(c). | Oct. 25, 1992 , Pub. L. 102–519, § 204(c) , 106 Stat. 3393 . |
+| 30505 | 15:2044(c). | Oct. 25, 1992, Pub. L. 102–519, § 204(c), 106 Stat. 3393. |
 
-
-Penalty
-
-Collection and Compromise
 
 Historical and Revision Notes
 
@@ -38,3 +34,9 @@ Pub. L. 102–519, § 204(c)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 983](https://www.govinfo.gov/link/statute/108/983); [Pub. L. 104–152, § 3(a)](https://www.govinfo.gov/link/plaw/104/public/152), July 2, 1996, [110 Stat. 1384](https://www.govinfo.gov/link/statute/110/1384).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30505 15:2044(c). Oct. 25, 1992, Pub. L. 102–519, § 204(c), 106 Stat. 3393. In subsection (a), the words “An individual or entity violating this chapter is liable to the United States Government for a civil penalty of” are substituted for “Whoever violates this section may be assessed a civil penalty of not to exceed” for clarity and consistency in the revised title and with other titles of the United States Code. In subsection (b), the words “individual or entity” are substituted for “person” for clarity and consistency with the source provisions restated in the revised chapter. In subsection (b)(1), the words “The Secretary of Transportation shall impose a civil penalty under this section. The Attorney General shall bring a civil action to collect the penalty” are substituted for “Any such penalty shall be assessed by the Secretary and collected in a civil action brought by the Attorney General of the United States” for clarity and consistency in the revised title and with other titles of the Code. In subsection (b)(2), the words “penalty imposed or compromised” are substituted for “such penalty, finally determined, or the amount agreed upon in compromise”, and the words “liable for the penalty” are substituted for “charged”, for clarity and consistency in the revised title and other titles of the Code.
+Editorial Notes
+Amendments 1996—Subsec. (b)(1). Pub. L. 104–152 substituted “Attorney General shall impose” for “Secretary of Transportation shall impose”, “Attorney General may compromise” for “Secretary may compromise”, and “Attorney General shall consider” for “Secretary shall consider”.

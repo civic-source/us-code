@@ -3,9 +3,9 @@ title: "Section 545a - Discontinuance"
 usc_title: 33
 usc_section: "545a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 545a"
-generated_at: "2026-11-23T21:26:11.314Z"
+generated_at: "2026-12-06T16:16:27.315Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For preliminary examinations and surveys authorized in previous river and harbor
 ## Source Credit
 
 *([Pub. L. 85–500, title I, § 105](https://www.govinfo.gov/link/plaw/85/public/500), July 3, 1958, [72 Stat. 300](https://www.govinfo.gov/link/statute/72/300).)*
+
+## Notes
+
+Editorial Notes
+References in Text Previous river and harbor and flood-control Acts, referred to in text, means those acts prior to the River and Harbor Act of 1958 and the Flood Control Act of 1958, titles I and II, respectively, of Pub. L. 85–500.

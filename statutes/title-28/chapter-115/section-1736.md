@@ -3,9 +3,9 @@ title: "Section 1736 - Congressional Journals"
 usc_title: 28
 usc_section: "1736"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1736"
-generated_at: "2026-11-23T21:26:01.102Z"
+generated_at: "2026-12-06T16:16:16.865Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Extracts from the Journals of the Senate and the House of Representatives, and f
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 947](https://www.govinfo.gov/link/statute/62/947).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 676 (R.S. § 895). Changes in phraseology were made.

@@ -3,9 +3,9 @@ title: "Section 195 - Gifts, bequests, or devises for benefit of National Arbore
 usc_title: 20
 usc_section: "195"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 195"
-generated_at: "2026-11-23T21:25:46.955Z"
+generated_at: "2026-12-06T16:16:03.380Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Notwithstanding any other provision of law, the Secretary of Agriculture is auth
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 505, § 5, as added [Pub. L. 94–129](https://www.govinfo.gov/link/plaw/94/public/129), Nov. 13, 1975, [89 Stat. 683](https://www.govinfo.gov/link/statute/89/683); amended [Pub. L. 104–127, title VIII, § 890(a)](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1181](https://www.govinfo.gov/link/statute/110/1181).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–127 inserted “solicit,” after “authorized to” in first sentence.

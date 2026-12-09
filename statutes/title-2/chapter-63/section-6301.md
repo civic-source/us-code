@@ -3,9 +3,9 @@ title: "Section 6301 - Senators’ salaries"
 usc_title: 2
 usc_section: "6301"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6301"
-generated_at: "2026-11-23T21:25:21.349Z"
+generated_at: "2026-12-06T16:15:39.698Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Senators elected, whose term of office begins on the 3d day of January, and whos
 ## Source Credit
 
 *(June 19, 1934, ch. 648, title I, § 1, [48 Stat. 1022](https://www.govinfo.gov/link/statute/48/1022); [Pub. L. 97–51, § 112(b)(2)](https://www.govinfo.gov/link/plaw/97/public/51), Oct. 1, 1981, [95 Stat. 963](https://www.govinfo.gov/link/statute/95/963).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 33 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1981—Pub. L. 97–51 struck out “monthly” after “may receive their compensation”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1981 Amendment Pub. L. 97–51, § 112(e), Oct. 1, 1981, 95 Stat. 963, provided that: “The amendments and repeals made by this section [enacting section 5303 of this title and amending this section and sections 5306 and 4591 of this title] shall be effective in the case of compensation payable for months after December 1981.”

@@ -3,17 +3,25 @@ title: "Section 11 - Delegation of powers and duties by Secretary of the Interio
 usc_title: 16
 usc_section: "11"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 11"
-generated_at: "2026-11-23T21:25:51.695Z"
+generated_at: "2026-12-06T16:16:07.259Z"
 status: "active"
 ---
 
 # § 590z–11. Delegation of powers and duties by Secretary of the Interior
 
-For the purpose of facilitating and simplifying the administration of the Federal reclamation laws (Act of June 17, 1902 , 32 Stat. 388 , and Acts amendatory thereof or supplementary thereto) and the Act of August 11, 1939 ( 53 Stat. 1418 ), as amended [ 16 U.S.C. 590y et seq.], the Secretary of the Interior is authorized to delegate, from time to time and to the extent and under such regulations as he deems proper, his powers and duties under said laws to the Commissioner of Reclamation, an Assistant Commissioner, or the officer in charge of any office, division, district, or project of the Bureau of Reclamation.
+For the purpose of facilitating and simplifying the administration of the Federal reclamation laws (Act of June 17, 1902, 32 Stat. 388, and Acts amendatory thereof or supplementary thereto) and the Act of August 11, 1939 (53 Stat. 1418), as amended [16 U.S.C. 590y et seq.], the Secretary of the Interior is authorized to delegate, from time to time and to the extent and under such regulations as he deems proper, his powers and duties under said laws to the Commissioner of Reclamation, an Assistant Commissioner, or the officer in charge of any office, division, district, or project of the Bureau of Reclamation.
 
 
 ## Source Credit
 
 *(Dec. 19, 1941, ch. 595, [55 Stat. 842](https://www.govinfo.gov/link/statute/55/842).)*
+
+## Notes
+
+Editorial Notes
+References in Text Act of June 17, 1902, referred to in text, is act June 17, 1902, ch. 1093, 32 Stat. 388, popularly known as the Reclamation Act, which is classified generally to chapter 12 (§ 371 et seq.) of Title 43, Public Lands. For complete classification of this Act to the Code, see Short Title note set out under section 371 of Title 43 and Tables. Act of August 11, 1939, referred to in text, is act Aug. 11, 1939, ch. 717, 53 Stat. 1418, which is classified generally to this subchapter. For complete classification of this Act to the Code, see Tables.
+Codification This section was not enacted as part of act Aug. 11, 1939, ch. 717, 53 Stat. 1418, which comprises this subchapter.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

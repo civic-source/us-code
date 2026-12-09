@@ -3,9 +3,9 @@ title: "Section 1650 - Appointments of representatives and panel members under C
 usc_title: 22
 usc_section: "1650"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1650"
-generated_at: "2026-11-23T21:25:58.412Z"
+generated_at: "2026-12-06T16:16:13.808Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The President may make such appointments of representatives and panel members as
 ## Source Credit
 
 *([Pub. L. 89–532, § 2](https://www.govinfo.gov/link/plaw/89/public/532), Aug. 11, 1966, [80 Stat. 344](https://www.govinfo.gov/link/statute/80/344).)*
+
+## Notes
+
+Editorial Notes
+References in Text The convention, referred to in text, is the Convention on the Settlement of Investment Disputes Between States and Nationals of Other States which was signed on Aug. 27, 1965, approved by the Senate on May 16, 1966, and ratified by the President on June 1, 1966.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 89–532, § 1, Aug. 11, 1966, 80 Stat. 344, provided: “That this Act [enacting this chapter] may be cited as the ‘Convention on the Settlement of Investment Disputes Act of 1966’.”

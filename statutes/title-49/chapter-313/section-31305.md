@@ -3,15 +3,15 @@ title: "Section 31305 - General driver fitness, testing, and training"
 usc_title: 49
 usc_section: "31305"
 chapter: 313
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 31305"
-generated_at: "2026-11-23T21:26:40.790Z"
+generated_at: "2026-12-06T16:16:53.130Z"
 status: "active"
 ---
 
 # § 31305. General driver fitness, testing, and training
 
-- **(a)** The Secretary of Transportation shall prescribe regulations on minimum standards for testing and ensuring the fitness of an individual operating a commercial motor vehicle. The regulations—
+- **(a)** Minimum Standards for Testing and Fitness.— The Secretary of Transportation shall prescribe regulations on minimum standards for testing and ensuring the fitness of an individual operating a commercial motor vehicle. The regulations—
   - **(1)** shall prescribe minimum standards for written and driving tests of an individual operating a commercial motor vehicle;
   - **(2)** shall require an individual who operates or will operate a commercial motor vehicle to take a driving test in a vehicle representative of the type of vehicle the individual operates or will operate;
   - **(3)** shall prescribe minimum testing standards for the operation of a commercial motor vehicle and may prescribe different minimum testing standards for different classes of commercial motor vehicles;
@@ -31,12 +31,12 @@ status: "active"
   - **(8)** may require—
     - **(A)** issuance of a certification of fitness to operate a commercial motor vehicle to an individual passing the tests; and
     - **(B)** the individual to have a copy of the certification in the individual’s possession when the individual is operating a commercial motor vehicle.
-- **(b)**
+- **(b)** Requirements for Operating Vehicles.—
   - **(1)** Except as provided in paragraph (2) of this subsection, an individual may operate a commercial motor vehicle only if the individual has passed written and driving tests that meet the minimum standards prescribed by the Secretary under subsection (a) of this section to operate the vehicle and has a commercial driver’s license to operate the vehicle.
   - **(2)** The Secretary may prescribe regulations providing that an individual may operate a commercial motor vehicle for not more than 90 days if the individual—
     - **(A)** passes a driving test for operating a commercial motor vehicle that meets the minimum standards prescribed under subsection (a) of this section; and
     - **(B)** has a driver’s license that is not suspended, revoked, or canceled.
-- **(c)** Not later than 1 year after the date of enactment of the Commercial Motor Vehicle Safety Enhancement Act of 2012, the Secretary shall issue final regulations establishing minimum entry-level training requirements for an individual operating a commercial motor vehicle—
+- **(c)** Standards for Training.— Not later than 1 year after the date of enactment of the Commercial Motor Vehicle Safety Enhancement Act of 2012, the Secretary shall issue final regulations establishing minimum entry-level training requirements for an individual operating a commercial motor vehicle—
   - **(1)** addressing the knowledge and skills that—
     - **(A)** are necessary for an individual operating a commercial motor vehicle to safely operate a commercial motor vehicle; and
     - **(B)** must be acquired before obtaining a commercial driver’s license for the first time or upgrading from one class of commercial driver’s license to another class;
@@ -44,19 +44,19 @@ status: "active"
   - **(3)** requiring effective instruction to acquire the knowledge, skills, and training referred to in paragraphs (1) and (2), including classroom and behind-the-wheel instruction;
   - **(4)** requiring certification that an individual operating a commercial motor vehicle meets the requirements established by the Secretary; and
   - **(5)** requiring a training provider (including a public or private driving school, motor carrier, or owner or operator of a commercial motor vehicle) that offers training that results in the issuance of a certification to an individual under paragraph (4) to demonstrate that the training meets the requirements of the regulations, through a process established by the Secretary.
-- **(d)**
-  - **(1)** Not later than December 31, 2016 , the Secretary shall modify the regulations prescribed under subsections (a) and (c) to—
+- **(d)** Standards for Training and Testing of Operators Who Are Members of the Armed Forces, Reservists, or Veterans.—
+  - **(1)** In general.— Not later than December 31, 2016, the Secretary shall modify the regulations prescribed under subsections (a) and (c) to—
     - **(A)** exempt a covered individual from all or a portion of a driving test if the covered individual had experience in the armed forces or reserve components driving vehicles similar to a commercial motor vehicle;
     - **(B)** ensure that a covered individual may apply for an exemption under subparagraph (A)—
       - **(i)** while serving in the armed forces or reserve components; and
       - **(ii)** during the 1-year period beginning on the date on which such individual separates from service in the armed forces or reserve components; and
     - **(C)** credit the training and knowledge a covered individual received in the armed forces or reserve components driving vehicles similar to a commercial motor vehicle for purposes of satisfying minimum standards for training and knowledge.
-  - **(2)** In this subsection, the following definitions apply:
-    - **(A)** The term “armed forces” has the meaning given that term in section 101(a) of title 10 .
-    - **(B)** The term “covered individual” means an individual over the age of 21 years who is—
+  - **(2)** Definitions.— In this subsection, the following definitions apply:
+    - **(A)** Armed forces.— The term “armed forces” has the meaning given that term in section 101(a) of title 10.
+    - **(B)** Covered individual.— The term “covered individual” means an individual over the age of 21 years who is—
       - **(i)** a current or former member of the armed forces; or
       - **(ii)** a current or former member of one of the reserve components.
-    - **(C)** The term “reserve components” means—
+    - **(C)** Reserve components.— The term “reserve components” means—
       - **(i)** the Army National Guard of the United States;
       - **(ii)** the Army Reserve;
       - **(iii)** the Navy Reserve;
@@ -67,27 +67,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31305(a) | 49 App.:2704(a). | Oct. 27, 1986 , Pub. L. 99–570, § 12005(a) , (b), 100 Stat. 3207–171 . |
+| 31305(a) | 49 App.:2704(a). | Oct. 27, 1986, Pub. L. 99–570, § 12005(a), (b), 100 Stat. 3207–171. |
 | 31305(b) | 49 App.:2704(b). |  |
 
-
-Minimum Standards for Testing and Fitness
-
-Requirements for Operating Vehicles
-
-Standards for Training
-
-Standards for Training and Testing of Operators Who Are Members of the Armed Forces, Reservists, or Veterans.—
-
-In general
-
-Definitions
-
-Armed forces
-
-Covered individual
-
-Reserve components
 
 Historical and Revision Notes
 
@@ -101,68 +83,31 @@ Pub. L. 99–570, § 12005(a)
 
 31305(b)
 
-In General
-
-Permanent Waiver
-
-Report
-
-“Not later than 18 months after the date of enactment of this Act [ Dec. 4, 2015 ], and each year thereafter, the Administrator of the Federal Motor Carrier Safety Administration shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report that—
-
-“The Secretary [of Transportation] shall allow a State, at the discretion of the State, to waive the requirement for a holder of a Class A commercial driver’s license to obtain a hazardous materials endorsement under part 383 of title 49, Code of Federal Regulations, if the license holder—
-
-In General
-
-Applicability
-
-Sleep Disorders Defined
-
-Revision of Final Rule
-
-No Period of Commercial Driving While Using Insulin Required for Qualification
-
-Minimum Period of Insulin Use
-
-Limitations
-
-“The Secretary shall conduct a rulemaking to establish a special commercial driver’s license endorsement for drivers of school buses. The endorsement shall, at a minimum—
-
-Determination
-
-Compilation and Evaluation
-
-Report to Congress
-
-Initiation of Rulemaking
-
-Review
-
-Regulations
-
-Technologies To Reduce Fatigue of Commercial Motor Vehicle Operators.—
-
-Development of technologies
-
-Matters to be taken into account
-
-Funding
-
-Nonsedating Medications
-
-Section
-
-Sec.
-
-Sec.
-
-Sec.
-
-Sec.
-
-Sec.
-
 Donald J. Trump.
 
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1016](https://www.govinfo.gov/link/statute/108/1016); [Pub. L. 106–159, title II, § 201(d)](https://www.govinfo.gov/link/plaw/106/public/159), Dec. 9, 1999, [113 Stat. 1760](https://www.govinfo.gov/link/statute/113/1760); [Pub. L. 107–56, title X, § 1012(b)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 397](https://www.govinfo.gov/link/statute/115/397); [Pub. L. 112–141, div. C, title II, § 32304(a)](https://www.govinfo.gov/link/plaw/112/public/141), (c), July 6, 2012, [126 Stat. 791](https://www.govinfo.gov/link/statute/126/791), 792; [Pub. L. 114–94, div. A, title V, § 5401(a)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1546](https://www.govinfo.gov/link/statute/129/1546); [Pub. L. 115–105, § 3](https://www.govinfo.gov/link/plaw/115/public/105), Jan. 8, 2018, [131 Stat. 2264](https://www.govinfo.gov/link/statute/131/2264).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31305(a) 49 App.:2704(a). Oct. 27, 1986, Pub. L. 99–570, § 12005(a), (b), 100 Stat. 3207–171. 31305(b) 49 App.:2704(b). In this section, the word “Federal” is omitted as unnecessary. In subsection (a), before clause (1), the words “Not later than July 15, 1988” are omitted as obsolete. In clause (3), the words “if the Secretary considers appropriate to carry out the objectives of this title” are omitted as unnecessary. In subsection (b)(1), the words “taken and” are omitted as unnecessary. The text of 49 App.:2704(b)(3) is omitted as obsolete.
+Editorial Notes
+References in Text The date of enactment of the Commercial Motor Vehicle Safety Enhancement Act of 2012, referred to in subsec. (c), is the date of enactment of title II of div. C of Pub. L. 112–141, which was approved July 6, 2012.
+Amendments 2018—Subsec. (d). Pub. L. 115–105, § 3(1), substituted “Operators Who Are Members of the Armed Forces, Reservists, or Veterans” for “Veteran Operators” in heading. Subsec. (d)(1)(B). Pub. L. 115–105, § 3(2), substituted “subparagraph (A)—” for “subparagraph (A) during, at least,”, added cl. (i), and inserted “(ii) during” before “the 1-year period”. Subsec. (d)(2)(B)(i). Pub. L. 115–105, § 3(3)(A), inserted “current or” before “former”. Subsec. (d)(2)(B)(ii). Pub. L. 115–105, § 3(3), inserted “current or” before “former” and “one of” before “the reserve components”. 2015—Subsec. (d). Pub. L. 114–94 added subsec. (d). 2012—Pub. L. 112–141, § 32304(c), substituted “General driver fitness, testing, and training” for “General driver fitness and testing” in section catchline. Subsec. (c). Pub. L. 112–141, § 32304(a), added subsec. (c). 2001—Subsec. (a)(5)(C). Pub. L. 107–56 added subpar. (C). 1999—Subsec. (b)(1). Pub. L. 106–159 struck out “to operate the vehicle” after “written and driving tests” and inserted “to operate the vehicle and has a commercial driver’s license to operate the vehicle” before period at end.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.
+Effective Date of 2012 Amendment Amendment by Pub. L. 112–141 effective Oct. 1, 2012, see section 3(a) of Pub. L. 112–141, set out as an Effective and Termination Dates of 2012 Amendment note under section 101 of Title 23, Highways.
+Licensing Testing Pub. L. 117–146, § 20, June 16, 2022, 136 Stat. 1283, provided that: “(a) In General.— Not later than 90 days after the date of enactment of this Act [June 16, 2022], the Administrator of the Federal Motor Carrier Safety Administration (referred to in this section as the ‘Administrator’) shall conduct a review of the discretionary waiver authority described in the document issued by the Administrator entitled ‘Waiver for States Concerning Third Party CDL Skills Test Examiners In Response to the COVID–19 Emergency’ and dated August 31, 2021, for safety concerns. “(b) Permanent Waiver.— If the Administrator finds no safety concerns after conducting a review under subsection (a), the Administrator shall— “(1) notwithstanding any other provision of law, make the waiver permanent; and “(2) not later than 90 days after completing the review under subsection (a), revise section 384.228 of title 49, Code of Federal Regulations, to provide that the discretionary waiver authority referred to in subsection (a) shall be permanent. “(c) Report.— If the Administrator declines to move forward with a rulemaking for revision under subsection (b), the Administrator shall explain the reasons for declining to move forward with the rulemaking in a report to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives.”
+Modification of Restrictions on Certain Commercial Driver’s Licenses Pub. L. 117–58, div. B, title III, § 23019, Nov. 15, 2021, 135 Stat. 777, provided that: “The Administrator of the Federal Motor Carrier Safety Administration shall revise section 383.3(f)(3)(ii) of title 49, Code of Federal Regulations (or a successor regulation), to provide that a restricted commercial driver’s license issued to an employee in a farm-related service industry shall be limited to the applicable seasonal periods defined by the State issuing the restricted commercial driver’s license, subject to the condition that the total number of days in any calendar year during which the restricted commercial driver’s license is valid does not exceed 210.”
+Report on Commercial Driver’s License Skills Test Delays Pub. L. 114–94, div. A, title V, § 5506, Dec. 4, 2015, 129 Stat. 1553, provided that: “Not later than 18 months after the date of enactment of this Act [Dec. 4, 2015], and each year thereafter, the Administrator of the Federal Motor Carrier Safety Administration shall submit to the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a report that— “(1) describes, for each State, the status of skills testing for applicants for a commercial driver’s license, including— “(A) the average wait time from the date an applicant requests to take a skills test to the date the applicant has the opportunity to complete such test; “(B) the average wait time from the date an applicant, upon failure of a skills test, requests a retest to the date the applicant has the opportunity to complete such retest; “(C) the actual number of qualified commercial driver’s license examiners available to test applicants; and “(D) the number of testing sites available through the State department of motor vehicles and whether this number has increased or decreased from the previous year; and “(2) describes specific steps that the Administrator is taking to address skills testing delays in States that have average skills test or retest wait times of more than 7 days from the date an applicant requests to test or retest to the date the applicant has the opportunity to complete such test or retest.”
+Hazardous Materials Endorsement Exemption Pub. L. 114–94, div. A, title VII, § 7208, Dec. 4, 2015, 129 Stat. 1593, provided that: “The Secretary [of Transportation] shall allow a State, at the discretion of the State, to waive the requirement for a holder of a Class A commercial driver’s license to obtain a hazardous materials endorsement under part 383 of title 49, Code of Federal Regulations, if the license holder— “(1) is acting within the scope of the license holder’s employment as an employee of a custom harvester operation, agrichemical business, farm retail outlet and supplier, or livestock feeder; and “(2) is operating a service vehicle that is— “(A) transporting diesel in a quantity of 3,785 liters (1,000 gallons) or less; and “(B) clearly marked with a ‘flammable’ or ‘combustible’ placard, as appropriate.”
+Commercial Motor Vehicle Operator Requirements Relating to Sleep Disorders Pub. L. 113–45, § 1, Oct. 15, 2013, 127 Stat. 557, provided that: “(a) In General.— The Secretary of Transportation may implement or enforce a requirement providing for the screening, testing, or treatment (including consideration of all possible treatment alternatives) of individuals operating commercial motor vehicles for sleep disorders only if the requirement is adopted pursuant to a rulemaking proceeding. “(b) Applicability.— Subsection (a) shall not apply to a requirement that was in force before September 1, 2013. “(c) Sleep Disorders Defined.— In this section, the term ‘sleep disorders’ includes obstructive sleep apnea.”
+Operation of Commercial Motor Vehicles by Individuals Who Use Insulin To Treat Diabetes Mellitus Pub. L. 109–59, title IV, § 4129, Aug. 10, 2005, 119 Stat. 1742, provided that: “(a) Revision of Final Rule.— Not later than 90 days after the date of the enactment of this Act [Aug. 10, 2005], the Secretary [of Transportation] shall begin revising the final rule published in the Federal Register on September 3, 2003, relating to persons with diabetes, to allow individuals who use insulin to treat their diabetes to operate commercial motor vehicles in interstate commerce. The revised final rule shall provide for the individual assessment of applicants who use insulin to treat their diabetes and who are, except for their use of insulin, otherwise qualified under the Federal motor carrier safety regulations. The revised final rule shall be consistent with the criteria described in section 4018 of the Transportation Equity Act for the 21st Century [Pub. L. 105–178] (49 U.S.C. 31305 note) and shall conclude the rulemaking process in the Federal Motor Carrier Safety Administration docket relating to qualifications of drivers with diabetes. “(b) No Period of Commercial Driving While Using Insulin Required for Qualification.— After the earlier of the date of issuance of the revised final rule under subsection (a) or the 90th day following the date of enactment of this Act [Aug. 10, 2005], the Secretary may not require individuals with insulin-treated diabetes mellitus who are applying for an exemption from the physical qualification standards to have experience operating commercial motor vehicles while using insulin in order to be exempted from the physical qualification standards to operate a commercial motor vehicle in interstate commerce. “(c) Minimum Period of Insulin Use.— Subject to subsection (b), the Secretary shall require individuals with insulin-treated diabetes mellitus to have a minimum period of insulin use to demonstrate stable control of diabetes before operating a commercial motor vehicle in interstate commerce. Such demonstration shall be consistent with the findings reported in July 2000, by the expert medical panel established by the Secretary, in ‘A Report to Congress on the Feasibility of a Program to Qualify Individuals with Insulin-Treated Diabetes Mellitus to Operate Commercial Motor Vehicles in Interstate Commerce as Directed by the Transportation Equity Act for the 21st Century’. For individuals who have been newly diagnosed with type 1 diabetes, the minimum period of insulin use may not exceed 2 months, unless directed by the treating physician. For individuals who have type 2 diabetes and are converting to insulin use, the minimum period of insulin use may not exceed 1 month, unless directed by the treating physician. “(d) Limitations.— Insulin-treated individuals may not be held by the Secretary to a higher standard of physical qualification in order to operate a commercial motor vehicle in interstate commerce than other individuals applying to operate, or operating, a commercial motor vehicle in interstate commerce; except to the extent that limited operating, monitoring, and medical requirements are deemed medically necessary under regulations issued by the Secretary.”
+CDL School Bus Endorsement Pub. L. 106–159, title II, § 214, Dec. 9, 1999, 113 Stat. 1766, provided that: “The Secretary shall conduct a rulemaking to establish a special commercial driver’s license endorsement for drivers of school buses. The endorsement shall, at a minimum— “(1) include a driving skills test in a school bus; and “(2) address proper safety procedures for— “(A) loading and unloading children; “(B) using emergency exits; and “(C) traversing highway rail grade crossings.”
+Medical Certificate Pub. L. 106–159, title II, § 215, Dec. 9, 1999, 113 Stat. 1767, provided that: “The Secretary shall initiate a rulemaking to provide for a Federal medical qualification certificate to be made a part of commercial driver’s licenses.”
+Insulin Treated Diabetes Mellitus Pub. L. 105–178, title IV, § 4018, June 9, 1998, 112 Stat. 413, provided that: “(a) Determination.— Not later than 18 months after the date of enactment of this Act [June 9, 1998], the Secretary [of Transportation] shall determine whether a practicable and cost-effective screening, operating, and monitoring protocol could likely be developed for insulin treated diabetes mellitus individuals who want to operate commercial motor vehicles in interstate commerce that would ensure a level of safety equal to or greater than that achieved with the current prohibition on individuals with insulin treated diabetes mellitus driving such vehicles. “(b) Compilation and Evaluation.— Prior to making the determination in subsection (a), the Secretary shall compile and evaluate research and other information on the effects of insulin treated diabetes mellitus on driving performance. In preparing the compilation and evaluation, the Secretary shall, at a minimum— “(1) consult with States that have developed and are implementing a screening process to identify individuals with insulin treated diabetes mellitus who may obtain waivers to drive commercial motor vehicles in intrastate commerce; “(2) evaluate the Department’s policy and actions to permit certain insulin treated diabetes mellitus individuals who meet selection criteria and who successfully comply with the approved monitoring protocol to operate in other modes of transportation; “(3) assess the possible legal consequences of permitting insulin treated diabetes mellitus individuals to drive commercial motor vehicles in interstate commerce; “(4) analyze available data on the safety performance of diabetic drivers of motor vehicles; “(5) assess the relevance of intrastate driving and experiences of other modes of transportation to interstate commercial motor vehicle operations; and “(6) consult with interested groups knowledgeable about diabetes and related issues. “(c) Report to Congress.— If the Secretary determines that no protocol described in subsection (a) could likely be developed, the Secretary shall report to Congress the basis for such determination. “(d) Initiation of Rulemaking.— If the Secretary determines that a protocol described in subsection (a) could likely be developed, the Secretary shall report to Congress a description of the elements of such protocol and shall promptly initiate a rulemaking proceeding to implement such protocol.”
+Performance-Based CDL Testing Pub. L. 105–178, title IV, § 4019, June 9, 1998, 112 Stat. 414, provided that: “(a) Review.— Not later than 1 year after the date of enactment of this Act [June 9, 1998], the Secretary [of Transportation] shall complete a review of the procedures established and implemented by States under section 31305 of title 49, United States Code, to determine if the current system for testing is an accurate measure and reflection of an individual’s knowledge and skills as an operator of a commercial motor vehicle and to identify methods to improve testing and licensing standards, including identifying the benefits and costs of a graduated licensing system. “(b) Regulations.— The Secretary may issue regulations under section 31305 of title 49, United States Code, reflecting the results of the review.”
+Driver Fatigue Pub. L. 105–178, title IV, § 4021, June 9, 1998, 112 Stat. 414, provided that: “(a) Technologies To Reduce Fatigue of Commercial Motor Vehicle Operators.— “(1) Development of technologies.— As part of the activities of the Secretary [of Transportation] relating to the fatigue of commercial motor vehicle operators, the Secretary shall encourage the research, development, and demonstration of technologies that may aid in reducing such fatigue. “(2) Matters to be taken into account.— In carrying out paragraph (1), the Secretary shall take into account— “(A) the degree to which the technology will be cost efficient; “(B) the degree to which the technology can be effectively used in diverse climatic regions of the Nation; and “(C) the degree to which the application of the technology will further emissions reductions, energy conservation, and other transportation goals. “(3) Funding.— The Secretary may use amounts made available under section 5001(a)(2) of this Act [112 Stat. 419]. “(b) Nonsedating Medications.— The Secretary shall review available information on the effects of medications (including antihistamines) on driver fatigue, awareness, and performance and shall consider encouraging, if appropriate, the use of nonsedating medications (including nonsedating antihistamines) as a means of reducing the adverse effects of the use of other medications by drivers.”
+Executive Documents
+Ex. Ord. No. 14286. Enforcing Commonsense Rules of the Road for America’s Truck Drivers Ex. Ord. No. 14286, Apr. 28, 2025, 90 F.R. 18759, provided: By the authority vested in me as President by the Constitution and the laws of the United States of America, it is hereby ordered: Section 1. Purpose. America’s truck drivers are essential to the strength of our economy, the security of our Nation, and the livelihoods of the American people. Every day, truckers perform the demanding and dangerous work of transporting the Nation’s goods to businesses, customers, and communities safely, reliably, and efficiently. Proficiency in English, which I designated as our official national language in Executive Order 14224 of March 1, 2025 (Designating English as the Official Language of the United States) [5 U.S.C. 601 note], should be a non-negotiable safety requirement for professional drivers. They should be able to read and understand traffic signs, communicate with traffic safety, border patrol, agricultural checkpoints, and cargo weight-limit station officers. Drivers need to provide feedback to their employers and customers and receive related directions in English. This is common sense. That is why Federal law requires that, to operate a commercial vehicle, a driver must “read and speak the English language sufficiently to converse with the general public, to understand highway traffic signs and signals in the English language, to respond to official inquiries, and to make entries on reports and records.” Yet this requirement has not been enforced in years, and America’s roadways have become less safe. My Administration will enforce the law to protect the safety of American truckers, drivers, passengers, and others, including by upholding the safety enforcement regulations that ensure that anyone behind the wheel of a commercial vehicle is properly qualified and proficient in our national language, English. Sec. 2. Policy. It is the policy of my Administration to support America’s truckers and safeguard our roadways by enforcing the commonsense English-language requirement for commercial motor vehicle drivers and removing needless regulatory burdens that undermine the working conditions of America’s truck drivers. This order will help ensure a safe, secure, and efficient motor carrier industry. Sec. 3. Upholding English Proficiency Requirements for Commercial Motor Vehicle Operators. (a) The Secretary of Transportation, acting through the Administrator of the Federal Motor Carrier Safety Administration (FMCSA), shall, within 60 days of the date of this order [Apr. 28, 2025], rescind the guidance document titled, “English Language Proficiency Testing and Enforcement Policy MC-ECE-2016-006,” issued on June 15, 2016, and issue new guidance to FMCSA and enforcement personnel outlining revised inspection procedures necessary to ensure compliance with the requirements of 49 CFR 391.11(b)(2). (b) In carrying out subsection (a) of this section, the Secretary of Transportation, through the Administrator of the FMCSA, shall take all necessary and appropriate actions, consistent with applicable law, to ensure that the out-of-service criteria are revised such that a violation of the English language proficiency requirement results in the driver being placed out-of-service, including by working with the relevant entities responsible for establishing the out-of-service criteria. Sec. 4. Strengthening Commercial Driver’s License Security for Safer Commercial Motor Vehicle Operations. The Secretary of Transportation, through the Administrator of the FMCSA, shall: (a) review non-domiciled commercial driver’s licenses (CDLs) issued by relevant State agencies to identify any unusual patterns or numbers or other irregularities with respect to non-domiciled CDL issuance; and (b) evaluate and take appropriate actions to improve the effectiveness of current protocols for verifying the authenticity and validity of both domestic and international commercial driving credentials. Sec. 5. Supporting America’s Truck Drivers. Within 60 days of the date of this order, the Secretary of Transportation shall identify and begin carrying out additional administrative, regulatory, or enforcement actions to improve the working conditions of America’s truck drivers. Sec. 6. General Provisions. (a) Nothing in this order shall be construed to impair or otherwise affect: (i) the authority granted by law to an executive department or agency, or the head thereof; or (ii) the functions of the Director of the Office of Management and Budget relating to budgetary, administrative, or legislative proposals. (b) This order shall be implemented consistent with applicable law and subject to the availability of appropriations. (c) This order is not intended to, and does not, create any right or benefit, substantive or procedural, enforceable at law or in equity by any party against the United States, its departments, agencies, or entities, its officers, employees, or agents, or any other person. (d) The Department of Transportation shall provide funding for this order’s publication in the Federal Register. Donald J. Trump.

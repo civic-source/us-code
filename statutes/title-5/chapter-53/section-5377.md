@@ -3,9 +3,9 @@ title: "Section 5377 - Pay authority for critical positions"
 usc_title: 5
 usc_section: "5377"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5377"
-generated_at: "2026-11-23T21:25:23.255Z"
+generated_at: "2026-12-06T16:15:41.161Z"
 status: "active"
 ---
 
@@ -44,4 +44,16 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 101–509, title V, § 529 [title I, § 103(a)]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1444; amended [Pub. L. 102–378, § 2(34)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1350](https://www.govinfo.gov/link/statute/106/1350); [Pub. L. 108–411, title I, § 102](https://www.govinfo.gov/link/plaw/108/public/411), Oct. 30, 2004, [118 Stat. 2311](https://www.govinfo.gov/link/statute/118/2311); [Pub. L. 108–447, div. B, title I, § 115](https://www.govinfo.gov/link/plaw/108/public/447), Dec. 8, 2004, [118 Stat. 2870](https://www.govinfo.gov/link/statute/118/2870).)*
+*(Added [Pub. L. 101–509, title V, § 529 \[title I, § 103(a)\]](https://www.govinfo.gov/link/plaw/101/public/509), Nov. 5, 1990, [104 Stat. 1427](https://www.govinfo.gov/link/statute/104/1427), 1444; amended [Pub. L. 102–378, § 2(34)](https://www.govinfo.gov/link/plaw/102/public/378), Oct. 2, 1992, [106 Stat. 1350](https://www.govinfo.gov/link/statute/106/1350); [Pub. L. 108–411, title I, § 102](https://www.govinfo.gov/link/plaw/108/public/411), Oct. 30, 2004, [118 Stat. 2311](https://www.govinfo.gov/link/statute/118/2311); [Pub. L. 108–447, div. B, title I, § 115](https://www.govinfo.gov/link/plaw/108/public/447), Dec. 8, 2004, [118 Stat. 2870](https://www.govinfo.gov/link/statute/118/2870).)*
+
+## Notes
+
+1 So in original. Probably should be “or”.
+Editorial Notes
+References in Text Level I of the Executive Schedule, referred to in subsec. (d)(2), is set out in section 5312 of this title.
+Amendments 2004—Subsec. (a)(2)(G). Pub. L. 108–447 added subpar. (G). Subsec. (c). Pub. L. 108–411, § 102(1), (2), substituted “Office of Management and Budget” for “Office of Personnel Management” and “Office of Personnel Management” for “Office of Management and Budget”. Subsec. (e)(1), (f). Pub. L. 108–411, § 102(2), substituted “Office of Personnel Management” for “Office of Management and Budget”. Subsec. (g). Pub. L. 108–411, § 102(1)–(3), substituted “Office of Personnel Management” for “Office of Management and Budget” and “Office of Management and Budget” for “Office of Personnel Management” and struck out “prescribing regulations under this section or” before “making any decision”. Subsec. (h). Pub. L. 108–411, § 102(2), (4), in introductory provisions, substituted “Office of Personnel Management” for “Office of Management and Budget” and “Committee on Government Reform” for “Committee on Post Office and Civil Service”. 1992—Subsec. (a)(2)(E), (F). Pub. L. 102–378, § 2(34)(A), added subpars. (E) and (F). Subsec. (i). Pub. L. 102–378, § 2(34)(B), added subsec. (i).
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on Oversight and Accountability of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 5, One Hundred Nineteenth Congress, Jan. 3, 2025. Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004.
+Effective Date Section effective on such date as the President shall determine, but not earlier than 90 days, and not later than 180 days, after Nov. 5, 1990, see section 529 [title III, § 305] of Pub. L. 101–509, set out as an Effective Date of 1990 Amendment note under section 5301 of this title.
+Executive Documents
+Delegation of Functions Functions of President under this section assigned to the Director of the Office of Personnel Management by section 1 of Ex. Ord. No. 13415, Dec. 1, 2006, 71 F.R. 70641, set out as a note under section 4505a of this title.

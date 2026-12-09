@@ -3,15 +3,15 @@ title: "Section 18931 - Engineering biology and biometrology"
 usc_title: 42
 usc_section: "18931"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 18931"
-generated_at: "2026-11-23T21:26:33.856Z"
+generated_at: "2026-12-06T16:16:46.089Z"
 status: "active"
 ---
 
 # § 18931. Engineering biology and biometrology
 
-- **(a)** The Director, in coordination with the National Engineering Biology Research and Development Initiative established pursuant to subchapter IV, shall—
+- **(a)** In general The Director, in coordination with the National Engineering Biology Research and Development Initiative established pursuant to subchapter IV, shall—
   - **(1)** support basic measurement science and technology research for engineering biology, biomanufacturing, and biometrology to advance—
     - **(A)** measurement technologies to support foundational understanding of the mechanisms of conversion of DNA information into cellular function;
     - **(B)** technologies for measurement of such biomolecular components and related systems;
@@ -22,8 +22,8 @@ status: "active"
   - **(4)** provide access to user facilities with advanced or unique equipment, services, materials, and other resources to industry, institutions of higher education, nonprofit organizations, and government agencies to perform research and testing;
   - **(5)** establish or expand collaborative partnerships or consortia with other Federal agencies engaged in engineering biology research and development, institutions of higher education, Federal laboratories, and industry to advance engineering biology applications; and
   - **(6)** support graduate and postgraduate research and training in biometrology, biomanufacturing, and engineering biology.
-- **(b)** Nothing in this section may be construed to alter the policies, processes, or practices of individual Federal agencies in effect on the day before August 9, 2022 , relating to the conduct or support of biomedical research and advanced development, including the solicitation and review of extramural research proposals.
-- **(c)** In carrying out activities authorized by this section, the Secretary shall ensure proper security controls are in place to protect sensitive information, as appropriate.
+- **(b)** Rule of construction Nothing in this section may be construed to alter the policies, processes, or practices of individual Federal agencies in effect on the day before August 9, 2022, relating to the conduct or support of biomedical research and advanced development, including the solicitation and review of extramural research proposals.
+- **(c)** Controls In carrying out activities authorized by this section, the Secretary shall ensure proper security controls are in place to protect sensitive information, as appropriate.
 
 ## Source Credit
 

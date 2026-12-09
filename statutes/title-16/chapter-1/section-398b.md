@@ -1,13 +1,17 @@
 ---
-title: "Section 398b - Repealed. Pub. L. 85–404 , May 16, 1958 , 72 Stat. 112"
+title: "Section 398b - Repealed. Pub. L. 85–404, May 16, 1958, 72 Stat. 112"
 usc_title: 16
 usc_section: "398b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 398b"
-generated_at: "2026-11-23T21:25:51.421Z"
+generated_at: "2026-12-06T16:16:06.929Z"
 status: "repealed"
 ---
 
-# § 398b. Repealed. Pub. L. 85–404 , May 16, 1958 , 72 Stat. 112
+# § 398b. Repealed. Pub. L. 85–404, May 16, 1958, 72 Stat. 112
 
+
+## Notes
+
+Section, act Aug. 2, 1956, ch. 885, § 3, 70 Stat. 941, authorized an appropriation for capital improvements and an annual appropriation for administration of the Virgin Islands National Park.

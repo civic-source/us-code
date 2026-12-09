@@ -3,9 +3,9 @@ title: "Section 5413 - Abolishment"
 usc_title: 12
 usc_section: "5413"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5413"
-generated_at: "2026-11-23T21:25:37.262Z"
+generated_at: "2026-12-06T16:15:56.206Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Effective 90 days after the transfer date, the Office of Thrift Supervision and 
 ## Source Credit
 
 *([Pub. L. 111–203, title III, § 313](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1523](https://www.govinfo.gov/link/statute/124/1523).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 1 day after July 21, 2010, except as otherwise provided, see section 4 of Pub. L. 111–203, set out as a note under section 5301 of this title.

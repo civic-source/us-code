@@ -3,9 +3,9 @@ title: "Section 5275 - Records and reports"
 usc_title: 26
 usc_section: "5275"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5275"
-generated_at: "2026-11-23T21:26:06.716Z"
+generated_at: "2026-12-06T16:16:23.047Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Every person procuring or using distilled spirits withdrawn under section 5214(a
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1373](https://www.govinfo.gov/link/statute/72/1373); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5275, act Aug. 16, 1954, ch. 736, 68A Stat. 651, related to cross references, prior to the general revision of this chapter by Pub. L. 85–859. See sections 5179(2) and 5181 of this title. Provisions similar to those comprising this section were contained in prior sections 5305, 5313(b), and 5331(a)(3), act Aug. 16, 1954, ch. 736, 68A Stat. 657, 659, 662, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary” wherever appearing.

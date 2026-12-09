@@ -3,9 +3,9 @@ title: "Section 23 - Bear Creek, Mississippi"
 usc_title: 33
 usc_section: "23"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 23"
-generated_at: "2026-11-23T21:26:11.280Z"
+generated_at: "2026-12-06T16:16:27.268Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Bear Creek in Humphreys, Leflore, and Sunflower Counties, in the State of Missis
 ## Source Credit
 
 *(Mar. 3, 1923, ch. 229, §§ 1, 2, [42 Stat. 1442](https://www.govinfo.gov/link/statute/42/1442).)*
+
+## Notes
+
+Editorial Notes
+Codification The first sentence hereof is section 1 and the last sentence section 2 of act Mar. 3, 1923, entitled “An Act declaring Bear Creek in Humphreys, Leflore, and Sunflower counties, Mississippi, to be a nonnavigable stream”.

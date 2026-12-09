@@ -3,9 +3,9 @@ title: "Section 875 - Interstate communications"
 usc_title: 18
 usc_section: "875"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 875"
-generated_at: "2026-11-23T21:25:44.000Z"
+generated_at: "2026-12-06T16:16:04.726Z"
 status: "active"
 ---
 
@@ -19,3 +19,9 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 741](https://www.govinfo.gov/link/statute/62/741); [Pub. L. 99–646, § 63](https://www.govinfo.gov/link/plaw/99/public/646), Nov. 10, 1986, [100 Stat. 3614](https://www.govinfo.gov/link/statute/100/3614); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), (H), (K), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 408d (May 18, 1934, ch. 300, 48 Stat. 781; May 15, 1939, ch. 133, § 2, 53 Stat. 743). Provisions as to district of trial were omitted as covered by sections 3237 and 3239 of this title. Definition of “interstate commerce” was omitted in conformity with definitive section 10 of this title. Changes were made in phraseology and arrangement.
+Editorial Notes
+Amendments 1994—Subsecs. (a), (b). Pub. L. 103–322, § 330016(1)(K), substituted “fined under this title” for “fined not more than $5,000”. Subsec. (c). Pub. L. 103–322, § 330016(1)(H), substituted “fined under this title” for “fined not more than $1,000”. Subsec. (d). Pub. L. 103–322, § 330016(1)(G), substituted “fined under this title” for “fined not more than $500”. 1986—Pub. L. 99–646 inserted “or foreign” after “interstate” wherever appearing.

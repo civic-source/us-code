@@ -3,9 +3,9 @@ title: "Section 8233 - Grants"
 usc_title: 38
 usc_section: "8233"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8233"
-generated_at: "2026-11-23T21:26:16.914Z"
+generated_at: "2026-12-06T16:16:31.842Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 92–541, § 2(a)](https://www.govinfo.gov/link/plaw/92/public/541), Oct. 24, 1972, [86 Stat. 1106](https://www.govinfo.gov/link/statute/86/1106), § 5093; amended [Pub. L. 94–581, title II, § 210(f)(5)](https://www.govinfo.gov/link/plaw/94/public/581), Oct. 21, 1976, [90 Stat. 2866](https://www.govinfo.gov/link/statute/90/2866); [Pub. L. 96–330, title IV, § 405](https://www.govinfo.gov/link/plaw/96/public/330), Aug. 26, 1980, [94 Stat. 1052](https://www.govinfo.gov/link/statute/94/1052); renumbered § 8233, [Pub. L. 102–40, title IV, § 402(b)(2)(D)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 239](https://www.govinfo.gov/link/statute/105/239); [Pub. L. 102–83, § 4(a)(3)](https://www.govinfo.gov/link/plaw/102/public/83), (4), (b)(1), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 5093 of this title as this section. Subsec. (a). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” in two places. Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration”. Subsec. (b). Pub. L. 102–83, § 4(b)(1), (2)(E), substituted “Secretary” for “Administrator” and “Secretary’s” for “Administrator’s” wherever appearing. 1980—Subsec. (b)(1). Pub. L. 96–330 struck out “and will result in a substantial increase in the number of students trained at such institution, provided that there is reasonable assurance from a recognized accrediting body or bodies approved for such purposes by the Commissioner of Education of the Department of Health, Education, and Welfare that the increase in the number of students will not threaten any existing accreditation or otherwise compromise the quality of the training at such institution” after “training program of the eligible institution”. 1976—Subsec. (b). Pub. L. 94–581 substituted “the Administrator’s” for “his” in provisions preceding par. (1) and in par. (4).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–581 effective Oct. 21, 1976, see section 211 of Pub. L. 94–581, set out as a note under section 111 of this title.

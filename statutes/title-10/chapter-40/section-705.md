@@ -3,9 +3,9 @@ title: "Section 705 - Rest and recuperation absence: qualified members extending
 usc_title: 10
 usc_section: "705"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 705"
-generated_at: "2026-11-23T21:25:32.313Z"
+generated_at: "2026-12-06T16:15:50.559Z"
 status: "active"
 ---
 
@@ -16,6 +16,9 @@ status: "active"
   - **(2)** has a specialty that is designated by the Secretary concerned for the purposes of this section;
   - **(3)** has completed a tour of duty (as defined in accordance with regulations prescribed by the Secretary concerned) at a location outside the 48 contiguous States and the District of Columbia that is designated by the Secretary concerned for the purposes of this section; and
   - **(4)** at the end of that tour of duty executes an agreement to extend that tour for a period of not less than one year;
+
+  may, in lieu of receiving special pay under section 314 or 352 of title 37 for duty performed during such extension of duty, elect to receive one of the benefits specified in subsection (b). Receipt of any such benefit is in addition to any other leave or transportation to which the member may be entitled.
+
 - **(b)** The benefits authorized by subsection (a) are—
   - **(1)** a period of rest and recuperation absence for not more than 30 days; or
   - **(2)** a period of rest and recuperation absence for not more than 15 days for members whose qualifying tour of duty is 12 months or less, or for not more than 20 days for members whose qualifying tour of duty is longer than 12 months, and round-trip transportation at Government expense from the location of the extended tour of duty to the nearest port in the 48 contiguous States and return, or to an alternative destination and return at a cost not to exceed the cost of round-trip transportation from the location of the extended tour of duty to such nearest port.
@@ -23,4 +26,11 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 96–579, § 5(b)(1)](https://www.govinfo.gov/link/plaw/96/public/579), Dec. 23, 1980, [94 Stat. 3366](https://www.govinfo.gov/link/statute/94/3366); amended [Pub. L. 107–314, div. A, title V, § 574(a)](https://www.govinfo.gov/link/plaw/107/public/314) –(b)(2)(A), Dec. 2, 2002, [116 Stat. 2558](https://www.govinfo.gov/link/statute/116/2558); [Pub. L. 108–136, div. A, title VI, § 621(b)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1505](https://www.govinfo.gov/link/statute/117/1505); [Pub. L. 110–181, div. A, title V, § 552](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 117](https://www.govinfo.gov/link/statute/122/117); [Pub. L. 115–91, div. A, title VI, § 618(d)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1426](https://www.govinfo.gov/link/statute/131/1426).)*
+*(Added [Pub. L. 96–579, § 5(b)(1)](https://www.govinfo.gov/link/plaw/96/public/579), Dec. 23, 1980, [94 Stat. 3366](https://www.govinfo.gov/link/statute/94/3366); amended [Pub. L. 107–314, div. A, title V, § 574(a)](https://www.govinfo.gov/link/plaw/107/public/314)–(b)(2)(A), Dec. 2, 2002, [116 Stat. 2558](https://www.govinfo.gov/link/statute/116/2558); [Pub. L. 108–136, div. A, title VI, § 621(b)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1505](https://www.govinfo.gov/link/statute/117/1505); [Pub. L. 110–181, div. A, title V, § 552](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 117](https://www.govinfo.gov/link/statute/122/117); [Pub. L. 115–91, div. A, title VI, § 618(d)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1426](https://www.govinfo.gov/link/statute/131/1426).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (a). Pub. L. 115–91 inserted “or 352” after “section 314” in concluding provisions. 2008—Subsec. (b)(2). Pub. L. 110–181 inserted “for members whose qualifying tour of duty is 12 months or less, or for not more than 20 days for members whose qualifying tour of duty is longer than 12 months,” after “for not more than 15 days”. 2003–Pub. L. 108–136, § 621(b)(2), struck out “enlisted” before “members” in section catchline. Subsec. (a). Pub. L. 108–136, § 621(b)(1), substituted “a member” for “an enlisted member” in introductory provisions. 2002—Pub. L. 107–314, § 574(b)(2)(A), substituted “recuperation absence: qualified enlisted members” for “recuperative absence for qualified enlisted members” in section catchline. Subsec. (b). Pub. L. 107–314 substituted “recuperation” for “recuperative” in pars. (1) and (2) and inserted before period at end of par. (2) “, or to an alternative destination and return at a cost not to exceed the cost of round-trip transportation from the location of the extended tour of duty to such nearest port”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 96–579, § 5(c)(2), Dec. 23, 1980, 94 Stat. 3367, provided: “Section 705 of title 10, United States Code, as added by subsection (b), shall take effect upon the date of the enactment of this section [Dec. 23, 1980] and shall apply only with respect to periods of extended duty overseas beginning on or after such date of enactment.”

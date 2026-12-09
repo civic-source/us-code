@@ -3,16 +3,16 @@ title: "Section 8813 - Subcommittee on Quantum Information Science"
 usc_title: 15
 usc_section: "8813"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8813"
-generated_at: "2026-11-23T21:25:40.096Z"
+generated_at: "2026-12-06T16:15:58.741Z"
 status: "active"
 ---
 
 # § 8813. Subcommittee on Quantum Information Science
 
-- **(a)** The President shall establish, through the National Science and Technology Council, the Subcommittee on Quantum Information Science.
-- **(b)** The Subcommittee shall include a representative of—
+- **(a)** Establishment The President shall establish, through the National Science and Technology Council, the Subcommittee on Quantum Information Science.
+- **(b)** Membership The Subcommittee shall include a representative of—
   - **(1)** the National Institute of Standards and Technology;
   - **(2)** the National Science Foundation;
   - **(3)** the Department of Energy;
@@ -22,8 +22,8 @@ status: "active"
   - **(7)** the Office of Management and Budget;
   - **(8)** the Office of Science and Technology Policy; and
   - **(9)** such other Federal department or agency as the President considers appropriate.
-- **(c)** The Subcommittee shall be jointly chaired by the Director of the National Institute of Standards and Technology, the Director of the National Science Foundation, and the Secretary of Energy.
-- **(d)** The Subcommittee shall—
+- **(c)** Chairpersons The Subcommittee shall be jointly chaired by the Director of the National Institute of Standards and Technology, the Director of the National Science Foundation, and the Secretary of Energy.
+- **(d)** Responsibilities The Subcommittee shall—
   - **(1)** coordinate the quantum information science and technology research, information sharing about international standards development and use, and education activities and programs of the Federal agencies;
   - **(2)** establish goals and priorities of the Program, based on identified knowledge and workforce gaps and other national needs;
   - **(3)** assess and recommend Federal infrastructure needs to support the Program;
@@ -31,20 +31,20 @@ status: "active"
   - **(5)** assess the global outlook for quantum information science research and development efforts;
   - **(6)** evaluate opportunities for international cooperation with strategic allies on research and development in quantum information science and technology; and
   - **(7)** propose a coordinated interagency budget for the Program to the Office of Management and Budget to ensure the maintenance of a balanced quantum information science research portfolio and an appropriate level of research effort.
-- **(e)** In order to guide the activities of the Program and meet the goals, priorities, and anticipated outcomes of the Federal departments and agencies described in subsection (b), the Subcommittee shall—
-  - **(1)** not later than 1 year after December 21, 2018 , develop a 5-year strategic plan;
-  - **(2)** not later than 6 years after December 21, 2018 , develop a subsequent 5-year strategic plan; and
+- **(e)** Strategic plans In order to guide the activities of the Program and meet the goals, priorities, and anticipated outcomes of the Federal departments and agencies described in subsection (b), the Subcommittee shall—
+  - **(1)** not later than 1 year after December 21, 2018, develop a 5-year strategic plan;
+  - **(2)** not later than 6 years after December 21, 2018, develop a subsequent 5-year strategic plan; and
   - **(3)** periodically update each plan, as necessary.
-- **(f)** The chairpersons of the Subcommittee shall submit to the President, the Advisory Committee, and the appropriate committees of Congress each strategic plan developed under subsection (e) and any updates thereto.
-- **(g)**
-  - **(1)** Each year, concurrent with the annual budget request submitted by the President to Congress under section 1105 of title 31 , the chairpersons of the Subcommittee shall submit to the appropriate committees of Congress and such other committees of Congress as the chairpersons deem appropriate a report on the budget for the Program.
-  - **(2)** Each report submitted under paragraph (1) shall include the following:
+- **(f)** Submittal to Congress The chairpersons of the Subcommittee shall submit to the President, the Advisory Committee, and the appropriate committees of Congress each strategic plan developed under subsection (e) and any updates thereto.
+- **(g)** Annual program budget report
+  - **(1)** In general Each year, concurrent with the annual budget request submitted by the President to Congress under section 1105 of title 31, the chairpersons of the Subcommittee shall submit to the appropriate committees of Congress and such other committees of Congress as the chairpersons deem appropriate a report on the budget for the Program.
+  - **(2)** Contents Each report submitted under paragraph (1) shall include the following:
     - **(A)** The budget of the Program for the current fiscal year, for each Federal department and agency described in subsection (b).
     - **(B)** The budget proposed for the Program for the next fiscal year, for each Federal department and agency described in subsection (b).
     - **(C)** An analysis of the progress made toward achieving the goals and priorities established under subsection (d)(2).
-- **(h)**
-  - **(1)** Not later than January 1, 2026 , the Quantum Networking Working Group within the Subcommittee on Quantum Information Science of the National Science and Technology Council, in coordination with the Subcommittee on the Economic and Security Implications of Quantum Information Science, shall submit to the appropriate committees of Congress a report detailing a plan for the advancement of quantum networking and communications technology in the United States, building on the report entitled A Strategic Vision for America’s Quantum Networks and A Coordinated Approach for Quantum Networking Research .
-  - **(2)** The report under paragraph (1) shall include the following:
+- **(h)** Report on quantum networking and communications
+  - **(1)** In general Not later than January 1, 2026, the Quantum Networking Working Group within the Subcommittee on Quantum Information Science of the National Science and Technology Council, in coordination with the Subcommittee on the Economic and Security Implications of Quantum Information Science, shall submit to the appropriate committees of Congress a report detailing a plan for the advancement of quantum networking and communications technology in the United States, building on the report entitled A Strategic Vision for America’s Quantum Networks and A Coordinated Approach for Quantum Networking Research.
+  - **(2)** Requirements The report under paragraph (1) shall include the following:
     - **(A)** An update to the report entitled Coordinated Approach to Quantum Networking Research Report focusing on a framework for interagency collaboration regarding the advancement of quantum networking and communications research.
     - **(B)** A plan for Federal Government partnership with the private sector and interagency collaboration regarding engagement in international standards for quantum networking and communications technology, including a list of Federal priorities for standards relating to such networking and technology.
     - **(C)** A proposal for the protection of national security interests relating to the advancement of quantum networking and communications technology.
@@ -55,3 +55,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 115–368, title I, § 103](https://www.govinfo.gov/link/plaw/115/public/368), Dec. 21, 2018, [132 Stat. 5095](https://www.govinfo.gov/link/statute/132/5095); [Pub. L. 117–167, div. B, title VI, § 10661(b)(1)](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1683](https://www.govinfo.gov/link/statute/136/1683).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 8815 of this title.
+Editorial Notes
+Amendments 2022—Subsec. (h). Pub. L. 117–167 added subsec. (h).

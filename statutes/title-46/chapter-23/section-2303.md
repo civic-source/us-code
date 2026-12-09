@@ -3,9 +3,9 @@ title: "Section 2303 - Duties related to marine casualty assistance and informat
 usc_title: 46
 usc_section: "2303"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2303"
-generated_at: "2026-11-23T21:26:37.035Z"
+generated_at: "2026-12-06T16:16:49.354Z"
 status: "active"
 ---
 
@@ -35,3 +35,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 509](https://www.govinfo.gov/link/statute/97/509).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 2303(a) 33:367 46:1465(a) 2303(b) 33:368 2303(c) 46:1465(b) Section 2303 requires a master or anyone in charge of a vessel to provide assistance and render aid to those involved in a marine casualty and to exchange information in a manner similar to automobile accident cases. It also includes a “Good Samaritan” clause that exonerates anyone from liability when rendering assistance in an ordinary, reasonable, or prudent manner.

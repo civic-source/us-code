@@ -3,9 +3,9 @@ title: "Section 3542 - Carrying out distress warrants"
 usc_title: 31
 usc_section: "3542"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3542"
-generated_at: "2026-11-23T21:26:10.581Z"
+generated_at: "2026-12-06T16:16:25.676Z"
 status: "active"
 ---
 
@@ -20,10 +20,10 @@ status: "active"
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 | 3542(a) | 31:508. | R.S. § 3627. |
-| 3542(b)(1) | 31:510. | R.S. § 3629; June 6, 1972 , Pub. L. 92–310, § 231(m) , 86 Stat. 210 . |
-| 3542(b)(2) | 31:511. | R.S. § 3630; June 6, 1972 , Pub. L. 92–310, § 231(n) , 86 Stat. 210 . |
-|  | 31:512. | R.S. § 3631; June 6, 1972 , Pub. L. 92–310, § 231 ( o ), 86 Stat. 210 . |
-| 3542(c) | 31:513. | R.S. § 3632; June 6, 1972 , Pub. L. 92–310, § 231(p) , 86 Stat. 210 . |
+| 3542(b)(1) | 31:510. | R.S. § 3629; June 6, 1972, Pub. L. 92–310, § 231(m), 86 Stat. 210. |
+| 3542(b)(2) | 31:511. | R.S. § 3630; June 6, 1972, Pub. L. 92–310, § 231(n), 86 Stat. 210. |
+|  | 31:512. | R.S. § 3631; June 6, 1972, Pub. L. 92–310, § 231(o), 86 Stat. 210. |
+| 3542(c) | 31:513. | R.S. § 3632; June 6, 1972, Pub. L. 92–310, § 231(p), 86 Stat. 210. |
 
 
 Historical and Revision Notes
@@ -63,3 +63,7 @@ Pub. L. 92–310, § 231(p)
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 968](https://www.govinfo.gov/link/statute/96/968).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3542(a) 31:508. R.S. § 3627. 3542(b)(1) 31:510. R.S. § 3629; June 6, 1972, Pub. L. 92–310, § 231(m), 86 Stat. 210. 3542(b)(2) 31:511. R.S. § 3630; June 6, 1972, Pub. L. 92–310, § 231(n), 86 Stat. 210. 31:512. R.S. § 3631; June 6, 1972, Pub. L. 92–310, § 231(o), 86 Stat. 210. 3542(c) 31:513. R.S. § 3632; June 6, 1972, Pub. L. 92–310, § 231(p), 86 Stat. 210. In the section, the word “delinquent” is omitted as surplus. In subsection (a), the words “issued under section 3541 of this title” are added for clarity. The words “by himself or by his deputy, proceed to levy and collect the sum remaining due, by” are omitted as surplus. The words “seize the personal property” are substituted for “distress . . . of the goods and chattels” for clarity. The word “intended” is omitted as surplus. The last sentence is substituted for 31:508(last sentence) to eliminate unnecessary words. In subsection (b), the words “real property” are substituted for “lands, tenements, and hereditaments” for clarity. In subsection (b)(1), the words “by any delinquent officer”, “declared to be”, “of a levy in pursuance of”, and “against him” are omitted as surplus. In subsection (b)(2), the words “personal property” are substituted for “goods and chattels” for consistency. The words “issued pursuant to sections 506 to 510 of this title” are omitted because of the restatement. The words “or so much thereof as may be necessary for that purpose” and “of such district or his deputy” are omitted as unnecessary. The last sentence is substituted for 31:512 to eliminate unnecessary words. In subsection (c), the words “that part” are substituted for “All moneys” for clarity.

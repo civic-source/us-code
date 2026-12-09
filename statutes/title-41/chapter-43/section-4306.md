@@ -3,9 +3,9 @@ title: "Section 4306 - Applicability of regulations to subcontractors"
 usc_title: 41
 usc_section: "4306"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 4306"
-generated_at: "2026-11-23T21:26:18.815Z"
+generated_at: "2026-12-06T16:16:34.071Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The regulations referred to in sections 4304 and 4305(a) and (b) of this title s
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4306 | 41:256(g). | June 30, 1949, ch. 288 , title III, § 306(g), as added Pub. L. 100–700, § 8(a)(1) , Nov. 19, 1988 , 102 Stat. 4634 ; Pub. L. 103–355, title II, § 2151 , Oct. 13, 1994 , 108 Stat. 3313 . |
+| 4306 | 41:256(g). | June 30, 1949, ch. 288, title III, § 306(g), as added Pub. L. 100–700, § 8(a)(1), Nov. 19, 1988, 102 Stat. 4634; Pub. L. 103–355, title II, § 2151, Oct. 13, 1994, 108 Stat. 3313. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,7 @@ Oct. 13, 1994
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3788](https://www.govinfo.gov/link/statute/124/3788).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 4306 41:256(g). June 30, 1949, ch. 288, title III, § 306(g), as added Pub. L. 100–700, § 8(a)(1), Nov. 19, 1988, 102 Stat. 4634; Pub. L. 103–355, title II, § 2151, Oct. 13, 1994, 108 Stat. 3313.

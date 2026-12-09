@@ -3,15 +3,15 @@ title: "Section 2808 - Source of funds"
 usc_title: 25
 usc_section: "2808"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 2808"
-generated_at: "2026-11-23T21:25:54.678Z"
+generated_at: "2026-12-06T16:16:10.329Z"
 status: "active"
 ---
 
 # § 2808. Source of funds
 
-Any expenses incurred by the Secretary under this chapter shall be paid from funds appropriated under section 13 of this title .
+Any expenses incurred by the Secretary under this chapter shall be paid from funds appropriated under section 13 of this title.
 
 
 ## Source Credit

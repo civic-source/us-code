@@ -3,9 +3,9 @@ title: "Section 6203 - Printing and distribution of reports and machine-readable
 usc_title: 31
 usc_section: "6203"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6203"
-generated_at: "2026-11-23T21:26:10.637Z"
+generated_at: "2026-12-06T16:16:25.768Z"
 status: "active"
 ---
 
@@ -30,3 +30,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–547, § 2(a)](https://www.govinfo.gov/link/plaw/99/public/547), Oct. 27, 1986, [100 Stat. 3058](https://www.govinfo.gov/link/statute/100/3058); amended [Pub. L. 104–186, title II, § 219(b)(3)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1748](https://www.govinfo.gov/link/statute/110/1748).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (a)(3). Pub. L. 104–186 substituted “House Oversight” for “House Administration”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Governmental Affairs of Senate changed to Committee on Homeland Security and Governmental Affairs of Senate, effective Jan. 4, 2005, by Senate Resolution No. 445, One Hundred Eighth Congress, Oct. 9, 2004. Committee on Government Operations of House of Representatives treated as referring to Committee on Government Reform and Oversight of House of Representatives by section 1(a) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress. Committee on Government Reform and Oversight of House of Representatives changed to Committee on Government Reform of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999. Committee on Government Reform of House of Representatives changed to Committee on Oversight and Government Reform of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007. Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999.

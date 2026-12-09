@@ -3,9 +3,9 @@ title: "Section 6511 - Liquidation from appropriations of any unpaid obligations
 usc_title: 2
 usc_section: "6511"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6511"
-generated_at: "2026-11-23T21:25:21.356Z"
+generated_at: "2026-12-06T16:15:39.704Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If at the close of any fiscal year there is an unexpended balance of funds which
 ## Source Credit
 
 *([Pub. L. 97–257, title I, § 106](https://www.govinfo.gov/link/plaw/97/public/257), Sept. 10, 1982, [96 Stat. 849](https://www.govinfo.gov/link/statute/96/849).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 68d of this title prior to editorial reclassification and renumbering as this section. Section is from the Supplemental Appropriations Act, 1982.

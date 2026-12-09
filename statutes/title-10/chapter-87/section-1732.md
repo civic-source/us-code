@@ -3,35 +3,35 @@ title: "Section 1732 - Portfolio acquisition executive"
 usc_title: 10
 usc_section: "1732"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1732"
-generated_at: "2026-11-23T21:25:32.534Z"
+generated_at: "2026-12-06T16:15:50.971Z"
 status: "active"
 ---
 
 # § 1732. Portfolio acquisition executive
 
-- **(a)** A portfolio acquisition executive is the senior acquisition official designated by the component acquisition executive or the service acquisition executive of the military department concerned, as applicable, to lead a portfolio of capabilities, with authority for plans, budgets, and execution of programs assigned to the portfolio, including life-cycle management.
-- **(b)** To ensure streamlined accountability for management, the following relationships shall apply:
-  - **(1)** Each program manager (as defined in section 1737 of this title ) for a defense acquisition program shall report directly to the portfolio acquisition executive for such program unless otherwise directed by the component acquisition executive or service acquisition executive of the military department concerned (as applicable).
+- **(a)** In General.— A portfolio acquisition executive is the senior acquisition official designated by the component acquisition executive or the service acquisition executive of the military department concerned, as applicable, to lead a portfolio of capabilities, with authority for plans, budgets, and execution of programs assigned to the portfolio, including life-cycle management.
+- **(b)** Reporting Relationships.— To ensure streamlined accountability for management, the following relationships shall apply:
+  - **(1)** Each program manager (as defined in section 1737 of this title) for a defense acquisition program shall report directly to the portfolio acquisition executive for such program unless otherwise directed by the component acquisition executive or service acquisition executive of the military department concerned (as applicable).
   - **(2)** Each portfolio acquisition executive shall report directly to the component acquisition executive or the service acquisition executive of the military department concerned (as applicable).
   - **(3)** The component acquisition executive or service acquisition executive of the military department concerned (as applicable) shall oversee the designation of, performance of, and resource allocation for all portfolio acquisition executives.
-- **(c)** For the defense acquisition programs assigned to a portfolio acquisition executive, such portfolio acquisition executive shall—
-  - **(1)** ensure that activities carried out under such programs are aligned with, and are conducted in a manner that supports, the objectives of the defense acquisition system established pursuant to section 3102 of this title ;
+- **(c)** Responsibilities.— For the defense acquisition programs assigned to a portfolio acquisition executive, such portfolio acquisition executive shall—
+  - **(1)** ensure that activities carried out under such programs are aligned with, and are conducted in a manner that supports, the objectives of the defense acquisition system established pursuant to section 3102 of this title;
   - **(2)** subject to the authority, direction, and control of the component acquisition executive or service acquisition executive of the military department concerned (as applicable)—
     - **(A)** carry out all powers, functions, and duties of the component acquisition executive or service acquisition executive concerned (as applicable) with respect to members of the acquisition workforce assigned to the portfolio acquisition executive; and
     - **(B)** ensure that the policies of the Secretary of Defense established in accordance with this chapter are implemented in such portfolio;
-  - **(3)** coordinate with the relevant service chief (as defined in section 3101 of this title ) when evaluating, modifying, or implementing requirements determinations, performance objectives, procurement quantity objectives, and materiel readiness objectives established under section 118(c) of this title ;
+  - **(3)** coordinate with the relevant service chief (as defined in section 3101 of this title) when evaluating, modifying, or implementing requirements determinations, performance objectives, procurement quantity objectives, and materiel readiness objectives established under section 118(c) of this title;
   - **(4)** liaise and collaborate directly with operational users of such defense acquisition programs to receive regular feedback to ensure the effectiveness and suitability of capabilities;
   - **(5)** provide timely information to the relevant service chief, the Joint Staff, the Director of Cost Assessment and Program Evaluation, and other officials identified by the Secretary of Defense on cost, schedule, and performance trade-offs of defense acquisition programs assigned to the portfolio acquisition executive;
   - **(6)** employ iterative development cycles with the authority to modify, discontinue, or terminate the development of capabilities—
-    - **(A)** that no longer align with a joint capability requirement (as defined in section 181 of this title ) or other capability requirement established by the Secretary or relevant service chief; or
+    - **(A)** that no longer align with a joint capability requirement (as defined in section 181 of this title) or other capability requirement established by the Secretary or relevant service chief; or
     - **(B)** that are experiencing significant cost growth, technical or performance deficiencies, or delays in schedule;
   - **(7)** collaborate with mission engineering functions of the Department of Defense to conduct cross-service technical and operational activities to coordinate integration of emerging technologies, prototypes, and operational concepts, as appropriate; and
   - **(8)** ensure effective market research and, to the maximum extent practical, prioritize—
     - **(A)** the use of transactions for prototype projects under section 4022; and
     - **(B)** the procurement of commercial products and commercial services under chapter 247 of this title.
-- **(d)**
+- **(d)** Personnel and Resources.—
   - **(1)** The Secretary concerned with respect to a portfolio acquisition executive shall ensure that each such portfolio acquisition executive is assigned dedicated personnel and other resources required to successfully perform the assigned duties and responsibilities of such portfolio acquisition executive.
   - **(2)** Personnel shall be under the authority and control of such portfolio acquisition executive subject to the component acquisition executive or service acquisition executive of the department concerned. Personnel and resources shall not be provided through matrixed, collateral duty, or dual-reporting arrangements, except as specifically authorized by the Secretary concerned in writing.
   - **(3)** Personnel and resources required include—
@@ -44,14 +44,11 @@ status: "active"
     - **(G)** developmental testing and evaluation; and
     - **(H)** other personnel as determined by the Secretary concerned, as appropriate.
 
-In General
-
-Reporting Relationships
-
-Responsibilities
-
-Personnel and Resources
-
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. A, title XVIII, § 1802(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1225](https://www.govinfo.gov/link/statute/139/1225).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1732, added Pub. L. 101–510, div. A, title XII, § 1202(a), Nov. 5, 1990, 104 Stat. 1644; amended Pub. L. 102–484, div. A, title VIII, § 812(e)(1), Oct. 23, 1992, 106 Stat. 2451; Pub. L. 103–89, § 3(b)(3)(B), Sept. 30, 1993, 107 Stat. 982; Pub. L. 105–261, div. A, title VIII, § 811, Oct. 17, 1998, 112 Stat. 2086; Pub. L. 107–107, div. A, title VIII, § 824(b), title X, § 1048(e)(4), Dec. 28, 2001, 115 Stat. 1185, 1227; Pub. L. 108–136, div. A, title VIII, §§ 831(b)(2), (3), 832(b)(2), 833(2), Nov. 24, 2003, 117 Stat. 1549, 1550; Pub. L. 108–375, div. A, title VIII, § 812(a)(1), title X, § 1084(d)(14), (h)(2), Oct. 28, 2004, 118 Stat. 2013, 2062, 2064; Pub. L. 109–163, div. A, title X, § 1056(c)(3), Jan. 6, 2006, 119 Stat. 3439; Pub. L. 116–92, div. A, title VIII, § 861(b)(2), (j)(4), Dec. 20, 2019, 133 Stat. 1516, 1519, related to selection criteria and procedures for membership in the Acquisition Corps, prior to repeal by Pub. L. 116–92, div. A, title VIII, § 861(j)(5), Dec. 20, 2019, 133 Stat. 1519.

@@ -3,9 +3,9 @@ title: "Section 195 - Definitions"
 usc_title: 50
 usc_section: "195"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 195"
-generated_at: "2026-11-23T21:26:38.900Z"
+generated_at: "2026-12-06T16:16:50.704Z"
 status: "active"
 ---
 
@@ -13,13 +13,19 @@ status: "active"
 
 In this Act:
 
-  - **(1)** The term “United States” includes all territory and waters, continental or insular, subject to the jurisdiction of the United States.
-  - **(2)** The term “territorial waters of the United States” includes all waters of the territorial sea of the United States as described in Presidential Proclamation 5928 of December 27, 1988 .
-
-United states
-
-Territorial waters
+- **(1)** United states.— The term “United States” includes all territory and waters, continental or insular, subject to the jurisdiction of the United States.
+- **(2)** Territorial waters.— The term “territorial waters of the United States” includes all waters of the territorial sea of the United States as described in Presidential Proclamation 5928 of December 27, 1988.
 
 ## Source Credit
 
 *(June 15, 1917, ch. 30, title XIII, § 1, [40 Stat. 231](https://www.govinfo.gov/link/statute/40/231); [Pub. L. 96–70, title III, § 3302(b)](https://www.govinfo.gov/link/plaw/96/public/70), Sept. 27, 1979, [93 Stat. 498](https://www.govinfo.gov/link/statute/93/498); [Pub. L. 107–295, title I, § 104(a)](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2085](https://www.govinfo.gov/link/statute/116/2085).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means act June 15, 1917, ch. 30, 40 Stat. 217. For complete classification of this Act to the Code, see Tables. Presidential Proclamation 5928 of December 27, 1988, referred to in par. (2), is set out as a note under section 1331 of Title 43, Public Lands.
+Codification Section was formerly classified to section 40 of this title. In the original this section defined “United States” as used in act June 15, 1917. Other provisions of that act were contained in sections 31 to 42 of this title and certain sections of former Title 18, Criminal Code and Criminal Procedure. The definition of “United States” as used in present provisions derived from those former sections is covered by section 5 of Title 18, Crimes and Criminal Procedure.
+Amendments 2002—Pub. L. 107–295 added introductory provisions, designated existing provisions as par. (1), inserted heading, struck out “as used in this Act” before “includes”, and added par. (2). 1979—Pub. L. 96–70 struck out “the Canal Zone and” after “this Act includes”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–70 effective Oct. 1, 1979, see section 3304 of Pub. L. 96–70, set out as an Effective Date note under section 3601 of Title 22, Foreign Relations and Intercourse.
+Separability Act June 15, 1917, ch. 30, title XIII, § 4, 40 Stat. 231, provided: “If any clause, sentence, paragraph, or part of this Act [see Tables for classification] shall for any reason be adjudged by any court of competent jurisdiction to be invalid, such judgment shall not affect, impair, or invalidate the remainder thereof but shall be confined in its operation to the clause, sentence, paragraph, or part thereof directly involved in the controversy in which such judgment shall have been rendered.”

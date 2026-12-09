@@ -3,9 +3,9 @@ title: "Section 2721 - Property records: maintenance on quantitative and monetar
 usc_title: 10
 usc_section: "2721"
 chapter: 161
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2721"
-generated_at: "2026-11-23T21:25:32.664Z"
+generated_at: "2026-12-06T16:15:51.217Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 2701(a) 2701(b) | 5:172i (less last sentence). 5:172i (last sentence). | July 26, 1947, ch. 343, § 410 ; added Aug. 10, 1949, ch. 412, § 11(410) , 63 Stat. 590 . |
+| 2701(a) 2701(b) | 5:172i (less last sentence). 5:172i (last sentence). | July 26, 1947, ch. 343, § 410; added Aug. 10, 1949, ch. 412, § 11(410), 63 Stat. 590. |
 
 
 Historical and Revision Notes
@@ -36,10 +36,15 @@ Aug. 10, 1949, ch. 412, § 11(410)
 
 63 Stat. 590
 
-Undercover Investigations
-
-Inventory Security Incident Repository
-
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 152, § 2701; renumbered § 2721, [Pub. L. 99–499, title II, § 211(a)(1)(A)](https://www.govinfo.gov/link/plaw/99/public/499), Oct. 17, 1986, [100 Stat. 1719](https://www.govinfo.gov/link/statute/100/1719); amended [Pub. L. 101–510, div. A, title XIII, § 1322(a)(12)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1671](https://www.govinfo.gov/link/statute/104/1671); [Pub. L. 102–190, div. A, title III, § 347(b)](https://www.govinfo.gov/link/plaw/102/public/190), title X, § 1061(a)(17)(A), Dec. 5, 1991, [105 Stat. 1347](https://www.govinfo.gov/link/statute/105/1347), 1473.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 2701(a) 2701(b) 5:172i (less last sentence). 5:172i (last sentence). July 26, 1947, ch. 343, § 410; added Aug. 10, 1949, ch. 412, § 11(410), 63 Stat. 590. In subsection (a), the words “equipment” and “materials” are omitted, since the word “supplies”, as defined in section 101(26) of this title, includes equipment and materials. The word “stored” is substituted for the words “held in store by the armed services”. In subsection (b), the words “on property records maintained under this section” are substituted for the word “thereon”.
+Editorial Notes
+Amendments 1991—Pub. L. 102–190, § 1061(a)(17)(A), substituted section catchline for one which read “Basis: reports”. Pub. L. 102–190, § 347(b), designated existing provisions as subsec. (a) and added subsec. (b). 1990—Pub. L. 101–510 struck out “(a)” before “Under regulations” and struck out subsec. (b) which read as follows: “The Secretary shall report once a year to Congress and the President on property records maintained under this section.”
+Statutory Notes and Related Subsidiaries
+Implementation of 1991 Amendment Pub. L. 102–190, div. A, title III, § 347(c), Dec. 5, 1991, 105 Stat. 1347, provided that: “The Secretary of Defense shall establish the uniform system of valuation described in section 2458(a)(3) of title 10, United States Code (as added by subsection (a)), and prescribe the regulations required by section 2721(b) of such title (as added by subsection (b)), not later than 180 days after the date of the enactment of this Act [Dec. 5, 1991].”
+Inventory Investigations Pub. L. 100–456, div. A, title III, § 343, Sept. 29, 1988, 102 Stat. 1961, provided that: “(a) Undercover Investigations.— (1) Congress finds that the use of undercover investigative techniques by the Department of Defense enhances the ability of the Department of Defense to detect and investigate theft of Government property (including munitions) from the Department of Defense supply system. “(2) The Secretary of Defense is urged to continue to conduct undercover investigations to detect and investigate thefts referred to in paragraph (1). “(b) Inventory Security Incident Repository.— The Secretary of Defense shall establish and maintain a centralized computer system for recording and organizing information on theft, fraud, and breach of security and incidents involving the loss of Department of Defense supplies (including munitions).”

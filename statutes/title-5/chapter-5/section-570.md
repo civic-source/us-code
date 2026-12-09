@@ -3,9 +3,9 @@ title: "Section 570 - Judicial review"
 usc_title: 5
 usc_section: "570"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 570"
-generated_at: "2026-11-23T21:25:23.072Z"
+generated_at: "2026-12-06T16:15:40.926Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any agency action relating to establishing, assisting, or terminating a negotiat
 ## Source Credit
 
 *(Added [Pub. L. 101–648, § 3(a)](https://www.govinfo.gov/link/plaw/101/public/648), Nov. 29, 1990, [104 Stat. 4976](https://www.govinfo.gov/link/statute/104/4976), § 590; renumbered § 570, [Pub. L. 102–354, § 3(a)(2)](https://www.govinfo.gov/link/plaw/102/public/354), Aug. 26, 1992, [106 Stat. 944](https://www.govinfo.gov/link/statute/106/944).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1992—Pub. L. 102–354 renumbered section 590 of this title as this section.

@@ -3,22 +3,29 @@ title: "Section 1609 - Identification of clients and covered officials"
 usc_title: 2
 usc_section: "1609"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1609"
-generated_at: "2026-11-23T21:25:21.238Z"
+generated_at: "2026-12-06T16:15:39.596Z"
 status: "active"
 ---
 
 # § 1609. Identification of clients and covered officials
 
-- **(a)** Any person or entity that makes an oral lobbying contact with a covered legislative branch official or a covered executive branch official shall, on the request of the official at the time of the lobbying contact—
+- **(a)** Oral lobbying contacts Any person or entity that makes an oral lobbying contact with a covered legislative branch official or a covered executive branch official shall, on the request of the official at the time of the lobbying contact—
   - **(1)** state whether the person or entity is registered under this chapter and identify the client on whose behalf the lobbying contact is made; and
   - **(2)** state whether such client is a foreign entity and identify any foreign entity required to be disclosed under section 1603(b)(4) of this title that has a direct interest in the outcome of the lobbying activity.
-- **(b)** Any person or entity registered under this chapter that makes a written lobbying contact (including an electronic communication) with a covered legislative branch official or a covered executive branch official shall—
-  - **(1)** if the client on whose behalf the lobbying contact was made is a foreign entity, identify such client, state that the client is considered a foreign entity under this chapter, and state whether the person making the lobbying contact is registered on behalf of that client under section 1603 of this title ; and
+- **(b)** Written lobbying contacts Any person or entity registered under this chapter that makes a written lobbying contact (including an electronic communication) with a covered legislative branch official or a covered executive branch official shall—
+  - **(1)** if the client on whose behalf the lobbying contact was made is a foreign entity, identify such client, state that the client is considered a foreign entity under this chapter, and state whether the person making the lobbying contact is registered on behalf of that client under section 1603 of this title; and
   - **(2)** identify any other foreign entity identified pursuant to section 1603(b)(4) of this title that has a direct interest in the outcome of the lobbying activity.
-- **(c)** Upon request by a person or entity making a lobbying contact, the individual who is contacted or the office employing that individual shall indicate whether or not the individual is a covered legislative branch official or a covered executive branch official.
+- **(c)** Identification as covered official Upon request by a person or entity making a lobbying contact, the individual who is contacted or the office employing that individual shall indicate whether or not the individual is a covered legislative branch official or a covered executive branch official.
 
 ## Source Credit
 
 *([Pub. L. 104–65, § 14](https://www.govinfo.gov/link/plaw/104/public/65), Dec. 19, 1995, [109 Stat. 702](https://www.govinfo.gov/link/statute/109/702).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a)(1) and (b), was in the original “this Act” meaning Pub. L. 104–65, Dec. 19, 1995, 109 Stat. 691, known as the Lobbying Disclosure Act of 1995. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, see section 24 of Pub. L. 104–65, set out as a note under section 1601 of this title.

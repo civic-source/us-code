@@ -3,9 +3,9 @@ title: "Section 513 - Securities of the States and private entities"
 usc_title: 18
 usc_section: "513"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 513"
-generated_at: "2026-11-23T21:25:43.969Z"
+generated_at: "2026-12-06T16:16:04.699Z"
 status: "active"
 ---
 
@@ -28,3 +28,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 1105(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2144](https://www.govinfo.gov/link/statute/98/2144), § 511; renumbered § 513, [Pub. L. 99–646, § 31(a)](https://www.govinfo.gov/link/plaw/99/public/646), Nov. 10, 1986, [100 Stat. 3598](https://www.govinfo.gov/link/statute/100/3598); amended [Pub. L. 101–647, title XXXV, § 3515](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4923](https://www.govinfo.gov/link/statute/104/4923); [Pub. L. 103–322, title XXXIII](https://www.govinfo.gov/link/plaw/103/public/322), §§ 330008(1), 330016(2)(C), Sept. 13, 1994, [108 Stat. 2142](https://www.govinfo.gov/link/statute/108/2142), 2148.)*
+
+## Notes
+
+1 See 1994 Amendment note below.
+2 See References in Text note below.
+Editorial Notes
+References in Text Section 916 of the Electronic Fund Transfer Act, referred to in subsec. (c)(3)(A), was renumbered section 917 by Pub. L. 111–24, title IV, § 401(1), May 22, 2009, 123 Stat. 1751, and is classified to section 1693n of Title 15, Commerce and Trade.
+Amendments 1994—Subsec. (a). Pub. L. 103–322, § 330016(2)(C), which directed the amendment of this section by substituting “under this title” for “of not more than $250,000”, was executed by making the substitution for “not more than $250,000”, to reflect the probable intent of Congress. Subsec. (b). Pub. L. 103–322, § 330016(2)(C), substituted “fine under this title” for “fine of not more than $250,000”. Subsec. (c)(4). Pub. L. 103–322, § 330008(1), substituted “association of persons” for “association or persons”. 1990—Subsec. (c)(3)(A). Pub. L. 101–647 struck out “(15 U.S.C. 1693(c))” after “Electronic Fund Transfer Act” and inserted comma after “profit-sharing agreement”.

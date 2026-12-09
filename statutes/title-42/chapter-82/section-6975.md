@@ -3,9 +3,9 @@ title: "Section 6975 - Separability"
 usc_title: 42
 usc_section: "6975"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6975"
-generated_at: "2026-11-23T21:26:33.024Z"
+generated_at: "2026-12-06T16:16:45.384Z"
 status: "active"
 ---
 

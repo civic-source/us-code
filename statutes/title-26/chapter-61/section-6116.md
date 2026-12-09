@@ -3,16 +3,16 @@ title: "Section 6116 - Requirement for prisons located in United States to provi
 usc_title: 26
 usc_section: "6116"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6116"
-generated_at: "2026-11-23T21:26:06.821Z"
+generated_at: "2026-12-06T16:16:23.151Z"
 status: "active"
 ---
 
 # § 6116. Requirement for prisons located in United States to provide information for tax administration
 
-- **(a)** Not later than September 15, 2012 , and annually thereafter, the head of the Federal Bureau of Prisons and the head of any State agency charged with the responsibility for administration of prisons shall provide to the Secretary in electronic format a list with the information described in subsection (b) of all the inmates incarcerated within the prison system for any part of the prior 2 calendar years or the current calendar year through August 31.
-- **(b)** The information with respect to each inmate is—
+- **(a)** In general Not later than September 15, 2012, and annually thereafter, the head of the Federal Bureau of Prisons and the head of any State agency charged with the responsibility for administration of prisons shall provide to the Secretary in electronic format a list with the information described in subsection (b) of all the inmates incarcerated within the prison system for any part of the prior 2 calendar years or the current calendar year through August 31.
+- **(b)** Information The information with respect to each inmate is—
   - **(1)** first, middle, and last name,
   - **(2)** date of birth,
   - **(3)** institution of current incarceration or, for released inmates, most recent incarceration,
@@ -23,8 +23,13 @@ status: "active"
   - **(8)** taxpayer identification number and whether the prison has verified such number,
   - **(9)** last known address, and
   - **(10)** any additional information as the Secretary may request.
-- **(c)** The Secretary shall determine the electronic format of the information described in subsection (b).
+- **(c)** Format The Secretary shall determine the electronic format of the information described in subsection (b).
 
 ## Source Credit
 
 *(Added [Pub. L. 112–41, title V, § 502(a)](https://www.govinfo.gov/link/plaw/112/public/41), Oct. 21, 2011, [125 Stat. 460](https://www.govinfo.gov/link/statute/125/460).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6116 was renumbered section 6117 of this title.

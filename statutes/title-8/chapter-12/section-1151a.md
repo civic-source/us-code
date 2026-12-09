@@ -1,13 +1,19 @@
 ---
-title: "Section 1151a - Repealed. Pub. L. 94–571, § 7(g) , Oct. 20, 1976 , 90 Stat. 2706"
+title: "Section 1151a - Repealed. Pub. L. 94–571, § 7(g), Oct. 20, 1976, 90 Stat. 2706"
 usc_title: 8
 usc_section: "1151a"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1151a"
-generated_at: "2026-11-23T21:25:25.113Z"
+generated_at: "2026-12-06T16:15:43.843Z"
 status: "repealed"
 ---
 
-# § 1151a. Repealed. Pub. L. 94–571, § 7(g) , Oct. 20, 1976 , 90 Stat. 2706
+# § 1151a. Repealed. Pub. L. 94–571, § 7(g), Oct. 20, 1976, 90 Stat. 2706
 
+
+## Notes
+
+Section, Pub. L. 89–236, § 21(e), Oct. 3, 1965, 79 Stat. 921, limited total number of special immigrants under section 1101(a)(27)(A) of this title, less certain exclusions, to 120,000 for fiscal years beginning July 1, 1968, or later.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on first day of first month which begins more than 60 days after Oct. 20, 1976, see section 10 of Pub. L. 94–571, set out as an Effective Date of 1976 Amendment note under section 1101 of this title.

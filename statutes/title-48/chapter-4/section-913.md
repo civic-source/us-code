@@ -3,9 +3,9 @@ title: "Section 913 - Authorization of loans, conveyances, etc., by municipaliti
 usc_title: 48
 usc_section: "913"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 913"
-generated_at: "2026-11-23T21:26:37.977Z"
+generated_at: "2026-12-06T16:16:48.531Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The legislature may appropriate funds for and may make and authorize any municip
 ## Source Credit
 
 *(June 25, 1938, ch. 703, § 3, [52 Stat. 1203](https://www.govinfo.gov/link/statute/52/1203).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Puerto Rican Federal Relations Act which comprises this chapter.

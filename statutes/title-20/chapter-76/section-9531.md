@@ -3,16 +3,16 @@ title: "Section 9531 - Establishment"
 usc_title: 20
 usc_section: "9531"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9531"
-generated_at: "2026-11-23T21:25:47.659Z"
+generated_at: "2026-12-06T16:16:03.940Z"
 status: "active"
 ---
 
 # § 9531. Establishment
 
-- **(a)** There is established in the Institute a National Center for Education Research (in this part referred to as the “Research Center”).
-- **(b)** The mission of the Research Center is—
+- **(a)** Establishment There is established in the Institute a National Center for Education Research (in this part referred to as the “Research Center”).
+- **(b)** Mission The mission of the Research Center is—
   - **(1)** to sponsor sustained research that will lead to the accumulation of knowledge and understanding of education, to—
     - **(A)** ensure that all children have access to a high-quality education;
     - **(B)** improve student academic achievement, including through the use of educational technology;

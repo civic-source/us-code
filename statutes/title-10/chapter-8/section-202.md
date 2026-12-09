@@ -1,13 +1,17 @@
 ---
-title: "Section 202 - Repealed. Pub. L. 105–107, title V, § 503(c) , Nov. 20, 1997 , 111 Stat. 2262 ]"
+title: "Section 202 - Repealed. Pub. L. 105–107, title V, § 503(c), Nov. 20, 1997, 111 Stat. 2262]"
 usc_title: 10
 usc_section: "202"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 202"
-generated_at: "2026-11-23T21:25:32.237Z"
+generated_at: "2026-12-06T16:15:50.373Z"
 status: "repealed"
 ---
 
-# [§ 202. Repealed. Pub. L. 105–107, title V, § 503(c) , Nov. 20, 1997 , 111 Stat. 2262 ]
+# [§ 202. Repealed. Pub. L. 105–107, title V, § 503(c), Nov. 20, 1997, 111 Stat. 2262]
 
+
+## Notes
+
+Section, added Pub. L. 97–269, title V, § 501(a), Sept. 27, 1982, 96 Stat. 1145, § 191; amended Pub. L. 98–525, title XIV, § 1405(6), Oct. 19, 1984, 98 Stat. 2622; renumbered § 201, Pub. L. 99–433, title III, § 301(a)(1), Oct. 1, 1986, 100 Stat. 1019; renumbered § 202, Pub. L. 102–190, div. A, title IX, § 922(a)(1), Dec. 5, 1991, 105 Stat. 1453; Pub. L. 105–107, title V, § 503(b), Nov. 20, 1997, 111 Stat. 2262, related to unauthorized use of Defense Intelligence Agency name, initials, or seal, after amendment by Pub. L. 105–107, which transferred subsec. (b) to end of section 425.

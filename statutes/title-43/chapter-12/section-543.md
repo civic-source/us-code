@@ -3,9 +3,9 @@ title: "Section 543 - Certificate of final payment and release of lien"
 usc_title: 43
 usc_section: "543"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 543"
-generated_at: "2026-11-23T21:26:19.790Z"
+generated_at: "2026-12-06T16:16:34.922Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon full and final payment being made of all amounts due on account of the buil
 ## Source Credit
 
 *(Aug. 9, 1912, ch. 278, § 3, [37 Stat. 266](https://www.govinfo.gov/link/statute/37/266).)*
+
+## Notes
+
+Editorial Notes
+Codification Section comprises part of section 3 of act Aug. 9, 1912. Remainder of section 3 is set out as section 544 of this title.

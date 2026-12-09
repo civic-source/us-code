@@ -3,9 +3,9 @@ title: "Section 150909 - Statement required in audit report"
 usc_title: 36
 usc_section: "150909"
 chapter: 1509
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150909"
-generated_at: "2026-11-23T21:26:13.658Z"
+generated_at: "2026-12-06T16:16:30.024Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall include in the audit report statement required under secti
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 150909 | 36:4514(b) (2d sentence cl. (2)). | July 14, 1964 , Pub. L. 88–376, § 14(b) (2d sentence cl. (2)), 78 Stat. 324 . |
+| 150909 | 36:4514(b) (2d sentence cl. (2)). | July 14, 1964, Pub. L. 88–376, § 14(b) (2d sentence cl. (2)), 78 Stat. 324. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ Pub. L. 88–376, § 14(b)
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1397](https://www.govinfo.gov/link/statute/112/1397).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 150909 36:4514(b) (2d sentence cl. (2)). July 14, 1964, Pub. L. 88–376, § 14(b) (2d sentence cl. (2)), 78 Stat. 324. The word “salaries” is omitted as included in “compensation”.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of reporting provisions in this section, see section 3003 of Pub. L. 104–66, set out as a note under section 1113 of Title 31, Money and Finance, and page 203 of House Document No. 103–7.

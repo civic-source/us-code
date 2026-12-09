@@ -3,9 +3,9 @@ title: "Section 613 - Termination date; investigations and reports"
 usc_title: 7
 usc_section: "613"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 613"
-generated_at: "2026-11-23T21:25:27.990Z"
+generated_at: "2026-12-06T16:15:45.986Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ This chapter shall cease to be in effect whenever the President finds and procla
 ## Source Credit
 
 *(May 12, 1933, ch. 25, title I, § 13, [48 Stat. 39](https://www.govinfo.gov/link/statute/48/39); May 9, 1934, ch. 263, § 15, [48 Stat. 677](https://www.govinfo.gov/link/statute/48/677); Aug. 24, 1935, ch. 641, § 20(a), [49 Stat. 768](https://www.govinfo.gov/link/statute/49/768).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1935—Act Aug. 24, 1935, substituted “on December 31, 1937” for “at the end of three years after the adoption of this amendment”. 1934—Act May 9, 1934, inserted second sentence relating to taxes on sugar beets and sugarcane.

@@ -3,9 +3,9 @@ title: "Section 167e - Intragovernmental cooperation"
 usc_title: 50
 usc_section: "167e"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 167e"
-generated_at: "2026-11-23T21:26:38.899Z"
+generated_at: "2026-12-06T16:16:50.701Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Defense and the Chairman of the Atomic Energy Commission may ea
 ## Source Credit
 
 *(Mar. 3, 1925, ch. 426, § 7, as added [Pub. L. 86–777, § 2](https://www.govinfo.gov/link/plaw/86/public/777), Sept. 13, 1960, [74 Stat. 921](https://www.govinfo.gov/link/statute/74/921).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of Title 42, The Public Health and Welfare. See also Transfer of Functions notes set out under those sections.

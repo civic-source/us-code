@@ -3,9 +3,9 @@ title: "Section 809 - Temporary use by Government of project works for national 
 usc_title: 16
 usc_section: "809"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 809"
-generated_at: "2026-11-23T21:25:51.758Z"
+generated_at: "2026-12-06T16:16:07.353Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When in the opinion of the President of the United States, evidenced by a writte
 ## Source Credit
 
 *(June 10, 1920, ch. 285, pt. I, § 16, [41 Stat. 1072](https://www.govinfo.gov/link/statute/41/1072); renumbered pt. I, Aug. 26, 1935, ch. 687, title II, § 212, [49 Stat. 847](https://www.govinfo.gov/link/statute/49/847).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Termination of War and Emergencies Joint Res. July 25, 1947, ch. 327, § 3, 61 Stat. 451, provided that in the interpretation of this section, the date July 25, 1947, shall be deemed to be the date of termination of any state of war theretofore declared by Congress and of the national emergencies proclaimed by the President on September 8, 1939, and May 27, 1941.

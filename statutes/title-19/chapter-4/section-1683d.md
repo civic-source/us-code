@@ -3,9 +3,9 @@ title: "Section 1683d - Reconciliation"
 usc_title: 19
 usc_section: "1683d"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1683d"
-generated_at: "2026-11-23T21:25:42.760Z"
+generated_at: "2026-12-06T16:16:01.576Z"
 status: "active"
 ---
 
@@ -13,9 +13,16 @@ status: "active"
 
 The Secretary of the Treasury shall conduct reconciliations to ensure the proper implementation and operation of international agreements entered into between a country of export of softwood lumber or softwood lumber products described in section 1683b(a) of this title and the United States. The Secretary of Treasury shall reconcile the following:
 
-  - **(1)** The export price declared by a United States importer pursuant to section 1683a(b)(1) of this title with the export price reported to the United States by the country of export, if any.
-  - **(2)** The export price declared by a United States importer pursuant to section 1683a(b)(1) of this title with the revised export price reported to the United States by the country of export, if any.
+- **(1)** The export price declared by a United States importer pursuant to section 1683a(b)(1) of this title with the export price reported to the United States by the country of export, if any.
+- **(2)** The export price declared by a United States importer pursuant to section 1683a(b)(1) of this title with the revised export price reported to the United States by the country of export, if any.
 
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title VIII, § 806, as added [Pub. L. 110–246, title III, § 3301(a)](https://www.govinfo.gov/link/plaw/110/public/246), June 18, 2008, [122 Stat. 1851](https://www.govinfo.gov/link/statute/122/1851).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 1683a of this title, referred to in pars. (1) and (2), was in the original section “803”, and was translated as meaning the section 803 of act June 17, 1930, as added by section 3301(a) of Pub. L. 110–246, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 60 days after June 18, 2008, see section 3301(b) of Pub. L. 110–246, set out as a note under section 1683 of this title.

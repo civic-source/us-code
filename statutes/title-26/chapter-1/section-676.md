@@ -3,17 +3,24 @@ title: "Section 676 - Power to revoke"
 usc_title: 26
 usc_section: "676"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 676"
-generated_at: "2026-11-23T21:26:06.363Z"
+generated_at: "2026-12-06T16:16:22.530Z"
 status: "active"
 ---
 
 # § 676. Power to revoke
 
-- **(a)** The grantor shall be treated as the owner of any portion of a trust, whether or not he is treated as such owner under any other provision of this part, where at any time the power to revest in the grantor title to such portion is exercisable by the grantor or a non-adverse party, or both.
-- **(b)** Subsection (a) shall not apply to a power the exercise of which can only affect the beneficial enjoyment of the income for a period commencing after the occurrence of an event such that a grantor would not be treated as the owner under section 673 if the power were a reversionary interest. But the grantor may be treated as the owner after the occurrence of such event unless the power is relinquished.
+- **(a)** General rule The grantor shall be treated as the owner of any portion of a trust, whether or not he is treated as such owner under any other provision of this part, where at any time the power to revest in the grantor title to such portion is exercisable by the grantor or a non-adverse party, or both.
+- **(b)** Power affecting beneficial enjoyment only after occurrence of event Subsection (a) shall not apply to a power the exercise of which can only affect the beneficial enjoyment of the income for a period commencing after the occurrence of an event such that a grantor would not be treated as the owner under section 673 if the power were a reversionary interest. But the grantor may be treated as the owner after the occurrence of such event unless the power is relinquished.
 
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 230; [Pub. L. 99–514, title XIV, § 1402(b)(2)](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2712](https://www.govinfo.gov/link/statute/100/2712).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Subsec. (b)(2). Pub. L. 99–514 substituted “occurrence of event” for “expiration of 10-year period” in heading and in text substituted “the occurrence of an event” for “the expiration of a period” and “the occurrence of such event” for “the expiration of such period”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–514 applicable with respect to transfers in trust made after Mar. 1, 1986, except for transfers pursuant to a certain binding property settlement agreement, see section 1402(c) of Pub. L. 99–514, set out as a note under section 673 of this title.

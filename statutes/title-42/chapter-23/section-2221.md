@@ -3,9 +3,9 @@ title: "Section 2221 - Just compensation for requisitioned property"
 usc_title: 42
 usc_section: "2221"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2221"
-generated_at: "2026-11-23T21:26:32.380Z"
+generated_at: "2026-12-06T16:16:44.846Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ The United States shall make just compensation for any property or interests the
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 171, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 952](https://www.govinfo.gov/link/statute/68/952); amended [Pub. L. 88–489, § 17](https://www.govinfo.gov/link/plaw/88/public/489), Aug. 26, 1964, [78 Stat. 606](https://www.govinfo.gov/link/statute/78/606); [Pub. L. 97–164, title I, § 160(a)(16)](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 48](https://www.govinfo.gov/link/statute/96/48); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944); [Pub. L. 102–572, title IX, § 902(b)(1)](https://www.govinfo.gov/link/plaw/102/public/572), Oct. 29, 1992, [106 Stat. 4516](https://www.govinfo.gov/link/statute/106/4516).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to this section were contained in section 1813(a) of this title, prior to the general amendment and renumbering of act Aug. 1, 1946, by act Aug. 30, 1954.
+Amendments 1992—Pub. L. 102–572 substituted “United States Court of Federal Claims” for “United States Claims Court”. 1982—Pub. L. 97–164 substituted “United States Claims Court” for “Court of Claims”. 1964—Pub. L. 88–489 substituted “2075” for “2072 (with respect to the material for which the United States is required to pay just compensation),”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1992 Amendment Amendment by Pub. L. 102–572 effective Oct. 29, 1992, see section 911 of Pub. L. 102–572, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of Title 28, Judiciary and Judicial Procedure.
+Retrocession of Land to New Mexico Act Aug. 30, 1954, ch. 1073, §3, 68 Stat. 961, provided that: “There is hereby retroceded to the State of New Mexico the exclusive jurisdiction heretofore acquired from the State of New Mexico by the United States of America over the following land of the United States Atomic Energy Commission in Bernalillo County and within the boundaries of the Sandia base, Albuquerque, New Mexico. “Beginning at the center quarter corner of section 30, township 10 north, range 4 east, New Mexico principal meridian, Bernalillo County, New Mexico, thence south no degrees twenty-three minutes thirty seconds west one thousand nine hundred forty-seven and twenty one-hundredths feet, thence north eighty-nine degrees thirty-six minutes forty-five seconds east two thousand sixty-eight and forty one-hundredths feet, thence north eighty-nine degrees three minutes fifteen seconds east five hundred forty-six feet, thence north no degrees thirty-nine minutes no seconds east two hundred thirty-two and seventy one-hundredths feet, thence north eighty-nine degrees twenty-one minutes no seconds west eight hundred fifty-two and twenty one-hundredths feet, thence north no degrees thirty-nine minutes no seconds east five hundred and sixty one-hundredths feet, thence along the back of the south curb of West Sandia Drive, Sandia Base, Bernalillo County, New Mexico, eight hundred sixty-five and sixty one-hundredths feet, thence north no degrees thirty-nine minutes no seconds east one thousand three hundred thirty-five and three-tenths feet to a point south eighty-nine degrees twenty-seven minutes forty-five seconds west a distance of thirty feet from the quarter corner common to sections 30 and 29, township 10 north, range 4 east, thence south eighty-nine degrees, twenty-seven minutes forty-five seconds west two thousand six hundred twenty-three and forty one-hundredths feet to the point of beginning. “This retrocession of jurisdiction shall take effect upon acceptance by the State of New Mexico.”

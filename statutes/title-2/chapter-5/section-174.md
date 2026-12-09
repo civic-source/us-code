@@ -3,9 +3,9 @@ title: "Section 174 - Function of Center for the Book"
 usc_title: 2
 usc_section: "174"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 174"
-generated_at: "2026-11-23T21:25:21.143Z"
+generated_at: "2026-12-06T16:15:39.474Z"
 status: "active"
 ---
 

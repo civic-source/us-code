@@ -3,9 +3,9 @@ title: "Section 50321 - Authorization of a Badge"
 usc_title: 34
 usc_section: "50321"
 chapter: 503
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 50321"
-generated_at: "2026-11-23T21:26:09.853Z"
+generated_at: "2026-12-06T16:16:26.516Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Attorney General may award, and a Member of Congress or the Attorney General
 ## Source Credit
 
 *([Pub. L. 110–298, title II, § 201](https://www.govinfo.gov/link/plaw/110/public/298), July 31, 2008, [122 Stat. 2990](https://www.govinfo.gov/link/statute/122/2990).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 15251 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

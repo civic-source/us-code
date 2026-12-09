@@ -3,9 +3,9 @@ title: "Section 955 - Possession on board vessels, etc., arriving in or departin
 usc_title: 21
 usc_section: "955"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 955"
-generated_at: "2026-11-23T21:25:56.262Z"
+generated_at: "2026-12-06T16:16:11.391Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ It shall be unlawful for any person to bring or possess on board any vessel or a
 ## Source Credit
 
 *([Pub. L. 91–513, title III, § 1005](https://www.govinfo.gov/link/plaw/91/public/513), Oct. 27, 1970, [84 Stat. 1287](https://www.govinfo.gov/link/statute/84/1287).)*
+
+## Notes
+
+Editorial Notes
+References in Text Schedules I, II, III, and IV, referred to in text, are set out in section 812(c) of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on first day of seventh calendar month that begins after Oct. 26, 1970, see 1105(a) of Pub. L. 91–513, set out as a under section 951 of this title.

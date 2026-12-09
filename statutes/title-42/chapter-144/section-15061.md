@@ -3,17 +3,17 @@ title: "Section 15061 - Grant authority"
 usc_title: 42
 usc_section: "15061"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15061"
-generated_at: "2026-11-23T21:26:33.660Z"
+generated_at: "2026-12-06T16:16:45.909Z"
 status: "active"
 ---
 
 # § 15061. Grant authority
 
-- **(a)** From appropriations authorized under section 15066(a)(1) of this title , the Secretary shall make 5-year grants to entities in each State designated as University Centers for Excellence in Developmental Disabilities Education, Research, and Service to carry out activities described in section 15063(a) of this title .
-- **(b)** From appropriations authorized under section 15066(a)(1) of this title and reserved under section 15066(a)(2) of this title , the Secretary shall make grants to Centers to carry out activities described in section 15063(b) of this title .
-- **(c)** From appropriations authorized under section 15066(a)(1) of this title and reserved under section 15066(a)(3) of this title (or from funds reserved under section 15083 of this title , as appropriate), the Secretary shall enter into 1 or more cooperative agreements or contracts for the purpose of providing technical assistance described in section 15063(c) of this title .
+- **(a)** National network From appropriations authorized under section 15066(a)(1) of this title, the Secretary shall make 5-year grants to entities in each State designated as University Centers for Excellence in Developmental Disabilities Education, Research, and Service to carry out activities described in section 15063(a) of this title.
+- **(b)** National training initiatives From appropriations authorized under section 15066(a)(1) of this title and reserved under section 15066(a)(2) of this title, the Secretary shall make grants to Centers to carry out activities described in section 15063(b) of this title.
+- **(c)** Technical assistance From appropriations authorized under section 15066(a)(1) of this title and reserved under section 15066(a)(3) of this title (or from funds reserved under section 15083 of this title, as appropriate), the Secretary shall enter into 1 or more cooperative agreements or contracts for the purpose of providing technical assistance described in section 15063(c) of this title.
 
 ## Source Credit
 

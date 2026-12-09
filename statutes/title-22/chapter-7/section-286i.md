@@ -3,9 +3,9 @@ title: "Section 286i - Stabilization loans by Bank; amendment to Articles of Agr
 usc_title: 22
 usc_section: "286i"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 286i"
-generated_at: "2026-11-23T21:25:58.363Z"
+generated_at: "2026-12-06T16:16:13.710Z"
 status: "active"
 ---
 

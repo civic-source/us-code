@@ -3,9 +3,9 @@ title: "Section 666 - Theft or bribery concerning programs receiving Federal fun
 usc_title: 18
 usc_section: "666"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 666"
-generated_at: "2026-11-23T21:25:43.986Z"
+generated_at: "2026-12-06T16:16:04.711Z"
 status: "active"
 ---
 
@@ -18,6 +18,9 @@ status: "active"
       - **(ii)** is owned by, or is under the care, custody, or control of such organization, government, or agency; or
     - **(B)** corruptly solicits or demands for the benefit of any person, or accepts or agrees to accept, anything of value from any person, intending to be influenced or rewarded in connection with any business, transaction, or series of transactions of such organization, government, or agency involving any thing of value of $5,000 or more; or
   - **(2)** corruptly gives, offers, or agrees to give anything of value to any person, with intent to influence or reward an agent of an organization or of a State, local or Indian tribal government, or any agency thereof, in connection with any business, transaction, or series of transactions of such organization, government, or agency involving anything of value of $5,000 or more;
+
+  shall be fined under this title, imprisoned not more than 10 years, or both.
+
 - **(b)** The circumstance referred to in subsection (a) of this section is that the organization, government, or agency receives, in any one year period, benefits in excess of $10,000 under a Federal program involving a grant, contract, subsidy, loan, guarantee, insurance, or other form of Federal assistance.
 - **(c)** This section does not apply to bona fide salary, wages, fees, or other compensation paid, or expenses paid or reimbursed, in the usual course of business.
 - **(d)** As used in this section—
@@ -30,3 +33,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 1104(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2143](https://www.govinfo.gov/link/statute/98/2143); amended [Pub. L. 99–646, § 59(a)](https://www.govinfo.gov/link/plaw/99/public/646), Nov. 10, 1986, [100 Stat. 3612](https://www.govinfo.gov/link/statute/100/3612); [Pub. L. 101–647, title XII](https://www.govinfo.gov/link/plaw/101/public/647), §§ 1205(d), 1209, Nov. 29, 1990, [104 Stat. 4831](https://www.govinfo.gov/link/statute/104/4831), 4832; [Pub. L. 103–322, title XXXIII, § 330003(c)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2140](https://www.govinfo.gov/link/statute/108/2140).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (d)(3) to (5). Pub. L. 103–322 struck out “and” at end of par. (3), substituted “; and” for the period at end of par. (4), and redesignated second par. (4) defining “in any one-year period” as (5). 1990—Subsec. (d)(4). Pub. L. 101–647, § 1209, added par. (4) defining “in any one-year period”. Pub. L. 101–647, § 1205(d), added par. (4) defining “State”. 1986—Pub. L. 99–646, in amending section generally, made specific reference to applicability of section to agent of Indian tribal government or agency thereof, inserted provision that section does not apply to bona fide salary, wages, fees, or other compensation paid, or expenses paid or reimbursed, in usual course of business, struck out definition of term “organization”, and otherwise revised structure of section.

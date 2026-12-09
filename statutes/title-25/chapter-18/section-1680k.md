@@ -1,13 +1,18 @@
 ---
-title: "Section 1680k - Repealed. Pub. L. 111–148, title X, § 10221(a) , Mar. 23, 2010 , 124 Stat. 935"
+title: "Section 1680k - Repealed. Pub. L. 111–148, title X, § 10221(a), Mar. 23, 2010, 124 Stat. 935"
 usc_title: 25
 usc_section: "1680k"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1680k"
-generated_at: "2026-11-23T21:25:54.636Z"
+generated_at: "2026-12-06T16:16:10.263Z"
 status: "repealed"
 ---
 
-# § 1680k. Repealed. Pub. L. 111–148, title X, § 10221(a) , Mar. 23, 2010 , 124 Stat. 935
+# § 1680k. Repealed. Pub. L. 111–148, title X, § 10221(a), Mar. 23, 2010, 124 Stat. 935
 
+
+## Notes
+
+Section, Pub. L. 94–437, title VIII, § 821, as added Pub. L. 102–573, title VIII, § 809, Oct. 29, 1992, 106 Stat. 4587; amended Pub. L. 104–313, § 2(g), Oct. 19, 1996, 110 Stat. 3822, related to establishment of demonstration projects for the delivery of home- and community-based services to functionally disabled Indians.
+The repeal is based on section 124(a)(2) of title I of S. 1790, One Hundred Eleventh Congress, as reported by the Committee on Indian Affairs of the Senate in Dec. 2009, which was enacted into law by section 10221(a) of Pub. L. 111–148.

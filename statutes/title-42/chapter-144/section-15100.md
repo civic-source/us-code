@@ -3,16 +3,16 @@ title: "Section 15100 - Projects of national significance"
 usc_title: 42
 usc_section: "15100"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15100"
-generated_at: "2026-11-23T21:26:33.665Z"
+generated_at: "2026-12-06T16:16:45.911Z"
 status: "active"
 ---
 
 # § 15100. Projects of national significance
 
-- **(a)** The Secretary shall review Federal programs to determine the extent to which such programs facilitate or impede access to, provision of, and funding for family support services for families of children with disabilities, consistent with the policies described in section 15091 of this title .
-- **(b)** The Secretary shall make grants or enter into contracts for projects of national significance to support the development of national and State policies and practices related to the development and implementation, or expansion and enhancement, of family-centered and family-directed systems of family support services for families of children with disabilities.
+- **(a)** Study by the Secretary The Secretary shall review Federal programs to determine the extent to which such programs facilitate or impede access to, provision of, and funding for family support services for families of children with disabilities, consistent with the policies described in section 15091 of this title.
+- **(b)** Projects of national significance The Secretary shall make grants or enter into contracts for projects of national significance to support the development of national and State policies and practices related to the development and implementation, or expansion and enhancement, of family-centered and family-directed systems of family support services for families of children with disabilities.
 
 ## Source Credit
 

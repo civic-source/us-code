@@ -3,9 +3,9 @@ title: "Section 912 - Office of Rural Health Policy"
 usc_title: 42
 usc_section: "912"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 912"
-generated_at: "2026-11-23T21:26:31.203Z"
+generated_at: "2026-12-06T16:16:43.806Z"
 status: "active"
 ---
 
@@ -25,3 +25,11 @@ status: "active"
 ## Source Credit
 
 *(Aug. 14, 1935, ch. 531, title VII, § 711, as added [Pub. L. 100–203, title IV, § 4401](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–225](https://www.govinfo.gov/link/statute/101/1330); amended [Pub. L. 100–360, title IV, § 411(m)(1)](https://www.govinfo.gov/link/plaw/100/public/360), July 1, 1988, [102 Stat. 806](https://www.govinfo.gov/link/statute/102/806); [Pub. L. 101–239, title VI, § 6213(g)](https://www.govinfo.gov/link/plaw/101/public/239), Dec. 19, 1989, [103 Stat. 2251](https://www.govinfo.gov/link/statute/103/2251); [Pub. L. 108–173, title IV, § 432](https://www.govinfo.gov/link/plaw/108/public/173), Dec. 8, 2003, [117 Stat. 2288](https://www.govinfo.gov/link/statute/117/2288).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 4403 of the Omnibus Budget Reconciliation Act of 1987, referred to in subsec. (b)(1), is section 4403 of Pub. L. 100–203, which is set out as a note under section 1395b–1 of this title.
+Amendments 2003—Subsec. (b)(5). Pub. L. 108–173 added par. (5). 1989—Subsec. (b)(2)(A). Pub. L. 101–239, § 6213(g)(1), substituted “health care issues, including rural mental health, rural infant mortality prevention, and rural occupational safety and preventive health promotion” for “health care issues”. Subsec. (b)(2)(C). Pub. L. 101–239, § 6213(g)(2), substituted “health care in rural areas, including programs providing community-based mental health services, pre-natal and infant care services, and rural occupational safety and preventive health education and promotion” for “health care in rural areas”. Subsec. (b)(4). Pub. L. 101–239, § 6213(g)(3), substituted “rural health care, including activities relating to rural mental health, rural infant mortality, and rural occupational safety and preventive health promotion” for “rural health care”. 1988—Subsec. (b)(1). Pub. L. 100–360 substituted “section 4403 of the Omnibus Budget Reconciliation Act of 1987 (as such section pertains to rural health issues)” for “section 4083 of the Omnibus Budget Reconciliation Act of 1987”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Except as specifically provided in section 411 of Pub. L. 100–360, amendment by Pub. L. 100–360, as it relates to a provision in the Omnibus Budget Reconciliation Act of 1987, Pub. L. 100–203, effective as if included in the enactment of that provision in Pub. L. 100–203, see section 411(a) of Pub. L. 100–360, set out as a Reference to OBRA; Effective Date note under section 106 of Title 1, General Provisions.

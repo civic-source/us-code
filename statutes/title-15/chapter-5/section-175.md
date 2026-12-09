@@ -3,9 +3,9 @@ title: "Section 175 - Additional duties of Bureau"
 usc_title: 15
 usc_section: "175"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 175"
-generated_at: "2026-11-23T21:25:39.608Z"
+generated_at: "2026-12-06T16:15:58.156Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ It shall be the province and duty of the Bureau of Foreign and Domestic Commerce
 ## Source Credit
 
 *(Feb. 14, 1903, ch. 552, § 5, [32 Stat. 827](https://www.govinfo.gov/link/statute/32/827); Apr. 5, 1906, ch. 1366, § 3, [34 Stat. 100](https://www.govinfo.gov/link/statute/34/100); Aug. 23, 1912, ch. 350, § 1, [37 Stat. 407](https://www.govinfo.gov/link/statute/37/407); Mar. 4, 1913, ch. 141, § 1, [37 Stat. 736](https://www.govinfo.gov/link/statute/37/736); Aug. 13, 1946, ch. 957, title XI, § 1131(23), [60 Stat. 1037](https://www.govinfo.gov/link/statute/60/1037).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1946—Act Aug. 13, 1946, repealed last sentence relating to duties of consular officers with respect to the Bureau.
+Statutory Notes and Related Subsidiaries
+Change of Name Act Mar. 4, 1913, substituted the “Secretary of Commerce” for “Secretary of Commerce and Labor”.
+Effective Date of 1946 Amendment Amendment by act Aug. 13, 1946, effective three months from Aug. 13, 1946, see section 1141 of that act.
+Transfer of Functions Act Aug. 23, 1912, transferred certain duties of Department or Bureau of Labor to Bureau of Foreign and Domestic Commerce. Act Apr. 5, 1906, abolished the grade of commercial agent and commercial agent’s function of helping to gather foreign trade information, reference to which formerly appeared in the last sentence of this section. Such last sentence was subsequently repealed by Act Aug. 13, 1946.
+Executive Documents
+Transfer of Functions For transfer of functions of Bureau of Foreign and Domestic Commerce, see note set out under section 172 of this title.

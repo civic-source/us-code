@@ -3,15 +3,15 @@ title: "Section 7381b - Laboratory cooperative science centers and other authori
 usc_title: 42
 usc_section: "7381b"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7381b"
-generated_at: "2026-11-23T21:26:33.064Z"
+generated_at: "2026-12-06T16:16:45.422Z"
 status: "active"
 ---
 
 # § 7381b. Laboratory cooperative science centers and other authorized education activities
 
-- **(a)** The Secretary is authorized to:
+- **(a)** Activities The Secretary is authorized to:
   - **(1)** Support research appointments for college and university science and engineering students, and for faculty-student teams, at Department research and development facilities.
   - **(2)** Support research appointments for high school science teachers at Department research and development facilities.
   - **(3)** Support research apprenticeship appointments at Department research and development facilities for students underrepresented in science and technology careers.
@@ -29,9 +29,16 @@ status: "active"
   - **(15)** Support competitively-awarded, peer-reviewed programs to promote professional development for mathematics teachers and science teachers who teach in grades from kindergarten through grade 12 at Department research and development facilities.
   - **(16)** Support summer internships at Department research and development facilities, for mathematics teachers and science teachers who teach in grades from kindergarten through grade 12.
   - **(17)** Sponsor and assist in educational and training activities identified as critical skills needs for future workforce development at Department research and development facilities.
-- **(b)** Any of the activities authorized by subsection (a) may be conducted through Department research and development facilities. The Secretary may designate facilities conducting such education activities as “Laboratory Cooperative Science Centers”.
-- **(c)** The Secretary is authorized to accept non-Federal funds to finance education activities described in subsection (a).
+- **(b)** Use of facilities Any of the activities authorized by subsection (a) may be conducted through Department research and development facilities. The Secretary may designate facilities conducting such education activities as “Laboratory Cooperative Science Centers”.
+- **(c)** Funding The Secretary is authorized to accept non-Federal funds to finance education activities described in subsection (a).
 
 ## Source Credit
 
 *([Pub. L. 101–510, div. C, title XXXI, § 3165](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1841](https://www.govinfo.gov/link/statute/104/1841); [Pub. L. 102–25, title VII, § 704(d)](https://www.govinfo.gov/link/plaw/102/public/25), Apr. 6, 1991, [105 Stat. 120](https://www.govinfo.gov/link/statute/105/120); [Pub. L. 109–58, title XI, § 1102(b)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 938](https://www.govinfo.gov/link/statute/119/938).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Subsec. (a)(14) to (17). Pub. L. 109–58, which directed amendment of this section by adding pars. (14) to (17) at the end, was executed by making the addition at the end of subsec. (a), to reflect the probable intent of Congress. 1991—Subsec. (a). Pub. L. 102–25, § 704(d)(1), redesignated subpars. (J) to (M) as pars. (10) to (13), respectively. Subsec. (b). Pub. L. 102–25, § 704(d)(2), inserted “such” before “education activities” in second sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1991 Amendment Amendment by Pub. L. 102–25 applicable as if included in enactment of Pub. L. 101–510, see section 704(e) of Pub. L. 102–25, set out as a note under section 12321 of Title 10, Armed Forces.

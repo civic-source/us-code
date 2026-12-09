@@ -3,15 +3,15 @@ title: "Section 4706 - Selection of institutions"
 usc_title: 12
 usc_section: "4706"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4706"
-generated_at: "2026-11-23T21:25:37.211Z"
+generated_at: "2026-12-06T16:15:56.154Z"
 status: "active"
 ---
 
 # § 4706. Selection of institutions
 
-- **(a)** Except as provided in section 4712 of this title , the Fund shall, in its sole discretion, select community development financial institution applicants meeting the requirements of section 4704 of this title for assistance based on—
+- **(a)** Selection criteria Except as provided in section 4712 of this title, the Fund shall, in its sole discretion, select community development financial institution applicants meeting the requirements of section 4704 of this title for assistance based on—
   - **(1)** the likelihood of success of the applicant in meeting the goals of its comprehensive strategic plan;
   - **(2)** the experience and background of the management team;
   - **(3)** the extent of need for equity investments, loans, and development services within the investment areas or targeted populations;
@@ -26,7 +26,7 @@ status: "active"
   - **(12)** the extent to which the applicant will increase its resources through coordination with other institutions or participation in a secondary market;
   - **(13)** in the case of an applicant with a prior history of serving investment areas or targeted populations, the extent of success in serving them; and
   - **(14)** other factors deemed to be appropriate by the Fund.
-- **(b)** In selecting applicants for assistance, the Fund shall seek to fund a geographically diverse group of applicants, which shall include applicants from metropolitan, nonmetropolitan, and rural areas.
+- **(b)** Geographic diversity In selecting applicants for assistance, the Fund shall seek to fund a geographically diverse group of applicants, which shall include applicants from metropolitan, nonmetropolitan, and rural areas.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 5321 - Crime prevention and security"
 usc_title: 49
 usc_section: "5321"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 5321"
-generated_at: "2026-11-23T21:26:40.645Z"
+generated_at: "2026-12-06T16:16:52.868Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary of Transportation may make capital grants from amounts available u
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5321 | 49 App.:1620. | July 9, 1964 , Pub. L. 88–365 , 78 Stat. 302 , § 24; added Apr. 2, 1987 , Pub. L. 100–17, § 325 , 101 Stat. 237 . |
+| 5321 | 49 App.:1620. | July 9, 1964, Pub. L. 88–365, 78 Stat. 302, § 24; added Apr. 2, 1987, Pub. L. 100–17, § 325, 101 Stat. 237. |
 
 
 Historical and Revision Notes
@@ -35,10 +35,15 @@ Pub. L. 100–17, § 325
 
 101 Stat. 237
 
-In general
-
-Contents
-
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(d)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 820](https://www.govinfo.gov/link/statute/108/820); [Pub. L. 109–59, title III, § 3002(b)(4)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1545](https://www.govinfo.gov/link/statute/119/1545).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5321 49 App.:1620. July 9, 1964, Pub. L. 88–365, 78 Stat. 302, § 24; added Apr. 2, 1987, Pub. L. 100–17, § 325, 101 Stat. 237.
+Editorial Notes
+Amendments 2005—Pub. L. 109–59 substituted “public transportation” for “mass transportation”.
+Statutory Notes and Related Subsidiaries
+Regulations Pub. L. 109–59, title III, § 3028(c), Aug. 10, 2005, 119 Stat. 1624, required the Secretaries of Transportation and Homeland Security to issue jointly final regulations to establish the characteristics of and requirements for public transportation security grants not later than 180 days after Aug. 10, 2005.
+Public Transportation Security Pub. L. 109–59, title III, § 3028(b), Aug. 10, 2005, 119 Stat. 1624, provided that: “(1) In general.— Not later than 45 days after the date of enactment of this Act [Aug. 10, 2005], the Secretary [of Transportation] shall execute an annex to the memorandum of understanding between the Secretary and the Secretary of Homeland Security, dated September 28, 2004, to define and clarify the respective roles and responsibilities of the Department of Transportation and the Department of Homeland Security relating to public transportation security. “(2) Contents.— The annex to be executed under paragraph (1) shall— “(A) establish a process to develop security standards for public transportation agencies; “(B) create a method of direct coordination with public transportation agencies on security matters; “(C) address any other issues determined to be appropriate by the Secretary and the Secretary of Homeland Security; and “(D) include a formal and permanent mechanism to ensure coordination and involvement by the Department of Transportation, as appropriate, in public transportation security.”

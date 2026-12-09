@@ -3,9 +3,9 @@ title: "Section 6598 - Designation by Sergeant at Arms and Doorkeeper of Senate 
 usc_title: 2
 usc_section: "6598"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6598"
-generated_at: "2026-11-23T21:25:21.364Z"
+generated_at: "2026-12-06T16:15:39.713Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Sergeant at Arms and Doorkeeper of the Senate (hereinafter in this section r
 ## Source Credit
 
 *([Pub. L. 98–181, title I, § 1201](https://www.govinfo.gov/link/plaw/98/public/181), Nov. 30, 1983, [97 Stat. 1289](https://www.govinfo.gov/link/statute/97/1289); [Pub. L. 116–344, § 1](https://www.govinfo.gov/link/plaw/116/public/344), Jan. 13, 2021, [134 Stat. 5141](https://www.govinfo.gov/link/statute/134/5141).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 61e–4 of this title prior to editorial reclassification and renumbering as this section. Section is from the Supplemental Appropriations Act, 1984.
+Amendments 2021—Pub. L. 116–344 substituted “on his behalf, any voucher for payment of moneys, payroll action, or personnel action” for “on his behalf, all vouchers, for payment of moneys,” and “approval of any voucher for payment of moneys, payroll action, or personnel action” for “approval of any voucher, for payment of moneys,”.

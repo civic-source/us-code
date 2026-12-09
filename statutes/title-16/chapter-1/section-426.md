@@ -3,9 +3,9 @@ title: "Section 426 - Stones River National Battlefield; establishment; appointm
 usc_title: 16
 usc_section: "426"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 426"
-generated_at: "2026-11-23T21:25:51.507Z"
+generated_at: "2026-12-06T16:16:07.027Z"
 status: "active"
 ---
 
@@ -13,10 +13,17 @@ status: "active"
 
 A commission is created, to be composed of the following members, who shall be appointed by the Secretary of the Interior:
 
-  - **(1)** A commissioned officer of the Corps of Engineers, United States Army;
-  - **(2)** A veteran of the Civil War who served honorably in the military forces of the United States; and
-  - **(3)** A veteran of the Civil War who served honorably in the military forces of the Confederate States of America.
+- **(1)** A commissioned officer of the Corps of Engineers, United States Army;
+- **(2)** A veteran of the Civil War who served honorably in the military forces of the United States; and
+- **(3)** A veteran of the Civil War who served honorably in the military forces of the Confederate States of America.
 
 ## Source Credit
 
 *(Mar. 3, 1927, ch. 374, § 1, [44 Stat. 1399](https://www.govinfo.gov/link/statute/44/1399); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933; [Pub. L. 86–443](https://www.govinfo.gov/link/plaw/86/public/443), §§ 2, 3, Apr. 22, 1960, [74 Stat. 82](https://www.govinfo.gov/link/statute/74/82).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Stones River National Military Park redesignated Stones River National Battlefield by Pub. L. 86–443. See section 426l of this title.
+Executive Documents
+Transfer of Functions Administrative functions of Stones River National Military Park transferred to Department of the Interior by Ex. Ord. Nos. 6166 and 6228, set out as notes under section 901 of Title 5, Government Organization and Employees. Administrative functions of Stones River National Battlefield assigned to Department of the Interior by section 3 of Pub. L. 86–443, set out as section 426m of this title. National Park Service substituted for Office of National Parks, Buildings, and Reservations referred to in Ex. Ord. No. 6166, § 2, by act Mar. 2, 1934, ch. 38, § 1, 48 Stat. 389.

@@ -3,9 +3,9 @@ title: "Section 1615 - Judicial divisions"
 usc_title: 48
 usc_section: "1615"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1615"
-generated_at: "2026-11-23T21:26:38.016Z"
+generated_at: "2026-12-06T16:16:48.569Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Virgin Islands consists of two judicial divisions; the Division of Saint Cro
 ## Source Credit
 
 *(July 22, 1954, ch. 558, § 25, [68 Stat. 507](https://www.govinfo.gov/link/statute/68/507); [Pub. L. 95–598, title III, § 336(b)](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2680](https://www.govinfo.gov/link/statute/92/2680); [Pub. L. 98–454, title VII, § 707](https://www.govinfo.gov/link/plaw/98/public/454), title X, § 1001, Oct. 5, 1984, [98 Stat. 1741](https://www.govinfo.gov/link/statute/98/1741), 1745; [Pub. L. 101–219, title II, § 203](https://www.govinfo.gov/link/plaw/101/public/219), Dec. 12, 1989, [103 Stat. 1874](https://www.govinfo.gov/link/statute/103/1874).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Pub. L. 101–219 struck out provision that court for the Division of Saint Croix be held in Christiansted and for the Division of Saint Thomas and Saint John at Charlotte Amalie. 1984—Pub. L. 98–454 amended section generally, inserting provisions setting forth places for the holding of court of each judicial division and striking out provisions relating to the applicability of procedural rules and prosecutions by information and indictment, which are now covered under section 1614 of this title, and repealed section 336 of Pub. L. 95–598 which had amended this section. 1978—Pub. L. 95–598 substituted “section 2075 of title 28 in cases under title 11” for “section 53 of title 11 in bankruptcy cases”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–454 effective on ninetieth day following Oct. 5, 1984, see section 1005 of Pub. L. 98–454, set out as a note under section 1424 of this title.
+Effective Date of 1978 Amendment Pub. L. 95–598, title IV, § 402(e), Nov. 6, 1978, 92 Stat. 2682, which provided a prospective effective date for the amendment of this section by section 336(b) of Pub. L. 95–598, was repealed by Pub. L. 98–454, title X, § 1001, Oct. 5, 1984, 98 Stat. 1745.

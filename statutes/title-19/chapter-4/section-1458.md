@@ -3,9 +3,9 @@ title: "Section 1458 - Bulk cargo, time for unlading"
 usc_title: 19
 usc_section: "1458"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1458"
-generated_at: "2026-11-23T21:25:42.706Z"
+generated_at: "2026-12-06T16:16:01.488Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The limitation of time for unlading shall not extend to vessels laden exclusivel
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 458, [46 Stat. 717](https://www.govinfo.gov/link/statute/46/717).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Sept. 21, 1922, ch. 356, title IV, § 458, 42 Stat. 956. That section was superseded by section 458 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act. Provisions somewhat similar to those in this section, but applicable only to vessels laden with specified articles, were contained in R.S. § 2881, as amended by act June 3, 1892, ch. 86, § 2, 27 Stat. 41, prior to repeal by act Sept. 21, 1922, ch. 356, title IV, § 642, 42 Stat. 989.

@@ -3,9 +3,9 @@ title: "Section 2645 - Decisions"
 usc_title: 28
 usc_section: "2645"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2645"
-generated_at: "2026-11-23T21:26:01.138Z"
+generated_at: "2026-12-06T16:16:16.924Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–417, title III, § 301](https://www.govinfo.gov/link/plaw/96/public/417), Oct. 10, 1980, [94 Stat. 1738](https://www.govinfo.gov/link/statute/94/1738); amended [Pub. L. 97–164, title I, § 141](https://www.govinfo.gov/link/plaw/97/public/164), Apr. 2, 1982, [96 Stat. 45](https://www.govinfo.gov/link/statute/96/45).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1982—Subsec. (c). Pub. L. 97–164 substituted “is taken to the Court of Appeals for the Federal Circuit by filing a notice of appeal with the clerk of the Court of International Trade within the time and in the manner prescribed for appeals to United States courts of appeals from the United States district courts” for “is taken to the Court of Customs and Patent Appeals within the time and in the manner provided in section 2601 of this title”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1982 Amendment Amendment by Pub. L. 97–164 effective Oct. 1, 1982, see section 402 of Pub. L. 97–164, set out as a note under section 171 of this title.

@@ -3,22 +3,27 @@ title: "Section 3077 - Treatment under Freedom of Information Act"
 usc_title: 25
 usc_section: "3077"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3077"
-generated_at: "2026-11-23T21:25:54.684Z"
+generated_at: "2026-12-06T16:16:10.341Z"
 status: "active"
 ---
 
 # § 3077. Treatment under Freedom of Information Act
 
-- **(a)** Except as provided in subsection (c), the following information shall be exempt from disclosure under section 552 of title 5 :
+- **(a)** In general Except as provided in subsection (c), the following information shall be exempt from disclosure under section 552 of title 5:
   - **(1)** Information that a representative of an Indian Tribe or Native Hawaiian organization—
     - **(A)** submits to a Federal agency pursuant to this chapter or an amendment made by this Act; and
     - **(B)** designates as sensitive or private according to Native American custom, law, culture, or religion.
   - **(2)** Information that any person submits to a Federal agency pursuant to this chapter or an amendment made by this Act that relates to an item for which an export certification is denied under this chapter.
-- **(b)** For purposes of subsection (a), this chapter shall be considered a statute described in section 552(b)(3)(B) of title 5 .
-- **(c)** An Indian Tribe or Native Hawaiian organization may request and shall receive its own information, as described in subsection (a), from the Federal agency to which the Indian Tribe or Native Hawaiian organization submitted the information.
+- **(b)** Applicability For purposes of subsection (a), this chapter shall be considered a statute described in section 552(b)(3)(B) of title 5.
+- **(c)** Exception An Indian Tribe or Native Hawaiian organization may request and shall receive its own information, as described in subsection (a), from the Federal agency to which the Indian Tribe or Native Hawaiian organization submitted the information.
 
 ## Source Credit
 
 *([Pub. L. 117–258, § 9](https://www.govinfo.gov/link/plaw/117/public/258), Dec. 21, 2022, [136 Stat. 2385](https://www.govinfo.gov/link/statute/136/2385).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 117–258, Dec. 21, 2022, 136 Stat. 2372, known as the Safeguard Tribal Objects of Patrimony Act of 2021, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 3071 of this title and Tables. An amendment made by this Act, referred to in subsec. (a)(1)(A), (2), means the amendment made by Pub. L. 117–258, which amended section 1170 of Title 18, Crimes and Criminal Procedure.

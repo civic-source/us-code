@@ -3,9 +3,9 @@ title: "Section 703 - Purchases of supplies by States from Army or Air Force"
 usc_title: 32
 usc_section: "703"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 703"
-generated_at: "2026-11-23T21:26:08.297Z"
+generated_at: "2026-12-06T16:16:24.796Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 703(a) 703(b) 703(c) | 32:39 (1st sentence). 32:39 (proviso of last sentence). 32:39a. 32:39 (less 1st sentence, and less proviso of last sentence). | June 3, 1916, ch. 134, § 86 , 39 Stat. 204 . June 23, 1910, ch. 370 , 36 Stat. 603 . |
+| 703(a) 703(b) 703(c) | 32:39 (1st sentence). 32:39 (proviso of last sentence). 32:39a. 32:39 (less 1st sentence, and less proviso of last sentence). | June 3, 1916, ch. 134, § 86, 39 Stat. 204. June 23, 1910, ch. 370, 36 Stat. 603. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,9 @@ June 23, 1910, ch. 370
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 613; [Pub. L. 100–456, div. A, title XII, § 1234(b)(1)](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 2059](https://www.govinfo.gov/link/statute/102/2059); [Pub. L. 109–163, div. A, title X, § 1057(b)(3)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3441](https://www.govinfo.gov/link/statute/119/3441).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 703(a) 703(b) 703(c) 32:39 (1st sentence). 32:39 (proviso of last sentence). 32:39a. 32:39 (less 1st sentence, and less proviso of last sentence). June 3, 1916, ch. 134, § 86, 39 Stat. 204. June 23, 1910, ch. 370, 36 Stat. 603. In subsection (a), the words “stores * * * materiel” are omitted as covered by the word “supplies”. The words “other supplies issued” are substituted for the words “those issued under the provisions of this title”. The words “at cost plus transportation” are substituted for the words “at the price at which they shall be listed to the Army, with cost of transportation added”. In subsection (b), 32:39a (less last 23 words) is omitted as obsolete and superseded by 32:39 (proviso of last sentence). The Act of June 23, 1910, ch. 370 (less proviso), not contained in 32:39a, is omitted from the revised section as executed. The words “bought under subsection (a)” are substituted for the words “so purchased”. The words “for military use” are substituted for the words “for use in the military service thereof”. The words “and when so requisitioned by the United States and delivered” and “ultimate” are omitted as surplusage. In subsection (c), the words “Proceeds of sales by the Department of the Army and the Department of the Air Force under this section” are substituted for the words “The funds received from such sale”. The words “from which the property was purchased” are substituted for the words “to which they shall belong”. The words “may be used to replace property sold under this section” are substituted for the words “shall be available until expended to replace therewith the supplies sold to the States in the manner herein authorized”.
+Editorial Notes
+Amendments 2006—Subsecs. (a), (b). Pub. L. 109–163 substituted “State, the Commonwealth of Puerto Rico, the District of Columbia, Guam, or the Virgin Islands” for “State or Territory, Puerto Rico, or the District of Columbia”. 1988—Subsecs. (a), (b). Pub. L. 100–456 struck out “the Canal Zone,” after “Puerto Rico,”.

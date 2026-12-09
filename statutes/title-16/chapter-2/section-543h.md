@@ -3,9 +3,9 @@ title: "Section 543h - New spending authority"
 usc_title: 16
 usc_section: "543h"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 543h"
-generated_at: "2026-11-23T21:25:51.666Z"
+generated_at: "2026-12-06T16:16:07.217Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any new spending authority described in subsection (c)(2)(A) or (B) of section 6
 ## Source Credit
 
 *([Pub. L. 98–425, title III, § 309](https://www.govinfo.gov/link/plaw/98/public/425), Sept. 28, 1984, [98 Stat. 1638](https://www.govinfo.gov/link/statute/98/1638).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 651 of title 2, referred to in text, was amended by Pub. L. 105–33, title X, § 10116(a)(3), (5), Aug. 5, 1997, 111 Stat. 691, by striking out subsec. (c) and redesignating former subsec. (d) as (c).

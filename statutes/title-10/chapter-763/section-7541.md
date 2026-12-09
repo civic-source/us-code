@@ -3,31 +3,31 @@ title: "Section 7541 - Army arsenals: treatment of unutilized or underutilized p
 usc_title: 10
 usc_section: "7541"
 chapter: 763
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7541"
-generated_at: "2026-11-23T21:25:32.867Z"
+generated_at: "2026-12-06T16:15:51.600Z"
 status: "active"
 ---
 
 # § 7541. Army arsenals: treatment of unutilized or underutilized plant-capacity costs
 
-- **(a)** The Secretary of the Army shall include in the budget justification documents submitted to Congress in support of the President’s budget for a fiscal year submitted under section 1105 of title 31 an estimate of the funds to be required in that fiscal year to cover unutilized and underutilized plant-capacity costs at Army arsenals.
-- **(b)** Funds appropriated to the Secretary of the Army for a fiscal year to cover unutilized and underutilized plant-capacity costs at Army arsenals shall be used in such fiscal year only for such costs.
-- **(c)**
+- **(a)** Estimate of Costs.— The Secretary of the Army shall include in the budget justification documents submitted to Congress in support of the President’s budget for a fiscal year submitted under section 1105 of title 31 an estimate of the funds to be required in that fiscal year to cover unutilized and underutilized plant-capacity costs at Army arsenals.
+- **(b)** Use of Funds.— Funds appropriated to the Secretary of the Army for a fiscal year to cover unutilized and underutilized plant-capacity costs at Army arsenals shall be used in such fiscal year only for such costs.
+- **(c)** Treatment of Costs.—
   - **(1)** The Secretary of the Army shall not include unutilized and underutilized plant-capacity costs when evaluating the bid of an Army arsenal for purposes of the arsenal’s contracting to provide a good or service to a Government agency.
   - **(2)** When an Army arsenal is serving as a subcontractor to a private-sector entity with respect to a good or service to be provided to a Government agency, the cost charged by the arsenal shall not include unutilized and underutilized plant-capacity costs that are funded by a direct appropriation.
-- **(d)** In this section:
+- **(d)** Definitions.— In this section:
   - **(1)** The term “Army arsenal” means a Government-owned, Government-operated defense plant of the Department of the Army that manufactures weapons, weapon components, or both.
   - **(2)** The term “unutilized and underutilized plant-capacity costs” means the costs associated with operating and maintaining the facilities and equipment of an Army arsenal that the Secretary of the Army determines are required to be kept for mobilization needs, in those months in which the facilities and equipment are not used or are used only 20 percent or less of available work days.
 
-Estimate of Costs
-
-Use of Funds
-
-Treatment of Costs
-
-Definitions
-
 ## Source Credit
 
-*(Added [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 342(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–64, § 4541; renumbered § 7541, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+*(Added [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 342(a)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–64, § 4541; renumbered § 7541, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 7541 to 7541b were renumbered sections 8761 to 8761b of this title, respectively.
+Amendments 2018—Pub. L. 115–232 renumbered section 4541 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

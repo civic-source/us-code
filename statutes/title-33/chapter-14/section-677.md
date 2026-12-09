@@ -3,9 +3,9 @@ title: "Section 677 - Limitation as to quantity of debris washed away"
 usc_title: 33
 usc_section: "677"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 677"
-generated_at: "2026-11-23T21:26:11.326Z"
+generated_at: "2026-12-06T16:16:27.336Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 4526 - Audit by Government Accountability Office"
 usc_title: 42
 usc_section: "4526"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4526"
-generated_at: "2026-11-23T21:26:32.675Z"
+generated_at: "2026-12-06T16:16:45.082Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Insofar as they relate to any guarantees, loans, or grants made pursuant to this
 ## Source Credit
 
 *([Pub. L. 91–609, title VII, § 725](https://www.govinfo.gov/link/plaw/91/public/609), Dec. 31, 1970, [84 Stat. 1801](https://www.govinfo.gov/link/statute/84/1801); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office” in section catchline and two places in text.

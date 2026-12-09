@@ -1,13 +1,19 @@
 ---
-title: "Section 793a - Repealed. June 30, 1954, ch. 428, § 1 , 68 Stat. 336"
+title: "Section 793a - Repealed. June 30, 1954, ch. 428, § 1, 68 Stat. 336"
 usc_title: 48
 usc_section: "793a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 793a"
-generated_at: "2026-11-23T21:26:37.974Z"
+generated_at: "2026-12-06T16:16:48.528Z"
 status: "repealed"
 ---
 
-# § 793a. Repealed. June 30, 1954, ch. 428, § 1 , 68 Stat. 336
+# § 793a. Repealed. June 30, 1954, ch. 428, § 1, 68 Stat. 336
 
+
+## Notes
+
+Section, act Mar. 2, 1934, ch. 37, § 4, 48 Stat. 361, created a Model Housing Board, and provided for construction and sale of model houses and for creation of a revolving “model housing fund”.
+Statutory Notes and Related Subsidiaries
+Disposition of Moneys in Revolving Fund Act June 30, 1954, ch. 428, § 2, 68 Stat. 336, authorized transfer of any moneys remaining in revolving model housing fund under this section to treasury of Commonwealth of Puerto Rico.

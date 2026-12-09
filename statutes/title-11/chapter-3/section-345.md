@@ -3,9 +3,9 @@ title: "Section 345 - Money of estates"
 usc_title: 11
 usc_section: "345"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 345"
-generated_at: "2026-11-23T21:25:34.897Z"
+generated_at: "2026-12-06T16:15:54.050Z"
 status: "active"
 ---
 
@@ -20,9 +20,24 @@ status: "active"
       - **(i)** a proper accounting for all money so deposited or invested and for any return on such money;
       - **(ii)** prompt repayment of such money and return; and
       - **(iii)** faithful performance of duties as a depository; or
-  - **(2)** the deposit of securities of the kind specified in section 9303 of title 31 ;
+  - **(2)** the deposit of securities of the kind specified in section 9303 of title 31;
+
+  unless the court for cause orders otherwise.
+
 - **(c)** An entity with which such moneys are deposited or invested is authorized to deposit or invest such moneys as may be required under this section.
 
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2565](https://www.govinfo.gov/link/statute/92/2565); [Pub. L. 97–258, § 3(c)](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1064](https://www.govinfo.gov/link/statute/96/1064); [Pub. L. 98–353, title III, § 437](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 370](https://www.govinfo.gov/link/statute/98/370); [Pub. L. 99–554, title II, § 214](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3099](https://www.govinfo.gov/link/statute/100/3099); [Pub. L. 103–394, title II, § 210](https://www.govinfo.gov/link/plaw/103/public/394), Oct. 22, 1994, [108 Stat. 4125](https://www.govinfo.gov/link/statute/108/4125).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements The House amendment moves section 345(c) of the House bill to chapter 15 as part of the pilot program for the U.S. trustees. The bond required by section 345(b) may be a blanket bond posted by the financial depository sufficient to cover deposits by trustees in several cases, as is done under current law.
+senate report no. 95–989 This section is a significant departure from section 61 of the Bankruptcy Act [section 101 of former title 11]. It permits a trustee in a bankruptcy case to make such deposit of investment of the money of the estate for which he serves as will yield the maximum reasonable net return on the money, taking into account the safety of such deposit or investment. Under current law, the trustee is permitted to deposit money only with banking institutions. Thus, the trustee is generally unable to secure a high rate of return on money of estates pending distribution, to the detriment of creditors. Under this section, the trustee may make deposits in savings and loans, may purchase government bonds, or make such other deposit or investment as is appropriate. Under proposed 11 U.S.C. 541(a)(6), and except as provided in subsection (c) of this section, any interest or gain realized on the deposit or investment of funds under this section will become property of the estate, and will thus enhance the recovery of creditors. In order to protect the creditors, subsection (b) requires certain precautions against loss of the money so deposited or invested. The trustee must require from a person with which he deposits or invests money of an estate a bond in favor of the United States secured by approved corporate surety and conditioned on a proper accounting for all money deposited or invested and for any return on such money. Alternately, the trustee may require the deposit of securities of the kind specified in section 15 of title 6 of the United States Code [31 U.S.C. 9303], which governs the posting of security by banks that receive public moneys on deposit. These bonding requirements do not apply to deposits or investments that are insured or guaranteed the United States or a department, agency, or instrumentality of the United States, or that are backed by the full faith and credit of the United States. These provisions do not address the question of aggregation of funds by a private chapter 13 trustee and are not to be construed as excluding such possibility. The Rules of Bankruptcy Procedure may provide for aggregation under appropriate circumstances and adequate safeguards in cases where there is a significant need, such as in districts in which there is a standing chapter 13 trustee. In such case, the interest or return on the funds would help defray the cost of administering the cases in which the standing trustee serves.
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–394 substituted semicolon for period at end of par. (2) and inserted concluding provisions after par. (2). 1986—Subsec. (b). Pub. L. 99–554 amended subsec. (b) generally, substituting “approved by the United States trustee for the district” for “approved by the court for the district” in par. (1)(B). 1984—Subsec. (c). Pub. L. 98–353 added subsec. (c). 1982—Subsec. (b)(2). Pub. L. 97–258 substituted “section 9303 of title 31” for “section 15 of title 6”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–394 effective Oct. 22, 1994, and not applicable with respect to cases commenced under this title before Oct. 22, 1994, see section 702 of Pub. L. 103–394, set out as a note under section 101 of this title.
+Effective Date of 1986 Amendment Effective date and applicability of amendment by Pub. L. 99–554 dependent upon the judicial district involved, see section 302(d), (e) of Pub. L. 99–554, set out as a note under section 581 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

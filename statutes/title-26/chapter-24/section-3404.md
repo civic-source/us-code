@@ -3,9 +3,9 @@ title: "Section 3404 - Return and payment by governmental employer"
 usc_title: 26
 usc_section: "3404"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 3404"
-generated_at: "2026-11-23T21:26:06.584Z"
+generated_at: "2026-12-06T16:16:22.884Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ If the employer is the United States, or a State, or political subdivision there
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 469; [Pub. L. 94–455, title XIX, § 1903(c)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1810](https://www.govinfo.gov/link/statute/90/1810).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–455 struck out “Territory” after “or a State” and “of such State”.

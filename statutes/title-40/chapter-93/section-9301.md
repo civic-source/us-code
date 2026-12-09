@@ -3,9 +3,9 @@ title: "Section 9301 - Maintenance and administration"
 usc_title: 40
 usc_section: "9301"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 9301"
-generated_at: "2026-11-23T21:26:14.933Z"
+generated_at: "2026-12-06T16:16:32.316Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Director of the National Park Service shall maintain and administer Theodore
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9301 | 40:124 (words before proviso). | May 21, 1932, ch. 200, § 1 (words before proviso), 47 Stat. 163 ; Feb. 11, 1933, ch. 48, § 1 , 47 Stat. 799 . |
+| 9301 | 40:124 (words before proviso). | May 21, 1932, ch. 200, § 1 (words before proviso), 47 Stat. 163; Feb. 11, 1933, ch. 48, § 1, 47 Stat. 799. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,9 @@ Feb. 11, 1933, ch. 48, § 1
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1233](https://www.govinfo.gov/link/statute/116/1233).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 9301 40:124 (words before proviso). May 21, 1932, ch. 200, § 1 (words before proviso), 47 Stat. 163; Feb. 11, 1933, ch. 48, § 1, 47 Stat. 799. In this chapter, the words “Director of the National Park Service” are substituted for “Director of Public Buildings and Public Parks of the National Capital” and “director” because of section 2 of Executive Order No. 6166 (eff. June 10, 1933) and the Act of June 10, 1934 (ch. 38, 48 Stat. 389). In this section, the text of section 1 (words before 1st semicolon) of the Act of May 21, 1932 (ch. 200, 47 Stat. 163) is omitted as executed.
+Statutory Notes and Related Subsidiaries
+Designation of Theodore Roosevelt Island Act Feb. 11, 1933, ch. 48, § 2, 47 Stat. 799, provided that: “In all public documents, records, and maps of the United States in which Roosevelt Island is designated or referred to it shall be designated as ‘Theodore Roosevelt Island’.”

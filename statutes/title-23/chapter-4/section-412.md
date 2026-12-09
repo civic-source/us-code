@@ -3,9 +3,9 @@ title: "Section 412 - Renumbered § 408]"
 usc_title: 23
 usc_section: "412"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 412"
-generated_at: "2026-11-23T21:25:53.932Z"
+generated_at: "2026-12-06T16:16:11.963Z"
 status: "renumbered"
 ---
 

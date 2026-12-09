@@ -3,9 +3,9 @@ title: "Section 194 - Dividends on adjusted claims; distribution of assets"
 usc_title: 12
 usc_section: "194"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 194"
-generated_at: "2026-11-23T21:25:36.772Z"
+generated_at: "2026-12-06T16:15:55.588Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ From time to time, the comptroller shall make a ratable dividend of the money so
 ## Source Credit
 
 *(R.S. § 5236; [Pub. L. 103–325, title VI, § 602(g)(12)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2294](https://www.govinfo.gov/link/statute/108/2294).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5236 derived from act June 3, 1864, ch. 106, § 50, 13 Stat. 114, which was the National Bank Act. See section 38 of this title.
+Amendments 1994—Pub. L. 103–325 struck out “, after full provision has been first made for refunding to the United States any deficiency in redeeming the notes of such association” after “From time to time”.
+Statutory Notes and Related Subsidiaries
+Application to District of Columbia Provisions of this section were made applicable to banks, etc. in the District of Columbia by act Mar. 4, 1933, ch. 274, § 4, 47 Stat. 1567.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

@@ -3,9 +3,9 @@ title: "Section 3524 - Consultation and layover requirements for, and effective 
 usc_title: 19
 usc_section: "3524"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3524"
-generated_at: "2026-11-23T21:25:42.844Z"
+generated_at: "2026-12-06T16:16:01.735Z"
 status: "active"
 ---
 
@@ -13,15 +13,22 @@ status: "active"
 
 If a provision of this Act provides that the implementation of an action by the President by proclamation is subject to the consultation and layover requirements of this section, such action may be proclaimed only if—
 
-  - **(1)** the President has obtained advice regarding the proposed action from—
-    - **(A)** the appropriate advisory committees established under section 2155 of this title , and
-    - **(B)** the International Trade Commission;
-  - **(2)** the President has submitted a report to the Committee on Ways and Means of the House of Representatives and the Committee on Finance of the Senate that sets forth—
-    - **(A)** the action proposed to be proclaimed and the reasons for such actions, and
-    - **(B)** the advice obtained under paragraph (1);
-  - **(3)** a period of 60 calendar days, beginning with the first day on which the President has met the requirements of paragraphs (1) and (2) with respect to such action, has expired; and
-  - **(4)** the President has consulted with such committees regarding the proposed action during the period referred to in paragraph (3).
+- **(1)** the President has obtained advice regarding the proposed action from—
+  - **(A)** the appropriate advisory committees established under section 2155 of this title, and
+  - **(B)** the International Trade Commission;
+- **(2)** the President has submitted a report to the Committee on Ways and Means of the House of Representatives and the Committee on Finance of the Senate that sets forth—
+  - **(A)** the action proposed to be proclaimed and the reasons for such actions, and
+  - **(B)** the advice obtained under paragraph (1);
+- **(3)** a period of 60 calendar days, beginning with the first day on which the President has met the requirements of paragraphs (1) and (2) with respect to such action, has expired; and
+- **(4)** the President has consulted with such committees regarding the proposed action during the period referred to in paragraph (3).
 
 ## Source Credit
 
 *([Pub. L. 103–465, title I, § 115](https://www.govinfo.gov/link/plaw/103/public/465), Dec. 8, 1994, [108 Stat. 4828](https://www.govinfo.gov/link/statute/108/4828).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 103–465, Dec. 8, 1994, 108 Stat. 4809, known as the Uruguay Round Agreements Act. For complete classification of this Act to the Code, see Short Title note set out under section 3501 of this title and Tables.
+Executive Documents
+Delegation of Authority Functions of President under this section delegated to the United States Trade Representative by par. (4) of Proc. No. 6969, Jan. 27, 1997, 62 F.R. 4417. Authority of President to perform certain functions in order to fulfill consultation and layover requirements set forth in this section delegated to United States Trade Representative by Memorandum of President of the United States, Sept. 29, 1995, 60 F.R. 52061, set out as a note under section 3311 of this title.

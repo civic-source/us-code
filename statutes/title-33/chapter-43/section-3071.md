@@ -3,15 +3,15 @@ title: "Section 3071 - Applicability of certain provisions of title 10"
 usc_title: 33
 usc_section: "3071"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3071"
-generated_at: "2026-11-23T21:26:11.477Z"
+generated_at: "2026-12-06T16:16:27.595Z"
 status: "active"
 ---
 
 # § 3071. Applicability of certain provisions of title 10
 
-- **(a)** The rules of law that apply to the Armed Forces under the following provisions of title 10, as those provisions are in effect from time to time, apply also to the commissioned officer corps of the Administration:
+- **(a)** Provisions made applicable to the corps The rules of law that apply to the Armed Forces under the following provisions of title 10, as those provisions are in effect from time to time, apply also to the commissioned officer corps of the Administration:
   - **(1)** Chapter 40, relating to leave.
   - **(2)** Section 533(b), relating to constructive service.
   - **(3)** Section 716, relating to transfers between the armed forces and to and from National Oceanic and Atmospheric Administration.
@@ -39,9 +39,15 @@ status: "active"
   - **(25)** Sections 2731 and 2735, relating to property loss incident to service.
   - **(26)** Section 2771, relating to final settlement of accounts of deceased members.
   - **(27)** Such other provisions of subtitle A of that title as may be adopted for applicability to the commissioned officer corps of the National Oceanic and Atmospheric Administration by any other provision of law.
-- **(b)** The authority vested by title 10 in the “military departments”, “the Secretary concerned”, or “the Secretary of Defense” with respect to the provisions of law referred to in subsection (a) shall be exercised, with respect to the commissioned officer corps of the Administration, by the Secretary of Commerce or the Secretary’s designee. For purposes of paragraph (8) of subsection (a), the term “Inspector General” in section 1034 of such title 10 shall mean the Inspector General of the Department of Commerce.
-- **(c)** The Secretary may prescribe regulations to carry out the application of section 1034 of title 10 to the commissioned officer corps of the Administration, including by prescribing such administrative procedures for investigation and appeal within the commissioned officer corps as the Secretary considers appropriate.
+- **(b)** References The authority vested by title 10 in the “military departments”, “the Secretary concerned”, or “the Secretary of Defense” with respect to the provisions of law referred to in subsection (a) shall be exercised, with respect to the commissioned officer corps of the Administration, by the Secretary of Commerce or the Secretary’s designee. For purposes of paragraph (8) of subsection (a), the term “Inspector General” in section 1034 of such title 10 shall mean the Inspector General of the Department of Commerce.
+- **(c)** Regulations regarding protected communications and prohibition of retaliatory personnel actions The Secretary may prescribe regulations to carry out the application of section 1034 of title 10 to the commissioned officer corps of the Administration, including by prescribing such administrative procedures for investigation and appeal within the commissioned officer corps as the Secretary considers appropriate.
 
 ## Source Credit
 
 *([Pub. L. 107–372, title II, § 261](https://www.govinfo.gov/link/plaw/107/public/372), Dec. 19, 2002, [116 Stat. 3091](https://www.govinfo.gov/link/statute/116/3091); [Pub. L. 116–259, title II](https://www.govinfo.gov/link/plaw/116/public/259), §§ 205(a), 207, Dec. 23, 2020, [134 Stat. 1166](https://www.govinfo.gov/link/statute/134/1166), 1168; [Pub. L. 117–263, div. K, title CXVII, § 11705(c)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4157](https://www.govinfo.gov/link/statute/136/4157).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 857a of this title prior to repeal by Pub. L. 107–372.
+Amendments 2022—Subsec. (a)(17) to (27). Pub. L. 117–263 added par. (17) and redesignated former pars. (17) to (26) as (18) to (27), respectively. 2020—Subsec. (a). Pub. L. 116–259, § 207(a), added par. (8) and redesignated former pars. (8) to (25) (as added and redesignated by section 205(a), see note below) as (9) to (26), respectively. Pub. L. 116–259, § 205(a), added pars. (4) to (7), (11) to (13), (20), and (21), and redesignated former pars. (4) to (6) as (8) to (10), former pars. (7) to (12) as (14) to (19), and former pars. (13) to (16) as (22) to (25), respectively. Subsec. (b). Pub. L. 116–259, § 207(b), inserted at end “For purposes of paragraph (8) of subsection (a), the term ‘Inspector General’ in section 1034 of such title 10 shall mean the Inspector General of the Department of Commerce.” Subsec. (c). Pub. L. 116–259, § 207(c), added subsec. (c).

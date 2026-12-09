@@ -3,9 +3,9 @@ title: "Section 513 - Attorney General to advise Secretaries of military departm
 usc_title: 28
 usc_section: "513"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 513"
-generated_at: "2026-11-23T21:26:01.048Z"
+generated_at: "2026-12-06T16:16:16.766Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ When a question of law arises in the administration of the Department of the Arm
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 307 . | R.S. § 357. |
+|  | 5 U.S.C. 307. | R.S. § 357. |
 
 
 Historical and Revision Notes
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 613](https://www.govinfo.gov/link/statute/80/613).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 307. R.S. § 357. The Department of War was designated the Department of the Army by the Act of July 26, 1947, ch. 343, § 205, 61 Stat. 501. “Department of the Air Force” is added on authority of the Act of July 26, 1947, ch. 343, § 207(a), (f), 61 Stat. 502. The word “Secretary” is substituted for “head.” The words “military department” are substituted for “department” to conform to section 102 of title 5, United States Code, and section 101 of title 10, United States Code. The words “for disposition” are substituted for “to be by him referred to the proper officer in his department, or otherwise disposed of as he may deem proper.”

@@ -3,9 +3,9 @@ title: "Section 3104 - Certifications and determinations on transferred records"
 usc_title: 44
 usc_section: "3104"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3104"
-generated_at: "2026-11-23T21:26:18.419Z"
+generated_at: "2026-12-06T16:16:34.329Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ An official of the Government who is authorized to certify to facts on the basis
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1298](https://www.govinfo.gov/link/statute/82/1298); [Pub. L. 98–497, title I, § 107(b)(21)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2290](https://www.govinfo.gov/link/statute/98/2290); [Pub. L. 113–187, § 8(10)](https://www.govinfo.gov/link/plaw/113/public/187), Nov. 26, 2014, [128 Stat. 2012](https://www.govinfo.gov/link/statute/128/2012).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 396(d) (June 30, 1949, ch. 288, title V, § 506(d), as added Sept. 5, 1950, ch. 849, § 6(d), 64 Stat. 583, and amended Feb. 5, 1964, Pub. L. 88–265, 78 Stat. 8).
+Editorial Notes
+Amendments 2014—Pub. L. 113–187 substituted “such official’s custody” for “his custody” and “such official or such official’s predecessors” for “him or his predecessors”. 1984—Pub. L. 98–497 substituted “Archivist” for “Administrator of General Services” and “Archivist” for “Administrator” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.

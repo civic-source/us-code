@@ -3,17 +3,26 @@ title: "Section 1881 - “Federal supervisory agency” defined"
 usc_title: 12
 usc_section: "1881"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1881"
-generated_at: "2026-11-23T21:25:37.047Z"
+generated_at: "2026-12-06T16:15:56.005Z"
 status: "active"
 ---
 
 # § 1881. “Federal supervisory agency” defined
 
-As used in this chapter the term “Federal supervisory agency” means the appropriate Federal banking agency, as defined in section 1813(q) of this title .
+As used in this chapter the term “Federal supervisory agency” means the appropriate Federal banking agency, as defined in section 1813(q) of this title.
 
 
 ## Source Credit
 
 *([Pub. L. 90–389, § 2](https://www.govinfo.gov/link/plaw/90/public/389), July 7, 1968, [82 Stat. 294](https://www.govinfo.gov/link/statute/82/294); [Pub. L. 101–73, title VII, § 744(h)](https://www.govinfo.gov/link/plaw/101/public/73), Aug. 9, 1989, [103 Stat. 439](https://www.govinfo.gov/link/statute/103/439); [Pub. L. 108–386, § 8(d)](https://www.govinfo.gov/link/plaw/108/public/386), Oct. 30, 2004, [118 Stat. 2232](https://www.govinfo.gov/link/statute/118/2232); [Pub. L. 111–203, title III, § 356(1)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1547](https://www.govinfo.gov/link/statute/124/1547).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Pub. L. 111–203 substituted “the term ‘Federal supervisory agency’ means the appropriate Federal banking agency, as defined in section 1813(q) of this title.” for “the term ‘Federal supervisory agency’ means— “(1) The Comptroller of the Currency with respect to national banks, “(2) The Board of Governors of the Federal Reserve System with respect to Federal Reserve banks and State banks which are members of the Federal Reserve System, “(3) The Federal Deposit Insurance Corporation with respect to State banks which are not members of the Federal Reserve System but the deposits of which are insured by the Federal Deposit Insurance Corporation and State savings associations, and “(4) The Director of the Office of Thrift Supervision with respect to Federal savings.” 2004—Par. (1). Pub. L. 108–386 struck out “and district banks” after “national banks”. 1989—Par. (3). Pub. L. 101–73, § 744(h)(2), inserted reference to State savings associations. Par. (4). Pub. L. 101–73, § 744(h)(1), substituted “Director of the Office of Thrift Supervision” for “Federal Home Loan Bank Board”, struck out “and loan” after “Federal savings”, and struck out “associations, and institutions the accounts of which are insured by the Federal Savings and Loan Insurance Corporation” before period at end.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the transfer date, see section 351 of Pub. L. 111–203, set out as a note under section 906 of Title 2, The Congress.
+Effective Date of 2004 Amendment Amendment by Pub. L. 108–386 effective Oct. 30, 2004, and, except as otherwise provided, applicable with respect to fiscal year 2005 and each succeeding fiscal year, see sections 8(i) and 9 of Pub. L. 108–386, set out as notes under section 321 of this title.
+Short Title Pub. L. 90–389, § 1, July 7, 1968, 82 Stat. 294, provided: “That this Act [enacting this chapter and amending section 1729 of this title] may be cited as the ‘Bank Protection Act of 1968’.”

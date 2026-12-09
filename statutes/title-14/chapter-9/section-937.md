@@ -3,9 +3,9 @@ title: "Section 937 - Admiralty claims against the United States"
 usc_title: 14
 usc_section: "937"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 937"
-generated_at: "2026-11-23T21:25:35.390Z"
+generated_at: "2026-12-06T16:15:53.670Z"
 status: "active"
 ---
 
@@ -21,3 +21,9 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 548](https://www.govinfo.gov/link/statute/63/548), § 646; [Pub. L. 86–533, § 1(3)(A)](https://www.govinfo.gov/link/plaw/86/public/533), June 29, 1960, [74 Stat. 245](https://www.govinfo.gov/link/statute/74/245); [Pub. L. 92–417, § 2(a)](https://www.govinfo.gov/link/plaw/92/public/417), Aug. 29, 1972, [86 Stat. 655](https://www.govinfo.gov/link/statute/86/655); renumbered § 937, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205); [Pub. L. 116–283, div. G, title LVXXXII](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXII], § 8212(a), Jan. 1, 2021, [134 Stat. 4649](https://www.govinfo.gov/link/statute/134/4649).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 71 (June 15, 1936, ch. 550, 49 Stat. 1514; July 1, 1944, ch. 373, title VII, § 711, 58 Stat. 714; Aug. 13, 1946, ch. 958, § 5, 60 Stat. 1051). This section closely parallels title 46, U.S.C., 1946 ed., §§ 797, 798, which authorizes the Secretary of the Navy to negotiate amicable settlement of claims against the United States arising out of the operation of Naval vessels. It grants similar authority to the Secretary of the Treasury in relation to vessels in the Coast Guard service, and the limiting amount is reduced from $1,000,000 to $25,000. It is believed that this section will work to the benefit of the Government by reducing civil litigation and the number of claims which must presently be certified to Congress for appropriations in order to make settlement. It will greatly expedite the settlement of just claims and should result in a considerable overall savings to the Government. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 116–283 substituted “$425,000” for “$100,000” in introductory provisions. 2018—Pub. L. 115–282 renumbered section 646 of this title as this section. 1972—Subsec. (a). Pub. L. 92–417 incorporated in part first sentence of former subsec. (a) in text preceding par. (1), substituted “Secretary” for “Secretary of the Treasury”, inserted provisions authorizing payments up to $100,000, struck out second, third, and fourth sentences providing that provisions of this section were supplementary to other provisions, that claims in excess of $3,000 accrued prior to Sept. 8, 1939, would not be considered, and that payments be made out of Coast Guard appropriations, and added pars. (1) to (3). Subsec. (b). Pub. L. 92–417 incorporated in part first sentence of former subsec. (a). Subsec. (c). Pub. L. 92–417 incorporated provisions of last sentence of former subsec. (a) and substituted “100,000” for “25,000”. 1960—Subsec. (b). Pub. L. 86–533 repealed subsec. (b) which required the Secretary of the Treasury to report to the Congress the payment of claims determined, compromised, settled, or paid.

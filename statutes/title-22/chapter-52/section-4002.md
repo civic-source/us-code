@@ -3,23 +3,30 @@ title: "Section 4002 - Establishment of selection boards"
 usc_title: 22
 usc_section: "4002"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4002"
-generated_at: "2026-11-23T21:25:58.608Z"
+generated_at: "2026-12-06T16:16:14.182Z"
 status: "active"
 ---
 
 # § 4002. Establishment of selection boards
 
-- **(a)** The Secretary shall establish selection boards to evaluate the performance of members of the Senior Foreign Service and members of the Service assigned to a salary class in the Foreign Service Schedule. Selection boards shall, in accordance with precepts prescribed by the Secretary, rank the members of a salary class on the basis of relative performance and may make recommendations for—
-  - **(1)** promotions in accordance with section 4001 of this title ;
-  - **(2)** awards of performance pay under section 3965(c) of this title ;
-  - **(3)** denials of within-class step increases under section 3966(a) of this title ;
-  - **(4)** offer or renewal of limited career extensions under section 4007(b) of this title ; and
+- **(a)** Evaluation of performance; recommendations The Secretary shall establish selection boards to evaluate the performance of members of the Senior Foreign Service and members of the Service assigned to a salary class in the Foreign Service Schedule. Selection boards shall, in accordance with precepts prescribed by the Secretary, rank the members of a salary class on the basis of relative performance and may make recommendations for—
+  - **(1)** promotions in accordance with section 4001 of this title;
+  - **(2)** awards of performance pay under section 3965(c) of this title;
+  - **(3)** denials of within-class step increases under section 3966(a) of this title;
+  - **(4)** offer or renewal of limited career extensions under section 4007(b) of this title; and
   - **(5)** such other actions as the Secretary may prescribe by regulation.
-- **(b)** All selection boards established under this section shall include public members. The Secretary shall assure that a substantial number of women and members of minority groups are appointed to each selection board established under this section.
-- **(c)** No public members appointed pursuant to this section may be, at the time of their appointment or during their appointment, an agent of a foreign principal (as defined by section 611(b) of this title ) or a lobbyist for a foreign entity (as defined in section 1602(6) of title 2 ) or receive income from a government of a foreign country.
+- **(b)** Public members; appointment of women and minority groups All selection boards established under this section shall include public members. The Secretary shall assure that a substantial number of women and members of minority groups are appointed to each selection board established under this section.
+- **(c)** Disqualification for service on foreign service selection boards No public members appointed pursuant to this section may be, at the time of their appointment or during their appointment, an agent of a foreign principal (as defined by section 611(b) of this title) or a lobbyist for a foreign entity (as defined in section 1602(6) of title 2) or receive income from a government of a foreign country.
 
 ## Source Credit
 
 *([Pub. L. 96–465, title I, § 602](https://www.govinfo.gov/link/plaw/96/public/465), Oct. 17, 1980, [94 Stat. 2095](https://www.govinfo.gov/link/statute/94/2095); [Pub. L. 101–246, title I, § 142](https://www.govinfo.gov/link/plaw/101/public/246), Feb. 16, 1990, [104 Stat. 36](https://www.govinfo.gov/link/statute/104/36); [Pub. L. 104–65, § 12(c)](https://www.govinfo.gov/link/plaw/104/public/65), Dec. 19, 1995, [109 Stat. 701](https://www.govinfo.gov/link/statute/109/701).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1995—Subsec. (c). Pub. L. 104–65 inserted “or a lobbyist for a foreign entity (as defined in section 1602(6) of title 2)” before “or receive income”. 1990—Subsec. (c). Pub. L. 101–246 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1995 Amendment Amendment by Pub. L. 104–65 effective Jan. 1, 1996, except as otherwise provided, see section 24 of Pub. L. 104–65, set out as an Effective Date note under section 1601 of Title 2, The Congress.

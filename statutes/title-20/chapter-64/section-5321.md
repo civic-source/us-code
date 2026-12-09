@@ -1,13 +1,17 @@
 ---
-title: "Section 5321 - Repealed. Pub. L. 103–382, title III, § 391(l) , Oct. 20, 1994 , 108 Stat. 4023"
+title: "Section 5321 - Repealed. Pub. L. 103–382, title III, § 391(l), Oct. 20, 1994, 108 Stat. 4023"
 usc_title: 20
 usc_section: "5321"
 chapter: 64
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 5321"
-generated_at: "2026-11-23T21:25:47.462Z"
+generated_at: "2026-12-06T16:16:03.791Z"
 status: "repealed"
 ---
 
-# § 5321. Repealed. Pub. L. 103–382, title III, § 391(l) , Oct. 20, 1994 , 108 Stat. 4023
+# § 5321. Repealed. Pub. L. 103–382, title III, § 391(l), Oct. 20, 1994, 108 Stat. 4023
 
+
+## Notes
+
+Section, Pub. L. 101–589, title II, § 231, Nov. 16, 1990, 104 Stat. 2892, related to awards to science-technology centers.

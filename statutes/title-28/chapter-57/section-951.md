@@ -3,9 +3,9 @@ title: "Section 951 - Oath of office of clerks and deputies"
 usc_title: 28
 usc_section: "951"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 951"
-generated_at: "2026-11-23T21:26:01.077Z"
+generated_at: "2026-12-06T16:16:16.821Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Each clerk of court and his deputies shall take the following oath or affirmatio
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 925](https://www.govinfo.gov/link/statute/62/925).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 512 (R.S., § 794; Mar. 3, 1911, ch. 231, § 291, 36 Stat. 1167). Section 512 of title 28, U.S.C., 1940 ed., applied only to the Clerk of the Supreme Court and clerks and deputies of the district courts. This section is applicable to the Supreme Court and to all courts established by act of Congress. The last sentence of section 512 of title 28, U.S.C., 1940 ed., reading “The words ‘So help me God.’ shall be omitted in all cases where an affirmation is admitted instead of an oath,” was omitted as unnecessary because on affirmation such words would not be included. As revised, the section conforms with section 453 of this title providing for the form of judicial oath. Minor changes were made in phraseology.

@@ -3,9 +3,9 @@ title: "Section 30511 - Service of process"
 usc_title: 36
 usc_section: "30511"
 chapter: 305
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 30511"
-generated_at: "2026-11-23T21:26:13.554Z"
+generated_at: "2026-12-06T16:16:29.953Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall have a designated agent in the District of Columbia to rec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30511 | 36:948 (1st sentence 15th–last words, 2d, last sentences). | July 14, 1960 , Pub. L. 86–653, § 8 (1st sentence 15th–last words, 2d, last sentences), 74 Stat. 517 . |
+| 30511 | 36:948 (1st sentence 15th–last words, 2d, last sentences). | July 14, 1960, Pub. L. 86–653, § 8 (1st sentence 15th–last words, 2d, last sentences), 74 Stat. 517. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 86–653, § 8
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1322](https://www.govinfo.gov/link/statute/112/1322).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30511 36:948 (1st sentence 15th–last words, 2d, last sentences). July 14, 1960, Pub. L. 86–653, § 8 (1st sentence 15th–last words, 2d, last sentences), 74 Stat. 517. The words “at all times” and “authorized” are omitted as unnecessary. The words “Designation of the agent shall be filed” are substituted for “The corporation shall file . . . a statement designating the initial and each successor registered agent of the corporation and the initial and each successor registered office of the corporation immediately following any such designation” for consistency in the revised title and to eliminate unnecessary words. The words “office of Mayor of the District of Columbia” are substituted for “Commissioners of the District of Columbia” in section 8 of the Act of July 14, 1960 (Public Law 86–653, 74 Stat. 517), because under section 401 of Reorganization Plan No. 3 of 1967 (5 App. U.S.C.), the functions of the Board of Commissioners of the District of Columbia were transferred to the Commissioner of the District of Columbia, and under sections 421 and 711 of the District of Columbia Self-Government and Governmental Reorganization Act (Public Law 93–198, 87 Stat. 789, 818), the office of Commissioner of the District of Columbia was abolished and replaced by the office of Mayor of the District of Columbia. The words “Notice to or service on the agent is notice to or service on the corporation” are substituted for “service of such process, notice, or demand required or permitted by law to be served upon the corporation may be served upon such agent” for consistency in the revised title and to eliminate unnecessary words.

@@ -3,9 +3,9 @@ title: "Section 120101 - Definition of National Heritage Area"
 usc_title: 54
 usc_section: "120101"
 chapter: 1201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 120101"
-generated_at: "2026-11-23T21:26:42.784Z"
+generated_at: "2026-12-06T16:16:55.434Z"
 status: "active"
 ---
 
@@ -14,8 +14,11 @@ status: "active"
 In this chapter, the term “National Heritage Area” means a component of the National Heritage Area System described in section 120102(b).
 
 
-In general
-
 ## Source Credit
 
 *(Added [Pub. L. 117–339, § 2(a)](https://www.govinfo.gov/link/plaw/117/public/339), Jan. 5, 2023, [136 Stat. 6158](https://www.govinfo.gov/link/statute/136/6158).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Private Property and Regulatory Protections Pub. L. 117–339, § 2(b)(1), Jan. 5, 2023, 136 Stat. 6162, provided that: “(1) In general.— Nothing in this section [enacting this chapter, amending provisions listed in a table of National Heritage and River Corridors, a table of National Heritage Areas, and a table of National Heritage Canalways set out under section 120102 of this title, and repealing provisions set out as a note under section 120102 of this title] (including an amendment made by this section)— “(A) abridges any right of a public or private property owner, including the right to refrain from participating in any plan, project, program, or activity conducted within a National Heritage Area; “(B) requires any property owner to permit public access (including Federal, State, Tribal government, or local government access) to a property; “(C) modifies any provision of Federal, State, Tribal, or local law with respect to public access or use of private land; “(D) (i) alters any applicable land use regulation, land use plan, or other regulatory authority of any Federal, State, or local agency or Tribal government; or “(ii) conveys to any local coordinating entity any land use or other regulatory authority; “(E) authorizes or implies the reservation or appropriation of water or water rights; “(F) diminishes the authority of a State to manage fish and wildlife, including through the regulation of fishing and hunting within a National Heritage Area in the State; or “(G) creates or affects any liability— “(i) under any other provision of law; or “(ii) of any private property owner with respect to any person injured on private property.”

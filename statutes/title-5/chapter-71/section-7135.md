@@ -3,9 +3,9 @@ title: "Section 7135 - Continuation of existing laws, recognitions, agreements, 
 usc_title: 5
 usc_section: "7135"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7135"
-generated_at: "2026-11-23T21:25:23.336Z"
+generated_at: "2026-12-06T16:15:41.270Z"
 status: "active"
 ---
 
@@ -19,3 +19,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1215](https://www.govinfo.gov/link/statute/92/1215).)*
+
+## Notes
+
+Editorial Notes
+References in Text For the effective date of this chapter, referred to in text, as 90 days after the date of the enactment of Pub. L. 95–454, which was approved Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title. Executive Orders 11491, 11616, 11636, and 11838, referred to in subsec. (b), are set out as notes under section 7101 of this title. Executive Order 11787, referred to in subsec. (b), which was set out as a note under section 7701 of this title, was revoked by Ex. Ord. No. 12553, Feb. 25, 1986, 51 F.R. 7237.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.

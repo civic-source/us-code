@@ -3,9 +3,9 @@ title: "Section 3607 - Public-private use policy"
 usc_title: 33
 usc_section: "3607"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3607"
-generated_at: "2026-11-23T21:26:11.487Z"
+generated_at: "2026-12-06T16:16:27.609Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Council shall maintain a policy that defines processes for making decisions 
 ## Source Credit
 
 *([Pub. L. 111–11, title XII, § 12308](https://www.govinfo.gov/link/plaw/111/public/11), Mar. 30, 2009, [123 Stat. 1435](https://www.govinfo.gov/link/statute/123/1435); [Pub. L. 116–271, title I, § 106](https://www.govinfo.gov/link/plaw/116/public/271), Dec. 31, 2020, [134 Stat. 3340](https://www.govinfo.gov/link/statute/134/3340).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Pub. L. 116–271 amended section generally. Prior to amendment, section required the Council to develop a public-private use policy within 6 months after March 30, 2009.

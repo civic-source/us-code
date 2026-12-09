@@ -3,9 +3,9 @@ title: "Section 6803 - Development of electric utility rate design proposals by 
 usc_title: 42
 usc_section: "6803"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6803"
-generated_at: "2026-11-23T21:26:32.978Z"
+generated_at: "2026-12-06T16:16:45.352Z"
 status: "active"
 ---
 
@@ -16,11 +16,19 @@ status: "active"
   - **(2)** rates which reflect marginal cost of service, or time of use of service, or both;
   - **(3)** ratemaking policies which discourage inefficient use of fuel and encourage economical purchases of fuel; and
   - **(4)** rates (or other regulatory policies) which encourage electric utility system reliability and reliability of major items of electric utility equipment.
-- **(b)** The proposals prepared under subsection (a) shall be transmitted to each House of Congress not later than 6 months after August 14, 1976 , for review and for such further action as the Congress may direct by law. Such proposals shall be accompanied by an analysis of—
+- **(b)** The proposals prepared under subsection (a) shall be transmitted to each House of Congress not later than 6 months after August 14, 1976, for review and for such further action as the Congress may direct by law. Such proposals shall be accompanied by an analysis of—
   - **(1)** the projected savings (if any) in consumption of petroleum products, natural gas, electric energy, and other energy resources,
   - **(2)** the reduction (if any) in the need for new electrical generating capacity, and of the demand for capital by the electric utility industry, and
   - **(3)** changes (if any) in the cost of electric energy to consumers,
 
+  which are likely to result from the implementation nationally of each of the proposals transmitted under this subsection.
+
+
 ## Source Credit
 
 *([Pub. L. 94–385, title II, § 203](https://www.govinfo.gov/link/plaw/94/public/385), Aug. 14, 1976, [90 Stat. 1143](https://www.govinfo.gov/link/statute/90/1143); [Pub. L. 95–617, title I, § 143](https://www.govinfo.gov/link/plaw/95/public/617), Nov. 9, 1978, [92 Stat. 3134](https://www.govinfo.gov/link/statute/92/3134).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Subsec. (a). Pub. L. 95–617 substituted “Secretary” for “Administrator”, meaning Administrator of the Federal Energy Administration.

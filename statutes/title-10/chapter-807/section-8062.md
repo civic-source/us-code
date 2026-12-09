@@ -3,9 +3,9 @@ title: "Section 8062 - United States Navy: composition; functions"
 usc_title: 10
 usc_section: "8062"
 chapter: 807
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8062"
-generated_at: "2026-11-23T21:25:32.887Z"
+generated_at: "2026-12-06T16:15:51.634Z"
 status: "active"
 ---
 
@@ -18,13 +18,13 @@ status: "active"
 - **(e)** The Secretary of the Navy shall ensure that—
   - **(1)** the Navy maintains a minimum of 9 carrier air wings until the earlier of—
     - **(A)** the date on which additional operationally deployable aircraft carriers can fully support a 10th carrier air wing; or
-    - **(B)** October 1, 2025 ;
+    - **(B)** October 1, 2025;
   - **(2)** after the earlier of the two dates referred to in subparagraphs (A) and (B) of paragraph (1), the Navy maintains a minimum of 10 carrier air wings;
   - **(3)** for each such carrier air wing, the Navy maintains a dedicated and fully staffed headquarters; and
   - **(4)** the Navy prioritizes scheduled maintenance and repair actions to maintain the minimum number of available amphibious warfare ships to meet operational requirements.
 - **(f)**
   - **(1)**
-    - **(A)** During the period beginning on the date of the enactment of the National Defense Authorization Act for Fiscal Year 2023 and ending on September 30, 2027 , the Secretary of the Navy may not—
+    - **(A)** During the period beginning on the date of the enactment of the National Defense Authorization Act for Fiscal Year 2023 and ending on September 30, 2027, the Secretary of the Navy may not—
       - **(i)** retire an EA–18G aircraft;
       - **(ii)** reduce funding for unit personnel or weapon system sustainment activities for EA–18G aircraft in a manner that presumes future congressional authority to divest such aircraft;
       - **(iii)** place an EA–18G aircraft in active storage status or inactive storage status; or
@@ -43,7 +43,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5012 | 5 U.S.C. 411a(b) . | July 26, 1947, ch. 343, § 206(b) , 61 Stat. 501 . |
+| 5012 | 5 U.S.C. 411a(b). | July 26, 1947, ch. 343, § 206(b), 61 Stat. 501. |
 
 
 Historical and Revision Notes
@@ -59,3 +59,15 @@ July 26, 1947, ch. 343, § 206(b)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 277, § 5012; renumbered § 5062 and amended [Pub. L. 99–433, title V, § 511(b)(3)](https://www.govinfo.gov/link/plaw/99/public/433), (4), Oct. 1, 1986, [100 Stat. 1043](https://www.govinfo.gov/link/statute/100/1043); [Pub. L. 109–163, div. A, title I, § 126(a)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3159](https://www.govinfo.gov/link/statute/119/3159); [Pub. L. 109–364, div. A, title X, § 1011(a)](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2374](https://www.govinfo.gov/link/statute/120/2374); [Pub. L. 114–328, div. A, title X, § 1042(a)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2393](https://www.govinfo.gov/link/statute/130/2393); renumbered § 8062, [Pub. L. 115–232, div. A, title VIII, § 807(a)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834); [Pub. L. 116–283, div. A, title X, § 1054](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3850](https://www.govinfo.gov/link/statute/134/3850); [Pub. L. 117–81, div. A, title X, § 1053](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1908](https://www.govinfo.gov/link/statute/135/1908); [Pub. L. 117–263, div. A, title I, § 121(a)](https://www.govinfo.gov/link/plaw/117/public/263), title IX, § 913, title X, § 1023, Dec. 23, 2022, [136 Stat. 2440](https://www.govinfo.gov/link/statute/136/2440), 2751, 2764; [Pub. L. 118–31, div. A, title I, § 121(a)(1)](https://www.govinfo.gov/link/plaw/118/public/31), title XVIII, § 1801(a)(38), Dec. 22, 2023, [137 Stat. 168](https://www.govinfo.gov/link/statute/137/168), 685; [Pub. L. 119–60, div. A, title X, § 1011](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1030](https://www.govinfo.gov/link/statute/139/1030).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 5012 5 U.S.C. 411a(b). July 26, 1947, ch. 343, § 206(b), 61 Stat. 501.
+Amendment of Subsection (e) Pub. L. 118–31, div. A, title I, § 121(a), Dec. 22, 2023, 137 Stat. 168, provided that, effective one year after the date on which the Secretary of the Navy submits to Congress the report required under subsection (b)(3) of section 121 of Pub. L. 118–31, with an additional notification requirement, subsection (e) of this section is amended to read as follows: (e) The Secretary of the Navy shall ensure that— (1) the Navy maintains a minimum of 9 carrier air wings; and (2) for each such carrier air wing, the Navy maintains a dedicated and fully staffed headquarters. See 2023 Amendment note below.
+Editorial Notes
+References in Text The date of the enactment of the National Defense Authorization Act for Fiscal Year 2023, referred to in subsec. (f)(1)(A), is the date of enactment of Pub. L. 117–263, also known as the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023, which was approved Dec. 23, 2022.
+Prior Provisions A prior section 8062 was renumbered section 9062 of this title.
+Amendments 2025—Subsec. (e)(4). Pub. L. 119–60 added par. (4). 2023—Subsec. (e). Pub. L. 118–31, § 121(a)(1), amended subsec. (e) generally. Prior to amendment, subsec. (e) related to the Secretary’s obligation to maintain a minimum of 9 carrier air wings, with future support for 10 carrier air wings. Subsecs. (g), (h). Pub. L. 118–31, § 1801(a)(38), redesignated subsec. (g) defining amphibious warfare ship as (h). 2022—Subsec. (a). Pub. L. 117–263, § 913, substituted “for the peacetime promotion of the national security interests and prosperity of the United States and” for “primarily” and “for the duties described in the preceding sentence” for “for the effective prosecution of war”. Subsec. (b). Pub. L. 117–263, § 1023(1), inserted “and not less than 31 operational amphibious warfare ships, of which not less than 10 shall be amphibious assault ships” after “11 operational aircraft carriers” in first sentence and “or amphibious warfare ship” after “aircraft carrier” in two places in second sentence. Subsec. (f). Pub. L. 117–263, § 121(a), added subsec. (f). Former subsec. (f) redesignated (g) relating to nuclear powered aircraft carrier. Subsec. (g). Pub. L. 117–263, § 1023(2), added subsec. (g) defining amphibious warfare ship. Pub. L. 117–263, § 121(a), redesignated subsec. (f) as (g) relating to nuclear powered aircraft carrier. 2021—Subsec. (d). Pub. L. 117–81 inserted “the Coast Guard, the Space Force,” after “the Air Force,”. Subsec. (f). Pub. L. 116–283 added subsec. (f). 2018—Pub. L. 115–232 renumbered section 5062 of this title as this section. 2016—Subsec. (e). Pub. L. 114–328 added subsec. (e). 2006—Subsec. (b). Pub. L. 109–364 substituted “11” for “12”. Pub. L. 109–163, § 126(a)(2), added subsec. (b). Former subsec. (b) redesignated (c). Subsecs. (c), (d). Pub. L. 109–163, § 126(a)(1), redesignated subsecs. (b) and (c) as (c) and (d), respectively. 1986—Pub. L. 99–433, § 511(b)(3), renumbered section 5012 of this title as this section. Subsec. (a). Pub. L. 99–433, § 511(b)(4)(A), substituted “assigned and, in accordance with integrated joint mobilization plans, for the expansion of the peacetime components of the Navy to meet the needs of war” for “assigned and is generally responsible for naval reconnaissance, antisubmarine warfare, and protection of shipping”. Subsec. (d). Pub. L. 99–433, § 511(b)(4)(B), struck out subsec. (d) which related to responsibility for expansion of peacetime naval components to meet the needs of war.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2023 Amendment Pub. L. 118–31, div. A, title I, § 121(a)(2), Dec. 22, 2023, 137 Stat. 168, provided that: “The amendment made by paragraph (1) [amending this section] shall take effect one year after the date on which the Secretary of the Navy submits to Congress the report required under subsection (b)(3) [of section 121 of Pub. L. 118–31, 137 Stat. 169]. The Secretary of the Navy shall notify the Law Revision Counsel of the House of Representatives of the submission of the report so that the Law Revision Counsel may execute the amendment made by paragraph (1) in accordance with the preceding sentence.”
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

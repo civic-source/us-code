@@ -3,9 +3,9 @@ title: "Section 872 - Conveyances to United States in connection with applicatio
 usc_title: 43
 usc_section: "872"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 872"
-generated_at: "2026-11-23T21:26:19.812Z"
+generated_at: "2026-12-06T16:16:34.954Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Where a conveyance of land has been made or may hereafter be made to the United 
 ## Source Credit
 
 *(Apr. 28, 1930, ch. 219, § 6, [46 Stat. 257](https://www.govinfo.gov/link/statute/46/257); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Statutory Notes and Executive Documents
+Transfer of Functions Functions of Secretary of the Interior under this section, with respect to execution of quitclaim deeds for lands conveyed to United States in connection with exchange transactions involving lands under jurisdiction of Secretary of Agriculture, transferred to Secretary of Agriculture, see Pub. L. 86–509, June 11, 1960, 74 Stat. 205, set out as a note under section 2201 of Title 7, Agriculture. For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Secretary of the Interior or such officer as he may designate” substituted for “Commissioner of the General Land Office” on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

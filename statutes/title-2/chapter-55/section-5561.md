@@ -3,9 +3,9 @@ title: "Section 5561 - Reporters for House of Representatives"
 usc_title: 2
 usc_section: "5561"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5561"
-generated_at: "2026-11-23T21:25:21.337Z"
+generated_at: "2026-12-06T16:15:39.691Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No person shall be employed as a reporter for the House of Representatives witho
 ## Source Credit
 
 *(R.S. § 54.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 84a of this title prior to editorial reclassification and renumbering as this section. R.S. § 54 derived from act Apr. 2, 1872, ch. 79, § 3, 17 Stat. 47.

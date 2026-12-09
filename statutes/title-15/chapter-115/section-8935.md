@@ -3,9 +3,9 @@ title: "Section 8935 - Collaboration"
 usc_title: 15
 usc_section: "8935"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8935"
-generated_at: "2026-11-23T21:25:40.101Z"
+generated_at: "2026-12-06T16:15:58.745Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 In carrying out this subchapter, the Director shall collaborate with—
 
-  - **(1)** appropriate Federal and State regulators;
-  - **(2)** institutions of higher education;
-  - **(3)** research institutions; and
-  - **(4)** other expert stakeholders.
+- **(1)** appropriate Federal and State regulators;
+- **(2)** institutions of higher education;
+- **(3)** research institutions; and
+- **(4)** other expert stakeholders.
 
 ## Source Credit
 

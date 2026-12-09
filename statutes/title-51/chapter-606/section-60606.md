@@ -3,9 +3,9 @@ title: "Section 60606 - Space weather knowledge transfer and information exchang
 usc_title: 51
 usc_section: "60606"
 chapter: 606
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 60606"
-generated_at: "2026-11-23T21:26:42.565Z"
+generated_at: "2026-12-06T16:16:55.176Z"
 status: "active"
 ---
 
@@ -13,10 +13,15 @@ status: "active"
 
 Not later than 180 days after the date of enactment of the PROSWIFT Act, the Administrator of the National Oceanic and Atmospheric Administration, in collaboration with the Administrator of the National Aeronautics and Space Administration and the Director of the National Science Foundation, shall enter into an arrangement with the National Academies of Sciences, Engineering, and Medicine to establish a Space Weather Government-Academic-Commercial Roundtable to facilitate communication and knowledge transfer among Government participants in the space weather interagency working group established under section 60601(c), the academic community, and the commercial space weather sector to—
 
-  - **(1)** facilitate advances in space weather prediction and forecasting;
-  - **(2)** increase coordination of space weather research to operations and operations to research; and
-  - **(3)** improve preparedness for potential space weather phenomena.
+- **(1)** facilitate advances in space weather prediction and forecasting;
+- **(2)** increase coordination of space weather research to operations and operations to research; and
+- **(3)** improve preparedness for potential space weather phenomena.
 
 ## Source Credit
 
 *([Pub. L. 116–181, § 2(b)](https://www.govinfo.gov/link/plaw/116/public/181), Oct. 21, 2020, [134 Stat. 891](https://www.govinfo.gov/link/statute/134/891).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of the PROSWIFT Act, referred to in text, is the date of enactment of Pub. L. 116–181, which was approved Oct. 21, 2020.

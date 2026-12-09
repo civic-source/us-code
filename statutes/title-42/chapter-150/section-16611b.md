@@ -1,13 +1,19 @@
 ---
-title: "Section 16611b - Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444"
+title: "Section 16611b - Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444"
 usc_title: 42
 usc_section: "16611b"
 chapter: 150
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16611b"
-generated_at: "2026-11-23T21:26:33.752Z"
+generated_at: "2026-12-06T16:16:45.991Z"
 status: "repealed"
 ---
 
-# § 16611b. Repealed. Pub. L. 111–314, § 6 , Dec. 18, 2010 , 124 Stat. 3444
+# § 16611b. Repealed. Pub. L. 111–314, § 6, Dec. 18, 2010, 124 Stat. 3444
 
+
+## Notes
+
+Section, Pub. L. 110–161, div. B, title III, Dec. 26, 2007, 121 Stat. 1919, related to NASA annual budget justification. See subsec. (c) of section 30103 of Title 51, National and Commercial Space Programs.
+Statutory Notes and Related Subsidiaries
+Estimates of Receipts and Collections and Proposed Use of Funds From Leases of Non-Excess Property Pub. L. 111–8, div. B, title III, Mar. 11, 2009, 123 Stat. 589, which provided in part that each annual budget request shall include an annual estimate of gross receipts and collections and proposed use of all funds collected pursuant to section 315 of the National Aeronautics and Space Act of 1958 ([former] 42 U.S.C. 2459j), was repealed and reenacted as subsec. (d) of section 30103 of Title 51, National and Commercial Space Programs, by Pub. L. 111–314, §§ 3, 6, Dec. 18, 2010, 124 Stat. 3328, 3444, which Act enacted Title 51.

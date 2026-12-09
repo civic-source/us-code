@@ -3,9 +3,9 @@ title: "Section 14512 - Standard tonnage measurement"
 usc_title: 46
 usc_section: "14512"
 chapter: 145
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 14512"
-generated_at: "2026-11-23T21:26:37.149Z"
+generated_at: "2026-12-06T16:16:49.455Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(3)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1924](https://www.govinfo.gov/link/statute/100/1924).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 14512 Source: Section (U.S. Code) 46 App. U.S.C. 75, 77. Section 14512(a) requires the Secretary to prescribe regulations for regulatory measurement systems. It further provides that the regulations must allow for the determination of tonnages similar to those that could have been found under the existing law (46 App. U.S.C. 75 & 77). Section 14512(b) authorizes the Secretary to attach an appendix to a vessel’s register stating the measurement of spaces that may be deducted from the gross tonnage under laws and regulations of other countries but not under the laws of the United States.
+Editorial Notes
+References in Text Sections 4151 and 4153 of the Revised Statutes, referred to in subsec. (a), were classified to sections 75 and 77, respectively, of the former Appendix to this title and were repealed by Pub. L. 99–509, title V, § 5104(b), Oct. 21, 1986, 100 Stat. 1928.

@@ -3,29 +3,34 @@ title: "Section 3712 - Use of funds for certain emergent threats or opportunitie
 usc_title: 50
 usc_section: "3712"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3712"
-generated_at: "2026-11-23T21:26:39.065Z"
+generated_at: "2026-12-06T16:16:51.008Z"
 status: "active"
 ---
 
 # § 3712. Use of funds for certain emergent threats or opportunities
 
-- **(a)** For purposes of the Program, the Secretary of Defense may obligate and expend Cooperative Threat Reduction funds for a fiscal year, and any Cooperative Threat Reduction funds for a prior fiscal year that remain available for obligation, for a proliferation threat reduction project or activity if the Secretary, with the concurrence of the Secretary of State, determines each of the following:
+- **(a)** Authority For purposes of the Program, the Secretary of Defense may obligate and expend Cooperative Threat Reduction funds for a fiscal year, and any Cooperative Threat Reduction funds for a prior fiscal year that remain available for obligation, for a proliferation threat reduction project or activity if the Secretary, with the concurrence of the Secretary of State, determines each of the following:
   - **(1)** That such project or activity will—
     - **(A)** assist the United States in the resolution of a critical emerging proliferation threat; or
     - **(B)** permit the United States to take advantage of opportunities to achieve long-standing nonproliferation goals.
   - **(2)** That such project or activity will be completed in a period not exceeding five years.
   - **(3)** That the Department of Defense is the entity of the Federal Government that is most capable of carrying out such project or activity.
-- **(b)** Not later than 15 days before the date on which the Secretary obligates funds under subsection (a) for a project or activity, the Secretary of Defense shall notify, in writing, the congressional defense committees and the Secretary of State shall notify, in writing, the Committee on Foreign Affairs of the House of Representatives and the Committee on Foreign Relations of the Senate of the determinations made under such subsection with respect to such project or activity, together with—
+- **(b)** Congressional notification Not later than 15 days before the date on which the Secretary obligates funds under subsection (a) for a project or activity, the Secretary of Defense shall notify, in writing, the congressional defense committees and the Secretary of State shall notify, in writing, the Committee on Foreign Affairs of the House of Representatives and the Committee on Foreign Relations of the Senate of the determinations made under such subsection with respect to such project or activity, together with—
   - **(1)** a justification for such determinations;
   - **(2)** a description of the scope and duration of such project or activity; and
   - **(3)** a discussion of—
     - **(A)** whether authorities other than the authority under this section are available to the Secretaries to perform such project or activity to meet the threats or goals identified under subsection (a)(1); and
     - **(B)** if such other authorities exist, why the Secretaries were not able to use such authorities for such project or activity.
-- **(c)** With respect to military-to-military and defense contacts carried out under subsection (a)(6) of section 3711 of this title , as further described in subsection (f) of such section, concurrence of the Secretary of State under subsection (a) is required only for participation in such contacts by personnel from non-defense agencies of foreign countries.
-- **(d)** The requirement for a determination under subsection (a) shall not apply to a state of the former Soviet Union.
+- **(c)** Non-defense agency partner-nation contacts With respect to military-to-military and defense contacts carried out under subsection (a)(6) of section 3711 of this title, as further described in subsection (f) of such section, concurrence of the Secretary of State under subsection (a) is required only for participation in such contacts by personnel from non-defense agencies of foreign countries.
+- **(d)** Exception to requirement for certain determinations The requirement for a determination under subsection (a) shall not apply to a state of the former Soviet Union.
 
 ## Source Credit
 
 *([Pub. L. 113–291, div. A, title XIII, § 1322](https://www.govinfo.gov/link/plaw/113/public/291), Dec. 19, 2014, [128 Stat. 3597](https://www.govinfo.gov/link/statute/128/3597); [Pub. L. 114–328, div. A, title XIII, § 1302(b)(2)](https://www.govinfo.gov/link/plaw/114/public/328), Dec. 23, 2016, [130 Stat. 2566](https://www.govinfo.gov/link/statute/130/2566).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsec. (b). Pub. L. 114–328 substituted “Not later than 15 days before the date on which” for “At the time at which” in introductory provisions and added par. (3).

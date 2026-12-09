@@ -3,16 +3,16 @@ title: "Section 8175 - Information technology matters to be included in budget j
 usc_title: 38
 usc_section: "8175"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 8175"
-generated_at: "2026-11-23T21:26:16.912Z"
+generated_at: "2026-12-06T16:16:31.840Z"
 status: "active"
 ---
 
 # § 8175. Information technology matters to be included in budget justification materials for the Department
 
-- **(a)** The Secretary shall ensure that whenever the budget justification materials are submitted to Congress in support of the Department budget for a fiscal year (as submitted with the budget of the President for such fiscal year under section 1105(a) of title 31 ), such budget justification materials include a list of every information technology project currently in effect at the Department (including not only congressional projects and subprojects as determined by the Director of the Office of Management and Budget or the Secretary).
-- **(b)**
+- **(a)** List of Information Technology Projects in Effect.— The Secretary shall ensure that whenever the budget justification materials are submitted to Congress in support of the Department budget for a fiscal year (as submitted with the budget of the President for such fiscal year under section 1105(a) of title 31), such budget justification materials include a list of every information technology project currently in effect at the Department (including not only congressional projects and subprojects as determined by the Director of the Office of Management and Budget or the Secretary).
+- **(b)** Prioritized List of Unfunded Projects.—
   - **(1)** In addition to the list included in the budget justification materials required by subsection (a), the Secretary shall ensure that the budget justification materials described in such subsection also include summary descriptions and a prioritized list, in rank order, of every information technology project of the Department, proposed or intended to be proposed for the following one, two, or three fiscal years, that is unfunded as of the time of the inclusion of the list under this paragraph.
   - **(2)** In producing the list required by paragraph (1), the Secretary shall—
     - **(A)** ensure such list represents a ranking of all proposed information technology projects that reflects the needs of all elements of the Department;
@@ -31,18 +31,17 @@ status: "active"
       - **(vii)** Tangible benefits to veterans created or produced by the information technology project.
       - **(viii)** Such other factors as the Secretary considers appropriate.
     - **(B)** The Secretary shall ensure that each list produced under paragraph (1) includes, for each information technology project included in the list, a brief description of the findings of the Secretary with respect to each assessment carried out by the Secretary for each factor for the information technology project under subparagraph (A).
-- **(c)**
+- **(c)** Projected Funding Needs.—
   - **(1)** In addition to the matters included under subsections (a) and (b), the Secretary shall ensure that the budget justification materials described in subsection (a) also include a projection of the one-year, two-year, and three-year funding needs of the Department for information technology, disaggregated by—
     - **(A)** portfolio; and
     - **(B)** the product line of the Department that requires the funding.
   - **(2)** In addition to the projections under paragraph (1), with respect to each of the periods set forth in such paragraph, the Secretary shall include a description of the funding required for each technology business management category used by the Office of Information Technology of the Department (commonly referred to as “cost pools” and “towers”).
 
-List of Information Technology Projects in Effect
-
-Prioritized List of Unfunded Projects
-
-Projected Funding Needs
-
 ## Source Credit
 
 *(Added [Pub. L. 117–328, div. U, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5488](https://www.govinfo.gov/link/statute/136/5488).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date of Subsection (c) Pub. L. 117–328, div. U, title IV, § 403(e), Dec. 29, 2022, 136 Stat. 5491, provided that: “Subsection (c) of section 8175 of such title [meaning title 38, United States Code], as added by subsection (a) of this section, shall take effect on the first Monday in the second January beginning after the date of the enactment of this Act [Dec. 29, 2022].”

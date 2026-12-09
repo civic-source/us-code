@@ -3,9 +3,9 @@ title: "Section 4107 - Duties of Interagency Committee; report to Congress"
 usc_title: 15
 usc_section: "4107"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4107"
-generated_at: "2026-11-23T21:25:39.988Z"
+generated_at: "2026-12-06T16:15:58.629Z"
 status: "active"
 ---
 
@@ -19,16 +19,16 @@ status: "active"
     - **(B)** Arctic research programs of Federal agencies;
     - **(C)** recommendations of the Commission on future Arctic research; and
     - **(D)** guidelines for Federal agencies for awarding and administering Arctic research grants;
-  - **(4)** develop a 5-year plan to implement the national policy, as provided for in section 4108 of this title ;
-  - **(5)** provide the necessary coordination, data, and assistance for the preparation of a single integrated, coherent, and multiagency budget request for Arctic research as provided for in section 4109 of this title ;
+  - **(4)** develop a 5-year plan to implement the national policy, as provided for in section 4108 of this title;
+  - **(5)** provide the necessary coordination, data, and assistance for the preparation of a single integrated, coherent, and multiagency budget request for Arctic research as provided for in section 4109 of this title;
   - **(6)** facilitate cooperation between the Federal Government and State and local governments in Arctic research, and recommend the undertaking of neglected areas of research in accordance with the findings and purposes of this chapter;
   - **(7)** coordinate and promote cooperative Arctic scientific research programs with other nations, subject to the foreign policy guidance of the Secretary of State;
   - **(8)** cooperate with the Governor of the State of Alaska in fulfilling its responsibilities under this chapter;
   - **(9)** promote Federal interagency coordination of all Arctic research activities, including—
     - **(A)** logistical planning and coordination; and
-    - **(B)** the sharing of data and information associated with Arctic research, subject to section 552 of title 5 ; and
+    - **(B)** the sharing of data and information associated with Arctic research, subject to section 552 of title 5; and
   - **(10)** provide public notice of its meetings and an opportunity for the public to participate in the development and implementation of national Arctic research policy.
-- **(b)** Not later than January 31, 1986 , and biennially thereafter, the Interagency Committee shall submit to the Congress through the President, a brief, concise report containing—
+- **(b)** Not later than January 31, 1986, and biennially thereafter, the Interagency Committee shall submit to the Congress through the President, a brief, concise report containing—
   - **(1)** a statement of the activities and accomplishments of the Interagency Committee since its last report; and
   - **(2)** a statement detailing with particularity the recommendations of the Commission with respect to Federal interagency activities in Arctic research and the disposition and responses to those recommendations.
 
@@ -37,3 +37,13 @@ George W. Bush.
 ## Source Credit
 
 *([Pub. L. 98–373, title I, § 108](https://www.govinfo.gov/link/plaw/98/public/373), July 31, 1984, [98 Stat. 1246](https://www.govinfo.gov/link/statute/98/1246); [Pub. L. 101–609, § 6](https://www.govinfo.gov/link/plaw/101/public/609), Nov. 16, 1990, [104 Stat. 3126](https://www.govinfo.gov/link/statute/104/3126).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Subsec. (b)(2). Pub. L. 101–609 amended par. (2) generally. Prior to amendment, par. (2) read as follows: “a description of the activities of the Commission, detailing with particularity the recommendations of the Commission with respect to Federal activities in Arctic research.”
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions of law requiring submittal to Congress of any annual, semiannual, or other regular periodic report listed in House Document No. 103–7 (in which the requirement, under subsec. (b) of this section, to submit a biennial report to Congress is listed on page 174), see section 3003 of Pub. L. 104–66, as amended, and section 1(a)(4) [div. A, § 1402] of Pub. L. 106–554, set out as notes under section 1113 of Title 31, Money and Finance.
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to the National Science and Technology Council, see Memorandum of President of the United States, July 22, 2010, 75 F.R. 44063, set out as a note under section 4106 of this title.
+Delegation of Reporting Authority Memorandum of President of the United States, Feb. 17, 2005, 70 F.R. 9841, provided: Memorandum for the Director of the National Science Foundation By the authority vested in me as President by the Constitution and the laws of the United States, including section 301 of title 3, United States Code, I hereby delegate to you the functions and authority conferred upon the President by Public Law 98–373 (15 U.S.C. 4107(b) and 4108(a)), to provide the specified report and plan to the Congress. You are authorized and directed to publish this memorandum in the Federal Register. George W. Bush.

@@ -1,13 +1,19 @@
 ---
-title: "Section 7262 - Repealed. Pub. L. 104–206, title V, § 502 , Sept. 30, 1996 , 110 Stat. 3002"
+title: "Section 7262 - Repealed. Pub. L. 104–206, title V, § 502, Sept. 30, 1996, 110 Stat. 3002"
 usc_title: 42
 usc_section: "7262"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7262"
-generated_at: "2026-11-23T21:26:33.058Z"
+generated_at: "2026-12-06T16:16:45.413Z"
 status: "repealed"
 ---
 
-# § 7262. Repealed. Pub. L. 104–206, title V, § 502 , Sept. 30, 1996 , 110 Stat. 3002
+# § 7262. Repealed. Pub. L. 104–206, title V, § 502, Sept. 30, 1996, 110 Stat. 3002
 
+
+## Notes
+
+Section, Pub. L. 95–91, title VI, § 652, Aug. 4, 1977, 91 Stat. 601, authorized Secretary to accept gifts, bequests, and devises of property for purpose of aiding or facilitating work of Department.
+Editorial Notes
+Codification Pub. L. 104–206, which directed the repeal of 42 U.S.C. 7262, was executed by repealing section 652 of Pub. L. 95–91, which was classified to this section, to reflect the probable intent of Congress.

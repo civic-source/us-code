@@ -1,13 +1,17 @@
 ---
-title: "Section 375 - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)] , Sept. 30, 1996 , 110 Stat. 3009–233 , 3009–312"
+title: "Section 375 - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)], Sept. 30, 1996, 110 Stat. 3009–233, 3009–312"
 usc_title: 20
 usc_section: "375"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 375"
-generated_at: "2026-11-23T21:25:46.961Z"
+generated_at: "2026-12-06T16:16:03.387Z"
 status: "repealed"
 ---
 
-# § 375. Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)] , Sept. 30, 1996 , 110 Stat. 3009–233 , 3009–312
+# § 375. Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)], Sept. 30, 1996, 110 Stat. 3009–233, 3009–312
 
+
+## Notes
+
+Section, act June 19, 1956, ch. 407, title VI, § 601, as added Oct. 17, 1984, Pub. L. 98–480, title I, § 115, 98 Stat. 2245; amended Mar. 15, 1990, Pub. L. 101–254, § 21, 104 Stat. 107; July 25, 1991, Pub. L. 102–73, title V, § 502, 105 Stat. 356, related to State and local library grants.

@@ -3,9 +3,9 @@ title: "Section 1302 - Registration of aliens"
 usc_title: 8
 usc_section: "1302"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1302"
-generated_at: "2026-11-23T21:25:25.171Z"
+generated_at: "2026-12-06T16:15:43.948Z"
 status: "active"
 ---
 
@@ -18,3 +18,15 @@ status: "active"
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 7, § 262, [66 Stat. 224](https://www.govinfo.gov/link/statute/66/224); [Pub. L. 99–653, § 9](https://www.govinfo.gov/link/plaw/99/public/653), Nov. 14, 1986, [100 Stat. 3657](https://www.govinfo.gov/link/statute/100/3657); [Pub. L. 100–525, § 8(h)](https://www.govinfo.gov/link/plaw/100/public/525), Oct. 24, 1988, [102 Stat. 2617](https://www.govinfo.gov/link/statute/102/2617); [Pub. L. 103–416, title II, § 219(n)](https://www.govinfo.gov/link/plaw/103/public/416), Oct. 25, 1994, [108 Stat. 4317](https://www.govinfo.gov/link/statute/108/4317).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Alien Registration Act, 1940, referred to in subsecs. (a) and (b), is act June 28, 1940, ch. 439, 54 Stat. 670. Sections 30 and 31 of that act were classified to sections 451 and 452 of this title and were repealed by section 403(a)(39) of act June 27, 1952.
+Amendments 1994—Subsec. (c). Pub. L. 103–416 substituted “subsections (a) and (b)” for “subsection (a) and (b)”. 1988—Pub. L. 100–525 amended Pub. L. 99–653. See 1986 Amendment note below. 1986—Pub. L. 99–653, § 9, as amended by Pub. L. 100–525, added subsec. (c). As originally enacted, Pub. L. 99–653, § 9, amended subsec. (a) of this section by striking out “section 1201(b) of this title or” after “registered and fingerprinted under”. Pub. L. 100–525 revised Pub. L. 99–653, § 9, so as to add subsec. (c) and eliminate the original amendment of subsec. (a), thereby restoring the words “section 1201(b) of this title or”. See Effective Date of 1988 Amendment note below.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–416 effective as if included in the enactment of the Immigration Act of 1990, Pub. L. 101–649, see section 219(dd) of Pub. L. 103–416, set out as a note under section 1101 of this title.
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–525 effective as if included in the enactment of the Immigration and Nationality Act Amendments of 1986, Pub. L. 99–653, see section 309(b)(15) of Pub. L. 102–232, set out as an Effective and Termination Dates of 1988 Amendments note under section 1101 of this title.
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–653 applicable to applications for immigrant visas made, and visas issued, on or after Nov. 14, 1986, see section 23(b) of Pub. L. 99–653, set out as a note under section 1201 of this title.
+Effective Date Section effective 180 days after June 27, 1952, see section 407 of act June 27, 1952, set out as a note under section 1101 of this title.
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

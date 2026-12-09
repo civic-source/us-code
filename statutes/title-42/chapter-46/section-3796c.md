@@ -3,11 +3,17 @@ title: "Section 3796c - Transferred"
 usc_title: 42
 usc_section: "3796c"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3796c"
-generated_at: "2026-11-23T21:26:32.596Z"
+generated_at: "2026-12-06T16:16:45.015Z"
 status: "transferred"
 ---
 
 # § 3796c. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 3796c was editorially reclassified as section 10285 of Title 34, Crime Control and Law Enforcement.
+Prior Provisions A prior section 3796c, Pub. L. 90–351, title I, § 1204, as added Pub. L. 96–157, § 2, Dec. 27, 1979, 93 Stat. 1221, contained provisions similar to those in section 10285 of Title 34, Crime Control and Law Enforcement, prior to the general amendment of part L of title I of Pub. L. 90–351 by section 609F of Pub. L. 98–473. Another prior section 3796c, Pub. L. 90–351, title I, § 704, as added Pub. L. 94–430, § 2, Sept. 29, 1976, 90 Stat. 1347, contained provisions similar to those in section 10285 of Title 34, Crime Control and Law Enforcement, prior to the general amendment of title I of Pub. L. 90–351 by Pub. L. 96–157.

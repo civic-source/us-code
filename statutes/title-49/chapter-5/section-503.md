@@ -3,9 +3,9 @@ title: "Section 503 - Service of notice and process on certain motor carriers of
 usc_title: 49
 usc_section: "503"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 503"
-generated_at: "2026-11-23T21:26:40.595Z"
+generated_at: "2026-12-06T16:16:52.789Z"
 status: "active"
 ---
 
@@ -17,9 +17,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 503 | 49:304(a)(3) (last sentence) (related to “Sec. 321”). | Feb. 4, 1887, ch. 104 , 24 Stat. 379 , § 204(a)(3) (last sentence) (related to “Sec. 221”); added Aug. 9, 1935, ch. 498 , 49 Stat. 546 . |
-|  | 49:304(a)(3a) (last sentence) (related to “Sec. 321”). | Feb. 4, 1887, ch. 104 , 24 Stat. 379 , § 204(a)(3a) (last sentence) (related to “Sec. 221”); added Aug. 3, 1956, ch. 905, § 2 , 70 Stat. 958 . |
-|  | 49:1655(e)(6)(D) (related to “Sec. 321(a), (c)”). | Oct. 15, 1966 , Pub. L. 89–670, § 6(e)(6)(D) (related to “Sec. 221(a), (c)”), 80 Stat. 940 . |
+| 503 | 49:304(a)(3) (last sentence) (related to “Sec. 321”). | Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3) (last sentence) (related to “Sec. 221”); added Aug. 9, 1935, ch. 498, 49 Stat. 546. |
+|  | 49:304(a)(3a) (last sentence) (related to “Sec. 321”). | Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3a) (last sentence) (related to “Sec. 221”); added Aug. 3, 1956, ch. 905, § 2, 70 Stat. 958. |
+|  | 49:1655(e)(6)(D) (related to “Sec. 321(a), (c)”). | Oct. 15, 1966, Pub. L. 89–670, § 6(e)(6)(D) (related to “Sec. 221(a), (c)”), 80 Stat. 940. |
 
 | Section 503 | 49 U.S. Code | Revised Section |
 | --- | --- | --- |
@@ -60,3 +60,8 @@ Pub. L. 89–670, § 6(e)(6)(D)
 ## Source Credit
 
 *([Pub. L. 97–449, § 1(b)](https://www.govinfo.gov/link/plaw/97/public/449), Jan. 12, 1983, [96 Stat. 2432](https://www.govinfo.gov/link/statute/96/2432).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 503 49:304(a)(3) (last sentence) (related to “Sec. 321”). Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3) (last sentence) (related to “Sec. 221”); added Aug. 9, 1935, ch. 498, 49 Stat. 546. 49:304(a)(3a) (last sentence) (related to “Sec. 321”). Feb. 4, 1887, ch. 104, 24 Stat. 379, § 204(a)(3a) (last sentence) (related to “Sec. 221”); added Aug. 3, 1956, ch. 905, § 2, 70 Stat. 958. 49:1655(e)(6)(D) (related to “Sec. 321(a), (c)”). Oct. 15, 1966, Pub. L. 89–670, § 6(e)(6)(D) (related to “Sec. 221(a), (c)”), 80 Stat. 940. The section is included because 49:1655(e)(6)(D) transferred to the Secretary of Transportation all functions, powers, and duties of the Interstate Commerce Commission under 49:321(a) and (c) to the extent those subsections relate to motor carriers of migrant workers and motor private carriers. The powers of the Commission have been codified in sub­title IV of the revised title. The comparable provisions of title 49 that are represented by the section may be found as follows:
+Section 503 49 U.S. Code Revised Section (a), (b) 321(a). 10329 (c) 321(c). 10330 See the revision notes for the revised sections for an explanation of changes made in the text. Changes not accounted for in those revision notes are as follows: In the section, the words “motor carriers” are omitted because 49:1655(e)(6)(D) applies 49:321(a) and (c) only to motor carriers of migrant workers, other than motor contract carriers, and to motor private carriers, and 49:1655(f)(2)(B)(ii) contains no reference to 49:321. The text of 49:321(b) and (d) is not included because those provisions, while included in the enumeration in 49:304(a)(3) and (3a), are not included in the specific enumeration of 49:1655(e)(6)(D). In subsection (b), the text of 49:321(a) (less 1st–5th sentences) is omitted as not applicable to this chapter.

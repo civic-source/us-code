@@ -3,43 +3,36 @@ title: "Section 41724 - Musical instruments"
 usc_title: 49
 usc_section: "41724"
 chapter: 417
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41724"
-generated_at: "2026-11-23T21:26:40.862Z"
+generated_at: "2026-12-06T16:16:53.267Z"
 status: "active"
 ---
 
 # § 41724. Musical instruments
 
-- **(a)**
-  - **(1)** An air carrier providing air transportation shall permit a passenger to carry a violin, guitar, or other musical instrument in the aircraft cabin, without charging the passenger a fee in addition to any standard fee that carrier may require for comparable carry-on baggage, if—
+- **(a)** In General.—
+  - **(1)** Small instruments as carry-on baggage.— An air carrier providing air transportation shall permit a passenger to carry a violin, guitar, or other musical instrument in the aircraft cabin, without charging the passenger a fee in addition to any standard fee that carrier may require for comparable carry-on baggage, if—
     - **(A)** the instrument can be stowed safely in a suitable baggage compartment in the aircraft cabin or under a passenger seat, in accordance with the requirements for carriage of carry-on baggage or cargo established by the Administrator; and
     - **(B)** there is space for such stowage at the time the passenger boards the aircraft.
-  - **(2)** An air carrier providing air transportation shall permit a passenger to carry a musical instrument that is too large to meet the requirements of paragraph (1) in the aircraft cabin, without charging the passenger a fee in addition to the cost of the additional ticket described in subparagraph (E), if—
+  - **(2)** Larger instruments as carry-on baggage.— An air carrier providing air transportation shall permit a passenger to carry a musical instrument that is too large to meet the requirements of paragraph (1) in the aircraft cabin, without charging the passenger a fee in addition to the cost of the additional ticket described in subparagraph (E), if—
     - **(A)** the instrument is contained in a case or covered so as to avoid injury to other passengers;
     - **(B)** the weight of the instrument, including the case or covering, does not exceed 165 pounds or the applicable weight restrictions for the aircraft;
     - **(C)** the instrument can be stowed in accordance with the requirements for carriage of carry-on baggage or cargo established by the Administrator;
     - **(D)** neither the instrument nor the case contains any object not otherwise permitted to be carried in an aircraft cabin because of a law or regulation of the United States; and
     - **(E)** the passenger wishing to carry the instrument in the aircraft cabin has purchased an additional seat to accommodate the instrument.
-  - **(3)** An air carrier shall transport as baggage a musical instrument that is the property of a passenger traveling in air transportation that may not be carried in the aircraft cabin if—
+  - **(3)** Large instruments as checked baggage.— An air carrier shall transport as baggage a musical instrument that is the property of a passenger traveling in air transportation that may not be carried in the aircraft cabin if—
     - **(A)** the sum of the length, width, and height measured in inches of the outside linear dimensions of the instrument (including the case) does not exceed 150 inches or the applicable size restrictions for the aircraft;
     - **(B)** the weight of the instrument does not exceed 165 pounds or the applicable weight restrictions for the aircraft; and
     - **(C)** the instrument can be stowed in accordance with the requirements for carriage of carry-on baggage or cargo established by the Administrator.
-- **(b)** Not later than 2 years after the date of enactment of this section, the Secretary shall issue final regulations to carry out subsection (a).
-- **(c)** The requirements of this section shall become effective on the date of issuance of the final regulations under subsection (b).
-
-In General.—
-
-Small instruments as carry-on baggage
-
-Larger instruments as carry-on baggage
-
-Large instruments as checked baggage
-
-Regulations
-
-Effective Date
+- **(b)** Regulations.— Not later than 2 years after the date of enactment of this section, the Secretary shall issue final regulations to carry out subsection (a).
+- **(c)** Effective Date.— The requirements of this section shall become effective on the date of issuance of the final regulations under subsection (b).
 
 ## Source Credit
 
 *(Added [Pub. L. 112–95, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/112/public/95), Feb. 14, 2012, [126 Stat. 84](https://www.govinfo.gov/link/statute/126/84).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (b), is the date of enactment of Pub. L. 112–95, which was approved Feb. 14, 2012. Final regulations, referred to in subsecs. (b) and (c), were issued Dec. 29, 2014, effective Mar. 6, 2015. See 80 F.R. 161.

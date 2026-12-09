@@ -3,17 +3,23 @@ title: "Section 10238 - Accountability and oversight"
 usc_title: 34
 usc_section: "10238"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10238"
-generated_at: "2026-11-23T21:26:09.632Z"
+generated_at: "2026-12-06T16:16:26.324Z"
 status: "active"
 ---
 
 # § 10238. Accountability and oversight
 
-- **(a)** The Attorney General or Secretary of Health and Human Services, as applicable, shall require grantees under any program authorized or reauthorized by this division or an amendment made by this division to report on the effectiveness of the activities carried out with amounts made available to carry out that program, including number of persons served, if applicable, numbers of persons seeking services who could not be served and such other information as the Attorney General or Secretary may prescribe.
-- **(b)** The Attorney General or Secretary of Health and Human Services, as applicable, shall report biennially to the Committees on the Judiciary of the House of Representatives and the Senate on the grant programs described in subsection (a), including the information contained in any report under that subsection.
+- **(a)** Report by grant recipients The Attorney General or Secretary of Health and Human Services, as applicable, shall require grantees under any program authorized or reauthorized by this division or an amendment made by this division to report on the effectiveness of the activities carried out with amounts made available to carry out that program, including number of persons served, if applicable, numbers of persons seeking services who could not be served and such other information as the Attorney General or Secretary may prescribe.
+- **(b)** Report to Congress The Attorney General or Secretary of Health and Human Services, as applicable, shall report biennially to the Committees on the Judiciary of the House of Representatives and the Senate on the grant programs described in subsection (a), including the information contained in any report under that subsection.
 
 ## Source Credit
 
 *([Pub. L. 106–386, div. B, § 1003](https://www.govinfo.gov/link/plaw/106/public/386), Oct. 28, 2000, [114 Stat. 1491](https://www.govinfo.gov/link/statute/114/1491).)*
+
+## Notes
+
+Editorial Notes
+References in Text This division, referred to in subsec. (a), is division B of Pub. L. 106–386, Oct. 28, 2000, 114 Stat. 1491, known as the Violence Against Women Act of 2000. For complete classification of division B to the Code, see Short Title of 2000 Act note set out under section 10101 of this title and Tables.
+Codification Section was enacted as part of the Violence Against Women Act of 2000, and also as part of the Victims of Trafficking and Violence Protection Act of 2000, and not as part of title I of the Omnibus Crime Control and Safe Streets Act of 1968 which comprises this chapter. Section was formerly classified to section 3789p of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

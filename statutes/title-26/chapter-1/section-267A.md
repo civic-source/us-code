@@ -3,25 +3,28 @@ title: "Section 267A - Certain related party amounts paid or accrued in hybrid t
 usc_title: 26
 usc_section: "267A"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 267A"
-generated_at: "2026-11-23T21:26:06.116Z"
+generated_at: "2026-12-06T16:16:22.264Z"
 status: "active"
 ---
 
 # § 267A. Certain related party amounts paid or accrued in hybrid transactions or with hybrid entities
 
-- **(a)** No deduction shall be allowed under this chapter for any disqualified related party amount paid or accrued pursuant to a hybrid transaction or by, or to, a hybrid entity.
-- **(b)** For purposes of this section—
-  - **(1)** The term “disqualified related party amount” means any interest or royalty paid or accrued to a related party to the extent that—
+- **(a)** In general No deduction shall be allowed under this chapter for any disqualified related party amount paid or accrued pursuant to a hybrid transaction or by, or to, a hybrid entity.
+- **(b)** Disqualified related party amount For purposes of this section—
+  - **(1)** Disqualified related party amount The term “disqualified related party amount” means any interest or royalty paid or accrued to a related party to the extent that—
     - **(A)** such amount is not included in the income of such related party under the tax law of the country of which such related party is a resident for tax purposes or is subject to tax, or
     - **(B)** such related party is allowed a deduction with respect to such amount under the tax law of such country.
-  - **(2)** The term “related party” means a related person as defined in section 954(d)(3), except that such section shall be applied with respect to the person making the payment described in paragraph (1) in lieu of the controlled foreign corporation otherwise referred to in such section.
-- **(c)** For purposes of this section, the term “hybrid transaction” means any transaction, series of transactions, agreement, or instrument one or more payments with respect to which are treated as interest or royalties for purposes of this chapter and which are not so treated for purposes the tax law of the foreign country of which the recipient of such payment is resident for tax purposes or is subject to tax.
-- **(d)** For purposes of this section, the term “hybrid entity” means any entity which is either—
+
+    Such term shall not include any payment to the extent such payment is included in the gross income of a United States shareholder under section 951(a).
+
+  - **(2)** Related party The term “related party” means a related person as defined in section 954(d)(3), except that such section shall be applied with respect to the person making the payment described in paragraph (1) in lieu of the controlled foreign corporation otherwise referred to in such section.
+- **(c)** Hybrid transaction For purposes of this section, the term “hybrid transaction” means any transaction, series of transactions, agreement, or instrument one or more payments with respect to which are treated as interest or royalties for purposes of this chapter and which are not so treated for purposes the tax law of the foreign country of which the recipient of such payment is resident for tax purposes or is subject to tax.
+- **(d)** Hybrid entity For purposes of this section, the term “hybrid entity” means any entity which is either—
   - **(1)** treated as fiscally transparent for purposes of this chapter but not so treated for purposes of the tax law of the foreign country of which the entity is resident for tax purposes or is subject to tax, or
   - **(2)** treated as fiscally transparent for purposes of such tax law but not so treated for purposes of this chapter.
-- **(e)** The Secretary shall issue such regulations or other guidance as may be necessary or appropriate to carry out the purposes of this section, including regulations or other guidance providing for—
+- **(e)** Regulations The Secretary shall issue such regulations or other guidance as may be necessary or appropriate to carry out the purposes of this section, including regulations or other guidance providing for—
   - **(1)** rules for treating certain conduit arrangements which involve a hybrid transaction or a hybrid entity as subject to subsection (a),
   - **(2)** rules for the application of this section to branches or domestic entities,
   - **(3)** rules for treating certain structured transactions as subject to subsection (a),
@@ -30,9 +33,15 @@ status: "active"
   - **(6)** rules for determining the tax residence of a foreign entity if the entity is otherwise considered a resident of more than one country or of no country,
   - **(7)** exceptions from subsection (a) with respect to—
     - **(A)** cases in which the disqualified related party amount is taxed under the laws of a foreign country other than the country of which the related party is a resident for tax purposes, and
-    - **(B)** other cases which the Secretary determines do not present a risk of eroding the Federal tax base, 1 1 So in original. Probably should be followed by “and”.
+    - **(B)** other cases which the Secretary determines do not present a risk of eroding the Federal tax base,1 1 So in original. Probably should be followed by “and”.
   - **(8)** requirements for record keeping and information reporting in addition to any requirements imposed by section 6038A.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–97, title I, § 14222(a)](https://www.govinfo.gov/link/plaw/115/public/97), Dec. 22, 2017, [131 Stat. 2219](https://www.govinfo.gov/link/statute/131/2219).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “and”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 115–97, title I, § 14222(c), Dec. 22, 2017, 131 Stat. 2220, provided that: “The amendments made by this section [enacting this section] shall apply to taxable years beginning after December 31, 2017.”

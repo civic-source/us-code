@@ -3,9 +3,9 @@ title: "Section 5607 - Member security: funding for improvements"
 usc_title: 2
 usc_section: "5607"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5607"
-generated_at: "2026-11-23T21:25:21.339Z"
+generated_at: "2026-12-06T16:15:39.693Z"
 status: "active"
 ---
 

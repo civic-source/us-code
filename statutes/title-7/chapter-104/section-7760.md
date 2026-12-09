@@ -3,9 +3,9 @@ title: "Section 7760 - State terminal inspection; transmission of mailed package
 usc_title: 7
 usc_section: "7760"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7760"
-generated_at: "2026-11-23T21:25:28.448Z"
+generated_at: "2026-12-06T16:15:46.564Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ When any State shall provide for terminal inspection of plants and plant product
 ## Source Credit
 
 *(Mar. 4, 1915, ch. 144, [38 Stat. 1113](https://www.govinfo.gov/link/statute/38/1113); June 4, 1936, ch. 495, [49 Stat. 1461](https://www.govinfo.gov/link/statute/49/1461); [Pub. L. 91–375, § 4(a)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 773](https://www.govinfo.gov/link/statute/84/773).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+Codification Section was formerly classified to section 166 of this title. Section was enacted as part of the Agricultural Appropriation Act, 1916, and not as part of the Plant Protection Act which comprises this chapter.
+Amendments 1936—Act June 4, 1936, amended last sentence of first par. by changing introductory word “plant” to “plants”, inserting “(including seed)”, “and not in violation of a plant-quarantine law or plant-quarantine regulation of the United States Department of Agriculture or of the State of destination pertaining to such injurious pests”, “or in violation of a plant-quarantine law or plant-quarantine regulation of the United States Department of Agriculture or of the State of destination pertaining to such injurious pests,” and striking out the comma after “place of inspection”.
+Statutory Notes and Related Subsidiaries
+Short Title This section is popularly known as the “Terminal Inspection Act.”
+Transfer of Functions In first and third pars., “United States Postal Service” substituted for “Postmaster General” pursuant to Pub. L. 91–375, § 4(a), Aug. 12, 1970, 84 Stat. 773, set out as a note under section 201 of Title 39, Postal Service, which abolished office of Postmaster General of Post Office Department and transferred its functions to United States Postal Service. Functions of all officers, agencies, and employees of Department of Agriculture transferred, with certain exceptions, to Secretary of Agriculture by 1953 Reorg. Plan No. 2, § 1, eff. June 4, 1953, 18 F.R. 3219, 67 Stat. 633, set out as a note under section 2201 of this title.

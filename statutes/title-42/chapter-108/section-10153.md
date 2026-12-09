@@ -3,9 +3,9 @@ title: "Section 10153 - Interim at-reactor storage"
 usc_title: 42
 usc_section: "10153"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10153"
-generated_at: "2026-11-23T21:26:33.341Z"
+generated_at: "2026-12-06T16:16:45.681Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Commission shall, by rule, establish procedures for the licensing of any tec
 ## Source Credit
 
 *([Pub. L. 97–425, title I, § 133](https://www.govinfo.gov/link/plaw/97/public/425), Jan. 7, 1983, [96 Stat. 2230](https://www.govinfo.gov/link/statute/96/2230).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 10198(a) of this title, referred to in text, was in the original a reference to section 219(a) of Pub. L. 97–425, which is classified to section 10199(a) of this title, and has been translated as section 10198(a) of this title as the probable intent of Congress in view of the subject matter of section 10198(a) which relates to development of technologies for storage of spent nuclear fuel, and the subject matter of section 10199(a) which relates to payments to States and Indian tribes.

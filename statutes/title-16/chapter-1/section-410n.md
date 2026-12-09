@@ -3,9 +3,9 @@ title: "Section 410n - Drainage of lands; right-of-way"
 usc_title: 16
 usc_section: "410n"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 410n"
-generated_at: "2026-11-23T21:25:51.434Z"
+generated_at: "2026-12-06T16:16:06.945Z"
 status: "active"
 ---
 

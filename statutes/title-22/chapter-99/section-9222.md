@@ -3,15 +3,15 @@ title: "Section 9222 - Ensuring the consistent enforcement of United Nations Sec
 usc_title: 22
 usc_section: "9222"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9222"
-generated_at: "2026-11-23T21:25:58.767Z"
+generated_at: "2026-12-06T16:16:14.425Z"
 status: "active"
 ---
 
 # § 9222. Ensuring the consistent enforcement of United Nations Security Council resolutions and financial restrictions on North Korea
 
-- **(a)** Congress makes the following findings:
+- **(a)** Findings Congress makes the following findings:
   - **(1)** All member states of the United Nations are obligated to implement and enforce applicable United Nations Security Council resolutions fully and promptly, including by blocking the property of, and ensuring that any property is prevented from being made available to, persons designated for the blocking of property by the Security Council under applicable United Nations Security Council resolutions.
   - **(2)** As of May 2015, 158 of the 193 member states of the United Nations had not submitted reports on measures taken to implement North Korea-specific United Nations Security Council resolutions 1718, 1874, and 2094.
   - **(3)** A recent report by the Government Accountability Office (GAO–15–485)—
@@ -28,21 +28,21 @@ status: "active"
   - **(10)** Korea Daesong Bank and Korea Kwangson Banking Corporation have been designated by the Secretary of the Treasury and the European Union as having materially contributed to the proliferation of weapons of mass destruction.
   - **(11)** The Foreign Trade Bank of North Korea has been designated by the Secretary of the Treasury for facilitating transactions on behalf of persons linked to its proliferation network and for serving as “a key financial node”.
   - **(12)** Daedong Credit Bank has been designated by the Secretary of the Treasury for activities prohibited by applicable United Nations Security Council resolutions, including the use of deceptive financial practices to facilitate transactions on behalf of persons linked to North Korea’s proliferation network.
-- **(b)** It is the sense of Congress that the President should intensify diplomatic efforts in appropriate international fora, such as the United Nations, and bilaterally, to develop and implement a coordinated, consistent, multilateral strategy for protecting the global financial system against risks emanating from North Korea, including—
+- **(b)** Sense of Congress It is the sense of Congress that the President should intensify diplomatic efforts in appropriate international fora, such as the United Nations, and bilaterally, to develop and implement a coordinated, consistent, multilateral strategy for protecting the global financial system against risks emanating from North Korea, including—
   - **(1)** the cessation of any financial services the continuation of which is inconsistent with applicable United Nations Security Council resolutions;
   - **(2)** the cessation of any financial services to persons, including financial institutions, that present unacceptable risks of facilitating money laundering and illicit activity by the Government of North Korea;
   - **(3)** the blocking by all member states, in accordance with the legal process of the state in which the property is held, of any property required to be blocked under applicable United Nations Security Council resolutions;
   - **(4)** the blocking of any property derived from illicit activity, or from the misappropriation, theft, or embezzlement of public funds by, or for the benefit of, officials of the Government of North Korea;
   - **(5)** the blocking of any property involved in significant activities undermining cybersecurity by the Government of North Korea, directly or indirectly, against United States persons, or the theft of intellectual property by the Government of North Korea, directly or indirectly from United States persons; and
   - **(6)** the blocking of any property of persons directly or indirectly involved in censorship or human rights abuses by the Government of North Korea.
-- **(c)** The President shall direct the Secretary of State, in coordination with other Federal departments and agencies, as appropriate, to develop a strategy to improve international implementation and enforcement of United Nations North Korea-specific sanctions. The strategy should include elements—
+- **(c)** Strategy to improve international implementation and enforcement of United Nations North Korea-specific sanctions The President shall direct the Secretary of State, in coordination with other Federal departments and agencies, as appropriate, to develop a strategy to improve international implementation and enforcement of United Nations North Korea-specific sanctions. The strategy should include elements—
   - **(1)** to increase the number of countries submitting reports to the United Nations Panel of Experts established pursuant to United Nations Security Council Resolution 1874 (2009), including developing a list of targeted countries where effective implementation and enforcement of United Nations sanctions would reduce the threat from North Korea;
   - **(2)** to encourage member states of the United Nations to cooperate and share information with the panel in order to help facilitate investigations;
   - **(3)** to expand cooperation with the Panel of Experts;
   - **(4)** to provide technical assistance to member states to implement United Nations sanctions, including developing the capacity to enforce sanctions through improved export control regulations, border security, and customs systems;
   - **(5)** to harness existing United States Government initiatives and assistance programs, as appropriate, to improve sanctions implementation and enforcement; and
   - **(6)** to increase outreach to the people of North Korea, and to support the engagement of independent, non-governmental journalistic, humanitarian, and other institutions in North Korea.
-- **(d)** Not later than 90 days after February 18, 2016 , and annually thereafter, the Secretary of State shall submit to the appropriate congressional committees a report that describes the actions undertaken to implement the strategy required by subsection (c).
+- **(d)** Report required Not later than 90 days after February 18, 2016, and annually thereafter, the Secretary of State shall submit to the appropriate congressional committees a report that describes the actions undertaken to implement the strategy required by subsection (c).
 
 ## Source Credit
 

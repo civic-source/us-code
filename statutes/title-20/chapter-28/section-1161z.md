@@ -3,16 +3,16 @@ title: "Section 1161z - Henry Kuualoha Giugni Kupuna Memorial Archives"
 usc_title: 20
 usc_section: "1161z"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1161z"
-generated_at: "2026-11-23T21:25:47.289Z"
+generated_at: "2026-12-06T16:16:03.649Z"
 status: "active"
 ---
 
 # § 1161z. Henry Kuualoha Giugni Kupuna Memorial Archives
 
-- **(a)** From the amounts appropriated under subsection (c), the Secretary is authorized to award a grant to the University of Hawaii Academy for Creative Media for the establishment, maintenance, and periodic modernization of the Henry Kuualoha Giugni Kupuna Memorial Archives at the University of Hawaii.
-- **(b)** The Henry Kuualoha Giugni Kupuna Memorial Archives shall use the grant funds received under this section—
+- **(a)** Grants authorized From the amounts appropriated under subsection (c), the Secretary is authorized to award a grant to the University of Hawaii Academy for Creative Media for the establishment, maintenance, and periodic modernization of the Henry Kuualoha Giugni Kupuna Memorial Archives at the University of Hawaii.
+- **(b)** Use of funds The Henry Kuualoha Giugni Kupuna Memorial Archives shall use the grant funds received under this section—
   - **(1)** to facilitate the acquisition of a secure web-accessible repository of Native Hawaiian historical data rich in ethnic and cultural significance to the United States for preservation and access by future generations;
   - **(2)** to award scholarships to facilitate access to postsecondary education for students who cannot afford such education;
   - **(3)** to support programmatic efforts associated with the web-based media projects of the archives;
@@ -25,7 +25,7 @@ status: "active"
     - **(A)** facilitate greater understanding by teachers of the unique background of indigenous students; and
     - **(B)** improve student achievement; and
   - **(10)** to increase the economic and financial literacy of postsecondary education students through the dissemination of best practices used at other institutions of higher education regarding debt and credit management and economic decisionmaking.
-- **(c)** There are authorized to be appropriated to carry out this section such sums as may be necessary for fiscal year 2009 and each of the five succeeding fiscal years.
+- **(c)** Authorization of appropriations There are authorized to be appropriated to carry out this section such sums as may be necessary for fiscal year 2009 and each of the five succeeding fiscal years.
 
 ## Source Credit
 

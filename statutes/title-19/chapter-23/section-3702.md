@@ -3,9 +3,9 @@ title: "Section 3702 - Statement of policy"
 usc_title: 19
 usc_section: "3702"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 3702"
-generated_at: "2026-11-23T21:25:42.848Z"
+generated_at: "2026-12-06T16:16:01.742Z"
 status: "active"
 ---
 
@@ -13,17 +13,22 @@ status: "active"
 
 Congress supports—
 
-  - **(1)** encouraging increased trade and investment between the United States and sub-Saharan Africa;
-  - **(2)** reducing tariff and nontariff barriers and other obstacles to sub-Saharan African and United States trade;
-  - **(3)** expanding United States assistance to sub-Saharan Africa’s regional integration efforts;
-  - **(4)** negotiating reciprocal and mutually beneficial trade agreements, including the possibility of establishing free trade areas that serve the interests of both the United States and the countries of sub-Saharan Africa;
-  - **(5)** focusing on countries committed to the rule of law, economic reform, and the eradication of poverty;
-  - **(6)** strengthening and expanding the private sector in sub-Saharan Africa, especially enterprises owned by women and small businesses;
-  - **(7)** facilitating the development of civil societies and political freedom in sub-Saharan Africa;
-  - **(8)** establishing a United States-Sub-Saharan Africa Trade and Economic Cooperation Forum;
-  - **(9)** the accession of the countries in sub-Saharan Africa to the Organization for Economic Cooperation and Development (OECD) Convention on Combating Bribery of Foreign Public Officials in International Business Transactions; and
-  - **(10)** promoting the role of women in social, political, and economic development in sub-Saharan Africa.
+- **(1)** encouraging increased trade and investment between the United States and sub-Saharan Africa;
+- **(2)** reducing tariff and nontariff barriers and other obstacles to sub-Saharan African and United States trade;
+- **(3)** expanding United States assistance to sub-Saharan Africa’s regional integration efforts;
+- **(4)** negotiating reciprocal and mutually beneficial trade agreements, including the possibility of establishing free trade areas that serve the interests of both the United States and the countries of sub-Saharan Africa;
+- **(5)** focusing on countries committed to the rule of law, economic reform, and the eradication of poverty;
+- **(6)** strengthening and expanding the private sector in sub-Saharan Africa, especially enterprises owned by women and small businesses;
+- **(7)** facilitating the development of civil societies and political freedom in sub-Saharan Africa;
+- **(8)** establishing a United States-Sub-Saharan Africa Trade and Economic Cooperation Forum;
+- **(9)** the accession of the countries in sub-Saharan Africa to the Organization for Economic Cooperation and Development (OECD) Convention on Combating Bribery of Foreign Public Officials in International Business Transactions; and
+- **(10)** promoting the role of women in social, political, and economic development in sub-Saharan Africa.
 
 ## Source Credit
 
 *([Pub. L. 106–200, title I, § 103](https://www.govinfo.gov/link/plaw/106/public/200), May 18, 2000, [114 Stat. 253](https://www.govinfo.gov/link/statute/114/253); [Pub. L. 114–27, title I, § 106(a)](https://www.govinfo.gov/link/plaw/114/public/27), June 29, 2015, [129 Stat. 368](https://www.govinfo.gov/link/statute/129/368).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Par. (10). Pub. L. 114–27 added par. (10).

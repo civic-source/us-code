@@ -3,17 +3,25 @@ title: "Section 424 - Establishment of pierhead or bulkhead lines in Newport Har
 usc_title: 33
 usc_section: "424"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 424"
-generated_at: "2026-11-23T21:26:11.299Z"
+generated_at: "2026-12-06T16:16:27.288Z"
 status: "active"
 ---
 
 # § 424. Establishment of pierhead or bulkhead lines in Newport Harbor, California
 
-The Secretary of the Army is authorized and directed to fix and establish pierhead and bulkhead lines, either or both, at Newport Harbor, California, in accordance with plan dated United States Engineer Office, Los Angeles, California, March 25, 1913 , and entitled “Newport Bay, California”, showing harbor lines, beyond which no piers, wharfs, bulkheads, or other works shall be extended or deposit made, except under such regulations as shall be prescribed from time to time by the Secretary of the Army.
+The Secretary of the Army is authorized and directed to fix and establish pierhead and bulkhead lines, either or both, at Newport Harbor, California, in accordance with plan dated United States Engineer Office, Los Angeles, California, March 25, 1913, and entitled “Newport Bay, California”, showing harbor lines, beyond which no piers, wharfs, bulkheads, or other works shall be extended or deposit made, except under such regulations as shall be prescribed from time to time by the Secretary of the Army.
 
 
 ## Source Credit
 
 *(July 27, 1916, ch. 260, § 3, [39 Stat. 411](https://www.govinfo.gov/link/statute/39/411); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from act July 27, 1916, popularly known as the “Rivers and Harbors Appropriation Act of 1916”.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued Department of the Army under administrative supervision of Secretary of the Army.
+Transfer of Functions Functions, powers, and duties of Secretary of the Army and other offices and officers of Department of the Army under section 401 of this title to extent that they relate generally to location and clearances of bridges and causeways in navigable waters of United States transferred to and vested in Secretary of Transportation by Pub. L. 89–670, § 6(g)(6)(A), Oct. 15, 1966, 80 Stat. 941, which created Department of Transportation. Pub. L. 97–449 amended section 401 of this title to reflect transfer made by section 6(g)(6)(A) of Pub. L. 89–670, and repealed section 6(g)(6)(A).

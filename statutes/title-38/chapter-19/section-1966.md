@@ -3,9 +3,9 @@ title: "Section 1966 - Eligible insurance companies"
 usc_title: 38
 usc_section: "1966"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1966"
-generated_at: "2026-11-23T21:26:16.680Z"
+generated_at: "2026-12-06T16:16:31.525Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 89–214, § 1(a)](https://www.govinfo.gov/link/plaw/89/public/214), Sept. 29, 1965, [79 Stat. 880](https://www.govinfo.gov/link/statute/79/880), § 766; amended [Pub. L. 97–295, § 4(29)](https://www.govinfo.gov/link/plaw/97/public/295), Oct. 12, 1982, [96 Stat. 1307](https://www.govinfo.gov/link/statute/96/1307); [Pub. L. 99–576, title VII, § 701(36)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3293](https://www.govinfo.gov/link/statute/100/3293); renumbered § 1966 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(b)(1), (2)(E), 5(a), Aug. 6, 1991, [105 Stat. 404–406](https://www.govinfo.gov/link/statute/105/404); [Pub. L. 111–350, § 5(j)(2)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3850](https://www.govinfo.gov/link/statute/124/3850).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Subsec. (a). Pub. L. 111–350 substituted “section 6101(b) to (d) of title 41” for “section 3709 of the Revised Statutes, as amended (41 U.S.C. 5)”. 1991—Pub. L. 102–83 renumbered section 766 of this title as this section and substituted “Secretary” for “Administrator” wherever appearing. 1986—Subsec. (c). Pub. L. 99–576, § 701(36)(A), substituted “the Administrator” for “him”. Subsec. (d). Pub. L. 99–576, § 701(36)(B), substituted “the Administrator” for “he”. 1982—Subsec. (a). Pub. L. 97–295 substituted “percent” for “per centum”.

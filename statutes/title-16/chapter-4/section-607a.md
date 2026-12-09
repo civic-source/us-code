@@ -3,9 +3,9 @@ title: "Section 607a - Cutting and use of timber in Alaska by settlers, resident
 usc_title: 16
 usc_section: "607a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 607a"
-generated_at: "2026-11-23T21:25:51.696Z"
+generated_at: "2026-12-06T16:16:07.260Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of the Interior may permit under regulations to be prescribed by h
 ## Source Credit
 
 *(May 14, 1898, ch. 299, § 11, [30 Stat. 414](https://www.govinfo.gov/link/statute/30/414); June 15, 1938, ch. 437, [52 Stat. 699](https://www.govinfo.gov/link/statute/52/699).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the last sentence of section 11 of act May 14, 1898. The remainder of section 11 of act May 14, 1898, is classified to section 615a of this title. Section was formerly classified to section 423 of Title 48, Territories and Insular Possessions.
+Amendments 1938—Act June 15, 1938, inserted last clause relating to use of timber by churches, hospitals, and charitable institutions.

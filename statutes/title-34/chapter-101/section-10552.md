@@ -3,15 +3,15 @@ title: "Section 10552 - Applications"
 usc_title: 34
 usc_section: "10552"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10552"
-generated_at: "2026-11-23T21:26:09.674Z"
+generated_at: "2026-12-06T16:16:26.363Z"
 status: "active"
 ---
 
 # § 10552. Applications
 
-- **(a)** To request a grant under this subchapter, the chief executive of a State, unit of local government, or Indian tribe shall submit an application to the COPS Director or the BJA Director, as the case may be, at such time, in such manner, and accompanied by such information as the COPS Director or the BJA Director may require. Each application shall—
+- **(a)** In general To request a grant under this subchapter, the chief executive of a State, unit of local government, or Indian tribe shall submit an application to the COPS Director or the BJA Director, as the case may be, at such time, in such manner, and accompanied by such information as the COPS Director or the BJA Director may require. Each application shall—
   - **(1)** include a detailed explanation of—
     - **(A)** the intended uses of funds provided under the grant; and
     - **(B)** how the activities funded under the grant will meet the purpose of this subchapter;
@@ -23,8 +23,14 @@ status: "active"
     - **(A)** the programs to be funded by the grant meet all the requirements of this subchapter;
     - **(B)** all the information contained in the application is correct; and
     - **(C)** the applicant will comply with all provisions of this subchapter and all other applicable Federal laws.
-- **(b)** Not later than 90 days after March 23, 2018 , the COPS Director and the BJA Director shall each promulgate guidelines to implement this section (including the information that must be included and the requirements that the States, units of local government, and Indian tribes must meet) in submitting the applications required under this section.
+- **(b)** Guidelines Not later than 90 days after March 23, 2018, the COPS Director and the BJA Director shall each promulgate guidelines to implement this section (including the information that must be included and the requirements that the States, units of local government, and Indian tribes must meet) in submitting the applications required under this section.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2702](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 106–386, div. B, title I, § 1108(b)](https://www.govinfo.gov/link/plaw/106/public/386), Oct. 28, 2000, [114 Stat. 1502](https://www.govinfo.gov/link/statute/114/1502); amended [Pub. L. 109–271, § 8(j)(2)](https://www.govinfo.gov/link/plaw/109/public/271), Aug. 12, 2006, [120 Stat. 767](https://www.govinfo.gov/link/statute/120/767); [Pub. L. 115–141, div. S, title V, § 502(2)](https://www.govinfo.gov/link/plaw/115/public/141), Mar. 23, 2018, [132 Stat. 1130](https://www.govinfo.gov/link/statute/132/1130).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3797b of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2018—Subsec. (a). Pub. L. 115–141, § 502(2)(A)(i), in introductory provisions, substituted “the COPS Director or the BJA Director, as the case may be,” for “the Director” after “application to” and “the COPS Director or the BJA Director may” for “the Director may”. Subsec. (a)(2). Pub. L. 115–141, § 502(2)(A)(iii)(I), substituted “licensed mental health professionals” for “child psychologists” in introductory provisions. Subsec. (a)(3), (4). Pub. L. 115–141, § 502(2)(A)(ii), (iii)(II), (iv), added pars. (3) and (4). Subsec. (b). Pub. L. 115–141, § 502(2)(B), substituted “March 23, 2018” for “October 28, 2000” and “COPS Director and the BJA Director shall each” for “Director shall”. 2006—Pub. L. 109–271 substituted “Director” for “Attorney General” wherever appearing.

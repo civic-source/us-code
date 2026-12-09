@@ -3,9 +3,9 @@ title: "Section 359 - Rules and regulations"
 usc_title: 30
 usc_section: "359"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 359"
-generated_at: "2026-11-23T21:26:00.381Z"
+generated_at: "2026-12-06T16:16:16.085Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior is authorized to prescribe such rules and regulati
 ## Source Credit
 
 *(Aug. 7, 1947, ch. 513, § 10, [61 Stat. 915](https://www.govinfo.gov/link/statute/61/915).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of “mineral leasing laws”, see section 351 of this title.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of the Interior to promulgate regulations under this chapter relating to fostering of competition for Federal leases, implementation of alternative bidding systems authorized for award of Federal leases, establishment of diligence requirements for operations conducted on Federal leases, setting of rates for production of Federal leases, and specifying of procedures, terms, and conditions for acquisition and disposition of Federal royalty interests taken in kind, transferred to Secretary of Energy by section 7152(b) of Title 42, The Public Health and Welfare. Section 7152(b) of Title 42 was repealed by Pub. L. 97–100, title II, § 201, Dec. 23, 1981, 95 Stat. 1407, and functions of Secretary of Energy returned to Secretary of the Interior. See House Report No. 97–315, pp. 25, 26, Nov. 5, 1981.

@@ -3,16 +3,16 @@ title: "Section 3039 - Assistance to United States law enforcement agencies"
 usc_title: 50
 usc_section: "3039"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3039"
-generated_at: "2026-11-23T21:26:39.000Z"
+generated_at: "2026-12-06T16:16:50.900Z"
 status: "active"
 ---
 
 # § 3039. Assistance to United States law enforcement agencies
 
-- **(a)** Subject to subsection (b), elements of the intelligence community may, upon the request of a United States law enforcement agency, collect information outside the United States about individuals who are not United States persons. Such elements may collect such information notwithstanding that the law enforcement agency intends to use the information collected for purposes of a law enforcement investigation or counterintelligence investigation.
-- **(b)**
+- **(a)** Authority to provide assistance Subject to subsection (b), elements of the intelligence community may, upon the request of a United States law enforcement agency, collect information outside the United States about individuals who are not United States persons. Such elements may collect such information notwithstanding that the law enforcement agency intends to use the information collected for purposes of a law enforcement investigation or counterintelligence investigation.
+- **(b)** Limitation on assistance by elements of Department of Defense
   - **(1)** With respect to elements within the Department of Defense, the authority in subsection (a) applies only to the following:
     - **(A)** The National Security Agency.
     - **(B)** The National Reconnaissance Office.
@@ -21,7 +21,7 @@ status: "active"
   - **(2)** Assistance provided under this section by elements of the Department of Defense may not include the direct participation of a member of the Army, Navy, Air Force, or Marine Corps in an arrest or similar activity.
   - **(3)** Assistance may not be provided under this section by an element of the Department of Defense if the provision of such assistance will adversely affect the military preparedness of the United States.
   - **(4)** The Secretary of Defense shall prescribe regulations governing the exercise of authority under this section by elements of the Department of Defense, including regulations relating to the protection of sources and methods in the exercise of such authority.
-- **(c)** For purposes of subsection (a):
+- **(c)** Definitions For purposes of subsection (a):
   - **(1)** The term “United States law enforcement agency” means any department or agency of the Federal Government that the Attorney General designates as law enforcement agency for purposes of this section.
   - **(2)** The term “United States person” means the following:
     - **(A)** A United States citizen.
@@ -32,3 +32,9 @@ status: "active"
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title I, § 105A, as added [Pub. L. 104–293, title VIII, § 814(a)](https://www.govinfo.gov/link/plaw/104/public/293), Oct. 11, 1996, [110 Stat. 3483](https://www.govinfo.gov/link/statute/110/3483); amended [Pub. L. 108–136, div. A, title IX, § 921(e)(3)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1569](https://www.govinfo.gov/link/statute/117/1569).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 403–5a of this title prior to editorial reclassification and renumbering as this section.
+Amendments 2003—Subsec. (b)(1)(C). Pub. L. 108–136 substituted “National Geospatial-Intelligence Agency” for “National Imagery and Mapping Agency”.

@@ -3,9 +3,9 @@ title: "Section 9603 - Evaluations"
 usc_title: 20
 usc_section: "9603"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9603"
-generated_at: "2026-11-23T21:25:47.669Z"
+generated_at: "2026-12-06T16:16:03.948Z"
 status: "active"
 ---
 

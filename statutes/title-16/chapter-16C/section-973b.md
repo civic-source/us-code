@@ -3,9 +3,9 @@ title: "Section 973b - Regulations"
 usc_title: 16
 usc_section: "973b"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 973b"
-generated_at: "2026-11-23T21:25:51.800Z"
+generated_at: "2026-12-06T16:16:07.412Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary of Commerce, with the concurrence of the Secretary of State and af
 ## Source Credit
 
 *([Pub. L. 100–330, § 4](https://www.govinfo.gov/link/plaw/100/public/330), June 7, 1988, [102 Stat. 592](https://www.govinfo.gov/link/statute/102/592).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Authority to promulgate regulations effective on June 7, 1988, with any such regulation not to be effective before date on which Treaty enters into force for the United States, see section 21 of Pub. L. 100–330, set out as an Effective Date note under section 973 of this title.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

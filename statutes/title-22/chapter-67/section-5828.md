@@ -3,17 +3,25 @@ title: "Section 5828 - Funding for OPIC programs"
 usc_title: 22
 usc_section: "5828"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5828"
-generated_at: "2026-11-23T21:25:58.669Z"
+generated_at: "2026-12-06T16:16:14.271Z"
 status: "active"
 ---
 
 # § 5828. Funding for OPIC programs
 
-- **(a)** Funds authorized to be appropriated for fiscal year 1993 to carry out chapter 11 of part I of the Foreign Assistance Act of 1961 [ 22 U.S.C. 2295 et seq.] may be made available to cover costs incurred by the Overseas Private Investment Corporation in carrying out programs with respect to the independent states of the former Soviet Union under title IV of chapter 2 of part I of that Act ( 22 U.S.C. 2191 and following), 1 1 See References in Text note below. in addition to amounts otherwise available for that purpose.
-- **(b)** The authority of subsection (a) shall cease to be effective upon the enactment of the Overseas Private Investment Corporation Act Amendments Act of 1992.
+- **(a)** Authority to make additional funds available Funds authorized to be appropriated for fiscal year 1993 to carry out chapter 11 of part I of the Foreign Assistance Act of 1961 [22 U.S.C. 2295 et seq.] may be made available to cover costs incurred by the Overseas Private Investment Corporation in carrying out programs with respect to the independent states of the former Soviet Union under title IV of chapter 2 of part I of that Act (22 U.S.C. 2191 and following),1 1 See References in Text note below. in addition to amounts otherwise available for that purpose.
+- **(b)** Enactment of OPIC Authorization Act The authority of subsection (a) shall cease to be effective upon the enactment of the Overseas Private Investment Corporation Act Amendments Act of 1992.
 
 ## Source Credit
 
 *([Pub. L. 102–511, title III, § 308](https://www.govinfo.gov/link/plaw/102/public/511), Oct. 24, 1992, [106 Stat. 3335](https://www.govinfo.gov/link/statute/106/3335).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Foreign Assistance Act of 1961, referred to in subsec. (a), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424. Chapter 11 of part I of the Act is classified generally to part II (§ 2295 et seq.) of subchapter I of chapter 32 of this title. Title IV of chapter 2 of part I of the Act, which was classified generally to subpart IV (§ 2191 et seq.) of part II of subchapter I of chapter 32 of this title, was repealed, except for subsections (g), (l), (m), and (n) of section 2197 of this title, by Pub. L. 115–254, div. F, title VI, § 1464(2), Oct. 5, 2018, 132 Stat. 3513, effective at the end of the transition period, as defined in section 9681 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables. The Overseas Private Investment Corporation Act Amendments Act of 1992, referred to in subsec. (b), probably means the Overseas Private Investment Corporation Amendments Act of 1992, which was title I of H.R. 4996, 102d Congress, as passed by the House of Representatives. H.R. 4996 was enacted into law as Pub. L. 102–549 and title I was significantly revised and no longer contained provisions designating it as the Overseas Private Investment Corporation Amendments Act of 1992.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions, personnel, assets, and liabilities of the Overseas Private Investment Corporation to the United States International Development Finance Corporation and treatment of related references, see sections 9683 and 9686(d) of this title.

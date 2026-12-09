@@ -3,9 +3,9 @@ title: "Section 31503 - Laboratory productivity"
 usc_title: 51
 usc_section: "31503"
 chapter: 315
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 31503"
-generated_at: "2026-11-23T21:26:42.539Z"
+generated_at: "2026-12-06T16:16:55.132Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administration’s laboratories are a critical component of the Administrati
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 31503 | 42 U.S.C. 17812(a) . | Pub. L. 110–422, title X, § 1003(a) , Oct. 15, 2008 , 122 Stat. 4807 . |
+| 31503 | 42 U.S.C. 17812(a). | Pub. L. 110–422, title X, § 1003(a), Oct. 15, 2008, 122 Stat. 4807. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 15, 2008
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3377](https://www.govinfo.gov/link/statute/124/3377).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 31503 42 U.S.C. 17812(a). Pub. L. 110–422, title X, § 1003(a), Oct. 15, 2008, 122 Stat. 4807.

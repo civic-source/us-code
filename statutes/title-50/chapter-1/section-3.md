@@ -3,9 +3,9 @@ title: "Section 3 - Duties of council"
 usc_title: 50
 usc_section: "3"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:38.891Z"
+generated_at: "2026-12-06T16:16:50.679Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be the duty of the Council of National Defense to supervise and direct 
 ## Source Credit
 
 *(Aug. 29, 1916, ch. 418, § 2, [39 Stat. 649](https://www.govinfo.gov/link/statute/39/649); Nov. 9, 1921, ch. 119, § 3, [42 Stat. 212](https://www.govinfo.gov/link/statute/42/212).)*
+
+## Notes
+
+Editorial Notes
+Codification The words “extensive highways and” which preceded “branch lines of railroad” omitted on authority of act Nov. 9, 1921, which transferred powers and duties of Council relating to highways to Secretary of Commerce.

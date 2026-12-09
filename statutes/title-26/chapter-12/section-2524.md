@@ -3,9 +3,9 @@ title: "Section 2524 - Extent of deductions"
 usc_title: 26
 usc_section: "2524"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2524"
-generated_at: "2026-11-23T21:26:06.540Z"
+generated_at: "2026-12-06T16:16:22.811Z"
 status: "active"
 ---
 

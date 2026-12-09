@@ -3,15 +3,15 @@ title: "Section 59s - Green River, Washington"
 usc_title: 33
 usc_section: "59s"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 59s"
-generated_at: "2026-11-23T21:26:11.285Z"
+generated_at: "2026-12-06T16:16:27.273Z"
 status: "active"
 ---
 
 # § 59s. Green River, Washington
 
-For the purposes of section 401 of this title , the portion of the Green River in the State of Washington lying upstream from that State Highway 516 bridge which is in existence on October 26, 1981 , is hereby declared to be not a navigable waterway.
+For the purposes of section 401 of this title, the portion of the Green River in the State of Washington lying upstream from that State Highway 516 bridge which is in existence on October 26, 1981, is hereby declared to be not a navigable waterway.
 
 
 ## Source Credit

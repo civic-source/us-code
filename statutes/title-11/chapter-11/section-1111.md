@@ -3,9 +3,9 @@ title: "Section 1111 - Claims and interests"
 usc_title: 11
 usc_section: "1111"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1111"
-generated_at: "2026-11-23T21:25:34.949Z"
+generated_at: "2026-12-06T16:15:54.114Z"
 status: "active"
 ---
 
@@ -20,8 +20,16 @@ status: "active"
     - **(B)** A class of claims may not elect application of paragraph (2) of this subsection if—
       - **(i)** the interest on account of such claims of the holders of such claims in such property is of inconsequential value; or
       - **(ii)** the holder of a claim of such class has recourse against the debtor on account of such claim and such property is sold under section 363 of this title or is to be sold under the plan.
-  - **(2)** If such an election is made, then notwithstanding section 506(a) of this title , such claim is a secured claim to the extent that such claim is allowed.
+  - **(2)** If such an election is made, then notwithstanding section 506(a) of this title, such claim is a secured claim to the extent that such claim is allowed.
 
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2630](https://www.govinfo.gov/link/statute/92/2630); [Pub. L. 111–327, § 2(a)(32)](https://www.govinfo.gov/link/plaw/111/public/327), Dec. 22, 2010, [124 Stat. 3561](https://www.govinfo.gov/link/statute/124/3561).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements A discussion of section 1111(b) of the House amendment is best considered in the context of confirmation and will therefore, be discussed in connection with section 1129.
+senate report no. 95–989 This section dispenses with the need for every creditor and equity security holder to file a proof of claim or interest in a reorganization case. Usually the debtor’s schedules are accurate enough that they will suffice to determine the claims or interests allowable in the case. Thus, the section specifies that any claim or interest included on the debtor’s schedules is deemed filed under section 501. This does not apply to claims or interests that are scheduled as disputed, contingent, or unliquidated.
+Editorial Notes
+Amendments 2010—Subsec. (a). Pub. L. 111–327 substituted “521(a)(1)” for “521(1)”.

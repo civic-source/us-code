@@ -3,21 +3,21 @@ title: "Section 4959 - Advancing small business growth"
 usc_title: 10
 usc_section: "4959"
 chapter: 388
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 4959"
-generated_at: "2026-11-23T21:25:32.804Z"
+generated_at: "2026-12-06T16:15:51.479Z"
 status: "active"
 ---
 
 # § 4959. Advancing small business growth
 
-- **(a)**
+- **(a)** Contract Clause Required.—
   - **(1)** The Under Secretary of Defense for Acquisition and Sustainment shall require the clause described in paragraph (2) to be included in each covered contract awarded by the Department of Defense.
   - **(2)** The clause described in this paragraph is a clause that—
     - **(A)** requires the contractor to acknowledge that acceptance of the contract may cause the business to exceed the applicable small business size standards (established pursuant to section 3(a) of the Small Business Act) for the industry concerned and that the contractor may no longer qualify as a small business concern for that industry; and
     - **(B)** encourages the contractor to develop capabilities and characteristics typically desired in contractors that are competitive as an other-than-small business in that industry.
-- **(b)** Covered small businesses may be provided assistance as part of any procurement technical assistance furnished pursuant to this chapter.
-- **(c)** In this section:
+- **(b)** Availability of Assistance.— Covered small businesses may be provided assistance as part of any procurement technical assistance furnished pursuant to this chapter.
+- **(c)** Definitions.— In this section:
   - **(1)** The term “covered contract” means a contract—
     - **(A)** awarded to a qualified small business concern as defined pursuant to section 3(a) of the Small Business Act; and
     - **(B)** with an estimated annual value—
@@ -25,12 +25,15 @@ status: "active"
       - **(ii)** if the contract is in an industry with an employee-based size standard, that will exceed $70,000,000.
   - **(2)** The term “covered small business” means a qualified small business concern as defined pursuant to section 3(a) of the Small Business Act that has entered into a contract with the Department of Defense that includes a contract clause described in subsection (a)(2).
 
-Contract Clause Required
-
-Availability of Assistance
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 113–66, div. A, title XVI, § 1611(a)(1)(B)](https://www.govinfo.gov/link/plaw/113/public/66), Dec. 26, 2013, [127 Stat. 946](https://www.govinfo.gov/link/statute/127/946), § 2419; amended [Pub. L. 116–92, div. A, title IX, § 902(63)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1550](https://www.govinfo.gov/link/statute/133/1550); renumbered § 4959, [Pub. L. 116–283, div. A, title XVIII, § 1872(a)(10)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4289](https://www.govinfo.gov/link/statute/134/4289); [Pub. L. 117–81, div. A, title XVII, § 1701(b)(24)](https://www.govinfo.gov/link/plaw/117/public/81), (m)(2)(F), Dec. 27, 2021, [135 Stat. 2135](https://www.govinfo.gov/link/statute/135/2135), 2145.)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 3(a) of the Small Business Act, referred to in subsecs. (a)(2)(A) and (c)(1)(A), (2), is classified to section 632(a) of Title 15, Commerce and Trade.
+Codification Pub. L. 117–81, div. A, title XVII, § 1701(m)(2)(G), Dec. 27, 2021, 135 Stat. 2145, amended Pub. L. 116–283, § 1872(a)(11), which had originally transferred section 2417 of this title to this section. After amendment by Pub. L. 117–81, section 1872(a)(11) of Pub. L. 116–283 instead transferred section 2417 to section 4961 of this title.
+Amendments 2021—Pub. L. 116–283, § 1872(a)(10), as amended by Pub. L. 117–81, § 1701(b)(24), (m)(2)(F), renumbered section 2419 of this title as this section. 2019—Subsec. (a)(1). Pub. L. 116–92 substituted “Under Secretary of Defense for Acquisition and Sustainment” for “Under Secretary of Defense for Acquisition, Technology, and Logistics”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 117–81 applicable as if included in the enactment of title XVIII of Pub. L. 116–283 as enacted, see section 1701(a)(2) of Pub. L. 117–81, set out in a note preceding section 3001 of this title and note below. Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

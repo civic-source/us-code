@@ -3,11 +3,16 @@ title: "Section 120 - Omitted"
 usc_title: 2
 usc_section: "120"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 120"
-generated_at: "2026-11-23T21:25:21.131Z"
+generated_at: "2026-12-06T16:15:39.457Z"
 status: "omitted"
 ---
 
 # § 120. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Feb. 23, 1927, ch. 168, § 1, 44 Stat. 1150, changed the name of “clerk to Speaker’s table” to “parliamentarian” and was omitted as executed.

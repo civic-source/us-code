@@ -3,16 +3,16 @@ title: "Section 5203 - Enforcement"
 usc_title: 22
 usc_section: "5203"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5203"
-generated_at: "2026-11-23T21:25:58.656Z"
+generated_at: "2026-12-06T16:16:14.247Z"
 status: "active"
 ---
 
 # § 5203. Enforcement
 
-- **(a)** The Attorney General shall take the necessary steps and institute the necessary legal action to effectuate the policies and provisions of this chapter.
-- **(b)** Any district court of the United States for a district in which a violation of this chapter occurs shall have authority, upon petition of relief by the Attorney General, to grant injunctive and such other equitable relief as it shall deem necessary to enforce the provisions of this chapter.
+- **(a)** Attorney General The Attorney General shall take the necessary steps and institute the necessary legal action to effectuate the policies and provisions of this chapter.
+- **(b)** Relief Any district court of the United States for a district in which a violation of this chapter occurs shall have authority, upon petition of relief by the Attorney General, to grant injunctive and such other equitable relief as it shall deem necessary to enforce the provisions of this chapter.
 
 ## Source Credit
 

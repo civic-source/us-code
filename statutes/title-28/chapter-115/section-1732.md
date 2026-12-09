@@ -3,9 +3,9 @@ title: "Section 1732 - Record made in regular course of business; photographic c
 usc_title: 28
 usc_section: "1732"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1732"
-generated_at: "2026-11-23T21:26:01.101Z"
+generated_at: "2026-12-06T16:16:16.865Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ If any business, institution, member of a profession or calling, or any departme
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 945](https://www.govinfo.gov/link/statute/62/945); Aug. 28, 1951, ch. 351, §§ 1, 3, [65 Stat. 205](https://www.govinfo.gov/link/statute/65/205), 206; [Pub. L. 87–183](https://www.govinfo.gov/link/plaw/87/public/183), Aug. 30, 1961, [75 Stat. 413](https://www.govinfo.gov/link/statute/75/413); [Pub. L. 93–595, § 2(b)](https://www.govinfo.gov/link/plaw/93/public/595), Jan. 2, 1975, [88 Stat. 1949](https://www.govinfo.gov/link/statute/88/1949).)*
+
+## Notes
+
+1 So in original. Probably should be “section”.
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 695 (June 20, 1936, ch. 640, § 1, 49 Stat. 1561). Changes in phraseology were made.
+Editorial Notes
+Amendments 1975—Pub. L. 93–595 struck out subsec. (a) which had made admissible as evidence writings or records made as a memorandum or record of any act, transaction, occurrence, or event if made in the regular course of business, and struck out designation “(b)” preceding remainder of section. See Federal Rules of Evidence set out in Appendix to this title. 1961—Subsec. (b). Pub. L. 87–183 struck out “unless held in a custodial or fiduciary capacity or” after “may be destroyed in the regular course of business”. 1951—Act Aug. 29, 1951, § 3, inserted reference to photographic copies in section catchline. Subsecs. (a), (b). Act Aug. 28, 1951, § 1, designated existing provisions as subsec. (a) and added subsec. (b).

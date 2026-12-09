@@ -3,9 +3,9 @@ title: "Section 1573 - Time, frequency, and duration of regular sessions; specia
 usc_title: 48
 usc_section: "1573"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1573"
-generated_at: "2026-11-23T21:26:38.010Z"
+generated_at: "2026-12-06T16:16:48.564Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(July 22, 1954, ch. 558, § 7, [68 Stat. 500](https://www.govinfo.gov/link/statute/68/500); [Pub. L. 86–289, § 2(c)](https://www.govinfo.gov/link/plaw/86/public/289), Sept. 16, 1959, [73 Stat. 569](https://www.govinfo.gov/link/statute/73/569); [Pub. L. 90–496, § 1](https://www.govinfo.gov/link/plaw/90/public/496), Aug. 23, 1968, [82 Stat. 837](https://www.govinfo.gov/link/statute/82/837).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Subsec. (a). Pub. L. 90–496 substituted provisions that regular sessions of the legislature shall continue for such term as the legislature may provide for provisions that regular sessions shall continue for not more than sixty consecutive calendar days in any calendar year, with the proviso that the regular annual session for 1959, 1960, and 1961 shall commence on the second Monday in April and shall continue for not more than sixty consecutive calendar days, struck out provisions that any special session called by the Governor shall continue for not more than fifteen calendar days, with the aggregate of any such special sessions during any calendar year not to exceed thirty calendar days, and inserted provision opening to the public all sessions of the legislature. 1959—Subsec. (a). Pub. L. 86–289 substituted “January (unless the legislature shall by law fix a different date)” for “April” and “regular annual session for each of the years 1959, 1960, and 1961, respectively, shall commence on the second Monday in April” for “annual session for 1955 shall commence on the second Monday in January 1955”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1968 Amendment Pub. L. 90–496, § 1, Aug. 23, 1968, 82 Stat. 837, provided that the amendment made by that section is effective on date of enactment of Pub. L. 90–496, which was approved Aug. 23, 1968.

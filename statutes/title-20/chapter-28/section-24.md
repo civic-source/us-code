@@ -3,33 +3,33 @@ title: "Section 24 - Activities"
 usc_title: 20
 usc_section: "24"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 24"
-generated_at: "2026-11-23T21:25:47.065Z"
+generated_at: "2026-12-06T16:16:03.477Z"
 status: "active"
 ---
 
 # § 1070a–24. Activities
 
-- **(a)** Each eligible entity receiving a grant under this division shall provide comprehensive mentoring, outreach, and supportive services to students participating in the programs under this division. Such activities shall include the following:
+- **(a)** Required activities Each eligible entity receiving a grant under this division shall provide comprehensive mentoring, outreach, and supportive services to students participating in the programs under this division. Such activities shall include the following:
   - **(1)** Providing information regarding financial aid for postsecondary education to participating students in the cohort described in section 1070a–22(d)(1)(A) of this title or to priority students described in subsection (d).
   - **(2)** Encouraging student enrollment in rigorous and challenging curricula and coursework, in order to reduce the need for remedial coursework at the postsecondary level.
   - **(3)** Improving the number of participating students who—
     - **(A)** obtain a secondary school diploma; and
     - **(B)** complete applications for and enroll in a program of postsecondary education.
-  - **(4)** In the case of an eligible entity described in section 1070a–21(c)(1) of this title , providing for the scholarships described in section 1070a–25 of this title .
-- **(b)** An eligible entity that receives a grant under this division may use grant funds to carry out one or more of the following activities:
+  - **(4)** In the case of an eligible entity described in section 1070a–21(c)(1) of this title, providing for the scholarships described in section 1070a–25 of this title.
+- **(b)** Permissible activities for States and partnerships An eligible entity that receives a grant under this division may use grant funds to carry out one or more of the following activities:
   - **(1)** Providing tutors and mentors, who may include adults or former participants of a program under this division, for eligible students.
   - **(2)** Conducting outreach activities to recruit priority students described in subsection (d) to participate in program activities.
   - **(3)** Providing supportive services to eligible students.
   - **(4)** Supporting the development or implementation of rigorous academic curricula, which may include college preparatory, Advanced Placement, or International Baccalaureate programs, and providing participating students access to rigorous core academic courses that reflect challenging State academic standards.
-  - **(5)** Supporting dual or concurrent enrollment programs between the secondary school and institution of higher education partners of an eligible entity described in section 1070a–21(c)(2) of this title , and other activities that support participating students in—
+  - **(5)** Supporting dual or concurrent enrollment programs between the secondary school and institution of higher education partners of an eligible entity described in section 1070a–21(c)(2) of this title, and other activities that support participating students in—
     - **(A)** meeting challenging State academic standards;
     - **(B)** successfully applying for postsecondary education;
     - **(C)** successfully applying for student financial aid; and
     - **(D)** developing graduation and career plans.
   - **(6)** Providing special programs or tutoring in science, technology, engineering, or mathematics.
-  - **(7)** In the case of an eligible entity described in section 1070a–21(c)(2) of this title , providing support for scholarships described in section 1070a–25 of this title .
+  - **(7)** In the case of an eligible entity described in section 1070a–21(c)(2) of this title, providing support for scholarships described in section 1070a–25 of this title.
   - **(8)** Introducing eligible students to institutions of higher education, through trips and school-based sessions.
   - **(9)** Providing an intensive extended school day, school year, or summer program that offers—
     - **(A)** additional academic classes; or
@@ -47,15 +47,15 @@ status: "active"
     - **(J)** staff development; and
     - **(K)** programs and activities described in this subsection that are specially designed for students who are limited English proficient.
   - **(11)** Enabling eligible students to enroll in Advanced Placement or International Baccalaureate courses, or college entrance examination preparation courses.
-  - **(12)** Providing services to eligible students in the participating cohort described in section 1070a–22(d)(1)(A) of this title , through the first year of attendance at an institution of higher education.
+  - **(12)** Providing services to eligible students in the participating cohort described in section 1070a–22(d)(1)(A) of this title, through the first year of attendance at an institution of higher education.
   - **(13)** Fostering and improving parent and family involvement in elementary and secondary education by promoting the advantages of a college education, and emphasizing academic admission requirements and the need to take college preparation courses, through parent engagement and leadership activities.
   - **(14)** Disseminating information that promotes the importance of higher education, explains college preparation and admission requirements, and raises awareness of the resources and services provided by the eligible entities to eligible students, their families, and communities.
   - **(15)** In the event that matching funds described in the application are no longer available, engaging entities described in section 1070a–21(c)(2) of this title in a collaborative manner to provide matching resources and participate in other activities authorized under this section.
-- **(c)** In addition to the required activities described in subsection (a) and the permissible activities described in subsection (b), an eligible entity described in section 1070a–21(c)(1) of this title receiving funds under this division may use grant funds to carry out one or more of the following activities:
+- **(c)** Additional permissible activities for States In addition to the required activities described in subsection (a) and the permissible activities described in subsection (b), an eligible entity described in section 1070a–21(c)(1) of this title receiving funds under this division may use grant funds to carry out one or more of the following activities:
   - **(1)** Providing technical assistance to—
     - **(A)** secondary schools that are located within the State; or
     - **(B)** partnerships described in section 1070a–21(c)(2) of this title that are located within the State.
-  - **(2)** Providing professional development opportunities to individuals working with eligible cohorts of students described in section 1070a–22(d)(1)(A) of this title .
+  - **(2)** Providing professional development opportunities to individuals working with eligible cohorts of students described in section 1070a–22(d)(1)(A) of this title.
   - **(3)** Providing administrative support to help build the capacity of eligible entities described in section 1070a–21(c)(2) of this title to compete for and manage grants awarded under this division.
   - **(4)** Providing strategies and activities that align efforts in the State to prepare eligible students to attend and succeed in postsecondary education, which may include the development of graduation and career plans.
   - **(5)** Disseminating information on the use of scientifically valid research and best practices to improve services for eligible students.
@@ -67,13 +67,20 @@ status: "active"
   - **(7)** Working to align State academic standards and curricula with the expectations of postsecondary institutions and employers.
   - **(8)** Developing alternatives to traditional secondary school that give students a head start on attaining a recognized postsecondary credential (including an industry-recognized certificate, an apprenticeship, or an associate’s or a bachelor’s degree), including school designs that give students early exposure to college-level courses and experiences and allow students to earn transferable college credits or an associate’s degree at the same time as a secondary school diploma.
   - **(9)** Creating community college programs for drop-outs that are personalized drop-out recovery programs that allow drop-outs to complete a regular secondary school diploma and begin college-level work.
-- **(d)** For eligible entities not using a cohort approach, the eligible entity shall treat as a priority student any student in secondary school who is—
-  - **(1)** eligible to be counted under section 6333(c) of this title ;
-  - **(2)** eligible for assistance under a State program funded under part A or E of title IV of the Social Security Act ( 42 U.S.C. 601 et seq., 670 et seq.);
-  - **(3)** eligible for assistance under subtitle B of title VII of the McKinney-Vento Homeless Assistance Act ( 42 U.S.C. 11431 et seq.); or
+- **(d)** Priority students For eligible entities not using a cohort approach, the eligible entity shall treat as a priority student any student in secondary school who is—
+  - **(1)** eligible to be counted under section 6333(c) of this title;
+  - **(2)** eligible for assistance under a State program funded under part A or E of title IV of the Social Security Act (42 U.S.C. 601 et seq., 670 et seq.);
+  - **(3)** eligible for assistance under subtitle B of title VII of the McKinney-Vento Homeless Assistance Act (42 U.S.C. 11431 et seq.); or
   - **(4)** otherwise considered by the eligible entity to be a disconnected student.
-- **(e)** In the case of eligible entities described in section 1070a–21(c)(1) of this title , the activities required by this section may be provided by service providers such as community-based organizations, schools, institutions of higher education, public and private agencies, nonprofit and philanthropic organizations, businesses, institutions and agencies sponsoring programs authorized under subpart 4, and other organizations the State determines appropriate.
+- **(e)** Allowable providers In the case of eligible entities described in section 1070a–21(c)(1) of this title, the activities required by this section may be provided by service providers such as community-based organizations, schools, institutions of higher education, public and private agencies, nonprofit and philanthropic organizations, businesses, institutions and agencies sponsoring programs authorized under subpart 4, and other organizations the State determines appropriate.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title IV, § 404D](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title IV, § 403](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1659](https://www.govinfo.gov/link/statute/112/1659); amended [Pub. L. 106–78, title VII, § 752(b)(8)](https://www.govinfo.gov/link/plaw/106/public/78), Oct. 22, 1999, [113 Stat. 1169](https://www.govinfo.gov/link/statute/113/1169); [Pub. L. 110–315, title IV, § 404(d)](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3210](https://www.govinfo.gov/link/statute/122/3210).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (d)(2), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Parts A and E of title IV of the Act are classified generally to parts A (§ 601 et seq.) and E (§ 670 et seq.) of subchapter IV of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables. The McKinney-Vento Homeless Assistance Act, referred to in subsec. (d)(3), is Pub. L. 100–77, July 22, 1987, 101 Stat. 482. Subtitle B of title VII of the Act is classified generally to part B (§ 11431 et seq.) of subchapter VI of chapter 119 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 11301 of Title 42 and Tables.
+Prior Provisions A prior section 1070a–24, Pub. L. 89–329, title IV, § 404D, as added Pub. L. 102–325, title IV, § 402(a)(4), July 23, 1992, 106 Stat. 495; amended Pub. L. 103–208, § 2(b)(18), (19), Dec. 20, 1993, 107 Stat. 2459, related to scholarship component, prior to the general amendment of this division by Pub. L. 105–244. See section 1070a–25 of this title.
+Amendments 2008—Pub. L. 110–315 amended section generally. Prior to amendment, section consisted of subsecs. (a) to (d) providing for services, use of funds, priority students, and allowable providers relating to early intervention. 1999—Subsec. (c)(2). Pub. L. 106–78 substituted “Richard B. Russell National School Lunch Act” for “National School Lunch Act”.

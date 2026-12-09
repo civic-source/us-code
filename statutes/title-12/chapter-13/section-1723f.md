@@ -1,13 +1,17 @@
 ---
-title: "Section 1723f - Repealed. Pub. L. 96–294, title V, § 533 , June 30, 1980 , 94 Stat. 740"
+title: "Section 1723f - Repealed. Pub. L. 96–294, title V, § 533, June 30, 1980, 94 Stat. 740"
 usc_title: 12
 usc_section: "1723f"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1723f"
-generated_at: "2026-11-23T21:25:36.916Z"
+generated_at: "2026-12-06T16:15:55.856Z"
 status: "repealed"
 ---
 
-# § 1723f. Repealed. Pub. L. 96–294, title V, § 533 , June 30, 1980 , 94 Stat. 740
+# § 1723f. Repealed. Pub. L. 96–294, title V, § 533, June 30, 1980, 94 Stat. 740
 
+
+## Notes
+
+Section, act June 27, 1934, ch. 847, title III, § 314, as added Nov. 9, 1978, Pub. L. 95–619, title II, § 242, 92 Stat. 3228, related to the purchase of energy conserving home improvement loans and advances of credit by the Association under the direction of the Secretary.

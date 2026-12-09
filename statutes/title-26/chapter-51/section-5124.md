@@ -3,9 +3,9 @@ title: "Section 5124 - Registration by dealers"
 usc_title: 26
 usc_section: "5124"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5124"
-generated_at: "2026-11-23T21:26:06.701Z"
+generated_at: "2026-12-06T16:16:23.033Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Every dealer who is subject to the recordkeeping requirements under section 5121
 ## Source Credit
 
 *(Added [Pub. L. 109–59, title XI, § 11125(b)(8)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1955](https://www.govinfo.gov/link/statute/119/1955).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5124 was renumbered section 5122 of this title. Another prior section 5124, act Aug. 16, 1954, ch. 736, 68A Stat. 622, related to recordkeeping requirements of retail dealers in liquors or beer, prior to the general revision of this chapter by Pub. L. 85–859. A prior section 5125, added Pub. L. 85–859, title II, § 201, Sept. 2, 1958, 72 Stat. 1345, set out cross references, prior to repeal by Pub. L. 109–59, title XI, § 11125(a)(1)(D), (c), Aug. 10, 2005, 119 Stat. 1953, 1957, effective July 1, 2008, but inapplicable to taxes imposed for periods before such date.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 2008, but inapplicable to taxes imposed for periods before such date, see section 11125(c) of Pub. L. 109–59, set out as an Effective Date of 2005 Amendment note under section 5002 of this title.

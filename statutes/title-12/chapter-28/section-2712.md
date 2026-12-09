@@ -1,13 +1,19 @@
 ---
-title: "Section 2712 - Repealed. Pub. L. 111–203, title XIV, § 1496(b)(7) , July 21, 2010 , 124 Stat. 2209"
+title: "Section 2712 - Repealed. Pub. L. 111–203, title XIV, § 1496(b)(7), July 21, 2010, 124 Stat. 2209"
 usc_title: 12
 usc_section: "2712"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2712"
-generated_at: "2026-11-23T21:25:37.109Z"
+generated_at: "2026-12-06T16:15:56.071Z"
 status: "repealed"
 ---
 
-# § 2712. Repealed. Pub. L. 111–203, title XIV, § 1496(b)(7) , July 21, 2010 , 124 Stat. 2209
+# § 2712. Repealed. Pub. L. 111–203, title XIV, § 1496(b)(7), July 21, 2010, 124 Stat. 2209
 
+
+## Notes
+
+Section, Pub. L. 94–50, title I, § 113, July 2, 1975, 89 Stat. 254, related to Federal Deposit Insurance Corporation advances to insured banks.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on the date on which final regulations implementing such repeal take effect, or on the date that is 18 months after the designated transfer date if such regulations have not been issued by that date, see section 1400(c) of Pub. L. 111–203, set out as an Effective Date of 2010 Amendment note under section 1601 of Title 15, Commerce and Trade.

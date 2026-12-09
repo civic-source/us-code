@@ -3,9 +3,9 @@ title: "Section 12737 - Limitation on active duty"
 usc_title: 10
 usc_section: "12737"
 chapter: 1223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12737"
-generated_at: "2026-11-23T21:25:33.055Z"
+generated_at: "2026-12-06T16:15:51.908Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A member of the armed forces may not be ordered to active duty solely for the pu
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1337 | 10:1036h. 34:440p. | June 29, 1948, ch. 708, § 309 , 62 Stat. 1090 . |
+| 1337 | 10:1036h. 34:440p. | June 29, 1948, ch. 708, § 309, 62 Stat. 1090. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,11 @@ June 29, 1948, ch. 708, § 309
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 104, § 1337; renumbered § 12737 and amended [Pub. L. 103–337, div. A, title XVI, § 1662(j)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2998](https://www.govinfo.gov/link/statute/108/2998), 3003.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 1337 10:1036h. 34:440p. June 29, 1948, ch. 708, § 309, 62 Stat. 1090. 10:1036h (1st sentence) and 34:440p (1st sentence) are omitted as surplusage. The words “member of the armed forces” are substituted for the word “person”, since only a member may be “ordered to active duty”.
+Editorial Notes
+Amendments 1994—Pub. L. 103–337 renumbered section 1337 of this title as this section and amended text generally, substituting “the member” for “him”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

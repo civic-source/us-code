@@ -3,9 +3,9 @@ title: "Section 2014 - Authorization of appropriations"
 usc_title: 21
 usc_section: "2014"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2014"
-generated_at: "2026-11-23T21:25:56.297Z"
+generated_at: "2026-12-06T16:16:11.431Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 There are authorized to be appropriated—
 
-  - **(1)** for fiscal year 2007—
-    - **(A)** $500,000 to establish the NMIC and Council; and
-    - **(B)** such sums as are necessary for the operation of the NMIC and Council; and
-  - **(2)** for each of fiscal years 2008 and 2009, such sums as are necessary for the operation of the NMIC and Council.
+- **(1)** for fiscal year 2007—
+  - **(A)** $500,000 to establish the NMIC and Council; and
+  - **(B)** such sums as are necessary for the operation of the NMIC and Council; and
+- **(2)** for each of fiscal years 2008 and 2009, such sums as are necessary for the operation of the NMIC and Council.
 
 ## Source Credit
 

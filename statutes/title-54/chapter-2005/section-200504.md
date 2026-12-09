@@ -3,22 +3,22 @@ title: "Section 200504 - Recovery action programs"
 usc_title: 54
 usc_section: "200504"
 chapter: 2005
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 200504"
-generated_at: "2026-11-23T21:26:42.794Z"
+generated_at: "2026-12-06T16:16:55.447Z"
 status: "active"
 ---
 
 # § 200504. Recovery action programs
 
-- **(a)** As a requirement for project approval, local governments applying for assistance under this chapter shall submit to the Secretary evidence of their commitments to ongoing planning, rehabilitation, service, operation, and maintenance programs for their park and recreation systems. These commitments will be expressed in local park and recreation recovery action programs that maximize coordination of all community resources, including other federally supported urban development and recreation programs. During an initial interim period to be established by regulations under this chapter, this requirement may be satisfied by local government submissions of preliminary action programs that briefly define objectives, priorities, and implementation strategies for overall system recovery and maintenance and commit the applicant to a scheduled program development process. Following this interim period, all local applicants shall submit to the Secretary, as a condition of eligibility, a 5-year action program for park and recreation recovery that satisfactorily demonstrates—
+- **(a)** Evidence of Local Commitment to Ongoing Programs.— As a requirement for project approval, local governments applying for assistance under this chapter shall submit to the Secretary evidence of their commitments to ongoing planning, rehabilitation, service, operation, and maintenance programs for their park and recreation systems. These commitments will be expressed in local park and recreation recovery action programs that maximize coordination of all community resources, including other federally supported urban development and recreation programs. During an initial interim period to be established by regulations under this chapter, this requirement may be satisfied by local government submissions of preliminary action programs that briefly define objectives, priorities, and implementation strategies for overall system recovery and maintenance and commit the applicant to a scheduled program development process. Following this interim period, all local applicants shall submit to the Secretary, as a condition of eligibility, a 5-year action program for park and recreation recovery that satisfactorily demonstrates—
   - **(1)** systematic identification of recovery objectives, priorities, and implementation strategies;
   - **(2)** adequate planning for rehabilitation of specific recreation areas and facilities, including projections of the cost of proposed projects;
   - **(3)** the capacity and commitment to ensure that facilities provided or improved under this chapter shall continue to be adequately maintained, protected, staffed, and supervised;
   - **(4)** the intention to maintain total local public outlays for park and recreation purposes at levels at least equal to those in the year preceding that in which grant assistance is sought except in any case where a reduction in park and recreation outlays is proportionate to a reduction in overall spending by the applicant; and
   - **(5)** the relationship of the park and recreation recovery program to overall community development and urban revitalization efforts.
-- **(b)** Where appropriate, the Secretary may encourage local governments to meet action program requirements through a continuing planning process that includes periodic improvements and updates in action program submissions to eliminate identified gaps in program information and policy development.
-- **(c)** Action programs shall address, but are not limited to—
+- **(b)** Continuing Planning Process.— Where appropriate, the Secretary may encourage local governments to meet action program requirements through a continuing planning process that includes periodic improvements and updates in action program submissions to eliminate identified gaps in program information and policy development.
+- **(c)** Special Considerations.— Action programs shall address, but are not limited to—
   - **(1)** rehabilitation of existing recreational areas and facilities, including—
     - **(A)** general systemwide renovation;
     - **(B)** special rehabilitation requirements for recreational areas and facilities in areas of high population concentration and economic distress; and
@@ -30,26 +30,14 @@ status: "active"
     - **(D)** integration of recovery program with federally assisted projects to maximize recreational opportunities through conversion of abandoned railroad and highway rights of way, waterfront, and other redevelopment efforts and such other federally assisted projects as may be appropriate;
     - **(E)** conversion of recreation use of street space, derelict land, and other public land not now designated for neighborhood recreational use; and
     - **(F)** use of various forms of compensated and uncompensated land regulation, tax inducements, or other means to encourage the private sector to provide neighborhood park and recreation facilities and programs.
-- **(d)** The Secretary shall establish and publish in the Federal Register requirements for preparation, submission, and updating of local park and recreation recovery action programs.
-- **(e)** To be eligible to receive at-risk youth recreation grants a local government shall amend its 5-year action program to incorporate the goal of reducing crime and juvenile delinquency and to provide a description of the implementation strategies to achieve this goal. The plan shall also address how the local government is coordinating its recreation programs with crime prevention efforts of law enforcement, juvenile corrections, and youth social service agencies.
-- **(f)** The Secretary may provide up to 50 percent matching recovery action program grants to eligible local governments for program development and planning specifically to meet the objectives of this chapter.
+- **(d)** Publication in Federal Register.— The Secretary shall establish and publish in the Federal Register requirements for preparation, submission, and updating of local park and recreation recovery action programs.
+- **(e)** Eligibility for At-Risk Youth Recreation Grants.— To be eligible to receive at-risk youth recreation grants a local government shall amend its 5-year action program to incorporate the goal of reducing crime and juvenile delinquency and to provide a description of the implementation strategies to achieve this goal. The plan shall also address how the local government is coordinating its recreation programs with crime prevention efforts of law enforcement, juvenile corrections, and youth social service agencies.
+- **(f)** Matching Recovery Action Program Grants.— The Secretary may provide up to 50 percent matching recovery action program grants to eligible local governments for program development and planning specifically to meet the objectives of this chapter.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 200504 | 16 U.S.C. 2506 . | Pub. L. 95–625, title X, § 1007 , Nov. 10, 1978 , 92 Stat. 3541 ; Pub. L. 103–322, title III , §§ 31504, Sept. 13, 1994 , 108 Stat. 1889 . |
+| 200504 | 16 U.S.C. 2506. | Pub. L. 95–625, title X, § 1007, Nov. 10, 1978, 92 Stat. 3541; Pub. L. 103–322, title III, §§ 31504, Sept. 13, 1994, 108 Stat. 1889. |
 
-
-Evidence of Local Commitment to Ongoing Programs
-
-Continuing Planning Process
-
-Special Considerations
-
-Publication in Federal Register
-
-Eligibility for At-Risk Youth Recreation Grants
-
-Matching Recovery Action Program Grants
 
 Historical and Revision Notes
 
@@ -72,3 +60,7 @@ Sept. 13, 1994
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3183](https://www.govinfo.gov/link/statute/128/3183).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 200504 16 U.S.C. 2506. Pub. L. 95–625, title X, § 1007, Nov. 10, 1978, 92 Stat. 3541; Pub. L. 103–322, title III, §§ 31504, Sept. 13, 1994, 108 Stat. 1889. In subsection (c)(1), the word “areas” is substituted for “sites” for consistency with the defined term and with the new chapter.

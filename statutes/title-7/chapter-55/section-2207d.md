@@ -3,21 +3,28 @@ title: "Section 2207d - Reports on disbursement of funds for agricultural resear
 usc_title: 7
 usc_section: "2207d"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2207d"
-generated_at: "2026-11-23T21:25:28.283Z"
+generated_at: "2026-12-06T16:15:46.327Z"
 status: "active"
 ---
 
 # § 2207d. Reports on disbursement of funds for agricultural research and extension at 1862 and 1890 land-grant colleges, including Tuskegee University
 
-Not later than September 30, 2019 , and each year thereafter, the Secretary shall annually submit to Congress a report describing the allocations made to, and matching funds received by, 1890 Institutions and 1862 Institutions (as those terms are defined in section 7601 of this title ) for each of the agricultural research, extension, education, and related programs established under—
+Not later than September 30, 2019, and each year thereafter, the Secretary shall annually submit to Congress a report describing the allocations made to, and matching funds received by, 1890 Institutions and 1862 Institutions (as those terms are defined in section 7601 of this title) for each of the agricultural research, extension, education, and related programs established under—
 
-  - **(1)** section 3221 of this title ;
-  - **(2)** section 3222 of this title ;
-  - **(3)** subsections (b) and (c) of section 343 of this title ; and
-  - **(4)** the Hatch Act of 1887 ( 7 U.S.C. 361a et seq.).
+- **(1)** section 3221 of this title;
+- **(2)** section 3222 of this title;
+- **(3)** subsections (b) and (c) of section 343 of this title; and
+- **(4)** the Hatch Act of 1887 (7 U.S.C. 361a et seq.).
 
 ## Source Credit
 
 *([Pub. L. 115–334, title VII, § 7116](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4789](https://www.govinfo.gov/link/statute/132/4789).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Hatch Act of 1887, referred to in par. (4), is act Mar. 2, 1887, ch. 314, 24 Stat. 440, which is classified generally to sections 361a to 361i of this title. For complete classification of this Act to the Code, see Short Title note set out under section 361a of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Definition of “Secretary” “Secretary” as meaning the Secretary of Agriculture, see section 2 of Pub. L. 115–334, set out as a note under section 9001 of this title.

@@ -3,20 +3,25 @@ title: "Section 15851 - Assessment of renewable energy resources"
 usc_title: 42
 usc_section: "15851"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15851"
-generated_at: "2026-11-23T21:26:33.677Z"
+generated_at: "2026-12-06T16:16:45.922Z"
 status: "active"
 ---
 
 # § 15851. Assessment of renewable energy resources
 
-- **(a)** Not later than 6 months after August 8, 2005 , and each year thereafter, the Secretary shall review the available assessments of renewable energy resources within the United States, including solar, wind, biomass, marine, geothermal, and hydroelectric energy resources, and undertake new assessments as necessary, taking into account changes in market conditions, available technologies, and other relevant factors.
-- **(b)** Not later than 1 year after August 8, 2005 , and each year thereafter, the Secretary shall publish a report based on the assessment under subsection (a). The report shall contain—
+- **(a)** Resource assessment Not later than 6 months after August 8, 2005, and each year thereafter, the Secretary shall review the available assessments of renewable energy resources within the United States, including solar, wind, biomass, marine, geothermal, and hydroelectric energy resources, and undertake new assessments as necessary, taking into account changes in market conditions, available technologies, and other relevant factors.
+- **(b)** Contents of reports Not later than 1 year after August 8, 2005, and each year thereafter, the Secretary shall publish a report based on the assessment under subsection (a). The report shall contain—
   - **(1)** a detailed inventory describing the available amount and characteristics of the renewable energy resources; and
   - **(2)** such other information as the Secretary believes would be useful in developing such renewable energy resources, including descriptions of surrounding terrain, population and load centers, nearby energy infrastructure, location of energy and water resources, and available estimates of the costs needed to develop each resource, together with an identification of any barriers to providing adequate transmission for remote sources of renewable energy resources to current and emerging markets, recommendations for removing or addressing such barriers, and ways to provide access to the grid that do not unfairly disadvantage renewable or other energy producers.
-- **(c)** For the purposes of this section, there are authorized to be appropriated to the Secretary $10,000,000 for each of fiscal years 2006 through 2010.
+- **(c)** Authorization of appropriations For the purposes of this section, there are authorized to be appropriated to the Secretary $10,000,000 for each of fiscal years 2006 through 2010.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title II, § 201](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 650](https://www.govinfo.gov/link/statute/119/650); [Pub. L. 116–260, div. Z, title III, § 3006(b)(1)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2512](https://www.govinfo.gov/link/statute/134/2512).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (a). Pub. L. 116–260 substituted “marine” for “ocean (including tidal, wave, current, and thermal)”.

@@ -3,9 +3,9 @@ title: "Section 9802 - “Community development corporation” defined"
 usc_title: 42
 usc_section: "9802"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9802"
-generated_at: "2026-11-23T21:26:33.276Z"
+generated_at: "2026-12-06T16:16:45.631Z"
 status: "active"
 ---
 

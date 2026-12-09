@@ -1,13 +1,17 @@
 ---
-title: "Section 20 - Repealed. Pub. L. 101–588, § 3 , Nov. 16, 1990 , 104 Stat. 2880"
+title: "Section 20 - Repealed. Pub. L. 101–588, § 3, Nov. 16, 1990, 104 Stat. 2880"
 usc_title: 15
 usc_section: "20"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 20"
-generated_at: "2026-11-23T21:25:39.471Z"
+generated_at: "2026-12-06T16:15:57.984Z"
 status: "repealed"
 ---
 
-# § 20. Repealed. Pub. L. 101–588, § 3 , Nov. 16, 1990 , 104 Stat. 2880
+# § 20. Repealed. Pub. L. 101–588, § 3, Nov. 16, 1990, 104 Stat. 2880
 
+
+## Notes
+
+Section, act Oct. 15, 1914, ch. 323, § 10, 38 Stat. 734, related to a $50,000 yearly, aggregate limitation on purchases and contracts between a common carrier and any entity with whom such carrier has any form of interlocking directorate, etc., required filing with ICC of a full statement of transactions excluded from such limitation, and set forth fines and penalties for violation of such limitation.

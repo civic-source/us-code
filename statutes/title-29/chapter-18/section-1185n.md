@@ -3,15 +3,15 @@ title: "Section 1185n - Reporting on pharmacy benefits and drug costs"
 usc_title: 29
 usc_section: "1185n"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1185n"
-generated_at: "2026-11-23T21:26:02.276Z"
+generated_at: "2026-12-06T16:16:17.801Z"
 status: "active"
 ---
 
 # § 1185n. Reporting on pharmacy benefits and drug costs
 
-- **(a)** Not later than 1 year after December 27, 2020 , and not later than June 1 of each year thereafter, a group health plan (or health insurance coverage offered in connection with such a plan) shall submit to the Secretary, the Secretary of Health and Human Services, and the Secretary of the Treasury the following information with respect to the health plan or coverage in the previous plan year:
+- **(a)** In general Not later than 1 year after December 27, 2020, and not later than June 1 of each year thereafter, a group health plan (or health insurance coverage offered in connection with such a plan) shall submit to the Secretary, the Secretary of Health and Human Services, and the Secretary of the Treasury the following information with respect to the health plan or coverage in the previous plan year:
   - **(1)** The beginning and end dates of the plan year.
   - **(2)** The number of participants and beneficiaries.
   - **(3)** Each State in which the plan or coverage is offered.
@@ -34,8 +34,8 @@ status: "active"
     - **(A)** the amounts so paid for each therapeutic class of drugs; and
     - **(B)** the amounts so paid for each of the 25 drugs that yielded the highest amount of rebates and other remuneration under the plan or coverage from drug manufacturers during the plan year.
   - **(10)** Any reduction in premiums and out-of-pocket costs associated with rebates, fees, or other remuneration described in paragraph (9).
-- **(b)** Not later than 18 months after the date on which the first report is required under subsection (a) and biannually thereafter, the Secretary, acting in coordination with the Inspector General of the Department of Labor, shall make available on the internet website of the Department of Labor a report on prescription drug reimbursements under group health plans (or health insurance coverage offered in connection with such a plan), prescription drug pricing trends, and the role of prescription drug costs in contributing to premium increases or decreases under such plans or coverage, aggregated in such a way as no drug or plan specific information will be made public.
-- **(c)** No confidential or trade secret information submitted to the Secretary under subsection (a) shall be included in the report under subsection (b).
+- **(b)** Report Not later than 18 months after the date on which the first report is required under subsection (a) and biannually thereafter, the Secretary, acting in coordination with the Inspector General of the Department of Labor, shall make available on the internet website of the Department of Labor a report on prescription drug reimbursements under group health plans (or health insurance coverage offered in connection with such a plan), prescription drug pricing trends, and the role of prescription drug costs in contributing to premium increases or decreases under such plans or coverage, aggregated in such a way as no drug or plan specific information will be made public.
+- **(c)** Privacy protections No confidential or trade secret information submitted to the Secretary under subsection (a) shall be included in the report under subsection (b).
 
 ## Source Credit
 

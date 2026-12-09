@@ -3,9 +3,9 @@ title: "Section 1323 - Trust funds for certain fees, donations, quasi-public amo
 usc_title: 31
 usc_section: "1323"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1323"
-generated_at: "2026-11-23T21:26:10.551Z"
+generated_at: "2026-12-06T16:16:25.619Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1323(a), (b) | 31:725r(less proviso). | June 26, 1934, ch. 756, § 19 , 48 Stat. 1232 ; Dec. 21, 1944, ch. 631, § 2 , 58 Stat. 845 . |
+| 1323(a), (b) | 31:725r(less proviso). | June 26, 1934, ch. 756, § 19, 48 Stat. 1232; Dec. 21, 1944, ch. 631, § 2, 58 Stat. 845. |
 | 1323(c) | 31:725r(proviso). |  |
 
 
@@ -44,3 +44,7 @@ Dec. 21, 1944, ch. 631, § 2
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 922](https://www.govinfo.gov/link/statute/96/922).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1323(a), (b) 31:725r(less proviso). June 26, 1934, ch. 756, § 19, 48 Stat. 1232; Dec. 21, 1944, ch. 631, § 2, 58 Stat. 845. 1323(c) 31:725r(proviso). In subsection (a), before clause (1), the words “Effective July 1, 1935” are omitted as executed. In clauses (2)–(4), the words “Department of Justice” are substituted for “Labor Department” (subsequently changed to “Justice Department” because of Reorganization Plan No. 5 of 1940 (eff. June 14, 1940, 54 Stat. 1238)) for consistency with title 28. The words related to Patent Office (subsequently changed to Patent and Trademark Office because of section 3 of the Act of January 2, 1975 (Pub. L. 93–596, 88 Stat. 1949)), are omitted as superseded by 35:42. In subsection (c), the words “officers and employees of the United States Government” are substituted for “officers of the United States by virtue of their official capacity” for consistency and to eliminate unnecessary words.

@@ -1,13 +1,17 @@
 ---
-title: "Section 2 - Repealed. Pub. L. 93–282, title III, § 302 , May 14, 1974 , 88 Stat. 137"
+title: "Section 2 - Repealed. Pub. L. 93–282, title III, § 302, May 14, 1974, 88 Stat. 137"
 usc_title: 42
 usc_section: "2"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:32.429Z"
+generated_at: "2026-12-06T16:16:44.884Z"
 status: "repealed"
 ---
 
-# § 2688j–2. Repealed. Pub. L. 93–282, title III, § 302 , May 14, 1974 , 88 Stat. 137
+# § 2688j–2. Repealed. Pub. L. 93–282, title III, § 302, May 14, 1974, 88 Stat. 137
 
+
+## Notes
+
+Section, Pub. L. 88–164, title II, § 247, formerly § 246, as added Pub. L. 90–574, title III, § 301, Oct. 15, 1968, 82 Stat. 1009; renumbered § 247, Pub. L. 91–211, title III, § 304, Mar. 13, 1970, 84 Stat. 59; amended Pub. L. 91–616, title III, § 311, Dec. 31, 1970, 84 Stat. 1851; Pub. L. 93–45, title II, § 204(b), June 18, 1973, 87 Stat. 94; Pub. L. 94–63, title VII, § 701(e)(5)(B), July 29, 1975, 89 Stat. 352, related to grants and contracts for the prevention and treatment of alcohol abuse and alcoholism. See section 4577 of this title.

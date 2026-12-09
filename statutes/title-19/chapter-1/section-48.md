@@ -1,13 +1,17 @@
 ---
-title: "Section 48 - Repealed. Aug. 2, 1946, ch. 744, § 2 , 60 Stat. 807 , eff. Nov. 1, 1946"
+title: "Section 48 - Repealed. Aug. 2, 1946, ch. 744, § 2, 60 Stat. 807, eff. Nov. 1, 1946"
 usc_title: 19
 usc_section: "48"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 48"
-generated_at: "2026-11-23T21:25:42.681Z"
+generated_at: "2026-12-06T16:16:01.435Z"
 status: "repealed"
 ---
 
-# § 48. Repealed. Aug. 2, 1946, ch. 744, § 2 , 60 Stat. 807 , eff. Nov. 1, 1946
+# § 48. Repealed. Aug. 2, 1946, ch. 744, § 2, 60 Stat. 807, eff. Nov. 1, 1946
 
+
+## Notes
+
+Section, acts Mar. 4, 1923, ch. 251, § 5, 42 Stat. 1454; June 17, 1930, ch. 497, title IV, § 645(b), 46 Stat. 761, related to travel, subsistence, and transportation expenses of customs officers and employees. These provisions are covered generally in chapter 57 of Title 5, Government Organization and Employees.

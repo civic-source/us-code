@@ -1,13 +1,19 @@
 ---
-title: "Section 2575 - Repealed. Pub. L. 105–277, div. G , subdiv. A, title XII, § 1222, Oct. 21, 1998 , 112 Stat. 2681–768"
+title: "Section 2575 - Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII, § 1222, Oct. 21, 1998, 112 Stat. 2681–768"
 usc_title: 22
 usc_section: "2575"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2575"
-generated_at: "2026-11-23T21:25:58.509Z"
+generated_at: "2026-12-06T16:16:14.025Z"
 status: "repealed"
 ---
 
-# § 2575. Repealed. Pub. L. 105–277, div. G , subdiv. A, title XII, § 1222, Oct. 21, 1998 , 112 Stat. 2681–768
+# § 2575. Repealed. Pub. L. 105–277, div. G, subdiv. A, title XII, § 1222, Oct. 21, 1998, 112 Stat. 2681–768
 
+
+## Notes
+
+Section, Pub. L. 87–297, title III, § 35, Sept. 26, 1961, 75 Stat. 635; Pub. L. 103–236, title VII, § 719(d), Apr. 30, 1994, 108 Stat. 501, related to coordination of Government agencies and resolution of policy differences.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Apr. 1, 1999, see section 1201 of Pub. L. 105–277, set out as an Effective Date note under section 6511 of this title.

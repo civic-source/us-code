@@ -3,9 +3,9 @@ title: "Section 2012 - Board of directors"
 usc_title: 12
 usc_section: "2012"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2012"
-generated_at: "2026-11-23T21:25:37.050Z"
+generated_at: "2026-12-06T16:15:56.012Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Each Farm Credit Bank shall elect a board of directors of such number, for such 
 ## Source Credit
 
 *([Pub. L. 92–181, title I, § 1](https://www.govinfo.gov/link/plaw/92/public/181).4, as added [Pub. L. 100–233, title IV, § 401](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1622](https://www.govinfo.gov/link/statute/101/1622); amended [Pub. L. 100–399, title IV, § 401(c)](https://www.govinfo.gov/link/plaw/100/public/399), Aug. 17, 1988, [102 Stat. 995](https://www.govinfo.gov/link/statute/102/995).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2012, Pub. L. 92–181, title I, § 1.4, Dec. 10, 1971, 85 Stat. 584; Pub. L. 96–592, title I, § 101, Dec. 24, 1980, 94 Stat. 3437; Pub. L. 99–205, title II, § 205(d)(1), Dec. 23, 1985, 99 Stat. 1703; Pub. L. 100–233, title VII, § 705(a), title VIII, § 802(b), Jan. 6, 1988, 101 Stat. 1706, 1710; Pub. L. 100–399, title VI, § 604, Aug. 17, 1988, 102 Stat. 1006, related to corporate existence and general corporate powers, prior to the general amendment of this subchapter by Pub. L. 100–233, § 401.
+Amendments 1988—Pub. L. 100–399 struck out “from its voting stockholders” after “shall elect”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–399 effective immediately after amendment made by section 401 of Pub. L. 100–233, which was effective 6 months after Jan. 6, 1988, see section 1001(b) of Pub. L. 100–399, set out as a note under section 2002 of this title.
+Effective Date Pub. L. 100–233, title IV, § 401, Jan. 6, 1988, 101 Stat. 1622, provided that this section is effective 6 months after Jan. 6, 1988.

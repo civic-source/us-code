@@ -3,19 +3,19 @@ title: "Section 20504 - Simultaneous application for voter registration and appl
 usc_title: 52
 usc_section: "20504"
 chapter: 205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 20504"
-generated_at: "2026-11-23T21:26:42.327Z"
+generated_at: "2026-12-06T16:16:54.895Z"
 status: "active"
 ---
 
 # § 20504. Simultaneous application for voter registration and application for motor vehicle driver’s license
 
-- **(a)**
+- **(a)** In general
   - **(1)** Each State motor vehicle driver’s license application (including any renewal application) submitted to the appropriate State motor vehicle authority under State law shall serve as an application for voter registration with respect to elections for Federal office unless the applicant fails to sign the voter registration application.
   - **(2)** An application for voter registration submitted under paragraph (1) shall be considered as updating any previous voter registration by the applicant.
-- **(b)** No information relating to the failure of an applicant for a State motor vehicle driver’s license to sign a voter registration application may be used for any purpose other than voter registration.
-- **(c)**
+- **(b)** Limitation on use of information No information relating to the failure of an applicant for a State motor vehicle driver’s license to sign a voter registration application may be used for any purpose other than voter registration.
+- **(c)** Forms and procedures
   - **(1)** Each State shall include a voter registration application form for elections for Federal office as part of an application for a State motor vehicle driver’s license.
   - **(2)** The voter registration application portion of an application for a State motor vehicle driver’s license—
     - **(A)** may not require any information that duplicates information required in the driver’s license portion of the form (other than a second signature or other information necessary under subparagraph (C));
@@ -31,11 +31,16 @@ status: "active"
       - **(ii)** a statement that, if an applicant declines to register to vote, the fact that the applicant has declined to register will remain confidential and will be used only for voter registration purposes; and
       - **(iii)** a statement that if an applicant does register to vote, the office at which the applicant submits a voter registration application will remain confidential and will be used only for voter registration purposes; and
     - **(E)** shall be made available (as submitted by the applicant, or in machine readable or other format) to the appropriate State election official as provided by State law.
-- **(d)** Any change of address form submitted in accordance with State law for purposes of a State motor vehicle driver’s license shall serve as notification of change of address for voter registration with respect to elections for Federal office for the registrant involved unless the registrant states on the form that the change of address is not for voter registration purposes.
-- **(e)**
+- **(d)** Change of address Any change of address form submitted in accordance with State law for purposes of a State motor vehicle driver’s license shall serve as notification of change of address for voter registration with respect to elections for Federal office for the registrant involved unless the registrant states on the form that the change of address is not for voter registration purposes.
+- **(e)** Transmittal deadline
   - **(1)** Subject to paragraph (2), a completed voter registration portion of an application for a State motor vehicle driver’s license accepted at a State motor vehicle authority shall be transmitted to the appropriate State election official not later than 10 days after the date of acceptance.
   - **(2)** If a registration application is accepted within 5 days before the last day for registration to vote in an election, the application shall be transmitted to the appropriate State election official not later than 5 days after the date of acceptance.
 
 ## Source Credit
 
 *([Pub. L. 103–31, § 5](https://www.govinfo.gov/link/plaw/103/public/31), May 20, 1993, [107 Stat. 78](https://www.govinfo.gov/link/statute/107/78).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1973gg–3 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,9 +3,9 @@ title: "Section 18104 - TTY installation by Congress"
 usc_title: 40
 usc_section: "18104"
 chapter: 181
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 18104"
-generated_at: "2026-11-23T21:26:14.990Z"
+generated_at: "2026-12-06T16:16:32.354Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Each House of Congress shall establish a policy under which Members of the House
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 18104 | 40:762d. | Pub. L. 100–542, § 6 , Oct. 28, 1988 , 102 Stat. 2722 . |
+| 18104 | 40:762d. | Pub. L. 100–542, § 6, Oct. 28, 1988, 102 Stat. 2722. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Oct. 28, 1988
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1291](https://www.govinfo.gov/link/statute/116/1291).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 18104 40:762d. Pub. L. 100–542, § 6, Oct. 28, 1988, 102 Stat. 2722. The words “As soon as practicable” and “as the case may be” are omitted as unnecessary.

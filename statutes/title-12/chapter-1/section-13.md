@@ -3,9 +3,9 @@ title: "Section 13 - Rooms for Currency Bureau"
 usc_title: 12
 usc_section: "13"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 13"
-generated_at: "2026-11-23T21:25:36.760Z"
+generated_at: "2026-12-06T16:15:55.568Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ There shall be assigned, from time to time, to the Comptroller of the Currency, 
 ## Source Credit
 
 *(R.S. § 331.)*
+
+## Notes
+
+Editorial Notes
+References in Text The bureau referred to in text is known as the Office of the Comptroller of the Currency.
+Codification R.S. § 331 derived from act June 3, 1864, ch. 106, § 3, 13 Stat. 100, which was the National Bank Act. See section 38 of this title.
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

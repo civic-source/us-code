@@ -3,9 +3,9 @@ title: "Section 7822 - Single local educational agency States"
 usc_title: 20
 usc_section: "7822"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7822"
-generated_at: "2026-11-23T21:25:47.613Z"
+generated_at: "2026-12-06T16:16:03.908Z"
 status: "active"
 ---
 

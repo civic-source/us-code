@@ -3,9 +3,9 @@ title: "Section 1119 - Government publications as public property"
 usc_title: 44
 usc_section: "1119"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1119"
-generated_at: "2026-11-23T21:26:18.387Z"
+generated_at: "2026-12-06T16:16:34.296Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Government publications of a permanent nature furnished by authority of law to o
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1264](https://www.govinfo.gov/link/statute/82/1264).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 92 (part) (Jan. 12, 1895, ch. 23, § 74, 28 Stat. 620; June 20, 1936, ch. 630, title VII, § 11, 49 Stat. 1552; Aug. 9, 1962, Pub. L. 87–679, § 8, 76 Stat. 355). This section incorporates only the first sentence of former section 92. The balance will be found in section 1911 of the revision.

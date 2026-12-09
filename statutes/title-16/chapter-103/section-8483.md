@@ -3,28 +3,32 @@ title: "Section 8483 - Trail pilot program"
 usc_title: 16
 usc_section: "8483"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 8483"
-generated_at: "2026-11-23T21:25:52.081Z"
+generated_at: "2026-12-06T16:16:07.815Z"
 status: "active"
 ---
 
 # § 8483. Trail pilot program
 
-- **(a)** Not later than 2 years after January 4, 2025 , the Secretary concerned shall carry out a pilot program to enter into partnerships with eligible entities to—
-  - **(1)** measure high-priority trails as part of the assessment required under section 8482 of this title ;
-  - **(2)** develop accessible trails under section 8484 of this title ; and
+- **(a)** In general Not later than 2 years after January 4, 2025, the Secretary concerned shall carry out a pilot program to enter into partnerships with eligible entities to—
+  - **(1)** measure high-priority trails as part of the assessment required under section 8482 of this title;
+  - **(2)** develop accessible trails under section 8484 of this title; and
   - **(3)** make minor modifications to existing trails to enhance recreational experiences for individuals with disabilities using assistive technology—
     - **(A)** in compliance with all applicable land use and management plans of the Federal recreational lands and waters on which the accessible trail is located; and
     - **(B)** in consultation with stakeholders, including veterans organizations and organizations with expertise or experience providing outdoor recreation opportunities to individuals with disabilities.
-- **(b)**
-  - **(1)** The Secretary concerned shall select no fewer than 5 units or subunits under the jurisdiction of the respective Secretary concerned to carry out the pilot program established under subsection (a).
-  - **(2)** In selecting the locations of the pilot program, the Secretary shall ensure that the pilot program is carried out in at least one unit managed by the—
+- **(b)** Locations
+  - **(1)** In general The Secretary concerned shall select no fewer than 5 units or subunits under the jurisdiction of the respective Secretary concerned to carry out the pilot program established under subsection (a).
+  - **(2)** Special rule of construction for the Department of the Interior In selecting the locations of the pilot program, the Secretary shall ensure that the pilot program is carried out in at least one unit managed by the—
     - **(A)** National Park Service;
     - **(B)** Bureau of Land Management; and
     - **(C)** United States Fish and Wildlife Service.
-- **(c)** The pilot program established under this subsection 1 1 So in original. Probably should be “this section”. shall terminate on the date that is 7 years after January 4, 2025 .
+- **(c)** Sunset The pilot program established under this subsection 1 1 So in original. Probably should be “this section”. shall terminate on the date that is 7 years after January 4, 2025.
 
 ## Source Credit
 
 *([Pub. L. 118–234, title II, § 213](https://www.govinfo.gov/link/plaw/118/public/234), Jan. 4, 2025, [138 Stat. 2882](https://www.govinfo.gov/link/statute/138/2882).)*
+
+## Notes
+
+1 So in original. Probably should be “this section”.

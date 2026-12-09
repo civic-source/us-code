@@ -3,9 +3,9 @@ title: "Section 3002 - Congressional declaration of purpose"
 usc_title: 50
 usc_section: "3002"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3002"
-generated_at: "2026-11-23T21:26:38.986Z"
+generated_at: "2026-12-06T16:16:50.874Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In enacting this chapter, it is the intent of Congress to provide a comprehensiv
 ## Source Credit
 
 *(July 26, 1947, ch. 343, § 2, [61 Stat. 496](https://www.govinfo.gov/link/statute/61/496); Aug. 10, 1949, ch. 412, § 2, [63 Stat. 579](https://www.govinfo.gov/link/statute/63/579); [Pub. L. 85–599, § 2](https://www.govinfo.gov/link/plaw/85/public/599), Aug. 6, 1958, [72 Stat. 514](https://www.govinfo.gov/link/statute/72/514).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this legislation”, meaning act July 26, 1947, ch. 343, 61 Stat. 495, known as the National Security Act of 1947, which is classified principally to this chapter. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 401 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1958—Pub. L. 85–599 amended section generally, and, among other changes, provided that each military department shall be separately organized, instead of separately administered, under its own Secretary and shall function under the direction, authority, and control of the Secretary of Defense, and inserted provisions relating to establishment of unified or specified combatant commands and for elimination of unnecessary duplication. 1949—Act Aug. 10, 1949, provided that the military departments shall be separately administered but be under the direction of the Secretary of Defense, and that there shall not be a single Chief of Staff over the armed forces nor an armed forces general staff.

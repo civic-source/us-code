@@ -3,9 +3,9 @@ title: "Section 71a - Additions; payment of construction costs from trust funds"
 usc_title: 20
 usc_section: "71a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 71a"
-generated_at: "2026-11-23T21:25:46.916Z"
+generated_at: "2026-12-06T16:16:03.342Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Trustees of the National Gallery of Art are authorized to construct within t
 ## Source Credit
 
 *([Pub. L. 90–376, § 1](https://www.govinfo.gov/link/plaw/90/public/376), July 5, 1968, [82 Stat. 286](https://www.govinfo.gov/link/statute/82/286).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Mar. 24, 1937, ch. 50, 50 Stat. 51, which comprises this subchapter.
+Statutory Notes and Related Subsidiaries
+Transfer of Jurisdiction Pub. L. 90–376, § 4, July 5, 1968, 82 Stat. 286, provided that: “The Commissioner [Mayor] of the District of Columbia is authorized to transfer to the United States such jurisdiction as the District of Columbia may have over any of the property within the area referred to in the first section of this Act [this section].”
+Public Utility: Payment of Cost of Relocation or Protection From Trust Funds Pub. L. 90–376, § 5, July 5, 1968, 82 Stat. 286, provided that: “If any public utility (whether privately or publicly owned) located within the area referred to in the first section of this Act [this section] is required to be relocated or protected by reason of the construction within such area of any addition to the National Gallery of Art, the cost of such relocation or protection shall be paid from trust funds administered by the Trustees of the National Gallery of Art.”

@@ -3,28 +3,28 @@ title: "Section 508 - Assistance for certain youth and charitable organizations"
 usc_title: 32
 usc_section: "508"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "32 U.S.C. § 508"
-generated_at: "2026-11-23T21:26:08.295Z"
+generated_at: "2026-12-06T16:16:24.794Z"
 status: "active"
 ---
 
 # § 508. Assistance for certain youth and charitable organizations
 
-- **(a)** Members and units of the National Guard may provide the services described in subsection (b) to an eligible organization in conjunction with training required under this chapter in any case in which—
+- **(a)** Authority To Provide Services.— Members and units of the National Guard may provide the services described in subsection (b) to an eligible organization in conjunction with training required under this chapter in any case in which—
   - **(1)** the provision of such services does not adversely affect the quality of that training or otherwise interfere with the ability of a member or unit of the National Guard to perform the military functions of the member or unit;
   - **(2)** the services to be provided are not commercially available, or any commercial entity that would otherwise provide such services has approved, in writing, the provision of such services by the National Guard;
   - **(3)** National Guard personnel will enhance their military skills as a result of providing such services; and
   - **(4)** the provision of the services will not result in a significant increase in the cost of the training.
-- **(b)** The services authorized to be provided under subsection (a) are as follows:
+- **(b)** Authorized Services.— The services authorized to be provided under subsection (a) are as follows:
   - **(1)** Ground transportation.
   - **(2)** Air transportation in support of Special Olympics.
   - **(3)** Administrative support services.
   - **(4)** Technical training services.
   - **(5)** Emergency medical assistance and services.
   - **(6)** Communications services.
-- **(c)** Facilities and equipment of the National Guard, including military property of the United States issued to the National Guard and General Services Administration vehicles leased to the National Guard, and General Services Administration vehicles leased to the Department of Defense, may be used in connection with providing services to any eligible organization under this section.
-- **(d)** The organizations eligible to receive services under this section are as follows:
+- **(c)** Other Authorized Assistance.— Facilities and equipment of the National Guard, including military property of the United States issued to the National Guard and General Services Administration vehicles leased to the National Guard, and General Services Administration vehicles leased to the Department of Defense, may be used in connection with providing services to any eligible organization under this section.
+- **(d)** Eligible Organizations.— The organizations eligible to receive services under this section are as follows:
   - **(1)** The Boy Scouts of America.
   - **(2)** The Girl Scouts of America.
   - **(3)** The Boys Clubs of America.
@@ -40,14 +40,11 @@ status: "active"
   - **(13)** The Police Athletic League.
   - **(14)** Any other youth or charitable organization designated by the Secretary of Defense.
 
-Authority To Provide Services
-
-Authorized Services
-
-Other Authorized Assistance
-
-Eligible Organizations
-
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title III, § 385(a)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2741](https://www.govinfo.gov/link/statute/108/2741).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name References to the United States Olympic Committee deemed to refer to the United States Olympic and Paralympic Committee, see section 220502(c) of Title 36, Patriotic and National Observances, Ceremonies, and Organizations.

@@ -3,15 +3,15 @@ title: "Section 3984 - Authorized activities"
 usc_title: 20
 usc_section: "3984"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3984"
-generated_at: "2026-11-23T21:25:47.426Z"
+generated_at: "2026-12-06T16:16:03.766Z"
 status: "active"
 ---
 
 # § 3984. Authorized activities
 
-- **(a)**
+- **(a)** Higher education partnership in education programs and activities; eligible applicants
   - **(1)** An applicant may use payments received under this part in any fiscal year for higher education programs and activities described in this subsection.
   - **(2)** Grants under this subsection may be used for partnership in education programs—
     - **(A)** for the improvement of instruction in mathematics, science, computer science, and engineering education at the postsecondary level;
@@ -21,7 +21,7 @@ status: "active"
     - **(E)** for the acquisition, rehabilitation, and renovation of equipment and instrumentation for use in instruction in the fields of mathematics, science, computer science, and engineering; and
     - **(F)** to promote public understanding of science, mathematics, and computer science.
   - **(3)** Education partnerships under this subsection may include institutions of higher education, business concerns, nonprofit private organizations, local educational agencies, professional mathematic and scientific associations, museums, libraries, educational television stations, and if the State so desires, appropriate State agencies.
-- **(b)**
+- **(b)** Elementary and secondary partnership in education programs and activities; eligible applicants
   - **(1)** An applicant may use payments received under this part in any fiscal year for programs and activities described in this subsection.
   - **(2)** A local educational agency may carry out an elementary and secondary school partnership in education program under which—
     - **(A)** elementary and secondary school teachers in the schools of local educational agencies who teach mathematics, science, or computer science are made available to local business concerns and business concerns with establishments located in the community to serve in such concerns or establishments;
@@ -34,3 +34,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–377, title III, § 305](https://www.govinfo.gov/link/plaw/98/public/377), Aug. 11, 1984, [98 Stat. 1284](https://www.govinfo.gov/link/statute/98/1284); [Pub. L. 100–418, title VI, § 6031(b)(2)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1483](https://www.govinfo.gov/link/statute/102/1483).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Subsecs. (a)(1), (b)(1). Pub. L. 100–418 substituted “part” for “subchapter” wherever appearing.

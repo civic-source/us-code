@@ -3,25 +3,30 @@ title: "Section 3314 - Report on national security systems"
 usc_title: 50
 usc_section: "3314"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3314"
-generated_at: "2026-11-23T21:26:39.030Z"
+generated_at: "2026-12-06T16:16:50.955Z"
 status: "active"
 ---
 
 # § 3314. Report on national security systems
 
-- **(a)** In this section, the term “appropriate committees of Congress” means—
+- **(a)** Appropriate committees of Congress defined In this section, the term “appropriate committees of Congress” means—
   - **(1)** the congressional intelligence committees;
   - **(2)** the Committee on Appropriations and the Committee on Armed Services of the Senate; and
   - **(3)** the Committee on Appropriations and the Committee on Armed Services of the House of Representatives.
-- **(b)** Not later than 120 days after May 5, 2017 , and annually thereafter, the Director of the National Security Agency, in coordination with the Secretary of Defense and the Chairman of the Joint Chiefs of Staff, shall submit to the appropriate committees of Congress a report on national security systems.
-- **(c)** Each report submitted under subsection (b) shall include information related to—
+- **(b)** Report Not later than 120 days after May 5, 2017, and annually thereafter, the Director of the National Security Agency, in coordination with the Secretary of Defense and the Chairman of the Joint Chiefs of Staff, shall submit to the appropriate committees of Congress a report on national security systems.
+- **(c)** Content Each report submitted under subsection (b) shall include information related to—
   - **(1)** national security systems or components thereof that have been decertified and are still in operational use;
   - **(2)** extension requests and the current status of any national security systems still in use or components thereof that have been decertified and are still in use;
-  - **(3)** national security systems known to not be in compliance with the policies, principles, standards, and guidelines issued by the Committee on National Security Systems established pursuant to National Security Directive 42, signed by the President on July 5, 1990 ; and
+  - **(3)** national security systems known to not be in compliance with the policies, principles, standards, and guidelines issued by the Committee on National Security Systems established pursuant to National Security Directive 42, signed by the President on July 5, 1990; and
   - **(4)** organizations which have not provided access or information to the Director of the National Security Agency that is adequate to enable the Director to make a determination as to whether such organizations are in compliance with the policies, principles, standards, and guidelines issued by such Committee on National Security Systems.
 
 ## Source Credit
 
 *([Pub. L. 115–31, div. N, title VI, § 603](https://www.govinfo.gov/link/plaw/115/public/31), May 5, 2017, [131 Stat. 829](https://www.govinfo.gov/link/statute/131/829).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Definitions For definition of “congressional intelligence committees” as used in this section, see section 2 of div. N of Pub. L. 115–31, set out as a note under section 3003 of this title.

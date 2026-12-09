@@ -3,9 +3,9 @@ title: "Section 905 - Congressional Record: additional insertions"
 usc_title: 44
 usc_section: "905"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 905"
-generated_at: "2026-11-23T21:26:18.383Z"
+generated_at: "2026-12-06T16:16:34.293Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Joint Committee on Printing shall provide for printing in the daily Record t
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1256](https://www.govinfo.gov/link/statute/82/1256).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 182c (Aug. 2, 1946, ch. 753, title II, § 221, 60 Stat. 837).

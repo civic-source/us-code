@@ -3,15 +3,15 @@ title: "Section 1681a - Appointment of High Commissioner"
 usc_title: 48
 usc_section: "1681a"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1681a"
-generated_at: "2026-11-23T21:26:38.019Z"
+generated_at: "2026-12-06T16:16:48.573Z"
 status: "active"
 ---
 
 # § 1681a. Appointment of High Commissioner
 
-Any appointment made on or after May 10, 1967 , to the office of the High Commissioner of the Trust Territory of the Pacific Islands shall be made by the President by and with the advice and consent of the Senate.
+Any appointment made on or after May 10, 1967, to the office of the High Commissioner of the Trust Territory of the Pacific Islands shall be made by the President by and with the advice and consent of the Senate.
 
 
 ## Source Credit

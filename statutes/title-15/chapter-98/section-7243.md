@@ -3,18 +3,18 @@ title: "Section 7243 - Forfeiture of certain bonuses and profits"
 usc_title: 15
 usc_section: "7243"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7243"
-generated_at: "2026-11-23T21:25:40.049Z"
+generated_at: "2026-12-06T16:15:58.705Z"
 status: "active"
 ---
 
 # § 7243. Forfeiture of certain bonuses and profits
 
-- **(a)** If an issuer is required to prepare an accounting restatement due to the material noncompliance of the issuer, as a result of misconduct, with any financial reporting requirement under the securities laws, the chief executive officer and chief financial officer of the issuer shall reimburse the issuer for—
+- **(a)** Additional compensation prior to noncompliance with Commission financial reporting requirements If an issuer is required to prepare an accounting restatement due to the material noncompliance of the issuer, as a result of misconduct, with any financial reporting requirement under the securities laws, the chief executive officer and chief financial officer of the issuer shall reimburse the issuer for—
   - **(1)** any bonus or other incentive-based or equity-based compensation received by that person from the issuer during the 12-month period following the first public issuance or filing with the Commission (whichever first occurs) of the financial document embodying such financial reporting requirement; and
   - **(2)** any profits realized from the sale of securities of the issuer during that 12-month period.
-- **(b)** The Commission may exempt any person from the application of subsection (a), as it deems necessary and appropriate.
+- **(b)** Commission exemption authority The Commission may exempt any person from the application of subsection (a), as it deems necessary and appropriate.
 
 ## Source Credit
 

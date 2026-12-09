@@ -3,11 +3,16 @@ title: "Section 21 - Omitted"
 usc_title: 25
 usc_section: "21"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 21"
-generated_at: "2026-11-23T21:25:54.598Z"
+generated_at: "2026-12-06T16:16:10.098Z"
 status: "omitted"
 ---
 
 # § 1300d–21. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 105–387, § 2, Nov. 13, 1998, 112 Stat. 3471, which set out definitions, was omitted from the Code as being of special and not general application.

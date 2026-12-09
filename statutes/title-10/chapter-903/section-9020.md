@@ -3,9 +3,9 @@ title: "Section 9020 - Inspector General"
 usc_title: 10
 usc_section: "9020"
 chapter: 903
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9020"
-generated_at: "2026-11-23T21:25:32.971Z"
+generated_at: "2026-12-06T16:15:51.766Z"
 status: "active"
 ---
 
@@ -19,10 +19,14 @@ status: "active"
 - **(d)** The Inspector General shall cooperate fully with the Inspector General of the Department of Defense in connection with the performance of any duty or function by the Inspector General of the Department of Defense under chapter 4 of title 5 regarding the Department of the Air Force.
 - **(e)** The Inspector General shall have such deputies and assistants as the Secretary of the Air Force may prescribe. Each such deputy and assistant shall be an officer detailed by the Secretary to that position from the officers of the Air Force or the Space Force for a tour of duty of not more than four years, under a procedure prescribed by the Secretary.
 
-In general
-
-Provisions of law
-
 ## Source Credit
 
 *(Added [Pub. L. 99–433, title V, § 521(a)(5)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1059](https://www.govinfo.gov/link/statute/100/1059), § 8020; renumbered § 9020, [Pub. L. 115–232, div. A, title VIII, § 806(c)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1833](https://www.govinfo.gov/link/statute/132/1833); amended [Pub. L. 116–283, div. A, title IX, § 923(b)(4)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3808](https://www.govinfo.gov/link/statute/134/3808); [Pub. L. 117–286, § 4(b)(32)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4346](https://www.govinfo.gov/link/statute/136/4346); [Pub. L. 118–31, div. A, title XVII, § 1741(a)(7)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 680](https://www.govinfo.gov/link/statute/137/680).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2023—Subsec. (a). Pub. L. 118–31 struck out “the general, flag, or equivalent officers of” before “the Space Force”. 2022—Subsec. (d). Pub. L. 117–286 substituted “chapter 4 of title 5” for “the Inspector General Act of 1978 (5 U.S.C. App. 3)”. 2021—Subsec. (a). Pub. L. 116–283, § 923(b)(4)(A), inserted “Department of the” after “Inspector General of the” and “or the general, flag, or equivalent officers of the Space Force” after “general officers of the Air Force”. Subsec. (b). Pub. L. 116–283, § 923(b)(4)(B)(i), substituted “, the Chief of Staff of the Air Force, or the Chief of Space Operations” for “or the Chief of Staff”. Subsec. (b)(1). Pub. L. 116–283, § 923(b)(4)(B)(ii), inserted “Department of the” before “Air Force”. Subsec. (b)(2). Pub. L. 116–283, § 923(b)(4)(B)(iii), substituted “, the Chief of Staff, or the Chief of Space Operations” for “or the Chief of Staff”. Subsec. (e). Pub. L. 116–283, § 923(b)(4)(C), inserted “or the Space Force” before “for a tour of duty”. 2018—Pub. L. 115–232 renumbered section 8020 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Service of Incumbents in Certain Positions Without Reappointment Pub. L. 116–283, div. A, title IX, § 923(f), Jan. 1, 2021, 134 Stat. 3820, provided that: “(1) In general.— The individual serving in a position under a provision of law specified in paragraph (2) as of the date of the enactment of this Act [Jan. 1, 2021] may continue to serve in such position after that date without further appointment as otherwise provided by such provision of law, notwithstanding the amendment of such provision of law by subsection (b). “(2) Provisions of law.— The provisions of law specified in this paragraph are the provisions of title 10, United States Code, as follows: “(A) Section 9020, relating to the Inspector General of the Department of the Air Force. “(B) Section 9036. [sic] relating to the Surgeon General of the Air Force. “(C) Section 9037(a), relating to the Judge Advocate General of the Air Force. “(D) Section 9037(d), relating to the Deputy Judge Advocate General of the Air Force. “(E) Section 9039, relating to the Chief of Chaplains for the Air Force and the Space Force.”

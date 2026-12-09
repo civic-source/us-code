@@ -3,11 +3,20 @@ title: "Section 465 - Transferred"
 usc_title: 25
 usc_section: "465"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 465"
-generated_at: "2026-11-23T21:25:54.583Z"
+generated_at: "2026-12-06T16:16:10.039Z"
 status: "transferred"
 ---
 
 # § 465. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 465 was editorially reclassified as section 5108 of this title.
+Statutory Notes and Related Subsidiaries
+Payson Band, Yavapai-Apache Indian Reservation Pub. L. 92–470, Oct. 6, 1972, 86 Stat. 783, which recognized the Payson Community of Yavapai-Apache Indians as a tribe and provided for the establishment of a reservation for the use and benefit of the tribe, was omitted from the Code as being of special and not general application.
+Rocky Boy’s Indian Reservation Pub. L. 85–773, Aug. 27, 1958, 72 Stat. 931, which designated certain lands for the exclusive use of the members of the Chippewa Cree Tribe of the Rocky Boy’s Reservation, Montana, was omitted from the Code as being of special and not general application.
+Seminole Indian Reservation Act July 20, 1956, ch. 645, 70 Stat. 581, which transferred to the Seminole Tribe equitable title to certain lands and provided for such lands to be held by the United States in trust for the tribe, was omitted from the Code as being of special and not general application.

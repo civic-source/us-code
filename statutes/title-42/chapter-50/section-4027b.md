@@ -3,24 +3,33 @@ title: "Section 4027b - Assessment of claims-paying ability"
 usc_title: 42
 usc_section: "4027b"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4027b"
-generated_at: "2026-11-23T21:26:32.623Z"
+generated_at: "2026-12-06T16:16:45.038Z"
 status: "active"
 ---
 
 # § 4027b. Assessment of claims-paying ability
 
-  - **(1)**
-    - **(A)**
-      - **(i)** Not later than September 30 of each year, the Administrator shall conduct an assessment of the ability of the National Flood Insurance Program to pay claims.
-      - **(ii)** The assessment under this paragraph for any year in which the Administrator exercises the authority under section 4055(a)(2) of this title , as added by this section, 1 1 See References in Text note below. to secure reinsurance of coverage provided by the National Flood Insurance Program from the private market shall include information relating the use of private sector reinsurance and reinsurance equivalents by the Administrator, whether or not the Administrator used the borrowing authority under section 4016 of this title .
-      - **(iii)** The Administrator shall conduct the first assessment required under this paragraph not later than September 30, 2012 .
-    - **(B)** In conducting an assessment under subparagraph (A), the Administrator shall take into consideration regional concentrations of coverage written by the National Flood Insurance Program, peak flood zones, and relevant mitigation measures.
-  - **(2)** The Administrator shall—
-    - **(A)** include the results of each assessment in the report required under section 4027a of this title ; and
-    - **(B)** not later than 30 days after the date on which the Administrator completes an assessment required under paragraph (1), make the results of the assessment available to the public.
+- **(1)** Assessment
+  - **(A)** Assessment required
+    - **(i)** In general Not later than September 30 of each year, the Administrator shall conduct an assessment of the ability of the National Flood Insurance Program to pay claims.
+    - **(ii)** Private market reinsurance The assessment under this paragraph for any year in which the Administrator exercises the authority under section 4055(a)(2) of this title, as added by this section,1 1 See References in Text note below. to secure reinsurance of coverage provided by the National Flood Insurance Program from the private market shall include information relating the use of private sector reinsurance and reinsurance equivalents by the Administrator, whether or not the Administrator used the borrowing authority under section 4016 of this title.
+    - **(iii)** First assessment The Administrator shall conduct the first assessment required under this paragraph not later than September 30, 2012.
+  - **(B)** Considerations In conducting an assessment under subparagraph (A), the Administrator shall take into consideration regional concentrations of coverage written by the National Flood Insurance Program, peak flood zones, and relevant mitigation measures.
+- **(2)** Annual report of the Administrator of activities under the National Flood Insurance Program The Administrator shall—
+  - **(A)** include the results of each assessment in the report required under section 4027a of this title; and
+  - **(B)** not later than 30 days after the date on which the Administrator completes an assessment required under paragraph (1), make the results of the assessment available to the public.
 
 ## Source Credit
 
 *([Pub. L. 112–141, div. F, title II, § 100232(e)](https://www.govinfo.gov/link/plaw/112/public/141), July 6, 2012, [126 Stat. 955](https://www.govinfo.gov/link/statute/126/955).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This section, referred to in par. (1)(A)(ii), means section 100232 of Pub. L. 112–141, which enacted this section and amended sections 4051, 4052, 4055, 4082, and 4121 of this title.
+Codification Section was enacted as part of the Biggert-Waters Flood Insurance Reform Act of 2012, and also as part of the Moving Ahead for Progress in the 21st Century Act, also known as the MAP–21, and not as part of the National Flood Insurance Act of 1968 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of terms used in this section, see section 4004 of this title.

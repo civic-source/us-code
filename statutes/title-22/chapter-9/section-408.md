@@ -3,9 +3,9 @@ title: "Section 408 - Use of land and naval forces to prevent exportation"
 usc_title: 22
 usc_section: "408"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 408"
-generated_at: "2026-11-23T21:25:58.386Z"
+generated_at: "2026-12-06T16:16:13.753Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President may employ such part of the land or naval forces of the United Sta
 ## Source Credit
 
 *(June 15, 1917, ch. 30, title VI, § 8, [40 Stat. 225](https://www.govinfo.gov/link/statute/40/225).)*
+
+## Notes
+
+Executive Documents
+Air Force For transfer of certain functions insofar as they pertain to the Air Force, and to the extent that they were not previously transferred to the Secretary of the Air Force from the Secretary of the Army, see Secretary of Defense Transfer Order No. 40 [App. A(1)], July 22, 1949.

@@ -3,9 +3,9 @@ title: "Section 203 - Functions transferred"
 usc_title: 6
 usc_section: "203"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 203"
-generated_at: "2026-11-23T21:25:25.763Z"
+generated_at: "2026-12-06T16:15:43.181Z"
 status: "active"
 ---
 
@@ -13,11 +13,11 @@ status: "active"
 
 In accordance with subchapter XII (relating to transition provisions), there shall be transferred to the Secretary the functions, personnel, assets, and liabilities of—
 
-  - **(1)** the United States Customs Service of the Department of the Treasury, including the functions of the Secretary of the Treasury relating thereto;
-  - **(2)** the Transportation Security Administration of the Department of Transportation, including the functions of the Secretary of Transportation, and of the Under Secretary of Transportation for Security, relating thereto;
-  - **(3)** the Federal Protective Service of the General Services Administration, including the functions of the Administrator of General Services relating thereto;
-  - **(4)** the Federal Law Enforcement Training Center of the Department of the Treasury; and
-  - **(5)** the Office for Domestic Preparedness of the Office of Justice Programs, including the functions of the Attorney General relating thereto.
+- **(1)** the United States Customs Service of the Department of the Treasury, including the functions of the Secretary of the Treasury relating thereto;
+- **(2)** the Transportation Security Administration of the Department of Transportation, including the functions of the Secretary of Transportation, and of the Under Secretary of Transportation for Security, relating thereto;
+- **(3)** the Federal Protective Service of the General Services Administration, including the functions of the Administrator of General Services relating thereto;
+- **(4)** the Federal Law Enforcement Training Center of the Department of the Treasury; and
+- **(5)** the Office for Domestic Preparedness of the Office of Justice Programs, including the functions of the Attorney General relating thereto.
 
 ## Source Credit
 

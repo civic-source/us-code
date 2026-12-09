@@ -3,9 +3,9 @@ title: "Section 2104 - Imports"
 usc_title: 15
 usc_section: "2104"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2104"
-generated_at: "2026-11-23T21:25:39.915Z"
+generated_at: "2026-12-06T16:15:58.533Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any item imported into the United States in violation of section 2101(a) or (b) 
 ## Source Credit
 
 *([Pub. L. 93–167, § 5](https://www.govinfo.gov/link/plaw/93/public/167), Nov. 29, 1973, [87 Stat. 687](https://www.govinfo.gov/link/statute/87/687).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable only to imitation political items and imitation numismatic items manufactured after Nov. 29, 1973, see section 8 of Pub. L. 93–167, set out as a note under section 2101 of this title.

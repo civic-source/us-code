@@ -3,27 +3,27 @@ title: "Section 7544 - Program authorized"
 usc_title: 20
 usc_section: "7544"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7544"
-generated_at: "2026-11-23T21:25:47.593Z"
+generated_at: "2026-12-06T16:16:03.890Z"
 status: "active"
 ---
 
 # § 7544. Program authorized
 
-- **(a)**
-  - **(1)** The Secretary is authorized to make grants to, or enter into contracts with—
+- **(a)** General authority
+  - **(1)** Grants and contracts The Secretary is authorized to make grants to, or enter into contracts with—
     - **(A)** Alaska Native organizations with experience operating programs that fulfill the purposes of this part;
     - **(B)** Alaska Native organizations that do not have the experience described in subparagraph (A) but are in partnership with—
       - **(i)** a State educational agency or a local educational agency; or
       - **(ii)** an Alaska Native organization that operates a program that fulfills the purposes of this part;
     - **(C)** an entity located in Alaska, and predominately governed by Alaska Natives, that does not meet the definition of an Alaska Native organization under this part but—
       - **(i)** has experience operating programs that fulfill the purposes of this part; and
-      - **(ii)** is granted an official charter or sanction, as described in the definition of a tribal organization under section 5304 of title 25 , from at least one Alaska Native tribe or Alaska Native organization to carry out programs that meet the purposes of this part.
-  - **(2)** Activities provided through the programs carried out under this part shall include the following:
+      - **(ii)** is granted an official charter or sanction, as described in the definition of a tribal organization under section 5304 of title 25, from at least one Alaska Native tribe or Alaska Native organization to carry out programs that meet the purposes of this part.
+  - **(2)** Mandatory activities Activities provided through the programs carried out under this part shall include the following:
     - **(A)** The development and implementation of plans, methods, strategies, and activities to improve the educational outcomes of Alaska Natives.
     - **(B)** The collection of data to assist in the evaluation of the programs carried out under this part.
-  - **(3)** Activities provided through programs carried out under this part may include the following:
+  - **(3)** Permissible activities Activities provided through programs carried out under this part may include the following:
     - **(A)** The development of curricula and programs that address the educational needs of Alaska Native students, including the following:
       - **(i)** Curriculum materials that are culturally informed and reflect the cultural diversity, languages, history, or the contributions of Alaska Native people, including curricula intended to preserve and promote Alaska Native culture.
       - **(ii)** Instructional programs that make use of Alaska Native languages and cultures.
@@ -36,7 +36,7 @@ status: "active"
       - **(i)** the development and operation of home visiting programs for Alaska Native preschool children, to ensure the active involvement of parents in their children’s education from the earliest ages;
       - **(ii)** training, education, and support, including in-home visitation, for parents and caregivers of Alaska Native children to improve parenting and caregiving skills (including skills relating to discipline and cognitive development, reading readiness, observation, storytelling, and critical thinking);
       - **(iii)** family literacy services;
-      - **(iv)** activities carried out under the Head Start Act ( 42 U.S.C. 9831 et seq.);
+      - **(iv)** activities carried out under the Head Start Act (42 U.S.C. 9831 et seq.);
       - **(v)** programs for parents and their infants, from the prenatal period of the infant through age 3;
       - **(vi)** early childhood education programs; and
       - **(vii)** native language immersion within early childhood education programs, Head Start, or preschool programs.
@@ -68,8 +68,18 @@ status: "active"
     - **(L)** Support for the development and operational activities of regional vocational schools in rural areas of Alaska to provide students with necessary resources to prepare for skilled employment opportunities.
     - **(M)** Regional leadership academies that demonstrate effectiveness in building respect and understanding, and fostering a sense of Alaska Native identity in Alaska Native students to promote their pursuit of and success in completing higher education or career training.
     - **(N)** Other activities, consistent with the purposes of this part, to meet the educational needs of Alaska Native children and adults.
-- **(b)** There are authorized to be appropriated to carry out this section $31,453,000 for each of fiscal years 2017 through 2020.
+- **(b)** Authorization of appropriations There are authorized to be appropriated to carry out this section $31,453,000 for each of fiscal years 2017 through 2020.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title VI, § 6304](https://www.govinfo.gov/link/plaw/89/public/10), formerly title VII, § 7304, as added [Pub. L. 107–110, title VII, § 701](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1943](https://www.govinfo.gov/link/statute/115/1943); amended [Pub. L. 108–11, title II, § 2504](https://www.govinfo.gov/link/plaw/108/public/11), Apr. 16, 2003, [117 Stat. 599](https://www.govinfo.gov/link/statute/117/599); renumbered title VI, § 6304, and amended [Pub. L. 114–95, title VI](https://www.govinfo.gov/link/plaw/114/public/95), §§ 6001(a), (b)(1), 6004(c), Dec. 10, 2015, [129 Stat. 2046](https://www.govinfo.gov/link/statute/129/2046), 2068; [Pub. L. 115–224, title III, § 302(3)](https://www.govinfo.gov/link/plaw/115/public/224), July 31, 2018, [132 Stat. 1623](https://www.govinfo.gov/link/statute/132/1623).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Head Start Act, referred to in subsec. (a)(3)(C)(iv), is subchapter B (§ 635 et seq.) of chapter 8 of subtitle A of title VI of Pub. L. 97–35, Aug. 13, 1981, 95 Stat. 499, which is classified generally to subchapter II (§ 9831 et seq.) of chapter 105 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 9801 of Title 42 and Tables.
+Prior Provisions A prior section 7544, Pub. L. 89–10, title VII, § 7304, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3740, related to State allocations, prior to the general amendment of former subchapter VII of this chapter by Pub. L. 107–110.
+Amendments 2018—Subsec. (a)(3)(K). Pub. L. 115–224 struck out “tech-prep,” before “mentoring,”. 2015—Pub. L. 114–95, § 6004(c), amended section generally. Prior to amendment, section related to program authorized, consisting of subsecs. (a) to (d). 2003—Subsec. (a)(2)(P). Pub. L. 108–11 substituted “operated by” for “such as”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–224 effective July 1, 2019, see section 4 of Pub. L. 115–224, set out as a note under section 2301 of this title.
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

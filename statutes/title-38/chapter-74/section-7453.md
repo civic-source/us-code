@@ -3,9 +3,9 @@ title: "Section 7453 - Nurses: additional pay"
 usc_title: 38
 usc_section: "7453"
 chapter: 74
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7453"
-generated_at: "2026-11-23T21:26:16.878Z"
+generated_at: "2026-12-06T16:16:31.790Z"
 status: "active"
 ---
 
@@ -43,3 +43,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–40, title IV, § 401(b)(4)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 232](https://www.govinfo.gov/link/statute/105/232); amended [Pub. L. 103–446, title XII, § 1201(e)(24)](https://www.govinfo.gov/link/plaw/103/public/446), (g)(6), Nov. 2, 1994, [108 Stat. 4686](https://www.govinfo.gov/link/statute/108/4686), 4687; [Pub. L. 111–163, title VI, § 601(k)(1)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1171](https://www.govinfo.gov/link/statute/124/1171).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 4107(e) of this title prior to the repeal of that section as part of the complete revision of chapter 73 of this title by Pub. L. 102–40.
+Amendments 2010—Subsec. (a). Pub. L. 111–163, § 601(k)(1)(A), substituted “a full-time nurse or part-time nurse” for “a nurse”. Subsec. (b). Pub. L. 111–163, § 601(k)(1)(B), struck out “on a tour of duty” after “performing service” and substituted “hour of such service” for “hour of service on such tour”, “at least four hours of such service” for “at least four hours of such tour”, and “less than four hours of such service” for “less than four hours of such tour”. Subsec. (c). Pub. L. 111–163, § 601(k)(1)(C), struck out “on a tour of duty” after “performing service” and substituted “such service” for “service on such tour”. Subsec. (e)(1). Pub. L. 111–163, § 601(k)(1)(D)(i), substituted “eight consecutive hours” for “eight hours in a day”. Subsec. (e)(5)(A). Pub. L. 111–163, § 601(k)(1)(D)(ii), substituted “period of service” for “tour of duty”. 1994—Subsecs. (f), (g). Pub. L. 103–446, § 1201(e)(24), substituted “subsection (b), (c), (d), or (e)” for “subsections (b), (c), (d), or (e)”. Subsec. (i)(3). Pub. L. 103–446, § 1201(g)(6), struck out “of title 5” before period at end.

@@ -1,13 +1,17 @@
 ---
-title: "Section 463 - Repealed. May 25, 1926, ch. 383, § 47 , 44 Stat. 650"
+title: "Section 463 - Repealed. May 25, 1926, ch. 383, § 47, 44 Stat. 650"
 usc_title: 43
 usc_section: "463"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 463"
-generated_at: "2026-11-23T21:26:19.782Z"
+generated_at: "2026-12-06T16:16:34.909Z"
 status: "repealed"
 ---
 
-# § 463. Repealed. May 25, 1926, ch. 383, § 47 , 44 Stat. 650
+# § 463. Repealed. May 25, 1926, ch. 383, § 47, 44 Stat. 650
 
+
+## Notes
+
+Section, act Dec. 5, 1924, ch. 4, § 4, subsec. E, 43 Stat. 702, related to notices concerning construction charges.

@@ -1,13 +1,23 @@
 ---
-title: "Section 395 - Repealed. Pub. L. 94–455, title XIX, § 1901(a)(55) , Oct. 4, 1976 , 90 Stat. 1773 ]"
+title: "Section 395 - Repealed. Pub. L. 94–455, title XIX, § 1901(a)(55), Oct. 4, 1976, 90 Stat. 1773]"
 usc_title: 26
 usc_section: "395"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 395"
-generated_at: "2026-11-23T21:26:06.162Z"
+generated_at: "2026-12-06T16:16:22.316Z"
 status: "repealed"
 ---
 
-# [§§ 391 to 395. Repealed. Pub. L. 94–455, title XIX, § 1901(a)(55) , Oct. 4, 1976 , 90 Stat. 1773 ]
+# [§§ 391 to 395. Repealed. Pub. L. 94–455, title XIX, § 1901(a)(55), Oct. 4, 1976, 90 Stat. 1773]
 
+
+## Notes
+
+Section 391, acts Aug. 16, 1954, ch. 736, 68A Stat. 131; Sept. 2, 1958, Pub. L. 85–866, title I, § 22(a), 72 Stat. 1620, related to effective date of section 301 et seq. of this title.
+Section 392, act Aug. 16, 1954, ch. 736, 68A Stat. 131, related to effective date of section 331 et seq. of this title.
+Section 393, act Aug. 16, 1954, ch. 736, 68A Stat. 132, related to effective date of section 351 et seq. of this title.
+Section 394, act Aug. 16, 1954, ch. 736, 68A Stat. 133, related to effective date of section 381 et seq. of this title.
+Section 395, act Aug. 16, 1954, ch. 736, 68A Stat. 133, related to special rules for application of this subchapter.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective for taxable years beginning after Dec. 31, 1976, see section 1901(d) of Pub. L. 94–455, set out as an Effective Date of 1976 Amendment note under section 2 of this title.

@@ -1,13 +1,19 @@
 ---
-title: "Section 20 - Repealed. Pub. L. 97–35, title XXI, § 2113(k) , Aug. 13, 1981 , 95 Stat. 795"
+title: "Section 20 - Repealed. Pub. L. 97–35, title XXI, § 2113(k), Aug. 13, 1981, 95 Stat. 795"
 usc_title: 42
 usc_section: "20"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 20"
-generated_at: "2026-11-23T21:26:31.299Z"
+generated_at: "2026-12-06T16:16:43.887Z"
 status: "repealed"
 ---
 
-# § 1320c–20. Repealed. Pub. L. 97–35, title XXI, § 2113(k) , Aug. 13, 1981 , 95 Stat. 795
+# § 1320c–20. Repealed. Pub. L. 97–35, title XXI, § 2113(k), Aug. 13, 1981, 95 Stat. 795
 
+
+## Notes
+
+Section, act Aug. 14, 1935, ch. 531, title XI, § 1171, as added Oct. 25, 1977, Pub. L. 95–142, § 5(d)(2)(D), 91 Stat. 1186, set forth provisions respecting Federal-State relations regarding memorandum of understanding between Organization and State agency.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal applicable to agreements with Professional Standards Review Organizations entered into on or after Oct. 1, 1981, see section 2113(o) of Pub. L. 97–35, set out as an Effective Date of 1981 Amendment note under section 1396a of this title.

@@ -3,15 +3,15 @@ title: "Section 6611 - Findings and purposes"
 usc_title: 7
 usc_section: "6611"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6611"
-generated_at: "2026-11-23T21:25:28.395Z"
+generated_at: "2026-12-06T16:15:46.493Z"
 status: "active"
 ---
 
 # § 6611. Findings and purposes
 
-- **(a)** The Congress finds that—
+- **(a)** Findings The Congress finds that—
   - **(1)** the economic well-being of rural America is vital to our national growth and prosperity;
   - **(2)** the economic well-being of many rural communities depends upon the goods and services that are derived from National Forest System land;
   - **(3)** the economies of many of these communities suffer from a lack of industrial and business diversity;
@@ -19,11 +19,16 @@ status: "active"
   - **(5)** the Forest Service has expertise and resources that could be directed to promote modernization and economic diversification of existing industries and services based on natural resources;
   - **(6)** the Forest Service has the technical expertise to provide leadership, in cooperation with other governmental agencies and the private sector, to assist rural communities dependent upon National Forest System land resources to upgrade existing industries and diversify by developing new economic activity in non-forest-related industries; and
   - **(7)** technical assistance, training, education, and other assistance provided by the Department of Agriculture can be targeted to provide immediate help to those rural communities in greatest need.
-- **(b)** The purposes of this subchapter are—
+- **(b)** Purposes The purposes of this subchapter are—
   - **(1)** to provide assistance to rural communities that are located in or near National Forest System land and that are economically dependent upon natural resources or are likely to be economically disadvantaged by Federal or private sector land management practices;
   - **(2)** to aid in diversifying such communities’ economic bases; and
   - **(3)** to improve the economic, social, and environmental well-being of rural America.
 
 ## Source Credit
 
-*([Pub. L. 101–624, title XXIII, § 2373](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 4046](https://www.govinfo.gov/link/statute/104/4046); [Pub. L. 106–113, div. B, § 1000(a)(3) [title III, § 345(a)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–203.)*
+*([Pub. L. 101–624, title XXIII, § 2373](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 4046](https://www.govinfo.gov/link/statute/104/4046); [Pub. L. 106–113, div. B, § 1000(a)(3) \[title III, § 345(a)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1535](https://www.govinfo.gov/link/statute/113/1535), 1501A–203.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1999—Subsec. (a)(2). Pub. L. 106–113, § 1000(a)(3) [title III, § 345(a)(1)(A)], substituted “National Forest System land;” for “national forests;”. Subsec. (a)(4). Pub. L. 106–113, § 1000(a)(3) [title III, § 345(a)(1)(B)], substituted “National Forest System land” for “the national forests”. Subsec. (a)(5). Pub. L. 106–113, § 1000(a)(3) [title III, § 345(a)(1)(C)], substituted “natural resources;” for “forest resources;”. Subsec. (a)(6). Pub. L. 106–113, § 1000(a)(3) [title III, § 345(a)(1)(D)], substituted “National Forest System land resources” for “national forest resources”. Subsec. (b)(1). Pub. L. 106–113, § 1000(a)(3) [title III, § 345(a)(2)], substituted “National Forest System land” for “national forests” and “natural resources” for “forest resources”.

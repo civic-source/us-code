@@ -1,13 +1,19 @@
 ---
-title: "Section 1598 - Repealed. June 25, 1948, ch. 645, § 21 , 62 Stat. 862 , eff. Sept. 1, 1948"
+title: "Section 1598 - Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff. Sept. 1, 1948"
 usc_title: 19
 usc_section: "1598"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1598"
-generated_at: "2026-11-23T21:25:42.731Z"
+generated_at: "2026-12-06T16:16:01.531Z"
 status: "repealed"
 ---
 
-# §§ 1596 to 1598. Repealed. June 25, 1948, ch. 645, § 21 , 62 Stat. 862 , eff. Sept. 1, 1948
+# §§ 1596 to 1598. Repealed. June 25, 1948, ch. 645, § 21, 62 Stat. 862, eff. Sept. 1, 1948
 
+
+## Notes
+
+Section 1596, act June 17, 1930, ch. 497, title IV, § 596, 46 Stat. 752, related to buildings on boundary. See section 547 of Title 18, Crimes and Criminal Procedure.
+Section 1597, act June 17, 1930, ch. 497, title IV, § 597, 46 Stat. 752, related to fraudulent treatment of goods in warehouses. See section 548 of Title 18.
+Section 1598, acts June 17, 1930, ch. 497, title IV, § 598, 46 Stat. 752; June 25, 1938, ch. 679, § 26, 52 Stat. 1089, related to offenses concerning seals and unlawful removal of goods from custom custody. See section 549 of Title 18.

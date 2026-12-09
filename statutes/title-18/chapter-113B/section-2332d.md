@@ -3,16 +3,16 @@ title: "Section 2332d - Financial transactions"
 usc_title: 18
 usc_section: "2332d"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2332d"
-generated_at: "2026-11-23T21:25:44.146Z"
+generated_at: "2026-12-06T16:16:04.869Z"
 status: "active"
 ---
 
 # § 2332d. Financial transactions
 
-- **(a)** Except as provided in regulations issued by the Secretary of the Treasury, in consultation with the Secretary of State, whoever, being a United States person, knowing or having reasonable cause to know that a country is designated under section 6(j) 1 1 See References in Text note below. of the Export Administration Act of 1979 (50 U.S.C. App. 2405) as a country supporting international terrorism, engages in a financial transaction with the government of that country, shall be fined under this title, imprisoned for not more than 10 years, or both.
-- **(b)** As used in this section—
+- **(a)** Offense.— Except as provided in regulations issued by the Secretary of the Treasury, in consultation with the Secretary of State, whoever, being a United States person, knowing or having reasonable cause to know that a country is designated under section 6(j) 1 1 See References in Text note below. of the Export Administration Act of 1979 (50 U.S.C. App. 2405) as a country supporting international terrorism, engages in a financial transaction with the government of that country, shall be fined under this title, imprisoned for not more than 10 years, or both.
+- **(b)** Definitions.— As used in this section—
   - **(1)** the term “financial transaction” has the same meaning as in section 1956(c)(4); and
   - **(2)** the term “United States person” means any—
     - **(A)** United States citizen or national;
@@ -20,10 +20,16 @@ status: "active"
     - **(C)** juridical person organized under the laws of the United States; or
     - **(D)** any person in the United States.
 
-Offense
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 104–132, title III, § 321(a)](https://www.govinfo.gov/link/plaw/104/public/132), Apr. 24, 1996, [110 Stat. 1254](https://www.govinfo.gov/link/statute/110/1254); amended [Pub. L. 107–273, div. B, title IV, § 4002(a)(5)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1806](https://www.govinfo.gov/link/statute/116/1806).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 6(j) of the Export Administration Act of 1979, referred to in subsec. (a), was classified to section 2405(j) of the former Appendix to Title 50, War and National Defense, prior to editorial reclassification and renumbering as section 4605(j) of Title 50, and was repealed by Pub. L. 115–232, div. A, title XVII, § 1766(a), Aug. 13, 2018, 132 Stat. 2232. For provisions similar to those of former section 4605(j) of Title 50, see section 4813(c) of Title 50, as enacted by Pub. L. 115–232.
+Codification Another section 2332d was renumbered section 2332e of this title.
+Amendments 2002—Subsec. (a). Pub. L. 107–273 inserted “of 1979” after “Export Administration Act”.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 104–132, title III, § 321(c), Apr. 24, 1996, 110 Stat. 1254, provided that: “The amendments made by this section [enacting this section] shall become effective 120 days after the date of enactment of this Act [Apr. 24, 1996].”

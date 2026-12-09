@@ -3,9 +3,9 @@ title: "Section 748 - Conveyance by President to people of lands, buildings, etc
 usc_title: 48
 usc_section: "748"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 748"
-generated_at: "2026-11-23T21:26:37.973Z"
+generated_at: "2026-12-06T16:16:48.526Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The President may, from time to time, in his discretion, convey to the people of
 ## Source Credit
 
 *(Mar. 2, 1917, ch. 145, § 7, [39 Stat. 954](https://www.govinfo.gov/link/statute/39/954); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of proviso clause of section 7 of act Mar. 2, 1917. The text preceding the proviso clause of section 7 is classified to section 747 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.
+Executive Documents
+Delegation of Functions For delegation to Secretary of the Interior of authority vested in President by this section, see Ex. Ord. No. 10250, eff. June 5, 1951, 16 F.R. 5385, set out under section 301 of Title 3, The President.

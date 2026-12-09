@@ -3,9 +3,9 @@ title: "Section 1758 - Use of royalty-in-kind revenue by Minerals Management Ser
 usc_title: 30
 usc_section: "1758"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1758"
-generated_at: "2026-11-23T21:26:00.448Z"
+generated_at: "2026-12-06T16:16:16.170Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ That in fiscal year 2006 and thereafter, the MMS may under the royalty-in-kind p
 ## Source Credit
 
 *([Pub. L. 109–54, title I](https://www.govinfo.gov/link/plaw/109/public/54), Aug. 2, 2005, [119 Stat. 512](https://www.govinfo.gov/link/statute/119/512).)*
+
+## Notes
+
+Editorial Notes
+References in Text MMS, referred to in text, means the Minerals Management Service.
+Codification Section was enacted as part of the Department of the Interior, Environment, and Related Agencies Appropriations Act, 2006, and not as part of the Federal Oil and Gas Royalty Management Act of 1982 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Similar Provisions Similar provisions were contained in the following prior appropriation acts: Pub. L. 108–447, div. E, title I, Dec. 8, 2004, 118 Stat. 3053. Pub. L. 108–108, title I, Nov. 10, 2003, 117 Stat. 1255. Pub. L. 108–7, div. F, title I, Feb. 20, 2003, 117 Stat. 229. Pub. L. 107–63, title I, Nov. 5, 2001, 115 Stat. 428. Pub. L. 106–291, title I, Oct. 11, 2000, 114 Stat. 932.
+Executive Documents
+Transfer of Functions The Minerals Management Service was abolished and functions divided among the Office of Natural Resources Revenue, the Bureau of Ocean Energy Management, and the Bureau of Safety and Environmental Enforcement. See Secretary of the Interior Orders No. 3299 of May 19, 2010, and No. 3302 of June 18, 2010, and chapters II, V, and XII of title 30, Code of Federal Regulations, as revised by final rules of the Department of the Interior at 75 F.R. 61051 and 76 F.R. 64432.

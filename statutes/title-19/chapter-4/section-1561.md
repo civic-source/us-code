@@ -3,9 +3,9 @@ title: "Section 1561 - Public stores"
 usc_title: 19
 usc_section: "1561"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1561"
-generated_at: "2026-11-23T21:25:42.726Z"
+generated_at: "2026-12-06T16:16:01.523Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any premises owned or leased by the Government and used for the storage of merch
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 561, [46 Stat. 745](https://www.govinfo.gov/link/statute/46/745).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in act Sept. 21, 1922, ch. 356, title IV, § 561, 42 Stat. 978. That section was superseded by section 561 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.

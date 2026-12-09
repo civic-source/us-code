@@ -3,9 +3,9 @@ title: "Section 984 - Legal subdivisions mostly wet and unfit for cultivation"
 usc_title: 43
 usc_section: "984"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 984"
-generated_at: "2026-11-23T21:26:19.819Z"
+generated_at: "2026-12-06T16:16:34.963Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In making out lists and plats of the lands aforesaid all legal subdivisions, the
 ## Source Credit
 
 *(R.S. § 2481.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2481 derived from act Sept. 28, 1850, ch. 84, § 3, 9 Stat. 519.

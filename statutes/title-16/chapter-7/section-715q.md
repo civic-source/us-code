@@ -3,9 +3,9 @@ title: "Section 715q - Expenses of commission; authorization of appropriations"
 usc_title: 16
 usc_section: "715q"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 715q"
-generated_at: "2026-11-23T21:25:51.735Z"
+generated_at: "2026-12-06T16:16:07.312Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A sum sufficient to pay the necessary expenses of the commission and its members
 ## Source Credit
 
 *(Feb. 18, 1929, ch. 257, § 18, [45 Stat. 1225](https://www.govinfo.gov/link/statute/45/1225); [Pub. L. 87–812](https://www.govinfo.gov/link/plaw/87/public/812), Oct. 15, 1962, [76 Stat. 922](https://www.govinfo.gov/link/statute/76/922); [Pub. L. 108–271, § 8(b)](https://www.govinfo.gov/link/plaw/108/public/271), July 7, 2004, [118 Stat. 814](https://www.govinfo.gov/link/statute/118/814).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2004—Pub. L. 108–271 substituted “Government Accountability Office” for “General Accounting Office”. 1962—Pub. L. 87–812 increased annual expenditures from not more than $5,000 to not more than $7,500 and corrected a misspelling of “commission”.

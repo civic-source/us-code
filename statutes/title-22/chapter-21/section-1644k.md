@@ -3,9 +3,9 @@ title: "Section 1644k - Authorization of appropriations"
 usc_title: 22
 usc_section: "1644k"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1644k"
-generated_at: "2026-11-23T21:25:58.411Z"
+generated_at: "2026-12-06T16:16:13.807Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ There are hereby authorized to be appropriated such sums as may be necessary to 
 ## Source Credit
 
 *(Mar. 10, 1950, ch. 54, title VI, § 611, as added [Pub. L. 94–542](https://www.govinfo.gov/link/plaw/94/public/542), Oct. 18, 1976, [90 Stat. 2512](https://www.govinfo.gov/link/statute/90/2512).)*
+
+## Notes
+
+1 So in original. Probably should be “to”.

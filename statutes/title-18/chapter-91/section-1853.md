@@ -3,9 +3,9 @@ title: "Section 1853 - Trees cut or injured"
 usc_title: 18
 usc_section: "1853"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1853"
-generated_at: "2026-11-23T21:25:44.098Z"
+generated_at: "2026-12-06T16:16:04.818Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever unlawfully cuts, or wantonly injures or destroys any tree growing, stand
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 787](https://www.govinfo.gov/link/statute/62/787); [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 104 (Mar. 4, 1909, ch. 321, § 50, 35 Stat. 1098; June 25, 1910, ch. 431, § 6, 36 Stat. 857). Reference to persons aiding or procuring was deleted as unnecessary since such persons are made principals by section 2 of this title. Maximum fine was increased from $500 to $1,000 to conform to other comparable sections of this chapter. (See sections 1851 and 1852 of this title.) Minor changes were also made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000”.

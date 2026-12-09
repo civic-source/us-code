@@ -3,9 +3,9 @@ title: "Section 1703B - Access standards"
 usc_title: 38
 usc_section: "1703B"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1703B"
-generated_at: "2026-11-23T21:26:16.617Z"
+generated_at: "2026-12-06T16:16:31.446Z"
 status: "active"
 ---
 
@@ -38,13 +38,13 @@ status: "active"
     - **(C)** As part of any waiver request under subparagraph (A), a Third Party Administrator must include conclusive evidence and documentation that the access standards established under subsection (a) cannot be met because of scarcity of available providers or changes to the landscape of providers or facilities.
     - **(D)** In evaluating a waiver request under subparagraph (A), the Secretary shall consider the following:
       - **(i)** The number and geographic distribution of eligible health care providers available within the geographic area and specialty referenced in the waiver request.
-      - **(ii)** The prevailing market conditions within the geographic area and specialty referenced in the waiver request, which shall include the number and distribution of health care providers contracting with other health care plans (including commercial plans and the Medicare program under title XVIII of the Social Security Act ( 42 U.S.C. 1395 et seq.)) operating in the geographic area and specialty referenced in the waiver request.
+      - **(ii)** The prevailing market conditions within the geographic area and specialty referenced in the waiver request, which shall include the number and distribution of health care providers contracting with other health care plans (including commercial plans and the Medicare program under title XVIII of the Social Security Act (42 U.S.C. 1395 et seq.)) operating in the geographic area and specialty referenced in the waiver request.
       - **(iii)** Whether the service area is comprised of highly rural, rural, or urban areas or some combination of such areas.
       - **(iv)** How significantly the waiver request differs from the access standards established under subsection (a).
       - **(v)** The rates offered to providers in the geographic area covered by the waiver.
     - **(E)** The Secretary shall not consider inability to contract as a valid sole rationale for granting a waiver under subparagraph (A).
 - **(g)**
-  - **(1)** The Secretary shall publish in the Federal Register and on a publicly available internet website of the Department the designated access standards established under this section for purposes of section 1703(d)(1)(D) of this title .
+  - **(1)** The Secretary shall publish in the Federal Register and on a publicly available internet website of the Department the designated access standards established under this section for purposes of section 1703(d)(1)(D) of this title.
   - **(2)** The Secretary shall publish on a publicly available internet website of the Department the access standards established under subsection (a).
 - **(h)**
   - **(1)** Consistent with paragraphs (1)(D) and (3) of section 1703(d), covered veterans may contact the Department at any time to request a determination regarding whether they are eligible to receive care and services from a non-Department entity or provider based on the Department being unable to furnish such care and services in a manner that complies with the designated access standards established under this section.
@@ -56,16 +56,18 @@ status: "active"
   - **(1)** The term “appropriate committees of Congress” means—
     - **(A)** the Committee on Veterans’ Affairs and the Committee on Appropriations of the Senate; and
     - **(B)** the Committee on Veterans’ Affairs and the Committee on Appropriations of the House of Representatives.
-  - **(2)** The term “covered veterans” means veterans described in section 1703(b) of this title .
+  - **(2)** The term “covered veterans” means veterans described in section 1703(b) of this title.
   - **(3)** The term “inability to contract”, with respect to a Third Party Administrator, means the inability of the Third Party Administrator to successfully negotiate and establish a community care network contract with a provider or facility.
-  - **(4)** The term “Third Party Administrator” means an entity that manages a provider network and performs administrative services related to such network within the Veterans Community Care Program under section 1703 of this title .
-
-In General
-
-Periodic Review
-
-Clean Claims Defined
+  - **(4)** The term “Third Party Administrator” means an entity that manages a provider network and performs administrative services related to such network within the Veterans Community Care Program under section 1703 of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 115–182, title I, § 104(a)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1409](https://www.govinfo.gov/link/statute/132/1409); amended [Pub. L. 115–251, title II, § 211(a)(3)](https://www.govinfo.gov/link/plaw/115/public/251), Sept. 29, 2018, [132 Stat. 3174](https://www.govinfo.gov/link/statute/132/3174); [Pub. L. 117–328, div. U, title I, § 125(a)](https://www.govinfo.gov/link/plaw/117/public/328), Dec. 29, 2022, [136 Stat. 5416](https://www.govinfo.gov/link/statute/136/5416).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the Caring for Our Veterans Act of 2018, referred to in subsec. (d)(1), (2)(B), is the date of enactment of Pub. L. 115–182, which was approved June 6, 2018. The Social Security Act, referred to in subsec. (f)(3)(D)(ii), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title XVIII of the Act is classified generally to subchapter XVIII (§ 1395 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables.
+Amendments 2022—Subsecs. (f), (g). Pub. L. 117–328, § 125(a)(1), added subsecs. (f) and (g) and struck out former subsecs. (f) and (g) which read as follows: “(f) The Secretary shall ensure health care providers specified under section 1703(c) are able to comply with the applicable access standards established by the Secretary. “(g) The Secretary shall publish in the Federal Register and on an internet website of the Department the designated access standards established under this section for purposes of section 1703(d)(1)(D).” Subsec. (i)(3), (4). Pub. L. 117–328, § 125(a)(2), added pars. (3) and (4) 2018—Subsec. (i). Pub. L. 115–251 inserted introductory provisions, substituted “means” for “refers to” in par. (2), and realigned margins.
+Statutory Notes and Related Subsidiaries
+Publication of Clarifying Information for Non-Department of Veterans Affairs Providers Pub. L. 117–328, div. U, title I, § 143, Dec. 29, 2022, 136 Stat. 5424, provided that: “(a) In General.— The Secretary of Veterans Affairs shall publish on one or more publicly available internet websites of the Department of Veterans Affairs, including the main internet website regarding emergency care authorization for non-Department providers, the following information: “(1) A summary table or similar resource that provides a list of all authorities of the Department to authorize emergency care from non-Department providers and, for each such authority, the corresponding deadline for submission of claims. “(2) An illustrated summary of steps, such as a process map, with a checklist for the submission of clean claims that non-Department providers can follow to assure compliance with the claims-filing process of the Department. “(3) Contact information for the appropriate office or service line of the Department to address process questions from non-Department providers. “(b) Periodic Review.— Not less frequently than once every 180 days, the Secretary shall review the information published under subsection (a) to ensure that such information is current. “(c) Clean Claims Defined.— In this section, the term ‘clean claims’ means clean electronic claims and clean paper claims (as those terms are defined in section 1703D(i) of title 38, United States Code).”

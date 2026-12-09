@@ -3,17 +3,25 @@ title: "Section 1621t - Licensing"
 usc_title: 25
 usc_section: "1621t"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1621t"
-generated_at: "2026-11-23T21:25:54.621Z"
+generated_at: "2026-12-06T16:16:10.151Z"
 status: "active"
 ---
 
 # § 1621t. Licensing
 
-Licensed health professionals employed by a tribal health program shall be exempt, if licensed in any State, from the licensing requirements of the State in which the tribal health program performs the services described in the contract or compact of the tribal health program under the Indian Self-Determination and Education Assistance Act ( 25 U.S.C. 450 et seq.). 1 1 See References in Text note below.
+Licensed health professionals employed by a tribal health program shall be exempt, if licensed in any State, from the licensing requirements of the State in which the tribal health program performs the services described in the contract or compact of the tribal health program under the Indian Self-Determination and Education Assistance Act (25 U.S.C. 450 et seq.).1 1 See References in Text note below.
 
 
 ## Source Credit
 
 *([Pub. L. 94–437, title II, § 221](https://www.govinfo.gov/link/plaw/94/public/437), as added [Pub. L. 102–573, title II, § 215](https://www.govinfo.gov/link/plaw/102/public/573), Oct. 29, 1992, [106 Stat. 4559](https://www.govinfo.gov/link/statute/106/4559); amended [Pub. L. 111–148, title X, § 10221(a)](https://www.govinfo.gov/link/plaw/111/public/148), Mar. 23, 2010, [124 Stat. 935](https://www.govinfo.gov/link/statute/124/935).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Indian Self-Determination and Education Assistance Act (25 U.S.C. 450 et seq.), referred to in text, is Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, which was classified principally to subchapter II (§ 450 et seq.) of chapter 14 of this title prior to editorial reclassification as chapter 46 (§ 5301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Codification Amendment by Pub. L. 111–148 is based on section 134(a) of title I of S. 1790, One Hundred Eleventh Congress, as reported by the Committee on Indian Affairs of the Senate in Dec. 2009, which was enacted into law by section 10221(a) of Pub. L. 111–148.
+Amendments 2010—Pub. L. 111–148 amended section generally. Prior to amendment, section related to demonstration of electronic claims processing.

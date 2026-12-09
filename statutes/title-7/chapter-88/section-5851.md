@@ -3,16 +3,16 @@ title: "Section 5851 - Short title and purposes"
 usc_title: 7
 usc_section: "5851"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 5851"
-generated_at: "2026-11-23T21:25:28.371Z"
+generated_at: "2026-12-06T16:15:46.461Z"
 status: "active"
 ---
 
 # § 5851. Short title and purposes
 
-- **(a)** This subchapter may be cited as the “National Agricultural Weather Information System Act of 1990”.
-- **(b)** The purposes of this subchapter are—
+- **(a)** Short title This subchapter may be cited as the “National Agricultural Weather Information System Act of 1990”.
+- **(b)** Purposes The purposes of this subchapter are—
   - **(1)** to provide a nationally coordinated agricultural weather information system, based on the participation of universities, State programs, Federal agencies, and the private weather consulting sector, and aimed at meeting the weather and climate information needs of agricultural producers;
   - **(2)** to facilitate the collection, organization, and dissemination of advisory weather and climate information relevant to agricultural producers, through the participation of the private sector and otherwise;
   - **(3)** to provide for research and education on agricultural weather and climate information, aimed at improving the quality and quantity of weather and climate information available to agricultural producers, including research on short-term forecasts of thunderstorms and on extended weather forecasting techniques and models;

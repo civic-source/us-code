@@ -3,9 +3,9 @@ title: "Section 420 - Control and direction of plates and dies; expense of issue
 usc_title: 12
 usc_section: "420"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 420"
-generated_at: "2026-11-23T21:25:36.794Z"
+generated_at: "2026-12-06T16:15:55.626Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The plates and dies to be procured by the Secretary of the Treasury for the prin
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 16 (par.), [38 Stat. 267](https://www.govinfo.gov/link/statute/38/267); [Pub. L. 103–325, title VI, § 602(g)(5)](https://www.govinfo.gov/link/plaw/103/public/325), Sept. 23, 1994, [108 Stat. 2293](https://www.govinfo.gov/link/statute/108/2293).)*
+
+## Notes
+
+Editorial Notes
+References in Text Phrase “herein provided for”, referred to in text, probably means as provided for in section 16 of act Dec. 23, 1913. For classification to this title of section 16, see Codification note set out under section 411 of this title.
+Codification Section is comprised of the ninth par. (formerly the tenth par.) of section 16 of act Dec. 23, 1913. For classification to this title of other pars. of section 16, see Codification note set out under section 411 of this title.
+Amendments 1994—Pub. L. 103–325, which directed amendment of “[t]he 10th undesignated paragraph of section 16 of the Federal Reserve Act (12 U.S.C. 420)” by substituting “Secretary of the Treasury” for “Comptroller of the Currency” and “Board of Governors of the Federal Reserve System” for “Federal Reserve Board”, was executed by making the substitutions in this section to reflect the probable intent of Congress.

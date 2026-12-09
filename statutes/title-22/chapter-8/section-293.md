@@ -1,13 +1,19 @@
 ---
-title: "Section 293 - Repealed. Pub. L. 88–94, § 2(a) , Aug. 12, 1963 , 77 Stat. 122"
+title: "Section 293 - Repealed. Pub. L. 88–94, § 2(a), Aug. 12, 1963, 77 Stat. 122"
 usc_title: 22
 usc_section: "293"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 293"
-generated_at: "2026-11-23T21:25:58.381Z"
+generated_at: "2026-12-06T16:16:13.750Z"
 status: "repealed"
 ---
 
-# § 293. Repealed. Pub. L. 88–94, § 2(a) , Aug. 12, 1963 , 77 Stat. 122
+# § 293. Repealed. Pub. L. 88–94, § 2(a), Aug. 12, 1963, 77 Stat. 122
 
+
+## Notes
+
+Section, acts May 7, 1926, ch. 250, § 2, 44 Stat. 404; May 29, 1928, ch. 876, § 2, 45 Stat. 971; June 19, 1952, ch. 446, § 1, 66 Stat. 140, established the Foreign Service Buildings Commission, prescribed its duties, abolished the prior commission, authorized the issuance of rules and regulations, required annual reports to Congress and provided for appointment of personnel.
+Statutory Notes and Related Subsidiaries
+Foreign Service Buildings Commission; References in Other Laws Pub. L. 88–94, § 2(g), Aug. 12, 1963, 77 Stat. 122, provided that: “All references to the Foreign Service Buildings Commission, originally established by the Foreign Service Buildings Act, 1926 [this chapter] in all laws of the United States are hereby repealed.”

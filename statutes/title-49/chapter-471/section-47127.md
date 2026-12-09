@@ -3,16 +3,16 @@ title: "Section 47127 - Ground transportation demonstration projects"
 usc_title: 49
 usc_section: "47127"
 chapter: 471
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47127"
-generated_at: "2026-11-23T21:26:40.984Z"
+generated_at: "2026-12-06T16:16:53.482Z"
 status: "active"
 ---
 
 # § 47127. Ground transportation demonstration projects
 
-- **(a)** To improve the airport and airway system of the United States consistent with regional airport system plans financed under section 13(b) of the Airport and Airway Development Act of 1970, the Secretary of Transportation may carry out ground transportation demonstration projects to improve ground access to air carrier airport terminals. The Secretary may carry out a demonstration project independently or by grant or contract, including an agreement with another department, agency, or instrumentality of the United States Government.
-- **(b)** In carrying out this section, the Secretary shall give priority to a demonstration project that—
+- **(a)** General Authority.— To improve the airport and airway system of the United States consistent with regional airport system plans financed under section 13(b) of the Airport and Airway Development Act of 1970, the Secretary of Transportation may carry out ground transportation demonstration projects to improve ground access to air carrier airport terminals. The Secretary may carry out a demonstration project independently or by grant or contract, including an agreement with another department, agency, or instrumentality of the United States Government.
+- **(b)** Priority.— In carrying out this section, the Secretary shall give priority to a demonstration project that—
   - **(1)** affects an airport in an area with an operating regional rapid transit system with existing facilities reasonably near the airport;
   - **(2)** includes connection of the airport terminal to that system;
   - **(3)** is consistent with and supports a regional airport system plan adopted by the planning agency for the region and submitted to the Secretary; and
@@ -20,13 +20,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 47127(a) | 49 App.:1713a(1). | July 12, 1976 , Pub. L. 94–353, § 23(a) , 90 Stat. 884 . |
+| 47127(a) | 49 App.:1713a(1). | July 12, 1976, Pub. L. 94–353, § 23(a), 90 Stat. 884. |
 | 47127(b) | 49 App.:1713a(2). |  |
 
-
-General Authority
-
-Priority
 
 Historical and Revision Notes
 
@@ -43,3 +39,9 @@ Pub. L. 94–353, § 23(a)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1277](https://www.govinfo.gov/link/statute/108/1277).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 47127(a) 49 App.:1713a(1). July 12, 1976, Pub. L. 94–353, § 23(a), 90 Stat. 884. 47127(b) 49 App.:1713a(2). In subsection (a), the words “To improve” are substituted for “which he determines will assist the improvement of” to eliminate unnecessary words. In subsection (b)(2), the word “facilities” is omitted as surplus.
+Editorial Notes
+References in Text Section 13(b) of the Airport and Airway Development Act of 1970, referred to in subsec. (a), is section 13(b) of Pub. L. 91–258, which was classified to section 1713(b) of former Title 49, Transportation, prior to repeal by Pub. L. 97–248, title V, § 523(a), Sept. 3, 1982, 96 Stat. 695.

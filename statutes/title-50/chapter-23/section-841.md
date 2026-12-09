@@ -3,9 +3,9 @@ title: "Section 841 - Findings and declarations of fact"
 usc_title: 50
 usc_section: "841"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 841"
-generated_at: "2026-11-23T21:26:38.908Z"
+generated_at: "2026-12-06T16:16:50.725Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Congress finds and declares that the Communist Party of the United States, a
 ## Source Credit
 
 *(Aug. 24, 1954, ch. 886, § 2, [68 Stat. 775](https://www.govinfo.gov/link/statute/68/775).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Communist Control Act of 1954, and not as part of the Internal Security Act of 1950 which comprises subchapters I to III of this chapter.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of this subchapter as the “Communist Control Act of 1954”, see section 1 of act Aug. 24, 1954, set out as a note under section 781 of this title.
+Separability Act Aug. 24, 1954, ch. 886, § 12, 68 Stat. 780, provided: “If any provision of this title [see Short Title note above] or the application thereof to any person or circumstances is held invalid, the remainder of the title and the application of such provisions to other persons or circumstances, shall not be affected thereby.” The use of the word “Act”, in place of the word “title” as used in section 12 of act of Aug. 24, 1954, quoted above, was probably intended, since that act is not divided into titles.

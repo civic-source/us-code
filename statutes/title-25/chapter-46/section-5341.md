@@ -3,9 +3,9 @@ title: "Section 5341 - Donations for Indians; use of gifts; annual report to Con
 usc_title: 25
 usc_section: "5341"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5341"
-generated_at: "2026-11-23T21:25:54.726Z"
+generated_at: "2026-12-06T16:16:10.419Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary of the Interior may accept donations of funds or other property fo
 ## Source Credit
 
 *(Feb. 14, 1931, ch. 171, [46 Stat. 1106](https://www.govinfo.gov/link/statute/46/1106); [Pub. L. 90–333](https://www.govinfo.gov/link/plaw/90/public/333), June 8, 1968, [82 Stat. 171](https://www.govinfo.gov/link/statute/82/171).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Johnson-O’Malley Act which comprises this subchapter, nor as part of the Indian Self-Determination and Education Assistance Act which comprises this chapter. Section was formerly classified to section 451 of this title prior to editorial reclassification and renumbering as this section.
+Amendments 1968—Pub. L. 90–333 expanded area of permissible uses to which Secretary may put donated property by substituting provisions allowing inclusion of programs otherwise authorized by law intended to benefit Indians for provisions limiting permissible uses to programs otherwise authorized by law only if it could be shown that property would benefit a particular Indian institution or individual, and inserted provisions for an annual report to Congress on donations received and allocations made from such donations.
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section relating to making an annual report to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 113 of House Document No. 103–7.

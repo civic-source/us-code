@@ -3,15 +3,15 @@ title: "Section 6065 - Requirements and factors for determining transition gover
 usc_title: 22
 usc_section: "6065"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6065"
-generated_at: "2026-11-23T21:25:58.677Z"
+generated_at: "2026-12-06T16:16:14.285Z"
 status: "active"
 ---
 
 # § 6065. Requirements and factors for determining transition government
 
-- **(a)** For the purposes of this chapter, a transition government in Cuba is a government that—
+- **(a)** Requirements For the purposes of this chapter, a transition government in Cuba is a government that—
   - **(1)** has legalized all political activity;
   - **(2)** has released all political prisoners and allowed for investigations of Cuban prisons by appropriate international human rights organizations;
   - **(3)** has dissolved the present Department of State Security in the Cuban Ministry of the Interior, including the Committees for the Defense of the Revolution and the Rapid Response Brigades; and
@@ -26,16 +26,21 @@ status: "active"
     - **(C)** allowing the establishment of independent trade unions as set forth in conventions 87 and 98 of the International Labor Organization, and allowing the establishment of independent social, economic, and political associations;
   - **(7)** does not include Fidel Castro or Raul Castro; and
   - **(8)** has given adequate assurances that it will allow the speedy and efficient distribution of assistance to the Cuban people.
-- **(b)** In addition to the requirements in subsection (a), in determining whether a transition government in Cuba is in power, the President shall take into account the extent to which that government—
+- **(b)** Additional factors In addition to the requirements in subsection (a), in determining whether a transition government in Cuba is in power, the President shall take into account the extent to which that government—
   - **(1)** is demonstrably in transition from a communist totalitarian dictatorship to representative democracy;
   - **(2)** has made public commitments to, and is making demonstrable progress in—
     - **(A)** effectively guaranteeing the rights of free speech and freedom of the press, including granting permits to privately owned media and telecommunications companies to operate in Cuba;
     - **(B)** permitting the reinstatement of citizenship to Cuban-born persons returning to Cuba;
     - **(C)** assuring the right to private property; and
-    - **(D)** taking appropriate steps to return to United States citizens (and entities which are 50 percent or more beneficially owned by United States citizens) property taken by the Cuban Government from such citizens and entities on or after January 1, 1959 , or to provide equitable compensation to such citizens and entities for such property;
+    - **(D)** taking appropriate steps to return to United States citizens (and entities which are 50 percent or more beneficially owned by United States citizens) property taken by the Cuban Government from such citizens and entities on or after January 1, 1959, or to provide equitable compensation to such citizens and entities for such property;
   - **(3)** has extradited or otherwise rendered to the United States all persons sought by the United States Department of Justice for crimes committed in the United States; and
   - **(4)** has permitted the deployment throughout Cuba of independent and unfettered international human rights monitors.
 
 ## Source Credit
 
 *([Pub. L. 104–114, title II, § 205](https://www.govinfo.gov/link/plaw/104/public/114), Mar. 12, 1996, [110 Stat. 811](https://www.govinfo.gov/link/statute/110/811).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 104–114, Mar. 12, 1996, 110 Stat. 785, known as the Cuban Liberty and Democratic Solidarity (LIBERTAD) Act of 1996, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 6021 of this title and Tables.

@@ -3,9 +3,9 @@ title: "Section 7815 - United Nations Commission on Human Rights"
 usc_title: 22
 usc_section: "7815"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7815"
-generated_at: "2026-11-23T21:25:58.729Z"
+generated_at: "2026-12-06T16:16:14.366Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 It is the sense of Congress that the United Nations has a significant role to play in promoting and improving human rights in North Korea, and that—
 
-  - **(1)** the United Nations Commission on Human Rights (UNCHR) has taken positive steps by adopting Resolution 2003/10 and Resolution 2004/13 on the situation of human rights in North Korea, and particularly by requesting the appointment of a Special Rapporteur on the situation of human rights in North Korea; and
-  - **(2)** the severe human rights violations within North Korea warrant country-specific attention and reporting by the United Nations Working Group on Arbitrary Detention, the Working Group on Enforced and Involuntary Disappearances, the Special Rapporteur on Extrajudicial, Summary, or Arbitrary Executions, the Special Rapporteur on the Right to Food, the Special Rapporteur on the Promotion and Protection of the Right to Freedom of Opinion and Expression, the Special Rapporteur on Freedom of Religion or Belief, and the Special Rapporteur on Violence Against Women.
+- **(1)** the United Nations Commission on Human Rights (UNCHR) has taken positive steps by adopting Resolution 2003/10 and Resolution 2004/13 on the situation of human rights in North Korea, and particularly by requesting the appointment of a Special Rapporteur on the situation of human rights in North Korea; and
+- **(2)** the severe human rights violations within North Korea warrant country-specific attention and reporting by the United Nations Working Group on Arbitrary Detention, the Working Group on Enforced and Involuntary Disappearances, the Special Rapporteur on Extrajudicial, Summary, or Arbitrary Executions, the Special Rapporteur on the Right to Food, the Special Rapporteur on the Promotion and Protection of the Right to Freedom of Opinion and Expression, the Special Rapporteur on Freedom of Religion or Belief, and the Special Rapporteur on Violence Against Women.
 
 ## Source Credit
 

@@ -1,13 +1,19 @@
 ---
-title: "Section 5060 - Repealed. Pub. L. 103–82, title III, § 368 , Sept. 21, 1993 , 107 Stat. 909"
+title: "Section 5060 - Repealed. Pub. L. 103–82, title III, § 368, Sept. 21, 1993, 107 Stat. 909"
 usc_title: 42
 usc_section: "5060"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5060"
-generated_at: "2026-11-23T21:26:32.716Z"
+generated_at: "2026-12-06T16:16:45.118Z"
 status: "repealed"
 ---
 
-# § 5060. Repealed. Pub. L. 103–82, title III, § 368 , Sept. 21, 1993 , 107 Stat. 909
+# § 5060. Repealed. Pub. L. 103–82, title III, § 368, Sept. 21, 1993, 107 Stat. 909
 
+
+## Notes
+
+Section, Pub. L. 93–113, title IV, § 420, Oct. 1, 1973, 87 Stat. 414; Pub. L. 96–143, § 13(a), Dec. 13, 1979, 93 Stat. 1080; Pub. L. 98–288, § 26, May 21, 1984, 98 Stat. 196, set out requirements for prescribing regulations.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1993, see section 392 of Pub. L. 103–82, set out as an Effective Date of 1993 Amendment note under section 4951 of this title.

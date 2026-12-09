@@ -1,13 +1,17 @@
 ---
-title: "Section 474 - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(1) , Dec. 23, 2022 , 136 Stat. 4165"
+title: "Section 474 - Repealed. Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(1), Dec. 23, 2022, 136 Stat. 4165"
 usc_title: 33
 usc_section: "474"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 474"
-generated_at: "2026-11-23T21:26:11.308Z"
+generated_at: "2026-12-06T16:16:27.307Z"
 status: "repealed"
 ---
 
-# § 474. Repealed. Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(1) , Dec. 23, 2022 , 136 Stat. 4165
+# § 474. Repealed. Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(1), Dec. 23, 2022, 136 Stat. 4165
 
+
+## Notes
+
+Section, act Mar. 6, 1896, ch. 49, §§ 1–3, 29 Stat. 54, 55; Apr. 26, 1906, ch. 1874, §§ 1, 2, 34 Stat. 136; Mar. 4, 1913, ch. 141, § 1, 37 Stat. 736; 1946 Reorg. Plan No. 3, §§ 101–104, eff. July 16, 1946, 11 F.R. 7875, 60 Stat. 1097; Aug. 4, 1949, ch. 393, §§ 1, 20, 63 Stat. 496, 561; Pub. L. 89–670, § 6(b)(1), Oct. 15, 1966, 80 Stat. 938, related to anchorage and general regulations for St. Marys River.

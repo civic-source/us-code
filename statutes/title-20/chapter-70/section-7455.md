@@ -3,11 +3,17 @@ title: "Section 7455 - Transferred"
 usc_title: 20
 usc_section: "7455"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7455"
-generated_at: "2026-11-23T21:25:47.587Z"
+generated_at: "2026-12-06T16:16:03.885Z"
 status: "transferred"
 ---
 
 # § 7455. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 89–10, title VII, § 7135, as added Pub. L. 107–110, title VII, § 701, Jan. 8, 2002, 115 Stat. 1928, which related to grants to Indian tribes for education administrative planning and development, was renumbered title VI, § 6132, of Pub. L. 89–10 by Pub. L. 114–95, title VI, §§ 6001(a), (b)(1), 6002(n)(2), Dec. 10, 2015, 129 Stat. 2046, 2057, and transferred to section 7452 of this title.
+Prior Provisions A prior section 7455, Pub. L. 89–10, title VII, § 7135, as added Pub. L. 103–382, title I, § 101, Oct. 20, 1994, 108 Stat. 3731, established National Clearinghouse for Bilingual Education, prior to the general amendment of former subchapter VII of this chapter by Pub. L. 107–110.

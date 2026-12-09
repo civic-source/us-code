@@ -3,9 +3,9 @@ title: "Section 325 - Examinations"
 usc_title: 12
 usc_section: "325"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 325"
-generated_at: "2026-11-23T21:25:36.783Z"
+generated_at: "2026-12-06T16:15:55.608Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ As a condition of membership such banks shall likewise be subject to examination
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 9 (par.), as added June 21, 1917, ch. 32, § 3, [40 Stat. 233](https://www.govinfo.gov/link/statute/40/233); amended Aug. 23, 1935, ch. 614, title II, § 203(a), [49 Stat. 704](https://www.govinfo.gov/link/statute/49/704).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the seventh par. of section 9 of act Dec. 23, 1913, as amended. The seventh par. constituted the fifth par. of section 9 in 1917 (40 Stat. 232), became the sixth par. in 1927 (44 Stat. 1229), and became the seventh par. in 1950 (64 Stat. 458). For further details, see Codification note set out under section 321 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Section 203(a) of act Aug. 23, 1935, changed name of Federal Reserve Board to Board of Governors of the Federal Reserve System.

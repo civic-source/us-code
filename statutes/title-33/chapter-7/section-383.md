@@ -3,9 +3,9 @@ title: "Section 383 - Resistance of pirates by merchant vessels"
 usc_title: 33
 usc_section: "383"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 383"
-generated_at: "2026-11-23T21:26:11.295Z"
+generated_at: "2026-12-06T16:16:27.282Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The commander and crew of any merchant vessel of the United States, owned wholly
 ## Source Credit
 
 *(R.S. § 4295.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4295 derived from acts Mar. 3, 1819, ch. 77, § 3, 3 Stat. 513; Jan. 30, 1823, ch. 7, 3 Stat. 721.

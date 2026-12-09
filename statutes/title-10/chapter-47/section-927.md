@@ -3,9 +3,9 @@ title: "Section 927 - Art. 127. Extortion"
 usc_title: 10
 usc_section: "927"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 927"
-generated_at: "2026-11-23T21:25:32.353Z"
+generated_at: "2026-12-06T16:15:50.654Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any person subject to this chapter who communicates threats to another person wi
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 927 | 50:721. | May 5, 1950, ch. 169, § 1 (Art. 127), 64 Stat. 141 . |
+| 927 | 50:721. | May 5, 1950, ch. 169, § 1 (Art. 127), 64 Stat. 141. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 74.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 927 50:721. May 5, 1950, ch. 169, § 1 (Art. 127), 64 Stat. 141. The words “of any description” are omitted as surplusage.

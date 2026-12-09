@@ -3,9 +3,9 @@ title: "Section 60506 - Sharing of climate related data"
 usc_title: 51
 usc_section: "60506"
 chapter: 605
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 60506"
-generated_at: "2026-11-23T21:26:42.560Z"
+generated_at: "2026-12-06T16:16:55.174Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator shall work to ensure that the Administration’s policies on t
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 60506 | 42 U.S.C. 17825(c) . | Pub. L. 110–422, title XI, § 1109(c) , Oct. 15, 2008 , 122 Stat. 4811 . |
+| 60506 | 42 U.S.C. 17825(c). | Pub. L. 110–422, title XI, § 1109(c), Oct. 15, 2008, 122 Stat. 4811. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Oct. 15, 2008
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3426](https://www.govinfo.gov/link/statute/124/3426).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 60506 42 U.S.C. 17825(c). Pub. L. 110–422, title XI, § 1109(c), Oct. 15, 2008, 122 Stat. 4811.

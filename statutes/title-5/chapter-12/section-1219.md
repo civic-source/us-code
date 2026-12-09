@@ -3,9 +3,9 @@ title: "Section 1219 - Public information"
 usc_title: 5
 usc_section: "1219"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1219"
-generated_at: "2026-11-23T21:25:23.112Z"
+generated_at: "2026-12-06T16:15:40.980Z"
 status: "active"
 ---
 
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–12, § 3(a)(13)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 29](https://www.govinfo.gov/link/statute/103/29); [Pub. L. 115–91, div. A, title X, § 1097(h)(2)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1624](https://www.govinfo.gov/link/statute/131/1624).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (a)(1). Pub. L. 115–91 amended par. (1) generally. Prior to amendment, par. (1) read as follows: “a list of noncriminal matters referred to heads of agencies under subsection (c) of section 1213, together with reports from heads of agencies under subsection (c)(1)(B) of such section relating to such matters;”.

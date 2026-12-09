@@ -3,19 +3,28 @@ title: "Section 9121 - Suspension, revocation, and termination of licenses"
 usc_title: 42
 usc_section: "9121"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9121"
-generated_at: "2026-11-23T21:26:33.229Z"
+generated_at: "2026-12-06T16:16:45.593Z"
 status: "active"
 ---
 
 # § 9121. Suspension, revocation, and termination of licenses
 
-- **(a)** Whenever a licensee fails to comply with any applicable provision of this chapter or any applicable rule, regulation, restriction, or condition issued or imposed by the Administrator under the authority of this chapter, the Attorney General, at the request of the Administrator, shall file an action in the appropriate United States district court to—
+- **(a)** Filing of action by Attorney General; automatic suspension Whenever a licensee fails to comply with any applicable provision of this chapter or any applicable rule, regulation, restriction, or condition issued or imposed by the Administrator under the authority of this chapter, the Attorney General, at the request of the Administrator, shall file an action in the appropriate United States district court to—
   - **(1)** suspend the license; or
   - **(2)** if such failure is knowing and continues for a period of 30 days after the Administrator mails notification of such failure by registered letter to the licensee at his record post office address, revoke such license.
-- **(b)** If the Administrator determines that immediate suspension of the construction or operation of an ocean thermal energy conversion facility or plantship or any component thereof is necessary to protect public health and safety or to eliminate imminent and substantial danger to the environment the Administrator may order the licensee to cease or alter such construction or operation pending the completion of a judicial proceeding pursuant to subsection (a) of this section.
+
+  No proceeding under this section is necessary if the license, by its terms, provides for automatic suspension or termination upon the occurrence of a fixed or agreed upon condition, event, or time.
+
+- **(b)** Immediate suspension of construction or operation pending completion of proceedings If the Administrator determines that immediate suspension of the construction or operation of an ocean thermal energy conversion facility or plantship or any component thereof is necessary to protect public health and safety or to eliminate imminent and substantial danger to the environment the Administrator may order the licensee to cease or alter such construction or operation pending the completion of a judicial proceeding pursuant to subsection (a) of this section.
 
 ## Source Credit
 
 *([Pub. L. 96–320, title I, § 111](https://www.govinfo.gov/link/plaw/96/public/320), Aug. 3, 1980, [94 Stat. 988](https://www.govinfo.gov/link/statute/94/988); [Pub. L. 98–623, title VI, § 602(e)(17)](https://www.govinfo.gov/link/plaw/98/public/623), Nov. 8, 1984, [98 Stat. 3412](https://www.govinfo.gov/link/statute/98/3412).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 96–320, Aug. 3, 1980, 94 Stat. 974, known as the Ocean Thermal Energy Conversion Act of 1980, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 9101 of this title and Tables.
+Amendments 1984—Subsec. (b). Pub. L. 98–623 substituted “environment” for “environment established by any treaty or convention,”.

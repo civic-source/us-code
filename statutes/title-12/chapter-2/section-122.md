@@ -1,13 +1,17 @@
 ---
-title: "Section 122 - Repealed. Pub. L. 97–258, § 5(b) , Sept. 13, 1982 , 96 Stat. 1068"
+title: "Section 122 - Repealed. Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068"
 usc_title: 12
 usc_section: "122"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 122"
-generated_at: "2026-11-23T21:25:36.770Z"
+generated_at: "2026-12-06T16:15:55.585Z"
 status: "repealed"
 ---
 
-# § 122. Repealed. Pub. L. 97–258, § 5(b) , Sept. 13, 1982 , 96 Stat. 1068
+# § 122. Repealed. Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068
 
+
+## Notes
+
+Section, act July 14, 1890, ch. 708, § 6, 26 Stat. 289, related to deposits received by the Treasurer from national banks made to redeem circulating notes of such banks and disposition of those deposits.

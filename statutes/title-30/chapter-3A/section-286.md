@@ -3,9 +3,9 @@ title: "Section 286 - Disposition of royalties and rents from potassium leases"
 usc_title: 30
 usc_section: "286"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 286"
-generated_at: "2026-11-23T21:26:00.379Z"
+generated_at: "2026-12-06T16:16:16.083Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ All money received from royalties and rentals from any lease issued or renewed u
 ## Source Credit
 
 *(Feb. 7, 1927, ch. 66, § 6, [44 Stat. 1058](https://www.govinfo.gov/link/statute/44/1058); June 1, 1948, ch. 356, [62 Stat. 279](https://www.govinfo.gov/link/statute/62/279).)*
+
+## Notes
+
+Editorial Notes
+References in Text Subchapter VII of chapter 3, referred to in text, was in the original “the Act entitled ‘An Act to authorize exploration for and disposition of potassium’ approved October 2, 1917”, meaning act Oct. 2, 1917, ch. 62, 40 Stat. 297, which was classified to subchapter VII (§ 141 et seq.) of chapter 3 of this title and which was repealed by act Feb. 7, 1927, ch. 66, § 6, 44 Stat. 1058.
+Codification Section is composed of the second sentence of section 6 of act Feb. 7, 1927, as added by act June 1, 1948. The first sentence of section 6 repealed former sections 141 to 152 of this title and did not affect pending applications for permits or leases filed prior to Jan. 1, 1926, or valid claims existent on Feb. 7, 1927, and thereafter maintained in compliance with the laws under which initiated, which claims could be perfected under such laws, including discovery. Section was not enacted as part of act Feb. 25, 1920, ch. 85, 41 Stat. 437, known as the Mineral Leasing Act, which comprises this chapter.

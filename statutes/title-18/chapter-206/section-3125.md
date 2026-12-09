@@ -3,9 +3,9 @@ title: "Section 3125 - Emergency pen register and trap and trace device installa
 usc_title: 18
 usc_section: "3125"
 chapter: 206
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3125"
-generated_at: "2026-11-23T21:25:44.179Z"
+generated_at: "2026-12-06T16:16:04.913Z"
 status: "active"
 ---
 
@@ -17,7 +17,13 @@ status: "active"
     - **(B)** conspiratorial activities characteristic of organized crime;
     - **(C)** an immediate threat to a national security interest; or
     - **(D)** an ongoing attack on a protected computer (as defined in section 1030) that constitutes a crime punishable by a term of imprisonment greater than one year;
+
+    that requires the installation and use of a pen register or a trap and trace device before an order authorizing such installation and use can, with due diligence, be obtained, and
+
   - **(2)** there are grounds upon which an order could be entered under this chapter to authorize such installation and use;
+
+  may have installed and use a pen register or trap and trace device if, within forty-eight hours after the installation has occurred, or begins to occur, an order approving the installation or use is issued in accordance with section 3123 of this title.
+
 - **(b)** In the absence of an authorizing order, such use shall immediately terminate when the information sought is obtained, when the application for the order is denied or when forty-eight hours have lapsed since the installation of the pen register or trap and trace device, whichever is earlier.
 - **(c)** The knowing installation or use by any investigative or law enforcement officer of a pen register or trap and trace device pursuant to subsection (a) without application for the authorizing order within forty-eight hours of the installation shall constitute a violation of this chapter.
 - **(d)** A provider of a wire or electronic service, landlord, custodian, or other person who furnished facilities or technical assistance pursuant to this section shall be reasonably compensated for such reasonable expenses incurred in providing such facilities and assistance.
@@ -25,3 +31,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–690, title VII, § 7092(a)(2)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4410](https://www.govinfo.gov/link/statute/102/4410); amended [Pub. L. 103–322, title XXXIII, § 330008(3)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2142](https://www.govinfo.gov/link/statute/108/2142); [Pub. L. 104–294, title VI, § 601(f)(5)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3499](https://www.govinfo.gov/link/statute/110/3499); [Pub. L. 107–296, title XXII, § 2207(i)](https://www.govinfo.gov/link/plaw/107/public/296), formerly title II, § 225(i), Nov. 25, 2002, [116 Stat. 2158](https://www.govinfo.gov/link/statute/116/2158), renumbered § 2207(i), [Pub. L. 115–278, § 2(g)(2)(I)](https://www.govinfo.gov/link/plaw/115/public/278), Nov. 16, 2018, [132 Stat. 4178](https://www.govinfo.gov/link/statute/132/4178).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3125 was renumbered section 3126 of this title.
+Amendments 2002—Subsec. (a)(1)(C), (D). Pub. L. 107–296 added subpars. (C) and (D). 1996—Subsec. (a). Pub. L. 104–294 struck out closing quotation mark at end. 1994—Subsec. (a). Pub. L. 103–322, § 330008(3)(A), (B), substituted “use;” for “use’ ” in par. (2) and directed that matter beginning with “may have installed” and ending with “section 3123 of this title” be realigned so that it is flush to the left margin, which was executed to text containing a period after “section 3123 of this title”, to reflect the probable intent of Congress. Subsec. (d). Pub. L. 103–322, § 330008(3)(C), substituted “provider of” for “provider for”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective 60 days after Nov. 25, 2002, see section 4 of Pub. L. 107–296, set out as an Effective Date note under section 101 of Title 6, Domestic Security.
+Effective Date Section effective 90 days after Oct. 21, 1986, and, in case of conduct pursuant to court order or extension, applicable only with respect to court orders and extensions made after such date, with special rule for State authorizations of interceptions, see section 302 of Pub. L. 99–508, set out as a note under section 3121 of this title.

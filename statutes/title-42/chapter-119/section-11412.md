@@ -3,18 +3,23 @@ title: "Section 11412 - Making surplus personal property available to nonprofit 
 usc_title: 42
 usc_section: "11412"
 chapter: 119
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11412"
-generated_at: "2026-11-23T21:26:33.427Z"
+generated_at: "2026-12-06T16:16:45.745Z"
 status: "active"
 ---
 
 # § 11412. Making surplus personal property available to nonprofit agencies
 
-- **(a)**
-- **(b)** Within 90 days after July 22, 1987 , the Administrator of General Services shall require each State agency administering a State plan under section 549(a)–(e) of title 40 to make generally available information about surplus personal property which may be used in the provision of food, shelter, or other services to homeless individuals.
-- **(c)** Surplus personal property identified pursuant to this section shall be made available to providers of assistance to homeless individuals by a State agency distributing such property at (1) a nominal cost to such organization or (2) at no cost when the Administrator agrees to reimburse the State agency for the costs of care and handling of such property.
+- **(a)** Omitted
+- **(b)** Requirement for notification Within 90 days after July 22, 1987, the Administrator of General Services shall require each State agency administering a State plan under section 549(a)–(e) of title 40 to make generally available information about surplus personal property which may be used in the provision of food, shelter, or other services to homeless individuals.
+- **(c)** Costs Surplus personal property identified pursuant to this section shall be made available to providers of assistance to homeless individuals by a State agency distributing such property at (1) a nominal cost to such organization or (2) at no cost when the Administrator agrees to reimburse the State agency for the costs of care and handling of such property.
 
 ## Source Credit
 
 *([Pub. L. 100–77, title V, § 502](https://www.govinfo.gov/link/plaw/100/public/77), July 22, 1987, [101 Stat. 510](https://www.govinfo.gov/link/statute/101/510).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 502 of Pub. L. 100–77. Subsec. (a) of section 502 amended section 203(j)(3)(B) of the Federal Property and Administrative Services Act of 1949, which was classified to section 484(j)(3)(B) of former Title 40, Public Buildings, Property, and Works, and was repealed and reenacted as section 549(c)(3)(B) of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, §§ 1, 6(b), Aug. 21, 2002, 116 Stat. 1062, 1304. In subsec (b), “section 549(a)–(e) of title 40” substituted for “203(j) of the Federal Property and Administrative Services Act of 1949” on authority of Pub. L. 107–217, § 5(c), Aug. 21, 2002, 116 Stat. 1303, the first section of which enacted Title 40, Public Buildings, Property, and Works.

@@ -3,9 +3,9 @@ title: "Section 2443 - Initial appeal"
 usc_title: 7
 usc_section: "2443"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2443"
-generated_at: "2026-11-23T21:25:28.298Z"
+generated_at: "2026-12-06T16:15:46.351Z"
 status: "active"
 ---
 

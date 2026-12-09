@@ -3,9 +3,9 @@ title: "Section 3184 - Fugitives from foreign country to United States"
 usc_title: 18
 usc_section: "3184"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3184"
-generated_at: "2026-11-23T21:25:44.190Z"
+generated_at: "2026-12-06T16:16:04.930Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever there is a treaty or convention for extradition between the United Stat
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 822](https://www.govinfo.gov/link/statute/62/822); [Pub. L. 90–578, title III, § 301(a)(3)](https://www.govinfo.gov/link/plaw/90/public/578), Oct. 17, 1968, [82 Stat. 1115](https://www.govinfo.gov/link/statute/82/1115); [Pub. L. 100–690, title VII, § 7087](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4409](https://www.govinfo.gov/link/statute/102/4409); [Pub. L. 101–647, title XVI, § 1605](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4843](https://www.govinfo.gov/link/statute/104/4843); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117); [Pub. L. 104–132, title IV, § 443(b)](https://www.govinfo.gov/link/plaw/104/public/132), Apr. 24, 1996, [110 Stat. 1281](https://www.govinfo.gov/link/statute/110/1281).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 651 (R.S. § 5270; June 6, 1900, ch. 793, 31 Stat. 656). Minor changes of phraseology were made.
+Editorial Notes
+Amendments 1996—Pub. L. 104–132, in first sentence, inserted “or in cases arising under section 3181(b),” after “United States and any foreign government,” and “or provided for under section 3181(b),” after “treaty or convention,” and in third sentence, inserted “or under section 3181(b),” after “treaty or convention,”. 1990—Pub. L. 101–647 inserted “or, if there is reason to believe the person will shortly enter the United States” after “are not known” in second sentence. 1988—Pub. L. 100–690 inserted after first sentence “Such complaint may be filed before and such warrant may be issued by a judge or magistrate of the United States District Court for the District of Columbia if the whereabouts within the United States of the person charged are not known.” 1968—Pub. L. 90–578 substituted “magistrate” for “commissioner” in two places.
+Statutory Notes and Related Subsidiaries
+Change of Name Words “magistrate judge” substituted for “magistrate” wherever appearing in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–578 effective Oct. 17, 1968, except when a later effective date is applicable, which is the earlier of date when implementation of amendment by appointment of magistrates [now United States magistrate judges] and assumption of office takes place or third anniversary of enactment of Pub. L. 90–578 on Oct. 17, 1968, see section 403 of Pub. L. 90–578, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.

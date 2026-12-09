@@ -3,17 +3,17 @@ title: "Section 574 - Warrant officer active-duty lists; competitive categories;
 usc_title: 10
 usc_section: "574"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 574"
-generated_at: "2026-11-23T21:25:32.288Z"
+generated_at: "2026-12-06T16:15:50.504Z"
 status: "active"
 ---
 
 # § 574. Warrant officer active-duty lists; competitive categories; number to be recommended for promotion; promotion zones
 
-- **(a)** The Secretary concerned shall maintain for each armed force under the jurisdiction of that Secretary a single list of all warrant officers (other than warrant officers described in section 582 of this title ) who are on active duty.
+- **(a)** The Secretary concerned shall maintain for each armed force under the jurisdiction of that Secretary a single list of all warrant officers (other than warrant officers described in section 582 of this title) who are on active duty.
 - **(b)** The Secretary concerned may establish competitive categories for promotion. Warrant officers in the same competitive category shall compete among themselves for promotion.
-- **(c)** Before convening a selection board under section 573 of this title , the Secretary concerned shall determine for each grade (or grade and competitive category) to be considered by the board the following:
+- **(c)** Before convening a selection board under section 573 of this title, the Secretary concerned shall determine for each grade (or grade and competitive category) to be considered by the board the following:
   - **(1)** The maximum number of warrant officers to be recommended for promotion.
   - **(2)** A promotion zone for warrant officers on the warrant officer active-duty list.
 - **(d)** The position of a warrant officer on the warrant officer active-duty list shall be determined as follows:
@@ -25,3 +25,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title XI, § 1112(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1494](https://www.govinfo.gov/link/statute/105/1494); amended [Pub. L. 102–484, div. A, title X, § 1052(3)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2499](https://www.govinfo.gov/link/statute/106/2499); [Pub. L. 103–337, div. A, title V, § 541(b)(2)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2764](https://www.govinfo.gov/link/statute/108/2764); [Pub. L. 104–201, div. A, title V, § 506(a)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2512](https://www.govinfo.gov/link/statute/110/2512).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (e). Pub. L. 104–201 substituted “two years of service” for “three years of service”. 1994—Subsecs. (a), (b). Pub. L. 103–337 substituted “Secretary concerned” for “Secretary of each military department”. 1992—Subsec. (d)(3). Pub. L. 102–484 substituted “active-duty list” for “active duty list” before “while”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective on the first day of the fourth month beginning after Oct. 5, 1994, see section 541(h) of Pub. L. 103–337, set out as a note under section 571 of this title.
+Effective Date Section effective Feb. 1, 1992, see section 1132 of Pub. L. 102–190, set out as an Effective Date of 1991 Amendment note under section 521 of this title.

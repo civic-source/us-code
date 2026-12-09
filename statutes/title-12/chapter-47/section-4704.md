@@ -3,16 +3,16 @@ title: "Section 4704 - Applications for assistance"
 usc_title: 12
 usc_section: "4704"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4704"
-generated_at: "2026-11-23T21:25:37.211Z"
+generated_at: "2026-12-06T16:15:56.154Z"
 status: "active"
 ---
 
 # § 4704. Applications for assistance
 
-- **(a)** An application for assistance under this subchapter shall be submitted in such form and in accordance with such procedures as the Fund shall establish.
-- **(b)** Except as provided in sections 4705 and 4712 of this title, the Fund shall require an application—
+- **(a)** Form and procedures An application for assistance under this subchapter shall be submitted in such form and in accordance with such procedures as the Fund shall establish.
+- **(b)** Minimum requirements Except as provided in sections 4705 and 4712 of this title, the Fund shall require an application—
   - **(1)** to establish that the applicant is, or will be, a community development financial institution;
   - **(2)** to include a comprehensive strategic plan for the organization that contains—
     - **(A)** a business plan of not less than 5 years in duration that demonstrates that the applicant will be properly managed and will have the capacity to operate as a community development financial institution that will not be dependent upon assistance from the Fund for continued viability;
@@ -28,7 +28,7 @@ status: "active"
     - **(A)** has a record of success in serving investment areas or targeted populations; and
     - **(B)** will expand its operations into a new investment area or to serve a new targeted population, offer more products or services, or increase the volume of its current business; and
   - **(6)** to include such other information as the Fund deems appropriate.
-- **(c)** The Fund shall provide an outreach program to identify and provide information to potential applicants and may provide technical assistance to potential applicants, but shall not assist in the preparation of any application.
+- **(c)** Preapplication outreach program The Fund shall provide an outreach program to identify and provide information to potential applicants and may provide technical assistance to potential applicants, but shall not assist in the preparation of any application.
 
 ## Source Credit
 

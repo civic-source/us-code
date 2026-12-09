@@ -3,9 +3,9 @@ title: "Section 200309 - Contracts for options to acquire land and water in Syst
 usc_title: 54
 usc_section: "200309"
 chapter: 2003
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 200309"
-generated_at: "2026-11-23T21:26:42.792Z"
+generated_at: "2026-12-06T16:16:55.445Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Secretary may enter into contracts for options to acquire land, water, or in
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 200309 | 16 U.S.C. 460 l –10b. | Pub. L. 88–578, title I, § 10 , formerly § 9, as added Pub. L. 90–401, § 4 , July 15, 1968 , 82 Stat. 355 ; renumbered § 10, Pub. L. 92–347, § 2 , July 11, 1972 , 86 Stat. 459 . |
+| 200309 | 16 U.S.C. 460l–10b. | Pub. L. 88–578, title I, § 10, formerly § 9, as added Pub. L. 90–401, § 4, July 15, 1968, 82 Stat. 355; renumbered § 10, Pub. L. 92–347, § 2, July 11, 1972, 86 Stat. 459. |
 
 
 Historical and Revision Notes
@@ -42,3 +42,7 @@ July 11, 1972
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3179](https://www.govinfo.gov/link/statute/128/3179).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 200309 16 U.S.C. 460l–10b. Pub. L. 88–578, title I, § 10, formerly § 9, as added Pub. L. 90–401, § 4, July 15, 1968, 82 Stat. 355; renumbered § 10, Pub. L. 92–347, § 2, July 11, 1972, 86 Stat. 459.

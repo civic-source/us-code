@@ -3,9 +3,9 @@ title: "Section 5552 - Installation of meters, tanks, and other apparatus"
 usc_title: 26
 usc_section: "5552"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5552"
-generated_at: "2026-11-23T21:26:06.728Z"
+generated_at: "2026-12-06T16:16:23.057Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Secretary is authorized to require at distilled spirits plants, breweries, a
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1395](https://www.govinfo.gov/link/statute/72/1395); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5552, act Aug. 16, 1954, ch. 736, 68A Stat. 680, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859. For application to vinegar plants of provisions of prior section 5552 relating to installation of meters, tanks, and other apparatus, see also sections 5503 and 5505(e) of this title.
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary” wherever appearing.

@@ -3,9 +3,9 @@ title: "Section 143 - Registrar; designation; station; supervision by Secretary 
 usc_title: 15
 usc_section: "143"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 143"
-generated_at: "2026-11-23T21:25:39.606Z"
+generated_at: "2026-12-06T16:15:58.152Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Commerce may authorize such Foreign Service officer as Secretar
 ## Source Credit
 
 *(Sept. 19, 1922, ch. 346, § 3, [42 Stat. 850](https://www.govinfo.gov/link/statute/42/850); 1939 Reorg. Plan No. II, § 1(d), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1431](https://www.govinfo.gov/link/statute/53/1431).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions Secretary of Commerce may authorize such Foreign Service officer as Secretary of State shall make available to perform duties of China Trade Act Registrar under direction of Secretary of Commerce to conform to 1939 Reorg. Plan No. II, set out in the Appendix to Title 5, Government Organization and Employees. Responsibilities of Secretary of Commerce with regard to China Trade Act Registrar are exercised by Deputy Assistant Secretary for International Commerce in Domestic and International Business Administration of the Department of Commerce, with the power of redelegation.

@@ -3,15 +3,15 @@ title: "Section 7441 - Findings and declaration of policy"
 usc_title: 7
 usc_section: "7441"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7441"
-generated_at: "2026-11-23T21:25:28.427Z"
+generated_at: "2026-12-06T16:15:46.534Z"
 status: "active"
 ---
 
 # § 7441. Findings and declaration of policy
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** canola and rapeseed products are an important and nutritious part of the human diet;
   - **(2)** the production of canola and rapeseed products plays a significant role in the economy of the United States in that—
     - **(A)** canola and rapeseed products are produced by thousands of canola and rapeseed producers and processed by numerous processing entities; and
@@ -21,8 +21,8 @@ status: "active"
   - **(5)** there exist established State and national organizations conducting canola and rapeseed research, promotion, and consumer education programs that are valuable to the efforts of promoting the consumption of canola, rapeseed, and canola and rapeseed products;
   - **(6)** the cooperative development, financing, and implementation of a coordinated national program of canola and rapeseed research, promotion, consumer information, and industry information is necessary to maintain and expand existing markets and develop new markets for canola, rapeseed, and canola and rapeseed products; and
   - **(7)** canola, rapeseed, and canola and rapeseed products move in interstate and foreign commerce, and canola, rapeseed, and canola and rapeseed products that do not move in interstate or foreign commerce directly burden or affect interstate commerce in canola, rapeseed, and canola and rapeseed products.
-- **(b)** It is the policy of this subchapter to establish an orderly procedure for developing, financing through assessments on domestically produced canola and rapeseed, and implementing a program of research, promotion, consumer information, and industry information designed to strengthen the position in the marketplace of the canola and rapeseed industry, to maintain and expand existing domestic and foreign markets and uses for canola, rapeseed, and canola and rapeseed products, and to develop new markets and uses for canola, rapeseed, and canola and rapeseed products.
-- **(c)** Nothing in this subchapter provides for the control of production or otherwise limits the right of individual producers to produce canola, rapeseed, or canola or rapeseed products.
+- **(b)** Policy It is the policy of this subchapter to establish an orderly procedure for developing, financing through assessments on domestically produced canola and rapeseed, and implementing a program of research, promotion, consumer information, and industry information designed to strengthen the position in the marketplace of the canola and rapeseed industry, to maintain and expand existing domestic and foreign markets and uses for canola, rapeseed, and canola and rapeseed products, and to develop new markets and uses for canola, rapeseed, and canola and rapeseed products.
+- **(c)** Construction Nothing in this subchapter provides for the control of production or otherwise limits the right of individual producers to produce canola, rapeseed, or canola or rapeseed products.
 
 ## Source Credit
 

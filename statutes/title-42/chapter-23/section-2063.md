@@ -3,9 +3,9 @@ title: "Section 2063 - Acquisition of production facilities"
 usc_title: 42
 usc_section: "2063"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2063"
-generated_at: "2026-11-23T21:26:32.327Z"
+generated_at: "2026-12-06T16:16:44.805Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Commission is authorized to purchase any interest in facilities for the prod
 ## Source Credit
 
 *(Aug. 1, 1946, ch. 724, title I, § 43, as added Aug. 30, 1954, ch. 1073, § 1, [68 Stat. 929](https://www.govinfo.gov/link/statute/68/929); renumbered title I, [Pub. L. 102–486, title IX, § 902(a)(8)](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2944](https://www.govinfo.gov/link/statute/106/2944).)*
+
+## Notes
+
+Editorial Notes
+Codification In text, “section 6101 of title 41” substituted for “section 3709 of the Revised Statutes, as amended” on authority of Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts.
+Prior Provisions Provisions similar to those comprising this section were contained in section 5 of act Aug. 1, 1946, ch. 724, 60 Stat. 760, which was classified to section 1805 of this title, prior to the general amendment and renumbering of act Aug. 1, 1946, by act Aug. 30, 1954.

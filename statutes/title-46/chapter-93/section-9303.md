@@ -3,17 +3,17 @@ title: "Section 9303 - United States registered pilot service"
 usc_title: 46
 usc_section: "9303"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 9303"
-generated_at: "2026-11-23T21:26:37.104Z"
+generated_at: "2026-12-06T16:16:49.416Z"
 status: "active"
 ---
 
 # § 9303. United States registered pilot service
 
 - **(a)** The Secretary shall prescribe by regulation standards of competency to be met by each applicant for registration under this chapter. An applicant must—
-  - **(1)** have a license as master, mate, or pilot issued under section 7101 of this title ;
-  - **(2)** have acquired at least 24 months licensed service or equivalent experience on vessels or integrated towing vessels and tows of at least 4,000 gross tons as measured under section 14502 of this title , or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title , operating on the Great Lakes or oceans, with a minimum of 6 months of that service or experience having been on the Great Lakes; and
+  - **(1)** have a license as master, mate, or pilot issued under section 7101 of this title;
+  - **(2)** have acquired at least 24 months licensed service or equivalent experience on vessels or integrated towing vessels and tows of at least 4,000 gross tons as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title, operating on the Great Lakes or oceans, with a minimum of 6 months of that service or experience having been on the Great Lakes; and
   - **(3)** agree that, if appointed as a United States registered pilot, the applicant will be available for service when required.
 - **(b)** The Secretary shall issue to each registered pilot under this chapter a certificate of registration describing the areas within which the pilot may serve. The pilot shall carry the certificate when in the service of a vessel.
 - **(c)** The Secretary shall prescribe by regulation the duration of validity of registration.
@@ -46,3 +46,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 558](https://www.govinfo.gov/link/statute/97/558); [Pub. L. 104–324, title VII, § 735](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3941](https://www.govinfo.gov/link/statute/110/3941); [Pub. L. 109–241, title III, § 302](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 527](https://www.govinfo.gov/link/statute/120/527).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 9303(a) 46:216b(a) 9303(b) 46:216b(b) 9303(c) 46:216b(c) 9303(e) 46:216b(c) 9303(f) 46:216c Section 9303 authorizes the Secretary to prescribe regulatory standards of competency for registered pilots. Subsection (a) requires an applicant for registration as a pilot to have a master’s, mate’s, or pilot’s license, 24 months of licensed service, or equivalent, on vessels on the oceans or Great Lakes, with a minimum of 6 months on the Great Lakes, and agree to be available for service as a United States registered pilot if appointed. Subsection (b) requires the Secretary to issue a certificate of registration describing the areas of service of a registered pilot who must carry the certificate when in a vessel’s service. Subsection (c) authorizes the Secretary to prescribe the duration of the validity of registration, while subsection (d) authorizes the Secretary to prescribe conditions for service by United States registered pilots. Subsection (e) provides for the suspension or revocation of a certificate or registration by the Secretary. Subsection (f) provides for setting the rates and charges for pilotage services.
+Editorial Notes
+Amendments 2006—Subsec. (f). Pub. L. 109–241, § 302(1), inserted at end “The Secretary shall establish new pilotage rates by March 1 of each year. The Secretary shall establish base pilotage rates by a full ratemaking at least once every 5 years and shall conduct annual reviews of such base pilotage rates, and make adjustments to such base rates, in each intervening year.” Subsec. (g). Pub. L. 109–241, § 302(2), added subsec. (g). 1996—Subsec. (a)(2). Pub. L. 104–324 inserted “as measured under section 14502 of this title, or an alternate tonnage measured under section 14302 of this title as prescribed by the Secretary under section 14104 of this title” after “4,000 gross tons”.

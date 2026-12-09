@@ -3,9 +3,9 @@ title: "Section 42 - Allotment of Supreme Court justices to circuits"
 usc_title: 28
 usc_section: "42"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 42"
-generated_at: "2026-11-23T21:26:01.004Z"
+generated_at: "2026-12-06T16:16:16.684Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Chief Justice of the United States and the associate justices of the Supreme
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 870](https://www.govinfo.gov/link/statute/62/870).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 215 (Mar. 3, 1911, ch. 231, § 119, 36 Stat. 1131; Dec. 23, 1944, ch. 724, 58 Stat. 925). The authority of the Chief Justice in vacation to assign a circuit justice to more than one circuit was extended by omitting the phrase “whenever by reason of death or resignation, no Justice is allotted to a circuit.” The provision in section 215 of Title 28, U.S.C., 1940 ed., that, for the purposes of said section, the “District of Columbia shall be deemed to be a judicial circuit,” was omitted, since the District of Columbia is made a judicial circuit by section 41 of this title. The last paragraph was added to make clear the intent of Congress that the powers of the Court to assign the justices among the several circuits should be completely flexible. Changes were made in phraseology.

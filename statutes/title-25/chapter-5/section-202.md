@@ -3,9 +3,9 @@ title: "Section 202 - Inducing conveyances by Indians of trust interests in land
 usc_title: 25
 usc_section: "202"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 202"
-generated_at: "2026-11-23T21:25:54.549Z"
+generated_at: "2026-12-06T16:16:10.000Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be unlawful for any person to induce any Indian to execute any contract
 ## Source Credit
 
 *(June 25, 1910, ch. 431, § 5, [36 Stat. 857](https://www.govinfo.gov/link/statute/36/857).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 115 of Title 18, Criminal Code and Criminal Procedure, prior to the general revision and enactment of Title 18, Crimes and Criminal Procedure, by act June 25, 1948, ch. 645, § 1, 62 Stat. 683.

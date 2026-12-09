@@ -3,18 +3,21 @@ title: "Section 1386 - Adjustment for partial withdrawal; determination of amoun
 usc_title: 29
 usc_section: "1386"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1386"
-generated_at: "2026-11-23T21:26:02.298Z"
+generated_at: "2026-12-06T16:16:17.832Z"
 status: "active"
 ---
 
 # § 1386. Adjustment for partial withdrawal; determination of amount; reduction for partial withdrawal liability; procedures applicable
 
 - **(a)** The amount of an employer’s liability for a partial withdrawal, before the application of sections 1399(c)(1) and 1405 of this title, is equal to the product of—
-  - **(1)** the amount determined under section 1391 of this title , and adjusted under section 1389 of this title if appropriate, determined as if the employer had withdrawn from the plan in a complete withdrawal—
+  - **(1)** the amount determined under section 1391 of this title, and adjusted under section 1389 of this title if appropriate, determined as if the employer had withdrawn from the plan in a complete withdrawal—
     - **(A)** on the date of the partial withdrawal, or
     - **(B)** in the case of a partial withdrawal described in section 1385(a)(1) of this title (relating to 70-percent contribution decline), on the last day of the first plan year in the 3-year testing period,
+
+    multiplied by
+
   - **(2)** a fraction which is 1 minus a fraction—
     - **(A)** the numerator of which is the employer’s contribution base units for the plan year following the plan year in which the partial withdrawal occurs, and
     - **(B)** the denominator of which is the average of the employer’s contribution base units for—
@@ -26,6 +29,9 @@ status: "active"
     - **(A)** changes in unfunded vested benefits arising after the close of the prior year for which partial withdrawal liability was determined,
     - **(B)** changes in contribution base units occurring after the close of the prior year for which partial withdrawal liability was determined, and
     - **(C)** any other factors for which it determines adjustment to be appropriate,
+
+    so that the liability for any complete or partial withdrawal in any subsequent year (after the application of the reduction) properly reflects the employer’s share of liability with respect to the plan.
+
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 7234 - Advisory committees"
 usc_title: 42
 usc_section: "7234"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7234"
-generated_at: "2026-11-23T21:26:33.055Z"
+generated_at: "2026-12-06T16:16:45.408Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary is authorized to establish in accordance with chapter 10 of title 
 ## Source Credit
 
 *([Pub. L. 95–91, title VI, § 624](https://www.govinfo.gov/link/plaw/95/public/91), Aug. 4, 1977, [91 Stat. 598](https://www.govinfo.gov/link/statute/91/598); [Pub. L. 105–28, § 2(b)(1)](https://www.govinfo.gov/link/plaw/105/public/28), July 18, 1997, [111 Stat. 245](https://www.govinfo.gov/link/statute/111/245); [Pub. L. 117–286, § 4(a)(266)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4335](https://www.govinfo.gov/link/statute/136/4335).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Pub. L. 117–286 substituted “chapter 10 of title 5” for “the Federal Advisory Committee Act”. 1997—Pub. L. 105–28 struck out subsec. (a) designation and struck out subsec. (b) which read as follows: “Section 776 of title 15 shall be applicable to advisory committees chartered by the Secretary, or transferred to the Secretary or the Department under this chapter, except that where an advisory committee advises the Secretary on matters pertaining to research and development, the Secretary may determine that such meeting shall be closed because it involves research and development matters and comes within the exemption of section 552b(c)(4) of title 5.”
+Statutory Notes and Related Subsidiaries
+Termination of Advisory Committees Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided for by law. See section 1013 of Title 5, Government Organization and Employees.
+Department of Energy Project Review Groups not Subject to Chapter 10 of Title 5, United States Code, by Reason of Inclusion of Employees of Department of Energy Management and Operating Contractors Pub. L. 108–136, div. C, title XXXI, § 3112, Nov. 24, 2003, 117 Stat. 1743, as amended by Pub. L. 117–286, § 4(a)(267), Dec. 27, 2022, 136 Stat. 4335, provided that: “An officer or employee of a management and operating contractor of the Department of Energy, when serving as a member of a group reviewing or advising on matters related to any one or more management and operating contracts of the Department, shall be treated as an officer or employee of the Department for purposes of determining whether the group is an advisory committee within the meaning of section 1001 of title 5, United States Code.”

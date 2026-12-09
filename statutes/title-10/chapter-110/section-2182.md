@@ -3,9 +3,9 @@ title: "Section 2182 - Educational assistance: dependents of captives"
 usc_title: 10
 usc_section: "2182"
 chapter: 110
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2182"
-generated_at: "2026-11-23T21:25:32.566Z"
+generated_at: "2026-12-06T16:15:51.028Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
   - **(5)** books;
   - **(6)** equipment; and
   - **(7)** other educational expenses.
-- **(b)** Except as provided in section 2184 of this title , payments shall be available under this section for a dependent of a person who is in a captive status for education or training that occurs—
+- **(b)** Except as provided in section 2184 of this title, payments shall be available under this section for a dependent of a person who is in a captive status for education or training that occurs—
   - **(1)** after that person is in a captive status for not less than 90 days; and
   - **(2)** on or before—
     - **(A)** the end of any semester or quarter (as appropriate) that begins before the date on which the captive status of that person terminates;
@@ -31,3 +31,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–399, title VIII, § 806(d)(1)](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 887](https://www.govinfo.gov/link/statute/100/887).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to persons whose captive status begins after Jan. 21, 1981, see section 806(d)(3) of Pub. L. 99–399, set out as a note under 2181 of this title.
+Executive Documents
+Delegation of Functions Functions of the President under this section delegated to the Secretary of Defense, see section 3 of Ex. Ord. No. 12598, June 17, 1987, 52 F.R. 23421, set out as a note under section 5569 of Title 5, Government Organization and Employees.

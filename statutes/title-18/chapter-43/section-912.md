@@ -3,9 +3,9 @@ title: "Section 912 - Officer or employee of the United States"
 usc_title: 18
 usc_section: "912"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 912"
-generated_at: "2026-11-23T21:25:44.002Z"
+generated_at: "2026-12-06T16:16:04.728Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever falsely assumes or pretends to be an officer or employee acting under th
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 742](https://www.govinfo.gov/link/statute/62/742); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 76 and 123 (Mar. 4, 1909, ch. 321, §§ 32 and 66, 35 Stat. 1095, 1100; Feb. 28, 1938, ch. 37, 52 Stat. 82). Section consolidates sections 76 and 123 of title 18, U.S.C., 1940 ed. The effect of this consolidation was to increase the punishment for revenue officers from $500 to $1,000 and from 2 years to 3 years, and to rephrase in the alternative the mandatory punishment provision. This section now applies the same punishment to all officers and agents of the United States found guilty of false personation. Words “agency or” were inserted to eliminate any possible ambiguity as to scope of section. (See definitive section 6 of this title.) Other words referring to “authority of any corporation owned or controlled by the United States” were omitted for the same reason. (See Pierce v. U.S., 1941, 62 S. Ct. 237, 314 U.S. 306, 86 L. Ed. 226.) The words “with the intent to defraud the United States or any person”, contained in said section 76 of title 18, U.S.C., 1940 ed., were omitted as meaningless in view of United States v. Lapowich, 63 S. Ct. 914. Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

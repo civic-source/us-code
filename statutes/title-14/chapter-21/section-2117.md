@@ -3,17 +3,22 @@ title: "Section 2117 - Selection boards; reports"
 usc_title: 14
 usc_section: "2117"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2117"
-generated_at: "2026-11-23T21:25:35.414Z"
+generated_at: "2026-12-06T16:15:53.696Z"
 status: "active"
 ---
 
 # § 2117. Selection boards; reports
 
-- **(a)** Each board convened under section 2106 of this title shall submit a report in writing, signed by all the members thereof, containing the names of the officers recommended for promotion and the names of those officers recommended to be advanced to the top of the list of selectees established by the Secretary under section 2121(a) of this title .
-- **(b)** A board convened under section 2106 of this title shall certify that, in the opinion of at least a majority of the members if the board has five members, or in the opinion of at least two-thirds of the members if the board has more than five members, the officers recommended for promotion are the best qualified for promotion to meet the needs of the service (as noted in specific direction furnished the board by the Secretary under section 2115 of this title ) of those officers whose names have been furnished to the board.
+- **(a)** Each board convened under section 2106 of this title shall submit a report in writing, signed by all the members thereof, containing the names of the officers recommended for promotion and the names of those officers recommended to be advanced to the top of the list of selectees established by the Secretary under section 2121(a) of this title.
+- **(b)** A board convened under section 2106 of this title shall certify that, in the opinion of at least a majority of the members if the board has five members, or in the opinion of at least two-thirds of the members if the board has more than five members, the officers recommended for promotion are the best qualified for promotion to meet the needs of the service (as noted in specific direction furnished the board by the Secretary under section 2115 of this title) of those officers whose names have been furnished to the board.
 
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 180](https://www.govinfo.gov/link/statute/77/180), § 260; amended [Pub. L. 107–295, title III, § 313(2)](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2103](https://www.govinfo.gov/link/statute/116/2103); [Pub. L. 111–281, title II, § 212(4)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 2915](https://www.govinfo.gov/link/statute/124/2915); renumbered § 2117 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 112(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216), 4240.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 112(b), renumbered section 260 of this title as this section. Subsec. (a). Pub. L. 115–282, § 123(b)(2), substituted “section 2106” for “section 251” and “section 2121(a)” for “section 271(a)”. Subsec. (b). Pub. L. 115–282, § 123(b)(2), substituted “section 2106” for “section 251” and “section 2115” for “section 258”. 2010—Subsec. (b). Pub. L. 111–281 inserted “to meet the needs of the service (as noted in specific direction furnished the board by the Secretary under section 258 of this title)” after “qualified for promotion”. 2002—Subsec. (a). Pub. L. 107–295 inserted “and the names of those officers recommended to be advanced to the top of the list of selectees established by the Secretary under section 271(a) of this title” before period at end.

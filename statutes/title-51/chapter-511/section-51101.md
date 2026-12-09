@@ -3,9 +3,9 @@ title: "Section 51101 - Definitions"
 usc_title: 51
 usc_section: "51101"
 chapter: 511
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 51101"
-generated_at: "2026-11-23T21:26:42.555Z"
+generated_at: "2026-12-06T16:16:55.160Z"
 status: "active"
 ---
 
@@ -13,18 +13,18 @@ status: "active"
 
 In this chapter—
 
-  - **(1)** the definitions in section 50501 of this title apply.
-  - **(2)** “commercial space transportation infrastructure development” includes—
-    - **(A)** construction, improvement, design, and engineering of space transportation infrastructure in the United States; and
-    - **(B)** technical studies to define how new or enhanced space transportation infrastructure can best meet the needs of the United States commercial space transportation industry.
-  - **(3)** “project” means a project (or separate projects submitted together) to carry out commercial space transportation infrastructure development, including the combined submission of all projects to be undertaken at a particular site in a fiscal year.
-  - **(4)** “project grant” means a grant of an amount by the Secretary of Transportation to a sponsor for one or more projects.
-  - **(5)** “public agency” means a State or an agency of a State, a political subdivision of a State, or a tax-supported organization.
-  - **(6)** “sponsor” means a public agency that, individually or jointly with one or more other public agencies, submits to the Secretary under this chapter an application for a project grant.
+- **(1)** the definitions in section 50501 of this title apply.
+- **(2)** “commercial space transportation infrastructure development” includes—
+  - **(A)** construction, improvement, design, and engineering of space transportation infrastructure in the United States; and
+  - **(B)** technical studies to define how new or enhanced space transportation infrastructure can best meet the needs of the United States commercial space transportation industry.
+- **(3)** “project” means a project (or separate projects submitted together) to carry out commercial space transportation infrastructure development, including the combined submission of all projects to be undertaken at a particular site in a fiscal year.
+- **(4)** “project grant” means a grant of an amount by the Secretary of Transportation to a sponsor for one or more projects.
+- **(5)** “public agency” means a State or an agency of a State, a political subdivision of a State, or a tax-supported organization.
+- **(6)** “sponsor” means a public agency that, individually or jointly with one or more other public agencies, submits to the Secretary under this chapter an application for a project grant.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70301 | 15:5804(a). | Nov. 4, 1992 , Pub. L. 102–588, § 505(a) , 106 Stat. 5124 . |
+| 70301 | 15:5804(a). | Nov. 4, 1992, Pub. L. 102–588, § 505(a), 106 Stat. 5124. |
 
 
 Historical and Revision Notes
@@ -40,3 +40,9 @@ Pub. L. 102–588, § 505(a)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1343](https://www.govinfo.gov/link/statute/108/1343), § 70301 of title 49; renumbered § 70301 then § 51101 of title 51 and amended [Pub. L. 111–314, § 4(d)(2)](https://www.govinfo.gov/link/plaw/111/public/314), (4)(A), (6)(A), Dec. 18, 2010, [124 Stat. 3440–3442](https://www.govinfo.gov/link/statute/124/3440).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70301 15:5804(a). Nov. 4, 1992, Pub. L. 102–588, § 505(a), 106 Stat. 5124. Clause (1) is added to incorporate the definitions in 15:5802. In clause (2), the word “includes” is substituted for “may include” for consistency in the revised title and with other titles of the United States Code. In clause (5), the words “municipality or other” are omitted for consistency. The text of 15:5804(5) is omitted as unnecessary because the complete name of the Secretary of Transportation is used the first time the term appears in a section.
+Editorial Notes
+Amendments 2010—Pub. L. 111–314, § 4(d)(2), (4)(A), successively renumbered section 70301 of title 49 and section 70301 of this title as this section. Par. (1). Pub. L. 111–314, § 4(d)(6)(A), substituted “section 50501 of this title” for “section 502 of the National Aeronautics and Space Administration Authorization Act, Fiscal Year 1993 (15 U.S.C. 5802)”.

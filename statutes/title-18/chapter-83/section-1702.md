@@ -3,9 +3,9 @@ title: "Section 1702 - Obstruction of correspondence"
 usc_title: 18
 usc_section: "1702"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1702"
-generated_at: "2026-11-23T21:25:44.084Z"
+generated_at: "2026-12-06T16:16:04.806Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever takes any letter, postal card, or package out of any post office or any 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 778](https://www.govinfo.gov/link/statute/62/778); [Pub. L. 103–322, title XXXIII, § 330016(1)(I)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 317 (Mar. 4, 1909, ch. 321, § 194, 35 Stat. 1125; Feb. 25, 1925, ch. 318, 43 Stat. 977; Aug. 26, 1935, ch. 693, 49 Stat. 867; Aug. 7, 1939, ch. 557, 53 Stat. 1256). Section 317 of said title 18, U.S.C., 1940 ed., was incorporated in this and section 1708 of this title. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $2,000”.

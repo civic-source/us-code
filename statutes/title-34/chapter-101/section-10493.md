@@ -3,23 +3,23 @@ title: "Section 10493 - Uses of funds"
 usc_title: 34
 usc_section: "10493"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10493"
-generated_at: "2026-11-23T21:26:09.669Z"
+generated_at: "2026-12-06T16:16:26.359Z"
 status: "active"
 ---
 
 # § 10493. Uses of funds
 
-- **(a)** A State or local law enforcement agency or organization that receives a grant under this subchapter 1 1 See References in Text note below. shall use amounts provided under the grant to establish or improve training and support programs for law enforcement personnel.
-- **(b)** A law enforcement agency or organization that receives funds under this subchapter shall provide at least one of the following services:
+- **(a)** In general A State or local law enforcement agency or organization that receives a grant under this subchapter 1 1 See References in Text note below. shall use amounts provided under the grant to establish or improve training and support programs for law enforcement personnel.
+- **(b)** Required activities A law enforcement agency or organization that receives funds under this subchapter shall provide at least one of the following services:
   - **(1)** Counseling for law enforcement officers and family members.
   - **(2)** Child care on a 24-hour basis.
   - **(3)** Marital and adolescent support groups.
   - **(4)** Evidence-based programs to reduce stress, prevent suicide, and promote mental health.
   - **(5)** Stress education for law enforcement recruits and families.
   - **(6)** Technical assistance and training programs to support any or all of the services described in paragraphs (1), (2), (3), (4), and (5).
-- **(c)** A law enforcement agency or organization that receives funds under this subchapter may provide the following services:
+- **(c)** Optional activities A law enforcement agency or organization that receives funds under this subchapter may provide the following services:
   - **(1)** Post-shooting debriefing for officers and their spouses.
   - **(2)** Group therapy.
   - **(3)** Hypertension clinics.
@@ -35,3 +35,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2303](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 103–322, title XXI, § 210201(a)(3)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2062](https://www.govinfo.gov/link/statute/108/2062); amended [Pub. L. 116–32, § 2(4)](https://www.govinfo.gov/link/plaw/116/public/32), July 25, 2019, [133 Stat. 1036](https://www.govinfo.gov/link/statute/133/1036).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This subchapter, referred to in subsec. (a), was in the original “this Act”, and was translated as reading “this part”, meaning part W of title I of Pub. L. 90–351, to reflect the probable intent of Congress.
+Codification Section was formerly classified to section 3796jj–2 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2019—Subsec. (b)(1). Pub. L. 116–32, § 2(4)(A)(i), inserted “officers and” after “law enforcement”. Subsec. (b)(4). Pub. L. 116–32, § 2(4)(A)(ii), amended par. (4) generally. Prior to amendment, par. (4) read as follows: “Stress reduction programs.” Subsec. (c)(5). Pub. L. 116–32, § 2(4)(B)(i), inserted “, mental health crisis, and suicide prevention” after “family crisis”. Subsec. (c)(6). Pub. L. 116–32, § 2(4)(B)(ii), substituted “infectious disease” for “the human immunodeficiency virus”. Subsec. (c)(8). Pub. L. 116–32, § 2(4)(B)(iii), inserted “, injured, or permanently disabled” after “killed”. Subsec. (c)(10), (11). Pub. L. 116–32, § 2(4)(B)(iv), added pars. (10) and (11) and struck out former par. (10) which read as follows: “Technical assistance and training to support any or all of the services described in paragraphs (1), (2), (3), (4), (5), (6), (7), (8), and (9).”

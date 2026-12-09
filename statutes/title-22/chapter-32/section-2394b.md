@@ -3,16 +3,16 @@ title: "Section 2394b - HELP Commission"
 usc_title: 22
 usc_section: "2394b"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2394b"
-generated_at: "2026-11-23T21:25:58.486Z"
+generated_at: "2026-12-06T16:16:13.980Z"
 status: "active"
 ---
 
 # § 2394b. HELP Commission
 
-- **(a)** This section may be cited as the “HELP Commission Act”.
-- **(b)**
+- **(a)** Short title This section may be cited as the “HELP Commission Act”.
+- **(b)** Findings
   - **(1)** The Congress finds that, despite the long-standing efforts and resources of the United States dedicated to helping needy people around the world, despair remains and in many areas is growing.
   - **(2)** Therefore, a commission should be established to bring together the best minds associated with development and humanitarian assistance to make a comprehensive review of—
     - **(A)** policy decisions, including why certain development projects are funded and others are not, successes, and best practices, including their applicability to other existing programs and projects;
@@ -20,7 +20,7 @@ status: "active"
     - **(C)** methodology, including whether the delivery of United States development assistance always represents best practices and whether it can be improved; and
     - **(D)** results, including measuring improvements in human capacity instead of in purely economic terms.
   - **(3)** An examination of these issues should present new approaches and ideas to ensure that United States development assistance reaches and benefits its intended recipients.
-- **(c)**
+- **(c)** Establishment of Commission; responsibilities
   - **(1)** There is established the Helping to Enhance the Livelihood of People (HELP) Around the Globe Commission (in this section referred to as the “Commission”).
   - **(2)** The Commission shall—
     - **(A)** identify the past and present objectives of United States development assistance, identify cases in which those objectives have been met, identify the beneficiaries of such assistance, and what percentage of the funds provided actually reached the intended beneficiaries;
@@ -37,7 +37,7 @@ status: "active"
     - **(L)** analyze whether United States development assistance should be used as a means to achieve United States foreign policy objectives;
     - **(M)** analyze how the United States can evaluate the performance of its development assistance programs not only against economic indicators, but in other ways, including how to measure the success of United States development assistance in democratization efforts; and evaluate the existing foreign assistance framework to ascertain the degree of coordination, or lack thereof, of the disparate foreign development programs as administered by the various Federal agencies, to identify and assess the redundancies of programs and organizational structures engaged in foreign assistance, and to recommend revisions to authorizing legislation for foreign assistance that would seek to reconcile competing foreign policy and foreign aid goals; and
     - **(N)** study any other areas that the Commission considers necessary relating to United States development assistance.
-- **(d)**
+- **(d)** Membership
   - **(1)** The Commission shall be composed of 21 members as follows:
     - **(A)** Six members shall be appointed by the President, of whom at least two shall be representatives of nongovernmental organizations.
     - **(B)** Four members shall be appointed by the majority leader of the Senate, and three members shall be appointed by the minority leader of the Senate.
@@ -45,7 +45,7 @@ status: "active"
     - **(D)** The Administrator of the United States Agency for International Development shall serve as a member of the Commission, ex officio.
   - **(2)** Members under subparagraphs (A) through (C) of paragraph (1) shall be appointed for the life of the Commission.
   - **(3)** Members of the Commission shall be selected from among individuals noted for their knowledge and experience in foreign assistance, particularly development and humanitarian assistance.
-  - **(4)** The appointments under paragraph (1) shall be made not later than 60 days after January 23, 2004 .
+  - **(4)** The appointments under paragraph (1) shall be made not later than 60 days after January 23, 2004.
   - **(5)** The President shall designate one of the members of the Commission not currently in Government service as the Chair of the Commission.
   - **(6)** In order to facilitate the workload of the Commission, the Commission shall divide the membership of the Commission into three subcommittees representing the different regions of the world to which the United States provides development assistance, the membership of each subcommittee to be proportional to the percentage of United States development assistance provided to the region represented by the subcommittee. Each subcommittee shall elect one of its members as Chair of the subcommittee.
   - **(7)**
@@ -60,29 +60,29 @@ status: "active"
   - **(12)**
     - **(A)** The Chairman of the Commission may, without regard to the civil service laws and regulations, appoint and terminate an executive director and such other additional personnel as may be necessary to enable the Commission to perform its duties. The employment of an executive director shall be subject to confirmation by the Commission.
     - **(B)** To the extent or in the amounts provided in advance in appropriations Acts—
-      - **(i)** the executive director shall be compensated at the rate payable for level V of the Executive Schedule under section 5316 of title 5 ; and
+      - **(i)** the executive director shall be compensated at the rate payable for level V of the Executive Schedule under section 5316 of title 5; and
       - **(ii)** the Chairman of the Commission may fix the compensation of other personnel without regard to the provisions of chapter 51 and subchapter III of chapter 53 of title 5 relating to classification of positions and General Schedule pay rates, except that the rate of pay for such personnel may not exceed the rate payable for level V of the Executive Schedule under section 5316 of such title.
-- **(e)**
+- **(e)** Authority
   - **(1)** The Commission may, for the purpose of carrying out its functions under this section, hold hearings, sit and act at times and places in the United States and in countries that receive United States development assistance, take testimony, and receive evidence as the Commission considers advisable to carry out the purposes of this section.
   - **(2)** The Commission may secure directly from any Federal department or agency such information as the Commission considers necessary to carry out the provisions of this section. Upon request of the Chair of the Commission, the head of such department or agency shall furnish such information to the Commission, subject to applicable law.
   - **(3)** The Commission may use the United States mails in the same manner and under the same conditions as other departments and agencies of the Federal Government.
   - **(4)** The Commission may adopt such rules and regulations, relating to administrative procedure, as may be reasonably necessary to enable it to carry out the provisions of this section.
   - **(5)** The Members of the Commission may, with the approval of the Commission, conduct such travel as is necessary to carry out the purposes of this section. Each trip must be approved by a majority of the Commission.
   - **(6)** Upon the request of the Commission, the head of any Federal department or agency may detail, on a reimbursable or nonreimbursable basis, any of the personnel of that department or agency to the Commission to assist it in carrying out its functions under this section. The detail of any such personnel shall be without interruption or loss of civil service or Foreign Service status or privilege.
-- **(f)**
+- **(f)** Report of Commission
   - **(1)** Not later than 2 years after the members of the Commission are appointed under subsection (d)(1), the Commission shall submit a report to the President, the Secretary of State, the Committee on Appropriations and the Committee on International Relations of the House of Representatives, and the Committee on Appropriations and the Committee on Foreign Relations of the Senate, setting forth its findings and recommendations under section 1 1 So in original. Probably should be “subsection”. (c)(2).
   - **(2)** The report may be submitted in classified form, together with a public summary of recommendations, if the classification of information would further the purposes of this section.
   - **(3)** Each member of the Commission may include the individual or dissenting views of the member.
-- **(g)** Chapter 10 of title 5 shall not apply to the Commission.
-- **(h)** In this section, the term “United States development assistance” means—
-  - **(1)** assistance provided by the United States under chapters 1, 10, 11, and 12 of part I of the Foreign Assistance Act of 1961 [ 22 U.S.C. 2151 et seq., 2293 et seq., 2295 et seq., 2296 et seq.]; and
+- **(g)** Applicability of other laws Chapter 10 of title 5 shall not apply to the Commission.
+- **(h)** Definition In this section, the term “United States development assistance” means—
+  - **(1)** assistance provided by the United States under chapters 1, 10, 11, and 12 of part I of the Foreign Assistance Act of 1961 [22 U.S.C. 2151 et seq., 2293 et seq., 2295 et seq., 2296 et seq.]; and
   - **(2)** assistance provided under any other provision of law to carry out purposes comparable to those set forth in the provisions referred to in paragraph (1).
-- **(i)**
+- **(i)** Authorization of appropriations
   - **(1)** There are authorized to be appropriated to the Commission such sums as may be necessary to carry out this section.
   - **(2)** Amounts authorized to be appropriated under subsection (a) are authorized to remain available until expended, but not later than the date of termination of the Commission.
-- **(j)** The Commission shall terminate 30 days after the submission of its report under subsection (f).
-- **(k)**
-  - **(1)** Not later than April 1, 2004 , and April 1 of each third year thereafter, the President shall transmit to the Congress a report that analyzes, on a country-by-country basis, the impact and effectiveness of United States economic assistance furnished to each country during the preceding 3 fiscal years. The report shall include the following for each recipient country:
+- **(j)** Termination The Commission shall terminate 30 days after the submission of its report under subsection (f).
+- **(k)** Annual report of President
+  - **(1)** Not later than April 1, 2004, and April 1 of each third year thereafter, the President shall transmit to the Congress a report that analyzes, on a country-by-country basis, the impact and effectiveness of United States economic assistance furnished to each country during the preceding 3 fiscal years. The report shall include the following for each recipient country:
     - **(A)** An analysis of the impact of United States economic assistance during the preceding 3 fiscal years on economic development in that country, with a discussion of the United States interests that were served by the assistance. The analysis shall be done on a sector-by-sector basis to the extent possible and shall identify any economic policy reforms that were promoted by the assistance. The analysis shall—
       - **(i)** include a description, quantified to the extent practicable, of the specific objectives the United States sought to achieve in providing economic assistance for that country; and
       - **(ii)** specify the extent to which those objectives were not achieved, with an explanation of why they were not achieved.
@@ -113,3 +113,16 @@ George W. Bush.
 ## Source Credit
 
 *([Pub. L. 108–199, div. B, title VI, § 637](https://www.govinfo.gov/link/plaw/108/public/199), Jan. 23, 2004, [118 Stat. 101](https://www.govinfo.gov/link/statute/118/101); [Pub. L. 117–286, § 4(a)(167)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4324](https://www.govinfo.gov/link/statute/136/4324).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection”.
+2 So in original. Probably should be “crises”.
+Editorial Notes
+References in Text The Foreign Assistance Act of 1961, referred to in subsec. (h)(1), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424. Chapters 1, 10, 11, and 12 of part I of the Act are classified generally to parts I (§ 2151 et seq.), X (§ 2293 et seq.), XI (§ 2295 et seq.), and XII (§ 2296 et seq.) of subchapter I of this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.
+Codification Section was enacted as the HELP Commission Act, and also as part of the Departments of Commerce, Justice, and State, the Judiciary, and Related Agencies Appropriations Act, 2004, and the Consolidated Appropriations Act, 2004, and not as part of the Foreign Assistance Act of 1961 which comprises this chapter.
+Amendments 2022—Subsec. (g). Pub. L. 117–286 substituted “Chapter 10 of title 5” for “The Federal Advisory Committee Act (5 U.S.C. App.)”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on International Relations of House of Representatives changed to Committee on Foreign Affairs of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007.
+Executive Documents
+Assignment of Functions Implementing the HELP Commission Act Memorandum of President of the United States, Dec. 8, 2004, 69 F.R. 78847, provided: Memorandum for the Secretary of State [and] the Administrator of the United States Agency for International Development By the authority vested in me as President by the Constitution and laws of the United States, including section 301 of title 3, United States Code: 1. The functions of the President under subsection 637(k) of the [Departments of] Commerce, Justice[,] and State, the Judiciary, and Related Agencies Appropriations Act, 2004 (Division B, Public Law 108–199) (22 U.S.C. 2394b(k)) (the “Act”) are assigned to the Secretary of State (Secretary). 2. The Administrator of the United States Agency for International Development shall provide support to assist the Secretary in the performance of functions assigned by this memorandum, and the heads of executive departments and agencies with information concerning assistance programs shall furnish promptly to the Secretary, consistent with applicable law, such information as the Secretary may request to assist in fulfillment of these responsibilities for the preparation of the report to which subsection 637(k) refers. 3. The Secretary shall coordinate the receipt by departments and agencies of requests from the HELP Commission under section 637(e) of the Act for information and their responses to such requests. Such departments and agencies shall provide relevant information and responses promptly. The Secretary shall ensure that such responses occur in a manner consistent with the President’s constitutional authority to withhold information that could impair foreign relations, national security, the deliberate processes of the Executive, or the performance of the Executive’s constitutional duties. 4. Heads of executive departments and agencies shall assist the Secretary in the implementation of this memorandum. 5. The Secretary is authorized and directed to publish this memorandum in the Federal Register. George W. Bush.

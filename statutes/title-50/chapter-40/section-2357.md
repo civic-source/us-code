@@ -3,9 +3,9 @@ title: "Section 2357 - Findings"
 usc_title: 50
 usc_section: "2357"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2357"
-generated_at: "2026-11-23T21:26:38.965Z"
+generated_at: "2026-12-06T16:16:50.839Z"
 status: "active"
 ---
 
@@ -13,11 +13,16 @@ status: "active"
 
 Congress finds that—
 
-  - **(1)** United States nonproliferation efforts in the independent states of the former Soviet Union have achieved important results in ensuring that weapons of mass destruction, weapons-usable material and technology, and weapons-related knowledge remain beyond the reach of terrorists and weapons-proliferating states;
-  - **(2)** although these efforts are in the United States national security interest, the effectiveness of these efforts has suffered from a lack of coordination within and among United States Government agencies;
-  - **(3)** increased spending and investment by the United States private sector on nonproliferation efforts in the independent states of the former Soviet Union, specifically, spending and investment by the United States private sector in job creation initiatives and proposals for unemployed Russian Federation weapons scientists and technicians, are making an important contribution in ensuring that knowledge related to weapons of mass destruction remains beyond the reach of terrorists and weapons-proliferating states; and
-  - **(4)** increased spending and investment by the United States private sector on nonproliferation efforts in the independent states of the former Soviet Union make advisable the establishment of a coordinating body to ensure that United States public and private efforts are not in conflict, and to ensure that public spending on efforts by the independent states of the former Soviet Union is maximized to ensure efficiency and further United States national security interests.
+- **(1)** United States nonproliferation efforts in the independent states of the former Soviet Union have achieved important results in ensuring that weapons of mass destruction, weapons-usable material and technology, and weapons-related knowledge remain beyond the reach of terrorists and weapons-proliferating states;
+- **(2)** although these efforts are in the United States national security interest, the effectiveness of these efforts has suffered from a lack of coordination within and among United States Government agencies;
+- **(3)** increased spending and investment by the United States private sector on nonproliferation efforts in the independent states of the former Soviet Union, specifically, spending and investment by the United States private sector in job creation initiatives and proposals for unemployed Russian Federation weapons scientists and technicians, are making an important contribution in ensuring that knowledge related to weapons of mass destruction remains beyond the reach of terrorists and weapons-proliferating states; and
+- **(4)** increased spending and investment by the United States private sector on nonproliferation efforts in the independent states of the former Soviet Union make advisable the establishment of a coordinating body to ensure that United States public and private efforts are not in conflict, and to ensure that public spending on efforts by the independent states of the former Soviet Union is maximized to ensure efficiency and further United States national security interests.
 
 ## Source Credit
 
 *([Pub. L. 107–228, div. B, title XIII, § 1332](https://www.govinfo.gov/link/plaw/107/public/228), Sept. 30, 2002, [116 Stat. 1448](https://www.govinfo.gov/link/statute/116/1448).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title For short title of subtitle C (§§ 1331–1339) of title XIII of div. B of Pub. L. 107–228, which enacted this subchapter, as the “Nonproliferation Assistance Coordination Act of 2002”, see section 1331 of Pub. L. 107–228, set out as a note under section 2301 of this title.

@@ -3,20 +3,20 @@ title: "Section 2908 - Small bank regulatory relief"
 usc_title: 12
 usc_section: "2908"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2908"
-generated_at: "2026-11-23T21:25:37.115Z"
+generated_at: "2026-12-06T16:15:56.076Z"
 status: "active"
 ---
 
 # § 2908. Small bank regulatory relief
 
-- **(a)** Except as provided in subsections (b) and (c), any regulated financial institution with aggregate assets of not more than $250,000,000 shall be subject to routine examination under this chapter—
-  - **(1)** not more than once every 60 months for an institution that has achieved a rating of “outstanding record of meeting community credit needs” at its most recent examination under section 2903 of this title ;
-  - **(2)** not more than once every 48 months for an institution that has received a rating of “satisfactory record of meeting community credit needs” at its most recent examination under section 2903 of this title ; and
-  - **(3)** as deemed necessary by the appropriate Federal financial supervisory agency, for an institution that has received a rating of less than “satisfactory record of meeting community credit needs” at its most recent examination under section 2903 of this title .
-- **(b)** A regulated financial institution described in subsection (a) shall remain subject to examination under this chapter in connection with an application for a deposit facility.
-- **(c)** A regulated financial institution described in subsection (a) may be subject to more frequent or less frequent examinations for reasonable cause under such circumstances as may be determined by the appropriate Federal financial supervisory agency.
+- **(a)** In general Except as provided in subsections (b) and (c), any regulated financial institution with aggregate assets of not more than $250,000,000 shall be subject to routine examination under this chapter—
+  - **(1)** not more than once every 60 months for an institution that has achieved a rating of “outstanding record of meeting community credit needs” at its most recent examination under section 2903 of this title;
+  - **(2)** not more than once every 48 months for an institution that has received a rating of “satisfactory record of meeting community credit needs” at its most recent examination under section 2903 of this title; and
+  - **(3)** as deemed necessary by the appropriate Federal financial supervisory agency, for an institution that has received a rating of less than “satisfactory record of meeting community credit needs” at its most recent examination under section 2903 of this title.
+- **(b)** No exception from CRA examinations in connection with applications for deposit facilities A regulated financial institution described in subsection (a) shall remain subject to examination under this chapter in connection with an application for a deposit facility.
+- **(c)** Discretion A regulated financial institution described in subsection (a) may be subject to more frequent or less frequent examinations for reasonable cause under such circumstances as may be determined by the appropriate Federal financial supervisory agency.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 1717 - Letters and writings as nonmailable"
 usc_title: 18
 usc_section: "1717"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1717"
-generated_at: "2026-11-23T21:25:44.089Z"
+generated_at: "2026-12-06T16:16:04.810Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 782](https://www.govinfo.gov/link/statute/62/782); [Pub. L. 86–682, § 12(b)](https://www.govinfo.gov/link/plaw/86/public/682), Sept. 2, 1960, [74 Stat. 708](https://www.govinfo.gov/link/statute/74/708); [Pub. L. 91–375, § 6(j)(27)](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 780](https://www.govinfo.gov/link/statute/84/780); [Pub. L. 101–647, title XXXV, § 3552(a)](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4926](https://www.govinfo.gov/link/statute/104/4926); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 343, 344, 345, 346 (June 15, 1917, ch. 30, title XII, §§ 1–3, title XIII, § 1, 40 Stat. 230, 231; Mar. 28, 1940, ch. 72, § 9, 54 Stat. 80). Section consolidates said sections 343–345 of title 18, U.S.C., 1940 ed. The provision as to opening letters was incorporated in paragraph (c). Venue provisions in said section 345 of title 18, U.S.C., 1940 ed., were omitted as covered by section 3237 of this title. Section 346 of title 18, U.S.C., 1940 ed., defining “United States” was omitted. It is incorporated, however, in section 5 of this title. References in text to other sections do not include definitive sections. Only those susceptible of violation are cited. Mandatory punishment provision was rephrased in the alternative. Minor changes were made in arrangement, translation, and phraseology.
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”. 1990—Pub. L. 101–647 struck out “; opening letters” after “nonmailable” in section catchline. 1970—Subsec. (b). Pub. L. 91–375 struck out “of the United States” after “Postal Service”. 1960—Subsec. (c). Pub. L. 86–682 struck out subsec. (c) which related to the opening of letters.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–375 effective within 1 year after Aug. 12, 1970, on date established therefor by Board of Governors of United States Postal Service and published by it in Federal Register, see section 15(a) of Pub. L. 91–375, set out as an Effective Date note preceding section 101 of Title 39, Postal Service.
+Effective Date of 1960 Amendment Amendment by Pub. L. 86–682 effective Sept. 1, 1960, see section 11 of Pub. L. 86–682, Sept. 2, 1960, 74 Stat. 708.

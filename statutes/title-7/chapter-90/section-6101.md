@@ -3,15 +3,15 @@ title: "Section 6101 - Findings and declaration of policy"
 usc_title: 7
 usc_section: "6101"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6101"
-generated_at: "2026-11-23T21:25:28.381Z"
+generated_at: "2026-12-06T16:15:46.477Z"
 status: "active"
 ---
 
 # § 6101. Findings and declaration of policy
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** mushrooms are an important food that is a valuable part of the human diet;
   - **(2)** the production of mushrooms plays a significant role in the Nation’s economy in that mushrooms are produced by hundreds of mushroom producers, distributed through thousands of wholesale and retail outlets, and consumed by millions of people throughout the United States and foreign countries;
   - **(3)** mushroom production benefits the environment by efficiently using agricultural byproducts;
@@ -19,12 +19,19 @@ status: "active"
   - **(5)** the maintenance and expansion of existing markets and uses, and the development of new markets and uses, for mushrooms are vital to the welfare of producers and those concerned with marketing and using mushrooms, as well as to the agricultural economy of the Nation;
   - **(6)** the cooperative development, financing, and implementation of a coordinated program of mushroom promotion, research, and consumer information are necessary to maintain and expand existing markets for mushrooms; and
   - **(7)** mushrooms move in interstate and foreign commerce, and mushrooms that do not move in such channels of commerce directly burden or affect interstate commerce in mushrooms.
-- **(b)** It is declared to be the policy of Congress that it is in the public interest to authorize the establishment, through the exercise of the powers provided in this chapter, of an orderly procedure for developing, financing through adequate assessments on mushrooms produced domestically or imported into the United States, and carrying out, an effective, continuous, and coordinated program of promotion, research, and consumer and industry information designed to—
+- **(b)** Policy It is declared to be the policy of Congress that it is in the public interest to authorize the establishment, through the exercise of the powers provided in this chapter, of an orderly procedure for developing, financing through adequate assessments on mushrooms produced domestically or imported into the United States, and carrying out, an effective, continuous, and coordinated program of promotion, research, and consumer and industry information designed to—
   - **(1)** strengthen the mushroom industry’s position in the marketplace;
   - **(2)** maintain and expand existing markets and uses for mushrooms; and
   - **(3)** develop new markets and uses for mushrooms.
-- **(c)** Nothing in this chapter may be construed to provide for the control of production or otherwise limit the right of individual producers to produce mushrooms.
+- **(c)** Construction Nothing in this chapter may be construed to provide for the control of production or otherwise limit the right of individual producers to produce mushrooms.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XIX, § 1922](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3855](https://www.govinfo.gov/link/statute/104/3855).)*
+
+## Notes
+
+Editorial Notes
+Constitutionality For information regarding the constitutionality of subtitle B of title XIX of Pub. L. 101–624, which enacted this chapter (sections 6101 et seq.), see the Table of Laws Held Unconstitutional in Whole or in Part by the Supreme Court on the Constitution Annotated website, constitution.congress.gov.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–624, title XIX, § 1921, Nov. 28, 1990, 104 Stat. 3854, provided that: “This subtitle [subtitle B (§§ 1921–1933) of title XIX of Pub. L. 101–624, enacting this chapter] may be cited as the ‘Mushroom Promotion, Research, and Consumer Information Act of 1990’.”

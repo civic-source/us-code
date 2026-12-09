@@ -1,13 +1,19 @@
 ---
-title: "Section 1557o - Repealed. Aug. 26, 1954, ch. 937 , title V, § 542(a)(6), 68 Stat. 861"
+title: "Section 1557o - Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(6), 68 Stat. 861"
 usc_title: 22
 usc_section: "1557o"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1557o"
-generated_at: "2026-11-23T21:25:58.402Z"
+generated_at: "2026-12-06T16:16:13.793Z"
 status: "repealed"
 ---
 
-# §§ 1557m to 1557o. Repealed. Aug. 26, 1954, ch. 937 , title V, § 542(a)(6), 68 Stat. 861
+# §§ 1557m to 1557o. Repealed. Aug. 26, 1954, ch. 937, title V, § 542(a)(6), 68 Stat. 861
 
+
+## Notes
+
+Section 1557m, act June 5, 1950, ch. 220, title IV, § 415, 64 Stat. 208, required the President to submit an annual report to Congress. See section 2394 of this title.
+Section 1557n, act June 5, 1950, ch. 220, title IV, § 416, 64 Stat. 208, related to authorization for appropriations; original appropriation; and express or implied commitments. See section 2404 of this title.
+Section 1557o, act June 5, 1950, ch. 220, title IV, § 418, 64 Stat. 209, defined the terms “technical cooperation programs,” “United States Government agency” and “international organization.” See section 2403 of this title.

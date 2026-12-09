@@ -3,16 +3,16 @@ title: "Section 3723 - STEM apprenticeship programs"
 usc_title: 15
 usc_section: "3723"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3723"
-generated_at: "2026-11-23T21:25:39.983Z"
+generated_at: "2026-12-06T16:15:58.621Z"
 status: "active"
 ---
 
 # § 3723. STEM apprenticeship programs
 
-- **(a)** The Secretary of Commerce may carry out a grant program to identify the need for skilled science, technology, engineering, and mathematics (referred to in this section as “STEM”) workers and to expand STEM apprenticeship programs.
-- **(b)** In this section, the term “eligible recipient” means—
+- **(a)** In general The Secretary of Commerce may carry out a grant program to identify the need for skilled science, technology, engineering, and mathematics (referred to in this section as “STEM”) workers and to expand STEM apprenticeship programs.
+- **(b)** Eligible recipient defined In this section, the term “eligible recipient” means—
   - **(1)** a State;
   - **(2)** an Indian tribe;
   - **(3)** a city or other political subdivision of a State;
@@ -20,20 +20,17 @@ status: "active"
     - **(A)** is a nonprofit organization, an institution of higher education, a public-private partnership, a science or research park, a Federal laboratory, or an economic development organization or similar entity; and
     - **(B)** has an application that is supported by a State, a political subdivision of a State, or a native organization; or
   - **(5)** a consortium of any of the entities described in paragraphs (1) through (5).
-- **(c)** The Secretary of Commerce may provide a grant to an eligible recipient to conduct a needs assessment to identify—
+- **(c)** Needs assessment grants The Secretary of Commerce may provide a grant to an eligible recipient to conduct a needs assessment to identify—
   - **(1)** the unmet need of a region’s employer base for skilled STEM workers;
   - **(2)** the potential of STEM apprenticeships to address the unmet need described in paragraph (1); and
   - **(3)** any barriers to addressing the unmet need described in paragraph (1).
-- **(d)** The Secretary of Commerce may provide a grant to an eligible recipient that has conducted a needs assessment as described in subsection (c)(1) to develop infrastructure to expand STEM apprenticeship programs.
-
-Findings
-
-Development of Apprenticeship Information
-
-Dissemination of Apprenticeship Information
-
-New Apprenticeship Program Study
+- **(d)** Apprenticeship expansion grants The Secretary of Commerce may provide a grant to an eligible recipient that has conducted a needs assessment as described in subsection (c)(1) to develop infrastructure to expand STEM apprenticeship programs.
 
 ## Source Credit
 
 *([Pub. L. 96–480, § 30](https://www.govinfo.gov/link/plaw/96/public/480), formerly § 28, as added [Pub. L. 114–329, title III, § 312(e)](https://www.govinfo.gov/link/plaw/114/public/329), Jan. 6, 2017, [130 Stat. 3014](https://www.govinfo.gov/link/statute/130/3014); renumbered § 30, [Pub. L. 117–167, div. B, title VI, § 10621(a)(1)](https://www.govinfo.gov/link/plaw/117/public/167), Aug. 9, 2022, [136 Stat. 1642](https://www.govinfo.gov/link/statute/136/1642).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Developing STEM Apprenticeships Pub. L. 114–329, title III, § 312(a)–(d), Jan. 6, 2017, 130 Stat. 3013, 3014, provided that: “(a) Findings.— Congress makes the following findings: “(1) The lack of data on the return on investment for United States employers using registered apprenticeships makes it difficult— “(A) to communicate the value of these programs to businesses; and “(B) to expand registered apprenticeships. “(2) The lack of data on the value and impact of employer-provided worker training, which is likely substantial, hinders the ability of the Federal Government to formulate policy related to workforce training. “(3) The Secretary of Commerce has initiated— “(A) the first study on the return on investment for United States employers using registered apprenticeships through case studies of firms in various sectors, occupations, and geographic locations to provide the business community with data on employer benefits and costs; and “(B) discussions with officials at relevant Federal agencies about the need to collect comprehensive data on— “(i) employer-provided worker training; and “(ii) existing tools that could be used to collect such data. “(b) Development of Apprenticeship Information.— The Secretary of Commerce shall continue to research the value to businesses of utilizing apprenticeship programs, including— “(1) evidence of return on investment of apprenticeships, including estimates for the average time it takes a business to recover the costs associated with training apprentices; and “(2) data from the United States Census Bureau and other statistical surveys on employer-provided training, including apprenticeships and other on-the-job training and industry-recognized certification programs. “(c) Dissemination of Apprenticeship Information.— The Secretary of Commerce shall disseminate findings from research on apprenticeships to businesses and other relevant stakeholders, including— “(1) institutions of higher education; “(2) State and local chambers of commerce; and “(3) workforce training organizations. “(d) New Apprenticeship Program Study.— The Secretary of Commerce may collaborate with the Secretary of Labor to study approaches for reducing the cost of creating new apprenticeship programs and hosting apprentices for businesses, particularly small businesses, including— “(1) training sharing agreements; “(2) group training models; and “(3) pooling resources and best practices.” [For definitions of “STEM” and “institution of higher education” as used in section 312(a)–(d) of Pub. L. 114–329, set out above, see section 2 of Pub. L. 114–329, set out as a note under section 1862s of Title 42, The Public Health and Welfare.]

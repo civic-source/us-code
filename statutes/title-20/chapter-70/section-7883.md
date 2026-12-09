@@ -3,17 +3,24 @@ title: "Section 7883 - Complaint process for participation of private school chi
 usc_title: 20
 usc_section: "7883"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7883"
-generated_at: "2026-11-23T21:25:47.620Z"
+generated_at: "2026-12-06T16:16:03.913Z"
 status: "active"
 ---
 
 # § 7883. Complaint process for participation of private school children
 
-- **(a)** The Secretary shall develop and implement written procedures for receiving, investigating, and resolving complaints from parents, teachers, or other individuals and organizations concerning violations of section 7881 of this title by a State educational agency, local educational agency, educational service agency, consortium of those agencies, or entity. The individual or organization shall submit the complaint to the State educational agency for a written resolution by the State educational agency within 45 days.
-- **(b)** The resolution may be appealed by an interested party to the Secretary not later than 30 days after the State educational agency resolves the complaint or fails to resolve the complaint within the 45-day time limit. The appeal shall be accompanied by a copy of the State educational agency’s resolution, and, if there is one, a complete statement of the reasons supporting the appeal. The Secretary shall investigate and resolve the appeal not later than 90 days after receipt of the appeal.
+- **(a)** Procedures for complaints The Secretary shall develop and implement written procedures for receiving, investigating, and resolving complaints from parents, teachers, or other individuals and organizations concerning violations of section 7881 of this title by a State educational agency, local educational agency, educational service agency, consortium of those agencies, or entity. The individual or organization shall submit the complaint to the State educational agency for a written resolution by the State educational agency within 45 days.
+- **(b)** Appeals to Secretary The resolution may be appealed by an interested party to the Secretary not later than 30 days after the State educational agency resolves the complaint or fails to resolve the complaint within the 45-day time limit. The appeal shall be accompanied by a copy of the State educational agency’s resolution, and, if there is one, a complete statement of the reasons supporting the appeal. The Secretary shall investigate and resolve the appeal not later than 90 days after receipt of the appeal.
 
 ## Source Credit
 
 *([Pub. L. 89–10, title VIII, § 8503](https://www.govinfo.gov/link/plaw/89/public/10), formerly title IX, § 9503, as added [Pub. L. 107–110, title IX, § 901](https://www.govinfo.gov/link/plaw/107/public/110), Jan. 8, 2002, [115 Stat. 1977](https://www.govinfo.gov/link/statute/115/1977); renumbered title VIII, § 8503, and amended [Pub. L. 114–95, title VIII](https://www.govinfo.gov/link/plaw/114/public/95), §§ 8001(a)(5), 8017, Dec. 10, 2015, [129 Stat. 2088](https://www.govinfo.gov/link/statute/129/2088), 2089, 2111.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2015—Pub. L. 114–95, § 8017, added subsecs. (a) and (b) and struck out former subsecs. (a) and (b) which related to procedures for complaints and appeals to Secretary, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

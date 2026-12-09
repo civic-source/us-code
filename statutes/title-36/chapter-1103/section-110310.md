@@ -3,9 +3,9 @@ title: "Section 110310 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "110310"
 chapter: 1103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 110310"
-generated_at: "2026-11-23T21:26:13.614Z"
+generated_at: "2026-12-06T16:16:29.997Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ On dissolution or final liquidation of the corporation, any assets remaining aft
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 110310 | 36:924. | Sept. 2, 1958 , Pub. L. 85–903, § 14 , 72 Stat. 1741 . |
+| 110310 | 36:924. | Sept. 2, 1958, Pub. L. 85–903, § 14, 72 Stat. 1741. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 85–903, § 14
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1370](https://www.govinfo.gov/link/statute/112/1370).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 110310 36:924. Sept. 2, 1958, Pub. L. 85–903, § 14, 72 Stat. 1741. The words “dissolution or final liquidation” are substituted for “final dissolution or liquidation” for consistency in the revised title. The word “satisfaction” is omitted as included in “discharge”, and the word “obligations” is omitted as included in “liabilities”. The words “outstanding” and “all Federal and State laws applicable thereto” are omitted as unnecessary. The words “This section does not allow” are substituted for “Nothing in this section shall be construed so as to permit” for consistency in the revised title.

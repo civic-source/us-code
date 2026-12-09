@@ -3,9 +3,9 @@ title: "Section 10102 - Interference with freedom of elections"
 usc_title: 52
 usc_section: "10102"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "52 U.S.C. § 10102"
-generated_at: "2026-11-23T21:26:42.318Z"
+generated_at: "2026-12-06T16:16:54.884Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No officer of the Army, Navy, or Air Force of the United States shall prescribe 
 ## Source Credit
 
 *(R.S. § 2003.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1972 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section, and to section 32 of Title 8, Aliens and Nationality. R.S. § 2003 derived from act Feb. 25, 1865, ch. 52, § 1, 13 Stat. 437. Air Force inserted to conform to act July 26, 1947, ch. 343, title II, § 207(a), (f), 61 Stat. 502, which established a separate Department of the Air Force, and Secretary of Defense Transfer Order No. 40 [App. A(10)], July 22, 1949, which transferred certain functions to the Air Force. Section 207(a), (f) of act July 26, 1947, was repealed by act Aug. 10, 1956, ch. 1041, § 53, 70A Stat. 641. Act Aug. 10, 1956, ch. 1041, 70A Stat. 1, enacted “Title 10, Armed Forces”, which in sections 8010 to 8013 continued Department of the Air Force under administrative supervision of Secretary of the Air Force.

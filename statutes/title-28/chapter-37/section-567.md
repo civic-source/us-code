@@ -3,9 +3,9 @@ title: "Section 567 - Collection of fees; accounting"
 usc_title: 28
 usc_section: "567"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 567"
-generated_at: "2026-11-23T21:26:01.058Z"
+generated_at: "2026-12-06T16:16:16.786Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 28 U.S.C. 551 . | [None]. |
+|  | 28 U.S.C. 551. | [None]. |
 
 
 Historical and Revision Notes
@@ -25,8 +25,14 @@ Act
 
 28 U.S.C. 551
 
-Act
-
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(c)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 621](https://www.govinfo.gov/link/statute/80/621), § 572; renumbered § 567, [Pub. L. 100–690, title VII, § 7608(a)(2)(B)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4514](https://www.govinfo.gov/link/statute/102/4514).)*
+
+## Notes
+
+Historical and Revision Notes 1966 Act Derivation U.S. Code Revised Statutes and Statutes at Large 28 U.S.C. 551. [None]. In subsection (b), the words “may not” are substituted for “shall not”.
+1948 Act Prior section 551.—Based on title 28, U.S.C., 1940 ed., §§ 577, 578a (R.S. § 846; May 28, 1896, ch. 252, §§ 6, 13, 24, 29 Stat. 179, 183, 186; May 27, 1908, ch. 200, § 1, 35 Stat. 375; June 6, 1930, ch. 409, 46 Stat. 522; Oct. 13, 1941, ch. 431, § 1, 55 Stat. 736). Section consolidates first sentence of section 577 with section 578a of title 28, U.S.C., 1940 ed., with changes of phraseology necessary to effect consolidation. Other provisions of said section 577 are incorporated in section 1929 of this title. The qualification that payments of witness fees or costs be made upon “order of court,” contained in said section 577 of title 28, U.S.C., 1940 ed., was omitted as obsolete and suitable reference was made to sections 1825 and 1871 of this title under which payments are now made on certificates of attendance. Section 578a of title 28, U.S.C., 1940 ed., is rewritten in simplified terms without change of substance. The proviso of such section 578a, prohibiting the collection of fees from the United States, was omitted as covered by section 2412 of this title, providing that the United States should be liable only for fees when such liability is expressly provided by Congress. The provision of section 578a of title 28, U.S.C., 1940 ed., requiring that fees and emoluments collected by the marshal shall be deposited by him in accordance with the provisions of section 495 of title 31, U.S.C., 1940 ed., Money and Finance, was omitted as said section 495 governs such deposits without implementation in this section.
+Editorial Notes
+Prior Provisions A prior section 567, added Pub. L. 89–554, § 4(c), Sept. 6, 1966, 80 Stat. 620, related to expenses of marshals, prior to repeal by Pub. L. 100–690, § 7608(a)(1). See section 565 of this title.
+Amendments 1988—Pub. L. 100–690 renumbered section 572 of this title as this section.

@@ -3,22 +3,22 @@ title: "Section 9653 - Annual report"
 usc_title: 22
 usc_section: "9653"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9653"
-generated_at: "2026-11-23T21:25:58.784Z"
+generated_at: "2026-12-06T16:16:14.452Z"
 status: "active"
 ---
 
 # § 9653. Annual report
 
-- **(a)** After the end of each fiscal year, the Corporation shall submit to the appropriate congressional committees a complete and detailed report of its operations during that fiscal year, including an assessment of—
-  - **(1)** the economic and social development impact, including with respect to matters described in subsections (d), (e), and (f) of section 9651 of this title , of projects supported by the Corporation under subchapter II of this chapter;
+- **(a)** In general After the end of each fiscal year, the Corporation shall submit to the appropriate congressional committees a complete and detailed report of its operations during that fiscal year, including an assessment of—
+  - **(1)** the economic and social development impact, including with respect to matters described in subsections (d), (e), and (f) of section 9651 of this title, of projects supported by the Corporation under subchapter II of this chapter;
   - **(2)** the extent to which the operations of the Corporation complement or are compatible with the development assistance programs of the United States and qualifying sovereign entities;
   - **(3)** the Corporation’s institutional linkages with other relevant United States Government department 1 1 So in original. Probably should be “departments”. and agencies, including efforts to strengthen such linkages;
   - **(4)** the compliance of projects supported by the Corporation under subchapter II of this chapter with human rights, environmental, labor, and social policies, or other such related policies that govern the Corporation’s support for projects, promulgated or otherwise administered by the Corporation;
   - **(5)** the United States strategic, foreign policy, and development objectives advanced through projects supported by the Corporation; and
   - **(6)** the health of the Corporation’s portfolio, including an annual overview of funds committed, funds disbursed, default and recovery rates, capital mobilized, equity investments’ year on year returns, and any difference between how investments were modeled at commitment and how they ultimately performed, to include a narrative explanation explaining any changes.
-- **(b)** Each annual report required by subsection (a) shall include analyses of the effects of projects supported by the Corporation under subchapter II of this chapter, including—
+- **(b)** Elements Each annual report required by subsection (a) shall include analyses of the effects of projects supported by the Corporation under subchapter II of this chapter, including—
   - **(1)** reviews and analyses of—
     - **(A)** the desired development impact and strategic outcomes for projects, and whether or not the Corporation is meeting the associated metrics, goals, and development objectives, including, to the extent practicable, in the years after conclusion of projects;
     - **(B)** whether the Corporation’s support for projects that focus on achieving strategic outcomes are achieving such strategic objectives of such investments over the duration of the support and lasting after the Corporation’s support is completed;
@@ -43,3 +43,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 115–254, div. F, title IV, § 1443](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3505](https://www.govinfo.gov/link/statute/132/3505); [Pub. L. 119–60, div. H, title LXXXVII, § 8755](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1966](https://www.govinfo.gov/link/statute/139/1966).)*
+
+## Notes
+
+1 So in original. Probably should be “departments”.
+Editorial Notes
+Amendments 2025—Subsec. (a)(5), (6). Pub. L. 119–60, § 8755(1), added pars. (5) and (6). Subsec. (b)(1)(A) to (I). Pub. L. 119–60, § 8755(2)(A), added pars. (A) to (I) and struck out former pars. (A) and (B) which read as follows: “(A) the desired development outcomes for projects and whether or not the Corporation is meeting the associated metrics, goals, and development objectives, including, to the extent practicable, in the years after conclusion of projects; and “(B) the effect of the Corporation’s support on access to capital and ways in which the Corporation is addressing identifiable market gaps or inefficiencies and what impact, if any, such support has on access to credit for a specific project, country, or sector;”. Subsec. (b)(4), (5). Pub. L. 119–60, § 8755(2)(B) to (D), added par. (4) and redesignated former par. (4) as (5).

@@ -3,9 +3,9 @@ title: "Section 934 - Penalty for unauthorized use of words “Coast Guard”"
 usc_title: 14
 usc_section: "934"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 934"
-generated_at: "2026-11-23T21:25:35.389Z"
+generated_at: "2026-12-06T16:15:53.670Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ No individual, association, partnership, or corporation shall, without authority
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 546](https://www.govinfo.gov/link/statute/63/546), § 639; Aug. 3, 1950, ch. 536, § 30, [64 Stat. 408](https://www.govinfo.gov/link/statute/64/408); [Pub. L. 113–281, title II, § 205(b)](https://www.govinfo.gov/link/plaw/113/public/281), Dec. 18, 2014, [128 Stat. 3025](https://www.govinfo.gov/link/statute/128/3025); renumbered § 934, [Pub. L. 115–282, title I, § 107(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4205](https://www.govinfo.gov/link/statute/132/4205).)*
+
+## Notes
+
+Historical and Revision Notes This section makes the unauthorized use of the words “Coast Guard” or any derivative thereof, a crime. This is believed to be a desirable prohibition in view of the many commercial organizations which are manufacturing equipment approved by the Coast Guard and selling same to vessels in the United States. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 639 of this title as this section. 2014—Pub. L. 113–281 substituted “$10,000” for “$1,000”. 1950—Act Aug. 3, 1950, made it possible for Commandant to grant authority to private business organizations to use terms or designations otherwise prohibited by this section.
+Statutory Notes and Related Subsidiaries
+Coast Guard City, USA Pub. L. 105–383, title IV, § 409, Nov. 13, 1998, 112 Stat. 3431, as amended by Pub. L. 114–120, title II, § 206, Feb. 8, 2016, 130 Stat. 37, provided that: “The Commandant of the Coast Guard may recognize the community of Grand Haven, Michigan, as ‘Coast Guard City, USA’. If the Commandant desires to recognize any other community in the same manner or any other community requests such recognition from the Coast Guard, the Commandant shall notify the Committee on Commerce, Science, and Transportation of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives 30 days prior to approving such recognition.”

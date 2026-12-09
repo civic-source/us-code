@@ -3,9 +3,9 @@ title: "Section 5710 - Authority for travel expenses test programs"
 usc_title: 5
 usc_section: "5710"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5710"
-generated_at: "2026-11-23T21:25:23.294Z"
+generated_at: "2026-12-06T16:15:41.212Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–264, § 5(a)](https://www.govinfo.gov/link/plaw/105/public/264), Oct. 19, 1998, [112 Stat. 2354](https://www.govinfo.gov/link/statute/112/2354).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of the enactment of the Travel and Transportation Reform Act of 1998, referred to in subsec. (e), is the date of enactment of Pub. L. 105–264, which was approved Oct. 19, 1998.

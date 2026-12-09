@@ -3,28 +3,25 @@ title: "Section 3631 - Applicability; definitions and updates"
 usc_title: 39
 usc_section: "3631"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3631"
-generated_at: "2026-11-23T21:26:12.788Z"
+generated_at: "2026-12-06T16:16:28.929Z"
 status: "active"
 ---
 
 # § 3631. Applicability; definitions and updates
 
-- **(a)** This subchapter shall apply with respect to—
+- **(a)** Applicability.— This subchapter shall apply with respect to—
   - **(1)** priority mail;
   - **(2)** expedited mail;
   - **(3)** bulk parcel post;
   - **(4)** bulk international mail; and
   - **(5)** mailgrams;
-- **(b)** For purposes of this subchapter, the term “costs attributable”, as used with respect to a product, means the direct and indirect postal costs attributable to such product through reliably identified causal relationships.
-- **(c)** Mail matter referred to in subsection (a) shall, for purposes of this subchapter, be considered to have the meaning given to such mail matter under the mail classification schedule.
 
-Applicability
+  subject to subsection (d) and any changes the Postal Regulatory Commission may make under section 3642.
 
-Definition
-
-Rule of Construction
+- **(b)** Definition.— For purposes of this subchapter, the term “costs attributable”, as used with respect to a product, means the direct and indirect postal costs attributable to such product through reliably identified causal relationships.
+- **(c)** Rule of Construction.— Mail matter referred to in subsection (a) shall, for purposes of this subchapter, be considered to have the meaning given to such mail matter under the mail classification schedule.
 
 ## Source Credit
 

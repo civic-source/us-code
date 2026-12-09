@@ -3,9 +3,9 @@ title: "Section 2305 - Injunctions"
 usc_title: 46
 usc_section: "2305"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2305"
-generated_at: "2026-11-23T21:26:37.036Z"
+generated_at: "2026-12-06T16:16:49.354Z"
 status: "active"
 ---
 
@@ -29,3 +29,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 509](https://www.govinfo.gov/link/statute/97/509).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 2305 46:1485 Section 2305 provides injunctive authority to enjoin the negligent operation of vessels. This authority can also be used to enjoin the operation of foreign or domestic vessels on our waters when they are unsuitable for the voyage intended.

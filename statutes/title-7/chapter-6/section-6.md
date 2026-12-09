@@ -3,9 +3,9 @@ title: "Section 6 - Environmental Protection Agency minor use program"
 usc_title: 7
 usc_section: "6"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:27.899Z"
+generated_at: "2026-12-06T16:15:45.896Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1947, ch. 125, § 31, as added [Pub. L. 104–170, title II, § 210(i)](https://www.govinfo.gov/link/plaw/104/public/170), Aug. 3, 1996, [110 Stat. 1500](https://www.govinfo.gov/link/statute/110/1500).)*
+
+## Notes
+
+Editorial Notes
+References in Text The passage of the Food Quality Protection Act of 1996, referred to in subsec. (b), probably means the date of enactment of Pub. L. 104–170, which was approved Aug. 3, 1996.
+Prior Provisions A prior section 31 of act June 25, 1947, ch. 125, was renumbered section 35 and is classified to section 136y of this title.

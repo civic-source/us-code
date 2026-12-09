@@ -3,9 +3,9 @@ title: "Section 3401 - Task and delivery order contracts: definitions"
 usc_title: 10
 usc_section: "3401"
 chapter: 245
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3401"
-generated_at: "2026-11-23T21:25:32.727Z"
+generated_at: "2026-12-06T16:15:51.321Z"
 status: "active"
 ---
 
@@ -13,17 +13,22 @@ status: "active"
 
 In this chapter:
 
-  - **(1)** The term “delivery order contract” means a contract for property—
-    - **(A)** that does not procure or specify a firm quantity of property (other than a minimum or maximum quantity); and
-    - **(B)** that provides for the issuance of orders for the delivery of property during the period of the contract.
-  - **(2)** The term “task order contract” means a contract for services—
-    - **(A)** that does not procure or specify a firm quantity of services (other than a minimum or maximum quantity); and
-    - **(B)** that provides for the issuance of orders for the performance of tasks during the period of the contract.
-
-Delivery order contract
-
-Task order contract
+- **(1)** Delivery order contract.— The term “delivery order contract” means a contract for property—
+  - **(A)** that does not procure or specify a firm quantity of property (other than a minimum or maximum quantity); and
+  - **(B)** that provides for the issuance of orders for the delivery of property during the period of the contract.
+- **(2)** Task order contract.— The term “task order contract” means a contract for services—
+  - **(A)** that does not procure or specify a firm quantity of services (other than a minimum or maximum quantity); and
+  - **(B)** that provides for the issuance of orders for the performance of tasks during the period of the contract.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–355, title I, § 1004(a)(1)](https://www.govinfo.gov/link/plaw/103/public/355), Oct. 13, 1994, [108 Stat. 3253](https://www.govinfo.gov/link/statute/108/3253), § 2304d; renumbered § 3401 and amended [Pub. L. 116–283, div. A, title XVIII, § 1820(b)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4191](https://www.govinfo.gov/link/statute/134/4191).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283, § 1820(b)(1), (2), renumbered section 2304d of this title as this section, substituted “In this chapter” for “In sections 2304a, 2304b, and 2304c of this title” in introductory provisions, and reversed order and designations of pars. (1) and (2). Par. (1). Pub. L. 116–283, § 1820(b)(3), inserted heading, inserted dash after “for property”, and reorganized remainder of text of par. (1) into designated subpars. (A) and (B). Par. (2). Pub. L. 116–283, § 1820(b)(4), inserted heading, inserted dash after “for services”, and reorganized remainder of text of par. (2) into designated subpars. (A) and (B).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.
+Effective Date For effective date and applicability of section, see section 10001 of Pub. L. 103–355, set out as an Effective Date of 1994 Amendment note under section 8752 of this title.
+Provisions Not Affected by Pub. L. 103–355 This section not to be construed as modifying or superseding, or as intended to impair or restrict, authorities or responsibilities under former 40 U.S.C. 759 or chapter 11 of Title 40, Public Buildings, Property, and Works, see section 1004(d) of Pub. L. 103–355, set out as a note preceding this section.

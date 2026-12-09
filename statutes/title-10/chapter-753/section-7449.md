@@ -3,9 +3,9 @@ title: "Section 7449 - Cadets: organization of Corps; service; instruction"
 usc_title: 10
 usc_section: "7449"
 chapter: 753
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7449"
-generated_at: "2026-11-23T21:25:32.860Z"
+generated_at: "2026-12-06T16:15:51.591Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
 | 4349(a) | 10:1105 (less last sentence). | R.S. 1322. R.S. 1323. |
-| 4349(b) 4349(c) 4349(d) 4349(e) | 10:1102. 10:1043. 10:1044. 10:1105 (last sentence). | Mar. 30, 1920, ch. 112 (1st par., less provisos, under “Miscellaneous”), 41 Stat. 548 . R.S. 1324. |
+| 4349(b) 4349(c) 4349(d) 4349(e) | 10:1102. 10:1043. 10:1044. 10:1105 (last sentence). | Mar. 30, 1920, ch. 112 (1st par., less provisos, under “Miscellaneous”), 41 Stat. 548. R.S. 1324. |
 
 
 Historical and Revision Notes
@@ -42,3 +42,11 @@ Mar. 30, 1920, ch. 112
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 243, § 4349; renumbered § 7449, [Pub. L. 115–232, div. A, title VIII, § 808(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4349(a) 10:1105 (less last sentence). R.S. 1322. R.S. 1323. 4349(b) 4349(c) 4349(d) 4349(e) 10:1102. 10:1043. 10:1044. 10:1105 (last sentence). Mar. 30, 1920, ch. 112 (1st par., less provisos, under “Miscellaneous”), 41 Stat. 548. R.S. 1324. In subsection (a), the word “commissioned” is inserted for clarity; 10:1105 (2d sentence) is omitted as obsolete. In subsection (b), the word “perform” is substituted for the words “be subject at all times to do”. The words “of such type” are substituted for the words “on such service”. In subsection (e), the words “members of the Army” are substituted for the words “private soldier, noncommissioned officer, and officer”. The words “taught and” are omitted as surplusage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4349 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

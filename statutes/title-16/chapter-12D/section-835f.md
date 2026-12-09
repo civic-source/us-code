@@ -3,9 +3,9 @@ title: "Section 835f - Use of funds deposited to allottees; land and improvement
 usc_title: 16
 usc_section: "835f"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 835f"
-generated_at: "2026-11-23T21:25:51.781Z"
+generated_at: "2026-12-06T16:16:07.389Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Funds deposited to the credit of allottees, their heirs or devisees may be used 
 ## Source Credit
 
 *(June 29, 1940, ch. 460, § 3, [54 Stat. 703](https://www.govinfo.gov/link/statute/54/703).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

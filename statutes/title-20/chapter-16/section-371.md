@@ -1,13 +1,18 @@
 ---
-title: "Section 371 - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)] , Sept. 30, 1996 , 110 Stat. 3009–233 , 3009–312"
+title: "Section 371 - Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)], Sept. 30, 1996, 110 Stat. 3009–233, 3009–312"
 usc_title: 20
 usc_section: "371"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 371"
-generated_at: "2026-11-23T21:25:46.960Z"
+generated_at: "2026-12-06T16:16:03.387Z"
 status: "repealed"
 ---
 
-# § 371. Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)] , Sept. 30, 1996 , 110 Stat. 3009–233 , 3009–312
+# § 371. Repealed. Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 708(a)], Sept. 30, 1996, 110 Stat. 3009–233, 3009–312
 
+
+## Notes
+
+Section, act June 19, 1956, ch. 407, title V, § 501, as added Oct. 17, 1984, Pub. L. 98–480, title I, § 115, 98 Stat. 2244; amended Mar. 15, 1990, Pub. L. 101–254, § 20, 104 Stat. 107, related to grants for foreign language material acquisition.
+A prior subchapter V of this chapter, comprising sections 356 to 358 of this title, related to administration of this chapter, prior to the general amendment of this chapter by Pub. L. 91–600, § 2(b), Dec. 30, 1970, 84 Stat. 1660, effective after June 30, 1971.

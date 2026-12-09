@@ -3,9 +3,9 @@ title: "Section 2346 - Occupancy by existing tenants"
 usc_title: 42
 usc_section: "2346"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2346"
-generated_at: "2026-11-23T21:26:32.416Z"
+generated_at: "2026-12-06T16:16:44.869Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Upon application by any occupant of a single or duplex house made within the per
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 5, § 56, [69 Stat. 478](https://www.govinfo.gov/link/statute/69/478).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

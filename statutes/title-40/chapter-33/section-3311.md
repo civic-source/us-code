@@ -3,9 +3,9 @@ title: "Section 3311 - State administration of criminal and health and safety la
 usc_title: 40
 usc_section: "3311"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 3311"
-generated_at: "2026-11-23T21:26:14.865Z"
+generated_at: "2026-12-06T16:16:32.265Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ When the Administrator of General Services considers it desirable, the Administr
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3311 | 40:617. | Pub. L. 86–249, § 19 , as added Pub. L. 100–678, § 5 , Nov. 17, 1988 , 102 Stat. 4050 . |
+| 3311 | 40:617. | Pub. L. 86–249, § 19, as added Pub. L. 100–678, § 5, Nov. 17, 1988, 102 Stat. 4050. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Nov. 17, 1988
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1164](https://www.govinfo.gov/link/statute/116/1164).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3311 40:617. Pub. L. 86–249, § 19, as added Pub. L. 100–678, § 5, Nov. 17, 1988, 102 Stat. 4050. The words “Notwithstanding any other provision of law” and “commonwealth” are omitted as unnecessary.

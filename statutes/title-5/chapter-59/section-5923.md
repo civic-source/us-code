@@ -3,9 +3,9 @@ title: "Section 5923 - Quarters allowances"
 usc_title: 5
 usc_section: "5923"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5923"
-generated_at: "2026-11-23T21:25:23.303Z"
+generated_at: "2026-12-06T16:15:41.228Z"
 status: "active"
 ---
 
@@ -23,7 +23,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 3036 . | Sept. 6, 1960 , Pub. L. 86–707, § 211 , 74 Stat. 793 . |
+|  | 5 U.S.C. 3036. | Sept. 6, 1960, Pub. L. 86–707, § 211, 74 Stat. 793. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,9 @@ Pub. L. 86–707, § 211
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 511](https://www.govinfo.gov/link/statute/80/511); [Pub. L. 97–258, § 3(a)(15)](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1063](https://www.govinfo.gov/link/statute/96/1063); [Pub. L. 102–138, title I, § 147(d)](https://www.govinfo.gov/link/plaw/102/public/138), Oct. 28, 1991, [105 Stat. 669](https://www.govinfo.gov/link/statute/105/669).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 3036. Sept. 6, 1960, Pub. L. 86–707, § 211, 74 Stat. 793. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1991—Pub. L. 102–138 designated existing provisions as subsec. (a), substituted “subsistence” for “lodging” and inserted “(including meals and laundry expenses)” after “quarters” in par. (1), substituted “90 days” for “3 months” in par. (1)(A), substituted “30 days” for “1 month” in par. (1)(B), and added subsec. (b). 1982—Par. (2). Pub. L. 97–258 substituted “section 3324(a) and (b)” for “section 529”.

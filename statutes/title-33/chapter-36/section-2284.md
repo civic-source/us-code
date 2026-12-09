@@ -3,9 +3,9 @@ title: "Section 2284 - Benefits and costs attributable to environmental measures
 usc_title: 33
 usc_section: "2284"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2284"
-generated_at: "2026-11-23T21:26:11.438Z"
+generated_at: "2026-12-06T16:16:27.542Z"
 status: "active"
 ---
 

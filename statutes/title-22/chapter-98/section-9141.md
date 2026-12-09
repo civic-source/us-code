@@ -3,28 +3,33 @@ title: "Section 9141 - Authorization for judicial training on international pare
 usc_title: 22
 usc_section: "9141"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9141"
-generated_at: "2026-11-23T21:25:58.764Z"
+generated_at: "2026-12-06T16:16:14.421Z"
 status: "active"
 ---
 
 # § 9141. Authorization for judicial training on international parental child abduction
 
-- **(a)** The Secretary of State, subject to the availability of appropriations, shall seek to provide training, directly or through another government agency or nongovernmental organizations, on the effective handling of parental abduction cases to the judicial and administrative authorities in countries—
+- **(a)** In general The Secretary of State, subject to the availability of appropriations, shall seek to provide training, directly or through another government agency or nongovernmental organizations, on the effective handling of parental abduction cases to the judicial and administrative authorities in countries—
   - **(1)** in which a significant number of unresolved abduction cases are pending; or
-  - **(2)** that have been designated as having a pattern of noncompliance under section 9122(b) of this title .
-- **(b)** Not later than 180 days after August 8, 2014 , the President shall submit a strategy to carry out the activities described in subsection (a) to—
+  - **(2)** that have been designated as having a pattern of noncompliance under section 9122(b) of this title.
+- **(b)** Strategy requirement Not later than 180 days after August 8, 2014, the President shall submit a strategy to carry out the activities described in subsection (a) to—
   - **(1)** the Committee on Foreign Relations of the Senate;
   - **(2)** the Committee on Foreign Affairs of the House of Representatives;
   - **(3)** the Committee on Appropriations of the Senate; and
   - **(4)** the Committee on Appropriations of the House of Representatives.
-- **(c)**
-  - **(1)** There is authorized to be appropriated to the Secretary of State $1,000,000 for each of the fiscal years 2015 and 2016 to carry out subsection (a).
-  - **(2)** Amounts appropriated for the activities set forth in subsection (a) shall be used pursuant to the authorization and requirements under this section.
+- **(c)** Authorization of appropriations
+  - **(1)** In general There is authorized to be appropriated to the Secretary of State $1,000,000 for each of the fiscal years 2015 and 2016 to carry out subsection (a).
+  - **(2)** Use of funds Amounts appropriated for the activities set forth in subsection (a) shall be used pursuant to the authorization and requirements under this section.
 
 Barack Obama.
 
 ## Source Credit
 
 *([Pub. L. 113–150, title III, § 302](https://www.govinfo.gov/link/plaw/113/public/150), Aug. 8, 2014, [128 Stat. 1822](https://www.govinfo.gov/link/statute/128/1822).)*
+
+## Notes
+
+Executive Documents
+Delegation of Authority Pursuant to Section 302(b) of the Sean and David Goldman International Child Abduction Prevention and Return Act of 2014 Memorandum of President of the United States, May 7, 2015, 80 F.R. 32849, provided: Memorandum for the Secretary of State By the authority vested in me as President by the Constitution and the laws of the United States of America, including section 301 of title 3, United States Code, I hereby delegate the functions and authorities vested in the President by section 302(b) of the Sean and David Goldman International Child Abduction Prevention and Return Act of 2014 (Public Law 113–150) (the “Act”), to the Secretary of State. Any reference in this memorandum to the Act shall be deemed to be a reference to any future act that is the same or substantially the same as such provision. You are authorized and directed to publish this memorandum in the Federal Register. Barack Obama.

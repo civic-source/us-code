@@ -3,9 +3,9 @@ title: "Section 228a - Enlargement of boundaries; statement of purpose"
 usc_title: 16
 usc_section: "228a"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 228a"
-generated_at: "2026-11-23T21:25:51.394Z"
+generated_at: "2026-12-06T16:16:06.898Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is the object of sections 228a to 228j of this title to provide for the recog
 ## Source Credit
 
 *([Pub. L. 93–620, § 2](https://www.govinfo.gov/link/plaw/93/public/620), Jan. 3, 1975, [88 Stat. 2089](https://www.govinfo.gov/link/statute/88/2089).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title For short title of sections 228a to 228j of this title as the “Grand Canyon National Park Enlargement Act”, see Short Title note set out under section 221 of this title.

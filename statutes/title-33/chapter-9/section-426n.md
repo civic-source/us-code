@@ -3,9 +3,9 @@ title: "Section 426n - Technical assistance to States and local governments; cos
 usc_title: 33
 usc_section: "426n"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 426n"
-generated_at: "2026-11-23T21:26:11.302Z"
+generated_at: "2026-12-06T16:16:27.293Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–662, title IX, § 942](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4199](https://www.govinfo.gov/link/statute/100/4199).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2201 of this title.

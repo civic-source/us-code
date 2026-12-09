@@ -3,20 +3,20 @@ title: "Section 1462 - Personnel development to improve services and results for
 usc_title: 20
 usc_section: "1462"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1462"
-generated_at: "2026-11-23T21:25:47.344Z"
+generated_at: "2026-12-06T16:16:03.692Z"
 status: "active"
 ---
 
 # § 1462. Personnel development to improve services and results for children with disabilities
 
-- **(a)** The Secretary, on a competitive basis, shall award grants to, or enter into contracts or cooperative agreements with, eligible entities to carry out 1 or more of the following objectives:
-  - **(1)** To help address the needs identified in the State plan described in section 1453(a)(2) of this title for personnel, as defined in section 1451(b) of this title , who meet the applicable requirements described in section 1412(a)(14) of this title , to work with infants or toddlers with disabilities, or children with disabilities, consistent with the qualifications described in section 1412(a)(14) of this title .
+- **(a)** In general The Secretary, on a competitive basis, shall award grants to, or enter into contracts or cooperative agreements with, eligible entities to carry out 1 or more of the following objectives:
+  - **(1)** To help address the needs identified in the State plan described in section 1453(a)(2) of this title for personnel, as defined in section 1451(b) of this title, who meet the applicable requirements described in section 1412(a)(14) of this title, to work with infants or toddlers with disabilities, or children with disabilities, consistent with the qualifications described in section 1412(a)(14) of this title.
   - **(2)** To ensure that those personnel have the necessary skills and knowledge, derived from practices that have been determined, through scientifically based research, to be successful in serving those children.
   - **(3)** To encourage increased focus on academics and core content areas in special education personnel preparation programs.
   - **(4)** To ensure that regular education teachers have the necessary skills and knowledge to provide instruction to students with disabilities in the regular education classroom.
-  - **(5)** To ensure that all special education teachers meet the qualifications described in section 1412(a)(14)(C) of this title .
+  - **(5)** To ensure that all special education teachers meet the qualifications described in section 1412(a)(14)(C) of this title.
   - **(6)** To ensure that preservice and in-service personnel preparation programs include training in—
     - **(A)** the use of new technologies;
     - **(B)** the area of early intervention, educational, and transition services;
@@ -30,11 +30,11 @@ status: "active"
     - **(E)** assessment and accountability;
     - **(F)** ensuring effective learning environments; and
     - **(G)** fostering positive relationships with parents.
-- **(b)**
-  - **(1)** In carrying out this section, the Secretary shall support activities—
+- **(b)** Personnel development; enhanced support for beginning special educators
+  - **(1)** In general In carrying out this section, the Secretary shall support activities—
     - **(A)** for personnel development, including activities for the preparation of personnel who will serve children with high incidence and low incidence disabilities, to prepare special education and general education teachers, principals, administrators, and related services personnel (and school board members, when appropriate) to meet the diverse and individualized instructional needs of children with disabilities and improve early intervention, educational, and transitional services and results for children with disabilities, consistent with the objectives described in subsection (a); and
     - **(B)** for enhanced support for beginning special educators, consistent with the objectives described in subsection (a).
-  - **(2)** In carrying out paragraph (1)(A), the Secretary shall support not less than 1 of the following activities:
+  - **(2)** Personnel development In carrying out paragraph (1)(A), the Secretary shall support not less than 1 of the following activities:
     - **(A)** Assisting effective existing, improving existing, or developing new, collaborative personnel preparation activities undertaken by institutions of higher education, local educational agencies, and other local entities that incorporate best practices and scientifically based research, where applicable, in providing special education and general education teachers, principals, administrators, and related services personnel with the knowledge and skills to effectively support students with disabilities, including—
       - **(i)** working collaboratively in regular classroom settings;
       - **(ii)** using appropriate supports, accommodations, and curriculum modifications;
@@ -42,8 +42,8 @@ status: "active"
       - **(iv)** effectively working with and involving parents in the education of their children;
       - **(v)** utilizing strategies, including positive behavioral interventions, for addressing the conduct of children with disabilities that impedes their learning and that of others in the classroom;
       - **(vi)** effectively constructing IEPs, participating in IEP meetings, and implementing IEPs;
-      - **(vii)** preparing children with disabilities to participate in statewide assessments (with or without accommodations) and alternate assessments, as appropriate, and to ensure that all children with disabilities are a part of all accountability systems under the Elementary and Secondary Education Act of 1965 [ 20 U.S.C. 6301 et seq.]; and
-      - **(viii)** working in high need elementary schools and secondary schools, including urban schools, rural schools, and schools operated by an entity described in section 6113(d)(1)(A)(ii) of the Elementary and Secondary Education Act of 1965 [ 20 U.S.C. 7423(d)(1)(A)(ii) ], and schools that serve high numbers or percentages of limited English proficient children.
+      - **(vii)** preparing children with disabilities to participate in statewide assessments (with or without accommodations) and alternate assessments, as appropriate, and to ensure that all children with disabilities are a part of all accountability systems under the Elementary and Secondary Education Act of 1965 [20 U.S.C. 6301 et seq.]; and
+      - **(viii)** working in high need elementary schools and secondary schools, including urban schools, rural schools, and schools operated by an entity described in section 6113(d)(1)(A)(ii) of the Elementary and Secondary Education Act of 1965 [20 U.S.C. 7423(d)(1)(A)(ii)], and schools that serve high numbers or percentages of limited English proficient children.
     - **(B)** Developing, evaluating, and disseminating innovative models for the recruitment, induction, retention, and assessment of new, special education teachers who meet the qualifications described in section 1412(a)(14)(C) of this title to reduce teacher shortages, especially from groups that are underrepresented in the teaching profession, including individuals with disabilities.
     - **(C)** Providing continuous personnel preparation, training, and professional development designed to provide support and ensure retention of special education and general education teachers and personnel who teach and provide related services to children with disabilities.
     - **(D)** Developing and improving programs for paraprofessionals to become special education teachers, related services personnel, and early intervention personnel, including interdisciplinary training to enable the paraprofessionals to improve early intervention, educational, and transitional results for children with disabilities.
@@ -51,7 +51,7 @@ status: "active"
     - **(F)** Supporting institutions of higher education with minority enrollments of not less than 25 percent for the purpose of preparing personnel to work with children with disabilities.
     - **(G)** Developing and improving programs to train special education teachers to develop an expertise in autism spectrum disorders.
     - **(H)** Providing continuous personnel preparation, training, and professional development designed to provide support and improve the qualifications of personnel who provide related services to children with disabilities, including to enable such personnel to obtain advanced degrees.
-  - **(3)** In carrying out paragraph (1)(B), the Secretary shall support not less than 1 of the following activities:
+  - **(3)** Enhanced support for beginning special educators In carrying out paragraph (1)(B), the Secretary shall support not less than 1 of the following activities:
     - **(A)** Enhancing and restructuring existing programs or developing preservice teacher education programs to prepare special education teachers, at colleges or departments of education within institutions of higher education, by incorporating an extended (such as an additional 5th year) clinical learning opportunity, field experience, or supervised practicum into such programs.
     - **(B)** Creating or supporting teacher-faculty partnerships (such as professional development schools) that—
       - **(i)** consist of not less than—
@@ -62,12 +62,12 @@ status: "active"
       - **(iii)** provide—
         - **(I)** high-quality mentoring and induction opportunities with ongoing support for beginning special education teachers; or
         - **(II)** inservice professional development to beginning and veteran special education teachers through the ongoing exchange of information and instructional strategies with faculty.
-- **(c)**
-  - **(1)** In carrying out this section, the Secretary shall support activities, consistent with the objectives described in subsection (a), that benefit children with low incidence disabilities.
-  - **(2)** Activities that may be carried out under this subsection include activities such as the following:
+- **(c)** Low incidence disabilities; authorized activities
+  - **(1)** In general In carrying out this section, the Secretary shall support activities, consistent with the objectives described in subsection (a), that benefit children with low incidence disabilities.
+  - **(2)** Authorized activities Activities that may be carried out under this subsection include activities such as the following:
     - **(A)** Preparing persons who—
       - **(i)** have prior training in educational and other related service fields; and
-      - **(ii)** are studying to obtain degrees, certificates, or licensure that will enable the persons to assist children with low incidence disabilities to achieve the objectives set out in their individualized education programs described in section 1414(d) of this title , or to assist infants and toddlers with low incidence disabilities to achieve the outcomes described in their individualized family service plans described in section 1436 of this title .
+      - **(ii)** are studying to obtain degrees, certificates, or licensure that will enable the persons to assist children with low incidence disabilities to achieve the objectives set out in their individualized education programs described in section 1414(d) of this title, or to assist infants and toddlers with low incidence disabilities to achieve the outcomes described in their individualized family service plans described in section 1436 of this title.
     - **(B)** Providing personnel from various disciplines with interdisciplinary training that will contribute to improvement in early intervention, educational, and transitional results for children with low incidence disabilities.
     - **(C)** Preparing personnel in the innovative uses and application of technology, including universally designed technologies, assistive technology devices, and assistive technology services—
       - **(i)** to enhance learning by children with low incidence disabilities through early intervention, educational, and transitional services; and
@@ -76,41 +76,50 @@ status: "active"
     - **(E)** Preparing personnel to be qualified educational interpreters, to assist children with low incidence disabilities, particularly deaf and hard of hearing children in school and school related activities, and deaf and hard of hearing infants and toddlers and preschool children in early intervention and preschool programs.
     - **(F)** Preparing personnel who provide services to children with significant cognitive disabilities and children with multiple disabilities.
     - **(G)** Preparing personnel who provide services to children with low incidence disabilities and limited English proficient children.
-  - **(3)** In this section, the term “low incidence disability” means—
+  - **(3)** Definition In this section, the term “low incidence disability” means—
     - **(A)** a visual or hearing impairment, or simultaneous visual and hearing impairments;
     - **(B)** a significant cognitive impairment; or
     - **(C)** any impairment for which a small number of personnel with highly specialized skills and knowledge are needed in order for children with that impairment to receive early intervention services or a free appropriate public education.
-  - **(4)** In selecting eligible entities for assistance under this subsection, the Secretary may give preference to eligible entities submitting applications that include 1 or more of the following:
+  - **(4)** Selection of recipients In selecting eligible entities for assistance under this subsection, the Secretary may give preference to eligible entities submitting applications that include 1 or more of the following:
     - **(A)** A proposal to prepare personnel in more than 1 low incidence disability, such as deafness and blindness.
     - **(B)** A demonstration of an effective collaboration between an eligible entity and a local educational agency that promotes recruitment and subsequent retention of personnel who meet the applicable requirements described in section 1412(a)(14) of this title to serve children with low incidence disabilities.
-  - **(5)** The Secretary shall ensure that all recipients of awards under this subsection who will use that assistance to prepare personnel to provide services to visually impaired or blind children that can appropriately be provided in Braille, will prepare those individuals to provide those services in Braille.
-- **(d)**
-  - **(1)** In carrying out this section, the Secretary shall support leadership preparation activities that are consistent with the objectives described in subsection (a).
-  - **(2)** Activities that may be carried out under this subsection include activities such as the following:
+  - **(5)** Preparation in use of braille The Secretary shall ensure that all recipients of awards under this subsection who will use that assistance to prepare personnel to provide services to visually impaired or blind children that can appropriately be provided in Braille, will prepare those individuals to provide those services in Braille.
+- **(d)** Leadership preparation; authorized activities
+  - **(1)** In general In carrying out this section, the Secretary shall support leadership preparation activities that are consistent with the objectives described in subsection (a).
+  - **(2)** Authorized activities Activities that may be carried out under this subsection include activities such as the following:
     - **(A)** Preparing personnel at the graduate, doctoral, and postdoctoral levels of training to administer, enhance, or provide services to improve results for children with disabilities.
     - **(B)** Providing interdisciplinary training for various types of leadership personnel, including teacher preparation faculty, related services faculty, administrators, researchers, supervisors, principals, and other persons whose work affects early intervention, educational, and transitional services for children with disabilities, including children with disabilities who are limited English proficient children.
-- **(e)**
-  - **(1)** An eligible entity that wishes to receive a grant, or enter into a contract or cooperative agreement, under this section shall submit an application to the Secretary at such time, in such manner, and containing such information as the Secretary may require.
-  - **(2)**
-    - **(A)** An application for assistance under subsection (b), (c), or (d) shall include information demonstrating to the satisfaction of the Secretary that the activities described in the application will address needs identified by the State or States the eligible entity proposes to serve.
-    - **(B)** An eligible entity that is not a local educational agency or a State educational agency shall include in the eligible entity’s application information demonstrating to the satisfaction of the Secretary that the eligible entity and 1 or more State educational agencies or local educational agencies will cooperate in carrying out and monitoring the proposed project.
-  - **(3)** The Secretary may require eligible entities to provide in the eligible entities’ applications assurances from 1 or more States that such States intend to accept successful completion of the proposed personnel preparation program as meeting State personnel standards or other requirements in State law or regulation for serving children with disabilities or serving infants and toddlers with disabilities.
-- **(f)**
-  - **(1)** In selecting eligible entities for assistance under this section, the Secretary shall consider the impact of the proposed project described in the application in meeting the need for personnel identified by the States.
-  - **(2)** The Secretary shall make grants and enter into contracts and cooperative agreements under this section only to eligible entities that meet State and professionally recognized qualifications for the preparation of special education and related services personnel, if the purpose of the project is to assist personnel in obtaining degrees.
-  - **(3)** In selecting eligible entities for assistance under this section, the Secretary may give preference to eligible entities that are institutions of higher education that are—
+- **(e)** Applications
+  - **(1)** In general An eligible entity that wishes to receive a grant, or enter into a contract or cooperative agreement, under this section shall submit an application to the Secretary at such time, in such manner, and containing such information as the Secretary may require.
+  - **(2)** Identified State needs
+    - **(A)** Requirement to address identified needs An application for assistance under subsection (b), (c), or (d) shall include information demonstrating to the satisfaction of the Secretary that the activities described in the application will address needs identified by the State or States the eligible entity proposes to serve.
+    - **(B)** Cooperation with State educational agencies An eligible entity that is not a local educational agency or a State educational agency shall include in the eligible entity’s application information demonstrating to the satisfaction of the Secretary that the eligible entity and 1 or more State educational agencies or local educational agencies will cooperate in carrying out and monitoring the proposed project.
+  - **(3)** Acceptance by States of personnel preparation requirements The Secretary may require eligible entities to provide in the eligible entities’ applications assurances from 1 or more States that such States intend to accept successful completion of the proposed personnel preparation program as meeting State personnel standards or other requirements in State law or regulation for serving children with disabilities or serving infants and toddlers with disabilities.
+- **(f)** Selection of recipients
+  - **(1)** Impact of project In selecting eligible entities for assistance under this section, the Secretary shall consider the impact of the proposed project described in the application in meeting the need for personnel identified by the States.
+  - **(2)** Requirement for eligible entities to meet State and professional qualifications The Secretary shall make grants and enter into contracts and cooperative agreements under this section only to eligible entities that meet State and professionally recognized qualifications for the preparation of special education and related services personnel, if the purpose of the project is to assist personnel in obtaining degrees.
+  - **(3)** Preferences In selecting eligible entities for assistance under this section, the Secretary may give preference to eligible entities that are institutions of higher education that are—
     - **(A)** educating regular education personnel to meet the needs of children with disabilities in integrated settings;
     - **(B)** educating special education personnel to work in collaboration with regular educators in integrated settings; and
     - **(C)** successfully recruiting and preparing individuals with disabilities and individuals from groups that are underrepresented in the profession for which the institution of higher education is preparing individuals.
-- **(g)** The Secretary may include funds for scholarships, with necessary stipends and allowances, in awards under subsections (b), (c), and (d).
-- **(h)**
-  - **(1)** Each application for assistance under subsections (b), (c), and (d) shall include an assurance that the eligible entity will ensure that individuals who receive a scholarship under the proposed project agree to subsequently provide special education and related services to children with disabilities, or in the case of leadership personnel to subsequently work in the appropriate field, for a period of 2 years for every year for which the scholarship was received or repay all or part of the amount of the scholarship, in accordance with regulations issued by the Secretary.
-  - **(2)** Notwithstanding paragraph (1), the Secretary may reduce or waive the service obligation requirement under paragraph (1) if the Secretary determines that the service obligation is acting as a deterrent to the recruitment of students into special education or a related field.
-  - **(3)** The Secretary—
+- **(g)** Scholarships The Secretary may include funds for scholarships, with necessary stipends and allowances, in awards under subsections (b), (c), and (d).
+- **(h)** Service obligation
+  - **(1)** In general Each application for assistance under subsections (b), (c), and (d) shall include an assurance that the eligible entity will ensure that individuals who receive a scholarship under the proposed project agree to subsequently provide special education and related services to children with disabilities, or in the case of leadership personnel to subsequently work in the appropriate field, for a period of 2 years for every year for which the scholarship was received or repay all or part of the amount of the scholarship, in accordance with regulations issued by the Secretary.
+  - **(2)** Special rule Notwithstanding paragraph (1), the Secretary may reduce or waive the service obligation requirement under paragraph (1) if the Secretary determines that the service obligation is acting as a deterrent to the recruitment of students into special education or a related field.
+  - **(3)** Secretary’s responsibility The Secretary—
     - **(A)** shall ensure that individuals described in paragraph (1) comply with the requirements of that paragraph; and
     - **(B)** may use not more than 0.5 percent of the funds appropriated under subsection (i) for each fiscal year, to carry out subparagraph (A), in addition to any other funds that are available for that purpose.
-- **(i)** There are authorized to be appropriated to carry out this section such sums as may be necessary for each of the fiscal years 2005 through 2010.
+- **(i)** Authorization of appropriations There are authorized to be appropriated to carry out this section such sums as may be necessary for each of the fiscal years 2005 through 2010.
 
 ## Source Credit
 
 *([Pub. L. 91–230, title VI, § 662](https://www.govinfo.gov/link/plaw/91/public/230), as added [Pub. L. 108–446, title I, § 101](https://www.govinfo.gov/link/plaw/108/public/446), Dec. 3, 2004, [118 Stat. 2774](https://www.govinfo.gov/link/statute/118/2774); amended [Pub. L. 114–95, title IX](https://www.govinfo.gov/link/plaw/114/public/95), §§ 9214(d)(4)(C), 9215(ss)(9), Dec. 10, 2015, [129 Stat. 2165](https://www.govinfo.gov/link/statute/129/2165), 2183.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Elementary and Secondary Education Act of 1965, referred to in subsec. (b)(2)(A)(vii), is Pub. L. 89–10, Apr. 11, 1965, 79 Stat. 27, which is classified generally to chapter 70 (§ 6301 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 6301 of this title and Tables.
+Prior Provisions A prior section 1462, Pub. L. 91–230, title VI, § 662, as added Pub. L. 99–457, title III, § 317, Oct. 8, 1986, 100 Stat. 1172; amended Pub. L. 101–476, title VII, § 702, Oct. 30, 1990, 104 Stat. 1141, authorized appropriations, prior to repeal by Pub. L. 105–17, title II, § 203(c), June 4, 1997, 111 Stat. 157, effective Oct. 1, 1997. A prior section 662 of Pub. L. 91–230, title VI, Apr. 13, 1970, 84 Stat. 188, eff. July 1, 1971, repealed sections 611 to 618, 621 to 624, and 871 to 880a of this title, and sections 2491 to 2494 and 2698 to 2698b of Title 42, The Public Health and Welfare, and amended section 676 of this title, prior to repeal by Pub. L. 98–199, § 14, Dec. 2, 1983, 97 Stat. 1374.
+Amendments 2015—Subsec. (a)(1). Pub. L. 114–95, § 9214(d)(4)(C)(i)(I), substituted “personnel, as defined in section 1451(b) of this title, who meet the applicable requirements described in section 1412(a)(14) of this title” for “highly qualified personnel, as defined in section 1451(b) of this title”. Subsec. (a)(5). Pub. L. 114–95, § 9214(d)(4)(C)(i)(II), substituted “special education teachers meet the qualifications described in section 1412(a)(14)(C) of this title” for “special education teachers are highly qualified”. Subsec. (b)(2)(A)(viii). Pub. L. 114–95, § 9215(ss)(9), substituted “section 6113(d)(1)(A)(ii)” for “section 7113(d)(1)(A)(ii)”. Subsec. (b)(2)(B). Pub. L. 114–95, § 9214(d)(4)(C)(ii), substituted “special education teachers who meet the qualifications described in section 1412(a)(14)(C) of this title” for “highly qualified teachers”. Subsec. (c)(4)(B). Pub. L. 114–95, § 9214(d)(4)(C)(iii), substituted “personnel who meet the applicable requirements described in section 1412(a)(14) of this title” for “highly qualified personnel”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–95 effective Dec. 10, 2015, except with respect to certain noncompetitive programs and competitive programs, see section 5 of Pub. L. 114–95, set out as a note under section 6301 of this title.

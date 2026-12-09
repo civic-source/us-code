@@ -3,36 +3,28 @@ title: "Section 3304 - Acquisition of buildings and sites"
 usc_title: 40
 usc_section: "3304"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 3304"
-generated_at: "2026-11-23T21:26:14.861Z"
+generated_at: "2026-12-06T16:16:32.262Z"
 status: "active"
 ---
 
 # § 3304. Acquisition of buildings and sites
 
-- **(a)** The Administrator of General Services may acquire, by purchase, condemnation, donation, exchange, or otherwise, any building and its site which the Administrator decides is necessary to carry out the duties of the Administrator under this chapter.
-- **(b)** The Administrator may acquire, by purchase, condemnation, donation, exchange, or otherwise, land or an interest in land the Administrator considers necessary for use as sites, or additions to sites, for public buildings authorized to be constructed or altered under this chapter.
-- **(c)** When any part of a public building is to be used for post office purposes, the Administrator shall act jointly with the United States Postal Service in selecting the town or city where the building is to be constructed, and in selecting the site in the town or city for the building.
-- **(d)** When the Administrator is to acquire a site under subsection (b), the Administrator, if the Administrator considers it necessary, by public advertisement may solicit proposals for the sale, donation, or exchange of real property to the Federal Government to be used as the site. In selecting a site under subsection (b) the Administrator (with the concurrence of the United States Postal Service if any part of the public building to be constructed on the site is to be used for post office purposes) may—
+- **(a)** In General.— The Administrator of General Services may acquire, by purchase, condemnation, donation, exchange, or otherwise, any building and its site which the Administrator decides is necessary to carry out the duties of the Administrator under this chapter.
+- **(b)** Acquisition of Land or Interest in Land for Use as Sites.— The Administrator may acquire, by purchase, condemnation, donation, exchange, or otherwise, land or an interest in land the Administrator considers necessary for use as sites, or additions to sites, for public buildings authorized to be constructed or altered under this chapter.
+- **(c)** Public Buildings Used for Post Office Purposes.— When any part of a public building is to be used for post office purposes, the Administrator shall act jointly with the United States Postal Service in selecting the town or city where the building is to be constructed, and in selecting the site in the town or city for the building.
+- **(d)** Solicitation of Proposals for Sale, Donation, or Exchange of Real Property.— When the Administrator is to acquire a site under subsection (b), the Administrator, if the Administrator considers it necessary, by public advertisement may solicit proposals for the sale, donation, or exchange of real property to the Federal Government to be used as the site. In selecting a site under subsection (b) the Administrator (with the concurrence of the United States Postal Service if any part of the public building to be constructed on the site is to be used for post office purposes) may—
   - **(1)** select the site that the Administrator believes is the most advantageous to the Government, all factors considered; and
   - **(2)** acquire the site without regard to division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3304(a) | 40:602. | Pub. L. 86–249 , §§ 3, 5, Sept. 9, 1959 , 73 Stat. 479 . |
+| 3304(a) | 40:602. | Pub. L. 86–249, §§ 3, 5, Sept. 9, 1959, 73 Stat. 479. |
 | 3304(b) | 40:604(a). |  |
 | 3304(c) | 40:604(b). |  |
 | 3304(d) | 40:604(c). |  |
 
-
-In General
-
-Acquisition of Land or Interest in Land for Use as Sites
-
-Public Buildings Used for Post Office Purposes
-
-Solicitation of Proposals for Sale, Donation, or Exchange of Real Property
 
 Historical and Revision Notes
 
@@ -52,4 +44,12 @@ Sept. 9, 1959
 
 ## Source Credit
 
-*([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1158](https://www.govinfo.gov/link/statute/116/1158); [Pub. L. 108–178, § 3(1)](https://www.govinfo.gov/link/plaw/108/public/178), Dec. 15, 2003, [117 Stat. 2640](https://www.govinfo.gov/link/statute/117/2640); [Pub. L. 111–350, § 5](https://www.govinfo.gov/link/plaw/111/public/350) (l)(15), Jan. 4, 2011, [124 Stat. 3852](https://www.govinfo.gov/link/statute/124/3852).)*
+*([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1158](https://www.govinfo.gov/link/statute/116/1158); [Pub. L. 108–178, § 3(1)](https://www.govinfo.gov/link/plaw/108/public/178), Dec. 15, 2003, [117 Stat. 2640](https://www.govinfo.gov/link/statute/117/2640); [Pub. L. 111–350, § 5](https://www.govinfo.gov/link/plaw/111/public/350)(l)(15), Jan. 4, 2011, [124 Stat. 3852](https://www.govinfo.gov/link/statute/124/3852).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3304(a) 40:602. Pub. L. 86–249, §§ 3, 5, Sept. 9, 1959, 73 Stat. 479. 3304(b) 40:604(a). 3304(c) 40:604(b). 3304(d) 40:604(c). In subsections (c) and (d), the words “United States Postal Service” are substituted for “Postmaster General” in subsections (b) and (c) of section 5 of the Public Buildings Act of 1959 (Public Law 86–249, 73 Stat. 479) because of section 4(a) of the Postal Reorganization Act (Public Law 91–375, 84 Stat. 773).
+Editorial Notes
+Amendments 2011—Subsec. (d)(2). Pub. L. 111–350 substituted “division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” for “title III of the Federal Property and Administrative Services Act of 1949 (41 U.S.C. 251 et seq.)”. 2003—Subsec. (b). Pub. L. 108–178 inserted “, by purchase, condemnation, donation, exchange, or otherwise,” after “The Administrator may acquire”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Amendment by Pub. L. 108–178 effective Aug. 21, 2002, see section 5 of Pub. L. 108–178, set out as a note under section 5334 of Title 5, Government Organization and Employees.

@@ -3,16 +3,16 @@ title: "Section 690g - Fee contribution"
 usc_title: 15
 usc_section: "690g"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 690g"
-generated_at: "2026-11-23T21:25:39.723Z"
+generated_at: "2026-12-06T16:15:58.317Z"
 status: "active"
 ---
 
 # § 690g. Fee contribution
 
-- **(a)** To the extent that amounts are made available to the Administrator for the purpose of fee contributions, the Administrator shall contribute to fees paid by the Renewable Fuel Capital Investment companies under section 690f of this title .
-- **(b)** Each fee contribution under subsection (a) shall be effective for 1 fiscal year and shall be adjusted as necessary for each fiscal year thereafter to ensure that amounts under subsection (a) are fully used. The fee contribution for a fiscal year shall be based on the outstanding commitments made and the guarantees and grants that the Administrator projects will be made during that fiscal year, given the program level authorized by law for that fiscal year and any other factors that the Administrator determines appropriate.
+- **(a)** In general To the extent that amounts are made available to the Administrator for the purpose of fee contributions, the Administrator shall contribute to fees paid by the Renewable Fuel Capital Investment companies under section 690f of this title.
+- **(b)** Annual adjustment Each fee contribution under subsection (a) shall be effective for 1 fiscal year and shall be adjusted as necessary for each fiscal year thereafter to ensure that amounts under subsection (a) are fully used. The fee contribution for a fiscal year shall be based on the outstanding commitments made and the guarantees and grants that the Administrator projects will be made during that fiscal year, given the program level authorized by law for that fiscal year and any other factors that the Administrator determines appropriate.
 
 ## Source Credit
 

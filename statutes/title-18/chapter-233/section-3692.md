@@ -3,9 +3,9 @@ title: "Section 3692 - Jury trial for contempt in labor dispute cases"
 usc_title: 18
 usc_section: "3692"
 chapter: 233
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3692"
-generated_at: "2026-11-23T21:25:44.227Z"
+generated_at: "2026-12-06T16:16:04.979Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In all cases of contempt arising under the laws of the United States governing t
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 844](https://www.govinfo.gov/link/statute/62/844).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 111 of Title 29, U.S.C., 1940 ed., Labor (Mar. 23, 1932, ch. 90, § 11, 47 Stat. 72). The phrase “or the District of Columbia arising under the laws of the United States governing the issuance of injunctions or restraining orders in any case involving or growing out of a labor dispute” was inserted and the reference to specific sections of the Norris-LaGuardia Act (sections 101–115 of Title 29, U.S.C., 1940 ed.) were eliminated.
+Statutory Notes and Related Subsidiaries
+Taft-Hartley Injunctions Former section 111 of Title 29, Labor, upon which this section is based, as inapplicable to injunctions issued under the Taft-Hartley Act, see section 178 of Title 29.

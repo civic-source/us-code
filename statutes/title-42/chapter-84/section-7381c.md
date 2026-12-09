@@ -3,16 +3,16 @@ title: "Section 7381c - Education partnerships"
 usc_title: 42
 usc_section: "7381c"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7381c"
-generated_at: "2026-11-23T21:26:33.064Z"
+generated_at: "2026-12-06T16:16:45.422Z"
 status: "active"
 ---
 
 # § 7381c. Education partnerships
 
-- **(a)** The Secretary may authorize each Department research and development facility, to the extent practicable and consistent with the provisions of the laboratory’s management and operating contract, to enter into education partnership agreements with educational institutions in the United States (including local educational agencies, colleges, and universities) for the purpose of encouraging and enhancing study in scientific disciplines at all levels of education.
-- **(b)** Under a partnership agreement entered into with an educational institution under subsection (a) and as authorized by the Secretary, a Department research and development facility may provide assistance to the educational institution by—
+- **(a)** Education partnerships The Secretary may authorize each Department research and development facility, to the extent practicable and consistent with the provisions of the laboratory’s management and operating contract, to enter into education partnership agreements with educational institutions in the United States (including local educational agencies, colleges, and universities) for the purpose of encouraging and enhancing study in scientific disciplines at all levels of education.
+- **(b)** Types of assistance Under a partnership agreement entered into with an educational institution under subsection (a) and as authorized by the Secretary, a Department research and development facility may provide assistance to the educational institution by—
   - **(1)** loaning or transferring equipment to the institution;
   - **(2)** transferring to the institution equipment determined by the director of the Department research and development facility to be surplus;
   - **(3)** making personnel of Department research and development facilities available to teach science courses or to assist in the development of science courses and materials for the institution;
@@ -24,3 +24,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–510, div. C, title XXXI, § 3166](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1843](https://www.govinfo.gov/link/statute/104/1843); [Pub. L. 109–58, title XI, § 1102(c)](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 938](https://www.govinfo.gov/link/statute/119/938).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Subsec. (b)(1). Pub. L. 109–58, § 1102(c)(1), added par. (1) and struck out former par. (1) which read as follows: “loaning equipment to the institution;”. Subsec. (b)(7). Pub. L. 109–58, § 1102(c)(2)–(4), added par. (7).

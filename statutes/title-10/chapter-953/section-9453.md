@@ -3,9 +3,9 @@ title: "Section 9453 - Cadets: degree and commission on graduation"
 usc_title: 10
 usc_section: "9453"
 chapter: 953
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9453"
-generated_at: "2026-11-23T21:25:33.001Z"
+generated_at: "2026-12-06T16:15:51.815Z"
 status: "active"
 ---
 
@@ -16,12 +16,12 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9353(a) 9353(b) | 10:486a (less last sentence). 10:506c(f) (1st sentence, less last 43 words). | May 25, 1933, ch. 37 (less last sentence); restated Aug. 9, 1946, ch. 932 (less last sentence); restated Aug. 4, 1949, ch. 393, § 13 ; restated Aug. 18, 1949, ch. 476 (less last sentence), 63 Stat. 615 . |
-|  |  | Aug. 7, 1947, ch. 512, § 506(f) (1st sentence, less last 43 words), 61 Stat. 892 . |
+| 9353(a) 9353(b) | 10:486a (less last sentence). 10:506c(f) (1st sentence, less last 43 words). | May 25, 1933, ch. 37 (less last sentence); restated Aug. 9, 1946, ch. 932 (less last sentence); restated Aug. 4, 1949, ch. 393, § 13; restated Aug. 18, 1949, ch. 476 (less last sentence), 63 Stat. 615. |
+|  |  | Aug. 7, 1947, ch. 512, § 506(f) (1st sentence, less last 43 words), 61 Stat. 892. |
 
 | 1958 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9353(b) | 10 App.:1850c(e) (1st sentence). | July 20, 1956, ch. 646, § 203(e) (1st sentence), 70 Stat. 585 . |
+| 9353(b) | 10 App.:1850c(e) (1st sentence). | July 20, 1956, ch. 646, § 203(e) (1st sentence), 70 Stat. 585. |
 
 
 Historical and Revision Notes
@@ -57,3 +57,14 @@ July 20, 1956, ch. 646, § 203(e)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 567, § 9353; [Pub. L. 85–861](https://www.govinfo.gov/link/plaw/85/public/861), §§ 1(201), 33(a)(43), Sept. 2, 1958, [72 Stat. 1541](https://www.govinfo.gov/link/statute/72/1541), 1567; [Pub. L. 96–513, title V, § 504(25)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2917](https://www.govinfo.gov/link/statute/94/2917); [Pub. L. 105–85, div. A, title V, § 542(d)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1743](https://www.govinfo.gov/link/statute/111/1743); renumbered § 9453, [Pub. L. 115–232, div. A, title VIII, § 806(a)(3)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832); [Pub. L. 116–283, div. A, title IX, § 923(d)(14)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3815](https://www.govinfo.gov/link/statute/134/3815); [Pub. L. 118–31, div. A, title XVII, § 1721(c)(5)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 667](https://www.govinfo.gov/link/statute/137/667).)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 9353(a) 9353(b) 10:486a (less last sentence). 10:506c(f) (1st sentence, less last 43 words). May 25, 1933, ch. 37 (less last sentence); restated Aug. 9, 1946, ch. 932 (less last sentence); restated Aug. 4, 1949, ch. 393, § 13; restated Aug. 18, 1949, ch. 476 (less last sentence), 63 Stat. 615. Aug. 7, 1947, ch. 512, § 506(f) (1st sentence, less last 43 words), 61 Stat. 892. In subsection (a), the last 27 words are substituted for 10:486a (last sentence). The words “rules and” and “from and after the date of the accrediting of said Academy” are omitted as surplusage. The word “conditions” is substituted for the word “regulations”. In subsection (b), the words “except section 541 of this title” are inserted to reflect the authority to appoint graduates of one service academy as officers of another service.
+1958 Act Revised section Source (U.S. Code) Source (Statutes at Large) 9353(b) 10 App.:1850c(e) (1st sentence). July 20, 1956, ch. 646, § 203(e) (1st sentence), 70 Stat. 585. It is unnecessary to include a reference to section 541 of title 10, since that section does not derogate from the authority granted in this section. The change reflects the opinion of the Judge Advocate General of the Air Force (July 19, 1957) that the words “from and after the date of the accrediting of said academies” in the source law for section 9353(a) (Act of May 25, 1933, ch. 37 (48 Stat. 73), as amended) were a condition precedent to the authority to grant degrees and should not have been omitted.
+Editorial Notes
+Amendments 2023—Subsec. (b). Pub. L. 118–31 struck out “or in the equivalent grade in the Regular Space Force” after “Regular Air Force” and inserted before period at end “or a second lieutenant in the Space Force under section 531 or 20201 of this title”. 2021—Subsec. (b). Pub. L. 116–283 inserted “or in the equivalent grade in the Regular Space Force” after “Regular Air Force”. 2018—Pub. L. 115–232 renumbered section 9353 of this title as this section. 1997—Subsec. (a). Pub. L. 105–85 substituted “The” for “After the date of the accrediting of the Academy, the”. 1980—Subsec. (b). Pub. L. 96–513 inserted “under section 531 of this title” after “Regular Air Force”. 1958—Subsec. (a). Pub. L. 85–861, § 33(a)(43), permitted conferring of degrees only after date of accrediting of Academy. Subsec. (b). Pub. L. 85–861, § 1(201), struck out “except section 541 of this title” after “provision of law”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Sept. 15, 1981, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title.
+Effective Date of 1958 Amendment Amendment by section 33(a)(43) of Pub. L. 85–861 effective Aug. 10, 1956, see section 33(g) of Pub. L. 85–861, set out as a note under section 101 of this title.

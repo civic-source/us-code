@@ -3,9 +3,9 @@ title: "Section 596 - Polling armed forces"
 usc_title: 18
 usc_section: "596"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 596"
-generated_at: "2026-11-23T21:25:43.973Z"
+generated_at: "2026-12-06T16:16:04.703Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, within or without the Armed Forces of the United States, polls any memb
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 720](https://www.govinfo.gov/link/statute/62/720); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 344 of title 50, U.S.C., 1940 ed., War and National Defense (Sept. 16, 1942, ch. 561, title III, § 314, as added Apr. 1, 1944, ch. 150, 58 Stat. 146). Changes in phraseology were made.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000” in first par.

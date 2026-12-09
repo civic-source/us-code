@@ -3,21 +3,21 @@ title: "Section 665f - Cybersecurity education and training programs"
 usc_title: 6
 usc_section: "665f"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 665f"
-generated_at: "2026-11-23T21:25:25.827Z"
+generated_at: "2026-12-06T16:15:43.269Z"
 status: "active"
 ---
 
 # § 665f. Cybersecurity education and training programs
 
-- **(a)**
-  - **(1)** The Cybersecurity Education and Training Assistance Program (referred to in this section as “CETAP”) is established within the Agency.
-  - **(2)** The purpose of CETAP shall be to support the effort of the Agency in building and strengthening a national cybersecurity workforce pipeline capacity through enabling elementary and secondary cybersecurity education, including by—
+- **(a)** Establishment
+  - **(1)** In general The Cybersecurity Education and Training Assistance Program (referred to in this section as “CETAP”) is established within the Agency.
+  - **(2)** Purpose The purpose of CETAP shall be to support the effort of the Agency in building and strengthening a national cybersecurity workforce pipeline capacity through enabling elementary and secondary cybersecurity education, including by—
     - **(A)** providing foundational cybersecurity awareness and literacy;
     - **(B)** encouraging cybersecurity career exploration; and
     - **(C)** supporting the teaching of cybersecurity skills at the elementary and secondary education levels.
-- **(b)** In carrying out CETAP, the Director shall—
+- **(b)** Requirements In carrying out CETAP, the Director shall—
   - **(1)** ensure that the program—
     - **(A)** creates and disseminates cybersecurity-focused curricula and career awareness materials appropriate for use at the elementary and secondary education levels;
     - **(B)** conducts professional development sessions for teachers;
@@ -29,19 +29,24 @@ status: "active"
     - **(H)** partners with cybersecurity and education stakeholder groups to expand outreach; and
     - **(I)** any other activity the Director determines necessary to meet the purpose described in subsection (a)(2); and
   - **(2)** enable the deployment of CETAP nationwide, with special consideration for underserved populations or communities.
-- **(c)**
-  - **(1)** Not later than 1 year after the establishment of CETAP, and annually thereafter, the Secretary shall brief the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Homeland Security of the House of Representatives on the program.
-  - **(2)** Each briefing conducted under paragraph (1) shall include—
+- **(c)** Briefings
+  - **(1)** In general Not later than 1 year after the establishment of CETAP, and annually thereafter, the Secretary shall brief the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Homeland Security of the House of Representatives on the program.
+  - **(2)** Contents Each briefing conducted under paragraph (1) shall include—
     - **(A)** estimated figures on the number of students reached and teachers engaged;
     - **(B)** information on outreach and engagement efforts, including the activities described in subsection (b)(1)(E);
     - **(C)** information on any grants or cooperative agreements made pursuant to subsection (e), including how any such grants or cooperative agreements are being used to enhance cybersecurity education for underserved populations or communities;
     - **(D)** information on new curricula offerings and teacher training platforms; and
     - **(E)** information on coordination with post-secondary education and workforce development programs at the Department.
-- **(d)** The Director may use appropriated amounts to purchase promotional and recognition items and marketing and advertising services to publicize and promote the mission and services of the Agency, support the activities of the Agency, and to recruit and retain Agency personnel.
-- **(e)** The Director may award financial assistance in the form of grants or cooperative agreements to States, local governments, institutions of higher education (as such term is defined in section 1001 of title 20 ), nonprofit organizations, and other non-Federal entities as determined appropriate by the Director for the purpose of funding cybersecurity and infrastructure security education and training programs and initiatives to—
+- **(d)** Mission promotion The Director may use appropriated amounts to purchase promotional and recognition items and marketing and advertising services to publicize and promote the mission and services of the Agency, support the activities of the Agency, and to recruit and retain Agency personnel.
+- **(e)** Grants and cooperative agreements The Director may award financial assistance in the form of grants or cooperative agreements to States, local governments, institutions of higher education (as such term is defined in section 1001 of title 20), nonprofit organizations, and other non-Federal entities as determined appropriate by the Director for the purpose of funding cybersecurity and infrastructure security education and training programs and initiatives to—
   - **(1)** carry out the purposes of CETAP; and
   - **(2)** enhance CETAP to address the national shortfall of cybersecurity professionals.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title XXII, § 2220](https://www.govinfo.gov/link/plaw/107/public/296), formerly § 2217, as added [Pub. L. 116–283, div. A, title XVII, § 1719(c)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4106](https://www.govinfo.gov/link/statute/134/4106); renumbered § 2220 and amended [Pub. L. 117–81, div. A, title XV, § 1547(b)(1)(A)(vii)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2061](https://www.govinfo.gov/link/statute/135/2061); [Pub. L. 117–263, div. G, title LXXI, § 7104](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3622](https://www.govinfo.gov/link/statute/136/3622).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (c)(2)(C) to (E). Pub. L. 117–263, § 7104(b), added subpar. (C) and redesignated former subpars. (C) and (D) as (D) and (E), respectively. Subsec. (e). Pub. L. 117–263, § 7104(a), added subsec. (e). 2021—Pub. L. 117–81 reenacted section catchline.

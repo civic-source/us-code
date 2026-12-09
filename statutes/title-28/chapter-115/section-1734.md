@@ -3,9 +3,9 @@ title: "Section 1734 - Court record lost or destroyed, generally"
 usc_title: 28
 usc_section: "1734"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1734"
-generated_at: "2026-11-23T21:26:01.102Z"
+generated_at: "2026-12-06T16:16:16.865Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ status: "active"
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 946](https://www.govinfo.gov/link/statute/62/946).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., §§ 681, 682, 683, and 684 (R.S. §§ 899, 900, 901, 902; Jan. 31, 1879, ch. 39, § 1, 20 Stat. 277). Sections 681, 682, and 684 of title 28, U.S.C., 1940 ed., contained repetitious language which was eliminated by the consolidation. Section 683 of title 28, U.S.C., 1940 ed., applied only to cases removed to the Supreme Court, and was revised so as to be applicable to cases transmitted to other courts not in existence in 1871 when the section was originally enacted. Changes were made in phraseology.

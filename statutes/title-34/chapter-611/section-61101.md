@@ -3,16 +3,16 @@ title: "Section 61101 - Bridging Immigration-related Deficits Experienced Nation
 usc_title: 34
 usc_section: "61101"
 chapter: 611
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 61101"
-generated_at: "2026-11-23T21:26:09.866Z"
+generated_at: "2026-12-06T16:16:26.526Z"
 status: "active"
 ---
 
 # § 61101. Bridging Immigration-related Deficits Experienced Nationwide Reimbursement Fund
 
-- **(a)** There is established within the Department of Justice a fund, to be known as the “Bridging Immigration-related Deficits Experienced Nationwide (BIDEN) Reimbursement Fund” (referred to in this section as the “Fund”).
-- **(b)** The Attorney General shall use amounts appropriated or otherwise made available for the Fund for grants to eligible States, State agencies, and units of local government, pursuant to their existing statutory authorities, for any of the following purposes:
+- **(a)** Establishment There is established within the Department of Justice a fund, to be known as the “Bridging Immigration-related Deficits Experienced Nationwide (BIDEN) Reimbursement Fund” (referred to in this section as the “Fund”).
+- **(b)** Use of funds The Attorney General shall use amounts appropriated or otherwise made available for the Fund for grants to eligible States, State agencies, and units of local government, pursuant to their existing statutory authorities, for any of the following purposes:
   - **(1)** Locating and apprehending aliens who have committed a crime under Federal, State, or local law, in addition to being unlawfully present in the United States.
   - **(2)** Collection and analysis of law enforcement investigative information within the United States to counter gang or other criminal activity.
   - **(3)** Investigating and prosecuting—
@@ -24,8 +24,8 @@ status: "active"
   - **(5)** Temporary criminal detention of aliens.
   - **(6)** Transporting aliens described in paragraph (1) within the United States to locations related to the apprehension, detention, and prosecution of such aliens.
   - **(7)** Vehicle maintenance, logistics, transportation, and other support provided to law enforcement agencies by a State agency to enhance the ability to locate and apprehend aliens who have committed crimes under Federal, State, or local law, in addition to being unlawfully present in the United States.
-- **(c)** In addition to amounts otherwise available for the purposes described in subsection (b), there is appropriated to the Attorney General for fiscal year 2025, out of any money in the Treasury not otherwise appropriated, not to exceed $3,500,000,000, to remain available until September 30, 2028 , for the Fund for qualified and documented expenses that achieve any such purpose.
-- **(d)** The Attorney General may provide grants under this section to State agencies and units of local government for expenditures made by State agencies or units of local government for completed, ongoing, or new activities determined to be eligible for such grant funding that occurred on or after January 20, 2021 . Amounts made available under this section shall be distributed to more than 1 State.
+- **(c)** Appropriation In addition to amounts otherwise available for the purposes described in subsection (b), there is appropriated to the Attorney General for fiscal year 2025, out of any money in the Treasury not otherwise appropriated, not to exceed $3,500,000,000, to remain available until September 30, 2028, for the Fund for qualified and documented expenses that achieve any such purpose.
+- **(d)** Grant eligibility of completed, ongoing, or new activities The Attorney General may provide grants under this section to State agencies and units of local government for expenditures made by State agencies or units of local government for completed, ongoing, or new activities determined to be eligible for such grant funding that occurred on or after January 20, 2021. Amounts made available under this section shall be distributed to more than 1 State.
 
 ## Source Credit
 

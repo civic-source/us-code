@@ -3,9 +3,9 @@ title: "Section 2224 - Crediting authority for federally authorized navigation p
 usc_title: 33
 usc_section: "2224"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2224"
-generated_at: "2026-11-23T21:26:11.425Z"
+generated_at: "2026-12-06T16:16:27.519Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A non-Federal interest may carry out operation and maintenance activities for an
 ## Source Credit
 
 *([Pub. L. 113–121, title I, § 1021](https://www.govinfo.gov/link/plaw/113/public/121), June 10, 2014, [128 Stat. 1228](https://www.govinfo.gov/link/statute/128/1228).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Reform and Development Act of 2014, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.

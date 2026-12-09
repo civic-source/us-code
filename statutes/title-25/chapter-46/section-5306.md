@@ -3,17 +3,23 @@ title: "Section 5306 - Criminal activities involving grants, contracts, etc.; pe
 usc_title: 25
 usc_section: "5306"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5306"
-generated_at: "2026-11-23T21:25:54.722Z"
+generated_at: "2026-12-06T16:16:10.410Z"
 status: "active"
 ---
 
 # § 5306. Criminal activities involving grants, contracts, etc.; penalties
 
-Whoever, being an officer, director, agent, or employee of, or connected in any capacity with, any recipient of a contract, subcontract, grant, or subgrant pursuant to this chapter or the Act of April 16, 1934 ( 48 Stat. 596 ), as amended [ 25 U.S.C. 5342 et seq.], embezzles, willfully misapplies, steals, or obtains by fraud any of the money, funds, assets, or property which are the subject of such a grant, subgrant, contract, or subcontract, shall be fined not more than $10,000 or imprisoned for not more than two years, or both, but if the amount so embezzled, misapplied, stolen, or obtained by fraud does not exceed $100, he shall be fined not more than $1,000 or imprisoned not more than one year, or both.
+Whoever, being an officer, director, agent, or employee of, or connected in any capacity with, any recipient of a contract, subcontract, grant, or subgrant pursuant to this chapter or the Act of April 16, 1934 (48 Stat. 596), as amended [25 U.S.C. 5342 et seq.], embezzles, willfully misapplies, steals, or obtains by fraud any of the money, funds, assets, or property which are the subject of such a grant, subgrant, contract, or subcontract, shall be fined not more than $10,000 or imprisoned for not more than two years, or both, but if the amount so embezzled, misapplied, stolen, or obtained by fraud does not exceed $100, he shall be fined not more than $1,000 or imprisoned not more than one year, or both.
 
 
 ## Source Credit
 
 *([Pub. L. 93–638, § 6](https://www.govinfo.gov/link/plaw/93/public/638), Jan. 4, 1975, [88 Stat. 2205](https://www.govinfo.gov/link/statute/88/2205).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 93–638, Jan. 4, 1975, 88 Stat. 2203, known as the Indian Self-Determination and Education Assistance Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables. Act of April 16, 1934, referred to in text, is act Apr. 16, 1934, ch. 147, 48 Stat. 596, popularly known as the Johnson-O’Malley Act, which is classified generally to section 5342 et seq. of this title. For complete classification of this Act to the Code, see Short Title note set out under section 5301 of this title and Tables.
+Codification Section was formerly classified to section 450d of this title prior to editorial reclassification and renumbering as this section.

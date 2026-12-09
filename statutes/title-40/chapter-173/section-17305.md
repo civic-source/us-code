@@ -3,9 +3,9 @@ title: "Section 17305 - Replacing lost, destroyed, or damaged stamps, securities
 usc_title: 40
 usc_section: "17305"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 17305"
-generated_at: "2026-11-23T21:26:14.981Z"
+generated_at: "2026-12-06T16:16:32.349Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Stamps, securities, or other obligations of the Federal Government, or money los
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 17305 | 40:724. | July 8, 1937, ch. 444, § 3a , as added Aug. 10, 1939, ch. 665, § 2 , 53 Stat. 1358 ; Pub. L. 91–375, § 6(m)(5) , Aug. 12, 1970 , 84 Stat. 783 . |
+| 17305 | 40:724. | July 8, 1937, ch. 444, § 3a, as added Aug. 10, 1939, ch. 665, § 2, 53 Stat. 1358; Pub. L. 91–375, § 6(m)(5), Aug. 12, 1970, 84 Stat. 783. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Aug. 12, 1970
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1282](https://www.govinfo.gov/link/statute/116/1282).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 17305 40:724. July 8, 1937, ch. 444, § 3a, as added Aug. 10, 1939, ch. 665, § 2, 53 Stat. 1358; Pub. L. 91–375, § 6(m)(5), Aug. 12, 1970, 84 Stat. 783. The words “occurring heretofore or hereafter, but not prior to February 4, 1935” are omitted as obsolete. The words “United States Postal Service” are substituted for “Post Office Department or Postal Service” in section 3a of the Government Losses in Shipment Act (ch. 444), as added by section 2 of the Act of August 10, 1939 (ch. 665, 53 Stat. 1358), because of sections 4(a) and 6(o) of the Postal Reorganization Act (Public Law 91–375, 84 Stat. 773, 783). The words “Secretary of the Treasury” are substituted for “Treasury Department” because of 31:301(b).

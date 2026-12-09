@@ -3,9 +3,9 @@ title: "Section 9447 - Cadets; nominees: effect of redistricting of States"
 usc_title: 10
 usc_section: "9447"
 chapter: 953
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 9447"
-generated_at: "2026-11-23T21:25:32.999Z"
+generated_at: "2026-12-06T16:15:51.813Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ If as a result of redistricting a State the domicile of a cadet, or a nominee, n
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 9347 | 10:1091–1. | July 7, 1943, ch. 193 , 57 Stat. 383 . |
+| 9347 | 10:1091–1. | July 7, 1943, ch. 193, 57 Stat. 383. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,12 @@ July 7, 1943, ch. 193
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 565, § 9347, renumbered § 9447, [Pub. L. 115–232, div. A, title VIII, § 806(a)(3)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1832](https://www.govinfo.gov/link/statute/132/1832).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 9347 10:1091–1. July 7, 1943, ch. 193, 57 Stat. 383. The word “domicile” is substituted for the words “place of residence” and “residence” to conform to opinions of the Judge Advocate General of the Army (R. 29, 83; J.A.G. 351.11, Feb. 10, 1925). The words “a * * * other than that from which he was nominated” are substituted for the word “another”. The words “were appointed with respect to”, “of the former district”, “as additional numbers”, “at such academy for the Representative”, “temporarily”, and “in attendance at such academy under an appointment from such former district” are omitted as surplusage. The words “the district in which his domicile so falls” are substituted for the words “of the latter district”. The words “to include him” are substituted for 10:1091–1 (18 words before proviso). The words “but the number as so increased” are substituted for 10:1091–1 (1st 13 words of proviso). The words “if he fails to become a cadet” are inserted for clarity.
+Editorial Notes
+Prior Provisions A prior section 9447 was renumbered section 9497 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 9347 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

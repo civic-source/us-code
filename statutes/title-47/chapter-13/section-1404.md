@@ -3,20 +3,25 @@ title: "Section 1404 - National security restrictions on use of funds and auctio
 usc_title: 47
 usc_section: "1404"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1404"
-generated_at: "2026-11-23T21:26:36.096Z"
+generated_at: "2026-12-06T16:16:48.193Z"
 status: "active"
 ---
 
 # § 1404. National security restrictions on use of funds and auction participation
 
-- **(a)** No funds made available by subchapter II or III may be used to make payments under a contract to a person described in subsection (c).
-- **(b)** A person described in subsection (c) may not participate in a system of competitive bidding under section 309(j) of this title —
+- **(a)** Use of funds No funds made available by subchapter II or III may be used to make payments under a contract to a person described in subsection (c).
+- **(b)** Auction participation A person described in subsection (c) may not participate in a system of competitive bidding under section 309(j) of this title—
   - **(1)** that is required to be conducted by this chapter; or
   - **(2)** in which any spectrum usage rights for which licenses are being assigned were made available under clause (i) of subparagraph (G) of paragraph (8) of such section, as added by section 6402.
-- **(c)** A person described in this subsection is a person who has been, for reasons of national security, barred by any agency of the Federal Government from bidding on a contract, participating in an auction, or receiving a grant.
+- **(c)** Person described A person described in this subsection is a person who has been, for reasons of national security, barred by any agency of the Federal Government from bidding on a contract, participating in an auction, or receiving a grant.
 
 ## Source Credit
 
 *([Pub. L. 112–96, title VI, § 6004](https://www.govinfo.gov/link/plaw/112/public/96), Feb. 22, 2012, [126 Stat. 205](https://www.govinfo.gov/link/statute/126/205).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 6402, referred to in subsec. (b)(2), is section 6402 of Pub. L. 112–96, which amended section 309 of this title.

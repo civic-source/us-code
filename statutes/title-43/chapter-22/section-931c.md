@@ -3,9 +3,9 @@ title: "Section 931c - Permits, leases, or easements; authorization to grant; pa
 usc_title: 43
 usc_section: "931c"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 931c"
-generated_at: "2026-11-23T21:26:19.814Z"
+generated_at: "2026-12-06T16:16:34.956Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The head of any department or agency of the Government of the United States havi
 ## Source Credit
 
 *(Sept. 3, 1954, ch. 1255, § 1, [68 Stat. 1146](https://www.govinfo.gov/link/statute/68/1146).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Repeal; Savings Provision Section repealed by Pub. L. 94–579, title VII, § 706(a), Oct. 21, 1976, 90 Stat. 2793, effective on and after Oct. 21, 1976, insofar as applicable to the issuance of rights-of-way over, upon, under, and through the public lands and lands in the National Forest System. Such repeal not to be construed as terminating any valid lease, permit, patent, etc., existing on Oct. 21, 1976, see section 701 of Pub. L. 94–579, set out as a note under section 1701 of this title.
+Existing Rights-of-Way Provisions of section 706(a) of Pub. L. 94–579, except as pertaining to rights-of-way, not to be construed as affecting the authority of the Secretary of Agriculture under this section, see section 706(b) of Pub. L. 94–579, set out as a note under section 1701 of this title.

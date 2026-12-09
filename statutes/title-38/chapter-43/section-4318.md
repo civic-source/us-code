@@ -3,9 +3,9 @@ title: "Section 4318 - Employee pension benefit plans"
 usc_title: 38
 usc_section: "4318"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4318"
-generated_at: "2026-11-23T21:26:16.804Z"
+generated_at: "2026-12-06T16:16:31.703Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)**
   - **(1)**
     - **(A)** Except as provided in subparagraph (B), in the case of a right provided pursuant to an employee pension benefit plan (including those described in sections 3(2) and 3(33) of the Employee Retirement Income Security Act of 1974) or a right provided under any Federal or State law governing pension benefits for governmental employees, the right to pension benefits of a person reemployed under this chapter shall be determined under this section.
-    - **(B)** In the case of benefits under the Thrift Savings Plan, the rights of a person reemployed under this chapter shall be those rights provided in section 8432b of title 5 . The first sentence of this subparagraph shall not be construed to affect any other right or benefit under this chapter.
+    - **(B)** In the case of benefits under the Thrift Savings Plan, the rights of a person reemployed under this chapter shall be those rights provided in section 8432b of title 5. The first sentence of this subparagraph shall not be construed to affect any other right or benefit under this chapter.
   - **(2)**
     - **(A)** A person reemployed under this chapter shall be treated as not having incurred a break in service with the employer or employers maintaining the plan by reason of such person’s period or periods of service in the uniformed services.
     - **(B)** Each period served by a person in the uniformed services shall, upon reemployment under this chapter, be deemed to constitute service with the employer or employers maintaining the plan for the purpose of determining the nonforfeitability of the person’s accrued benefits and for the purpose of determining the accrual of benefits under the plan.
@@ -33,3 +33,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3162](https://www.govinfo.gov/link/statute/108/3162); amended [Pub. L. 104–275, title III, § 311(8)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3335](https://www.govinfo.gov/link/statute/110/3335).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 3 and 515 of the Employee Retirement Income Security Act of 1974, referred to in subsecs. (a)(1)(A), (b)(1), and (c), are classified to sections 1002 and 1145, respectively, of Title 29, Labor. Section 402(g)(3) of the Internal Revenue Code of 1986, referred to in subsec. (b)(2), is classified to section 402(g)(3) of Title 26, Internal Revenue Code.
+Prior Provisions A prior section 4318 was renumbered section 7618 of this title.
+Amendments 1996—Subsec. (b)(2). Pub. L. 104–275 substituted “services, such payment period” for “services,” in last sentence.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–275 effective Oct. 13, 1994, see section 313 of Pub. L. 104–275, set out as a note under section 4301 of this title.
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, except that an employee pension benefit plan not in compliance with this section or section 8(h)(1) of Pub. L. 103–353 on Oct. 13, 1994, has two years to come into compliance, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

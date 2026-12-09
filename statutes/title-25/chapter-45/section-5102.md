@@ -3,9 +3,9 @@ title: "Section 5102 - Existing periods of trust and restrictions on alienation 
 usc_title: 25
 usc_section: "5102"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5102"
-generated_at: "2026-11-23T21:25:54.717Z"
+generated_at: "2026-12-06T16:16:10.398Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The existing periods of trust placed upon any Indian lands and any restriction o
 ## Source Credit
 
 *(June 18, 1934, ch. 576, § 2, [48 Stat. 984](https://www.govinfo.gov/link/statute/48/984).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 462 of this title prior to editorial reclassification and renumbering as this section.

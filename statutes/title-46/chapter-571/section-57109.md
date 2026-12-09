@@ -3,9 +3,9 @@ title: "Section 57109 - Operation of vessels purchased, chartered, or leased fro
 usc_title: 46
 usc_section: "57109"
 chapter: 571
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 57109"
-generated_at: "2026-11-23T21:26:37.323Z"
+generated_at: "2026-12-06T16:16:49.607Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Unless otherwise authorized by the Secretary of Transportation, a vessel purchas
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 57109 | 46 App.:808(b). | Sept. 7, 1916, ch. 451, § 9(b) , 39 Stat. 730 ; July 15, 1918, ch. 152, § 3 , 40 Stat. 900 ; restated June 5, 1920, ch. 250, § 18 , 41 Stat. 994 ; Ex. Ord. No. 6166, § 12, eff. June 10, 1933 ; June 29, 1936, ch. 858 , title II, § 204, title IX, § 904, 49 Stat. 1987 , 2016; Pub. L. 97–31, § 12(26) , Aug. 6, 1981 , 95 Stat. 155 ; Pub. L. 100–710, title I, § 104(b)(2) , Nov. 23, 1988 , 102 Stat. 4750 . |
+| 57109 | 46 App.:808(b). | Sept. 7, 1916, ch. 451, § 9(b), 39 Stat. 730; July 15, 1918, ch. 152, § 3, 40 Stat. 900; restated June 5, 1920, ch. 250, § 18, 41 Stat. 994; Ex. Ord. No. 6166, § 12, eff. June 10, 1933; June 29, 1936, ch. 858, title II, § 204, title IX, § 904, 49 Stat. 1987, 2016; Pub. L. 97–31, § 12(26), Aug. 6, 1981, 95 Stat. 155; Pub. L. 100–710, title I, § 104(b)(2), Nov. 23, 1988, 102 Stat. 4750. |
 
 
 Historical and Revision Notes
@@ -56,3 +56,7 @@ Nov. 23, 1988
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1661](https://www.govinfo.gov/link/statute/120/1661).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 57109 46 App.:808(b). Sept. 7, 1916, ch. 451, § 9(b), 39 Stat. 730; July 15, 1918, ch. 152, § 3, 40 Stat. 900; restated June 5, 1920, ch. 250, § 18, 41 Stat. 994; Ex. Ord. No. 6166, § 12, eff. June 10, 1933; June 29, 1936, ch. 858, title II, § 204, title IX, § 904, 49 Stat. 1987, 2016; Pub. L. 97–31, § 12(26), Aug. 6, 1981, 95 Stat. 155; Pub. L. 100–710, title I, § 104(b)(2), Nov. 23, 1988, 102 Stat. 4750. The words “only under a certificate of documentation with a registry or coastwise endorsement” are substituted for “only under such registry or enrollment and license” for clarity and to use the appropriate current language.

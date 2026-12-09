@@ -3,9 +3,9 @@ title: "Section 7401 - Members of Army: detail as students, observers, and inves
 usc_title: 10
 usc_section: "7401"
 chapter: 751
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7401"
-generated_at: "2026-11-23T21:25:32.853Z"
+generated_at: "2026-12-06T16:15:51.559Z"
 status: "active"
 ---
 
@@ -21,8 +21,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4301(a) 4301(b) 4301(c) 4301(d) 4301(e) 4301(f) 4301(g) | 10:535 (1st 75 words). 10:535 (less 1st 75 words, and less provisos). 10:535 (1st proviso). 10:535 (words of 2d proviso before semicolon). 10:535 (words of 2d proviso after semicolon). 10:535 (last proviso). 10:535a. | June 3, 1916, ch. 134, § 127a (13th par.); added June 4, 1920, ch. 227 , subch. I, § 51 (13th par.); restated June 8, 1926, ch. 495 ; May 13, 1941, ch. 113 ; June 30, 1941, ch. 262 (4th proviso under “Finance Department”); restated June 19, 1948, ch. 501, § 1 , 62 Stat. 477 . |
-|  |  | June 19, 1948, ch. 501, § 2 , 62 Stat. 478 . |
+| 4301(a) 4301(b) 4301(c) 4301(d) 4301(e) 4301(f) 4301(g) | 10:535 (1st 75 words). 10:535 (less 1st 75 words, and less provisos). 10:535 (1st proviso). 10:535 (words of 2d proviso before semicolon). 10:535 (words of 2d proviso after semicolon). 10:535 (last proviso). 10:535a. | June 3, 1916, ch. 134, § 127a (13th par.); added June 4, 1920, ch. 227, subch. I, § 51 (13th par.); restated June 8, 1926, ch. 495; May 13, 1941, ch. 113; June 30, 1941, ch. 262 (4th proviso under “Finance Department”); restated June 19, 1948, ch. 501, § 1, 62 Stat. 477. |
+|  |  | June 19, 1948, ch. 501, § 2, 62 Stat. 478. |
 
 
 Historical and Revision Notes
@@ -62,3 +62,12 @@ June 19, 1948, ch. 501, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 234, § 4301; [Pub. L. 93–169](https://www.govinfo.gov/link/plaw/93/public/169), Nov. 29, 1973, [87 Stat. 689](https://www.govinfo.gov/link/statute/87/689); [Pub. L. 96–513, title V, § 502(23)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2910](https://www.govinfo.gov/link/statute/94/2910); [Pub. L. 100–456, div. A, title XII, § 1234(a)(1)](https://www.govinfo.gov/link/plaw/100/public/456), Sept. 29, 1988, [102 Stat. 2059](https://www.govinfo.gov/link/statute/102/2059); [Pub. L. 109–163, div. A, title X, § 1057(a)(9)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3441](https://www.govinfo.gov/link/statute/119/3441); renumbered § 7401, [Pub. L. 115–232, div. A, title VIII, § 808(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 4301(a) 4301(b) 4301(c) 4301(d) 4301(e) 4301(f) 4301(g) 10:535 (1st 75 words). 10:535 (less 1st 75 words, and less provisos). 10:535 (1st proviso). 10:535 (words of 2d proviso before semicolon). 10:535 (words of 2d proviso after semicolon). 10:535 (last proviso). 10:535a. June 3, 1916, ch. 134, § 127a (13th par.); added June 4, 1920, ch. 227, subch. I, § 51 (13th par.); restated June 8, 1926, ch. 495; May 13, 1941, ch. 113; June 30, 1941, ch. 262 (4th proviso under “Finance Department”); restated June 19, 1948, ch. 501, § 1, 62 Stat. 477. June 19, 1948, ch. 501, § 2, 62 Stat. 478. In subsection (a), the words “members of the Army” are substituted for the words “personnel of the Army of the United States, without regard to component”. In subsection (b), the words “is detailed under subsection (a)” are substituted for the words “receives such instruction”. The words “as long as the detail” are substituted for the words “equal to the duration of his period of instruction”. The words “However, if the detail is for” are substituted for the words “except that where the duration of such training is”. The words “other than one of the Regular Army on the active list” are inserted, since members of the Regular Army on the active list are on continuous active duty. The word “additional” is inserted, since the detail under this section is active duty. The words “the officer may be ordered to that additional duty” are substituted for the words “such subsequent active duty may * * * the officer concerned”. In subsection (c), the words “of whose Army National Guard he is a member” are substituted for the words “whichever is concerned”. In subsection (d), the words “as a condition of a detail under subsection (a)” are substituted for the words “prior to his detail pursuant to the provisions of this paragraph”. The words “accept a discharge” are substituted for the words “be discharged”. In subsection (e), the words “during one enlistment” are inserted for clarity. In subsection (f), the last sentence is substituted for 10:535 (words within parentheses of last proviso). In subsection (g), the words “under this section” are substituted for 10:535a (9th through 41st words).
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 4301 of this title as this section. 2006—Subsec. (c). Pub. L. 109–163 substituted “State, the Commonwealth of Puerto Rico, the District of Columbia, Guam, or the Virgin Islands” for “State or Territory, Puerto Rico, or the District of Columbia”. 1988—Subsec. (c). Pub. L. 100–456 struck out “the Canal Zone,” after “Puerto Rico,”. 1980—Subsec. (b). Pub. L. 96–513 substituted “active-duty list” for “active list” in first sentence. 1973—Subsec. (b). Pub. L. 93–169 struck out provisions which limited to four years the maximum period for which an officer detailed for additional active duty upon termination of detail is required to serve.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Sept. 15, 1981, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title.

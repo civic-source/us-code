@@ -3,19 +3,24 @@ title: "Section 7206 - Congressional procedures"
 usc_title: 22
 usc_section: "7206"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7206"
-generated_at: "2026-11-23T21:25:58.714Z"
+generated_at: "2026-12-06T16:16:14.344Z"
 status: "active"
 ---
 
 # § 7206. Congressional procedures
 
-- **(a)** A report described in section 7202(a)(1) or 7204(1) of this title shall be referred to the appropriate committee or committees of the House of Representatives and to the appropriate committee or committees of the Senate.
-- **(b)**
-  - **(1)** A joint resolution introduced in the Senate shall be referred to the Committee on Foreign Relations, and a joint resolution introduced in the House of Representatives shall be referred to the Committee on International Relations.
-  - **(2)** A joint resolution referred to in paragraph (1) may not be reported before the eighth session day of Congress after the introduction of the joint resolution.
+- **(a)** Referral of report A report described in section 7202(a)(1) or 7204(1) of this title shall be referred to the appropriate committee or committees of the House of Representatives and to the appropriate committee or committees of the Senate.
+- **(b)** Referral of joint resolution
+  - **(1)** In general A joint resolution introduced in the Senate shall be referred to the Committee on Foreign Relations, and a joint resolution introduced in the House of Representatives shall be referred to the Committee on International Relations.
+  - **(2)** Reporting date A joint resolution referred to in paragraph (1) may not be reported before the eighth session day of Congress after the introduction of the joint resolution.
 
 ## Source Credit
 
-*([Pub. L. 106–387, § 1(a) [title IX, § 907]](https://www.govinfo.gov/link/plaw/106/public/387), Oct. 28, 2000, [114 Stat. 1549](https://www.govinfo.gov/link/statute/114/1549), 1549A–70.)*
+*([Pub. L. 106–387, § 1(a) \[title IX, § 907\]](https://www.govinfo.gov/link/plaw/106/public/387), Oct. 28, 2000, [114 Stat. 1549](https://www.govinfo.gov/link/statute/114/1549), 1549A–70.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on International Relations of House of Representatives changed to Committee on Foreign Affairs of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007.

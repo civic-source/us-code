@@ -3,9 +3,9 @@ title: "Section 10237 - Limitation on civil justice matters"
 usc_title: 34
 usc_section: "10237"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10237"
-generated_at: "2026-11-23T21:26:09.632Z"
+generated_at: "2026-12-06T16:16:26.324Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Authority of any entity established under this chapter shall extend to civil jus
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 818](https://www.govinfo.gov/link/plaw/90/public/351), formerly § 825, as added [Pub. L. 96–157, § 2](https://www.govinfo.gov/link/plaw/96/public/157), Dec. 27, 1979, [93 Stat. 1214](https://www.govinfo.gov/link/statute/93/1214); renumbered § 818, [Pub. L. 98–473, title II, § 609B(f)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2093](https://www.govinfo.gov/link/statute/98/2093).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3789n of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 818 of Pub. L. 90–351 was renumbered section 812 and is classified to section 10231 of this title.

@@ -3,9 +3,9 @@ title: "Section 8218 - Aviation designations: naval flight officer"
 usc_title: 10
 usc_section: "8218"
 chapter: 825
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8218"
-generated_at: "2026-11-23T21:25:32.897Z"
+generated_at: "2026-12-06T16:15:51.652Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any officer of the naval service may be designated a naval flight officer if he 
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6024 | 34 U.S.C. 735 (par. 3). | June 24, 1926, ch. 668, § 3 (par. 3), 44 Stat. 767 . |
+| 6024 | 34 U.S.C. 735 (par. 3). | June 24, 1926, ch. 668, § 3 (par. 3), 44 Stat. 767. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,12 @@ June 24, 1926, ch. 668, § 3
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 377, § 6024; [Pub. L. 91–198, § 1(2)](https://www.govinfo.gov/link/plaw/91/public/198), Feb. 26, 1970, [84 Stat. 15](https://www.govinfo.gov/link/statute/84/15); renumbered § 8218, [Pub. L. 115–232, div. A, title VIII, § 807(b)(7)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6024 34 U.S.C. 735 (par. 3). June 24, 1926, ch. 668, § 3 (par. 3), 44 Stat. 767. The phrase “by competent authority” is omitted as surplusage. The definition form of 34 U.S.C. 735 is not followed.
+Editorial Notes
+Prior Provisions A prior section 8218, added Pub. L. 85–861, § 1(164)(A), Sept. 2, 1958, 72 Stat. 1515; amended Pub. L. 96–107, title III, § 302(d), Nov. 9, 1979, 93 Stat. 806; Pub. L. 100–456, div. A, title XII, § 1234(a)(1), Sept. 29, 1988, 102 Stat. 2059; Pub. L. 102–190, div. A, title X, § 1061(a)(23)(B), Dec. 5, 1991, 105 Stat. 1473, related to authorized strength of Air Force in reserve general officers in active status, prior to repeal by Pub. L. 103–337, div. A, title XVI, § 1662(a)(3), Oct. 5, 1994, 108 Stat. 2988. See section 12004 of this title.
+Amendments 2018—Pub. L. 115–232 renumbered section 6024 of this title as this section. 1970—Pub. L. 91–198 substituted “naval flight officer” for “naval aviation observer” and “naval flight officers” for “naval aviation observers,” and struck out requirement that such officer have been in the air at least 100 hours.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

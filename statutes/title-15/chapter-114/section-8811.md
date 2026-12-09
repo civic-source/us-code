@@ -3,16 +3,16 @@ title: "Section 8811 - National Quantum Initiative Program"
 usc_title: 15
 usc_section: "8811"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8811"
-generated_at: "2026-11-23T21:25:40.095Z"
+generated_at: "2026-12-06T16:15:58.741Z"
 status: "active"
 ---
 
 # § 8811. National Quantum Initiative Program
 
-- **(a)** The President shall implement a National Quantum Initiative Program.
-- **(b)** In carrying out the Program, the President, acting through Federal agencies, councils, working groups, subcommittees, and the Coordination Office, as the President considers appropriate, shall—
+- **(a)** In general The President shall implement a National Quantum Initiative Program.
+- **(b)** Requirements In carrying out the Program, the President, acting through Federal agencies, councils, working groups, subcommittees, and the Coordination Office, as the President considers appropriate, shall—
   - **(1)** establish the goals, priorities, and metrics for a 10-year plan to accelerate development of quantum information science and technology applications in the United States;
   - **(2)** invest in fundamental Federal quantum information science and technology research, development, demonstration, and other activities to achieve the goals established under paragraph (1);
   - **(3)** invest in activities to develop a quantum information science and technology workforce pipeline;
@@ -23,3 +23,7 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 115–368, title I, § 101](https://www.govinfo.gov/link/plaw/115/public/368), Dec. 21, 2018, [132 Stat. 5094](https://www.govinfo.gov/link/statute/132/5094).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 8815 of this title.

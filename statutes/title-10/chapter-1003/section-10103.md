@@ -3,9 +3,9 @@ title: "Section 10103 - Basic policy for order into Federal service"
 usc_title: 10
 usc_section: "10103"
 chapter: 1003
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10103"
-generated_at: "2026-11-23T21:25:33.020Z"
+generated_at: "2026-12-06T16:15:51.843Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ Whenever Congress determines that more units and organizations are needed for th
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2970](https://www.govinfo.gov/link/statute/108/2970); amended [Pub. L. 104–106, div. A, title XV, § 1501(b)(2)(A)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 495](https://www.govinfo.gov/link/statute/110/495).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 263 of this title, prior to repeal by Pub. L. 103–337, § 1661(a)(2)(A).
+Amendments 1996—Pub. L. 104–106 substituted “into Federal service” for “of the National Guard and reserve components to active duty” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective as if included in the Reserve Officer Personnel Management Act, title XVI of Pub. L. 103–337, as enacted on Oct. 5, 1994, see section 1501(f)(3) of Pub. L. 104–106, set out as a note under section 113 of this title.
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.
+Ordering Ready Reserve to Active Duty During National Emergencies For additional provisions authorizing ordering of Ready Reserve to active duty during national emergencies, see section 12303 of this title and notes thereunder.

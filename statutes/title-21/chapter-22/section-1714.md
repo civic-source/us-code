@@ -3,20 +3,20 @@ title: "Section 1714 - Awards for demonstration programs by local partnerships t
 usc_title: 21
 usc_section: "1714"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1714"
-generated_at: "2026-11-23T21:25:56.293Z"
+generated_at: "2026-12-06T16:16:11.427Z"
 status: "active"
 ---
 
 # § 1714. Awards for demonstration programs by local partnerships to coerce abstinence in chronic hard-drug users under community supervision through the use of drug testing and sanctions
 
-- **(a)** The Director shall make competitive awards to fund demonstration programs by eligible partnerships for the purpose of reducing the use of illicit drugs by chronic hard-drug users living in the community while under the supervision of the criminal justice system.
-- **(b)** Award amounts received under this section shall be used—
+- **(a)** Awards required The Director shall make competitive awards to fund demonstration programs by eligible partnerships for the purpose of reducing the use of illicit drugs by chronic hard-drug users living in the community while under the supervision of the criminal justice system.
+- **(b)** Use of award amounts Award amounts received under this section shall be used—
   - **(1)** to support the efforts of the agencies, organizations, and researchers included in the eligible partnership;
   - **(2)** to develop and field a drug testing and graduated sanctions program for chronic hard-drug users living in the community under criminal justice supervision; and
   - **(3)** to assist individuals described in subsection (a) by strengthening rehabilitation efforts through such means as job training, drug treatment, or other services.
-- **(c)** In this section, the term “eligible partnership” means a working group whose application to the Director—
+- **(c)** Eligible partnership defined In this section, the term “eligible partnership” means a working group whose application to the Director—
   - **(1)** identifies the roles played, and certifies the involvement of, two or more agencies or organizations, which may include—
     - **(A)** State, local, or tribal agencies (such as those carrying out police, probation, prosecution, courts, corrections, parole, or treatment functions);
     - **(B)** Federal agencies (such as the Drug Enforcement Agency, the Bureau of Alcohol, Tobacco, Firearms, and Explosives, and United States Attorney offices); and
@@ -26,11 +26,16 @@ status: "active"
   - **(4)** includes a strategy for responding to a range of substance use and abuse problems and a range of criminal histories;
   - **(5)** includes a plan for integrating data infrastructure among the agencies and organizations included in the eligible partnership to enable seamless, real-time tracking of individuals described in subsection (a);
   - **(6)** includes a plan to monitor and measure the progress toward reducing the percentage of the population of individuals described in subsection (a) who, upon being summoned for a drug test, either fail to show up or who test positive for drugs.
-- **(d)**
-  - **(1)** Not later than June 1, 2009 , the Director shall submit to Congress a report that identifies the best practices in reducing the use of illicit drugs by chronic hard-drug users, including the best practices identified through the activities funded under this section.
-  - **(2)** Not later than June 1, 2010 , the Director shall submit to Congress a report on the demonstration programs funded under this section, including on the matters specified in paragraph (1).
-- **(e)** There is authorized to be appropriated to carry out this section $4,900,000 for each of fiscal years 2007 through 2009.
+- **(d)** Reports to Congress
+  - **(1)** Interim report Not later than June 1, 2009, the Director shall submit to Congress a report that identifies the best practices in reducing the use of illicit drugs by chronic hard-drug users, including the best practices identified through the activities funded under this section.
+  - **(2)** Final report Not later than June 1, 2010, the Director shall submit to Congress a report on the demonstration programs funded under this section, including on the matters specified in paragraph (1).
+- **(e)** Authorization of appropriations There is authorized to be appropriated to carry out this section $4,900,000 for each of fiscal years 2007 through 2009.
 
 ## Source Credit
 
 *([Pub. L. 105–277, div. C, title VII, § 716](https://www.govinfo.gov/link/plaw/105/public/277), as added [Pub. L. 109–469, title XI, § 1119](https://www.govinfo.gov/link/plaw/109/public/469), Dec. 29, 2006, [120 Stat. 3547](https://www.govinfo.gov/link/statute/120/3547); amended [Pub. L. 105–277, div. C](https://www.govinfo.gov/link/plaw/105/public/277). title VII, § 715, Oct. 21, 1998, [112 Stat. 2681–693](https://www.govinfo.gov/link/statute/112/2681); [Pub. L. 109–469, title VI, § 602](https://www.govinfo.gov/link/plaw/109/public/469), Dec. 29, 2006, [120 Stat. 3533](https://www.govinfo.gov/link/statute/120/3533); [Pub. L. 115–271, title VIII, § 8202(a)](https://www.govinfo.gov/link/plaw/115/public/271), (b)(2), Oct. 24, 2018, [132 Stat. 4110](https://www.govinfo.gov/link/statute/132/4110).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–271, § 8202(b)(2), repealed Pub. L. 105–277, § 715. See 1998 Amendment note below. Pub. L. 115–271, § 8202(a), revived and restored this section as in effect on Sept. 29, 2003, and as amended by Pub. L. 109–469 and Pub. L. 112–166. See Reauthorization of the Office of National Drug Control Policy note set out under section 1701 of this title. 2006—Pub. L. 109–469 amended Pub. L. 105–277, § 715, which provided for the repeal of this section. See 1998 Amendment note below. 1998—Pub. L. 105–277, § 715, as amended by Pub. L. 109–469, § 602, which provided for the repeal of this section effective Sept. 30, 2010, was repealed by Pub. L. 115–271, § 8202(b)(2). See former section 1712 of this title.

@@ -3,9 +3,9 @@ title: "Section 611a - Statement of purposes; rules and regulations"
 usc_title: 12
 usc_section: "611a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 611a"
-generated_at: "2026-11-23T21:25:36.800Z"
+generated_at: "2026-12-06T16:15:55.635Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Congress declares that it is the purpose of this subchapter to provide for t
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 25A (par.), formerly § 25(a), as added [Pub. L. 95–369, § 3(b)](https://www.govinfo.gov/link/plaw/95/public/369), Sept. 17, 1978, [92 Stat. 608](https://www.govinfo.gov/link/statute/92/608); renumbered § 25A, [Pub. L. 102–242, title I, § 142(e)(2)](https://www.govinfo.gov/link/plaw/102/public/242), Dec. 19, 1991, [105 Stat. 2281](https://www.govinfo.gov/link/statute/105/2281).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this section”, meaning section 25A of act Dec. 23, 1913, which is classified to this subchapter (§ 611 et seq.). Section 3(a) of the International Banking Act of 1978, referred to in text, is Pub. L. 95–369, § 3(a), Sept. 17, 1978, 92 Stat. 608, which is set out below.
+Codification Section is comprised of par. 2 (undesignated) of section 25A of act Dec. 23, 1913, which comprises this subchapter. For complete classification of section 25A of this Act, see Codification note set out under section 611 of this title.
+Statutory Notes and Related Subsidiaries
+Elimination or Modification of Restrictions Limiting Foreign Banking; Congressional Declaration of Purpose Pub. L. 95–369, § 3(a), Sept. 17, 1978, 92 Stat. 608, provided that: “It is the purpose of this section [adding this section, amending sections 614, 615, 618, and 619 of this title, and enacting provisions set out as note under section 247 of this title] to eliminate or modify provisions in section 25(a) [now 25A] of the Federal Reserve Act [this subchapter] that (1) discriminate against foreign-owned banking institutions, (2) disadvantage or unnecessarily restrict or limit corporations organized under section 25(a) of the Federal Reserve Act in competing with foreign-owned banking institutions in the United States or abroad or (3) impede the attainment of the Congressional purposes set forth in section 25(a) of the Federal Reserve Act as amended by subsection (b) of this section [adding this section]. In furtherance of such purpose, the Congress believes that the Board should review and revise its rules, regulations, and interpretations issued pursuant to section 25(a) of the Federal Reserve Act to eliminate or modify any restrictions, conditions, or limitations not required by section 25(a) of the Federal Reserve Act, as amended, that (1) discriminate against foreign-owned banking institutions, (2) disadvantage or unnecessarily restrict or limit corporations organized under section 25(a) of the Federal Reserve Act in competing with foreign-owned banking institutions in the United States or abroad, or (3) impede the attainment of the Congressional purposes set forth in section 25(a) of the Federal Reserve Act as amended by subsection (b) of this section. Rules and regulations pursuant to this subsection and section 25(a) of the Federal Reserve Act shall be issued not later than 150 days after the date of enactment of this section [Sept. 17, 1978] and shall be issued in final form and become effective not later than 120 days after they are first issued.”

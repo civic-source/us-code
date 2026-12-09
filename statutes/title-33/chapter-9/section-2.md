@@ -3,9 +3,9 @@ title: "Section 2 - Public awareness and outreach for dam safety"
 usc_title: 33
 usc_section: "2"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:11.308Z"
+generated_at: "2026-12-06T16:16:27.306Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Administrator, in consultation with other Federal agencies, State and local 
 ## Source Credit
 
 *([Pub. L. 92–367, § 11](https://www.govinfo.gov/link/plaw/92/public/367), as added [Pub. L. 113–121, title III, § 3001(d)(2)](https://www.govinfo.gov/link/plaw/113/public/121), June 10, 2014, [128 Stat. 1283](https://www.govinfo.gov/link/statute/128/1283).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 11 of Pub. L. 92–367 was renumbered section 12, and is classified to section 467h of this title. Another prior section 11 of Pub. L. 92–367 was classified to section 467j of this title prior to repeal by Pub. L. 104–303.

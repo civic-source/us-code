@@ -3,9 +3,9 @@ title: "Section 12302 - Standard numbering system"
 usc_title: 46
 usc_section: "12302"
 chapter: 123
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 12302"
-generated_at: "2026-11-23T21:26:37.140Z"
+generated_at: "2026-12-06T16:16:49.442Z"
 status: "active"
 ---
 
@@ -30,3 +30,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 590](https://www.govinfo.gov/link/statute/97/590).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 12302 46:1467 Section 12302 provides for a standard numbering system for undocumented vessels and for approval of State numbering systems by the Secretary. It also requires that a State, when implementing its numbering system, adopt any relevant terms required by the Secretary. In States without approved numbering systems, the Federal Government issues the numbers. This section also provides for the operation of a vessel in a State other than the one in which it was numbered.

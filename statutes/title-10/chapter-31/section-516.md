@@ -3,9 +3,9 @@ title: "Section 516 - Effect upon enlisted status of acceptance of appointment a
 usc_title: 10
 usc_section: "516"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 516"
-generated_at: "2026-11-23T21:25:32.282Z"
+generated_at: "2026-12-06T16:15:50.485Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 516(a) 516(b) | 50:1411. 50:1412. | June 25, 1956, ch. 439 , §§ 1, 2, 70 Stat. 333 . |
+| 516(a) 516(b) | 50:1411. 50:1412. | June 25, 1956, ch. 439, §§ 1, 2, 70 Stat. 333. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,11 @@ June 25, 1956, ch. 439
 ## Source Credit
 
 *(Added [Pub. L. 85–861, § 1(9)(A)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1439](https://www.govinfo.gov/link/statute/72/1439); amended [Pub. L. 109–163, div. A, title V, § 515(b)(1)(B)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3233](https://www.govinfo.gov/link/statute/119/3233); [Pub. L. 118–31, div. A, title XVII, § 1717(b)(8)](https://www.govinfo.gov/link/plaw/118/public/31), Dec. 22, 2023, [137 Stat. 655](https://www.govinfo.gov/link/statute/137/655).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 516(a) 516(b) 50:1411. 50:1412. June 25, 1956, ch. 439, §§ 1, 2, 70 Stat. 333. In subsection (a), the words “on or after June 25, 1956” are omitted as executed. The words “Regular, Reserve” and “during the continuation of the cadet or midshipman status of such member” are omitted as surplusage. The words “if he is a midshipman in the Naval Reserve * * * of a midshipman in the Naval Reserve” are substituted for the words “accruing to such reserve midshipman by virtue of his status in the Naval Reserve”. In subsection (b), the words “a person covered by subsection (a)” are substituted for 50:1412 (1st 84 words of 1st sentence). The words “his appointment as a commissioned officer of” are substituted for the words “the acceptance of a commission in”. The words “and shall complete the period of service for which he was enlisted or for which he has an obligation, unless he is sooner discharged” are substituted for 50:1412 (2d sentence). The words “promoted or” are omitted as unnecessary, since the only kind of promotion involved is that to officer, in which case the member is discharged from his enlisted status. The words “as service under that enlistment” are substituted for the words “as time serviced under such contract”.
+Editorial Notes
+Amendments 2023—Subsec. (b). Pub. L. 118–31 inserted “or in the Space Force,” after “armed force”. 2006—Pub. L. 109–163 substituted “Navy Reserve” for “Naval Reserve” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

@@ -3,21 +3,21 @@ title: "Section 1631 - Protection for purchasers of farm products"
 usc_title: 7
 usc_section: "1631"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1631"
-generated_at: "2026-11-23T21:25:28.134Z"
+generated_at: "2026-12-06T16:15:46.137Z"
 status: "active"
 ---
 
 # § 1631. Protection for purchasers of farm products
 
-- **(a)** Congress finds that—
+- **(a)** Congressional findings Congress finds that—
   - **(1)** certain State laws permit a secured lender to enforce liens against a purchaser of farm products even if the purchaser does not know that the sale of the products violates the lender’s security interest in the products, lacks any practical method for discovering the existence of the security interest, and has no reasonable means to ensure that the seller uses the sales proceeds to repay the lender;
   - **(2)** these laws subject the purchaser of farm products to double payment for the products, once at the time of purchase, and again when the seller fails to repay the lender;
   - **(3)** the exposure of purchasers of farm products to double payment inhibits free competition in the market for farm products; and
   - **(4)** this exposure constitutes a burden on and an obstruction to interstate commerce in farm products.
-- **(b)** The purpose of this section is to remove such burden on and obstruction to interstate commerce in farm products.
-- **(c)** For the purposes of this section—
+- **(b)** Declaration of purpose The purpose of this section is to remove such burden on and obstruction to interstate commerce in farm products.
+- **(c)** Definitions For the purposes of this section—
   - **(1)** The term “buyer in the ordinary course of business” means a person who, in the ordinary course of business, buys farm products from a person engaged in farming operations who is in the business of selling farm products.
   - **(2)** The term “central filing system” means a system for filing effective financing statements or notice of such financing statements on a statewide basis and which has been certified by the Secretary of the United States Department of Agriculture; the Secretary shall certify such system if the system complies with the requirements of this section; specifically under such system—
     - **(A)** effective financing statements or notice of such financing statements are filed with the office of the Secretary of State of a State;
@@ -62,8 +62,8 @@ status: "active"
   - **(10)** The term “person” means any individual, partnership, corporation, trust, or any other business entity.
   - **(11)** The term “Secretary of State” means the Secretary of State or the designee of the State.
   - **(5)** 3 3 So in original. Another par. (5) follows par. (4). The term “approved unique identifier” means a number, combination of numbers and letters, or other identifier selected by the Secretary of State using a selection system or method approved by the Secretary of Agriculture.
-- **(d)** Except as provided in subsection (e) and notwithstanding any other provision of Federal, State, or local law, a buyer who in the ordinary course of business buys a farm product from a seller engaged in farming operations shall take free of a security interest created by the seller, even though the security interest is perfected; and the buyer knows of the existence of such interest.
-- **(e)** A buyer of farm products takes subject to a security interest created by the seller if—
+- **(d)** Purchases free of security interest Except as provided in subsection (e) and notwithstanding any other provision of Federal, State, or local law, a buyer who in the ordinary course of business buys a farm product from a seller engaged in farming operations shall take free of a security interest created by the seller, even though the security interest is perfected; and the buyer knows of the existence of such interest.
+- **(e)** Purchases subject to security interest A buyer of farm products takes subject to a security interest created by the seller if—
   - **(1)**
     - **(A)** within 1 year before the sale of the farm products, the buyer has received from the secured party or the seller written notice of the security interest organized according to farm products that—
       - **(i)** is an original or reproduced copy thereof;
@@ -82,8 +82,8 @@ status: "active"
   - **(3)** in the case of a farm product produced in a State that has established a central filing system, the buyer—
     - **(A)** receives from the Secretary of State of such State written notice as provided in subsection (c)(2)(E) or (c)(2)(F) that specifies both the seller and the farm product being sold by such seller as being subject to an effective financing statement or notice; and
     - **(B)** does not secure a waiver or release of the security interest specified in such effective financing statement or notice from the secured party by performing any payment obligation or otherwise.
-- **(f)** What constitutes receipt, as used in this section, shall be determined by the law of the State in which the buyer resides.
-- **(g)**
+- **(f)** Law governing “receipt” What constitutes receipt, as used in this section, shall be determined by the law of the State in which the buyer resides.
+- **(g)** Commission merchants or selling agents: sales free of or subject to security interest; law governing “receipt”
   - **(1)** Except as provided in paragraph (2) and notwithstanding any other provision of Federal, State, or local law, a commission merchant or selling agent who sells, in the ordinary course of business, a farm product for others, shall not be subject to a security interest created by the seller in such farm product even though the security interest is perfected and even though the commission merchant or selling agent knows of the existence of such interest.
   - **(2)** A commission merchant or selling agent who sells a farm product for others shall be subject to a security interest created by the seller in such farm product if—
     - **(A)** within 1 year before the sale of such farm product the commission merchant or selling agent has received from the secured party or the seller written notice of the security interest; organized according to farm products, that—
@@ -104,14 +104,14 @@ status: "active"
       - **(i)** receives from the Secretary of State of such State written notice as provided in subsection (c)(2)(E) or (c)(2)(F) that specifies both the seller and the farm products being sold by such seller as being subject to an effective financing statement or notice; and
       - **(ii)** does not secure a waiver or release of the security interest specified in such effective financing statement or notice from the secured party by performing any payment obligation or otherwise.
   - **(3)** What constitutes receipt, as used in this section, shall be determined by the law of the State in which the buyer resides.
-- **(h)**
+- **(h)** Security agreements; identity lists; notice of identity or accounting for proceeds; violations
   - **(1)** A security agreement in which a person engaged in farming operations creates a security interest in a farm product may require the person to furnish to the secured party a list of the buyers, commission merchants, and selling agents to or through whom the person engaged in farming operations may sell such farm product.
   - **(2)** If a security agreement contains a provision described in paragraph (1) and such person engaged in farming operations sells the farm product collateral to a buyer or through a commission merchant or selling agent not included on such list, the person engaged in farming operations shall be subject to paragraph (3) unless the person—
     - **(A)** has notified the secured party in writing of the identity of the buyer, commission merchant, or selling agent at least 7 days prior to such sale; or
     - **(B)** has accounted to the secured party for the proceeds of such sale not later than 10 days after such sale.
   - **(3)** A person violating paragraph (2) shall be fined $5,000 or 15 per centum of the value or benefit received for such farm product described in the security agreement, whichever is greater.
-- **(i)** The Secretary of Agriculture shall prescribe regulations not later than 90 days after December 23, 1985 , to aid States in the implementation and management of a central filing system.
-- **(j)** This section shall become effective 12 months after December 23, 1985 .
+- **(i)** Regulations The Secretary of Agriculture shall prescribe regulations not later than 90 days after December 23, 1985, to aid States in the implementation and management of a central filing system.
+- **(j)** Effective date This section shall become effective 12 months after December 23, 1985.
 
 (aa) the recorded list of debtor names; and
 
@@ -120,3 +120,16 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XIII, § 1324](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1535](https://www.govinfo.gov/link/statute/99/1535); [Pub. L. 104–127, title VI, § 662](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 1107](https://www.govinfo.gov/link/statute/110/1107); [Pub. L. 107–171, title X, § 10604](https://www.govinfo.gov/link/plaw/107/public/171), May 13, 2002, [116 Stat. 512](https://www.govinfo.gov/link/statute/116/512); [Pub. L. 108–447, div. A, title VII, § 776](https://www.govinfo.gov/link/plaw/108/public/447), Dec. 8, 2004, [118 Stat. 2849](https://www.govinfo.gov/link/statute/118/2849); [Pub. L. 110–234, title XIV, § 14215](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1466](https://www.govinfo.gov/link/statute/122/1466); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title XIV, § 14215, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2228.)*
+
+## Notes
+
+1 So in original. Probably should be “pursuant to subparagraph (D)”.
+2 So in original. Another par. (5) follows par. (11).
+3 So in original. Another par. (5) follows par. (4).
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246. Section was enacted as part of the Food Security Act of 1985, and not as part of the Agricultural Marketing Act of 1946 which comprises this chapter.
+Amendments 2008—Subsec. (c)(2)(C)(ii)(II). Pub. L. 110–246, § 14215(1), inserted “, except that the numerical list containing social security or taxpayer identification numbers may be encrypted for security purposes if the Secretary of State provides a method by which an effective search of the encrypted numbers may be conducted to determine whether the farm product at issue is subject to 1 or more liens” after “such debtors”. Subsec. (c)(2)(E). Pub. L. 110–246, § 14215(2), substituted “subparagraph (C)” for “paragraph (C)”, inserted “except that—” after “an interest”, and added cls. (i) and (ii) before semicolon at end. 2004—Subsec. (c)(2)(C)(ii)(II), (4)(C)(iii). Pub. L. 108–447, § 776(1)(A), (B), inserted “, or other approved unique identifier,” after “social security number” and “identification number”. Subsec. (c)(5). Pub. L. 108–447, § 776(1)(C), added par. (5) defining “approved unique identifier” at end of subsec. (c). Subsecs. (e)(1)(A)(ii)(III), (g)(2)(A)(ii)(III). Pub. L. 108–447, § 776(2), (3), inserted “, or other approved unique identifier,” after “social security number” and “identification number”. 2002—Subsec. (c)(4)(B). Pub. L. 107–171, § 10604(a)(1), substituted “signed, authorized, or otherwise authenticated by the debtor,” for “signed”. Subsec. (c)(4)(C). Pub. L. 107–171, § 10604(a)(2), (6), redesignated subpar. (D) as (C) and struck out former subpar. (C) which read as follows: “other than in the case of an electronically reproduced copy of the statement, is signed by the debtor;”. Subsec. (c)(4)(D). Pub. L. 107–171, § 10604(a)(6), redesignated subpar. (E) as (D). Former subpar. (D) redesignated (C). Subsec. (c)(4)(D)(iii). Pub. L. 107–171, § 10604(a)(3)(A), inserted “and” after semicolon at end. Subsec. (c)(4)(D)(iv). Pub. L. 107–171, § 10604(a)(3)(B), substituted “applicable, and the name of each county or parish in which the farm products are produced or located;” for “applicable; and a reasonable description of the property, including county or parish in which the property is located;”. Subsec. (c)(4)(E). Pub. L. 107–171, § 10604(a)(6), redesignated subpar. (F) as (E). Former subpar. (E) redesignated (D). Pub. L. 107–171, § 10604(a)(4), substituted “signed, authorized, or otherwise authenticated by the debtor” for “signed”. Subsec. (c)(4)(F). Pub. L. 107–171, § 10604(a)(6), redesignated subpar. (G) as (F). Former subpar. (F) redesignated (E). Subsec. (c)(4)(G). Pub. L. 107–171, § 10604(a)(6), redesignated subpar. (H) as (G). Former subpar. (G) redesignated (F). Pub. L. 107–171, § 10604(a)(5), substituted “notice signed, authorized, or otherwise authenticated” for “notice signed”. Subsec. (c)(4)(H), (I). Pub. L. 107–171, § 10604(a)(6), redesignated subpar. (I) as (H). Former subpar. (H) redesignated (G). Subsec. (e)(1)(A)(ii)(III). Pub. L. 107–171, § 10604(b)(1)(A), inserted “and” after semicolon at end. Subsec. (e)(1)(A)(ii)(IV). Pub. L. 107–171, § 10604(b)(1)(B), substituted “crop year, and the name of each county or parish in which the farm products are produced or located;” for “crop year, county or parish, and a reasonable description of the property; and”. Subsec. (e)(1)(A)(iii). Pub. L. 107–171, § 10604(b)(2), substituted “similarly signed, authorized, or otherwise authenticated” for “similarly signed”. Subsec. (e)(1)(A)(iv). Pub. L. 107–171, § 10604(b)(3), substituted “notice signed, authorized, or otherwise authenticated” for “notice signed”. Subsec. (e)(1)(A)(v). Pub. L. 107–171, § 10604(b)(4), inserted “contains” before “any payment”. Subsec. (e)(3)(A). Pub. L. 107–171, § 10604(b)(5)(A), substituted “subsection” for “subparagraph”. Subsec. (e)(3)(B). Pub. L. 107–171, § 10604(b)(5)(B), substituted a period for “; and” at end. Subsec. (g)(2)(A)(ii)(III). Pub. L. 107–171, § 10604(c)(1)(A), inserted “and” after semicolon at end. Subsec. (g)(2)(A)(ii)(IV). Pub. L. 107–171, § 10604(c)(1)(B), substituted “crop year, and the name of each county or parish in which the farm products are produced or located;” for “crop year, county or parish, and a reasonable description of the property, etc.; and”. Subsec. (g)(2)(A)(iii). Pub. L. 107–171, § 10604(c)(2), substituted “similarly signed, authorized, or otherwise authenticated” for “similarly signed”. Subsec. (g)(2)(A)(iv). Pub. L. 107–171, § 10604(c)(3), substituted “notice signed, authorized, or otherwise authenticated” for “notice signed”. Subsec. (g)(2)(A)(v). Pub. L. 107–171, § 10604(c)(4), inserted “contains” before “any payment”. 1996—Subsec. (c)(4)(A). Pub. L. 104–127, § 662(1), substituted “of the statement, or, in the case of a State which (under the applicable State law provisions of the Uniform Commercial Code) allows the electronic filing of financing statements without the signature of the debtor, is an electronically reproduced copy of the statement” for “thereof”. Subsec. (c)(4)(B), (C). Pub. L. 104–127, § 662(2), inserted “other than in the case of an electronically reproduced copy of the statement,” before “is”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

@@ -3,9 +3,9 @@ title: "Section 12740 - Eligibility: denial upon certain punitive discharges or 
 usc_title: 10
 usc_section: "12740"
 chapter: 1223
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12740"
-generated_at: "2026-11-23T21:25:33.055Z"
+generated_at: "2026-12-06T16:15:51.909Z"
 status: "active"
 ---
 
@@ -13,9 +13,17 @@ status: "active"
 
 A person who—
 
-  - **(1)** is convicted of an offense under the Uniform Code of Military Justice (chapter 47 of this title) and whose sentence includes death; or
-  - **(2)** is separated pursuant to sentence of a court-martial with a dishonorable discharge, a bad conduct discharge, or (in the case of an officer) a dismissal,
+- **(1)** is convicted of an offense under the Uniform Code of Military Justice (chapter 47 of this title) and whose sentence includes death; or
+- **(2)** is separated pursuant to sentence of a court-martial with a dishonorable discharge, a bad conduct discharge, or (in the case of an officer) a dismissal,
+
+is not eligible for retired pay under this chapter.
+
 
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. A, title VI, § 632(a)(1)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 365](https://www.govinfo.gov/link/statute/110/365).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 104–106, div. A, title VI, § 632(b), Feb. 10, 1996, 110 Stat. 365, provided that: “Section 12740 of title 10, United States Code, as added by subsection (a), shall apply with respect to court-martial sentences adjudged after the date of the enactment of this Act [Feb. 10, 1996].”

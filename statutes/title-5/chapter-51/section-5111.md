@@ -3,9 +3,9 @@ title: "Section 5111 - Revocation and restoration of authority to classify posit
 usc_title: 5
 usc_section: "5111"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5111"
-generated_at: "2026-11-23T21:25:23.204Z"
+generated_at: "2026-12-06T16:15:41.103Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1104 . | Oct. 28, 1949, ch. 782, § 504 , 63 Stat. 959 . |
+|  | 5 U.S.C. 1104. | Oct. 28, 1949, ch. 782, § 504, 63 Stat. 959. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,11 @@ Oct. 28, 1949, ch. 782, § 504
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 455](https://www.govinfo.gov/link/statute/80/455); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), (3), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1104. Oct. 28, 1949, ch. 782, § 504, 63 Stat. 959. In subsection (a), the words “in whole or in part” are omitted as unnecessary in view of the specific authority to limit the revocation or suspension. The words “The Commission may limit the revocation or suspension to” are substituted for “Such revocations or suspensions may be limited, in the discretion of the Commission, to” to eliminate redundancy. In subsection (b), the words “After revocation or suspension” are substituted for “After all or part of the authority of the department has been revoked or suspended”. The words “may restore” are substituted for “may at any time restore” to eliminate redundancy. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1978—Subsecs. (a), (b). Pub. L. 95–454 substituted “Office of Personnel Management” and “Office” for “Civil Service Commission” and “Commission”, respectively, wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

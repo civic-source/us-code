@@ -3,9 +3,9 @@ title: "Section 505 - Officer of the Postal Regulatory Commission representing t
 usc_title: 39
 usc_section: "505"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 505"
-generated_at: "2026-11-23T21:26:12.771Z"
+generated_at: "2026-12-06T16:16:28.906Z"
 status: "active"
 ---
 

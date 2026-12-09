@@ -3,11 +3,16 @@ title: "Section 450u - Transferred"
 usc_title: 16
 usc_section: "450u"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 450u"
-generated_at: "2026-11-23T21:25:51.532Z"
+generated_at: "2026-12-06T16:16:07.054Z"
 status: "transferred"
 ---
 
 # § 450u. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act Mar. 19, 1936, ch. 157, § 1, 49 Stat. 1184, which established The Homestead National Monument of America, was transferred to section 410gggg of this title.

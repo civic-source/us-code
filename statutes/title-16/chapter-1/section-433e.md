@@ -1,13 +1,17 @@
 ---
-title: "Section 433e - Repealed. Pub. L. 98–141, § 7(b) , Oct. 31, 1983 , 97 Stat. 910"
+title: "Section 433e - Repealed. Pub. L. 98–141, § 7(b), Oct. 31, 1983, 97 Stat. 910"
 usc_title: 16
 usc_section: "433e"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 433e"
-generated_at: "2026-11-23T21:25:51.526Z"
+generated_at: "2026-12-06T16:16:07.045Z"
 status: "repealed"
 ---
 
-# § 433e. Repealed. Pub. L. 98–141, § 7(b) , Oct. 31, 1983 , 97 Stat. 910
+# § 433e. Repealed. Pub. L. 98–141, § 7(b), Oct. 31, 1983, 97 Stat. 910
 
+
+## Notes
+
+Section, acts June 2, 1936, ch. 477, § 5, 49 Stat. 1395; Oct. 26, 1972, Pub. L. 92–568, § 1, 86 Stat. 1181, provided that employees of the Perry’s Victory Memorial Commission on June 2, 1936, could, in the discretion of the Secretary of the Interior, be employed by the National Park Service in the administration, protection, and development of the memorial.

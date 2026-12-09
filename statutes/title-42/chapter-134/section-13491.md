@@ -3,18 +3,18 @@ title: "Section 13491 - Purposes and definitions"
 usc_title: 42
 usc_section: "13491"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13491"
-generated_at: "2026-11-23T21:26:33.610Z"
+generated_at: "2026-12-06T16:16:45.877Z"
 status: "active"
 ---
 
 # § 13491. Purposes and definitions
 
-- **(a)** The purposes of this part are—
+- **(a)** Purposes The purposes of this part are—
   - **(1)** to require the Secretary to carry out civilian nuclear programs in a way that will lead toward the commercial availability of advanced nuclear reactor technologies; and
   - **(2)** to authorize such activities to further the timely availability of advanced nuclear reactor technologies, including technologies that utilize standardized designs or exhibit passive safety features.
-- **(b)** For purposes of this part—
+- **(b)** Definitions For purposes of this part—
   - **(1)** the term “advanced nuclear reactor technologies” means—
     - **(A)** advanced light water reactors that may be commercially available in the near-term, including but not limited to mid-sized reactors with passive safety features for the generation of commercial electric power from nuclear fission; and
     - **(B)** other advanced nuclear reactor technologies that may require prototype demonstration prior to commercial availability in the mid- or long-term, including but not limited to high-temperature, gas-cooled reactors and liquid metal reactors, for the generation of commercial electric power from nuclear fission;
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–486, title XXI, § 2121](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 3081](https://www.govinfo.gov/link/statute/106/3081).)*
+
+## Notes
+
+Editorial Notes
+References in Text This part, referred to in text, was in the original “this subtitle” meaning subtitle C of title XXI of Pub. L. 102–486, Oct. 24, 1992, 106 Stat. 3081, which enacted this part and amended sections 12003 and 12004 of this title.

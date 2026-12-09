@@ -3,9 +3,9 @@ title: "Section 1746 - Correction of conveyance documents"
 usc_title: 43
 usc_section: "1746"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1746"
-generated_at: "2026-11-23T21:26:19.878Z"
+generated_at: "2026-12-06T16:16:35.046Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary may correct patents or documents of conveyance issued pursuant to 
 ## Source Credit
 
 *([Pub. L. 94–579, title III, § 316](https://www.govinfo.gov/link/plaw/94/public/579), Oct. 21, 1976, [90 Stat. 2770](https://www.govinfo.gov/link/statute/90/2770); [Pub. L. 108–7, div. F, title IV, § 411(e)](https://www.govinfo.gov/link/plaw/108/public/7), Feb. 20, 2003, [117 Stat. 291](https://www.govinfo.gov/link/statute/117/291).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2003—Pub. L. 108–7 inserted at end “Any corrections authorized by this section which affect the boundaries of, or jurisdiction over, land administered by another Federal agency shall be made only after consultation with, and the approval of, the head of such other agency.”

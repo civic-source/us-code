@@ -3,20 +3,20 @@ title: "Section 30106 - Annual reports"
 usc_title: 34
 usc_section: "30106"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 30106"
-generated_at: "2026-11-23T21:26:09.817Z"
+generated_at: "2026-12-06T16:16:26.485Z"
 status: "active"
 ---
 
 # § 30106. Annual reports
 
-- **(a)** Not later than 1 year after October 13, 2008 , and annually thereafter, the Attorney General shall submit a report to Congress on actions taken to carry out sections 30103 to 30106 of this title. The initial report required under this subsection shall be submitted by May 1, 2009 . All subsequent annual reports shall be submitted by May 1st of each fiscal year thereafter. The report required under this subsection may be submitted as part of the annual performance report of the Department of Justice, and shall include the following:
-  - **(1)** With respect to grants issued under section 30103 of this title , the number and identity of State and local law enforcement grant applicants, the number of grants issued, the dollar value of each grant, including a break down of such value showing how the recipient used the funds, the specific purpose of each grant, and the reports from recipients of the grants on the efficacy of the program supported by the grant. The Department of Justice shall use the information provided by the grant recipients to produce a statement for each individual grant. Such statement shall state whether each grantee has accomplished the purposes of the grant as established in section 30103(b) of this title . Those grantees not in compliance with the requirements of sections 30103 to 30106 of this title shall be subject, but not limited to, sanctions as described in the Financial Guide issued by the Office of Justice Programs at the Department of Justice.
-  - **(2)** With respect to the additional agents of the Federal Bureau of Investigation authorized under paragraphs (1) and (2) of section 30104(a) of this title , the number of investigations and actions in which such agents were engaged, the type of each action, the resolution of each action, and any penalties imposed in each action.
-  - **(3)** With respect to the training program authorized under section 30104(a)(4) of this title , the number of agents of the Federal Bureau of Investigation participating in such program, the elements of the training program, and the subject matters covered by the program.
-  - **(4)** With respect to the organized crime plan authorized under section 30104(b) of this title , the number of organized crime investigations and prosecutions resulting from such plan.
-  - **(5)** With respect to the authorizations under section 30105 of this title —
+- **(a)** Report of the Attorney General Not later than 1 year after October 13, 2008, and annually thereafter, the Attorney General shall submit a report to Congress on actions taken to carry out sections 30103 to 30106 of this title. The initial report required under this subsection shall be submitted by May 1, 2009. All subsequent annual reports shall be submitted by May 1st of each fiscal year thereafter. The report required under this subsection may be submitted as part of the annual performance report of the Department of Justice, and shall include the following:
+  - **(1)** With respect to grants issued under section 30103 of this title, the number and identity of State and local law enforcement grant applicants, the number of grants issued, the dollar value of each grant, including a break down of such value showing how the recipient used the funds, the specific purpose of each grant, and the reports from recipients of the grants on the efficacy of the program supported by the grant. The Department of Justice shall use the information provided by the grant recipients to produce a statement for each individual grant. Such statement shall state whether each grantee has accomplished the purposes of the grant as established in section 30103(b) of this title. Those grantees not in compliance with the requirements of sections 30103 to 30106 of this title shall be subject, but not limited to, sanctions as described in the Financial Guide issued by the Office of Justice Programs at the Department of Justice.
+  - **(2)** With respect to the additional agents of the Federal Bureau of Investigation authorized under paragraphs (1) and (2) of section 30104(a) of this title, the number of investigations and actions in which such agents were engaged, the type of each action, the resolution of each action, and any penalties imposed in each action.
+  - **(3)** With respect to the training program authorized under section 30104(a)(4) of this title, the number of agents of the Federal Bureau of Investigation participating in such program, the elements of the training program, and the subject matters covered by the program.
+  - **(4)** With respect to the organized crime plan authorized under section 30104(b) of this title, the number of organized crime investigations and prosecutions resulting from such plan.
+  - **(5)** With respect to the authorizations under section 30105 of this title—
     - **(A)** the number of law enforcement officers hired and the number trained;
     - **(B)** the number and type of investigations and prosecutions resulting from the hiring and training of such law enforcement officers;
     - **(C)** the defendants involved in any such prosecutions;
@@ -38,7 +38,7 @@ status: "active"
   - **(8)** A summary of the efforts, activities, and resources that the Department of Justice has taken to—
     - **(A)** minimize duplicating the efforts, materials, facilities, and procedures of any other Federal agency responsible for the enforcement, investigation, or prosecution of intellectual property crimes; and
     - **(B)** enhance the efficiency and consistency with which Federal funds and resources are expended to enforce, investigate, or prosecute intellectual property crimes, including the extent to which the Department has utilized existing personnel, materials, technologies, and facilities.
-- **(b)** The first report required to be submitted by the Attorney General under subsection (a) shall include a summary of the efforts, activities, and resources the Department of Justice has allocated in the 5 years prior to October 13, 2008 , as well as the 1-year period following such date, to the enforcement, investigation, and prosecution of intellectual property crimes, including—
+- **(b)** Initial report of the Attorney General The first report required to be submitted by the Attorney General under subsection (a) shall include a summary of the efforts, activities, and resources the Department of Justice has allocated in the 5 years prior to October 13, 2008, as well as the 1-year period following such date, to the enforcement, investigation, and prosecution of intellectual property crimes, including—
   - **(1)** a review of the policies and efforts of the Department of Justice related to the prevention and investigation of intellectual property crimes, including efforts at the Office of Justice Programs, the Criminal Division of the Department of Justice, the Executive Office of United States Attorneys, the Office of the Attorney General, the Office of the Deputy Attorney General, the Office of Legal Policy, and any other agency or bureau of the Department of Justice whose activities relate to intellectual property;
   - **(2)** a summary of the overall successes and failures of such policies and efforts;
   - **(3)** a review of the investigative and prosecution activity of the Department of Justice with respect to intellectual property crimes, including—
@@ -49,7 +49,7 @@ status: "active"
       - **(ii)** whether the prosecution resulted in a conviction; and
       - **(iii)** the sentence and the statutory maximum for such crime, as well as the average sentence imposed for such crime; and
   - **(4)** a Department-wide assessment of the staff, financial resources, and other resources (such as time, technology, and training) devoted to the enforcement, investigation, and prosecution of intellectual property crimes, including the number of investigators, prosecutors, and forensic specialists dedicated to investigating and prosecuting intellectual property crimes.
-- **(c)** Not later than 1 year after October 13, 2008 , and annually thereafter, the Director of the Federal Bureau of Investigation shall submit a report to Congress on actions taken to carry out sections 30103 to 30106 of this title. The initial report required under this subsection shall be submitted by May 1, 2009 . All subsequent annual reports shall be submitted by May 1st of each fiscal year thereafter. The report required under this subsection may be submitted as part of the annual performance report of the Department of Justice, and shall include—
+- **(c)** Report of the FBI Not later than 1 year after October 13, 2008, and annually thereafter, the Director of the Federal Bureau of Investigation shall submit a report to Congress on actions taken to carry out sections 30103 to 30106 of this title. The initial report required under this subsection shall be submitted by May 1, 2009. All subsequent annual reports shall be submitted by May 1st of each fiscal year thereafter. The report required under this subsection may be submitted as part of the annual performance report of the Department of Justice, and shall include—
   - **(1)** a review of the policies and efforts of the Bureau related to the prevention and investigation of intellectual property crimes;
   - **(2)** a summary of the overall successes and failures of such policies and efforts;
   - **(3)** a review of the investigative and prosecution activity of the Bureau with respect to intellectual property crimes, including—
@@ -60,7 +60,7 @@ status: "active"
       - **(ii)** whether the prosecution resulted in a conviction; and
       - **(iii)** the sentence and the statutory maximum for such crime, as well as the average sentence imposed for such crime; and
   - **(4)** a Bureau-wide assessment of the staff, financial resources, and other resources (such as time, technology, and training) devoted to the enforcement, investigation, and prosecution of intellectual property crimes, including the number of investigators, prosecutors, and forensic specialists dedicated to investigating and prosecuting intellectual property crimes.
-- **(d)** The first report required to be submitted by the Director of the Federal Bureau of Investigation under subsection (c) shall include a summary of the efforts, activities, and resources the Federal Bureau of Investigation has allocated in the 5 years prior to October 13, 2008 , as well as the 1-year period following such date to the enforcement, investigation, and prosecution of intellectual property crimes, including—
+- **(d)** Initial report of the FBI The first report required to be submitted by the Director of the Federal Bureau of Investigation under subsection (c) shall include a summary of the efforts, activities, and resources the Federal Bureau of Investigation has allocated in the 5 years prior to October 13, 2008, as well as the 1-year period following such date to the enforcement, investigation, and prosecution of intellectual property crimes, including—
   - **(1)** a review of the policies and efforts of the Bureau related to the prevention and investigation of intellectual property crimes;
   - **(2)** a summary of the overall successes and failures of such policies and efforts;
   - **(3)** a review of the investigative and prosecution activity of the Bureau with respect to intellectual property crimes, including—
@@ -75,3 +75,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 110–403, title IV, § 404](https://www.govinfo.gov/link/plaw/110/public/403), Oct. 13, 2008, [122 Stat. 4274](https://www.govinfo.gov/link/statute/122/4274).)*
+
+## Notes
+
+Editorial Notes
+References in Text Sections 30103 to 30106 of this title, referred to in subsecs. (a) and (c), was in the original “this title”, meaning title IV of Pub. L. 110–403, Oct. 13, 2008, 122 Stat. 4271, which enacted sections 30103 to 30106 of this title and amended section 30101 of this title. For complete classification of title IV to the Code, see Tables.
+Codification Section was formerly classified to section 3713d of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

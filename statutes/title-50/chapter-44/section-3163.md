@@ -3,9 +3,9 @@ title: "Section 3163 - Exceptions"
 usc_title: 50
 usc_section: "3163"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3163"
-generated_at: "2026-11-23T21:26:39.020Z"
+generated_at: "2026-12-06T16:16:50.943Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Except as otherwise specifically provided, the provisions of this subchapter sha
 ## Source Credit
 
 *(July 26, 1947, ch. 343, title VIII, § 804, formerly § 803, as added [Pub. L. 103–359, title VIII, § 802(a)](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3437](https://www.govinfo.gov/link/statute/108/3437); renumbered § 804, [Pub. L. 116–92, div. E, title LXVI, § 6605(a)(1)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 2213](https://www.govinfo.gov/link/statute/133/2213).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 437 of this title prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 804 of act July 26, 1947, ch. 343, was renumbered section 805 and is classified to section 3164 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Oct. 14, 1994, see section 802(c) of Pub. L. 103–359, set out as a note under section 3161 of this title.

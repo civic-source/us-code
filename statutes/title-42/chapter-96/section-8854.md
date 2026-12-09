@@ -3,9 +3,9 @@ title: "Section 8854 - Utilization of National Forest System in wood energy deve
 usc_title: 42
 usc_section: "8854"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8854"
-generated_at: "2026-11-23T21:26:33.222Z"
+generated_at: "2026-12-06T16:16:45.588Z"
 status: "active"
 ---
 

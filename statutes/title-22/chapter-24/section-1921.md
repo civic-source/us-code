@@ -1,13 +1,18 @@
 ---
-title: "Section 1921 - Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460"
+title: "Section 1921 - Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460"
 usc_title: 22
 usc_section: "1921"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1921"
-generated_at: "2026-11-23T21:25:58.416Z"
+generated_at: "2026-12-06T16:16:13.818Z"
 status: "repealed"
 ---
 
-# §§ 1920, 1921. Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460
+# §§ 1920, 1921. Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460
 
+
+## Notes
+
+Section 1920, act Aug. 26, 1954, ch. 937, ch. II, § 400, as added Aug. 14, 1957, Pub. L. 85–141, § 8(a), 71 Stat. 360; amended June 30, 1958, Pub. L. 85–477, ch. II, § 205(a), 72 Stat. 266; July 24, 1959, Pub. L. 86–108, ch. II, § 205(a), 73 Stat. 249; May 14, 1960, Pub. L. 86–472, ch. II, § 204(a), 74 Stat. 136, authorized assistance for special programs to maintain political or economic stability, for programs of economic development in Latin America and for schools and libraries abroad. See section 2171 et seq. of this title.
+Section 1921, act Aug. 26, 1954, ch. 937, ch. II, § 401, as added July 24, 1959, Pub. L. 86–108, ch. II, § 205(b), 73 Stat. 249; amended May 14, 1960, Pub. L. 86–472, ch. II, § 204(b), 74 Stat. 136, authorized contributions to the United Nations Emergency Fund. See section 2221 of this title.

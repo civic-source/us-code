@@ -3,16 +3,15 @@ title: "Section 521 - Establishment; construction, maintenance, and operation of
 usc_title: 50
 usc_section: "521"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 521"
-generated_at: "2026-11-23T21:26:38.906Z"
+generated_at: "2026-12-06T16:16:50.720Z"
 status: "active"
 ---
 
 # § 521. Establishment; construction, maintenance, and operation of public works and wind tunnels
 
-  - **(1)** temporary and permanent public works, including housing accommodations and community facilities for military and civilian personnel, buildings, facilities, appurtenances, and utilities; and
-  - **(2)** wind tunnels in implementation of the unitary plan referred to in subchapter I of this chapter; and to maintain and operate the public works and wind tunnels authorized by this subchapter.
+The Secretary of the Air Force is authorized to establish an Air Engineering Development Center, and to construct, install, and equip (1) temporary and permanent public works, including housing accommodations and community facilities for military and civilian personnel, buildings, facilities, appurtenances, and utilities; and (2) wind tunnels in implementation of the unitary plan referred to in subchapter I of this chapter; and to maintain and operate the public works and wind tunnels authorized by this subchapter.
 
 
 ## Source Credit

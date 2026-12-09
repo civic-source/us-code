@@ -3,9 +3,9 @@ title: "Section 2257A - Record keeping requirements for simulated sexual conduct
 usc_title: 18
 usc_section: "2257A"
 chapter: 110
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2257A"
-generated_at: "2026-11-23T21:25:44.127Z"
+generated_at: "2026-12-06T16:16:04.850Z"
 status: "active"
 ---
 
@@ -14,6 +14,9 @@ status: "active"
 - **(a)** Whoever produces any book, magazine, periodical, film, videotape, digital image, digitally- or computer-manipulated image of an actual human being, picture, or other matter that—
   - **(1)** contains 1 or more visual depictions of simulated sexually explicit conduct; and
   - **(2)** is produced in whole or in part with materials which have been mailed or shipped in interstate or foreign commerce, or is shipped or transported or is intended for shipment or transportation in interstate or foreign commerce;
+
+  shall create and maintain individually identifiable records pertaining to every performer portrayed in such a visual depiction.
+
 - **(b)** Any person to whom subsection (a) applies shall, with respect to every performer portrayed in a visual depiction of simulated sexually explicit conduct—
   - **(1)** ascertain, by examination of an identification document containing such information, the performer’s name and date of birth, and require the performer to provide such other indicia of his or her identity as may be prescribed by regulations;
   - **(2)** ascertain any name, other than the performer’s present and correct name, ever used by the performer including maiden name, alias, nickname, stage, or professional name; and
@@ -32,8 +35,11 @@ status: "active"
   - **(4)** for any person knowingly to sell or otherwise transfer, or offer for sale or transfer, any book, magazine, periodical, film, video, or other matter, produced in whole or in part with materials which have been mailed or shipped in interstate or foreign commerce or which is intended for shipment in interstate or foreign commerce, that—
     - **(A)** contains 1 or more visual depictions made after the date of enactment of this subsection of simulated sexually explicit conduct; and
     - **(B)** is produced in whole or in part with materials which have been mailed or shipped in interstate or foreign commerce, or is shipped or transported or is intended for shipment or transportation in interstate or foreign commerce;
+
+    which does not have affixed thereto, in a manner prescribed as set forth in subsection (e)(1), a statement describing where the records required by this section may be located, but such person shall have no duty to determine the accuracy of the contents of the statement or the records required to be kept.
+
   - **(5)** for any person to whom subsection (a) applies to refuse to permit the Attorney General or his or her designee to conduct an inspection under subsection (c).
-- **(g)** As used in this section, the terms “produces” and “performer” have the same meaning as in section 2257(h) of this title .
+- **(g)** As used in this section, the terms “produces” and “performer” have the same meaning as in section 2257(h) of this title.
 - **(h)**
   - **(1)** The provisions of this section and section 2257 shall not apply to matter, or any image therein, containing one or more visual depictions of simulated sexually explicit conduct, or actual sexually explicit conduct as described in clause (v) of section 2256(2)(A), if such matter—
     - **(A)**
@@ -41,7 +47,7 @@ status: "active"
       - **(ii)** is created as a part of a commercial enterprise by a person who certifies to the Attorney General that such person regularly and in the normal course of business collects and maintains individually identifiable information regarding all performers, including minor performers, employed by that person, pursuant to Federal and State tax, labor, and other laws, labor agreements, or otherwise pursuant to industry standards, where such information includes the name, address, and date of birth of the performer; and
       - **(iii)** is not produced, marketed or made available by the person described in clause (ii) to another in circumstances such than 1 1 So in original. Probably should be “that”. an ordinary person would conclude that the matter contains a visual depiction that is child pornography as defined in section 2256(8); or
     - **(B)**
-      - **(i)** is subject to the authority and regulation of the Federal Communications Commission acting in its capacity to enforce section 1464 of this title , regarding the broadcast of obscene, indecent or profane programming; and
+      - **(i)** is subject to the authority and regulation of the Federal Communications Commission acting in its capacity to enforce section 1464 of this title, regarding the broadcast of obscene, indecent or profane programming; and
       - **(ii)** is created as a part of a commercial enterprise by a person who certifies to the Attorney General that such person regularly and in the normal course of business collects and maintains individually identifiable information regarding all performers, including minor performers, employed by that person, pursuant to Federal and State tax, labor, and other laws, labor agreements, or otherwise pursuant to industry standards, where such information includes the name, address, and date of birth of the performer.
   - **(2)** Nothing in subparagraphs (A) and (B) of paragraph (1) shall be construed to exempt any matter that contains any visual depiction that is child pornography, as defined in section 2256(8), or is actual sexually explicit conduct within the definitions in clauses (i) through (iv) of section 2256(2)(A).
 - **(i)**
@@ -59,3 +65,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 109–248, title V, § 503(a)](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 626](https://www.govinfo.gov/link/statute/120/626).)*
+
+## Notes
+
+1 So in original. Probably should be “that”.
+2 So in original.
+3 So in original. Probably should be “(j) The”.
+Editorial Notes
+References in Text The date of enactment of this subsection, referred to in subsec. (f)(4)(A), means the date of enactment of Pub. L. 109–248, which was approved July 27, 2006. Final regulations implementing this section, referred to in the undesignated subsec. preceding subsec. (k), were published in the Federal Register on Dec. 18, 2008, see 73 F.R. 77432.

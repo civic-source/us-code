@@ -3,9 +3,9 @@ title: "Section 575 - Recommendations for promotion by selection boards"
 usc_title: 10
 usc_section: "575"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 575"
-generated_at: "2026-11-23T21:25:32.289Z"
+generated_at: "2026-12-06T16:15:50.504Z"
 status: "active"
 ---
 
@@ -18,10 +18,10 @@ status: "active"
 - **(c)** A selection board convened under section 573(a) of this title may not recommend a warrant officer for promotion unless—
   - **(1)** the officer receives the recommendation of a majority of the members of the board; and
   - **(2)** a majority of the members of the board find that the officer is fully qualified for promotion.
-- **(d)** Each time a selection board is convened under section 573(a) of this title to consider warrant officers in a competitive category for promotion to the next higher grade, each warrant officer in the promotion zone, and each warrant officer above the promotion zone, for the grade and competitive category under consideration (except for a warrant officer precluded from consideration under regulations prescribed by the Secretary concerned under section 577 of this title ) shall be considered for promotion.
+- **(d)** Each time a selection board is convened under section 573(a) of this title to consider warrant officers in a competitive category for promotion to the next higher grade, each warrant officer in the promotion zone, and each warrant officer above the promotion zone, for the grade and competitive category under consideration (except for a warrant officer precluded from consideration under regulations prescribed by the Secretary concerned under section 577 of this title) shall be considered for promotion.
 - **(e)**
-  - **(1)** In selecting the warrant officers to be recommended for promotion, a selection board shall, when authorized by the Secretary concerned, recommend warrant officers of particular merit, pursuant to guidelines and procedures prescribed by the Secretary concerned, from among those warrant officers selected for promotion, to be placed higher on the promotion list contained in the report of such board under section 576(c) of this title .
-  - **(2)** A selection board may recommend that a warrant officer be placed higher on a promotion list under paragraph (1) only if the warrant officer receives the recommendation of at least a majority of the members of the board, unless the Secretary concerned establishes an alternative requirement. Any such alternate requirement shall be furnished to the board as part of the guidelines furnished to the board under section 576 of this title .
+  - **(1)** In selecting the warrant officers to be recommended for promotion, a selection board shall, when authorized by the Secretary concerned, recommend warrant officers of particular merit, pursuant to guidelines and procedures prescribed by the Secretary concerned, from among those warrant officers selected for promotion, to be placed higher on the promotion list contained in the report of such board under section 576(c) of this title.
+  - **(2)** A selection board may recommend that a warrant officer be placed higher on a promotion list under paragraph (1) only if the warrant officer receives the recommendation of at least a majority of the members of the board, unless the Secretary concerned establishes an alternative requirement. Any such alternate requirement shall be furnished to the board as part of the guidelines furnished to the board under section 576 of this title.
   - **(3)** For the warrant officers recommended to be placed higher on a promotion list under paragraph (1), the board shall recommend the order in which those warrant officers should be placed on the list.
 - **(f)**
   - **(1)** Upon the request of a warrant officer, the Secretary concerned may exclude the warrant officer from consideration for promotion under this section.
@@ -37,3 +37,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 102–190, div. A, title XI, § 1112(a)](https://www.govinfo.gov/link/plaw/102/public/190), Dec. 5, 1991, [105 Stat. 1495](https://www.govinfo.gov/link/statute/105/1495); amended [Pub. L. 103–337, div. A, title V](https://www.govinfo.gov/link/plaw/103/public/337), §§ 501(a), 541(b)(3), Oct. 5, 1994, [108 Stat. 2748](https://www.govinfo.gov/link/statute/108/2748), 2764; [Pub. L. 104–201, div. A, title V, § 506(b)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2512](https://www.govinfo.gov/link/statute/110/2512); [Pub. L. 106–65, div. A, title V, § 505](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 591](https://www.govinfo.gov/link/statute/113/591); [Pub. L. 107–296, title XVII, § 1704(b)(1)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2314](https://www.govinfo.gov/link/statute/116/2314); [Pub. L. 117–263, div. A, title V, § 508(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2559](https://www.govinfo.gov/link/statute/136/2559).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsecs. (e), (f). Pub. L. 117–263 added subsecs. (e) and (f). 2002—Subsec. (b)(2). Pub. L. 107–296 substituted “of Homeland Security” for “of Transportation”. 1999—Subsec. (b)(2). Pub. L. 106–65 inserted at end “If the number determined under this subsection with respect to a promotion zone within a grade (or grade and competitive category) is less than one, the board may recommend one such officer for promotion from below the zone within that grade (or grade and competitive category).” 1996—Subsec. (b)(1). Pub. L. 104–201 inserted “chief warrant officer, W–3,” after “promotion to the grade of” in first sentence. 1994—Subsec. (b)(2). Pub. L. 103–337, § 541(b)(3), inserted “and the Secretary of Transportation, when the Coast Guard is not operating as a service in the Navy,” after “Secretary of Defense”. Subsec. (d). Pub. L. 103–337, § 501(a), inserted “(except for a warrant officer precluded from consideration under regulations prescribed by the Secretary concerned under section 577 of this title)” after “under consideration”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective on the date of transfer of the Coast Guard to the Department of Homeland Security, see section 1704(g) of Pub. L. 107–296, set out as a note under section 101 of this title.
+Effective Date of 1994 Amendment Amendment by section 541(b)(3) of Pub. L. 103–337 effective on the first day of the fourth month beginning after Oct. 5, 1994, see section 541(h) of Pub. L. 103–337, set out as a note under section 571 of this title.
+Effective Date Section effective Feb. 1, 1992, see section 1132 of Pub. L. 102–190, set out as an Effective Date of 1991 Amendment note under section 521 of this title.

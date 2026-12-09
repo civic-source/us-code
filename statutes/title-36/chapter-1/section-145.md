@@ -3,9 +3,9 @@ title: "Section 145 - Veterans Day"
 usc_title: 36
 usc_section: "145"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 145"
-generated_at: "2026-11-23T21:26:13.480Z"
+generated_at: "2026-12-06T16:16:29.890Z"
 status: "active"
 ---
 
@@ -13,13 +13,13 @@ status: "active"
 
 The President shall issue each year a proclamation calling on the people of the United States to observe two minutes of silence on Veterans Day in honor of the service and sacrifice of veterans throughout the history of the Nation, beginning at—
 
-  - **(1)** 3:11 p.m. Atlantic standard time;
-  - **(2)** 2:11 p.m. eastern standard time;
-  - **(3)** 1:11 p.m. central standard time;
-  - **(4)** 12:11 p.m. mountain standard time;
-  - **(5)** 11:11 a.m. Pacific standard time;
-  - **(6)** 10:11 a.m. Alaska standard time; and
-  - **(7)** 9:11 a.m. Hawaii-Aleutian standard time.
+- **(1)** 3:11 p.m. Atlantic standard time;
+- **(2)** 2:11 p.m. eastern standard time;
+- **(3)** 1:11 p.m. central standard time;
+- **(4)** 12:11 p.m. mountain standard time;
+- **(5)** 11:11 a.m. Pacific standard time;
+- **(6)** 10:11 a.m. Alaska standard time; and
+- **(7)** 9:11 a.m. Hawaii-Aleutian standard time.
 
 ## Source Credit
 

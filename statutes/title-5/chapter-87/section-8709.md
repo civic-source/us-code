@@ -3,9 +3,9 @@ title: "Section 8709 - Insurance policies"
 usc_title: 5
 usc_section: "8709"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8709"
-generated_at: "2026-11-23T21:25:23.444Z"
+generated_at: "2026-12-06T16:15:41.442Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2096 (less (c)–(e)). | Aug. 17, 1954, ch. 752, § 7 (less (c)–(e)), 68 Stat. 739 . |
+|  | 5 U.S.C. 2096 (less (c)–(e)). | Aug. 17, 1954, ch. 752, § 7 (less (c)–(e)), 68 Stat. 739. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,12 @@ Aug. 17, 1954, ch. 752, § 7
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 596](https://www.govinfo.gov/link/statute/80/596); [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), (3), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224); [Pub. L. 96–427, § 5(a)](https://www.govinfo.gov/link/plaw/96/public/427), Oct. 10, 1980, [94 Stat. 1834](https://www.govinfo.gov/link/statute/94/1834); [Pub. L. 111–350, § 5(a)(11)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3841](https://www.govinfo.gov/link/statute/124/3841).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2096 (less (c)–(e)). Aug. 17, 1954, ch. 752, § 7 (less (c)–(e)), 68 Stat. 739. In subsection (a), the words “as determined by it” are omitted as unnecessary. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 2011—Subsec. (a). Pub. L. 111–350 substituted “section 6101(b) to (d) of title 41” for “section 5 of title 41” in introductory provisions. 1980—Subsec. (d). Pub. L. 96–427 added subsec. (d). 1978—Subsecs. (a) to (c). Pub. L. 95–454 substituted “Office of Personnel Management” and “Office” for “Civil Service Commission” and “Commission”, respectively, wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–427 effective Oct. 10, 1980, with the amendment to have no effect in case of an employee who died, was separated, or retired before Oct. 10, 1980, see section 10(a) of Pub. L. 96–427, set out as a note under section 8701 of this title.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.

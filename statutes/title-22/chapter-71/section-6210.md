@@ -3,9 +3,9 @@ title: "Section 6210 - Preservation of American jobs"
 usc_title: 22
 usc_section: "6210"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6210"
-generated_at: "2026-11-23T21:25:58.683Z"
+generated_at: "2026-12-06T16:16:14.295Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It is the sense of the Congress that the Director of the United States Informati
 ## Source Credit
 
 *([Pub. L. 103–236, title III, § 311](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 444](https://www.govinfo.gov/link/statute/108/444).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions United States Information Agency (other than Broadcasting Board of Governors and International Broadcasting Bureau) abolished and functions transferred to Secretary of State, see sections 6531 and 6532 of this title.

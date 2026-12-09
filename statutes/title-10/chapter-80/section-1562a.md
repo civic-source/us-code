@@ -3,18 +3,18 @@ title: "Section 1562a - Complaints of retaliation by victims of sexual assault o
 usc_title: 10
 usc_section: "1562a"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1562a"
-generated_at: "2026-11-23T21:25:32.508Z"
+generated_at: "2026-12-06T16:15:50.937Z"
 status: "active"
 ---
 
 # § 1562a. Complaints of retaliation by victims of sexual assault or sexual harassment and related persons: tracking by Department of Defense
 
-- **(a)**
-  - **(1)** The Secretary of Defense shall designate a component of the Office of the Secretary of Defense to be responsible for documenting and tracking all covered allegations of retaliation and shall ensure that the Secretaries concerned and the Inspector General of the Department of Defense provide to such component the information required to be documented and tracked as described in subsection (b).
-  - **(2)** The Secretary of the department in which the Coast Guard is operating shall designate the Commandant of the Coast Guard to be responsible for carrying out the requirements of this section with respect to members of the Coast Guard when the Coast Guard is not operating as a service in the Navy.
-- **(b)** The head of the component designated by the Secretary and the Commandant of the Coast Guard under subsection (a) shall document and track each covered allegation of retaliation, including—
+- **(a)** Designation of Responsible Component.—
+  - **(1)** In general.— The Secretary of Defense shall designate a component of the Office of the Secretary of Defense to be responsible for documenting and tracking all covered allegations of retaliation and shall ensure that the Secretaries concerned and the Inspector General of the Department of Defense provide to such component the information required to be documented and tracked as described in subsection (b).
+  - **(2)** Coast guard.— The Secretary of the department in which the Coast Guard is operating shall designate the Commandant of the Coast Guard to be responsible for carrying out the requirements of this section with respect to members of the Coast Guard when the Coast Guard is not operating as a service in the Navy.
+- **(b)** Tracking of Allegations.— The head of the component designated by the Secretary and the Commandant of the Coast Guard under subsection (a) shall document and track each covered allegation of retaliation, including—
   - **(1)** that such an allegation has been reported and by whom;
   - **(2)** the date of the report;
   - **(3)** the nature of the allegation and the name of the person or persons alleged to have engaged in such retaliation;
@@ -23,7 +23,7 @@ status: "active"
   - **(6)** referral of such findings to a decisionmaker for review and action, as appropriate;
   - **(7)** the outcome of final action; and
   - **(8)** any other element of information pertaining to the allegation determined appropriate by the Secretary or the head of the component designated by the Secretary or with respect to the Coast Guard, the component designated by the Commandant of the Coast Guard.
-- **(c)** In this section, the term “covered allegation of retaliation” means an allegation of retaliation—
+- **(c)** Covered Allegation of Retaliation Defined.— In this section, the term “covered allegation of retaliation” means an allegation of retaliation—
   - **(1)** made by—
     - **(A)** an alleged victim of sexual assault or sexual harassment;
     - **(B)** an individual charged with providing services or support to an alleged victim of sexual assault or sexual harassment;
@@ -36,16 +36,11 @@ status: "active"
     - **(D)** another armed force or civilian law enforcement organization; or
     - **(E)** any other organization, officer, or employee of the Department of Defense or department in which the Coast Guard is operating when not operating as a service in the Navy for members of the Coast Guard.
 
-Designation of Responsible Component.—
-
-In general
-
-Coast guard
-
-Tracking of Allegations
-
-Covered Allegation of Retaliation Defined
-
 ## Source Credit
 
 *(Added [Pub. L. 117–81, div. A, title V, § 544(a)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 1710](https://www.govinfo.gov/link/statute/135/1710); amended [Pub. L. 119–60, div. G, title LXXV, § 7521](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1813](https://www.govinfo.gov/link/statute/139/1813).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2025—Subsec. (a). Pub. L. 119–60, § 7521(1), designated existing provisions as par. (1), inserted heading, and added par. (2). Subsec. (b). Pub. L. 119–60, § 7521(2)(A), inserted “and the Commandant of the Coast Guard” after “Secretary” in introductory provisions. Subsec. (b)(4). Pub. L. 119–60, § 7521(2)(C), struck out “Department of Defense” before “component”. Subsec. (b)(8). Pub. L. 119–60, § 7521(2)(B), inserted “or with respect to the Coast Guard, the component designated by the Commandant of the Coast Guard” before period at end. Subsec. (c)(2)(A). Pub. L. 119–60, § 7521(3)(A), inserted “, the Inspector General of the Department of Homeland Security,” before “or any other inspector general”. Subsec. (c)(2)(D). Pub. L. 119–60, § 7521(3)(B), substituted “armed force” for “military”. Subsec. (c)(2)(E). Pub. L. 119–60, § 7521(3)(C), inserted “or department in which the Coast Guard is operating when not operating as a service in the Navy for members of the Coast Guard” after “Department of Defense”.

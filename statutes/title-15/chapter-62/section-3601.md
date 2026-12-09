@@ -3,9 +3,9 @@ title: "Section 3601 - Congressional findings and purpose"
 usc_title: 15
 usc_section: "3601"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3601"
-generated_at: "2026-11-23T21:25:39.971Z"
+generated_at: "2026-12-06T16:15:58.603Z"
 status: "active"
 ---
 
@@ -21,3 +21,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 96–399, title VI, § 602](https://www.govinfo.gov/link/plaw/96/public/399), Oct. 8, 1980, [94 Stat. 1672](https://www.govinfo.gov/link/statute/94/1672).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 96–399, title VI, § 618, Oct. 8, 1980, 94 Stat. 1680, provided that: “The provisions of this title [enacting this chapter] shall become effective upon enactment [Oct. 8, 1980], except that section 609 [section 3608 of this title], and the prohibition included in section 610 [section 3609 of this title] as it relates to a lease with respect to which a cause of action may be established under section 609, shall become effective one year after enactment.”
+Short Title Pub. L. 96–399, title VI, § 601, Oct. 8, 1980, 94 Stat. 1672, provided that: “This title [enacting this chapter] may be cited as the ‘Condominium and Cooperative Abuse Relief Act of 1980’.”

@@ -3,16 +3,16 @@ title: "Section 9116 - Diligence requirements"
 usc_title: 42
 usc_section: "9116"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9116"
-generated_at: "2026-11-23T21:26:33.228Z"
+generated_at: "2026-12-06T16:16:45.592Z"
 status: "active"
 ---
 
 # § 9116. Diligence requirements
 
-- **(a)** The Administrator shall promulgate regulations requiring each licensee to pursue diligently the construction and operation of the ocean thermal energy conversion facility or plantship to which the license applies.
-- **(b)** If the Administrator determines that a licensee is not pursuing diligently the construction and operation of the ocean thermal energy conversion facility or plantship to which the license applies, or that the project has apparently been abandoned, the Administrator shall cause proceedings to be instituted under section 9121 of this title to terminate the license.
+- **(a)** Rules and regulations The Administrator shall promulgate regulations requiring each licensee to pursue diligently the construction and operation of the ocean thermal energy conversion facility or plantship to which the license applies.
+- **(b)** Termination of license If the Administrator determines that a licensee is not pursuing diligently the construction and operation of the ocean thermal energy conversion facility or plantship to which the license applies, or that the project has apparently been abandoned, the Administrator shall cause proceedings to be instituted under section 9121 of this title to terminate the license.
 
 ## Source Credit
 

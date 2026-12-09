@@ -3,9 +3,9 @@ title: "Section 2046 - Bond of Architect, Assistant Architect, and other employe
 usc_title: 2
 usc_section: "2046"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2046"
-generated_at: "2026-11-23T21:25:21.274Z"
+generated_at: "2026-12-06T16:15:39.630Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Architect, Assistant Architect, and any employees of the Architect designate
 ## Source Credit
 
 *([Pub. L. 87–82, § 6](https://www.govinfo.gov/link/plaw/87/public/82), July 6, 1961, [75 Stat. 200](https://www.govinfo.gov/link/statute/75/200).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 174j–6 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062.

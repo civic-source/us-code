@@ -3,16 +3,16 @@ title: "Section 2361 - Treatment of transnational criminal organizations in susp
 usc_title: 21
 usc_section: "2361"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 2361"
-generated_at: "2026-11-23T21:25:56.308Z"
+generated_at: "2026-12-06T16:16:11.440Z"
 status: "active"
 ---
 
 # § 2361. Treatment of transnational criminal organizations in suspicious transactions reports of the Financial Crimes Enforcement Network
 
-- **(a)** Not later than 180 days after April 24, 2024 , the Director of the Financial Crimes Enforcement Network shall issue guidance or instructions to United States financial institutions for filing reports on suspicious transactions required under section 1010.320 of title 31, Code of Federal Regulations, related to suspected fentanyl trafficking by transnational criminal organizations.
-- **(b)** The Director shall prioritize research into reports described in subsection (a) that indicate a connection to trafficking of fentanyl or related synthetic opioids or financing of suspected transnational criminal organizations.
+- **(a)** Filing instructions Not later than 180 days after April 24, 2024, the Director of the Financial Crimes Enforcement Network shall issue guidance or instructions to United States financial institutions for filing reports on suspicious transactions required under section 1010.320 of title 31, Code of Federal Regulations, related to suspected fentanyl trafficking by transnational criminal organizations.
+- **(b)** Prioritization of reports relating to fentanyl trafficking or transnational criminal organizations The Director shall prioritize research into reports described in subsection (a) that indicate a connection to trafficking of fentanyl or related synthetic opioids or financing of suspected transnational criminal organizations.
 
 ## Source Credit
 

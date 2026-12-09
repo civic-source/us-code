@@ -3,17 +3,24 @@ title: "Section 5203 - Excess disaster assistance payments as budgetary emergenc
 usc_title: 42
 usc_section: "5203"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5203"
-generated_at: "2026-11-23T21:26:32.777Z"
+generated_at: "2026-12-06T16:16:45.177Z"
 status: "active"
 ---
 
 # § 5203. Excess disaster assistance payments as budgetary emergency requirements
 
-Beginning in fiscal year 1993, and in each year thereafter, notwithstanding any other provision of law, all amounts appropriated for disaster assistance payments under the Robert T. Stafford Disaster Relief and Emergency Assistance Act ( 42 U.S.C. 5121 et seq.) that are in excess of either the historical annual average obligation of $320,000,000, or the amount submitted in the President’s initial budget request, whichever is lower, shall be considered as “emergency requirements” pursuant to section 901(b)(2)(D) 1 1 See References in Text note below. of title 2, and such amounts shall on and after December 12, 1991 , be so designated.
+Beginning in fiscal year 1993, and in each year thereafter, notwithstanding any other provision of law, all amounts appropriated for disaster assistance payments under the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5121 et seq.) that are in excess of either the historical annual average obligation of $320,000,000, or the amount submitted in the President’s initial budget request, whichever is lower, shall be considered as “emergency requirements” pursuant to section 901(b)(2)(D) 1 1 See References in Text note below. of title 2, and such amounts shall on and after December 12, 1991, be so designated.
 
 
 ## Source Credit
 
 *([Pub. L. 102–229, title I](https://www.govinfo.gov/link/plaw/102/public/229), Dec. 12, 1991, [105 Stat. 1711](https://www.govinfo.gov/link/statute/105/1711).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Robert T. Stafford Disaster Relief and Emergency Assistance Act, referred to in text, is Pub. L. 93–288, May 22, 1974, 88 Stat. 143, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 5121 of this title and Tables. Section 901 of title 2, referred to in text, was amended by Pub. L. 105–33, title X, § 10203(a)(4), Aug. 5, 1997, 111 Stat. 699, and Pub. L. 112–25, title I, § 101, Aug. 2, 2011, 125 Stat. 241. As so amended, section 901(b)(2)(D) of title 2 no longer refers to “emergency requirements”.
+Codification Section was enacted as part of the Dire Emergency Supplemental Appropriations and Transfers for Relief From the Effects of Natural Disasters, for Other Urgent Needs, and for Incremental Cost of “Operation Desert Shield/Desert Storm” Act of 1992, and not as a part of the Robert T. Stafford Disaster Relief and Emergency Assistance Act which comprises this chapter.

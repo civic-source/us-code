@@ -3,9 +3,9 @@ title: "Section 3602 - Conversion lending"
 usc_title: 15
 usc_section: "3602"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3602"
-generated_at: "2026-11-23T21:25:39.971Z"
+generated_at: "2026-12-06T16:15:58.603Z"
 status: "active"
 ---
 

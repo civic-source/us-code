@@ -3,16 +3,16 @@ title: "Section 8507 - Miscellaneous matters"
 usc_title: 7
 usc_section: "8507"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 8507"
-generated_at: "2026-11-23T21:25:28.478Z"
+generated_at: "2026-12-06T16:15:46.600Z"
 status: "active"
 ---
 
 # § 8507. Miscellaneous matters
 
-- **(a)** Amounts appropriated under this chapter shall remain available until expended.
-- **(b)** Of the amounts appropriated to carry out this chapter for a fiscal year, the Secretaries may expend not more than five percent to cover the administrative expenses necessary to carry out this chapter.
+- **(a)** Availability of appropriated funds Amounts appropriated under this chapter shall remain available until expended.
+- **(b)** Administrative expenses Of the amounts appropriated to carry out this chapter for a fiscal year, the Secretaries may expend not more than five percent to cover the administrative expenses necessary to carry out this chapter.
 
 ## Source Credit
 

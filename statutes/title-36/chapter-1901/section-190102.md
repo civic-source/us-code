@@ -3,9 +3,9 @@ title: "Section 190102 - Purposes"
 usc_title: 36
 usc_section: "190102"
 chapter: 1901
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 190102"
-generated_at: "2026-11-23T21:26:13.718Z"
+generated_at: "2026-12-06T16:16:30.070Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The purposes of the corporation are to support and promote the development and e
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 190102 | 36:223. | June 30, 1950, ch. 431, § 3 , 64 Stat. 313 . |
+| 190102 | 36:223. | June 30, 1950, ch. 431, § 3, 64 Stat. 313. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ June 30, 1950, ch. 431, § 3
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1447](https://www.govinfo.gov/link/statute/112/1447).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 190102 36:223. June 30, 1950, ch. 431, § 3, 64 Stat. 313. The word “object” is omitted as unnecessary.

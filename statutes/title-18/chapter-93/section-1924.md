@@ -3,9 +3,9 @@ title: "Section 1924 - Unauthorized removal and retention of classified document
 usc_title: 18
 usc_section: "1924"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1924"
-generated_at: "2026-11-23T21:25:44.105Z"
+generated_at: "2026-12-06T16:16:04.824Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–359, title VIII, § 808(a)](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3453](https://www.govinfo.gov/link/statute/108/3453); amended [Pub. L. 107–273, div. B, title IV, § 4002(d)(1)(C)(i)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1809](https://www.govinfo.gov/link/statute/116/1809); [Pub. L. 115–118, title II, § 202](https://www.govinfo.gov/link/plaw/115/public/118), Jan. 19, 2018, [132 Stat. 19](https://www.govinfo.gov/link/statute/132/19).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a). Pub. L. 115–118 substituted “five years” for “one year”. 2002—Subsec. (a). Pub. L. 107–273 substituted “under this title” for “not more than $1,000,”.

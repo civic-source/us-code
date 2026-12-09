@@ -3,16 +3,16 @@ title: "Section 3704a - Clearinghouse for State and Local Initiatives on Product
 usc_title: 15
 usc_section: "3704a"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3704a"
-generated_at: "2026-11-23T21:25:39.974Z"
+generated_at: "2026-12-06T16:15:58.608Z"
 status: "active"
 ---
 
 # § 3704a. Clearinghouse for State and Local Initiatives on Productivity, Technology, and Innovation
 
-- **(a)** There is established within the Office of Productivity, Technology, and Innovation a Clearinghouse for State and Local Initiatives on Productivity, Technology, and Innovation. The Clearinghouse shall serve as a central repository of information on initiatives by State and local governments to enhance the competitiveness of American business through the stimulation of productivity, technology, and innovation and Federal efforts to assist State and local governments to enhance competitiveness.
-- **(b)** The Clearinghouse may—
+- **(a)** Establishment There is established within the Office of Productivity, Technology, and Innovation a Clearinghouse for State and Local Initiatives on Productivity, Technology, and Innovation. The Clearinghouse shall serve as a central repository of information on initiatives by State and local governments to enhance the competitiveness of American business through the stimulation of productivity, technology, and innovation and Federal efforts to assist State and local governments to enhance competitiveness.
+- **(b)** Responsibilities The Clearinghouse may—
   - **(1)** establish relationships with State and local governments, and regional and multistate organizations of such governments, which carry out such initiatives;
   - **(2)** collect information on the nature, extent, and effects of such initiatives, particularly information useful to the Congress, Federal agencies, State and local governments, regional and multistate organizations of such governments, businesses, and the public throughout the United States;
   - **(3)** disseminate information collected under paragraph (2) through reports, directories, handbooks, conferences, and seminars;
@@ -21,8 +21,13 @@ status: "active"
   - **(6)** make periodic recommendations to the Secretary, and to other Federal agencies upon their request, concerning modifications in Federal policies and programs which would improve Federal assistance to State and local technology and business assistance programs;
   - **(7)** develop methodologies to evaluate State and local programs, and, when requested, advise State and local governments, and regional and multistate organizations of such governments, as to which programs are most effective in enhancing the competitiveness of American business through the stimulation of productivity, technology, and innovation; and
   - **(8)** make use of, and disseminate, the nationwide study of State industrial extension programs conducted by the Secretary.
-- **(c)** In carrying out subsection (b), the Secretary may enter into contracts for the purpose of collecting information on the nature, extent, and effects of initiatives.
+- **(c)** Contracts In carrying out subsection (b), the Secretary may enter into contracts for the purpose of collecting information on the nature, extent, and effects of initiatives.
 
 ## Source Credit
 
 *([Pub. L. 96–480, § 6](https://www.govinfo.gov/link/plaw/96/public/480), as added [Pub. L. 100–418, title V, § 5122(a)(2)](https://www.govinfo.gov/link/plaw/100/public/418), Aug. 23, 1988, [102 Stat. 1438](https://www.govinfo.gov/link/statute/102/1438).)*
+
+## Notes
+
+Editorial Notes
+Codification Subsec. (d) of this section, which required the Secretary to prepare and transmit a triennial report to Congress, including recommendations to the President, Congress, and Federal agencies, on initiatives by State and local governments to enhance the competitiveness of American businesses through the stimulation of productivity, technology, and innovation, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, page 50 of House Document No. 103–7.

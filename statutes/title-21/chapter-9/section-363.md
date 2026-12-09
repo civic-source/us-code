@@ -3,9 +3,9 @@ title: "Section 363 - Regulations making exemptions"
 usc_title: 21
 usc_section: "363"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 363"
-generated_at: "2026-11-23T21:25:56.123Z"
+generated_at: "2026-12-06T16:16:11.262Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary shall promulgate regulations exempting from any labeling requireme
 ## Source Credit
 
 *(June 25, 1938, ch. 675, § 603, [52 Stat. 1054](https://www.govinfo.gov/link/statute/52/1054).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of Federal Security Administrator to Secretary of Health, Education, and Welfare [now Health and Human Services], and of Food and Drug Administration in the Department of Agriculture to Federal Security Agency, see notes set out under section 321 of this title.

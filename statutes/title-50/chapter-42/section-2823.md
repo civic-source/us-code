@@ -1,13 +1,18 @@
 ---
-title: "Section 2823 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458"
+title: "Section 2823 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458"
 usc_title: 50
 usc_section: "2823"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2823"
-generated_at: "2026-11-23T21:26:38.983Z"
+generated_at: "2026-12-06T16:16:50.863Z"
 status: "repealed"
 ---
 
-# §§ 2822, 2823. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458
+# §§ 2822, 2823. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458
 
+
+## Notes
+
+Section 2822, Pub. L. 107–314, div. D, title XLVIII, § 4852, formerly Pub. L. 104–201, div. C, title XXXI, § 3144, Sept. 23, 1996, 110 Stat. 2838; renumbered Pub. L. 107–314, div. D, title XLVIII, § 4852, by Pub. L. 108–136, div. C, title XXXI, § 3141(k)(16), Nov. 24, 2003, 117 Stat. 1786; Pub. L. 112–239, div. C, title XXXI, § 3131(bb)(1)(B), (C), Jan. 2, 2013, 126 Stat. 2185, related to source of funds for payment of costs of operation and maintenance of infrastructure at Nevada National Security Site. See section 6361 of Title 10, Armed Forces.
+Section 2823, Pub. L. 107–314, div. D, title XLVIII, § 4853, as added Pub. L. 117–81, div. C, title XXXI, § 3113, Dec. 27, 2021, 135 Stat. 2221, established a university-based defense nuclear policy collaboration program between institutions of higher education and nonprofit entities. See section 6362 of Title 10, Armed Forces.

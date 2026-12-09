@@ -3,9 +3,9 @@ title: "Section 158a - Providing facilities for operations of Federal Credit Uni
 usc_title: 29
 usc_section: "158a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 158a"
-generated_at: "2026-11-23T21:26:02.168Z"
+generated_at: "2026-12-06T16:16:17.609Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Provision by an employer of facilities for the operations of a Federal Credit Un
 ## Source Credit
 
 *(Dec. 6, 1937, ch. 3, § 5, [51 Stat. 5](https://www.govinfo.gov/link/statute/51/5).)*
+
+## Notes
+
+Editorial Notes
+Codification This section was not enacted either as part of the Labor Management Relations Act, 1947, which comprises this chapter, or as part of the National Labor Relations Act, which comprises this subchapter.

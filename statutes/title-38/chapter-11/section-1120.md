@@ -3,16 +3,16 @@ title: "Section 1120 - Presumption of service connection for certain diseases as
 usc_title: 38
 usc_section: "1120"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1120"
-generated_at: "2026-11-23T21:26:16.578Z"
+generated_at: "2026-12-06T16:16:31.336Z"
 status: "active"
 ---
 
 # § 1120. Presumption of service connection for certain diseases associated with exposure to burn pits and other toxins
 
-- **(a)** For the purposes of section 1110 of this title , and subject to section 1113 of this title , a disease specified in subsection (b) becoming manifest in a covered veteran shall be considered to have been incurred in or aggravated during active military, naval, air, or space service, notwithstanding that there is no record of evidence of such disease during the period of such service.
-- **(b)** The diseases specified in this subsection are the following:
+- **(a)** Presumption of Service Connection.— For the purposes of section 1110 of this title, and subject to section 1113 of this title, a disease specified in subsection (b) becoming manifest in a covered veteran shall be considered to have been incurred in or aggravated during active military, naval, air, or space service, notwithstanding that there is no record of evidence of such disease during the period of such service.
+- **(b)** Diseases Specified.— The diseases specified in this subsection are the following:
   - **(1)** Asthma that was diagnosed after service of the covered veteran as specified in subsection (c).
   - **(2)** The following types of cancer:
     - **(A)** Head cancer of any type.
@@ -37,17 +37,17 @@ status: "active"
   - **(12)** Chronic sinusitis.
   - **(13)** Chronic rhinitis.
   - **(14)** Glioblastoma.
-  - **(15)** Any other disease for which the Secretary determines, pursuant to regulations prescribed under subchapter VII that a presumption of service connection is warranted based on a positive association with a substance, chemical, or airborne hazard identified in the list under section 1119(b)(2) of this title .
-- **(c)** In this section, the term “covered veteran” has the meaning given that term in section 1119(c) of this title .
-
-Presumption of Service Connection
-
-Diseases Specified
-
-Covered Veteran Defined
-
-“The amendments made by this section [enacting this section and amending section 1113 of this title ] shall take effect on the date of the enactment of this Act [ Aug. 10, 2022 ] and shall apply as follows:
+  - **(15)** Any other disease for which the Secretary determines, pursuant to regulations prescribed under subchapter VII that a presumption of service connection is warranted based on a positive association with a substance, chemical, or airborne hazard identified in the list under section 1119(b)(2) of this title.
+- **(c)** Covered Veteran Defined.— In this section, the term “covered veteran” has the meaning given that term in section 1119(c) of this title.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–168, title IV, § 406(b)](https://www.govinfo.gov/link/plaw/117/public/168), Aug. 10, 2022, [136 Stat. 1784](https://www.govinfo.gov/link/statute/136/1784); amended [Pub. L. 117–263, div. E, title LI, § 5124(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3211](https://www.govinfo.gov/link/statute/136/3211).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (b)(2)(G) to (K). Pub. L. 117–263 redesignated subpars. (H) to (K) as (G) to (J), respectively, and struck out former subpar. (G) which read as follows: “Lymphomatic cancer of any type.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Pub. L. 117–263, div. E, title LI, § 5124(d), Dec. 23, 2022, 136 Stat. 3211, provided that: “The amendments made by this section [amending this section and sections 8103 and 8104 of this title] shall take effect as if included in the enactment of the Honoring our PACT Act of 2022 (Public Law 117–168).”
+Effective Date Pub. L. 117–168, title IV, § 406(d), Aug. 10, 2022, 136 Stat. 1784, provided that: “The amendments made by this section [enacting this section and amending section 1113 of this title] shall take effect on the date of the enactment of this Act [Aug. 10, 2022] and shall apply as follows: “(1) On the date of the enactment of this Act for claimants for dependency and indemnity compensation under chapter 13 of title 38, United States Code, and veterans whom the Secretary of Veterans Affairs determines are— “(A) terminally ill; “(B) homeless; “(C) under extreme financial hardship; “(D) more than 85 years old; or “(E) capable of demonstrating other sufficient cause. “(2) On the date of the enactment of this Act for everyone not described in paragraph (1), with respect to paragraphs (1), (2)(C), (2)(I) [now (2)(H)], (5), (6), (7), (8), (9), (10), (11), (12), (13), and (14), of section 1120(b) of title 38, United States Code, as added by subsection (b). “(3) On October 1, 2023, for everyone not described in paragraph (1), with respect to paragraphs (3) and (4) of section 1120(b) of such title, as so added. “(4) On October 1, 2024, for everyone not described in paragraph (1), with respect to subparagraphs (A), (B), (D), (E), (F), [former] (G), and (K) [now (J)] of section 1120(b)(2) of such title, as so added. “(5) On October 1, 2025, for everyone not described in paragraph (1), with respect to subparagraphs (H) [now (G)] and (J) [now (I)] of section 1120(b)(2) of such title, as so added.”

@@ -3,9 +3,9 @@ title: "Section 276 - Ownership of facilities"
 usc_title: 15
 usc_section: "276"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 276"
-generated_at: "2026-11-23T21:25:39.617Z"
+generated_at: "2026-12-06T16:15:58.170Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In the absence of specific agreement to the contrary, additional facilities, inc
 ## Source Credit
 
 *(Mar. 3, 1901, ch. 872, § 8, [31 Stat. 1450](https://www.govinfo.gov/link/statute/31/1450); June 30, 1932, ch. 314, pt. II, title III, § 312, [47 Stat. 410](https://www.govinfo.gov/link/statute/47/410); Aug. 3, 1956, ch. 906, § 1, [70 Stat. 959](https://www.govinfo.gov/link/statute/70/959).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1956—Act Aug. 3, 1956, substituted provisions relating to ownership of additional facilities by the Department of Commerce (formerly contained in section 278b of this title) for those relating to fees, see section 275a of this title. 1932—Act June 30, 1932, inserted provision for payment of moneys into the Treasury, among other changes.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1932 Amendment Amendment by act June 30, 1932, effective July 1, 1932, see section 314 of that act.

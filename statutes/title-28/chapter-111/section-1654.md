@@ -3,9 +3,9 @@ title: "Section 1654 - Appearance personally or by counsel"
 usc_title: 28
 usc_section: "1654"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1654"
-generated_at: "2026-11-23T21:26:01.099Z"
+generated_at: "2026-12-06T16:16:16.863Z"
 status: "active"
 ---
 
@@ -14,10 +14,14 @@ status: "active"
 In all courts of the United States the parties may plead and conduct their own cases personally or by counsel as, by the rules of such courts, respectively, are permitted to manage and conduct causes therein.
 
 
-Act
-
-Act
-
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 944](https://www.govinfo.gov/link/statute/62/944); May 24, 1949, ch. 139, § 91, [63 Stat. 103](https://www.govinfo.gov/link/statute/63/103).)*
+
+## Notes
+
+Historical Revision Notes
+1948 Act Based on title 28, U.S.C., 1940 ed., § 394 (Mar. 3, 1911, ch. 231, § 272, 36 Stat. 1164). Words “as, by the rules of the said courts respectively, are permitted to manage and conduct causes therein,” after “counsel,” were omitted as surplusage. The revised section and section 2071 of this title effect no change in the procedure of the Tax Court before which certain accountants may be admitted as counsel for litigants under Rule 2 of the Tax Court. Changes were made in phraseology.
+1949 Act This section restores in section 1654 of title 28, U.S.C., language of the original law.
+Editorial Notes
+Amendments 1949—Act May 24, 1949, inserted “as, by the rules of such courts, respectively, are permitted to manage and conduct causes therein”.

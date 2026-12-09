@@ -3,9 +3,9 @@ title: "Section 80104 - Property"
 usc_title: 36
 usc_section: "80104"
 chapter: 801
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 80104"
-generated_at: "2026-11-23T21:26:13.599Z"
+generated_at: "2026-12-06T16:16:29.987Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 The corporation may—
 
-  - **(1)** acquire, own, lease, encumber, and transfer property as necessary to carry out the purposes of the corporation; and
-  - **(2)** issue instruments of indebtedness in relation to its real property.
+- **(1)** acquire, own, lease, encumber, and transfer property as necessary to carry out the purposes of the corporation; and
+- **(2)** issue instruments of indebtedness in relation to its real property.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 80104 | 36:3502. | Mar. 3, 1901, ch. 860, § 2 , 31 Stat. 1439 ; Apr. 6, 1922, ch. 121 , 42 Stat. 490 ; June 7, 1934, ch. 425 , 48 Stat. 925 ; Dec. 15, 1975 , Pub. L. 94–151, § 1 , 89 Stat. 809 . |
+| 80104 | 36:3502. | Mar. 3, 1901, ch. 860, § 2, 31 Stat. 1439; Apr. 6, 1922, ch. 121, 42 Stat. 490; June 7, 1934, ch. 425, 48 Stat. 925; Dec. 15, 1975, Pub. L. 94–151, § 1, 89 Stat. 809. |
 
 
 Historical and Revision Notes
@@ -46,3 +46,7 @@ Pub. L. 94–151, § 1
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1360](https://www.govinfo.gov/link/statute/112/1360).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 80104 36:3502. Mar. 3, 1901, ch. 860, § 2, 31 Stat. 1439; Apr. 6, 1922, ch. 121, 42 Stat. 490; June 7, 1934, ch. 425, 48 Stat. 925; Dec. 15, 1975, Pub. L. 94–151, § 1, 89 Stat. 809. Clause (1) is substituted for “acquire, by devise, bequest, or otherwise, hold, purchase, and convey such real and personal estate as shall or may be required for the purpose of its incorporation with authority in said corporation, should it be by it deemed necessary so to do, to mortgage or otherwise encumber the real estate which it may hereafter own or acquire” for consistency in the revised title and to eliminate unnecessary words. Clause (2) is substituted for “and may give therefor such evidences of indebtedness as such corporation may decide upon” to eliminate unnecessary words. The word “instruments” is substituted for “evidences” for consistency in the revised title.

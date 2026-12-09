@@ -3,24 +3,33 @@ title: "Section 8473 - Environmental impact statements under section 4332 of thi
 usc_title: 42
 usc_section: "8473"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 8473"
-generated_at: "2026-11-23T21:26:33.204Z"
+generated_at: "2026-12-06T16:16:45.573Z"
 status: "active"
 ---
 
 # § 8473. Environmental impact statements under section 4332 of this title
 
-The following actions are not deemed to be major Federal actions for purposes of section 4332(2)(C) of this title :
+The following actions are not deemed to be major Federal actions for purposes of section 4332(2)(C) of this title:
 
-  - **(1)** the grant or denial of any temporary exemption under this chapter for any electric powerplant;
-  - **(2)** the grant or denial of any permanent exemption under this chapter for any existing electric powerplant, other than an exemption—
-    - **(A)** under section 8352(c) of this title , relating to cogeneration;
-    - **(B)** Repealed. Pub. L. 100–42, § 1(c)(24)(B) , May 21, 1987 , 101 Stat. 314 ;
-    - **(C)** under section 8352(b) of this title , relating to certain State or local requirements;
-    - **(D)** under section 8352(g) of this title , relating to certain intermediate load powerplants; and
-  - **(3)** the grant or denial of any exemption under this chapter for any powerplant for which the Secretary finds, in consultation with the appropriate Federal agency, and publishes such finding that an environmental impact statement is required in connection with another Federal action and such statement will be prepared by such agency and will reflect the exemption adequately.
+- **(1)** the grant or denial of any temporary exemption under this chapter for any electric powerplant;
+- **(2)** the grant or denial of any permanent exemption under this chapter for any existing electric powerplant, other than an exemption—
+  - **(A)** under section 8352(c) of this title, relating to cogeneration;
+  - **(B)** Repealed. Pub. L. 100–42, § 1(c)(24)(B), May 21, 1987, 101 Stat. 314;
+  - **(C)** under section 8352(b) of this title, relating to certain State or local requirements;
+  - **(D)** under section 8352(g) of this title, relating to certain intermediate load powerplants; and
+- **(3)** the grant or denial of any exemption under this chapter for any powerplant for which the Secretary finds, in consultation with the appropriate Federal agency, and publishes such finding that an environmental impact statement is required in connection with another Federal action and such statement will be prepared by such agency and will reflect the exemption adequately.
+
+Except as provided in the preceding provisions of this section, any determination of what constitutes or does not constitute a major Federal action shall be made under section 4332 of this title.
+
 
 ## Source Credit
 
 *([Pub. L. 95–620, title VII, § 763](https://www.govinfo.gov/link/plaw/95/public/620), Nov. 9, 1978, [92 Stat. 3346](https://www.govinfo.gov/link/statute/92/3346); [Pub. L. 100–42, § 1(c)(24)](https://www.govinfo.gov/link/plaw/100/public/42), May 21, 1987, [101 Stat. 314](https://www.govinfo.gov/link/statute/101/314).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 95–620, Nov. 9, 1978, 92 Stat. 3289, known as the Powerplant and Industrial Fuel Use Act of 1978, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 8301 of this title and Tables.
+Amendments 1987—Par. (1). Pub. L. 100–42, § 1(c)(24)(A), struck out “or major fuel-burning installation” after “powerplant”. Par. (2). Pub. L. 100–42, § 1(c)(24), struck out “or major fuel-burning installation” after “powerplant” and struck out subpar. (B) which read as follows: “under section 8352(l) of this title, relating to scheduled equipment outages;”. Par. (3). Pub. L. 100–42, § 1(c)(24)(A), struck out “or major fuel-burning installation” after “powerplant”.

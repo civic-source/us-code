@@ -3,9 +3,9 @@ title: "Section 814 - Art. 14. Delivery of offenders to civil authorities"
 usc_title: 10
 usc_section: "814"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 814"
-generated_at: "2026-11-23T21:25:32.326Z"
+generated_at: "2026-12-06T16:15:50.592Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 814(a) 814(b) | 50:568(a). 50:568(b). | May 5, 1950, ch. 169, § 1 (Art. 14), 64 Stat. 112 . |
+| 814(a) 814(b) | 50:568(a). 50:568(b). | May 5, 1950, ch. 169, § 1 (Art. 14), 64 Stat. 112. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,9 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 41.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 814(a) 814(b) 50:568(a). 50:568(b). May 5, 1950, ch. 169, § 1 (Art. 14), 64 Stat. 112. In subsection (a), the words “Secretary concerned” are substituted for the words “Secretary of the Department”. In subsection (b), the word “interrupts” is substituted for the words “shall be held to interrupt”. The word “his” is substituted for the words “the said court-martial”.
+Statutory Notes and Related Subsidiaries
+Regulations for Delivery of Military Personnel to Civil Authorities When Charged With Certain Offenses Pub. L. 100–456, div. A, title VII, § 721, Sept. 29, 1988, 102 Stat. 2001, directed the Secretary of Defense to ensure that the Secretaries of the military departments had issued uniform regulations pursuant to this section not later than 90 days after Sept. 29, 1988, and to transmit to committees of Congress a copy of such regulations and any recommendations for additional legislation not later than 120 days after Sept. 29, 1988.

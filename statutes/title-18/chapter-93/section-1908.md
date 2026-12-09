@@ -1,13 +1,17 @@
 ---
-title: "Section 1908 - Repealed. Pub. L. 103–322, title XXXIII, § 330004(11) , Sept. 13, 1994 , 108 Stat. 2141 ]"
+title: "Section 1908 - Repealed. Pub. L. 103–322, title XXXIII, § 330004(11), Sept. 13, 1994, 108 Stat. 2141]"
 usc_title: 18
 usc_section: "1908"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1908"
-generated_at: "2026-11-23T21:25:44.102Z"
+generated_at: "2026-12-06T16:16:04.821Z"
 status: "repealed"
 ---
 
-# [§ 1908. Repealed. Pub. L. 103–322, title XXXIII, § 330004(11) , Sept. 13, 1994 , 108 Stat. 2141 ]
+# [§ 1908. Repealed. Pub. L. 103–322, title XXXIII, § 330004(11), Sept. 13, 1994, 108 Stat. 2141]
 
+
+## Notes
+
+Section, acts June 25, 1948, ch. 645, 62 Stat. 792; Sept. 13, 1994, Pub. L. 103–322, title XXXIII, § 330016(1)(K), 108 Stat. 2147, related to disclosure of information by National Agricultural Credit Corporation examiner.

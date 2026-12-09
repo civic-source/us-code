@@ -1,13 +1,17 @@
 ---
-title: "Section 47 - Repealed. Feb. 28, 1933, ch. 131, § 1 , 47 Stat. 1349"
+title: "Section 47 - Repealed. Feb. 28, 1933, ch. 131, § 1, 47 Stat. 1349"
 usc_title: 19
 usc_section: "47"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 47"
-generated_at: "2026-11-23T21:25:42.681Z"
+generated_at: "2026-12-06T16:16:01.434Z"
 status: "repealed"
 ---
 
-# §§ 46, 47. Repealed. Feb. 28, 1933, ch. 131, § 1 , 47 Stat. 1349
+# §§ 46, 47. Repealed. Feb. 28, 1933, ch. 131, § 1, 47 Stat. 1349
 
+
+## Notes
+
+Sections, R.S. §§ 2644 and 2645, respectively, related to rendition of monthly and quarterly estimates and accounts of certain collectors.

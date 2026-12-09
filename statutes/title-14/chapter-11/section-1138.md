@@ -3,20 +3,16 @@ title: "Section 1138 - Service life extension programs"
 usc_title: 14
 usc_section: "1138"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1138"
-generated_at: "2026-11-23T21:25:35.399Z"
+generated_at: "2026-12-06T16:15:53.678Z"
 status: "active"
 ---
 
 # § 1138. Service life extension programs
 
-- **(a)** Requirements for a Level 1 or Level 2 acquisition project or program under sections 1131 through 1134 shall not apply to an acquisition by the Coast Guard that is a service life extension program.
-- **(b)** In this section, the term “service life extension program” means a capital investment that is solely intended to extend the service life and address obsolescence of components or systems of a particular capability or asset.
-
-In General
-
-Service Life Extension Program Defined
+- **(a)** In General.— Requirements for a Level 1 or Level 2 acquisition project or program under sections 1131 through 1134 shall not apply to an acquisition by the Coast Guard that is a service life extension program.
+- **(b)** Service Life Extension Program Defined.— In this section, the term “service life extension program” means a capital investment that is solely intended to extend the service life and address obsolescence of components or systems of a particular capability or asset.
 
 ## Source Credit
 

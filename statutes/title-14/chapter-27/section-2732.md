@@ -3,9 +3,9 @@ title: "Section 2732 - Medal of honor"
 usc_title: 14
 usc_section: "2732"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2732"
-generated_at: "2026-11-23T21:25:35.440Z"
+generated_at: "2026-12-06T16:15:53.717Z"
 status: "active"
 ---
 
@@ -13,10 +13,16 @@ status: "active"
 
 The President may award, and present in the name of Congress, a medal of honor of appropriate design, with ribbons and appurtenances, to an individual who, while a member of the Coast Guard, displays conspicuous gallantry and intrepidity at the risk of such individual’s life above and beyond the call of duty—
 
-  - **(1)** while engaged in an action against an enemy of the United States;
-  - **(2)** while engaged in military operations involving conflict with an opposing foreign force;
-  - **(3)** while serving with friendly foreign forces engaged in an armed conflict against an opposing armed force in which the United States is not a belligerent party.
+- **(1)** while engaged in an action against an enemy of the United States;
+- **(2)** while engaged in military operations involving conflict with an opposing foreign force;
+- **(3)** while serving with friendly foreign forces engaged in an armed conflict against an opposing armed force in which the United States is not a belligerent party.
 
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 535](https://www.govinfo.gov/link/statute/63/535), § 491; [Pub. L. 88–77, § 4](https://www.govinfo.gov/link/plaw/88/public/77), July 25, 1963, [77 Stat. 95](https://www.govinfo.gov/link/statute/77/95); renumbered § 2732, [Pub. L. 115–282, title I, § 116(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4226](https://www.govinfo.gov/link/statute/132/4226); [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], §§ 8505(a)(25), 8506(c), Jan. 1, 2021, [134 Stat. 4749](https://www.govinfo.gov/link/statute/134/4749), 4752.)*
+
+## Notes
+
+Historical and Revision Notes This section is new insofar as application to Coast Guard personnel in time of peace is concerned. Such awards can be made to members of the Coast Guard when the Coast Guard is operating with the Navy. The language is parallel to that found in title 34, U.S.C., 1946 ed., § 354, providing for awards to personnel of the Navy. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283, § 8506(c), substituted “displays conspicuous” for “distinguishes himself conspicuously by” and “such individual’s” for “his” in introductory provisions. Pub. L. 116–283, § 8505(a)(25), substituted “an individual” for “a person” in introductory provisions. 2018—Pub. L. 115–282 renumbered section 491 of this title as this section. 1963—Pub. L. 88–77 enlarged the authority to award the medal of honor, which was limited to those cases in which persons, while in the service of the Coast Guard, distinguished themselves in action involving actual conflict with an enemy, or in the line of his profession, and without detriment to the mission of his command or to the command to which attached, to permit its award for distinguished service by members of the Coast Guard while engaged in an action against an enemy of the United States, while engaged in military operations involving conflict with an opposing foreign force, or while serving with friendly foreign forces engaged in an armed conflict against an opposing armed force in which the United States is not a belligerent party, and substituted the requirement that it be of appropriate design, with ribbons and appurtenances, for the requirement that the design be the same as that of the Navy medal of honor.

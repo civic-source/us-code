@@ -3,9 +3,9 @@ title: "Section 8246 - Subsistence in hospital messes: hospital ration"
 usc_title: 10
 usc_section: "8246"
 chapter: 827
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8246"
-generated_at: "2026-11-23T21:25:32.899Z"
+generated_at: "2026-12-06T16:15:51.655Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6086 | 34 U.S.C. 901a (less 1st and 2d sentences). | Aug. 2, 1946, ch. 756, § 17(a) (less 1st and 2d sentences), 60 Stat. 855 . |
-|  | 34 U.S.C. 43h(a) (1st 21 words of 2d proviso). | Apr. 16, 1947, ch. 38, § 208(a) (1st 25 words of 2d proviso), 61 Stat. 50 . |
+| 6086 | 34 U.S.C. 901a (less 1st and 2d sentences). | Aug. 2, 1946, ch. 756, § 17(a) (less 1st and 2d sentences), 60 Stat. 855. |
+|  | 34 U.S.C. 43h(a) (1st 21 words of 2d proviso). | Apr. 16, 1947, ch. 38, § 208(a) (1st 25 words of 2d proviso), 61 Stat. 50. |
 
 
 Historical and Revision Notes
@@ -39,3 +39,11 @@ Apr. 16, 1947, ch. 38, § 208(a)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 380, § 6086; renumbered § 8246, [Pub. L. 115–232, div. A, title VIII, § 807(b)(8)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1835](https://www.govinfo.gov/link/statute/132/1835).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6086 34 U.S.C. 901a (less 1st and 2d sentences). Aug. 2, 1946, ch. 756, § 17(a) (less 1st and 2d sentences), 60 Stat. 855. 34 U.S.C. 43h(a) (1st 21 words of 2d proviso). Apr. 16, 1947, ch. 38, § 208(a) (1st 25 words of 2d proviso), 61 Stat. 50. In subsection (a) the words “active duty” before the words “enlisted personnel” are omitted as surplusage since there is no authority to hospitalize an enlisted member in a naval hospital under conditions where he would not be entitled to a hospital ration. The words “active and inactive” before the words “retired enlisted personnel” are omitted as surplusage. The word “members” is substituted for the word “personnel” for uniformity. The words “the Fleet Marine Corps Reserve” are inserted for clarity since the term “Fleet Reserve” in the source statute is used in a generic sense and includes members of the Fleet Marine Corps Reserve. In subsection (b) the words “that nothing contained in this section shall deprive such nurses of allowances for subsistence now or after August 2, 1946, provided by law” are omitted as surplusage. Section 301 of the Career Compensation Act of 1949 (37 U.S.C. 251) authorizes a basic allowance for subsistence for all officers entitled to basic pay.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6086 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

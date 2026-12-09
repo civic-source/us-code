@@ -3,9 +3,9 @@ title: "Section 75 - Conflicting claims upon coal lands; rules and regulations"
 usc_title: 30
 usc_section: "75"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 75"
-generated_at: "2026-11-23T21:26:00.364Z"
+generated_at: "2026-12-06T16:16:16.062Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In case of conflicting claims upon coal lands where the improvements shall be co
 ## Source Credit
 
 *(R.S. § 2351; 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2351 derived from act Mar. 3, 1873, ch. 279, § 5, 17 Stat. 608.
+Transfer of Functi
+Executive Documentsons “Director of the Bureau of Land Management” substituted in text for “Commissioner of the General Land Office” on authority of Reorg. Plan No. 3 of 1946, § 403, set out in the Appendix to Title 5, Government Organization and Employees. See also note set out under section 1 of this title.
+Indian Lands Excepted See note set out under section 71 of this title.

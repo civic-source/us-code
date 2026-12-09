@@ -3,9 +3,9 @@ title: "Section 398 - Purchase and testing of serums or analogous products; diss
 usc_title: 7
 usc_section: "398"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 398"
-generated_at: "2026-11-23T21:25:27.955Z"
+generated_at: "2026-12-06T16:15:45.947Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Agriculture may purchase in the open market from applicable app
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title I, § 101(d), [58 Stat. 734](https://www.govinfo.gov/link/statute/58/734).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 430 of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Authorization of Appropriation Authorization of appropriation of sums necessary for the purposes of this section, see note under section 395 of this title.

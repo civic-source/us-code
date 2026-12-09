@@ -3,9 +3,9 @@ title: "Section 4053 - Adjustment and payment of claims; judicial review; limita
 usc_title: 42
 usc_section: "4053"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4053"
-generated_at: "2026-11-23T21:26:32.625Z"
+generated_at: "2026-12-06T16:16:45.040Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The insurance companies and other insurers which form, associate, or otherwise j
 ## Source Credit
 
 *([Pub. L. 90–448, title XIII, § 1333](https://www.govinfo.gov/link/plaw/90/public/448), Aug. 1, 1968, [82 Stat. 583](https://www.govinfo.gov/link/statute/82/583); [Pub. L. 98–181, title I](https://www.govinfo.gov/link/plaw/98/public/181) [title IV, § 451(d)(3)], Nov. 30, 1983, [97 Stat. 1229](https://www.govinfo.gov/link/statute/97/1229).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original a reference to “this title” meaning title XIII of Pub. L. 90–448, Aug. 1, 1968, 82 Stat. 572, known as the National Flood Insurance Act of 1968, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4001 of this title and Tables.
+Amendments 1983—Pub. L. 98–181 inserted “original exclusive” before “jurisdiction”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 120 days following Aug. 1, 1968, or such later date prescribed by the Secretary but in no event more than 180 days following Aug. 1, 1968, see section 1377 of Pub. L. 90–448, set out as a note under section 4001 of this title.

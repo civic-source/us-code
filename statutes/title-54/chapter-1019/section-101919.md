@@ -3,29 +3,29 @@ title: "Section 101919 - National Park Service Concessions Management Advisory B
 usc_title: 54
 usc_section: "101919"
 chapter: 1019
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "54 U.S.C. § 101919"
-generated_at: "2026-11-23T21:26:42.770Z"
+generated_at: "2026-12-06T16:16:55.423Z"
 status: "active"
 ---
 
 # § 101919. National Park Service Concessions Management Advisory Board
 
-- **(a)** There is a National Park Service Concessions Management Advisory Board whose purpose shall be to advise the Secretary and Service on matters relating to management of concessions in the System.
-- **(b)**
-  - **(1)** The Advisory Board shall advise on each of the following:
+- **(a)** Establishment and Purpose.— There is a National Park Service Concessions Management Advisory Board whose purpose shall be to advise the Secretary and Service on matters relating to management of concessions in the System.
+- **(b)** Duties.—
+  - **(1)** Advice.— The Advisory Board shall advise on each of the following:
     - **(A)** Policies and procedures intended to ensure that services and facilities provided by concessioners—
       - **(i)** are necessary and appropriate;
       - **(ii)** meet acceptable standards at reasonable rates with a minimum of impact on System unit resources and values; and
       - **(iii)** provide the concessioners with a reasonable opportunity to make a profit.
     - **(B)** Ways to make Service concession programs and procedures more cost effective, more process efficient, less burdensome, and timelier.
-  - **(2)** The Advisory Board shall make recommendations to the Secretary regarding each of the following:
+  - **(2)** Recommendations.— The Advisory Board shall make recommendations to the Secretary regarding each of the following:
     - **(A)** The Service contracting with the private sector to conduct appropriate elements of concession management.
     - **(B)** Ways to make the review or approval of concessioner rates and charges to the public more efficient, less burdensome, and timelier.
     - **(C)** The nature and scope of products that qualify as Indian, Alaska Native, and Native Hawaiian handicrafts within the meaning of this subchapter.
     - **(D)** The allocation of concession fees.
-  - **(3)** The Advisory Board shall provide an annual report on its activities to the Committee on Natural Resources of the House of Representatives and the Committee on Energy and Natural Resources of the Senate.
-- **(c)** Members of the Advisory Board shall be appointed on a staggered basis by the Secretary for a term not to exceed 4 years and shall serve at the pleasure of the Secretary. The Advisory Board shall be comprised of not more than 7 individuals appointed from among citizens of the United States not in the employment of the Federal Government and not in the employment of or having an interest in a Service concession. Of the 7 members of the Advisory Board—
+  - **(3)** Annual report.— The Advisory Board shall provide an annual report on its activities to the Committee on Natural Resources of the House of Representatives and the Committee on Energy and Natural Resources of the Senate.
+- **(c)** Advisory Board Membership.— Members of the Advisory Board shall be appointed on a staggered basis by the Secretary for a term not to exceed 4 years and shall serve at the pleasure of the Secretary. The Advisory Board shall be comprised of not more than 7 individuals appointed from among citizens of the United States not in the employment of the Federal Government and not in the employment of or having an interest in a Service concession. Of the 7 members of the Advisory Board—
   - **(1)** one member shall be privately employed in the hospitality industry and have both broad knowledge of hotel or food service management and experience in the parks and recreation concession business;
   - **(2)** one member shall be privately employed in the tourism industry;
   - **(3)** one member shall be privately employed in the accounting industry;
@@ -33,31 +33,15 @@ status: "active"
   - **(5)** one member shall be a State government employee with expertise in park concession management;
   - **(6)** one member shall be active in promotion of traditional arts and crafts; and
   - **(7)** one member shall be active in a nonprofit conservation organization involved in parks and recreation programs.
-- **(d)** Service of an individual as a member of the Advisory Board shall not be deemed to be service or employment bringing the individual within the provisions of any Federal law relating to conflicts of interest or otherwise imposing restrictions, requirements, or penalties in relation to the employment of individuals, the performance of services, or the payment or receipt of compensation in connection with claims, proceedings, or matters involving the United States. Service as a member of the Advisory Board shall not be deemed service in an appointive or elective position in the Federal Government for purposes of section 8344 of title 5 or other comparable provisions of Federal law.
-- **(e)** The Advisory Board shall continue to exist until December 31, 2009 . In all other respects, it shall be subject to chapter 10 of title 5.
+- **(d)** Service on Advisory Board.— Service of an individual as a member of the Advisory Board shall not be deemed to be service or employment bringing the individual within the provisions of any Federal law relating to conflicts of interest or otherwise imposing restrictions, requirements, or penalties in relation to the employment of individuals, the performance of services, or the payment or receipt of compensation in connection with claims, proceedings, or matters involving the United States. Service as a member of the Advisory Board shall not be deemed service in an appointive or elective position in the Federal Government for purposes of section 8344 of title 5 or other comparable provisions of Federal law.
+- **(e)** Termination.— The Advisory Board shall continue to exist until December 31, 2009. In all other respects, it shall be subject to chapter 10 of title 5.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 101919(a) through (c) | 16 U.S.C. 5958(a) through (c). | Pub. L. 105–391, title IV, § 409 , Nov. 13, 1998 , 112 Stat. 3512 ; Pub. L. 111–11 , subtitle VII, subtitle E, § 7403, 123 Stat. 1219 . |
-| 101919(d) | 16 U.S.C. 5958(e) . |  |
-| 101919(e) | 16 U.S.C. 5958(d) . |  |
+| 101919(a) through (c) | 16 U.S.C. 5958(a) through (c). | Pub. L. 105–391, title IV, § 409, Nov. 13, 1998, 112 Stat. 3512; Pub. L. 111–11, subtitle VII, subtitle E, § 7403, 123 Stat. 1219. |
+| 101919(d) | 16 U.S.C. 5958(e). |  |
+| 101919(e) | 16 U.S.C. 5958(d). |  |
 
-
-Establishment and Purpose
-
-Duties.—
-
-Advice
-
-Recommendations
-
-Annual report
-
-Advisory Board Membership
-
-Service on Advisory Board
-
-Termination
 
 Historical and Revision Notes
 
@@ -84,3 +68,9 @@ Pub. L. 111–11
 ## Source Credit
 
 *([Pub. L. 113–287, § 3](https://www.govinfo.gov/link/plaw/113/public/287), Dec. 19, 2014, [128 Stat. 3147](https://www.govinfo.gov/link/statute/128/3147); [Pub. L. 117–286, § 4(a)(329)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4342](https://www.govinfo.gov/link/statute/136/4342).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 101919(a) through (c) 16 U.S.C. 5958(a) through (c). Pub. L. 105–391, title IV, § 409, Nov. 13, 1998, 112 Stat. 3512; Pub. L. 111–11, subtitle VII, subtitle E, § 7403, 123 Stat. 1219. 101919(d) 16 U.S.C. 5958(e). 101919(e) 16 U.S.C. 5958(d). In subsection (b)(2), the text of 16 U.S.C. 5958(b)(2) (last sentence) is omitted as obsolete. In subsection (b)(3), the words “commencing with the first anniversary of its initial meeting” are omitted as obsolete. In subsection (d), the word “deemed” is substituted for “considered as” for consistency in this title and with other titles of the United States Code.
+Editorial Notes
+Amendments 2022—Subsec. (e). Pub. L. 117–286 substituted “chapter 10 of title 5.” for “the Federal Advisory Committee Act (5 U.S.C. App.).”

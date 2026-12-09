@@ -3,18 +3,18 @@ title: "Section 4083b - Overseas operations leave"
 usc_title: 22
 usc_section: "4083b"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4083b"
-generated_at: "2026-11-23T21:25:58.624Z"
+generated_at: "2026-12-06T16:16:14.208Z"
 status: "active"
 ---
 
 # § 4083b. Overseas operations leave
 
-- **(a)** In this section—
-  - **(1)** the term “agency” means an Executive agency (as that term is defined in section 105 of title 5 ), but does not include the Government Accountability Office.
+- **(a)** Definitions In this section—
+  - **(1)** the term “agency” means an Executive agency (as that term is defined in section 105 of title 5), but does not include the Government Accountability Office.
   - **(2)** the term “employee” means an officer or an individual who is—
-    - **(A)** appointed in the civil service, the Foreign Service, or any appointment authority other than the uniformed services (as that term is defined in section 101 of title 37 ), by one of the following acting in an official capacity:
+    - **(A)** appointed in the civil service, the Foreign Service, or any appointment authority other than the uniformed services (as that term is defined in section 101 of title 37), by one of the following acting in an official capacity:
       - **(i)** The President.
       - **(ii)** A Member or Members of Congress, or Congress.
       - **(iii)** An individual who is an employee under this section.
@@ -22,8 +22,8 @@ status: "active"
     - **(B)** engaged in the performance of a Federal function under authority of law or an Executive act; and
     - **(C)** subject to the supervision of an individual described in subparagraph (A) while engaged in the performance of the duties of his or her position; and
   - **(3)** the term “leave year” means the period beginning with the first day of the first complete pay period in a calendar year and ending with the day immediately before the first day of the first complete pay period in the following calendar year.
-- **(b)** The Secretary or other head of an agency may prescribe regulations to grant up to 10 days of paid leave, per leave year, to an employee of the agency serving abroad for the purpose of local holidays.
-- **(c)** Use of the authority under subsection (b) is at the sole and exclusive discretion of the head of the agency concerned.
+- **(b)** Leave for overseas operations The Secretary or other head of an agency may prescribe regulations to grant up to 10 days of paid leave, per leave year, to an employee of the agency serving abroad for the purpose of local holidays.
+- **(c)** Discretionary authority of the Secretary or other agency head Use of the authority under subsection (b) is at the sole and exclusive discretion of the head of the agency concerned.
 
 ## Source Credit
 

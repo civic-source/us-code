@@ -3,9 +3,9 @@ title: "Section 1496 - Powers of Secretary; finality of financial transactions a
 usc_title: 25
 usc_section: "1496"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1496"
-generated_at: "2026-11-23T21:25:54.609Z"
+generated_at: "2026-12-06T16:16:10.122Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ The financial transactions of the Secretary incident to or arising out of the gu
 ## Source Credit
 
 *([Pub. L. 93–262, title II, § 216](https://www.govinfo.gov/link/plaw/93/public/262), Apr. 12, 1974, [88 Stat. 81](https://www.govinfo.gov/link/statute/88/81); [Pub. L. 100–442, § 5(c)](https://www.govinfo.gov/link/plaw/100/public/442), Sept. 22, 1988, [102 Stat. 1764](https://www.govinfo.gov/link/statute/102/1764).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–442 inserted “and surety bonds” after “of loans” in introductory text, “or surety” after “a loan” in par. (b), and “or surety” after “any loan” in par. (c).

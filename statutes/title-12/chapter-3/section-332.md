@@ -3,9 +3,9 @@ title: "Section 332 - Depositaries of public money; financial agents; security r
 usc_title: 12
 usc_section: "332"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 332"
-generated_at: "2026-11-23T21:25:36.784Z"
+generated_at: "2026-12-06T16:15:55.609Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All banks or trust companies incorporated by special law or organized under the 
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 9 (par.), as added May 7, 1928, ch. 507, [45 Stat. 492](https://www.govinfo.gov/link/statute/45/492).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of the fifteenth par. of section 9 of act Dec. 23, 1913, as amended. The fifteenth par. constituted the thirteenth par. of section 9 in 1928 (45 Stat. 492), became the fourteenth par. in 1935 (49 Stat. 704), and became the fifteenth par. in 1950 (64 Stat. 458). For further details, see Codification notes set out under sections 321 and 329a of this title.

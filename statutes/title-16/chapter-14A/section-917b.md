@@ -3,15 +3,15 @@ title: "Section 917b - Cooperation of other Federal agencies"
 usc_title: 16
 usc_section: "917b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 917b"
-generated_at: "2026-11-23T21:25:51.793Z"
+generated_at: "2026-12-06T16:16:07.402Z"
 status: "active"
 ---
 
 # § 917b. Cooperation of other Federal agencies
 
-All Federal agencies shall cooperate, to the fullest extent possible, with the Secretary of Commerce in preparing the study and recommendations required by section 917a of this title .
+All Federal agencies shall cooperate, to the fullest extent possible, with the Secretary of Commerce in preparing the study and recommendations required by section 917a of this title.
 
 
 ## Source Credit

@@ -3,22 +3,18 @@ title: "Section 12526 - Premiums"
 usc_title: 10
 usc_section: "12526"
 chapter: 1214
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 12526"
-generated_at: "2026-11-23T21:25:33.047Z"
+generated_at: "2026-12-06T16:15:51.893Z"
 status: "active"
 ---
 
 # § 12526. Premiums
 
-- **(a)**
+- **(a)** Establishment of Rates.—
   - **(1)** The Secretary, in consultation with the Board of Actuaries, shall prescribe the premium rates for insurance under the insurance program.
   - **(2)** The Secretary shall prescribe a fixed premium rate for each $1,000 of monthly insurance benefit. The premium amount shall be equal to the share of the cost attributable to insuring the member and shall be the same for all members of the Ready Reserve who are insured under the insurance program for the same benefit amount. The Secretary shall prescribe the rate on the basis of the best available estimate of risk and financial exposure, levels of subscription by members, and other relevant factors.
-- **(b)** The premium rate prescribed for the first year of insurance coverage of an insured member shall be continued without change for subsequent years of insurance coverage, except that the Secretary, after consultation with the Board of Actuaries, may adjust the premium rate in order to fund inflation-adjusted benefit increases on an actuarially sound basis.
-
-Establishment of Rates
-
-Level Premiums
+- **(b)** Level Premiums.— The premium rate prescribed for the first year of insurance coverage of an insured member shall be continued without change for subsequent years of insurance coverage, except that the Secretary, after consultation with the Board of Actuaries, may adjust the premium rate in order to fund inflation-adjusted benefit increases on an actuarially sound basis.
 
 ## Source Credit
 

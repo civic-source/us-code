@@ -1,13 +1,17 @@
 ---
-title: "Section 518a - Repealed. July 25, 1947, ch. 327, § 1 , 61 Stat. 449"
+title: "Section 518a - Repealed. July 25, 1947, ch. 327, § 1, 61 Stat. 449"
 usc_title: 48
 usc_section: "518a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 518a"
-generated_at: "2026-11-23T21:26:37.968Z"
+generated_at: "2026-12-06T16:16:48.520Z"
 status: "repealed"
 ---
 
-# § 518a. Repealed. July 25, 1947, ch. 327, § 1 , 61 Stat. 449
+# § 518a. Repealed. July 25, 1947, ch. 327, § 1, 61 Stat. 449
 
+
+## Notes
+
+Section, act Jan. 2, 1942, ch. 646, 55 Stat. 881, related to employment of nationals of the United States on public works in Hawaii during the national emergency.

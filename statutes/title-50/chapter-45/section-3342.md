@@ -3,18 +3,25 @@ title: "Section 3342 - Security clearances for transition team members"
 usc_title: 50
 usc_section: "3342"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3342"
-generated_at: "2026-11-23T21:26:39.038Z"
+generated_at: "2026-12-06T16:16:50.967Z"
 status: "active"
 ---
 
 # § 3342. Security clearances for transition team members
 
-  - **(1)** In this section, the term “eligible candidate” has the meaning given such term by section 3(h)(4) of the Presidential Transition Act of 1963 ( 3 U.S.C. 102 note).
-  - **(2)** Each eligible candidate for President may submit, before the date of the general election, requests for security clearances for prospective transition team members who will have a need for access to classified information to carry out their responsibilities as members of the President-elect’s transition team.
-  - **(3)** Necessary background investigations and eligibility determinations to permit appropriate prospective transition team members to have access to classified information shall be completed, to the fullest extent practicable, by the day after the date of the general election.
+- **(1)** Definition In this section, the term “eligible candidate” has the meaning given such term by section 3(h)(4) of the Presidential Transition Act of 1963 (3 U.S.C. 102 note).
+- **(2)** In general Each eligible candidate for President may submit, before the date of the general election, requests for security clearances for prospective transition team members who will have a need for access to classified information to carry out their responsibilities as members of the President-elect’s transition team.
+- **(3)** Completion date Necessary background investigations and eligibility determinations to permit appropriate prospective transition team members to have access to classified information shall be completed, to the fullest extent practicable, by the day after the date of the general election.
 
 ## Source Credit
 
 *([Pub. L. 108–458, title VII, § 7601(c)](https://www.govinfo.gov/link/plaw/108/public/458), Dec. 17, 2004, [118 Stat. 3857](https://www.govinfo.gov/link/statute/118/3857); [Pub. L. 111–283, § 2(c)(1)](https://www.govinfo.gov/link/plaw/111/public/283), Oct. 15, 2010, [124 Stat. 3048](https://www.govinfo.gov/link/statute/124/3048).)*
+
+## Notes
+
+Editorial Notes
+References in Text This section, referred to in par. (1), is section 7601 of Pub. L. 108–458. See Codification note below. Section 3(h)(4) of the Presidential Transition Act of 1963, referred to in par. (1), is section 3(h)(4) of Pub. L. 88–277, which is set out in a note under section 102 of Title 3, The President.
+Codification Section was formerly classified as a note under section 435b of this title prior to editorial reclassification as this section. Section is comprised of subsec. (c) of section 7601 of Pub. L. 108–458. Subsec. (a) of section 7601 amended provisions set out as a note under section 102 of Title 3, The President, subsec. (b) of section 7601 is not classified to the Code, and subsec. (d) of section 7601 is set out as a note under section 102 of Title 3.
+Amendments 2010—Par. (1). Pub. L. 111–283, § 2(c)(1)(A), added par. (1) and struck out former par. (1) which read as follows: “In this section, the term ‘major party’ shall have the meaning given under section 9002(6) of title 26.” Par. (2). Pub. L. 111–283, § 2(c)(1)(B), substituted “eligible candidate” for “major party candidate”.

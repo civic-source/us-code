@@ -3,9 +3,9 @@ title: "Section 5739 - Authority for relocation expenses test programs"
 usc_title: 5
 usc_section: "5739"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5739"
-generated_at: "2026-11-23T21:25:23.299Z"
+generated_at: "2026-12-06T16:15:41.221Z"
 status: "active"
 ---
 
@@ -29,3 +29,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–264, § 5(b)](https://www.govinfo.gov/link/plaw/105/public/264), Oct. 19, 1998, [112 Stat. 2355](https://www.govinfo.gov/link/statute/112/2355); amended [Pub. L. 109–325, § 1(a)](https://www.govinfo.gov/link/plaw/109/public/325), Oct. 11, 2006, [120 Stat. 1760](https://www.govinfo.gov/link/statute/120/1760); [Pub. L. 111–112, § 1(a)](https://www.govinfo.gov/link/plaw/111/public/112), Nov. 30, 2009, [123 Stat. 3024](https://www.govinfo.gov/link/statute/123/3024).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (a)(3). Pub. L. 111–112, § 1(a)(1), struck out par. (3) which read as follows: “Nothing in this section is intended to limit the authority of any agency to conduct test programs.” Subsec. (b). Pub. L. 111–112, § 1(a)(2), inserted “or extended” after “approved” and “or extension” after “of the program”. Subsec. (c). Pub. L. 111–112, § 1(a)(3), added subsec. (c) and struck out former subsec. (c) which read as follows: “An agency authorized to conduct a test program under subsection (a) shall provide to the Administrator and the appropriate committees of the Congress a report on the results of the program no later than 3 months after completion of the program.” Subsec. (d). Pub. L. 111–112, § 1(a)(4), substituted “12” for “10”. Subsec. (e). Pub. L. 111–112, § 1(a)(5), added subsec. (e) and struck out former subsec. (e) which read as follows: “The authority to conduct test programs under this section shall expire 11 years after the date of the enactment of the Travel and Transportation Reform Act of 1998.” 2006—Subsec. (a)(1). Pub. L. 109–325, § 1(a)(1), struck out “for a period not to exceed 24 months” after “disbursing official”. Subsec. (e). Pub. L. 109–325, § 1(a)(2), substituted “11 years” for “7 years”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Pub. L. 111–112, § 1(b), Nov. 30, 2009, 123 Stat. 3025, provided that: “This section [amending this section] shall take effect on December 18, 2009.”
+Effective Date of 2006 Amendment Pub. L. 109–325, § 1(b), Oct. 11, 2006, 120 Stat. 1760, provided that: “The amendments made by this section [amending this section] shall take effect as though enacted as part of the Travel and Transportation Reform Act of 1998 (Public Law 105–264; 112 Stat. 2350).”

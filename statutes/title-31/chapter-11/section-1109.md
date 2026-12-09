@@ -3,9 +3,9 @@ title: "Section 1109 - Current programs and activities estimates"
 usc_title: 31
 usc_section: "1109"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1109"
-generated_at: "2026-11-23T21:26:10.540Z"
+generated_at: "2026-12-06T16:16:25.604Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1109(a) | 31:11a(a). | July 12, 1974 , Pub. L. 93–344, § 605 , 88 Stat. 325 . |
+| 1109(a) | 31:11a(a). | July 12, 1974, Pub. L. 93–344, § 605, 88 Stat. 325. |
 | 1109(b) | 31:11a(b). |  |
 
 
@@ -35,3 +35,11 @@ Pub. L. 93–344, § 605
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 913](https://www.govinfo.gov/link/statute/96/913); [Pub. L. 99–177, title II, § 222](https://www.govinfo.gov/link/plaw/99/public/177), Dec. 12, 1985, [99 Stat. 1060](https://www.govinfo.gov/link/statute/99/1060).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1109(a) 31:11a(a). July 12, 1974, Pub. L. 93–344, § 605, 88 Stat. 325. 1109(b) 31:11a(b). In the section, the words “budget outlays” are substituted for “outlays” for consistency in the revised title. In subsection (a), the words “Before November 11” are substituted for “On or before November 10”, the words “both Houses of Congress” are substituted for “the Senate and the House of Representatives”, the word “following” is substituted for “ensuing”, and the word “current” is substituted for “in progress”, for consistency. The words “(beginning with 1975)” are omitted as executed. The words “of the United States Government” are added for clarity. The words “in such programs and activities” are omitted as surplus. The words “The President shall state” are substituted for “shall be shown”, and the words “The President also shall include” are substituted for “Accompanying these estimates shall be”, because of the restatement. In subsection (b), the words “so submitted” are omitted as unnecessary. The words “before January 1” are substituted for “on or before December 31” for consistency.
+Editorial Notes
+Amendments 1985—Subsec. (a). Pub. L. 99–177, § 222(a), substituted “On or before the first Monday after January 3 of each year (on or before February 5 in 1986)” for “Before November 11 of each year”. Subsec. (b). Pub. L. 99–177, § 222(b), substituted “March 1” for “January 1”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–177 effective Dec. 12, 1985, and applicable with respect to fiscal years beginning after Sept. 30, 1985, see section 275(a)(1) of Pub. L. 99–177, formerly set out as an Effective and Termination Dates note under section 900 of Title 2, The Congress, prior to repeal by Pub. L. 112–25, title I, § 104(a), Aug. 2, 2011, 125 Stat. 246.

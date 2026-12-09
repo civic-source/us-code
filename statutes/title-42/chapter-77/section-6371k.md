@@ -3,24 +3,24 @@ title: "Section 6371k - Coordination of energy retrofitting assistance for schoo
 usc_title: 42
 usc_section: "6371k"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 6371k"
-generated_at: "2026-11-23T21:26:32.947Z"
+generated_at: "2026-12-06T16:16:45.325Z"
 status: "active"
 ---
 
 # § 6371k. Coordination of energy retrofitting assistance for schools
 
-- **(a)** In this section, the term “school” means—
-  - **(1)** an elementary school or secondary school (as defined in section 7801 of title 20 );
-  - **(2)** an institution of higher education (as defined in section 1001(a) of title 20 );
-  - **(3)** a postsecondary vocational institution (as defined in section 1002(c) of title 20 );
-  - **(4)** a school of the defense dependents’ education system under the Defense Dependents’ Education Act of 1978 ( 20 U.S.C. 921 et seq.) or established under section 2164 of title 10 ;
+- **(a)** Definition of school In this section, the term “school” means—
+  - **(1)** an elementary school or secondary school (as defined in section 7801 of title 20);
+  - **(2)** an institution of higher education (as defined in section 1001(a) of title 20);
+  - **(3)** a postsecondary vocational institution (as defined in section 1002(c) of title 20);
+  - **(4)** a school of the defense dependents’ education system under the Defense Dependents’ Education Act of 1978 (20 U.S.C. 921 et seq.) or established under section 2164 of title 10;
   - **(5)** a school operated by the Bureau of Indian Education;
-  - **(6)** a tribally controlled school (as defined in section 2511 of title 25 ); and
-  - **(7)** a Tribal College or University (as defined in section 1059c(b) of title 20 ).
-- **(b)** The Secretary of Energy (in this section referred to as the “Secretary”), acting through the Office of Energy Efficiency and Renewable Energy, shall act as the lead Federal agency for coordinating and disseminating information on existing Federal programs and assistance that may be used to help initiate, develop, and finance energy efficiency, renewable energy, and energy retrofitting projects for schools.
-- **(c)** In carrying out coordination and outreach under subsection (b), the Secretary shall—
+  - **(6)** a tribally controlled school (as defined in section 2511 of title 25); and
+  - **(7)** a Tribal College or University (as defined in section 1059c(b) of title 20).
+- **(b)** Designation of lead agency The Secretary of Energy (in this section referred to as the “Secretary”), acting through the Office of Energy Efficiency and Renewable Energy, shall act as the lead Federal agency for coordinating and disseminating information on existing Federal programs and assistance that may be used to help initiate, develop, and finance energy efficiency, renewable energy, and energy retrofitting projects for schools.
+- **(c)** Requirements In carrying out coordination and outreach under subsection (b), the Secretary shall—
   - **(1)** in consultation and coordination with the appropriate Federal agencies, carry out a review of existing programs and financing mechanisms (including revolving loan funds and loan guarantees) available in or from the Department of Agriculture, the Department of Energy, the Department of Education, the Department of the Treasury, the Internal Revenue Service, the Environmental Protection Agency, and other appropriate Federal agencies with jurisdiction over energy financing and facilitation that are currently used or may be used to help initiate, develop, and finance energy efficiency, renewable energy, and energy retrofitting projects for schools;
   - **(2)** establish a Federal cross-departmental collaborative coordination, education, and outreach effort to streamline communication and promote available Federal opportunities and assistance described in paragraph (1), for energy efficiency, renewable energy, and energy retrofitting projects that enables States, local educational agencies, and schools—
     - **(A)** to use existing Federal opportunities more effectively; and
@@ -36,8 +36,14 @@ status: "active"
   - **(5)** establish a process for recognition of schools that—
     - **(A)** have successfully implemented energy efficiency, renewable energy, and energy retrofitting projects; and
     - **(B)** are willing to serve as resources for other local educational agencies and schools to assist initiation of similar efforts.
-- **(d)** Not later than 180 days after December 27, 2020 , the Secretary shall submit to Congress a report describing the implementation of this section.
+- **(d)** Report Not later than 180 days after December 27, 2020, the Secretary shall submit to Congress a report describing the implementation of this section.
 
 ## Source Credit
 
 *([Pub. L. 116–260, div. Z, title I, § 1001](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2420](https://www.govinfo.gov/link/statute/134/2420).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Defense Dependents’ Education Act of 1978, referred to in subsec. (a)(4), is title XIV of Pub. L. 95–561, Nov. 1, 1978, 92 Stat. 2365, which is classified principally to chapter 25A (§ 921 et seq.) of Title 20, Education. For complete classification of this Act to the Code, see Short Title note set out under section 921 of Title 20 and Tables.
+Codification Section was enacted as part of the Energy Act of 2020, and not as part of the Energy Policy and Conservation Act which comprises this chapter.

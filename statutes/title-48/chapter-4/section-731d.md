@@ -3,9 +3,9 @@ title: "Section 731d - Ratification of constitution by Congress"
 usc_title: 48
 usc_section: "731d"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 731d"
-generated_at: "2026-11-23T21:26:37.970Z"
+generated_at: "2026-12-06T16:16:48.523Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Upon adoption of the constitution by the people of Puerto Rico, the President of
 ## Source Credit
 
 *(July 3, 1950, ch. 446, § 3, [64 Stat. 319](https://www.govinfo.gov/link/statute/64/319).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Puerto Rican Federal Relations Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Constitution of the Commonwealth of Puerto Rico Constitution of the Commonwealth of Puerto Rico was approved by the Constitutional Convention of Puerto Rico on Feb. 6, 1952; ratified by the people of Puerto Rico on Mar. 3, 1952; amended and approved by Congress by Joint Res. July 3, 1952, ch. 567, 66 Stat. 327; proclaimed by the Governor of Puerto Rico to be in force and effect on July 25, 1952.

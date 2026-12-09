@@ -1,13 +1,19 @@
 ---
-title: "Section 2103b - Repealed. Pub. L. 113–79, title VIII, § 8002 , Feb. 7, 2014 , 128 Stat. 913"
+title: "Section 2103b - Repealed. Pub. L. 113–79, title VIII, § 8002, Feb. 7, 2014, 128 Stat. 913"
 usc_title: 16
 usc_section: "2103b"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2103b"
-generated_at: "2026-11-23T21:25:51.940Z"
+generated_at: "2026-12-06T16:16:07.611Z"
 status: "repealed"
 ---
 
-# § 2103b. Repealed. Pub. L. 113–79, title VIII, § 8002 , Feb. 7, 2014 , 128 Stat. 913
+# § 2103b. Repealed. Pub. L. 113–79, title VIII, § 8002, Feb. 7, 2014, 128 Stat. 913
 
+
+## Notes
+
+Section, Pub. L. 95–313, § 6, as added Pub. L. 108–148, title III, § 302, Dec. 3, 2003, 117 Stat. 1903; amended Pub. L. 110–234, title VII, § 7511(c)(35), May 22, 2008, 122 Stat. 1270; Pub. L. 110–246, § 4(a), title VII, § 7511(c)(35), June 18, 2008, 122 Stat. 1664, 2032, related to the establishment and implementation of watershed forestry assistance programs.
+A prior section 2103b, Pub. L. 95–313, § 6, as added Pub. L. 101–624, title XII, § 1216, Nov. 28, 1990, 104 Stat. 3526, established the Stewardship Incentive Program, prior to repeal by Pub. L. 107–171, title VIII, § 8001(a), May 13, 2002, 116 Stat. 468.
+A prior section 6 of Pub. L. 95–313 was renumbered section 9 and is classified to section 2105 of this title.

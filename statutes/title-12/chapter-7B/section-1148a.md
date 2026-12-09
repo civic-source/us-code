@@ -1,13 +1,17 @@
 ---
-title: "Section 1148a - Repealed. Pub. L. 92–181, title V, § 5 .26(a), Dec. 10, 1971 , 85 Stat. 624"
+title: "Section 1148a - Repealed. Pub. L. 92–181, title V, § 5.26(a), Dec. 10, 1971, 85 Stat. 624"
 usc_title: 12
 usc_section: "1148a"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1148a"
-generated_at: "2026-11-23T21:25:36.817Z"
+generated_at: "2026-12-06T16:15:55.662Z"
 status: "repealed"
 ---
 
-# § 1148a. Repealed. Pub. L. 92–181, title V, § 5 .26(a), Dec. 10, 1971 , 85 Stat. 624
+# § 1148a. Repealed. Pub. L. 92–181, title V, § 5.26(a), Dec. 10, 1971, 85 Stat. 624
 
+
+## Notes
+
+Section, acts June 16, 1933, ch. 98, title VIII, § 84, 48 Stat. 273; June 30, 1947, ch. 166, title II, § 206, 61 Stat. 208, provided for reduction of capital of regional agricultural credit corporations by Farm Credit Administration. See section 2252 of this title.

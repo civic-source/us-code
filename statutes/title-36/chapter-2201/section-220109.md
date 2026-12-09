@@ -3,9 +3,9 @@ title: "Section 220109 - Duty to maintain corporate status"
 usc_title: 36
 usc_section: "220109"
 chapter: 2201
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220109"
-generated_at: "2026-11-23T21:26:13.738Z"
+generated_at: "2026-12-06T16:16:30.082Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation shall maintain its status as a corporation incorporated under th
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 220109 | 36:1306 (last sentence). | Dec. 29, 1979 , Pub. L. 96–165, § 6 (last sentence), 93 Stat. 1271 . |
+| 220109 | 36:1306 (last sentence). | Dec. 29, 1979, Pub. L. 96–165, § 6 (last sentence), 93 Stat. 1271. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 96–165, § 6
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1461](https://www.govinfo.gov/link/statute/112/1461).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 220109 36:1306 (last sentence). Dec. 29, 1979, Pub. L. 96–165, § 6 (last sentence), 93 Stat. 1271.

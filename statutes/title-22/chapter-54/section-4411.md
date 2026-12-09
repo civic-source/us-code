@@ -3,9 +3,9 @@ title: "Section 4411 - Findings; statement of purposes"
 usc_title: 22
 usc_section: "4411"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4411"
-generated_at: "2026-11-23T21:25:58.645Z"
+generated_at: "2026-12-06T16:16:14.227Z"
 status: "active"
 ---
 
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 98–164, title V, § 502](https://www.govinfo.gov/link/plaw/98/public/164), Nov. 22, 1983, [97 Stat. 1039](https://www.govinfo.gov/link/statute/97/1039).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 98–164, title V, § 501, Nov. 22, 1983, 97 Stat. 1039, provided that: “This title [enacting this subchapter] may be cited as the ‘National Endowment for Democracy Act’.”

@@ -3,29 +3,25 @@ title: "Section 22103 - Governing body"
 usc_title: 36
 usc_section: "22103"
 chapter: 221
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 22103"
-generated_at: "2026-11-23T21:26:13.531Z"
+generated_at: "2026-12-06T16:16:29.931Z"
 status: "active"
 ---
 
 # § 22103. Governing body
 
-- **(a)**
+- **(a)** Executive Council.—
   - **(1)** The executive council is the governing body of the corporation. However, the council is subject to the directions of the corporation at its annual meetings and at any other meeting called under the constitution, bylaws, or regulations of the corporation.
   - **(2)** The council consists of a president, an honorary president, a number of vice presidents and honorary vice presidents as provided in the constitution, a secretary, a treasurer, and at least 24 additional individuals.
-- **(b)** The officers of the corporation and one-third of the other members of the council shall be elected at each annual meeting of the corporation. However, the constitution may authorize the council—
+- **(b)** Election and Terms.— The officers of the corporation and one-third of the other members of the council shall be elected at each annual meeting of the corporation. However, the constitution may authorize the council—
   - **(1)** to elect the secretary and the treasurer of the corporation for specified terms; and
   - **(2)** to fill vacancies until the next annual meeting.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 22103 | 36:343. | Sept. 20, 1950, ch. 958, § 3 , 64 Stat. 870 . |
+| 22103 | 36:343. | Sept. 20, 1950, ch. 958, § 3, 64 Stat. 870. |
 
-
-Executive Council
-
-Election and Terms
 
 Historical and Revision Notes
 
@@ -38,3 +34,7 @@ Sept. 20, 1950, ch. 958, § 3
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1300](https://www.govinfo.gov/link/statute/112/1300).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 22103 36:343. Sept. 20, 1950, ch. 958, § 3, 64 Stat. 870. The words “The number of members of the executive council shall initially be forty-four, and the members of the said council shall initially be the persons whose names and addresses are set forth in section 341 of this title” are omitted as obsolete.

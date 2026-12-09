@@ -3,11 +3,16 @@ title: "Section 1758 - Omitted"
 usc_title: 25
 usc_section: "1758"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 1758"
-generated_at: "2026-11-23T21:25:54.639Z"
+generated_at: "2026-12-06T16:16:10.272Z"
 status: "omitted"
 ---
 
 # § 1758. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 98–134, § 9, Oct. 18, 1983, 97 Stat. 855, which related to extension of Federal recognition and privileges, was omitted from the Code as being of special and not general application.

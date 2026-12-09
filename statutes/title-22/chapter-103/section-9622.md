@@ -3,16 +3,16 @@ title: "Section 9622 - Terms and conditions"
 usc_title: 22
 usc_section: "9622"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9622"
-generated_at: "2026-11-23T21:25:58.782Z"
+generated_at: "2026-12-06T16:16:14.450Z"
 status: "active"
 ---
 
 # § 9622. Terms and conditions
 
-- **(a)** Except as provided in subsection (b), support provided by the Corporation under this subchapter shall be on such terms and conditions as the Corporation may prescribe.
-- **(b)** The following requirements apply to support provided by the Corporation under this subchapter:
+- **(a)** In general Except as provided in subsection (b), support provided by the Corporation under this subchapter shall be on such terms and conditions as the Corporation may prescribe.
+- **(b)** Requirements The following requirements apply to support provided by the Corporation under this subchapter:
   - **(1)** The Corporation shall provide support using authorities under this subchapter only if it is necessary—
     - **(A)** to alleviate a credit market imperfection; or
     - **(B)** to achieve specified development or foreign policy objectives of the United States Government by providing support in the most efficient way to meet those objectives on a case-by-case basis.
@@ -31,13 +31,13 @@ status: "active"
     - **(B)** the loan qualified for the guaranty; and
     - **(C)** but for fraud or material misrepresentation by the holder of the guaranty, the guaranty is presumed to be valid, legal, and enforceable.
   - **(9)** The Corporation shall prescribe explicit standards for use in periodically assessing the credit risk of new and existing direct loans or guaranteed loans.
-  - **(10)** The Corporation may not make loans or loan guaranties except to the extent that budget authority to cover the costs of the loans or guaranties is provided in advance in an appropriations Act, as required by section 661c of title 2 .
+  - **(10)** The Corporation may not make loans or loan guaranties except to the extent that budget authority to cover the costs of the loans or guaranties is provided in advance in an appropriations Act, as required by section 661c of title 2.
   - **(11)** The Corporation shall rely upon specific standards to assess the developmental and strategic value of projects for which it provides support and should only provide the minimum level of support necessary in order to support such projects.
   - **(12)** Any loan or loan guaranty made by the Corporation should be provided on a senior basis or pari passu with other senior debt unless there is a substantive policy rationale to provide such support otherwise.
-- **(c)**
-  - **(1)** The Corporation shall ensure that terms, conditions, penalties, rules for collections practices, and other finance administration policies that govern Corporation-backed lending, guarantees and other financial instruments through intermediaries are consistent with industry best practices and the Corporation’s rules with respect to direct lending to its clients.
-  - **(2)** The Corporation shall develop required truth in lending rules, guidelines, and related implementing policies and practices to govern secondary lending through intermediaries and shall report such policies and practices to the appropriate committees not later than 180 days of 1 1 So in original. The word “of” probably should be “after”. December 18, 2025 , with annual updates, as needed, thereafter.
-  - **(3)** In developing such policies and practices required by paragraph (2), the Corporation shall—
+- **(c)** Best practices to prevent usurious or abusive lending by intermediaries
+  - **(1)** In general The Corporation shall ensure that terms, conditions, penalties, rules for collections practices, and other finance administration policies that govern Corporation-backed lending, guarantees and other financial instruments through intermediaries are consistent with industry best practices and the Corporation’s rules with respect to direct lending to its clients.
+  - **(2)** Truth in lending policies The Corporation shall develop required truth in lending rules, guidelines, and related implementing policies and practices to govern secondary lending through intermediaries and shall report such policies and practices to the appropriate committees not later than 180 days of 1 1 So in original. The word “of” probably should be “after”. December 18, 2025, with annual updates, as needed, thereafter.
+  - **(3)** Policy development requirements In developing such policies and practices required by paragraph (2), the Corporation shall—
     - **(A)** take into account any particular vulnerabilities generally faced by potential applicants or recipients of microlending and other forms of microfinance, such as lack of experience with lending or lack of financial literacy;
     - **(B)** develop and apply, generally, rules and terms to ensure Corporation-backed lending through an intermediary does not carry excessively punitive or disproportionate penalties for customers in default;
     - **(C)** ensure that such policies and practices include effective safeguards to prevent usurious or abusive lending by intermediaries, including in the provision of microfinance; and
@@ -47,8 +47,15 @@ status: "active"
       - **(iii)** the procedures and potential penalties or forfeitures in case of default;
       - **(iv)** information on privacy and personal data protection; and
       - **(v)** any other information that the Corporation determines is needed to inform the borrower of the material terms of the loan.
-  - **(4)** The Corporation shall establish appropriate auditing mechanisms to oversee and monitor secondary lending provided through intermediaries in partner countries and include in each annual report to Congress required under paragraph (2) a summary of the results of such audits.
+  - **(4)** Audit requirements The Corporation shall establish appropriate auditing mechanisms to oversee and monitor secondary lending provided through intermediaries in partner countries and include in each annual report to Congress required under paragraph (2) a summary of the results of such audits.
 
 ## Source Credit
 
 *([Pub. L. 115–254, div. F, title II, § 1422](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3497](https://www.govinfo.gov/link/statute/132/3497); [Pub. L. 119–60, div. H, title LXXXVII, § 8743](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1962](https://www.govinfo.gov/link/statute/139/1962).)*
+
+## Notes
+
+1 So in original. The word “of” probably should be “after”.
+Termination of Section For termination of section on Dec. 31, 2031, see section 9624 of this title.
+Editorial Notes
+Amendments 2025—Subsec. (b)(3). Pub. L. 119–60, § 8743(1), added par. (3) and struck out former par. (3) which read as follows: “The Corporation shall, with respect to providing any loan guaranty to a project, require the parties to the project to bear the risk of loss in an amount equal to at least 20 percent of the guaranteed support by the Corporation in the project.” Subsec. (c). Pub. L. 119–60, § 8743(2), added subsec. (c).

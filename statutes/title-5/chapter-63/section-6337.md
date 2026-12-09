@@ -3,9 +3,9 @@ title: "Section 6337 - Accrual of leave"
 usc_title: 5
 usc_section: "6337"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6337"
-generated_at: "2026-11-23T21:25:23.329Z"
+generated_at: "2026-12-06T16:15:41.256Z"
 status: "active"
 ---
 
@@ -33,3 +33,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–566, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/566), Oct. 31, 1988, [102 Stat. 2837](https://www.govinfo.gov/link/statute/102/2837); amended [Pub. L. 103–103, § 4](https://www.govinfo.gov/link/plaw/103/public/103), Oct. 8, 1993, [107 Stat. 1022](https://www.govinfo.gov/link/statute/107/1022).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsecs. (c), (d). Pub. L. 103–103 amended subsec. (c) generally and added subsec. (d). Prior to amendment, subsec. (c) read as follows: “(1) Any annual or sick leave accrued by an employee under this section shall be transferred to the appropriate leave account of such employee under subchapter I, effective as of the beginning of the first applicable pay period beginning after the date on which the employee’s medical emergency terminates as described in paragraph (1) or (2) of section 6335(a). “(2) If the employee’s medical emergency terminates as described in section 6335(a)(3), no leave shall be credited to such employee under this section.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–103 effective as of the 120th day after Oct. 8, 1993, or such earlier date as the Office of Personnel Management may by regulation prescribe, see section 6 of Pub. L. 103–103, set out as a note under section 6331 of this title.

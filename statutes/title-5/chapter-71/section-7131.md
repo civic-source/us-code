@@ -3,9 +3,9 @@ title: "Section 7131 - Official time"
 usc_title: 5
 usc_section: "7131"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 7131"
-generated_at: "2026-11-23T21:25:23.336Z"
+generated_at: "2026-12-06T16:15:41.270Z"
 status: "active"
 ---
 
@@ -18,6 +18,16 @@ status: "active"
   - **(1)** any employee representing an exclusive representative, or
   - **(2)** in connection with any other matter covered by this chapter, any employee in an appropriate unit represented by an exclusive representative,
 
+  shall be granted official time in any amount the agency and the exclusive representative involved agree to be reasonable, necessary, and in the public interest.
+
+
 ## Source Credit
 
 *(Added [Pub. L. 95–454, title VII, § 701](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1214](https://www.govinfo.gov/link/statute/92/1214).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as an Effective Date of 1978 Amendment note under section 1101 of this title.
+Executive Documents
+Executive Order No. 13837 Ex. Ord. No. 13837, May 25, 2018, 83 F.R. 25335, which limited the use of taxpayer-funded union time by Federal employees in representing labor organizations and performing other non-agency business, was revoked by Ex. Ord. No. 14003, § 3(b), Jan. 22, 2021, 86 F.R. 7231, set out in a note under section 3301 of this title. [Ex. Ord. No. 13837, formerly set out above, construed to be amended to the extent necessary, by Memorandum of President of the United States, Oct. 11, 2019, 84 F.R. 56095, set out as a note under section 7101 of this title.]

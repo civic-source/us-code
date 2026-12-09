@@ -3,38 +3,36 @@ title: "Section 6354 - Pilot program relating to use of proceeds of disposal or 
 usc_title: 10
 usc_section: "6354"
 chapter: 608
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6354"
-generated_at: "2026-11-23T21:25:32.831Z"
+generated_at: "2026-12-06T16:15:51.517Z"
 status: "active"
 ---
 
 # § 6354. Pilot program relating to use of proceeds of disposal or utilization of certain department of energy assets
 
-- **(a)** The purpose of this section is to encourage the Secretary of Energy to dispose of or otherwise utilize certain assets of the Department of Energy by making available to the Secretary the proceeds of such disposal or utilization for purposes of defraying the costs of such disposal or utilization.
-- **(b)**
-  - **(1)** Notwithstanding section 3302 of title 31 , the Secretary may retain from the proceeds of the sale, lease, or disposal of an asset under subsection (c) an amount equal to the cost of the sale, lease, or disposal of the asset. The Secretary shall utilize amounts retained under this paragraph to defray the cost of the sale, lease, or disposal.
+- **(a)** Purpose.— The purpose of this section is to encourage the Secretary of Energy to dispose of or otherwise utilize certain assets of the Department of Energy by making available to the Secretary the proceeds of such disposal or utilization for purposes of defraying the costs of such disposal or utilization.
+- **(b)** Use of Proceeds to Defray Costs.—
+  - **(1)** Notwithstanding section 3302 of title 31, the Secretary may retain from the proceeds of the sale, lease, or disposal of an asset under subsection (c) an amount equal to the cost of the sale, lease, or disposal of the asset. The Secretary shall utilize amounts retained under this paragraph to defray the cost of the sale, lease, or disposal.
   - **(2)** For purposes of paragraph (1), the cost of a sale, lease, or disposal shall include—
     - **(A)** the cost of administering the sale, lease, or disposal;
     - **(B)** the cost of recovering or preparing the asset concerned for the sale, lease, or disposal; and
     - **(C)** any other cost associated with the sale, lease, or disposal.
-- **(c)** Subsection (b) applies to the following transactions:
+- **(c)** Covered Transactions.— Subsection (b) applies to the following transactions:
   - **(1)** The sale of heavy water at the Savannah River Site, South Carolina, that is under the jurisdiction of the Defense Environmental Management Program.
   - **(2)** The sale of precious metals that are under the jurisdiction of the Defense Environmental Management Program.
   - **(3)** The lease of buildings and other facilities located at the Hanford Reservation, Washington, that are under the jurisdiction of the Defense Environmental Management Program.
   - **(4)** The lease of buildings and other facilities located at the Savannah River Site that are under the jurisdiction of the Defense Environmental Management Program.
   - **(5)** The disposal of equipment and other personal property located at the Rocky Flats Defense Environmental Technology Site, Colorado, that is under the jurisdiction of the Defense Environmental Management Program.
   - **(6)** The disposal of materials at the National Electronics Recycling Center, Oak Ridge, Tennessee that are under the jurisdiction of the Defense Environmental Management Program.
-- **(d)** Nothing in this section shall be construed to limit the application of subchapter II of chapter 5 and section 549 of title 40 to the disposal of equipment and other personal property covered by this section.
-
-Purpose
-
-Use of Proceeds to Defray Costs
-
-Covered Transactions
-
-Applicability of Disposal Authority
+- **(d)** Applicability of Disposal Authority.— Nothing in this section shall be construed to limit the application of subchapter II of chapter 5 and section 549 of title 40 to the disposal of equipment and other personal property covered by this section.
 
 ## Source Credit
 
 *(Added and amended [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), (d)(2)(B), Dec. 18, 2025, [139 Stat. 1454](https://www.govinfo.gov/link/statute/139/1454), 1462.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 2813 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(1).
+Amendments 2025—Pub. L. 119–60, § 3111(d)(2)(B), realigned margins.

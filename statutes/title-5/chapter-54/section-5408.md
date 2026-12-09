@@ -3,9 +3,9 @@ title: "Section 5408 - Appropriations"
 usc_title: 5
 usc_section: "5408"
 chapter: 54
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5408"
-generated_at: "2026-11-23T21:25:23.262Z"
+generated_at: "2026-12-06T16:15:41.165Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There is authorized to be appropriated $500,000,000 for fiscal year 2004, and, f
 ## Source Credit
 
 *(Added [Pub. L. 108–136, div. A, title XI, § 1129(a)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1645](https://www.govinfo.gov/link/statute/117/1645).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 5408 to 5410 were repealed by Pub. L. 103–89, § 3(a)(1), (c), Sept. 30, 1993, 107 Stat. 981, 983, effective Nov. 1, 1993. Section 5408, added Pub. L. 98–615, title II, § 201(a), Nov. 8, 1984, 98 Stat. 3214, required annual reports by Office of Personnel Management. Section 5409, added Pub. L. 98–615, title II, § 201(a), Nov. 8, 1984, 98 Stat. 3214, directed Office of Personnel Management to prescribe regulations. Section 5410, added Pub. L. 98–615, title II, § 201(a), Nov. 8, 1984, 98 Stat. 3214; amended Pub. L. 101–103, § 2, Sept. 30, 1989, 103 Stat. 670; Pub. L. 102–22, § 2(c), Mar. 28, 1991, 105 Stat. 71; Pub. L. 103–89, § 2, Sept. 30, 1993, 107 Stat. 981, related to termination of chapter and accompanying regulations.

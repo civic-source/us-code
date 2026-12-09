@@ -3,16 +3,16 @@ title: "Section 1533 - Removal court procedure"
 usc_title: 8
 usc_section: "1533"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1533"
-generated_at: "2026-11-23T21:25:25.206Z"
+generated_at: "2026-12-06T16:15:44.004Z"
 status: "active"
 ---
 
 # § 1533. Removal court procedure
 
-- **(a)**
-  - **(1)** In any case in which the Attorney General has classified information that an alien is an alien terrorist, the Attorney General may seek removal of the alien under this subchapter by filing an application with the removal court that contains—
+- **(a)** Application
+  - **(1)** In general In any case in which the Attorney General has classified information that an alien is an alien terrorist, the Attorney General may seek removal of the alien under this subchapter by filing an application with the removal court that contains—
     - **(A)** the identity of the attorney in the Department of Justice making the application;
     - **(B)** a certification by the Attorney General or the Deputy Attorney General that the application satisfies the criteria and requirements of this section;
     - **(C)** the identity of the alien for whom authorization for the removal proceeding is sought; and
@@ -20,18 +20,25 @@ status: "active"
       - **(i)** the alien is an alien terrorist;
       - **(ii)** the alien is physically present in the United States; and
       - **(iii)** with respect to such alien, removal under subchapter II would pose a risk to the national security of the United States.
-  - **(2)** An application under this section shall be submitted ex parte and in camera, and shall be filed under seal with the removal court.
-- **(b)** The Attorney General may dismiss a removal action under this subchapter at any stage of the proceeding.
-- **(c)**
-  - **(1)** In determining whether to grant an application under this section, a single judge of the removal court may consider, ex parte and in camera, in addition to the information contained in the application—
+  - **(2)** Filing An application under this section shall be submitted ex parte and in camera, and shall be filed under seal with the removal court.
+- **(b)** Right to dismiss The Attorney General may dismiss a removal action under this subchapter at any stage of the proceeding.
+- **(c)** Consideration of application
+  - **(1)** Basis for decision In determining whether to grant an application under this section, a single judge of the removal court may consider, ex parte and in camera, in addition to the information contained in the application—
     - **(A)** other information, including classified information, presented under oath or affirmation; and
     - **(B)** testimony received in any hearing on the application, of which a verbatim record shall be kept.
-  - **(2)** The judge shall issue an order granting the application, if the judge finds that there is probable cause to believe that—
+  - **(2)** Approval of order The judge shall issue an order granting the application, if the judge finds that there is probable cause to believe that—
     - **(A)** the alien who is the subject of the application has been correctly identified and is an alien terrorist present in the United States; and
     - **(B)** removal under subchapter II would pose a risk to the national security of the United States.
-  - **(3)** If the judge denies the order requested in the application, the judge shall prepare a written statement of the reasons for the denial, taking all necessary precautions not to disclose any classified information contained in the Government’s application.
-- **(d)** If an order is issued under this section granting an application, the rights of the alien regarding removal and expulsion shall be governed solely by this subchapter, and except as they are specifically referenced in this subchapter, no other provisions of this chapter shall be applicable.
+  - **(3)** Denial of order If the judge denies the order requested in the application, the judge shall prepare a written statement of the reasons for the denial, taking all necessary precautions not to disclose any classified information contained in the Government’s application.
+- **(d)** Exclusive provisions If an order is issued under this section granting an application, the rights of the alien regarding removal and expulsion shall be governed solely by this subchapter, and except as they are specifically referenced in this subchapter, no other provisions of this chapter shall be applicable.
 
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title V, § 503, as added [Pub. L. 104–132, title IV, § 401(a)](https://www.govinfo.gov/link/plaw/104/public/132), Apr. 24, 1996, [110 Stat. 1259](https://www.govinfo.gov/link/statute/110/1259).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (d), was in the original, “this Act”, meaning act June 27, 1952, ch. 477, 66 Stat. 163, known as the Immigration and Nationality Act, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Abolition of Immigration and Naturalization Service and Transfer of Functions For abolition of Immigration and Naturalization Service, transfer of functions, and treatment of related references, see note set out under section 1551 of this title.

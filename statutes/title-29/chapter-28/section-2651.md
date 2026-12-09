@@ -3,17 +3,24 @@ title: "Section 2651 - Effect on other laws"
 usc_title: 29
 usc_section: "2651"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2651"
-generated_at: "2026-11-23T21:26:02.318Z"
+generated_at: "2026-12-06T16:16:17.864Z"
 status: "active"
 ---
 
 # § 2651. Effect on other laws
 
-- **(a)** Nothing in this Act or any amendment made by this Act shall be construed to modify or affect any Federal or State law prohibiting discrimination on the basis of race, religion, color, national origin, sex, age, or disability.
-- **(b)** Nothing in this Act or any amendment made by this Act shall be construed to supersede any provision of any State or local law that provides greater family or medical leave rights than the rights established under this Act or any amendment made by this Act.
+- **(a)** Federal and State antidiscrimination laws Nothing in this Act or any amendment made by this Act shall be construed to modify or affect any Federal or State law prohibiting discrimination on the basis of race, religion, color, national origin, sex, age, or disability.
+- **(b)** State and local laws Nothing in this Act or any amendment made by this Act shall be construed to supersede any provision of any State or local law that provides greater family or medical leave rights than the rights established under this Act or any amendment made by this Act.
 
 ## Source Credit
 
 *([Pub. L. 103–3, title IV, § 401](https://www.govinfo.gov/link/plaw/103/public/3), Feb. 5, 1993, [107 Stat. 26](https://www.govinfo.gov/link/statute/107/26).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is Pub. L. 103–3, Feb. 5, 1993, 107 Stat. 6, known as the Family and Medical Leave Act of 1993, which enacted this chapter, sections 60m and 60n of Title 2, The Congress, and sections 6381 to 6387 of Title 5, Government Organization and Employees, amended section 2105 of Title 5, and enacted provisions set out as notes under section 2601 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2601 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 6 months after Feb. 5, 1993, see section 405(b)(1) of Pub. L. 103–3, set out as a note under section 2601 of this title.

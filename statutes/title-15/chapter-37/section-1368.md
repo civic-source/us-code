@@ -3,16 +3,16 @@ title: "Section 1368 - Records"
 usc_title: 15
 usc_section: "1368"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1368"
-generated_at: "2026-11-23T21:25:39.820Z"
+generated_at: "2026-12-06T16:15:58.413Z"
 status: "active"
 ---
 
 # § 1368. Records
 
-- **(a)** Each recipient of a grant under this chapter shall keep such records as the Secretary shall prescribe, including records which fully disclose the amount and the disposition of such grant, the total cost of the related approved program, the amount and nature of the cost of the program supplied by other sources, and such other records as will facilitate an effective audit.
-- **(b)** The Secretary and the Comptroller General of the United States, or any of their duly authorized representatives, shall have access to any books, documents, papers, and records of the recipient that are pertinent to amounts received under this chapter.
+- **(a)** Grant recipients Each recipient of a grant under this chapter shall keep such records as the Secretary shall prescribe, including records which fully disclose the amount and the disposition of such grant, the total cost of the related approved program, the amount and nature of the cost of the program supplied by other sources, and such other records as will facilitate an effective audit.
+- **(b)** Access to records of recipients The Secretary and the Comptroller General of the United States, or any of their duly authorized representatives, shall have access to any books, documents, papers, and records of the recipient that are pertinent to amounts received under this chapter.
 
 ## Source Credit
 

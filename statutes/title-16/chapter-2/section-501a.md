@@ -3,11 +3,16 @@ title: "Section 501a - Omitted"
 usc_title: 16
 usc_section: "501a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 501a"
-generated_at: "2026-11-23T21:25:51.652Z"
+generated_at: "2026-12-06T16:16:07.194Z"
 status: "omitted"
 ---
 
 # § 501a. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, acts June 30, 1939, ch. 253, title I, 53 Stat. 956; June 25, 1940, ch. 421, 54 Stat. 547, related to the evaluation of receipts for sections 500 and 501 of this title. See sections 500 and 501 of this title.

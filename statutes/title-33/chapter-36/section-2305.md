@@ -3,9 +3,9 @@ title: "Section 2305 - Use of FMHA funds"
 usc_title: 33
 usc_section: "2305"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2305"
-generated_at: "2026-11-23T21:26:11.440Z"
+generated_at: "2026-12-06T16:16:27.545Z"
 status: "active"
 ---
 

@@ -3,16 +3,16 @@ title: "Section 8480 - Policy on sexual harassment and sexual violence"
 usc_title: 10
 usc_section: "8480"
 chapter: 853
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8480"
-generated_at: "2026-11-23T21:25:32.926Z"
+generated_at: "2026-12-06T16:15:51.695Z"
 status: "active"
 ---
 
 # § 8480. Policy on sexual harassment and sexual violence
 
-- **(a)** Under guidance prescribed by the Secretary of Defense, the Secretary of the Navy shall direct the Superintendent of the Naval Academy to prescribe a policy on sexual harassment and sexual violence applicable to the midshipmen and other personnel of the Naval Academy.
-- **(b)** The policy on sexual harassment and sexual violence prescribed under this section shall include specification of the following:
+- **(a)** Required Policy.— Under guidance prescribed by the Secretary of Defense, the Secretary of the Navy shall direct the Superintendent of the Naval Academy to prescribe a policy on sexual harassment and sexual violence applicable to the midshipmen and other personnel of the Naval Academy.
+- **(b)** Matters To Be Specified in Policy.— The policy on sexual harassment and sexual violence prescribed under this section shall include specification of the following:
   - **(1)** Programs to promote awareness of the incidence of rape, acquaintance rape, and other sexual offenses of a criminal nature that involve midshipmen or other Academy personnel.
   - **(2)** Procedures that a midshipman should follow in the case of an occurrence of sexual harassment or sexual violence, including—
     - **(A)** if the midshipman chooses to report an occurrence of sexual harassment or sexual violence, a specification of the person or persons to whom the alleged offense should be reported and the options for confidential reporting;
@@ -21,7 +21,7 @@ status: "active"
   - **(3)** Procedures for disciplinary action in cases of alleged criminal sexual assault involving a midshipman or other Academy personnel.
   - **(4)** Any other sanction authorized to be imposed in a substantiated case of sexual harassment or sexual violence involving a midshipman or other Academy personnel in rape, acquaintance rape, or any other criminal sexual offense, whether forcible or nonforcible.
   - **(5)** Required training on the policy for all midshipmen and other Academy personnel, including the specific training required for personnel who process allegations of sexual harassment or sexual violence involving Academy personnel.
-- **(c)**
+- **(c)** Annual Assessment.—
   - **(1)** The Secretary of Defense, through the Secretary of the Navy, shall direct the Superintendent to conduct at the Academy during each Academy program year an assessment, to be administered by the Department of Defense, to determine the effectiveness of the policies, training, and procedures of the Academy with respect to sexual harassment and sexual violence involving Academy personnel.
   - **(2)** For the assessment at the Academy under paragraph (1) with respect to an Academy program year that begins in an odd-numbered calendar year, the Secretary of the Navy shall conduct a survey, to be administered by the Department of Defense, of Academy personnel—
     - **(A)** to measure—
@@ -36,7 +36,7 @@ status: "active"
     - **(A)** The Secretary of Defense may postpone the conduct of an assessment under this subsection if the Secretary determines that conducting such assessment is not practicable due to a war or national emergency declared by the President or Congress.
     - **(B)** The Secretary of Defense shall ensure that an assessment postponed under subparagraph (A) is conducted as soon as practicable after the end of the period of war or national emergency concerned, or earlier if the Secretary determines appropriate.
     - **(C)** The Secretary of Defense shall notify Congress of a determination under subparagraph (A) not later than 30 days after the date on which the Secretary makes such determination.
-- **(d)**
+- **(d)** Annual Report.—
   - **(1)** The Secretary of the Navy shall direct the Superintendent of the Naval Academy to submit to the Secretary a report on sexual harassment and sexual violence involving midshipmen or other personnel at the Academy for each Academy program year.
   - **(2)** Each report under paragraph (1) shall include, for the Academy program year covered by the report, the following:
     - **(A)** The number of sexual assaults, rapes, and other sexual offenses involving midshipmen or other Academy personnel that have been reported to Naval Academy officials during the program year and, of those reported cases, the number that have been substantiated.
@@ -46,7 +46,7 @@ status: "active"
   - **(4)**
     - **(A)** The Secretary of the Navy shall transmit to the Secretary of Defense, and to the Board of Visitors of the Naval Academy, each report received by the Secretary under this subsection, together with the Secretary’s comments on the report.
     - **(B)** The Secretary of Defense shall transmit each such report, together with the Secretary’s comments on the report, to the Committee on Armed Services of the Senate and the Committee on Armed Services of the House of Representatives.
-- **(e)**
+- **(e)** Consideration of Request for Transfer of a Midshipman Who Is the Victim of a Sexual Assault or Related Offense.—
   - **(1)** The Secretary of the Navy shall provide for timely consideration of and action on a request submitted by a midshipman appointed to the United States Naval Academy who is the victim of an alleged sexual assault or other offense covered by section 920, 920c, or 930 of this title (article 120, 120c, or 130 of the Uniform Code of Military Justice) for transfer to another military service academy or to enroll in a Senior Reserve Officers’ Training Corps program affiliated with another institution of higher education.
   - **(2)** The Secretary of the Navy shall prescribe regulations to carry out this subsection, within guidelines provided by the Secretary of Defense that—
     - **(A)** provide that the Superintendent of the United States Naval Academy shall ensure that any midshipman who has been appointed to the United States Naval Academy and who is a victim of an alleged sexual assault or other offense referred to in paragraph (1), is informed of the right to request a transfer pursuant to this section, and that any formal request submitted by a midshipman is processed as expeditiously as practicable through the chain of command for review and action by the Superintendent;
@@ -62,16 +62,18 @@ status: "active"
   - **(4)** The Secretary concerned shall ensure that all records of any request, determination, transfer, or other action under this subsection remain confidential, consistent with applicable law and regulation.
   - **(5)** A midshipman who transfers under this subsection may retain the midshipman’s appointment to the United States Naval Academy or may be appointed to the military service academy to which the midshipman transfers without regard to the limitations and requirements set forth in sections 7442, 8454, and 9442 of this title.
 
-Required Policy
-
-Matters To Be Specified in Policy
-
-Annual Assessment
-
-Annual Report
-
-Consideration of Request for Transfer of a Midshipman Who Is the Victim of a Sexual Assault or Related Offense
-
 ## Source Credit
 
 *(Added [Pub. L. 109–364, div. A, title V, § 532(a)(2)](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2201](https://www.govinfo.gov/link/statute/120/2201), § 6980; renumbered § 8480, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836); amended [Pub. L. 116–92, div. A, title V, § 555(b)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1389](https://www.govinfo.gov/link/statute/133/1389); [Pub. L. 116–283, div. A, title V, § 552(b)(2)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 3632](https://www.govinfo.gov/link/statute/134/3632).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (c)(3). Pub. L. 116–283 added par. (3). 2019—Subsec. (e). Pub. L. 116–92 added subsec. (e). 2018—Pub. L. 115–232 renumbered section 6980 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Termination of Reporting Requirements For termination, effective Dec. 31, 2021, of provisions in subsec. (d)(4)(B) of this section requiring submittal of annual report to Congress, see section 1061 of Pub. L. 114–328, set out as a note under section 111 of this title.
+Policy for Military Service Academies on Separation of Alleged Victims and Alleged Perpetrators in Incidents of Sexual Assault Secretary of Defense to consult with Secretaries of the military departments and Superintendent of each military service academy and prescribe in regulations a policy that allows a cadet or midshipman of a military service academy who is the alleged victim or alleged perpetrator of a sexual assault to complete their course of study at the academy with minimal disruption and does not preclude the academy from taking other administrative or disciplinary action, see section 539 of Pub. L. 116–283, set out as a note under section 7461 of this title.
+Applicability of Sexual Assault Prevention and Response and Related Military Justice Enhancements to Military Service Academies Secretary of the military department concerned to ensure that the provisions of title XVII of Pub. L. 113–66 and subtitle D of title V of div. A of Pub. L. 113–291 apply to the United States Military Academy, the Naval Academy, and the Air Force Academy, as applicable, see section 552(a) of Pub. L. 113—291, set out as a note under section 7461 of this title.
+Prevention of Sexual Assault at Military Service Academies Secretary of Defense to ensure that military service academy curricula include honor, respect, and character development pertaining to prevention of sexual assault in the Armed Forces; training provided within 14 days after a new cadet or midshipman arrives at the academy and repeated annually, see section 1746 of Pub. L. 113–66, set out as a note under section 7461 of this title.
+Further Information From Cadets and Midshipmen at the Service Academies on Sexual Assault and Sexual Harassment Issues Secretary of a military department to provide for focus groups to ascertain information relating to sexual assault and sexual harassment issues in any year in which the Secretary is not required by law to conduct a survey on such matters at the service academy under the Secretary’s jurisdiction and to include such information in the Secretary’s annual report to Congress, see section 532(b) of Pub. L. 109–364, set out as a note under section 7461 of this title.

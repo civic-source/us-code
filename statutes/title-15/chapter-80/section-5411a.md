@@ -3,19 +3,19 @@ title: "Section 5411a - Certification and accreditation"
 usc_title: 15
 usc_section: "5411a"
 chapter: 80
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 5411a"
-generated_at: "2026-11-23T21:25:40.012Z"
+generated_at: "2026-12-06T16:15:58.658Z"
 status: "active"
 ---
 
 # § 5411a. Certification and accreditation
 
-- **(a)** A person publishing a document setting forth guidance or requirements for the certification of manufacturing systems as fastener quality assurance systems by an accredited third party may petition the Director to approve such document for use as described in section 5402(7)(B)(iii)(I) of this title . The Director shall act upon a petition within 180 days after its filing, and shall approve such petition if the document provides equal or greater rigor and reliability as compared to ISO/IEC Guide 62.
-- **(b)** A person publishing a document setting forth guidance or requirements for the approval of accreditation bodies to accredit third parties described in subsection (a) may petition the Director to approve such document for use as described in section 5402(7)(B)(iii)(I) of this title . The Director shall act upon a petition within 180 days after its filing, and shall approve such petition if the document provides equal or greater rigor and reliability as compared to ISO/IEC Guide 61.
-- **(c)** A person publishing a document setting forth guidance or requirements for the accreditation of laboratories may petition the Director to approve such document for use as described in section 5402(1)(A) of this title . The Director shall act upon a petition within 180 days after its filing, and shall approve such petition if the document provides equal or greater rigor and reliability as compared to ISO/IEC Guide 25.
-- **(d)** A person publishing a document setting forth guidance or requirements for the approval of accreditation bodies to accredit laboratories may petition the Director to approve such document for use as described in section 5402(1)(B) of this title . The Director shall act upon a petition within 180 days after its filing, and shall approve such petition if the document provides equal or greater rigor and reliability as compared to ISO/IEC Guide 58. In addition to any other voluntary laboratory accreditation programs that may be established by private sector persons, the Director shall establish a National Voluntary Laboratory Accreditation Program, for the accreditation of laboratories as described in section 5402(1)(B) of this title , that meets the requirements of ISO/IEC Guide 58 (or another document approved by the Director under this subsection), including revisions from time-to-time.
-- **(e)**
+- **(a)** Certification A person publishing a document setting forth guidance or requirements for the certification of manufacturing systems as fastener quality assurance systems by an accredited third party may petition the Director to approve such document for use as described in section 5402(7)(B)(iii)(I) of this title. The Director shall act upon a petition within 180 days after its filing, and shall approve such petition if the document provides equal or greater rigor and reliability as compared to ISO/IEC Guide 62.
+- **(b)** Accreditation A person publishing a document setting forth guidance or requirements for the approval of accreditation bodies to accredit third parties described in subsection (a) may petition the Director to approve such document for use as described in section 5402(7)(B)(iii)(I) of this title. The Director shall act upon a petition within 180 days after its filing, and shall approve such petition if the document provides equal or greater rigor and reliability as compared to ISO/IEC Guide 61.
+- **(c)** Laboratory accreditation A person publishing a document setting forth guidance or requirements for the accreditation of laboratories may petition the Director to approve such document for use as described in section 5402(1)(A) of this title. The Director shall act upon a petition within 180 days after its filing, and shall approve such petition if the document provides equal or greater rigor and reliability as compared to ISO/IEC Guide 25.
+- **(d)** Approval of accreditation bodies A person publishing a document setting forth guidance or requirements for the approval of accreditation bodies to accredit laboratories may petition the Director to approve such document for use as described in section 5402(1)(B) of this title. The Director shall act upon a petition within 180 days after its filing, and shall approve such petition if the document provides equal or greater rigor and reliability as compared to ISO/IEC Guide 58. In addition to any other voluntary laboratory accreditation programs that may be established by private sector persons, the Director shall establish a National Voluntary Laboratory Accreditation Program, for the accreditation of laboratories as described in section 5402(1)(B) of this title, that meets the requirements of ISO/IEC Guide 58 (or another document approved by the Director under this subsection), including revisions from time-to-time.
+- **(e)** Affirmation
   - **(1)** An accreditation body accrediting third parties who certify manufacturing systems as fastener quality assurance systems as described in section 5402(7)(B)(iii)(I) of this title shall affirm to the Director that it meets the requirements of ISO/IEC Guide 61 (or another document approved by the Director under subsection (b)), including revisions from time-to-time.
   - **(2)** An accreditation body accrediting laboratories as described in section 5402(1)(B) of this title shall affirm to the Director that it meets the requirements of ISO/IEC Guide 58 (or another document approved by the Director under subsection (d)), including revisions from time-to-time.
   - **(3)** An affirmation required under paragraph (1) or (2) shall take the form of a self-declaration that the accreditation body meets the requirements of the applicable Guide, signed by an authorized representative of the accreditation body, without requirement for accompanying documentation. Any such affirmation shall be considered to be a continuous affirmation that the accreditation body meets the requirements of the applicable Guide, unless and until the affirmation is withdrawn by the accreditation body.
@@ -23,3 +23,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–592, § 10](https://www.govinfo.gov/link/plaw/101/public/592), as added [Pub. L. 106–34, § 10](https://www.govinfo.gov/link/plaw/106/public/34), June 8, 1999, [113 Stat. 123](https://www.govinfo.gov/link/statute/113/123).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 10 of Pub. L. 101–592 was renumbered section 7 and is classified to section 5409 of this title.

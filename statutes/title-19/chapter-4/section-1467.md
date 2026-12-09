@@ -3,9 +3,9 @@ title: "Section 1467 - Special inspection, examination, and search"
 usc_title: 19
 usc_section: "1467"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1467"
-generated_at: "2026-11-23T21:25:42.712Z"
+generated_at: "2026-12-06T16:16:01.491Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ Whenever a vessel from a foreign port or place or from a port or place in any Te
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 467, as added June 25, 1938, ch. 679, § 11, [52 Stat. 1083](https://www.govinfo.gov/link/statute/52/1083); amended [Pub. L. 91–271, title III, § 301(g)](https://www.govinfo.gov/link/plaw/91/public/271), June 2, 1970, [84 Stat. 288](https://www.govinfo.gov/link/statute/84/288).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1970—Pub. L. 91–271 substituted reference to appropriate customs officer for reference to collector of customs.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment For effective date of amendment by Pub. L. 91–271, see section 203 of Pub. L. 91–271, set out as a note under section 1500 of this title.
+Effective Date This section effective on the thirtieth day following June 25, 1938, except as otherwise specifically provided, see section 37 of act June 25, 1938, set out as an Effective Date of 1938 Amendment note under section 1401 of this title.
+Transfer of Functions For transfer of functions, personnel, assets, and liabilities of the United States Customs Service of the Department of the Treasury, including functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 203(1), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For establishment of U.S. Customs and Border Protection in the Department of Homeland Security, treated as if included in Pub. L. 107–296 as of Nov. 25, 2002, see section 211 of Title 6, as amended generally by Pub. L. 114–125, and section 802(b) of Pub. L. 114–125, set out as a note under section 211 of Title 6.
+Executive Documents
+Transfer of Functions Functions of officers of Department of the Treasury and functions of all agencies and employees of such Department transferred, with certain exceptions, to Secretary of the Treasury, with power vested in him to authorize their performance or performance of any of his functions, by any of such officers, agencies, and employees, by Reorg. Plan No. 26 of 1950, §§ 1, 2, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, 1281, set out in the Appendix to Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 4637 - Notice after separation from service"
 usc_title: 12
 usc_section: "4637"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4637"
-generated_at: "2026-11-23T21:25:37.207Z"
+generated_at: "2026-12-06T16:15:56.151Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The resignation, termination of employment or participation, or separation of an
 ## Source Credit
 
 *([Pub. L. 102–550, title XIII, § 1379](https://www.govinfo.gov/link/plaw/102/public/550), formerly § 1377, Oct. 28, 1992, [106 Stat. 3992](https://www.govinfo.gov/link/statute/106/3992); renumbered § 1379 and amended [Pub. L. 110–289, div. A, title I](https://www.govinfo.gov/link/plaw/110/public/289), §§ 1153(a)(1), 1156(b)(1), 1157, July 30, 2008, [122 Stat. 2770](https://www.govinfo.gov/link/statute/122/2770), 2777.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1379 of Pub. L. 102–550 was renumbered section 1379B and is classified to section 4639 of this title.
+Amendments 2008—Pub. L. 110–289, § 1157(4), which directed the substitution of “regulated entity.” for “enterprise.” could not be executed because of the prior amendment by Pub. L. 110–289, § 1156(b)(1). See below. Pub. L. 110–289, § 1157(3), which directed the substitution of “entity-affiliated party” for “director or officer” wherever appearing, was executed by making the substitution for “director or executive officer” in two places, to reflect the probable intent of Congress. Pub. L. 110–289, § 1157(2), which directed the substitution of “an entity-affiliated party” for “a director or executive officer of an enterprise”, was executed by making the substitution for “a director or executive officer of a regulated entity”, to reflect the probable intent of Congress and the prior amendment by Pub. L. 110–289, § 1156(b)(1). See below. Pub. L. 110–289, § 1157(1), substituted “6-year” for “2-year”. Pub. L. 110–289, § 1156(b)(1), substituted “a regulated entity” for “an enterprise” and “the regulated entity” for “the enterprise”.

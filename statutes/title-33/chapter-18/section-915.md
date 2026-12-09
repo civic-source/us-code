@@ -3,9 +3,9 @@ title: "Section 915 - Invalid agreements"
 usc_title: 33
 usc_section: "915"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 915"
-generated_at: "2026-11-23T21:26:11.350Z"
+generated_at: "2026-12-06T16:16:27.382Z"
 status: "active"
 ---
 

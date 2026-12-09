@@ -3,9 +3,9 @@ title: "Section 807 - Definitions; authorization of appropriations for administr
 usc_title: 20
 usc_section: "807"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 807"
-generated_at: "2026-11-23T21:25:46.966Z"
+generated_at: "2026-12-06T16:16:03.394Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 88–560, title VIII, § 808](https://www.govinfo.gov/link/plaw/88/public/560), formerly § 807, as added [Pub. L. 91–152, title III, § 307](https://www.govinfo.gov/link/plaw/91/public/152), Dec. 24, 1969, [83 Stat. 394](https://www.govinfo.gov/link/statute/83/394); renumbered § 808, [Pub. L. 93–383, title IV, § 402(c)(1)](https://www.govinfo.gov/link/plaw/93/public/383), Aug. 22, 1974, [88 Stat. 692](https://www.govinfo.gov/link/statute/88/692).)*
+
+## Notes
+
+Editorial Notes
+Codification This chapter formerly consisted of subchapters I and II prior to its general reorganization by Pub. L. 91–152, title III, § 307, Dec. 24, 1969, 83 Stat. 394. Former subchapter II, consisting of section 811, Pub. L. 88–560, VIII, § 810, Sept. 2, 1964, 78 Stat. 803; Pub. L. 90–19, § 21(d), (f), May 25, 1967, 81 Stat. 26; Pub. L. 90–66, Aug. 19, 1967, 81 Stat. 167, was omitted in the general reorganization of this chapter by Pub. L. 91–152. For subject matter of former section 811, see section 802 of this title.
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

@@ -3,22 +3,25 @@ title: "Section 8172 - Employees not citizens or residents of the United States"
 usc_title: 5
 usc_section: "8172"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8172"
-generated_at: "2026-11-23T21:25:23.361Z"
+generated_at: "2026-12-06T16:15:41.313Z"
 status: "active"
 ---
 
 # § 8172. Employees not citizens or residents of the United States
 
-In case of disability or death resulting from injury, as defined by section 2(2) of the Longshore and Harbor Workers’ Compensation Act ( 33 U.S.C. 902(2) ), occurring to an employee of a nonappropriated fund instrumentality described by section 2105(c) of this title who is—
+In case of disability or death resulting from injury, as defined by section 2(2) of the Longshore and Harbor Workers’ Compensation Act (33 U.S.C. 902(2)), occurring to an employee of a nonappropriated fund instrumentality described by section 2105(c) of this title who is—
 
-  - **(1)** not a citizen or permanent resident of the United States or a territory or possession of the United States; and
-  - **(2)** employed outside the continental United States;
+- **(1)** not a citizen or permanent resident of the United States or a territory or possession of the United States; and
+- **(2)** employed outside the continental United States;
+
+compensation shall be provided in accordance with regulations prescribed by the Secretary of the military department concerned and approved by the Secretary of Defense or regulations prescribed by the Secretary of Transportation, as the case may be.
+
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 150k–1(b). | July 18, 1958 , Pub. L. 85–538, § 1 “Sec. 2(b)”, 72 Stat. 397 . |
+|  | 5 U.S.C. 150k–1(b). | July 18, 1958, Pub. L. 85–538, § 1 “Sec. 2(b)”, 72 Stat. 397. |
 
 
 Historical and Revision Notes
@@ -32,3 +35,9 @@ Pub. L. 85–538, § 1
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 556](https://www.govinfo.gov/link/statute/80/556); [Pub. L. 103–272, § 4(b)(3)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1361](https://www.govinfo.gov/link/statute/108/1361); [Pub. L. 103–337, div. A, title X, § 1070(d)(8)(B)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2859](https://www.govinfo.gov/link/statute/108/2859); [Pub. L. 104–106, div. A, title XV, § 1505(b)(2)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 514](https://www.govinfo.gov/link/statute/110/514).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 150k–1(b). July 18, 1958, Pub. L. 85–538, § 1 “Sec. 2(b)”, 72 Stat. 397. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1996—Pub. L. 104–106 substituted “(33 U.S.C. 902(2))” for “(33 U.S.C. 2(2))” in introductory provisions. 1994—Pub. L. 103–337 substituted “section 2(2) of the Longshore and Harbor Workers’ Compensation Act (33 U.S.C. 2(2))” for “section 902(2) of title 33” in introductory provisions. Pub. L. 103–272 substituted “Secretary of Transportation” for “Secretary of the Treasury” in concluding provisions.

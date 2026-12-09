@@ -3,9 +3,9 @@ title: "Section 10148 - Ready Reserve: failure to satisfactorily perform prescri
 usc_title: 10
 usc_section: "10148"
 chapter: 1005
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10148"
-generated_at: "2026-11-23T21:25:33.022Z"
+generated_at: "2026-12-06T16:15:51.846Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1661(a)(1)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2974](https://www.govinfo.gov/link/statute/108/2974).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 270(b), (c) of this title, prior to repeal by Pub. L. 103–337, § 1661(a)(2)(A).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title. Pub. L. 103–337, div. A, title XVI, § 1661(a)(5)(B), Oct. 5, 1994, 108 Stat. 2980, provided that: “Section 10148(b) [10 U.S.C. 10148(b)], as added by paragraph (1), applies only to persons who became members of the Army National Guard of the United States or the Air National Guard of the United States after October 4, 1961.”

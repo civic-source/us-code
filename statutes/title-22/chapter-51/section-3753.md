@@ -3,9 +3,9 @@ title: "Section 3753 - Disaster relief"
 usc_title: 22
 usc_section: "3753"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3753"
-generated_at: "2026-11-23T21:25:58.596Z"
+generated_at: "2026-12-06T16:16:14.164Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ If an emergency arises because of disaster or calamity by flood, hurricane, eart
 ## Source Credit
 
 *([Pub. L. 96–70, title I, § 1343](https://www.govinfo.gov/link/plaw/96/public/70), Sept. 27, 1979, [93 Stat. 483](https://www.govinfo.gov/link/statute/93/483); [Pub. L. 100–203, title V, § 5428(b)](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–274](https://www.govinfo.gov/link/statute/101/1330).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1987—Pub. L. 100–203 substituted “funds available” for “available funds appropriated”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1987 Amendment Amendment by Pub. L. 100–203 effective Jan. 1, 1988, see section 5429 of Pub. L. 100–203, set out as a note under section 3712 of this title.

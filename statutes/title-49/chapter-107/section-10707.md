@@ -3,9 +3,9 @@ title: "Section 10707 - Determination of market dominance in rail rate proceedin
 usc_title: 49
 usc_section: "10707"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 10707"
-generated_at: "2026-11-23T21:26:40.674Z"
+generated_at: "2026-12-06T16:16:52.916Z"
 status: "active"
 ---
 
@@ -25,3 +25,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 815](https://www.govinfo.gov/link/statute/109/815).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 10709 of this title prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). Prior sections 10707 and 10707a were omitted in the general amendment of this subtitle by Pub. L. 104–88, § 102(a). Section 10707, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1380; Pub. L. 96–448, title II, § 207, Oct. 14, 1980, 94 Stat. 1907; Pub. L. 103–272, § 4(j)(21), July 5, 1994, 108 Stat. 1369, related to investigation and suspension of new rail carrier rates, classifications, rules, and practices. Section 10707a, added Pub. L. 96–448, title II, § 203(a), Oct. 14, 1980, 94 Stat. 1901; amended Pub. L. 103–272, § 4(j)(22), July 5, 1994, 108 Stat. 1369, related to zone of rail carrier flexibility.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

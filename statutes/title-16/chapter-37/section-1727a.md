@@ -3,28 +3,34 @@ title: "Section 1727a - Reporting and data collection"
 usc_title: 16
 usc_section: "1727a"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1727a"
-generated_at: "2026-11-23T21:25:51.911Z"
+generated_at: "2026-12-06T16:16:07.559Z"
 status: "active"
 ---
 
 # § 1727a. Reporting and data collection
 
-- **(a)** Not later than 2 years after March 12, 2019 , and annually thereafter, the Chief Executive Officer of the Corporation for National and Community Service, in coordination with the Secretaries, shall submit to Congress a report that includes data on the Corps, including—
+- **(a)** Report Not later than 2 years after March 12, 2019, and annually thereafter, the Chief Executive Officer of the Corporation for National and Community Service, in coordination with the Secretaries, shall submit to Congress a report that includes data on the Corps, including—
   - **(1)** the number of participants enrolled in the Corps and the length of the term of service for each participant;
   - **(2)** the projects carried out by Corps participants, categorized by type of project and Federal agency;
   - **(3)** the total amount and sources of funding provided for the service of participants;
   - **(4)** the type of service performed by participants and the impact and accomplishments of the service; and
   - **(5)** any other similar data determined to be appropriate by the Chief Executive Officer of the Corporation for National and Community Service or the Secretaries.
-- **(b)** Not later than 1 year after March 12, 2019 , and annually thereafter, the Secretaries shall submit to the Chief Executive Officer of the Corporation for National and Community Service the data described in subsection (a).
-- **(c)** The Chief Executive Officer of the Corporation for National and Community Service may coordinate with qualified youth or conservation corps to improve the collection of the required data described in subsection (a).
-- **(d)**
-  - **(1)** The Secretaries shall, to the maximum extent practicable, coordinate with each other to carry out activities authorized under this subchapter, including—
+- **(b)** Data Not later than 1 year after March 12, 2019, and annually thereafter, the Secretaries shall submit to the Chief Executive Officer of the Corporation for National and Community Service the data described in subsection (a).
+- **(c)** Data collection The Chief Executive Officer of the Corporation for National and Community Service may coordinate with qualified youth or conservation corps to improve the collection of the required data described in subsection (a).
+- **(d)** Coordination
+  - **(1)** In general The Secretaries shall, to the maximum extent practicable, coordinate with each other to carry out activities authorized under this subchapter, including—
     - **(A)** the data collection and reporting requirements of this section; and
-    - **(B)** implementing and issuing guidance on eligibility for noncompetitive hiring status under section 1726(d) of this title .
-  - **(2)** The Secretary shall designate a coordinator to coordinate and serve as the primary point of contact for any activity of the Corps carried out by the Secretary.
+    - **(B)** implementing and issuing guidance on eligibility for noncompetitive hiring status under section 1726(d) of this title.
+  - **(2)** Designation of coordinators The Secretary shall designate a coordinator to coordinate and serve as the primary point of contact for any activity of the Corps carried out by the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 91–378, title II, § 209](https://www.govinfo.gov/link/plaw/91/public/378), as added [Pub. L. 116–9, title IX, § 9003(f)(2)](https://www.govinfo.gov/link/plaw/116/public/9), Mar. 12, 2019, [133 Stat. 835](https://www.govinfo.gov/link/statute/133/835).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subchapter, referred to in subsec. (d)(1), was in the original “this Act”, and was translated as reading “this title”, meaning title II of Pub. L. 91–378, known as the Public Lands Corps Act of 1993, to reflect the probable intent of Congress.
+Prior Provisions A prior section 209 of Pub. L. 91–378 was renumbered section 211 and is classified to section 1728 of this title.

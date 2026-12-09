@@ -3,9 +3,9 @@ title: "Section 150 - Withdrawals of land for Indian reservations prohibited"
 usc_title: 43
 usc_section: "150"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 150"
-generated_at: "2026-11-23T21:26:19.746Z"
+generated_at: "2026-12-06T16:16:34.860Z"
 status: "active"
 ---
 

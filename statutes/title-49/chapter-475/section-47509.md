@@ -3,30 +3,25 @@ title: "Section 47509 - Research program on quiet aircraft technology for propel
 usc_title: 49
 usc_section: "47509"
 chapter: 475
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47509"
-generated_at: "2026-11-23T21:26:40.996Z"
+generated_at: "2026-12-06T16:16:53.499Z"
 status: "active"
 ---
 
 # § 47509. Research program on quiet aircraft technology for propeller and rotor driven aircraft
 
-- **(a)** The Administrator of the Federal Aviation Administration and the Administrator of the National Aeronautics and Space Administration shall conduct a study to identify technologies for noise reduction of propeller driven aircraft and rotorcraft.
-- **(b)** The goal of the study conducted under subsection (a) is to determine the status of research and development now underway in the area of quiet technology for propeller driven aircraft and rotorcraft, including technology that is cost beneficial, and to determine whether a research program to supplement existing research activities is necessary.
-- **(c)** In conducting the study required under subsection (a), the Administrator of the Federal Aviation Administration and the Administrator of the National Aeronautics and Space Administration shall encourage the participation of the Department of Defense, the Department of the Interior, the airtour industry, the aviation industry, academia and other appropriate groups.
-- **(d)** Not less than 280 days after August 23, 1994 , the Administrator of the Federal Aviation Administration and the Administrator of the National Aeronautics and Space Administration shall transmit to Congress a report on the results of the study required under subsection (a).
-- **(e)** If the Administrator of the Federal Aviation Administration and the Administrator of the National Aeronautics and Space Administration determine that additional research and development is necessary and would substantially contribute to the development of quiet aircraft technology, then the agencies shall conduct an appropriate research program in consultation with the entities listed in subsection (c) to develop safe, effective, and economical noise reduction technology (including technology that can be applied to existing propeller driven aircraft and rotorcraft) that would result in aircraft that operate at substantially reduced levels of noise to reduce the impact of such aircraft and rotorcraft on the resources of national parks and other areas.
-
-Establishment
-
-Goal
-
-Participation
-
-Report
-
-Research and Development Program
+- **(a)** Establishment.— The Administrator of the Federal Aviation Administration and the Administrator of the National Aeronautics and Space Administration shall conduct a study to identify technologies for noise reduction of propeller driven aircraft and rotorcraft.
+- **(b)** Goal.— The goal of the study conducted under subsection (a) is to determine the status of research and development now underway in the area of quiet technology for propeller driven aircraft and rotorcraft, including technology that is cost beneficial, and to determine whether a research program to supplement existing research activities is necessary.
+- **(c)** Participation.— In conducting the study required under subsection (a), the Administrator of the Federal Aviation Administration and the Administrator of the National Aeronautics and Space Administration shall encourage the participation of the Department of Defense, the Department of the Interior, the airtour industry, the aviation industry, academia and other appropriate groups.
+- **(d)** Report.— Not less than 280 days after August 23, 1994, the Administrator of the Federal Aviation Administration and the Administrator of the National Aeronautics and Space Administration shall transmit to Congress a report on the results of the study required under subsection (a).
+- **(e)** Research and Development Program.— If the Administrator of the Federal Aviation Administration and the Administrator of the National Aeronautics and Space Administration determine that additional research and development is necessary and would substantially contribute to the development of quiet aircraft technology, then the agencies shall conduct an appropriate research program in consultation with the entities listed in subsection (c) to develop safe, effective, and economical noise reduction technology (including technology that can be applied to existing propeller driven aircraft and rotorcraft) that would result in aircraft that operate at substantially reduced levels of noise to reduce the impact of such aircraft and rotorcraft on the resources of national parks and other areas.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–305, title III, § 308(a)](https://www.govinfo.gov/link/plaw/103/public/305), Aug. 23, 1994, [108 Stat. 1593](https://www.govinfo.gov/link/statute/108/1593); amended [Pub. L. 104–287, § 5(86)](https://www.govinfo.gov/link/plaw/104/public/287), Oct. 11, 1996, [110 Stat. 3398](https://www.govinfo.gov/link/statute/110/3398).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Subsec. (d). Pub. L. 104–287 substituted “August 23, 1994” for “the date of the enactment of this section”.

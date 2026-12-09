@@ -3,9 +3,9 @@ title: "Section 868 - Fees part of United States revenues"
 usc_title: 48
 usc_section: "868"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 868"
-generated_at: "2026-11-23T21:26:37.975Z"
+generated_at: "2026-12-06T16:16:48.530Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ All fees, fines, costs, and forfeitures as would be deposited to the credit of t
 ## Source Credit
 
 *(Mar. 2, 1917, ch. 145, § 45, [39 Stat. 966](https://www.govinfo.gov/link/statute/39/966); May 17, 1932, ch. 190, [47 Stat. 158](https://www.govinfo.gov/link/statute/47/158).)*
+
+## Notes
+
+Editorial Notes
+Codification “United States District Court for the District of Puerto Rico” substituted in text for “District Court of the United States for Puerto Rico” in view of section 132(a) of Title 28, Judiciary and Judicial Procedure, which states that “There shall be in each judicial district a district court which shall be a court of record known as the United States District Court for the district” and section 119 of Title 28, which states that “Puerto Rico constitutes one judicial district”.
+Prior Provisions Provisions similar to those in this section were contained in act Mar. 2, 1901, ch. 812, § 2, 31 Stat. 953.
+Statutory Notes and Related Subsidiaries
+Change of Name “Puerto Rico” substituted in text for “Porto Rico” pursuant to act May 17, 1932, which is classified to section 731a of this title.

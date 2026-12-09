@@ -3,9 +3,9 @@ title: "Section 1418 - Regulations"
 usc_title: 33
 usc_section: "1418"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1418"
-generated_at: "2026-11-23T21:26:11.405Z"
+generated_at: "2026-12-06T16:16:27.480Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ In carrying out the responsibilities and authority conferred by this subchapter,
 ## Source Credit
 
 *([Pub. L. 92–532, title I, § 108](https://www.govinfo.gov/link/plaw/92/public/532), Oct. 23, 1972, [86 Stat. 1059](https://www.govinfo.gov/link/statute/86/1059).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 6 months after Oct. 23, 1972, see section 110(a) of Pub. L. 92–532, set out as a note under section 1411 of this title.
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

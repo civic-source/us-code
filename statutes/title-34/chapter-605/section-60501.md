@@ -3,22 +3,22 @@ title: "Section 60501 - Purposes; findings"
 usc_title: 34
 usc_section: "60501"
 chapter: 605
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 60501"
-generated_at: "2026-11-23T21:26:09.860Z"
+generated_at: "2026-12-06T16:16:26.521Z"
 status: "active"
 ---
 
 # § 60501. Purposes; findings
 
-- **(a)** The purposes of the Act are—
+- **(a)** Purposes The purposes of the Act are—
   - **(1)** to break the cycle of criminal recidivism, increase public safety, and help States, local units of government, and Indian Tribes, better address the growing population of criminal offenders who return to their communities and commit new crimes;
   - **(2)** to rebuild ties between offenders and their families, while the offenders are incarcerated and after reentry into the community, to promote stable families and communities;
   - **(3)** to encourage the development and support of, and to expand the availability of, evidence-based programs that enhance public safety and reduce recidivism, such as substance abuse treatment, alternatives to incarceration, and comprehensive reentry services;
   - **(4)** to protect the public and promote law-abiding conduct by providing necessary services to offenders, while the offenders are incarcerated and after reentry into the community, in a manner that does not confer luxuries or privileges upon such offenders;
   - **(5)** to assist offenders reentering the community from incarceration to establish a self-sustaining and law-abiding life by providing sufficient transitional services for as short of a period as practicable, not to exceed one year, unless a longer period is specifically determined to be necessary by a medical or other appropriate treatment professional; and
   - **(6)** to provide offenders in prisons, jails or juvenile facilities with educational, literacy, vocational, and job placement services to facilitate re-entry into the community.
-- **(b)** Congress finds the following:
+- **(b)** Findings Congress finds the following:
   - **(1)** In 2002, over 7,000,000 people were incarcerated in Federal or State prisons or in local jails. Nearly 650,000 people are released from Federal and State incarceration into communities nationwide each year.
   - **(2)** There are over 3,200 jails throughout the United States, the vast majority of which are operated by county governments. Each year, these jails will release more than 10,000,000 people back into the community.
   - **(3)** Recent studies indicate that over ⅔ of released State prisoners are expected to be rearrested for a felony or serious misdemeanor within 3 years after release.
@@ -39,26 +39,16 @@ status: "active"
   - **(18)** The National Institute of Justice has found that 1 year after release, up to 60 percent of former inmates are not employed.
   - **(19)** Transitional jobs programs have proven to help people with criminal records to successfully return to the workplace and to the community, and therefore can reduce recidivism.
 
-Evaluation of the Second Chance Act Grant Program
-
-Authorization of Funds for Evaluation
-
-Techniques
-
-Metrics and Outcomes for Evaluation.—
-
-In general
-
-Publication
-
-Data Collection
-
-Data Accessibility
-
-Publication and Reporting of Evaluation Findings
-
-Second Chance Act Grant Program Defined
-
 ## Source Credit
 
 *([Pub. L. 110–199, § 3](https://www.govinfo.gov/link/plaw/110/public/199), Apr. 9, 2008, [122 Stat. 658](https://www.govinfo.gov/link/statute/122/658).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Act and this Act, referred to in subsecs. (a) and (b)(5), respectively, are Pub. L. 110–199, Apr. 9, 2008, 122 Stat. 657, known as the Second Chance Act of 2007: Community Safety Through Recidivism Prevention and also as the Second Chance Act of 2007. For complete classification of this Act to the Code, see Short Title of 2008 Act note set out under section 10101 of this title and Tables.
+Codification Section was formerly classified to section 17501 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Evaluation of the Second Chance Act Program Pub. L. 115–391, title V, § 507, Dec. 21, 2018, 132 Stat. 5235, provided that: “(a) Evaluation of the Second Chance Act Grant Program.— Not later than 5 years after the date of enactment of this Act [Dec. 21, 2018], the National Institute of Justice shall evaluate the effectiveness of grants used by the Department of Justice to support offender reentry and recidivism reduction programs at the State, local, Tribal, and Federal levels. The National Institute of Justice shall evaluate the following: “(1) The effectiveness of such programs in relation to their cost, including the extent to which the programs improve reentry outcomes, including employment, education, housing, reductions in recidivism, of participants in comparison to comparably situated individuals who did not participate in such programs and activities. “(2) The effectiveness of program structures and mechanisms for delivery of services. “(3) The impact of such programs on the communities and participants involved. “(4) The impact of such programs on related programs and activities. “(5) The extent to which such programs meet the needs of various demographic groups. “(6) The quality and effectiveness of technical assistance provided by the Department of Justice to grantees for implementing such programs. “(7) Such other factors as may be appropriate. “(b) Authorization of Funds for Evaluation.— Not more than 1 percent of any amounts authorized to be appropriated to carry out the Second Chance Act grant program shall be made available to the National Institute of Justice each year to evaluate the processes, implementation, outcomes, costs, and effectiveness of the Second Chance Act grant program in improving reentry and reducing recidivism. Such funding may be used to provide support to grantees for supplemental data collection, analysis, and coordination associated with evaluation activities. “(c) Techniques.— Evaluations conducted under this section shall use appropriate methodology and research designs. Impact evaluations conducted under this section shall include the use of intervention and control groups chosen by random assignment methods, to the extent possible. “(d) Metrics and Outcomes for Evaluation.— “(1) In general.— Not later than 180 days after the date of enactment of this Act, the National Institute of Justice shall consult with relevant stakeholders and identify outcome measures, including employment, housing, education, and public safety, that are to be achieved by programs authorized under the Second Chance Act grant program and the metrics by which the achievement of such outcomes shall be determined. “(2) Publication.— Not later than 30 days after the date on which the National Institute of Justice identifies metrics and outcomes under paragraph (1), the Attorney General shall publish such metrics and outcomes identified. “(e) Data Collection.— As a condition of award under the Second Chance Act grant program (including a subaward under section 3021(b) of title I of the Omnibus Crime Control and Safe Streets Act of 1968 (34 U.S.C. 10701(b))), grantees shall be required to collect and report to the Department of Justice data based upon the metrics identified under subsection (d). In accordance with applicable law, collection of individual-level data under a pledge of confidentiality shall be protected by the National Institute of Justice in accordance with such pledge. “(f) Data Accessibility.— Not later than 5 years after the date of enactment of this Act, the National Institute of Justice shall— “(1) make data collected during the course of evaluation under this section available in de-identified form in such a manner that reasonably protects a pledge of confidentiality to participants under subsection (e); and “(2) make identifiable data collected during the course of evaluation under this section available to qualified researchers for future research and evaluation, in accordance with applicable law. “(g) Publication and Reporting of Evaluation Findings.— The National Institute of Justice shall— “(1) not later than 365 days after the date on which the enrollment of participants in an impact evaluation is completed, publish an interim report on such evaluation; “(2) not later than 90 days after the date on which any evaluation is completed, publish and make publicly available such evaluation; and “(3) not later than 60 days after the completion date described in paragraph (2), submit a report to the Committee on the Judiciary of the House of Representatives and the Committee on the Judiciary of the Senate on such evaluation. “(h) Second Chance Act Grant Program Defined.— In this section, the term ‘Second Chance Act grant program’ means any grant program reauthorized under this title [see section 501 of Pub. L. 115–391, set out as a Short Title of 2018 Amendment note under section 10101 of this title] and the amendments made by this title.”
+Executive Documents
+Promoting Rehabilitation and Reintegration of Formerly Incarcerated Individuals Memorandum of President of the United States, Apr. 29, 2016, 81 F.R. 26993, which established the Federal Interagency Reentry Council and directed agencies to take certain measures to reduce barriers to employment for formerly incarcerated individuals, was revoked by Ex. Ord. No. 13826, § 5, Mar. 7, 2018, 83 F.R. 10773.

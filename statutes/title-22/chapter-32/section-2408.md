@@ -1,13 +1,19 @@
 ---
-title: "Section 2408 - Repealed. Pub. L. 95–424, title VI, § 604 , Oct. 6, 1978 , 92 Stat. 961"
+title: "Section 2408 - Repealed. Pub. L. 95–424, title VI, § 604, Oct. 6, 1978, 92 Stat. 961"
 usc_title: 22
 usc_section: "2408"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2408"
-generated_at: "2026-11-23T21:25:58.490Z"
+generated_at: "2026-12-06T16:16:13.990Z"
 status: "repealed"
 ---
 
-# § 2408. Repealed. Pub. L. 95–424, title VI, § 604 , Oct. 6, 1978 , 92 Stat. 961
+# § 2408. Repealed. Pub. L. 95–424, title VI, § 604, Oct. 6, 1978, 92 Stat. 961
 
+
+## Notes
+
+Section, Pub. L. 87–195, pt. III, § 649, as added Pub. L. 89–171, pt. III, § 303(d), Sept. 6, 1965, 79 Stat. 661, related to aggregate of total amounts authorized to be appropriated under this chapter.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1978, see section 605 of Pub. L. 95–424, set out as an Effective Date of 1978 Amendment note under section 2151 of this title.

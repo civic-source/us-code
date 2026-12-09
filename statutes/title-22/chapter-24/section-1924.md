@@ -1,13 +1,18 @@
 ---
-title: "Section 1924 - Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460"
+title: "Section 1924 - Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460"
 usc_title: 22
 usc_section: "1924"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1924"
-generated_at: "2026-11-23T21:25:58.416Z"
+generated_at: "2026-12-06T16:16:13.819Z"
 status: "repealed"
 ---
 
-# §§ 1923, 1924. Repealed. Pub. L. 87–195 , pt. III, § 642(a)(2), Sept. 4, 1961 , 75 Stat. 460
+# §§ 1923, 1924. Repealed. Pub. L. 87–195, pt. III, § 642(a)(2), Sept. 4, 1961, 75 Stat. 460
 
+
+## Notes
+
+Section 1923, act Aug. 26, 1954, ch. 937, ch. II, § 403, as added June 30, 1958, Pub. L. 85–477, ch. II, § 205(c), 72 Stat. 266; amended July 24, 1959, Pub. L. 86–108, ch. II, § 205(d), 73 Stat. 250; May 14, 1960, Pub. L. 86–472, ch. II, § 204(d), 74 Stat. 136, authorized the use of funds to meet responsibilities in Germany. See section 2364(b) of this title.
+Section 1924, act Aug. 26, 1954, ch. 937, ch. II, § 404, as added May 14, 1960, Pub. L. 86–472, ch. II, § 204(e), 74 Stat. 136, related to the Indus Basin Development. See section 2223 of this title.

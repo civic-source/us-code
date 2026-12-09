@@ -3,9 +3,9 @@ title: "Section 1329 - Jurisdiction of district courts"
 usc_title: 8
 usc_section: "1329"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "8 U.S.C. § 1329"
-generated_at: "2026-11-23T21:25:25.176Z"
+generated_at: "2026-12-06T16:15:43.959Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The district courts of the United States shall have jurisdiction of all causes, 
 ## Source Credit
 
 *(June 27, 1952, ch. 477, title II, ch. 8, § 279, [66 Stat. 230](https://www.govinfo.gov/link/statute/66/230); [Pub. L. 104–208, div. C, title III, § 381(a)](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–650](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–208, § 381(a)(2), inserted at end “Nothing in this section shall be construed as providing jurisdiction for suits against the United States or its agencies or officers.” Pub. L. 104–208, § 381(a)(1), amended first sentence generally. Prior to amendment, first sentence read as follows: “The district courts of the United States shall have jurisdiction of all causes, civil and criminal, arising under any of the provisions of this subchapter.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Pub. L. 104–208, div. C, title III, § 381(b), Sept. 30, 1996, 110 Stat. 3009–650, provided that: “The amendments made by subsection (a) [amending this section] shall apply to actions filed after the date of the enactment of this Act [Sept. 30, 1996].”

@@ -3,11 +3,16 @@ title: "Section 610 - Omitted"
 usc_title: 25
 usc_section: "610"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 610"
-generated_at: "2026-11-23T21:25:54.586Z"
+generated_at: "2026-12-06T16:16:10.046Z"
 status: "omitted"
 ---
 
 # § 610. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 90–534, § 1, Sept. 28, 1968, 82 Stat. 884, which authorized the Secretary of the Interior to purchase lands within, adjacent to, or in close proximity to the boundaries of the Swinomish Indian Reservation, was omitted from the Code as being of special and not general application.

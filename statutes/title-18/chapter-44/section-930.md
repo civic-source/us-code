@@ -3,9 +3,9 @@ title: "Section 930 - Possession of firearms and dangerous weapons in Federal fa
 usc_title: 18
 usc_section: "930"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 930"
-generated_at: "2026-11-23T21:25:44.018Z"
+generated_at: "2026-12-06T16:16:04.747Z"
 status: "active"
 ---
 
@@ -31,3 +31,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–690, title VI, § 6215(a)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4361](https://www.govinfo.gov/link/statute/102/4361); amended [Pub. L. 101–647, title XXII, § 2205(a)](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4857](https://www.govinfo.gov/link/statute/104/4857); [Pub. L. 103–322, title VI, § 60014](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1973](https://www.govinfo.gov/link/statute/108/1973); [Pub. L. 104–294, title VI, § 603(t)](https://www.govinfo.gov/link/plaw/104/public/294), (u), Oct. 11, 1996, [110 Stat. 3506](https://www.govinfo.gov/link/statute/110/3506); [Pub. L. 107–56, title VIII, § 811(b)](https://www.govinfo.gov/link/plaw/107/public/56), Oct. 26, 2001, [115 Stat. 381](https://www.govinfo.gov/link/statute/115/381); [Pub. L. 110–177, title II, § 203](https://www.govinfo.gov/link/plaw/110/public/177), Jan. 7, 2008, [121 Stat. 2537](https://www.govinfo.gov/link/statute/121/2537).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (e)(1). Pub. L. 110–177 inserted “or other dangerous weapon” after “firearm”. 2001—Subsec. (c). Pub. L. 107–56 struck out “or attempts to kill” after “A person who kills”, inserted “or attempts or conspires to do such an act,” before “shall be punished”, and substituted “1113, and 1117” for “and 1113”. 1996—Subsec. (e)(2). Pub. L. 104–294, § 603(t), substituted “subsection (d)” for “subsection (c)”. Subsec. (g). Pub. L. 104–294, § 603(u)(1), redesignated subsec. (g), related to posting notice in Federal facilities, as (h). Subsec. (h). Pub. L. 104–294, § 603(u)(2), substituted “(e)” for “(d)” wherever appearing. Pub. L. 104–294, § 603(u)(1), redesignated subsec. (g), related to posting notice in Federal facilities, as (h). 1994—Subsec. (a). Pub. L. 103–322, § 60014(2), substituted “(d)” for “(c)”. Subsecs. (c) to (g). Pub. L. 103–322, § 60014(1), (3), added subsec. (c) and redesignated former subsecs. (c) to (f) as (d) to (g), respectively. 1990—Subsec. (a). Pub. L. 101–647, § 2205(a)(1), inserted “(other than a Federal court facility)” after “Federal facility”. Subsecs. (d), (e). Pub. L. 101–647, § 2205(a)(2), (3), added subsec. (d) and redesignated former subsec. (d) as (e). Former subsec. (e) redesignated (f). Subsec. (f). Pub. L. 101–647, § 2205(a)(2), redesignated subsec. (e) as (f). Former subsec. (f) redesignated (g). Subsec. (f)(3). Pub. L. 101–647, § 2205(a)(4), added par. (3). Subsec. (g). Pub. L. 101–647, § 2205(a)(5), inserted “and notice of subsection (d) shall be posted conspicuously at each public entrance to each Federal court facility,” after “each Federal facility,”, “or (d)” before “with respect to”, and “or (d), as the case may be” before the period. Pub. L. 101–647, § 2205(a)(2), redesignated subsec. (f) as (g).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–647, title XXII, § 2205(b), Nov. 29, 1990, 104 Stat. 4858, provided that: “The amendments made by subsection (a) [amending this section] shall apply to conduct engaged in after the date of the enactment of this Act [Nov. 29, 1990].”

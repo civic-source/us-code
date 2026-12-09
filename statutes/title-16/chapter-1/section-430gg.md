@@ -3,9 +3,9 @@ title: "Section 430gg - Determination of desirable areas"
 usc_title: 16
 usc_section: "430gg"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 430gg"
-generated_at: "2026-11-23T21:25:51.522Z"
+generated_at: "2026-12-06T16:16:07.040Z"
 status: "active"
 ---
 

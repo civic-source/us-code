@@ -1,13 +1,19 @@
 ---
-title: "Section 793b - Repealed. July 3, 1950, ch. 446, § 5(2) , 64 Stat. 320"
+title: "Section 793b - Repealed. July 3, 1950, ch. 446, § 5(2), 64 Stat. 320"
 usc_title: 48
 usc_section: "793b"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 793b"
-generated_at: "2026-11-23T21:26:37.974Z"
+generated_at: "2026-12-06T16:16:48.528Z"
 status: "repealed"
 ---
 
-# § 793b. Repealed. July 3, 1950, ch. 446, § 5(2) , 64 Stat. 320
+# § 793b. Repealed. July 3, 1950, ch. 446, § 5(2), 64 Stat. 320
 
+
+## Notes
+
+Section, act Mar. 2, 1917, ch. 145, § 49b, as added Aug. 5, 1947, ch. 490, § 6, 61 Stat. 772, and amended June 24, 1948, ch. 610, § 1, 62 Stat. 579, provided for a Coordinator of Federal Agencies in Puerto Rico, his appointment, compensation and duties, and required President to prescribe rules and regulations to carry out provisions of former section 793 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective July 25, 1952, see note set out under section 732 of this title.

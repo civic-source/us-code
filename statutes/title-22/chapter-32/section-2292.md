@@ -3,21 +3,32 @@ title: "Section 2292 - General provisions"
 usc_title: 22
 usc_section: "2292"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2292"
-generated_at: "2026-11-23T21:25:58.457Z"
+generated_at: "2026-12-06T16:16:13.922Z"
 status: "active"
 ---
 
 # § 2292. General provisions
 
-- **(a)** The Congress, recognizing that prompt United States assistance to alleviate human suffering caused by natural and manmade disasters is an important expression of the humanitarian concern and tradition of the people of the United States, affirms the willingness of the United States to provide assistance for the relief and rehabilitation of people and countries affected by such disasters.
-- **(b)** Subject to limitations in section 2292a of this title , and notwithstanding any other provision of this chapter or any other Act, the President is authorized to furnish assistance to any foreign country, international organization, or private voluntary organization, on such terms and conditions as he may determine, for international disaster relief and rehabilitation, including assistance relating to disaster preparedness, and to the prediction of, and contingency planning for, natural disasters abroad.
-- **(c)**
-  - **(1)** Subject to the limitations in section 2292a of this title , and notwithstanding any other provision of this chapter or any other Act, the President is authorized to make available emergency food assistance, including in the form of funds, transfers, vouchers, and agricultural commodities (including products derived from agricultural commodities) acquired through local or regional procurement, to meet emergency food needs arising from manmade and natural disasters.
-  - **(2)** Funds made available under this subsection shall be known as the “International Disaster Assistance – Emergency Food Security Program”.
-- **(d)** In carrying out the provisions of this section the President shall insure that the assistance provided by the United States shall, to the greatest extent possible, reach those most in need of relief and rehabilitation as a result of natural and manmade disasters.
+- **(a)** Congressional policy The Congress, recognizing that prompt United States assistance to alleviate human suffering caused by natural and manmade disasters is an important expression of the humanitarian concern and tradition of the people of the United States, affirms the willingness of the United States to provide assistance for the relief and rehabilitation of people and countries affected by such disasters.
+- **(b)** General authority Subject to limitations in section 2292a of this title, and notwithstanding any other provision of this chapter or any other Act, the President is authorized to furnish assistance to any foreign country, international organization, or private voluntary organization, on such terms and conditions as he may determine, for international disaster relief and rehabilitation, including assistance relating to disaster preparedness, and to the prediction of, and contingency planning for, natural disasters abroad.
+- **(c)** Emergency Food Security Program
+  - **(1)** In general Subject to the limitations in section 2292a of this title, and notwithstanding any other provision of this chapter or any other Act, the President is authorized to make available emergency food assistance, including in the form of funds, transfers, vouchers, and agricultural commodities (including products derived from agricultural commodities) acquired through local or regional procurement, to meet emergency food needs arising from manmade and natural disasters.
+  - **(2)** Designation Funds made available under this subsection shall be known as the “International Disaster Assistance – Emergency Food Security Program”.
+- **(d)** Specific direction In carrying out the provisions of this section the President shall insure that the assistance provided by the United States shall, to the greatest extent possible, reach those most in need of relief and rehabilitation as a result of natural and manmade disasters.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. I, § 491, as added [Pub. L. 94–161, title I, § 101(3)](https://www.govinfo.gov/link/plaw/94/public/161), Dec. 20, 1975, [89 Stat. 849](https://www.govinfo.gov/link/statute/89/849); amended [Pub. L. 95–424, title I, § 118(a)](https://www.govinfo.gov/link/plaw/95/public/424), Oct. 6, 1978, [92 Stat. 953](https://www.govinfo.gov/link/statute/92/953); [Pub. L. 96–533, title IV, § 404(b)](https://www.govinfo.gov/link/plaw/96/public/533), Dec. 16, 1980, [94 Stat. 3150](https://www.govinfo.gov/link/statute/94/3150); [Pub. L. 114–195, § 7(c)(1)](https://www.govinfo.gov/link/plaw/114/public/195), July 20, 2016, [130 Stat. 681](https://www.govinfo.gov/link/statute/130/681).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (b) and (c)(1), was in the original “this Act”, meaning Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424, known as the Foreign Assistance Act of 1961. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.
+Prior Provisions A prior section 491 of Pub. L. 87–195, pt. I, as added Pub. L. 92–226, pt. I, § 109, Feb. 7, 1972, 86 Stat. 24, provided for East Pakistan refugee relief assistance, including appropriations authorization of $250,000,000 for fiscal year 1972, prior to repeal by section 101(2) of Pub. L. 94–161.
+Amendments 2016—Subsecs. (c), (d). Pub. L. 114–195 added subsec. (c) and redesignated former subsec. (c) as (d). 1980—Subsec. (b). Pub. L. 96–533 substituted “limitations” for “limitation on appropriations”. 1978—Subsec. (b). Pub. L. 95–424 substituted “, international organization, or private voluntary organization” for “or international organization”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–424 effective Oct. 1, 1978, see section 605 of Pub. L. 95–424, set out as a note under section 2151 of this title.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

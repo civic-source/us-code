@@ -3,9 +3,9 @@ title: "Section 1006b - Territorial application"
 usc_title: 16
 usc_section: "1006b"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1006b"
-generated_at: "2026-11-23T21:25:51.803Z"
+generated_at: "2026-12-06T16:16:07.418Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The provisions of this chapter shall be applicable to Hawaii, Alaska, Puerto Ric
 ## Source Credit
 
 *(Aug. 4, 1954, ch. 656, § 9, as added Aug. 7, 1956, ch. 1027, § 1(g), [70 Stat. 1090](https://www.govinfo.gov/link/statute/70/1090).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Extension of Benefits to Projects Authorized Before Aug. 7, 1956 Section as applicable to all works of improvement and plans for such works under the provisions of this chapter, see Extension of Benefits note set out under section 1001 of this title.
+Executive Documents
+Admission of Alaska and Hawaii to Statehood Alaska was admitted into the Union on Jan. 3, 1959, on issuance of Proc. No. 3269, Jan. 3, 1959, 24 F.R. 81, 73 Stat. c16, and Hawaii was admitted into the Union on Aug. 21, 1959, on issuance of Proc. No. 3309, Aug. 21, 1959, 24 F.R. 6868, 73 Stat. c74. For Alaska Statehood Law, see Pub. L. 85–508, July 7, 1958, 72 Stat. 339, set out as a note preceding former section 21 of Title 48, Territories and Insular Possessions. For Hawaii Statehood Law, see Pub. L. 86–3, Mar. 18, 1959, 73 Stat. 4, set out as a note preceding former section 491 of Title 48.

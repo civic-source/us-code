@@ -3,16 +3,16 @@ title: "Section 4601 - Establishment of Take Pride in America Program"
 usc_title: 16
 usc_section: "4601"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 4601"
-generated_at: "2026-11-23T21:25:52.019Z"
+generated_at: "2026-12-06T16:16:07.724Z"
 status: "active"
 ---
 
 # § 4601. Establishment of Take Pride in America Program
 
-- **(a)** There is hereby established the Take Pride in America Program within the Department of the Interior (hereinafter referred to as the “TPIA Program”).
-- **(b)** The purposes of the TPIA Program shall include the following:
+- **(a)** In general There is hereby established the Take Pride in America Program within the Department of the Interior (hereinafter referred to as the “TPIA Program”).
+- **(b)** Purposes The purposes of the TPIA Program shall include the following:
   - **(1)** To establish and maintain a public awareness campaign in cooperation with public and private organizations and individuals—
     - **(A)** to instill in the public the importance of the appropriate use of, and appreciation for Federal, State, and local lands, facilities, and natural and cultural resources;
     - **(B)** to encourage an attitude of stewardship and responsibility toward these lands, facilities, and resources; and
@@ -22,3 +22,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 101–628, title XI, § 1102](https://www.govinfo.gov/link/plaw/101/public/628), Nov. 28, 1990, [104 Stat. 4502](https://www.govinfo.gov/link/statute/104/4502).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (b)(2), was in the original “this Act”, and was translated as reading “this title”, meaning title XI of Pub. L. 101–628, Nov. 28, 1990, 104 Stat. 4502, known as the Take Pride in America Act, which is classified generally to this chapter, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–628, title XI, § 1101, Nov. 28, 1990, 104 Stat. 4502, provided that: “This title [enacting this chapter] may be cited as the ‘Take Pride in America Act’.”

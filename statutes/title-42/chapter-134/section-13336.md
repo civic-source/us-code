@@ -3,19 +3,22 @@ title: "Section 13336 - Coalbed methane recovery"
 usc_title: 42
 usc_section: "13336"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 13336"
-generated_at: "2026-11-23T21:26:33.594Z"
+generated_at: "2026-12-06T16:16:45.866Z"
 status: "active"
 ---
 
 # § 13336. Coalbed methane recovery
 
-- **(a)** The Secretary, in consultation with the Administrator of the Environmental Protection Agency and the Secretary of the Interior, shall conduct a study of—
+- **(a)** Study of barriers and environmental and safety aspects The Secretary, in consultation with the Administrator of the Environmental Protection Agency and the Secretary of the Interior, shall conduct a study of—
   - **(1)** technical, economic, financial, legal, regulatory, institutional, or other barriers to coalbed methane recovery, and of policy options for eliminating such barriers; and
   - **(2)** the environmental and safety aspects of flaring coalbed methane liberated from coal mines.
-- **(b)** Beginning one year after October 24, 1992 , the Secretary, in consultation with the Administrator of the Environmental Protection Agency and the Secretary of the Interior, shall disseminate to the public information on state-of-the-art coalbed methane recovery techniques, including information on costs and benefits.
-- **(c)** The Secretary, in consultation with the Administrator of the Environmental Protection Agency and the Secretary of the Interior, shall establish a coalbed methane recovery demonstration and commercial application program, which shall emphasize gas enrichment technology. Such program shall address—
+
+  Within two years after October 24, 1992, the Secretary shall submit a report to the Congress detailing the results of such study.
+
+- **(b)** Information dissemination Beginning one year after October 24, 1992, the Secretary, in consultation with the Administrator of the Environmental Protection Agency and the Secretary of the Interior, shall disseminate to the public information on state-of-the-art coalbed methane recovery techniques, including information on costs and benefits.
+- **(c)** Demonstration and commercial application program The Secretary, in consultation with the Administrator of the Environmental Protection Agency and the Secretary of the Interior, shall establish a coalbed methane recovery demonstration and commercial application program, which shall emphasize gas enrichment technology. Such program shall address—
   - **(1)** gas enrichment technologies for enriching medium-quality methane recovered from coal mines to pipeline quality;
   - **(2)** technologies to use mine ventilation air in nearby power generation facilities, including gas turbines, internal combustion engines, or other coal fired powerplants;
   - **(3)** technologies for cofiring methane recovered from mines, including methane from ventilation systems and degasification systems, together with coal in conventional or clean coal technology boilers; and

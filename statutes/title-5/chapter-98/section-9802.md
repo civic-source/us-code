@@ -3,9 +3,9 @@ title: "Section 9802 - Planning, notification, and reporting requirements"
 usc_title: 5
 usc_section: "9802"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9802"
-generated_at: "2026-11-23T21:25:23.463Z"
+generated_at: "2026-12-06T16:15:41.475Z"
 status: "active"
 ---
 
@@ -53,3 +53,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–201, § 3(a)](https://www.govinfo.gov/link/plaw/108/public/201), Feb. 24, 2004, [118 Stat. 462](https://www.govinfo.gov/link/statute/118/462).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this chapter, referred to in subsecs. (h) and (i), is the date of enactment of Pub. L. 108–201, which was approved Feb. 24, 2004.

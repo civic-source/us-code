@@ -3,9 +3,9 @@ title: "Section 6102a - Assistance awards information system"
 usc_title: 31
 usc_section: "6102a"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6102a"
-generated_at: "2026-11-23T21:26:10.636Z"
+generated_at: "2026-12-06T16:16:25.767Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6102a | 31 App.:6102(note). | Oct. 15, 1982 , Pub. L. 97–326, § 8 , 96 Stat. 1609 . |
+| 6102a | 31 App.:6102(note). | Oct. 15, 1982, Pub. L. 97–326, § 8, 96 Stat. 1609. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,12 @@ Pub. L. 97–326, § 8
 ## Source Credit
 
 *(Added [Pub. L. 97–452, § 1(23)(A)](https://www.govinfo.gov/link/plaw/97/public/452), Jan. 12, 1983, [96 Stat. 2477](https://www.govinfo.gov/link/statute/96/2477); amended [Pub. L. 98–169, § 1(2)](https://www.govinfo.gov/link/plaw/98/public/169), Nov. 29, 1983, [97 Stat. 1113](https://www.govinfo.gov/link/statute/97/1113); [Pub. L. 99–547, § 2(b)(1)](https://www.govinfo.gov/link/plaw/99/public/547), Oct. 27, 1986, [100 Stat. 3060](https://www.govinfo.gov/link/statute/100/3060); [Pub. L. 104–186, title II, § 219(b)(2)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1748](https://www.govinfo.gov/link/statute/110/1748).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6102a 31 App.:6102(note). Oct. 15, 1982, Pub. L. 97–326, § 8, 96 Stat. 1609. In subsection (a)(1), the words “operate and” are omitted as surplus. The words “United States Government” are substituted for “Federal” for consistency in the revised title and with other titles of the United States Code. The words “information system” are substituted for “data system” for consistency with 31:6102. The words “by the Director” are omitted as surplus. In subsection (b)(1), the words “the head of another executive agency” are substituted for “any authority of the executive branch of the Federal Government” for consistency in the revised title and with other titles of the Code. In subsection (b)(2), the words “the head of” are added for consistency in the revised title and with other titles of the Code.
+Editorial Notes
+References in Text Section 9 of the Federal Program Information Act, referred to in subsec. (a)(1), is section 9 of Pub. L. 95–220, Dec. 28, 1977, 91 Stat. 1617, and was repealed by Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068.
+Amendments 1996—Subsec. (c). Pub. L. 104–186 substituted “House Oversight” for “House Administration”. 1986—Subsec. (c). Pub. L. 99–547 added subsec. (c). 1983—Subsec. (a). Pub. L. 98–169 substituted “Director” for “Director of the Office of Management and Budget”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on House Oversight of House of Representatives changed to Committee on House Administration of House of Representatives by House Resolution No. 5, One Hundred Sixth Congress, Jan. 6, 1999.

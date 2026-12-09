@@ -3,9 +3,9 @@ title: "Section 7501 - Definitions"
 usc_title: 31
 usc_section: "7501"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 7501"
-generated_at: "2026-11-23T21:26:10.653Z"
+generated_at: "2026-12-06T16:16:25.790Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)** As used in this chapter, the term—
   - **(1)** “Comptroller General” means the Comptroller General of the United States;
   - **(2)** “Director” means the Director of the Office of Management and Budget;
-  - **(3)** “Federal agency” has the same meaning as the term “agency” in section 551(1) of title 5 ;
+  - **(3)** “Federal agency” has the same meaning as the term “agency” in section 551(1) of title 5;
   - **(4)** “Federal awards” means Federal financial assistance and Federal cost-reimbursement contracts that non-Federal entities receive directly from Federal awarding agencies or indirectly from pass-through entities;
   - **(5)** “Federal financial assistance” means assistance that non-Federal entities receive or administer in the form of grants, loans, loan guarantees, property, cooperative agreements, interest subsidies, insurance, food commodities, direct appropriations, or other assistance, but does not include amounts received as reimbursement for services rendered to individuals in accordance with guidance issued by the Director;
   - **(6)** “Federal program” means all Federal awards to a non-Federal entity assigned a single number in the Catalog of Federal Domestic Assistance or encompassed in a group of numbers or other category as defined by the Director;
@@ -24,8 +24,8 @@ status: "active"
     - **(B)** a public accountant who meets such independence standards;
   - **(9)** “Indian tribe” means any Indian tribe, band, nation, or other organized group or community, including any Alaskan Native village or regional or village corporation (as defined in, or established under, the Alaskan Native Claims Settlement Act) that is recognized by the United States as eligible for the special programs and services provided by the United States to Indians because of their status as Indians;
   - **(10)** “internal controls” means a process, effected by an entity’s management and other personnel, designed to provide reasonable assurance regarding the achievement of objectives in the following categories:
-    - **(A)** Effectiveness and efficiency of operations. 1 1 So in original.
-    - **(B)** Reliability of financial reporting. 1
+    - **(A)** Effectiveness and efficiency of operations.1 1 So in original.
+    - **(B)** Reliability of financial reporting.1
     - **(C)** Compliance with applicable laws and regulations;
   - **(11)** “local government” means any unit of local government within a State, including a county, borough, municipality, city, town, township, parish, local public authority, special district, school district, intrastate district, council of governments, any other instrumentality of local government and, in accordance with guidelines issued by the Director, a group of local governments;
   - **(12)** “major program” means a Federal program identified in accordance with risk-based criteria prescribed by the Director under this chapter, subject to the limitations described under subsection (b);
@@ -47,10 +47,23 @@ status: "active"
 - **(c)** When the total expenditures of a non-Federal entity’s major programs are less than 50 percent of the non-Federal entity’s total expenditures of all Federal awards (or such lower percentage as specified by the Director), the auditor shall select and test additional programs as major programs as necessary to achieve audit coverage of at least 50 percent of Federal expenditures by the non-Federal entity (or such lower percentage as specified by the Director), in accordance with guidance issued by the Director.
 - **(d)** Loan or loan guarantee programs, as specified by the Director, shall not be subject to the application of subsection (b).
 
-“The purposes of this Act [see Short Title of 1996 Amendment note above] are to—
-
-“It is the purpose of this Act [enacting this chapter and provisions set out as notes under this section]—
-
 ## Source Credit
 
 *(Added [Pub. L. 98–502, § 2(a)](https://www.govinfo.gov/link/plaw/98/public/502), Oct. 19, 1984, [98 Stat. 2327](https://www.govinfo.gov/link/statute/98/2327); amended [Pub. L. 104–156, § 2](https://www.govinfo.gov/link/plaw/104/public/156), July 5, 1996, [110 Stat. 1396](https://www.govinfo.gov/link/statute/110/1396).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+References in Text The Alaskan Native Claims Settlement Act, referred to in subsec. (a)(9), probably means the Alaska Native Claims Settlement Act, Pub. L. 92–203, Dec. 18, 1971, 85 Stat. 688, which is classified generally to chapter 33 (§ 1601 et seq.) of Title 43, Public Lands. For complete classification of this Act to the Code, see Short Title note set out under section 1601 of Title 43 and Tables.
+Amendments 1996—Pub. L. 104–156 reenacted section catchline without change and amended text generally, substituting present provisions for similar provisions defining terms used in this chapter.
+Statutory Notes and Related Subsidiaries
+Short Title of 2024 Amendment Pub. L. 118–207, § 1, Dec. 23, 2024, 138 Stat. 2701, provided that: “This Act [amending section 7504 of this title] may be cited as the ‘Financial Management Risk Reduction Act’.”
+Short Title of 2016 Amendment Pub. L. 114–301, § 1, Dec. 16, 2016, 130 Stat. 1514, provided that: “This Act [amending section 5226 of Title 12, Banks and Banking, section 280g–15 of Title 42, The Public Health and Welfare, and section 114 of Title 49, Transportation, renumbering section 7507 of this title as section 7506, repealing section 7506 of this title, amending provisions set out as notes under section 78m of Title 15, Commerce and Trade, and section 5189a of Title 42, and repealing provisions set out as a note under section 1395l of Title 42] may be cited as the ‘GAO Mandates Revision Act of 2016’.”
+Short Title of 1996 Amendment Pub. L. 104–156, § 1(a), July 5, 1996, 110 Stat. 1396, provided that: “This Act [amending this chapter and enacting provisions set out as notes below] may be cited as the ‘Single Audit Act Amendments of 1996’.”
+Short Title of 1984 Amendment Pub. L. 98–502, § 1(a), Oct. 19, 1984, 98 Stat. 2327, provided that: “This Act [enacting this chapter and provisions set out as notes under this section] may be cited as the ‘Single Audit Act of 1984’.”
+Transitional Application Pub. L. 104–156, § 3, July 5, 1996, 110 Stat. 1404, provided that: “Subject to [former] section 7507 of title 31, United States Code (as amended by section 2 of this Act) [now 31 U.S.C. 7506] the provisions of chapter 75 of such title (before amendment by section 2 of this Act) shall continue to apply to any State or local government with respect to any of its fiscal years beginning before July 1, 1996.”
+Congressional Statement of Purpose Pub. L. 104–156, § 1(b), July 5, 1996, 110 Stat. 1396, provided that: “The purposes of this Act [see Short Title of 1996 Amendment note above] are to— “(1) promote sound financial management, including effective internal controls, with respect to Federal awards administered by non-Federal entities; “(2) establish uniform requirements for audits of Federal awards administered by non-Federal entities; “(3) promote the efficient and effective use of audit resources; “(4) reduce burdens on State and local governments, Indian tribes, and nonprofit organizations; and “(5) ensure that Federal departments and agencies, to the maximum extent practicable, rely upon and use audit work done pursuant to chapter 75 of title 31, United States Code (as amended by this Act).” Pub. L. 98–502, § 1(b), Oct. 19, 1984, 98 Stat. 2327, provided that: “It is the purpose of this Act [enacting this chapter and provisions set out as notes under this section]— “(1) to improve the financial management of State and local governments with respect to Federal financial assistance programs; “(2) to establish uniform requirements for audits of Federal financial assistance provided to State and local governments; “(3) to promote the efficient and effective use of audit resources; and “(4) to ensure that Federal departments and agencies, to the maximum extent practicable, rely upon and use audit work done pursuant to chapter 75 of title 31, United States Code (as added by this Act).”
+Tennessee Valley Authority Audits Unaffected by Single Audit Requirements Pub. L. 98–502, § 2(b), Oct. 19, 1984, 98 Stat. 2334, provided that: “The provisions of this Act [enacting this chapter and provisions set out as notes under this section] shall not diminish or otherwise affect the authority of the Tennessee Valley Authority to conduct its own audits of any matter involving funds disbursed by the Tennessee Valley Authority.”
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

@@ -3,9 +3,9 @@ title: "Section 364 - Investigation of applicant for lease or contract"
 usc_title: 16
 usc_section: "364"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 364"
-generated_at: "2026-11-23T21:25:51.416Z"
+generated_at: "2026-12-06T16:16:06.922Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior, before executing any lease to bathhouses or bathh
 ## Source Credit
 
 *(Mar. 3, 1891, ch. 533, § 4, [26 Stat. 843](https://www.govinfo.gov/link/statute/26/843); Mar. 4, 1921, ch. 161, § 1, [41 Stat. 1407](https://www.govinfo.gov/link/statute/41/1407).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Hot Springs National Park” substituted in text for “Hot Springs Reservation” pursuant to act Mar. 4, 1921.

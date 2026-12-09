@@ -3,19 +3,19 @@ title: "Section 60551 - Offender reentry research"
 usc_title: 34
 usc_section: "60551"
 chapter: 605
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 60551"
-generated_at: "2026-11-23T21:26:09.863Z"
+generated_at: "2026-12-06T16:16:26.524Z"
 status: "active"
 ---
 
 # § 60551. Offender reentry research
 
-- **(a)** The National Institute of Justice may conduct research on juvenile and adult offender reentry, including—
+- **(a)** National Institute of Justice The National Institute of Justice may conduct research on juvenile and adult offender reentry, including—
   - **(1)** a study identifying the number and characteristics of minor children who have had a parent incarcerated, and the likelihood of such minor children becoming adversely involved in the criminal justice system some time in their lifetime;
   - **(2)** a study identifying a mechanism to compare rates of recidivism (including rearrest, violations of parole, probation, post-incarceration supervision, and reincarceration) among States; and
   - **(3)** a study on the population of offenders released from custody who do not engage in recidivism and the characteristics (housing, employment, treatment, family connection) of that population.
-- **(b)** The Bureau of Justice Statistics may conduct research on offender reentry, including—
+- **(b)** Bureau of Justice Statistics The Bureau of Justice Statistics may conduct research on offender reentry, including—
   - **(1)** an analysis of special populations (including prisoners with mental illness or substance abuse disorders, female offenders, juvenile offenders, offenders with limited English proficiency, and the elderly) that present unique reentry challenges;
   - **(2)** studies to determine which offenders are returning to prison, jail, or a juvenile facility and which of those returning offenders represent the greatest risk to victims and community safety;
   - **(3)** annual reports on the demographic characteristics of the population reentering society from prisons, jails, and juvenile facilities;
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 110–199, title II, § 241](https://www.govinfo.gov/link/plaw/110/public/199), Apr. 9, 2008, [122 Stat. 690](https://www.govinfo.gov/link/statute/122/690).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 17551 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

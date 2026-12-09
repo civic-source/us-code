@@ -3,9 +3,9 @@ title: "Section 8445 - Rights of a former spouse"
 usc_title: 5
 usc_section: "8445"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8445"
-generated_at: "2026-11-23T21:25:23.430Z"
+generated_at: "2026-12-06T16:15:41.421Z"
 status: "active"
 ---
 
@@ -21,6 +21,9 @@ status: "active"
   - **(1)** shall not commence before—
     - **(A)** the day after the employee, Member, or annuitant, or former employee or Member, dies; or
     - **(B)** the first day of the second month beginning after the date on which the Office receives written notice of the order, decree, agreement, or election, as the case may be, together with such additional information or documentation as the Office may prescribe;
+
+    whichever is later; and
+
   - **(2)** except as provided in subsection (h), shall terminate no later than the last day of the month before the former spouse remarries before becoming 55 years of age or dies.
 - **(d)** For purposes of this chapter, a modification in a decree, order, agreement, or election referred to in subsection (a) shall not be effective—
   - **(1)** if such modification is made after the retirement or death of the employee, Member, or annuitant, or former employee or Member, concerned; and
@@ -37,3 +40,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title I, § 101(a)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 564](https://www.govinfo.gov/link/statute/100/564); amended [Pub. L. 105–61, title V, § 518(b)(2)](https://www.govinfo.gov/link/plaw/105/public/61), Oct. 10, 1997, [111 Stat. 1308](https://www.govinfo.gov/link/statute/111/1308).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1997—Subsec. (c)(2). Pub. L. 105–61, § 518(b)(2)(B), substituted “except as provided in subsection (h), shall” for “shall”. Subsec. (h). Pub. L. 105–61, § 518(b)(2)(A), added subsec. (h).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1997 Amendment Amendment by Pub. L. 105–61 applicable with respect to remarriages occurring on or after Jan. 1, 1995, see section 518(c) of Pub. L. 105–61, set out as a note under section 8341 of this title.

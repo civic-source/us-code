@@ -3,19 +3,31 @@ title: "Section 2427 - Operating expenses"
 usc_title: 22
 usc_section: "2427"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2427"
-generated_at: "2026-11-23T21:25:58.493Z"
+generated_at: "2026-12-06T16:16:13.995Z"
 status: "active"
 ---
 
 # § 2427. Operating expenses
 
-- **(a)** There are authorized to be appropriated to the President, in addition to funds otherwise available for such purposes—
+- **(a)** Authorization of appropriations There are authorized to be appropriated to the President, in addition to funds otherwise available for such purposes—
   - **(1)** $387,000,000 for fiscal year 1986 and $387,000,000 for fiscal year 1987 for necessary operating expenses of the agency primarily responsible for administering subchapter I of this chapter, of which $21,750,000 for the fiscal year 1987 is authorized for the necessary operating expenses of the Office of the Inspector General of the Agency for International Development and the remaining amount for the fiscal year is authorized for other necessary operating expenses of that agency; and
   - **(2)** such amounts as may be necessary for increases in salary, pay, retirement, and other employee benefits authorized by law, and for other nondiscretionary costs of such agency.
-- **(b)** Amounts appropriated under this section are authorized to remain available until expended.
+- **(b)** Continuing availability of funds Amounts appropriated under this section are authorized to remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 87–195](https://www.govinfo.gov/link/plaw/87/public/195), pt. III, § 667, as added [Pub. L. 94–161, title III, § 319](https://www.govinfo.gov/link/plaw/94/public/161), Dec. 20, 1975, [89 Stat. 868](https://www.govinfo.gov/link/statute/89/868); amended [Pub. L. 95–88, title I, § 129(a)](https://www.govinfo.gov/link/plaw/95/public/88), Aug. 3, 1977, [91 Stat. 543](https://www.govinfo.gov/link/statute/91/543); [Pub. L. 95–424, title V, § 506](https://www.govinfo.gov/link/plaw/95/public/424), Oct. 6, 1978, [92 Stat. 960](https://www.govinfo.gov/link/statute/92/960); [Pub. L. 96–53, title I, § 120](https://www.govinfo.gov/link/plaw/96/public/53), Aug. 14, 1979, [93 Stat. 365](https://www.govinfo.gov/link/statute/93/365); [Pub. L. 96–533, title VII, § 709](https://www.govinfo.gov/link/plaw/96/public/533), Dec. 16, 1980, [94 Stat. 3159](https://www.govinfo.gov/link/statute/94/3159); [Pub. L. 97–113, title VII, § 706](https://www.govinfo.gov/link/plaw/97/public/113), Dec. 29, 1981, [95 Stat. 1545](https://www.govinfo.gov/link/statute/95/1545); [Pub. L. 99–83, title IV, § 406](https://www.govinfo.gov/link/plaw/99/public/83), Aug. 8, 1985, [99 Stat. 219](https://www.govinfo.gov/link/statute/99/219); [Pub. L. 99–529, title IV, § 402](https://www.govinfo.gov/link/plaw/99/public/529), Oct. 24, 1986, [100 Stat. 3019](https://www.govinfo.gov/link/statute/100/3019).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1986—Subsec. (a)(1). Pub. L. 99–529 inserted “, of which $21,750,000 for the fiscal year 1987 is authorized for the necessary operating expenses of the Office of the Inspector General of the Agency for International Development and the remaining amount for the fiscal year is authorized for other necessary operating expenses of that agency”. 1985—Subsec. (a)(1). Pub. L. 99–83 amended par. (1) generally, substituting provisions authorizing appropriations of $387,000,000 for fiscal years 1986 and 1987, for provisions authorizing appropriations of $335,600,000 for fiscal years 1982 and 1983. 1981—Subsec. (a). Pub. L. 97–113 struck out from provision preceding par. (1) “, for the fiscal year 1981” after “for such purposes” and substituted in par. (1) “$335,600,000 for the fiscal year 1982 and $335,600,000 for the fiscal year 1983” for “$293,800,000”. 1980—Subsec. (a). Pub. L. 96–533 substituted in provisions preceding par. (1) “1981” for “1980” and in par. (1) “$293,800,000” for “$263,000,000”. 1979—Subsec. (a). Pub. L. 96–53 substituted in provisions preceding par. (1) “1980” for “1979” and in par. (1) “$263,000,000” for “$261,000,000”. 1978—Subsec. (a). Pub. L. 95–424 substituted in provisions preceding par. (1) “1979” for “1978” and in par. (1) “$261,000,000” for “$220,200,000”. 1977—Pub. L. 95–88 substituted provisions authorizing appropriations for fiscal year 1978 for provisions stating that nothing in this chapter was intended to preclude the Committees on Appropriations from setting a ceiling on operating expenses of the agency primarily responsible for administering subchapter I of this chapter or limiting the availability of other sums therefor.
+Statutory Notes and Related Subsidiaries
+References to Subchapter I Deemed To Include Certain Parts of Subchapter II References to subchapter I of this chapter are deemed to include parts IV (§ 2346 et seq.), VI (§ 2348 et seq.), and VIII (§ 2349aa et seq.) of subchapter II of this chapter, and references to subchapter II are deemed to exclude such parts. See section 202(b) of Pub. L. 92–226, set out as a note under section 2346 of this title, and sections 2348c and 2349aa–5 of this title.
+Effective Date of 1985 Amendment Amendment by Pub. L. 99–83 effective Oct. 1, 1985, see section 1301 of Pub. L. 99–83, set out as a note under section 2151–1 of this title.
+Effective Date of 1979 Amendment Amendment by Pub. L. 96–53 effective Oct. 1, 1979, see section 512(a) of Pub. L. 96–53, set out as a note under section 2151 of this title.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–424 effective Oct. 1, 1978, see section 605 of Pub. L. 95–424, set out as a note under section 2151 of this title.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title.

@@ -3,9 +3,9 @@ title: "Section 507 - Ship’s papers"
 usc_title: 18
 usc_section: "507"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 507"
-generated_at: "2026-11-23T21:25:43.968Z"
+generated_at: "2026-12-06T16:16:04.698Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever falsely makes, forges, counterfeits, or alters any instrument in imitati
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 714](https://www.govinfo.gov/link/statute/62/714); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 109–304, § 17(d)(2)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1707](https://www.govinfo.gov/link/statute/120/1707).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 129 (Mar. 4, 1909, ch. 321, § 72, 35 Stat. 1101). The words “passport” and “sea letter” were omitted as obsolete, in view of the Presidential proclamation of April 10, 1815, discontinuing the use of such passports and sea letters. Mandatory punishment provisions were rephrased in the alternative. Minor changes of phraseology were made.
+Editorial Notes
+Amendments 2006—Pub. L. 109–304 in first par. substituted “documentation of any vessel” for “recording, registry, or enrollment of any vessel, in the office of any collector of the customs, or a license to any vessel for carrying on the coasting trade or fisheries of the United States” and struck out “collector or other” after “granted by any” and in second par. struck out “license,” after “certificate,”. 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.
+Executive Documents
+Transfer of Functions All offices of collector of customs, comptroller of customs, surveyor of customs, and appraiser of merchandise in Bureau of Customs of Department of the Treasury to which appointments were required to be made by President with advice and consent of Senate ordered abolished, with such offices to be terminated not later than Dec. 31, 1966, by Reorg. Plan No. 1 of 1965, eff. May 25, 1965, 30 F.R. 7035, 79 Stat. 1317, set out in the Appendix to Title 5, Government Organization and Employees. All functions of offices eliminated were already vested in Secretary of the Treasury by Reorg. Plan No. 26 of 1950, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, set out in the Appendix to Title 5.

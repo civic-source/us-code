@@ -3,9 +3,9 @@ title: "Section 15 - Utility facilities used in administration of Bureau; contra
 usc_title: 25
 usc_section: "15"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 15"
-generated_at: "2026-11-23T21:25:54.532Z"
+generated_at: "2026-12-06T16:16:09.985Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Except for electric utility systems constructed and operated as a part of an irr
 ## Source Credit
 
 *([Pub. L. 87–279](https://www.govinfo.gov/link/plaw/87/public/279), Sept. 22, 1961, [75 Stat. 577](https://www.govinfo.gov/link/statute/75/577); [Pub. L. 103–437, § 10(a)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4588](https://www.govinfo.gov/link/statute/108/4588).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–437 substituted “Committee on Energy and Natural Resources of the Senate and the Committee on Natural Resources of the House of Representatives” for “Committees on Interior and Insular Affairs of the Senate and the House of Representatives”.

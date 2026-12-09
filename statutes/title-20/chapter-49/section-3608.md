@@ -3,9 +3,9 @@ title: "Section 3608 - Employee protection"
 usc_title: 20
 usc_section: "3608"
 chapter: 49
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3608"
-generated_at: "2026-11-23T21:25:47.420Z"
+generated_at: "2026-12-06T16:16:03.759Z"
 status: "active"
 ---
 

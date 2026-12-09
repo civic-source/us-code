@@ -3,9 +3,9 @@ title: "Section 5034 - Duties of magistrate judge"
 usc_title: 18
 usc_section: "5034"
 chapter: 403
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 5034"
-generated_at: "2026-11-23T21:25:44.248Z"
+generated_at: "2026-12-06T16:16:05.005Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The magistrate judge shall insure that the juvenile is represented by counsel be
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 858](https://www.govinfo.gov/link/statute/62/858); [Pub. L. 87–428](https://www.govinfo.gov/link/plaw/87/public/428), Mar. 31, 1962, [76 Stat. 52](https://www.govinfo.gov/link/statute/76/52); [Pub. L. 93–415, title V, § 504](https://www.govinfo.gov/link/plaw/93/public/415), Sept. 7, 1974, [88 Stat. 1135](https://www.govinfo.gov/link/statute/88/1135); [Pub. L. 100–690, title VII, § 7045](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4400](https://www.govinfo.gov/link/statute/102/4400); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 924 (June 16, 1938, ch. 486, § 4, 52 Stat. 765). The words “foster homes” were inserted to remove any doubt as to the authority to commit to such foster homes in accordance with past and present administrative practice. The reference to particular sections dealing with probation was omitted as unnecessary. Changes were made in phraseology and arrangement.
+Editorial Notes
+Amendments 1988—Pub. L. 100–690 substituted “facility) upon” for “facility upon” in last par. 1974—Pub. L. 93–415 amended section generally, substituting “Duties of magistrate”, for “Probation; commitment to custody of Attorney General; support” in section catchline, and substituting provisions relating to procedure before, and duties of, magistrate, for provisions relating to probation, commitment to custody of Attorney General, duties of Attorney General, and procedures aiding court in determining whether to place juvenile on probation or commit him to custody of Attorney General. 1962—Pub. L. 87–428 added fourth par. authorizing commitment of a juvenile delinquent to the custody of the Attorney General for observation and study.
+Statutory Notes and Related Subsidiaries
+Change of Name Words “magistrate judge” substituted for “magistrate” in catchline and wherever appearing in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.
+Repeals Pub. L. 93–415, title V, § 504, Sept. 7, 1974, 88 Stat. 1135, cited as a credit to this section, was repealed by Pub. L. 115–385, title III, § 307, Dec. 21, 2018, 132 Stat. 5152.

@@ -3,9 +3,9 @@ title: "Section 543 - Mono Basin National Forest Scenic Area; establishment"
 usc_title: 16
 usc_section: "543"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 543"
-generated_at: "2026-11-23T21:25:51.665Z"
+generated_at: "2026-12-06T16:16:07.216Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The area in the Mono Basin within and adjacent to the Inyo National Forest in th
 ## Source Credit
 
 *([Pub. L. 98–425, title III, § 301](https://www.govinfo.gov/link/plaw/98/public/425), Sept. 28, 1984, [98 Stat. 1632](https://www.govinfo.gov/link/statute/98/1632); [Pub. L. 103–437, § 6(d)(33)](https://www.govinfo.gov/link/plaw/103/public/437), Nov. 2, 1994, [108 Stat. 4584](https://www.govinfo.gov/link/statute/108/4584).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–437 substituted “Natural Resources” for “Interior and Insular Affairs” after “Committee on”.

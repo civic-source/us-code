@@ -3,16 +3,15 @@ title: "Section 2706 - New impoundments"
 usc_title: 16
 usc_section: "2706"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 2706"
-generated_at: "2026-11-23T21:25:51.955Z"
+generated_at: "2026-12-06T16:16:07.632Z"
 status: "active"
 ---
 
 # § 2706. New impoundments
 
-  - **(1)** the loan of funds for construction of any new dam or other impoundment, or
-  - **(2)** the simple and expeditious licensing of any such new dam or other impoundment.
+Nothing in this chapter authorizes (1) the loan of funds for construction of any new dam or other impoundment, or (2) the simple and expeditious licensing of any such new dam or other impoundment.
 
 
 ## Source Credit

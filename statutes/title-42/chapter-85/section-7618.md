@@ -1,13 +1,17 @@
 ---
-title: "Section 7618 - Repealed. Pub. L. 101–549, title I, § 108(q) , Nov. 15, 1990 , 104 Stat. 2469"
+title: "Section 7618 - Repealed. Pub. L. 101–549, title I, § 108(q), Nov. 15, 1990, 104 Stat. 2469"
 usc_title: 42
 usc_section: "7618"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7618"
-generated_at: "2026-11-23T21:26:33.137Z"
+generated_at: "2026-12-06T16:16:45.505Z"
 status: "repealed"
 ---
 
-# § 7618. Repealed. Pub. L. 101–549, title I, § 108(q) , Nov. 15, 1990 , 104 Stat. 2469
+# § 7618. Repealed. Pub. L. 101–549, title I, § 108(q), Nov. 15, 1990, 104 Stat. 2469
 
+
+## Notes
+
+Section, act July 14, 1955, ch. 360, title III, § 318, as added Aug. 7, 1977, Pub. L. 95–95, title III, § 308, 91 Stat. 780, related to financial disclosure and conflicts of interest.

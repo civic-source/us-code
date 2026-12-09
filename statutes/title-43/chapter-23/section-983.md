@@ -3,9 +3,9 @@ title: "Section 983 - Lists and plats of lands, for governors of States"
 usc_title: 43
 usc_section: "983"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 983"
-generated_at: "2026-11-23T21:26:19.819Z"
+generated_at: "2026-12-06T16:16:34.963Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ It shall be the duty of the Secretary of the Interior, to make accurate lists an
 ## Source Credit
 
 *(R.S. § 2480.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2480 derived from act Sept. 28, 1850, ch. 84, § 2, 9 Stat. 519.

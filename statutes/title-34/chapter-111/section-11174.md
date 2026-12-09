@@ -3,9 +3,9 @@ title: "Section 11174 - Reports"
 usc_title: 34
 usc_section: "11174"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 11174"
-generated_at: "2026-11-23T21:26:09.702Z"
+generated_at: "2026-12-06T16:16:26.390Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Recipients of grants made under this part shall submit to the Administrator such
 ## Source Credit
 
 *([Pub. L. 93–415, title II, § 264](https://www.govinfo.gov/link/plaw/93/public/415), as added [Pub. L. 107–273, div. C, title II, § 12212](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1891](https://www.govinfo.gov/link/statute/116/1891).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 5668 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

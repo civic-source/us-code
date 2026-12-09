@@ -3,9 +3,9 @@ title: "Section 820 - Proceedings for revocation of license or to prevent violat
 usc_title: 16
 usc_section: "820"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 820"
-generated_at: "2026-11-23T21:25:51.759Z"
+generated_at: "2026-12-06T16:16:07.355Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Attorney General may, on request of the commission or of the Secretary of th
 ## Source Credit
 
 *(June 10, 1920, ch. 285, pt. I, § 26, [41 Stat. 1076](https://www.govinfo.gov/link/statute/41/1076); renumbered pt. I, Aug. 26, 1935, ch. 687, title II, § 212, [49 Stat. 847](https://www.govinfo.gov/link/statute/49/847); July 26, 1947, ch. 343, title II, § 205(a), [61 Stat. 501](https://www.govinfo.gov/link/statute/61/501).)*
+
+## Notes
+
+Editorial Notes
+References in Text Proceedings in equity, referred to in text, were abolished by the adoption of Rule 2 of the Federal Rules of Civil Procedure, set out in the Appendix to Title 28, Judiciary and Judicial Procedure, which provided that “there shall be one form of action to be known as ‘civil action’ ”.
+Statutory Notes and Related Subsidiaries
+Change of Name Department of War designated Department of the Army and title of Secretary of War changed to Secretary of the Army by section 205(a) of act July 26, 1947, ch. 343, title II, 61 Stat. 501. Section 205(a) of act July 26, 1947, was repealed by section 53 of act Aug. 10, 1956, ch. 1041, 70A Stat. 641. Section 1 of act Aug. 10, 1956, enacted “Title 10, Armed Forces” which in sections 3010 to 3013 continued military Department of the Army under administrative supervision of Secretary of the Army.

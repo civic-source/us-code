@@ -3,11 +3,16 @@ title: "Section 132 - Transferred"
 usc_title: 21
 usc_section: "132"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 132"
-generated_at: "2026-11-23T21:25:55.959Z"
+generated_at: "2026-12-06T16:16:11.115Z"
 status: "transferred"
 ---
 
 # § 132. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section, act May 23, 1908, ch. 192, 35 Stat. 254, which related to inspection of dairy products for export, was transferred to section 693 of this title.

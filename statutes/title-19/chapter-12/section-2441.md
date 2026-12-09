@@ -1,13 +1,17 @@
 ---
-title: "Section 2441 - Repealed. Pub. L. 105–362, title XIV, § 1401(b)(2) , Nov. 10, 1998 , 112 Stat. 3294 ; Pub. L. 106–36, title I, § 1001(a)(4) , June 25, 1999 , 113 Stat. 130"
+title: "Section 2441 - Repealed. Pub. L. 105–362, title XIV, § 1401(b)(2), Nov. 10, 1998, 112 Stat. 3294; Pub. L. 106–36, title I, § 1001(a)(4), June 25, 1999, 113 Stat. 130"
 usc_title: 19
 usc_section: "2441"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 2441"
-generated_at: "2026-11-23T21:25:42.806Z"
+generated_at: "2026-12-06T16:16:01.674Z"
 status: "repealed"
 ---
 
-# § 2441. Repealed. Pub. L. 105–362, title XIV, § 1401(b)(2) , Nov. 10, 1998 , 112 Stat. 3294 ; Pub. L. 106–36, title I, § 1001(a)(4) , June 25, 1999 , 113 Stat. 130
+# § 2441. Repealed. Pub. L. 105–362, title XIV, § 1401(b)(2), Nov. 10, 1998, 112 Stat. 3294; Pub. L. 106–36, title I, § 1001(a)(4), June 25, 1999, 113 Stat. 130
 
+
+## Notes
+
+Section, Pub. L. 93–618, title IV, § 411, Jan. 3, 1975, 88 Stat. 2065, related to East-West Foreign Trade Board.

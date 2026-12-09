@@ -3,9 +3,9 @@ title: "Section 5922 - General provisions"
 usc_title: 5
 usc_section: "5922"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5922"
-generated_at: "2026-11-23T21:25:23.303Z"
+generated_at: "2026-12-06T16:15:41.228Z"
 status: "active"
 ---
 
@@ -14,9 +14,15 @@ status: "active"
 - **(a)** Notwithstanding section 5536 of this title and except as otherwise provided by this subchapter, the allowances and differentials authorized by this subchapter may be granted to an employee officially stationed in a foreign area—
   - **(1)** who is a citizen of the United States; and
   - **(2)** whose rate of basic pay is fixed by statute or, without taking into consideration the allowances and differentials provided by this subchapter, is fixed by administrative action pursuant to law or is fixed administratively in conformity with rates paid by the Government for work of a comparable level of difficulty and responsibility in the continental United States.
+
+  To the extent authorized by a provision of statute other than this subchapter, the allowances and differentials provided by this subchapter may be paid to an employee officially stationed in a foreign area who is not a citizen of the United States.
+
 - **(b)** Allowances granted under this subchapter may be paid in advance, or advance of funds may be made therefor, through the proper disbursing official in such sums as are considered advisable in consideration of the need and the period of time during which expenditures must be made in advance by the employee. An advance of funds not subsequently covered by allowances accrued to the employee under this subchapter is recoverable by the Government by—
   - **(1)** setoff against accrued pay, compensation, amount of retirement credit, or other amount due the employee from the Government; and
   - **(2)** such other method as is provided by law for the recovery of amounts owing to the Government.
+
+  The head of the agency concerned, under regulations of the President, may waive in whole or in part a right of recovery under this subsection, if it is shown that the recovery would be against equity and good conscience or against the public interest.
+
 - **(c)** The allowances and differentials authorized by this subchapter shall be paid under regulations prescribed by the President governing—
   - **(1)** payments of the allowances and differentials and the respective rates at which the payments are made;
   - **(2)** the foreign areas, the groups of positions, and the categories of employees to which the rates apply; and
@@ -32,9 +38,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| (a) | 5 U.S.C. 3033 . | Sept. 6, 1960 , Pub. L. 86–707, § 201 , 74 Stat. 793 . |
-| (b) | 5 U.S.C. 3034 . | Sept. 6, 1960 , Pub. L. 86–707, § 202 , 74 Stat. 793 . |
-| (c) | 5 U.S.C. 3035 . | Sept. 6, 1960 , Pub. L. 86–707, § 203 , 74 Stat. 793 . |
+| (a) | 5 U.S.C. 3033. | Sept. 6, 1960, Pub. L. 86–707, § 201, 74 Stat. 793. |
+| (b) | 5 U.S.C. 3034. | Sept. 6, 1960, Pub. L. 86–707, § 202, 74 Stat. 793. |
+| (c) | 5 U.S.C. 3035. | Sept. 6, 1960, Pub. L. 86–707, § 203, 74 Stat. 793. |
 
 
 Historical and Revision Notes
@@ -71,4 +77,12 @@ Pub. L. 86–707, § 203
 
 ## Source Credit
 
-*([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 510](https://www.govinfo.gov/link/statute/80/510); [Pub. L. 102–138, title I, § 147(c)](https://www.govinfo.gov/link/plaw/102/public/138), Oct. 28, 1991, [105 Stat. 669](https://www.govinfo.gov/link/statute/105/669); [Pub. L. 106–113, div. B, § 1000(a)(7) [div. A, title III, § 335]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–441.)*
+*([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 510](https://www.govinfo.gov/link/statute/80/510); [Pub. L. 102–138, title I, § 147(c)](https://www.govinfo.gov/link/plaw/102/public/138), Oct. 28, 1991, [105 Stat. 669](https://www.govinfo.gov/link/statute/105/669); [Pub. L. 106–113, div. B, § 1000(a)(7) \[div. A, title III, § 335\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–441.)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large (a) 5 U.S.C. 3033. Sept. 6, 1960, Pub. L. 86–707, § 201, 74 Stat. 793. (b) 5 U.S.C. 3034. Sept. 6, 1960, Pub. L. 86–707, § 202, 74 Stat. 793. (c) 5 U.S.C. 3035. Sept. 6, 1960, Pub. L. 86–707, § 203, 74 Stat. 793. In subsection (a), the word “only” is omitted as surplusage. In subsection (b), the words “disbursing official” are substituted for “disbursing officer” because of the definition of “officer” in section 2104 which excludes a member of a uniformed service. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1999—Subsec. (f). Pub. L. 106–113 added subsec. (f). 1991—Subsecs. (d), (e). Pub. L. 102–138 added subsecs. (d) and (e).
+Executive Documents
+Delegation of Functions Secretary of State empowered to prescribe regulations, see section 1(b) of Ex. Ord. No. 10903, Jan. 11, 1961, 26 F.R. 217, set out as a note under section 5921 of this title.

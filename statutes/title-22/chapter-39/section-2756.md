@@ -3,9 +3,9 @@ title: "Section 2756 - Foreign intimidation and harassment of individuals in Uni
 usc_title: 22
 usc_section: "2756"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2756"
-generated_at: "2026-11-23T21:25:58.546Z"
+generated_at: "2026-12-06T16:16:14.094Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No letters of offer may be issued, no credits or guarantees may be extended, and
 ## Source Credit
 
 *([Pub. L. 90–629](https://www.govinfo.gov/link/plaw/90/public/629), ch. 1, § 6, as added [Pub. L. 97–113, title I, § 115](https://www.govinfo.gov/link/plaw/97/public/113), Dec. 29, 1981, [95 Stat. 1528](https://www.govinfo.gov/link/statute/95/1528); amended [Pub. L. 113–276, title II, § 208(a)(1)](https://www.govinfo.gov/link/plaw/113/public/276), Dec. 18, 2014, [128 Stat. 2992](https://www.govinfo.gov/link/statute/128/2992).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 90–629, Oct. 22, 1968, 82 Stat. 1321, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 2751 of this title and Tables.
+Amendments 2014—Pub. L. 113–276 substituted “the Speaker of the House of Representatives, the Committee on Foreign Affairs of the House of Representatives, and” for “the Speaker of the House of Representatives and”.

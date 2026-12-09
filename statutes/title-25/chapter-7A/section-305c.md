@@ -3,9 +3,9 @@ title: "Section 305c - Appropriation"
 usc_title: 25
 usc_section: "305c"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 305c"
-generated_at: "2026-11-23T21:25:54.556Z"
+generated_at: "2026-12-06T16:16:10.011Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is authorized to be appropriated out of any sums in the Treasury not other
 ## Source Credit
 
 *(Aug. 27, 1935, ch. 748, § 4, [49 Stat. 892](https://www.govinfo.gov/link/statute/49/892).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, is act Aug. 27, 1935, ch. 748, 49 Stat. 891, which is classified generally to section 305 et seq. of this title. For complete classification of this Act to the Code, see Tables.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out in the Appendix to Title 5, Government Organization and Employees.

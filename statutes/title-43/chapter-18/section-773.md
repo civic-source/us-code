@@ -3,9 +3,9 @@ title: "Section 773 - Resurveys or retracements of township lines, etc."
 usc_title: 43
 usc_section: "773"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 773"
-generated_at: "2026-11-23T21:26:19.808Z"
+generated_at: "2026-12-06T16:16:34.948Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Upon the application of the owners of three-fourths of the privately owned lands
 ## Source Credit
 
 *(Sept. 21, 1918, ch. 175, [40 Stat. 965](https://www.govinfo.gov/link/statute/40/965); Mar. 3, 1925, ch. 462, [43 Stat. 1144](https://www.govinfo.gov/link/statute/43/1144); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of Office of Surveyor General and Transfer of Functions Act Mar. 3, 1925, abolished office of surveyor general and transferred administration of all activities in charge of surveyors general to Field Surveying Service under jurisdiction of United States Supervisor of Surveys.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Supervisor of Surveys” changed to the “Secretary of the Interior, or such officer as he may designate,”; “Commissioner of the General Land Office subject to the supervisory authority of the Secretary of the Interior,” changed to “Secretary, or such officer as he may designate,”; and reference to “Supervisor of Surveys or commissioner” changed to “Secretary of the Interior or such officer as he may designate,”, all on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

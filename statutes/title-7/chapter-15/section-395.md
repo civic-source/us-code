@@ -3,9 +3,9 @@ title: "Section 395 - Fees for rabies diagnoses; disposition of moneys"
 usc_title: 7
 usc_section: "395"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 395"
-generated_at: "2026-11-23T21:25:27.955Z"
+generated_at: "2026-12-06T16:15:45.947Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Fees shall be charged for all diagnoses in connection with rabies, except those 
 ## Source Credit
 
 *(Sept. 21, 1944, ch. 412, title I, § 101(e), [58 Stat. 734](https://www.govinfo.gov/link/statute/58/734).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in the following prior Department of Agriculture Appropriation Acts: June 28, 1944, ch. 296, 58 Stat. 433. July 12, 1943, ch. 215, 57 Stat. 401. July 22, 1942, ch. 516, 56 Stat. 674.
+Statutory Notes and Related Subsidiaries
+Authorization of Appropriation Act Sept. 21, 1944, ch. 412, title I, § 101(g), 58 Stat. 735, provided that: “There are hereby authorized to be appropriated for the purposes of this section [enacting this section, sections 396 and 398 of this title, former section 429 of this title, section 626 of Title 21, Food and Drugs, and former section 114a of Title 21] such sums as the Congress may from time to time determine to be necessary.”

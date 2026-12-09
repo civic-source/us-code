@@ -3,9 +3,9 @@ title: "Section 858 - Grants to counties for seats of justice"
 usc_title: 43
 usc_section: "858"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 858"
-generated_at: "2026-11-23T21:26:19.810Z"
+generated_at: "2026-12-06T16:16:34.951Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There shall be granted to the several counties or parishes of each State and Ter
 ## Source Credit
 
 *(R.S. § 2286.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2286 derived from act May 26, 1824, ch. 169, § 1, 4 Stat. 50.

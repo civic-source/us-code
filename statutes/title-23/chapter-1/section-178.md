@@ -3,15 +3,15 @@ title: "Section 178 - Environmental review implementation funds"
 usc_title: 23
 usc_section: "178"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "23 U.S.C. § 178"
-generated_at: "2026-11-23T21:25:53.911Z"
+generated_at: "2026-12-06T16:16:11.923Z"
 status: "active"
 ---
 
 # § 178. Environmental review implementation funds
 
-- **(a)** In addition to amounts otherwise available, for fiscal year 2022, there is appropriated to the Administrator, out of any money in the Treasury not otherwise appropriated, $100,000,000, to remain available until September 30, 2026 , for the purpose of facilitating the development and review of documents for the environmental review process for proposed projects through—
+- **(a)** Establishment.— In addition to amounts otherwise available, for fiscal year 2022, there is appropriated to the Administrator, out of any money in the Treasury not otherwise appropriated, $100,000,000, to remain available until September 30, 2026, for the purpose of facilitating the development and review of documents for the environmental review process for proposed projects through—
   - **(1)** the provision of guidance, technical assistance, templates, training, or tools to facilitate an efficient and effective environmental review process for surface transportation projects and any administrative expenses of the Federal Highway Administration to conduct activities described in this section; and
   - **(2)** providing funds made available under this subsection to eligible entities—
     - **(A)** to build capacity of such eligible entities to conduct environmental review processes;
@@ -22,12 +22,12 @@ status: "active"
       - **(iv)** conducting public engagement activities; and
       - **(v)** carrying out permitting or other activities, as the Administrator determines to be appropriate, to support the timely completion of an environmental review process required for a proposed project; and
     - **(C)** for administrative expenses of the eligible entity to conduct any of the activities described in subparagraphs (A) and (B).
-- **(b)**
-  - **(1)** The Federal share of the cost of an activity carried out under this section by an eligible entity shall be not more than 80 percent.
-  - **(2)** The non-Federal share of the cost of an activity carried out under this section by an eligible entity may be satisfied using funds made available to the eligible entity under any other Federal, State, or local grant program.
-- **(c)** In this section:
-  - **(1)** The term “Administrator” means the Administrator of the Federal Highway Administration.
-  - **(2)** The term “eligible entity” means—
+- **(b)** Cost Share.—
+  - **(1)** In general.— The Federal share of the cost of an activity carried out under this section by an eligible entity shall be not more than 80 percent.
+  - **(2)** Source of funds.— The non-Federal share of the cost of an activity carried out under this section by an eligible entity may be satisfied using funds made available to the eligible entity under any other Federal, State, or local grant program.
+- **(c)** Definitions.— In this section:
+  - **(1)** Administrator.— The term “Administrator” means the Administrator of the Federal Highway Administration.
+  - **(2)** Eligible entity.— The term “eligible entity” means—
     - **(A)** a State;
     - **(B)** a unit of local government;
     - **(C)** a political subdivision of a State;
@@ -35,26 +35,8 @@ status: "active"
     - **(E)** an entity described in section 207(m)(1)(E);
     - **(F)** a recipient of funds under section 203; or
     - **(G)** a metropolitan planning organization (as defined in section 134(b)(2)).
-  - **(3)** The term “environmental review process” has the meaning given the term in section 139(a)(5).
-  - **(4)** The term “proposed project” means a surface transportation project for which an environmental review process is required.
-
-Establishment
-
-Cost Share.—
-
-In general
-
-Source of funds
-
-Definitions
-
-Administrator
-
-Eligible entity
-
-Environmental review process
-
-Proposed project
+  - **(3)** Environmental review process.— The term “environmental review process” has the meaning given the term in section 139(a)(5).
+  - **(4)** Proposed project.— The term “proposed project” means a surface transportation project for which an environmental review process is required.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 4331 - Congressional declaration of national environmental polic
 usc_title: 42
 usc_section: "4331"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4331"
-generated_at: "2026-11-23T21:26:32.646Z"
+generated_at: "2026-12-06T16:16:45.066Z"
 status: "active"
 ---
 
@@ -24,3 +24,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–190, title I, § 101](https://www.govinfo.gov/link/plaw/91/public/190), Jan. 1, 1970, [83 Stat. 852](https://www.govinfo.gov/link/statute/83/852).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Commission on Population Growth and the American Future Pub. L. 91–213, §§ 1–9, Mar. 16, 1970, 84 Stat. 67–69, established the Commission on Population Growth and the American Future to conduct and sponsor such studies and research and make such recommendations as might be necessary to provide information and education to all levels of government in the United States, and to our people regarding a broad range of problems associated with population growth and their implications for America’s future; prescribed the composition of the Commission; provided for the appointment of its members, and the designation of a Chairman and Vice Chairman; required a majority of the members of the Commission to constitute a quorum, but allowed a lesser number to conduct hearings; prescribed the compensation of members of the Commission; required the Commission to conduct an inquiry into certain prescribed aspects of population growth in the United States and its foreseeable social consequences; provided for the appointment of an Executive Director and other personnel and prescribed their compensation; authorized the Commission to enter into contracts with public agencies, private firms, institutions, and individuals for the conduct of research and surveys, the preparation of reports, and other activities necessary to the discharge of its duties, and to request from any Federal department or agency any information and assistance it deems necessary to carry out its functions; required the General Services Administration to provide administrative services for the Commission on a reimbursable basis; required the Commission to submit an interim report to the President and the Congress one year after it was established and to submit its final report two years after Mar. 16, 1970; terminated the Commission sixty days after the date of the submission of its final report; and authorized to be appropriated, out of any money in the Treasury not otherwise appropriated, such amounts as might be necessary to carry out the provisions of Pub. L. 91–213.
+Executive Documents
+Executive Order No. 11507 Ex. Ord. No. 11507, eff. Feb. 4, 1970, 35 F.R. 2573, which related to prevention, control, and abatement of air and water pollution at federal facilities was superseded by Ex. Ord. No. 11752, eff. Dec. 17, 1973, 38 F.R. 34793, formerly set out below.
+Executive Order No. 11752 Ex. Ord. No. 11752, Dec. 17, 1973, 38 F.R. 34793, which related to the prevention, control, and abatement of environmental pollution at Federal facilities, was revoked by Ex. Ord. No. 12088, Oct. 13, 1978, 43 F.R. 47707, set out as a note under section 4321 of this title.

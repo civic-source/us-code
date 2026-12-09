@@ -3,16 +3,16 @@ title: "Section 7635 - Report on treatment activities by relevant executive bran
 usc_title: 22
 usc_section: "7635"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7635"
-generated_at: "2026-11-23T21:25:58.723Z"
+generated_at: "2026-12-06T16:16:14.358Z"
 status: "active"
 ---
 
 # § 7635. Report on treatment activities by relevant executive branch agencies
 
-- **(a)** Not later than 15 months after May 27, 2003 , the President shall submit to appropriate congressional committees a report on the programs and activities of the relevant executive branch agencies that are directed to the treatment of individuals in foreign countries infected with HIV or living with AIDS.
-- **(b)** The report shall include—
+- **(a)** In general Not later than 15 months after May 27, 2003, the President shall submit to appropriate congressional committees a report on the programs and activities of the relevant executive branch agencies that are directed to the treatment of individuals in foreign countries infected with HIV or living with AIDS.
+- **(b)** Report elements The report shall include—
   - **(1)** a description of the activities of relevant executive branch agencies with respect to—
     - **(A)** the treatment of opportunistic infections;
     - **(B)** the use of antiretrovirals;
@@ -26,3 +26,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 108–25, title III, § 305](https://www.govinfo.gov/link/plaw/108/public/25), May 27, 2003, [117 Stat. 739](https://www.govinfo.gov/link/statute/117/739).)*
+
+## Notes
+
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Ex. Ord. No. 12163, Sept. 29, 1979, 44 F.R. 56673, as amended, set out as a note under section 2381 of this title, and Memorandum of President of Feb. 23, 2004, 69 F.R. 9509, set out as a note under section 7611 of this title.

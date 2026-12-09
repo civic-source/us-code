@@ -3,9 +3,9 @@ title: "Section 2257 - Reports on conditions of institutions receiving loans or 
 usc_title: 12
 usc_section: "2257"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2257"
-generated_at: "2026-11-23T21:25:37.069Z"
+generated_at: "2026-12-06T16:15:56.039Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The executive departments, boards, commissions, and independent establishments o
 ## Source Credit
 
 *([Pub. L. 92–181, title V, § 5](https://www.govinfo.gov/link/plaw/92/public/181).22, formerly § 5.23, Dec. 10, 1971, [85 Stat. 624](https://www.govinfo.gov/link/statute/85/624); renumbered § 5.22, [Pub. L. 99–205, title II, § 203(b)](https://www.govinfo.gov/link/plaw/99/public/205), Dec. 23, 1985, [99 Stat. 1694](https://www.govinfo.gov/link/statute/99/1694).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5.22 of Pub. L. 92–181 was renumbered section 5.21 and is classified to section 2256 of this title.

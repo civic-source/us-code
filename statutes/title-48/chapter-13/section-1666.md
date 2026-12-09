@@ -3,9 +3,9 @@ title: "Section 1666 - Extension of scientific, technical, and other assistance;
 usc_title: 48
 usc_section: "1666"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1666"
-generated_at: "2026-11-23T21:26:38.018Z"
+generated_at: "2026-12-06T16:16:48.571Z"
 status: "active"
 ---
 
@@ -14,9 +14,17 @@ status: "active"
 Upon request of the Secretary of the Interior—
 
 - **(a)** the head of any Federal department, agency, or corporation may, notwithstanding any other provision of law, extend to American Samoa, without reimbursement, such scientific, technical, and other assistance under any program which it administers as, in the judgment of the Secretary of the Interior, will promote the welfare of American Samoa. The provisions of the preceding sentence shall not apply to financial assistance under any grant-in-aid program. The Secretary of the Interior shall not request assistance pursuant to this subsection which will involve nonreimbursable costs as estimated for him in advance by the heads of the departments, agencies, and corporations concerned in excess of an aggregate of $150,000 in any one fiscal year;
-- **(b)** the Secretary of Agriculture may extend to American Samoa the benefits of the Richard B. Russell National School Lunch Act, as amended [ 42 U.S.C. 1751 et seq.]; and
-- **(c)** the Secretary of Health, Education, and Welfare may extend to American Samoa the benefits of the Vocational Education Act of 1946, the Hospital Survey and Construction Act [ 42 U.S.C. 291 et seq.], and section 246 of title 42 , all as amended.
+- **(b)** the Secretary of Agriculture may extend to American Samoa the benefits of the Richard B. Russell National School Lunch Act, as amended [42 U.S.C. 1751 et seq.]; and
+- **(c)** the Secretary of Health, Education, and Welfare may extend to American Samoa the benefits of the Vocational Education Act of 1946, the Hospital Survey and Construction Act [42 U.S.C. 291 et seq.], and section 246 of title 42, all as amended.
 
 ## Source Credit
 
-*([Pub. L. 87–688, § 1](https://www.govinfo.gov/link/plaw/87/public/688), Sept. 25, 1962, [76 Stat. 586](https://www.govinfo.gov/link/statute/76/586); [Pub. L. 104–208, div. A, title I, § 101(e) [title VII, § 709(a)(7)]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–233](https://www.govinfo.gov/link/statute/110/3009), 3009–312; [Pub. L. 106–78, title VII, § 752(b)(18)](https://www.govinfo.gov/link/plaw/106/public/78), Oct. 22, 1999, [113 Stat. 1170](https://www.govinfo.gov/link/statute/113/1170).)*
+*([Pub. L. 87–688, § 1](https://www.govinfo.gov/link/plaw/87/public/688), Sept. 25, 1962, [76 Stat. 586](https://www.govinfo.gov/link/statute/76/586); [Pub. L. 104–208, div. A, title I, § 101(e) \[title VII, § 709(a)(7)\]](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–233](https://www.govinfo.gov/link/statute/110/3009), 3009–312; [Pub. L. 106–78, title VII, § 752(b)(18)](https://www.govinfo.gov/link/plaw/106/public/78), Oct. 22, 1999, [113 Stat. 1170](https://www.govinfo.gov/link/statute/113/1170).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Richard B. Russell National School Lunch Act, as amended, referred to in subsec. (b), is act June 4, 1946, ch. 281, 60 Stat. 230, which is classified generally to chapter 13 (§ 1751 et seq.) of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see Short Title note set out under section 1751 of Title 42 and Tables. The Vocational Education Act of 1946, referred to in subsec. (c), is act June 8, 1936, ch. 541, 49 Stat. 1488, which was classified to sections 15h to 15q, 15aa to 15jj, and 15aaa to 15ggg of Title 20, Education, and was repealed by section 103 of Pub. L. 90–576, title I, Oct. 16, 1968, 82 Stat. 1091. See section 2301 et seq. of Title 20. The Hospital Survey and Construction Act, referred to in subsec. (c), is act Aug. 13, 1946, ch. 958, 60 Stat. 1041, which added a title VI to the Public Health Service Act, and was classified to subchapter IV (§ 291 et seq.) of chapter 6A of Title 42, The Public Health and Welfare. Such title VI was amended generally by Pub. L. 88–443, § 3(a) Aug. 18, 1964, 78 Stat. 447. For complete classification of this Act to the Code, see Tables.
+Amendments 1999—Subsec. (b). Pub. L. 106–78 substituted “Richard B. Russell National School Lunch Act” for “National School Lunch Act”. 1996—Subsec. (c). Pub. L. 104–208 struck out “the Library Services Act,” after “the Vocational Education Act of 1946,”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions For transfer of functions and offices (relating to education) of Secretary and Department of Health, Education, and Welfare to Secretary and Department of Education, and termination of certain offices and positions and redesignation of Secretary of Health, Education, and Welfare as Secretary of Health and Human Services, see sections 3441, 3503, and 3508 of Title 20, Education.

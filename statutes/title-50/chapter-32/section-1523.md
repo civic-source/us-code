@@ -3,18 +3,18 @@ title: "Section 1523 - Annual report on chemical and biological warfare defense"
 usc_title: 50
 usc_section: "1523"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1523"
-generated_at: "2026-11-23T21:26:38.914Z"
+generated_at: "2026-12-06T16:16:50.739Z"
 status: "active"
 ---
 
 # § 1523. Annual report on chemical and biological warfare defense
 
-- **(a)** The Secretary of Defense shall include in the annual report of the Secretary under section 113(c) of title 10 a report on chemical and biological warfare defense. The report shall assess—
+- **(a)** Report required The Secretary of Defense shall include in the annual report of the Secretary under section 113(c) of title 10 a report on chemical and biological warfare defense. The report shall assess—
   - **(1)** the overall readiness of the Armed Forces to fight in a chemical-biological warfare environment and shall describe steps taken and planned to be taken to improve such readiness; and
   - **(2)** requirements for the chemical and biological warfare defense program, including requirements for training, detection, and protective equipment, for medical prophylaxis, and for treatment of casualties resulting from use of chemical or biological weapons.
-- **(b)** The report shall include information on the following:
+- **(b)** Matters to be included The report shall include information on the following:
   - **(1)** The quantities, characteristics, and capabilities of fielded chemical and biological defense equipment to meet wartime and peacetime requirements for support of the Armed Forces, including individual protective items.
   - **(2)** The status of research and development programs, and acquisition programs, for required improvements in chemical and biological defense equipment and medical treatment, including an assessment of the ability of the Department of Defense and the industrial base to meet those requirements.
   - **(3)** Measures taken to ensure the integration of requirements for chemical and biological defense equipment and material among the Armed Forces.
@@ -35,3 +35,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 103–160, div. A, title XVII, § 1703](https://www.govinfo.gov/link/plaw/103/public/160), Nov. 30, 1993, [107 Stat. 1854](https://www.govinfo.gov/link/statute/107/1854); [Pub. L. 105–85, div. A, title X, § 1078(f)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1915](https://www.govinfo.gov/link/statute/111/1915); [Pub. L. 109–364, div. A, title X, § 1041](https://www.govinfo.gov/link/plaw/109/public/364), Oct. 17, 2006, [120 Stat. 2390](https://www.govinfo.gov/link/statute/120/2390).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the National Defense Authorization Act for Fiscal Year 1994, and not as part of Pub. L. 91–121, title IV, § 409, Nov. 19, 1969, 83 Stat. 209, which comprises this chapter.
+Amendments 2006—Subsec. (b)(10). Pub. L. 109–364 added par. (10). 1997—Subsec. (b)(9). Pub. L. 105–85 added par. (9).
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective Dec. 31, 2021, of provisions of this section requiring submittal of annual report to Congress, see section 1061 of Pub. L. 114–328, set out as a note under section 111 of Title 10, Armed Forces.

@@ -1,13 +1,18 @@
 ---
-title: "Section 1852 - Repealed. Pub. L. 104–127, title II , §§ 274, 275, Apr. 4, 1996 , 110 Stat. 976"
+title: "Section 1852 - Repealed. Pub. L. 104–127, title II, §§ 274, 275, Apr. 4, 1996, 110 Stat. 976"
 usc_title: 7
 usc_section: "1852"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1852"
-generated_at: "2026-11-23T21:25:28.186Z"
+generated_at: "2026-12-06T16:15:46.189Z"
 status: "repealed"
 ---
 
-# §§ 1851, 1852. Repealed. Pub. L. 104–127, title II , §§ 274, 275, Apr. 4, 1996 , 110 Stat. 976
+# §§ 1851, 1852. Repealed. Pub. L. 104–127, title II, §§ 274, 275, Apr. 4, 1996, 110 Stat. 976
 
+
+## Notes
+
+Section 1851, acts May 28, 1956, ch. 327, title II, § 201, 70 Stat. 198; Nov. 28, 1990, Pub. L. 101–624, title XV, § 1576, 104 Stat. 3702, related to disposal of stocks by Commodity Credit Corporation.
+Section 1852, acts May 28, 1956, ch. 327, title II, § 202, 70 Stat. 199; Dec. 8, 1994, Pub. L. 103–465, title IV, § 401(b)(1), 108 Stat. 4957, related to sale for export of domestically produced extra long staple cotton.

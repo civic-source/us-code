@@ -3,17 +3,23 @@ title: "Section 828c - Applicability of this subchapter"
 usc_title: 16
 usc_section: "828c"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 828c"
-generated_at: "2026-11-23T21:25:51.771Z"
+generated_at: "2026-12-06T16:16:07.372Z"
 status: "active"
 ---
 
 # § 828c. Applicability of this subchapter
 
-Except as herein provided, the provisions of this subchapter shall not be construed as repealing or affecting any of the provisions of the Federal Power Act [ 16 U.S.C. 791a et seq.].
+Except as herein provided, the provisions of this subchapter shall not be construed as repealing or affecting any of the provisions of the Federal Power Act [16 U.S.C. 791a et seq.].
 
 
 ## Source Credit
 
 *(Aug. 15, 1953, ch. 503, § 4, [67 Stat. 587](https://www.govinfo.gov/link/statute/67/587).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Power Act, referred to in text, is act June 10, 1920, ch. 285, 41 Stat. 1063, which is classified generally to this chapter. For complete classification of this Act to the Code, see section 791a of this title and Tables.
+Codification Section was not enacted as part of the Federal Power Act which generally comprises this chapter.

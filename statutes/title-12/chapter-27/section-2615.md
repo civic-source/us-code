@@ -3,9 +3,9 @@ title: "Section 2615 - Contracts and liens; validity"
 usc_title: 12
 usc_section: "2615"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2615"
-generated_at: "2026-11-23T21:25:37.106Z"
+generated_at: "2026-12-06T16:15:56.066Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this chapter shall affect the validity or enforceability of any sale 
 ## Source Credit
 
 *([Pub. L. 93–533, § 17](https://www.govinfo.gov/link/plaw/93/public/533), Dec. 22, 1974, [88 Stat. 1731](https://www.govinfo.gov/link/statute/88/1731).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective 180 days after Dec. 22, 1974, see section 20 of Pub. L. 93–533, set out as a note under section 2601 of this title.

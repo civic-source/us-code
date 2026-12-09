@@ -3,33 +3,28 @@ title: "Section 44945 - Disposition of unclaimed money and clothing"
 usc_title: 49
 usc_section: "44945"
 chapter: 449
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44945"
-generated_at: "2026-11-23T21:26:40.936Z"
+generated_at: "2026-12-06T16:16:53.419Z"
 status: "active"
 ---
 
 # § 44945. Disposition of unclaimed money and clothing
 
-- **(a)** Notwithstanding section 3302 of title 31 , unclaimed money recovered at any airport security checkpoint shall be retained by the Transportation Security Administration and shall remain available until expended for the purpose of providing civil aviation security as required in this chapter.
-- **(b)**
-  - **(1)** In disposing of unclaimed clothing recovered at any airport security checkpoint, the Administrator of the Transportation Security Administration shall make every reasonable effort, in consultation with the Secretary of Veterans Affairs, to transfer the clothing to the local airport authority or other local authorities for donation to charity, including local veterans organizations or other local charitable organizations for distribution to homeless or needy veterans and veteran families.
-  - **(2)** In implementing paragraph (1), the Administrator of the Transportation Security Administration may enter into agreements with airport authorities.
-  - **(3)** Nothing in this subsection shall prevent an airport or the Transportation Security Administration from donating unclaimed clothing to a charitable organization of their choosing.
-  - **(4)** Nothing in this subsection shall create a cost to the Government.
-
-Disposition of Unclaimed Money
-
-Disposition of Unclaimed Clothing.—
-
-In general
-
-Agreements
-
-Other charitable arrangements
-
-Limitation
+- **(a)** Disposition of Unclaimed Money.— Notwithstanding section 3302 of title 31, unclaimed money recovered at any airport security checkpoint shall be retained by the Transportation Security Administration and shall remain available until expended for the purpose of providing civil aviation security as required in this chapter.
+- **(b)** Disposition of Unclaimed Clothing.—
+  - **(1)** In general.— In disposing of unclaimed clothing recovered at any airport security checkpoint, the Administrator of the Transportation Security Administration shall make every reasonable effort, in consultation with the Secretary of Veterans Affairs, to transfer the clothing to the local airport authority or other local authorities for donation to charity, including local veterans organizations or other local charitable organizations for distribution to homeless or needy veterans and veteran families.
+  - **(2)** Agreements.— In implementing paragraph (1), the Administrator of the Transportation Security Administration may enter into agreements with airport authorities.
+  - **(3)** Other charitable arrangements.— Nothing in this subsection shall prevent an airport or the Transportation Security Administration from donating unclaimed clothing to a charitable organization of their choosing.
+  - **(4)** Limitation.— Nothing in this subsection shall create a cost to the Government.
 
 ## Source Credit
 
 *(Added [Pub. L. 108–334, title V, § 515(a)](https://www.govinfo.gov/link/plaw/108/public/334), Oct. 18, 2004, [118 Stat. 1317](https://www.govinfo.gov/link/statute/118/1317); amended [Pub. L. 112–271, § 2(a)](https://www.govinfo.gov/link/plaw/112/public/271), Jan. 14, 2013, [126 Stat. 2446](https://www.govinfo.gov/link/statute/126/2446); [Pub. L. 115–254, div. K, title I, § 1991(d)(36)](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3641](https://www.govinfo.gov/link/statute/132/3641).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (b)(1), (2). Pub. L. 115–254 substituted “Administrator of the Transportation Security Administration” for “Assistant Secretary”. 2013—Pub. L. 112–271 inserted “and clothing” after “money” in section catchline, designated existing provisions as subsec. (a), inserted heading, and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Annual Briefing Pub. L. 108–334, title V, § 515(b), Oct. 18, 2004, 118 Stat. 1318, as amended by Pub. L. 119–86, div. A, title II, § 212, Apr. 30, 2026, 140 Stat. 784, provided that: “Not later than 180 days after the date of enactment of this Act [Oct. 18, 2004] and annually thereafter, the Administrator of the Transportation Security Administration shall provide the Committee on Transportation and Infrastructure of the House of Representatives; the Committee on Appropriations of the House of Representatives; the Committee on Commerce, Science and Transportation of the Senate; and the Committee on Appropriations of the Senate, a briefing that contains a detailed description of the amount of unclaimed money recovered in total and at each individual airport, and specifically how the unclaimed money is being used to provide civil aviation security.”

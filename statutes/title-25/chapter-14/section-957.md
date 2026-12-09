@@ -3,11 +3,16 @@ title: "Section 957 - Omitted"
 usc_title: 25
 usc_section: "957"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 957"
-generated_at: "2026-11-23T21:25:54.593Z"
+generated_at: "2026-12-06T16:16:10.078Z"
 status: "omitted"
 ---
 
 # § 957. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 86–339, § 7, Sept. 21, 1959, 73 Stat. 605, which provided that allotments in accordance with the provisions of this subchapter be deemed complete and full equalization of allotments on the reservation, was omitted from the Code as being of special and not general application.

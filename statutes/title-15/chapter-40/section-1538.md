@@ -3,20 +3,25 @@ title: "Section 1538 - Notice of reprogramming"
 usc_title: 15
 usc_section: "1538"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1538"
-generated_at: "2026-11-23T21:25:39.831Z"
+generated_at: "2026-12-06T16:15:58.430Z"
 status: "active"
 ---
 
 # § 1538. Notice of reprogramming
 
-- **(a)** The Secretary of Commerce shall provide notice to the Committee on Commerce, Science, and Transportation and Committee on Appropriations of the Senate and to the Committee on Merchant Marine and Fisheries, Committee on Science, Space, and Technology, and Committee on Appropriations of the House of Representatives, not less than 15 days before reprogramming funds available for a program, project, or activity of the National Oceanic and Atmospheric Administration in an amount greater than the lesser of $250,000 or 5 percent of the total funding of such program, project, or activity if the reprogramming—
+- **(a)** In general The Secretary of Commerce shall provide notice to the Committee on Commerce, Science, and Transportation and Committee on Appropriations of the Senate and to the Committee on Merchant Marine and Fisheries, Committee on Science, Space, and Technology, and Committee on Appropriations of the House of Representatives, not less than 15 days before reprogramming funds available for a program, project, or activity of the National Oceanic and Atmospheric Administration in an amount greater than the lesser of $250,000 or 5 percent of the total funding of such program, project, or activity if the reprogramming—
   - **(1)** augments an existing program, project, or activity;
   - **(2)** reduces by 5 percent or more (A) the funding for an existing program, project, or activity or (B) the numbers of personnel therefor as approved by Congress; or
   - **(3)** results from any general savings from a reduction in personnel which would result in a change in an existing program, project, or activity.
-- **(b)** The Secretary of Commerce shall provide notice to the Committees on Merchant Marine and Fisheries, Science, Space, and Technology, and Appropriations of the House of Representatives, and the Committees on Commerce, Science, and Transportation and Appropriations of the Senate not later than 15 days before any major reorganization of any program, project, or activity of the National Oceanic and Atmospheric Administration.
+- **(b)** Notice of reorganization The Secretary of Commerce shall provide notice to the Committees on Merchant Marine and Fisheries, Science, Space, and Technology, and Appropriations of the House of Representatives, and the Committees on Commerce, Science, and Transportation and Appropriations of the Senate not later than 15 days before any major reorganization of any program, project, or activity of the National Oceanic and Atmospheric Administration.
 
 ## Source Credit
 
 *([Pub. L. 102–567, title IV, § 403](https://www.govinfo.gov/link/plaw/102/public/567), Oct. 29, 1992, [106 Stat. 4291](https://www.govinfo.gov/link/statute/106/4291).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Abolition of House Committee on Merchant Marine and Fisheries Committee on Merchant Marine and Fisheries of House of Representatives abolished and its jurisdiction transferred by House Resolution No. 6, One Hundred Fourth Congress, Jan. 4, 1995. For treatment of references to Committee on Merchant Marine and Fisheries, see section 1(b)(3) of Pub. L. 104–14, set out as a note preceding section 21 of Title 2, The Congress.

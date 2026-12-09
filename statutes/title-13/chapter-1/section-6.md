@@ -3,9 +3,9 @@ title: "Section 6 - Information from other Federal departments and agencies; acq
 usc_title: 13
 usc_section: "6"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 6"
-generated_at: "2026-11-23T21:25:34.402Z"
+generated_at: "2026-12-06T16:15:53.249Z"
 status: "active"
 ---
 
@@ -18,3 +18,11 @@ status: "active"
 ## Source Credit
 
 *(Aug. 31, 1954, ch. 1158, [68 Stat. 1013](https://www.govinfo.gov/link/statute/68/1013); [Pub. L. 85–207, § 3](https://www.govinfo.gov/link/plaw/85/public/207), Aug. 28, 1957, [71 Stat. 481](https://www.govinfo.gov/link/statute/71/481); [Pub. L. 94–521, § 5(a)](https://www.govinfo.gov/link/plaw/94/public/521), Oct. 17, 1976, [90 Stat. 2460](https://www.govinfo.gov/link/statute/90/2460).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 13, U.S.C., 1952 ed., §§ 122, 215, 252, and section 1442 of title 42, U.S.C., 1952 ed., The Public Health and Welfare (June 18, 1929, ch. 28, § 15, 46 Stat. 25; June 19, 1948, ch. 502, § 2, 62 Stat. 479; July 15, 1949, ch. 338, title VI, § 607, 63 Stat. 441; Sept. 7, 1950, ch. 910, § 1, 64 Stat. 784). Section consolidates section 215 of title 13, U.S.C., 1952 ed., with those parts of sections 122 and 252 of such title which respectively made such section 215 applicable to the quinquennial censuses of manufacturers and the mineral industries and other businesses, and governments, and with that part of subsection (b) of section 1442 of title 42, U.S.C., 1952 ed., which made such section 215 applicable to the decennial censuses of housing (see subchapters I, II, and III of chapter 5 of this title). As originally enacted in 1929, such section 215 had related only to the decennial censuses of population, agriculture, etc., the provisions for which are continued in subchapter II of chapter 5 of this title. The provisions, as revised in this section, relate, not only to the censuses referred to above, but also, to all other investigations provided for in this title. This was probably the Congressional intent. Words in section 215 of title 13, U.S.C., 1952 ed., “on request of the Director of the Census”, were omitted since all functions under this title are vested primarily in the Secretary (of Commerce), in view of 1950 Reorganization Plan No. 5, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1263. See Revision Note to section 4 of this title. Changes were made in phraseology. For remainder of sections 122 and 252 of title 13, U.S.C., 1952 ed., and of section 1442 of title 42, U.S.C., 1952 ed. (which has been transferred in its entirety to this revised title), see Distribution Table.
+Editorial Notes
+Amendments 1976—Pub. L. 94–521 substituted “Information from other Federal departments and agencies; acquisition of reports from other governmental and private sources” for “Requests to other departments and offices for information, acquisition of reports from governmental and other sources” in section catchline. Subsec. (a). Pub. L. 94–521 substituted “considers” for “deems”, and “agency, or establishment of the Federal Government, or of the government of the District of Columbia” for “or office of the Government”. Subsec. (c). Pub. L. 94–521 added subsec. (c). 1957—Pub. L. 85–207 inserted “, acquisition of reports from governmental and other sources” in section catchline, designated existing provisions as subsec. (a), and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by Pub. L. 94–521 effective Oct. 17, 1976, see section 17 of Pub. L. 94–521, set out as a note under section 1 of this title.

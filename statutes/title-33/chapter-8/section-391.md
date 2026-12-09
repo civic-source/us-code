@@ -3,9 +3,9 @@ title: "Section 391 - Summary trials authorized"
 usc_title: 33
 usc_section: "391"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 391"
-generated_at: "2026-11-23T21:26:11.296Z"
+generated_at: "2026-12-06T16:16:27.282Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whenever a complaint shall be made against any master, officer, or seaman of any
 ## Source Credit
 
 *(R.S. § 4300; June 25, 1948, ch. 646, § 1, [62 Stat. 909](https://www.govinfo.gov/link/statute/62/909).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 4300 derived from act June 11, 1864, ch. 121, § 2, 13 Stat. 124.
+Statutory Notes and Related Subsidiaries
+Change of Name Act June 25, 1948, eff. Sept. 1, 1948, substituted “United States attorney” for “district attorney”. See section 541 of Title 28, Judiciary and Judicial Procedure, and Historical and Revision Notes set out thereunder.

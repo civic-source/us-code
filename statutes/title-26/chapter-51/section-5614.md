@@ -3,9 +3,9 @@ title: "Section 5614 - Burden of proof in cases of seizure of spirits"
 usc_title: 26
 usc_section: "5614"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5614"
-generated_at: "2026-11-23T21:26:06.732Z"
+generated_at: "2026-12-06T16:16:23.061Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever seizure is made of any distilled spirits found elsewhere than on the pr
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1405](https://www.govinfo.gov/link/statute/72/1405).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5614, act Aug. 16, 1954, ch. 736, 68A Stat. 685, related to penalty and forfeiture for removal of spirits during prohibited hours, prior to the general revision of this chapter by Pub. L. 85–859. See sections 5687 and 7301 of this title. Provisions similar to those comprising this section were contained in prior section 5649, act Aug. 16, 1954, ch. 736, 68A Stat. 694, prior to the general revision of this chapter by Pub. L. 85–859.

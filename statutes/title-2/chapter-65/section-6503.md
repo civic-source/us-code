@@ -3,17 +3,26 @@ title: "Section 6503 - Payments from Senate contingent fund"
 usc_title: 2
 usc_section: "6503"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6503"
-generated_at: "2026-11-23T21:25:21.355Z"
+generated_at: "2026-12-06T16:15:39.703Z"
 status: "active"
 ---
 
 # § 6503. Payments from Senate contingent fund
 
-No payment shall be made from the contingent fund of the Senate unless sanctioned by the Committee on Rules and Administration of the Senate. Payments made upon vouchers or abstracts of disbursements of salaries approved by said Committee shall be deemed, held, and taken, and are declared to be conclusive upon all the departments and officers of the Government: Provided , That no payment shall be made from said contingent fund as additional salary or compensation to any officer or employee of the Senate.
+No payment shall be made from the contingent fund of the Senate unless sanctioned by the Committee on Rules and Administration of the Senate. Payments made upon vouchers or abstracts of disbursements of salaries approved by said Committee shall be deemed, held, and taken, and are declared to be conclusive upon all the departments and officers of the Government: Provided, That no payment shall be made from said contingent fund as additional salary or compensation to any officer or employee of the Senate.
 
 
 ## Source Credit
 
 *(Oct. 2, 1888, ch. 1069, [25 Stat. 546](https://www.govinfo.gov/link/statute/25/546); Aug. 2, 1946, ch. 753, title I, § 102, [60 Stat. 814](https://www.govinfo.gov/link/statute/60/814); [Pub. L. 93–554, title I](https://www.govinfo.gov/link/plaw/93/public/554), Dec. 27, 1974, [88 Stat. 1776](https://www.govinfo.gov/link/statute/88/1776); [Pub. L. 104–186, title I, § 105(c)](https://www.govinfo.gov/link/plaw/104/public/186), Aug. 20, 1996, [110 Stat. 1722](https://www.govinfo.gov/link/statute/110/1722).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 68 of this title prior to editorial reclassification and renumbering as this section. Section is based on provisions of last par. on 25 Stat. 546, act of Oct. 2, 1888, ch. 1069, relating to payments from contingent fund of Senate. Provisions of that par. relating to payments from contingent fund of House of Representatives were classified to section 95 of this title prior to being struck out by Pub. L. 104–186.
+Amendments 1974—Pub. L. 93–554 inserted provision relating to applicability to payments made upon abstracts of disbursements of salaries. 1946—Act Aug. 2, 1946, substituted “Committee on Rules and Administration” for “Committee to Audit and Control Contingent Expenses”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1974 Amendment Pub. L. 93–554, title I, Dec. 27, 1974, 88 Stat. 1776, provided in part that the amendment made by Pub. L. 93–554 is effective Jan. 1, 1975.
+Effective Date of 1946 Amendment Act Aug. 2, 1946, ch. 753, title I, § 142, 60 Stat. 834, provided that the amendment made by that act is effective Jan. 2, 1947.

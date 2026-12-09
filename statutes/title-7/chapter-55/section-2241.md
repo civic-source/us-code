@@ -3,9 +3,9 @@ title: "Section 2241 - Sale or exchange of animals or animal products"
 usc_title: 7
 usc_section: "2241"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2241"
-generated_at: "2026-11-23T21:25:28.287Z"
+generated_at: "2026-12-06T16:15:46.334Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized to sell in the open market or to exch
 ## Source Credit
 
 *(Mar. 4, 1915, ch. 144, [38 Stat. 1114](https://www.govinfo.gov/link/statute/38/1114).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 549 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

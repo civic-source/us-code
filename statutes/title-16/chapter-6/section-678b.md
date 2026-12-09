@@ -3,9 +3,9 @@ title: "Section 678b - Redefinition of western boundary of Norbeck Wildlife Pres
 usc_title: 16
 usc_section: "678b"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 678b"
-generated_at: "2026-11-23T21:25:51.722Z"
+generated_at: "2026-12-06T16:16:07.294Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ To facilitate administration for the purpose for which the preserve has been est
 ## Source Credit
 
 *(June 24, 1948, ch. 611, § 2, [62 Stat. 581](https://www.govinfo.gov/link/statute/62/581); Oct. 6, 1949, ch. 620, § 1, [63 Stat. 708](https://www.govinfo.gov/link/statute/63/708).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Custer State Park Game Sanctuary” changed to “Norbeck Wildlife Preserve” by act Oct. 6, 1949.

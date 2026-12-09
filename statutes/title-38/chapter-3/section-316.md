@@ -3,9 +3,9 @@ title: "Section 316 - Colocation of regional offices and medical centers"
 usc_title: 38
 usc_section: "316"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 316"
-generated_at: "2026-11-23T21:26:16.552Z"
+generated_at: "2026-12-06T16:16:31.292Z"
 status: "active"
 ---
 
@@ -31,7 +31,7 @@ status: "active"
   - **(2)** In any such sublease, the Secretary shall include such terms relating to default and nonperformance as the Secretary considers appropriate to protect the interests of the United States.
 - **(e)** The Secretary shall use the receipts of any payment for the lease of real property under subsection (b) for the payment of the lease of a facility under subsection (c).
 - **(f)**
-  - **(1)** Subject to paragraph (3)(A), the Secretary shall, not later than April 18, 1990 , issue an invitation for offers with respect to three colocations to be carried out under this section. The invitation shall include, with respect to each such colocation, at least the following:
+  - **(1)** Subject to paragraph (3)(A), the Secretary shall, not later than April 18, 1990, issue an invitation for offers with respect to three colocations to be carried out under this section. The invitation shall include, with respect to each such colocation, at least the following:
     - **(A)** Identification of the site to be developed.
     - **(B)** Minimum office space requirements for regional office activities.
     - **(C)** Design criteria of the facility to be constructed.
@@ -43,11 +43,19 @@ status: "active"
   - **(2)** Subject to paragraph (3)(B), the Secretary shall—
     - **(A)** not later than one year after the date on which the invitation is issued under paragraph (1), enter into an agreement to carry out one colocation under this subsection; and
     - **(B)** within 180 days after entering into the agreement referred to in subparagraph (A), enter into agreements to carry out two additional colocations,
+
+    unless the Secretary determines that it is not economically feasible for the Department to undertake them, taking into consideration all of the tangible and intangible benefits associated with such colocations.
+
   - **(3)** The Secretary shall—
     - **(A)** at least 10 days before the issuance or other publication of the invitation referred to in paragraph (1), submit a copy of the invitation to the Committees on Veterans’ Affairs of the Senate and House of Representatives; and
     - **(B)** at least 30 days before entering into an agreement under paragraph (2), submit a copy to the Committees on Veterans’ Affairs of the Senate and House of Representatives of the proposals selected by the Secretary from those received in response to the invitation issued under paragraph (1).
-- **(g)** The authority to enter into an agreement under this section shall expire on September 30, 1992 .
+- **(g)** The authority to enter into an agreement under this section shall expire on September 30, 1992.
 
 ## Source Credit
 
 *(Added [Pub. L. 102–83, § 2(a)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 384](https://www.govinfo.gov/link/statute/105/384).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 316 was renumbered section 1116 of this title.

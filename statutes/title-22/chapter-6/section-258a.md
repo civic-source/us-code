@@ -3,9 +3,9 @@ title: "Section 258a - Enforcement of awards of foreign consuls"
 usc_title: 22
 usc_section: "258a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 258a"
-generated_at: "2026-11-23T21:25:58.318Z"
+generated_at: "2026-12-06T16:16:13.653Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The district courts and the United States magistrate judges shall have power to 
 ## Source Credit
 
 *(Mar. 3, 1911, ch. 231, § 271, [36 Stat. 1163](https://www.govinfo.gov/link/statute/36/1163); [Pub. L. 90–578, title IV, § 402(b)(2)](https://www.govinfo.gov/link/plaw/90/public/578), Oct. 17, 1968, [82 Stat. 1118](https://www.govinfo.gov/link/statute/82/1118); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 393 of Title 28 prior to the general revision and enactment of Title 28, Judiciary and Judicial Procedure, by act June 25, 1948, ch. 646, § 1, 62 Stat. 869.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judges”, “magistrate judge”, and “magistrate judges” substituted in text for “United States magistrates”, “magistrate”, and “magistrates”, respectively, pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure. Previously, “magistrate” substituted for “commissioner” pursuant to Pub. L. 90–578. See chapter 43 (§ 631 et seq.) of Title 28.

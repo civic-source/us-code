@@ -3,9 +3,9 @@ title: "Section 17202 - Authorization of appropriations"
 usc_title: 42
 usc_section: "17202"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17202"
-generated_at: "2026-11-23T21:26:33.774Z"
+generated_at: "2026-12-06T16:16:46.015Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There are authorized to be appropriated to the Secretary to carry out the progra
 ## Source Credit
 
 *([Pub. L. 110–140, title VI, § 623](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1684](https://www.govinfo.gov/link/statute/121/1684); [Pub. L. 116–260, div. Z, title III, § 3002(j)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2495](https://www.govinfo.gov/link/statute/134/2495).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Pub. L. 116–260 amended section generally. Prior to amendment, section related to authorization of appropriations for fiscal years 2008 to 2012.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

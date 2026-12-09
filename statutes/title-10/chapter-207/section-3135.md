@@ -3,29 +3,31 @@ title: "Section 3135 - Comparable budgeting for common procurement weapon system
 usc_title: 10
 usc_section: "3135"
 chapter: 207
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3135"
-generated_at: "2026-11-23T21:25:32.715Z"
+generated_at: "2026-12-06T16:15:51.300Z"
 status: "active"
 ---
 
 # § 3135. Comparable budgeting for common procurement weapon systems
 
-- **(a)** In preparing the defense budget for any fiscal year, the Secretary of Defense shall—
+- **(a)** Matters To Be Included in Annual Defense Budgets.— In preparing the defense budget for any fiscal year, the Secretary of Defense shall—
   - **(1)** specifically identify each common procurement weapon system included in the budget;
   - **(2)** take all feasible steps to minimize variations in procurement unit costs for any such system as shown in the budget requests of the different armed forces requesting procurement funds for the system; and
   - **(3)** identify and justify in the budget all such variations in procurement unit costs for common procurement weapon systems.
-- **(b)** The Secretary shall carry out this section through the Under Secretary of Defense (Comptroller).
-- **(c)** In this section:
+- **(b)** Comptroller.— The Secretary shall carry out this section through the Under Secretary of Defense (Comptroller).
+- **(c)** Definitions.— In this section:
   - **(1)** The term “defense budget” means the budget of the Department of Defense included in the President’s budget submitted to Congress under section 1105 of title 31 for a fiscal year.
   - **(2)** The term “common procurement weapon system” means a weapon system for which two or more of the Army, Navy, Air Force, Marine Corps, and Space Force request procurement funds in a defense budget.
-
-Matters To Be Included in Annual Defense Budgets
-
-Comptroller
-
-Definitions
 
 ## Source Credit
 
 *(Added [Pub. L. 100–370, § 1(d)(3)(A)](https://www.govinfo.gov/link/plaw/100/public/370), July 19, 1988, [102 Stat. 843](https://www.govinfo.gov/link/statute/102/843), § 2217; amended [Pub. L. 104–106, div. A, title XV, § 1503(a)(20)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 512](https://www.govinfo.gov/link/statute/110/512); renumbered § 3135 and amended [Pub. L. 116–283, div. A, title IX, § 924(b)(1)(N)](https://www.govinfo.gov/link/plaw/116/public/283), title XVIII, § 1809(f)(1), Jan. 1, 2021, [134 Stat. 3820](https://www.govinfo.gov/link/statute/134/3820), 4161.)*
+
+## Notes
+
+Historical and Revision Notes Section is based on Pub. L. 99–500, § 101(c) [title X, § 955], Oct. 18, 1986, 100 Stat. 1783–82, 1783–173, and Pub. L. 99–591, § 101(c) [title X, § 955], Oct. 30, 1986, 100 Stat. 3341–82, 3341–173; Pub. L. 99–661, div. A, title IX, formerly title IV, § 955, Nov. 14, 1986, 100 Stat. 3953, renumbered title IX, Pub. L. 100–26, § 3(5), Apr. 21, 1987, 101 Stat. 273.
+Editorial Notes
+Amendments 2021—Pub. L. 116–283, § 1809(f)(1), renumbered section 2217 of this title as this section. Subsec. (c)(2). Pub. L. 116–283, § 924(b)(1)(N), substituted “Marine Corps, and Space Force” for “and Marine Corps”. 1996—Subsec. (b). Pub. L. 104–106 substituted “Under Secretary of Defense (Comptroller)” for “Comptroller of the Department of Defense”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by section 1809(f)(1) of Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.

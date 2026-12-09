@@ -3,9 +3,9 @@ title: "Section 511l - Act of agent as that of principal"
 usc_title: 7
 usc_section: "511l"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 511l"
-generated_at: "2026-11-23T21:25:27.971Z"
+generated_at: "2026-12-06T16:15:45.965Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In construing and enforcing the provisions of this chapter; 1 1 So in original. 
 ## Source Credit
 
 *(Aug. 23, 1935, ch. 623, § 13, [49 Stat. 734](https://www.govinfo.gov/link/statute/49/734).)*
+
+## Notes
+
+1 So in original. The semicolon probably should be a comma.

@@ -3,41 +3,31 @@ title: "Section 55107 - Empty cargo containers and barges"
 usc_title: 46
 usc_section: "55107"
 chapter: 551
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 55107"
-generated_at: "2026-11-23T21:26:37.301Z"
+generated_at: "2026-12-06T16:16:49.590Z"
 status: "active"
 ---
 
 # § 55107. Empty cargo containers and barges
 
-- **(a)** Subject to subsections (b) and (c), and on terms and conditions the Secretary of Homeland Security may prescribe by regulation, section 55102 of this title does not apply to the transportation of—
+- **(a)** In General.— Subject to subsections (b) and (c), and on terms and conditions the Secretary of Homeland Security may prescribe by regulation, section 55102 of this title does not apply to the transportation of—
   - **(1)** empty cargo vans, empty lift vans, or empty shipping tanks;
   - **(2)** equipment for use with cargo vans, lift vans, or shipping tanks;
   - **(3)** empty barges specifically designed for carriage aboard a vessel and equipment (except propulsion equipment) for use with those barges;
-  - **(4)** empty instruments for international traffic exempted from the customs laws under section 322(a) of the Tariff Act of 1930 ( 19 U.S.C. 1322(a) ); or
+  - **(4)** empty instruments for international traffic exempted from the customs laws under section 322(a) of the Tariff Act of 1930 (19 U.S.C. 1322(a)); or
   - **(5)** stevedoring equipment and material.
-- **(b)**
-  - **(1)** Paragraphs (1)–(4) of subsection (a) apply only if the items named are owned or leased by the owner or operator of the vessel and transported for its use in handling its cargo in foreign trade.
-  - **(2)** Paragraph (5) of subsection (a) applies only if the items named are—
+- **(b)** Conditions.—
+  - **(1)** Paragraphs (1)–(4).— Paragraphs (1)–(4) of subsection (a) apply only if the items named are owned or leased by the owner or operator of the vessel and transported for its use in handling its cargo in foreign trade.
+  - **(2)** Paragraph (5).— Paragraph (5) of subsection (a) applies only if the items named are—
     - **(A)** owned or leased by the owner or operator of the vessel or by the stevedoring company having the contract for the loading or unloading of the vessel; and
     - **(B)** transported without charge for use in the handling of cargo in foreign trade.
-- **(c)** This section applies to a vessel of foreign registry only if the Secretary of Homeland Security finds, based on information from the Secretary of State, that the government of the nation of registry extends reciprocal privileges to vessels of the United States.
+- **(c)** Reciprocity Requirement for Foreign Vessels.— This section applies to a vessel of foreign registry only if the Secretary of Homeland Security finds, based on information from the Secretary of State, that the government of the nation of registry extends reciprocal privileges to vessels of the United States.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 55107 | 46 App.:883 (6th proviso). | June 5, 1920, ch. 250, § 27 (6th proviso), 41 Stat. 999 ; July 2, 1935, ch. 355 , 49 Stat. 442 ; Pub. L. 89–194 , Sept. 21, 1965 , 79 Stat. 823 ; Pub. L. 90–474 , Aug. 11, 1968 , 80 Stat. 700 ; Pub. L. 92–163, § 1 , Nov. 23, 1971 , 85 Stat. 486 . |
+| 55107 | 46 App.:883 (6th proviso). | June 5, 1920, ch. 250, § 27 (6th proviso), 41 Stat. 999; July 2, 1935, ch. 355, 49 Stat. 442; Pub. L. 89–194, Sept. 21, 1965, 79 Stat. 823; Pub. L. 90–474, Aug. 11, 1968, 80 Stat. 700; Pub. L. 92–163, § 1, Nov. 23, 1971, 85 Stat. 486. |
 
-
-In General
-
-Conditions
-
-Paragraphs (1)–(4)
-
-Paragraph (5)
-
-Reciprocity Requirement for Foreign Vessels
 
 Historical and Revision Notes
 
@@ -72,3 +62,7 @@ Nov. 23, 1971
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1635](https://www.govinfo.gov/link/statute/120/1635).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 55107 46 App.:883 (6th proviso). June 5, 1920, ch. 250, § 27 (6th proviso), 41 Stat. 999; July 2, 1935, ch. 355, 49 Stat. 442; Pub. L. 89–194, Sept. 21, 1965, 79 Stat. 823; Pub. L. 90–474, Aug. 11, 1968, 80 Stat. 700; Pub. L. 92–163, § 1, Nov. 23, 1971, 85 Stat. 486. In subsection (a), before paragraph (1), the words “by vessels of the United States not qualified to engage in the coastwise trade, or by vessels of foreign registry” are omitted as unnecessary. In paragraph (4), the words “by the Secretary of the Treasury” are omitted as unnecessary because the section referred to provides who administers it.

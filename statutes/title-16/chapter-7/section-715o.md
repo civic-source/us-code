@@ -3,9 +3,9 @@ title: "Section 715o - National forest and power sites; use for migratory bird r
 usc_title: 16
 usc_section: "715o"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 715o"
-generated_at: "2026-11-23T21:25:51.735Z"
+generated_at: "2026-12-06T16:16:07.311Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Nothing in this subchapter shall be construed as authorizing or empowering the M
 ## Source Credit
 
 *(Feb. 18, 1929, ch. 257, § 16, [45 Stat. 1225](https://www.govinfo.gov/link/statute/45/1225); 1939 Reorg. Plan No. II, § 4(f), eff. July 1, 1939, 4 F.R. 2731, [53 Stat. 1433](https://www.govinfo.gov/link/statute/53/1433).)*
+
+## Notes
+
+Editorial Notes
+References in Text Herein created, referred to in text, means created by section 715a of this title.
+Executive Documents
+Transfer of Functions Transfer of functions of Secretary of Agriculture to Secretary of the Interior by Reorg. Plan No. II of 1939, see Transfer of Functions note set out under section 715a of this title.

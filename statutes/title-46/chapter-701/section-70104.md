@@ -3,26 +3,27 @@ title: "Section 70104 - Transportation security incident response"
 usc_title: 46
 usc_section: "70104"
 chapter: 701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 70104"
-generated_at: "2026-11-23T21:26:37.352Z"
+generated_at: "2026-12-06T16:16:49.634Z"
 status: "active"
 ---
 
 # § 70104. Transportation security incident response
 
-- **(a)** The Secretary shall—
+- **(a)** Facility and Vessel Response Plans.— The Secretary shall—
   - **(1)** establish security incident response plans for vessels and facilities that may be involved in a transportation security incident; and
   - **(2)** make those plans available to the Administrator of the Federal Emergency Management Agency for inclusion in the Administrator’s response plan for United States ports and waterways.
-- **(b)** Response plans developed under subsection (a) shall provide a comprehensive response to an emergency, including notifying and coordinating with local, State, and Federal authorities, including the Administrator of the Federal Emergency Management Agency, securing the facility or vessel, and evacuating facility and vessel personnel.
-- **(c)** A response plan required under this subsection for a vessel or facility may be included in the security plan prepared under section 70103(c).
-
-Facility and Vessel Response Plans
-
-Contents
-
-Inclusion in Security Plan
+- **(b)** Contents.— Response plans developed under subsection (a) shall provide a comprehensive response to an emergency, including notifying and coordinating with local, State, and Federal authorities, including the Administrator of the Federal Emergency Management Agency, securing the facility or vessel, and evacuating facility and vessel personnel.
+- **(c)** Inclusion in Security Plan.— A response plan required under this subsection for a vessel or facility may be included in the security plan prepared under section 70103(c).
 
 ## Source Credit
 
 *(Added [Pub. L. 107–295, title I, § 102(a)](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2072](https://www.govinfo.gov/link/statute/116/2072); amended [Pub. L. 109–295, title VI, § 612(c)](https://www.govinfo.gov/link/plaw/109/public/295), Oct. 4, 2006, [120 Stat. 1410](https://www.govinfo.gov/link/statute/120/1410).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Administrator of the Federal Emergency Management Agency” and “Administrator’s” substituted for “Director of the Federal Emergency Management Agency” and “Director’s”, respectively, on authority of section 612(c) of Pub. L. 109–295, set out as a note under section 313 of Title 6, Domestic Security. Any reference to the Administrator of the Federal Emergency Management Agency in title VI of Pub. L. 109–295 or an amendment by title VI to be considered to refer and apply to the Director of the Federal Emergency Management Agency until Mar. 31, 2007, see section 612(f)(2) of Pub. L. 109–295, set out as a note under section 313 of Title 6.
+Transfer of Functions For transfer of all functions, personnel, assets, components, authorities, grant programs, and liabilities of the Federal Emergency Management Agency, including the functions of the Under Secretary for Federal Emergency Management relating thereto, to the Federal Emergency Management Agency, see section 315(a)(1) of Title 6, Domestic Security. For transfer of functions, personnel, assets, and liabilities of the Federal Emergency Management Agency, including the functions of the Director of the Federal Emergency Management Agency relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see former section 313(1) and sections 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.
+Deadline Pub. L. 107–295, title I, § 102(c), Nov. 25, 2002, 116 Stat. 2084, provided that: “The Secretary shall establish the plans required under section 70104(a)(1) of title 46, United States Code, as enacted by this Act, before April 1, 2003.”

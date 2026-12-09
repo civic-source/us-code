@@ -3,9 +3,9 @@ title: "Section 774 - Protection of surveyor by marshal"
 usc_title: 43
 usc_section: "774"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 774"
-generated_at: "2026-11-23T21:26:19.808Z"
+generated_at: "2026-12-06T16:16:34.948Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever the President is satisfied that forcible opposition has been offered, o
 ## Source Credit
 
 *(R.S. § 2413.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2413 derived from act May 29, 1830, ch. 163, § 2, 4 Stat. 417.

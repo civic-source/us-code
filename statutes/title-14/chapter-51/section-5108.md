@@ -3,26 +3,20 @@ title: "Section 5108 - Unfunded priorities list"
 usc_title: 14
 usc_section: "5108"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 5108"
-generated_at: "2026-11-23T21:25:35.464Z"
+generated_at: "2026-12-06T16:15:53.744Z"
 status: "active"
 ---
 
 # § 5108. Unfunded priorities list
 
-- **(a)** Not later than 60 days after the date on which the President submits to Congress a budget pursuant to section 1105 of title 31 , the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a list of each unfunded priority for the Coast Guard.
-- **(b)** The list required under subsection (a) shall present the unfunded priorities in order from the highest priority to the lowest, as determined by the Commandant.
-- **(c)** In this section, the term “unfunded priority” means a program or mission requirement that—
+- **(a)** In General.— Not later than 60 days after the date on which the President submits to Congress a budget pursuant to section 1105 of title 31, the Commandant shall submit to the Committee on Transportation and Infrastructure of the House of Representatives and the Committee on Commerce, Science, and Transportation of the Senate a list of each unfunded priority for the Coast Guard.
+- **(b)** Prioritization.— The list required under subsection (a) shall present the unfunded priorities in order from the highest priority to the lowest, as determined by the Commandant.
+- **(c)** Unfunded Priority Defined.— In this section, the term “unfunded priority” means a program or mission requirement that—
   - **(1)** has not been selected for funding in the applicable proposed budget;
   - **(2)** is necessary to fulfill a requirement associated with an operational need; and
   - **(3)** the Commandant would have recommended for inclusion in the applicable proposed budget had additional resources been available or had the requirement emerged before the budget was submitted.
-
-In General
-
-Prioritization
-
-Unfunded Priority Defined
 
 ## Source Credit
 

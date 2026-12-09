@@ -3,9 +3,9 @@ title: "Section 1874 - Actions on bonds and specialties"
 usc_title: 28
 usc_section: "1874"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1874"
-generated_at: "2026-11-23T21:26:01.111Z"
+generated_at: "2026-12-06T16:16:16.875Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ In all actions to recover the forfeiture annexed to any articles of agreement, c
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 953](https://www.govinfo.gov/link/statute/62/953).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 785 (R.S. § 961). Word “actions” was substituted for “all suits brought,” in view of Rule 2 of the Federal Rules of Civil Procedure. For the same reason, words “according to equity,” after “to recover so much as is due,” were omitted. Words “or upon demurrer,” after “default or confession of the defendant,” were omitted in view of Federal Rules of Civil Procedure, Rule 7(c), abolishing demurrers. Changes were made in phraseology.

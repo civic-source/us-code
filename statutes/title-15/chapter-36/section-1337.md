@@ -3,11 +3,16 @@ title: "Section 1337 - Omitted"
 usc_title: 15
 usc_section: "1337"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1337"
-generated_at: "2026-11-23T21:25:39.817Z"
+generated_at: "2026-12-06T16:15:58.411Z"
 status: "omitted"
 ---
 
 # § 1337. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 89–92, § 9, formerly § 8, July 27, 1965, 79 Stat. 283; Pub. L. 91–222, § 2, Apr. 1, 1970, 84 Stat. 89; renumbered § 9 and amended Pub. L. 98–474, §§ 5(a), 6(d), Oct. 12, 1984, 98 Stat. 2203, 2205, which required the Secretary of Health and Human Services to transmit an annual report to Congress concerning health consequences of smoking and recommendations for legislation, and which required the Federal Trade Commission to transmit an annual report to Congress concerning practices and methods of cigarette advertising and promotion and recommendations for legislation, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, pages 95 and 172 of House Document No. 103–7. A prior section 9 of Pub. L. 89–92 was renumbered section 10 and is classified to section 1338 of this title.

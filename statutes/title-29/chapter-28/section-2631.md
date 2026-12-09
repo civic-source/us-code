@@ -3,9 +3,9 @@ title: "Section 2631 - Establishment"
 usc_title: 29
 usc_section: "2631"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2631"
-generated_at: "2026-11-23T21:26:02.317Z"
+generated_at: "2026-12-06T16:16:17.863Z"
 status: "active"
 ---
 

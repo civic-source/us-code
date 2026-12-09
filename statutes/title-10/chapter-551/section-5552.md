@@ -3,31 +3,28 @@ title: "Section 5552 - Biannual briefing on missile defense and related activiti
 usc_title: 10
 usc_section: "5552"
 chapter: 551
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 5552"
-generated_at: "2026-11-23T21:25:32.808Z"
+generated_at: "2026-12-06T16:15:51.487Z"
 status: "active"
 ---
 
 # § 5552. Biannual briefing on missile defense and related activities
 
-- **(a)** On or about June 1 and December 1 of each year, the officials specified in subsection (b) shall provide to the Committees on Armed Services of the Senate and the House of Representatives a briefing on matters relating to missile defense policies, operations, technology development, and other similar topics as requested by such committees.
-- **(b)** The officials specified in this subsection are the following:
+- **(a)** In General.— On or about June 1 and December 1 of each year, the officials specified in subsection (b) shall provide to the Committees on Armed Services of the Senate and the House of Representatives a briefing on matters relating to missile defense policies, operations, technology development, and other similar topics as requested by such committees.
+- **(b)** Officials Specified.— The officials specified in this subsection are the following:
   - **(1)** The Assistant Secretary of Defense for Acquisition.
   - **(2)** The Assistant Secretary of Defense for Space Policy.
   - **(3)** The Director of the Missile Defense Agency.
   - **(4)** The Director for Strategy, Plans, and Policy of the Joint Staff.
-- **(c)** An official specified in subsection (b) may delegate the authority to provide a briefing required by subsection (a) to a member of the Senior Executive Service who reports to the official.
-- **(d)** The requirement to provide a briefing under subsection (a) shall terminate on January 1, 2028 .
-
-In General
-
-Officials Specified
-
-Delegation
-
-Termination
+- **(c)** Delegation.— An official specified in subsection (b) may delegate the authority to provide a briefing required by subsection (a) to a member of the Senior Executive Service who reports to the official.
+- **(d)** Termination.— The requirement to provide a briefing under subsection (a) shall terminate on January 1, 2028.
 
 ## Source Credit
 
 *(Added [Pub. L. 118–159, div. A, title XVI, § 1649(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 2198](https://www.govinfo.gov/link/statute/138/2198).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 487 of this title prior to repeal by Pub. L. 118–159, div. A, title XVI, § 1649(b)(1), Dec. 23, 2024, 138 Stat. 2199.

@@ -3,9 +3,9 @@ title: "Section 5662 - Penalty for alteration of wine labels"
 usc_title: 26
 usc_section: "5662"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 5662"
-generated_at: "2026-11-23T21:26:06.733Z"
+generated_at: "2026-12-06T16:16:23.062Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Any person who, without the permission of the Secretary, so alters as to materia
 ## Source Credit
 
 *(Added [Pub. L. 85–859, title II, § 201](https://www.govinfo.gov/link/plaw/85/public/859), Sept. 2, 1958, [72 Stat. 1407](https://www.govinfo.gov/link/statute/72/1407); amended [Pub. L. 94–455, title XIX](https://www.govinfo.gov/link/plaw/94/public/455), §§ 1905(b)(2)(D), 1906(b)(13)(A), Oct. 4, 1976, [90 Stat. 1822](https://www.govinfo.gov/link/statute/90/1822), 1834.)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 5662, act Aug. 16, 1954, ch. 736, 68A Stat. 695, consisted of provisions similar to those comprising this section, prior to the general revision of this chapter by Pub. L. 85–859.
+Amendments 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary” and “stamp,” before “mark,”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1976 Amendment Amendment by section 1905(b)(2)(D) of Pub. L. 94–455 effective on first day of first month which begins more than 90 days after Oct. 4, 1976, see section 1905(d) of Pub. L. 94–455, set out as a note under section 5005 of this title.

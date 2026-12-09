@@ -3,9 +3,9 @@ title: "Section 1866 - Services to nonstockholders or nonmembers"
 usc_title: 12
 usc_section: "1866"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1866"
-generated_at: "2026-11-23T21:25:37.047Z"
+generated_at: "2026-12-06T16:15:56.005Z"
 status: "active"
 ---
 
@@ -13,9 +13,14 @@ status: "active"
 
 No bank service company shall unreasonably discriminate in the provision of any services authorized under this chapter to any depository institution that does not own stock in or is not a member of the service company on the basis of the fact that such depository institution is in competition with an institution that owns stock in or is a member of the bank service company, except that—
 
-  - **(1)** it shall not be considered unreasonable discrimination for a bank service company to provide services to a nonstockholding or nonmember institution only at a price that fully reflects all of the costs of offering those services, including the cost of capital and a reasonable return thereon; and
-  - **(2)** a bank service company may refuse to provide services to a nonstockholding or nonmember institution if comparable services are available from another source at competitive overall costs, or if the providing of services would be beyond the practical capacity of the service company.
+- **(1)** it shall not be considered unreasonable discrimination for a bank service company to provide services to a nonstockholding or nonmember institution only at a price that fully reflects all of the costs of offering those services, including the cost of capital and a reasonable return thereon; and
+- **(2)** a bank service company may refuse to provide services to a nonstockholding or nonmember institution if comparable services are available from another source at competitive overall costs, or if the providing of services would be beyond the practical capacity of the service company.
 
 ## Source Credit
 
 *([Pub. L. 87–856, § 6](https://www.govinfo.gov/link/plaw/87/public/856), Oct. 23, 1962, as added [Pub. L. 97–320, title VII, § 709](https://www.govinfo.gov/link/plaw/97/public/320), Oct. 15, 1982, [96 Stat. 1543](https://www.govinfo.gov/link/statute/96/1543); amended [Pub. L. 104–208, div. A, title II, § 2613(g)](https://www.govinfo.gov/link/plaw/104/public/208), Sept. 30, 1996, [110 Stat. 3009–478](https://www.govinfo.gov/link/statute/110/3009).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1996—Pub. L. 104–208, § 2613(g)(1)–(4), (6), in section catchline, inserted “or nonmembers” after “nonstockholders”, and in introductory provisions of text, substituted “company” for “corporation” wherever appearing and “such depository institution” for “the nonstockholding institution” and inserted “or is not a member of” after “does not own stock in” and “or is a member of” after “that owns stock in”. Pars. (1), (2). Pub. L. 104–208, § 2613(g)(1), (5), substituted “company” for “corporation” wherever appearing and inserted “or nonmember” after “nonstockholding”.

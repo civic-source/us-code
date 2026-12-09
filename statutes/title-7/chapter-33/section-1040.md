@@ -3,9 +3,9 @@ title: "Section 1040 - Farmers’ Home Administration funds account"
 usc_title: 7
 usc_section: "1040"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1040"
-generated_at: "2026-11-23T21:25:28.022Z"
+generated_at: "2026-12-06T16:15:46.018Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When authorized by appropriation or other law, funds of the Farmers’ Home Admi
 ## Source Credit
 
 *(Aug. 3, 1956, ch. 950, § 9(b), [70 Stat. 1034](https://www.govinfo.gov/link/statute/70/1034).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of Agriculture Organic Act of 1956, and not as part of the Bankhead-Jones Farm Tenant Act which constitutes a major part of this chapter.

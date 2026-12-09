@@ -3,15 +3,15 @@ title: "Section 8573 - Report on Iranian petroleum and petroleum products export
 usc_title: 22
 usc_section: "8573"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8573"
-generated_at: "2026-11-23T21:25:58.748Z"
+generated_at: "2026-12-06T16:16:14.393Z"
 status: "active"
 ---
 
 # § 8573. Report on Iranian petroleum and petroleum products exports
 
-- **(a)** Not later than 120 days after April 24, 2024 , and annually thereafter until the date described in subsection (d), the Administrator of the Energy Information Administration shall submit to the appropriate congressional committees a report describing Iran’s growing exports of petroleum and petroleum products, that includes the following:
+- **(a)** In general Not later than 120 days after April 24, 2024, and annually thereafter until the date described in subsection (d), the Administrator of the Energy Information Administration shall submit to the appropriate congressional committees a report describing Iran’s growing exports of petroleum and petroleum products, that includes the following:
   - **(1)** An analysis of Iran’s exports and sale of petroleum and petroleum products, including—
     - **(A)** an estimate of Iran’s petroleum export and sale revenue per year since 2018;
     - **(B)** an estimate of Iran’s petroleum export and sale revenue to China per year since 2018;
@@ -24,10 +24,15 @@ status: "active"
   - **(3)** A description of companies involved in the exporting and sale of Iranian petroleum and petroleum products.
   - **(4)** A description of ships involved in the exporting and sale of Iranian petroleum and petroleum products.
   - **(5)** A description of ports involved in the exporting and sale of Iranian petroleum and petroleum products.
-- **(b)** The report required by subsection (a) shall be submitted in unclassified form but may include a classified annex.
-- **(c)** The unclassified portion of the report required by subsection (a) shall be posted on a publicly available website of the Energy Information Administration.
-- **(d)** The requirement to submit reports under this section shall be terminated on the date on which the President makes the certification described in section 8572(i) of this title .
+- **(b)** Form The report required by subsection (a) shall be submitted in unclassified form but may include a classified annex.
+- **(c)** Publication The unclassified portion of the report required by subsection (a) shall be posted on a publicly available website of the Energy Information Administration.
+- **(d)** Termination The requirement to submit reports under this section shall be terminated on the date on which the President makes the certification described in section 8572(i) of this title.
 
 ## Source Credit
 
 *([Pub. L. 118–50, div. J, § 4](https://www.govinfo.gov/link/plaw/118/public/50), Apr. 24, 2024, [138 Stat. 967](https://www.govinfo.gov/link/statute/138/967).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Stop Harboring Iranian Petroleum Act, also known as the SHIP Act, and not as part of the Comprehensive Iran Sanctions, Accountability, and Divestment Act of 2010 which comprises this chapter.

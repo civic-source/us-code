@@ -1,13 +1,17 @@
 ---
-title: "Section 16 - Repealed. Oct. 31, 1951, ch. 654, § 1(54) , 65 Stat. 703"
+title: "Section 16 - Repealed. Oct. 31, 1951, ch. 654, § 1(54), 65 Stat. 703"
 usc_title: 29
 usc_section: "16"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 16"
-generated_at: "2026-11-23T21:26:02.160Z"
+generated_at: "2026-12-06T16:16:17.596Z"
 status: "repealed"
 ---
 
-# § 16. Repealed. Oct. 31, 1951, ch. 654, § 1(54) , 65 Stat. 703
+# § 16. Repealed. Oct. 31, 1951, ch. 654, § 1(54), 65 Stat. 703
 
+
+## Notes
+
+Section, act June 5, 1920, ch. 248, § 5, 41 Stat. 987, related to quarters for bureau.

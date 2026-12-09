@@ -3,9 +3,9 @@ title: "Section 10005 - Model statute"
 usc_title: 42
 usc_section: "10005"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10005"
-generated_at: "2026-11-23T21:26:33.332Z"
+generated_at: "2026-12-06T16:16:45.676Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 In order to encourage the administration of accreditation and certification programs by the States, the Secretary shall prepare and transmit to the States a model statute for radiologic procedure safety. Such model statute shall provide that—
 
-  - **(1)** it shall be unlawful in a State for individuals to perform radiologic procedures unless such individuals are certified by the State to perform such procedures; and
-  - **(2)** any educational requirements for certification of individuals to perform radiologic procedures shall be limited to educational programs accredited by the State.
+- **(1)** it shall be unlawful in a State for individuals to perform radiologic procedures unless such individuals are certified by the State to perform such procedures; and
+- **(2)** any educational requirements for certification of individuals to perform radiologic procedures shall be limited to educational programs accredited by the State.
 
 ## Source Credit
 

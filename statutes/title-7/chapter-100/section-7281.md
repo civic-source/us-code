@@ -3,22 +3,29 @@ title: "Section 7281 - Administration"
 usc_title: 7
 usc_section: "7281"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7281"
-generated_at: "2026-11-23T21:25:28.421Z"
+generated_at: "2026-12-06T16:15:46.526Z"
 status: "active"
 ---
 
 # § 7281. Administration
 
-- **(a)** The Secretary shall carry out this chapter through the Commodity Credit Corporation.
-- **(b)**
-- **(c)** A determination made by the Secretary under this chapter shall be final and conclusive.
-- **(d)** Not later than 90 days after April 4, 1996 , the Secretary and the Commodity Credit Corporation, as appropriate, shall issue such regulations as are necessary to implement this chapter. The issuance of the regulations shall be made without regard to—
-  - **(1)** the notice and comment provisions of section 553 of title 5 ;
+- **(a)** Use of Commodity Credit Corporation The Secretary shall carry out this chapter through the Commodity Credit Corporation.
+- **(b)** Omitted
+- **(c)** Determinations by Secretary A determination made by the Secretary under this chapter shall be final and conclusive.
+- **(d)** Regulations Not later than 90 days after April 4, 1996, the Secretary and the Commodity Credit Corporation, as appropriate, shall issue such regulations as are necessary to implement this chapter. The issuance of the regulations shall be made without regard to—
+  - **(1)** the notice and comment provisions of section 553 of title 5;
   - **(2)** the Statement of Policy of the Secretary of Agriculture effective July 24, 1971 (36 Fed. Reg. 13804) relating to notices of proposed rulemaking and public participation in rulemaking; and
   - **(3)** chapter 35 of title 44, United States Code (commonly know 1 1 So in original. Probably should be “known”. as the “Paperwork Reduction Act”).
 
 ## Source Credit
 
 *([Pub. L. 104–127, title I, § 161](https://www.govinfo.gov/link/plaw/104/public/127), Apr. 4, 1996, [110 Stat. 934](https://www.govinfo.gov/link/statute/110/934).)*
+
+## Notes
+
+1 So in original. Probably should be “known”.
+Editorial Notes
+References in Text For definition of “this chapter”, referred to in text, see note set out under section 7201 of this title.
+Codification Section is comprised of section 161 of Pub. L. 104–127. Subsec. (b) of section 161 of Pub. L. 104–127 amended sections 714b, 714i, and 714k of Title 15, Commerce and Trade.

@@ -3,17 +3,25 @@ title: "Section 4081 - Commencement of action for relief"
 usc_title: 19
 usc_section: "4081"
 chapter: 26
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4081"
-generated_at: "2026-11-23T21:25:42.873Z"
+generated_at: "2026-12-06T16:16:01.814Z"
 status: "active"
 ---
 
 # § 4081. Commencement of action for relief
 
-- **(a)** A request under this part for the purpose of adjusting to the obligations of the United States under the Agreement may be filed with the President by an interested party. Upon the filing of a request, the President shall review the request to determine, from information presented in the request, whether to commence consideration of the request.
-- **(b)** If the President determines that the request under subsection (a) provides the information necessary for the request to be considered, the President shall cause to be published in the Federal Register a notice of commencement of consideration of the request, and notice seeking public comments regarding the request. The notice shall include a summary of the request and the dates by which comments and rebuttals must be received.
+- **(a)** In general A request under this part for the purpose of adjusting to the obligations of the United States under the Agreement may be filed with the President by an interested party. Upon the filing of a request, the President shall review the request to determine, from information presented in the request, whether to commence consideration of the request.
+- **(b)** Publication of request If the President determines that the request under subsection (a) provides the information necessary for the request to be considered, the President shall cause to be published in the Federal Register a notice of commencement of consideration of the request, and notice seeking public comments regarding the request. The notice shall include a summary of the request and the dates by which comments and rebuttals must be received.
 
 ## Source Credit
 
 *([Pub. L. 109–53, title III, § 321](https://www.govinfo.gov/link/plaw/109/public/53), Aug. 2, 2005, [119 Stat. 492](https://www.govinfo.gov/link/statute/119/492).)*
+
+## Notes
+
+Termination of Section For termination of section by section 107(d) of Pub. L. 109–53, see Effective and Termination Dates note below.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates Section effective on the date the Dominican Republic-Central America-United States Free Trade Agreement enters into force (Mar. 1, 2006) and to cease to have effect on the date the Agreement ceases to be in force with respect to the United States, and, during any period in which a country ceases to be a CAFTA–DR country, to cease to have effect with respect to such country, see section 107 of Pub. L. 109–53, set out as a note under section 4001 of this title.
+Executive Documents
+Proc. No. 7987. To Implement the Dominican Republic-Central America-United States Free Trade Agreement Proc. No. 7987, Feb. 28, 2006, 71 F.R. 10829, provided in par. (6) that the Committee for the Implementation of Textile Agreements is authorized to exercise the President’s authority under sections 4081 to 4088 of this title to review requests and to determine whether to commence consideration of such requests; to cause to be published in the Federal Register a notice of commencement of consideration of a request and notice seeking public comment; and to determine whether imports of a textile or apparel article of an Agreement country are causing serious damage, or actual threat thereof, to a domestic industry producing an article that is like, or directly competitive with, the imported article.

@@ -3,9 +3,9 @@ title: "Section 917 - Lien against compensation"
 usc_title: 33
 usc_section: "917"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 917"
-generated_at: "2026-11-23T21:26:11.350Z"
+generated_at: "2026-12-06T16:16:27.382Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Where a trust fund which complies with section 186(c) of title 29 established pu
 ## Source Credit
 
 *(Mar. 4, 1927, ch. 509, § 17, [44 Stat. 1434](https://www.govinfo.gov/link/statute/44/1434); June 25, 1938, ch. 685, § 8, [52 Stat. 1167](https://www.govinfo.gov/link/statute/52/1167); [Pub. L. 92–576, § 20(b)](https://www.govinfo.gov/link/plaw/92/public/576), Oct. 27, 1972, [86 Stat. 1264](https://www.govinfo.gov/link/statute/86/1264); [Pub. L. 95–598, title III, § 324](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2679](https://www.govinfo.gov/link/statute/92/2679); [Pub. L. 98–426, § 14](https://www.govinfo.gov/link/plaw/98/public/426), Sept. 28, 1984, [98 Stat. 1649](https://www.govinfo.gov/link/statute/98/1649).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1984—Pub. L. 98–426 struck out “(b)” before “Where a trust fund which complies”, substituted “covered under this chapter” for “entitled to compensation under this chapter”, and substituted “this chapter or under a settlement, the Secretary shall authorize” for “this chapter, the Secretary may authorize”. 1978—Subsec. (a). Pub. L. 95–598 repealed provision for lien of person entitled to compensation without limit of amount against assets of carrier or employer and for preference and priority in distribution of assets of such carrier or employer, or both upon insolvency, bankruptcy, or reorganization in bankruptcy proceedings of the carrier or employer, or both. 1972—Pub. L. 92–576 designated existing provisions as subsec. (a) and added subsec. (b). 1938—Act June 25, 1938, amended section generally. Prior to amendment, section read as follows: “Compensation shall have the same preference of lien against the assets of the carrier or employer without limit of amount as is now or may hereafter be allowed by law to the claimant for unpaid wages or otherwise”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–426 effective Sept. 28, 1984, and applicable both with respect to claims filed after such date and to claims pending on such date, see section 28(a) of Pub. L. 98–426, set out as a note under section 901 of this title.
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–598 effective Oct. 1, 1979, see section 402(a) of Pub. L. 95–598, set out as an Effective Date note preceding section 101 of Title 11, Bankruptcy.
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–576 effective 30 days after Oct. 27, 1972, see section 22 of Pub. L. 92–576, set out as a note under section 902 of this title.

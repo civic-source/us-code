@@ -3,9 +3,9 @@ title: "Section 5123 - Speaker’s Office for Legislative Floor Activities"
 usc_title: 2
 usc_section: "5123"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5123"
-generated_at: "2026-11-23T21:25:21.324Z"
+generated_at: "2026-12-06T16:15:39.680Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is established in the House of Representatives an office to be known as th
 ## Source Credit
 
 *([Pub. L. 104–53, title I, § 103](https://www.govinfo.gov/link/plaw/104/public/53), Nov. 19, 1995, [109 Stat. 520](https://www.govinfo.gov/link/statute/109/520).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 74a–7 of this title prior to editorial reclassification and renumbering as this section. Section is based on section 223(b) of House Resolution No. 6, One Hundred Fourth Congress, Jan. 4, 1995, which was enacted into permanent law by Pub. L. 104–53.
+Statutory Notes and Related Subsidiaries
+Transfer of Majority and Minority Positions Pub. L. 107–68, title I, § 113, Nov. 12, 2001, 115 Stat. 572, provided that: “(a) Effective October 1, 2001, the following four majority positions shall be transferred from the Clerk to the Speaker: “(1) The position of chief of floor service. “(2) Two positions of assistant floor chief. “(3) One position of cloakroom attendant. “(b) Effective October 1, 2001, the following four minority positions shall be transferred from the Clerk to the minority leader: “(1) The position of chief of floor service. “(2) Two positions of assistant floor chief. “(3) One position of cloakroom attendant. “(c) Notwithstanding any other provision of law, in the case of an individual who is an incumbent of a position transferred under subsection (a) or subsection (b) at the time of the transfer, the total number of days of annual leave and the total number of days of sick leave which were provided by the Clerk to the individual and which remain unused as of the date of the transfer shall remain available for the individual to use after the transfer.”

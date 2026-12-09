@@ -3,41 +3,46 @@ title: "Section 2 - Minimum capital level"
 usc_title: 12
 usc_section: "2"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:37.096Z"
+generated_at: "2026-12-06T16:15:56.058Z"
 status: "active"
 ---
 
 # § 2279bb–2. Minimum capital level
 
-- **(a)** Except as provided in subsection (b), for purposes of this part, the minimum capital level for the Corporation shall be an amount of core capital equal to the sum of
+- **(a)** In general Except as provided in subsection (b), for purposes of this part, the minimum capital level for the Corporation shall be an amount of core capital equal to the sum of
   - **(1)** 2.75 percent of the aggregate on-balance sheet assets of the Corporation, as determined in accordance with generally accepted accounting principles; and
   - **(2)** 0.75 percent of the aggregate off-balance sheet obligations of the Corporation, which, for the purposes of this part, shall include
     - **(A)** the unpaid principal balance of outstanding securities that are guaranteed by the Corporation and backed by pools of qualified loans;
     - **(B)** instruments that are issued or guaranteed by the Corporation and are substantially equivalent to instruments described in subparagraph (A); and
     - **(C)** other off-balance sheet obligations of the Corporation.
-- **(b)**
-  - **(1)** For purposes of this part, the minimum capital level for the Corporation—
-    - **(A)** prior to January 1, 1997 , shall be the amount of core capital equal to the sum of—
+- **(b)** Transition period
+  - **(1)** In general For purposes of this part, the minimum capital level for the Corporation—
+    - **(A)** prior to January 1, 1997, shall be the amount of core capital equal to the sum of—
       - **(i)** 0.45 percent of aggregate off-balance sheet obligations of the Corporation;
       - **(ii)** 0.45 percent of designated on-balance sheet assets of the Corporation, as determined under paragraph (2); and
       - **(iii)** 2.50 percent of on-balance sheet assets of the Corporation other than assets designated under paragraph (2);
-    - **(B)** during the 1-year period ending December 31, 1997 , shall be the amount of core capital equal to the sum of—
+    - **(B)** during the 1-year period ending December 31, 1997, shall be the amount of core capital equal to the sum of—
       - **(i)** 0.55 percent of aggregate off-balance sheet obligations of the Corporation;
       - **(ii)** 1.20 percent of designated on-balance sheet assets of the Corporation, as determined under paragraph (2); and
       - **(iii)** 2.55 percent of on-balance sheet assets of the Corporation other than assets designated under paragraph (2);
-    - **(C)** during the 1-year period ending December 31, 1998 , shall be the amount of core capital equal to—
-      - **(i)** if the Corporation’s core capital is not less than $25,000,000 on January 1, 1998 , the sum of—
+    - **(C)** during the 1-year period ending December 31, 1998, shall be the amount of core capital equal to—
+      - **(i)** if the Corporation’s core capital is not less than $25,000,000 on January 1, 1998, the sum of—
         - **(I)** 0.65 percent of aggregate off-balance sheet obligations of the Corporation;
         - **(II)** 1.95 percent of designated on-balance sheet assets of the Corporation, as determined under paragraph (2); and
         - **(III)** 2.65 percent of on-balance sheet assets of the Corporation other than assets designated under paragraph (2); or
-      - **(ii)** if the Corporation’s core capital is less than $25,000,000 on January 1, 1998 , the amount determined under subsection (a); and
-    - **(D)** on and after January 1, 1999 , shall be the amount determined under subsection (a).
-  - **(2)** For purposes of this subsection, the designated on-balance sheet assets of the Corporation shall be—
-    - **(A)** the aggregate on-balance sheet assets of the Corporation acquired under section 2279aa–6(d) of this title ; and
-    - **(B)** the aggregate amount of qualified loans purchased and held by the Corporation under section 2279aa–3(c)(13) of this title .
+      - **(ii)** if the Corporation’s core capital is less than $25,000,000 on January 1, 1998, the amount determined under subsection (a); and
+    - **(D)** on and after January 1, 1999, shall be the amount determined under subsection (a).
+  - **(2)** Designated on-balance sheet assets For purposes of this subsection, the designated on-balance sheet assets of the Corporation shall be—
+    - **(A)** the aggregate on-balance sheet assets of the Corporation acquired under section 2279aa–6(d) of this title; and
+    - **(B)** the aggregate amount of qualified loans purchased and held by the Corporation under section 2279aa–3(c)(13) of this title.
 
 ## Source Credit
 
 *([Pub. L. 92–181, title VIII, § 8](https://www.govinfo.gov/link/plaw/92/public/181).33, as added [Pub. L. 102–237, title V, § 503(b)(2)](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1873](https://www.govinfo.gov/link/statute/105/1873); amended [Pub. L. 104–105, title I, § 114](https://www.govinfo.gov/link/plaw/104/public/105), Feb. 10, 1996, [110 Stat. 166](https://www.govinfo.gov/link/statute/110/166); [Pub. L. 115–334, title V, § 5411(49)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4685](https://www.govinfo.gov/link/statute/132/4685).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (b)(2)(A). Pub. L. 115–334 substituted “section 2279aa–6(d)” for “section 2279aa–6(e)”. 1996—Pub. L. 104–105 amended section generally, substituting present provisions for provisions relating to minimum capital level, including general provisions, provisions relating to 18-month transition, and provisions relating to linked portfolio assets.

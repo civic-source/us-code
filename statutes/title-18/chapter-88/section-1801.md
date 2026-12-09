@@ -3,9 +3,9 @@ title: "Section 1801 - Video voyeurism"
 usc_title: 18
 usc_section: "1801"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1801"
-generated_at: "2026-11-23T21:25:44.095Z"
+generated_at: "2026-12-06T16:16:04.815Z"
 status: "active"
 ---
 
@@ -25,3 +25,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 108–495, § 2(a)](https://www.govinfo.gov/link/plaw/108/public/495), Dec. 23, 2004, [118 Stat. 3999](https://www.govinfo.gov/link/statute/118/3999).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title of 2004 Amendment Pub. L. 108–495, § 1, Dec. 23, 2004, 118 Stat. 3999, provided that: “This Act [enacting this chapter] may be cited as the ‘Video Voyeurism Prevention Act of 2004’.”

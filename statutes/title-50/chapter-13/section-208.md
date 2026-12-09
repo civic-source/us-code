@@ -3,9 +3,9 @@ title: "Section 208 - Licensing or permitting commercial intercourse with State 
 usc_title: 50
 usc_section: "208"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 208"
-generated_at: "2026-11-23T21:26:38.901Z"
+generated_at: "2026-12-06T16:16:50.705Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President may, in his discretion, license and permit commercial intercourse 
 ## Source Credit
 
 *(R.S. § 5304.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5304 derived from acts July 13, 1861, ch. 3, § 5, 12 Stat. 257; July 2, 1864, ch. 225, § 9, 13 Stat. 377.

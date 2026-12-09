@@ -3,9 +3,9 @@ title: "Section 1546a - Expedited procedures for certain joint resolutions and b
 usc_title: 50
 usc_section: "1546a"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1546a"
-generated_at: "2026-11-23T21:26:38.917Z"
+generated_at: "2026-12-06T16:16:50.743Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Any joint resolution or bill introduced in either House which requires the remov
 ## Source Credit
 
 *([Pub. L. 98–164, title X, § 1013](https://www.govinfo.gov/link/plaw/98/public/164), Nov. 22, 1983, [97 Stat. 1062](https://www.govinfo.gov/link/statute/97/1062).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 601(b) of the International Security Assistance and Arms Export Control Act of 1976, referred to in text, is section 601(b) of Pub. L. 94–329, title VI, June 30, 1976, 90 Stat. 765, which was not classified to the Code.
+Codification Section was enacted as part of the Department of State Authorization Act, Fiscal Years 1984 and 1985, and not as part of the War Powers Resolution which comprises this chapter.

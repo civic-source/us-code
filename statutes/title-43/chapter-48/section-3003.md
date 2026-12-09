@@ -3,16 +3,16 @@ title: "Section 3003 - Increasing economic certainty"
 usc_title: 43
 usc_section: "3003"
 chapter: 48
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 3003"
-generated_at: "2026-11-23T21:26:19.902Z"
+generated_at: "2026-12-06T16:16:35.082Z"
 status: "active"
 ---
 
 # § 3003. Increasing economic certainty
 
-- **(a)** The Secretary may consider acreage rental rates, capacity fees, and other recurring annual fees in total when evaluating existing rates paid for the use of Federal land by eligible projects.
-- **(b)** The Secretary may reduce acreage rental rates and capacity fees, or both, for existing and new wind and solar authorizations if the Secretary determines—
+- **(a)** Considerations The Secretary may consider acreage rental rates, capacity fees, and other recurring annual fees in total when evaluating existing rates paid for the use of Federal land by eligible projects.
+- **(b)** Reductions in base rental rates The Secretary may reduce acreage rental rates and capacity fees, or both, for existing and new wind and solar authorizations if the Secretary determines—
   - **(1)** that the existing rates—
     - **(A)** exceed fair market value;
     - **(B)** impose economic hardships;

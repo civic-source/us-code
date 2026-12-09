@@ -3,9 +3,9 @@ title: "Section 191 - Oaths to witnesses"
 usc_title: 2
 usc_section: "191"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 191"
-generated_at: "2026-11-23T21:25:21.150Z"
+generated_at: "2026-12-06T16:15:39.482Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The President of the Senate, the Speaker of the House of Representatives, or a c
 ## Source Credit
 
 *(R.S. § 101; June 26, 1884, ch. 123, [23 Stat. 60](https://www.govinfo.gov/link/statute/23/60); June 22, 1938, ch. 594, [52 Stat. 942](https://www.govinfo.gov/link/statute/52/942), 943.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 101 derived from acts May 3, 1798, ch. 36, § 1, 1 Stat. 554, and Feb. 8, 1817, ch. 10, 3 Stat. 345. R.S. § 101 constitutes first sentence, and act June 26, 1884, constitutes second sentence.
+Amendments 1938—Act June 22, 1938, reenacted section without change.

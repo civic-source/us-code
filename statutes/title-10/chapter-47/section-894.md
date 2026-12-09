@@ -3,9 +3,9 @@ title: "Section 894 - Art. 94. Mutiny or sedition"
 usc_title: 10
 usc_section: "894"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 894"
-generated_at: "2026-11-23T21:25:32.347Z"
+generated_at: "2026-12-06T16:15:50.640Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 894(a) 894(b) | 50:688(a). 50:688(b). | May 5, 1950, ch. 169, § 1 (Art. 94), 64 Stat. 136 . |
+| 894(a) 894(b) | 50:688(a). 50:688(b). | May 5, 1950, ch. 169, § 1 (Art. 94), 64 Stat. 136. |
 
 
 Historical and Revision Notes
@@ -35,3 +35,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 68.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 894(a) 894(b) 50:688(a). 50:688(b). May 5, 1950, ch. 169, § 1 (Art. 94), 64 Stat. 136. In subsection (a)(1) and (2), the words “or persons” are omitted, since, under section 1 of title 1, words importing the singular may apply to several persons. In subsection (a)(3), the word “a” is substituted for the words “an offense of”. The words “commissioned officer” are inserted after the word “superior”, for clarity.

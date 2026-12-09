@@ -3,9 +3,9 @@ title: "Section 1855 - Timber set afire"
 usc_title: 18
 usc_section: "1855"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1855"
-generated_at: "2026-11-23T21:25:44.099Z"
+generated_at: "2026-12-06T16:16:04.818Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, willfully and without authority, sets on fire any timber, underbrush, o
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 788](https://www.govinfo.gov/link/statute/62/788); [Pub. L. 100–690, title VI, § 6254(j)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4368](https://www.govinfo.gov/link/statute/102/4368).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 106 (Mar. 4, 1909, ch. 321, § 52, 35 Stat. 1098; Nov. 15, 1941, ch. 472, § 1, 55 Stat. 763). Surplus verbiage and unnecessary enumerations were omitted. Words “without authority” were inserted near beginning of section so as to remove any doubt as to scope or meaning of section. Reference to persons causing or procuring was omitted as unnecessary in view of definition of “principal” in section 2 of this title. Minor verbal changes were made.
+Editorial Notes
+Amendments 1988—Pub. L. 100–690 substituted “under this title” for “not more than $5,000” in first par.

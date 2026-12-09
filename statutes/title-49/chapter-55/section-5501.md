@@ -3,16 +3,16 @@ title: "Section 5501 - National Intermodal Transportation System policy"
 usc_title: 49
 usc_section: "5501"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 5501"
-generated_at: "2026-11-23T21:26:40.663Z"
+generated_at: "2026-12-06T16:16:52.895Z"
 status: "active"
 ---
 
 # § 5501. National Intermodal Transportation System policy
 
-- **(a)** It is the policy of the United States Government to develop a National Intermodal Transportation System that is economically efficient and environmentally sound, provides the foundation for the United States to compete in the global economy, and will move individuals and property in an energy efficient way.
-- **(b)**
+- **(a)** General.— It is the policy of the United States Government to develop a National Intermodal Transportation System that is economically efficient and environmentally sound, provides the foundation for the United States to compete in the global economy, and will move individuals and property in an energy efficient way.
+- **(b)** System Characteristics.—
   - **(1)** The National Intermodal Transportation System shall consist of all forms of transportation in a unified, interconnected manner, including the transportation systems of the future, to reduce energy consumption and air pollution while promoting economic development and supporting the United States’ preeminent position in international commerce.
   - **(2)** The National Intermodal Transportation System shall include a National Highway System consisting of the Dwight D. Eisenhower System of Interstate and Defense Highways and those principal arterial roads that are essential for interstate and regional commerce and travel, national defense, intermodal transfer facilities, and international commerce and border crossings.
   - **(3)** The National Intermodal Transportation System shall include significant improvements in public transportation necessary to achieve national goals for improved air quality, energy conservation, international competitiveness, and mobility for elderly individuals, individuals with disabilities, and economically disadvantaged individuals in urban and rural areas of the United States.
@@ -22,18 +22,12 @@ status: "active"
   - **(7)** The National Intermodal Transportation System shall be adapted to “intelligent vehicles”, “magnetic levitation systems”, and other new technologies, wherever feasible and economical, with benefit cost estimates given special emphasis on safety considerations and techniques for cost allocation.
   - **(8)** When appropriate, the National Intermodal Transportation System will be financed, as regards Government apportionments and reimbursements, by the Highway Trust Fund. Financial assistance will be provided to State and local governments and their instrumentalities to help carry out national goals related to mobility for elderly individuals, individuals with disabilities, and economically disadvantaged individuals.
   - **(9)** The National Intermodal Transportation System must be the centerpiece of a national investment commitment to create the new wealth of the United States for the 21st century.
-- **(c)** The Secretary of Transportation shall distribute copies of the policy in subsections (a) and (b) of this section to each employee of the Department of Transportation and ensure that the policy is posted in all offices of the Department.
+- **(c)** Distribution and Posting.— The Secretary of Transportation shall distribute copies of the policy in subsections (a) and (b) of this section to each employee of the Department of Transportation and ensure that the policy is posted in all offices of the Department.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 5501 | 49:101 (note). | Dec. 18, 1991 , Pub. L. 102–240, § 2 , 105 Stat. 1914 . |
+| 5501 | 49:101 (note). | Dec. 18, 1991, Pub. L. 102–240, § 2, 105 Stat. 1914. |
 
-
-General
-
-System Characteristics
-
-Distribution and Posting
 
 Historical and Revision Notes
 
@@ -48,3 +42,7 @@ Pub. L. 102–240, § 2
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(d)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 848](https://www.govinfo.gov/link/statute/108/848).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 5501 49:101 (note). Dec. 18, 1991, Pub. L. 102–240, § 2, 105 Stat. 1914. In this section, the words “Dwight D. Eisenhower System of Interstate and Defense Highways” are substituted for “National System of Interstate and Defense Highways” because of the Act of October 15, 1990 (Public Law 101–427, 104 Stat. 927).

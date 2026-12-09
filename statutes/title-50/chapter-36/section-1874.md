@@ -3,15 +3,15 @@ title: "Section 1874 - Public reporting by persons subject to orders"
 usc_title: 50
 usc_section: "1874"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1874"
-generated_at: "2026-11-23T21:26:38.943Z"
+generated_at: "2026-12-06T16:16:50.807Z"
 status: "active"
 ---
 
 # § 1874. Public reporting by persons subject to orders
 
-- **(a)** A person subject to a nondisclosure requirement accompanying an order or directive under this chapter or a national security letter may, with respect to such order, directive, or national security letter, publicly report the following information using one of the following structures:
+- **(a)** Reporting A person subject to a nondisclosure requirement accompanying an order or directive under this chapter or a national security letter may, with respect to such order, directive, or national security letter, publicly report the following information using one of the following structures:
   - **(1)** A semiannual report that aggregates the number of orders, directives, or national security letters with which the person was required to comply into separate categories of—
     - **(A)** the number of national security letters received, reported in bands of 1000 starting with 0–999;
     - **(B)** the number of customer selectors targeted by national security letters, reported in bands of 1000 starting with 0–999;
@@ -35,17 +35,24 @@ status: "active"
   - **(4)** An annual report that aggregates the number of orders, directives, and national security letters the person was required to comply with into separate categories of—
     - **(A)** the total number of all national security process received, including all national security letters, and orders or directives under this chapter, combined, reported in bands of 100 starting with 0–99; and
     - **(B)** the total number of customer selectors targeted under all national security process received, including all national security letters, and orders or directives under this chapter, combined, reported in bands of 100 starting with 0–99.
-- **(b)**
+- **(b)** Period of time covered by reports
   - **(1)** A report described in paragraph (1) or (2) of subsection (a) shall include only information—
     - **(A)** relating to national security letters for the previous 180 days; and
     - **(B)** relating to authorities under this chapter for the 180-day period of time ending on the date that is not less than 180 days prior to the date of the publication of such report, except that with respect to a platform, product, or service for which a person did not previously receive an order or directive (not including an enhancement to or iteration of an existing publicly available platform, product, or service) such report shall not include any information relating to such new order or directive until 540 days after the date on which such new order or directive is received.
   - **(2)** A report described in paragraph (3) of subsection (a) shall include only information relating to the previous 180 days.
   - **(3)** A report described in paragraph (4) of subsection (a) shall include only information for the 1-year period of time ending on the date that is not less than 1 year prior to the date of the publication of such report.
-- **(c)** Nothing in this section prohibits the Government and any person from jointly agreeing to the publication of information referred to in this subsection in a time, form, or manner other than as described in this section.
-- **(d)** In this section:
-  - **(1)** The term “contents” has the meaning given that term under section 2510 of title 18 .
-  - **(2)** The term “national security letter” has the meaning given that term under section 1873 of this title .
+- **(c)** Other forms of agreed to publication Nothing in this section prohibits the Government and any person from jointly agreeing to the publication of information referred to in this subsection in a time, form, or manner other than as described in this section.
+- **(d)** Definitions In this section:
+  - **(1)** Contents The term “contents” has the meaning given that term under section 2510 of title 18.
+  - **(2)** National security letter The term “national security letter” has the meaning given that term under section 1873 of this title.
 
 ## Source Credit
 
 *([Pub. L. 95–511, title VI, § 604](https://www.govinfo.gov/link/plaw/95/public/511), as added [Pub. L. 114–23, title VI, § 603(a)](https://www.govinfo.gov/link/plaw/114/public/23), June 2, 2015, [129 Stat. 295](https://www.govinfo.gov/link/statute/129/295); amended [Pub. L. 115–118, title II, § 205(a)(4)](https://www.govinfo.gov/link/plaw/115/public/118), Jan. 19, 2018, [132 Stat. 21](https://www.govinfo.gov/link/statute/132/21).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (a) and (b)(1)(B), was in the original “this Act”, meaning Pub. L. 95–511, Oct. 25, 1978, 92 Stat. 1783, known as the Foreign Intelligence Surveillance Act of 1978, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1801 of this title and Tables. Section 1861(b)(2)(B), (C) of this title, referred to in subsec. (a)(1)(F)(ii), (iii), means section 1861(b)(2)(B), (C) of this title prior to the amendment of section 1861 by Pub. L. 109–177, title I, § 102(b), Mar. 9, 2006, 120 Stat. 195, set out as an Effective Date of 2006 Amendment note under section 1805 of this title, which amended section 1861 of this title, effective Mar. 15, 2020, so that such section read as it read on Oct. 25, 2001, with certain exceptions.
+Amendments 2018—Subsec. (a)(1)(D). Pub. L. 115–118, § 205(a)(4)(A), substituted “contents,” for “contents”. Subsec. (a)(3). Pub. L. 115–118, § 205(a)(4)(B), substituted “comply into” for “comply in the into” in introductory provisions.

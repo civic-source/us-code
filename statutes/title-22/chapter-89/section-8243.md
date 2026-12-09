@@ -3,9 +3,9 @@ title: "Section 8243 - Personnel policies at the Department of State"
 usc_title: 22
 usc_section: "8243"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8243"
-generated_at: "2026-11-23T21:25:58.736Z"
+generated_at: "2026-12-06T16:16:14.377Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 In addition to the awards and other incentives already implemented, the Secretary should increase incentives for members of the Foreign Service and other employees of the Department who take assignments relating to the promotion of democracy and the protection of human rights, including the following:
 
-  - **(1)** Providing performance pay under section 3965 of this title to such members and employees who carry out their assignment in an outstanding manner.
-  - **(2)** Considering such an assignment as a basis for promotion into the Senior Foreign Service.
-  - **(3)** Providing Foreign Service Awards under section 4013 of this title to such members and employees who provide distinguished or meritorious service in the promotion of democracy or the protection of human rights.
+- **(1)** Providing performance pay under section 3965 of this title to such members and employees who carry out their assignment in an outstanding manner.
+- **(2)** Considering such an assignment as a basis for promotion into the Senior Foreign Service.
+- **(3)** Providing Foreign Service Awards under section 4013 of this title to such members and employees who provide distinguished or meritorious service in the promotion of democracy or the protection of human rights.
 
 ## Source Credit
 

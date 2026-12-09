@@ -3,9 +3,9 @@ title: "Section 428c - Assistants to commission; expenses of commission"
 usc_title: 16
 usc_section: "428c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 428c"
-generated_at: "2026-11-23T21:25:51.509Z"
+generated_at: "2026-12-06T16:16:07.029Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior is authorized to assign any officials of the Inter
 ## Source Credit
 
 *(Mar. 26, 1928, ch. 248, § 4, [45 Stat. 367](https://www.govinfo.gov/link/statute/45/367); Ex. Ord. No. 6166, § 2, June 10, 1933; Ex. Ord. No. 6228, § 1, July 28, 1933; [Pub. L. 86–738, § 5](https://www.govinfo.gov/link/plaw/86/public/738), Sept. 8, 1960, [74 Stat. 876](https://www.govinfo.gov/link/statute/74/876).)*
+
+## Notes
+
+Editorial Notes
+References in Text Herein, referred to in text, means act Mar. 26, 1928, which is classified to sections 428 to 428d and 428e to 428i of this title. For complete classification of this Act to the Code, see Tables.
+Executive Documents
+Transfer of Functions Transfer of administrative functions of park, see note set out under section 428 of this title.

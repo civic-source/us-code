@@ -3,15 +3,15 @@ title: "Section 6001 - Findings and declaration of policy"
 usc_title: 7
 usc_section: "6001"
 chapter: 89
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6001"
-generated_at: "2026-11-23T21:25:28.378Z"
+generated_at: "2026-12-06T16:15:46.474Z"
 status: "active"
 ---
 
 # § 6001. Findings and declaration of policy
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** pecans are a native American nut that is an important food, and is a valuable part of the human diet;
   - **(2)** the production of pecans plays a significant role in the economy of the United States in that pecans are produced by thousands of pecan producers, shelled and processed by numerous shellers and processors, and pecans produced in the United States are consumed by millions of people throughout the United States and foreign countries;
   - **(3)** pecans must be high quality, readily available, handled properly, and marketed efficiently to ensure that consumers have an adequate supply of pecans;
@@ -19,12 +19,17 @@ status: "active"
   - **(5)** there exist established State organizations conducting pecan promotion, research, and industry and consumer education programs that are invaluable to the efforts of promoting the consumption of pecans;
   - **(6)** the cooperative development, financing, and implementation of a coordinated national program of pecan promotion, research, industry information, and consumer information are necessary to maintain and expand existing markets and develop new markets for pecans; and
   - **(7)** pecans move in interstate and foreign commerce, and pecans that do not move in such channels of commerce directly burden or affect interstate commerce in pecans.
-- **(b)** It is declared to be the policy of Congress that it is in the public interest to authorize the establishment, through the exercise of the powers provided in this chapter, of an orderly procedure for developing, financing (through adequate assessments on pecans produced or imported into the United States), and carrying out an effective, continuous, coordinated program of promotion, research, industry information, and consumer information designed to—
+- **(b)** Policy It is declared to be the policy of Congress that it is in the public interest to authorize the establishment, through the exercise of the powers provided in this chapter, of an orderly procedure for developing, financing (through adequate assessments on pecans produced or imported into the United States), and carrying out an effective, continuous, coordinated program of promotion, research, industry information, and consumer information designed to—
   - **(1)** strengthen the pecan industry’s position in the marketplace;
   - **(2)** maintain and expand existing domestic and foreign markets and uses for pecans; and
   - **(3)** develop new markets and uses for pecans.
-- **(c)** Nothing in this chapter may be construed to provide for the control of production or otherwise limit the right of any person to produce pecans.
+- **(c)** Construction Nothing in this chapter may be construed to provide for the control of production or otherwise limit the right of any person to produce pecans.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XIX, § 1906](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3838](https://www.govinfo.gov/link/statute/104/3838).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 101–624, title XIX, § 1901, Nov. 28, 1990, 104 Stat. 3838, as amended by Pub. L. 102–237, title VIII, § 801, Dec. 13, 1991, 105 Stat. 1882, provided that: “This title [enacting this chapter and chapters 90 to 93 of this title and sections 2109, 2278, and 4610a of this title, amending sections 1787, 2101, 2106 to 2108, 2110, 2116, 2611 to 2614, 2617 to 2619, 2622 to 2624, 4602, 4606, 4608, and 4612 of this title, and enacting provisions set out as notes under sections 2101, 2611, 2625, 4601, and 4603 of this title] may be cited as the ‘Agricultural Promotion Programs Act of 1990’.” Pub. L. 101–624, title XIX, § 1905, Nov. 28, 1990, 104 Stat. 3838, provided that: “This subtitle [subtitle A (§§ 1905–1918) of title XIX of Pub. L. 101–624, enacting this chapter] may be cited as the ‘Pecan Promotion and Research Act of 1990’.”

@@ -3,17 +3,24 @@ title: "Section 3506 - Certification of compliance"
 usc_title: 16
 usc_section: "3506"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3506"
-generated_at: "2026-11-23T21:25:51.977Z"
+generated_at: "2026-12-06T16:16:07.663Z"
 status: "active"
 ---
 
 # § 3506. Certification of compliance
 
-- **(a)** Not later than 1 year after November 25, 2024 , the head of each Federal agency affected by this chapter shall revise or issue regulations and guidance as necessary to ensure compliance with the provisions of this chapter.
-- **(b)** The head of each Federal agency affected by this chapter shall report and certify that each such agency is in compliance with the provisions of this chapter. Such reports and certifications shall be submitted annually to the Committees and the Secretary.
+- **(a)** Regulations Not later than 1 year after November 25, 2024, the head of each Federal agency affected by this chapter shall revise or issue regulations and guidance as necessary to ensure compliance with the provisions of this chapter.
+- **(b)** Certification The head of each Federal agency affected by this chapter shall report and certify that each such agency is in compliance with the provisions of this chapter. Such reports and certifications shall be submitted annually to the Committees and the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 97–348, § 7](https://www.govinfo.gov/link/plaw/97/public/348), Oct. 18, 1982, [96 Stat. 1657](https://www.govinfo.gov/link/statute/96/1657); [Pub. L. 101–591, § 14](https://www.govinfo.gov/link/plaw/101/public/591), Nov. 16, 1990, [104 Stat. 2941](https://www.govinfo.gov/link/statute/104/2941); [Pub. L. 118–117, title I, § 105(a)](https://www.govinfo.gov/link/plaw/118/public/117), Nov. 25, 2024, [138 Stat. 1612](https://www.govinfo.gov/link/statute/138/1612).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a). Pub. L. 118–117 amended subsec. (a) generally. Prior to amendment, text read as follows: “Not later than 12 months after November 16, 1990, the head of each Federal agency affected by this chapter shall promulgate regulations to assure compliance with the provisions of this chapter.” 1990—Pub. L. 101–591 amended section generally. Prior to amendment, section read as follows: “The Director of the Office of Management and Budget shall, on behalf of each Federal agency concerned, make written certification that each such agency has complied with the provisions of this chapter during each fiscal year beginning after September 30, 1982. Such certification shall be submitted on an annual basis to the House of Representatives and the Senate pursuant to the schedule required under the Congressional Budget and Impoundment Control Act of 1974.”
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in subsec. (b) of this section relating to annually submitting reports and certifications to the Committee on Resources of the House of Representatives and the Committee on Environment and Public Works of the Senate, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 42 of House Document No. 103–7.

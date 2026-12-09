@@ -3,9 +3,9 @@ title: "Section 2812 - Lease-purchase of facilities"
 usc_title: 10
 usc_section: "2812"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2812"
-generated_at: "2026-11-23T21:25:32.679Z"
+generated_at: "2026-12-06T16:15:51.243Z"
 status: "active"
 ---
 
@@ -28,7 +28,7 @@ status: "active"
   - **(2)** shall provide that, at the end of the term of the lease, title to the leased facility shall vest in the United States; and
   - **(3)** shall include such other terms and conditions as the Secretary concerned determines are necessary or desirable to protect the interests of the United States.
 - **(c)**
-  - **(1)** The Secretary concerned may enter into a lease under this section only after the end of the 14-day period beginning on the date on which the Secretary submits, in an electronic medium pursuant to section 480 of this title , to the appropriate committees of Congress a justification of the need for the facility covered by the proposed lease, including an economic analysis (based upon accepted life-cycle costing procedures) that demonstrates the cost effectiveness of the proposed lease compared with a military construction project for the same facility.
+  - **(1)** The Secretary concerned may enter into a lease under this section only after the end of the 14-day period beginning on the date on which the Secretary submits, in an electronic medium pursuant to section 480 of this title, to the appropriate committees of Congress a justification of the need for the facility covered by the proposed lease, including an economic analysis (based upon accepted life-cycle costing procedures) that demonstrates the cost effectiveness of the proposed lease compared with a military construction project for the same facility.
   - **(2)** Each Secretary concerned may, under this section, enter into—
     - **(A)** not more than three leases in fiscal year 1990; and
     - **(B)** not more than five leases in each of the fiscal years 1991 and 1992.
@@ -37,3 +37,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–189, div. B, title XXVIII, § 2809(a)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1649](https://www.govinfo.gov/link/statute/103/1649); amended [Pub. L. 101–510, div. B, title XXVIII, § 2864](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1806](https://www.govinfo.gov/link/statute/104/1806); [Pub. L. 108–136, div. A, title X, § 1031(a)(39)](https://www.govinfo.gov/link/plaw/108/public/136), Nov. 24, 2003, [117 Stat. 1601](https://www.govinfo.gov/link/statute/117/1601); [Pub. L. 115–91, div. B, title XXVIII, § 2801(a)(9)](https://www.govinfo.gov/link/plaw/115/public/91), Dec. 12, 2017, [131 Stat. 1841](https://www.govinfo.gov/link/statute/131/1841).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (c)(1). Pub. L. 115–91 added par. (1) and struck out former par. (1) which set out justification, economic analysis, and wait requirements for entering into a lease. 2003—Subsec. (c)(1)(B). Pub. L. 108–136 inserted before period at end “or, if over sooner, a period of 14 days has expired following the date on which a copy of the justification and economic analysis are provided in an electronic medium pursuant to section 480 of this title”. 1990—Subsec. (a)(2)(I). Pub. L. 101–510 added subpar. (I).

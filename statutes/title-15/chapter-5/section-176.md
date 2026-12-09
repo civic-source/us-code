@@ -3,9 +3,9 @@ title: "Section 176 - Collection of commercial statistics"
 usc_title: 15
 usc_section: "176"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 176"
-generated_at: "2026-11-23T21:25:39.608Z"
+generated_at: "2026-12-06T16:15:58.157Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ A purpose of the Bureau of Foreign and Domestic Commerce is the collection, arra
 ## Source Credit
 
 *(R.S. § 335; Feb. 27, 1877, ch. 69, § 1, [19 Stat. 241](https://www.govinfo.gov/link/statute/19/241); Aug. 23, 1912, ch. 350, § 1, [37 Stat. 407](https://www.govinfo.gov/link/statute/37/407).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 335 derived from Res. June 15, 1844, No. 16, 5 Stat. 719.
+Amendments 1877—Act Feb. 27, 1877, struck out “agriculture” before “manufactures”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Act Aug. 23, 1912, transferred certain duties of Department or Bureau of Labor to Bureau of Foreign and Domestic Commerce.
+Executive Documents
+Transfer of Functions For transfer of functions of Bureau of Foreign and Domestic Commerce, see note set out under section 172 of this title.

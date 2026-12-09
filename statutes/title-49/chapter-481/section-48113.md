@@ -3,9 +3,9 @@ title: "Section 48113 - Reprogramming notification requirement"
 usc_title: 49
 usc_section: "48113"
 chapter: 481
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 48113"
-generated_at: "2026-11-23T21:26:41.003Z"
+generated_at: "2026-12-06T16:16:53.509Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Before reprogramming any amounts appropriated under section 106(k), 48101(a), or
 ## Source Credit
 
 *(Added [Pub. L. 106–181, title I, § 108(a)](https://www.govinfo.gov/link/plaw/106/public/181), Apr. 5, 2000, [114 Stat. 73](https://www.govinfo.gov/link/statute/114/73).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable only to fiscal years beginning after Sept. 30, 1999, see section 3 of Pub. L. 106–181, set out as an Effective Date of 2000 Amendments note under section 106 of this title.

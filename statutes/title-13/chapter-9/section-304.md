@@ -3,9 +3,9 @@ title: "Section 304 - Filing export information, delayed filings, penalties for 
 usc_title: 13
 usc_section: "304"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "13 U.S.C. § 304"
-generated_at: "2026-11-23T21:25:34.411Z"
+generated_at: "2026-12-06T16:15:53.262Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 87–826, § 2](https://www.govinfo.gov/link/plaw/87/public/826), Oct. 15, 1962, [76 Stat. 952](https://www.govinfo.gov/link/statute/76/952); amended [Pub. L. 107–228, div. B, title XIV, § 1404(e)](https://www.govinfo.gov/link/plaw/107/public/228), Sept. 30, 2002, [116 Stat. 1454](https://www.govinfo.gov/link/statute/116/1454).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (a). Pub. L. 107–228, § 1404(e)(1), substituted “a penal sum of $10,000” for “the penal sum of $1,000” in first sentence and “a penalty not to exceed $1,000 for each day’s delinquency beyond the prescribed period, but not more than $10,000 per violation” for “a penalty not to exceed $100 for each day’s delinquency beyond the prescribed period, but not more than $1,000,” in third sentence. Subsecs. (b), (c). Pub. L. 107–228, § 1404(e)(2), (3), added subsec. (b) and redesignated former subsec. (b) as (c).

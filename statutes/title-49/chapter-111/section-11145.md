@@ -3,9 +3,9 @@ title: "Section 11145 - Reports by rail carriers, lessors, and associations"
 usc_title: 49
 usc_section: "11145"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 11145"
-generated_at: "2026-11-23T21:26:40.678Z"
+generated_at: "2026-12-06T16:16:52.924Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 104–88, title I, § 102(a)](https://www.govinfo.gov/link/plaw/104/public/88), Dec. 29, 1995, [109 Stat. 835](https://www.govinfo.gov/link/statute/109/835).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 11145, Pub. L. 95–473, Oct. 17, 1978, 92 Stat. 1427; Pub. L. 96–296, § 5(b), July 1, 1980, 94 Stat. 796, related to reports by carriers, lessors, and associations, prior to the general amendment of this subtitle by Pub. L. 104–88, § 102(a). See sections 11145, 14123, and 15723 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1996, except as otherwise provided in Pub. L. 104–88, see section 2 of Pub. L. 104–88, set out as a note under section 1301 of this title.

@@ -3,9 +3,9 @@ title: "Section 6365 - Contributions of annual leave"
 usc_title: 5
 usc_section: "6365"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6365"
-generated_at: "2026-11-23T21:25:23.329Z"
+generated_at: "2026-12-06T16:15:41.257Z"
 status: "active"
 ---
 

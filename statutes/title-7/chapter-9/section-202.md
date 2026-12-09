@@ -3,9 +3,9 @@ title: "Section 202 - “Stockyard” defined; determination by Secretary as to 
 usc_title: 7
 usc_section: "202"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 202"
-generated_at: "2026-11-23T21:25:27.929Z"
+generated_at: "2026-12-06T16:15:45.924Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Aug. 15, 1921, ch. 64, title III, § 302, [42 Stat. 163](https://www.govinfo.gov/link/statute/42/163); [Pub. L. 85–909, § 2(2)](https://www.govinfo.gov/link/plaw/85/public/909), Sept. 2, 1958, [72 Stat. 1750](https://www.govinfo.gov/link/statute/72/1750); [Pub. L. 90–446, § 1(a)](https://www.govinfo.gov/link/plaw/90/public/446), July 31, 1968, [82 Stat. 474](https://www.govinfo.gov/link/statute/82/474).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1968—Subsec. (a). Pub. L. 90–446 substituted “operated, or managed for profit or nonprofit as a public market for livestock producers, feeders, market agencies, and buyers” for “or operated for compensation or profit as a public market”. 1958—Subsec. (a). Pub. L. 85–909 struck out “Said sections shall not apply to a stockyard of which the area normally available for handling livestock, exclusive of runs, alleys, or passage ways, is less than twenty thousand square feet.”
+Statutory Notes and Related Subsidiaries
+Transportation of Livestock Pub. L. 85–909, § 2(2), Sept. 2, 1958, 72 Stat. 1750, provided in part: “That nothing herein [this section] shall be deemed a definition of the term ‘public stockyards’ as used in section 15(5) of the Interstate Commerce Act [former 49 U.S.C. 15(5)]”.

@@ -3,33 +3,40 @@ title: "Section 400 - Continuing authority programs"
 usc_title: 33
 usc_section: "400"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 400"
-generated_at: "2026-11-23T21:26:11.296Z"
+generated_at: "2026-12-06T16:16:27.283Z"
 status: "active"
 ---
 
 # § 400. Continuing authority programs
 
-  - **(1)** In this section, the term “continuing authority program” means 1 of the following authorities:
-    - **(A)** Section 701s of this title .
-    - **(B)** Section 426i of this title .
-    - **(C)** Section 2330 of this title .
-    - **(D)** Section 2309a of this title .
-    - **(E)** Section 577 of this title .
-    - **(F)** Section 426g of this title .
-    - **(G)** Section 701r of this title .
-    - **(H)** Section 103 of the River and Harbor Act of 1962 ( Public Law 87–874 ; 76 Stat. 1178 ).
-    - **(I)** Section 2326(e) of this title .
-    - **(J)** Section 701b–8a of this title .
-    - **(K)** Section 610(a) of this title .
-  - **(2)** Not later than 1 year after June 10, 2014 , the Secretary shall publish in the Federal Register and on a publicly available website, the criteria the Secretary uses for prioritizing annual funding for continuing authority program projects.
-  - **(3)** Not later than 1 year after June 10, 2014 , and each year thereafter, the Secretary shall publish in the Federal Register and on a publicly available website, a report on the status of each continuing authority program, which, at a minimum, shall include—
-    - **(A)** the name and a short description of each active continuing authority program project;
-    - **(B)** the cost estimate to complete each active project; and
-    - **(C)** the funding available in that fiscal year for each continuing authority program.
-  - **(4)** On publication in the Federal Register under paragraphs (2) and (3), the Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a copy of all information published under those paragraphs.
+- **(1)** Definition of continuing authority program project In this section, the term “continuing authority program” means 1 of the following authorities:
+  - **(A)** Section 701s of this title.
+  - **(B)** Section 426i of this title.
+  - **(C)** Section 2330 of this title.
+  - **(D)** Section 2309a of this title.
+  - **(E)** Section 577 of this title.
+  - **(F)** Section 426g of this title.
+  - **(G)** Section 701r of this title.
+  - **(H)** Section 103 of the River and Harbor Act of 1962 (Public Law 87–874; 76 Stat. 1178).
+  - **(I)** Section 2326(e) of this title.
+  - **(J)** Section 701b–8a of this title.
+  - **(K)** Section 610(a) of this title.
+- **(2)** Prioritization Not later than 1 year after June 10, 2014, the Secretary shall publish in the Federal Register and on a publicly available website, the criteria the Secretary uses for prioritizing annual funding for continuing authority program projects.
+- **(3)** Annual report Not later than 1 year after June 10, 2014, and each year thereafter, the Secretary shall publish in the Federal Register and on a publicly available website, a report on the status of each continuing authority program, which, at a minimum, shall include—
+  - **(A)** the name and a short description of each active continuing authority program project;
+  - **(B)** the cost estimate to complete each active project; and
+  - **(C)** the funding available in that fiscal year for each continuing authority program.
+- **(4)** Congressional notification On publication in the Federal Register under paragraphs (2) and (3), the Secretary shall submit to the Committee on Environment and Public Works of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a copy of all information published under those paragraphs.
 
 ## Source Credit
 
 *([Pub. L. 113–121, title I, § 1030(a)](https://www.govinfo.gov/link/plaw/113/public/121), June 10, 2014, [128 Stat. 1231](https://www.govinfo.gov/link/statute/128/1231).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 103 of the River and Harbor Act of 1962, referred to in par. (1)(H), is section 103 of Pub. L. 87–874, title I, Oct. 23, 1962, 76 Stat. 1178. Section 103(a)(1)–(3) of Pub. L. 87–874 amended section 426e of this title. Section 103(a)(4) of Pub. L. 87–874 amended sections 426f and 426g of this title. Section 103(b) of Pub. L. 87–874 is set out as a note under section 426 of this title. Section 103(c) of Pub. L. 87–874 is not classified to the Code.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 2 of Pub. L. 113–121, set out as a note under section 2201 of this title.

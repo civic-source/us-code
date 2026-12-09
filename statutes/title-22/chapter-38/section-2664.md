@@ -3,9 +3,9 @@ title: "Section 2664 - Distribution of duties of officers, clerks, and employees
 usc_title: 22
 usc_section: "2664"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2664"
-generated_at: "2026-11-23T21:25:58.523Z"
+generated_at: "2026-12-06T16:16:14.056Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of State may prescribe duties for the Assistant Secretaries and th
 ## Source Credit
 
 *(June 20, 1874, ch. 328, [18 Stat. 90](https://www.govinfo.gov/link/statute/18/90); May 24, 1924, ch. 182, § 30, as added Feb. 23, 1931, ch. 276, § 7, [46 Stat. 1214](https://www.govinfo.gov/link/statute/46/1214).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 154 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378. Provisions of this section which related to the Solicitor of the Department were omitted in view of act May 24, 1924, which abolished the office.

@@ -3,9 +3,9 @@ title: "Section 70506 - Exploration technology research"
 usc_title: 51
 usc_section: "70506"
 chapter: 705
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "51 U.S.C. § 70506"
-generated_at: "2026-11-23T21:26:42.567Z"
+generated_at: "2026-12-06T16:16:55.178Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Administrator shall carry out a program of long-term exploration-related tec
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 70506 | 42 U.S.C. 17733(b) . | Pub. L. 110–422, title IV, § 405(b) , Oct. 15, 2008 , 122 Stat. 4789 . |
+| 70506 | 42 U.S.C. 17733(b). | Pub. L. 110–422, title IV, § 405(b), Oct. 15, 2008, 122 Stat. 4789. |
 
 
 Historical and Revision Notes
@@ -31,12 +31,13 @@ Oct. 15, 2008
 
 122 Stat. 4789
 
-Establishment of Program
-
-Awards
-
-Plan
-
 ## Source Credit
 
 *([Pub. L. 111–314, § 3](https://www.govinfo.gov/link/plaw/111/public/314), Dec. 18, 2010, [124 Stat. 3431](https://www.govinfo.gov/link/statute/124/3431).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 70506 42 U.S.C. 17733(b). Pub. L. 110–422, title IV, § 405(b), Oct. 15, 2008, 122 Stat. 4789.
+Statutory Notes and Related Subsidiaries
+Purpose Pub. L. 110–422, title IV, § 405(a), Oct. 15, 2008, 122 Stat. 4789, provided that: “A robust program of long-term exploration-related technology research and development will be essential for the success and sustainability of any enduring initiative of human and robotic exploration of the solar system.”
+Innovative Technologies for Human Space Flight Pub. L. 106–391, title III, § 313, Oct. 30, 2000, 114 Stat. 1594, provided that: “(a) Establishment of Program.— In order to promote a ‘faster, cheaper, better’ approach to the human exploration and development of space, the Administrator [of the National Aeronautics and Space Administration] shall establish a Human Space Flight Innovative Technologies program of ground-based and space-based research and development in innovative technologies. The program shall be part of the Technology and Commercialization program. “(b) Awards.— At least 75 percent of the amount appropriated for Technology and Commercialization under section 101(b)(4) [114 Stat. 1581] for any fiscal year shall be awarded through broadly distributed announcements of opportunity that solicit proposals from educational institutions, industry, nonprofit institutions, National Aeronautics and Space Administration Centers, the Jet Propulsion Laboratory, other Federal agencies, and other interested organizations, and that allow partnerships among any combination of those entities, with evaluation, prioritization, and recommendations made by external peer review panels. “(c) Plan.— The Administrator shall provide to the Committee on Science [now Committee on Science, Space, and Technology] of the House of Representatives and to the Committee on Commerce, Science, and Transportation of the Senate, not later than December 1, 2000, a plan to implement the program established under subsection (a).”

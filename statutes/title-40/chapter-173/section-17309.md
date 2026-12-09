@@ -3,26 +3,22 @@ title: "Section 17309 - Rules and regulations"
 usc_title: 40
 usc_section: "17309"
 chapter: 173
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 17309"
-generated_at: "2026-11-23T21:26:14.983Z"
+generated_at: "2026-12-06T16:16:32.350Z"
 status: "active"
 ---
 
 # § 17309. Rules and regulations
 
-- **(a)** With the approval of the President, the Secretary of the Treasury may prescribe regulations necessary to carry out the duties and powers vested in the Secretary under this chapter.
-- **(b)** To carry out subsection (a), the Secretary may require a person making a shipment of valuables or a claim for replacement to make a declaration or to provide other information the Secretary considers necessary.
+- **(a)** General Authority.— With the approval of the President, the Secretary of the Treasury may prescribe regulations necessary to carry out the duties and powers vested in the Secretary under this chapter.
+- **(b)** Providing Information.— To carry out subsection (a), the Secretary may require a person making a shipment of valuables or a claim for replacement to make a declaration or to provide other information the Secretary considers necessary.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 17309(a) | 40:728 (words before 3d comma). | July 8, 1937, ch. 444, § 6 , 50 Stat. 480 . |
+| 17309(a) | 40:728 (words before 3d comma). | July 8, 1937, ch. 444, § 6, 50 Stat. 480. |
 | 17309(b) | 40:728 (words after 3d comma). |  |
 
-
-General Authority
-
-Providing Information
 
 Historical and Revision Notes
 
@@ -37,3 +33,9 @@ July 8, 1937, ch. 444, § 6
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1283](https://www.govinfo.gov/link/statute/116/1283).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 17309(a) 40:728 (words before 3d comma). July 8, 1937, ch. 444, § 6, 50 Stat. 480. 17309(b) 40:728 (words after 3d comma).
+Executive Documents
+Delegation of Functions For delegation to Secretary of the Treasury of authority vested in President by section 728 of former Title 40, Public Buildings, Property, and Works (which was repealed and reenacted as this section by Pub. L. 107–217, §§ 1, 6(b), Aug. 21, 2002, 116 Stat. 1062, 1304), see section 2(a) of Ex. Ord. No. 10289, eff. Sept. 17, 1951, 16 F.R. 9409, set out as a note under section 301 of Title 3, The President.

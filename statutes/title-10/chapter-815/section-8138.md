@@ -3,9 +3,9 @@ title: "Section 8138 - Regular Marine Corps: judge advocates"
 usc_title: 10
 usc_section: "8138"
 chapter: 815
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8138"
-generated_at: "2026-11-23T21:25:32.893Z"
+generated_at: "2026-12-06T16:15:51.645Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ With the approval of the Secretary of the Navy, any regular officer on the activ
 ## Source Credit
 
 *(Added [Pub. L. 90–179, § 5(3)](https://www.govinfo.gov/link/plaw/90/public/179), Dec. 8, 1967, [81 Stat. 548](https://www.govinfo.gov/link/statute/81/548), § 5587a; amended [Pub. L. 96–513, title V, § 503(30)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2913](https://www.govinfo.gov/link/statute/94/2913); renumbered § 8138, [Pub. L. 115–232, div. A, title VIII, § 807(b)(4)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1834](https://www.govinfo.gov/link/statute/132/1834).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 5587a of this title as this section. 1980—Pub. L. 96–513 struck out designation “(a)” before “With the approval of the Secretary”, substituted “active-duty list” for “active list”, and struck out subsec. (b) which provided that, for the purposes of determining lineal position, permanent grade, seniority in permanent grade, and eligibility for promotion, a person appointed to the active list of the Marine Corps with a view to designation as a judge advocate could be credited with the amount of service prescribed by the Secretary of the Navy, but not more than three years.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Sept. 15, 1981, see section 701 of Pub. L. 96–513, set out as a note under section 101 of this title.

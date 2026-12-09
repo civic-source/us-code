@@ -3,9 +3,9 @@ title: "Section 12409 - Report to Congress"
 usc_title: 34
 usc_section: "12409"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12409"
-generated_at: "2026-11-23T21:26:09.744Z"
+generated_at: "2026-12-06T16:16:26.425Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Each even-numbered fiscal year, the Attorney General shall submit to the Congres
 ## Source Credit
 
 *([Pub. L. 103–322, title IV, § 40610](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 1952](https://www.govinfo.gov/link/statute/108/1952); [Pub. L. 109–162, § 3(b)(1)](https://www.govinfo.gov/link/plaw/109/public/162), title XI, § 1135(a), Jan. 5, 2006, [119 Stat. 2971](https://www.govinfo.gov/link/statute/119/2971), 3108; [Pub. L. 109–271](https://www.govinfo.gov/link/plaw/109/public/271), §§ 2(d), 8(b), Aug. 12, 2006, [120 Stat. 752](https://www.govinfo.gov/link/statute/120/752), 766.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14039 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2006—Pub. L. 109–162, § 1135(a), which directed an amendment substantially identical to that directed by Pub. L. 109–162, § 3(b)(1), was repealed by Pub. L. 109–271. Pub. L. 109–162, § 3(b)(1), which directed the substitution of “Each even-numbered fiscal year, the Attorney General shall submit to the Congress a biennial report that provides” for “The Attorney General shall submit to the Congress an annual report, beginning 1 year after September 13, 1994, that provides”, was executed by making the substitution for “The Attorney General shall submit to the Congress an annual report, beginning one year after September 13, 1994, that provides”, to reflect the probable intent of Congress.
+Statutory Notes and Related Subsidiaries
+Report Relating to Stalking Laws Pub. L. 105–119, title I, § 115(b)(2), Nov. 26, 1997, 111 Stat. 2467, provided that: “The Attorney General shall include in an annual report under section 40610 of the Violent Crime Control and Law Enforcement Act of 1994 (42 U.S.C. 14039) [now 34 U.S.C. 12409] information concerning existing or proposed State laws and penalties for stalking crimes against children.”

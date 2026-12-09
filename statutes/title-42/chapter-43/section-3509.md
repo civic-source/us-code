@@ -1,13 +1,17 @@
 ---
-title: "Section 3509 - Repealed. Pub. L. 105–362, title VI, § 601(a)(2)(C) , Nov. 10, 1998 , 112 Stat. 3285"
+title: "Section 3509 - Repealed. Pub. L. 105–362, title VI, § 601(a)(2)(C), Nov. 10, 1998, 112 Stat. 3285"
 usc_title: 42
 usc_section: "3509"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3509"
-generated_at: "2026-11-23T21:26:32.566Z"
+generated_at: "2026-12-06T16:16:44.990Z"
 status: "repealed"
 ---
 
-# § 3509. Repealed. Pub. L. 105–362, title VI, § 601(a)(2)(C) , Nov. 10, 1998 , 112 Stat. 3285
+# § 3509. Repealed. Pub. L. 105–362, title VI, § 601(a)(2)(C), Nov. 10, 1998, 112 Stat. 3285
 
+
+## Notes
+
+Section, Pub. L. 91–513, title IV, § 1200, Oct. 27, 1970, 84 Stat. 1296; Pub. L. 96–88, title V, § 509(b), Oct. 17, 1979, 93 Stat. 695; Pub. L. 103–437, § 15(m), Nov. 2, 1994, 108 Stat. 4593, related to annual report by Secretary of Health and Human Services on statutory advisory councils.

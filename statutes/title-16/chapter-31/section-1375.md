@@ -3,19 +3,26 @@ title: "Section 1375 - Penalties"
 usc_title: 16
 usc_section: "1375"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1375"
-generated_at: "2026-11-23T21:25:51.863Z"
+generated_at: "2026-12-06T16:16:07.495Z"
 status: "active"
 ---
 
 # § 1375. Penalties
 
 - **(a)**
-  - **(1)** Any person who violates any provision of this subchapter or of any permit or regulation issued thereunder, except as provided in section 1387 of this title , may be assessed a civil penalty by the Secretary of not more than $10,000 for each such violation. No penalty shall be assessed unless such person is given notice and opportunity for a hearing with respect to such violation. Each unlawful taking or importation shall be a separate offense. Any such civil penalty may be remitted or mitigated by the Secretary for good cause shown. Upon any failure to pay a penalty assessed under this subsection, the Secretary may request the Attorney General to institute a civil action in a district court of the United States for any district in which such person is found, resides, or transacts business to collect the penalty and such court shall have jurisdiction to hear and decide any such action.
+  - **(1)** Any person who violates any provision of this subchapter or of any permit or regulation issued thereunder, except as provided in section 1387 of this title, may be assessed a civil penalty by the Secretary of not more than $10,000 for each such violation. No penalty shall be assessed unless such person is given notice and opportunity for a hearing with respect to such violation. Each unlawful taking or importation shall be a separate offense. Any such civil penalty may be remitted or mitigated by the Secretary for good cause shown. Upon any failure to pay a penalty assessed under this subsection, the Secretary may request the Attorney General to institute a civil action in a district court of the United States for any district in which such person is found, resides, or transacts business to collect the penalty and such court shall have jurisdiction to hear and decide any such action.
   - **(2)** In any case involving an alleged unlawful importation of a marine mammal or marine mammal product, if such importation is made by an individual for his own personal or family use (which does not include importation as an accommodation to others or for sale or other commercial use), the Secretary may, in lieu of instituting a proceeding under paragraph (1), allow the individual to abandon the mammal or product, under procedures to be prescribed by the Secretary, to the enforcement officer at the port of entry.
-- **(b)** Any person who knowingly violates any provision of this subchapter or of any permit or regulation issued thereunder (except as provided in section 1387 of this title ) shall, upon conviction, be fined not more than $20,000 for each such violation, or imprisoned for not more than one year, or both.
+- **(b)** Any person who knowingly violates any provision of this subchapter or of any permit or regulation issued thereunder (except as provided in section 1387 of this title) shall, upon conviction, be fined not more than $20,000 for each such violation, or imprisoned for not more than one year, or both.
 
 ## Source Credit
 
 *([Pub. L. 92–522, title I, § 105](https://www.govinfo.gov/link/plaw/92/public/522), Oct. 21, 1972, [86 Stat. 1036](https://www.govinfo.gov/link/statute/86/1036); [Pub. L. 97–58, § 3(b)](https://www.govinfo.gov/link/plaw/97/public/58), Oct. 9, 1981, [95 Stat. 982](https://www.govinfo.gov/link/statute/95/982); [Pub. L. 103–238, § 13(a)](https://www.govinfo.gov/link/plaw/103/public/238), (b), Apr. 30, 1994, [108 Stat. 558](https://www.govinfo.gov/link/statute/108/558).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a)(1). Pub. L. 103–238, § 13(a), inserted “, except as provided in section 1387 of this title,” after “thereunder”. Subsec. (b). Pub. L. 103–238, § 13(b), inserted “(except as provided in section 1387 of this title)” after “thereunder”. 1981—Subsec. (a). Pub. L. 97–58 designated existing provisions as par. (1) and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of the sixty-day period following Oct. 21, 1972, see section 4 of Pub. L. 92–522, set out as a note under section 1361 of this title.

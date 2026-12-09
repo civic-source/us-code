@@ -3,9 +3,9 @@ title: "Section 207 - Seal"
 usc_title: 39
 usc_section: "207"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 207"
-generated_at: "2026-11-23T21:26:12.767Z"
+generated_at: "2026-12-06T16:16:28.891Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The seal of the Postal Service shall be filed by the Board in the Office of the 
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 722](https://www.govinfo.gov/link/statute/84/722).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 16, 1971, pursuant to Resolution No. 71–5 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

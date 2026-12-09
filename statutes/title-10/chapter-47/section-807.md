@@ -3,9 +3,9 @@ title: "Section 807 - Art. 7. Apprehension"
 usc_title: 10
 usc_section: "807"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 807"
-generated_at: "2026-11-23T21:25:32.325Z"
+generated_at: "2026-12-06T16:15:50.591Z"
 status: "active"
 ---
 
@@ -17,7 +17,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 807(a) 807(b) | 50:561(a). 50:561(b). | May 5, 1950, ch. 169, § 1 (Art. 7), 64 Stat. 111 . |
+| 807(a) 807(b) | 50:561(a). 50:561(b). | May 5, 1950, ch. 169, § 1 (Art. 7), 64 Stat. 111. |
 | 807(c) | 50:561(c). |  |
 
 
@@ -36,3 +36,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 39.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 807(a) 807(b) 50:561(a). 50:561(b). May 5, 1950, ch. 169, § 1 (Art. 7), 64 Stat. 111. 807(c) 50:561(c). In subsection (a), the words “into custody” and “of a person” are transposed. In subsection (c), the words “All” and “shall” are omitted as surplusage. The word “Commissioned” is inserted before the word “officers” for clarity. The word “therein” is substituted for the words “in the same”.

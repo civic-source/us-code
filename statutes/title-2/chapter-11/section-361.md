@@ -3,9 +3,9 @@ title: "Section 361 - Publication of recommendations"
 usc_title: 2
 usc_section: "361"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 361"
-generated_at: "2026-11-23T21:25:21.160Z"
+generated_at: "2026-12-06T16:15:39.497Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The recommendations of the President which take effect shall be printed in the S
 ## Source Credit
 
 *([Pub. L. 90–206, title II, § 225(k)](https://www.govinfo.gov/link/plaw/90/public/206), Dec. 16, 1967, [81 Stat. 644](https://www.govinfo.gov/link/statute/81/644).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 16, 1967, see section 220(a)(1) of Pub. L. 90–206, set out as a note under section 3110 of Title 5, Government Organization and Employees.

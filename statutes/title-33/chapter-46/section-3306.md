@@ -3,20 +3,28 @@ title: "Section 3306 - Certain levee improvements"
 usc_title: 33
 usc_section: "3306"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 3306"
-generated_at: "2026-11-23T21:26:11.483Z"
+generated_at: "2026-12-06T16:16:27.603Z"
 status: "active"
 ---
 
 # § 3306. Certain levee improvements
 
-- **(a)** Notwithstanding section 211 of the Water Resources Development Act of 2000 ( 31 U.S.C. 6505 note), the Secretary, at the request of a local government, is authorized to provide technical services, on a reimbursable basis, to the local government to assess the reasons a federally constructed levee owned or operated by the local government is not accredited by the Federal Emergency Management Agency.
-- **(b)** In carrying out this section, in a case in which a levee owned and operated by the Secretary is hydraulically tied to a levee described in subsection (a), the Secretary is encouraged to cooperate, to the maximum extent practicable, with the relevant local governmental entities in assessing the reasons the levee described in subsection (a) is not accredited.
-- **(c)** Nothing in this section—
+- **(a)** In general Notwithstanding section 211 of the Water Resources Development Act of 2000 (31 U.S.C. 6505 note), the Secretary, at the request of a local government, is authorized to provide technical services, on a reimbursable basis, to the local government to assess the reasons a federally constructed levee owned or operated by the local government is not accredited by the Federal Emergency Management Agency.
+- **(b)** Federal levees In carrying out this section, in a case in which a levee owned and operated by the Secretary is hydraulically tied to a levee described in subsection (a), the Secretary is encouraged to cooperate, to the maximum extent practicable, with the relevant local governmental entities in assessing the reasons the levee described in subsection (a) is not accredited.
+- **(c)** Limitation Nothing in this section—
   - **(1)** affects the responsibilities of a local government to operate and maintain its flood control infrastructure; or
   - **(2)** obligates the Secretary to expend additional Federal resources on levees owned and operated by the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 115–270, title I, § 1123](https://www.govinfo.gov/link/plaw/115/public/270), Oct. 23, 2018, [132 Stat. 3779](https://www.govinfo.gov/link/statute/132/3779).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 211 of the Water Resources Development Act of 2000, referred to in subsec. (a), is section 211 of Pub. L. 106–541, which is set out as a note under section 6505 of Title 31, Money and Finance.
+Codification Section was enacted as part of the Water Resources Development Act of 2018, and also as part of the America’s Water Infrastructure Act of 2018, and not as part of the National Levee Safety Act of 2007 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 102 of Pub. L. 115–270, set out as a note under section 2201 of this title.

@@ -3,9 +3,9 @@ title: "Section 182 - Abandonment of invention for unauthorized disclosure"
 usc_title: 35
 usc_section: "182"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 182"
-generated_at: "2026-11-23T21:26:08.615Z"
+generated_at: "2026-12-06T16:16:24.949Z"
 status: "active"
 ---
 
@@ -16,4 +16,13 @@ The invention disclosed in an application for patent subject to an order made pu
 
 ## Source Credit
 
-*(July 19, 1952, ch. 950, [66 Stat. 806](https://www.govinfo.gov/link/statute/66/806); [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(a)(10)(B)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 112–29, § 20(j)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 335](https://www.govinfo.gov/link/statute/125/335).)*
+*(July 19, 1952, ch. 950, [66 Stat. 806](https://www.govinfo.gov/link/statute/66/806); [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(a)(10)(B)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 112–29, § 20(j)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 335](https://www.govinfo.gov/link/statute/125/335).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., § 152 (Feb. 1, 1952, ch. 4, § 2, 66 Stat. 4). Language is changed.
+Editorial Notes
+Amendments 2011—Pub. L. 112–29 struck out “of this title” after “181”. 1999—Pub. L. 106–113 substituted “Commissioner of Patents” for “Commissioner” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to proceedings commenced on or after that effective date, see section 20(l) of Pub. L. 112–29, set out as a note under section 2 of this title.
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of this title.

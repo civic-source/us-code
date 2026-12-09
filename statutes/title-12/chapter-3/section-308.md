@@ -3,9 +3,9 @@ title: "Section 308 - Terms of directors; vacancies"
 usc_title: 12
 usc_section: "308"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 308"
-generated_at: "2026-11-23T21:25:36.782Z"
+generated_at: "2026-12-06T16:15:55.607Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ At the first meeting of the full board of directors of each Federal reserve bank
 ## Source Credit
 
 *(Dec. 23, 1913, ch. 6, § 4 (par.), [38 Stat. 257](https://www.govinfo.gov/link/statute/38/257).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of par. 26 of section 4 of act Dec. 23, 1913. For classification to this title of other pars. of section 4, see Codification note set out under section 301 of this title.

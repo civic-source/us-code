@@ -3,15 +3,15 @@ title: "Section 2 - Definitions"
 usc_title: 30
 usc_section: "2"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:00.360Z"
+generated_at: "2026-12-06T16:16:16.056Z"
 status: "active"
 ---
 
 # § 28–2. Definitions
 
-As used in section 28–1 of this title ,
+As used in section 28–1 of this title,
 
 - **(a)** The term “geological surveys” means surveys on the ground for mineral deposits by the proper application of the principles and techniques of the science of geology as they relate to the search for and discovery of mineral deposits;
 - **(b)** The term “geochemical surveys” means surveys on the ground for mineral deposits by the proper application of the principles and techniques of the science of chemistry as they relate to the search for and discovery of mineral deposits;

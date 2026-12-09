@@ -3,9 +3,9 @@ title: "Section 3912 - Assignment and performance of duties"
 usc_title: 14
 usc_section: "3912"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3912"
-generated_at: "2026-11-23T21:25:35.461Z"
+generated_at: "2026-12-06T16:15:53.737Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ No member of the Auxiliary, solely by reason of such membership, shall be vested
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 556](https://www.govinfo.gov/link/statute/63/556), § 831; [Pub. L. 104–324, title IV, § 404(b)](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3924](https://www.govinfo.gov/link/statute/110/3924); renumbered § 3912, [Pub. L. 115–282, title I, § 119(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4236](https://www.govinfo.gov/link/statute/132/4236).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 268 (Feb. 19, 1941, ch. 8, title I, § 9, 55 Stat. 10; July 11, 1941, ch. 290, § 10(1), 55 Stat. 587; Sept. 30, 1944, ch. 453, § 6, 58 Stat. 761). Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 831 of this title as this section. 1996—Pub. L. 104–324 struck out “specific” after “be assigned” and after “when assigned to”.

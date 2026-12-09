@@ -3,27 +3,32 @@ title: "Section 10111 - Consolidation of financial management systems of Office 
 usc_title: 34
 usc_section: "10111"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10111"
-generated_at: "2026-11-23T21:26:09.618Z"
+generated_at: "2026-12-06T16:16:26.305Z"
 status: "active"
 ---
 
 # § 10111. Consolidation of financial management systems of Office of Justice Programs
 
-- **(a)** The Assistant Attorney General of the Office of Justice Programs, in coordination with the Chief Information Officer and Chief Financial Officer of the Department of Justice, shall ensure that—
+- **(a)** Consolidation of accounting activities and procurement activities The Assistant Attorney General of the Office of Justice Programs, in coordination with the Chief Information Officer and Chief Financial Officer of the Department of Justice, shall ensure that—
   - **(1)** all accounting activities for all elements of the Office of Justice Programs are carried out under the direct management of the Office of the Comptroller; and
   - **(2)** all procurement activities for all elements of the Office are carried out under the direct management of the Office of Administration.
-- **(b)** The Assistant Attorney General, in coordination with the Chief Information Officer and Chief Financial Officer of the Department of Justice, shall ensure that, on and after September 30, 2008 —
+- **(b)** Further consolidation of procurement activities The Assistant Attorney General, in coordination with the Chief Information Officer and Chief Financial Officer of the Department of Justice, shall ensure that, on and after September 30, 2008—
   - **(1)** all procurement activities for all elements of the Office are carried out through a single management office; and
   - **(2)** all contracts and purchase orders used in carrying out those activities are processed through a single procurement system.
-- **(c)** The Assistant Attorney General, in coordination with the Chief Information Officer and Chief Financial Officer of the Department of Justice, shall ensure that, on and after September 30, 2010 , all financial management activities (including human resources, payroll, and accounting activities, as well as procurement activities) of all elements of the Office are carried out through a single financial management system.
-- **(d)**
-  - **(1)** The Assistant Attorney General shall undertake a scheduled consolidation of operations to achieve compliance with the requirements of this section.
-  - **(2)** With respect to achieving compliance with the requirements of—
-    - **(A)** subsection (a), the consolidation of operations shall be initiated not later than 90 days after January 5, 2006 ; and
-    - **(B)** subsections (b) and (c), the consolidation of operations shall be initiated not later than September 30, 2006 , and shall be carried out by the Office of Administration, in consultation with the Chief Information Officer and the Office of Audit, Assessment, and Management.
+- **(c)** Consolidation of financial management systems The Assistant Attorney General, in coordination with the Chief Information Officer and Chief Financial Officer of the Department of Justice, shall ensure that, on and after September 30, 2010, all financial management activities (including human resources, payroll, and accounting activities, as well as procurement activities) of all elements of the Office are carried out through a single financial management system.
+- **(d)** Achieving compliance
+  - **(1)** Schedule The Assistant Attorney General shall undertake a scheduled consolidation of operations to achieve compliance with the requirements of this section.
+  - **(2)** Specific requirements With respect to achieving compliance with the requirements of—
+    - **(A)** subsection (a), the consolidation of operations shall be initiated not later than 90 days after January 5, 2006; and
+    - **(B)** subsections (b) and (c), the consolidation of operations shall be initiated not later than September 30, 2006, and shall be carried out by the Office of Administration, in consultation with the Chief Information Officer and the Office of Audit, Assessment, and Management.
 
 ## Source Credit
 
 *([Pub. L. 109–162, title XI, § 1162](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3118](https://www.govinfo.gov/link/statute/119/3118).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Violence Against Women and Department of Justice Reauthorization Act of 2005, and not as part of title I of the Omnibus Crime Control and Safe Streets Act of 1968 which comprises this chapter. Section was formerly classified to section 3715a of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

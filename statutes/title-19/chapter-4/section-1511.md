@@ -1,13 +1,19 @@
 ---
-title: "Section 1511 - Repealed. Pub. L. 95–410, title I, § 107 , Oct. 3, 1978 , 92 Stat. 892"
+title: "Section 1511 - Repealed. Pub. L. 95–410, title I, § 107, Oct. 3, 1978, 92 Stat. 892"
 usc_title: 19
 usc_section: "1511"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1511"
-generated_at: "2026-11-23T21:25:42.719Z"
+generated_at: "2026-12-06T16:16:01.509Z"
 status: "repealed"
 ---
 
-# § 1511. Repealed. Pub. L. 95–410, title I, § 107 , Oct. 3, 1978 , 92 Stat. 892
+# § 1511. Repealed. Pub. L. 95–410, title I, § 107, Oct. 3, 1978, 92 Stat. 892
 
+
+## Notes
+
+Section, acts June 17, 1930, ch. 497, title IV, § 511, 46 Stat. 733; June 2, 1970, Pub. L. 91–271, title III, § 301(p), 84 Stat. 290, provided for inspection of importer’s books. See sections 1508–1510 of this title.
+Provisions similar to those in this section were contained in act May 27, 1921, ch. 14, § 405, 42 Stat. 18, which was superseded by act Sept. 21, 1922, ch. 356, title IV, § 511, 42 Stat. 969. Section 511 of the 1922 act was superseded by section 511 of act June 17, 1930, comprising this section, and repealed by section 651(a)(1) of the 1930 act.
+Earlier provisions for assessment of additional duty for failure or refusal of persons importing merchandise or dealing in imported merchandise to submit their books, records, etc., to inspection, were contained in act Oct. 3, 1913, ch. 16, § III, V, 38 Stat. 190, prior to repeal by act Sept. 21, 1922, ch. 356, title IV, § 643, 42 Stat. 989.

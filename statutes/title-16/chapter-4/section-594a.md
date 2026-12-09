@@ -1,13 +1,19 @@
 ---
-title: "Section 594a - Repealed. Pub. L. 95–313, § 16(a)(2) , formerly § 13(a)(2), July 1, 1978 , 92 Stat. 374 ; renumbered § 16(a)(2), Pub. L. 101–624, title XII, § 1215(1) , Nov. 28, 1990 , 104 Stat. 3525"
+title: "Section 594a - Repealed. Pub. L. 95–313, § 16(a)(2), formerly § 13(a)(2), July 1, 1978, 92 Stat. 374; renumbered § 16(a)(2), Pub. L. 101–624, title XII, § 1215(1), Nov. 28, 1990, 104 Stat. 3525"
 usc_title: 16
 usc_section: "594a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 594a"
-generated_at: "2026-11-23T21:25:51.696Z"
+generated_at: "2026-12-06T16:16:07.259Z"
 status: "repealed"
 ---
 
-# § 594a. Repealed. Pub. L. 95–313, § 16(a)(2) , formerly § 13(a)(2), July 1, 1978 , 92 Stat. 374 ; renumbered § 16(a)(2), Pub. L. 101–624, title XII, § 1215(1) , Nov. 28, 1990 , 104 Stat. 3525
+# § 594a. Repealed. Pub. L. 95–313, § 16(a)(2), formerly § 13(a)(2), July 1, 1978, 92 Stat. 374; renumbered § 16(a)(2), Pub. L. 101–624, title XII, § 1215(1), Nov. 28, 1990, 104 Stat. 3525
 
+
+## Notes
+
+Section, act Apr. 26, 1940, ch. 159, 54 Stat. 168, set forth provisions relating to white-pine blister rust control by the Secretary of Agriculture, and local authorities.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective Oct. 1, 1978, see section 17 of Pub. L. 95–313, set out as an Effective Date note under section 2101 of this title.

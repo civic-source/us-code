@@ -3,20 +3,25 @@ title: "Section 3756 - Commencement of foreclosure"
 usc_title: 12
 usc_section: "3756"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 3756"
-generated_at: "2026-11-23T21:25:37.149Z"
+generated_at: "2026-12-06T16:15:56.103Z"
 status: "active"
 ---
 
 # § 3756. Commencement of foreclosure
 
-- **(a)** If the Secretary, as holder of a single family mortgage, determines that the prerequisites to foreclosure set forth in section 3755 of this title are satisfied, the Secretary may request the foreclosure commissioner to commence foreclosure of a single family mortgage. Upon such request, the foreclosure commissioner shall commence foreclosure of the mortgage, by commencing service of a notice of default and foreclosure sale in accordance with sections 3757 and 3758 of this title.
-- **(b)** After commencement of a foreclosure under this chapter, the Secretary may designate a substitute foreclosure commissioner at any time before the time of the foreclosure sale, and the foreclosure shall continue without prejudice, unless the substitute commissioner, in that commissioner’s sole discretion, finds that continuation of the foreclosure sale will unfairly affect the interests of the mortgagor. If the substitute commissioner makes such a finding, the substitute commissioner shall cancel the foreclosure sale, or adjourn such sale in accordance with section 3760(c) of this title .
-- **(c)** Upon designation of a substitute foreclosure commissioner, a copy of the written notice of such designation described in section 3754 of this title shall be served—
+- **(a)** Request to foreclosure commissioner If the Secretary, as holder of a single family mortgage, determines that the prerequisites to foreclosure set forth in section 3755 of this title are satisfied, the Secretary may request the foreclosure commissioner to commence foreclosure of a single family mortgage. Upon such request, the foreclosure commissioner shall commence foreclosure of the mortgage, by commencing service of a notice of default and foreclosure sale in accordance with sections 3757 and 3758 of this title.
+- **(b)** Designation of substitute foreclosure commissioner After commencement of a foreclosure under this chapter, the Secretary may designate a substitute foreclosure commissioner at any time before the time of the foreclosure sale, and the foreclosure shall continue without prejudice, unless the substitute commissioner, in that commissioner’s sole discretion, finds that continuation of the foreclosure sale will unfairly affect the interests of the mortgagor. If the substitute commissioner makes such a finding, the substitute commissioner shall cancel the foreclosure sale, or adjourn such sale in accordance with section 3760(c) of this title.
+- **(c)** Written notice Upon designation of a substitute foreclosure commissioner, a copy of the written notice of such designation described in section 3754 of this title shall be served—
   - **(1)** by mail, as provided in section 3758 of this title (except that the minimum time periods between mailing and the date of foreclosure sale prescribed in such section shall not apply); or
   - **(2)** in any other manner which, in the substitute commissioner’s sole discretion, is conducive to achieving timely notice of such substitution.
 
 ## Source Credit
 
 *([Pub. L. 103–327, title II](https://www.govinfo.gov/link/plaw/103/public/327), Sept. 28, 1994, [108 Stat. 2316](https://www.govinfo.gov/link/statute/108/2316).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 807 of title VIII of S. 2281, One Hundred Third Congress, as reported July 13, 1994, which was enacted into law by Pub. L. 103–327.

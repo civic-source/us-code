@@ -3,9 +3,9 @@ title: "Section 3190 - Evidence on hearing"
 usc_title: 18
 usc_section: "3190"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3190"
-generated_at: "2026-11-23T21:25:44.191Z"
+generated_at: "2026-12-06T16:16:04.931Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Depositions, warrants, or other papers or copies thereof offered in evidence upo
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 824](https://www.govinfo.gov/link/statute/62/824).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 655 (R.S. § 5271; Aug. 3, 1882, ch. 378, § 5, 22 Stat. 216). Unnecessary words were deleted.

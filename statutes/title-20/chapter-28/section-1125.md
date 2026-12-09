@@ -3,15 +3,15 @@ title: "Section 1125 - Research; studies; annual report"
 usc_title: 20
 usc_section: "1125"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1125"
-generated_at: "2026-11-23T21:25:47.237Z"
+generated_at: "2026-12-06T16:16:03.615Z"
 status: "active"
 ---
 
 # § 1125. Research; studies; annual report
 
-- **(a)** The Secretary may, directly or through grants or contracts, conduct research and studies that contribute to achieving the purposes of this part. Such research and studies may include—
+- **(a)** Authorized activities The Secretary may, directly or through grants or contracts, conduct research and studies that contribute to achieving the purposes of this part. Such research and studies may include—
   - **(1)** studies and surveys to determine needs for increased or improved instruction in foreign language, area studies, or other international fields, including the demand for foreign language, area, and other international specialists in government, education, and the private sector;
   - **(2)** studies and surveys to assess the utilization of graduates of programs supported under this subchapter by governmental, educational, and private sector organizations and other studies assessing the outcomes and effectiveness of programs so supported;
   - **(3)** evaluation of the extent to which programs assisted under this subchapter that address national needs would not otherwise be offered;
@@ -24,8 +24,14 @@ status: "active"
   - **(10)** evaluation of the extent to which programs assisted under this subchapter reflect diverse perspectives and a wide range of views and generate debate on world regions and international affairs, as described in the grantee’s application;
   - **(11)** the systematic collection, analysis, and dissemination of data that contribute to achieving the purposes of this part; and
   - **(12)** support for programs or activities to make data collected, analyzed, or disseminated under this section publicly available and easy to understand.
-- **(b)** The Secretary shall prepare, publish, and announce an annual report listing the books and research materials produced with assistance under this section.
+- **(b)** Annual report The Secretary shall prepare, publish, and announce an annual report listing the books and research materials produced with assistance under this section.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title VI, § 605](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 105–244, title VI, § 601](https://www.govinfo.gov/link/plaw/105/public/244), Oct. 7, 1998, [112 Stat. 1780](https://www.govinfo.gov/link/statute/112/1780); amended [Pub. L. 110–315, title VI, § 605](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3337](https://www.govinfo.gov/link/statute/122/3337).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1125, Pub. L. 89–329, title VI, § 606, formerly § 605, as added Pub. L. 96–374, title VI, § 601(a), Oct. 3, 1980, 94 Stat. 1467; amended Pub. L. 97–375, title II, § 204, Dec. 21, 1982, 96 Stat. 1823; Pub. L. 99–386, title I, § 103(c), Aug. 22, 1986, 100 Stat. 821; renumbered § 606 and amended Pub. L. 99–498, title VI, §§ 605(1), 606, Oct. 17, 1986, 100 Stat. 1517; Pub. L. 102–325, title VI, § 601, July 23, 1992, 106 Stat. 725, authorized research and studies and required annual report, prior to the general amendment of this part by Pub. L. 105–244. Another prior section 1125, Pub. L. 89–329, title VI, § 605, Nov. 8, 1965, 79 Stat. 1264; Pub. L. 90–575, title II, § 242(a), (e), Oct. 16, 1968, 82 Stat. 1041, related to the applications by institutions of higher education for grants under the program of equipment grants, prior to the general amendment of this subchapter by Pub. L. 96–374. A prior section 605 of Pub. L. 89–329 was classified to section 1124a of this title, prior to the general amendment of this part by Pub. L. 105–244. Prior sections 1125a and 1125b were omitted in the general amendment of this part by Pub. L. 105–244. Section 1125a, Pub. L. 89–329, title VI, § 607, as added Pub. L. 99–498, title VI, § 607, Oct. 17, 1986, 100 Stat. 1518; amended Pub. L. 102–325, title VI, § 601, July 23, 1992, 106 Stat. 726; Pub. L. 103–208, § 2(j)(13), Dec. 20, 1993, 107 Stat. 2481, related to periodicals and other research materials published outside the United States. Section 1125b, Pub. L. 89–329, title VI, § 608, as added Pub. L. 99–498, title VI, § 608, Oct. 17, 1986, 100 Stat. 1518; amended Pub. L. 102–325, title VI, § 601, July 23, 1992, 106 Stat. 727, related to selection of certain grant recipients.
+Amendments 2008—Subsec. (a)(10) to (12). Pub. L. 110–315 added pars. (10) to (12).

@@ -3,9 +3,9 @@ title: "Section 4321 - Assistance in obtaining reemployment or other employment 
 usc_title: 38
 usc_section: "4321"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4321"
-generated_at: "2026-11-23T21:26:16.804Z"
+generated_at: "2026-12-06T16:16:31.704Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary (through the Veterans’ Employment and Training Service) shall pr
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3164](https://www.govinfo.gov/link/statute/108/3164).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 4321 was renumbered section 7621 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, except that provisions necessary for implementation of section 4311 of this title are effective Oct. 13, 1994, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

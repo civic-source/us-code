@@ -3,20 +3,16 @@ title: "Section 430a - Executive agent for management and oversight of alternati
 usc_title: 10
 usc_section: "430a"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 430a"
-generated_at: "2026-11-23T21:25:32.267Z"
+generated_at: "2026-12-06T16:15:50.451Z"
 status: "active"
 ---
 
 # § 430a. Executive agent for management and oversight of alternative compensatory control measures
 
-- **(a)** The Secretary of Defense shall designate a senior official from among the personnel of the Department of Defense to act as the Department of Defense executive agent for the management and oversight of alternative compensatory control measures.
-- **(b)** The Secretary shall prescribe the roles, responsibilities, and authorities of the executive agent designated under subsection (a). Such roles, responsibilities, and authorities shall include the development of an annual management and oversight plan for Department-wide accountability and reporting to the congressional defense committees.
-
-Executive Agent
-
-Roles, Responsibilities, and Authorities
+- **(a)** Executive Agent.— The Secretary of Defense shall designate a senior official from among the personnel of the Department of Defense to act as the Department of Defense executive agent for the management and oversight of alternative compensatory control measures.
+- **(b)** Roles, Responsibilities, and Authorities.— The Secretary shall prescribe the roles, responsibilities, and authorities of the executive agent designated under subsection (a). Such roles, responsibilities, and authorities shall include the development of an annual management and oversight plan for Department-wide accountability and reporting to the congressional defense committees.
 
 ## Source Credit
 

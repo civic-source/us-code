@@ -3,17 +3,17 @@ title: "Section 1872 - Declassification of significant decisions, orders, and op
 usc_title: 50
 usc_section: "1872"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 1872"
-generated_at: "2026-11-23T21:26:38.942Z"
+generated_at: "2026-12-06T16:16:50.806Z"
 status: "active"
 ---
 
 # § 1872. Declassification of significant decisions, orders, and opinions
 
-- **(a)** Subject to subsection (b), the Director of National Intelligence, in consultation with the Attorney General, shall conduct a declassification review, to be concluded as soon as practicable, but not later than 180 days after the commencement of such review, of each decision, order, or opinion issued by the Foreign Intelligence Surveillance Court or the Foreign Intelligence Surveillance Court of Review (as defined in section 1871(e) of this title ) that includes a significant construction or interpretation of any provision of law, including any novel or significant construction or interpretation of the term “specific selection term”, and, consistent with that review, make publicly available to the greatest extent practicable each such decision, order, or opinion.
-- **(b)** The Director of National Intelligence, in consultation with the Attorney General, may satisfy the requirement under subsection (a) to make a decision, order, or opinion described in such subsection publicly available to the greatest extent practicable by making such decision, order, or opinion publicly available in redacted form.
-- **(c)** The Director of National Intelligence, in consultation with the Attorney General, may waive the requirement to declassify and make publicly available a particular decision, order, or opinion under subsection (a), if—
+- **(a)** Declassification required Subject to subsection (b), the Director of National Intelligence, in consultation with the Attorney General, shall conduct a declassification review, to be concluded as soon as practicable, but not later than 180 days after the commencement of such review, of each decision, order, or opinion issued by the Foreign Intelligence Surveillance Court or the Foreign Intelligence Surveillance Court of Review (as defined in section 1871(e) of this title) that includes a significant construction or interpretation of any provision of law, including any novel or significant construction or interpretation of the term “specific selection term”, and, consistent with that review, make publicly available to the greatest extent practicable each such decision, order, or opinion.
+- **(b)** Redacted form The Director of National Intelligence, in consultation with the Attorney General, may satisfy the requirement under subsection (a) to make a decision, order, or opinion described in such subsection publicly available to the greatest extent practicable by making such decision, order, or opinion publicly available in redacted form.
+- **(c)** National security waiver The Director of National Intelligence, in consultation with the Attorney General, may waive the requirement to declassify and make publicly available a particular decision, order, or opinion under subsection (a), if—
   - **(1)** the Director of National Intelligence, in consultation with the Attorney General, determines that a waiver of such requirement is necessary to protect the national security of the United States or properly classified intelligence sources or methods; and
   - **(2)** the Director of National Intelligence makes publicly available an unclassified statement prepared by the Attorney General, in consultation with the Director of National Intelligence—
     - **(A)** summarizing the significant construction or interpretation of any provision of law, which shall include, to the extent consistent with national security, a description of the context in which the matter arises and any significant construction or interpretation of any statute, constitutional provision, or other legal authority relied on by the decision; and
@@ -22,3 +22,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–511, title VI, § 602](https://www.govinfo.gov/link/plaw/95/public/511), as added [Pub. L. 114–23, title IV, § 402(a)(2)](https://www.govinfo.gov/link/plaw/114/public/23), June 2, 2015, [129 Stat. 281](https://www.govinfo.gov/link/statute/129/281); amended [Pub. L. 118–49, § 7](https://www.govinfo.gov/link/plaw/118/public/49), Apr. 20, 2024, [138 Stat. 873](https://www.govinfo.gov/link/statute/138/873).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2024—Subsec. (a). Pub. L. 118–49 inserted “, to be concluded as soon as practicable, but not later than 180 days after the commencement of such review,” after “shall conduct a declassification review”.

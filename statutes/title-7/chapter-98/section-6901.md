@@ -3,9 +3,9 @@ title: "Section 6901 - Purpose"
 usc_title: 7
 usc_section: "6901"
 chapter: 98
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6901"
-generated_at: "2026-11-23T21:25:28.402Z"
+generated_at: "2026-12-06T16:15:46.500Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The purpose of this chapter is to provide the Secretary of Agriculture with the 
 ## Source Credit
 
 *([Pub. L. 103–354, title II, § 202](https://www.govinfo.gov/link/plaw/103/public/354), Oct. 13, 1994, [108 Stat. 3209](https://www.govinfo.gov/link/statute/108/3209).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title II of Pub. L. 103–354, Oct. 13, 1994, 108 Stat. 3209, known as the Department of Agriculture Reorganization Act of 1994. For complete classification of title II to the Code, see Short Title note below and Tables.
+Statutory Notes and Related Subsidiaries
+Short Title of 2000 Amendment Pub. L. 106–222, § 1, June 20, 2000, 114 Stat. 353, provided that: “This Act [enacting subchapter X of this chapter] may be cited as the ‘Freedom to E-File Act’.”
+Short Title Pub. L. 103–354, § 1(a), Oct. 13, 1994, 108 Stat. 3178, provided that: “This Act [see Tables for classification] may be cited as the ‘Federal Crop Insurance Reform and Department of Agriculture Reorganization Act of 1994’.” Pub. L. 103–354, title II, § 201(a), Oct. 13, 1994, 108 Stat. 3209, provided that: “This title [see Tables for classification] may be cited as the ‘Department of Agriculture Reorganization Act of 1994’.”

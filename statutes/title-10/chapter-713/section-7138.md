@@ -3,9 +3,9 @@ title: "Section 7138 - Regular Army: reenlistment after service as an officer"
 usc_title: 10
 usc_section: "7138"
 chapter: 713
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7138"
-generated_at: "2026-11-23T21:25:32.841Z"
+generated_at: "2026-12-06T16:15:51.538Z"
 status: "active"
 ---
 
@@ -22,7 +22,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3258 | 10:631a (less last proviso). | July 14, 1939, ch. 267, § 1 (less last proviso); restated May 29, 1954, ch. 249, § 19(b) (less last proviso), 68 Stat. 166 . |
+| 3258 | 10:631a (less last proviso). | July 14, 1939, ch. 267, § 1 (less last proviso); restated May 29, 1954, ch. 249, § 19(b) (less last proviso), 68 Stat. 166. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,12 @@ May 29, 1954, ch. 249, § 19(b)
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 179, § 3258; [Pub. L. 85–603, § 1(1)](https://www.govinfo.gov/link/plaw/85/public/603), Aug. 8, 1958, [72 Stat. 526](https://www.govinfo.gov/link/statute/72/526); [Pub. L. 102–484, div. A, title V, § 520(a)](https://www.govinfo.gov/link/plaw/102/public/484), Oct. 23, 1992, [106 Stat. 2408](https://www.govinfo.gov/link/statute/106/2408); [Pub. L. 110–181, div. A, title V, § 506(a)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 96](https://www.govinfo.gov/link/statute/122/96); renumbered § 7138, [Pub. L. 115–232, div. A, title VIII, § 808(b)(2)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1838](https://www.govinfo.gov/link/statute/132/1838).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 3258 10:631a (less last proviso). July 14, 1939, ch. 267, § 1 (less last proviso); restated May 29, 1954, ch. 249, § 19(b) (less last proviso), 68 Stat. 166. The words “former” and “as an enlisted member” are inserted for clarity. The words “credit for service” are substituted for the words “of service”. The words “in his grade” are substituted for the words “in the appropriate enlisted grade”. The words “he applies” are substituted for the words “application * * * shall be made”. The words “Hereafter” and “while on active duty” are omitted as surplusage.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 3258 of this title as this section. 2008—Subsec. (a). Pub. L. 110–181, § 506(a)(1), substituted “an officer” for “a Reserve officer” and “an appointment” for “a temporary appointment”. Subsec. (b)(1). Pub. L. 110–181, § 506(a)(2)(A), substituted “an officer” for “a Reserve officer” in introductory provisions. Subsec. (b)(2). Pub. L. 110–181, § 506(a)(2)(B), substituted “the commission” for “the Reserve commission”. 1992—Pub. L. 102–484 designated existing provisions as subsec. (a), added subsec. (b), and struck out at end of subsec. (a) “However, if his service as an officer terminated by a general discharge, he may, under regulations to be prescribed by the Secretary of the Army, be so reenlisted.” 1958—Pub. L. 85–603 limited entitlement to be reenlisted in enlisted grade to those officers whose service terminated by an honorable discharge and those relieved from active duty for a purpose other than to await appellate review of a sentence that includes dismissal or dishonorable discharge, and provided that persons whose service terminated by a general discharge, may, under regulations to be prescribed by the Secretary of the Army, be so reenlisted.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Effective Date of 1992 Amendment Pub. L. 102–484, div. A, title V, § 520(c), Oct. 23, 1992, 106 Stat. 2409, provided that: “The amendments made by subsections (a) and (b) [amending this section and section 8258 of this title] shall apply to persons discharged or released from active duty as commissioned officers in the Army Reserve or the Air Force Reserve, respectively, after the date of the enactment of this Act [Oct. 23, 1992].”

@@ -3,17 +3,17 @@ title: "Section 5725 - Secretary of State report regarding the autonomy of Hong 
 usc_title: 22
 usc_section: "5725"
 chapter: 66
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 5725"
-generated_at: "2026-11-23T21:25:58.667Z"
+generated_at: "2026-12-06T16:16:14.264Z"
 status: "active"
 ---
 
 # § 5725. Secretary of State report regarding the autonomy of Hong Kong
 
-- **(a)**
-  - **(1)** Except as provided in subsection (b), the Secretary of State, on at least an annual basis, and in conjunction with the report required under section 5731 of this title , shall issue a certification to Congress that—
-    - **(A)** indicates whether Hong Kong continues to warrant treatment under United States law in the same manner as United States laws were applied to Hong Kong before July 1, 1997 ;
+- **(a)** Certification
+  - **(1)** In general Except as provided in subsection (b), the Secretary of State, on at least an annual basis, and in conjunction with the report required under section 5731 of this title, shall issue a certification to Congress that—
+    - **(A)** indicates whether Hong Kong continues to warrant treatment under United States law in the same manner as United States laws were applied to Hong Kong before July 1, 1997;
     - **(B)** addresses—
       - **(i)** commercial agreements;
       - **(ii)** law enforcement cooperation, including extradition requests;
@@ -33,18 +33,18 @@ status: "active"
       - **(xii)** laws or regulations regarding treason, secession, sedition, subversion against the Central People’s Government of the People’s Republic of China, or theft of state secrets;
       - **(xiii)** laws or regulations regarding foreign political organizations or bodies;
       - **(xiv)** laws or regulations regarding political organizations; and
-      - **(xv)** other rights enumerated in the Universal Declaration of Human Rights, done at Paris December 10, 1948 , and the International Covenant on Civil and Political Rights, done at New York December 19, 1966 ; and
+      - **(xv)** other rights enumerated in the Universal Declaration of Human Rights, done at Paris December 10, 1948, and the International Covenant on Civil and Political Rights, done at New York December 19, 1966; and
     - **(C)** includes—
       - **(i)** an assessment of the degree of any erosions to Hong Kong’s autonomy in each category listed in subparagraph (B) resulting from actions by the Government of the People’s Republic of China that are inconsistent with its commitments under the Basic Law or the Joint Declaration;
       - **(ii)** an evaluation of the specific impacts to any areas of cooperation between the United States and Hong Kong resulting from erosions of autonomy in Hong Kong or failures of the Government of Hong Kong to fulfill obligations to the United States under international agreements within the categories listed in subparagraph (B); and
-      - **(iii)** a list of any specific actions taken by the United States Government in response to any erosion of autonomy or failures to fulfill obligations to the United States under international agreements identified in this certification and the report required under section 5731 of this title .
-  - **(2)** In making each certification under paragraph (1), the Secretary of State should consider the terms, obligations, and expectations expressed in the Joint Declaration with respect to Hong Kong.
-  - **(3)** The certification under section (1) shall be issued annually, but the Secretary may issue additional certifications at any time if the Secretary determines it is warranted by circumstances in Hong Kong.
-- **(b)**
-  - **(1)** The Secretary of State may waive the application of subsection (a) if—
+      - **(iii)** a list of any specific actions taken by the United States Government in response to any erosion of autonomy or failures to fulfill obligations to the United States under international agreements identified in this certification and the report required under section 5731 of this title.
+  - **(2)** Factor for consideration In making each certification under paragraph (1), the Secretary of State should consider the terms, obligations, and expectations expressed in the Joint Declaration with respect to Hong Kong.
+  - **(3)** Additional certifications The certification under section (1) shall be issued annually, but the Secretary may issue additional certifications at any time if the Secretary determines it is warranted by circumstances in Hong Kong.
+- **(b)** Waiver authority
+  - **(1)** In general The Secretary of State may waive the application of subsection (a) if—
     - **(A)** the Secretary determines that such a waiver is in the national security interests of the United States; and
     - **(B)** on or before the date on which the waiver takes effect, the Secretary notifies the Committee on Foreign Relations of the Senate and the Committee on Foreign Affairs of the House of Representatives of the intent to waive such subsection;
-  - **(2)** Except for the list of actions described in subsection (a)(1)(C)(iii), the Secretary of State may waive relevant parts of the application of subsection (a) if the President issues an Executive order under section 5722 of this title that suspends the application of any particular United States law to Hong Kong.
+  - **(2)** Partial waiver Except for the list of actions described in subsection (a)(1)(C)(iii), the Secretary of State may waive relevant parts of the application of subsection (a) if the President issues an Executive order under section 5722 of this title that suspends the application of any particular United States law to Hong Kong.
 
 ## Source Credit
 

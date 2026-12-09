@@ -3,28 +3,31 @@ title: "Section 3 - Compensation schedule for survivors"
 usc_title: 42
 usc_section: "3"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3"
-generated_at: "2026-11-23T21:26:33.072Z"
+generated_at: "2026-12-06T16:16:45.434Z"
 status: "active"
 ---
 
 # § 7385s–3. Compensation schedule for survivors
 
-- **(a)** The amount of contractor employee compensation under this part for the survivor of a covered DOE contractor employee shall be determined as follows:
-  - **(1)** The survivor shall receive the amount of $125,000, if the Secretary determines that—
+- **(a)** Categories of compensation The amount of contractor employee compensation under this part for the survivor of a covered DOE contractor employee shall be determined as follows:
+  - **(1)** Category one The survivor shall receive the amount of $125,000, if the Secretary determines that—
     - **(A)** the employee would have been entitled to compensation under section 7385s–4 of this title for a covered illness; and
     - **(B)** it is at least as likely as not that exposure to a toxic substance at a Department of Energy facility was a significant factor in aggravating, contributing to, or causing the death of such employee.
-  - **(2)** The survivor shall receive the amount of $150,000, if paragraph (1) applies to the employee and the Secretary also determines that there was an aggregate period of not less than 10 years, before the employee attained normal retirement age (for purposes of the Social Security Act [ 42 U.S.C. 301 et seq.]), during which, as the result of any covered illness contracted by that employee through exposure to a toxic substance at a Department of Energy facility, the employee’s annual wage did not exceed 50 percent of the average annual wage of that employee, as determined under section 7385s–2(a)(2)(A)(ii) of this title .
-  - **(3)** The survivor shall receive the amount of $175,000, if paragraph (1) applies to the employee and the Secretary also determines that there was an aggregate period of not less than 20 years, before the employee attained normal retirement age (for purposes of the Social Security Act [ 42 U.S.C. 301 et seq.]), during which, as the result of any covered illness contracted by that employee through exposure to a toxic substance at a Department of Energy facility, the employee’s annual wage did not exceed 50 percent of the average annual wage of that employee, as determined under section 7385s–2(a)(2)(A)(ii) of this title .
-- **(b)** The survivor of a covered DOE contractor employee to whom more than one amount under subsection (a) applies shall receive only the highest such amount.
-- **(c)** The amount under subsection (a) shall be paid only as follows:
+  - **(2)** Category two The survivor shall receive the amount of $150,000, if paragraph (1) applies to the employee and the Secretary also determines that there was an aggregate period of not less than 10 years, before the employee attained normal retirement age (for purposes of the Social Security Act [42 U.S.C. 301 et seq.]), during which, as the result of any covered illness contracted by that employee through exposure to a toxic substance at a Department of Energy facility, the employee’s annual wage did not exceed 50 percent of the average annual wage of that employee, as determined under section 7385s–2(a)(2)(A)(ii) of this title.
+  - **(3)** Category three The survivor shall receive the amount of $175,000, if paragraph (1) applies to the employee and the Secretary also determines that there was an aggregate period of not less than 20 years, before the employee attained normal retirement age (for purposes of the Social Security Act [42 U.S.C. 301 et seq.]), during which, as the result of any covered illness contracted by that employee through exposure to a toxic substance at a Department of Energy facility, the employee’s annual wage did not exceed 50 percent of the average annual wage of that employee, as determined under section 7385s–2(a)(2)(A)(ii) of this title.
+- **(b)** One amount only The survivor of a covered DOE contractor employee to whom more than one amount under subsection (a) applies shall receive only the highest such amount.
+- **(c)** Determination and allocation of shares The amount under subsection (a) shall be paid only as follows:
   - **(1)** If a covered spouse is alive at the time of payment, such payment shall be made to such surviving spouse.
   - **(2)** If there is no covered spouse described in paragraph (1), such payment shall be made in equal shares to all covered children who are alive at the time of payment.
   - **(3)** Notwithstanding the other provisions of this subsection, if there is—
     - **(A)** a covered spouse described in paragraph (1); and
     - **(B)** at least one covered child of the employee who is living at the time of payment and who is not a recognized natural child or adopted child of such covered spouse,
-- **(d)** In this section:
+
+    then half of such payment shall be made to such covered spouse, and the other half of such payment shall be made in equal shares to each covered child of the employee who is living at the time of payment.
+
+- **(d)** Definitions In this section:
   - **(1)** The term “covered spouse” means a spouse of the employee who was married to the employee for at least one year immediately before the employee’s death.
   - **(2)** The term “covered child” means a child of the employee who, as of the employee’s death—
     - **(A)** had not attained the age of 18 years;
@@ -34,4 +37,9 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 106–398, § 1 [div. C, title XXXVI, § 3674]](https://www.govinfo.gov/link/plaw/106/public/398), as added [Pub. L. 108–375, div. C, title XXXI, § 3161](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 2180](https://www.govinfo.gov/link/statute/118/2180).)*
+*([Pub. L. 106–398, § 1 \[div. C, title XXXVI, § 3674\]](https://www.govinfo.gov/link/plaw/106/public/398), as added [Pub. L. 108–375, div. C, title XXXI, § 3161](https://www.govinfo.gov/link/plaw/108/public/375), Oct. 28, 2004, [118 Stat. 2180](https://www.govinfo.gov/link/statute/118/2180).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (a)(2), (3), is act Aug. 14, 1935, ch. 531, 49 Stat. 620, which is classified generally to chapter 7 (§ 301 et seq.) of this title. For complete classification of this Act to the Code, see section 1305 of this title and Tables.

@@ -3,21 +3,24 @@ title: "Section 2623 - Employment effects"
 usc_title: 15
 usc_section: "2623"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2623"
-generated_at: "2026-11-23T21:25:39.941Z"
+generated_at: "2026-12-06T16:15:58.568Z"
 status: "active"
 ---
 
 # § 2623. Employment effects
 
-- **(a)** The Administrator shall evaluate on a continuing basis the potential effects on employment (including reductions in employment or loss of employment from threatened plant closures) of—
+- **(a)** In general The Administrator shall evaluate on a continuing basis the potential effects on employment (including reductions in employment or loss of employment from threatened plant closures) of—
   - **(1)** the issuance of a rule or order under section 2603, 2604, or 2605 of this title, or
   - **(2)** a requirement of section 2604 or 2605 of this title.
-- **(b)**
+- **(b)** Investigations
   - **(1)** Any employee (or any representative of an employee) may request the Administrator to make an investigation of—
     - **(A)** a discharge or layoff or threatened discharge or layoff of the employee, or
     - **(B)** adverse or threatened adverse effects on the employee’s employment,
+
+    allegedly resulting from a rule or order under section 2603, 2604, or 2605 of this title or a requirement of section 2604 or 2605 of this title. Any such request shall be made in writing, shall set forth with reasonable particularity the grounds for the request, and shall be signed by the employee, or representative of such employee, making the request.
+
   - **(2)**
     - **(A)** Upon receipt of a request made in accordance with paragraph (1) the Administrator shall (i) conduct the investigation requested, and (ii) if requested by any interested person, hold public hearings on any matter involved in the investigation unless the Administrator, by order issued within 45 days of the date such hearings are requested, denies the request for the hearings because the Administrator determines there are no reasonable grounds for holding such hearings. If the Administrator makes such a determination, the Administrator shall notify in writing the person requesting the hearing of the determination and the reasons therefor and shall publish the determination and the reasons therefor in the Federal Register.
     - **(B)** If public hearings are to be held on any matter involved in an investigation conducted under this subsection—
@@ -29,3 +32,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–469, title I, § 24](https://www.govinfo.gov/link/plaw/94/public/469), Oct. 11, 1976, [90 Stat. 2045](https://www.govinfo.gov/link/statute/90/2045); renumbered title I, [Pub. L. 99–519, § 3(c)(1)](https://www.govinfo.gov/link/plaw/99/public/519), Oct. 22, 1986, [100 Stat. 2989](https://www.govinfo.gov/link/statute/100/2989); amended [Pub. L. 114–182, title I, § 19(p)](https://www.govinfo.gov/link/plaw/114/public/182), June 22, 2016, [130 Stat. 510](https://www.govinfo.gov/link/statute/130/510).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Subsec. (b)(2)(B)(ii), (iii). Pub. L. 114–182 redesignated cl. (iii) as (ii) and struck out former cl. (ii) which read as follows: “such hearings shall be held in accordance with section 2605(c)(3) of this title, and”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1977, see section 31 of Pub. L. 94–469, set out as a note under section 2601 of this title.

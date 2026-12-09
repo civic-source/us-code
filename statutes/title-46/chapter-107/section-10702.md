@@ -3,9 +3,9 @@ title: "Section 10702 - Duties of masters"
 usc_title: 46
 usc_section: "10702"
 chapter: 107
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10702"
-generated_at: "2026-11-23T21:26:37.116Z"
+generated_at: "2026-12-06T16:16:49.425Z"
 status: "active"
 ---
 
@@ -26,3 +26,9 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 572](https://www.govinfo.gov/link/statute/97/572); [Pub. L. 103–206, title IV, § 422(a)](https://www.govinfo.gov/link/plaw/103/public/206), Dec. 20, 1993, [107 Stat. 2438](https://www.govinfo.gov/link/statute/107/2438).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10702 46:621 Section 10702 requires a master to take charge of the property of a deceased seaman, make note in the official logbook that the property was taken and obtain a certificate of compliance from a shipping commissioner which must be exhibited for port clearance of foreign bound vessels.
+Editorial Notes
+Amendments 1993—Subsec. (b). Pub. L. 103–206 substituted “the consular officer or court clerk” for “a shipping commissioner”.

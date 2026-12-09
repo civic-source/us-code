@@ -3,9 +3,9 @@ title: "Section 1428 - Examination of State laws, regulations, and procedures; s
 usc_title: 12
 usc_section: "1428"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1428"
-generated_at: "2026-11-23T21:25:36.821Z"
+generated_at: "2026-12-06T16:15:55.668Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Director shall cause to be made from time to time examinations of the laws o
 ## Source Credit
 
 *(July 22, 1932, ch. 522, § 8, [47 Stat. 731](https://www.govinfo.gov/link/statute/47/731); [Pub. L. 101–73, title VII, § 701(b)(1)](https://www.govinfo.gov/link/plaw/101/public/73), (3)(A), Aug. 9, 1989, [103 Stat. 412](https://www.govinfo.gov/link/statute/103/412); [Pub. L. 110–289, div. A, title II, § 1204(8)](https://www.govinfo.gov/link/plaw/110/public/289), (9), July 30, 2008, [122 Stat. 2786](https://www.govinfo.gov/link/statute/122/2786).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Pub. L. 110–289 substituted “The Director” for “The Board” and “the Director” for “the Board” wherever appearing. 1989—Pub. L. 101–73 substituted “Board” for “board” wherever appearing.

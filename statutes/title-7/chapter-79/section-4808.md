@@ -3,9 +3,9 @@ title: "Section 4808 - National Pork Board"
 usc_title: 7
 usc_section: "4808"
 chapter: 79
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 4808"
-generated_at: "2026-11-23T21:25:28.353Z"
+generated_at: "2026-12-06T16:15:46.429Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)**
   - **(1)** The order shall provide for the establishment and appointment by the Secretary of a 15-member National Pork Board.
   - **(2)** 1 1 So in original. Two pars. (2) have been enacted. The Board shall consist of producers representing at least 12 States and importers appointed by the Secretary from nominations submitted under section 4806(g) of this title .
-  - **(2)** 1 The Board shall consist of producers or importers appointed by the Secretary from nominations submitted under section 4806(g) of this title .
+  - **(2)** 1 The Board shall consist of producers or importers appointed by the Secretary from nominations submitted under section 4806(g) of this title.
   - **(3)** A member of the Board shall serve for a 3-year term, with no such member serving more than two consecutive 3-year terms, except that initial appointments to the Board shall be staggered with an equal number of members appointed, to the maximum extent possible, to 1-year, 2-year, and 3-year terms, except that the term of a member of the Board shall continue until the successor of such member, if any, is appointed in accordance with paragraph (2).
   - **(4)** The Board shall select its President by a majority vote.
   - **(5)**
@@ -32,7 +32,7 @@ status: "active"
     - **(G)** employ a staff and conduct routine business.
   - **(2)** The Board shall prepare and submit to the Secretary, for the approval of the Secretary, a budget for each fiscal year of anticipated expenses and disbursements of the Board in the administration of the order, including the projected cost of—
     - **(A)** any promotion, research or consumer information plan or project to be conducted by the Board directly or by way of contract or agreement; and
-    - **(B)** the budgets, plans, or projects for which State associations are to receive funds pursuant to section 4809(c)(1) of this title .
+    - **(B)** the budgets, plans, or projects for which State associations are to receive funds pursuant to section 4809(c)(1) of this title.
   - **(3)** No plan, project, or budget referred to in paragraph (1) or (2) may become effective unless approved by the Secretary.
   - **(4)**
     - **(A)** The Board, with the approval of the Secretary, may enter into contracts or agreements with a person for—
@@ -53,3 +53,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–198, title XVI, § 1619](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1612](https://www.govinfo.gov/link/statute/99/1612).)*
+
+## Notes
+
+1 So in original. Two pars. (2) have been enacted.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1986, see section 1631 of Pub. L. 99–198, set out as a note under section 4801 of this title.

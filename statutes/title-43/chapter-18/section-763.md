@@ -3,9 +3,9 @@ title: "Section 763 - Deposits in Louisiana applicable to resurveys"
 usc_title: 43
 usc_section: "763"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 763"
-generated_at: "2026-11-23T21:26:19.807Z"
+generated_at: "2026-12-06T16:16:34.947Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Such sums as have been or may be deposited for surveys in Louisiana by actual se
 ## Source Credit
 
 *(Aug. 7, 1882, ch. 433, [22 Stat. 327](https://www.govinfo.gov/link/statute/22/327); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title. “Secretary of the Interior or such officer as he may designate” substituted for “Commissioner of the General Land Office” on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title.

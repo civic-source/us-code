@@ -3,22 +3,28 @@ title: "Section 1003 - Research, development, test, and evaluation efforts in fu
 usc_title: 6
 usc_section: "1003"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1003"
-generated_at: "2026-11-23T21:25:25.861Z"
+generated_at: "2026-12-06T16:15:43.294Z"
 status: "active"
 ---
 
 # § 1003. Research, development, test, and evaluation efforts in furtherance of maritime and cargo security
 
-- **(a)** The Secretary shall—
+- **(a)** In general The Secretary shall—
   - **(1)** direct research, development, testing, and evaluation efforts in furtherance of maritime and cargo security;
   - **(2)** coordinate with public and private sector entities to develop and test technologies, and process innovations in furtherance of these objectives; and
   - **(3)** evaluate such technologies.
-- **(b)** The Secretary, in coordination with the Under Secretary for Science and Technology, the Assistant Secretary for Policy, the Commandant of the Coast Guard, the Director for Domestic Nuclear Detection, 1 1 See Change of Name note below. the Chief Financial Officer, and the heads of other appropriate offices or entities of the Department, shall ensure that—
+- **(b)** Coordination The Secretary, in coordination with the Under Secretary for Science and Technology, the Assistant Secretary for Policy, the Commandant of the Coast Guard, the Director for Domestic Nuclear Detection,1 1 See Change of Name note below. the Chief Financial Officer, and the heads of other appropriate offices or entities of the Department, shall ensure that—
   - **(1)** research, development, testing, and evaluation efforts funded by the Department in furtherance of maritime and cargo security are coordinated within the Department and with other appropriate Federal agencies to avoid duplication of efforts; and
   - **(2)** the results of such efforts are shared throughout the Department and with other Federal, State, and local agencies, as appropriate.
 
 ## Source Credit
 
 *([Pub. L. 109–347, title III, § 303](https://www.govinfo.gov/link/plaw/109/public/347), Oct. 13, 2006, [120 Stat. 1921](https://www.govinfo.gov/link/statute/120/1921).)*
+
+## Notes
+
+1 See Change of Name note below.
+Statutory Notes and Related Subsidiaries
+Change of Name Reference to the Director for Domestic Nuclear Detection deemed to be a reference to the Assistant Secretary for the Countering Weapons of Mass Destruction Office, see section 2(b)(1)(B) of Pub. L. 115–387, set out as a note under section 591 of this title.

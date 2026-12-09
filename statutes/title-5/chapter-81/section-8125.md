@@ -3,9 +3,9 @@ title: "Section 8125 - Misbehavior at proceedings"
 usc_title: 5
 usc_section: "8125"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8125"
-generated_at: "2026-11-23T21:25:23.355Z"
+generated_at: "2026-12-06T16:15:41.302Z"
 status: "active"
 ---
 
@@ -13,12 +13,15 @@ status: "active"
 
 If an individual—
 
-  - **(1)** disobeys or resists a lawful order or process in proceedings under this subchapter before the Secretary of Labor or his representative; or
-  - **(2)** misbehaves during a hearing or so near the place of hearing as to obstruct it;
+- **(1)** disobeys or resists a lawful order or process in proceedings under this subchapter before the Secretary of Labor or his representative; or
+- **(2)** misbehaves during a hearing or so near the place of hearing as to obstruct it;
+
+the Secretary or his representative shall certify the facts to the district court having jurisdiction in the place where he is sitting. The court, in a summary manner, shall hear the evidence as to the acts complained of and if the evidence warrants, punish the individual in the same manner and to the same extent as for a contempt committed before the court, or commit the individual on the same conditions as if the forbidden act had occurred with reference to the process of or in the presence of the court.
+
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 773(c) . | Oct. 14, 1949, ch. 691, § 208 “Sec. 23(c)”, 63 Stat. 865 . |
+|  | 5 U.S.C. 773(c). | Oct. 14, 1949, ch. 691, § 208 “Sec. 23(c)”, 63 Stat. 865. |
 
 
 Historical and Revision Notes
@@ -32,3 +35,7 @@ Oct. 14, 1949, ch. 691, § 208
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 545](https://www.govinfo.gov/link/statute/80/545).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 773(c). Oct. 14, 1949, ch. 691, § 208 “Sec. 23(c)”, 63 Stat. 865. The words “the district court of the United States for the District of Columbia” are omitted as included in “district court”. The words “under this subchapter” are added for clarity since this section which was formerly a subsection referred to the subsection preceding it which identified the proceedings. Administration of this subchapter was transferred to the Secretary of Labor by section 1 of 1950 Reorg. Plan No. 19, 64 Stat. 1271 (see section 8145). Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

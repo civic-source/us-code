@@ -3,9 +3,9 @@ title: "Section 4013 - Department awards"
 usc_title: 22
 usc_section: "4013"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 4013"
-generated_at: "2026-11-23T21:25:58.610Z"
+generated_at: "2026-12-06T16:16:14.185Z"
 status: "active"
 ---
 
@@ -19,3 +19,11 @@ Barack Obama.
 ## Source Credit
 
 *([Pub. L. 96–465, title I, § 614](https://www.govinfo.gov/link/plaw/96/public/465), formerly § 613, Oct. 17, 1980, [94 Stat. 2099](https://www.govinfo.gov/link/statute/94/2099); renumbered § 614, [Pub. L. 103–236, title I, § 181(a)(1)](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 416](https://www.govinfo.gov/link/statute/108/416); amended [Pub. L. 105–292, title V, § 504(b)](https://www.govinfo.gov/link/plaw/105/public/292), Oct. 27, 1998, [112 Stat. 2811](https://www.govinfo.gov/link/statute/112/2811); [Pub. L. 117–81, div. E, title LIII, § 5308(a)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2362](https://www.govinfo.gov/link/statute/135/2362).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 117–81, § 5308(a)(1), amended section catchline generally, substituting “Department awards” for “Foreign Service awards”. Pub. L. 117–81, § 5308(a)(2), inserted “or Civil Service” after “the Service” before period at end of first sentence. 1998—Pub. L. 105–292 inserted at end “Distinguished, meritorious service in the promotion of internationally recognized human rights, including the right to freedom of religion, shall serve as a basis for granting awards under this section.”
+Executive Documents
+Delegation of Functions Functions of President under this section delegated to Secretary of State, see section 1 of Ex. Ord. No. 12293, Feb. 23, 1981, 46 F.R. 13969, set out under section 3901 of this title.
+The Richard C. Holbrooke Award for Diplomacy Memorandum of President of the United States, Dec. 22, 2010, 77 F.R. 75507, provided: Memorandum for the Secretary of State To honor the legacy of one of America’s greatest diplomats and to reaffirm our commitment to diplomacy, I hereby direct you to establish the Richard C. Holbrooke Award for Diplomacy, to be awarded annually. You are authorized to take all necessary steps to establish an appropriate award program under the auspices of your department to recognize distinguished Americans who have made especially meritorious contributions to diplomacy. Sixty days prior to presenting the award, you shall present to me a list of nominees, from which I will select up to five individuals or groups of individuals to receive this award. In preparing your list of nominees, you may consider the recommendations of appropriate individuals and groups, coordinate your nominations in consultation with other executive agencies as appropriate, and may include recommendations for posthumous awards. You are authorized and directed to publish this memorandum in the Federal Register. Barack Obama.

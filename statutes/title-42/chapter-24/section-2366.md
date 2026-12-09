@@ -3,9 +3,9 @@ title: "Section 2366 - Conditions of indemnity; purchase of property by Commissi
 usc_title: 42
 usc_section: "2366"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2366"
-generated_at: "2026-11-23T21:26:32.418Z"
+generated_at: "2026-12-06T16:16:44.871Z"
 status: "active"
 ---
 
@@ -17,6 +17,14 @@ The Commission shall make the indemnity payment specified by section 2365 of thi
 - **(b)** the sale is made within such time as the Commission may prescribe and in a manner which the Commission determined to afford adequate assurance of a fair price without excessive costs; and
 - **(c)** the Commission is given such prior notice of the sale and such opportunity to become a purchaser as it shall prescribe.
 
+In such circumstances the Commission is authorized to purchase the property. Sales pursuant to this section and payment by the Commission of such amount, if any, as is owing pursuant to sections 2363 to 2366 of this title shall end the obligation of the Commission under sections 2363 to 2366 of this title with respect to that property.
+
+
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 6, § 66, [69 Stat. 479](https://www.govinfo.gov/link/statute/69/479).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Atomic Energy Commission abolished and functions transferred by sections 5814 and 5841 of this title. See also Transfer of Functions notes set out under those sections.

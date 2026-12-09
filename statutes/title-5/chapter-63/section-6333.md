@@ -3,9 +3,9 @@ title: "Section 6333 - Receipt and use of transferred leave"
 usc_title: 5
 usc_section: "6333"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 6333"
-generated_at: "2026-11-23T21:25:23.328Z"
+generated_at: "2026-12-06T16:15:41.255Z"
 status: "active"
 ---
 
@@ -29,7 +29,7 @@ status: "active"
       - **(ii)** is undergoing medical treatment for that disability.
     - **(B)** Subparagraph (A) shall apply to a member described in such subparagraph only so long as the member continues to undergo medical treatment for the disability, but in no event for longer than 5 years from the start of such treatment.
     - **(C)** For purposes of this paragraph—
-      - **(i)** the term “combat-related disability” has the meaning given such term by section 1413a(e) of title 10 ; and
+      - **(i)** the term “combat-related disability” has the meaning given such term by section 1413a(e) of title 10; and
       - **(ii)** the term “medical treatment” has such meaning as the Office of Personnel Management shall by regulation prescribe.
 - **(c)** Transferred annual leave—
   - **(1)** may accumulate without regard to any limitation under section 6304; and
@@ -38,3 +38,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–566, § 2(a)](https://www.govinfo.gov/link/plaw/100/public/566), Oct. 31, 1988, [102 Stat. 2834](https://www.govinfo.gov/link/statute/102/2834); amended [Pub. L. 110–181, div. A, title XVI, § 1675(a)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 484](https://www.govinfo.gov/link/statute/122/484).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2008—Subsec. (b). Pub. L. 110–181 designated existing provisions as par. (1) and added par. (2).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Pub. L. 110–181, div. A, title XVI, § 1675(b), Jan. 28, 2008, 122 Stat. 484, provided that: “The amendment made by subsection (a) [amending this section] shall take effect on the date of the enactment of this Act [Jan. 28, 2008], except that, in the case of a leave recipient who is undergoing medical treatment on such date of enactment, section 6333(b)(2)(B) of title 5, United States Code (as amended by this section) shall be applied as if it had been amended by inserting ‘or the date of the enactment of this subsection [probably should be “paragraph”], whichever is later’ after ‘the start of such treatment’.”

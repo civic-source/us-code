@@ -3,9 +3,9 @@ title: "Section 7405 - Consultation"
 usc_title: 15
 usc_section: "7405"
 chapter: 100
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 7405"
-generated_at: "2026-11-23T21:25:40.055Z"
+generated_at: "2026-12-06T16:15:58.709Z"
 status: "active"
 ---
 

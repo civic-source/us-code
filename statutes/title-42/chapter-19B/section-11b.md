@@ -3,9 +3,9 @@ title: "Section 11b - Dalecarlia Reservoir; delivery of water to metropolitan Ma
 usc_title: 42
 usc_section: "11b"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11b"
-generated_at: "2026-11-23T21:26:32.261Z"
+generated_at: "2026-12-06T16:16:44.749Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–662, title XI, § 1111](https://www.govinfo.gov/link/plaw/99/public/662), Nov. 17, 1986, [100 Stat. 4231](https://www.govinfo.gov/link/statute/100/4231).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 1986, and not as part of the Water Resources Planning Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions Secretary means the Secretary of the Army, see section 2201 of Title 33, Navigation and Navigable Waters.

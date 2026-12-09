@@ -3,9 +3,9 @@ title: "Section 7511 - Prohibition against certain State charges"
 usc_title: 7
 usc_section: "7511"
 chapter: 102
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7511"
-generated_at: "2026-11-23T21:25:28.435Z"
+generated_at: "2026-12-06T16:15:46.543Z"
 status: "active"
 ---
 

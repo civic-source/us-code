@@ -3,9 +3,9 @@ title: "Section 485 - Coins or bars"
 usc_title: 18
 usc_section: "485"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 485"
-generated_at: "2026-11-23T21:25:43.965Z"
+generated_at: "2026-12-06T16:16:04.694Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever falsely makes, forges, or counterfeits any coin or bar in resemblance or
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 708](https://www.govinfo.gov/link/statute/62/708); [Pub. L. 89–81, title II, § 211(a)](https://www.govinfo.gov/link/plaw/89/public/81), July 23, 1965, [79 Stat. 257](https://www.govinfo.gov/link/statute/79/257); [Pub. L. 103–322, title XXXIII, § 330016(1)(K)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 277 (Mar. 4, 1909, ch. 321, § 163, 35 Stat. 1119). Reference to persons causing, procuring, aiding or assisting was omitted as unnecessary as such persons are made principals by section 2 of this title. Mandatory punishment provision was rephrased in the alternative. The provision for imprisonment for 10 years was changed to 15 years to conform to sections 471 and 472 of this title. Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $5,000”. 1965—Pub. L. 89–81 struck out “Gold or silver” before “Coins or bars” in section catchline, changed the description of the United States coins covered in first par. from gold or silver coins to any coin of a denomination higher than 5 cents, and made minor structural changes in second par.

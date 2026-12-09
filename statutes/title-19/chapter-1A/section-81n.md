@@ -3,9 +3,9 @@ title: "Section 81n - Operation of zone as public utility; cost of customs servi
 usc_title: 19
 usc_section: "81n"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 81n"
-generated_at: "2026-11-23T21:25:42.686Z"
+generated_at: "2026-12-06T16:16:01.451Z"
 status: "active"
 ---
 

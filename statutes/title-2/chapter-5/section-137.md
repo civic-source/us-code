@@ -3,9 +3,9 @@ title: "Section 137 - Use and regulation of law library"
 usc_title: 2
 usc_section: "137"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 137"
-generated_at: "2026-11-23T21:25:21.134Z"
+generated_at: "2026-12-06T16:15:39.463Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The justices of the Supreme Court shall have free access to the law library; and
 ## Source Credit
 
 *(R.S. § 95.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 95 derived from act July 14, 1832, ch. 221, § 2, 4 Stat. 579.

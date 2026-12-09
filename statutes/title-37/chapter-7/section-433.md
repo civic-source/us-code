@@ -3,9 +3,9 @@ title: "Section 433 - Allowance for muster duty"
 usc_title: 37
 usc_section: "433"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 433"
-generated_at: "2026-11-23T21:26:14.240Z"
+generated_at: "2026-12-06T16:16:29.347Z"
 status: "active"
 ---
 
@@ -19,3 +19,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–189, div. A, title V, § 502(b)(1)](https://www.govinfo.gov/link/plaw/101/public/189), Nov. 29, 1989, [103 Stat. 1436](https://www.govinfo.gov/link/statute/103/1436); amended [Pub. L. 101–510, div. A, title XIV, § 1484(h)(5)](https://www.govinfo.gov/link/plaw/101/public/510), Nov. 5, 1990, [104 Stat. 1718](https://www.govinfo.gov/link/statute/104/1718); [Pub. L. 104–106, div. A, title XV, § 1501(d)(4)(B)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 501](https://www.govinfo.gov/link/statute/110/501); [Pub. L. 105–85, div. A, title VI, § 627](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1795](https://www.govinfo.gov/link/statute/111/1795); [Pub. L. 112–81, div. A, title VI, § 631(f)(4)(A)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1465](https://www.govinfo.gov/link/statute/125/1465); [Pub. L. 112–239, div. A, title X, § 1076(a)(9)](https://www.govinfo.gov/link/plaw/112/public/239), Jan. 2, 2013, [126 Stat. 1948](https://www.govinfo.gov/link/statute/126/1948); [Pub. L. 117–263, div. A, title VI, § 626(h)(5)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2629](https://www.govinfo.gov/link/statute/136/2629).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (b). Pub. L. 117–263 substituted “section 452” for “section 474(d)(2)(A)”. 2013—Subsec. (b). Pub. L. 112–239, § 1076(a)(9), made technical amendment to directory language of Pub. L. 112–81, § 631(f)(4)(A). See 2011 Amendment note below. 2011—Subsec. (b). Pub. L. 112–81, § 631(f)(4)(A), as amended by Pub. L. 112–239, § 1076(a)(9), substituted “474” for “404”. 1997—Subsec. (c). Pub. L. 105–85 struck out “and shall be paid to the member on or before the date on which the muster duty is performed” after “disbursed in kind” in first sentence and inserted “The allowance may be paid to the member before, on, or after the date on which the muster duty is performed, but not later than 30 days after that date.” after first sentence. 1996—Subsec. (a). Pub. L. 104–106 substituted “section 12319 of title 10” for “section 687 of title 10”. 1990—Subsec. (a). Pub. L. 101–510 substituted “section 687 of title 10” for “section 691 of title 10”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2013 Amendment Pub. L. 112–239, div. A, title X, § 1076(a), Jan. 2, 2013, 126 Stat. 1947, provided that the amendment made by section 1076(a)(9) is effective Dec. 31, 2011, and as if included in Pub. L. 112–81 as enacted.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–106 effective as if included in the Reserve Officer Personnel Management Act, title XVI of Pub. L. 103–337, as enacted on Oct. 5, 1994, see section 1501(f)(3) of Pub. L. 104–106, set out as a note under section 113 of Title 10, Armed Forces.
+Effective Date of 1990 Amendment Pub. L. 101–510, div. A, title XIV, § 1484(h)(5), Nov. 5, 1990, 104 Stat. 1718, provided that the amendment made by that section is effective as of Nov. 29, 1989.

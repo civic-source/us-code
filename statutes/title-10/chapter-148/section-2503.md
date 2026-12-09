@@ -3,11 +3,16 @@ title: "Section 2503 - Renumbered § 4813]"
 usc_title: 10
 usc_section: "2503"
 chapter: 148
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2503"
-generated_at: "2026-11-23T21:25:32.623Z"
+generated_at: "2026-12-06T16:15:51.135Z"
 status: "renumbered"
 ---
 
 # [§ 2503. Renumbered § 4813]
 
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 2503, added Pub. L. 100–456, div. A, title VIII, § 821(b)(1)(B), Sept. 29, 1988, 102 Stat. 2016; amended Pub. L. 101–189, div. A, title VIII, § 842(a), (b), Nov. 29, 1989, 103 Stat. 1514, 1515; Pub. L. 102–25, title VII, § 701(f)(4), Apr. 6, 1991, 105 Stat. 115; Pub. L. 102–484, div. A, title X, § 1052(32), Oct. 23, 1992, 106 Stat. 2501, established defense industrial base office, prior to repeal by Pub. L. 102–484, § 4202(a).

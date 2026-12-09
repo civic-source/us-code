@@ -3,22 +3,22 @@ title: "Section 1475b - Volunteer authority"
 usc_title: 43
 usc_section: "1475b"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1475b"
-generated_at: "2026-11-23T21:26:19.842Z"
+generated_at: "2026-12-06T16:16:34.997Z"
 status: "active"
 ---
 
 # § 1475b. Volunteer authority
 
-- **(a)** The Secretary of the Interior may recruit, train, and accept, without regard to the civil service classification laws, rules, or regulations, the services of individuals, contributed without compensation as volunteers, for aiding in or facilitating the activities administered by the Secretary through the Bureau of Indian Affairs, the United States Geological Survey, the Bureau of Reclamation, and the Office of the Secretary.
-- **(b)**
-  - **(1)** In accepting such services of individuals as volunteers, the Secretary shall not permit the use of volunteers in law enforcement work, in regulatory and enforcement work, in policymaking processes, or to displace any employee.
-  - **(2)** No volunteer services authorized by this Act may be conducted on private property unless the officer or employee charged with supervising the volunteer obtains appropriate consent to enter the property from the property owner.
-  - **(3)** The Secretary may accept the services of individuals in hazardous duty only upon a determination by the Secretary that such individuals are skilled in performing hazardous duty activities.
-  - **(4)** The Secretary shall ensure that an appropriate officer or employee of the United States provides adequate and appropriate supervision of each volunteer whose services the Secretary accepts.
-- **(c)** The Secretary may provide for services and costs incidental to the utilization of volunteers, including transportation, supplies, uniforms, lodging, subsistence (without regard to place of residence), recruiting, training, supervision, and awards and recognition (including nominal cash awards).
-- **(d)**
+- **(a)** In general The Secretary of the Interior may recruit, train, and accept, without regard to the civil service classification laws, rules, or regulations, the services of individuals, contributed without compensation as volunteers, for aiding in or facilitating the activities administered by the Secretary through the Bureau of Indian Affairs, the United States Geological Survey, the Bureau of Reclamation, and the Office of the Secretary.
+- **(b)** Restrictions on activities of volunteers
+  - **(1)** In general In accepting such services of individuals as volunteers, the Secretary shall not permit the use of volunteers in law enforcement work, in regulatory and enforcement work, in policymaking processes, or to displace any employee.
+  - **(2)** Private property No volunteer services authorized by this Act may be conducted on private property unless the officer or employee charged with supervising the volunteer obtains appropriate consent to enter the property from the property owner.
+  - **(3)** Hazardous duty The Secretary may accept the services of individuals in hazardous duty only upon a determination by the Secretary that such individuals are skilled in performing hazardous duty activities.
+  - **(4)** Supervision The Secretary shall ensure that an appropriate officer or employee of the United States provides adequate and appropriate supervision of each volunteer whose services the Secretary accepts.
+- **(c)** Provision of services and costs The Secretary may provide for services and costs incidental to the utilization of volunteers, including transportation, supplies, uniforms, lodging, subsistence (without regard to place of residence), recruiting, training, supervision, and awards and recognition (including nominal cash awards).
+- **(d)** Federal employment status of volunteers
   - **(1)** Except as otherwise provided in this subsection, a volunteer shall not be deemed a Federal employee and shall not be subject to the provisions of law relating to Federal employment, including those provisions relating to hours of work, rates of compensation, leave, unemployment compensation, and Federal employee benefits.
   - **(2)** Volunteers shall be deemed employees of the United States for the purposes of—
     - **(A)** the tort claims provisions of title 28;
@@ -29,3 +29,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–125, § 3](https://www.govinfo.gov/link/plaw/109/public/125), Dec. 7, 2005, [119 Stat. 2544](https://www.govinfo.gov/link/statute/119/2544).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsecs. (b)(2) and (d)(3), is Pub. L. 109–125, Dec. 7, 2005, 119 Stat. 2544, known as the Department of the Interior Volunteer Recruitment Act of 2005, which enacted this section and provisions set out as notes under this section and section 1451 of this title. For complete classification of this Act to the Code, see Short Title of 2005 Amendment note set out under section 1451 of this title and Tables.
+Statutory Notes and Related Subsidiaries
+Purpose Pub. L. 109–125, § 2, Dec. 7, 2005, 119 Stat. 2544, provided that: “The purpose of this Act [enacting this section and provisions set out as a note under section 1451 of this title] is to authorize the Secretary of the Interior to recruit and use volunteers to assist with, or facilitate, the programs of the Bureau of Indian Affairs, the United States Geological Survey, the Bureau of Reclamation, and the Office of the Secretary.”

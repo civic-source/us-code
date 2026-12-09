@@ -3,9 +3,9 @@ title: "Section 1216 - Other matters within the jurisdiction of the Office of Sp
 usc_title: 5
 usc_section: "1216"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 1216"
-generated_at: "2026-11-23T21:25:23.111Z"
+generated_at: "2026-12-06T16:15:40.978Z"
 status: "active"
 ---
 
@@ -23,3 +23,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 101–12, § 3(a)(13)](https://www.govinfo.gov/link/plaw/101/public/12), Apr. 10, 1989, [103 Stat. 28](https://www.govinfo.gov/link/statute/103/28); amended [Pub. L. 103–94, § 3](https://www.govinfo.gov/link/plaw/103/public/94), Oct. 6, 1993, [107 Stat. 1004](https://www.govinfo.gov/link/statute/107/1004).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Subsec. (c). Pub. L. 103–94 amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “(1) If an investigation by the Special Counsel under subsection (a)(1) substantiates an allegation relating to any activity prohibited under section 7324, the Special Counsel may petition the Merit Systems Protection Board for any penalties provided for under section 7325. “(2) If the Special Counsel receives an allegation concerning any matter under paragraph (3), (4), or (5) of subsection (a), the Special Counsel may investigate and seek corrective action under section 1214 in the same way as if a prohibited personnel practice were involved.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 1993 Amendment; Savings Provision Amendment by Pub. L. 103–94 effective 120 days after Oct. 6, 1993, but not to release or extinguish any penalty, forfeiture, or liability incurred under amended provision, which is to be treated as remaining in force for purpose of that penalty, forfeiture, or liability, and no provision of Pub. L. 103–94 to affect any proceedings with respect to which charges were filed on or before 120 days after Oct. 6, 1993, with orders to be issued in such proceedings and appeals taken therefrom as if Pub. L. 103–94 had not been enacted, see section 12 of Pub. L. 103–94, set out as an Effective Date; Savings Provision note under section 7321 of this title.

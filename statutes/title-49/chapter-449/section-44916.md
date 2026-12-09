@@ -3,21 +3,24 @@ title: "Section 44916 - Assessments and evaluations"
 usc_title: 49
 usc_section: "44916"
 chapter: 449
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 44916"
-generated_at: "2026-11-23T21:26:40.928Z"
+generated_at: "2026-12-06T16:16:53.406Z"
 status: "active"
 ---
 
 # § 44916. Assessments and evaluations
 
-- **(a)** The Administrator of the Transportation Security Administration shall require each air carrier and airport (including the airport owner or operator in cooperation with the air carriers and vendors serving each airport) that provides for intrastate, interstate, or foreign air transportation to conduct periodic vulnerability assessments of the security systems of that air carrier or airport, respectively. The Transportation Security Administration shall perform periodic audits of such assessments.
-- **(b)** The Administrator of the Transportation Security Administration shall conduct periodic and unannounced inspections of security systems of airports and air carriers to determine the effectiveness and vulnerabilities of such systems. To the extent allowable by law, the Administrator may provide for anonymous tests of those security systems.
-
-Periodic Assessments
-
-Investigations
+- **(a)** Periodic Assessments.— The Administrator of the Transportation Security Administration shall require each air carrier and airport (including the airport owner or operator in cooperation with the air carriers and vendors serving each airport) that provides for intrastate, interstate, or foreign air transportation to conduct periodic vulnerability assessments of the security systems of that air carrier or airport, respectively. The Transportation Security Administration shall perform periodic audits of such assessments.
+- **(b)** Investigations.— The Administrator of the Transportation Security Administration shall conduct periodic and unannounced inspections of security systems of airports and air carriers to determine the effectiveness and vulnerabilities of such systems. To the extent allowable by law, the Administrator may provide for anonymous tests of those security systems.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–264, title III, § 312(a)](https://www.govinfo.gov/link/plaw/104/public/264), Oct. 9, 1996, [110 Stat. 3253](https://www.govinfo.gov/link/statute/110/3253); amended [Pub. L. 107–71, title I, § 101(f)(3)](https://www.govinfo.gov/link/plaw/107/public/71), (7), Nov. 19, 2001, [115 Stat. 603](https://www.govinfo.gov/link/statute/115/603); [Pub. L. 115–254, div. K, title I, § 1991(d)(14)](https://www.govinfo.gov/link/plaw/115/public/254), Oct. 5, 2018, [132 Stat. 3635](https://www.govinfo.gov/link/statute/132/3635).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Subsec. (a). Pub. L. 115–254, § 1991(d)(14)(A), substituted “Administrator of the Transportation Security Administration” for “Under Secretary of Transportation for Security”. Subsec. (b). Pub. L. 115–254, § 1991(d)(14)(B), substituted “Administrator of the Transportation Security Administration shall” for “Under Secretary shall” and “Administrator may” for “Under Secretary may”. 2001—Subsec. (a). Pub. L. 107–71, § 101(f)(3), substituted “Under Secretary of Transportation for Security” for “Administrator” in first sentence and “Transportation Security Administration” for “Administration” in second sentence. Subsec. (b). Pub. L. 107–71, § 101(f)(7), substituted “Under Secretary” for “Administrator” in two places.
+Statutory Notes and Related Subsidiaries
+Effective Date Except as otherwise specifically provided, section applicable only to fiscal years beginning after Sept. 30, 1996, and not to be construed as affecting funds made available for a fiscal year ending before Oct. 1, 1996, see section 3 of Pub. L. 104–264, set out as an Effective Date of 1996 Amendment note under section 106 of this title.

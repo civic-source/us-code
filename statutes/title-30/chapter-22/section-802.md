@@ -3,9 +3,9 @@ title: "Section 802 - Definitions"
 usc_title: 30
 usc_section: "802"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 802"
-generated_at: "2026-11-23T21:26:00.389Z"
+generated_at: "2026-12-06T16:16:16.097Z"
 status: "active"
 ---
 
@@ -34,3 +34,13 @@ For the purpose of this chapter, the term—
 ## Source Credit
 
 *([Pub. L. 91–173, § 3](https://www.govinfo.gov/link/plaw/91/public/173), Dec. 30, 1969, [83 Stat. 743](https://www.govinfo.gov/link/statute/83/743); [Pub. L. 95–164, title I, § 102(b)](https://www.govinfo.gov/link/plaw/95/public/164), Nov. 9, 1977, [91 Stat. 1290](https://www.govinfo.gov/link/statute/91/1290).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 91–173, Dec. 30, 1969, 83 Stat. 742, known as the Federal Mine Safety and Health Act of 1977, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 801 of this title and Tables.
+Amendments 1977—Par. (a). Pub. L. 95–164, § 102(b)(1), substituted “Secretary of Labor” for “Secretary of the Interior”. Par. (d). Pub. L. 95–164, § 102(b)(2), (4), substituted “supervises a coal or other mine or any independent contractor performing services or construction at such mine” for “supervises a coal mine”. Pars. (e), (g). Pub. L. 95–164, § 102(b)(4), inserted “or other” after “coal” wherever appearing. Par. (h). Pub. L. 95–164, § 102(b)(3), added subpar. (1), designated existing provisions as subpar. (2), and inserted “For purposes of subchapters II, III, and IV of this chapter,” after “(2)”. Par. (j). Pub. L. 95–164, § 102(b)(4), inserted “or other” after “coal”. Pars. (n), (o). Pub. L. 95–164, § 102(b)(5), added pars. (n) and (o).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1977 Amendment Amendment by Pub. L. 95–164 effective 120 days after Nov. 9, 1977, except as otherwise provided, see section 307 of Pub. L. 95–164, set out as a note under section 801 of this title.
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

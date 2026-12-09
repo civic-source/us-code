@@ -3,9 +3,9 @@ title: "Section 1922 - Appointments"
 usc_title: 14
 usc_section: "1922"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 1922"
-generated_at: "2026-11-23T21:25:35.407Z"
+generated_at: "2026-12-06T16:15:53.686Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Appointments to cadetships shall be made under regulations prescribed by the Sec
 ## Source Credit
 
 *(Added [Pub. L. 115–282, title I, § 110(c)(1)(B)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4213](https://www.govinfo.gov/link/statute/132/4213).)*
+
+## Notes
+
+1 So in original. Probably should be “ensure”.

@@ -3,9 +3,9 @@ title: "Section 1 - Critical shortages; recommendations by President; public hea
 usc_title: 15
 usc_section: "1"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:39.739Z"
+generated_at: "2026-12-06T16:15:58.333Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ status: "active"
 ## Source Credit
 
 *(Dec. 30, 1947, ch. 526, § 6, [61 Stat. 947](https://www.govinfo.gov/link/statute/61/947); June 18, 1956, ch. 399, § 2, [70 Stat. 290](https://www.govinfo.gov/link/statute/70/290).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, means act Dec. 30, 1947, ch. 526, 61 Stat. 945. For complete classification of this Act to the Code, see Tables.
+Codification Section was formerly classified to section 1916 of the former Appendix to Title 50, War and National Defense, prior to editorial reclassification and renumbering as this section.
+Amendments 1956—Subsec. (b). Act June 18, 1956, changed “Joint Committee on the Economic Report” to “Joint Economic Committee”.

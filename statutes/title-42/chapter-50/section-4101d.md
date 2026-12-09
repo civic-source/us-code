@@ -3,9 +3,9 @@ title: "Section 4101d - Flood insurance rate map certification"
 usc_title: 42
 usc_section: "4101d"
 chapter: 50
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4101d"
-generated_at: "2026-11-23T21:26:32.633Z"
+generated_at: "2026-12-06T16:16:45.046Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Administrator shall implement a flood mapping program for the National Flood
 ## Source Credit
 
 *([Pub. L. 113–89, § 17](https://www.govinfo.gov/link/plaw/113/public/89), Mar. 21, 2014, [128 Stat. 1027](https://www.govinfo.gov/link/statute/128/1027).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Homeowner Flood Insurance Affordability Act of 2014, and not as part of the National Flood Insurance Act of 1968 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions For definitions of terms used in this section, see section 4005 of this title.

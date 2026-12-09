@@ -3,9 +3,9 @@ title: "Section 5209 - Rules and regulations; repeals"
 usc_title: 25
 usc_section: "5209"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 5209"
-generated_at: "2026-11-23T21:25:54.721Z"
+generated_at: "2026-12-06T16:16:10.405Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized to prescribe such rules and regulati
 ## Source Credit
 
 *(June 26, 1936, ch. 831, § 9, [49 Stat. 1968](https://www.govinfo.gov/link/statute/49/1968).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 509 of this title prior to editorial reclassification and renumbering as this section.

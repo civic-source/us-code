@@ -3,25 +3,31 @@ title: "Section 6406 - Block grants"
 usc_title: 16
 usc_section: "6406"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6406"
-generated_at: "2026-11-23T21:25:52.039Z"
+generated_at: "2026-12-06T16:16:07.757Z"
 status: "active"
 ---
 
 # § 6406. Block grants
 
-- **(a)** In each fiscal year beginning in fiscal year 2023 and subject to the availability of appropriations, the Administrator shall provide block grants of financial assistance of not less than $500,000 to each covered State to support management and restoration activities and further the implementation of coral reef action plans in effect under section 6404 of this title by covered States and non-Federal coral reef stewardship partnerships in accordance with this section. The Administrator shall review each covered State’s application for block grant funding to ensure that applications are consistent with applicable action plans and the National Coral Reef Resilience Strategy.
-- **(b)** The Administrator is responsible for—
+- **(a)** In general In each fiscal year beginning in fiscal year 2023 and subject to the availability of appropriations, the Administrator shall provide block grants of financial assistance of not less than $500,000 to each covered State to support management and restoration activities and further the implementation of coral reef action plans in effect under section 6404 of this title by covered States and non-Federal coral reef stewardship partnerships in accordance with this section. The Administrator shall review each covered State’s application for block grant funding to ensure that applications are consistent with applicable action plans and the National Coral Reef Resilience Strategy.
+- **(b)** Responsibilities of the Administrator The Administrator is responsible for—
   - **(1)** providing guidance on the proper documentation of expenditures authorized under this chapter;
   - **(2)** issuing annual solicitations to covered States for awards under this section; and
   - **(3)** determining the appropriate allocation of additional amounts among covered States in accordance with this section.
-- **(c)** Each covered State is responsible for documenting and reporting—
+- **(c)** Responsibilities of covered States Each covered State is responsible for documenting and reporting—
   - **(1)** such State’s use of Federal funds received under this chapter; and
   - **(2)** such expenditures of non-Federal funds made in furtherance of coral reef management and restoration as the Administrator determines appropriate.
-- **(d)** Subject to the availability of appropriations, the Administrator may seek to enter into a cooperative agreement with a covered State to fund coral reef conservation and restoration activities in waters managed under the jurisdiction of such covered State that are consistent with the National Coral Reef Resilience Strategy and any applicable action plan under section 6404 of this title .
-- **(e)** The Administrator may enter into a cooperative agreement with the All Islands Committee of the Task Force to provide support for its activities.
+- **(d)** Cooperative agreements Subject to the availability of appropriations, the Administrator may seek to enter into a cooperative agreement with a covered State to fund coral reef conservation and restoration activities in waters managed under the jurisdiction of such covered State that are consistent with the National Coral Reef Resilience Strategy and any applicable action plan under section 6404 of this title.
+- **(e)** All Islands Committee The Administrator may enter into a cooperative agreement with the All Islands Committee of the Task Force to provide support for its activities.
 
 ## Source Credit
 
 *([Pub. L. 106–562, title II, § 207](https://www.govinfo.gov/link/plaw/106/public/562), as added [Pub. L. 117–263, div. J, title C, § 10001(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3938](https://www.govinfo.gov/link/statute/136/3938).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (b)(1) and (c)(1), was in the original “this Act” which was translated as reading “this title”, meaning title II of Pub. L. 106–562, to reflect the probable intent of Congress.
+Prior Provisions A prior section 6406, Pub. L. 106–562, title II, § 207, Dec. 23, 2000, 114 Stat. 2804, related to national program to conserve coral reefs and coral reef ecosystems, prior to repeal by Pub. L. 117–263, div. J, title C, § 10001(a), Dec. 23, 2022, 136 Stat. 3931.

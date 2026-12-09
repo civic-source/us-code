@@ -3,9 +3,9 @@ title: "Section 5543 - Rebates under Government Travel Charge Card Program"
 usc_title: 2
 usc_section: "5543"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5543"
-generated_at: "2026-11-23T21:25:21.335Z"
+generated_at: "2026-12-06T16:15:39.690Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Effective with respect to fiscal years beginning with fiscal year 1995, amounts 
 ## Source Credit
 
 *([Pub. L. 104–53, title I, § 102](https://www.govinfo.gov/link/plaw/104/public/53), Nov. 19, 1995, [109 Stat. 520](https://www.govinfo.gov/link/statute/109/520).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 117k of this title prior to editorial reclassification and renumbering as this section. Section is from the Congressional Operations Appropriations Act, 1996, which is title I of the Legislative Branch Appropriations Act, 1996.

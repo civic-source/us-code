@@ -3,9 +3,9 @@ title: "Section 7916 - Severability"
 usc_title: 20
 usc_section: "7916"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 7916"
-generated_at: "2026-11-23T21:25:47.624Z"
+generated_at: "2026-12-06T16:16:03.916Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 11101 - Findings"
 usc_title: 42
 usc_section: "11101"
 chapter: 117
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 11101"
-generated_at: "2026-11-23T21:26:33.398Z"
+generated_at: "2026-12-06T16:16:45.719Z"
 status: "active"
 ---
 
@@ -13,12 +13,17 @@ status: "active"
 
 The Congress finds the following:
 
-  - **(1)** The increasing occurrence of medical malpractice and the need to improve the quality of medical care have become nationwide problems that warrant greater efforts than those that can be undertaken by any individual State.
-  - **(2)** There is a national need to restrict the ability of incompetent physicians to move from State to State without disclosure or discovery of the physician’s previous damaging or incompetent performance.
-  - **(3)** This nationwide problem can be remedied through effective professional peer review.
-  - **(4)** The threat of private money damage liability under Federal laws, including treble damage liability under Federal antitrust law, unreasonably discourages physicians from participating in effective professional peer review.
-  - **(5)** There is an overriding national need to provide incentive and protection for physicians engaging in effective professional peer review.
+- **(1)** The increasing occurrence of medical malpractice and the need to improve the quality of medical care have become nationwide problems that warrant greater efforts than those that can be undertaken by any individual State.
+- **(2)** There is a national need to restrict the ability of incompetent physicians to move from State to State without disclosure or discovery of the physician’s previous damaging or incompetent performance.
+- **(3)** This nationwide problem can be remedied through effective professional peer review.
+- **(4)** The threat of private money damage liability under Federal laws, including treble damage liability under Federal antitrust law, unreasonably discourages physicians from participating in effective professional peer review.
+- **(5)** There is an overriding national need to provide incentive and protection for physicians engaging in effective professional peer review.
 
 ## Source Credit
 
 *([Pub. L. 99–660, title IV, § 402](https://www.govinfo.gov/link/plaw/99/public/660), Nov. 14, 1986, [100 Stat. 3784](https://www.govinfo.gov/link/statute/100/3784).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Pub. L. 99–660, title IV, § 401, Nov. 14, 1986, 100 Stat. 3784, provided that: “This title [enacting this chapter and provisions set out as a note under section 11111 of this title] may be cited as the ‘Health Care Quality Improvement Act of 1986’.”

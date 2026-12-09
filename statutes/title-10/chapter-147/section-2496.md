@@ -3,24 +3,20 @@ title: "Section 2496 - Sale of certain goods from the Xinjiang Uyghur Autonomous
 usc_title: 10
 usc_section: "2496"
 chapter: 147
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2496"
-generated_at: "2026-11-23T21:25:32.623Z"
+generated_at: "2026-12-06T16:15:51.135Z"
 status: "active"
 ---
 
 # § 2496. Sale of certain goods from the Xinjiang Uyghur Autonomous Region prohibited
 
-- **(a)** The Secretary of Defense may not knowingly permit the sale, at a commissary store or military exchange, of any good, ware, article, or merchandise—
+- **(a)** Prohibition.— The Secretary of Defense may not knowingly permit the sale, at a commissary store or military exchange, of any good, ware, article, or merchandise—
   - **(1)** containing any product mined, produced, or manufactured, wholly or in part, by forced labor from the XUAR; or
   - **(2)** from an entity that has used labor from within or transferred from XUAR as part of a “poverty alleviation” or “pairing assistance” program.
-- **(b)** In this section:
+- **(b)** Definitions.— In this section:
   - **(1)** The term “forced labor” means any work or service that is exacted from any person under the menace of any penalty for nonperformance and that the worker does not offer to perform.
   - **(2)** The term “XUAR” means the Xinjiang Uyghur Autonomous Region of the People’s Republic of China.
-
-Prohibition
-
-Definitions
 
 ## Source Credit
 

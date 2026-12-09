@@ -3,9 +3,9 @@ title: "Section 1711 - Authorization of appropriations"
 usc_title: 21
 usc_section: "1711"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1711"
-generated_at: "2026-11-23T21:25:56.292Z"
+generated_at: "2026-12-06T16:16:11.427Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ There are authorized to be appropriated to carry out this chapter except activit
 ## Source Credit
 
 *([Pub. L. 105–277, div. C, title VII](https://www.govinfo.gov/link/plaw/105/public/277), §§ 714, 715, Oct. 21, 1998, [112 Stat. 2681–693](https://www.govinfo.gov/link/statute/112/2681); [Pub. L. 109–469, title VI](https://www.govinfo.gov/link/plaw/109/public/469), §§ 601, 602, Dec. 29, 2006, [120 Stat. 3533](https://www.govinfo.gov/link/statute/120/3533); [Pub. L. 115–271, title VIII, § 8202](https://www.govinfo.gov/link/plaw/115/public/271), Oct. 24, 2018, [132 Stat. 4110](https://www.govinfo.gov/link/statute/132/4110).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this title”, meaning title VII of Pub. L. 105–277, div. C, Oct. 21, 1998, 112 Stat. 2681–670, which is classified principally to this chapter. For complete classification of title VII to the Code, see Short Title note set out under section 1701 of this title and Tables.
+Amendments 2018—Pub. L. 115–271, § 8202(b)(2), repealed Pub. L. 105–277, § 715. See 1998 Amendment note below. Pub. L. 115–271, § 8202(b)(1), substituted “$18,400,000 for each of fiscal years 2018 through 2023” for “such sums as may be necessary for each of fiscal years 2006 through 2010”. Pub. L. 115–271, § 8202(a), revived and restored this section as in effect on Sept. 29, 2003, and as amended by Pub. L. 109–469 and Pub. L. 112–166. See Reauthorization of the Office of National Drug Control Policy note set out under section 1701 of this title. 2006—Pub. L. 109–469, § 602, amended Pub. L. 105–277, § 715, which provided for the repeal of this section. See 1998 Amendment note below. Pub. L. 109–469, § 601, substituted “chapter except activities otherwise specified,” for “chapter,” and “2006 through 2010” for “1999 through 2003”. 1998—Pub. L. 105–277, § 715, as amended by Pub. L. 109–469, § 602, which provided for the repeal of this section effective Sept. 30, 2010, was repealed by Pub. L. 115–271, § 8202(b)(2). See former section 1712 of this title.
+Statutory Notes and Related Subsidiaries
+Appropriations Provisions appropriating funds to carry out activities authorized by the Office of National Drug Control Policy Reauthorization Act of 1998, which enacted this chapter, were contained in the following appropriation acts: Pub. L. 109–115, div. A, title V, Nov. 30, 2005, 119 Stat. 2475. Pub. L. 108–447, div. H, title III, Dec. 8, 2004, 118 Stat. 3249, 3250. Pub. L. 108–199, div. F, title III, Jan. 23, 2004, 118 Stat. 324.

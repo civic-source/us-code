@@ -3,20 +3,20 @@ title: "Section 9624 - Authorization of appropriations"
 usc_title: 20
 usc_section: "9624"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 9624"
-generated_at: "2026-11-23T21:25:47.673Z"
+generated_at: "2026-12-06T16:16:03.950Z"
 status: "active"
 ---
 
 # § 9624. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated—
+- **(a)** In general There are authorized to be appropriated—
   - **(1)** for fiscal year 2003—
-    - **(A)** $4,600,000 to carry out section 9621 of this title ; and
-    - **(B)** $107,500,000 to carry out section 9622 of this title ; and
+    - **(A)** $4,600,000 to carry out section 9621 of this title; and
+    - **(B)** $107,500,000 to carry out section 9622 of this title; and
   - **(2)** such sums as may be necessary for each of the 5 succeeding fiscal years to carry out sections 9621 and 9622 of this title.
-- **(b)** Amounts made available under this section shall remain available until expended.
+- **(b)** Availability Amounts made available under this section shall remain available until expended.
 
 ## Source Credit
 

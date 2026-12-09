@@ -3,9 +3,9 @@ title: "Section 7261 - Acquisition of copyrights, patents, etc."
 usc_title: 42
 usc_section: "7261"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 7261"
-generated_at: "2026-11-23T21:26:33.057Z"
+generated_at: "2026-12-06T16:16:45.412Z"
 status: "active"
 ---
 
@@ -13,9 +13,9 @@ status: "active"
 
 The Secretary is authorized to acquire any of the following described rights if the property acquired thereby is for use by or for, or useful to, the Department:
 
-  - **(1)** copyrights, patents, and applications for patents, designs, processes, and manufacturing data;
-  - **(2)** licenses under copyrights, patents, and applications for patents; and
-  - **(3)** releases, before suit is brought, for past infringement of patents or copyrights.
+- **(1)** copyrights, patents, and applications for patents, designs, processes, and manufacturing data;
+- **(2)** licenses under copyrights, patents, and applications for patents; and
+- **(3)** releases, before suit is brought, for past infringement of patents or copyrights.
 
 ## Source Credit
 

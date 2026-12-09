@@ -3,9 +3,9 @@ title: "Section 583f - “Federally owned or administered forest land” defined
 usc_title: 16
 usc_section: "583f"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 583f"
-generated_at: "2026-11-23T21:25:51.683Z"
+generated_at: "2026-12-06T16:16:07.247Z"
 status: "active"
 ---
 

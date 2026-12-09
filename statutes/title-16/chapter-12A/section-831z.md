@@ -3,9 +3,9 @@ title: "Section 831z - Authorization of appropriations"
 usc_title: 16
 usc_section: "831z"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 831z"
-generated_at: "2026-11-23T21:25:51.777Z"
+generated_at: "2026-12-06T16:16:07.381Z"
 status: "active"
 ---
 

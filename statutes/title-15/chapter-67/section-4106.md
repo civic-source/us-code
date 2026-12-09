@@ -3,16 +3,16 @@ title: "Section 4106 - Implementation of Arctic research policy"
 usc_title: 15
 usc_section: "4106"
 chapter: 67
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4106"
-generated_at: "2026-11-23T21:25:39.988Z"
+generated_at: "2026-12-06T16:15:58.629Z"
 status: "active"
 ---
 
 # § 4106. Implementation of Arctic research policy
 
-- **(a)** The National Science Foundation is designated as the lead agency responsible for implementing Arctic research policy, and the Director of the National Science Foundation shall insure that the requirements of section 4107 of this title are fulfilled.
-- **(b)**
+- **(a)** National Science Foundation and Director; functions The National Science Foundation is designated as the lead agency responsible for implementing Arctic research policy, and the Director of the National Science Foundation shall insure that the requirements of section 4107 of this title are fulfilled.
+- **(b)** Interagency Arctic Research Policy Committee; establishment; represented agencies; Chairperson
   - **(1)** The President shall establish an Interagency Arctic Research Policy Committee (hereinafter referred to as the “Interagency Committee”).
   - **(2)** The Interagency Committee shall be composed of representatives of the following Federal agencies or offices:
     - **(A)** the National Science Foundation;
@@ -34,3 +34,10 @@ Barack Obama.
 ## Source Credit
 
 *([Pub. L. 98–373, title I, § 107](https://www.govinfo.gov/link/plaw/98/public/373), July 31, 1984, [98 Stat. 1246](https://www.govinfo.gov/link/statute/98/1246); [Pub. L. 109–241, title IX, § 902(g)](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 567](https://www.govinfo.gov/link/statute/120/567).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2006—Subsec. (b)(2)(I) to (L). Pub. L. 109–241 added subpar. (I) and redesignated former subpars. (I) to (K) as (J) to (L), respectively.
+Executive Documents
+Designation of the National Science and Technology Council to Coordinate Certain Activities Under the Arctic Research and Policy Act of 1984 Memorandum of President of the United States, July 22, 2010, 75 F.R. 44063, provided: Memorandum for the Director of the Office of Science and Technology Policy By the authority vested in me as President by the Constitution and the laws of the United States, including the Arctic Research and Policy Act of 1984 (Title I of Public Law 98–373) (the “Act”), I hereby assign to the National Science and Technology Council (NSTC) responsibility to coordinate activities assigned in sections 107 and 108 of the Act to the Interagency Arctic Research Policy Committee, including through committees of the NSTC. The Director of the Office of Science and Technology Policy is authorized and directed to publish this memorandum in the Federal Register. Barack Obama.

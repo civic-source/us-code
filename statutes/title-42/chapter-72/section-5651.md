@@ -3,11 +3,17 @@ title: "Section 5651 - Transferred"
 usc_title: 42
 usc_section: "5651"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5651"
-generated_at: "2026-11-23T21:26:32.817Z"
+generated_at: "2026-12-06T16:16:45.218Z"
 status: "transferred"
 ---
 
 # § 5651. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 5651 was editorially reclassified as section 11141 of Title 34, Crime Control and Law Enforcement.
+Prior Provisions A prior section 5651, Pub. L. 93–415, title II, § 241, Sept. 7, 1974, 88 Stat. 1125; Pub. L. 95–115, §§ 3(a)(3)(A), (5), 5(a), (f), Oct. 3, 1977, 91 Stat. 1048, 1049, 1056, 1057; Pub. L. 96–509, § 19(j), Dec. 8, 1980, 94 Stat. 2765; Pub. L. 98–473, title II, § 631, Oct. 12, 1984, 98 Stat. 2118; Pub. L. 100–690, title VII, § 7259, Nov. 18, 1988, 102 Stat. 4441; Pub. L. 102–586, § 2(g)(1), Nov. 4, 1992, 106 Stat. 4994, related to the National Institute for Juvenile Justice and Delinquency Prevention, prior to repeal by Pub. L. 107–273, div. C, title II, § 12210(1), Nov. 2, 2002, 116 Stat. 1880.

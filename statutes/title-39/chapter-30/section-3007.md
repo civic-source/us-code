@@ -3,9 +3,9 @@ title: "Section 3007 - Detention of mail for temporary periods"
 usc_title: 39
 usc_section: "3007"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 3007"
-generated_at: "2026-11-23T21:26:12.780Z"
+generated_at: "2026-12-06T16:16:28.918Z"
 status: "active"
 ---
 
@@ -28,3 +28,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 747](https://www.govinfo.gov/link/statute/84/747); [Pub. L. 106–168, title I, § 105(a)](https://www.govinfo.gov/link/plaw/106/public/168), Dec. 12, 1999, [113 Stat. 1810](https://www.govinfo.gov/link/statute/113/1810).)*
+
+## Notes
+
+Editorial Notes
+References in Text Rule 65 of the Federal Rules of Civil Procedure, referred to in subsec. (a)(1), is set out in the Appendix to Title 28, Judiciary and Judicial Procedure.
+Amendments 1999—Pub. L. 106–168 added subsecs. (a) and (b), struck out former subsec. (a) which provided for injunctive relief and other orders by the district court in which the defendant gets his mail, and redesignated former subsec. (b) as (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–168 effective 120 days after Dec. 12, 1999, see section 111 of Pub. L. 106–168, set out as a note under section 3001 of this title.
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

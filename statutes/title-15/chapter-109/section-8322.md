@@ -3,17 +3,22 @@ title: "Section 8322 - Authority of FERC"
 usc_title: 15
 usc_section: "8322"
 chapter: 109
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 8322"
-generated_at: "2026-11-23T21:25:40.081Z"
+generated_at: "2026-12-06T16:15:58.728Z"
 status: "active"
 ---
 
 # § 8322. Authority of FERC
 
-Nothing in the Wall Street Transparency and Accountability Act of 2010 or the amendments to the Commodity Exchange Act [ 7 U.S.C. 1 et seq.] made by such Act shall limit or affect any statutory enforcement authority of the Federal Energy Regulatory Commission pursuant to section 824v of title 16 and section 717c–1 of this title that existed prior to July 21, 2010 .
+Nothing in the Wall Street Transparency and Accountability Act of 2010 or the amendments to the Commodity Exchange Act [7 U.S.C. 1 et seq.] made by such Act shall limit or affect any statutory enforcement authority of the Federal Energy Regulatory Commission pursuant to section 824v of title 16 and section 717c–1 of this title that existed prior to July 21, 2010.
 
 
 ## Source Credit
 
 *([Pub. L. 111–203, title VII, § 722(g)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 1674](https://www.govinfo.gov/link/statute/124/1674).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Wall Street Transparency and Accountability Act of 2010, referred to in text, is title VII of Pub. L. 111–203, July 21, 2010, 124 Stat. 1641, which enacted this chapter and enacted and amended numerous other sections and notes in the Code. For complete classification of this Act to the Code, see Short Title note set out under section 8301 of this title and Tables. The Commodity Exchange Act, referred to in text, is act Sept. 21, 1922, ch. 369, 42 Stat. 998, which is classified generally to chapter 1 (§ 1 et seq.) of Title 7, Agriculture. For complete classification of this Act to the Code, see section 1 of Title 7 and Tables.

@@ -1,13 +1,19 @@
 ---
-title: "Section 2692 - Repealed. Pub. L. 91–211, title I, § 104 , Mar. 13, 1970 , 84 Stat. 55"
+title: "Section 2692 - Repealed. Pub. L. 91–211, title I, § 104, Mar. 13, 1970, 84 Stat. 55"
 usc_title: 42
 usc_section: "2692"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2692"
-generated_at: "2026-11-23T21:26:32.431Z"
+generated_at: "2026-12-06T16:16:44.885Z"
 status: "repealed"
 ---
 
-# § 2692. Repealed. Pub. L. 91–211, title I, § 104 , Mar. 13, 1970 , 84 Stat. 55
+# § 2692. Repealed. Pub. L. 91–211, title I, § 104, Mar. 13, 1970, 84 Stat. 55
 
+
+## Notes
+
+Section, Pub. L. 88–164, title IV, § 402, Oct. 31, 1963, 77 Stat. 297; Pub. L. 89–105, § 2(a), Aug. 4, 1965, 79 Stat. 427, provided for State standards for variable Federal share of cost.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Pub. L. 91–211, title I, § 104, Mar. 13, 1970, 84 Stat. 55, provided that the repeal by that section is effective with respect to projects under subchapter II of this chapter or part A of subchapter III of this chapter approved after June 30, 1970.

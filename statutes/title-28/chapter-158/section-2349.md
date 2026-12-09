@@ -3,9 +3,9 @@ title: "Section 2349 - Jurisdiction of the proceeding"
 usc_title: 28
 usc_section: "2349"
 chapter: 158
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 2349"
-generated_at: "2026-11-23T21:26:01.125Z"
+generated_at: "2026-12-06T16:16:16.908Z"
 status: "active"
 ---
 
@@ -16,8 +16,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 1039 . | Dec. 29, 1950, ch. 1189, § 9 , 64 Stat. 1131 . |
-|  |  | Sept. 13, 1961 , Pub. L. 87–225, § 1 , 75 Stat. 497 . |
+|  | 5 U.S.C. 1039. | Dec. 29, 1950, ch. 1189, § 9, 64 Stat. 1131. |
+|  |  | Sept. 13, 1961, Pub. L. 87–225, § 1, 75 Stat. 497. |
 
 
 Historical and Revision Notes
@@ -37,3 +37,11 @@ Pub. L. 87–225, § 1
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 4(e)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 624](https://www.govinfo.gov/link/statute/80/624); amended [Pub. L. 98–620, title IV, § 402(29)(F)](https://www.govinfo.gov/link/plaw/98/public/620), Nov. 8, 1984, [98 Stat. 3359](https://www.govinfo.gov/link/statute/98/3359).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 1039. Dec. 29, 1950, ch. 1189, § 9, 64 Stat. 1131. Sept. 13, 1961, Pub. L. 87–225, § 1, 75 Stat. 497. The headnotes of the subsections are omitted as unnecessary and to conform to the style of title 28. In subsection (a), the words “has jurisdiction” and “has exclusive jurisdiction” are substituted for “shall have jurisdiction” and “shall have exclusive jurisdiction”, respectively. The words “previously granted” are substituted for “theretofore granted” as the preferred expression. In subsection (b), the words “does not” are substituted for “shall not”. The words “of the United States” following “Attorney General” are omitted as unnecessary. The words “In a case in which” are substituted for “In cases where”. The word “result” is substituted for “ensue”. In the fourth sentence, the words “provided for above” following the last word “application” are omitted as unnecessary. In the last sentence, the word “applies” is substituted for “shall apply”.
+Editorial Notes
+Amendments 1984—Subsec. (b). Pub. L. 98–620 struck out provisions that the hearing on an application for an interlocutory injunction be given preference and expedited and heard at the earliest practicable date after the expiration of the notice of hearing on the application, and that on the final hearing of any proceeding to review any order under this chapter, the same requirements as to precedence and expedition was to apply.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–620 not applicable to cases pending on Nov. 8, 1984, see section 403 of Pub. L. 98–620 set out as an Effective Date note under section 1657 of this title.

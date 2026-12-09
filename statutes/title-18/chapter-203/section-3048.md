@@ -3,16 +3,14 @@ title: "Section 3048 - Commitment to another district; removal—(Rule)"
 usc_title: 18
 usc_section: "3048"
 chapter: 203
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3048"
-generated_at: "2026-11-23T21:25:44.174Z"
+generated_at: "2026-12-06T16:16:04.903Z"
 status: "active"
 ---
 
 # § 3048. Commitment to another district; removal—(Rule)
 
-
-See Federal Rules of Criminal Procedure
 
 ## Source Credit
 
@@ -21,3 +19,7 @@ See Federal Rules of Criminal Procedure
 ## Notes
 
 See Federal Rules of Criminal Procedure Arrest in nearby or distant districts; informative statement by judge or magistrate judge; hearing and removal; warrant; Rule 40.
+Editorial Notes
+Amendments 1968—Pub. L. 90–578 substituted “magistrate” for “commissioner”.
+Statutory Notes and Related Subsidiaries
+Change of Name Words “magistrate judge” substituted for “magistrate” in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure.

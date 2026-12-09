@@ -3,9 +3,9 @@ title: "Section 2905 - Establishment of standards for selective retention of rec
 usc_title: 44
 usc_section: "2905"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 2905"
-generated_at: "2026-11-23T21:26:18.417Z"
+generated_at: "2026-12-06T16:16:34.327Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1296](https://www.govinfo.gov/link/statute/82/1296); [Pub. L. 96–511, § 2(c)(2)](https://www.govinfo.gov/link/plaw/96/public/511), Dec. 11, 1980, [94 Stat. 2825](https://www.govinfo.gov/link/statute/94/2825); [Pub. L. 98–497, title I, § 107(b)(15)(B)](https://www.govinfo.gov/link/plaw/98/public/497), title II, § 203(a), Oct. 19, 1984, [98 Stat. 2288](https://www.govinfo.gov/link/statute/98/2288), 2294; [Pub. L. 113–187, § 8(8)](https://www.govinfo.gov/link/plaw/113/public/187), Nov. 26, 2014, [128 Stat. 2012](https://www.govinfo.gov/link/statute/128/2012).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 395(b) (June 30, 1949, ch. 288, title V, § 505(b), as added Sept. 5, 1950, ch. 849, § 6(d), 64 Stat. 583).
+Editorial Notes
+Amendments 2014—Subsec. (a). Pub. L. 113–187 substituted “The Archivist shall notify” for “He shall notify” and “the Archivist’s attention” for “his attention”. 1984—Subsec. (a). Pub. L. 98–497, § 107(b)(15)(B), substituted “Archivist” for “Administrator of General Services”. Pub. L. 98–497, § 203(a), inserted “In any case in which the head of the agency does not initiate an action for such recovery or other redress within a reasonable period of time after being notified of any such unlawful action, the Archivist shall request the Attorney General to initiate such an action, and shall notify the Congress when such a request has been made.” Subsec. (b). Pub. L. 98–497, § 107(b)(15)(B), substituted “Archivist” for “Administrator of General Services”. 1980—Pub. L. 96–511 designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–511 effective on Apr. 1, 1981, see section 5 of Pub. L. 96–511, set out as a note under section 2904 of this title.

@@ -3,30 +3,30 @@ title: "Section 3831a - Conservation reserve enhancement program"
 usc_title: 16
 usc_section: "3831a"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3831a"
-generated_at: "2026-11-23T21:25:51.988Z"
+generated_at: "2026-12-06T16:16:07.679Z"
 status: "active"
 ---
 
 # § 3831a. Conservation reserve enhancement program
 
-- **(a)** In this section:
-  - **(1)** The term “CREP” means a conservation reserve enhancement program carried out under subsection (b)(1).
-  - **(2)** The term “eligible land” means land that is eligible to be included in the program established under this subpart.
-  - **(3)** The term “eligible partner” means—
+- **(a)** Definitions In this section:
+  - **(1)** CREP The term “CREP” means a conservation reserve enhancement program carried out under subsection (b)(1).
+  - **(2)** Eligible land The term “eligible land” means land that is eligible to be included in the program established under this subpart.
+  - **(3)** Eligible partner The term “eligible partner” means—
     - **(A)** a State;
     - **(B)** a political subdivision of a State;
-    - **(C)** an Indian tribe (as defined in section 5304 of title 25 ); or
+    - **(C)** an Indian tribe (as defined in section 5304 of title 25); or
     - **(D)** a nongovernmental organization.
-  - **(4)** The term “management” means an activity conducted by an owner or operator under a contract entered into under this subpart after the establishment of a conservation practice on eligible land, to regularly maintain or enhance the vegetative cover established by the conservation practice—
+  - **(4)** Management The term “management” means an activity conducted by an owner or operator under a contract entered into under this subpart after the establishment of a conservation practice on eligible land, to regularly maintain or enhance the vegetative cover established by the conservation practice—
     - **(A)** throughout the term of the contract; and
     - **(B)** consistent with the conservation plan that covers the eligible land.
-- **(b)**
-  - **(1)** The Secretary may enter into an agreement with an eligible partner to carry out a conservation reserve enhancement program—
+- **(b)** Agreements
+  - **(1)** In general The Secretary may enter into an agreement with an eligible partner to carry out a conservation reserve enhancement program—
     - **(A)** to assist in enrolling eligible land in the program established under this subpart; and
     - **(B)** that the Secretary determines will advance the purposes of this subpart.
-  - **(2)** An agreement entered into under paragraph (1) shall—
+  - **(2)** Contents An agreement entered into under paragraph (1) shall—
     - **(A)** describe—
       - **(i)** 1 or more specific State or nationally significant conservation concerns to be addressed by the agreement;
       - **(ii)** quantifiable environmental goals for addressing the concerns under clause (i);
@@ -38,48 +38,47 @@ status: "active"
       - **(i)** in an amount determined during a negotiation between the Secretary and 1 or more eligible partners, if the majority of the matching funds to carry out the agreement are provided by 1 or more eligible partners that are not nongovernmental organizations; or
       - **(ii)** in an amount not less than 30 percent of the cost required to carry out the conservation measures and practices described in the agreement, if a majority of the matching funds to carry out the agreement are provided by 1 or more nongovernmental organizations; and
     - **(C)** include procedures to allow for a temporary waiver of the matching requirements under subparagraph (B), or continued enrollment with a temporary suspension of incentives or eligible partner contributions for new agreements, during a period when an eligible partner loses the authority or ability to provide matching contributions, if the Secretary determines that the temporary waiver or continued enrollment with a temporary suspension will advance the purposes of this subpart.
-  - **(3)**
-    - **(A)** Subject to subparagraph (B), an agreement under this subsection shall not affect, modify, or interfere with existing agreements under this subpart.
-    - **(B)** To implement this section, the signatories to an agreement under this subsection may mutually agree to a modification of an agreement entered into before December 20, 2018 , under the Conservation Reserve Enhancement Program established by the Secretary under this subpart.
-- **(c)**
-  - **(1)** Funds provided by an eligible partner may be in cash, in-kind contributions, or technical assistance, as determined by the Secretary.
-  - **(2)** The Secretary shall ensure that cost-share payments to an owner or operator to install stream fencing, crossings, and alternative water development on marginal pastureland under a CREP reflect the fair market value of the cost of installation.
-  - **(3)**
-    - **(A)** On request of an owner or operator, the Secretary shall provide cost-share payments when a major component of a conservation practice is completed under a CREP, as determined by the Secretary.
-    - **(B)** For purposes of implementing conservation practices on land enrolled under a CREP, the Secretary may waive the contribution limitation described in section 3834(b)(2)(A) of this title .
-  - **(4)**
-    - **(A)** In the case of an agreement under subsection (b)(1) that includes riparian buffers as an eligible practice, the Secretary shall make cost-share payments to encourage the regular management of the riparian buffer throughout the term of the agreement, consistent with the conservation plan that covers the eligible land.
-    - **(B)** The amount of payments received by an owner or operator under subparagraph (A) shall not be greater than 100 percent of the normal and customary projected management cost, as determined by the Secretary, in consultation with the applicable State technical committee established under section 3861(a) of this title .
-- **(d)**
-  - **(1)** In the case of an agreement under subsection (b)(1) that includes forested riparian buffers as an eligible practice, the Secretary shall allow an owner or operator—
+  - **(3)** Effect on existing agreements
+    - **(A)** In general Subject to subparagraph (B), an agreement under this subsection shall not affect, modify, or interfere with existing agreements under this subpart.
+    - **(B)** Modification of existing agreements To implement this section, the signatories to an agreement under this subsection may mutually agree to a modification of an agreement entered into before December 20, 2018, under the Conservation Reserve Enhancement Program established by the Secretary under this subpart.
+- **(c)** Payments
+  - **(1)** Matching requirement Funds provided by an eligible partner may be in cash, in-kind contributions, or technical assistance, as determined by the Secretary.
+  - **(2)** Marginal pastureland cost-share payments The Secretary shall ensure that cost-share payments to an owner or operator to install stream fencing, crossings, and alternative water development on marginal pastureland under a CREP reflect the fair market value of the cost of installation.
+  - **(3)** Cost-share and practice incentive payments
+    - **(A)** In general On request of an owner or operator, the Secretary shall provide cost-share payments when a major component of a conservation practice is completed under a CREP, as determined by the Secretary.
+    - **(B)** Exemption For purposes of implementing conservation practices on land enrolled under a CREP, the Secretary may waive the contribution limitation described in section 3834(b)(2)(A) of this title.
+  - **(4)** Riparian buffer management payments
+    - **(A)** In general In the case of an agreement under subsection (b)(1) that includes riparian buffers as an eligible practice, the Secretary shall make cost-share payments to encourage the regular management of the riparian buffer throughout the term of the agreement, consistent with the conservation plan that covers the eligible land.
+    - **(B)** Limitation The amount of payments received by an owner or operator under subparagraph (A) shall not be greater than 100 percent of the normal and customary projected management cost, as determined by the Secretary, in consultation with the applicable State technical committee established under section 3861(a) of this title.
+- **(d)** Forested riparian buffer practice
+  - **(1)** Food-producing woody plants In the case of an agreement under subsection (b)(1) that includes forested riparian buffers as an eligible practice, the Secretary shall allow an owner or operator—
     - **(A)** to plant food-producing woody plants in the forested riparian buffers, on the conditions that—
       - **(i)** the plants shall contribute to the conservation of soil, water quality, and wildlife habitat; and
       - **(ii)** the planting shall be consistent with—
-        - **(I)** recommendations of the applicable State technical committee established under section 3861(a) of this title ; and
+        - **(I)** recommendations of the applicable State technical committee established under section 3861(a) of this title; and
         - **(II)** technical guide standards of the applicable field office of the Natural Resources Conservation Service; and
     - **(B)** to harvest from plants described in subparagraph (A), on the conditions that—
       - **(i)** the harvesting shall not damage the conserving cover or otherwise have a negative impact on the conservation concerns targeted by the CREP;
       - **(ii)** only native plant species appropriate to the region shall be used within 35 feet of the watercourse; and
       - **(iii)** the producer shall be subject to a reduction in the rental rate commensurate to the value of the crop harvested.
-  - **(2)** For the purpose of enrolling forested riparian buffers in a CREP, the Administrator of the Farm Service Agency shall coordinate with the applicable State forestry agency.
-- **(e)** In the case of an agreement under subsection (b)(1) to address regional drought concerns, in accordance with the conservation purposes of the CREP, the Secretary, in consultation with the applicable State technical committee established under section 3861(a) of this title , may—
+  - **(2)** Technical assistance For the purpose of enrolling forested riparian buffers in a CREP, the Administrator of the Farm Service Agency shall coordinate with the applicable State forestry agency.
+- **(e)** Drought and water conservation agreements In the case of an agreement under subsection (b)(1) to address regional drought concerns, in accordance with the conservation purposes of the CREP, the Secretary, in consultation with the applicable State technical committee established under section 3861(a) of this title, may—
   - **(1)** notwithstanding subsection (a)(2), enroll other agricultural land on which the resource concerns identified in the agreement can be addressed if the enrollment of the land is critical to the accomplishment of the purposes of the agreement;
   - **(2)** permit dryland agricultural uses with the adoption of best management practices on enrolled land if the agreement involves the significant long-term reduction of consumptive water use and dryland production is compatible with the agreement; and
   - **(3)** calculate annual rental payments consistent with existing administrative practice for similar drought and water conservation agreements under this subchapter and ensure regional consistency in those rates.
-- **(f)** Not later than 180 days after the end of each fiscal year, the Secretary shall submit to Congress a report that describes, with respect to each agreement entered into under subsection (b)(1)—
+- **(f)** Status report Not later than 180 days after the end of each fiscal year, the Secretary shall submit to Congress a report that describes, with respect to each agreement entered into under subsection (b)(1)—
   - **(1)** the status of the agreement;
   - **(2)** the purposes and objectives of the agreement;
   - **(3)** the Federal and eligible partner commitments made under the agreement; and
   - **(4)** the progress made in fulfilling those commitments.
 
-Repeal
-
-Transitional Provisions
-
-Effect on existing contracts and agreements
-
-Funding
-
 ## Source Credit
 
 *([Pub. L. 99–198, title XII, § 1231A](https://www.govinfo.gov/link/plaw/99/public/198), as added [Pub. L. 115–334, title II, § 2202(a)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4534](https://www.govinfo.gov/link/statute/132/4534).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3831a, Pub. L. 99–198, title XII, § 1231A, as added and amended Pub. L. 110–234, title II, § 2106(b), May 22, 2008, 122 Stat. 1032, and Pub. L. 110–246, § 4(a), title II, § 2106(b), June 18, 2008, 122 Stat. 1664, 1760, related to emergency forestry conservation reserve program, prior to repeal by Pub. L. 113–79, title II, § 2702(a), Feb. 7, 2014, 128 Stat. 766.
+Statutory Notes and Related Subsidiaries
+Repeal of Former Section 3831a; Transitional Provisions Pub. L. 113–79, title II, § 2702, Feb. 7, 2014, 128 Stat. 766, provided that: “(a) Repeal.— Except as provided in subsection (b), section 1231A of the Food Security Act of 1985 ([former] 16 U.S.C. 3831a) is repealed. “(b) Transitional Provisions.— “(1) Effect on existing contracts and agreements.— The amendment made by this section shall not affect the validity or terms of any contract or agreement entered into by the Secretary of Agriculture under section 1231A of the Food Security Act of 1985 ([former] 16 U.S.C. 3831a) before the date of enactment of the Agricultural Act of 2014 [Feb. 7, 2014], or any payments required to be made in connection with the contract or agreement. “(2) Funding.— The Secretary [of Agriculture] may use funds made available to carry out the conservation reserve program under subchapter B of chapter 1 of subtitle D of title XII of the Food Security Act of 1985 (16 U.S.C. 3831 et seq.) to continue to carry out contracts or agreements referred to in paragraph (1) using the provisions of law and regulation applicable to such contracts or agreements as in existence on the day before the date of enactment of the Agricultural Act of 2014.”

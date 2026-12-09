@@ -3,15 +3,15 @@ title: "Section 361g - Modification of park boundary"
 usc_title: 16
 usc_section: "361g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 361g"
-generated_at: "2026-11-23T21:25:51.416Z"
+generated_at: "2026-12-06T16:16:06.922Z"
 status: "active"
 ---
 
 # § 361g. Modification of park boundary
 
-The boundary of Hot Springs National Park is modified as depicted on the map entitled “Proposed Boundary Map”, numbered 128/80015, and dated August 5, 1985 .
+The boundary of Hot Springs National Park is modified as depicted on the map entitled “Proposed Boundary Map”, numbered 128/80015, and dated August 5, 1985.
 
 
 ## Source Credit

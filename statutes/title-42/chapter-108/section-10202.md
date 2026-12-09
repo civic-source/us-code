@@ -3,9 +3,9 @@ title: "Section 10202 - Research on alternatives for permanent disposal of high-
 usc_title: 42
 usc_section: "10202"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10202"
-generated_at: "2026-11-23T21:26:33.350Z"
+generated_at: "2026-12-06T16:16:45.687Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 3110 - Employment of relatives; restrictions"
 usc_title: 5
 usc_section: "3110"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3110"
-generated_at: "2026-11-23T21:25:23.135Z"
+generated_at: "2026-12-06T16:15:41.012Z"
 status: "active"
 ---
 
@@ -27,3 +27,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 90–206, title II, § 221(a)](https://www.govinfo.gov/link/plaw/90/public/206), Dec. 16, 1967, [81 Stat. 640](https://www.govinfo.gov/link/statute/81/640); amended [Pub. L. 95–454, title IX, § 906(a)(2)](https://www.govinfo.gov/link/plaw/95/public/454), Oct. 13, 1978, [92 Stat. 1224](https://www.govinfo.gov/link/statute/92/1224).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1978—Subsec. (d). Pub. L. 95–454 substituted “Office of Personnel Management” for “Civil Service Commission”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–454 effective 90 days after Oct. 13, 1978, see section 907 of Pub. L. 95–454, set out as a note under section 1101 of this title.
+Effective Date Pub. L. 90–206, title II, § 220(a)(1), Dec. 16, 1967, 81 Stat. 639, provided, except as otherwise expressly provided, that: “This section [enacting provisions set out as a note under section 8704 of this title] and sections 201 [enacting provisions set out as Short Title note under section 5332 of this title], 207 [amending section 5303 of this title], 212 [enacting provisions set out as a note under section 5303 of this title], 218 [enacting provisions set out as a note under section 5332 of this title], 221 [enacting this section and provisions set out as a note under this section], 224(a) and (b) [amending sections 4101 and 8339 of this title], and 225 [enacting sections 351–361 of Title 2, The Congress] shall become effective on the date of enactment of this title [Dec. 16, 1967].”
+Retroactive Effect Pub. L. 90–206, title II, § 221(c), Dec. 16, 1967, 81 Stat. 641, provided that: “The amendments made by this section [enacting this section] do not apply to an appointment, employment, advancement, or promotion made or advocated by a public official of any individual who is a relative of the public official if, prior to the effective date of this section [see Effective Date note above], the individual was appointed by the public official, or received an appointment advocated by the public official, and is serving under the appointment on such effective date.” [Section 221(c) of Pub. L. 90–206 effective Dec. 16, 1967, see section 220(a)(1) of Pub. L. 90–206, set out as an Effective Date note above.]

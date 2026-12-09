@@ -3,16 +3,16 @@ title: "Section 3907 - Authorization of appropriations"
 usc_title: 25
 usc_section: "3907"
 chapter: 41
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 3907"
-generated_at: "2026-11-23T21:25:54.701Z"
+generated_at: "2026-12-06T16:16:10.375Z"
 status: "active"
 ---
 
 # § 3907. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated such sums as may be necessary to carry out this chapter.
-- **(b)** The activities required to be performed by the Director under this chapter shall be coordinated with activities related to solid waste and sanitation facilities funded pursuant to other authorizations.
+- **(a)** General authorization There are authorized to be appropriated such sums as may be necessary to carry out this chapter.
+- **(b)** Coordination The activities required to be performed by the Director under this chapter shall be coordinated with activities related to solid waste and sanitation facilities funded pursuant to other authorizations.
 
 ## Source Credit
 

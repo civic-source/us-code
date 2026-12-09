@@ -3,15 +3,15 @@ title: "Section 829a - Delivery of a controlled substance by a pharmacy to an ad
 usc_title: 21
 usc_section: "829a"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 829a"
-generated_at: "2026-11-23T21:25:56.238Z"
+generated_at: "2026-12-06T16:16:11.370Z"
 status: "active"
 ---
 
 # § 829a. Delivery of a controlled substance by a pharmacy to an administering practitioner
 
-- **(a)** Notwithstanding section 802(10) of this title , a pharmacy may deliver a controlled substance to a practitioner in accordance with a prescription that meets the requirements of this subchapter and the regulations issued by the Attorney General under this subchapter, for the purpose of administering the controlled substance by the practitioner if—
+- **(a)** In general Notwithstanding section 802(10) of this title, a pharmacy may deliver a controlled substance to a practitioner in accordance with a prescription that meets the requirements of this subchapter and the regulations issued by the Attorney General under this subchapter, for the purpose of administering the controlled substance by the practitioner if—
   - **(1)** the controlled substance is delivered by the pharmacy to the prescribing practitioner or the practitioner administering the controlled substance, as applicable, at the location listed on the practitioner’s certificate of registration issued under this subchapter;
   - **(2)** the controlled substance is a drug in schedule III, IV, or V to be administered—
     - **(A)** by injection or implantation for the purpose of maintenance or detoxification treatment; or
@@ -19,14 +19,22 @@ status: "active"
   - **(3)** the pharmacy and the practitioner are authorized to conduct the activities specified in this section under the law of the State in which such activities take place;
   - **(4)** the prescription is not issued to supply any practitioner with a stock of controlled substances for the purpose of general dispensing to patients;
   - **(5)** except as provided in subsection (b), the controlled substance is to be administered only to the patient named on the prescription not later than 45 days after the date of receipt of the controlled substance by the practitioner; and
-  - **(6)** notwithstanding any exceptions under section 827 of this title , the prescribing practitioner, and the practitioner administering the controlled substance, as applicable, maintain complete and accurate records of all controlled substances delivered, received, administered, or otherwise disposed of under this section, including the persons to whom controlled substances were delivered and such other information as may be required by regulations of the Attorney General.
-- **(b)**
-  - **(1)** During the 2-year period beginning on October 24, 2018 , the Attorney General, in coordination with the Secretary, may reduce the number of days described in subsection (a)(5) if the Attorney General determines that such reduction will—
+  - **(6)** notwithstanding any exceptions under section 827 of this title, the prescribing practitioner, and the practitioner administering the controlled substance, as applicable, maintain complete and accurate records of all controlled substances delivered, received, administered, or otherwise disposed of under this section, including the persons to whom controlled substances were delivered and such other information as may be required by regulations of the Attorney General.
+- **(b)** Modification of number of days before which controlled substance shall be administered
+  - **(1)** Initial 2-year period During the 2-year period beginning on October 24, 2018, the Attorney General, in coordination with the Secretary, may reduce the number of days described in subsection (a)(5) if the Attorney General determines that such reduction will—
     - **(A)** reduce the risk of diversion; or
     - **(B)** protect the public health.
-  - **(2)** After the date on which the report described in section 3204(b) of the SUPPORT for Patients and Communities Act is submitted, the Attorney General, in coordination with the Secretary, may modify the number of days described in subsection (a)(5).
-  - **(3)** Any modification under this subsection shall be for a period of not less than 7 days.
+  - **(2)** Modifications after submission of report After the date on which the report described in section 3204(b) of the SUPPORT for Patients and Communities Act is submitted, the Attorney General, in coordination with the Secretary, may modify the number of days described in subsection (a)(5).
+  - **(3)** Minimum number of days Any modification under this subsection shall be for a period of not less than 7 days.
 
 ## Source Credit
 
 *([Pub. L. 91–513, title II, § 309A](https://www.govinfo.gov/link/plaw/91/public/513), as added [Pub. L. 115–271, title III, § 3204(a)](https://www.govinfo.gov/link/plaw/115/public/271), Oct. 24, 2018, [132 Stat. 3945](https://www.govinfo.gov/link/statute/132/3945); amended [Pub. L. 117–215, title I, § 103(b)(1)(E)](https://www.govinfo.gov/link/plaw/117/public/215), Dec. 2, 2022, [136 Stat. 2263](https://www.govinfo.gov/link/statute/136/2263); [Pub. L. 117–328, div. FF, title I](https://www.govinfo.gov/link/plaw/117/public/328), §§ 1262(b)(2), 1264, Dec. 29, 2022, [136 Stat. 5682](https://www.govinfo.gov/link/statute/136/5682), 5685; [Pub. L. 119–26, § 4(2)(B)(iii)](https://www.govinfo.gov/link/plaw/119/public/26), July 16, 2025, [139 Stat. 416](https://www.govinfo.gov/link/statute/139/416); [Pub. L. 119–44, title IV, § 401](https://www.govinfo.gov/link/plaw/119/public/44), Dec. 1, 2025, [139 Stat. 689](https://www.govinfo.gov/link/statute/139/689).)*
+
+## Notes
+
+Editorial Notes
+References in Text Schedules III, IV, and V, referred to in subsec. (a)(2), are set out in section 812(c) of this title. Section 3204(b) of the SUPPORT for Patients and Communities Act, referred to in subsec. (b)(2), is section 3204(b) of Pub. L. 115–271, title III, Oct. 24, 2018, 132 Stat. 3946, which is not classified to the Code.
+Amendments 2025—Subsec. (a)(2). Pub. L. 119–44, § 401, added par. (2) and struck out former par. (2) which read as follows: “the controlled substance is a narcotic drug in schedule III, IV, or V to be administered for the purpose of maintenance or detoxification treatment and is to be administered by injection or implantation;”. Pub. L. 119–26, § 4(2)(B)(iii), amended Pub. L. 117–328, § 1262(b)(2). See 2022 Amendment note below. 2022—Subsec. (a)(2). Pub. L. 117–328, § 1262(b)(2), as amended by Pub. L. 119–26, § 4(2)(B)(iii), substituted “the controlled substance is a narcotic drug in schedule III, IV, or V to be administered for the purpose of maintenance or detoxification treatment and is to be administered by injection or implantation;” for “the controlled substance is to be administered for the purpose of maintenance or detoxification treatment under section 823(g)(2) and—” “(A) the practitioner who issued the prescription is a qualifying practitioner authorized under, and acting within the scope of that section; and “(B) the controlled substance is to be administered by injection or implantation;”. Pub. L. 117–215 substituted “823(h)(2)” for “823(g)(2)” in introductory provisions. Subsec. (a)(5). Pub. L. 117–328, § 1264, substituted “45 days” for “14 days”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2025 Amendment Pub. L. 119–26, § 4, July 16, 2025, 139 Stat. 416, provided that the amendment made by section 4(2)(B)(iii) is effective as if included in the enactment of Pub. L. 117–328.

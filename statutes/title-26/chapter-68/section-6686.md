@@ -3,9 +3,9 @@ title: "Section 6686 - Failure to file returns or supply information by DISC or 
 usc_title: 26
 usc_section: "6686"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6686"
-generated_at: "2026-11-23T21:26:06.918Z"
+generated_at: "2026-12-06T16:16:23.261Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ In addition to the penalty imposed by section 7203 (relating to willful failure 
 ## Source Credit
 
 *(Added [Pub. L. 92–178, title V, § 504(d)](https://www.govinfo.gov/link/plaw/92/public/178), Dec. 10, 1971, [85 Stat. 551](https://www.govinfo.gov/link/statute/85/551); amended [Pub. L. 94–455, title XIX, § 1906(b)(13)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1834](https://www.govinfo.gov/link/statute/90/1834); [Pub. L. 98–369, div. A, title VIII, § 801(d)(15)(A)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 997](https://www.govinfo.gov/link/statute/98/997); [Pub. L. 110–172, § 11(g)(21)](https://www.govinfo.gov/link/plaw/110/public/172), Dec. 29, 2007, [121 Stat. 2491](https://www.govinfo.gov/link/statute/121/2491).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2007—Pub. L. 110–172 inserted “former” before “FSC” in section catchline. 1984—Pub. L. 98–369 substituted “Failure to file returns or supply information by DISC or FSC” for “Failure of DISC to file returns” in section catchline, and in text substituted “section 6011(c)” for “section 6011(e)”. 1976—Pub. L. 94–455 struck out “or his delegate” after “Secretary”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 applicable to transactions after Dec. 31, 1984, in taxable years ending after such date, see section 805(a)(1) of Pub. L. 98–369, as amended, set out as a note under section 245 of this title.
+Effective Date Section applicable with respect to taxable years ending after Dec. 31, 1971, except that a corporation may not be a DISC for any taxable year beginning before Jan. 1, 1972, see section 507 of Pub. L. 92–178, set out as a note under section 991 of this title.

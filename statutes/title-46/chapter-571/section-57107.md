@@ -3,37 +3,25 @@ title: "Section 57107 - Vessels for other agencies"
 usc_title: 46
 usc_section: "57107"
 chapter: 571
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 57107"
-generated_at: "2026-11-23T21:26:37.322Z"
+generated_at: "2026-12-06T16:16:49.607Z"
 status: "active"
 ---
 
 # § 57107. Vessels for other agencies
 
-- **(a)** The Secretary of Transportation may construct, reconstruct, repair, equip, and outfit, by contract or otherwise, vessels or parts thereof, for any other department or agency of the United States Government to the extent the other department or agency is authorized by law to do so for its own account.
-- **(b)** An obligation incurred or expenditure made by the Secretary under this section does not affect any contract authorization of the Secretary, but instead shall be charged against the existing appropriation or contract authorization of the department or agency.
-- **(c)**
-  - **(1)** The Secretary of Transportation, acting through the Administrator of the Maritime Administration, may enter into reimbursable agreements with other Federal entities to provide legal services to such entities relating to the salvaging of cargoes for which such entities have custody, or control, or for which for such entities have trustee responsibilities from vessels in the custody or control of the Maritime Administration or its predecessor agencies. The Secretary may receive and retain reimbursement from such entities for all costs incurred related to the provision of such services.
-  - **(2)** Amounts received as reimbursements under this subsection shall be credited to the fund or account that was used to cover the costs incurred by the Secretary or, if the period of availability of obligations for that appropriation has expired, to the appropriation of funds that is currently available to the Secretary for substantially the same purpose. Amounts so credited shall be merged with amounts in such fund or account and shall be available for the same purposes, and subject to the same conditions and limitations, as amounts in such fund or account.
-  - **(3)** Payments made in advance shall be for any part of the estimated cost as determined by the Secretary of Transportation. Adjustments to the amounts paid in advance shall be made as agreed to by the Secretary of Transportation and the head of the ordering agency or unit based on the actual cost of goods or services provided.
+- **(a)** In General.— The Secretary of Transportation may construct, reconstruct, repair, equip, and outfit, by contract or otherwise, vessels or parts thereof, for any other department or agency of the United States Government to the extent the other department or agency is authorized by law to do so for its own account.
+- **(b)** Effect on Contract Authorization.— An obligation incurred or expenditure made by the Secretary under this section does not affect any contract authorization of the Secretary, but instead shall be charged against the existing appropriation or contract authorization of the department or agency.
+- **(c)** Salvaging Cargoes.—
+  - **(1)** Reimbursable agreements.— The Secretary of Transportation, acting through the Administrator of the Maritime Administration, may enter into reimbursable agreements with other Federal entities to provide legal services to such entities relating to the salvaging of cargoes for which such entities have custody, or control, or for which for such entities have trustee responsibilities from vessels in the custody or control of the Maritime Administration or its predecessor agencies. The Secretary may receive and retain reimbursement from such entities for all costs incurred related to the provision of such services.
+  - **(2)** Amounts received.— Amounts received as reimbursements under this subsection shall be credited to the fund or account that was used to cover the costs incurred by the Secretary or, if the period of availability of obligations for that appropriation has expired, to the appropriation of funds that is currently available to the Secretary for substantially the same purpose. Amounts so credited shall be merged with amounts in such fund or account and shall be available for the same purposes, and subject to the same conditions and limitations, as amounts in such fund or account.
+  - **(3)** Advance payments.— Payments made in advance shall be for any part of the estimated cost as determined by the Secretary of Transportation. Adjustments to the amounts paid in advance shall be made as agreed to by the Secretary of Transportation and the head of the ordering agency or unit based on the actual cost of goods or services provided.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 57107 | 46 App.:1125a. | Feb. 6, 1941, ch. 5, § 4 , 55 Stat. 6 ; Pub. L. 97–31, § 12(74) , Aug. 6, 1981 , 95 Stat. 160 . |
+| 57107 | 46 App.:1125a. | Feb. 6, 1941, ch. 5, § 4, 55 Stat. 6; Pub. L. 97–31, § 12(74), Aug. 6, 1981, 95 Stat. 160. |
 
-
-In General
-
-Effect on Contract Authorization
-
-Salvaging Cargoes.—
-
-Reimbursable agreements
-
-Amounts received
-
-Advance payments
 
 Historical and Revision Notes
 
@@ -52,3 +40,9 @@ Aug. 6, 1981
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1661](https://www.govinfo.gov/link/statute/120/1661); [Pub. L. 116–92, div. C, title XXXV, § 3508](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1976](https://www.govinfo.gov/link/statute/133/1976).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 57107 46 App.:1125a. Feb. 6, 1941, ch. 5, § 4, 55 Stat. 6; Pub. L. 97–31, § 12(74), Aug. 6, 1981, 95 Stat. 160. In subsection (b), the words “heretofore or hereafter”, “diminish or otherwise”, and “and, to the amount of such obligation or expenditure, diminish” are omitted as unnecessary.
+Editorial Notes
+Amendments 2019—Subsec. (c). Pub. L. 116–92 added subsec. (c).

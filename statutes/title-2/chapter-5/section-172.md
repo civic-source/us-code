@@ -3,9 +3,9 @@ title: "Section 172 - Definitions"
 usc_title: 2
 usc_section: "172"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 172"
-generated_at: "2026-11-23T21:25:21.143Z"
+generated_at: "2026-12-06T16:15:39.474Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 As used in sections 171 to 175 of this title—
 
-  - **(1)** the term Center means the Center for the Book;
-  - **(2)** the term Librarian means the Librarian of Congress.
+- **(1)** the term Center means the Center for the Book;
+- **(2)** the term Librarian means the Librarian of Congress.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 3904 - Members of the Auxiliary; status"
 usc_title: 14
 usc_section: "3904"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3904"
-generated_at: "2026-11-23T21:25:35.460Z"
+generated_at: "2026-12-06T16:15:53.735Z"
 status: "active"
 ---
 
@@ -20,10 +20,17 @@ status: "active"
   - **(5)** Chapter 311 of title 46 (known as the Public Vessels Act).
   - **(6)** Other matters related to noncontractual civil liability.
   - **(7)** Compensation for work injuries under chapter 81 of title 5.
-  - **(8)** The resolution of claims relating to damage to or loss of personal property of the member incident to service under the Military Personnel and Civilian Employees’ Claims Act of 1964 ( 31 U.S.C. 3721 ). 1 1 See References in Text note below.
-  - **(9)** Section 651 of Public Law 104–208 .
-- **(c)** A member of the Auxiliary, while assigned to duty, shall be deemed to be a person acting under an officer of the United States or an agency thereof for purposes of section 1442(a)(1) of title 28 .
+  - **(8)** The resolution of claims relating to damage to or loss of personal property of the member incident to service under the Military Personnel and Civilian Employees’ Claims Act of 1964 (31 U.S.C. 3721).1 1 See References in Text note below.
+  - **(9)** Section 651 of Public Law 104–208.
+- **(c)** A member of the Auxiliary, while assigned to duty, shall be deemed to be a person acting under an officer of the United States or an agency thereof for purposes of section 1442(a)(1) of title 28.
 
 ## Source Credit
 
 *(Added [Pub. L. 104–324, title IV, § 403(a)](https://www.govinfo.gov/link/plaw/104/public/324), Oct. 19, 1996, [110 Stat. 3923](https://www.govinfo.gov/link/statute/110/3923), § 823a; amended [Pub. L. 107–295, title IV, § 415](https://www.govinfo.gov/link/plaw/107/public/295), Nov. 25, 2002, [116 Stat. 2121](https://www.govinfo.gov/link/statute/116/2121); [Pub. L. 109–304, § 17(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1707](https://www.govinfo.gov/link/statute/120/1707); [Pub. L. 114–120, title II, § 209(15)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 41](https://www.govinfo.gov/link/statute/130/41); [Pub. L. 115–232, div. C, title XXXV, § 3533(i)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2321](https://www.govinfo.gov/link/statute/132/2321); renumbered § 3904, [Pub. L. 115–282, title I, § 119(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4236](https://www.govinfo.gov/link/statute/132/4236).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text The Military Personnel and Civilian Employees’ Claims Act of 1964, referred to in subsec. (b)(8), is Pub. L. 88–558, Aug. 31, 1964, 78 Stat. 767, which enacted sections 240 to 243 of former Title 31, Money and Finance, amended section 2735 of Title 10, Armed Forces, and repealed section 490 of this title and section 2732 of Title 10, and which was repealed by Pub. L. 97–258, § 5(b), Sept. 13, 1982, 96 Stat. 1068, the first section of which enacted Title 31, Money and Finance. For disposition of sections of former Title 31 into revised Title 31, see Table preceding section 101 of Title 31. For complete classification of this Act to the Code, see Tables. Section 651 of Public Law 104–208, referred to in subsec. (b)(9), is section 101(f) [title VI, § 651] of Pub. L. 104–208, which is set out as a note under section 8133 of Title 5, Government Organization and Employees.
+Amendments 2018—Pub. L. 115–282 renumbered section 823a of this title as this section. Subsec. (b)(9). Pub. L. 115–232 substituted “Section” for “On or after January 1, 2001, section”. 2016—Subsec. (b)(1). Pub. L. 114–120 substituted “Chapter 171” for “Chapter 26”. 2006—Subsec. (b)(3) to (5). Pub. L. 109–304 added pars (3) to (5) and struck out former pars. (3) to (5) which read as follows: “(3) The Act of March 3, 1925 (46 App. U.S.C. 781–790; popularly known as the Public Vessels Act). “(4) The Act of March 9, 1920 (46 App. U.S.C. 741–752; popularly known as the Suits in Admiralty Act). “(5) The Act of June 19, 1948 (46 App. U.S.C. 740; popularly known as the Admiralty Extension Act).” 2002—Subsec. (b)(9). Pub. L. 107–295 added par. (9).

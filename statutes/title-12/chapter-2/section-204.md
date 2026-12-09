@@ -3,9 +3,9 @@ title: "Section 204 - Examinations"
 usc_title: 12
 usc_section: "204"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 204"
-generated_at: "2026-11-23T21:25:36.773Z"
+generated_at: "2026-12-06T16:15:55.590Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Comptroller of the Currency (in consultation with the Board of Directors of 
 ## Source Credit
 
 *(Mar. 9, 1933, ch. 1, title II, § 204, [48 Stat. 3](https://www.govinfo.gov/link/statute/48/3); [Pub. L. 101–73, title VIII, § 803](https://www.govinfo.gov/link/plaw/101/public/73), Aug. 9, 1989, [103 Stat. 443](https://www.govinfo.gov/link/statute/103/443).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Pub. L. 101–73 amended section generally. Prior to amendment, section read as follows: “The Comptroller of the Currency shall cause to be made such examinations of the affairs of such bank as shall be necessary to inform him as to the financial condition of such bank, and the examiner shall make a report thereon to the Comptroller of the Currency at the earliest practicable date.”
+Executive Documents
+Exception as to Transfer of Functions Functions vested by any provision of law in Comptroller of the Currency, referred to in this section, not included in transfer of functions to Secretary of the Treasury, see note set out under section 1 of this title.

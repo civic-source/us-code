@@ -3,17 +3,24 @@ title: "Section 3604 - Additional compensation"
 usc_title: 50
 usc_section: "3604"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3604"
-generated_at: "2026-11-23T21:26:39.063Z"
+generated_at: "2026-12-06T16:16:51.005Z"
 status: "active"
 ---
 
 # § 3604. Additional compensation
 
-Officers and employees of the National Security Agency who are citizens or nationals of the United States may be granted additional compensation, in accordance with regulations which shall be prescribed by the Secretary of Defense, not in excess of additional compensation authorized by section 5941 of title 5 , for employees whose rates of basic compensation are fixed by statute.
+Officers and employees of the National Security Agency who are citizens or nationals of the United States may be granted additional compensation, in accordance with regulations which shall be prescribed by the Secretary of Defense, not in excess of additional compensation authorized by section 5941 of title 5, for employees whose rates of basic compensation are fixed by statute.
 
 
 ## Source Credit
 
 *([Pub. L. 86–36, § 5](https://www.govinfo.gov/link/plaw/86/public/36), May 29, 1959, [73 Stat. 63](https://www.govinfo.gov/link/statute/73/63).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified in a note under section 402 of this title prior to editorial reclassification as this section. In text, “section 5941 of title 5” substituted for “section 207 of the Independent Offices Appropriation Act, 1949, as amended (5 U.S.C. 118h)” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631. Section 1 of Pub. L. 89–554 enacted Title 5, Government Organization and Employees.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 86–36, § 8, May 29, 1959, 73 Stat. 64, provided that: “The foregoing provisions of this Act [see Tables for classification] shall take effect on the first day of the first pay period which begins later than the thirtieth day following the date of enactment of this Act [May 29, 1959].”

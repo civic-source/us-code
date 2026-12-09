@@ -1,13 +1,19 @@
 ---
-title: "Section 427e - Repealed. Aug. 11, 1955, ch. 790, § 2 , 69 Stat. 674"
+title: "Section 427e - Repealed. Aug. 11, 1955, ch. 790, § 2, 69 Stat. 674"
 usc_title: 7
 usc_section: "427e"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 427e"
-generated_at: "2026-11-23T21:25:27.957Z"
+generated_at: "2026-12-06T16:15:45.951Z"
 status: "repealed"
 ---
 
-# § 427e. Repealed. Aug. 11, 1955, ch. 790, § 2 , 69 Stat. 674
+# § 427e. Repealed. Aug. 11, 1955, ch. 790, § 2, 69 Stat. 674
 
+
+## Notes
+
+Section, act June 29, 1935, ch. 338, title I, § 6, 49 Stat. 438, defined “Territory”. See section 361a of this title.
+Statutory Notes and Related Subsidiaries
+Existing Rights and Liabilities Any rights or liabilities existing under this section unaffected by repeal, see section 2 of act Aug. 11, 1955, set out as a note under former section 361 of this title.

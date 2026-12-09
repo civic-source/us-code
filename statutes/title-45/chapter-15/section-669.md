@@ -1,13 +1,17 @@
 ---
-title: "Section 669 - Repealed. Pub. L. 97–375, title I, § 111(e) , Dec. 21, 1982 , 96 Stat. 1821"
+title: "Section 669 - Repealed. Pub. L. 97–375, title I, § 111(e), Dec. 21, 1982, 96 Stat. 1821"
 usc_title: 45
 usc_section: "669"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 669"
-generated_at: "2026-11-23T21:26:19.215Z"
+generated_at: "2026-12-06T16:16:35.373Z"
 status: "repealed"
 ---
 
-# § 669. Repealed. Pub. L. 97–375, title I, § 111(e) , Dec. 21, 1982 , 96 Stat. 1821
+# § 669. Repealed. Pub. L. 97–375, title I, § 111(e), Dec. 21, 1982, 96 Stat. 1821
 
+
+## Notes
+
+Section, Pub. L. 91–663, § 10, Jan. 8, 1971, 84 Stat. 1978; Pub. L. 96–470, title I, § 112(h), Oct. 19, 1980, 94 Stat. 2240, directed the Secretary to make a report to the President and Congress on financial condition of each railroad except Central Railroad Company of New Jersey and Penn Central Transportation Company, having a loan guaranteed under this chapter ninety days after the making of such guarantee and annually thereafter throughout existence of such loan.

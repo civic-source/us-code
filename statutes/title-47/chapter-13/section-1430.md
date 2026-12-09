@@ -3,19 +3,19 @@ title: "Section 1430 - Annual report to Congress"
 usc_title: 47
 usc_section: "1430"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 1430"
-generated_at: "2026-11-23T21:26:36.100Z"
+generated_at: "2026-12-06T16:16:48.195Z"
 status: "active"
 ---
 
 # § 1430. Annual report to Congress
 
-- **(a)** Not later than 1 year after February 22, 2012 , and each year thereafter, the First Responder Network Authority shall submit an annual report covering the preceding fiscal year to the appropriate committees of Congress.
-- **(b)** The report required under subsection (a) shall include—
+- **(a)** In general Not later than 1 year after February 22, 2012, and each year thereafter, the First Responder Network Authority shall submit an annual report covering the preceding fiscal year to the appropriate committees of Congress.
+- **(b)** Required content The report required under subsection (a) shall include—
   - **(1)** a comprehensive and detailed report of the operations, activities, financial condition, and accomplishments of the First Responder Network Authority under this section; and
   - **(2)** such recommendations or proposals for legislative or administrative action as the First Responder Network Authority deems appropriate.
-- **(c)** The members of the Board and employees of the First Responder Network Authority shall be available to testify before the appropriate committees of the Congress with respect to—
+- **(c)** Availability to testify The members of the Board and employees of the First Responder Network Authority shall be available to testify before the appropriate committees of the Congress with respect to—
   - **(1)** the report required under subsection (a);
   - **(2)** the report of any audit conducted under section 1429 1 1 See References in Text note below. of this title; or
   - **(3)** any other matter which such committees may determine appropriate.
@@ -23,3 +23,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 112–96, title VI, § 6210](https://www.govinfo.gov/link/plaw/112/public/96), Feb. 22, 2012, [126 Stat. 217](https://www.govinfo.gov/link/statute/126/217).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 1429 of this title, referred to in subsec. (c)(2), was in the original a reference to section 6210 of Pub. L. 112–96, this section, and was translated as if it had been a reference to section 6209 of Pub. L. 112–96, which is classified to section 1429 of this title, to reflect the probable intent of Congress. Section 6210 does not relate to audits.

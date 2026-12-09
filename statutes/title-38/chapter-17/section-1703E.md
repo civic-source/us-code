@@ -3,15 +3,15 @@ title: "Section 1703E - Center for Innovation for Care and Payment"
 usc_title: 38
 usc_section: "1703E"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 1703E"
-generated_at: "2026-11-23T21:26:16.619Z"
+generated_at: "2026-12-06T16:16:31.447Z"
 status: "active"
 ---
 
 # § 1703E. Center for Innovation for Care and Payment
 
-- **(a)**
+- **(a)** In General.—
   - **(1)** There is established within the Department a Center for Innovation for Care and Payment (in this section referred to as the “Center”).
   - **(2)** The Secretary, acting through the Center, may carry out such pilot programs the Secretary determines to be appropriate to develop innovative approaches to testing payment and service delivery models in order to reduce expenditures while preserving or enhancing the quality of care furnished by the Department.
   - **(3)** The Secretary, acting through the Center, shall test payment and service delivery models to determine whether such models—
@@ -20,7 +20,7 @@ status: "active"
   - **(4)**
     - **(A)** The Secretary shall test a model in a location where the Secretary determines that the model will addresses 1 1 So in original. deficits in care (including poor clinical outcomes or potentially avoidable expenditures) for a defined population.
     - **(B)** The Secretary shall focus on models the Secretary expects to reduce program costs while preserving or enhancing the quality of care received by individuals receiving benefits under this chapter.
-    - **(C)** The models selected may include those described in section 1115A(b)(2)(B) of the Social Security Act ( 42 U.S.C. 1315a(b)(2)(B) ).
+    - **(C)** The models selected may include those described in section 1115A(b)(2)(B) of the Social Security Act (42 U.S.C. 1315a(b)(2)(B)).
   - **(5)** In selecting a model for testing, the Secretary may consider, in addition to other factors identified in this subsection, the following factors:
     - **(A)** Whether the model includes a regular process for monitoring and updating patient care plans in a manner that is consistent with the needs and preferences of individuals receiving benefits under this chapter.
     - **(B)** Whether the model places the individual receiving benefits under this chapter (including family members and other caregivers of such individual) at the center of the care team of such individual.
@@ -29,18 +29,18 @@ status: "active"
   - **(6)**
     - **(A)** Models tested under this section may not be designed in such a way that would allow the United States to recover or collect reasonable charges from a Federal health care program for care or services furnished by the Secretary to a veteran under pilot programs carried out under this section.
     - **(B)** In this paragraph, the term “Federal health care program” means—
-      - **(i)** an insurance program described in section 1811 of the Social Security Act ( 42 U.S.C. 1395c ) or established by section 1831 of such Act ( 42 U.S.C. 1395j );
-      - **(ii)** a State plan for medical assistance approved under title XIX of such Act ( 42 U.S.C. 1396 et seq.); or
+      - **(i)** an insurance program described in section 1811 of the Social Security Act (42 U.S.C. 1395c) or established by section 1831 of such Act (42 U.S.C. 1395j);
+      - **(ii)** a State plan for medical assistance approved under title XIX of such Act (42 U.S.C. 1396 et seq.); or
       - **(iii)** a TRICARE program operated under sections 1075, 1075a, 1076, 1076a, 1076c, 1076d, 1076e, or 1076f of title 10.
-- **(b)** Each pilot program carried out by the Secretary under this section shall terminate no later than 5 years after the date of the commencement of the pilot program.
-- **(c)** The Secretary shall ensure that each pilot program carried out under this section occurs in an area or areas appropriate for the intended purposes of the pilot program. To the extent practicable, the Secretary shall ensure that the pilot programs are located in geographically diverse areas of the United States.
-- **(d)** Funding for each pilot program carried out by the Secretary under this section shall come from appropriations—
+- **(b)** Duration.— Each pilot program carried out by the Secretary under this section shall terminate no later than 5 years after the date of the commencement of the pilot program.
+- **(c)** Location.— The Secretary shall ensure that each pilot program carried out under this section occurs in an area or areas appropriate for the intended purposes of the pilot program. To the extent practicable, the Secretary shall ensure that the pilot programs are located in geographically diverse areas of the United States.
+- **(d)** Budget.— Funding for each pilot program carried out by the Secretary under this section shall come from appropriations—
   - **(1)** provided in advance in appropriations acts for the Veterans Health Administration; and
   - **(2)** provided for information technology systems.
-- **(e)** The Secretary shall—
+- **(e)** Notice.— The Secretary shall—
   - **(1)** publish information about each pilot program under this section in the Federal Register; and
   - **(2)** take reasonable actions to provide direct notice to veterans eligible to participate in such pilot programs.
-- **(f)**
+- **(f)** Waiver of Authorities.—
   - **(1)** Subject to reporting under paragraph (2) and approval under paragraph (3), in implementing a pilot program under this section, the Secretary may waive such requirements in subchapters I, II, and III of this chapter as the Secretary determines necessary solely for the purposes of carrying out this section with respect to testing models described in subsection (a).
   - **(2)** Before waiving any authority under paragraph (1), the Secretary shall submit to the Speaker of the House of Representatives, the minority leader of the House of Representatives, the majority leader of the Senate, the minority leader of the Senate, and each standing committee with jurisdiction under the rules of the Senate and of the House of Representatives to report a bill to amend the provision or provisions of law that would be waived by the Department, a report on a request for waiver that describes in detail the following:
     - **(A)** The specific authorities to be waived under the pilot program.
@@ -56,7 +56,7 @@ status: "active"
     - **(B)** The waiver requested by the Secretary under paragraph (2) shall be considered approved under this paragraph if there is enacted into law a joint resolution approving such request in its entirety.
     - **(C)** For purposes of this paragraph, the term “joint resolution” means only a joint resolution which is introduced within the period of five legislative days beginning on the date on which the Secretary transmits the report to the Congress under such paragraph (2), and—
       - **(i)** which does not have a preamble; and
-      - **(ii)** the matter after the resolving clause of which is as follows: “that Congress approves the request for a waiver under section 1703E(f) of title 38 , United States Code, as submitted by the Secretary on __________”, the blank space being filled with the appropriate date.
+      - **(ii)** the matter after the resolving clause of which is as follows: “that Congress approves the request for a waiver under section 1703E(f) of title 38, United States Code, as submitted by the Secretary on __________”, the blank space being filled with the appropriate date.
     - **(D)**
       - **(i)** Any committee of the House of Representatives to which a joint resolution is referred shall report it to the House without amendment not later than 15 legislative days after the date of introduction thereof. If a committee fails to report the joint resolution within that period, the committee shall be discharged from further consideration of the joint resolution.
       - **(ii)** It shall be in order at any time after the third legislative day after each committee authorized to consider a joint resolution has reported or has been discharged from consideration of a joint resolution, to move to proceed to consider the joint resolution in the House. All points of order against the motion are waived. Such a motion shall not be in order after the House has disposed of a motion to proceed on a joint resolution addressing a particular submission. The previous question shall be considered as ordered on the motion to its adoption without intervening motion. The motion shall not be debatable. A motion to reconsider the vote by which the motion is disposed of shall not be in order.
@@ -79,7 +79,7 @@ status: "active"
     - **(H)** This subparagraph is enacted by Congress—
       - **(i)** as an exercise of the rulemaking power of the Senate and House of Representatives, respectively, and as such it is deemed a part of the rules of each House, respectively, but applicable only with respect to the procedure to be followed in that House in the case of a joint resolution, and it supersedes other rules only to the extent that it is inconsistent with such rules; and
       - **(ii)** with full recognition of the constitutional right of either House to change the rules (so far as relating to the procedure of that House) at any time, in the same manner, and to the same extent as in the case of any other rule of that House.
-- **(g)**
+- **(g)** Limitations.—
   - **(1)** The Secretary may not carry out more than 10 pilot programs concurrently.
   - **(2)**
     - **(A)** Subject to subparagraph (B), the Secretary may not expend more than $50,000,000 in any fiscal year from amounts under subsection (d).
@@ -88,50 +88,36 @@ status: "active"
       - **(ii)** the Secretary submits to the Committees on Veterans’ Affairs of the Senate and the House of Representatives a report setting forth the amount of the additional expenditure and a justification for the additional expenditure; and
       - **(iii)** the Chairmen of the Committees on Veterans’ Affairs of the Senate and the House of Representatives transmit to the Secretary a letter approving of the additional expenditure.
   - **(3)** The waiver provisions in subsection (f) shall not apply unless the Secretary, in accordance with the requirements in subsection (f), submits the first proposal for a pilot program not later than 18 months after the date of the enactment of the Caring for Our Veterans Act of 2018.
-  - **(4)** Notwithstanding section 502 of this title , decisions by the Secretary under this section shall, consistent with section 511 of this title , be final and conclusive and may not be reviewed by any other official or by any court, whether by an action in the nature of mandamus or otherwise.
+  - **(4)** Notwithstanding section 502 of this title, decisions by the Secretary under this section shall, consistent with section 511 of this title, be final and conclusive and may not be reviewed by any other official or by any court, whether by an action in the nature of mandamus or otherwise.
   - **(5)**
     - **(A)** If the Secretary determines that a pilot program is not improving the quality of care or producing cost savings, the Secretary shall—
       - **(i)** propose a modification to the pilot program in the interim report that shall also be considered a report under subsection (f)(2) and shall be subject to the terms and conditions of subsection (f)(2); or
       - **(ii)** terminate such pilot program not later than 30 days after submitting the interim report to Congress.
     - **(B)** If the Secretary terminates a pilot program under subparagraph (A)(ii), for purposes of subparagraphs (F) and (G) of subsection (f)(2), such interim report will also serve as the final report for that pilot program.
-- **(h)**
+- **(h)** Evaluation and Reporting Requirements.—
   - **(1)** The Secretary shall conduct an evaluation of each model tested, which shall include, at a minimum, an analysis of—
     - **(A)** the quality of care furnished under the model, including the measurement of patient-level outcomes and patient-centeredness criteria determined appropriate by the Secretary; and
     - **(B)** the changes in spending by reason of that model.
   - **(2)** The Secretary shall make the results of each evaluation under this subsection available to the public in a timely fashion and may establish requirements for other entities participating in the testing of models under this section to collect and report information that the Secretary determines is necessary to monitor and evaluate such models.
-- **(i)**
+- **(i)** Coordination and Advice.—
   - **(1)** The Secretary shall obtain advice from the Under Secretary for Health and the Special Medical Advisory Group established pursuant to section 7312 of this title in the development and implementation of any pilot program operated under this section.
   - **(2)** In carrying out the duties under this section, the Secretary shall consult representatives of relevant Federal agencies, and clinical and analytical experts with expertise in medicine and health care management. The Secretary shall use appropriate mechanisms to seek input from interested parties.
-- **(j)** Taking into account the evaluation under subsection (f), the Secretary may, through rulemaking, expand (including implementation on a nationwide basis) the duration and the scope of a model that is being tested under subsection (a) to the extent determined appropriate by the Secretary, if—
+- **(j)** Expansion of Successful Pilot Programs.— Taking into account the evaluation under subsection (f), the Secretary may, through rulemaking, expand (including implementation on a nationwide basis) the duration and the scope of a model that is being tested under subsection (a) to the extent determined appropriate by the Secretary, if—
   - **(1)** the Secretary determines that such expansion is expected to—
     - **(A)** reduce spending without reducing the quality of care; or
     - **(B)** improve the quality of patient care without increasing spending; and
   - **(2)** the Secretary determines that such expansion would not deny or limit the coverage or provision of benefits for individuals receiving benefits under this chapter.
 
-In General
-
-Duration
-
-Location
-
-Budget
-
-Notice
-
-Waiver of Authorities
-
 (aa) the procedure in that House shall be the same as if no joint resolution had been received from the other House; but
 
 (bb) the vote on passage shall be on the joint resolution of the other House.
 
-Limitations
-
-Evaluation and Reporting Requirements
-
-Coordination and Advice
-
-Expansion of Successful Pilot Programs
-
 ## Source Credit
 
 *(Added [Pub. L. 115–182, title I, § 152(a)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1432](https://www.govinfo.gov/link/statute/132/1432).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+References in Text The Social Security Act, referred to in subsec. (a)(6)(B)(ii), is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title XIX of the Act is classified generally to subchapter XIX (§ 1396 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables. The date of the enactment of the Caring for Our Veterans Act of 2018, referred to in subsec. (g)(3), is the date of enactment of Pub. L. 115–182, which was approved June 6, 2018.

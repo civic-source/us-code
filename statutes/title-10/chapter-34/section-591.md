@@ -3,9 +3,9 @@ title: "Section 591 - Reference to chapters 1205 and 1207"
 usc_title: 10
 usc_section: "591"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 591"
-generated_at: "2026-11-23T21:25:32.290Z"
+generated_at: "2026-12-06T16:15:50.510Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Provisions of law relating to appointments of reserve officers other than warran
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title XVI, § 1662(d)(3)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2991](https://www.govinfo.gov/link/statute/108/2991).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior sections 591 to 594, 595, and 596 were renumbered sections 12201 to 12204, 12208, and 12205 of this title, respectively. Another prior section 596, act Aug. 10, 1956, ch. 1041, 70A Stat. 25, related to promotion of officers in the Reserve components, prior to repeal by Pub. L. 85–861, § 36B(2), Sept. 2, 1958, 72 Stat. 1570. Prior sections 596a, 596b, 597 to 599, 600, and 600a were renumbered sections 12206, 12207, 12241 to 12243, 12209, and 12210 of this title, respectively.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as a note under section 10001 of this title.

@@ -3,25 +3,30 @@ title: "Section 8412 - Authorization of appropriations"
 usc_title: 22
 usc_section: "8412"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8412"
-generated_at: "2026-11-23T21:25:58.738Z"
+generated_at: "2026-12-06T16:16:14.381Z"
 status: "active"
 ---
 
 # § 8412. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated to the President, for the purposes of providing assistance to Pakistan under this subchapter and to provide assistance to Pakistan under the Foreign Assistance Act of 1961 ( 22 U.S.C. 2151 et seq.), up to $1,500,000,000 for each of the fiscal years 2010 through 2014.
-- **(b)**
-  - **(1)** Of the amounts appropriated in each fiscal year pursuant to the authorization of appropriations in subsection (a)—
-    - **(A)** none of the amounts appropriated for assistance to Pakistan may be made available after the date that is 60 days after October 15, 2009 , unless the Pakistan Assistance Strategy Report has been submitted to the appropriate congressional committees pursuant to section 8441(a) of this title ; and
+- **(a)** In general There are authorized to be appropriated to the President, for the purposes of providing assistance to Pakistan under this subchapter and to provide assistance to Pakistan under the Foreign Assistance Act of 1961 (22 U.S.C. 2151 et seq.), up to $1,500,000,000 for each of the fiscal years 2010 through 2014.
+- **(b)** Availability of funds
+  - **(1)** In general Of the amounts appropriated in each fiscal year pursuant to the authorization of appropriations in subsection (a)—
+    - **(A)** none of the amounts appropriated for assistance to Pakistan may be made available after the date that is 60 days after October 15, 2009, unless the Pakistan Assistance Strategy Report has been submitted to the appropriate congressional committees pursuant to section 8441(a) of this title; and
     - **(B)** not more than $750,000,000 may be made available for assistance to Pakistan unless the President’s Special Representative to Afghanistan and Pakistan submits to the appropriate congressional committees during such fiscal year—
       - **(i)** a certification that assistance provided to Pakistan under this subchapter or the Foreign Assistance Act of 1961 to date has made or is making reasonable progress toward achieving the principal objectives of United States assistance to Pakistan contained in the Pakistan Assistance Strategy Report; and
       - **(ii)** a memorandum explaining the reasons justifying the certification described in clause (i).
-  - **(2)** In the event of a vacancy in, or the termination of, the position of the President’s Special Representative to Afghanistan and Pakistan, the certification and memorandum described under paragraph (1)(B) may be made by the Secretary of State.
-- **(c)** The Secretary of State may waive the limitations in subsection (b) if the Secretary determines, and certifies to the appropriate congressional committees, that it is in the national security interests of the United States to do so.
-- **(d)** It is the sense of Congress that, subject to an improving political and economic climate in Pakistan, there should be authorized to be appropriated up to $1,500,000,000 for each of the fiscal years 2015 through 2019 for the purpose of providing assistance to Pakistan under the Foreign Assistance Act of 1961 [ 22 U.S.C. 2151 et seq.].
+  - **(2)** Maker of certification In the event of a vacancy in, or the termination of, the position of the President’s Special Representative to Afghanistan and Pakistan, the certification and memorandum described under paragraph (1)(B) may be made by the Secretary of State.
+- **(c)** Waiver The Secretary of State may waive the limitations in subsection (b) if the Secretary determines, and certifies to the appropriate congressional committees, that it is in the national security interests of the United States to do so.
+- **(d)** Sense of Congress on foreign assistance funds It is the sense of Congress that, subject to an improving political and economic climate in Pakistan, there should be authorized to be appropriated up to $1,500,000,000 for each of the fiscal years 2015 through 2019 for the purpose of providing assistance to Pakistan under the Foreign Assistance Act of 1961 [22 U.S.C. 2151 et seq.].
 
 ## Source Credit
 
 *([Pub. L. 111–73, title I, § 102](https://www.govinfo.gov/link/plaw/111/public/73), Oct. 15, 2009, [123 Stat. 2068](https://www.govinfo.gov/link/statute/123/2068).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Foreign Assistance Act of 1961, referred to in subsecs. (a), (b)(1)(B)(i), and (d), is Pub. L. 87–195, Sept. 4, 1961, 75 Stat. 424, which is classified principally to chapter 32 (§ 2151 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2151 of this title and Tables.

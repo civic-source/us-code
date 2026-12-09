@@ -3,20 +3,20 @@ title: "Section 15901 - State capacity building grant program"
 usc_title: 40
 usc_section: "15901"
 chapter: 159
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 15901"
-generated_at: "2026-11-23T21:26:14.978Z"
+generated_at: "2026-12-06T16:16:32.347Z"
 status: "active"
 ---
 
 # § 15901. State capacity building grant program
 
-- **(a)** In this section:
-  - **(1)** The term “Commission State” means a State that contains 1 or more eligible counties.
-  - **(2)** The term “eligible county” means a county described in subchapter II of chapter 157.
-  - **(3)** The term “program” means a State capacity building grant program established by a Commission under subsection (b).
-- **(b)** Each Commission shall establish a State capacity building grant program to provide grants to Commission States in the area served by the Commission for the purposes described in subsection (c).
-- **(c)** The purposes of a program are to support the efforts of the Commission—
+- **(a)** Definitions.— In this section:
+  - **(1)** Commission state.— The term “Commission State” means a State that contains 1 or more eligible counties.
+  - **(2)** Eligible county.— The term “eligible county” means a county described in subchapter II of chapter 157.
+  - **(3)** Program.— The term “program” means a State capacity building grant program established by a Commission under subsection (b).
+- **(b)** Establishment.— Each Commission shall establish a State capacity building grant program to provide grants to Commission States in the area served by the Commission for the purposes described in subsection (c).
+- **(c)** Purposes.— The purposes of a program are to support the efforts of the Commission—
   - **(1)** to better support business retention and expansion in eligible counties;
   - **(2)** to create programs to encourage job creation and workforce development in eligible counties, including projects and activities, in coordination with other relevant Federal agencies, to strengthen the water sector workforce and facilitate the sharing of best practices;
   - **(3)** to partner with universities in distressed counties (as designated under section 15702(a)(1))—
@@ -29,65 +29,32 @@ status: "active"
   - **(7)** to promote workforce development in eligible counties to support resilient infrastructure projects;
   - **(8)** to develop initiatives to increase the effectiveness of local development districts in eligible counties; and
   - **(9)** to implement new or innovative economic development practices that will better position eligible counties to compete in the global economy.
-- **(d)**
-  - **(1)** Funds from a grant under a program may be used to support a project, program, or related expense of the Commission State in an eligible county.
-  - **(2)** Funds from a grant under a program shall not be used for—
+- **(d)** Use of Funds.—
+  - **(1)** In general.— Funds from a grant under a program may be used to support a project, program, or related expense of the Commission State in an eligible county.
+  - **(2)** Limitation.— Funds from a grant under a program shall not be used for—
     - **(A)** the purchase of furniture, fixtures, or equipment;
     - **(B)** the compensation of—
       - **(i)** any State member of the Commission (as described in section 15301(b)(1)(B)); or
       - **(ii)** any State alternate member of the Commission (as described in section 15301(b)(2)(B)); or
     - **(C)** the cost of supplanting existing State programs.
-- **(e)**
-  - **(1)** For each fiscal year, before providing a grant under a program, each Commission State shall provide to the Commission an annual work plan that includes the proposed use of the grant.
-  - **(2)** No grant under a program shall be provided to a Commission State unless the Commission has approved the annual work plan of the State.
-- **(f)**
-  - **(1)** The amount of a grant provided to a Commission State under a program for a fiscal year shall be based on the proportion that—
+- **(e)** Annual Work Plan.—
+  - **(1)** In general.— For each fiscal year, before providing a grant under a program, each Commission State shall provide to the Commission an annual work plan that includes the proposed use of the grant.
+  - **(2)** Approval.— No grant under a program shall be provided to a Commission State unless the Commission has approved the annual work plan of the State.
+- **(f)** Amount of Grant.—
+  - **(1)** In general.— The amount of a grant provided to a Commission State under a program for a fiscal year shall be based on the proportion that—
     - **(A)** the amount paid by the Commission State (including any amounts paid on behalf of the Commission State by a nonprofit organization) for administrative expenses for the applicable fiscal year (as determined under section 15304(c)); bears to
     - **(B)** the amount paid by all Commission States served by the Commission (including any amounts paid on behalf of a Commission State by a nonprofit organization) for administrative expenses for that fiscal year (as determined under that section).
-  - **(2)** To be eligible to receive a grant under a program for a fiscal year, a Commission State (or a nonprofit organization on behalf of the Commission State) shall pay the amount of administrative expenses of the Commission State for the applicable fiscal year (as determined under section 15304(c)).
-  - **(3)** For each fiscal year, a grant provided under a program shall be approved and made available as part of the approval of the annual budget of the Commission.
-- **(g)** Funds from a grant under a program shall be available only during the fiscal year for which the grant is provided.
-- **(h)** Each fiscal year, each Commission State shall submit to the relevant Commission and make publicly available a report that describes the use of the grant funds and the impact of the program in the Commission State.
-- **(i)** With respect to the Northern Border Regional Commission, the program shall be a continuation of the program under section 6304(c) of the Agriculture Improvement Act of 2018 ( 40 U.S.C. 15501 note; Public Law 115–334 ) (as in effect on the day before the date of enactment of this section).
-
-Definitions
-
-Commission state
-
-Eligible county
-
-Program
-
-Establishment
-
-Purposes
-
-Use of Funds.—
-
-In general
-
-Limitation
-
-Annual Work Plan.—
-
-In general
-
-Approval
-
-Amount of Grant.—
-
-In general
-
-Requirement
-
-Approval
-
-Grant Availability
-
-Report
-
-Continuation of Program Authority for Northern Border Regional Commission
+  - **(2)** Requirement.— To be eligible to receive a grant under a program for a fiscal year, a Commission State (or a nonprofit organization on behalf of the Commission State) shall pay the amount of administrative expenses of the Commission State for the applicable fiscal year (as determined under section 15304(c)).
+  - **(3)** Approval.— For each fiscal year, a grant provided under a program shall be approved and made available as part of the approval of the annual budget of the Commission.
+- **(g)** Grant Availability.— Funds from a grant under a program shall be available only during the fiscal year for which the grant is provided.
+- **(h)** Report.— Each fiscal year, each Commission State shall submit to the relevant Commission and make publicly available a report that describes the use of the grant funds and the impact of the program in the Commission State.
+- **(i)** Continuation of Program Authority for Northern Border Regional Commission.— With respect to the Northern Border Regional Commission, the program shall be a continuation of the program under section 6304(c) of the Agriculture Improvement Act of 2018 (40 U.S.C. 15501 note; Public Law 115–334) (as in effect on the day before the date of enactment of this section).
 
 ## Source Credit
 
 *(Added [Pub. L. 118–272, div. B, title II, § 2248(a)](https://www.govinfo.gov/link/plaw/118/public/272), Jan. 4, 2025, [138 Stat. 3205](https://www.govinfo.gov/link/statute/138/3205).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (i), is the date of enactment of Pub. L. 118–272, which was approved Jan. 4, 2025.

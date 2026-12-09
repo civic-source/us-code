@@ -1,13 +1,17 @@
 ---
-title: "Section 411a - Repealed. Pub. L. 101–624, title XXV, § 2514(d) , Nov. 28, 1990 , 104 Stat. 4075"
+title: "Section 411a - Repealed. Pub. L. 101–624, title XXV, § 2514(d), Nov. 28, 1990, 104 Stat. 4075"
 usc_title: 7
 usc_section: "411a"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 411a"
-generated_at: "2026-11-23T21:25:27.956Z"
+generated_at: "2026-12-06T16:15:45.948Z"
 status: "repealed"
 ---
 
-# § 411a. Repealed. Pub. L. 101–624, title XXV, § 2514(d) , Nov. 28, 1990 , 104 Stat. 4075
+# § 411a. Repealed. Pub. L. 101–624, title XXV, § 2514(d), Nov. 28, 1990, 104 Stat. 4075
 
+
+## Notes
+
+Section, acts Mar. 4, 1909, ch. 301, 35 Stat. 1053; Mar. 4, 1917, ch. 179, 39 Stat. 1157, related to contents, issuance, and approval by Secretary of Agriculture of monthly crop report.

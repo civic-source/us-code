@@ -3,9 +3,9 @@ title: "Section 792 - Harboring or concealing persons"
 usc_title: 18
 usc_section: "792"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 792"
-generated_at: "2026-11-23T21:25:43.992Z"
+generated_at: "2026-12-06T16:16:04.718Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever harbors or conceals any person who he knows, or has reasonable grounds t
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 736](https://www.govinfo.gov/link/statute/62/736); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 35 of title 50, U.S.C., 1940 ed., War and National Defense (June 15, 1917, ch. 30, title I, § 5, 40 Stat. 219; Mar. 28, 1940, ch. 72, § 2, 54 Stat. 79). Similar harboring and concealing language was added to section 2388 of this title. Mandatory punishment provision was rephrased in the alternative.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.
+Statutory Notes and Related Subsidiaries
+Indictment for Violating This Section and Sections 793, 794; Limitation Period Act Sept. 23, 1950, ch. 1024, § 19, 64 Stat. 1005, provided that an indictment for any violation of this section and sections 793 and 794 of this title, other than a violation constituting a capital offense, may be found at any time within ten years next after such violation shall have been committed, but that such section 19 shall not authorize prosecution, trial, or punishment for any offense “now” barred by the provisions of existing law.

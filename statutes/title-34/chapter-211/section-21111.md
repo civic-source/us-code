@@ -3,17 +3,17 @@ title: "Section 21111 - Establishment of National Strategy for Child Exploitatio
 usc_title: 34
 usc_section: "21111"
 chapter: 211
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 21111"
-generated_at: "2026-11-23T21:26:09.807Z"
+generated_at: "2026-12-06T16:16:26.477Z"
 status: "active"
 ---
 
 # § 21111. Establishment of National Strategy for Child Exploitation Prevention and Interdiction
 
-- **(a)** The Attorney General of the United States shall create and implement a National Strategy for Child Exploitation Prevention and Interdiction.
-- **(b)** Not later than 1 year after October 13, 2008 , and on February 1 of every fourth year thereafter, the Attorney General shall submit to Congress the National Strategy established under subsection (a).
-- **(c)** The National Strategy established under subsection (a) shall include the following:
+- **(a)** In general The Attorney General of the United States shall create and implement a National Strategy for Child Exploitation Prevention and Interdiction.
+- **(b)** Timing Not later than 1 year after October 13, 2008, and on February 1 of every fourth year thereafter, the Attorney General shall submit to Congress the National Strategy established under subsection (a).
+- **(c)** Required contents of National Strategy The National Strategy established under subsection (a) shall include the following:
   - **(1)** An analysis of current trends, challenges, and the overall magnitude of the threat of child exploitation.
   - **(2)** An analysis of future trends and challenges, including new technologies, that will impact the efforts to combat child exploitation.
   - **(3)** Goals and strategic solutions to prevent and interdict child exploitation, including—
@@ -52,9 +52,9 @@ status: "active"
     - **(A)** the number of foreign and domestic suspects observed engaging in accessing and sharing child pornography;
     - **(B)** the number of tips or other statistical data from the CyberTipline of the National Center for Missing and Exploited Children and other data indicating the magnitude of child pornography trafficking; and
     - **(C)** any other statistical data indicating the type, nature, and extent of child exploitation crime in the United States and abroad.
-- **(d)**
-  - **(1)** The Attorney General shall designate a senior official at the Department of Justice with experience in investigating or prosecuting child exploitation cases as the National Coordinator for Child Exploitation Prevention and Interdiction who shall be responsible for coordinating the development of the National Strategy established under subsection (a). The National Coordinator for Child Exploitation Prevention and Interdiction shall be a position in the Senior Executive Service.
-  - **(2)** The duties of the official designated under paragraph (1) shall include—
+- **(d)** Appointment of high-level official
+  - **(1)** In general The Attorney General shall designate a senior official at the Department of Justice with experience in investigating or prosecuting child exploitation cases as the National Coordinator for Child Exploitation Prevention and Interdiction who shall be responsible for coordinating the development of the National Strategy established under subsection (a). The National Coordinator for Child Exploitation Prevention and Interdiction shall be a position in the Senior Executive Service.
+  - **(2)** Duties The duties of the official designated under paragraph (1) shall include—
     - **(A)** acting as a liaison with all Federal agencies regarding the development of the National Strategy;
     - **(B)** working to ensure that there is proper coordination among agencies in developing the National Strategy;
     - **(C)** being knowledgeable about budget priorities and familiar with all efforts within the Department of Justice and the FBI related to child exploitation prevention and interdiction; and
@@ -63,3 +63,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 110–401, title I, § 101](https://www.govinfo.gov/link/plaw/110/public/401), Oct. 13, 2008, [122 Stat. 4230](https://www.govinfo.gov/link/statute/122/4230); [Pub. L. 112–206, § 6](https://www.govinfo.gov/link/plaw/112/public/206), Dec. 7, 2012, [126 Stat. 1493](https://www.govinfo.gov/link/statute/126/1493); [Pub. L. 119–60, div. H, title LXXXII, § 8202(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1840](https://www.govinfo.gov/link/statute/139/1840).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 17611 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Amendments 2025—Subsec. (b). Pub. L. 119–60, § 8202(a)(1), substituted “every fourth year” for “every second year”. Subsec. (c). Pub. L. 119–60, § 8202(a)(2), added subsec. (c) and struck out former subsec. (c), which set out the required contents of the National Strategy established under subsec. (a). 2012—Subsec. (d)(1). Pub. L. 112–206 substituted “with experience in investigating or prosecuting child exploitation cases as the National Coordinator for Child Exploitation Prevention and Interdiction who shall be responsible” for “to be responsible” and inserted at end “The National Coordinator for Child Exploitation Prevention and Interdiction shall be a position in the Senior Executive Service.”

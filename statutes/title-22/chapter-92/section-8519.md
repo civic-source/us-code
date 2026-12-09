@@ -3,21 +3,29 @@ title: "Section 8519 - Reports on certain activities of foreign export credit ag
 usc_title: 22
 usc_section: "8519"
 chapter: 92
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 8519"
-generated_at: "2026-11-23T21:25:58.743Z"
+generated_at: "2026-12-06T16:16:14.389Z"
 status: "active"
 ---
 
 # § 8519. Reports on certain activities of foreign export credit agencies and of the Export-Import Bank of the United States
 
-- **(a)**
-  - **(1)** Not later than 90 days after July 1, 2010 , the President shall submit to the appropriate congressional committees a report on any activity of an export credit agency of a foreign country that is an activity comparable to an activity described in subsection (a) or (b) of section 5 of the Iran Sanctions Act of 1996, as amended by section 102 of this Act.
-  - **(2)** The President shall update the report required by paragraph (1) as new information becomes available with respect to the activities of export credit agencies of foreign countries.
-- **(b)** Not later than 30 days (or, in extraordinary circumstances, not later than 15 days) before the Export-Import Bank of the United States approves cofinancing (including loans, guarantees, other credits, insurance, and reinsurance) in which an export credit agency of a foreign country identified in the report required by subsection (a) will participate, the President shall submit to the appropriate congressional committees a report identifying—
+- **(a)** Report on certain activities of export credit agencies of foreign countries
+  - **(1)** In general Not later than 90 days after July 1, 2010, the President shall submit to the appropriate congressional committees a report on any activity of an export credit agency of a foreign country that is an activity comparable to an activity described in subsection (a) or (b) of section 5 of the Iran Sanctions Act of 1996, as amended by section 102 of this Act.
+  - **(2)** Updates The President shall update the report required by paragraph (1) as new information becomes available with respect to the activities of export credit agencies of foreign countries.
+- **(b)** Report on certain financing by the Export-Import Bank of the United States Not later than 30 days (or, in extraordinary circumstances, not later than 15 days) before the Export-Import Bank of the United States approves cofinancing (including loans, guarantees, other credits, insurance, and reinsurance) in which an export credit agency of a foreign country identified in the report required by subsection (a) will participate, the President shall submit to the appropriate congressional committees a report identifying—
   - **(1)** the export credit agency of the foreign country; and
   - **(2)** the beneficiaries of the financing.
 
 ## Source Credit
 
 *([Pub. L. 111–195, title I, § 111](https://www.govinfo.gov/link/plaw/111/public/195), July 1, 2010, [124 Stat. 1339](https://www.govinfo.gov/link/statute/124/1339).)*
+
+## Notes
+
+Termination of Section For termination of section, see section 8551(a) of this title.
+Editorial Notes
+References in Text Section 5 of the Iran Sanctions Act of 1996, as amended by section 102 of this Act, referred to in subsec. (a)(1), is section 5 of Pub. L. 104–172, as amended by section 102 of Pub. L. 111–195, which is set out as a note under section 1701 of Title 50, War and National Defense.
+Executive Documents
+Delegation of Functions For delegation of functions of President under this section, see Memorandum of President of the United States, Sept. 23, 2010, 75 F.R. 67025, set out as a note under section 8501 of this title.

@@ -3,9 +3,9 @@ title: "Section 4509 - Fellowship conditions"
 usc_title: 20
 usc_section: "4509"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 4509"
-generated_at: "2026-11-23T21:25:47.454Z"
+generated_at: "2026-12-06T16:16:03.785Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 99–500, § 101(b) [title VIII, § 810]](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–39](https://www.govinfo.gov/link/statute/100/1783), 1783–79, and [Pub. L. 99–591, § 101(b) [title VIII, § 810]](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–39](https://www.govinfo.gov/link/statute/100/3341), 3341–79.)*
+*([Pub. L. 99–500, § 101(b) \[title VIII, § 810\]](https://www.govinfo.gov/link/plaw/99/public/500), Oct. 18, 1986, [100 Stat. 1783–39](https://www.govinfo.gov/link/statute/100/1783), 1783–79, and [Pub. L. 99–591, § 101(b) \[title VIII, § 810\]](https://www.govinfo.gov/link/plaw/99/public/591), Oct. 30, 1986, [100 Stat. 3341–39](https://www.govinfo.gov/link/statute/100/3341), 3341–79.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 99–591 is a corrected version of Pub. L. 99–500.

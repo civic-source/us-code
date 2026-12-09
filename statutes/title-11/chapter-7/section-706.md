@@ -3,9 +3,9 @@ title: "Section 706 - Conversion"
 usc_title: 11
 usc_section: "706"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 706"
-generated_at: "2026-11-23T21:25:34.934Z"
+generated_at: "2026-12-06T16:15:54.095Z"
 status: "active"
 ---
 
@@ -19,3 +19,15 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2606](https://www.govinfo.gov/link/statute/92/2606); [Pub. L. 99–554, title II, § 257(q)](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3115](https://www.govinfo.gov/link/statute/100/3115); [Pub. L. 103–394, title V, § 501(d)(22)](https://www.govinfo.gov/link/plaw/103/public/394), Oct. 22, 1994, [108 Stat. 4146](https://www.govinfo.gov/link/statute/108/4146); [Pub. L. 109–8, title I, § 101](https://www.govinfo.gov/link/plaw/109/public/8), Apr. 20, 2005, [119 Stat. 27](https://www.govinfo.gov/link/statute/119/27).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 706(a) of the House amendment adopts a provision contained in the Senate amendment indicating that a waiver of the right to convert a case under section 706(a) is unenforceable. The explicit reference in title 11 forbidding the waiver of certain rights is not intended to imply that other rights, such as the right to file a voluntary bankruptcy case under section 301, may be waived. Section 706 of the House amendment adopts a similar provision contained in H.R. 8200 as passed by the House. Competing proposals contained in section 706(c) and section 706(d) of the Senate amendment are rejected.
+senate report no. 95–989 Subsection (a) of this section gives the debtor the one-time absolute right of conversion of a liquidation case to a reorganization or individual repayment plan case. If the case has already once been converted from chapter 11 or 13 to chapter 7, then the debtor does not have that right. The policy of the provision is that the debtor should always be given the opportunity to repay his debts, and a waiver of the right to convert a case is unenforceable. Subsection (b) permits the court, on request of a party in interest and after notice and a hearing, to convert the case to chapter 11 at any time. The decision whether to convert is left in the sound discretion of the court, based on what will most inure to the benefit of all parties in interest. Subsection (c) is part of the prohibition against involuntary chapter 13 cases, and prohibits the court from converting a case to chapter 13 without the debtor’s consent. Subsection (d) reinforces section 109 by prohibiting conversion to a chapter unless the debtor is eligible to be a debtor under that chapter.
+Editorial Notes
+Amendments 2005—Subsec. (c). Pub. L. 109–8 inserted “or consents to” after “requests”. 1994—Subsec. (a). Pub. L. 103–394 substituted “1208, or 1307” for “1307, or 1208”. 1986—Subsec. (a). Pub. L. 99–554, § 257(q)(1), inserted references to chapter 12 and section 1208 of this title. Subsec. (c). Pub. L. 99–554, § 257(q)(2), inserted reference to chapter 12.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–8 effective 180 days after Apr. 20, 2005, and not applicable with respect to cases commenced under this title before such effective date, except as otherwise provided, see section 1501 of Pub. L. 109–8, set out as a note under section 101 of this title.
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–394 effective Oct. 22, 1994, and not applicable with respect to cases commenced under this title before Oct. 22, 1994, see section 702 of Pub. L. 103–394, set out as a note under section 101 of this title.
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–554 effective 30 days after Oct. 27, 1986, but not applicable to cases commenced under this title before that date, see section 302(a), (c)(1) of Pub. L. 99–554, set out as a note under section 581 of Title 28, Judiciary and Judicial Procedure.

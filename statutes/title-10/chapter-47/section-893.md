@@ -3,9 +3,9 @@ title: "Section 893 - Art. 93. Cruelty and maltreatment"
 usc_title: 10
 usc_section: "893"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 893"
-generated_at: "2026-11-23T21:25:32.347Z"
+generated_at: "2026-12-06T16:15:50.640Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Any person subject to this chapter who is guilty of cruelty toward, or oppressio
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 893 | 50:687. | May 5, 1950, ch. 169, § 1 (Art. 93), 64 Stat. 136 . |
+| 893 | 50:687. | May 5, 1950, ch. 169, § 1 (Art. 93), 64 Stat. 136. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ May 5, 1950, ch. 169, § 1
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 68.)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 893 50:687. May 5, 1950, ch. 169, § 1 (Art. 93), 64 Stat. 136.

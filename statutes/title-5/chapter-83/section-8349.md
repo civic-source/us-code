@@ -3,9 +3,9 @@ title: "Section 8349 - Offset relating to certain benefits under the Social Secu
 usc_title: 5
 usc_section: "8349"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8349"
-generated_at: "2026-11-23T21:25:23.408Z"
+generated_at: "2026-12-06T16:15:41.392Z"
 status: "active"
 ---
 
@@ -21,13 +21,13 @@ status: "active"
       - **(i)** Subject to clause (ii) and subparagraphs (B) and (C), the amount of a reduction under this subsection shall be equal to the difference between—
         - **(I)** the old-age insurance benefit which would be payable to the individual for the month referred to in paragraph (2); and
         - **(II)** the old-age insurance benefit which would be so payable, excluding all wages derived from Federal service of the individual, and assuming the individual were fully insured (as defined by section 214(a) of the Social Security Act).
-      - **(ii)** For purposes of this subsection, the amount of a benefit referred to in subclause (I) or (II) of clause (i) shall be determined without regard to subsections (b) through ( l ) of section 203 of the Social Security Act, and without regard to the requirement that an application for such benefit be filed.
+      - **(ii)** For purposes of this subsection, the amount of a benefit referred to in subclause (I) or (II) of clause (i) shall be determined without regard to subsections (b) through (l) of section 203 of the Social Security Act, and without regard to the requirement that an application for such benefit be filed.
     - **(B)** A reduction under this subsection—
       - **(i)** may not exceed an amount equal to the product of—
-        - **(I)** the old-age insurance benefit to which the individual is entitled (or would on proper application be entitled) for the month referred to in paragraph (2), determined without regard to subsections (b) through ( l ) of section 203 of the Social Security Act; and
+        - **(I)** the old-age insurance benefit to which the individual is entitled (or would on proper application be entitled) for the month referred to in paragraph (2), determined without regard to subsections (b) through (l) of section 203 of the Social Security Act; and
         - **(II)** a fraction, as determined under section 8421(b)(3) with respect to the individual, except that the reference to “service” in subparagraph (A) of such section shall be considered to mean Federal service; and
       - **(ii)** may not cause the annuity payment for an individual to be reduced below zero.
-    - **(C)** An amount computed under subclause (I) or (II) of subparagraph (A)(i), or under subparagraph (B)(i)(I), for purposes of determining the amount of a reduction under this subsection shall be adjusted under section 8340 of this title .
+    - **(C)** An amount computed under subclause (I) or (II) of subparagraph (A)(i), or under subparagraph (B)(i)(I), for purposes of determining the amount of a reduction under this subsection shall be adjusted under section 8340 of this title.
   - **(4)** A reduction under this subsection applies with respect to the annuity otherwise payable to such individual under this subchapter (other than under section 8337) for the month involved—
     - **(A)** based on service of such individual; and
     - **(B)** without regard to section 8345(j), if otherwise applicable.
@@ -36,6 +36,9 @@ status: "active"
   - **(1)** Notwithstanding any other provision of this subchapter—
     - **(A)** a disability annuity to which an individual described in section 8402(b)(2) is entitled under this subchapter, and
     - **(B)** a survivor annuity to which a person is entitled under this subchapter based on the service of an individual described in section 8402(b)(2),
+
+    shall be subject to reduction under this subsection if that individual or person is also entitled (or would on proper application also be entitled) to any similar benefits under title II of the Social Security Act based on the wages and self-employment income of such individual described in section 8402(b)(2).
+
   - **(2)**
     - **(A)** Subject to subparagraph (B), reductions under this subsection shall be made in a manner consistent with the manner in which reductions under subsection (a) are computed and otherwise made.
     - **(B)** Reductions under this subsection shall be discontinued if, or for so long as, entitlement to the similar benefits under title II of the Social Security Act (as referred to in paragraph (1)) is terminated (or, in the case of an individual who has not made proper application therefor, would be terminated).
@@ -44,10 +47,20 @@ status: "active"
 - **(c)** For the purpose of this section, the term “Federal service” means service which is employment for the purposes of title II of the Social Security Act and chapter 21 of the Internal Revenue Code of 1986 by reason of the amendments made by section 101 of the Social Security Amendments of 1983.
 - **(d)** In administering subsections (a) through (c)—
   - **(1)** the terms “an individual under section 8402(b)(2)” and “an individual described in section 8402(b)(2)” shall each be considered to include any individual—
-    - **(A)** who is subject to this subchapter as a result of any provision of law described in section 8347( o ), and
-    - **(B)** whose employment (as described in section 8347( o )) is also employment for purposes of title II of the Social Security Act and chapter 21 of the Internal Revenue Code of 1986; and
-  - **(2)** the term “Federal service”, as applied with respect to any individual to whom this section applies as a result of paragraph (1), means any employment referred to in paragraph (1)(B) performed after December 31, 1983 .
+    - **(A)** who is subject to this subchapter as a result of any provision of law described in section 8347(o), and
+    - **(B)** whose employment (as described in section 8347(o)) is also employment for purposes of title II of the Social Security Act and chapter 21 of the Internal Revenue Code of 1986; and
+  - **(2)** the term “Federal service”, as applied with respect to any individual to whom this section applies as a result of paragraph (1), means any employment referred to in paragraph (1)(B) performed after December 31, 1983.
 
 ## Source Credit
 
 *(Added [Pub. L. 99–335, title II, § 201(b)(1)](https://www.govinfo.gov/link/plaw/99/public/335), June 6, 1986, [100 Stat. 589](https://www.govinfo.gov/link/statute/100/589); amended [Pub. L. 99–514, § 2](https://www.govinfo.gov/link/plaw/99/public/514), Oct. 22, 1986, [100 Stat. 2095](https://www.govinfo.gov/link/statute/100/2095); [Pub. L. 100–238, title I, § 108(b)(2)](https://www.govinfo.gov/link/plaw/100/public/238), Jan. 8, 1988, [101 Stat. 1748](https://www.govinfo.gov/link/statute/101/1748).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Social Security Act, referred to in text, is act Aug. 14, 1935, ch. 531, 49 Stat. 620. Title II of the Social Security Act is classified generally to subchapter II (§ 401 et seq.) of chapter 7 of Title 42, The Public Health and Welfare. Sections 203, 214, 215, and 224 of the Social Security Act are classified to sections 403, 414, 415, and 424a, respectively, of Title 42. For complete classification of this Act to the Code, see section 1305 of Title 42 and Tables. Chapter 21 of the Internal Revenue Code of 1986, referred to in subsecs. (c) and (d)(1)(B), is classified to chapter 21 (§ 3101 et seq.) of Title 26, Internal Revenue Code. Section 101 of the Social Security Amendments of 1983 [Pub. L. 98–21], referred to in subsec. (c), amended section 3121 of Title 26 and sections 409 and 410 of Title 42, The Public Health and Welfare, and enacted provisions set out as notes under section 3121 of Title 26 and section 410 of Title 42.
+Amendments 1988—Subsec. (d). Pub. L. 100–238 added subsec. (d). 1986—Subsec. (c). Pub. L. 99–514 substituted “Internal Revenue Code of 1986” for “Internal Revenue Code of 1954”.
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–238 effective Jan. 1, 1987, see section 108(b)(3) of Pub. L. 100–238, set out as a note under section 8334 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1987, see section 702(a) of Pub. L. 99–335, set out as a note under section 8401 of this title.
+Offsets To Prevent Full Double Coverage for Employees of Park Police and Secret Service For provisions relating to offsets for prevention of full double coverage for employees of Park Police and Secret Service, see section 103(e) of Pub. L. 100–238, set out as a note under section 8334 of this title.

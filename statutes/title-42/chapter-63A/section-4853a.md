@@ -3,17 +3,22 @@ title: "Section 4853a - Coordination between Environmental Protection Agency and
 usc_title: 42
 usc_section: "4853a"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4853a"
-generated_at: "2026-11-23T21:26:32.696Z"
+generated_at: "2026-12-06T16:16:45.101Z"
 status: "active"
 ---
 
 # § 4853a. Coordination between Environmental Protection Agency and Department of Labor
 
-The Secretary of Labor, in promulgating regulations under section 4853 of this title , shall consult and coordinate with the Administrator of the Environmental Protection Agency for the purpose of achieving the maximum enforcement of title IV of the Toxic Substances Control Act [ 15 U.S.C. 2681 et seq.] and the Occupational Safety and Health Act of 1970 [ 29 U.S.C. 651 et seq.] while imposing the least burdens of duplicative requirements on those subject to such title and Act and for other purposes.
+The Secretary of Labor, in promulgating regulations under section 4853 of this title, shall consult and coordinate with the Administrator of the Environmental Protection Agency for the purpose of achieving the maximum enforcement of title IV of the Toxic Substances Control Act [15 U.S.C. 2681 et seq.] and the Occupational Safety and Health Act of 1970 [29 U.S.C. 651 et seq.] while imposing the least burdens of duplicative requirements on those subject to such title and Act and for other purposes.
 
 
 ## Source Credit
 
 *([Pub. L. 102–550, title X, § 1032](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3924](https://www.govinfo.gov/link/statute/106/3924).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Toxic Substances Control Act, referred to in text, is Pub. L. 94–469, Oct. 11, 1976, 90 Stat. 2003. Title IV of the Act is classified generally to subchapter IV (§ 2681 et seq.) of chapter 53 of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 2601 of Title 15 and Tables. The Occupational Safety and Health Act of 1970, referred to in text, is Pub. L. 91–596, Dec. 29, 1970, 84 Stat. 1590, which is classified principally to chapter 15 (§ 651 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see Short Title note set out under section 651 of Title 29 and Tables.

@@ -3,9 +3,9 @@ title: "Section 3226a - Re-enrollment in alternative school by high-school dropo
 usc_title: 29
 usc_section: "3226a"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 3226a"
-generated_at: "2026-11-23T21:26:02.349Z"
+generated_at: "2026-12-06T16:16:17.904Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ For program year 2010 and each program year thereafter, the YouthBuild program m
 ## Source Credit
 
 *([Pub. L. 111–117, div. D, title I](https://www.govinfo.gov/link/plaw/111/public/117), (2)(E), Dec. 16, 2009, [123 Stat. 3227](https://www.govinfo.gov/link/statute/123/3227).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Department of Labor Appropriations Act, 2010, and also as part of the Departments of Labor, Health and Human Services, and Education, and Related Agencies Appropriations Act, 2010, and the Consolidated Appropriations Act, 2010, and not as part of title I of the Workforce Innovation and Opportunity Act which comprises this subchapter. Section was formerly classified to section 2918b of this title.

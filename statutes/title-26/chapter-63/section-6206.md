@@ -3,9 +3,9 @@ title: "Section 6206 - Special rules applicable to excessive claims under certai
 usc_title: 26
 usc_section: "6206"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6206"
-generated_at: "2026-11-23T21:26:06.829Z"
+generated_at: "2026-12-06T16:16:23.159Z"
 status: "active"
 ---
 
@@ -17,3 +17,19 @@ Any portion of a refund made under section 6416(a)(4) and any portion of a payme
 ## Source Credit
 
 *(Added Apr. 2, 1956, ch. 160, § 4(b)(1), [70 Stat. 90](https://www.govinfo.gov/link/statute/70/90); amended June 29, 1956, ch. 462, title II, § 208(d)(1), [70 Stat. 396](https://www.govinfo.gov/link/statute/70/396); [Pub. L. 89–44, title II, § 202(c)(2)(A)](https://www.govinfo.gov/link/plaw/89/public/44), June 21, 1965, [79 Stat. 139](https://www.govinfo.gov/link/statute/79/139); [Pub. L. 91–258, title II, § 207(d)(3)](https://www.govinfo.gov/link/plaw/91/public/258), May 21, 1970, [84 Stat. 248](https://www.govinfo.gov/link/statute/84/248); [Pub. L. 97–424, title V, § 515(b)(3)(A)](https://www.govinfo.gov/link/plaw/97/public/424), Jan. 6, 1983, [96 Stat. 2181](https://www.govinfo.gov/link/statute/96/2181); [Pub. L. 100–203, title X, § 10502(d)(5)](https://www.govinfo.gov/link/plaw/100/public/203), Dec. 22, 1987, [101 Stat. 1330–444](https://www.govinfo.gov/link/statute/101/1330); [Pub. L. 103–66, title XIII, § 13242(d)(14)](https://www.govinfo.gov/link/plaw/103/public/66), Aug. 10, 1993, [107 Stat. 524](https://www.govinfo.gov/link/statute/107/524); [Pub. L. 108–357, title VIII, § 853(d)(2)(F)](https://www.govinfo.gov/link/plaw/108/public/357), Oct. 22, 2004, [118 Stat. 1613](https://www.govinfo.gov/link/statute/118/1613); [Pub. L. 109–59, title XI, § 11163(d)(1)](https://www.govinfo.gov/link/plaw/109/public/59), Aug. 10, 2005, [119 Stat. 1974](https://www.govinfo.gov/link/statute/119/1974); [Pub. L. 119–21, title VII, § 70525(b)(1)](https://www.govinfo.gov/link/plaw/119/public/21), July 4, 2025, [139 Stat. 282](https://www.govinfo.gov/link/statute/139/282).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 6206 was renumbered 6207 of this title.
+Amendments 2025—Pub. L. 119–21 substituted “6427, or 6435” for “or 6427” in two places and “6420, 6421, and 6435” for “6420 and 6421”. 2005—Pub. L. 109–59 substituted “certain sections” for “sections 6420, 6421, and 6427” in section catchline, in first sentence substituted “Any portion of a refund made under section 6416(a)(4) and any portion” for “Any portion” and “refunds under section 6416(a)(4) and payments under sections 6420” for “payments under sections 6420”, and in second sentence substituted “section 6416(a)(4), 6420” for “section 6420”. 2004—Pub. L. 108–357 substituted “or 4081” for “, 4081, or 4091”. 1993—Pub. L. 103–66 substituted “4041, 4081, or 4091” for “4041 or 4091”. 1987—Pub. L. 100–203 substituted “or 4041 or 4091” for “or 4041”. 1983—Pub. L. 97–424 struck out reference to section 6424 in section catchline, and in text struck out “4091 (with respect to payments under section 6424),” after “6421),”, and “6424,” wherever appearing. 1970—Pub. L. 91–258 inserted reference to section 6427 in section catchline, inserted reference to section 6427 in first and second sentences, and substituted “by section 4081 (with respect to payments under sections 6420 and 6421), 4091 (with respect to payments under section 6424), or 4041 (with respect to payments under section 6427)” for “by section 4081 (or, in the case of lubricating oil, by section 4091)”, in first sentence, respectively. 1965—Pub. L. 89–44 struck out “6420 and 6421” wherever appearing in section catchline and text and substituted therefor “6420, 6421, and 6424” and inserted “(or, in the case of lubricating oil, by section 4091)” after “4081” in text. 1956—Act June 29, 1956, inserted reference to excessive claims under section 6421 in section catchline and text.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2025 Amendment Pub. L. 119–21, title VII, § 70525(c), July 4, 2025, 139 Stat. 283, provided that: “The amendments made by this section [enacting section 6435 of this title and amending this section and sections 6430 and 6675 of this title] shall apply to eligible indelibly dyed diesel fuel or kerosene removed on or after the date that is 180 days after the date of the enactment of this section [July 4, 2025].”
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–59 applicable to sales after Dec. 31, 2005, see section 11163(e) of Pub. L. 109–59, set out as a note under section 4101 of this title.
+Effective Date of 2004 Amendment Amendment by Pub. L. 108–357 applicable to aviation-grade kerosene removed, entered, or sold after Dec. 31, 2004, see section 853(e) of Pub. L. 108–357, set out as a note under section 4041 of this title.
+Effective Date of 1993 Amendment Amendment by Pub. L. 103–66 effective Jan. 1, 1994, see section 13242(e) of Pub. L. 103–66, set out as a note under section 4041 of this title.
+Effective Date of 1987 Amendment Amendment by Pub. L. 100–203 applicable to sales after Mar. 31, 1988, see section 10502(e) of Pub. L. 100–203, set out as a note under section 40 of this title.
+Effective Date of 1983 Amendment Amendment by Pub. L. 97–424 applicable with respect to articles sold after Jan. 6, 1983, see section 515(c) of Pub. L. 97–424, set out as a note under section 34 of this title.
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–258 effective July 1, 1970, see section 211(a) of Pub. L. 91–258, set out as a note under section 4041 of this title.
+Effective Date of 1965 Amendment Amendment by Pub. L. 89–44 effective Jan. 1, 1966, see section 701(a)(1), (2) of Pub. L. 89–44, set out as a note under section 4161 of this title.
+Effective Date of 1956 Amendment Amendment by act June 29, 1956, effective June 29, 1956, see section 211 of act June 29, 1956, set out as a note under section 4041 of this title.

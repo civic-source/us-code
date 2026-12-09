@@ -3,11 +3,16 @@ title: "Section 431 - Transferred"
 usc_title: 7
 usc_section: "431"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 431"
-generated_at: "2026-11-23T21:25:27.958Z"
+generated_at: "2026-12-06T16:15:45.951Z"
 status: "transferred"
 ---
 
 # § 431. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 431 was editorially reclassified as section 626 of Title 21, Food and Drugs.

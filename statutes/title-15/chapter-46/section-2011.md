@@ -1,13 +1,17 @@
 ---
-title: "Section 2011 - Repealed. Pub. L. 103–429, § 11(b) , Oct. 31, 1994 , 108 Stat. 4392"
+title: "Section 2011 - Repealed. Pub. L. 103–429, § 11(b), Oct. 31, 1994, 108 Stat. 4392"
 usc_title: 15
 usc_section: "2011"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2011"
-generated_at: "2026-11-23T21:25:39.900Z"
+generated_at: "2026-12-06T16:15:58.507Z"
 status: "repealed"
 ---
 
-# § 2011. Repealed. Pub. L. 103–429, § 11(b) , Oct. 31, 1994 , 108 Stat. 4392
+# § 2011. Repealed. Pub. L. 103–429, § 11(b), Oct. 31, 1994, 108 Stat. 4392
 
+
+## Notes
+
+Section, Pub. L. 92–513, title V, § 511, as added Pub. L. 94–163, title III, § 301, Dec. 22, 1975, 89 Stat. 915; amended Pub. L. 103–272, § 4(c), July 5, 1994, 108 Stat. 1361, provided for establishment of program of examination of fuel economy representations in connection with installation of retrofit devices. See section 32918 of Title 49, Transportation.

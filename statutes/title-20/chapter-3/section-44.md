@@ -3,9 +3,9 @@ title: "Section 44 - Organization of board; expenses; gratuitous services"
 usc_title: 20
 usc_section: "44"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 44"
-generated_at: "2026-11-23T21:25:46.912Z"
+generated_at: "2026-12-06T16:16:03.336Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The Board of Regents shall meet in the city of Washington and elect one of their
 ## Source Credit
 
 *(R.S. § 5582; [Pub. L. 91–551, § 1(d)](https://www.govinfo.gov/link/plaw/91/public/551), Dec. 15, 1970, [84 Stat. 1440](https://www.govinfo.gov/link/statute/84/1440).)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5582 derived from act Aug. 10, 1846, ch. 178, § 3, 9 Stat. 103.
+Amendments 1970—Pub. L. 91–551 increased number of members required to constitute a quorum from five to eight.

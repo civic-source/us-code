@@ -3,9 +3,9 @@ title: "Section 1603 - Definitions"
 usc_title: 28
 usc_section: "1603"
 chapter: 97
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1603"
-generated_at: "2026-11-23T21:26:01.094Z"
+generated_at: "2026-12-06T16:16:16.856Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 For purposes of this chapter—
 
-- **(a)** A “foreign state”, except as used in section 1608 of this title , includes a political subdivision of a foreign state or an agency or instrumentality of a foreign state as defined in subsection (b).
+- **(a)** A “foreign state”, except as used in section 1608 of this title, includes a political subdivision of a foreign state or an agency or instrumentality of a foreign state as defined in subsection (b).
 - **(b)** An “agency or instrumentality of a foreign state” means any entity—
   - **(1)** which is a separate legal person, corporate or otherwise, and
   - **(2)** which is an organ of a foreign state or political subdivision thereof, or a majority of whose shares or other ownership interest is owned by a foreign state or political subdivision thereof, and
@@ -25,3 +25,11 @@ For purposes of this chapter—
 ## Source Credit
 
 *(Added [Pub. L. 94–583, § 4(a)](https://www.govinfo.gov/link/plaw/94/public/583), Oct. 21, 1976, [90 Stat. 2892](https://www.govinfo.gov/link/statute/90/2892); amended [Pub. L. 109–2, § 4(b)(2)](https://www.govinfo.gov/link/plaw/109/public/2), Feb. 18, 2005, [119 Stat. 12](https://www.govinfo.gov/link/statute/119/12).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2005—Subsec. (b)(3). Pub. L. 109–2 substituted “(e)” for “(d)”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2005 Amendment Amendment by Pub. L. 109–2 applicable to any civil action commenced on or after Feb. 18, 2005, see section 9 of Pub. L. 109–2, set out as a note under section 1332 of this title.
+Effective Date Section effective 90 days after Oct. 21, 1976, see section 8 of Pub. L. 94–583, set out as a note under section 1602 of this title.

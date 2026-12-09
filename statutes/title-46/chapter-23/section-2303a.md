@@ -3,9 +3,9 @@ title: "Section 2303a - Post serious marine casualty alcohol testing"
 usc_title: 46
 usc_section: "2303a"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 2303a"
-generated_at: "2026-11-23T21:26:37.035Z"
+generated_at: "2026-12-06T16:16:49.354Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–383, title III, § 304(d)(1)](https://www.govinfo.gov/link/plaw/105/public/383), Nov. 13, 1998, [112 Stat. 3419](https://www.govinfo.gov/link/statute/112/3419); amended [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(b)(1), Jan. 1, 2021, [134 Stat. 4751](https://www.govinfo.gov/link/statute/134/4751).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a). Pub. L. 116–283 substituted “individuals” for “persons”.

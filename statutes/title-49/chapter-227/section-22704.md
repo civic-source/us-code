@@ -3,20 +3,16 @@ title: "Section 22704 - Transparency; coordination; review"
 usc_title: 49
 usc_section: "22704"
 chapter: 227
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 22704"
-generated_at: "2026-11-23T21:26:40.724Z"
+generated_at: "2026-12-06T16:16:53.005Z"
 status: "active"
 ---
 
 # § 22704. Transparency; coordination; review
 
-- **(a)** A State shall provide adequate and reasonable notice and opportunity for comment and other input to the public, rail carriers, commuter and transit authorities operating in, or affected by rail operations within the State, units of local government, and other interested parties in the preparation and review of its State rail plan.
-- **(b)** A State shall review the freight and passenger rail service activities and initiatives by regional planning agencies, regional transportation authorities, and municipalities within the State, or in the region in which the State is located, while preparing the plan, and shall include any recommendations made by such agencies, authorities, and municipalities as deemed appropriate by the State.
-
-Preparation
-
-Intergovernmental Coordination
+- **(a)** Preparation.— A State shall provide adequate and reasonable notice and opportunity for comment and other input to the public, rail carriers, commuter and transit authorities operating in, or affected by rail operations within the State, units of local government, and other interested parties in the preparation and review of its State rail plan.
+- **(b)** Intergovernmental Coordination.— A State shall review the freight and passenger rail service activities and initiatives by regional planning agencies, regional transportation authorities, and municipalities within the State, or in the region in which the State is located, while preparing the plan, and shall include any recommendations made by such agencies, authorities, and municipalities as deemed appropriate by the State.
 
 ## Source Credit
 

@@ -1,13 +1,17 @@
 ---
-title: "Section 2515 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(2) , Dec. 18, 2025 , 139 Stat. 1458"
+title: "Section 2515 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(2), Dec. 18, 2025, 139 Stat. 1458"
 usc_title: 50
 usc_section: "2515"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2515"
-generated_at: "2026-11-23T21:26:38.979Z"
+generated_at: "2026-12-06T16:16:50.855Z"
 status: "repealed"
 ---
 
-# § 2515. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(2) , Dec. 18, 2025 , 139 Stat. 1458
+# § 2515. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(2), Dec. 18, 2025, 139 Stat. 1458
 
+
+## Notes
+
+Section, Pub. L. 113–66, div. C, title XXXI, § 3116, Dec. 26, 2013, 127 Stat. 1058, related to establishment of a Center for Security Technology, Analysis, Response, and Testing. See section 6107 of Title 10, Armed Forces.

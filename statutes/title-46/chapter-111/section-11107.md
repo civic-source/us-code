@@ -3,9 +3,9 @@ title: "Section 11107 - Unlawful engagements void"
 usc_title: 46
 usc_section: "11107"
 chapter: 111
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 11107"
-generated_at: "2026-11-23T21:26:37.122Z"
+generated_at: "2026-12-06T16:16:49.429Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 580](https://www.govinfo.gov/link/statute/97/580).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 11107 46:578 Section 11107 entitles seamen engaged contrary to any United States law to leave the service of the vessel without loss of wages.

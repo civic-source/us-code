@@ -3,9 +3,9 @@ title: "Section 7692 - Purpose"
 usc_title: 38
 usc_section: "7692"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 7692"
-generated_at: "2026-11-23T21:26:16.891Z"
+generated_at: "2026-12-06T16:16:31.805Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The purpose of the Specialty Education Loan Repayment Program is to assist, thro
 ## Source Credit
 
 *(Added [Pub. L. 115–182, title III, § 303(a)](https://www.govinfo.gov/link/plaw/115/public/182), June 6, 2018, [132 Stat. 1464](https://www.govinfo.gov/link/statute/132/1464).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Needs of the VHA Pub. L. 115–182, title III, § 303(c), June 6, 2018, 132 Stat. 1467, provided that: “In making determinations each year under section 7692 of title 38, United States Code, as enacted by subsection (a), the Secretary of Veterans Affairs shall consider the anticipated needs of the Veterans Health Administration during the period 2 to 6 years in the future.”

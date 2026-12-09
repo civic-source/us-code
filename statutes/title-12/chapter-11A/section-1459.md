@@ -3,9 +3,9 @@ title: "Section 1459 - Separability"
 usc_title: 12
 usc_section: "1459"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 1459"
-generated_at: "2026-11-23T21:25:36.834Z"
+generated_at: "2026-12-06T16:15:55.689Z"
 status: "active"
 ---
 
@@ -16,4 +16,9 @@ Notwithstanding any other evidences of the intention of Congress, it is hereby d
 
 ## Source Credit
 
-*([Pub. L. 91–351, title III, § 310](https://www.govinfo.gov/link/plaw/91/public/351), July 24, 1970, [84 Stat. 457](https://www.govinfo.gov/link/statute/84/457); [Pub. L. 101–73, title VII, § 731](https://www.govinfo.gov/link/plaw/101/public/73) (l), Aug. 9, 1989, [103 Stat. 435](https://www.govinfo.gov/link/statute/103/435).)*
+*([Pub. L. 91–351, title III, § 310](https://www.govinfo.gov/link/plaw/91/public/351), July 24, 1970, [84 Stat. 457](https://www.govinfo.gov/link/statute/84/457); [Pub. L. 101–73, title VII, § 731](https://www.govinfo.gov/link/plaw/101/public/73)(l), Aug. 9, 1989, [103 Stat. 435](https://www.govinfo.gov/link/statute/103/435).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1989—Pub. L. 101–73 amended section catchline and struck out first sentence which read as follows: “Except as otherwise provided in this chapter, or as otherwise provided by the Corporation or by laws hereafter enacted by the Congress expressly in limitation of provisions of this chapter, the powers and functions of the Corporation and of the Board of Directors shall be exercisable, and the provisions of this chapter shall be applicable and effective, without regard to any other law.”

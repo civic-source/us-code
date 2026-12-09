@@ -3,9 +3,9 @@ title: "Section 692 - Game sanctuaries or refuges in Ocala National Forest; crea
 usc_title: 16
 usc_section: "692"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 692"
-generated_at: "2026-11-23T21:25:51.724Z"
+generated_at: "2026-12-06T16:16:07.296Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President of the United States is authorized to designate as game refuges su
 ## Source Credit
 
 *(June 28, 1930, ch. 709, § 1, [46 Stat. 827](https://www.govinfo.gov/link/statute/46/827).)*
+
+## Notes
+
+Executive Documents
+Presidential Designation Lands comprising the Ocala National Game Refuge were designated by Proclamation of July 24, 1930 (46 Stat. 3031), and Executive Order No. 5814 of Mar. 1, 1932.

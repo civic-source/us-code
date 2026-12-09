@@ -1,13 +1,17 @@
 ---
-title: "Section 284f - Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d)(1)(D) , Nov. 12, 1996 , 110 Stat. 4196"
+title: "Section 284f - Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d)(1)(D), Nov. 12, 1996, 110 Stat. 4196"
 usc_title: 16
 usc_section: "284f"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 284f"
-generated_at: "2026-11-23T21:25:51.407Z"
+generated_at: "2026-12-06T16:16:06.916Z"
 status: "repealed"
 ---
 
-# § 284f. Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d)(1)(D) , Nov. 12, 1996 , 110 Stat. 4196
+# § 284f. Repealed. Pub. L. 104–333, div. I, title VIII, § 814(d)(1)(D), Nov. 12, 1996, 110 Stat. 4196
 
+
+## Notes
+
+Section, Pub. L. 89–671, § 7, as added Pub. L. 97–310, Oct. 14, 1982, 96 Stat. 1457, related to reports to congressional committees respecting reconstruction of Center.

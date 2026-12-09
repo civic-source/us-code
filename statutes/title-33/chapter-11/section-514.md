@@ -3,9 +3,9 @@ title: "Section 514 - Submission and approval of general plans and specification
 usc_title: 33
 usc_section: "514"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 514"
-generated_at: "2026-11-23T21:26:11.311Z"
+generated_at: "2026-12-06T16:16:27.311Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ After the service of an order under this subchapter, it shall be the duty of the
 ## Source Credit
 
 *(June 21, 1940, ch. 409, § 4, [54 Stat. 498](https://www.govinfo.gov/link/statute/54/498); [Pub. L. 94–587, § 119](https://www.govinfo.gov/link/plaw/94/public/587), Oct. 22, 1976, [90 Stat. 2924](https://www.govinfo.gov/link/statute/90/2924); [Pub. L. 114–120, title III, § 306(b)(4)(B)](https://www.govinfo.gov/link/plaw/114/public/120), Feb. 8, 2016, [130 Stat. 55](https://www.govinfo.gov/link/statute/130/55).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Pub. L. 114–120 substituted “Secretary of the department in which the Coast Guard is operating” for “Secretary of Transportation”. 1976—Pub. L. 94–587 substituted provision for preparation and submission of general plans and specifications within a reasonable time as prescribed by the Secretary after the service of an order for provision for such action within ninety days after service of his order.

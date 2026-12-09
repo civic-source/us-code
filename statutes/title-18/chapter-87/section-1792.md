@@ -3,9 +3,9 @@ title: "Section 1792 - Mutiny and riot prohibited"
 usc_title: 18
 usc_section: "1792"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1792"
-generated_at: "2026-11-23T21:25:44.094Z"
+generated_at: "2026-12-06T16:16:04.815Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Whoever instigates, connives, willfully attempts to cause, assists, or conspires
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 786](https://www.govinfo.gov/link/statute/62/786); [Pub. L. 98–473, title II, § 1109(b)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2148](https://www.govinfo.gov/link/statute/98/2148); [Pub. L. 99–646, § 53(a)](https://www.govinfo.gov/link/plaw/99/public/646), Nov. 10, 1986, [100 Stat. 3607](https://www.govinfo.gov/link/statute/100/3607); [Pub. L. 103–322, title XXXIII, § 330016(1)(O)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2148](https://www.govinfo.gov/link/statute/108/2148).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 252 (May 18, 1934, ch. 303, § 1, 48 Stat. 782). Escape provisions of this section were incorporated in section 752 of this title. Reference to persons causing, procuring, aiding and assisting was omitted. Such persons are principals under section 2 of this title. Minor changes were made in translation and phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $25,000”. 1986—Pub. L. 99–646 inserted “, detention,” after “penal”. 1984—Pub. L. 98–473 substituted provisions deleting prohibition on bringing dangerous instrumentalities into prison and inserted provision setting forth a maximum $25,000 fine.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Pub. L. 99–646, § 53(b), Nov. 10, 1986, 100 Stat. 3607, provided that: “The amendment made by this section [amending this section] shall take effect 30 days after the enactment of this Act [Nov. 10, 1986].”

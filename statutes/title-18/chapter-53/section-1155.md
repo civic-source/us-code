@@ -3,9 +3,9 @@ title: "Section 1155 - Intoxicants dispensed on school site"
 usc_title: 18
 usc_section: "1155"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1155"
-generated_at: "2026-11-23T21:25:44.047Z"
+generated_at: "2026-12-06T16:16:04.774Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, on any tract of land in the former Indian country upon which is located
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 758](https://www.govinfo.gov/link/statute/62/758); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 241a, 244a, of title 25, U.S.C., 1940 ed., Indians (Mar. 1, 1895, ch. 145, § 8, 28 Stat. 697; Mar. 5, 1934, ch. 43, 48 Stat. 396.) Section consolidates sections 241a and 244a of title 25, U.S.C., 1940 ed., Indians. The effect of section 244a of said title in repealing section 241a of said title, except as to lands upon which Indian schools are maintained, was to continue prohibiting the dispensing of liquor in such areas. The words “upon conviction thereof” were omitted as unnecessary, since punishment cannot be imposed until a conviction is secured. The minimum punishment provision was omitted to conform to the policy adopted in revision of the 1909 Criminal Code. Mandatory punishment provision was rephrased in the alternative. The exception of intoxicating liquor for scientific, sacramental, medicinal or mechanical purposes was inserted for the same reason that makes this exception appropriate to section 1262 of this title. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

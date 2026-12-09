@@ -3,9 +3,9 @@ title: "Section 1514 - Basic authority for performance of certain functions and 
 usc_title: 15
 usc_section: "1514"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1514"
-generated_at: "2026-11-23T21:25:39.828Z"
+generated_at: "2026-12-06T16:15:58.427Z"
 status: "active"
 ---
 
@@ -23,3 +23,11 @@ Appropriations are authorized for the following activities of the Department of 
 ## Source Credit
 
 *(Oct. 26, 1949, ch. 733, [63 Stat. 907](https://www.govinfo.gov/link/statute/63/907); Aug. 30, 1954, ch. 1076, § 1(11), [68 Stat. 967](https://www.govinfo.gov/link/statute/68/967); [Pub. L. 93–608, § 1(3)](https://www.govinfo.gov/link/plaw/93/public/608), Jan. 2, 1975, [88 Stat. 1967](https://www.govinfo.gov/link/statute/88/1967).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 596a of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.
+Amendments 1975—Subsec. (b). Pub. L. 93–608 struck out proviso requiring an annual report to Congress of the total expenditures made for such supplies and total proceeds from resales. 1954—Subsec. (c). Act Aug. 30, 1954, struck out proviso requiring the Secretary of Commerce to submit annually to Congress a report showing the expenditures for the establishment, maintenance, and operation of messing facilities in Alaska and other points outside the continental United States.
+Executive Documents
+Change of Name Coast and Geodetic Survey consolidated with National Weather Bureau in 1965 to form Environmental Science Services Administration by Reorg. Plan No. 2 of 1965, eff. July 13, 1965, 30 F.R. 8819, 79 Stat. 1318. Environmental Science Services Administration abolished in 1970 and its personnel, property, records, etc., transferred to National Oceanic and Atmospheric Administration by Reorg. Plan No. 4 of 1970, eff. Oct. 3, 1970, 35 F.R. 15627, 84 Stat. 2090, set out as a note under section 1511 of this title. By order of Acting Associate Administrator of National Oceanic and Atmospheric Administration, 35 F.R. 19249, Dec. 19, 1970, Coast and Geodetic Survey redesignated National Ocean Survey. See notes under section 311 of this title.

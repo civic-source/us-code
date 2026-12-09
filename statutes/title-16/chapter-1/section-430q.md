@@ -3,9 +3,9 @@ title: "Section 430q - Offenses"
 usc_title: 16
 usc_section: "430q"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 430q"
-generated_at: "2026-11-23T21:25:51.520Z"
+generated_at: "2026-12-06T16:16:07.039Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ If any person shall, except by permission of the Secretary of the Interior, dest
 ## Source Credit
 
 *(June 21, 1934, ch. 694, § 8, [48 Stat. 1200](https://www.govinfo.gov/link/statute/48/1200); [Pub. L. 90–578, title IV, § 402(b)(2)](https://www.govinfo.gov/link/plaw/90/public/578), Oct. 17, 1968, [82 Stat. 1118](https://www.govinfo.gov/link/statute/82/1118); [Pub. L. 94–578, title III, § 319(8)](https://www.govinfo.gov/link/plaw/94/public/578), Oct. 21, 1976, [90 Stat. 2739](https://www.govinfo.gov/link/statute/90/2739); [Pub. L. 101–650, title III, § 321](https://www.govinfo.gov/link/plaw/101/public/650), Dec. 1, 1990, [104 Stat. 5117](https://www.govinfo.gov/link/statute/104/5117).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1976—Pub. L. 94–578 struck out provisions which limited fines to not less than $5 nor more than $500.
+Statutory Notes and Related Subsidiaries
+Change of Name “United States magistrate judge” substituted for “United States magistrate” wherever appearing in text pursuant to section 321 of Pub. L. 101–650, set out as a note under section 631 of Title 28, Judiciary and Judicial Procedure. Previously, “United States magistrate” substituted for “United States commissioner” pursuant to Pub. L. 90–578. See chapter 43 (§ 631 et seq.) of Title 28.

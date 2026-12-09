@@ -3,9 +3,9 @@ title: "Section 3307 - Competitive service; maximum-age entrance requirements; e
 usc_title: 5
 usc_section: "3307"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3307"
-generated_at: "2026-11-23T21:25:23.147Z"
+generated_at: "2026-12-06T16:15:41.040Z"
 status: "active"
 ---
 
@@ -29,7 +29,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 638b (less proviso). | June 27, 1956, ch. 452, § 302 (less proviso), 70 Stat. 355 . |
+|  | 5 U.S.C. 638b (less proviso). | June 27, 1956, ch. 452, § 302 (less proviso), 70 Stat. 355. |
 
 
 Historical and Revision Notes
@@ -40,38 +40,23 @@ June 27, 1956, ch. 452, § 302
 
 70 Stat. 355
 
-Effective date
-
-Transition rules.—
-
-Nonapplicability of mandatory separation provisions to certain individuals
-
-Treatment of prior cbpo service
-
-General rule
-
-Exception
-
-Minimum annuity amount
-
-Rule of construction
-
-Election.—
-
-Incumbent defined
-
-Notice requirement
-
-Election available to incumbents.—
-
-In general
-
-Deadline
-
-Definition
-
-Exclusion
-
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 419](https://www.govinfo.gov/link/statute/80/419); [Pub. L. 92–297, § 2(a)](https://www.govinfo.gov/link/plaw/92/public/297), May 16, 1972, [86 Stat. 141](https://www.govinfo.gov/link/statute/86/141); [Pub. L. 93–350, § 1](https://www.govinfo.gov/link/plaw/93/public/350), July 12, 1974, [88 Stat. 355](https://www.govinfo.gov/link/statute/88/355); [Pub. L. 96–347, § 1(b)](https://www.govinfo.gov/link/plaw/96/public/347), Sept. 12, 1980, [94 Stat. 1150](https://www.govinfo.gov/link/statute/94/1150); [Pub. L. 100–238, title I, § 103(a)(1)](https://www.govinfo.gov/link/plaw/100/public/238), Jan. 8, 1988, [101 Stat. 1744](https://www.govinfo.gov/link/statute/101/1744); [Pub. L. 105–261, div. C, title XXXI, § 3154(a)](https://www.govinfo.gov/link/plaw/105/public/261), Oct. 17, 1998, [112 Stat. 2254](https://www.govinfo.gov/link/statute/112/2254); [Pub. L. 110–161, div. E, title V, § 535(c)](https://www.govinfo.gov/link/plaw/110/public/161), Dec. 26, 2007, [121 Stat. 2076](https://www.govinfo.gov/link/statute/121/2076); [Pub. L. 112–81, div. A, title XI, § 1107](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1614](https://www.govinfo.gov/link/statute/125/1614).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 638b (less proviso). June 27, 1956, ch. 452, § 302 (less proviso), 70 Stat. 355. The prohibition is restated in positive form. The word “officers” is omitted as included in “employees” in view of the definition of “employee” in section 2105. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+References in Text For definition of Secretary, referred to in subsec. (b), see section 2109 of this title.
+Amendments 2011—Subsec. (e). Pub. L. 112–81 designated existing provisions as par. (1), substituted “Except as provided in paragraph (2), the” for “The”, and added par. (2). 2007—Subsec. (g). Pub. L. 110–161 added subsec. (g). 1998—Subsec. (a). Pub. L. 105–261, § 3154(a)(1), substituted “(d), (e), and (f)” for “and (d)”. Subsec. (f). Pub. L. 105–261, § 3154(a)(2), added subsec. (f). 1988—Subsec. (d). Pub. L. 100–238, § 103(a)(1)(A), substituted “may” for “may, with the concurrence of such agent as the President may designate,”. Subsec. (e). Pub. L. 100–238, § 103(a)(1)(B), added subsec. (e). 1980—Subsec. (b). Pub. L. 96–347 substituted “Secretary” for “Secretary of Transportation”. 1974—Subsec. (a). Pub. L. 93–350, § 1(1), inserted reference to subsec. (d). Subsec. (d). Pub. L. 93–350, § 1(2), added subsec. (d). 1972—Pub. L. 92–297 designated existing provisions as subsec. (a) and added subsecs. (b) and (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2007 Amendment; Transition Rules Pub. L. 110–161, div. E, title V, § 535(e), Dec. 26, 2007, 121 Stat. 2077, provided that: “(1) Effective date.— The amendments made by this section [amending this section and sections 8331, 8334 to 8336, 8401, 8412, 8415, 8422, 8423, and 8425 of this title] shall become effective on the later of June 30, 2008, or the first day of the first pay period beginning at least 6 months after the date of the enactment of this Act [Dec. 26, 2007]. “(2) Transition rules.— “(A) Nonapplicability of mandatory separation provisions to certain individuals.— The amendments made by subsections (a)(3) and (b)(6) [amending sections 8335 and 8425 of this title], respectively, shall not apply to an individual first appointed as a customs and border protection officer before the effective date under paragraph (1). “(B) Treatment of prior cbpo service.— “(i) General rule.— Except as provided in clause (ii), nothing in this section [amending this section and sections 8331, 8334 to 8336, 8401, 8412, 8415, 8422, 8423, and 8425 of this title and enacting provisions set out as a note under this section] or any amendment made by this section shall be considered to apply with respect to any service performed as a customs and border protection officer before the effective date under paragraph (1). “(ii) Exception.— Service described in section 8331(31) or 8401(36) of title 5, United States Code (as amended by this section) rendered before the effective date under paragraph (1) may be taken into account to determine if an individual who is serving on or after such effective date then qualifies as a customs and border protection officer by virtue of holding a supervisory or administrative position in the Department of Homeland Security. “(C) Minimum annuity amount.— The annuity of an individual serving as a customs and border protection officer on the effective date under paragraph (1) pursuant to an appointment made before that date shall, to the extent that its computation is based on service rendered as a customs and border protection officer on or after that date, be at least equal to the amount that would be payable— “(i) to the extent that such service is subject to the Civil Service Retirement System, by applying section 8339(d) of title 5, United States Code, with respect to such service; and “(ii) to the extent such service is subject to the Federal Employees’ Retirement System, by applying section 8415(d) [now 8415(e)] of title 5, United States Code, with respect to such service. “(D) Rule of construction.— Nothing in the amendment made by subsection (c) [amending this section] shall be considered to apply with respect to any appointment made before the effective date under paragraph (1). “(3) Election.— “(A) Incumbent defined.— For purposes of this paragraph, the term ‘incumbent’ means an individual who is serving as a customs and border protection officer on the date of the enactment of this Act. “(B) Notice requirement.— Not later than 30 days after the date of the enactment of this Act, the Director of the Office of Personnel Management shall take measures reasonably designed to ensure that incumbents are notified as to their election rights under this paragraph, and the effect of making or not making a timely election. “(C) Election available to incumbents.— “(i) In general.— An incumbent may elect, for all purposes, either— “(I) to be treated in accordance with the amendments made by subsection (a) or (b) [amending sections 8331, 8334 to 8336, 8401, 8412, 8415, 8422, 8423, and 8425 of this title], as applicable; or “(II) to be treated as if subsections (a) and (b) had never been enacted. “Failure to make a timely election under this paragraph shall be treated in the same way as an election made under subclause (I) on the last day allowable under clause (ii). “(ii) Deadline.— An election under this paragraph shall not be effective unless it is made at least 14 days before the effective date under paragraph (1). “(4) Definition.— For purposes of this subsection, the term ‘customs and border protection officer’ has the meaning given such term by section 8331(31) or 8401(36) of title 5, United States Code (as amended by this section). “(5) Exclusion.— Nothing in this section or any amendment made by this section shall be considered to afford any election or to otherwise apply with respect to any individual who, as of the day before the date of the enactment of this Act— “(A) holds a position within U.S. Customs and Border Protection; and “(B) is considered a law enforcement officer for purposes of subchapter III of chapter 83 or chapter 84 of title 5, United States Code, by virtue of such position.”
+Effective Date of 1988 Amendment Pub. L. 100–238, title I, § 103(f), Jan. 8, 1988, 101 Stat. 1745, provided that: “This section, and the amendments made by this section [amending this section and sections 8401 and 8704 of this title and enacting provisions set out as a note under section 8334 of this title], shall be effective as of January 1, 1987.”
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–347 effective on 90th day after Sept. 12, 1980, see section 3 of Pub. L. 96–347, set out as a note under section 2109 of this title.
+Effective Date of 1974 Amendment Pub. L. 93–350, § 7, July 12, 1974, 88 Stat. 356, provided that: “The amendments made by the first section [amending this section], and sections 2(b), 5, and 6 [amending sections 8331, 8336, and 8339 of this title], of this Act shall become effective on the date of enactment of this Act [July 12, 1974]. The amendments made by sections 2(a) and 3 [amending sections 8331 and 8334 of this title] of this Act shall become effective at the beginning of the first applicable pay period which begins after December 31, 1974. The amendment made by section 4 of this Act [amending section 8335 of this title] shall become effective on January 1, 1978.”
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–297 effective on 90th day after May 16, 1972, see section 10 of Pub. L. 92–297, set out as an Effective Date note under section 3381 of this title.
+Regulations Pub. L. 110–161, div. E, title V, § 535(d), Dec. 26, 2007, 121 Stat. 2077, provided that: “Any regulations necessary to carry out the amendments made by this section [amending this section and sections 8331, 8334 to 8336, 8401, 8412, 8415, 8422, 8423, and 8425 of this title] shall be prescribed by the Director of the Office of Personnel Management in consultation with the Secretary of Homeland Security.”
+United States Park Police; Age Limits for Original Appointments Pub. L. 91–73, Sept. 26, 1969, 83 Stat. 116, which provided for age limits for appointments to the United States Park Police, was repealed by Pub. L. 92–297, § 11, May 16, 1972, 86 Stat. 145, effective at the end of the 89th day after May 16, 1972. The Secretary of the Interior may fix age limits for appointment under subsec. (c) of this section.
+Executive Documents
+Ex. Ord. No. 11817. Office of Personnel Management Designated Agent To Concur With Agency Determination Fixing Age Limits for Making Original Appointments Respecting Law Enforcement Officer and Firefighter Positions Ex. Ord. No. 11817, Nov. 5, 1974, 39 F.R. 39427, as amended by Ex. Ord. No. 12107, Dec. 28, 1978, 44 F.R. 1055, provided: By virtue of the authority vested in me by section 3307(d) of title 5 of the United States Code, as added by the first section of the Act of July 12, 1974 (Public Law 93–350; 88 Stat. 355), I hereby designate the Office of Personnel Management as the agency to concur with determinations made by agencies to fix the minimum and maximum limits of age within which an original appointment may be made to a position as a law enforcement officer or firefighter, as defined by section 8331(20) and (21), respectively, of title 5 of the United States Code. The designation made by this order shall be effective as of October 15, 1974.

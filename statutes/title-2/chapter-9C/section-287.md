@@ -3,9 +3,9 @@ title: "Section 287 - Establishment"
 usc_title: 2
 usc_section: "287"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 287"
-generated_at: "2026-11-23T21:25:21.154Z"
+generated_at: "2026-12-06T16:15:39.488Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ There is hereby established in the House of Representatives an office to be know
 ## Source Credit
 
 *([Pub. L. 95–94, title I, § 115](https://www.govinfo.gov/link/plaw/95/public/94), Aug. 5, 1977, [91 Stat. 668](https://www.govinfo.gov/link/statute/91/668).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 1 of House Resolution No. 502, Ninety-fifth Congress, Apr. 20, 1977, which was enacted into permanent law by Pub. L. 95–94.
+Statutory Notes and Related Subsidiaries
+Effective Date Section 6 of House Resolution No. 502, Apr. 20, 1977, as enacted into permanent law by section 115 of Pub. L. 95–94, provided that: “This resolution [this chapter] shall take effect as of March 1, 1977, and shall continue in effect until otherwise provided by law.”

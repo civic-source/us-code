@@ -3,9 +3,9 @@ title: "Section 124 - Agency use of amounts for property management"
 usc_title: 40
 usc_section: "124"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 124"
-generated_at: "2026-11-23T21:26:14.777Z"
+generated_at: "2026-12-06T16:16:32.202Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ Amounts appropriated, allocated, or available to a federal agency for purposes s
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 124 | 40:475(b). | June 30, 1949, ch. 288 , title VI, § 603(b), formerly § 503(b), 63 Stat. 403 ; renumbered [§] 603(b), Sept. 5, 1950, ch. 849, § 6(a) , (b), 64 Stat. 583 . |
+| 124 | 40:475(b). | June 30, 1949, ch. 288, title VI, § 603(b), formerly § 503(b), 63 Stat. 403; renumbered [§] 603(b), Sept. 5, 1950, ch. 849, § 6(a), (b), 64 Stat. 583. |
 
 
 Historical and Revision Notes
@@ -34,3 +34,7 @@ Sept. 5, 1950, ch. 849, § 6(a)
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1071](https://www.govinfo.gov/link/statute/116/1071).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 124 40:475(b). June 30, 1949, ch. 288, title VI, § 603(b), formerly § 503(b), 63 Stat. 403; renumbered [§] 603(b), Sept. 5, 1950, ch. 849, § 6(a), (b), 64 Stat. 583. The words “heretofore or hereafter” are omitted as unnecessary. The words “Director of the Office of Management and Budget” are substituted for “Director of the Bureau of the Budget” in section 603(b) of the Federal Property and Administrative Services Act of 1949 because the office of Director of the Bureau of the Budget was redesignated the Director of the Office of Management and Budget by section 102(b) of Reorganization Plan No. 2 of 1970 (84 Stat. 2085). Section 102 of Reorganization Plan No. 2 of 1970, was repealed by section 5(b) of the Act of September 13, 1982 (Public Law 97–258, 96 Stat. 1085), the first section of which enacted Title 31, United States Code, but the successor provision, 31:502, continued the designation as Director of the Office of Management and Budget.

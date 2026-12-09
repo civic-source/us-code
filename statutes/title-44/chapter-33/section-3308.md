@@ -3,9 +3,9 @@ title: "Section 3308 - Disposal of similar records where prior disposal was auth
 usc_title: 44
 usc_section: "3308"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 3308"
-generated_at: "2026-11-23T21:26:18.420Z"
+generated_at: "2026-12-06T16:16:34.334Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ When it appears to the Archivist that an agency has in its custody, or is accumu
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1301](https://www.govinfo.gov/link/statute/82/1301); [Pub. L. 91–287, § 2(a)](https://www.govinfo.gov/link/plaw/91/public/287), June 23, 1970, [84 Stat. 321](https://www.govinfo.gov/link/statute/84/321); [Pub. L. 98–497, title I, § 107(b)(23)](https://www.govinfo.gov/link/plaw/98/public/497), Oct. 19, 1984, [98 Stat. 2290](https://www.govinfo.gov/link/statute/98/2290).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 373 (July 7, 1943, ch. 192, § 8, 57 Stat. 382; June 30, 1949, ch. 288, title I, § 104(a), 63 Stat. 381).
+Editorial Notes
+Amendments 1984—Pub. L. 98–497 substituted “Archivist” for “Administrator of General Services”. 1970—Pub. L. 91–287 struck out “by Congress” after “authorized”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–497 effective Apr. 1, 1985, see section 301 of Pub. L. 98–497, set out as a note under section 2102 of this title.

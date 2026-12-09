@@ -3,9 +3,9 @@ title: "Section 640 - Deferment of retirement or separation for medical reasons"
 usc_title: 10
 usc_section: "640"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 640"
-generated_at: "2026-11-23T21:25:32.306Z"
+generated_at: "2026-12-06T16:15:50.532Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–513, title I, § 105](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2866](https://www.govinfo.gov/link/statute/94/2866); amended [Pub. L. 107–107, div. A, title V, § 507](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1090](https://www.govinfo.gov/link/statute/115/1090).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2001—Pub. L. 107–107 amended text generally. Prior to amendment, text read as follows: “The Secretary of the military department concerned may defer the retirement or separation under this title of any officer if the evaluation of the physical condition of the officer and determination of the officer’s entitlement to retirement or separation for physical disability require hospitalization or medical observation that cannot be completed before the date on which the officer would otherwise be required to retire or be separated under this title.”
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Sept. 15, 1981, but the authority to prescribe regulations under this section effective on Dec. 12, 1980, see section 701 of Pub. L. 96–513, set out as an Effective Date of 1980 Amendment note under section 101 of this title.

@@ -3,9 +3,9 @@ title: "Section 8333 - Eligibility for annuity"
 usc_title: 5
 usc_section: "8333"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8333"
-generated_at: "2026-11-23T21:25:23.378Z"
+generated_at: "2026-12-06T16:15:41.355Z"
 status: "active"
 ---
 
@@ -17,8 +17,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| (a), (b) | 5 U.S.C. 2253(f) , (g). | July 31, 1956, ch. 804, § 401 “Sec. 3(f), (g)”, 70 Stat. 746 . |
-| (c) | 5 U.S.C. 2256(f) (last sentence). | July 31, 1956, ch. 804, § 401 “Sec. 6(f) (last sentence)”, 70 Stat. 750 . Aug. 27, 1958 , Pub. L. 85–772, § 1(a) , 72 Stat. 930 . |
+| (a), (b) | 5 U.S.C. 2253(f), (g). | July 31, 1956, ch. 804, § 401 “Sec. 3(f), (g)”, 70 Stat. 746. |
+| (c) | 5 U.S.C. 2256(f) (last sentence). | July 31, 1956, ch. 804, § 401 “Sec. 6(f) (last sentence)”, 70 Stat. 750. Aug. 27, 1958, Pub. L. 85–772, § 1(a), 72 Stat. 930. |
 
 
 Historical and Revision Notes
@@ -48,3 +48,11 @@ Pub. L. 85–772, § 1(a)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 569](https://www.govinfo.gov/link/statute/80/569); [Pub. L. 91–93, title II, § 201(b)](https://www.govinfo.gov/link/plaw/91/public/93), Oct. 20, 1969, [83 Stat. 138](https://www.govinfo.gov/link/statute/83/138); [Pub. L. 94–183, § 2(34)](https://www.govinfo.gov/link/plaw/94/public/183), Dec. 31, 1975, [89 Stat. 1058](https://www.govinfo.gov/link/statute/89/1058).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large (a), (b) 5 U.S.C. 2253(f), (g). July 31, 1956, ch. 804, § 401 “Sec. 3(f), (g)”, 70 Stat. 746. (c) 5 U.S.C. 2256(f) (last sentence). July 31, 1956, ch. 804, § 401 “Sec. 6(f) (last sentence)”, 70 Stat. 750. Aug. 27, 1958, Pub. L. 85–772, § 1(a), 72 Stat. 930. In subsection (c), the words “eligible for” are substituted for “entitled to”. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.
+Editorial Notes
+Amendments 1975—Subsec. (c). Pub. L. 94–183 substituted “of this title” for “of title 5” and “of this title” for “of this chapter”. 1969—Subsec. (c). Pub. L. 91–93 provided for eligibility for a survivor annuity under section 8341(d) or (e)(1) of this title only if the requisite amounts are deducted or deposited with respect to total service period.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1969 Amendment Amendment by Pub. L. 91–93 inapplicable in cases of persons retired or otherwise separated prior to Oct. 20, 1969, their rights and of their survivors continued as if such amendment had not been enacted, see section 207(a) of Pub. L. 91–93, set out as a note under section 8331 of this title.

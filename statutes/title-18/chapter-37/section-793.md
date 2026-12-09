@@ -3,9 +3,9 @@ title: "Section 793 - Gathering, transmitting or losing defense information"
 usc_title: 18
 usc_section: "793"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 793"
-generated_at: "2026-11-23T21:25:43.992Z"
+generated_at: "2026-12-06T16:16:04.718Z"
 status: "active"
 ---
 
@@ -21,12 +21,23 @@ status: "active"
 - **(h)**
   - **(1)** Any person convicted of a violation of this section shall forfeit to the United States, irrespective of any provision of State law, any property constituting, or derived from, any proceeds the person obtained, directly or indirectly, from any foreign government, or any faction or party or military or naval force within a foreign country, whether recognized or unrecognized by the United States, as the result of such violation. For the purposes of this subsection, the term “State” includes a State of the United States, the District of Columbia, and any commonwealth, territory, or possession of the United States.
   - **(2)** The court, in imposing sentence on a defendant for a conviction of a violation of this section, shall order that the defendant forfeit to the United States all property described in paragraph (1) of this subsection.
-  - **(3)** The provisions of subsections (b), (c), and (e) through (p) of section 413 of the Comprehensive Drug Abuse Prevention and Control Act of 1970 ( 21 U.S.C. 853(b) , (c), and (e)–(p)) shall apply to—
+  - **(3)** The provisions of subsections (b), (c), and (e) through (p) of section 413 of the Comprehensive Drug Abuse Prevention and Control Act of 1970 (21 U.S.C. 853(b), (c), and (e)–(p)) shall apply to—
     - **(A)** property subject to forfeiture under this subsection;
     - **(B)** any seizure or disposition of such property; and
     - **(C)** any administrative or judicial proceeding in relation to such property,
-  - **(4)** Notwithstanding section 524(c) of title 28 , there shall be deposited in the Crime Victims Fund in the Treasury all amounts from the forfeiture of property under this subsection remaining after the payment of expenses for forfeiture and sale authorized by law.
+
+    if not inconsistent with this subsection.
+
+  - **(4)** Notwithstanding section 524(c) of title 28, there shall be deposited in the Crime Victims Fund in the Treasury all amounts from the forfeiture of property under this subsection remaining after the payment of expenses for forfeiture and sale authorized by law.
 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 736](https://www.govinfo.gov/link/statute/62/736); Sept. 23, 1950, ch. 1024, title I, § 18, [64 Stat. 1003](https://www.govinfo.gov/link/statute/64/1003); [Pub. L. 99–399, title XIII, § 1306(a)](https://www.govinfo.gov/link/plaw/99/public/399), Aug. 27, 1986, [100 Stat. 898](https://www.govinfo.gov/link/statute/100/898); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147); [Pub. L. 103–359, title VIII, § 804(b)(1)](https://www.govinfo.gov/link/plaw/103/public/359), Oct. 14, 1994, [108 Stat. 3440](https://www.govinfo.gov/link/statute/108/3440); [Pub. L. 104–294, title VI, § 607(b)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3511](https://www.govinfo.gov/link/statute/110/3511).)*
+
+## Notes
+
+Historical and Revision Notes Based on sections 31 and 36 of title 50, U.S.C., 1940 ed., War and National Defense (June 15, 1917, ch. 30, title I, §§ 1, 6, 40 Stat. 217, 219; Mar. 28, 1940, ch. 72, § 1, 54 Stat. 79). Section consolidated sections 31 and 36 of title 50, U.S.C., 1940 ed., War and National Defense. Words “departments or agencies” were inserted twice in conformity with definitive section 6 of this title to eliminate any possible ambiguity as to scope of section. The words “or induces or aids another” were omitted wherever occurring as unnecessary in view of definition of “principal” in section 2 of this title. Mandatory punishment provision was rephrased in the alternative. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Subsec. (h)(1). Pub. L. 104–294 inserted at end “For the purposes of this subsection, the term ‘State’ includes a State of the United States, the District of Columbia, and any commonwealth, territory, or possession of the United States.” 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000” in undesignated par. after subsec. (f). Subsec. (h)(3). Pub. L. 103–359 substituted “(p)” for “(o)” in two places. 1986—Subsec. (h). Pub. L. 99–399 added subsec. (h). 1950—Act Sept. 23, 1950, divided section into subdivisions, inserted laboratories and stations, and places where material or instruments for use in time of war are the subject of research or development to the list of facilities and places to which subsection (a) applies, made subsection (d) applicable only in cases in which possession, access, or control is lawful, added subsection (e) to take care of cases in which possession, access, or control, is unlawful, made subsection (f) applicable to instruments and appliances, as well as to documents, records, etc., and provided by subsection (g) a separate penalty for conspiracy to violate any provisions of this section.
+Statutory Notes and Related Subsidiaries
+Indictment for Violating This Section; Limitation Period Limitation period in connection with indictments for violating this section, see note set out under section 792 of this title.

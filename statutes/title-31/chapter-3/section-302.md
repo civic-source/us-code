@@ -3,9 +3,9 @@ title: "Section 302 - Treasury of the United States"
 usc_title: 31
 usc_section: "302"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 302"
-generated_at: "2026-11-23T21:26:10.515Z"
+generated_at: "2026-12-06T16:16:25.541Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 879](https://www.govinfo.gov/link/statute/96/879).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 302 31:472. R.S. § 3591. The section is substituted for the source provisions to eliminate unnecessary words and because of subsequent laws and the restatement in the revised title about the authority of the Secretary of the Treasury and coins, currency, accounts, depositaries, and public debt of the United States Government.

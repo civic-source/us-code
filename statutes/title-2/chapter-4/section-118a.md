@@ -3,11 +3,16 @@ title: "Section 118a - Transferred"
 usc_title: 2
 usc_section: "118a"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 118a"
-generated_at: "2026-11-23T21:25:21.131Z"
+generated_at: "2026-12-06T16:15:39.456Z"
 status: "transferred"
 ---
 
 # § 118a. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 118a was editorially reclassified as section 5504 of this title.

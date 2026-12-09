@@ -3,9 +3,9 @@ title: "Section 8126 - Subpenas; oaths; examination of witnesses"
 usc_title: 5
 usc_section: "8126"
 chapter: 81
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 8126"
-generated_at: "2026-11-23T21:25:23.355Z"
+generated_at: "2026-12-06T16:15:41.302Z"
 status: "active"
 ---
 
@@ -13,14 +13,14 @@ status: "active"
 
 The Secretary of Labor, on any matter within his jurisdiction under this subchapter, may—
 
-  - **(1)** issue subpenas for and compel the attendance of witnesses within a radius of 100 miles;
-  - **(2)** administer oaths;
-  - **(3)** examine witnesses; and
-  - **(4)** require the production of books, papers, documents, and other evidence.
+- **(1)** issue subpenas for and compel the attendance of witnesses within a radius of 100 miles;
+- **(2)** administer oaths;
+- **(3)** examine witnesses; and
+- **(4)** require the production of books, papers, documents, and other evidence.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 780 . | Sept. 7, 1916, ch. 458, § 29 , 39 Stat. 748 . Oct. 14, 1949, ch. 691, § 205(c)(2) , 63 Stat. 864 . |
+|  | 5 U.S.C. 780. | Sept. 7, 1916, ch. 458, § 29, 39 Stat. 748. Oct. 14, 1949, ch. 691, § 205(c)(2), 63 Stat. 864. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Oct. 14, 1949, ch. 691, § 205(c)(2)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 545](https://www.govinfo.gov/link/statute/80/545).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 780. Sept. 7, 1916, ch. 458, § 29, 39 Stat. 748. Oct. 14, 1949, ch. 691, § 205(c)(2), 63 Stat. 864. The words “under this subchapter” are added to preserve the original grant of power in the Act of Sept. 7, 1916. Administration of this subchapter was transferred to the Secretary of Labor by section 1 of 1950 Reorg. Plan No. 19, 64 Stat. 1271 (see section 8145). Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

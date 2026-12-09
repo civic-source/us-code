@@ -3,9 +3,9 @@ title: "Section 3 - General authority of Secretary"
 usc_title: 20
 usc_section: "3"
 chapter: 31
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 3"
-generated_at: "2026-11-23T21:25:47.293Z"
+generated_at: "2026-12-06T16:16:03.654Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary, in order to carry out functions otherwise vested in the Secretary
 ## Source Credit
 
 *([Pub. L. 90–247, title IV, § 410](https://www.govinfo.gov/link/plaw/90/public/247), formerly § 408, as added [Pub. L. 93–380, title V, § 502(a)(1)](https://www.govinfo.gov/link/plaw/93/public/380), Aug. 21, 1974, [88 Stat. 559](https://www.govinfo.gov/link/statute/88/559); amended [Pub. L. 95–561, title XII](https://www.govinfo.gov/link/plaw/95/public/561), §§ 1243(b), 1244, Nov. 1, 1978, [92 Stat. 2353](https://www.govinfo.gov/link/statute/92/2353); renumbered § 410 and amended [Pub. L. 103–382, title II](https://www.govinfo.gov/link/plaw/103/public/382), §§ 212(b)(1), 222, Oct. 20, 1994, [108 Stat. 3913](https://www.govinfo.gov/link/statute/108/3913), 3914.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–382, § 222, amended section generally, substituting single par. relating to general authority of Secretary for former subsecs. (a) to (d) relating to general authority of administrative heads of education agencies. 1978—Subsec. (a). Pub. L. 95–561, § 1243(b), inserted “or by delegation of authority pursuant to law” after “vested in him by law” in provisions preceding par. (1) and, in par. (1), inserted “, and governing the applicable programs administered by” after “the manner of operation of”. Subsecs. (b) to (d). Pub. L. 95–561, § 1244, added subsec. (b), redesignated former subsecs. (b) and (c) as (c) and (d), and in subsec. (d) as so redesignated substituted “For the purposes of this chapter” for “For the purposes of this section”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Pub. L. 95–561, title XV, § 1530, Nov. 1, 1978, 92 Stat. 2380, as amended by Pub. L. 96–46, § 2(a)(10), Aug. 6, 1979, 93 Stat. 340, provided that: “(a) Except as otherwise specifically provided in this Act, the provisions of this Act and the amendments and repeals made by this Act [see Tables for classification] shall take effect October 1, 1978. “(b) The provisions of section 412(b)(2) [now 421(b)(2)] of the General Education Provisions Act [section 1225(b)(2) of this title], as added by section 1245 of this Act, shall not take effect with respect to the use of funds under section 421 of the Elementary and Secondary Education Act of 1965 [former section 3101 of this title] until October 1, 1980, except at the option of local educational agencies.”
+Effective Date Pub. L. 93–380, title V, § 502(b), Aug. 21, 1974, 88 Stat. 560, provided that: “The amendments made by this section [enacting this section and section 1221e–2 and amending sections 1221b and 1221e of this title] shall be effective on the tenth day after the date of enactment of this Act [Aug. 21, 1974].”

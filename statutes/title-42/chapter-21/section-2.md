@@ -3,9 +3,9 @@ title: "Section 2 - Intervention by Attorney General; denial of equal protection
 usc_title: 42
 usc_section: "2"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2"
-generated_at: "2026-11-23T21:26:32.294Z"
+generated_at: "2026-12-06T16:16:44.777Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whenever an action has been commenced in any court of the United States seeking 
 ## Source Credit
 
 *([Pub. L. 88–352, title IX, § 902](https://www.govinfo.gov/link/plaw/88/public/352), July 2, 1964, [78 Stat. 266](https://www.govinfo.gov/link/statute/78/266); [Pub. L. 92–318, title IX, § 906(a)](https://www.govinfo.gov/link/plaw/92/public/318), June 23, 1972, [86 Stat. 375](https://www.govinfo.gov/link/statute/86/375).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1972—Pub. L. 92–318 inserted “sex” after “religion,”.

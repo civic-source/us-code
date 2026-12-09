@@ -3,9 +3,9 @@ title: "Section 46506 - Application of certain criminal laws to acts on aircraft
 usc_title: 49
 usc_section: "46506"
 chapter: 465
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 46506"
-generated_at: "2026-11-23T21:26:40.950Z"
+generated_at: "2026-12-06T16:16:53.443Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 An individual on an aircraft in the special aircraft jurisdiction of the United States who commits an act that—
 
-  - **(1)** if committed in the special maritime and territorial jurisdiction of the United States (as defined in section 7 of title 18 ) would violate section 113, 114, 661, 662, 1111, 1112, 1113, or 2111 or chapter 109A of title 18, shall be fined under title 18, imprisoned under that section or chapter, or both; or
-  - **(2)** if committed in the District of Columbia would violate section 9 of the Act of July 29, 1892 (D.C. Code § 22-1112), shall be fined under title 18, imprisoned under section 9 of the Act, or both.
+- **(1)** if committed in the special maritime and territorial jurisdiction of the United States (as defined in section 7 of title 18) would violate section 113, 114, 661, 662, 1111, 1112, 1113, or 2111 or chapter 109A of title 18, shall be fined under title 18, imprisoned under that section or chapter, or both; or
+- **(2)** if committed in the District of Columbia would violate section 9 of the Act of July 29, 1892 (D.C. Code § 22-1112), shall be fined under title 18, imprisoned under section 9 of the Act, or both.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 46506 | 49 App.:1472(k). | Aug. 23, 1958 , Pub. L. 85–726 , 72 Stat. 731 , § 902(k); added Sept. 5, 1961 , Pub. L. 87–197, § 1 , 75 Stat. 466 ; Oct. 14, 1970 , Pub. L. 91–449, § 1(3) , 84 Stat. 921 ; Nov. 10, 1986 , Pub. L. 99–646, § 87(d)(8) , 100 Stat. 3624 ; Nov. 14, 1986 , Pub. L. 99–654, § 3(b)(8) , 100 Stat. 3664 . |
+| 46506 | 49 App.:1472(k). | Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 902(k); added Sept. 5, 1961, Pub. L. 87–197, § 1, 75 Stat. 466; Oct. 14, 1970, Pub. L. 91–449, § 1(3), 84 Stat. 921; Nov. 10, 1986, Pub. L. 99–646, § 87(d)(8), 100 Stat. 3624; Nov. 14, 1986, Pub. L. 99–654, § 3(b)(8), 100 Stat. 3664. |
 
 
 Historical and Revision Notes
@@ -58,3 +58,9 @@ Pub. L. 99–654, § 3(b)(8)
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1245](https://www.govinfo.gov/link/statute/108/1245).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 46506 49 App.:1472(k). Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 902(k); added Sept. 5, 1961, Pub. L. 87–197, § 1, 75 Stat. 466; Oct. 14, 1970, Pub. L. 91–449, § 1(3), 84 Stat. 921; Nov. 10, 1986, Pub. L. 99–646, § 87(d)(8), 100 Stat. 3624; Nov. 14, 1986, Pub. L. 99–654, § 3(b)(8), 100 Stat. 3664. In clause (1), the words “fined under title 18, imprisoned under that section or chapter, or both” are substituted for “punished as provided therein” for consistency with title 18. In clause (2), the words “fined under title 18, imprisoned under section 9 of the Act, or both” are substituted for “punished as provided therein” for consistency with title 18.
+Editorial Notes
+References in Text Section 9 of the Act of July 29, 1892, referred to in par. (2), is section 9 of act July 29, 1892, ch. 320, 27 Stat. 324, which is not classified to the Code. Section 9 of the Act was reclassified to section 22–1312 of the D.C. Code (2014).

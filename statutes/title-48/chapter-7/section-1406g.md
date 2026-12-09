@@ -1,13 +1,17 @@
 ---
-title: "Section 1406g - Repealed. Pub. L. 97–357, title III, § 307 , Oct. 19, 1982 , 96 Stat. 1709"
+title: "Section 1406g - Repealed. Pub. L. 97–357, title III, § 307, Oct. 19, 1982, 96 Stat. 1709"
 usc_title: 48
 usc_section: "1406g"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1406g"
-generated_at: "2026-11-23T21:26:37.989Z"
+generated_at: "2026-12-06T16:16:48.545Z"
 status: "repealed"
 ---
 
-# § 1406g. Repealed. Pub. L. 97–357, title III, § 307 , Oct. 19, 1982 , 96 Stat. 1709
+# § 1406g. Repealed. Pub. L. 97–357, title III, § 307, Oct. 19, 1982, 96 Stat. 1709
 
+
+## Notes
+
+Section, act June 22, 1936, ch. 699, § 34, 49 Stat. 1815, related to bill of rights of Virgin Islands.

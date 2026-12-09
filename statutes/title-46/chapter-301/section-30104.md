@@ -3,20 +3,20 @@ title: "Section 30104 - Personal injury to or death of seamen"
 usc_title: 46
 usc_section: "30104"
 chapter: 301
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30104"
-generated_at: "2026-11-23T21:26:37.154Z"
+generated_at: "2026-12-06T16:16:49.458Z"
 status: "active"
 ---
 
 # § 30104. Personal injury to or death of seamen
 
-- **(a)** A seaman injured in the course of employment or, if the seaman dies from the injury, the personal representative of the seaman may elect to bring a civil action at law, with the right of trial by jury, against the employer. Laws of the United States regulating recovery for personal injury to, or death of, a railway employee apply to an action under this section.
-- **(b)**
-  - **(1)** For purposes of subsection (a), the term “seaman” does not include an individual who—
+- **(a)** In General.— A seaman injured in the course of employment or, if the seaman dies from the injury, the personal representative of the seaman may elect to bring a civil action at law, with the right of trial by jury, against the employer. Laws of the United States regulating recovery for personal injury to, or death of, a railway employee apply to an action under this section.
+- **(b)** Limitation on Recovery by Aquaculture Workers.—
+  - **(1)** In general.— For purposes of subsection (a), the term “seaman” does not include an individual who—
     - **(A)** is an aquaculture worker if State workers’ compensation is available to such individual; and
     - **(B)** was, at the time of injury, engaged in aquaculture in a place where such individual had lawful access.
-  - **(2)** In this subsection, the term “aquaculture worker” means an individual who—
+  - **(2)** Aquaculture worker defined.— In this subsection, the term “aquaculture worker” means an individual who—
     - **(A)** is employed by a commercial enterprise that is involved in the controlled cultivation and harvest of aquatic plants and animals, including—
       - **(i)** the cleaning, processing, or canning of fish and fish products;
       - **(ii)** the cultivation and harvesting of shellfish; and
@@ -26,17 +26,9 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30104(a) | 46 App.:688(a) (1st sentence). | Mar. 4, 1915, ch. 153, § 20(a) , 38 Stat. 1185 ; June 5, 1920, ch. 250, § 33 , 41 Stat. 1007 ; Pub. L. 97–389, title V, § 503(a)(1) , Dec. 29, 1982 , 96 Stat. 1955 . |
+| 30104(a) | 46 App.:688(a) (1st sentence). | Mar. 4, 1915, ch. 153, § 20(a), 38 Stat. 1185; June 5, 1920, ch. 250, § 33, 41 Stat. 1007; Pub. L. 97–389, title V, § 503(a)(1), Dec. 29, 1982, 96 Stat. 1955. |
 | 30104(b) | 46 App.:688(a) (last sentence). |  |
 
-
-In General
-
-Limitation on Recovery by Aquaculture Workers.—
-
-In general
-
-Aquaculture worker defined
 
 Historical and Revision Notes
 
@@ -61,3 +53,12 @@ Dec. 29, 1982
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1510](https://www.govinfo.gov/link/statute/120/1510); [Pub. L. 110–181, div. C, title XXXV, § 3521(a)](https://www.govinfo.gov/link/plaw/110/public/181), Jan. 28, 2008, [122 Stat. 596](https://www.govinfo.gov/link/statute/122/596); [Pub. L. 117–263, div. K, title CXV, § 11520(a)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4142](https://www.govinfo.gov/link/statute/136/4142).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30104(a) 46 App.:688(a) (1st sentence). Mar. 4, 1915, ch. 153, § 20(a), 38 Stat. 1185; June 5, 1920, ch. 250, § 33, 41 Stat. 1007; Pub. L. 97–389, title V, § 503(a)(1), Dec. 29, 1982, 96 Stat. 1955. 30104(b) 46 App.:688(a) (last sentence). In subsection (a), the words “A seaman injured in the course of employment or, if the seaman dies from the injury, the personal representative of the seaman” are substituted for “Any seaman who shall suffer personal injury in the course of his employment” and “in case of the death of any seaman as a result of any such personal injury the personal representative” to eliminate unnecessary words. The words “bring a civil action” are substituted for “maintain an action” for consistency with rule 2 of the Federal Rules of Civil Procedure (28 App. U.S.C.). The words “for damages” are omitted as unnecessary. The words “against the employer” are added for clarity. The words “Laws of the United States regulating recovery for personal injury to, or death of, a railway employee” are substituted for “all statutes of the United States modifying or extending the common-law right or remedy in cases of personal injury to railway employees” and “all statutes of the United States conferring or regulating the right of action for death in the case of railway employees” to eliminate unnecessary words. In subsection (b), the words “An action under this section shall be brought” are substituted for “Jurisdiction in such actions shall be under” because 46 App. U.S.C. 688(a) (last sentence) provides for venue, not jurisdiction. Panama R.R. Co. v. Johnson, 264 U.S. 375 (1924). As to the relationship between 46 App. U.S.C. 688(a) (last sentence) and 28 U.S.C. 1391(c), see Pure Oil Co. v. Suarez, 384 U.S. 202 (1966).
+Editorial Notes
+Amendments 2022—Pub. L. 117–263 designated existing provisions as subsec. (a), inserted heading, and added subsec. (b). 2008—Pub. L. 110–181 struck out subsec. (a) designation and heading before “A seaman injured” and struck out heading and text of subsec. (b). Text read as follows: “An action under this section shall be brought in the judicial district in which the employer resides or the employer’s principal office is located.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2022 Amendment Pub. L. 117–263, div. K, title CXV, § 11520(b), Dec. 23, 2022, 136 Stat. 4143, provided that: “The amendments made by this section [amending this section] shall apply to an injury incurred on or after the date of enactment of this Act [Dec. 23, 2022].”
+Effective Date of 2008 Amendment Pub. L. 110–181, div. C, title XXXV, § 3521(b), Jan. 28, 2008, 122 Stat. 596, provided that: “The amendment made by subsection (a) [amending this section] shall be effective as if included in the enactment of Public Law 109–304.”

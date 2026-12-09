@@ -3,9 +3,9 @@ title: "Section 2203 - Seal"
 usc_title: 7
 usc_section: "2203"
 chapter: 55
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2203"
-generated_at: "2026-11-23T21:25:28.280Z"
+generated_at: "2026-12-06T16:15:46.321Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized and directed to procure a proper seal
 ## Source Credit
 
 *(Aug. 8, 1894, ch. 238, [28 Stat. 272](https://www.govinfo.gov/link/statute/28/272).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 513 of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 6, 1966, 80 Stat. 378.

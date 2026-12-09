@@ -3,9 +3,9 @@ title: "Section 1037 - Prohibited acts"
 usc_title: 21
 usc_section: "1037"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1037"
-generated_at: "2026-11-23T21:25:56.268Z"
+generated_at: "2026-12-06T16:16:11.403Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ status: "active"
   - **(2)** No egg handler shall possess with intent to use, or use, any restricted eggs in the preparation of human food for commerce except that such eggs may be so possessed and used when authorized by regulations of the Secretary under such conditions as he may prescribe to assure that only eggs fit for human food are used for such purpose.
 - **(b)**
   - **(1)** No person shall process any egg products for commerce at any plant except in compliance with the requirements of this chapter.
-  - **(2)** No person shall buy, sell, or transport, or offer to buy or sell, or offer or receive for transportation, in commerce any egg products required to be inspected under this chapter unless they have been so inspected and are labeled and packaged in accordance with the requirements of section 1036 of this title .
+  - **(2)** No person shall buy, sell, or transport, or offer to buy or sell, or offer or receive for transportation, in commerce any egg products required to be inspected under this chapter unless they have been so inspected and are labeled and packaged in accordance with the requirements of section 1036 of this title.
   - **(3)** No operator of any official plant shall fail to comply with any requirements of section 1035(a) of this title or the regulations thereunder.
   - **(4)** No operator of any official plant shall allow any egg products to be moved from such plant if they are adulterated or misbranded and capable of use as human food.
 - **(c)** No egg handler shall possess any eggs after the eggs have been packed into a container that is destined for the ultimate consumer unless the eggs are stored and transported under refrigeration at an ambient temperature of no greater than 45 degrees Fahrenheit, as prescribed by rules and regulations promulgated by the Secretary.
@@ -35,3 +35,13 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–597, § 8](https://www.govinfo.gov/link/plaw/91/public/597), Dec. 29, 1970, [84 Stat. 1626](https://www.govinfo.gov/link/statute/84/1626); [Pub. L. 96–88, title V, § 509(b)](https://www.govinfo.gov/link/plaw/96/public/88), Oct. 17, 1979, [93 Stat. 695](https://www.govinfo.gov/link/statute/93/695); [Pub. L. 102–237, title X, § 1012(c)](https://www.govinfo.gov/link/plaw/102/public/237), Dec. 13, 1991, [105 Stat. 1899](https://www.govinfo.gov/link/statute/105/1899).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsecs. (b)(1), (2), (e)(7), (8), and (f), was in the original “this Act”, meaning Pub. L. 91–597, Dec. 29, 1970, 84 Stat. 1620, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 1031 of this title and Tables.
+Amendments 1991—Subsecs. (c) to (f). Pub. L. 102–237 added subsec. (c) and redesignated former subsecs. (c) to (e) as (d) to (f), respectively.
+Statutory Notes and Related Subsidiaries
+Change of Name “Secretary of Health and Human Services” substituted for “Secretary of Health, Education, and Welfare” in subsec. (e)(8) pursuant to section 509(b) of Pub. L. 96–88, which is classified to section 3508(b) of Title 20, Education.
+Effective Date of 1991 Amendment Amendment by Pub. L. 102–237 effective 12 months after promulgation of final implementing regulations, see section 1012(h) of Pub. L. 102–237, set out as a note under section 1034 of this title.
+Effective Date For effective date of this section, see section 29 of Pub. L. 91–597, set out as a note under section 1031 of this title.

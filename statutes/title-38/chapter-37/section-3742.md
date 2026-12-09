@@ -3,9 +3,9 @@ title: "Section 3742 - Small business loan program"
 usc_title: 38
 usc_section: "3742"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 3742"
-generated_at: "2026-11-23T21:26:16.782Z"
+generated_at: "2026-12-06T16:16:31.677Z"
 status: "active"
 ---
 
@@ -19,13 +19,13 @@ status: "active"
     - **(B)** that the management and daily business operations of the concern must be directed by one or more of the veterans whose ownership interest is part of the majority ownership for the purposes of meeting the requirement in clause (A) of this paragraph.
 - **(b)** The availability of financial assistance under subsection (a) of this section is subject to the following limitations:
   - **(1)** The Secretary may not make a direct loan under this section unless the veterans’ small business concern applying for the loan shows to the satisfaction of the Secretary that the concern is unable to obtain a loan guaranteed by the Department under this section or made or guaranteed by the Small Business Administration.
-  - **(2)** The Secretary may not guarantee a loan under this section if the loan bears a rate of interest in excess of the maximum rate of interest prescribed under section 3745 of this title .
+  - **(2)** The Secretary may not guarantee a loan under this section if the loan bears a rate of interest in excess of the maximum rate of interest prescribed under section 3745 of this title.
   - **(3)** The Secretary may not make or guarantee a loan under this section for an amount in excess of $200,000.
   - **(4)** The original liability of the Secretary on any loan guaranteed under this section may not exceed 90 percent of the amount of the loan, and such liability shall decrease or increase pro rata with any decrease or increase of the amount of the unpaid portion of the loan, but such liability may not exceed the amount of the original guaranty.
 - **(c)** Each loan made or guaranteed under this subchapter shall be of such sound value, taking into account the creditworthiness of the veterans’ small business concern (and the individual owners) applying for such loan, or so secured as reasonably to assure payment.
 - **(d)**
-  - **(1)** Except as provided in paragraph (2) of this subsection, the Secretary may not make or guarantee a loan under this subchapter to a veterans’ small business concern in which an ownership interest is held by a veteran who also has an ownership interest in another small business concern if such ownership interest was considered in qualifying that other concern for an outstanding loan made or guaranteed under this subchapter or the Small Business Act ( 15 U.S.C. 631 et seq.).
-  - **(2)** Paragraph (1) of this subsection shall not apply if 51 percent or more of the business concern seeking a direct or guaranteed loan under this subchapter is owned by veterans of the Vietnam era or disabled veterans without including the ownership interest of the veteran whose ownership interest in another small business concern was previously considered in qualifying that other concern for an outstanding guaranteed or direct business loan under this subchapter or the Small Business Act ( 15 U.S.C. 631 et seq.).
+  - **(1)** Except as provided in paragraph (2) of this subsection, the Secretary may not make or guarantee a loan under this subchapter to a veterans’ small business concern in which an ownership interest is held by a veteran who also has an ownership interest in another small business concern if such ownership interest was considered in qualifying that other concern for an outstanding loan made or guaranteed under this subchapter or the Small Business Act (15 U.S.C. 631 et seq.).
+  - **(2)** Paragraph (1) of this subsection shall not apply if 51 percent or more of the business concern seeking a direct or guaranteed loan under this subchapter is owned by veterans of the Vietnam era or disabled veterans without including the ownership interest of the veteran whose ownership interest in another small business concern was previously considered in qualifying that other concern for an outstanding guaranteed or direct business loan under this subchapter or the Small Business Act (15 U.S.C. 631 et seq.).
 - **(e)**
   - **(1)** In order to protect the interest of the United States, upon application by a veterans’ small business concern which is the recipient of a loan guaranteed under this subchapter, the Secretary (subject to the provisions of this subsection) may undertake the veterans’ small business concern’s obligation to make payments under such loan or, if the loan was a direct loan made by the Secretary, may suspend such obligation. While such payments are being made by the Secretary pursuant to the undertaking of such obligation or while such obligation is suspended, no such payment with respect to the loan may be required from the concern.
   - **(2)** The Secretary may undertake or suspend a veterans’ small business concern’s obligation under this subsection only if—
@@ -43,3 +43,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–72, title III, § 302(a)](https://www.govinfo.gov/link/plaw/97/public/72), Nov. 3, 1981, [95 Stat. 1055](https://www.govinfo.gov/link/statute/95/1055), § 1842; amended [Pub. L. 99–576, title VII, § 702(10)](https://www.govinfo.gov/link/plaw/99/public/576), Oct. 28, 1986, [100 Stat. 3302](https://www.govinfo.gov/link/statute/100/3302); [Pub. L. 101–237, title III, § 313(b)(1)](https://www.govinfo.gov/link/plaw/101/public/237), Dec. 18, 1989, [103 Stat. 2077](https://www.govinfo.gov/link/statute/103/2077); renumbered § 3742 and amended [Pub. L. 102–83](https://www.govinfo.gov/link/plaw/102/public/83), §§ 4(a)(3), (4), 5(a), (c)(1), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 406.)*
+
+## Notes
+
+Editorial Notes
+References in Text The Small Business Act, referred to in subsec. (d), is Pub. L. 85–536, § 2(1 et seq.), July 18, 1958, 72 Stat. 384, which is classified generally to chapter 14A (§ 631 et seq.) of Title 15, Commerce and Trade. For complete classification of this Act to the Code, see Short Title note set out under section 631 of Title 15 and Tables.
+Amendments 1991—Pub. L. 102–83, § 5(a), renumbered section 1842 of this title as this section. Subsec. (b)(1). Pub. L. 102–83, § 4(a)(3), (4), substituted “Department” for “Veterans’ Administration”. Subsec. (b)(2). Pub. L. 102–83, § 5(c)(1), substituted “3745” for “1845”. 1989—Subsecs. (a), (b), (d), (e). Pub. L. 101–237 substituted “Secretary” for “Administrator” wherever appearing. 1986—Subsecs. (a)(3)(A), (b)(4), (d)(2). Pub. L. 99–576 substituted “percent” for “per centum” wherever appearing.

@@ -3,9 +3,9 @@ title: "Section 30905 - Period for bringing action"
 usc_title: 46
 usc_section: "30905"
 chapter: 309
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 30905"
-generated_at: "2026-11-23T21:26:37.164Z"
+generated_at: "2026-12-06T16:16:49.466Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A civil action under this chapter must be brought within 2 years after the cause
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 30905 | 46 App.:745 (words before 1st proviso). | Mar. 9, 1920, ch. 95, § 5 (words before 1st proviso), 41 Stat. 526 ; June 30, 1932, ch. 315 , 47 Stat. 420 ; Dec. 13, 1950, ch. 1136 , 64 Stat. 1112 . |
+| 30905 | 46 App.:745 (words before 1st proviso). | Mar. 9, 1920, ch. 95, § 5 (words before 1st proviso), 41 Stat. 526; June 30, 1932, ch. 315, 47 Stat. 420; Dec. 13, 1950, ch. 1136, 64 Stat. 1112. |
 
 
 Historical and Revision Notes
@@ -38,3 +38,7 @@ Dec. 13, 1950, ch. 1136
 ## Source Credit
 
 *([Pub. L. 109–304, § 6(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1518](https://www.govinfo.gov/link/statute/120/1518).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 30905 46 App.:745 (words before 1st proviso). Mar. 9, 1920, ch. 95, § 5 (words before 1st proviso), 41 Stat. 526; June 30, 1932, ch. 315, 47 Stat. 420; Dec. 13, 1950, ch. 1136, 64 Stat. 1112.

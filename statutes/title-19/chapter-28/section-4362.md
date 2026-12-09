@@ -3,17 +3,26 @@ title: "Section 4362 - Application to Canada and Mexico"
 usc_title: 19
 usc_section: "4362"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4362"
-generated_at: "2026-11-23T21:25:42.882Z"
+generated_at: "2026-12-06T16:16:01.827Z"
 status: "active"
 ---
 
 # § 4362. Application to Canada and Mexico
 
-Pursuant to article 10.10 of the USMCA (as defined in section 4502 of this title ) and section 4588 of this title , this subchapter and the amendments made by this title 1 1 See References in Text note below. shall apply with respect to goods from Canada and Mexico.
+Pursuant to article 10.10 of the USMCA (as defined in section 4502 of this title) and section 4588 of this title, this subchapter and the amendments made by this title 1 1 See References in Text note below. shall apply with respect to goods from Canada and Mexico.
 
 
 ## Source Credit
 
 *([Pub. L. 114–125, title IV, § 403](https://www.govinfo.gov/link/plaw/114/public/125), Feb. 24, 2016, [130 Stat. 156](https://www.govinfo.gov/link/statute/130/156); [Pub. L. 116–260, div. O, title VI, § 602(c)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2153](https://www.govinfo.gov/link/statute/134/2153).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text This subchapter, referred to in text, was in the original “this title”, meaning title IV of Pub. L. 114–125, Feb. 24, 2016, 130 Stat. 155, which is classified principally to this subchapter. For complete classification of title IV to the Code, see section 401 of Pub. L. 114–125, set out as a Short Title note under section 4301 of this title and Tables. The amendments made by this title, referred to in text, mean the amendments made by title IV of Pub. L. 114–125, Feb. 24, 2016, 130 Stat. 155. For complete classification of title IV to the Code, see section 401 of Pub. L. 114–125, set out as a Short Title note under section 4301 of this title and Tables.
+Amendments 2020—Pub. L. 116–260 substituted “article 10.10 of the USMCA (as defined in section 4502 of this title) and section 4588 of this title” for “article 1902 of the North American Free Trade Agreement and section 3438 of this title”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2020 Amendment Amendment by Pub. L. 116–260 effective July 1, 2020, see section 602(g) of div. O of Pub. L. 116–260, set out as a note under section 2578b of this title.

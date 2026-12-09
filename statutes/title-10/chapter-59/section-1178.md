@@ -3,9 +3,9 @@ title: "Section 1178 - System and procedures for tracking separations resulting 
 usc_title: 10
 usc_section: "1178"
 chapter: 59
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1178"
-generated_at: "2026-11-23T21:25:32.445Z"
+generated_at: "2026-12-06T16:15:50.848Z"
 status: "active"
 ---
 
@@ -16,4 +16,11 @@ The Secretary of each military department shall establish a system for tracking,
 
 ## Source Credit
 
-*(Added [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title VII, § 751(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–193; amended [Pub. L. 111–383, div. A, title VII, § 721](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4251](https://www.govinfo.gov/link/statute/124/4251).)*
+*(Added [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title VII, § 751(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–193; amended [Pub. L. 111–383, div. A, title VII, § 721](https://www.govinfo.gov/link/plaw/111/public/383), Jan. 7, 2011, [124 Stat. 4251](https://www.govinfo.gov/link/statute/124/4251).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Pub. L. 111–383 struck out subsec. (a) designation and heading before “The Secretary” and struck out subsec. (b). Text of subsec. (b) read as follows: “The Secretary of Defense shall consolidate the information recorded under the system described in subsection (a) and shall submit to the Committees on Armed Services of the Senate and the House of Representatives not later than April 1 of each year a report on such information. Each such report shall include a description of— “(1) the number of members separated, categorized by military department, grade, and active-duty or reserve status; and “(2) any other information determined appropriate by the Secretary.”
+Statutory Notes and Related Subsidiaries
+Comptroller General Report Pub. L. 106–398, § 1 [[div. A], title VII, § 751(d)], Oct. 30, 2000, 114 Stat. 1654, 1654A–194, directed the Comptroller General, not later than Apr. 1, 2002, to submit to committees of Congress a report on the effect of the Department of Defense anthrax vaccine immunization program on the recruitment and retention of active duty and reserve military personnel and civilian personnel of the Department of Defense.

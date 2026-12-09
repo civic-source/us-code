@@ -3,9 +3,9 @@ title: "Section 705 - Badge or medal of veterans’ organizations"
 usc_title: 18
 usc_section: "705"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 705"
-generated_at: "2026-11-23T21:25:43.988Z"
+generated_at: "2026-12-06T16:16:04.714Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever knowingly manufactures, reproduces, sells or purchases for resale, eithe
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 732](https://www.govinfo.gov/link/statute/62/732); Aug. 4, 1950, ch. 578, [64 Stat. 413](https://www.govinfo.gov/link/statute/64/413); [Pub. L. 103–322, title XXXIII, § 330016(1)(E)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2146](https://www.govinfo.gov/link/statute/108/2146).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 76e (June 25, 1940, ch. 426, 54 Stat. 571). Words beginning the section are from the punishment provision of last sentence which was itself rewritten without surplusage. Changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $250”. 1950—Act Aug. 4, 1950, brought within the protection of this section emblems, badges, or insignia of auxiliary organizations of veteran’s organizations incorporated by an act of Congress.

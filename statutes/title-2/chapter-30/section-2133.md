@@ -3,9 +3,9 @@ title: "Section 2133 - Acceptance and supervision of works of fine arts"
 usc_title: 2
 usc_section: "2133"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 2133"
-generated_at: "2026-11-23T21:25:21.283Z"
+generated_at: "2026-12-06T16:15:39.638Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Joint Committee on the Library, whenever, in their judgment, it is expedient
 ## Source Credit
 
 *(R.S. § 1831.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was classified to section 188 of former Title 40, prior to the enactment of Title 40, Public Buildings, Property, and Works, by Pub. L. 107–217, § 1, Aug. 21, 2002, 116 Stat. 1062. R.S. § 1831 derived from act June 10, 1872, ch. 415, § 1, 17 Stat. 362.
+Statutory Notes and Related Subsidiaries
+Works of Art Accepted or Removed The following provisions relate to works of art accepted or removed by the Joint Committee on the Library: Pub. L. 117–326, Dec. 27, 2022, 136 Stat. 4452.—Replacement of bust of Roger Brooke Taney with bust of Thurgood Marshall. Pub. L. 117–111, Apr. 13, 2022, 136 Stat. 1166.—Statues of Sandra Day O’Connor and Ruth Bader Ginsburg. Pub. L. 112–174, Sept. 20, 2012, 126 Stat. 1311.—Statue of Frederick Douglass. Pub. L. 109–427, Dec. 20, 2006, 120 Stat. 2912.—Bust of Sojourner Truth.

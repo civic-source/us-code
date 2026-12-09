@@ -3,9 +3,9 @@ title: "Section 2273 - Ancillary provisions; subpena power; etc."
 usc_title: 12
 usc_section: "2273"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 2273"
-generated_at: "2026-11-23T21:25:37.073Z"
+generated_at: "2026-12-06T16:15:56.041Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In the course of or in connection with any proceeding under this part or any exa
 ## Source Credit
 
 *([Pub. L. 92–181, title V, § 5](https://www.govinfo.gov/link/plaw/92/public/181).37, as added [Pub. L. 99–205, title II, § 204](https://www.govinfo.gov/link/plaw/99/public/205), Dec. 23, 1985, [99 Stat. 1702](https://www.govinfo.gov/link/statute/99/1702); amended [Pub. L. 100–233, title VIII, § 805(ee)](https://www.govinfo.gov/link/plaw/100/public/233), Jan. 6, 1988, [101 Stat. 1717](https://www.govinfo.gov/link/statute/101/1717).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1988—Pub. L. 100–233 substituted “proceedings, examinations, or investigations” for “proceedings, claims, examinations, or investigations”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective thirty days after Dec. 23, 1985, see section 401 of Pub. L. 99–205, set out as an Effective Date of 1985 Amendment note under section 2001 of this title.

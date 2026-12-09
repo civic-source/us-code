@@ -3,9 +3,9 @@ title: "Section 609 - Procedures for gathering comments"
 usc_title: 5
 usc_section: "609"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 609"
-generated_at: "2026-11-23T21:25:23.083Z"
+generated_at: "2026-12-06T16:15:40.949Z"
 status: "active"
 ---
 
@@ -37,3 +37,13 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–354, § 3(a)](https://www.govinfo.gov/link/plaw/96/public/354), Sept. 19, 1980, [94 Stat. 1168](https://www.govinfo.gov/link/statute/94/1168); amended [Pub. L. 104–121, title II, § 244(a)](https://www.govinfo.gov/link/plaw/104/public/121), Mar. 29, 1996, [110 Stat. 867](https://www.govinfo.gov/link/statute/110/867); [Pub. L. 111–203, title X, § 1100G(a)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2112](https://www.govinfo.gov/link/statute/124/2112).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2010—Subsec. (d). Pub. L. 111–203 substituted “means—” for “means the Environmental Protection Agency and the Occupational Safety and Health Administration of the Department of Labor.” and added pars. (1) to (3). 1996—Pub. L. 104–121, § 244(a)(2), (3), designated existing provisions as subsec. (a) and inserted “including soliciting and receiving comments over computer networks” after “entities” in par. (4). Pub. L. 104–121, § 244(a)(1), which directed insertion of “the reasonable use of” before “techniques,” in introductory provisions, was executed by making the insertion in text which did not contain a comma after the word “techniques” to reflect the probable intent of Congress. Subsecs. (b) to (e). Pub. L. 104–121, § 244(a)(4), added subsecs. (b) to (e).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of this title.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–121 effective on expiration of 90 days after Mar. 29, 1996, but inapplicable to interpretative rules for which a notice of proposed rulemaking was published prior to Mar. 29, 1996, see section 245 of Pub. L. 104–121, set out as a note under section 601 of this title.
+Effective Date Section effective Jan. 1, 1981, see section 4 of Pub. L. 96–354, set out as a note under section 601 of this title.
+Small Business Advocacy Chairpersons Pub. L. 104–121, title II, § 244(b), Mar. 29, 1996, 110 Stat. 868, provided that: “Not later than 30 days after the date of enactment of this Act [Mar. 29, 1996], the head of each covered agency that has conducted a final regulatory flexibility analysis shall designate a small business advocacy chairperson using existing personnel to the extent possible, to be responsible for implementing this section and to act as permanent chair of the agency’s review panels established pursuant to this section.”

@@ -3,11 +3,16 @@ title: "Section 14197 - Omitted"
 usc_title: 42
 usc_section: "14197"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14197"
-generated_at: "2026-11-23T21:26:33.635Z"
+generated_at: "2026-12-06T16:16:45.894Z"
 status: "omitted"
 ---
 
 # § 14197. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 103–322, title XXVII, § 270007, Sept. 13, 1994, 108 Stat. 2095, which related to powers of the Commission, was omitted as obsolete.

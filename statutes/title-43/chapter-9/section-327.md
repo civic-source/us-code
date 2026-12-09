@@ -3,9 +3,9 @@ title: "Section 327 - Filing irrigation plan; association of entrymen"
 usc_title: 43
 usc_section: "327"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 327"
-generated_at: "2026-11-23T21:26:19.754Z"
+generated_at: "2026-12-06T16:16:34.875Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ At the time of filing the declaration required in section 321 of this title the 
 ## Source Credit
 
 *(Mar. 3, 1877, ch. 107, § 4, as added Mar. 3, 1891, ch. 561, § 2, [26 Stat. 1096](https://www.govinfo.gov/link/statute/26/1096).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Existing Claims; Repeals Act Mar. 3, 1877, ch. 107, § 6, as added by act Mar. 3, 1891, ch. 561, § 2, 26 Stat. 1097, provided that existing claims should not be affected by act Mar. 3, 1891, but might be perfected under sections 321 to 323 of this title, or under sections 325 and 327 to 329 of this title, at the option of the claimant, and also repealed all acts and parts of acts in conflict with act Mar. 3, 1891.
+Section as Unaffected by Submerged Lands Act Provisions of this section as not amended, modified or repealed by the Submerged Lands Act, see section 1303 of this title.

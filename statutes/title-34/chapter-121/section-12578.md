@@ -3,26 +3,31 @@ title: "Section 12578 - Scholarship agreement"
 usc_title: 34
 usc_section: "12578"
 chapter: 121
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 12578"
-generated_at: "2026-11-23T21:26:09.760Z"
+generated_at: "2026-12-06T16:16:26.437Z"
 status: "active"
 ---
 
 # § 12578. Scholarship agreement
 
-- **(a)** A person who receives a scholarship under this part shall enter into an agreement with the Director.
-- **(b)** An agreement described in subsection (a) shall—
+- **(a)** In general A person who receives a scholarship under this part shall enter into an agreement with the Director.
+- **(b)** Contents An agreement described in subsection (a) shall—
   - **(1)** provide assurances that the scholarship recipient will work in a law enforcement position in the State that awarded the scholarship in accordance with the service obligation described in subsection (c) after completion of the scholarship recipient’s academic courses leading to an associate, bachelor, or graduate degree;
   - **(2)** provide assurances that the scholarship recipient will repay the entire scholarship in accordance with such terms and conditions as the Director shall prescribe if the requirements of the agreement are not complied with, unless the scholarship recipient—
     - **(A)** dies;
     - **(B)** becomes physically or emotionally disabled, as established by the sworn affidavit of a qualified physician; or
     - **(C)** has been discharged in bankruptcy; and
   - **(3)** set forth the terms and conditions under which the scholarship recipient may seek employment in the field of law enforcement in a State other than the State that awarded the scholarship.
-- **(c)**
-  - **(1)** Except as provided in paragraph (2), a person who receives a scholarship under this part shall work in a law enforcement position in the State that awarded the scholarship for a period of 1 month for each credit hour for which funds are received under the scholarship.
-  - **(2)** For purposes of satisfying the requirement of paragraph (1), a scholarship recipient shall work in a law enforcement position in the State that awarded the scholarship for not less than 6 months but shall not be required to work in such a position for more than 2 years.
+- **(c)** Service obligation
+  - **(1)** In general Except as provided in paragraph (2), a person who receives a scholarship under this part shall work in a law enforcement position in the State that awarded the scholarship for a period of 1 month for each credit hour for which funds are received under the scholarship.
+  - **(2)** Special rule For purposes of satisfying the requirement of paragraph (1), a scholarship recipient shall work in a law enforcement position in the State that awarded the scholarship for not less than 6 months but shall not be required to work in such a position for more than 2 years.
 
 ## Source Credit
 
 *([Pub. L. 103–322, title XX, § 200209](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2060](https://www.govinfo.gov/link/statute/108/2060).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 14118 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

@@ -3,15 +3,15 @@ title: "Section 16215 - Electric transmission and distribution programs"
 usc_title: 42
 usc_section: "16215"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16215"
-generated_at: "2026-11-23T21:26:33.707Z"
+generated_at: "2026-12-06T16:16:45.948Z"
 status: "active"
 ---
 
 # § 16215. Electric transmission and distribution programs
 
-- **(a)** The Secretary shall establish a comprehensive research, development, and demonstration program to ensure the reliability, efficiency, and environmental integrity of electrical transmission and distribution systems, which shall include—
+- **(a)** Program The Secretary shall establish a comprehensive research, development, and demonstration program to ensure the reliability, efficiency, and environmental integrity of electrical transmission and distribution systems, which shall include—
   - **(1)** advanced energy delivery technologies, energy storage technologies, materials, and systems, giving priority to new transmission technologies, including composite conductor materials and other technologies that enhance reliability, operational flexibility, or power-carrying capability;
   - **(2)** advanced grid reliability and efficiency technology development;
   - **(3)** technologies contributing to significant load reductions;
@@ -27,9 +27,9 @@ status: "active"
   - **(11)** the development of technologies and concepts that enable interoperability between distributed energy resources and other behind-the-meter devices and the electric grid;
   - **(12)** any other infrastructure technologies, as appropriate; and
   - **(13)** technology transfer and education.
-- **(b)**
-  - **(1)** Not later than 1 year after August 8, 2005 , the Secretary, in consultation with other appropriate Federal agencies, shall prepare and submit to Congress a 5-year program plan to guide activities under this section.
-  - **(2)** In preparing the program plan, the Secretary shall consult with—
+- **(b)** Program plan
+  - **(1)** In general Not later than 1 year after August 8, 2005, the Secretary, in consultation with other appropriate Federal agencies, shall prepare and submit to Congress a 5-year program plan to guide activities under this section.
+  - **(2)** Consultation In preparing the program plan, the Secretary shall consult with—
     - **(A)** utilities;
     - **(B)** energy service providers;
     - **(C)** manufacturers;
@@ -38,37 +38,42 @@ status: "active"
     - **(F)** environmental organizations;
     - **(G)** professional and technical societies; and
     - **(H)** any other persons the Secretary considers appropriate.
-- **(c)** The Secretary shall consider implementing the program under this section using a consortium of participants from industry, institutions of higher education, and National Laboratories.
-- **(d)** Not later than 2 years after the submission of the plan under subsection (b), the Secretary shall submit to Congress a report—
+- **(c)** Implementation The Secretary shall consider implementing the program under this section using a consortium of participants from industry, institutions of higher education, and National Laboratories.
+- **(d)** Report Not later than 2 years after the submission of the plan under subsection (b), the Secretary shall submit to Congress a report—
   - **(1)** describing the progress made under this section; and
   - **(2)** identifying any additional resources needed to continue the development and commercial application of transmission and distribution of infrastructure technologies.
-- **(e)**
-  - **(1)** The Secretary shall establish a research, development, and demonstration initiative specifically focused on power delivery using components incorporating high temperature superconductivity.
-  - **(2)** The goals of the Initiative shall be—
+- **(e)** Power delivery research initiative
+  - **(1)** In general The Secretary shall establish a research, development, and demonstration initiative specifically focused on power delivery using components incorporating high temperature superconductivity.
+  - **(2)** Goals The goals of the Initiative shall be—
     - **(A)** to establish world-class facilities to develop high temperature superconductivity power applications in partnership with manufacturers and utilities;
     - **(B)** to provide technical leadership for establishing reliability for high temperature superconductivity power applications, including suitable modeling and analysis;
     - **(C)** to facilitate the commercial transition toward direct current power transmission, storage, and use for high power systems using high temperature superconductivity; and
     - **(D)** to facilitate the integration of very low impedance high temperature superconducting wires and cables in existing electric networks to improve system performance, power flow control, and reliability.
-  - **(3)** The Initiative shall include—
+  - **(3)** Inclusions The Initiative shall include—
     - **(A)** feasibility analysis, planning, research, and design to construct demonstrations of superconducting links in high power, direct current, and controllable alternating current transmission systems;
     - **(B)** public-private partnerships to demonstrate deployment of high temperature superconducting cable into testbeds simulating a realistic transmission grid and under varying transmission conditions, including actual grid insertions; and
     - **(C)** testbeds developed in cooperation with National Laboratories, industries, and institutions of higher education to—
       - **(i)** demonstrate those technologies;
       - **(ii)** prepare the technologies for commercial introduction; and
       - **(iii)** address cost or performance roadblocks to successful commercial use.
-- **(f)**
-  - **(1)** The Secretary shall establish a research, development, and demonstration initiative specifically focused on tools needed to plan, operate, and expand the transmission and distribution grids in the presence of competitive market mechanisms for energy, load demand, customer response, and ancillary services.
-  - **(2)** The goals of the Initiative shall be—
+- **(f)** Transmission and distribution grid planning and operations initiative
+  - **(1)** In general The Secretary shall establish a research, development, and demonstration initiative specifically focused on tools needed to plan, operate, and expand the transmission and distribution grids in the presence of competitive market mechanisms for energy, load demand, customer response, and ancillary services.
+  - **(2)** Goals The goals of the Initiative shall be—
     - **(A)**
       - **(i)** to develop and use a geographically distributed center, consisting of institutions of higher education, and National Laboratories, with expertise and facilities to develop the underlying theory and software for power system application; and
       - **(ii)** to ensure commercial development in partnership with software vendors and utilities;
     - **(B)** to provide technical leadership in engineering and economic analysis for the reliability and efficiency of power systems planning and operations in the presence of competitive markets for electricity;
     - **(C)** to model, simulate, and experiment with new market mechanisms and operating practices to understand and optimize those new methods before actual use; and
     - **(D)** to provide technical support and technology transfer to electric utilities and other participants in the domestic electric industry and marketplace.
-- **(g)** As part of the program described in subsection (a), the Secretary shall award a grant to a university research program to design and test, in consultation with the Tennessee Valley Authority, state-of-the-art optimization techniques for power flow through existing high voltage transmission lines.
-
-“In carrying out the amendments made by this title [enacting sections 16236, 17014, 17384a, 17387, and 17388 of this title and amending this section, section 17384 of this title and sections 3501 and 3502 of Title 25, Indians], the Secretary [probably means Secretary of Energy] shall coordinate with relevant entities to the maximum extent practicable, including—
+- **(g)** High-voltage transmission lines As part of the program described in subsection (a), the Secretary shall award a grant to a university research program to design and test, in consultation with the Tennessee Valley Authority, state-of-the-art optimization techniques for power flow through existing high voltage transmission lines.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title IX, § 925](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 865](https://www.govinfo.gov/link/statute/119/865); [Pub. L. 116–260, div. Z, title VIII, § 8004(a)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2583](https://www.govinfo.gov/link/statute/134/2583).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2020—Subsec. (a)(10) to (13). Pub. L. 116–260 added pars. (10) and (11) and redesignated former pars. (10) and (11) as (12) and (13), respectively.
+Statutory Notes and Related Subsidiaries
+Coordination of Efforts Pub. L. 116–260, div. Z, title VIII, § 8006, Dec. 27, 2020, 134 Stat. 2586, provided that: “In carrying out the amendments made by this title [enacting sections 16236, 17014, 17384a, 17387, and 17388 of this title and amending this section, section 17384 of this title and sections 3501 and 3502 of Title 25, Indians], the Secretary [probably means Secretary of Energy] shall coordinate with relevant entities to the maximum extent practicable, including— “(1) electric utilities; “(2) private sector entities; “(3) representatives of all sectors of the electric power industry; “(4) transmission organizations; “(5) transmission owners and operators; “(6) distribution organizations; “(7) distribution asset owners and operators; “(8) State, Tribal, local, and territorial governments and regulatory authorities; “(9) academic institutions; “(10) the National Laboratories; “(11) other Federal agencies; “(12) nonprofit organizations; “(13) the Federal Energy Regulatory Commission; “(14) the North American Reliability Corporation; “(15) independent system operators; and “(16) programs and program offices at the Department.”

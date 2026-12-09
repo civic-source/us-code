@@ -3,17 +3,25 @@ title: "Section 5115 - Reports and recommendations to Congress"
 usc_title: 12
 usc_section: "5115"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 5115"
-generated_at: "2026-11-23T21:25:37.229Z"
+generated_at: "2026-12-06T16:15:56.174Z"
 status: "active"
 ---
 
 # § 5115. Reports and recommendations to Congress
 
-- **(a)** Not later than 1 year after July 30, 2008 , and annually thereafter, the Director shall submit a report to Congress on the effectiveness of the provisions of this chapter, including legislative recommendations, if any, for strengthening consumer protections, enhancing examination standards, streamlining communication between all stakeholders involved in residential mortgage loan origination and processing, and establishing performance based bonding requirements for mortgage originators or institutions that employ such brokers.
-- **(b)** Not later than 6 months after July 30, 2008 , the Director shall make recommendations to Congress on legislative reforms to the Real Estate Settlement Procedures Act of 1974 [ 12 U.S.C. 2601 et seq.], that the Director deems appropriate to promote more transparent disclosures, allowing consumers to better shop and compare mortgage loan terms and settlement costs.
+- **(a)** Annual reports Not later than 1 year after July 30, 2008, and annually thereafter, the Director shall submit a report to Congress on the effectiveness of the provisions of this chapter, including legislative recommendations, if any, for strengthening consumer protections, enhancing examination standards, streamlining communication between all stakeholders involved in residential mortgage loan origination and processing, and establishing performance based bonding requirements for mortgage originators or institutions that employ such brokers.
+- **(b)** Legislative recommendations Not later than 6 months after July 30, 2008, the Director shall make recommendations to Congress on legislative reforms to the Real Estate Settlement Procedures Act of 1974 [12 U.S.C. 2601 et seq.], that the Director deems appropriate to promote more transparent disclosures, allowing consumers to better shop and compare mortgage loan terms and settlement costs.
 
 ## Source Credit
 
 *([Pub. L. 110–289, div. A, title V, § 1516](https://www.govinfo.gov/link/plaw/110/public/289), July 30, 2008, [122 Stat. 2824](https://www.govinfo.gov/link/statute/122/2824); [Pub. L. 111–203, title X, § 1100(3)](https://www.govinfo.gov/link/plaw/111/public/203), July 21, 2010, [124 Stat. 2106](https://www.govinfo.gov/link/statute/124/2106).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Real Estate Settlement Procedures Act of 1974, referred to in subsec. (b), is Pub. L. 93–533, Dec. 22, 1974, 88 Stat. 1724, which is classified principally to chapter 27 (§ 2601 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 2601 of this title and Tables.
+Amendments 2010—Pub. L. 111–203 substituted “Director” for “Secretary” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–203 effective on the designated transfer date, see section 1100H of Pub. L. 111–203, set out as a note under section 552a of Title 5, Government Organization and Employees.

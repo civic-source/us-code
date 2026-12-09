@@ -3,9 +3,9 @@ title: "Section 274 - Lands containing coal or other minerals"
 usc_title: 30
 usc_section: "274"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 274"
-generated_at: "2026-11-23T21:26:00.379Z"
+generated_at: "2026-12-06T16:16:16.082Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Prospecting permits or leases may be issued in the discretion of the Secretary o
 ## Source Credit
 
 *(Apr. 17, 1926, ch. 158, § 4, [44 Stat. 302](https://www.govinfo.gov/link/statute/44/302).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of act Feb. 25, 1920, ch. 85, 41 Stat. 437, known as the Mineral Leasing Act, which comprises this chapter.

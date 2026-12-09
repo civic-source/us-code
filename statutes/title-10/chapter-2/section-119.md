@@ -3,9 +3,9 @@ title: "Section 119 - Special access programs: congressional oversight"
 usc_title: 10
 usc_section: "119"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 119"
-generated_at: "2026-11-23T21:25:32.207Z"
+generated_at: "2026-12-06T16:15:50.295Z"
 status: "active"
 ---
 
@@ -14,7 +14,7 @@ status: "active"
 - **(a)**
   - **(1)** Not later than March 1 of each year, the Secretary of Defense shall submit to the defense committees a report on special access programs.
   - **(2)** Each such report shall set forth—
-    - **(A)** the total amount requested for special access programs of the Department of Defense in the President’s budget for the next fiscal year submitted under section 1105 of title 31 ; and
+    - **(A)** the total amount requested for special access programs of the Department of Defense in the President’s budget for the next fiscal year submitted under section 1105 of title 31; and
     - **(B)** for each program in that budget that is a special access program—
       - **(i)** a brief description of the program;
       - **(ii)** a brief discussion of the major milestones established for the program;
@@ -49,3 +49,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 100–180, div. A, title XI, § 1132(a)(1)](https://www.govinfo.gov/link/plaw/100/public/180), Dec. 4, 1987, [101 Stat. 1151](https://www.govinfo.gov/link/statute/101/1151); amended [Pub. L. 101–510, div. A, title XIV](https://www.govinfo.gov/link/plaw/101/public/510), §§ 1461, 1482(a), Nov. 5, 1990, [104 Stat. 1698](https://www.govinfo.gov/link/statute/104/1698), 1709; [Pub. L. 104–106, div. A, title X, § 1055](https://www.govinfo.gov/link/plaw/104/public/106), title XV, § 1502(a)(4), Feb. 10, 1996, [110 Stat. 442](https://www.govinfo.gov/link/statute/110/442), 502; [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); [Pub. L. 107–107, div. A, title X, § 1048(a)(2)](https://www.govinfo.gov/link/plaw/107/public/107), Dec. 28, 2001, [115 Stat. 1222](https://www.govinfo.gov/link/statute/115/1222).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2001—Subsec. (g)(2). Pub. L. 107–107 substituted “Subcommittee on Defense” for “National Security Subcommittee”. 1999—Subsec. (g)(2). Pub. L. 106–65 substituted “Committee on Armed Services” for “Committee on National Security”. 1996—Subsec. (a)(1). Pub. L. 104–106, § 1055, substituted “March 1” for “February 1”. Subsec. (g). Pub. L. 104–106, § 1502(a)(4), added pars. (1) and (2) and struck out former pars. (1) and (2) which read as follows: “(1) the Committees on Armed Services and Appropriations of the Senate and House of Representatives; and “(2) the Defense Subcommittees of the Committees on Appropriations of the Senate and House of Representatives.” 1990—Subsec. (c). Pub. L. 101–510, § 1461(a), amended subsec. (c) generally. Prior to amendment, subsec. (c) read as follows: “Whenever a change is made in the status of a program of the Department of Defense as a special access program, the Secretary of Defense shall submit to the defense committees a report describing the change. Any such report shall be submitted not later than 30 days after the date on which the change takes effect.” Subsec. (f). Pub. L. 101–510, § 1482(a)(2), added subsec. (f). Former subsec. (f) redesignated (g). Pub. L. 101–510, § 1461(b), inserted “and Appropriations” after “Armed Services” in par. (1). Subsec. (g). Pub. L. 101–510, § 1482(a)(1), redesignated subsec. (f) as (g).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–510, div. A, title XIV, § 1482(d), Nov. 5, 1990, 104 Stat. 1710, provided that: “The amendments made by this section [enacting section 2214 of this title and amending this section and section 1584 of this title] shall take effect on October 1, 1991.”
+Termination of Reporting Requirements For termination, effective Dec. 31, 2021, of provisions in subsecs. (a) and (b) of this section requiring submittal of annual report to Congress, see section 1061 of Pub. L. 114–328, set out as a note under section 111 of this title.
+Initial Reports on Special Access Programs Pub. L. 100–180, div. A, title XI, § 1132(b), (c), Dec. 4, 1987, 101 Stat. 1152, required that the first report under subsec. (a) of this section set forth the amount that had been requested in the President’s budget for each of the five previous fiscal years for special access programs of the Department of Defense and the amount appropriated for each such year for such programs, and required that the first report under subsec. (b) of this section cover existing special access programs.

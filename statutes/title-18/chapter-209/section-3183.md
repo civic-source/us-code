@@ -3,9 +3,9 @@ title: "Section 3183 - Fugitives from State, Territory, or Possession into extra
 usc_title: 18
 usc_section: "3183"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3183"
-generated_at: "2026-11-23T21:25:44.190Z"
+generated_at: "2026-12-06T16:16:04.930Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whenever the executive authority of any State, Territory, District, or possessio
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 822](https://www.govinfo.gov/link/statute/62/822); [Pub. L. 107–273, div. B, title IV, § 4004(d)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1812](https://www.govinfo.gov/link/statute/116/1812).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 662c (Mar. 22, 1934, ch. 73, § 2, 48 Stat. 455). Said section 662c was incorporated in this section and sections 752 and 3195 of this title. Provision as to costs or expenses to be paid by the demanding authority were incorporated in section 3196 of this title. Reference to the Philippine Islands was deleted as obsolete in view of the independence of the Commonwealth of the Philippines effective July 4, 1946. The attention of Congress is directed to the probability that this section may be of little, if any, possible use in view of present world conditions. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 2002—Pub. L. 107–273 struck out “or the Panama Canal Zone,” after “possession of the United States” in first par.

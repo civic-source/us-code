@@ -3,9 +3,9 @@ title: "Section 1735 - Operation of Office; compensation, allowances, and benefi
 usc_title: 48
 usc_section: "1735"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1735"
-generated_at: "2026-11-23T21:26:38.023Z"
+generated_at: "2026-12-06T16:16:48.577Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Until the Rules of the House of Representatives are amended to provide otherwise
 ## Source Credit
 
 *([Pub. L. 95–556, § 5](https://www.govinfo.gov/link/plaw/95/public/556), Oct. 31, 1978, [92 Stat. 2078](https://www.govinfo.gov/link/statute/92/2078); [Pub. L. 97–357, title IV, § 401](https://www.govinfo.gov/link/plaw/97/public/357), Oct. 19, 1982, [96 Stat. 1711](https://www.govinfo.gov/link/statute/96/1711).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1982—Pub. L. 97–357 struck out proviso limiting clerk hire allowance for Delegate from American Samoa to 50 per centum of clerk hire allowance of a Member of House of Representatives.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1982 Amendment Pub. L. 97–357, title IV, § 401, Oct. 19, 1982, 96 Stat. 1711, provided that the amendment made by section 401 is effective Jan. 1, 1983.

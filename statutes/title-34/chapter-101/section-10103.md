@@ -3,22 +3,26 @@ title: "Section 10103 - Office of Weed and Seed Strategies"
 usc_title: 34
 usc_section: "10103"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10103"
-generated_at: "2026-11-23T21:26:09.615Z"
+generated_at: "2026-12-06T16:16:26.303Z"
 status: "active"
 ---
 
 # § 10103. Office of Weed and Seed Strategies
 
-- **(a)** There is established within the Office an Office of Weed and Seed Strategies, headed by a Director appointed by the Attorney General.
-- **(b)** The Director may assist States, units of local government, and neighborhood and community-based organizations in developing Weed and Seed strategies, as provided in section 10104 of this title .
-- **(c)** There is authorized to be appropriated to carry out this section $60,000,000 for fiscal year 2006, and such sums as may be necessary for each of fiscal years 2007, 2008, and 2009, to remain available until expended.
-
-Abolishment
-
-Transfer
+- **(a)** Establishment There is established within the Office an Office of Weed and Seed Strategies, headed by a Director appointed by the Attorney General.
+- **(b)** Assistance The Director may assist States, units of local government, and neighborhood and community-based organizations in developing Weed and Seed strategies, as provided in section 10104 of this title.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to carry out this section $60,000,000 for fiscal year 2006, and such sums as may be necessary for each of fiscal years 2007, 2008, and 2009, to remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 103](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 109–162, title XI, § 1121(a)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3104](https://www.govinfo.gov/link/statute/119/3104).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3712a of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 109–162, title XI, § 1121(c), Jan. 5, 2006, 119 Stat. 3107, as amended by Pub. L. 109–271, § 8(n)(1), Aug. 12, 2006, 120 Stat. 767, provided that: “This section [enacting this section and sections 10104 and 10105 of this title and provisions set out as a note below] and the amendments made by this section take effect with respect to appropriations for fiscal year 2007 and for each fiscal year thereafter.”
+Abolishment of Executive Office of Weed and Seed; Transfers of Functions Pub. L. 109–162, title XI, § 1121(b), Jan. 5, 2006, 119 Stat. 3107, provided that: “(1) Abolishment.— The Executive Office of Weed and Seed is abolished. “(2) Transfer.— There are hereby transferred to the Office of Weed and Seed Strategies all functions and activities performed immediately before the date of the enactment of this Act [Jan. 5, 2006] by the Executive Office of Weed and Seed Strategies.”

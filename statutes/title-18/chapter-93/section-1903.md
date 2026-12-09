@@ -3,9 +3,9 @@ title: "Section 1903 - Speculation in stocks or commodities affecting crop insur
 usc_title: 18
 usc_section: "1903"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1903"
-generated_at: "2026-11-23T21:25:44.101Z"
+generated_at: "2026-12-06T16:16:04.820Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, while acting in any official capacity in the administration of any Act 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 790](https://www.govinfo.gov/link/statute/62/790); [Pub. L. 103–322, title XXXIII, § 330016(1)(L)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 1514(b) of title 7, U.S.C., 1940 ed., Agriculture (Feb. 16, 1938, ch. 30, title V, § 514(b), 52 Stat. 76). Words “upon conviction thereof” were omitted as surplusage since punishment can be imposed only after a conviction. Minor changes were made in phraseology and translations.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $10,000”.

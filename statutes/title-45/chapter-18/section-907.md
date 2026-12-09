@@ -3,18 +3,25 @@ title: "Section 907 - Railroad hiring"
 usc_title: 45
 usc_section: "907"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 907"
-generated_at: "2026-11-23T21:26:19.234Z"
+generated_at: "2026-12-06T16:16:35.395Z"
 status: "active"
 ---
 
 # § 907. Railroad hiring
 
-  - **(1)** an affirmative action plan, or a hiring plan designed to eliminate discrimination, that is required by Federal or State statute, regulation, or executive order, or by the order of a Federal court or agency, or
-  - **(2)** a permissible voluntary affirmative action plan. For purposes of this section, a rail carrier shall not be considered to be hiring new employees when it recalls any of its own furloughed employees.
+Each person who is an employee of the Milwaukee Railroad on September 30, 1979, and who is separated or furloughed from his employment with such railroad (other than for cause) prior to April 1, 1984, as a result of a reduction of service by such railroad shall, unless found to be less qualified than other applicants, have the first right of hire by any other rail carrier that is subject to regulation by the Commission for any vacancy that is not covered by (1) an affirmative action plan, or a hiring plan designed to eliminate discrimination, that is required by Federal or State statute, regulation, or executive order, or by the order of a Federal court or agency, or (2) a permissible voluntary affirmative action plan. For purposes of this section, a rail carrier shall not be considered to be hiring new employees when it recalls any of its own furloughed employees.
 
 
 ## Source Credit
 
 *([Pub. L. 96–101, § 8](https://www.govinfo.gov/link/plaw/96/public/101), Nov. 4, 1979, [93 Stat. 740](https://www.govinfo.gov/link/statute/93/740); [Pub. L. 97–468, title II, § 236(a)](https://www.govinfo.gov/link/plaw/97/public/468), Jan. 14, 1983, [96 Stat. 2547](https://www.govinfo.gov/link/statute/96/2547).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1983—Pub. L. 97–468 substituted “April 1, 1984” for “April 1, 1981”.
+Statutory Notes and Related Subsidiaries
+Abolition of Interstate Commerce Commission and Transfer of Functions Interstate Commerce Commission abolished and functions of Commission transferred, except as otherwise provided in Pub. L. 104–88, to Surface Transportation Board effective Jan. 1, 1996, by section 1302 of Title 49, Transportation, and section 101 of Pub. L. 104–88, set out as a note under section 1301 of Title 49. References to Interstate Commerce Commission deemed to refer to Surface Transportation Board, a member or employee of the Board, or Secretary of Transportation, as appropriate, see section 205 of Pub. L. 104–88, set out as a note under section 1301 of Title 49.
+Exemption of National Railroad Passenger Corporation in Hiring Qualified Train and Engine Employees Section inapplicable to National Railroad Passenger Corporation in hiring of qualified train and engine employees holding seniority rights to work in intercity rail passenger service in connection with the assumption by such Corporation of functions previously performed under contract by other carriers, see section 4011(c) of Pub. L. 99–272, set out as a note under section 797b of this title.

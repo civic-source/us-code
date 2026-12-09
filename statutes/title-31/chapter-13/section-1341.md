@@ -3,9 +3,9 @@ title: "Section 1341 - Limitations on expending and obligating amounts"
 usc_title: 31
 usc_section: "1341"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 1341"
-generated_at: "2026-11-23T21:26:10.551Z"
+generated_at: "2026-12-06T16:16:25.620Z"
 status: "active"
 ---
 
@@ -21,7 +21,7 @@ status: "active"
 - **(b)** An article to be used by an executive department in the District of Columbia that could be bought out of an appropriation made to a regular contingent fund of the department may not be bought out of another amount available for obligation.
 - **(c)**
   - **(1)** In this subsection—
-    - **(A)** the term “covered lapse in appropriations” means any lapse in appropriations that begins on or after December 22, 2018 ;
+    - **(A)** the term “covered lapse in appropriations” means any lapse in appropriations that begins on or after December 22, 2018;
     - **(B)** the term “District of Columbia public employer” means—
       - **(i)** the District of Columbia Courts;
       - **(ii)** the Public Defender Service for the District of Columbia; or
@@ -33,8 +33,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1341(a) | 31:665(a), (d)(2)(last sentence related to spending and obligations). | R.S. § 3679(a), (d)(2)(last sentence related to spending and obligations); Mar. 3, 1905, ch. 1484, § 4 (1st par.), 33 Stat. 1257 ; Feb. 27, 1906, ch. 510, § 3 , 34 Stat. 48 ; restated Sept. 6, 1950, ch. 896, § 1211 , 64 Stat. 765 . |
-| 1341(b) | 31:669(words after semicolon). | Aug. 23, 1912, ch. 350, § 6 (words after semicolon), 37 Stat. 414 . |
+| 1341(a) | 31:665(a), (d)(2)(last sentence related to spending and obligations). | R.S. § 3679(a), (d)(2)(last sentence related to spending and obligations); Mar. 3, 1905, ch. 1484, § 4(1st par.), 33 Stat. 1257; Feb. 27, 1906, ch. 510, § 3, 34 Stat. 48; restated Sept. 6, 1950, ch. 896, § 1211, 64 Stat. 765. |
+| 1341(b) | 31:669(words after semicolon). | Aug. 23, 1912, ch. 350, § 6(words after semicolon), 37 Stat. 414. |
 
 
 Historical and Revision Notes
@@ -62,3 +62,10 @@ Aug. 23, 1912, ch. 350, § 6
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 923](https://www.govinfo.gov/link/statute/96/923); [Pub. L. 101–508, title XIII, § 13213(a)](https://www.govinfo.gov/link/plaw/101/public/508), Nov. 5, 1990, [104 Stat. 1388–621](https://www.govinfo.gov/link/statute/104/1388); [Pub. L. 116–1, § 2](https://www.govinfo.gov/link/plaw/116/public/1), Jan. 16, 2019, [133 Stat. 3](https://www.govinfo.gov/link/statute/133/3); [Pub. L. 116–5, § 103](https://www.govinfo.gov/link/plaw/116/public/5), Jan. 25, 2019, [133 Stat. 11](https://www.govinfo.gov/link/statute/133/11).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 1341(a) 31:665(a), (d)(2)(last sentence related to spending and obligations). R.S. § 3679(a), (d)(2)(last sentence related to spending and obligations); Mar. 3, 1905, ch. 1484, § 4(1st par.), 33 Stat. 1257; Feb. 27, 1906, ch. 510, § 3, 34 Stat. 48; restated Sept. 6, 1950, ch. 896, § 1211, 64 Stat. 765. 1341(b) 31:669(words after semicolon). Aug. 23, 1912, ch. 350, § 6(words after semicolon), 37 Stat. 414. In subsection (b), the words “another amount available for obligation” are substituted for “any other fund” for consistency in the revised title.
+Editorial Notes
+References in Text Section 252 of the Balanced Budget and Emergency Deficit Control Act of 1985, referred to in subsec. (a)(1)(C), (D), is classified to section 902 of Title 2, The Congress.
+Amendments 2019—Subsec. (a)(1). Pub. L. 116–1, § 2(1), in introductory provisions, substituted “Except as specified in this subchapter or any other provision of law, an officer” for “An officer”. Subsec. (c). Pub. L. 116–1, § 2(2), added subsec. (c). Subsec. (c)(2). Pub. L. 116–5 inserted “, and subject to the enactment of appropriations Acts ending the lapse” before period at end. 1990—Subsec. (a)(1)(C), (D). Pub. L. 101–508 added subpars. (C) and (D).

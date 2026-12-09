@@ -3,15 +3,15 @@ title: "Section 3771 - Findings and purpose"
 usc_title: 16
 usc_section: "3771"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 3771"
-generated_at: "2026-11-23T21:25:51.983Z"
+generated_at: "2026-12-06T16:16:07.671Z"
 status: "active"
 ---
 
 # § 3771. Findings and purpose
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** approximately 60 percent of fish and wildlife in the United States are on private land;
   - **(2)** it is imperative to facilitate private landowner-centered and results-oriented efforts that promote efficient and innovative ways to protect and enhance natural resources;
   - **(3)** there is no readily available source of technical biological information that the public can access to assist with the application of state-of-the-art techniques to restore, enhance, and manage fish and wildlife habitats;
@@ -20,8 +20,16 @@ status: "active"
   - **(6)** Executive Order No. 13352 (69 Fed. Reg. 52989) directs the Departments of the Interior, Agriculture, Commerce, and Defense and the Environmental Protection Agency to pursue new cooperative conservation programs involving the collaboration of Federal, State, local, and tribal governments, private for-profit and non-profit institutions, non-governmental entities, and individuals;
   - **(7)** since 1987, the Partners for Fish and Wildlife Program has exemplified cooperative conservation as an innovative, voluntary partnership program that helps private landowners restore wetland and other important fish and wildlife habitat; and
   - **(8)** through 33,103 agreements with private landowners, the Partners for Fish and Wildlife Program has accomplished the restoration of 677,000 acres of wetland, 1,253,700 acres of prairie and native grasslands, and 5,560 miles of riparian and in-stream habitat since 1987, demonstrating much of that success since only 2001.
-- **(b)** The purpose of this chapter is to provide for the restoration, enhancement, and management of fish and wildlife habitats on private land through the Partners for Fish and Wildlife Program, a program that works with private landowners to conduct cost-effective habitat projects for the benefit of fish and wildlife resources in the United States.
+- **(b)** Purpose The purpose of this chapter is to provide for the restoration, enhancement, and management of fish and wildlife habitats on private land through the Partners for Fish and Wildlife Program, a program that works with private landowners to conduct cost-effective habitat projects for the benefit of fish and wildlife resources in the United States.
 
 ## Source Credit
 
 *([Pub. L. 109–294, § 2](https://www.govinfo.gov/link/plaw/109/public/294), Oct. 3, 2006, [120 Stat. 1351](https://www.govinfo.gov/link/statute/120/1351).)*
+
+## Notes
+
+Editorial Notes
+References in Text Executive Order No. 13352, referred to in subsec. (a)(6), is Ex. Ord. No. 13352, Aug. 26, 2004, 69 F.R. 52989, which is set out as a note under section 4332 of Title 42, The Public Health and Welfare.
+Statutory Notes and Related Subsidiaries
+Short Title of 2024 Amendment Pub. L. 118–159, div. E, title LIII, § 5301, Dec. 23, 2024, 138 Stat. 2445, provided that: “This subtitle [subtitle A (§§ 5301–5308) of title LIII of div. E of Pub. L. 118–159, amending sections 3774, 4211, 4245, 4264, 4266, 5304, 5306, 6303, 6305, 6603, and 6606 of this title and enacting provisions set out as a note under section 4201 of this title] may be cited as the ‘Wildlife Innovation and Longevity Driver reauthorization Act’ or the ‘WILD Act’.”
+Short Title Pub. L. 109–294, § 1, Oct. 3, 2006, 120 Stat. 1351, provided that: “This Act [enacting this chapter] may be cited as the ‘Partners for Fish and Wildlife Act’.”

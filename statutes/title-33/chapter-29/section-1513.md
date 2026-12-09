@@ -3,16 +3,16 @@ title: "Section 1513 - Public access to information"
 usc_title: 33
 usc_section: "1513"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1513"
-generated_at: "2026-11-23T21:26:11.409Z"
+generated_at: "2026-12-06T16:16:27.492Z"
 status: "active"
 ---
 
 # § 1513. Public access to information
 
-- **(a)** Copies of any communication, document, report, or information transmitted between any official of the Federal Government and any person concerning a deepwater port (other than contracts referred to in section 1504(c)(2)(B) of this title ) shall be made available to the public for inspection, and shall be available for the purpose of reproduction at a reasonable cost, to the public upon identifiable request, unless such information may not be publicly released under the terms of subsection (b) of this section. Except as provided in subsection (b) of this section, nothing contained in this section shall be construed to require the release of any information of the kind described in subsection (b) of section 552 of title 5 or which is otherwise protected by law from disclosure to the public.
-- **(b)** The Secretary shall not disclose information obtained by him under this chapter that concerns or relates to a trade secret, referred to in section 1905 of title 18 , or to a contract referred to in section 1504(c)(2)(B) of this title , except that such information may be disclosed, in a manner which is designed to maintain confidentiality—
+- **(a)** Inspection of copies; reproduction costs; protected information Copies of any communication, document, report, or information transmitted between any official of the Federal Government and any person concerning a deepwater port (other than contracts referred to in section 1504(c)(2)(B) of this title) shall be made available to the public for inspection, and shall be available for the purpose of reproduction at a reasonable cost, to the public upon identifiable request, unless such information may not be publicly released under the terms of subsection (b) of this section. Except as provided in subsection (b) of this section, nothing contained in this section shall be construed to require the release of any information of the kind described in subsection (b) of section 552 of title 5 or which is otherwise protected by law from disclosure to the public.
+- **(b)** Information disclosure prohibition; confidentiality of certain disclosures The Secretary shall not disclose information obtained by him under this chapter that concerns or relates to a trade secret, referred to in section 1905 of title 18, or to a contract referred to in section 1504(c)(2)(B) of this title, except that such information may be disclosed, in a manner which is designed to maintain confidentiality—
   - **(1)** to other Federal and adjacent coastal State government departments and agencies for official use, upon request;
   - **(2)** to any committee of Congress having jurisdiction over the subject matter to which the information relates, upon request;
   - **(3)** to any person in any judicial proceeding, under a court order formulated to preserve such confidentiality without impairing the proceedings; and

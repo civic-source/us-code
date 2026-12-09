@@ -3,9 +3,9 @@ title: "Section 1327 - Effect of confirmation"
 usc_title: 11
 usc_section: "1327"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1327"
-generated_at: "2026-11-23T21:25:34.974Z"
+generated_at: "2026-12-06T16:15:54.142Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2650](https://www.govinfo.gov/link/statute/92/2650).)*
+
+## Notes
+
+Historical and Revision Notes
+senate report no. 95–989 Subsection (a) binds the debtor and each creditor to the provisions of a confirmed plan, whether or not the claim of the creditor is provided for by the plan and whether or not the creditor has accepted, rejected, or objected to the plan. Unless the plan itself or the order confirming the plan otherwise provides, confirmation is deemed to vest all property of the estate in the debtor, free and clear of any claim or interest of any creditor provided for by the plan.

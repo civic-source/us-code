@@ -3,29 +3,28 @@ title: "Section 1 - Emergency communication and tracking technologies research i
 usc_title: 15
 usc_section: "1"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1"
-generated_at: "2026-11-23T21:25:39.624Z"
+generated_at: "2026-12-06T16:15:58.180Z"
 status: "active"
 ---
 
 # § 278n–1. Emergency communication and tracking technologies research initiative
 
-- **(a)** The Director shall establish a research initiative to support the development of emergency communication and tracking technologies for use in locating trapped individuals in confined spaces, such as underground mines, and other shielded environments, such as high-rise buildings or collapsed structures, where conventional radio communication is limited.
-- **(b)** In order to carry out this section, the Director shall work with the private sector and appropriate Federal agencies to—
+- **(a)** Establishment The Director shall establish a research initiative to support the development of emergency communication and tracking technologies for use in locating trapped individuals in confined spaces, such as underground mines, and other shielded environments, such as high-rise buildings or collapsed structures, where conventional radio communication is limited.
+- **(b)** Activities In order to carry out this section, the Director shall work with the private sector and appropriate Federal agencies to—
   - **(1)** perform a needs assessment to identify and evaluate the measurement, technical standards, and conformity assessment needs required to improve the operation and reliability of such emergency communication and tracking technologies;
   - **(2)** support the development of technical standards and conformance architecture to improve the operation and reliability of such emergency communication and tracking technologies; and
   - **(3)** incorporate and build upon existing reports and studies on improving emergency communications.
-- **(c)** Not later than 18 months after January 4, 2011 , the Director shall submit to Congress and make publicly available a report describing the assessment performed under subsection (b)(1) and making recommendations about research priorities to address gaps in the measurement, technical standards, and conformity assessment needs identified by the assessment.
-
-“In this title [enacting this section and sections 273a and 278n–2 of this title, amending sections 274, 278g–1, 278g–2, 278g–2a, and 278k of this title and sections 5314 and 5315 of Title 5, Government Organization and Employees, and repealing section 1533 of this title and provisions set out as a note under section 278k of this title ]:
-
-Director
-
-Federal agency
-
-High performance green building
+- **(c)** Report Not later than 18 months after January 4, 2011, the Director shall submit to Congress and make publicly available a report describing the assessment performed under subsection (b)(1) and making recommendations about research priorities to address gaps in the measurement, technical standards, and conformity assessment needs identified by the assessment.
 
 ## Source Credit
 
 *([Pub. L. 111–358, title IV, § 405](https://www.govinfo.gov/link/plaw/111/public/358), Jan. 4, 2011, [124 Stat. 4003](https://www.govinfo.gov/link/statute/124/4003).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the America COMPETES Reauthorization Act of 2010, also known as the America Creating Opportunities to Meaningfully Promote Excellence in Technology, Education, and Science Reauthorization Act of 2010, and as part of the National Institute of Standards and Technology Authorization Act of 2010, and not as part of the National Institute of Standards and Technology Act which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Definitions Pub. L. 111–358, title IV, § 409, Jan. 4, 2011, 124 Stat. 4004, provided that: “In this title [enacting this section and sections 273a and 278n–2 of this title, amending sections 274, 278g–1, 278g–2, 278g–2a, and 278k of this title and sections 5314 and 5315 of Title 5, Government Organization and Employees, and repealing section 1533 of this title and provisions set out as a note under section 278k of this title]: “(1) Director.— The term ‘Director’ means the Director of the National Institute of Standards and Technology. “(2) Federal agency.— The term ‘Federal agency’ has the meaning given such term in section 4 of the Stevenson-Wydler Technology Innovation Act of 1980 (15 U.S.C. 3703). “(3) High performance green building.— The term ‘high performance green building’ has the meaning given that term by section 401(13) of the Energy Independence and Security Act of 2009 [probably should be “2007”] (42 U.S.C. 17061(13)).”

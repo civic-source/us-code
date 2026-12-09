@@ -3,9 +3,9 @@ title: "Section 511m - Regulation; hearings; employees; expenditures; authorizat
 usc_title: 7
 usc_section: "511m"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 511m"
-generated_at: "2026-11-23T21:25:27.971Z"
+generated_at: "2026-12-06T16:15:45.965Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The Secretary is authorized to make such rules and regulations and hold such hea
 ## Source Credit
 
 *(Aug. 23, 1935, ch. 623, § 14, [49 Stat. 734](https://www.govinfo.gov/link/statute/49/734); Oct. 28, 1949, ch. 782, title II, § 202(28), title XI, § 1106(a), [63 Stat. 956](https://www.govinfo.gov/link/statute/63/956), 972.)*
+
+## Notes
+
+Editorial Notes
+Codification “Chapter 51 and subchapter III of chapter 53 of title 5” substituted in text for “the Classification Act of 1949” on authority of Pub. L. 89–554, § 7(b), Sept. 6, 1966, 80 Stat. 631, the first section of which enacted Title 5, Government Organization and Employees.
+Amendments 1949—Act Oct. 28, 1949, substituted “Classification Act of 1949” for “Classification Act of 1923”.
+Statutory Notes and Related Subsidiaries
+Repeals Act Oct. 28, 1949, ch. 782, cited as a credit to this section, was repealed (subject to a savings clause) by Pub. L. 89–554, Sept. 6, 1966, § 8, 80 Stat. 632, 655.

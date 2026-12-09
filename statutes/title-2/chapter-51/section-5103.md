@@ -3,9 +3,9 @@ title: "Section 5103 - Single per annum gross rates of allowances for personal s
 usc_title: 2
 usc_section: "5103"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 5103"
-generated_at: "2026-11-23T21:25:21.323Z"
+generated_at: "2026-12-06T16:15:39.679Z"
 status: "active"
 ---
 
@@ -13,12 +13,20 @@ status: "active"
 
 The allowance for additional office personnel in the office of each of the following officials of the House of Representatives shall be at a single per annum gross rate, as follows:
 
-  - **(1)** the Speaker, $110,000.
-  - **(2)** the Majority Leader, $90,000.
-  - **(3)** the Minority Leader, $55,000.
-  - **(4)** the Majority Whip, $55,000.
-  - **(5)** the Minority Whip, $55,000.
+- **(1)** the Speaker, $110,000.
+- **(2)** the Majority Leader, $90,000.
+- **(3)** the Minority Leader, $55,000.
+- **(4)** the Majority Whip, $55,000.
+- **(5)** the Minority Whip, $55,000.
 
 ## Source Credit
 
 *([Pub. L. 91–510, title IV, § 473](https://www.govinfo.gov/link/plaw/91/public/510), Oct. 26, 1970, [84 Stat. 1194](https://www.govinfo.gov/link/statute/84/1194).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 333 of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective immediately prior to noon on Jan. 3, 1971, see section 601(1) of Pub. L. 91–510, set out as an Effective Date of 1970 Amendment note under section 4301 of this title.
+Limits on Uses of Funds Funds provided under this section limited to use for compensation of additional personnel and other necessary official expenses, see section 112 of Pub. L. 98–51, set out as a note under section 5142 of this title.

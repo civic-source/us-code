@@ -3,9 +3,9 @@ title: "Section 7107 - Joint management funds"
 usc_title: 31
 usc_section: "7107"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 7107"
-generated_at: "2026-11-23T21:26:10.652Z"
+generated_at: "2026-12-06T16:16:25.788Z"
 status: "active"
 ---
 
@@ -28,7 +28,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7107(a) | 42:4257(a). | Dec. 5, 1974 , Pub. L. 93–510, § 8 , 88 Stat. 1606 . |
+| 7107(a) | 42:4257(a). | Dec. 5, 1974, Pub. L. 93–510, § 8, 88 Stat. 1606. |
 | 7107(b) | 42:4257(b). |  |
 | 7107(c) | 42:4257(c). |  |
 | 7107(d) | 42:4257(d). |  |
@@ -56,3 +56,7 @@ Pub. L. 93–510, § 8
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1038](https://www.govinfo.gov/link/statute/96/1038).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 7107(a) 42:4257(a). Dec. 5, 1974, Pub. L. 93–510, § 8, 88 Stat. 1606. 7107(b) 42:4257(b). 7107(c) 42:4257(c). 7107(d) 42:4257(d). 7107(e) 42:4257(e). In subsection (a), the words “to administer more effectively” are substituted for “In order to provide the more effective administration” to eliminate unnecessary words. The words “amounts received” are substituted for “funds drawn” for consistency. The words “A proportional share of the amount required to pay a grantee” are substituted for “proportionate share of amounts needed for payment to the grantee” because of the restatement. The words “with respect to such projects”, “affected”, and “from time to time” are omitted as unnecessary. In subsection (b), before clause (1), the words “made by the heads of executive agencies” are substituted for “as may be entered into by the Federal agencies concerned” to eliminate unnecessary words. The words “providing assistance for the project about the responsibilities of each agency” are substituted for “with respect to the discharge of the responsibilities of those agencies” for clarity. In clause (2), the word “established” is omitted as unnecessary. In clause (3), the words “for determining”, “whether amounts in the account are in excess of the amounts required”, and “applicable to” are omitted as unnecessary. The words “excess amount” are substituted for “that excess” for clarity. In subsection (c), before clause (1), the words “established pursuant to this section” are omitted as unnecessary. The words “amount from” are substituted for “moneys drawn from” for consistency. The word “include” is substituted for “as a minimum, fully disclose” to eliminate unnecessary words. In clause (4), the words “to carry out” are added for clarity. The word “effective” is omitted as unnecessary. In subsection (d), the word “Records” is substituted for “books, documents, papers, and records”, and the words “shall be made available . . . for inspection and audit” are substituted for “shall have access for the purpose of audit and examination to”, to eliminate unnecessary words and for consistency in the revised title and with other titles of the United States Code. The word “related” is substituted for “that are pertinent”, and the words “an amount” are substituted for the word “money”, for consistency. The words “of the United States”, and “or any of their duly authorized representatives” are omitted as unnecessary. In subsection (e), the word “For” is substituted for “in the case of” to eliminate unnecessary words. The words “proportional shares” are substituted for “federal share ratios” for clarity.

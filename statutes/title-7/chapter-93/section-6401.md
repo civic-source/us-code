@@ -3,15 +3,15 @@ title: "Section 6401 - Findings and declaration of policy"
 usc_title: 7
 usc_section: "6401"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 6401"
-generated_at: "2026-11-23T21:25:28.388Z"
+generated_at: "2026-12-06T16:15:46.484Z"
 status: "active"
 ---
 
 # § 6401. Findings and declaration of policy
 
-- **(a)** Congress finds that—
+- **(a)** Findings Congress finds that—
   - **(1)** fluid milk products are basic foods and are a primary source of required nutrients such as calcium, and otherwise are a valuable part of the human diet;
   - **(2)** fluid milk products must be readily available and marketed efficiently to ensure that the people of the United States receive adequate nourishment;
   - **(3)** the dairy industry plays a significant role in the economy of the United States, in that milk is produced by thousands of milk producers and dairy products (including fluid milk products) are consumed every day by millions of people in the United States;
@@ -21,8 +21,17 @@ status: "active"
   - **(7)** the cooperative development, financing, and implementation of a coordinated program of advertising and promotion of fluid milk products is necessary to maintain and expand markets for fluid milk products;
   - **(8)** it is appropriate to finance the cooperative program described in paragraph (6) 1 1 So in original. Probably should be paragraph “(7)”. with self-help assessments paid by the fluid milk processors; and
   - **(9)** fluid milk products move in interstate and foreign commerce, and fluid milk products that do not move in such channels of commerce directly burden or affect interstate commerce in fluid milk products.
-- **(b)** It is declared to be the policy of Congress that it is in the public interest to authorize the establishment, through the exercise of powers provided in this chapter, of an orderly procedure for developing, financing, through adequate assessments on fluid milk products produced in the United States and carrying out an effective, continuous, and coordinated program of promotion, research, and consumer information designed to strengthen the position of the dairy industry in the marketplace and maintain and expand domestic and foreign markets and uses for fluid milk products, the purpose of which is not to compete with or replace individual advertising or promotion efforts designed to promote individual brand name or trade name fluid milk products, but rather to maintain and expand the markets for all fluid milk products, with the goal and purpose of this chapter being a national governmental goal that authorizes and funds programs that result in government speech promoting government objectives.
+- **(b)** Policy It is declared to be the policy of Congress that it is in the public interest to authorize the establishment, through the exercise of powers provided in this chapter, of an orderly procedure for developing, financing, through adequate assessments on fluid milk products produced in the United States and carrying out an effective, continuous, and coordinated program of promotion, research, and consumer information designed to strengthen the position of the dairy industry in the marketplace and maintain and expand domestic and foreign markets and uses for fluid milk products, the purpose of which is not to compete with or replace individual advertising or promotion efforts designed to promote individual brand name or trade name fluid milk products, but rather to maintain and expand the markets for all fluid milk products, with the goal and purpose of this chapter being a national governmental goal that authorizes and funds programs that result in government speech promoting government objectives.
 
 ## Source Credit
 
 *([Pub. L. 101–624, title XIX, § 1999B](https://www.govinfo.gov/link/plaw/101/public/624), Nov. 28, 1990, [104 Stat. 3914](https://www.govinfo.gov/link/statute/104/3914); [Pub. L. 104–127, title I, § 146(a)](https://www.govinfo.gov/link/plaw/104/public/127), (b), Apr. 4, 1996, [110 Stat. 918](https://www.govinfo.gov/link/statute/110/918).)*
+
+## Notes
+
+1 So in original. Probably should be paragraph “(7)”.
+Editorial Notes
+Amendments 1996—Subsec. (a)(6) to (9). Pub. L. 104–127, § 146(a), added par. (6) and redesignated former pars. (6) to (8) as (7) to (9), respectively. Subsec. (b). Pub. L. 104–127, § 146(b), amended heading and text of subsec. (b) generally. Text read as follows: “It is declared to be the policy of Congress that it is in the public interest to authorize the establishment, through the exercise of the powers provided in this chapter, of an orderly procedure for developing, financing (through adequate assessments on fluid milk products produced in the United States) and carrying out an effective and coordinated program of advertising designed to strengthen the position of the dairy industry in the marketplace and to maintain and expand markets and uses for fluid milk products produced in the United States. Nothing in this chapter shall be construed to provide for the control of production or otherwise limit the right of individual milk producers to produce milk.”
+Statutory Notes and Related Subsidiaries
+Short Title of 1993 Amendment Pub. L. 103–72, § 1, Aug. 11, 1993, 107 Stat. 717, provided that: “This Act [amending sections 6402 and 6409 of this title] may be cited as the ‘Fluid Milk Promotion Amendments Act of 1993’.”
+Short Title Pub. L. 101–624, title XIX, § 1999A, Nov. 28, 1990, 104 Stat. 3914, provided that: “This subtitle [subtitle H (§§ 1999A—1999R) of title XIX of Pub. L. 101–624, enacting this chapter] may be cited as the ‘Fluid Milk Promotion Act of 1990’.”

@@ -3,17 +3,26 @@ title: "Section 1612 - Public participation"
 usc_title: 16
 usc_section: "1612"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 1612"
-generated_at: "2026-11-23T21:25:51.906Z"
+generated_at: "2026-12-06T16:16:07.551Z"
 status: "active"
 ---
 
 # § 1612. Public participation
 
-- **(a)** In exercising his authorities under this subchapter and other laws applicable to the Forest Service, the Secretary, by regulation, shall establish procedures, including public hearings where appropriate, to give the Federal, State, and local governments and the public adequate notice and an opportunity to comment upon the formulation of standards, criteria, and guidelines applicable to Forest Service programs.
-- **(b)** In providing for public participation in the planning for and management of the National Forest System, the Secretary, pursuant to chapter 10 of title 5 and other applicable law, shall establish and consult such advisory boards as he deems necessary to secure full information and advice on the execution of his responsibilities. The membership of such boards shall be representative of a cross section of groups interested in the planning for and management of the National Forest System and the various types of use and enjoyment of the lands thereof.
+- **(a)** Adequate notice and opportunity to comment In exercising his authorities under this subchapter and other laws applicable to the Forest Service, the Secretary, by regulation, shall establish procedures, including public hearings where appropriate, to give the Federal, State, and local governments and the public adequate notice and an opportunity to comment upon the formulation of standards, criteria, and guidelines applicable to Forest Service programs.
+- **(b)** Advisory boards In providing for public participation in the planning for and management of the National Forest System, the Secretary, pursuant to chapter 10 of title 5 and other applicable law, shall establish and consult such advisory boards as he deems necessary to secure full information and advice on the execution of his responsibilities. The membership of such boards shall be representative of a cross section of groups interested in the planning for and management of the National Forest System and the various types of use and enjoyment of the lands thereof.
 
 ## Source Credit
 
 *([Pub. L. 93–378, § 14](https://www.govinfo.gov/link/plaw/93/public/378), as added [Pub. L. 94–588, § 11](https://www.govinfo.gov/link/plaw/94/public/588), Oct. 22, 1976, [90 Stat. 2958](https://www.govinfo.gov/link/statute/90/2958); amended [Pub. L. 117–286, § 4(a)(114)](https://www.govinfo.gov/link/plaw/117/public/286), Dec. 27, 2022, [136 Stat. 4318](https://www.govinfo.gov/link/statute/136/4318).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (b). Pub. L. 117–286 substituted “chapter 10 of title 5” for “the Federal Advisory Committee Act (86 Stat. 770)”.
+Statutory Notes and Related Subsidiaries
+Forest Service Decisionmaking and Appeals Reform Pub. L. 102–381, title III, § 322, Oct. 5, 1992, 106 Stat. 1419, which provided for the establishment of a notice and comment process for proposed actions of the Forest Service relating to certain land and resource management projects and required modification of the procedure for appeals of decisions concerning such projects, was repealed by Pub. L. 113–79, title VIII, § 8006(a), Feb. 7, 2014, 128 Stat. 913.
+Executive Documents
+Transfer of Functions For transfer of certain enforcement functions of Secretary or other official in Department of Agriculture under this subchapter to Federal Inspector, Office of Federal Inspector for Alaska Natural Gas Transportation System, and subsequent transfer to Secretary of Energy, then to Federal Coordinator for Alaska Natural Gas Transportation Projects, see note set out under section 1601 of this title.

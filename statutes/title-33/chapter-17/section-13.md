@@ -3,9 +3,9 @@ title: "Section 13 - National Advisory Committee on Oceans and Atmosphere"
 usc_title: 33
 usc_section: "13"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 13"
-generated_at: "2026-11-23T21:26:11.342Z"
+generated_at: "2026-12-06T16:16:27.364Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ There is hereby established a committee of 18 members to be known as the Nationa
 ## Source Credit
 
 *([Pub. L. 95–63, § 2](https://www.govinfo.gov/link/plaw/95/public/63), July 5, 1977, [91 Stat. 265](https://www.govinfo.gov/link/statute/91/265).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to that contained in this section, which established a National Advisory Committee on Oceans and Atmosphere with a membership of twenty-five, were contained in section 857–6 of this title prior to repeal by section 7(a) of Pub. L. 95–63.
+Statutory Notes and Related Subsidiaries
+Short Title For short title of Pub. L. 95–63, see section 1 of Pub. L. 95–63, set out as a note under section 851 of this title.
+Transfer of Personnel, Positions, Records, and Funds Pub. L. 95–63, § 7(b), July 5, 1977, 91 Stat. 267, provided that: “All personnel, positions, records, and unexpended balances of appropriations, allocations, and other funds employed, used, held, available, or to be made available in connection with the functions specified by the Act of August 16, 1971 [former sections 857–6 to 857–12 of this title] (establishing an advisory committee on oceans and atmosphere), are hereby transferred to the National Advisory Committee on Oceans and Atmosphere established by this Act [sections 857–13 to 857–18 of this title]. The personnel transferred under this subsection shall be so transferred without reduction in classification or compensation except, that after such transfer, such personnel shall be subject to reductions in classification or compensation in the same manner, to the same extent, and according to the same procedure as other employees of the United States classified and compensated according to the General Schedule in title 5, United States Code.”
+Termination of Advisory Committees Advisory committees established after Jan. 5, 1973, to terminate not later than the expiration of the 2-year period beginning on the date of their establishment, unless, in the case of a committee established by the President or an officer of the Federal Government, such committee is renewed by appropriate action prior to the expiration of such 2-year period, or in the case of a committee established by the Congress, its duration is otherwise provided for by law. See section 1013 of Title 5, Government Organization and Employees.

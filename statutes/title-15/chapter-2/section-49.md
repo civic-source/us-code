@@ -3,9 +3,9 @@ title: "Section 49 - Documentary evidence; depositions; witnesses"
 usc_title: 15
 usc_section: "49"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 49"
-generated_at: "2026-11-23T21:25:39.484Z"
+generated_at: "2026-12-06T16:15:57.996Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ For the purposes of this subchapter the Commission, or its duly authorized agent
 ## Source Credit
 
 *(Sept. 26, 1914, ch. 311, § 9, [38 Stat. 722](https://www.govinfo.gov/link/statute/38/722); [Pub. L. 91–452, title II, § 211](https://www.govinfo.gov/link/plaw/91/public/452), Oct. 15, 1970, [84 Stat. 929](https://www.govinfo.gov/link/statute/84/929); [Pub. L. 93–637, title II, § 203(b)](https://www.govinfo.gov/link/plaw/93/public/637), Jan. 4, 1975, [88 Stat. 2198](https://www.govinfo.gov/link/statute/88/2198).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1975—First par. Pub. L. 93–637, § 203(b)(1), substituted “person, partnership, or corporation” for “corporation”. Third par. Pub. L. 93–637, § 203(b)(2), substituted “person, partnership, or corporation” for “corporation or other person” wherever appearing. Fourth par. Pub. L. 93–637, § 203(b)(3), substituted “person, partnership, or corporation” for “person or corporation”. 1970—Seventh par. Pub. L. 91–452 struck out provisions which granted immunity from prosecution for any natural person testifying or producing evidence, documentary or otherwise, before the commission in obedience to a subpoena issued by it.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1970 Amendment Amendment by Pub. L. 91–452 effective on sixtieth day following Oct. 15, 1970, see section 260 of Pub. L. 91–452, set out as an Effective Date; Savings Provision note under section 6001 of Title 18, Crimes and Criminal Procedure.
+Savings Provision Amendment by Pub. L. 91–452 not to affect any immunity to which any individual is entitled under this section by reason of any testimony given before the sixtieth day following Oct. 15, 1970, see section 260 of Pub. L. 91–452, set out as an Effective Date; Savings Provision note under section 6001 of Title 18, Crimes and Criminal Procedure.
+Executive Documents
+Transfer of Functions For transfer of functions of Federal Trade Commission, with certain exceptions, to Chairman of such Commission, see Reorg. Plan No. 8 of 1950, § 1, eff. May 24, 1950, 15 F.R. 3175, 64 Stat. 1264, set out under section 41 of this title.

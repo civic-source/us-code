@@ -3,19 +3,26 @@ title: "Section 10107 - Division of Applied Law Enforcement Technology"
 usc_title: 34
 usc_section: "10107"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10107"
-generated_at: "2026-11-23T21:26:09.617Z"
+generated_at: "2026-12-06T16:16:26.304Z"
 status: "active"
 ---
 
 # § 10107. Division of Applied Law Enforcement Technology
 
-- **(a)** There is established within the Office of Science and Technology, the Division of Applied Law Enforcement Technology, headed by an individual appointed by the Attorney General. The purpose of the Division shall be to provide leadership and focus to those grants of the Department of Justice that are made for the purpose of using or improving law enforcement computer systems.
-- **(b)** In carrying out the purpose of the Division, the head of the Division shall—
+- **(a)** Establishment There is established within the Office of Science and Technology, the Division of Applied Law Enforcement Technology, headed by an individual appointed by the Attorney General. The purpose of the Division shall be to provide leadership and focus to those grants of the Department of Justice that are made for the purpose of using or improving law enforcement computer systems.
+- **(b)** Duties In carrying out the purpose of the Division, the head of the Division shall—
   - **(1)** establish clear minimum standards for computer systems that can be purchased using amounts awarded under such grants; and
   - **(2)** ensure that recipients of such grants use such systems to participate in crime reporting programs administered by the Department, such as Uniform Crime Reports or the National Incident-Based Reporting System.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 107](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 109–162, title XI, § 1160(a)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3117](https://www.govinfo.gov/link/statute/119/3117).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3712f of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 109–162, title XI, § 1160(b), Jan. 5, 2006, 119 Stat. 3117, as amended by Pub. L. 109–271, § 8(n)(4)(A), Aug. 12, 2006, 120 Stat. 768, provided that: “This section [enacting this section] and the amendment made by this section take effect on October 1, 2006.”

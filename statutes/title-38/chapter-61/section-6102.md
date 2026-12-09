@@ -3,9 +3,9 @@ title: "Section 6102 - Fraudulent acceptance of payments"
 usc_title: 38
 usc_section: "6102"
 chapter: 61
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 6102"
-generated_at: "2026-11-23T21:26:16.827Z"
+generated_at: "2026-12-06T16:16:31.739Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1239](https://www.govinfo.gov/link/statute/72/1239), § 3502; renumbered § 6102, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–54, § 14(d)(7)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 286](https://www.govinfo.gov/link/statute/105/286); [Pub. L. 102–83, § 4(a)(1)](https://www.govinfo.gov/link/plaw/102/public/83), Aug. 6, 1991, [105 Stat. 403](https://www.govinfo.gov/link/statute/105/403).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 3502 of this title as this section. Pub. L. 102–83 substituted “administered by the Secretary” for “administered by the Veterans’ Administration” in subsecs. (a) and (b). Pub. L. 102–54 amended section as in effect immediately before the enactment of Pub. L. 102–40 by substituting “in accordance with title 18” for “not more than $2,000” in subsecs. (a) and (b).

@@ -3,9 +3,9 @@ title: "Section 2508 - Definitions"
 usc_title: 29
 usc_section: "2508"
 chapter: 27
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2508"
-generated_at: "2026-11-23T21:26:02.314Z"
+generated_at: "2026-12-06T16:16:17.858Z"
 status: "active"
 ---
 
@@ -13,10 +13,16 @@ status: "active"
 
 For purposes of this chapter:
 
-  - **(1)** The term “community-based organization” means a community-based organization as defined in section 4(5) of the Job Training Partnership Act ( 29 U.S.C. 1501(5) ), 1 1 See References in Text note below. that has demonstrated experience administering programs that train women for apprenticeable occupations or other nontraditional occupations.
-  - **(2)** The term “nontraditional occupation” means jobs in which women make up 25 percent or less of the total number of workers in that occupation.
-  - **(3)** The term “Secretary” means the Secretary of Labor.
+- **(1)** The term “community-based organization” means a community-based organization as defined in section 4(5) of the Job Training Partnership Act (29 U.S.C. 1501(5)),1 1 See References in Text note below. that has demonstrated experience administering programs that train women for apprenticeable occupations or other nontraditional occupations.
+- **(2)** The term “nontraditional occupation” means jobs in which women make up 25 percent or less of the total number of workers in that occupation.
+- **(3)** The term “Secretary” means the Secretary of Labor.
 
 ## Source Credit
 
 *([Pub. L. 102–530, § 9](https://www.govinfo.gov/link/plaw/102/public/530), Oct. 27, 1992, [106 Stat. 3468](https://www.govinfo.gov/link/statute/106/3468).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 4(5) of the Job Training Partnership Act (29 U.S.C. 1501(5)), referred to in par. (1), was classified to section 1503(5) of this title and was repealed by Pub. L. 105–220, title I, § 199(b)(2), (c)(2)(B), Aug. 7, 1998, 112 Stat. 1059, effective July 1, 2000. Pursuant to former section 2940(b) of this title, references to a provision of the Job Training Partnership Act, effective Aug. 7, 1998, were deemed to refer to that provision or the corresponding provision of the Workforce Investment Act of 1998, Pub. L. 105–220, Aug. 7, 1998, 112 Stat. 936, and, effective July 1, 2000, were deemed to refer to the corresponding provision of the Workforce Investment Act of 1998. The Workforce Investment Act of 1998 was repealed by Pub. L. 113–128, title V, §§ 506, 511(a), July 22, 2014, 128 Stat. 1703, 1705, effective July 1, 2015. Pursuant to section 3361(a) of this title, references to a provision of the Workforce Investment Act of 1998 are deemed to refer to the corresponding provision of the Workforce Innovation and Opportunity Act, Pub. L. 113–128, July 22, 2014, 128 Stat. 1425, effective July 1, 2015. For complete classification of the Job Training Partnership Act and the Workforce Investment Act of 1998 to the Code, see Tables. For complete classification of the Workforce Innovation and Opportunity Act to the Code, see Short Title note set out under section 3101 of this title and Tables.

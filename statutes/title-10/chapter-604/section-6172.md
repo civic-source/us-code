@@ -3,9 +3,9 @@ title: "Section 6172 - Classification of defense environmental cleanup as capita
 usc_title: 10
 usc_section: "6172"
 chapter: 604
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 6172"
-generated_at: "2026-11-23T21:25:32.819Z"
+generated_at: "2026-12-06T16:15:51.502Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Assistant Secretary of Energy for Environmental Management, in consultation 
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. C, title XXXI, § 3111(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1386](https://www.govinfo.gov/link/statute/139/1386).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in section 3123(a) of Pub. L. 116–283, which was set out in a note under section 2581 of Title 50, War and National Defense, prior to repeal by Pub. L. 119–60, § 3111(b)(8).

@@ -3,16 +3,16 @@ title: "Section 21903 - Ashanti Alert Coordinator"
 usc_title: 34
 usc_section: "21903"
 chapter: 219
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 21903"
-generated_at: "2026-11-23T21:26:09.815Z"
+generated_at: "2026-12-06T16:16:26.483Z"
 status: "active"
 ---
 
 # § 21903. Ashanti Alert Coordinator
 
-- **(a)** The Attorney General shall designate an employee of the Office of Justice Programs of the Department of Justice to act as the national coordinator of the Ashanti Alert communications network.
-- **(b)** In acting as the national coordinator of the Ashanti Alert communications network, the Coordinator shall—
+- **(a)** National coordinator within Department of Justice The Attorney General shall designate an employee of the Office of Justice Programs of the Department of Justice to act as the national coordinator of the Ashanti Alert communications network.
+- **(b)** Duties of the Coordinator In acting as the national coordinator of the Ashanti Alert communications network, the Coordinator shall—
   - **(1)** work with States and Indian Tribes to encourage the development of additional Ashanti Alert plans in the network;
   - **(2)** establish voluntary guidelines for States and Indian Tribes to use in developing Ashanti Alert plans that will promote compatible and integrated Ashanti Alert plans throughout the United States, including—
     - **(A)** a list of the resources necessary to establish an Ashanti Alert plan;
@@ -32,20 +32,20 @@ status: "active"
   - **(5)** establish an advisory group to assist States, Indian Tribes, units of local government, law enforcement agencies, and other entities involved in the Ashanti Alert communications network with initiating, facilitating, and promoting Ashanti Alert plans, which shall include—
     - **(A)** to the maximum extent practicable, representation from the various geographic regions of the United States; and
     - **(B)** members who are—
-      - **(i)** representatives of adult citizen advocacy groups, law enforcement agencies, victim service providers (as defined in section 12291(a) of this title ), and public safety communications;
+      - **(i)** representatives of adult citizen advocacy groups, law enforcement agencies, victim service providers (as defined in section 12291(a) of this title), and public safety communications;
       - **(ii)** broadcasters, first responders, dispatchers, and radio station personnel; and
       - **(iii)** representatives of any other individuals or organizations that the Coordinator determines are necessary to the success of the Ashanti Alert communications network; and
   - **(6)** act as the nationwide point of contact for—
     - **(A)** the development of the network; and
     - **(B)** regional coordination of alerts for missing adults through the network.
-- **(c)**
-  - **(1)** The Coordinator shall coordinate and consult with the Secretary of Transportation, the Federal Communications Commission, the Assistant Secretary for Aging of the Department of Health and Human Services, and other appropriate offices of the Department of Justice, including the Office on Violence Against Women, in carrying out activities under this chapter.
-  - **(2)** The Coordinator shall consult with local broadcasters and State, Tribal, and local law enforcement agencies in establishing minimum standards under section 21904 of this title and in carrying out other activities under this chapter, as appropriate.
-- **(d)**
-  - **(1)** Not later than 1 year after December 31, 2018 , and annually thereafter, the Coordinator shall submit to Congress a report on—
+- **(c)** Coordination
+  - **(1)** Coordination with other agencies The Coordinator shall coordinate and consult with the Secretary of Transportation, the Federal Communications Commission, the Assistant Secretary for Aging of the Department of Health and Human Services, and other appropriate offices of the Department of Justice, including the Office on Violence Against Women, in carrying out activities under this chapter.
+  - **(2)** State, tribal, and local coordination The Coordinator shall consult with local broadcasters and State, Tribal, and local law enforcement agencies in establishing minimum standards under section 21904 of this title and in carrying out other activities under this chapter, as appropriate.
+- **(d)** Annual reports
+  - **(1)** In general Not later than 1 year after December 31, 2018, and annually thereafter, the Coordinator shall submit to Congress a report on—
     - **(A)** the activities of the Coordinator; and
     - **(B)** the effectiveness and status of the Ashanti Alert plan of each State or Indian Tribe that has established or is in the process of establishing such a plan.
-  - **(2)** Each report under paragraph (1) shall include—
+  - **(2)** Contents Each report under paragraph (1) shall include—
     - **(A)** a list of each State or Indian Tribe that has established an Ashanti Alert plan;
     - **(B)** a list of each State or Indian Tribe that is in the process of establishing an Ashanti Alert plan;
     - **(C)** for each State or Indian Tribe that has established an Ashanti Alert plan, to the extent the data is available—

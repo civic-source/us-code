@@ -3,9 +3,9 @@ title: "Section 2118 - Selection boards; submission of reports"
 usc_title: 14
 usc_section: "2118"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2118"
-generated_at: "2026-11-23T21:25:35.414Z"
+generated_at: "2026-12-06T16:15:53.696Z"
 status: "active"
 ---
 
@@ -20,3 +20,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 181](https://www.govinfo.gov/link/statute/77/181), § 261; amended [Pub. L. 112–213, title II, § 208(b)](https://www.govinfo.gov/link/plaw/112/public/213), Dec. 20, 2012, [126 Stat. 1549](https://www.govinfo.gov/link/statute/126/1549); renumbered § 2118 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 112(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216), 4240; [Pub. L. 116–283, div. G, title LVXXXV](https://www.govinfo.gov/link/plaw/116/public/283) [LXXXV], § 8505(a)(16), Jan. 1, 2021, [134 Stat. 4748](https://www.govinfo.gov/link/statute/134/4748); [Pub. L. 117–263, div. K, title CXII, § 11245(c)](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 4045](https://www.govinfo.gov/link/statute/136/4045).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2022—Subsec. (e). Pub. L. 117–263 added subsec. (e). 2021—Subsec. (d). Pub. L. 116–283 substituted “individual who is” for “person”. 2018—Pub. L. 115–282, § 112(b), renumbered section 261 of this title as this section. Subsecs. (a), (c). Pub. L. 115–282, § 123(b)(2), substituted “section 2106” for “section 251”. Subsec. (d). Pub. L. 115–282, § 123(b)(2), substituted “section 2120” for “section 263”. 2012—Subsec. (d). Pub. L. 112–213 substituted “selection board, including a special selection board convened under section 263,” for “selection board”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Pub. L. 112–213, title II, § 208(e)(1), Dec. 20, 2012, 126 Stat. 1549, provided that: “The amendments made by this section [enacting section 263 of this title and amending this section and section 262 of this title] shall take effect on the date of enactment of this Act [Dec. 20, 2012] and the Secretary may convene a special selection board on or after that date under section 263 [now 2120] of title 14, United States Code, with respect to any error or other action for which such a board may be convened if that error or other action occurred on or after the date that is 1 year before the date of enactment of this Act.”
+Executive Documents
+Delegation of Authority Authority of President under subsecs. (a) and (b) of this section to approve, modify, or disapprove the report of a selection board, and to remove a name of an officer from a selection board report, respectively, delegated to Secretary of Homeland Security by Ex. Ord. No. 14106, § 1(a), (b), Aug. 14, 2023, 88 F.R. 55905, set out in a note under section 2101 of this title.

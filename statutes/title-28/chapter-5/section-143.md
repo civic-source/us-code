@@ -3,9 +3,9 @@ title: "Section 143 - Vacant judgeship as affecting proceedings"
 usc_title: 28
 usc_section: "143"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 143"
-generated_at: "2026-11-23T21:26:01.023Z"
+generated_at: "2026-12-06T16:16:16.721Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ When the office of a district judge becomes vacant, all pending process, pleadin
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 898](https://www.govinfo.gov/link/statute/62/898).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 28, U.S.C., 1940 ed., § 26 (Mar. 3, 1911, ch. 231, § 22, 36 Stat. 1090). The last clause of section 26 of title 28, U.S.C., 1940, ed., prescribing the powers of a designated judge was omitted as covered by section 296 of this title. Minor changes were made in phraseology.

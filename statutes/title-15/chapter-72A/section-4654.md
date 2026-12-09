@@ -3,20 +3,20 @@ title: "Section 4654 - Department of Commerce study on status of microelectronic
 usc_title: 15
 usc_section: "4654"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 4654"
-generated_at: "2026-11-23T21:25:40.001Z"
+generated_at: "2026-12-06T16:15:58.641Z"
 status: "active"
 ---
 
 # § 4654. Department of Commerce study on status of microelectronics technologies in the United States industrial base
 
-- **(a)** Beginning not later than 180 days after January 1, 2021 , the Secretary, in consultation with the heads of other Federal departments and agencies, as appropriate, including the Secretary of Defense, Secretary of Homeland Security, and the Secretary of Energy, shall undertake a review, which shall include a survey, using authorities in section 4555 of title 50 , to assess the capabilities of the United States industrial base to support the national defense in light of the global nature of the supply chain and significant interdependencies between the United States industrial base and the industrial bases of foreign countries with respect to the manufacture, design, and end use of microelectronics.
-- **(b)** To the extent authorized by section 4555 of title 50 and section 1 1 So in original. Probably should be “part”. 702 of title 15, Code of Federal Regulations, the Secretary shall ensure all relevant potential respondents reply to the survey, including the following:
+- **(a)** In general Beginning not later than 180 days after January 1, 2021, the Secretary, in consultation with the heads of other Federal departments and agencies, as appropriate, including the Secretary of Defense, Secretary of Homeland Security, and the Secretary of Energy, shall undertake a review, which shall include a survey, using authorities in section 4555 of title 50, to assess the capabilities of the United States industrial base to support the national defense in light of the global nature of the supply chain and significant interdependencies between the United States industrial base and the industrial bases of foreign countries with respect to the manufacture, design, and end use of microelectronics.
+- **(b)** Response to survey To the extent authorized by section 4555 of title 50 and section 1 1 So in original. Probably should be “part”. 702 of title 15, Code of Federal Regulations, the Secretary shall ensure all relevant potential respondents reply to the survey, including the following:
   - **(1)** Corporations, partnerships, associations, or any other organized groups domiciled and with substantial operations in the United States.
   - **(2)** Corporations, partnerships, associations, or any other organized groups with a physical presence of any kind in the United States.
   - **(3)** Foreign domiciled corporations, partnerships, associations, or any other organized groups with a physical presence of any kind in the United States.
-- **(c)** To the extent authorized by section 4555 of title 50 and section 1 702 of title 15, Code of Federal Regulations, the information sought from a responding entity specified in subsection (b) shall include, at minimum, information on the following with respect to the manufacture, design, or end use of microelectronics by such entity:
+- **(c)** Information requested To the extent authorized by section 4555 of title 50 and section 1 702 of title 15, Code of Federal Regulations, the information sought from a responding entity specified in subsection (b) shall include, at minimum, information on the following with respect to the manufacture, design, or end use of microelectronics by such entity:
   - **(1)** An identification of the geographic scope of operations.
   - **(2)** Information on relevant cost structures.
   - **(3)** An identification of types of microelectronics development, manufacture, assembly, test, and packaging equipment in operation at such an entity.
@@ -29,13 +29,17 @@ status: "active"
   - **(10)** Information on any joint ventures, technology licensing agreements, and cooperative research or production arrangements of such an entity.
   - **(11)** A description of efforts by such an entity to evaluate and control supply chain risks.
   - **(12)** A list and description of any sales, licensing agreements, or partnerships between such an entity and the People’s Liberation Army or People’s Armed Police, including any business relationships with entities through which such sales, licensing agreements, or partnerships may occur.
-- **(d)**
-  - **(1)** The Secretary shall, in consultation with the heads of other appropriate Federal departments and agencies, as appropriate, including the Secretary of Defense, Secretary of Homeland Security, and Secretary of Energy, submit to Congress a report on the results of the review required by subsection (a). The report shall include the following:
+- **(d)** Report
+  - **(1)** In general The Secretary shall, in consultation with the heads of other appropriate Federal departments and agencies, as appropriate, including the Secretary of Defense, Secretary of Homeland Security, and Secretary of Energy, submit to Congress a report on the results of the review required by subsection (a). The report shall include the following:
     - **(A)** An assessment of the results of the review.
     - **(B)** A list of critical technology areas impacted by potential disruptions in production of microelectronics, and a detailed description and assessment of the impact of such potential disruptions on such areas.
     - **(C)** A description and assessment of gaps and vulnerabilities in the microelectronics supply chain and the national industrial supply base.
-  - **(2)** The report required by paragraph (1) may be submitted in classified form.
+  - **(2)** Form The report required by paragraph (1) may be submitted in classified form.
 
 ## Source Credit
 
 *([Pub. L. 116–283, div. H, title XCIX, § 9904](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4852](https://www.govinfo.gov/link/statute/134/4852).)*
+
+## Notes
+
+1 So in original. Probably should be “part”.

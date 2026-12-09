@@ -3,16 +3,16 @@ title: "Section 4722 - State government and statewide programs and grants"
 usc_title: 42
 usc_section: "4722"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4722"
-generated_at: "2026-11-23T21:26:32.685Z"
+generated_at: "2026-12-06T16:16:45.091Z"
 status: "active"
 ---
 
 # § 4722. State government and statewide programs and grants
 
-- **(a)** The Office of Personnel Management (hereinafter referred to as the “Office”) is authorized to make grants to a State for up to 75 per centum (or, with respect to fiscal years commencing after the expiration of three years following the effective date of the grant provisions of this chapter, for up to 50 per centum) of the costs of developing and carrying out programs or projects, on the certification of the Governor of that State that the programs or projects contained within the State’s application are consistent with the applicable principles set forth in clauses (1)–(6) of the third paragraph of section 4701 of this title , to strengthen personnel administration in that State government or in local governments of that State. The authority provided by this section shall be employed in such a manner as to encourage innovation and allow for diversity on the part of State and local governments in the design, execution, and management of their own systems of personnel administration.
-- **(b)** An application for a grant shall be made at such time or times, and contain such information, as the Office may prescribe. The Office may make a grant under subsection (a) of this section only if the application therefor—
+- **(a)** Amount of grants; executive certification; systems of personnel administration: innovation and diversity in design, execution, and management The Office of Personnel Management (hereinafter referred to as the “Office”) is authorized to make grants to a State for up to 75 per centum (or, with respect to fiscal years commencing after the expiration of three years following the effective date of the grant provisions of this chapter, for up to 50 per centum) of the costs of developing and carrying out programs or projects, on the certification of the Governor of that State that the programs or projects contained within the State’s application are consistent with the applicable principles set forth in clauses (1)–(6) of the third paragraph of section 4701 of this title, to strengthen personnel administration in that State government or in local governments of that State. The authority provided by this section shall be employed in such a manner as to encourage innovation and allow for diversity on the part of State and local governments in the design, execution, and management of their own systems of personnel administration.
+- **(b)** Application; time of making; information; terms and conditions; personnel administration improvement An application for a grant shall be made at such time or times, and contain such information, as the Office may prescribe. The Office may make a grant under subsection (a) of this section only if the application therefor—
   - **(1)** provides for designation, by the Governor or chief executive authority, of the State office that will have primary authority and responsibility for the development and administration of the approved program or project at the State level;
   - **(2)** provides for the establishment of merit personnel administration where appropriate and the further improvement of existing systems based on merit principles;
   - **(3)** provides for specific personnel administration improvement needs of the State government and, to the extent appropriate, of the local governments in that State, including State personnel administration services for local governments;
@@ -31,3 +31,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–648, title II, § 202](https://www.govinfo.gov/link/plaw/91/public/648), Jan. 5, 1971, [84 Stat. 1911](https://www.govinfo.gov/link/statute/84/1911); 1978 Reorg. Plan No. 2, § 102, eff. Jan. 1, 1979, 43 F.R. 36037, [92 Stat. 3783](https://www.govinfo.gov/link/statute/92/3783).)*
+
+## Notes
+
+Editorial Notes
+References in Text For effective date of the grant provisions of this chapter, referred to in subsec. (a), as being 180 days after Jan. 5, 1971, see section 4772 of this title. This chapter, referred to in subsec. (a), was in the original “this Act”, meaning Pub. L. 91–648, Jan. 5, 1971, 84 Stat. 1909, known as the Intergovernmental Personnel Act of 1970, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 4701 of this title and Tables.
+Executive Documents
+Transfer of Functions “Office of Personnel Management” and “Office” substituted in text for “United States Civil Service Commission” and “Commission”, respectively, pursuant to Reorg. Plan No. 2 of 1978, § 102, 43 F.R. 36037, 92 Stat. 3783, set out under section 1101 of Title 5, Government Organization and Employees, which transferred all functions vested by statute in United States Civil Service Commission and Chairman thereof to Director of Office of Personnel Management (except as otherwise specified), effective Jan. 1, 1979, as provided by section 1–102 of Ex. Ord. No. 12107, Dec. 28, 1978, 44 F.R. 1055, set out under section 1101 of Title 5.

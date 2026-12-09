@@ -3,9 +3,9 @@ title: "Section 2121 - Cotton ginning investigations; publication of results; co
 usc_title: 7
 usc_section: "2121"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2121"
-generated_at: "2026-11-23T21:25:28.275Z"
+generated_at: "2026-12-06T16:15:46.312Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of Agriculture is authorized to investigate the ginning of cotton;
 ## Source Credit
 
 *(Apr. 19, 1930, ch. 203, § 1, [46 Stat. 248](https://www.govinfo.gov/link/statute/46/248).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 424 of this title prior to editorial reclassification and renumbering as this section. Section was enacted as part of act Apr. 19, 1930, ch. 203, and not as part of the Cotton Research and Promotion Act which comprises this chapter.

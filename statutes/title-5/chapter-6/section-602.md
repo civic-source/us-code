@@ -3,9 +3,9 @@ title: "Section 602 - Regulatory agenda"
 usc_title: 5
 usc_section: "602"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 602"
-generated_at: "2026-11-23T21:25:23.081Z"
+generated_at: "2026-12-06T16:15:40.948Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 - **(a)** During the months of October and April of each year, each agency shall publish in the Federal Register a regulatory flexibility agenda which shall contain—
   - **(1)** a brief description of the subject area of any rule which the agency expects to propose or promulgate which is likely to have a significant economic impact on a substantial number of small entities;
-  - **(2)** a summary of the nature of any such rule under consideration for each subject area listed in the agenda pursuant to paragraph (1), the objectives and legal basis for the issuance of the rule, and an approximate schedule for completing action on any rule for which the agency has issued a general notice of proposed rulemaking, 1 1 So in original. The comma probably should be a semicolon. and
+  - **(2)** a summary of the nature of any such rule under consideration for each subject area listed in the agenda pursuant to paragraph (1), the objectives and legal basis for the issuance of the rule, and an approximate schedule for completing action on any rule for which the agency has issued a general notice of proposed rulemaking,1 1 So in original. The comma probably should be a semicolon. and
   - **(3)** the name and telephone number of an agency official knowledgeable concerning the items listed in paragraph (1).
 - **(b)** Each regulatory flexibility agenda shall be transmitted to the Chief Counsel for Advocacy of the Small Business Administration for comment, if any.
 - **(c)** Each agency shall endeavor to provide notice of each regulatory flexibility agenda to small entities or their representatives through direct notification or publication of the agenda in publications likely to be obtained by such small entities and shall invite comments upon each subject area on the agenda.
@@ -22,3 +22,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 96–354, § 3(a)](https://www.govinfo.gov/link/plaw/96/public/354), Sept. 19, 1980, [94 Stat. 1166](https://www.govinfo.gov/link/statute/94/1166).)*
+
+## Notes
+
+1 So in original. The comma probably should be a semicolon.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1981, see section 4 of Pub. L. 96–354, set out as a note under section 601 of this title.

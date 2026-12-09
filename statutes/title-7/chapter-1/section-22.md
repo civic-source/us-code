@@ -3,9 +3,9 @@ title: "Section 22 - Research and information programs; reports to Congress"
 usc_title: 7
 usc_section: "22"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 22"
-generated_at: "2026-11-23T21:25:27.866Z"
+generated_at: "2026-12-06T16:15:45.853Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Sept. 21, 1922, ch. 369, § 18, as added [Pub. L. 93–463, title IV, § 416](https://www.govinfo.gov/link/plaw/93/public/463), Oct. 23, 1974, [88 Stat. 1415](https://www.govinfo.gov/link/statute/88/1415).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date For effective date of section, see section 418 of Pub. L. 93–463, set out as an Effective Date of 1974 Amendment note under section 2 of this title.

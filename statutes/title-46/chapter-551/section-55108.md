@@ -3,27 +3,27 @@ title: "Section 55108 - Platform jackets"
 usc_title: 46
 usc_section: "55108"
 chapter: 551
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 55108"
-generated_at: "2026-11-23T21:26:37.302Z"
+generated_at: "2026-12-06T16:16:49.590Z"
 status: "active"
 ---
 
 # § 55108. Platform jackets
 
-- **(a)** In this section:
-  - **(1)** The term “coastwise qualified vessel” means a vessel that has been issued a certificate of documentation with a coastwise endorsement under chapter 121 of this title.
-  - **(2)** The term “platform jacket” refers to a single physical component and includes any type of offshore exploration, development, or production structure or component thereof, including—
+- **(a)** Definitions.— In this section:
+  - **(1)** Coastwise qualified vessel.— The term “coastwise qualified vessel” means a vessel that has been issued a certificate of documentation with a coastwise endorsement under chapter 121 of this title.
+  - **(2)** Platform jacket.— The term “platform jacket” refers to a single physical component and includes any type of offshore exploration, development, or production structure or component thereof, including—
     - **(A)** platform jackets;
     - **(B)** tension leg or SPAR platform superstructures (including the deck, drilling rig and support utilities, and supporting structure);
     - **(C)** hull (including vertical legs and connecting pontoons or vertical cylinder);
     - **(D)** tower and base sections of a platform jacket;
     - **(E)** jacket structures; and
     - **(F)** deck modules (known as “topsides”).
-- **(b)** Section 55102 of this title does not apply to the transportation of a platform jacket in or on a non-coastwise qualified launch barge between two points in the United States, at one of which there is an installation or other device within the meaning of section 4(a) of the Outer Continental Shelf Lands Act ( 43 U.S.C. 1333(a) ), if—
-  - **(1)** the launch barge was built before December 31, 2000 , and has a launch capacity of at least 12,000 long tons; and
+- **(b)** Authorized Transportation.— Section 55102 of this title does not apply to the transportation of a platform jacket in or on a non-coastwise qualified launch barge between two points in the United States, at one of which there is an installation or other device within the meaning of section 4(a) of the Outer Continental Shelf Lands Act (43 U.S.C. 1333(a)), if—
+  - **(1)** the launch barge was built before December 31, 2000, and has a launch capacity of at least 12,000 long tons; and
   - **(2)** the Secretary of Transportation makes a determination, in accordance with procedures established under subsection (c), that a suitable coastwise qualified vessel is not available for use in the transportation and, if needed, launch or installation of a platform jacket.
-- **(c)** The Secretary of Transportation shall adopt procedures implementing this section that are reasonably designed to provide timely information so as to maximize the use of coastwise qualified vessels. The procedures shall, among other things, establish that for purposes of this section, a coastwise qualified vessel shall be deemed to be not available only if—
+- **(c)** Procedures To Maximize Use of Coastwise Qualified Vessels.— The Secretary of Transportation shall adopt procedures implementing this section that are reasonably designed to provide timely information so as to maximize the use of coastwise qualified vessels. The procedures shall, among other things, establish that for purposes of this section, a coastwise qualified vessel shall be deemed to be not available only if—
   - **(1)** on application by an owner or operator for the use of a non-coastwise qualified launch barge for transportation of a platform jacket under this section (which application shall include all relevant information, including engineering details and timing requirements), the Secretary promptly publishes a notice in the Federal Register—
     - **(A)** describing the project and the platform jacket involved;
     - **(B)** advising that all relevant information reasonably needed to assess the transportation requirements for the platform jacket will be made available to interested parties on request; and
@@ -34,18 +34,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 55108 | 46 App.:883 (last proviso). | June 5, 1920, ch. 250, § 27 (last proviso), 41 Stat. 999 ; July 2, 1935, ch. 355 , 49 Stat. 442 ; Pub. L. 101–329 [100–329], § 1(a)(2), June 7, 1988 , 102 Stat. 588 ; Pub. L. 107–295, title II, § 213(c) , Nov. 25, 2002 , 116 Stat. 2100 ; Pub. L. 108–293, title IV, § 417 , Aug. 9, 2004 , 118 Stat. 1048 . |
+| 55108 | 46 App.:883 (last proviso). | June 5, 1920, ch. 250, § 27 (last proviso), 41 Stat. 999; July 2, 1935, ch. 355, 49 Stat. 442; Pub. L. 101–329 [100–329], § 1(a)(2), June 7, 1988, 102 Stat. 588; Pub. L. 107–295, title II, § 213(c), Nov. 25, 2002, 116 Stat. 2100; Pub. L. 108–293, title IV, § 417, Aug. 9, 2004, 118 Stat. 1048. |
 
-
-Definitions
-
-Coastwise qualified vessel
-
-Platform jacket
-
-Authorized Transportation
-
-Procedures To Maximize Use of Coastwise Qualified Vessels
 
 Historical and Revision Notes
 
@@ -80,3 +70,7 @@ Aug. 9, 2004
 ## Source Credit
 
 *([Pub. L. 109–304, § 8(c)](https://www.govinfo.gov/link/plaw/109/public/304), Oct. 6, 2006, [120 Stat. 1636](https://www.govinfo.gov/link/statute/120/1636).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 55108 46 App.:883 (last proviso). June 5, 1920, ch. 250, § 27 (last proviso), 41 Stat. 999; July 2, 1935, ch. 355, 49 Stat. 442; Pub. L. 101–329 [100–329], § 1(a)(2), June 7, 1988, 102 Stat. 588; Pub. L. 107–295, title II, § 213(c), Nov. 25, 2002, 116 Stat. 2100; Pub. L. 108–293, title IV, § 417, Aug. 9, 2004, 118 Stat. 1048. In subsection (a), the words “coastwise endorsement under chapter 121” are substituted for “coastwise endorsement under section 12106” because section 12106 is being restated in various sections in revised chapter 121. In subsection (b), the words “Section 55102 of this title does not apply” are substituted for “shall not be deemed transportation subject to this section” for consistency in the chapter.

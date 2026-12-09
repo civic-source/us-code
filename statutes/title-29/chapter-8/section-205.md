@@ -1,13 +1,19 @@
 ---
-title: "Section 205 - Repealed. Pub. L. 110–28, title VIII, § 8103(c)(1)(A) , May 25, 2007 , 121 Stat. 189"
+title: "Section 205 - Repealed. Pub. L. 110–28, title VIII, § 8103(c)(1)(A), May 25, 2007, 121 Stat. 189"
 usc_title: 29
 usc_section: "205"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 205"
-generated_at: "2026-11-23T21:26:02.172Z"
+generated_at: "2026-12-06T16:16:17.621Z"
 status: "repealed"
 ---
 
-# § 205. Repealed. Pub. L. 110–28, title VIII, § 8103(c)(1)(A) , May 25, 2007 , 121 Stat. 189
+# § 205. Repealed. Pub. L. 110–28, title VIII, § 8103(c)(1)(A), May 25, 2007, 121 Stat. 189
 
+
+## Notes
+
+Section, acts June 25, 1938, ch. 676, § 5, 52 Stat. 1062; June 26, 1940, ch. 432, § 3(c), 54 Stat. 615; Oct. 26, 1949, ch. 736, § 5, 63 Stat. 911; Aug. 12, 1955, ch. 867, § 5(a), 69 Stat. 711; Pub. L. 87–30, § 4, May 5, 1961, 75 Stat. 67; Pub. L. 93–259, § 5(a), Apr. 8, 1974, 88 Stat. 56; Pub. L. 101–157, § 4(a), Nov. 17, 1989, 103 Stat. 939, related to establishment of special industry committees for American Samoa to recommend the minimum rate or rates of wages. See section 8103 of Pub. L. 110–28, set out as a note under section 206 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective 60 days after May 25, 2007, see section 8103(c)(2) of Pub. L. 110–28, set out as an Effective Date of 2007 Amendment note under section 206 of this title.

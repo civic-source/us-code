@@ -3,15 +3,15 @@ title: "Section 54a - Certain Federal and State regulations deemed statutory aut
 usc_title: 45
 usc_section: "54a"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 54a"
-generated_at: "2026-11-23T21:26:19.181Z"
+generated_at: "2026-12-06T16:16:35.317Z"
 status: "active"
 ---
 
 # § 54a. Certain Federal and State regulations deemed statutory authority
 
-A regulation, standard, or requirement in force, or prescribed by the Secretary of Transportation under chapter 201 of title 49 or by a State agency that is participating in investigative and surveillance activities under section 20105 of title 49 , is deemed to be a statute under sections 53 and 54 of this title.
+A regulation, standard, or requirement in force, or prescribed by the Secretary of Transportation under chapter 201 of title 49 or by a State agency that is participating in investigative and surveillance activities under section 20105 of title 49, is deemed to be a statute under sections 53 and 54 of this title.
 
 
 ## Source Credit

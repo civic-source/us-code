@@ -3,31 +3,31 @@ title: "Section 2 - Grants for cooperative education"
 usc_title: 20
 usc_section: "2"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2"
-generated_at: "2026-11-23T21:25:47.281Z"
+generated_at: "2026-12-06T16:16:03.645Z"
 status: "active"
 ---
 
 # § 1161n–2. Grants for cooperative education
 
-- **(a)**
-  - **(1)** The Secretary is authorized, from the amount available to carry out this section under section 1161n–4 of this title in each fiscal year and in accordance with the provisions of this part—
+- **(a)** Grants authorized
+  - **(1)** In general The Secretary is authorized, from the amount available to carry out this section under section 1161n–4 of this title in each fiscal year and in accordance with the provisions of this part—
     - **(A)** to award grants to institutions of higher education or consortia of such institutions that have not received a grant under this paragraph in the ten-year period preceding the date for which a grant under this section is requested to pay the Federal share of the cost of planning, establishing, expanding, or carrying out programs of cooperative education by such institutions or consortia of institutions; and
     - **(B)** to award grants to institutions of higher education that are operating an existing cooperative education program as determined by the Secretary to pay the Federal share of the cost of planning, establishing, expanding, or carrying out programs of cooperative education by such institutions.
-  - **(2)** Cooperative education programs assisted under this section shall provide alternating or parallel periods of academic study and of public or private employment, giving students work experience related to their academic or occupational objectives and the opportunity to earn the funds necessary for continuing and completing their education.
-  - **(3)**
+  - **(2)** Program requirement Cooperative education programs assisted under this section shall provide alternating or parallel periods of academic study and of public or private employment, giving students work experience related to their academic or occupational objectives and the opportunity to earn the funds necessary for continuing and completing their education.
+  - **(3)** Amount of grants
     - **(A)** The amount of each grant awarded pursuant to paragraph (1)(A) to any institution of higher education or consortia of such institutions in any fiscal year shall not exceed $500,000.
     - **(B)**
       - **(i)** Except as provided in clauses (ii) and (iii), the Secretary shall award grants in each fiscal year to each institution of higher education described in paragraph (1)(B) that has an application approved under subsection (b) in an amount that bears the same ratio to the amount reserved pursuant to section 1161n–1(a)(2) of this title for such fiscal year as the number of unduplicated students placed in cooperative education jobs during the preceding fiscal year by such institution of higher education (other than cooperative education jobs under section 1161n–3 of this title and as determined by the Secretary) bears to the total number of all such students placed in such jobs during the preceding fiscal year by all such institutions.
       - **(ii)** No institution of higher education shall receive a grant pursuant to paragraph (1)(B) in any fiscal year in an amount that exceeds 25 percent of such institution’s cooperative education program’s personnel and operating budget for the preceding fiscal year.
       - **(iii)** The minimum annual grant amount that an institution of higher education is eligible to receive under paragraph (1)(B) is $1,000 and the maximum annual grant amount is $75,000.
-  - **(4)** The Secretary shall not award grants pursuant to subparagraphs (A) and (B) of paragraph (1) to the same institution of higher education or consortia of such institution in any one fiscal year.
-  - **(5)** Grants awarded under paragraph (1)(B) shall be used exclusively—
+  - **(4)** Limitation The Secretary shall not award grants pursuant to subparagraphs (A) and (B) of paragraph (1) to the same institution of higher education or consortia of such institution in any one fiscal year.
+  - **(5)** Uses Grants awarded under paragraph (1)(B) shall be used exclusively—
     - **(A)** to expand the quality of and participation in a cooperative education program;
     - **(B)** for outreach to potential participants in new curricular areas; and
     - **(C)** for outreach to potential participants including underrepresented and nontraditional populations.
-- **(b)** Each institution of higher education or consortium of such institutions desiring to receive a grant under this section shall submit an application to the Secretary at such time and in such manner as the Secretary shall prescribe. Each such application shall—
+- **(b)** Applications Each institution of higher education or consortium of such institutions desiring to receive a grant under this section shall submit an application to the Secretary at such time and in such manner as the Secretary shall prescribe. Each such application shall—
   - **(1)** set forth the program or activities for which a grant is authorized under this section;
   - **(2)** specify each portion of such program or activities which will be performed by a nonprofit organization or institution other than the applicant, and the amount of grant funds to be used for such program or activities;
   - **(3)** provide that the applicant will expend, during the fiscal year for which the grant is awarded for the purpose of such program or activities, not less than the amount expended for such purpose during the previous fiscal year;
@@ -47,26 +47,33 @@ status: "active"
   - **(10)** provide for such fiscal control and fund accounting procedures as may be necessary to ensure proper disbursement of, and accounting for, Federal funds paid to the applicant under this part;
   - **(11)** demonstrate a commitment to serving underserved populations at the institution; and
   - **(12)** include such other information as may be necessary to carry out the provisions of this part.
-- **(c)**
-  - **(1)** No individual institution of higher education may receive, individually or as a participant in a consortium of such institutions—
+- **(c)** Duration of grants; Federal share
+  - **(1)** Duration of grants No individual institution of higher education may receive, individually or as a participant in a consortium of such institutions—
     - **(A)** a grant pursuant to subsection (a)(1)(A) for more than five fiscal years; or
     - **(B)** a grant pursuant to subsection (a)(1)(B) for more than five fiscal years.
-  - **(2)** The Federal share of a grant under subsection (a)(1)(A) may not exceed—
+  - **(2)** Federal share The Federal share of a grant under subsection (a)(1)(A) may not exceed—
     - **(A)** 85 percent of the cost of carrying out the program or activities described in the application in the first year the applicant receives a grant under this section;
     - **(B)** 70 percent of such cost in the second such year;
     - **(C)** 55 percent of such cost in the third such year;
     - **(D)** 40 percent of such cost in the fourth such year; and
     - **(E)** 25 percent of such cost in the fifth such year.
-  - **(3)** Notwithstanding any other provision of law, the Secretary may not waive the provisions of paragraphs (1) and (2).
-- **(d)** If the Secretary determines that a recipient of funds under this section has failed to maintain the fiscal effort described in subsection (b)(3), then the Secretary may elect not to make grant payments under this section to such recipient.
-- **(e)**
-  - **(1)** In approving applications under this section, the Secretary shall give special consideration to applications from institutions of higher education or consortia of such institutions for programs that show the greatest promise of success based on—
+  - **(3)** Special rule Notwithstanding any other provision of law, the Secretary may not waive the provisions of paragraphs (1) and (2).
+- **(d)** Maintenance of effort If the Secretary determines that a recipient of funds under this section has failed to maintain the fiscal effort described in subsection (b)(3), then the Secretary may elect not to make grant payments under this section to such recipient.
+- **(e)** Factors for special consideration of applications
+  - **(1)** In general In approving applications under this section, the Secretary shall give special consideration to applications from institutions of higher education or consortia of such institutions for programs that show the greatest promise of success based on—
     - **(A)** the extent to which programs in the academic discipline with respect to which the application is made have satisfactorily met the needs of public and private sector employers;
     - **(B)** the strength of the commitment of the institution of higher education or consortium of such institutions to cooperative education as demonstrated by the plans and formalized institutional commitment statement which such institution or consortium has made to continue the program after the termination of Federal financial assistance;
     - **(C)** the extent to which the institution or consortium of institutions is committed to extending cooperative education for students who can benefit; and
     - **(D)** such other factors as are consistent with the purpose of this part.
-  - **(2)** The Secretary shall also give special consideration to applications from institutions of higher education or consortia of such institutions that demonstrate a commitment to serving underserved populations attending such institutions.
+  - **(2)** Additional special consideration The Secretary shall also give special consideration to applications from institutions of higher education or consortia of such institutions that demonstrate a commitment to serving underserved populations attending such institutions.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title VIII, § 833](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 110–315, title VIII, § 801](https://www.govinfo.gov/link/plaw/110/public/315), Aug. 14, 2008, [122 Stat. 3415](https://www.govinfo.gov/link/statute/122/3415); amended [Pub. L. 111–39, title VIII, § 801(11)](https://www.govinfo.gov/link/plaw/111/public/39), July 1, 2009, [123 Stat. 1956](https://www.govinfo.gov/link/statute/123/1956).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2009—Subsec. (e)(1). Pub. L. 111–39, § 801(11)(A), substituted “based on” for “because of” in introductory provisions. Subsec. (e)(1)(D). Pub. L. 111–39, § 801(11)(B), substituted “purpose of this part” for “purposes of this section”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2009 Amendment Amendment by Pub. L. 111–39 effective as if enacted on the date of enactment of Pub. L. 110–315 (Aug. 14, 2008), see section 3 of Pub. L. 111–39, set out as a note under section 1001 of this title.

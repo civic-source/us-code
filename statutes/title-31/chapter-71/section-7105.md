@@ -3,16 +3,16 @@ title: "Section 7105 - Prescribing uniform technical and administrative provisio
 usc_title: 31
 usc_section: "7105"
 chapter: 71
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 7105"
-generated_at: "2026-11-23T21:26:10.652Z"
+generated_at: "2026-12-06T16:16:25.787Z"
 status: "active"
 ---
 
 # § 7105. Prescribing uniform technical and administrative provisions
 
 - **(a)** To make participation in a project easier than would be possible because of varying or conflicting technical or administrative regulations and procedures not required by law, the head of an executive agency may prescribe uniform provisions about inconsistent or conflicting requirements on—
-  - **(1)** financial administration of the project (including accounting, reporting and auditing, and maintaining a separate bank account), to the extent consistent with section 7108 of this title ;
+  - **(1)** financial administration of the project (including accounting, reporting and auditing, and maintaining a separate bank account), to the extent consistent with section 7108 of this title;
   - **(2)** the timing of payments by the United States Government for the project when one schedule or a combined schedule is to be established for the project;
   - **(3)** providing assistance by grant rather than procurement contract or by procurement contract rather than by grant; and
   - **(4)** accountability for, or the disposition of, records, property, or structures acquired or constructed with assistance from the Government when common regulations are established for the project.
@@ -25,7 +25,7 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7105(a) | 42:4255(a). | Dec. 5, 1974 , Pub. L. 93–510, § 6 , 88 Stat. 1606 . |
+| 7105(a) | 42:4255(a). | Dec. 5, 1974, Pub. L. 93–510, § 6, 88 Stat. 1606. |
 | 7105(b) | 42:4255(b). |  |
 | 7105(c) | 42:4255(c). |  |
 
@@ -47,3 +47,7 @@ Pub. L. 93–510, § 6
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1037](https://www.govinfo.gov/link/statute/96/1037).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 7105(a) 42:4255(a). Dec. 5, 1974, Pub. L. 93–510, § 6, 88 Stat. 1606. 7105(b) 42:4255(b). 7105(c) 42:4255(c). In subsection (a), before clause (1), the words “To make participation in a project easier than would be possible” are substituted for “In order to provide for projects” for clarity. The words “because of” are substituted for “that would otherwise be subject to” to eliminate unnecessary words. The word “prescribe” is substituted for “adopt”, and the word “about” is substituted for “with respect to”, for consistency in the revised title. In clause (2), the words “payments by the United States Government” are substituted for “Federal payments” for consistency in the revised title. In clause (3), the words “providing assistance by” are substituted for “that assistance be extended in the form of” to eliminate unnecessary words. The word “procurement” is added for consistency with chapter 63 of the revised title. In clause (4), the words “assistance from the Government” are substituted for “Federal assistance” for consistency. In subsection (b), the words “To make easier” are substituted for “In order to permit”, and the words “applications for assistance” are substituted for “applications in accordance with the purposes of this chapter”, for clarity. The words “where . . . are not” are substituted for “except when such review is” because of the restatement. Subsection (c) is substituted for 42:4255(c) for consistency in subtitle V of the revised title.

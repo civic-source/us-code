@@ -1,13 +1,17 @@
 ---
-title: "Section 1585 - Repealed. Pub. L. 103–182, title VI, § 690(b)(10) , Dec. 8, 1993 , 107 Stat. 2223"
+title: "Section 1585 - Repealed. Pub. L. 103–182, title VI, § 690(b)(10), Dec. 8, 1993, 107 Stat. 2223"
 usc_title: 19
 usc_section: "1585"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1585"
-generated_at: "2026-11-23T21:25:42.728Z"
+generated_at: "2026-12-06T16:16:01.526Z"
 status: "repealed"
 ---
 
-# § 1585. Repealed. Pub. L. 103–182, title VI, § 690(b)(10) , Dec. 8, 1993 , 107 Stat. 2223
+# § 1585. Repealed. Pub. L. 103–182, title VI, § 690(b)(10), Dec. 8, 1993, 107 Stat. 2223
 
+
+## Notes
+
+Section, acts June 17, 1930, ch. 497, title IV, § 585, 46 Stat. 749; Aug. 5, 1935, ch. 438, title III, § 303, 49 Stat. 527; Oct. 27, 1986, Pub. L. 99–570, title III, § 3113(b), 100 Stat. 3207–82, set forth penalties assessed when vessel or vehicle from foreign port or place departed or unloaded merchandise before making report or entry.

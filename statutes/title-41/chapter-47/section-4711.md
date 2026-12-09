@@ -3,17 +3,17 @@ title: "Section 4711 - Linking of award and incentive fees to acquisition outcom
 usc_title: 41
 usc_section: "4711"
 chapter: 47
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 4711"
-generated_at: "2026-11-23T21:26:18.822Z"
+generated_at: "2026-12-06T16:16:34.081Z"
 status: "active"
 ---
 
 # § 4711. Linking of award and incentive fees to acquisition outcomes
 
-- **(a)** In this section, the term “executive agency” has the same meaning given in section 133 of this title .
-- **(b)** The Federal Acquisition Regulation shall provide executive agencies other than the Department of Defense with instructions, including definitions, on the appropriate use of award and incentive fees in Federal acquisition programs.
-- **(c)** The regulations under subsection (b) shall—
+- **(a)** Definition.— In this section, the term “executive agency” has the same meaning given in section 133 of this title.
+- **(b)** Guidance for Executive Agencies on Linking of Award and Incentive Fees to Acquisition Outcomes.— The Federal Acquisition Regulation shall provide executive agencies other than the Department of Defense with instructions, including definitions, on the appropriate use of award and incentive fees in Federal acquisition programs.
+- **(c)** Elements.— The regulations under subsection (b) shall—
   - **(1)** ensure that all new contracts using award fees link the fees to acquisition outcomes (which shall be defined in terms of program cost, schedule, and performance);
   - **(2)** establish standards for identifying the appropriate level of officials authorized to approve the use of award and incentive fees in new contracts;
   - **(3)** provide guidance on the circumstances in which contractor performance may be judged to be “excellent” or “superior” and the percentage of the available award fee which contractors should be paid for the performance;
@@ -26,20 +26,12 @@ status: "active"
     - **(B)** has mechanisms in place to evaluate the data on a regular basis;
   - **(9)** include performance measures to evaluate the effectiveness of award and incentive fees as a tool for improving contractor performance and achieving desired program outcomes; and
   - **(10)** provide mechanisms for sharing proven incentive strategies for the acquisition of different types of products and services among contracting and program management officials.
-- **(d)** The Department of Defense shall continue to be subject to guidance on award and incentive fees issued by the Secretary of Defense pursuant to section 814 of the John Warner National Defense Authorization Act for Fiscal Year 2007 ( Public Law 109–364 , 10 U.S.C. 2302 note).
+- **(d)** Guidance for Department of Defense.— The Department of Defense shall continue to be subject to guidance on award and incentive fees issued by the Secretary of Defense pursuant to section 814 of the John Warner National Defense Authorization Act for Fiscal Year 2007 (Public Law 109–364, 10 U.S.C. 2302 note).
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 4711 | 41:251 note. | Pub. L. 110–417 , [div. A], title VIII, § 867, Oct. 14, 2008 , 122 Stat. 4551 . |
+| 4711 | 41:251 note. | Pub. L. 110–417, [div. A], title VIII, § 867, Oct. 14, 2008, 122 Stat. 4551. |
 
-
-Definition
-
-Guidance for Executive Agencies on Linking of Award and Incentive Fees to Acquisition Outcomes
-
-Elements
-
-Guidance for Department of Defense
 
 Historical and Revision Notes
 
@@ -54,3 +46,7 @@ Oct. 14, 2008
 ## Source Credit
 
 *([Pub. L. 111–350, § 3](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3800](https://www.govinfo.gov/link/statute/124/3800).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 4711 41:251 note. Pub. L. 110–417, [div. A], title VIII, § 867, Oct. 14, 2008, 122 Stat. 4551. In subsection (b), the words “Not later than 1 year after the date of the enactment of this Act” are omitted because of section 6(f) of the bill. The words “shall provide” are substituted for “shall be amended to provide” to reflect the permanence of the provision.

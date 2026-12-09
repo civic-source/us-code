@@ -3,19 +3,19 @@ title: "Section 7642 - Food Animal Residue Avoidance Database program"
 usc_title: 7
 usc_section: "7642"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7642"
-generated_at: "2026-11-23T21:25:28.442Z"
+generated_at: "2026-12-06T16:15:46.553Z"
 status: "active"
 ---
 
 # § 7642. Food Animal Residue Avoidance Database program
 
-- **(a)** The Secretary of Agriculture shall continue operation of the Food Animal Residue Avoidance Database program (referred to in this section as the “FARAD program”) through contracts, grants, or cooperative agreements with appropriate colleges or universities.
-- **(b)** In carrying out the FARAD program, the Secretary shall—
+- **(a)** Continuation of program The Secretary of Agriculture shall continue operation of the Food Animal Residue Avoidance Database program (referred to in this section as the “FARAD program”) through contracts, grants, or cooperative agreements with appropriate colleges or universities.
+- **(b)** Activities In carrying out the FARAD program, the Secretary shall—
   - **(1)** provide livestock producers, extension specialists, scientists, and veterinarians with information to prevent drug, pesticide, and environmental contaminant residues in food animal products;
   - **(2)** maintain up-to-date information concerning—
-    - **(A)** withdrawal times on FDA-approved food animal drugs and appropriate withdrawal intervals for drugs used in food animals in the United States, as established under section 360b(a) of title 21 ;
+    - **(A)** withdrawal times on FDA-approved food animal drugs and appropriate withdrawal intervals for drugs used in food animals in the United States, as established under section 360b(a) of title 21;
     - **(B)** official tolerances for drugs and pesticides in tissues, eggs, and milk;
     - **(C)** descriptions and sensitivities of rapid screening tests for detecting residues in tissues, eggs, and milk; and
     - **(D)** data on the distribution and fate of chemicals in food animals;
@@ -25,10 +25,18 @@ status: "active"
   - **(6)** maintain a comprehensive and up-to-date, residue avoidance database;
   - **(7)** provide professional advice for determining the withdrawal times necessary for food safety in the use of drugs in food animals; and
   - **(8)** engage in other activities designed to promote food safety.
-- **(c)** The Secretary shall offer to enter into a contract, grant, or cooperative agreement with 1 or more appropriate colleges and universities to operate the FARAD program. The term of the contract, grant, or cooperative agreement shall be 3 years, with options to extend the term of the contract triennially.
-- **(d)** Federal funds provided by the Secretary under a contract, grant, or cooperative agreement under this section shall be subject to reduction for indirect costs of the recipient of the funds in an amount not to exceed 19 percent of the total Federal funds provided under the contract, grant, or cooperative agreement.
-- **(e)** In addition to any other funds available to carry out subsection (c), there is authorized to be appropriated to carry out this section $2,500,000 for each of fiscal years 2008 through 2023.
+- **(c)** Contract, grants, and cooperative agreements The Secretary shall offer to enter into a contract, grant, or cooperative agreement with 1 or more appropriate colleges and universities to operate the FARAD program. The term of the contract, grant, or cooperative agreement shall be 3 years, with options to extend the term of the contract triennially.
+- **(d)** Indirect costs Federal funds provided by the Secretary under a contract, grant, or cooperative agreement under this section shall be subject to reduction for indirect costs of the recipient of the funds in an amount not to exceed 19 percent of the total Federal funds provided under the contract, grant, or cooperative agreement.
+- **(e)** Authorization of appropriations In addition to any other funds available to carry out subsection (c), there is authorized to be appropriated to carry out this section $2,500,000 for each of fiscal years 2008 through 2023.
 
 ## Source Credit
 
 *([Pub. L. 105–185, title VI, § 604](https://www.govinfo.gov/link/plaw/105/public/185), June 23, 1998, [112 Stat. 586](https://www.govinfo.gov/link/statute/112/586); [Pub. L. 110–234, title VII, § 7312](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1245](https://www.govinfo.gov/link/statute/122/1245); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VII, § 7312, June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2006; [Pub. L. 113–79, title VII, § 7307](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 891](https://www.govinfo.gov/link/statute/128/891); [Pub. L. 115–334, title VII, § 7306](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4816](https://www.govinfo.gov/link/statute/132/4816).)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2018—Subsec. (e). Pub. L. 115–334 substituted “2023” for “2018”. 2014—Subsec. (e). Pub. L. 113–79 substituted “2018” for “2012”. 2008—Subsec. (e). Pub. L. 110–246, § 7312, added subsec. (e).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.

@@ -3,9 +3,9 @@ title: "Section 2007 - Public debt character of the obligations of the Postal Se
 usc_title: 39
 usc_section: "2007"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 2007"
-generated_at: "2026-11-23T21:26:12.775Z"
+generated_at: "2026-12-06T16:16:28.912Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ For the purpose of any purchase of the obligations of the Postal Service, the Se
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 741](https://www.govinfo.gov/link/statute/84/741); [Pub. L. 97–452, § 2(f)](https://www.govinfo.gov/link/plaw/97/public/452), Jan. 12, 1983, [96 Stat. 2479](https://www.govinfo.gov/link/statute/96/2479).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1983—Pub. L. 97–452 substituted “chapter 31 of title 31” for “the Second Liberty Bond Act” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

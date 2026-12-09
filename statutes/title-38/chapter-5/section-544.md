@@ -3,9 +3,9 @@ title: "Section 544 - Advisory Committee on Minority Veterans"
 usc_title: 38
 usc_section: "544"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 544"
-generated_at: "2026-11-23T21:26:16.559Z"
+generated_at: "2026-12-06T16:16:31.303Z"
 status: "active"
 ---
 
@@ -45,8 +45,16 @@ status: "active"
   - **(3)** Hispanic;
   - **(4)** Native American (including American Indian, Alaskan Native, and Native Hawaiian); or
   - **(5)** Pacific-Islander American.
-- **(e)** The Committee shall cease to exist December 11, 2026 .
+- **(e)** The Committee shall cease to exist December 11, 2026.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–446, title V, § 510(a)](https://www.govinfo.gov/link/plaw/103/public/446), Nov. 2, 1994, [108 Stat. 4668](https://www.govinfo.gov/link/statute/108/4668); amended [Pub. L. 104–275, title V, § 501(e)(2)](https://www.govinfo.gov/link/plaw/104/public/275), (f), Oct. 9, 1996, [110 Stat. 3341](https://www.govinfo.gov/link/statute/110/3341); [Pub. L. 106–117, title VIII, § 803](https://www.govinfo.gov/link/plaw/106/public/117), Nov. 30, 1999, [113 Stat. 1586](https://www.govinfo.gov/link/statute/113/1586); [Pub. L. 108–183, title VII, § 703](https://www.govinfo.gov/link/plaw/108/public/183), Dec. 16, 2003, [117 Stat. 2671](https://www.govinfo.gov/link/statute/117/2671); [Pub. L. 110–389, title VIII, § 808](https://www.govinfo.gov/link/plaw/110/public/389), Oct. 10, 2008, [122 Stat. 4189](https://www.govinfo.gov/link/statute/122/4189); [Pub. L. 111–163, title II, § 204(b)](https://www.govinfo.gov/link/plaw/111/public/163), May 5, 2010, [124 Stat. 1144](https://www.govinfo.gov/link/statute/124/1144); [Pub. L. 113–175, title IV, § 404](https://www.govinfo.gov/link/plaw/113/public/175), Sept. 26, 2014, [128 Stat. 1905](https://www.govinfo.gov/link/statute/128/1905); [Pub. L. 114–58, title IV, § 406](https://www.govinfo.gov/link/plaw/114/public/58), Sept. 30, 2015, [129 Stat. 535](https://www.govinfo.gov/link/statute/129/535); [Pub. L. 114–228, title IV, § 406](https://www.govinfo.gov/link/plaw/114/public/228), Sept. 29, 2016, [130 Stat. 940](https://www.govinfo.gov/link/statute/130/940); [Pub. L. 115–62, title IV, § 406](https://www.govinfo.gov/link/plaw/115/public/62), Sept. 29, 2017, [131 Stat. 1164](https://www.govinfo.gov/link/statute/131/1164); [Pub. L. 115–251, title I, § 166](https://www.govinfo.gov/link/plaw/115/public/251), Sept. 29, 2018, [132 Stat. 3171](https://www.govinfo.gov/link/statute/132/3171); [Pub. L. 117–180, div. E, title IV, § 403](https://www.govinfo.gov/link/plaw/117/public/180), Sept. 30, 2022, [136 Stat. 2139](https://www.govinfo.gov/link/statute/136/2139); [Pub. L. 119–103, div. D, title IV, § 4404](https://www.govinfo.gov/link/plaw/119/public/103), Sept. 2, 2026, [140 Stat. 1009](https://www.govinfo.gov/link/statute/140/1009).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Prior section 544, added Pub. L. 90–77, title I, § 108(a), Aug. 31, 1967, 81 Stat. 180; amended Pub. L. 91–588, § 3(a), Dec. 24, 1970, 84 Stat. 1583; Pub. L. 93–527, § 5, Dec. 21, 1974, 88 Stat. 1704; Pub. L. 94–169, title I, § 105, Dec. 23, 1975, 89 Stat. 1017; Pub. L. 94–432, title II, § 205, Sept. 30, 1976, 90 Stat. 1371; Pub. L. 95–204, title I, § 104, Dec. 2, 1977, 91 Stat. 1457, authorized an increase by $79 of the monthly rate of pension payable to the surviving spouse if the surviving spouse was entitled to pension under subchapter III of chapter 15 of this title and was in need of regular aid and attendance, prior to repeal by Pub. L. 95–588, title I, § 112(a)(1), title IV, § 401, Nov. 4, 1978, 92 Stat. 2505, 2511, effective Jan. 1, 1979. Another prior section 544, Pub. L. 85–857, Sept. 2, 1958, 72 Stat. 1139, authorized the payment of a pension to children of World War II or Korean conflict veterans, prior to the general amendment of subchapter III of chapter 15 of this title by Pub. L. 86–211, § 4, Aug. 29, 1950, 73 Stat. 434. See sections 1542 and 1543 of this title.
+Amendments 2026—Subsec. (e). Pub. L. 119–103 substituted “December 11, 2026” for “September 30, 2026”. 2022—Subsec. (e). Pub. L. 117–180 substituted “September 30, 2026” for “September 30, 2022”. 2018—Subsec. (c)(1). Pub. L. 115–251, § 166(b), substituted “every other year” for “each year” in introductory provisions. Subsec. (e). Pub. L. 115–251, § 166(a), substituted “September 30, 2022” for “September 30, 2018”. 2017—Subsec. (e). Pub. L. 115–62 substituted “September 30, 2018” for “December 31, 2017”. 2016—Subsec. (e). Pub. L. 114–228 substituted “December 31, 2017” for “December 31, 2016”. 2015—Subsec. (e). Pub. L. 114–58 substituted “December 31, 2016” for “December 31, 2015”. 2014—Subsec. (e). Pub. L. 113–175 substituted “December 31, 2015” for “December 31, 2014”. 2010—Subsec. (a)(2)(A)(v). Pub. L. 111–163 added cl. (v). 2008—Subsec. (e). Pub. L. 110–389 substituted “December 31, 2014” for “December 31, 2009”. 2003—Subsec. (e). Pub. L. 108–183 substituted “December 31, 2009” for “December 31, 2003”. 1999—Subsec. (e). Pub. L. 106–117 substituted “December 31, 2003” for “December 31, 1999”. 1996—Subsec. (b). Pub. L. 104–275, § 501(e)(2), inserted “, including the Center for Minority Veterans” before period at end. Subsec. (e). Pub. L. 104–275, § 501(f), substituted “December 31, 1999” for “December 31, 1997”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–163 applicable to appointments made on or after May 5, 2010, see section 204(c) of Pub. L. 111–163, set out as a note under section 542 of this title.

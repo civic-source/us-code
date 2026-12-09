@@ -3,15 +3,15 @@ title: "Section 1201 - Federal Acquisition Institute"
 usc_title: 41
 usc_section: "1201"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 1201"
-generated_at: "2026-11-23T21:26:18.778Z"
+generated_at: "2026-12-06T16:16:34.004Z"
 status: "active"
 ---
 
 # § 1201. Federal Acquisition Institute
 
-- **(a)** There is established a Federal Acquisition Institute (FAI) in order to—
+- **(a)** In General.— There is established a Federal Acquisition Institute (FAI) in order to—
   - **(1)** foster and promote the development of a professional acquisition workforce Government-wide;
   - **(2)** promote and coordinate Government-wide research and studies to improve the procurement process and the laws, policies, methods, regulations, procedures, and forms relating to acquisition by the executive agencies;
   - **(3)** collect data and analyze acquisition workforce data from the Office of Personnel Management, the heads of executive agencies, and, through periodic surveys, from individual employees;
@@ -24,45 +24,30 @@ status: "active"
   - **(10)** collaborate with other civilian agency acquisition training programs to leverage training supporting all members of the civilian agency acquisition workforce;
   - **(11)** assist civilian agencies with their acquisition and capital planning efforts; and
   - **(12)** perform other career management or research functions as directed by the Administrator.
-- **(b)**
-  - **(1)** The Administrator shall recommend to the Administrator of General Services sufficient budget resources and authority for the Federal Acquisition Institute to support Government-wide training standards and certification requirements necessary to enhance the mobility and career opportunities of the Federal acquisition workforce.
-  - **(2)** Subject to the availability of funds, the Administrator of General Services shall provide the Federal Acquisition Institute with amounts from the acquisition workforce training fund established under section 1703(i) of this title sufficient to meet the annual budget for the Federal Acquisition Institute requested by the Administrator under paragraph (1).
-- **(c)**
-  - **(1)** The Federal Acquisition Institute shall report through its Board of Directors directly to the Administrator.
-  - **(2)** The Board shall be composed of not more than 8 individuals from the Federal Government representing a mix of acquisition functional areas, all of whom shall be appointed by the Administrator.
-  - **(3)** The Board shall provide general direction to the Federal Acquisition Institute to ensure that the Institute—
+- **(b)** Budget Resources and Authority.—
+  - **(1)** In general.— The Administrator shall recommend to the Administrator of General Services sufficient budget resources and authority for the Federal Acquisition Institute to support Government-wide training standards and certification requirements necessary to enhance the mobility and career opportunities of the Federal acquisition workforce.
+  - **(2)** Acquisition workforce training fund.— Subject to the availability of funds, the Administrator of General Services shall provide the Federal Acquisition Institute with amounts from the acquisition workforce training fund established under section 1703(i) of this title sufficient to meet the annual budget for the Federal Acquisition Institute requested by the Administrator under paragraph (1).
+- **(c)** Federal Acquisition Institute Board of Directors.—
+  - **(1)** Reporting to administrator.— The Federal Acquisition Institute shall report through its Board of Directors directly to the Administrator.
+  - **(2)** Composition.— The Board shall be composed of not more than 8 individuals from the Federal Government representing a mix of acquisition functional areas, all of whom shall be appointed by the Administrator.
+  - **(3)** Duties.— The Board shall provide general direction to the Federal Acquisition Institute to ensure that the Institute—
     - **(A)** meets its statutory requirements;
     - **(B)** meets the needs of the Federal acquisition workforce;
     - **(C)** implements appropriate programs;
     - **(D)** coordinates with appropriate organizations and groups that have an impact on the Federal acquisition workforce;
     - **(E)** develops and implements plans to meet future challenges of the Federal acquisition workforce; and
     - **(F)** works closely with the Defense Acquisition University.
-  - **(4)** The Board shall make recommendations to the Administrator regarding the development and execution of the annual budget of the Federal Acquisition Institute.
-- **(d)** The Director of the Federal Acquisition Institute shall be appointed by, be subject to the direction and control of, and report directly to the Administrator.
-- **(e)** The Administrator shall submit to the Committee on Homeland Security and Governmental Affairs and the Committee on Appropriations of the Senate and the Committee on Oversight and Government Reform and the Committee on Appropriations of the House of Representatives an annual report on the projected budget needs and expense plans of the Federal Acquisition Institute to fulfill its mandate.
-
-In General
-
-Budget Resources and Authority.—
-
-In general
-
-Acquisition workforce training fund
-
-Federal Acquisition Institute Board of Directors.—
-
-Reporting to administrator
-
-Composition
-
-Duties
-
-Recommendations
-
-Director
-
-Annual Report
+  - **(4)** Recommendations.— The Board shall make recommendations to the Administrator regarding the development and execution of the annual budget of the Federal Acquisition Institute.
+- **(d)** Director.— The Director of the Federal Acquisition Institute shall be appointed by, be subject to the direction and control of, and report directly to the Administrator.
+- **(e)** Annual Report.— The Administrator shall submit to the Committee on Homeland Security and Governmental Affairs and the Committee on Appropriations of the Senate and the Committee on Oversight and Government Reform and the Committee on Appropriations of the House of Representatives an annual report on the projected budget needs and expense plans of the Federal Acquisition Institute to fulfill its mandate.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–81, div. A, title VIII, § 864(b)(1)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1523](https://www.govinfo.gov/link/statute/125/1523).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Oversight and Government Reform of House of Representatives changed to Committee on Oversight and Reform of House of Representatives by House Resolution No. 6, One Hundred Sixteenth Congress, Jan. 9, 2019. Committee on Oversight and Reform of House of Representatives changed to Committee on Oversight and Accountability of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023.
+Construction Pub. L. 112–81, div. A, title VIII, § 864(e), Dec. 31, 2011, 125 Stat. 1525, provided that: “Nothing in this section [enacting this chapter and amending sections 1122, 1703, and 1704 of this title], or the amendments made by this section, shall be construed to preclude the Secretary of Defense from establishing acquisition workforce policies, procedures, training standards, and certification requirements for acquisition positions in the Department of Defense, as provided in chapter 87 of title 10, United States Code.”
+Training Course on Human Trafficking and Government Contracting Pub. L. 115–425, title I, § 113, Jan. 8, 2019, 132 Stat. 5477, provided that: “Any curriculum, including any continuing education curriculum, for the acquisition workforce used by the Federal Acquisition Institute established under section 1201 of title 41, United States Code, shall include at least 1 course, lasting at least 30 minutes, regarding the law and regulations relating to human trafficking and contracting with the Federal Government.”

@@ -3,25 +3,25 @@ title: "Section 41708 - Reports"
 usc_title: 49
 usc_section: "41708"
 chapter: 417
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 41708"
-generated_at: "2026-11-23T21:26:40.858Z"
+generated_at: "2026-12-06T16:16:53.261Z"
 status: "active"
 ---
 
 # § 41708. Reports
 
-- **(a)** To the extent the Secretary of Transportation finds necessary to carry out this subpart, this section and section 41709 of this title apply to a person controlling an air carrier or affiliated (within the meaning of section 11343(c) of this title ) with a carrier.
-- **(b)** The Secretary may require an air carrier or foreign air carrier—
+- **(a)** Application.— To the extent the Secretary of Transportation finds necessary to carry out this subpart, this section and section 41709 of this title apply to a person controlling an air carrier or affiliated (within the meaning of section 11343(c) of this title) with a carrier.
+- **(b)** Requirements.— The Secretary may require an air carrier or foreign air carrier—
   - **(1)**
     - **(A)** to file annual, monthly, periodical, and special reports with the Secretary in the form and way prescribed by the Secretary; and
     - **(B)** to file the reports under oath;
   - **(2)** to provide specific answers to questions on which the Secretary considers information to be necessary; and
   - **(3)** to file with the Secretary a copy of each agreement, arrangement, contract, or understanding between the carrier and another carrier or person related to transportation affected by this subpart.
-- **(c)**
-  - **(1)** The Secretary shall require an air carrier referred to in paragraph (2) to file with the Secretary a monthly report on each flight of the air carrier that is diverted from its scheduled destination to another airport and each flight of the air carrier that departs the gate at the airport at which the flight originates but is cancelled before wheels-off time.
-  - **(2)** An air carrier that is required to file a monthly airline service quality performance report pursuant to part 234 of title 14, Code of Federal Regulations, shall be subject to the requirement of paragraph (1).
-  - **(3)** A monthly report filed by an air carrier under paragraph (1) shall include, at a minimum, the following information:
+- **(c)** Diverted and Cancelled Flights.—
+  - **(1)** Monthly reports.— The Secretary shall require an air carrier referred to in paragraph (2) to file with the Secretary a monthly report on each flight of the air carrier that is diverted from its scheduled destination to another airport and each flight of the air carrier that departs the gate at the airport at which the flight originates but is cancelled before wheels-off time.
+  - **(2)** Applicability.— An air carrier that is required to file a monthly airline service quality performance report pursuant to part 234 of title 14, Code of Federal Regulations, shall be subject to the requirement of paragraph (1).
+  - **(3)** Contents.— A monthly report filed by an air carrier under paragraph (1) shall include, at a minimum, the following information:
     - **(A)** For a diverted flight—
       - **(i)** the flight number of the diverted flight;
       - **(ii)** the scheduled destination of the flight;
@@ -40,29 +40,15 @@ status: "active"
       - **(iii)** the date and time of the cancelled flight;
       - **(iv)** the gate-departure time of the cancelled flight; and
       - **(v)** the time the aircraft returned to the gate.
-  - **(4)** The Secretary shall compile the information provided in the monthly reports filed pursuant to paragraph (1) in a single monthly report and publish such report on the Internet Web site of the Department of Transportation.
+  - **(4)** Publication.— The Secretary shall compile the information provided in the monthly reports filed pursuant to paragraph (1) in a single monthly report and publish such report on the Internet Web site of the Department of Transportation.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 41708(a) | 49 App.:1377(e) (last sentence). | Aug. 23, 1958 , Pub. L. 85–726, § 407(e) (last sentence), 72 Stat. 766 . |
-|  | 49 App.:1551(b)(1)(E). | Aug. 23, 1958 , Pub. L. 85–726 , 72 Stat. 731 , § 1601(b)(1)(E); added Oct. 4, 1984 , Pub. L. 98–443, § 3(e) , 98 Stat. 1704 . |
-| 41708(b) | 49 App.:1377(a). | Aug. 23, 1958 , Pub. L. 85–726, § 407(a) , 72 Stat. 766 ; Feb. 15, 1980 , Pub. L. 96–192, § 10 , 94 Stat. 38 . |
+| 41708(a) | 49 App.:1377(e) (last sentence). | Aug. 23, 1958, Pub. L. 85–726, § 407(e) (last sentence), 72 Stat. 766. |
+|  | 49 App.:1551(b)(1)(E). | Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 1601(b)(1)(E); added Oct. 4, 1984, Pub. L. 98–443, § 3(e), 98 Stat. 1704. |
+| 41708(b) | 49 App.:1377(a). | Aug. 23, 1958, Pub. L. 85–726, § 407(a), 72 Stat. 766; Feb. 15, 1980, Pub. L. 96–192, § 10, 94 Stat. 38. |
 |  | 49 App.:1551(b)(1)(E). |  |
 
-
-Application
-
-Requirements
-
-Diverted and Cancelled Flights.—
-
-Monthly reports
-
-Applicability
-
-Contents
-
-Publication
 
 Historical and Revision Notes
 
@@ -103,3 +89,11 @@ Pub. L. 96–192, § 10
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1141](https://www.govinfo.gov/link/statute/108/1141); [Pub. L. 112–95, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/112/public/95), Feb. 14, 2012, [126 Stat. 83](https://www.govinfo.gov/link/statute/126/83).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 41708(a) 49 App.:1377(e) (last sentence). Aug. 23, 1958, Pub. L. 85–726, § 407(e) (last sentence), 72 Stat. 766. 49 App.:1551(b)(1)(E). Aug. 23, 1958, Pub. L. 85–726, 72 Stat. 731, § 1601(b)(1)(E); added Oct. 4, 1984, Pub. L. 98–443, § 3(e), 98 Stat. 1704. 41708(b) 49 App.:1377(a). Aug. 23, 1958, Pub. L. 85–726, § 407(a), 72 Stat. 766; Feb. 15, 1980, Pub. L. 96–192, § 10, 94 Stat. 38. 49 App.:1551(b)(1)(E). In subsection (a), the word “reasonably” is omitted as surplus. The words “carry out” are substituted for “administration” for consistency in the revised title. The words “section 11343(c) of this title” are substituted for “section 5(8) of the Interstate Commerce Act, as amended” in section 407(e) of the Federal Aviation Act of 1958 (Public Law 85–726, 72 Stat. 766), to cite the corresponding section of the revised title and correct the inaccurate reference to the definition of “affiliate”. In subsection (b)(3), the word “copy” is substituted for “true copy” to eliminate an unnecessary word. The word “transportation” is substituted for “traffic” for consistency in the revised title.
+Editorial Notes
+Amendments 2012—Subsec. (c). Pub. L. 112–95 added subsec. (c).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2012 Amendment Pub. L. 112–95, title IV, § 402(b), Feb. 14, 2012, 126 Stat. 84, provided that: “Beginning not later than 90 days after the date of enactment of this Act [Feb. 14, 2012], the Secretary of Transportation shall require monthly reports pursuant to the amendment made by subsection (a) [amending this section].”

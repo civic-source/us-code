@@ -3,24 +3,27 @@ title: "Section 2354 - Easements for electric, telephone, or broadband service f
 usc_title: 33
 usc_section: "2354"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2354"
-generated_at: "2026-11-23T21:26:11.456Z"
+generated_at: "2026-12-06T16:16:27.569Z"
 status: "active"
 ---
 
 # § 2354. Easements for electric, telephone, or broadband service facilities
 
-- **(a)** In this section, the term “water resources development project” means a project under the administrative jurisdiction of the Corps of Engineers that is subject to part 327 of title 36, Code of Federal Regulations (or successor regulations).
-- **(b)** The Secretary may not collect consideration for an easement across water resources development project land for the electric, telephone, or broadband service facilities of nonprofit organizations eligible for financing under the Rural Electrification Act of 1936 ( 7 U.S.C. 901 et seq.).
-- **(c)** Nothing in this section affects the authority of the Secretary under section 2695 of title 10 or under section 9701 of title 31 to collect funds to cover reasonable administrative expenses incurred by the Secretary.
-
-In General
-
-Requirements
-
-Savings Clause
+- **(a)** Definition of water resources development project In this section, the term “water resources development project” means a project under the administrative jurisdiction of the Corps of Engineers that is subject to part 327 of title 36, Code of Federal Regulations (or successor regulations).
+- **(b)** No consideration for easements The Secretary may not collect consideration for an easement across water resources development project land for the electric, telephone, or broadband service facilities of nonprofit organizations eligible for financing under the Rural Electrification Act of 1936 (7 U.S.C. 901 et seq.).
+- **(c)** Administrative expenses Nothing in this section affects the authority of the Secretary under section 2695 of title 10 or under section 9701 of title 31 to collect funds to cover reasonable administrative expenses incurred by the Secretary.
 
 ## Source Credit
 
 *([Pub. L. 114–322, title I, § 1172](https://www.govinfo.gov/link/plaw/114/public/322), Dec. 16, 2016, [130 Stat. 1671](https://www.govinfo.gov/link/statute/130/1671).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Rural Electrification Act of 1936, referred to in subsec. (b), is act May 20, 1936, ch. 432, 49 Stat. 1363, which is classified generally to chapter 31 (§ 901 et seq.) of Title 7, Agriculture. For complete classification of this Act to the Code, see section 901 of Title 7 and Tables.
+Codification Section was enacted as part of the Water Resources Development Act of 2016, and also as part of the Water Infrastructure Improvements for the Nation Act, also known as the WIIN Act, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Nonrecreation Outgrant Policy Pub. L. 118–272, div. A, title I, § 1113, Jan. 4, 2025, 138 Stat. 3010, provided that: “(a) In General.— Not later than 180 days after the date of enactment of this Act [Jan. 4, 2025], the Secretary [of the Army] shall update the policy guidance of the Corps of Engineers for the evaluation and approval of nonrecreational real estate outgrant requests for the installation, on lands and waters operated and maintained by the Secretary, of infrastructure for the provision of broadband services. “(b) Requirements.— In updating the policy guidance under subsection (a), the Secretary shall ensure that the policy guidance— “(1) requires the consideration of benefits to the public in evaluating a request described in subsection (a); “(2) requires the Secretary to consider financial factors when determining whether there is a viable alternative to the installation for which approval is requested as described in subsection (a); “(3) requires that a request described in subsection (a) be expeditiously approved or denied after submission of a completed application for such request; and “(4) requires the Secretary to include in any denial of such a request detailed information on the justification for the denial. “(c) Savings Clause.— Nothing in this section affects or alters the responsibility of the Secretary— “(1) to sustain and protect the natural resources of lands and waters operated and maintained by the Secretary; or “(2) to carry out a water resources development project consistent with the purposes for which such project is authorized.”
+“Secretary” Defined Secretary means the Secretary of the Army, see section 1002 of Pub. L. 114–322, set out as a note under section 2201 of this title.

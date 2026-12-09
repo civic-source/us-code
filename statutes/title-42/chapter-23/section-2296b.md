@@ -3,17 +3,25 @@ title: "Section 2296b - Overfeed program"
 usc_title: 42
 usc_section: "2296b"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2296b"
-generated_at: "2026-11-23T21:26:32.400Z"
+generated_at: "2026-12-06T16:16:44.859Z"
 status: "active"
 ---
 
 # § 2296b. Overfeed program
 
-- **(a)** To the maximum extent permitted by sound business practice, the Corporation shall purchase uranium in accordance with subsection (b) and overfeed it into the enrichment process to reduce the amount of power required to produce the enriched uranium ordered by enrichment services customers, taking into account costs associated with depleted tailings.
-- **(b)** Uranium purchased by the Corporation for purposes of this section shall be of domestic origin and purchased from domestic uranium producers to the extent permitted under the multilateral trade agreements (as defined in section 3501(4) of title 19 ) and the USMCA (as defined in section 4502 of title 19 ).
+- **(a)** Uranium purchases To the maximum extent permitted by sound business practice, the Corporation shall purchase uranium in accordance with subsection (b) and overfeed it into the enrichment process to reduce the amount of power required to produce the enriched uranium ordered by enrichment services customers, taking into account costs associated with depleted tailings.
+- **(b)** Use of domestic uranium Uranium purchased by the Corporation for purposes of this section shall be of domestic origin and purchased from domestic uranium producers to the extent permitted under the multilateral trade agreements (as defined in section 3501(4) of title 19) and the USMCA (as defined in section 4502 of title 19).
 
 ## Source Credit
 
 *([Pub. L. 102–486, title X, § 1011](https://www.govinfo.gov/link/plaw/102/public/486), Oct. 24, 1992, [106 Stat. 2948](https://www.govinfo.gov/link/statute/106/2948); [Pub. L. 106–36, title I, § 1002(g)(1)](https://www.govinfo.gov/link/plaw/106/public/36), June 25, 1999, [113 Stat. 133](https://www.govinfo.gov/link/statute/113/133); [Pub. L. 116–260, div. O, title VI, § 602(e)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2153](https://www.govinfo.gov/link/statute/134/2153).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Energy Policy Act of 1992, and not as part of the Atomic Energy Act of 1954 which comprises this chapter.
+Amendments 2020—Subsec. (b). Pub. L. 116–260 substituted “USMCA (as defined in section 4502 of title 19)” for “North American Free Trade Agreement”. 1999—Subsec. (b). Pub. L. 106–36 substituted “multilateral trade agreements (as defined in section 3501(4) of title 19) and the North American Free Trade Agreement” for “General Agreement on Tariffs and Trade and the United States-Canada Free Trade Agreement”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2020 Amendment Amendment by Pub. L. 116–260 effective July 1, 2020, see section 602(g) of div. O of Pub. L. 116–260, set out as a note under section 2578b of Title 19, Customs Duties.

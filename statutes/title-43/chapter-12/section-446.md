@@ -3,9 +3,9 @@ title: "Section 446 - Right to make entry on relinquishment of former entry unde
 usc_title: 43
 usc_section: "446"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 446"
-generated_at: "2026-11-23T21:26:19.781Z"
+generated_at: "2026-12-06T16:16:34.907Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Wherever the Secretary of the Interior, in carrying out the provisions of the re
 ## Source Credit
 
 *(June 27, 1906, ch. 3559, § 2, [34 Stat. 519](https://www.govinfo.gov/link/statute/34/519).)*
+
+## Notes
+
+Editorial Notes
+References in Text The reclamation Act, referred to in text, is identified in section 434 of this title.

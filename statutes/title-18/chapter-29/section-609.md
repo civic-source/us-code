@@ -3,9 +3,9 @@ title: "Section 609 - Use of military authority to influence vote of member of A
 usc_title: 18
 usc_section: "609"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 609"
-generated_at: "2026-11-23T21:25:43.975Z"
+generated_at: "2026-12-06T16:16:04.705Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Whoever, being a commissioned, noncommissioned, warrant, or petty officer of an 
 ## Source Credit
 
 *(Added [Pub. L. 99–410, title II, § 202(a)](https://www.govinfo.gov/link/plaw/99/public/410), Aug. 28, 1986, [100 Stat. 929](https://www.govinfo.gov/link/statute/100/929).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 609, act June 25, 1948, ch. 645, 62 Stat. 723, prescribed maximum contributions and expenditures limitation of $3,000,000 for any calendar year, prior to repeal by Pub. L. 92–225, title II, § 204, Feb. 7, 1972, 86 Stat. 10, effective sixty days after Feb. 7, 1972.
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable with respect to elections taking place after Dec. 31, 1987, see section 204 of Pub. L. 99–410, set out as a note under section 20301 of Title 52, Voting and Elections.

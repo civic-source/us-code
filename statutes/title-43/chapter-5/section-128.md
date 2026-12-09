@@ -3,9 +3,9 @@ title: "Section 128 - Division or change of boundaries; continuance of business 
 usc_title: 43
 usc_section: "128"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 128"
-generated_at: "2026-11-23T21:26:19.746Z"
+generated_at: "2026-12-06T16:16:34.859Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ In case of the division of existing land districts by the erection of new ones, 
 ## Source Credit
 
 *(R.S. § 2254.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 2254 derived from act May 31, 1872, ch. 241, 17 Stat. 192.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of the Interior, with certain exceptions, to Secretary of the Interior, with power to delegate, see Reorg. Plan No. 3 of 1950, §§ 1, 2, eff. May 24, 1950, 15 F.R. 3174, 64 Stat. 1262, set out under section 1451 of this title.

@@ -3,15 +3,15 @@ title: "Section 1909 - Management of purchase cards"
 usc_title: 41
 usc_section: "1909"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "41 U.S.C. § 1909"
-generated_at: "2026-11-23T21:26:18.795Z"
+generated_at: "2026-12-06T16:16:34.042Z"
 status: "active"
 ---
 
 # § 1909. Management of purchase cards
 
-- **(a)** The head of each executive agency that issues and uses purchase cards and convenience checks shall establish and maintain safeguards and internal controls to ensure the following:
+- **(a)** Required Safeguards and Internal Controls.— The head of each executive agency that issues and uses purchase cards and convenience checks shall establish and maintain safeguards and internal controls to ensure the following:
   - **(1)** There is a record in each executive agency of each holder of a purchase card issued by the agency for official use, annotated with the limitations on single transactions and total transactions that are applicable to the use of each such card or check by that purchase card holder.
   - **(2)** Each purchase card holder and individual issued a convenience check is assigned an approving official other than the card holder with the authority to approve or disapprove transactions.
   - **(3)** The holder of a purchase card and each official with authority to authorize expenditures charged to the purchase card are responsible for—
@@ -29,14 +29,14 @@ status: "active"
     - **(A)** ceases to be employed by the agency, immediately upon termination of the employment of the employee; or
     - **(B)** transfers to another unit of the agency, immediately upon the transfer of the employee unless the agency determines that the units are covered by the same purchase card authority.
   - **(13)** The executive agency takes steps to recover the cost of any illegal, improper, or erroneous purchase made with a purchase card or convenience check by an employee, including, as necessary, through salary offsets.
-- **(b)** The Director of the Office of Management and Budget shall review existing guidance and, as necessary, prescribe additional guidance governing the implementation of the requirements of subsection (a) by executive agencies.
-- **(c)**
-  - **(1)** The head of each executive agency shall provide for appropriate adverse personnel actions or other punishment to be imposed in cases in which employees of the agency violate agency policies implementing the guidance required by subsection (b) or make illegal, improper, or erroneous purchases with purchase cards or convenience checks.
-  - **(2)** Penalties prescribed for employee misuse of purchase cards or convenience checks shall include dismissal of the employee, as appropriate.
-  - **(3)** The guidance prescribed under subsection (b) shall direct each head of an executive agency with more than $10,000,000 in purchase card spending annually, and each Inspector General of such an executive agency, on a semiannual basis, to submit to the Director of the Office of Management and Budget a joint report on violations or other actions covered by paragraph (1) by employees of such executive agency. At a minimum, the report shall set forth the following:
+- **(b)** Guidance.— The Director of the Office of Management and Budget shall review existing guidance and, as necessary, prescribe additional guidance governing the implementation of the requirements of subsection (a) by executive agencies.
+- **(c)** Penalties for Violations.—
+  - **(1)** In general.— The head of each executive agency shall provide for appropriate adverse personnel actions or other punishment to be imposed in cases in which employees of the agency violate agency policies implementing the guidance required by subsection (b) or make illegal, improper, or erroneous purchases with purchase cards or convenience checks.
+  - **(2)** Dismissal.— Penalties prescribed for employee misuse of purchase cards or convenience checks shall include dismissal of the employee, as appropriate.
+  - **(3)** Reports on violations.— The guidance prescribed under subsection (b) shall direct each head of an executive agency with more than $10,000,000 in purchase card spending annually, and each Inspector General of such an executive agency, on a semiannual basis, to submit to the Director of the Office of Management and Budget a joint report on violations or other actions covered by paragraph (1) by employees of such executive agency. At a minimum, the report shall set forth the following:
     - **(A)** A summary description of confirmed violations involving misuse of a purchase card following completion of a review by the agency or by the Inspector General of the agency.
     - **(B)** A summary description of all adverse personnel action, punishment, or other action taken based on each violation.
-- **(d)** The Inspector General of each executive agency shall—
+- **(d)** Risk Assessments and Audits.— The Inspector General of each executive agency shall—
   - **(1)** conduct periodic assessments of the agency purchase card or convenience check programs to identify and analyze risks of illegal, improper, or erroneous purchases and payments in order to develop a plan for using such risk assessments to determine the scope, frequency, and number of periodic audits of purchase card or convenience check transactions;
   - **(2)** perform analysis or audits, as necessary, of purchase card transactions designed to identify—
     - **(A)** potentially illegal, improper, or erroneous uses of purchase cards;
@@ -44,24 +44,15 @@ status: "active"
     - **(C)** categories of purchases that could be made by means other than purchase cards in order to better aggregate purchases and obtain lower prices (excluding transactions made under card-based strategic sourcing arrangements);
   - **(3)** report to the head of the executive agency concerned on the results of such analysis or audits; and
   - **(4)** report to the Director of the Office of Management and Budget on the implementation of recommendations made to the head of the executive agency to address findings of any analysis or audit of purchase card and convenience check transactions or programs for compilation and transmission by the Director to Congress and the Comptroller General.
-- **(e)** The requirements of this section shall not apply to the Department of Defense. See section 4754 of title 10 for provisions relating to management of purchase cards in the Department.
-
-Required Safeguards and Internal Controls
-
-Guidance
-
-Penalties for Violations.—
-
-In general
-
-Dismissal
-
-Reports on violations
-
-Risk Assessments and Audits
-
-Relationship to Department of Defense Purchase Card Regulations
+- **(e)** Relationship to Department of Defense Purchase Card Regulations.— The requirements of this section shall not apply to the Department of Defense. See section 4754 of title 10 for provisions relating to management of purchase cards in the Department.
 
 ## Source Credit
 
 *(Added [Pub. L. 112–194, § 2(a)(1)](https://www.govinfo.gov/link/plaw/112/public/194), Oct. 5, 2012, [126 Stat. 1445](https://www.govinfo.gov/link/statute/126/1445); [Pub. L. 117–81, div. A, title XVII, § 1702(h)(9)](https://www.govinfo.gov/link/plaw/117/public/81), Dec. 27, 2021, [135 Stat. 2158](https://www.govinfo.gov/link/statute/135/2158).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (e). Pub. L. 117–81 substituted “section 4754” for “section 2784”.
+Statutory Notes and Related Subsidiaries
+Deadline for Guidance on Management of Purchase Cards Pub. L. 112–194, § 2(c), Oct. 5, 2012, 126 Stat. 1448, required the Director of the Office of Management and Budget to prescribe the guidance required by subsec. (b) of this section not later than 180 days after Oct. 5, 2012.

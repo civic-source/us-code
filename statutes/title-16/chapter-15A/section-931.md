@@ -3,9 +3,9 @@ title: "Section 931 - Definitions"
 usc_title: 16
 usc_section: "931"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 931"
-generated_at: "2026-11-23T21:25:51.793Z"
+generated_at: "2026-12-06T16:16:07.402Z"
 status: "active"
 ---
 
@@ -13,7 +13,7 @@ status: "active"
 
 As used in this chapter, the term—
 
-- **(a)** “Convention” means the Convention on Great Lakes Fisheries between the United States of America and Canada signed at Washington, September 10, 1954 ;
+- **(a)** “Convention” means the Convention on Great Lakes Fisheries between the United States of America and Canada signed at Washington, September 10, 1954;
 - **(b)** “Commission” means the Great Lakes Fishery Commission provided for by article II of the convention;
 - **(c)** “United States Section” means the United States Commissioners on the Commission;
 - **(d)** “Great Lakes State” means any of the following States: Illinois, Indiana, Michigan, Minnesota, New York, Ohio, Pennsylvania, or Wisconsin;
@@ -22,3 +22,9 @@ As used in this chapter, the term—
 ## Source Credit
 
 *(June 4, 1956, ch. 358, § 2, [70 Stat. 242](https://www.govinfo.gov/link/statute/70/242).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Short Title Act June 4, 1956, ch. 358, § 1, 70 Stat. 242, provided: “That this Act [enacting this chapter] may be cited as the ‘Great Lakes Fishery Act of 1956’.”
+Separability Act June 4, 1956, ch. 358, § 14, 70 Stat. 244, provided that: “If any provision of this Act [this chapter] or the application of such provision to any circumstances or persons shall be held invalid, the validity of the remainder of the Act and the applicability of such provision to other circumstances or persons shall not be affected thereby”.

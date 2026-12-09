@@ -3,9 +3,9 @@ title: "Section 10823 - Payments under allotments"
 usc_title: 42
 usc_section: "10823"
 chapter: 114
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 10823"
-generated_at: "2026-11-23T21:26:33.388Z"
+generated_at: "2026-12-06T16:16:45.713Z"
 status: "active"
 ---
 

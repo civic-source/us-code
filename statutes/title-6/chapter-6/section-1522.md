@@ -3,25 +3,30 @@ title: "Section 1522 - Advanced internal defenses"
 usc_title: 6
 usc_section: "1522"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1522"
-generated_at: "2026-11-23T21:25:25.880Z"
+generated_at: "2026-12-06T16:15:43.312Z"
 status: "active"
 ---
 
 # § 1522. Advanced internal defenses
 
-- **(a)**
-  - **(1)** The Secretary shall include, in the efforts of the Department to continuously diagnose and mitigate cybersecurity risks, advanced network security tools to improve visibility of network activity, including through the use of commercial and free or open source tools, and to detect and mitigate intrusions and anomalous activity.
-  - **(2)** The Director shall develop and the Secretary shall implement a plan to ensure that each agency utilizes advanced network security tools, including those described in paragraph (1), to detect and mitigate intrusions and anomalous activity.
-- **(b)** The Director and the Secretary, in consultation with appropriate agencies, shall—
+- **(a)** Advanced network security tools
+  - **(1)** In general The Secretary shall include, in the efforts of the Department to continuously diagnose and mitigate cybersecurity risks, advanced network security tools to improve visibility of network activity, including through the use of commercial and free or open source tools, and to detect and mitigate intrusions and anomalous activity.
+  - **(2)** Development of plan The Director shall develop and the Secretary shall implement a plan to ensure that each agency utilizes advanced network security tools, including those described in paragraph (1), to detect and mitigate intrusions and anomalous activity.
+- **(b)** Prioritizing advanced security tools The Director and the Secretary, in consultation with appropriate agencies, shall—
   - **(1)** review and update Government-wide policies and programs to ensure appropriate prioritization and use of network security monitoring tools within agency networks; and
   - **(2)** brief appropriate congressional committees on such prioritization and use.
-- **(c)** The Secretary, in collaboration with the Director, shall review and update the metrics used to measure security under section 3554 of title 44 to include measures of intrusion and incident detection and response times.
-- **(d)** The Director, in consultation with the Secretary, shall increase transparency to the public on agency cybersecurity posture, including by increasing the number of metrics available on Federal Government performance websites and, to the greatest extent practicable, displaying metrics for department components, small agencies, and micro-agencies.
-- **(e)**
-- **(f)** The requirements under this section shall not apply to the Department of Defense, a national security system, or an element of the intelligence community.
+- **(c)** Improved metrics The Secretary, in collaboration with the Director, shall review and update the metrics used to measure security under section 3554 of title 44 to include measures of intrusion and incident detection and response times.
+- **(d)** Transparency and accountability The Director, in consultation with the Secretary, shall increase transparency to the public on agency cybersecurity posture, including by increasing the number of metrics available on Federal Government performance websites and, to the greatest extent practicable, displaying metrics for department components, small agencies, and micro-agencies.
+- **(e)** Omitted
+- **(f)** Exception The requirements under this section shall not apply to the Department of Defense, a national security system, or an element of the intelligence community.
 
 ## Source Credit
 
 *([Pub. L. 114–113, div. N, title II, § 224](https://www.govinfo.gov/link/plaw/114/public/113), Dec. 18, 2015, [129 Stat. 2967](https://www.govinfo.gov/link/statute/129/2967).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is comprised of section 224 of title II of div. N of Pub. L. 114–113. Subsec. (e) of section 224 of title II of div. N of Pub. L. 114–113 amended section 3553 of Title 44, Public Printing and Documents.

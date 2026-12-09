@@ -3,9 +3,9 @@ title: "Section 3273 - Contributions of State or other public agencies toward co
 usc_title: 42
 usc_section: "3273"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3273"
-generated_at: "2026-11-23T21:26:32.551Z"
+generated_at: "2026-12-06T16:16:44.980Z"
 status: "active"
 ---
 

@@ -3,11 +3,16 @@ title: "Section 9165 - Omitted"
 usc_title: 42
 usc_section: "9165"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 9165"
-generated_at: "2026-11-23T21:26:33.232Z"
+generated_at: "2026-12-06T16:16:45.595Z"
 status: "omitted"
 ---
 
 # § 9165. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 96–320, title IV, § 405, Aug. 3, 1980, 94 Stat. 999; Pub. L. 98–623, title VI, § 602(c), Nov. 8, 1984, 98 Stat. 3411, which required the Administrator of the National Oceanic and Atmospheric Administration to submit an annual report on the administration of this chapter to the President of the Senate and the Speaker of the House of Representatives, terminated, effective May 15, 2000, pursuant to section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance. See, also, the 8th item on page 54 of House Document No. 103–7.

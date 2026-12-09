@@ -3,9 +3,9 @@ title: "Section 9508 - General workforce performance management system"
 usc_title: 5
 usc_section: "9508"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9508"
-generated_at: "2026-11-23T21:25:23.462Z"
+generated_at: "2026-12-06T16:15:41.474Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ status: "active"
       - **(ii)** An action under chapter 43 or chapter 75 of this title.
       - **(iii)** Any other appropriate action to resolve the performance problem; and
   - **(2)** except as provided under section 1204 of the Internal Revenue Service Restructuring and Reform Act of 1998, strengthens the system’s effectiveness by—
-    - **(A)** establishing goals or objectives for individual, group, or organizational performance (or any combination thereof), consistent with the Internal Revenue Service’s performance planning procedures, including those established under the Government Performance and Results Act of 1993, subtitle III of title 40, Revenue Procedure 64–22 (as in effect on July 30, 1997 ), and taxpayer service surveys, and communicating such goals or objectives to employees;
+    - **(A)** establishing goals or objectives for individual, group, or organizational performance (or any combination thereof), consistent with the Internal Revenue Service’s performance planning procedures, including those established under the Government Performance and Results Act of 1993, subtitle III of title 40, Revenue Procedure 64–22 (as in effect on July 30, 1997), and taxpayer service surveys, and communicating such goals or objectives to employees;
     - **(B)** using such goals and objectives to make performance distinctions among employees or groups of employees; and
     - **(C)** using performance assessments as a basis for granting employee awards, adjusting an employee’s rate of basic pay, and other appropriate personnel actions, in accordance with applicable laws and regulations.
 - **(b)**
@@ -36,3 +36,9 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 105–206, title I, § 1201(a)](https://www.govinfo.gov/link/plaw/105/public/206), July 22, 1998, [112 Stat. 715](https://www.govinfo.gov/link/statute/112/715); amended [Pub. L. 107–217, § 3(a)(3)](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1295](https://www.govinfo.gov/link/statute/116/1295).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (a), is the date of enactment of Pub. L. 105–206, which was approved July 22, 1998. Section 1204 of the Internal Revenue Service Restructuring and Reform Act of 1998, referred to in subsec. (a)(2), is section 1204 of Pub. L. 105–206, which is set out as a note under section 7804 of Title 26, Internal Revenue Code. The Government Performance and Results Act of 1993, referred to in subsec. (a)(2)(A), is Pub. L. 103–62, Aug. 3, 1993, 107 Stat. 285, which enacted section 306 of this title, sections 1115 to 1119, 9703, and 9704 of Title 31, Money and Finance, and sections 2801 to 2805 of Title 39, Postal Service, amended section 1105 of Title 31, and enacted provisions set out as notes under sections 1101 and 1115 of Title 31. For complete classification of this Act to the Code, see Short Title of 1993 Amendment note set out under section 1101 of Title 31 and Tables.
+Amendments 2002—Subsec. (a)(2)(A). Pub. L. 107–217 substituted “subtitle III of title 40” for “division E of the Clinger-Cohen Act of 1996 (Public Law 104–106; 110 Stat. 679)”.

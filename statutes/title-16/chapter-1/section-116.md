@@ -1,13 +1,17 @@
 ---
-title: "Section 116 - Repealed. Dec. 16, 1930, ch. 14, § 1 , 46 Stat. 1028"
+title: "Section 116 - Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1028"
 usc_title: 16
 usc_section: "116"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 116"
-generated_at: "2026-11-23T21:25:51.380Z"
+generated_at: "2026-12-06T16:16:06.884Z"
 status: "repealed"
 ---
 
-# § 116. Repealed. Dec. 16, 1930, ch. 14, § 1 , 46 Stat. 1028
+# § 116. Repealed. Dec. 16, 1930, ch. 14, § 1, 46 Stat. 1028
 
+
+## Notes
+
+Section, act June 12, 1917, ch. 27, § 1, 40 Stat. 152, related to donations of lands or rights-of-way.

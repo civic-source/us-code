@@ -3,9 +3,9 @@ title: "Section 1322b - Aggregate limit on benefits guaranteed; criteria applica
 usc_title: 29
 usc_section: "1322b"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1322b"
-generated_at: "2026-11-23T21:26:02.287Z"
+generated_at: "2026-12-06T16:16:17.819Z"
 status: "active"
 ---
 
@@ -19,3 +19,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 93–406, title IV, § 4022B](https://www.govinfo.gov/link/plaw/93/public/406), as added [Pub. L. 96–364, title I, § 102](https://www.govinfo.gov/link/plaw/96/public/364), Sept. 26, 1980, [94 Stat. 1215](https://www.govinfo.gov/link/statute/94/1215).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Sept. 26, 1980, except as specifically provided, see section 1461(e) of this title.

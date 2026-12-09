@@ -1,13 +1,17 @@
 ---
-title: "Section 1763 - Repealed. Pub. L. 101–147, title I, § 104 , Nov. 10, 1989 , 103 Stat. 883"
+title: "Section 1763 - Repealed. Pub. L. 101–147, title I, § 104, Nov. 10, 1989, 103 Stat. 883"
 usc_title: 42
 usc_section: "1763"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 1763"
-generated_at: "2026-11-23T21:26:32.142Z"
+generated_at: "2026-12-06T16:16:44.660Z"
 status: "repealed"
 ---
 
-# § 1763. Repealed. Pub. L. 101–147, title I, § 104 , Nov. 10, 1989 , 103 Stat. 883
+# § 1763. Repealed. Pub. L. 101–147, title I, § 104, Nov. 10, 1989, 103 Stat. 883
 
+
+## Notes
+
+Section, act June 4, 1946, ch. 281, § 15, formerly § 14, as added May 14, 1970, Pub. L. 91–248, § 9, 84 Stat. 213; amended Nov. 7, 1973, Pub. L. 93–150, § 8, 87 Stat. 564; renumbered § 15, June 30, 1974, Pub. L. 93–326, § 2, 88 Stat. 286; Nov. 10, 1977, Pub. L. 95–166, § 16, 91 Stat. 1344; Aug. 13, 1981, Pub. L. 97–35, title VIII, § 819(i), 95 Stat. 533, established National Advisory Council on Child Nutrition.

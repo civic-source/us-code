@@ -3,19 +3,29 @@ title: "Section 6578 - Funding"
 usc_title: 16
 usc_section: "6578"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 6578"
-generated_at: "2026-11-23T21:25:52.045Z"
+generated_at: "2026-12-06T16:16:07.767Z"
 status: "active"
 ---
 
 # § 6578. Funding
 
-- **(a)** Of the funds of the Commodity Credit Corporation, the Secretary of Agriculture shall make available $9,750,000 for each of fiscal years 2009 through 2012 1 to carry out this subchapter.
-- **(b)** There is authorized to be appropriated to the Secretary of Agriculture to carry out this section $12,000,000 for each of fiscal years 2014 through 2023.
-- **(c)** In addition to funds appropriated pursuant to the authorization of appropriations in subsection (b) for a fiscal year, the Secretary may use such amount of the funds appropriated for that fiscal year to carry out the Soil Conservation and Domestic Allotment Act ( 16 U.S.C. 590a et seq.) as the Secretary determines necessary to cover the cost of technical assistance, management, and enforcement responsibilities for land enrolled in the healthy forests reserve program pursuant to subsections (a) and (b) of section 6574 of this title .
-- **(d)** The funds made available under subsection (a) shall remain available until expended.
+- **(a)** Fiscal years 2009 through 2013 1 1 So in original. Heading and text do not correspond. Of the funds of the Commodity Credit Corporation, the Secretary of Agriculture shall make available $9,750,000 for each of fiscal years 2009 through 2012 1 to carry out this subchapter.
+- **(b)** Authorization of appropriations There is authorized to be appropriated to the Secretary of Agriculture to carry out this section $12,000,000 for each of fiscal years 2014 through 2023.
+- **(c)** Additional source of funds In addition to funds appropriated pursuant to the authorization of appropriations in subsection (b) for a fiscal year, the Secretary may use such amount of the funds appropriated for that fiscal year to carry out the Soil Conservation and Domestic Allotment Act (16 U.S.C. 590a et seq.) as the Secretary determines necessary to cover the cost of technical assistance, management, and enforcement responsibilities for land enrolled in the healthy forests reserve program pursuant to subsections (a) and (b) of section 6574 of this title.
+- **(d)** Duration of availability The funds made available under subsection (a) shall remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 108–148, title V, § 508](https://www.govinfo.gov/link/plaw/108/public/148), Dec. 3, 2003, [117 Stat. 1914](https://www.govinfo.gov/link/statute/117/1914); [Pub. L. 110–234, title VIII, § 8205(c)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1295](https://www.govinfo.gov/link/statute/122/1295); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VIII, § 8205(c), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2057; [Pub. L. 113–79, title VIII, § 8203(b)](https://www.govinfo.gov/link/plaw/113/public/79), Feb. 7, 2014, [128 Stat. 915](https://www.govinfo.gov/link/statute/128/915); [Pub. L. 115–334, title VIII, § 8407(a)(8)](https://www.govinfo.gov/link/plaw/115/public/334), Dec. 20, 2018, [132 Stat. 4846](https://www.govinfo.gov/link/statute/132/4846).)*
+
+## Notes
+
+1 So in original. Heading and text do not correspond.
+Editorial Notes
+References in Text The Soil Conservation and Domestic Allotment Act, referred to in subsec. (c), is act Apr. 27, 1935, ch. 85, 49 Stat. 163, which is classified generally to chapter 3B (§ 590a et seq.) of this title. For complete classification of this Act to the Code, see section 590q of this title and Tables.
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2018—Subsec. (b). Pub. L. 115–334 substituted “Authorization of appropriations” for “Fiscal years 2014 through 2018” in heading and “2023” for “2018” in text. 2014—Subsec. (a). Pub. L. 113–79, § 8203(b)(1), substituted “Fiscal years 2009 through 2013” for “In general” in heading. Subsecs. (b) to (d). Pub. L. 113–79, § 8203(b)(2), (3), added subsecs. (b) and (c) and redesignated former subsec. (b) as (d). 2008—Pub. L. 110–246, § 8205(c), amended section generally. Prior to amendment, text read as follows: “There are authorized to be appropriated to carry out this subchapter— “(1) $25,000,000 for fiscal year 2004; and “(2) such sums as are necessary for each of fiscal years 2005 through 2008.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of Title 7, Agriculture.

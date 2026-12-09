@@ -3,9 +3,9 @@ title: "Section 957 - Possession of property in aid of foreign government"
 usc_title: 18
 usc_section: "957"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 957"
-generated_at: "2026-11-23T21:25:44.020Z"
+generated_at: "2026-12-06T16:16:04.749Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, in aid of any foreign government, knowingly and willfully possesses or 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 745](https://www.govinfo.gov/link/statute/62/745); [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed. § 98 (June 15, 1917, ch. 30, title XI, § 22, 40 Stat. 230; Mar. 28, 1940, ch. 72, § 8, 54 Stat. 80). Definition of “foreign government” was omitted and is incorporated in section 11 of this title. Mandatory punishment provision was rephrased in the alternative. Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000”.

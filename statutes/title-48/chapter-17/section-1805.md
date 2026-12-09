@@ -3,9 +3,9 @@ title: "Section 1805 - Failure to meet performance standards; resolution of issu
 usc_title: 48
 usc_section: "1805"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 1805"
-generated_at: "2026-11-23T21:26:38.026Z"
+generated_at: "2026-12-06T16:16:48.581Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ Should the Secretary of the Interior believe that the performance standards of t
 ## Source Credit
 
 *([Pub. L. 94–241, § 5](https://www.govinfo.gov/link/plaw/94/public/241), as added [Pub. L. 99–396, § 10](https://www.govinfo.gov/link/plaw/99/public/396), Aug. 27, 1986, [100 Stat. 841](https://www.govinfo.gov/link/statute/100/841).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly set out as a note under section 1681 of this title.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Interior and Insular Affairs of House of Representatives changed to Committee on Natural Resources of House of Representatives by House Resolution No. 5, One Hundred Third Congress, Jan. 5, 1993.

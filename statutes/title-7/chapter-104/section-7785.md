@@ -3,17 +3,22 @@ title: "Section 7785 - Relationship to other programs"
 usc_title: 7
 usc_section: "7785"
 chapter: 104
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 7785"
-generated_at: "2026-11-23T21:25:28.450Z"
+generated_at: "2026-12-06T16:15:46.567Z"
 status: "active"
 ---
 
 # § 7785. Relationship to other programs
 
-Funds under this Act (other than those made available for section 7784(f) of this title ) are intended to supplement, not replace, assistance available to weed management entities, areas, and districts for control or eradication of noxious weeds on Federal lands and non-Federal lands. The provision of funds to a weed management entity under this Act (other than those made available for section 7784(f) of this title ) shall have no effect on the amount of any payment received by a county from the Federal Government under chapter 69 of title 31.
+Funds under this Act (other than those made available for section 7784(f) of this title) are intended to supplement, not replace, assistance available to weed management entities, areas, and districts for control or eradication of noxious weeds on Federal lands and non-Federal lands. The provision of funds to a weed management entity under this Act (other than those made available for section 7784(f) of this title) shall have no effect on the amount of any payment received by a county from the Federal Government under chapter 69 of title 31.
 
 
 ## Source Credit
 
 *([Pub. L. 106–224, title IV, § 456](https://www.govinfo.gov/link/plaw/106/public/224), as added [Pub. L. 108–412, § 1](https://www.govinfo.gov/link/plaw/108/public/412), Oct. 30, 2004, [118 Stat. 2324](https://www.govinfo.gov/link/statute/118/2324).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in text, probably means the Noxious Weed Control and Eradication Act of 2004, subtitle E (§§ 451–457) of title IV of Pub. L. 106–224, as added by Pub. L. 108–412, § 1, Oct. 30, 2004, 118 Stat. 2320, which enacted this subchapter. For complete classification of this Act to the Code, see Short Title note set out under section 7701 of this title and Tables.

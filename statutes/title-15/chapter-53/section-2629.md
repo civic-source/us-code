@@ -3,23 +3,31 @@ title: "Section 2629 - Annual report"
 usc_title: 15
 usc_section: "2629"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 2629"
-generated_at: "2026-11-23T21:25:39.942Z"
+generated_at: "2026-12-06T16:15:58.570Z"
 status: "active"
 ---
 
 # § 2629. Annual report
 
-The Administrator shall prepare and submit to the President and the Congress on or before January 1, 1978 , and on or before January 1 of each succeeding year a comprehensive report on the administration of this chapter during the preceding fiscal year. Such reports shall include—
+The Administrator shall prepare and submit to the President and the Congress on or before January 1, 1978, and on or before January 1 of each succeeding year a comprehensive report on the administration of this chapter during the preceding fiscal year. Such reports shall include—
 
-  - **(1)** a list of the testing required under section 2603 of this title during the year for which the report is made and an estimate of the costs incurred during such year by the persons required to perform such tests;
-  - **(2)** the number of notices received during such year under section 2604 of this title , the number of such notices received during such year under such section for chemical substances subject to a section 2603 rule, order, or consent agreement, and a summary of any action taken during such year under section 2604(g) of this title ;
-  - **(3)** a list of rules issued during such year under section 2605 of this title ;
-  - **(4)** a list, with a brief statement of the issues, of completed or pending judicial actions under this chapter and administrative actions under section 2615 of this title during such year;
-  - **(5)** a summary of major problems encountered in the administration of this chapter; and
-  - **(6)** such recommendations for additional legislation as the Administrator deems necessary to carry out the purposes of this chapter.
+- **(1)** a list of the testing required under section 2603 of this title during the year for which the report is made and an estimate of the costs incurred during such year by the persons required to perform such tests;
+- **(2)** the number of notices received during such year under section 2604 of this title, the number of such notices received during such year under such section for chemical substances subject to a section 2603 rule, order, or consent agreement, and a summary of any action taken during such year under section 2604(g) of this title;
+- **(3)** a list of rules issued during such year under section 2605 of this title;
+- **(4)** a list, with a brief statement of the issues, of completed or pending judicial actions under this chapter and administrative actions under section 2615 of this title during such year;
+- **(5)** a summary of major problems encountered in the administration of this chapter; and
+- **(6)** such recommendations for additional legislation as the Administrator deems necessary to carry out the purposes of this chapter.
 
 ## Source Credit
 
 *([Pub. L. 94–469, title I, § 30](https://www.govinfo.gov/link/plaw/94/public/469), Oct. 11, 1976, [90 Stat. 2050](https://www.govinfo.gov/link/statute/90/2050); renumbered title I, [Pub. L. 99–519, § 3(c)(1)](https://www.govinfo.gov/link/plaw/99/public/519), Oct. 22, 1986, [100 Stat. 2989](https://www.govinfo.gov/link/statute/100/2989); amended [Pub. L. 114–182, title I, § 19(s)](https://www.govinfo.gov/link/plaw/114/public/182), June 22, 2016, [130 Stat. 510](https://www.govinfo.gov/link/statute/130/510).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2016—Par. (2). Pub. L. 114–182 substituted “rule, order, or consent agreement” for “rule”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Jan. 1, 1977, see section 31 of Pub. L. 94–469, set out as a note under section 2601 of this title.
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section relating to submitting annual report to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and page 163 of House Document No. 103–7.

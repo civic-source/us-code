@@ -3,19 +3,24 @@ title: "Section 1404 - Acquisition of equipment; construction or alteration of f
 usc_title: 20
 usc_section: "1404"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1404"
-generated_at: "2026-11-23T21:25:47.314Z"
+generated_at: "2026-12-06T16:16:03.671Z"
 status: "active"
 ---
 
 # § 1404. Acquisition of equipment; construction or alteration of facilities
 
-- **(a)** If the Secretary determines that a program authorized under this chapter will be improved by permitting program funds to be used to acquire appropriate equipment, or to construct new facilities or alter existing facilities, the Secretary is authorized to allow the use of those funds for those purposes.
-- **(b)** Any construction of new facilities or alteration of existing facilities under subsection (a) shall comply with the requirements of—
+- **(a)** In general If the Secretary determines that a program authorized under this chapter will be improved by permitting program funds to be used to acquire appropriate equipment, or to construct new facilities or alter existing facilities, the Secretary is authorized to allow the use of those funds for those purposes.
+- **(b)** Compliance with certain regulations Any construction of new facilities or alteration of existing facilities under subsection (a) shall comply with the requirements of—
   - **(1)** appendix A of part 36 of title 28, Code of Federal Regulations (commonly known as the “Americans with Disabilities Accessibility Guidelines for Buildings and Facilities”); or
   - **(2)** appendix A of subpart 101–19.6 of title 41, Code of Federal Regulations (commonly known as the “Uniform Federal Accessibility Standards”).
 
 ## Source Credit
 
 *([Pub. L. 91–230, title VI, § 605](https://www.govinfo.gov/link/plaw/91/public/230), as added [Pub. L. 108–446, title I, § 101](https://www.govinfo.gov/link/plaw/108/public/446), Dec. 3, 2004, [118 Stat. 2659](https://www.govinfo.gov/link/statute/118/2659).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1404, Pub. L. 91–230, title VI, § 605, as added Pub. L. 105–17, title I, § 101, June 4, 1997, 111 Stat. 47, related to the acquisition of equipment and construction or alteration of facilities, prior to the general amendment of subchapters I to IV of this chapter by Pub. L. 108–446. Another prior section 1404, Pub. L. 91–230, title VI, § 605, Apr. 13, 1970, 84 Stat. 177; Pub. L. 98–199, § 3(b), Dec. 2, 1983, 97 Stat. 1358; Pub. L. 100–630, title I, § 101(b), Nov. 7, 1988, 102 Stat. 3290; Pub. L. 102–119, § 25(a)(2), Oct. 7, 1991, 105 Stat. 605, related to acquisition of equipment and construction of necessary facilities, prior to the general amendment of subchapters I to IV of this chapter by Pub. L. 105–17.

@@ -3,9 +3,9 @@ title: "Section 10 - Headquarters of mine rescue cars; site for experimental wor
 usc_title: 30
 usc_section: "10"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 10"
-generated_at: "2026-11-23T21:26:00.359Z"
+generated_at: "2026-12-06T16:16:16.055Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized to accept any suitable land or lands
 ## Source Credit
 
 *(June 5, 1920, ch. 235, § 1, [41 Stat. 912](https://www.govinfo.gov/link/statute/41/912); Ex. Ord. No. 6611, Feb. 22, 1934.)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Transfer of Functions See note set out under section 1 of this title.

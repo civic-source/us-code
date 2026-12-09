@@ -3,9 +3,9 @@ title: "Section 424 - Negotiations for cession of lands"
 usc_title: 25
 usc_section: "424"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "25 U.S.C. § 424"
-generated_at: "2026-11-23T21:25:54.579Z"
+generated_at: "2026-12-06T16:16:10.035Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary of the Interior is authorized, in his discretion, to negotiate, th
 ## Source Credit
 
 *(Mar. 3, 1901, ch. 832, § 1, [31 Stat. 1077](https://www.govinfo.gov/link/statute/31/1077).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1195 of Title 43, Public Lands, prior to editorial reclassification and renumbering as this section, where it had originally appeared prior to transfer to Title 43.

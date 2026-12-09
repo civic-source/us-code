@@ -3,17 +3,17 @@ title: "Section 7109 - Strengthening prosecution and punishment of traffickers"
 usc_title: 22
 usc_section: "7109"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 7109"
-generated_at: "2026-11-23T21:25:58.711Z"
+generated_at: "2026-12-06T16:16:14.340Z"
 status: "active"
 ---
 
 # § 7109. Strengthening prosecution and punishment of traffickers
 
-- **(a)**
-- **(b)**
-  - **(1)** Pursuant to its authority under section 994 of title 28 and in accordance with this section, the United States Sentencing Commission shall review and, if appropriate, amend the sentencing guidelines and policy statements applicable to persons convicted of offenses involving the trafficking of persons including component or related crimes of peonage, involuntary servitude, slave trade offenses, and possession, transfer or sale of false immigration documents in furtherance of trafficking, and the Fair Labor Standards Act [ 29 U.S.C. 201 et seq.] and the Migrant and Seasonal Agricultural Worker Protection Act [ 29 U.S.C. 1801 et seq.].
+- **(a)** Omitted
+- **(b)** Amendment to the Sentencing Guidelines
+  - **(1)** Pursuant to its authority under section 994 of title 28 and in accordance with this section, the United States Sentencing Commission shall review and, if appropriate, amend the sentencing guidelines and policy statements applicable to persons convicted of offenses involving the trafficking of persons including component or related crimes of peonage, involuntary servitude, slave trade offenses, and possession, transfer or sale of false immigration documents in furtherance of trafficking, and the Fair Labor Standards Act [29 U.S.C. 201 et seq.] and the Migrant and Seasonal Agricultural Worker Protection Act [29 U.S.C. 1801 et seq.].
   - **(2)** In carrying out this subsection, the Sentencing Commission shall—
     - **(A)** take all appropriate measures to ensure that these sentencing guidelines and policy statements applicable to the offenses described in paragraph (1) of this subsection are sufficiently stringent to deter and adequately reflect the heinous nature of such offenses;
     - **(B)** consider conforming the sentencing guidelines applicable to offenses involving trafficking in persons to the guidelines applicable to peonage, involuntary servitude, and slave trade offenses; and
@@ -27,3 +27,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 106–386, div. A, § 112](https://www.govinfo.gov/link/plaw/106/public/386), Oct. 28, 2000, [114 Stat. 1486](https://www.govinfo.gov/link/statute/114/1486).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Fair Labor Standards Act, referred to in subsec. (b)(1), probably means the Fair Labor Standards Act of 1938, act June 25, 1938, ch. 676, 52 Stat. 1060, which is classified generally to chapter 8 (§ 201 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see section 201 of Title 29 and Tables. The Migrant and Seasonal Agricultural Worker Protection Act, referred to in subsec. (b)(1), is Pub. L. 97–470, Jan. 14, 1983, 96 Stat. 2584, which is classified generally to chapter 20 (§ 1801 et seq.) of Title 29, Labor. For complete classification of this Act to the Code, see Short Title note set out under section 1801 of Title 29 and Tables. The Sentencing Act of 1987, referred to in subsec. (b)(3), is Pub. L. 100–182, Dec. 7, 1987, 101 Stat. 1266. Section 21(a) of the Act is set out as a note under section 994 of Title 28, Judiciary and Judicial Procedure. For complete classification of this Act to the Code, see Short Title of 1987 Amendment note set out under section 3551 of Title 18, Crimes and Criminal Procedure, and Tables.
+Codification Section is comprised of section 112 of Pub. L. 106–386. Subsec. (a) of section 112 of Pub. L. 106–386 enacted sections 1589 to 1594 of Title 18, Crimes and Criminal Procedure, and amended sections 1581, 1583, and 1584 of Title 18.

@@ -3,9 +3,9 @@ title: "Section 52 - Surveying duties"
 usc_title: 43
 usc_section: "52"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 52"
-generated_at: "2026-11-23T21:26:19.743Z"
+generated_at: "2026-12-06T16:16:34.854Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior or such officer as he may designate shall engage a
 ## Source Credit
 
 *(R.S. § 2223; Mar. 3, 1925, ch. 462, [43 Stat. 1144](https://www.govinfo.gov/link/statute/43/1144); 1946 Reorg. Plan No. 3, § 403, eff. July 16, 1946, 11 F.R. 7876, [60 Stat. 1100](https://www.govinfo.gov/link/statute/60/1100).)*
+
+## Notes
+
+Editorial Notes
+Codification Provisions different from those of the fifth paragraph of this section, for inspection of surveying operations, were made by several Sundry Civil Appropriation Acts, in connection with the appropriations for surveys and resurveys, and limited to the expenditure of the particular appropriation. R.S. § 2223 derived from acts May 18, 1796, ch. 29, § 1, 1 Stat. 464; Apr. 29, 1816, ch. 151, § 1, 3 Stat. 325; Mar. 3, 1831, ch. 116, § 1, 4 Stat. 492; Mar. 3, 1853, ch. 145, §§ 3, 10, 10 Stat. 245, 247; Apr. 24, 1874, ch. 127, 18 Stat. 34; Aug. 9, 1876, ch. 256, 19 Stat. 126.
+Statutory Notes and Executive Documents
+Transfer of Functions References to Supervisor of Surveys and Commissioner of General Land Office changed to Secretary of the Interior or such officer as he may designate, reference to manager changed to officer designated by Secretary of the Interior, and “Bureau of Land Management” substituted for “General Land Office” on authority of section 403 of Reorg. Plan No. 3 of 1946. See note set out under section 1 of this title. Previously, references to surveyors general were changed to supervisor of surveys and provisions limiting application of section to points “within his surveying district” were omitted on authority of act Mar. 3, 1925, which abolished office of surveyor general and transferred its activities to Field Surveying Service under jurisdiction of United States Supervisor of Surveys.

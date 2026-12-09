@@ -3,9 +3,9 @@ title: "Section 1231 - Congressional study"
 usc_title: 29
 usc_section: "1231"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1231"
-generated_at: "2026-11-23T21:26:02.280Z"
+generated_at: "2026-12-06T16:16:17.806Z"
 status: "active"
 ---
 
@@ -15,8 +15,16 @@ status: "active"
   - **(1)** the adequacy of existing levels of participation, vesting, and financing arrangements,
   - **(2)** existing fiduciary standards, and
   - **(3)** the necessity for Federal legislation and standards with respect to such plans.
-- **(b)** Not later than December 31, 1976 , the Committee on Education and Labor and the Committee on Ways and Means shall each submit to the House of Representatives the results of the studies conducted under this section, together with such recommendations as they deem appropriate. The Committee on Finance and the Committee on Labor and Public Welfare shall each submit to the Senate the results of the studies conducted under this section together with such recommendations as they deem appropriate not later than such date.
+
+  In determining whether any such plan is adequately financed, each committee shall consider the necessity for minimum funding standards, as well as the taxing power of the government maintaining the plan.
+
+- **(b)** Not later than December 31, 1976, the Committee on Education and Labor and the Committee on Ways and Means shall each submit to the House of Representatives the results of the studies conducted under this section, together with such recommendations as they deem appropriate. The Committee on Finance and the Committee on Labor and Public Welfare shall each submit to the Senate the results of the studies conducted under this section together with such recommendations as they deem appropriate not later than such date.
 
 ## Source Credit
 
 *([Pub. L. 93–406, title III, § 3031](https://www.govinfo.gov/link/plaw/93/public/406), Sept. 2, 1974, [88 Stat. 999](https://www.govinfo.gov/link/statute/88/999).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on Education and Labor of House of Representatives changed to Committee on Education and the Workforce of House of Representatives by House Resolution No. 5, One Hundred Eighteenth Congress, Jan. 9, 2023. Committee on Labor and Public Welfare of Senate abolished and replaced by Committee on Human Resources of Senate, effective Feb. 11, 1977. See Rule XXV of Standing Rules of Senate, as amended by Senate Resolution No. 4 (popularly cited as the “Committee System Reorganization Amendments of 1977”), approved Feb. 4, 1977. Committee on Human Resources of Senate changed to Committee on Labor and Human Resources of Senate, effective Mar. 7, 1979, by Senate Resolution No. 30, 96th Congress. See, also, Rule XXV of Standing Rules of Senate adopted Nov. 14, 1979. Committee on Labor and Human Resources of Senate changed to Committee on Health, Education, Labor, and Pensions of Senate by Senate Resolution No. 20, One Hundred Sixth Congress, Jan. 19, 1999.

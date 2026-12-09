@@ -3,9 +3,9 @@ title: "Section 5307 - Apportionment of benefits"
 usc_title: 38
 usc_section: "5307"
 chapter: 53
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 5307"
-generated_at: "2026-11-23T21:26:16.819Z"
+generated_at: "2026-12-06T16:16:31.725Z"
 status: "active"
 ---
 
@@ -20,3 +20,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 85–857](https://www.govinfo.gov/link/plaw/85/public/857), Sept. 2, 1958, [72 Stat. 1231](https://www.govinfo.gov/link/statute/72/1231), § 3107; [Pub. L. 92–540, title V, § 505](https://www.govinfo.gov/link/plaw/92/public/540), Oct. 24, 1972, [86 Stat. 1099](https://www.govinfo.gov/link/statute/86/1099); [Pub. L. 98–160, title VII, § 703(2)](https://www.govinfo.gov/link/plaw/98/public/160), Nov. 21, 1983, [97 Stat. 1010](https://www.govinfo.gov/link/statute/97/1010); renumbered § 5307, [Pub. L. 102–40, title IV, § 402(b)(1)](https://www.govinfo.gov/link/plaw/102/public/40), May 7, 1991, [105 Stat. 238](https://www.govinfo.gov/link/statute/105/238); [Pub. L. 102–83, § 4(b)(1)](https://www.govinfo.gov/link/plaw/102/public/83), (2)(E), Aug. 6, 1991, [105 Stat. 404](https://www.govinfo.gov/link/statute/105/404), 405.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–40 renumbered section 3107 of this title as this section. Subsecs. (a)(2), (b), (c). Pub. L. 102–83 substituted “Secretary” for “Administrator”. 1983—Subsec. (a)(1). Pub. L. 98–160, § 703(2)(A), substituted “the veteran’s spouse” for “his wife”. Subsec. (a)(2). Pub. L. 98–160, § 703(2)(A)–(C), substituted “the veteran’s spouse” for “his wife”, “the veteran’s children” for “his children”, and “the custody of the veteran” for “his custody”. Subsec. (b). Pub. L. 98–160, § 703(2)(D), substituted “surviving spouse” for “widow” in two places. Subsec. (c). Pub. L. 98–160, § 703(2)(A)–(C), (E), substituted “the veteran’s spouse” for “his wife”, “the veteran’s children” for “his children”, “the custody of the veteran” for “his custody”, and “payable to the veteran” for “payable to him”. 1972—Subsec. (c). Pub. L. 92–540 inserted provisions relating to that portion of the educational assistance allowance payable on account of dependents under chapter 34 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1972 Amendment Amendment by Pub. L. 92–540 effective 90 days after Oct. 24, 1972, see section 601(b) of Pub. L. 92–540, set out as a note under section 4101 of this title.

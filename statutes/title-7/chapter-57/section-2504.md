@@ -3,9 +3,9 @@ title: "Section 2504 - Interfering plant variety protection"
 usc_title: 7
 usc_section: "2504"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2504"
-generated_at: "2026-11-23T21:25:28.299Z"
+generated_at: "2026-12-06T16:15:46.352Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–577, title II, § 92](https://www.govinfo.gov/link/plaw/91/public/577), formerly § 94, Dec. 24, 1970, [84 Stat. 1553](https://www.govinfo.gov/link/statute/84/1553); renumbered § 92 and amended [Pub. L. 103–349](https://www.govinfo.gov/link/plaw/103/public/349), §§ 8(b), (c)(1), 13(p), Oct. 6, 1994, [108 Stat. 3140](https://www.govinfo.gov/link/statute/108/3140), 3144.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (b) of section 2463 of this title, which was transferred to subsec. (b) of this section by Pub. L. 103–349, § 8(c)(1), was based on section 73(b) of Pub. L. 91–577, title II, Dec. 24, 1970, 84 Stat. 1550.
+Prior Provisions A prior section 92 of Pub. L. 91–577 was classified to section 2502 of this title prior to repeal by Pub. L. 103–349.
+Amendments 1994—Subsec. (a). Pub. L. 103–349, § 8(b)(2), designated existing provisions as subsec. (a) and struck out at end “The provisions of section 2463(b) of this title shall apply to actions brought under this section.” Subsec. (b). Pub. L. 103–349, §§ 8(c)(1), 13(p), transferred subsec. (b) of section 2463 of this title to subsec. (b) of this section, and substituted “the Secretary” for “he” before “shall have” in fourth sentence. See Codification note above.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

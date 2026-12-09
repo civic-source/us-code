@@ -3,15 +3,15 @@ title: "Section 22705 - Content"
 usc_title: 49
 usc_section: "22705"
 chapter: 227
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 22705"
-generated_at: "2026-11-23T21:26:40.724Z"
+generated_at: "2026-12-06T16:16:53.005Z"
 status: "active"
 ---
 
 # § 22705. Content
 
-- **(a)** Each State rail plan shall, at a minimum, contain the following:
+- **(a)** In General.— Each State rail plan shall, at a minimum, contain the following:
   - **(1)** An inventory of the existing overall rail transportation system and rail services and facilities within the State and an analysis of the role of rail transportation within the State’s surface transportation system.
   - **(2)** A review of all rail lines within the State, including proposed high-speed rail corridors and significant rail line segments not currently in service.
   - **(3)** A statement of the State’s passenger rail service objectives, including minimum service levels, for rail transportation routes in the State.
@@ -20,19 +20,19 @@ status: "active"
   - **(6)** A statement of public financing issues for rail projects and service in the State, including a list of current and prospective public capital and operating funding resources, public subsidies, State taxation, and other financial policies relating to rail infrastructure development.
   - **(7)** An identification of rail infrastructure issues within the State that reflects consultation with all relevant stakeholders.
   - **(8)** A review of major passenger and freight intermodal rail connections and facilities within the State, including seaports, and prioritized options to maximize service integration and efficiency between rail and other modes of transportation within the State.
-  - **(9)** A review of publicly funded projects within the State to improve rail transportation safety and security, including all major projects funded under section 130 of title 23 .
+  - **(9)** A review of publicly funded projects within the State to improve rail transportation safety and security, including all major projects funded under section 130 of title 23.
   - **(10)** A performance evaluation of passenger rail services operating in the State, including possible improvements in those services, and a description of strategies to achieve those improvements.
-  - **(11)** A compilation of studies and reports on high-speed rail corridor development within the State not included in a previous plan under this subchapter, 1 1 So in original. Probably should be “chapter,”. and a plan for funding any recommended development of such corridors in the State.
-- **(b)**
-  - **(1)** A long-range rail investment program included in a State rail plan under subsection (a)(5) shall, at a minimum, include the following matters:
+  - **(11)** A compilation of studies and reports on high-speed rail corridor development within the State not included in a previous plan under this subchapter,1 1 So in original. Probably should be “chapter,”. and a plan for funding any recommended development of such corridors in the State.
+- **(b)** Long-Range Service and Investment Program.—
+  - **(1)** Program content.— A long-range rail investment program included in a State rail plan under subsection (a)(5) shall, at a minimum, include the following matters:
     - **(A)** A list of any rail capital projects expected to be undertaken or supported in whole or in part by the State.
     - **(B)** A detailed funding plan for those projects.
-  - **(2)** The list of rail capital projects shall contain—
+  - **(2)** Project list content.— The list of rail capital projects shall contain—
     - **(A)** a description of the anticipated public and private benefits of each such project; and
     - **(B)** a statement of the correlation between—
       - **(i)** public funding contributions for the projects; and
       - **(ii)** the public benefits.
-  - **(3)** In preparing the list of freight and intercity passenger rail capital projects, a State rail transportation authority should take into consideration the following matters:
+  - **(3)** Considerations for project list.— In preparing the list of freight and intercity passenger rail capital projects, a State rail transportation authority should take into consideration the following matters:
     - **(A)** Contributions made by non-Federal and non-State sources through user fees, matching funds, or other private capital involvement.
     - **(B)** Rail capacity and congestion effects.
     - **(C)** Effects on highway, aviation, and maritime capacity, congestion, or safety.
@@ -41,16 +41,14 @@ status: "active"
     - **(F)** Economic and employment impacts.
     - **(G)** Projected ridership and other service measures for passenger rail projects.
 
-In General
-
-Long-Range Service and Investment Program.—
-
-Program content
-
-Project list content
-
-Considerations for project list
-
 ## Source Credit
 
 *(Added [Pub. L. 110–432, div. B, title III, § 303(a)](https://www.govinfo.gov/link/plaw/110/public/432), Oct. 16, 2008, [122 Stat. 4949](https://www.govinfo.gov/link/statute/122/4949); amended [Pub. L. 114–94, div. A, title XI, § 11315(a)(2)](https://www.govinfo.gov/link/plaw/114/public/94), Dec. 4, 2015, [129 Stat. 1674](https://www.govinfo.gov/link/statute/129/1674).)*
+
+## Notes
+
+1 So in original. Probably should be “chapter,”.
+Editorial Notes
+Amendments 2015—Subsec. (a)(12). Pub. L. 114–94 struck out par. (12) which read as follows: “A statement that the State is in compliance with the requirements of section 22102.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2015 Amendment Amendment by Pub. L. 114–94 effective Oct. 1, 2015, see section 1003 of Pub. L. 114–94, set out as a note under section 5313 of Title 5, Government Organization and Employees.

@@ -3,9 +3,9 @@ title: "Section 636b - Disaster loan interest rates"
 usc_title: 15
 usc_section: "636b"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 636b"
-generated_at: "2026-11-23T21:25:39.660Z"
+generated_at: "2026-12-06T16:15:58.240Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Any loan made under section 636a 1 1 See References in Text note below. of this 
 ## Source Credit
 
 *([Pub. L. 91–606, title II, § 234](https://www.govinfo.gov/link/plaw/91/public/606), Dec. 31, 1970, [84 Stat. 1754](https://www.govinfo.gov/link/statute/84/1754).)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 636a of this title, referred to in text, was repealed by Pub. L. 97–35, title XIX, § 1917, Aug. 13, 1981, 95 Stat. 781. Section 4452 of title 42, referred to in text, was repealed by Pub. L. 93–24, § 7, Apr. 20, 1973, 87 Stat. 25.
+Codification Section was enacted as part of the Disaster Relief Act of 1970, and not as part of the Small Business Act which comprises this chapter. Section was formerly classified to section 4453 of Title 42, The Public Health and Welfare.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Dec. 31, 1970, see section 304 of Pub. L. 91–606, set out as an Effective Date of 1970 Amendment note under section 165 of Title 26, Internal Revenue Code.

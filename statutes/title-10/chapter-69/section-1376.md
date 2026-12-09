@@ -3,9 +3,9 @@ title: "Section 1376 - Temporary disability retired lists"
 usc_title: 10
 usc_section: "1376"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 1376"
-generated_at: "2026-11-23T21:25:32.460Z"
+generated_at: "2026-12-06T16:15:50.864Z"
 status: "active"
 ---
 
@@ -16,11 +16,11 @@ The Secretary concerned shall maintain a temporary disability retired list conta
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1376(a) 1376(b) | 50:927(a) (less 1st 11 words). 50:927(b) (less last 7 words of 1st sentence). 37:271 (less (a)). | Oct. 12, 1949, ch. 681, § 401 (less (a)), 63 Stat. 816 . July 9, 1952, ch. 608, § 207(a) (less 1st 11 words), (b) (less last 7 words of 1st sentence), 66 Stat. 483 . |
+| 1376(a) 1376(b) | 50:927(a) (less 1st 11 words). 50:927(b) (less last 7 words of 1st sentence). 37:271 (less (a)). | Oct. 12, 1949, ch. 681, § 401 (less (a)), 63 Stat. 816. July 9, 1952, ch. 608, § 207(a) (less 1st 11 words), (b) (less last 7 words of 1st sentence), 66 Stat. 483. |
 
 | 1958 Act | Col 2 | Col 3 |
 | --- | --- | --- |
-| 1376 | [Uncodified]. | July 24, 1956, ch. 677, § 2 (less clauses (a)–(i), as applicable to 10:1376), 70 Stat. 623 . |
+| 1376 | [Uncodified]. | July 24, 1956, ch. 677, § 2 (less clauses (a)–(i), as applicable to 10:1376), 70 Stat. 623. |
 
 
 Historical and Revision Notes
@@ -50,3 +50,12 @@ July 24, 1956, ch. 677, § 2
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 105; [Pub. L. 85–861, § 1(31)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1451](https://www.govinfo.gov/link/statute/72/1451); [Pub. L. 103–337, div. A, title XVI, § 1662(k)(3)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 3006](https://www.govinfo.gov/link/statute/108/3006).)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 1376(a) 1376(b) 50:927(a) (less 1st 11 words). 50:927(b) (less last 7 words of 1st sentence). 37:271 (less (a)). Oct. 12, 1949, ch. 681, § 401 (less (a)), 63 Stat. 816. July 9, 1952, ch. 608, § 207(a) (less 1st 11 words), (b) (less last 7 words of 1st sentence), 66 Stat. 483. In subsection (a), the word “maintained” is substituted for the word “established”, and in subsection (b), the word “maintain” is substituted for the word “established”, since the lists have been established and are published annually. In subsection (a), the words “who are in the Retired Reserve” are substituted for 50:927(a) (last 11 words), since section 271 of this title prescribes the conditions for being placed in the Retired Reserve. 50:927(b) (last sentence) is omitted, since the revised section provides that both lists be maintained. In subsection (b), the words “containing the names placed thereon under section 1202 or 1205 of this title” are substituted for the words “upon which shall be placed the names of all members of his service entitled to such placement pursuant to the provisions of this subchapter”.
+1958 Act Revised section Source (U.S. Code) Source (Statutes at Large) 1376 [Uncodified]. July 24, 1956, ch. 677, § 2 (less clauses (a)–(i), as applicable to 10:1376), 70 Stat. 623.
+Editorial Notes
+Amendments 1994—Pub. L. 103–337 substituted “Temporary disability retired lists” for “Retired lists” as section catchline, struck out “(b)” before “The Secretary concerned”, and struck out subsec. (a) which read as follows: “Under regulations prescribed by the Secretary concerned, there shall be maintained retired lists containing the names of the Reserves of the armed forces under his jurisdiction who are in the Retired Reserve.” See section 12774 of this title. 1958—Subsec. (b). Pub. L. 85–861 struck out provisions requiring publication of the temporary disability retired list annually in the official register or other official publication of the armed force concerned.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–337 effective Dec. 1, 1994, except as otherwise provided, see section 1691 of Pub. L. 103–337, set out as an Effective Date note under section 10001 of this title.

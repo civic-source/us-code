@@ -3,16 +3,16 @@ title: "Section 2532 - Authorization of appropriations"
 usc_title: 20
 usc_section: "2532"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 2532"
-generated_at: "2026-11-23T21:25:47.393Z"
+generated_at: "2026-12-06T16:16:03.728Z"
 status: "active"
 ---
 
 # § 2532. Authorization of appropriations
 
-- **(a)** There are authorized to be appropriated $20,000,000 for each of the fiscal years 1978 through 1983, to carry out the provisions of this subchapter.
-- **(b)**
+- **(a)** Fiscal years 1978 through 1983 There are authorized to be appropriated $20,000,000 for each of the fiscal years 1978 through 1983, to carry out the provisions of this subchapter.
+- **(b)** Limitations; allotments to States, etc.; reallotments
   - **(1)** There are authorized to be appropriated $3,000,000 for fiscal year 1977, for purposes of grants to States made by the Secretary of Education for programs, projects, and leadership activities designed to expand and strengthen counseling and guidance services in elementary and secondary schools.
   - **(2)** No sums are authorized to be appropriated under section 401(a) 1 1 See References in Text note below. of the Elementary and Secondary Education Act of 1965 for fiscal year 1977, for the purpose of making grants under part B (Libraries and Learning Resources) of title IV of such Act, for such fiscal year which represent the amount authorized to be appropriated under paragraph (1) of this subsection.
   - **(3)**
@@ -23,3 +23,16 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 94–482, title III, § 342](https://www.govinfo.gov/link/plaw/94/public/482), Oct. 12, 1976, [90 Stat. 2224](https://www.govinfo.gov/link/statute/90/2224); [Pub. L. 95–561, title XIII, § 1351](https://www.govinfo.gov/link/plaw/95/public/561), Nov. 1, 1978, [92 Stat. 2364](https://www.govinfo.gov/link/statute/92/2364); [Pub. L. 96–88, title III, § 301(a)(1)](https://www.govinfo.gov/link/plaw/96/public/88), title V, § 507, Oct. 17, 1979, [93 Stat. 677](https://www.govinfo.gov/link/statute/93/677), 692.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Title IV of the Elementary and Secondary Education Act of 1965, referred to in subsec. (b)(2), which was formerly classified to subchapter I (§ 1801 et seq.) of chapter 40 of this title, was amended generally by Pub. L. 95–561, title IV, § 401, Nov. 1, 1978, 92 Stat. 2229, and reclassified to subchapter IV (§ 3081 et seq.) of chapter 47 of this title prior to its repeal by Pub. L. 97–35, title V, § 587(a)(1), Aug. 13, 1981, 95 Stat. 480. Section 401(a) and part B of title IV of the Elementary and Secondary Education Act of 1965 were classified to section 3081(a) and sections 3101 and 3102, respectively, of this title prior to their repeal by section 587(a)(1) of Pub. L. 97–35.
+Amendments 1978—Subsec. (a). Pub. L. 95–561 substituted “fiscal years 1978 through 1983” for “fiscal years 1978 and 1979”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1978 Amendment Amendment by Pub. L. 95–561 effective Oct. 1, 1978, see section 1530(a) of Pub. L. 95–561, set out as a note under section 1221e–3 of this title.
+Effective Date Section effective 30 days after Oct. 12, 1976, except either as specifically otherwise provided or, if not so specifically otherwise provided, effective July 1, 1976, where section provides for authorization of appropriations, see section 532 of Pub. L. 94–482, set out as an Effective Date of 1976 Amendment note under section 1001 of this title.
+Transfer of Functions “Secretary of Education” substituted for “Commissioner” in subsec. (b)(1) and (3) pursuant to sections 301(a)(1) and 507 of Pub. L. 96–88, which are classified to sections 3441(a)(1) and 3507 of this title and which transferred functions of Commissioner of Education to Secretary of Education.
+Executive Documents
+Termination of Trust Territory of the Pacific Islands For termination of Trust Territory of the Pacific Islands, see note set out preceding section 1681 of Title 48, Territories and Insular Possessions.

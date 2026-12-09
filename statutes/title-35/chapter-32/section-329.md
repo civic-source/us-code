@@ -3,9 +3,9 @@ title: "Section 329 - Appeal"
 usc_title: 35
 usc_section: "329"
 chapter: 32
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 329"
-generated_at: "2026-11-23T21:26:08.632Z"
+generated_at: "2026-12-06T16:16:24.967Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ A party dissatisfied with the final written decision of the Patent Trial and App
 ## Source Credit
 
 *(Added [Pub. L. 112–29, § 6(d)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 311](https://www.govinfo.gov/link/statute/125/311).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective upon the expiration of the 1-year period beginning Sept. 16, 2011, and applicable only to patents described in section 3(n)(1) of Pub. L. 112–29 (35 U.S.C. 100 note), with certain exceptions and limitations, see section 6(f)(2), (3) of Pub. L. 112–29, set out as a note under section 321 of this title.

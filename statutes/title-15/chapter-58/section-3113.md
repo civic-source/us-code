@@ -3,17 +3,24 @@ title: "Section 3113 - Economic activity coordination"
 usc_title: 15
 usc_section: "3113"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3113"
-generated_at: "2026-11-23T21:25:39.964Z"
+generated_at: "2026-12-06T16:15:58.591Z"
 status: "active"
 ---
 
 # § 3113. Economic activity coordination
 
-- **(a)** As an integral part of any countercyclical employment policies undertaken in accord with section 3112 of this title , the President shall, to the extent the President deems necessary, set forth programs and policies, including recommended legislation where needed, to coordinate economic action among the Federal Government, regions, States and localities, and the private sector to promote achievement of the purposes of this chapter and the Employment Act of 1946 [ 15 U.S.C. 1021 et seq.] and an economic environment in which State and local governments and private sector economic activity and employment will prosper. In considering programs and policies related to the private sector, full consideration shall be given to promoting the growth and well-being of small businesses and employment training programs through private sector incentives.
-- **(b)** In any efforts under this section, the President shall endeavor to meet criteria that establish programs which are funded to take account of the fiscal needs and budget conditions of the respective States and localities and their own efforts, with special attention to the rates of unemployment in such States and localities.
+- **(a)** Federal, regional, State, local, and private sector As an integral part of any countercyclical employment policies undertaken in accord with section 3112 of this title, the President shall, to the extent the President deems necessary, set forth programs and policies, including recommended legislation where needed, to coordinate economic action among the Federal Government, regions, States and localities, and the private sector to promote achievement of the purposes of this chapter and the Employment Act of 1946 [15 U.S.C. 1021 et seq.] and an economic environment in which State and local governments and private sector economic activity and employment will prosper. In considering programs and policies related to the private sector, full consideration shall be given to promoting the growth and well-being of small businesses and employment training programs through private sector incentives.
+- **(b)** Fiscal needs and budget conditions In any efforts under this section, the President shall endeavor to meet criteria that establish programs which are funded to take account of the fiscal needs and budget conditions of the respective States and localities and their own efforts, with special attention to the rates of unemployment in such States and localities.
 
 ## Source Credit
 
 *([Pub. L. 95–523, title II, § 203](https://www.govinfo.gov/link/plaw/95/public/523), Oct. 27, 1978, [92 Stat. 1900](https://www.govinfo.gov/link/statute/92/1900).)*
+
+## Notes
+
+Editorial Notes
+References in Text For definition of “this chapter”, referred to in subsec. (a), see References in Text note set out under section 3102 of this title. The Employment Act of 1946, referred to in subsec. (a), is act Feb. 20, 1946, ch. 33, 60 Stat. 23, which is classified generally to chapter 21 (§ 1021 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1021 of this title and Tables.
+Executive Documents
+Executive Order No. 12329 Ex. Ord. No. 12329, Oct. 14, 1981, 46 F.R. 50919, which established the President’s Task Force on Private Sector Initiatives and provided for its membership, functions, etc., was revoked by Ex. Ord. No. 12399, § 4(i), Dec. 31, 1982, 48 F.R. 380, formerly set out as a note under section 1013 of Title 5, Government Organization and Employees.

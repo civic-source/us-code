@@ -3,9 +3,9 @@ title: "Section 288 - Action for infringement of a patent containing an invalid 
 usc_title: 35
 usc_section: "288"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 288"
-generated_at: "2026-11-23T21:26:08.625Z"
+generated_at: "2026-12-06T16:16:24.959Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ Whenever a claim of a patent is invalid, an action may be maintained for the inf
 ## Source Credit
 
 *(July 19, 1952, ch. 950, [66 Stat. 813](https://www.govinfo.gov/link/statute/66/813); [Pub. L. 93–596, § 1](https://www.govinfo.gov/link/plaw/93/public/596), Jan. 2, 1975, [88 Stat. 1949](https://www.govinfo.gov/link/statute/88/1949); [Pub. L. 112–29, § 20(h)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 334](https://www.govinfo.gov/link/statute/125/334).)*
+
+## Notes
+
+Historical and Revision Notes Based on Title 35, U.S.C., 1946 ed., § 71 (R.S. 4922). The necessity for a disclaimer to recover on valid claims is eliminated. See section 253. Language is changed.
+Editorial Notes
+Amendments 2011—Pub. L. 112–29 struck out “, without deceptive intention,” after “Whenever”. 1975—Pub. L. 93–596 substituted “Patent and Trademark Office” for “Patent Office”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to proceedings commenced on or after that effective date, see section 20(l) of Pub. L. 112–29, set out as a note under section 2 of this title.
+Effective Date of 1975 Amendment Amendment by Pub. L. 93–596 effective Jan. 2, 1975, see section 4 of Pub. L. 93–596, set out as a note under section 1111 of Title 15, Commerce and Trade.

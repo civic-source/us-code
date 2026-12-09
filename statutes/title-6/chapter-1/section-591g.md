@@ -3,9 +3,9 @@ title: "Section 591g - Mission of the Office"
 usc_title: 6
 usc_section: "591g"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 591g"
-generated_at: "2026-11-23T21:25:25.808Z"
+generated_at: "2026-12-06T16:15:43.247Z"
 status: "active"
 ---
 

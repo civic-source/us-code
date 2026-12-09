@@ -3,9 +3,9 @@ title: "Section 8876 - Compensation of prize commissioners and special prize com
 usc_title: 10
 usc_section: "8876"
 chapter: 883
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8876"
-generated_at: "2026-11-23T21:25:32.965Z"
+generated_at: "2026-12-06T16:15:51.755Z"
 status: "active"
 ---
 
@@ -17,10 +17,10 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 7676(a) | 34 U.S.C. 1137 (as applicable to compensation of naval prize commissioner). | R.S. 4621 (as applicable to compensation of naval prize commissioner); Nov. 14, 1945, ch. 472, § 2 , 59 Stat. 581 . |
-|  | 34 U.S.C. 1163 (as applicable to compensation of naval special prize commissioner). | Aug. 18, 1942, ch. 553, § 5 (as applicable to compensation of naval special prize commissioner), 56 Stat. 746 . |
-| 7676(b) | 34 U.S.C. 1154 . | R.S. 4646. |
-| 7676(c) | 34 U.S.C. 1155 . | R.S. 4647. |
+| 7676(a) | 34 U.S.C. 1137 (as applicable to compensation of naval prize commissioner). | R.S. 4621 (as applicable to compensation of naval prize commissioner); Nov. 14, 1945, ch. 472, § 2, 59 Stat. 581. |
+|  | 34 U.S.C. 1163 (as applicable to compensation of naval special prize commissioner). | Aug. 18, 1942, ch. 553, § 5 (as applicable to compensation of naval special prize commissioner), 56 Stat. 746. |
+| 7676(b) | 34 U.S.C. 1154. | R.S. 4646. |
+| 7676(c) | 34 U.S.C. 1155. | R.S. 4647. |
 
 
 Historical and Revision Notes
@@ -50,3 +50,11 @@ Aug. 18, 1942, ch. 553, § 5
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 482, § 7676; renumbered § 8876, [Pub. L. 115–232, div. A, title VIII, § 807(d)(9)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1837](https://www.govinfo.gov/link/statute/132/1837).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 7676(a) 34 U.S.C. 1137 (as applicable to compensation of naval prize commissioner). R.S. 4621 (as applicable to compensation of naval prize commissioner); Nov. 14, 1945, ch. 472, § 2, 59 Stat. 581. 34 U.S.C. 1163 (as applicable to compensation of naval special prize commissioner). Aug. 18, 1942, ch. 553, § 5 (as applicable to compensation of naval special prize commissioner), 56 Stat. 746. 7676(b) 34 U.S.C. 1154. R.S. 4646. 7676(c) 34 U.S.C. 1155. R.S. 4647. In subsection (c) the words “on the anniversary of his appointment” are inserted for clarity, as “year” in the context of this section means a year of service as prize commissioner. The words “and shall be credited to the fund for paying naval pensions” are omitted because the Act of June 26, 1934, ch. 756, § 9, 48 Stat. 1229, abolished the naval pension fund and provided that moneys previously required to be paid into it should be deposited in the Treasury as miscellaneous receipts. The words “as miscellaneous receipts” are omitted as surplusage. The word “amounts” is substituted for the word “sums”. 34 U.S.C. 1154 and 1155 and this section reflect the Act of May 28, 1896, ch. 252, § 6, 29 Stat. 179, 180, which provided that United States attorneys should receive fixed annual salaries in lieu of the fees and emoluments previously authorized.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 7676 of this title as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

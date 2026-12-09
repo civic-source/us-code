@@ -3,9 +3,9 @@ title: "Section 2312 - Authorization of appropriations"
 usc_title: 42
 usc_section: "2312"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2312"
-generated_at: "2026-11-23T21:26:32.413Z"
+generated_at: "2026-12-06T16:16:44.867Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(Aug. 4, 1955, ch. 543, ch. 11, § 118, [69 Stat. 484](https://www.govinfo.gov/link/statute/69/484); July 25, 1956, ch. 731, §§ 5, 6, [70 Stat. 654](https://www.govinfo.gov/link/statute/70/654); [Pub. L. 87–719, § 24](https://www.govinfo.gov/link/plaw/87/public/719), Sept. 28, 1962, [76 Stat. 666](https://www.govinfo.gov/link/statute/76/666); [Pub. L. 90–190, § 4](https://www.govinfo.gov/link/plaw/90/public/190), Dec. 14, 1967, [81 Stat. 576](https://www.govinfo.gov/link/statute/81/576).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1967—Subsec. (a). Pub. L. 90–190 substituted provisions prohibiting making of appropriations to carry out provisions and purposes of this chapter unless previously authorized by legislation enacted by Congress for provisions granting authority to appropriate such sums as may be necessary and appropriate to carry out provisions and purposes of this chapter. 1962—Subsec. (b). Pub. L. 87–719 authorized an appropriation of $8,719,000 at Los Alamos and use of appropriations for utilities. 1956—Subsec. (b). Act July 25, 1956, § 6, substituted “$2,215,000” for “$2,165,000”. Subsec. (c). Act July 25, 1956, § 5, repealed subsec. (c) which appropriated funds derived from disposal of property to pay any costs, losses, expenses, or obligations incurred by Commission. See section 2311(b) of this title.

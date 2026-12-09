@@ -3,24 +3,28 @@ title: "Section 6965 - Reports to Congress"
 usc_title: 22
 usc_section: "6965"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6965"
-generated_at: "2026-11-23T21:25:58.703Z"
+generated_at: "2026-12-06T16:16:14.326Z"
 status: "active"
 ---
 
 # § 6965. Reports to Congress
 
-- **(a)** Not later than the date that is 1 year after October 10, 2000 , and not later than the end of each 1-year period thereafter, the Task Force shall submit to the Congress a report on the work of the Task Force during the preceding 1-year period.
-- **(b)** Each report under subsection (a) shall set forth, at a minimum—
+- **(a)** Frequency of reports Not later than the date that is 1 year after October 10, 2000, and not later than the end of each 1-year period thereafter, the Task Force shall submit to the Congress a report on the work of the Task Force during the preceding 1-year period.
+- **(b)** Contents of reports Each report under subsection (a) shall set forth, at a minimum—
   - **(1)** the number of allegations of violations of section 1307 of title 19 with respect to products of the Peoples’ 1 1 So in original. Probably should be “People’s”. Republic of China that were investigated during the preceding 1-year period;
   - **(2)** the number of actual violations of section 1307 of title 19 with respect to the products of the People’s Republic of China that were discovered during the preceding 1-year period;
   - **(3)** in the case of each attempted entry of products of the People’s Republic of China in violation of such section 1307 of title 19 discovered during the preceding 1-year period—
     - **(A)** the identity of the exporter of the goods;
     - **(B)** the identity of the person or persons who attempted to sell the goods for export; and
     - **(C)** the identity of all parties involved in transshipment of the goods; and
-  - **(4)** such other information as the Task Force considers useful in monitoring and enforcing compliance with section 1307 of title 19 .
+  - **(4)** such other information as the Task Force considers useful in monitoring and enforcing compliance with section 1307 of title 19.
 
 ## Source Credit
 
 *([Pub. L. 106–286, div. B, title V, § 505](https://www.govinfo.gov/link/plaw/106/public/286), Oct. 10, 2000, [114 Stat. 904](https://www.govinfo.gov/link/statute/114/904).)*
+
+## Notes
+
+1 So in original. Probably should be “People’s”.

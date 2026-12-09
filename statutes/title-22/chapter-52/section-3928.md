@@ -3,9 +3,9 @@ title: "Section 3928 - Director General of Foreign Service"
 usc_title: 22
 usc_section: "3928"
 chapter: 52
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 3928"
-generated_at: "2026-11-23T21:25:58.601Z"
+generated_at: "2026-12-06T16:16:14.173Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President shall appoint, by and with the advice and consent of the Senate, a
 ## Source Credit
 
 *([Pub. L. 96–465, title I, § 208](https://www.govinfo.gov/link/plaw/96/public/465), Oct. 17, 1980, [94 Stat. 2080](https://www.govinfo.gov/link/statute/94/2080); [Pub. L. 103–236, title I, § 163](https://www.govinfo.gov/link/plaw/103/public/236), Apr. 30, 1994, [108 Stat. 411](https://www.govinfo.gov/link/statute/108/411).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–236 amended section generally. Prior to amendment, section read as follows: “There shall be a Director General of the Foreign Service, who shall be appointed by the President, by and with the advice and consent of the Senate, from among the career members of the Senior Foreign Service. The Director General shall assist the Secretary of State in the management of the Service and shall perform such functions as the Secretary of State may prescribe.”

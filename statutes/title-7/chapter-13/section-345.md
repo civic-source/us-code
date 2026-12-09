@@ -3,9 +3,9 @@ title: "Section 345 - Replacement of diminished, lost or misapplied funds; restr
 usc_title: 7
 usc_section: "345"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 345"
-generated_at: "2026-11-23T21:25:27.948Z"
+generated_at: "2026-12-06T16:15:45.940Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ If any portion of the moneys received by the designated officer of any State for
 ## Source Credit
 
 *(May 8, 1914, ch. 79, § 5, [38 Stat. 374](https://www.govinfo.gov/link/statute/38/374); June 26, 1953, ch. 157, § 1, [67 Stat. 85](https://www.govinfo.gov/link/statute/67/85); [Pub. L. 87–749, § 1(g)](https://www.govinfo.gov/link/plaw/87/public/749), Oct. 5, 1962, [76 Stat. 745](https://www.govinfo.gov/link/statute/76/745); [Pub. L. 110–234, title VII, § 7403(b)](https://www.govinfo.gov/link/plaw/110/public/234), May 22, 2008, [122 Stat. 1246](https://www.govinfo.gov/link/statute/122/1246); [Pub. L. 110–246, § 4(a)](https://www.govinfo.gov/link/plaw/110/public/246), title VII, § 7403(b), June 18, 2008, [122 Stat. 1664](https://www.govinfo.gov/link/statute/122/1664), 2007.)*
+
+## Notes
+
+Editorial Notes
+Codification Pub. L. 110–234 and Pub. L. 110–246 made identical amendments to this section. The amendments by Pub. L. 110–234 were repealed by section 4(a) of Pub. L. 110–246.
+Amendments 2008—Pub. L. 110–246, § 7403(b), struck out at end “It shall be the duty of said colleges, annually, on or about the first day of January, to make to the Governor of the State in which it is located a full and detailed report of its operations in extension work as defined in this subchapter, including a detailed statement of receipts and expenditures from all sources for this purpose, a copy of which report shall be sent to the Secretary of Agriculture.” 1962—Pub. L. 87–749 struck out references to territories and possessions wherever appearing. 1953—Act June 26, 1953, among other changes, inserted “Territory, or possession” after “State,” wherever latter term appeared, struck out provision that not more than five per centum of each annual appropriation should be applied to the printing and distribution of publications, and struck out the provision that copies of the required reports should be sent to the Secretary of the Treasury.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2008 Amendment Amendment of this section and repeal of Pub. L. 110–234 by Pub. L. 110–246 effective May 22, 2008, the date of enactment of Pub. L. 110–234, see section 4 of Pub. L. 110–246, set out as an Effective Date note under section 8701 of this title.

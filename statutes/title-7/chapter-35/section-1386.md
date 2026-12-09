@@ -3,17 +3,24 @@ title: "Section 1386 - Exemption from laws prohibiting interest of Members of Co
 usc_title: 7
 usc_section: "1386"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1386"
-generated_at: "2026-11-23T21:25:28.059Z"
+generated_at: "2026-12-06T16:15:46.062Z"
 status: "active"
 ---
 
 # § 1386. Exemption from laws prohibiting interest of Members of Congress in contracts
 
-The provisions of section 6306 of title 41 and sections 431 and 432 of title 18 shall not be applicable to loans or payments made under this chapter (except under section 1383(a) of this title ).
+The provisions of section 6306 of title 41 and sections 431 and 432 of title 18 shall not be applicable to loans or payments made under this chapter (except under section 1383(a) of this title).
 
 
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 386, [52 Stat. 68](https://www.govinfo.gov/link/statute/52/68).)*
+
+## Notes
+
+Editorial Notes
+Codification In text, “section 6306 of title 41” substituted for “section 3741 of the Revised Statutes (U.S.C., 1934 edition, title 41, sec. 22)” on authority of Pub. L. 111–350, § 6(c), Jan. 4, 2011, 124 Stat. 3854, which Act enacted Title 41, Public Contracts. “Sections 431 and 432 of title 18” substituted in text for “sections 114 and 115 of the Criminal Code of the United States (U.S.C., 1934 edition, title 18, secs. 204 and 205)” on authority of act June 25, 1948, ch. 645, 62 Stat. 683, the first section of which enacted Title 18, Crimes and Criminal Procedure.
+Statutory Notes and Related Subsidiaries
+Wool Support Program Wool support program, application of this section to, see note set out under section 713a–8 of Title 15, Commerce and Trade.

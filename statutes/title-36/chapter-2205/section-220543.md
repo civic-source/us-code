@@ -3,38 +3,38 @@ title: "Section 220543 - Records, audits, and reports"
 usc_title: 36
 usc_section: "220543"
 chapter: 2205
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 220543"
-generated_at: "2026-11-23T21:26:13.756Z"
+generated_at: "2026-12-06T16:16:30.096Z"
 status: "active"
 ---
 
 # § 220543. Records, audits, and reports
 
-- **(a)** The Center shall keep correct and complete records of account.
-- **(b)**
-  - **(1)**
-    - **(A)** Not less frequently than annually, the financial statements of the Center for the preceding fiscal year shall be audited by an independent auditor in accordance with generally accepted accounting principles—
+- **(a)** Records.— The Center shall keep correct and complete records of account.
+- **(b)** Audits and Transparency.—
+  - **(1)** Annual audit.—
+    - **(A)** In general.— Not less frequently than annually, the financial statements of the Center for the preceding fiscal year shall be audited by an independent auditor in accordance with generally accepted accounting principles—
       - **(i)** to ensure the adequacy of the internal controls of the Center; and
       - **(ii)** to prevent waste, fraud, or misuse of funds transferred to the Center by the corporation or the national governing bodies.
-    - **(B)** An audit under subparagraph (A) shall be conducted at the location at which the financial statements of the Center normally are kept.
-    - **(C)** Not later than 180 days after the date on which an audit under subparagraph (A) is completed, the independent auditor shall issue an audit report.
-    - **(D)**
-      - **(i)** On completion of the audit report under subparagraph (C) for a fiscal year, the Center shall prepare, in a separate document, a corrective action plan that responds to any corrective action recommended by the independent auditor.
-      - **(ii)** A corrective action plan under clause (i) shall include the following for each such corrective action:
+    - **(B)** Location.— An audit under subparagraph (A) shall be conducted at the location at which the financial statements of the Center normally are kept.
+    - **(C)** Report.— Not later than 180 days after the date on which an audit under subparagraph (A) is completed, the independent auditor shall issue an audit report.
+    - **(D)** Corrective action plan.—
+      - **(i)** In general.— On completion of the audit report under subparagraph (C) for a fiscal year, the Center shall prepare, in a separate document, a corrective action plan that responds to any corrective action recommended by the independent auditor.
+      - **(ii)** Matters to be included.— A corrective action plan under clause (i) shall include the following for each such corrective action:
         - **(I)** The name of the person responsible for the corrective action.
         - **(II)** A description of the planned corrective action.
         - **(III)** The anticipated completion date of the corrective action.
         - **(IV)** In the case of a recommended corrective action based on a finding in the audit report with which the Center disagrees, or for which the Center determines that corrective action is not required, an explanation and a specific reason for noncompliance with the recommendation.
-  - **(2)** With respect to an audit under paragraph (1), the Center shall provide the independent auditor access to all records, documents, and personnel and financial statements of the Center necessary to carry out the audit.
-  - **(3)**
-    - **(A)** The Center shall make available to the public on an easily accessible internet website of the Center—
+  - **(2)** Access to records and personnel.— With respect to an audit under paragraph (1), the Center shall provide the independent auditor access to all records, documents, and personnel and financial statements of the Center necessary to carry out the audit.
+  - **(3)** Public availability.—
+    - **(A)** In general.— The Center shall make available to the public on an easily accessible internet website of the Center—
       - **(i)** each audit report under paragraph (1)(C);
       - **(ii)** the Internal Revenue Service Form 990 of the Center for each year, filed under section 501(c) of the Internal Revenue Code of 1986; and
       - **(iii)** the minutes of the quarterly meetings of the board of directors of the Center.
-    - **(B)** An audit report or the minutes made available under subparagraph (A) shall not include the personally identifiable information of any individual.
-  - **(4)** For purposes of this subsection, the Center shall be considered a private entity.
-- **(c)** The Center shall submit an annual report to Congress, including—
+    - **(B)** Personally identifiable information.— An audit report or the minutes made available under subparagraph (A) shall not include the personally identifiable information of any individual.
+  - **(4)** Rule of construction.— For purposes of this subsection, the Center shall be considered a private entity.
+- **(c)** Report.— The Center shall submit an annual report to Congress, including—
   - **(1)** a strategic plan with respect to the manner in which the Center shall fulfill its duties under sections 220541 and 220542;
   - **(2)** a detailed description of the efforts made by the Center to comply with such strategic plan during the preceding year;
   - **(3)** any financial statement necessary to present fairly the assets, liabilities, and surplus or deficit of the Center for the preceding year;
@@ -49,45 +49,19 @@ status: "active"
     - **(B)** the outcome of each such complaint;
   - **(7)** information relating to the educational activities and trainings conducted by the office of education and outreach of the Center during the preceding year, including the number of educational activities and trainings developed and provided; and
   - **(8)** a description of the activities of the Center.
-- **(d)** In this section—
+- **(d)** Definitions.— In this section—
   - **(1)** “audit report” means a report by an independent auditor that includes—
     - **(A)** an opinion or a disclaimer of opinion that presents the assessment of the independent auditor with respect to the financial records of the Center, including whether such records are accurate and have been maintained in accordance with generally accepted accounting principles;
     - **(B)** an assessment of the internal controls used by the Center that describes the scope of testing of the internal controls and the results of such testing; and
     - **(C)** a compliance assessment that includes an opinion or a disclaimer of opinion as to whether the Center has complied with the terms and conditions of subsection (b); and
   - **(2)** “independent auditor” means an independent certified public accountant or independent licensed public accountant, certified or licensed by a regulatory authority of a State or a political subdivision of a State, who meets the standards specified in generally accepted accounting principles.
 
-Records
-
-Audits and Transparency.—
-
-Annual audit.—
-
-In general
-
-Location
-
-Report
-
-Corrective action plan.—
-
-In general
-
-Matters to be included
-
-Access to records and personnel
-
-Public availability.—
-
-In general
-
-Personally identifiable information
-
-Rule of construction
-
-Report
-
-Definitions
-
 ## Source Credit
 
 *(Added [Pub. L. 115–126, title II, § 202(a)](https://www.govinfo.gov/link/plaw/115/public/126), Feb. 14, 2018, [132 Stat. 323](https://www.govinfo.gov/link/statute/132/323); amended [Pub. L. 116–189, § 8(c)](https://www.govinfo.gov/link/plaw/116/public/189), Oct. 30, 2020, [134 Stat. 968](https://www.govinfo.gov/link/statute/134/968).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 501(c) of the Internal Revenue Code of 1986, referred to in subsec. (b)(3)(A)(ii), is classified to section 501(c) of Title 26, Internal Revenue Code.
+Amendments 2020—Subsecs. (b) to (d). Pub. L. 116–189 added subsecs. (b) to (d) and struck out former subsec. (b). Prior to amendment, text of subsec. (b) read as follows: “The Center shall submit an annual report to Congress, including— “(1) an audit conducted and submitted in accordance with section 10101; and “(2) a description of the activities of the Center.”

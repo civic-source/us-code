@@ -3,18 +3,18 @@ title: "Section 10473 - Administration"
 usc_title: 34
 usc_section: "10473"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10473"
-generated_at: "2026-11-23T21:26:09.667Z"
+generated_at: "2026-12-06T16:16:26.358Z"
 status: "active"
 ---
 
 # § 10473. Administration
 
-- **(a)** The Attorney General shall consult with the Secretary of Health and Human Services and any other appropriate officials in carrying out this subchapter.
-- **(b)** The Attorney General may utilize any component or components of the Department of Justice in carrying out this subchapter.
-- **(c)** The Attorney General shall issue regulations and guidelines necessary to carry out this subchapter which include, but are not limited to, the methodologies and outcome measures proposed for evaluating each applicant program.
-- **(d)** In addition to any other requirements that may be specified by the Attorney General, an application for a grant under this subchapter shall—
+- **(a)** Consultation The Attorney General shall consult with the Secretary of Health and Human Services and any other appropriate officials in carrying out this subchapter.
+- **(b)** Use of components The Attorney General may utilize any component or components of the Department of Justice in carrying out this subchapter.
+- **(c)** Regulatory authority The Attorney General shall issue regulations and guidelines necessary to carry out this subchapter which include, but are not limited to, the methodologies and outcome measures proposed for evaluating each applicant program.
+- **(d)** Applications In addition to any other requirements that may be specified by the Attorney General, an application for a grant under this subchapter shall—
   - **(1)** include a long-term strategy and detailed implementation plan;
   - **(2)** explain the applicant’s inability to fund the program adequately without Federal assistance;
   - **(3)** certify that the Federal support provided will be used to supplement, and not supplant, State, Indian tribal, and local sources of funding that would otherwise be available;
@@ -28,3 +28,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 2203](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 106–515, § 3(a)](https://www.govinfo.gov/link/plaw/106/public/515), Nov. 13, 2000, [114 Stat. 2400](https://www.govinfo.gov/link/statute/114/2400).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796ii–2 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.
+Prior Provisions A prior section 2203 of title I of Pub. L. 90–351, as added Pub. L. 103–322, title V, § 50001(a)(3), Sept. 13, 1994, 108 Stat. 1956, defined “violent offender”, prior to repeal by Pub. L. 104–134, title I, § 101[(a)] [title I, § 114(b)(1)(A)], Apr. 26, 1996, 110 Stat. 1321, 1321–21; renumbered title I, Pub. L. 104–140, § 1(a), May 2, 1996, 110 Stat. 1327.

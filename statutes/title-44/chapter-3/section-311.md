@@ -3,9 +3,9 @@ title: "Section 311 - Purchases exempt from subtitle I of title 40 and division 
 usc_title: 44
 usc_section: "311"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 311"
-generated_at: "2026-11-23T21:26:18.378Z"
+generated_at: "2026-12-06T16:16:34.280Z"
 status: "active"
 ---
 
@@ -17,4 +17,12 @@ status: "active"
 
 ## Source Credit
 
-*([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1242](https://www.govinfo.gov/link/statute/82/1242); [Pub. L. 99–151, title III, § 305(a)](https://www.govinfo.gov/link/plaw/99/public/151), (b)(1), Nov. 13, 1985, [99 Stat. 808](https://www.govinfo.gov/link/statute/99/808); [Pub. L. 106–57, title II, § 210(a)](https://www.govinfo.gov/link/plaw/106/public/57), (b), Sept. 29, 1999, [113 Stat. 425](https://www.govinfo.gov/link/statute/113/425); [Pub. L. 107–217, § 3](https://www.govinfo.gov/link/plaw/107/public/217) (l)(1), Aug. 21, 2002, [116 Stat. 1301](https://www.govinfo.gov/link/statute/116/1301); [Pub. L. 111–350, § 5(m)(2)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3853](https://www.govinfo.gov/link/statute/124/3853); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c)(1), (i)(7), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537), 2539.)*
+*([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1242](https://www.govinfo.gov/link/statute/82/1242); [Pub. L. 99–151, title III, § 305(a)](https://www.govinfo.gov/link/plaw/99/public/151), (b)(1), Nov. 13, 1985, [99 Stat. 808](https://www.govinfo.gov/link/statute/99/808); [Pub. L. 106–57, title II, § 210(a)](https://www.govinfo.gov/link/plaw/106/public/57), (b), Sept. 29, 1999, [113 Stat. 425](https://www.govinfo.gov/link/statute/113/425); [Pub. L. 107–217, § 3](https://www.govinfo.gov/link/plaw/107/public/217)(l)(1), Aug. 21, 2002, [116 Stat. 1301](https://www.govinfo.gov/link/statute/116/1301); [Pub. L. 111–350, § 5(m)(2)](https://www.govinfo.gov/link/plaw/111/public/350), Jan. 4, 2011, [124 Stat. 3853](https://www.govinfo.gov/link/statute/124/3853); [Pub. L. 113–235, div. H, title I, § 1301(b)](https://www.govinfo.gov/link/plaw/113/public/235), (c)(1), (i)(7), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537), 2539.)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 64 (Aug. 1, 1953, ch. 304, title I, § 102, 67 Stat. 332). Reference to Printing Act of 1895 deleted as superseded by section 309.
+Editorial Notes
+Amendments 2014—Subsec. (b). Pub. L. 113–235, § 1301(i)(7), substituted “the Director justifies” for “he justifies”. Pub. L. 113–235, § 1301(c)(1), substituted “Director of the Government Publishing Office” for “Public Printer” wherever appearing. 2011—Pub. L. 111–350, § 5(m)(2)(A), substituted “subtitle I of title 40 and division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” for “the Federal Property and Administrative Services Act” in section catchline. Subsec. (a). Pub. L. 111–350, § 5(m)(2)(B), substituted “division C (except sections 3302, 3501(b), 3509, 3906, 4710, and 4711) of subtitle I of title 41” for “title III of the Federal Property and Administrative Services Act of 1949 (41 U.S.C. 251 et seq.)”. Subsec. (c). Pub. L. 111–350, § 5(m)(2)(C), substituted “section 6101(b) to (d) of title 41” for “section 3709 of the Revised Statutes (41 U.S.C. 5)”. 2002—Subsec. (a). Pub. L. 107–217 substituted “subtitle I of title 40 and title III of the Federal Property and Administrative Services Act of 1949 (41 U.S.C. 251 et seq.)” for “the Federal Property and Administrative Services Act, approved June 30, 1949, as amended,”. 1999—Pub. L. 106–57, § 210(b), inserted “; small purchase threshold” after “authority” in section catchline. Subsec. (c). Pub. L. 106–57, § 210(a), added subsec. (c). 1985—Pub. L. 99–151, § 305(b)(1), inserted “; contract negotiation authority” in section catchline. Pub. L. 99–151, § 305(a), designated existing provisions as subsec. (a) and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Change of Name “Government Publishing Office” substituted for “Government Printing Office” wherever appearing in text on authority of section 1301(b) of Pub. L. 113–235, set out as a note preceding section 301 of this title.

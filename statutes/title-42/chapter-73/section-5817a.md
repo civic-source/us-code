@@ -3,9 +3,9 @@ title: "Section 5817a - Employee-suggested research projects; approval; funding;
 usc_title: 42
 usc_section: "5817a"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 5817a"
-generated_at: "2026-11-23T21:26:32.824Z"
+generated_at: "2026-12-06T16:16:45.224Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–39, title III, § 303](https://www.govinfo.gov/link/plaw/95/public/39), June 3, 1977, [91 Stat. 189](https://www.govinfo.gov/link/statute/91/189).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was not enacted as part of the Energy Reorganization Act of 1974 which comprises this chapter.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Energy Research and Development Administration terminated and functions vested by law in Administrator thereof transferred to Secretary of Energy (unless otherwise specifically provided) by sections 7151(a) and 7293 of this title.

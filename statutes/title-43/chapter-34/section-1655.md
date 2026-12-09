@@ -3,9 +3,9 @@ title: "Section 1655 - Roads and airports"
 usc_title: 43
 usc_section: "1655"
 chapter: 34
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1655"
-generated_at: "2026-11-23T21:26:19.869Z"
+generated_at: "2026-12-06T16:16:35.038Z"
 status: "active"
 ---
 

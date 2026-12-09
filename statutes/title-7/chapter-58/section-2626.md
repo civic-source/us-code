@@ -3,9 +3,9 @@ title: "Section 2626 - Separability"
 usc_title: 7
 usc_section: "2626"
 chapter: 58
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2626"
-generated_at: "2026-11-23T21:25:28.302Z"
+generated_at: "2026-12-06T16:15:46.357Z"
 status: "active"
 ---
 

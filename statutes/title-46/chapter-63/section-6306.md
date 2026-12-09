@@ -3,9 +3,9 @@ title: "Section 6306 - Penalty"
 usc_title: 46
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 6306"
-generated_at: "2026-11-23T21:26:37.074Z"
+generated_at: "2026-12-06T16:16:49.390Z"
 status: "active"
 ---
 
@@ -26,3 +26,7 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 538](https://www.govinfo.gov/link/statute/97/538).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 6306 46:239(i) Section 6306 provides for a $5,000 criminal penalty for anyone attempting to coerce or to induce a witness to a marine casualty investigation to testify falsely or to leave the jurisdiction of the United States.

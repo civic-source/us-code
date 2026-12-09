@@ -3,23 +3,23 @@ title: "Section 4856 - Reports of Secretary of Housing and Urban Development"
 usc_title: 42
 usc_section: "4856"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 4856"
-generated_at: "2026-11-23T21:26:32.697Z"
+generated_at: "2026-12-06T16:16:45.102Z"
 status: "active"
 ---
 
 # § 4856. Reports of Secretary of Housing and Urban Development
 
-- **(a)** The Secretary shall transmit to the Congress an annual report that—
+- **(a)** Annual report The Secretary shall transmit to the Congress an annual report that—
   - **(1)** sets forth the Secretary’s assessment of the progress made in implementing the various programs authorized by this chapter;
   - **(2)** summarizes the most current health and environmental studies on childhood lead poisoning, including studies that analyze the relationship between interim control and abatement activities and the incidence of lead poisoning in resident children;
   - **(3)** recommends legislative and administrative initiatives that may improve the performance by the Department of Housing and Urban Development in combating lead hazards through the expansion of lead hazard evaluation and reduction activities;
   - **(4)** describes the results of research carried out in accordance with subchapter III; and
   - **(5)** estimates the amount of Federal assistance annually expended on lead hazard evaluation and reduction activities.
-- **(b)**
-  - **(1)** 24 months after October 28, 1992 , and at the end of every 24-month period thereafter, the Secretary shall report to the Congress on the progress of the Department of Housing and Urban Development in implementing expanded lead-based paint hazard evaluation and reduction activities.
-  - **(2)** The report shall—
+- **(b)** Biennial report
+  - **(1)** In general 24 months after October 28, 1992, and at the end of every 24-month period thereafter, the Secretary shall report to the Congress on the progress of the Department of Housing and Urban Development in implementing expanded lead-based paint hazard evaluation and reduction activities.
+  - **(2)** Contents The report shall—
     - **(A)** assess the effectiveness of section 4852d of this title in making the public aware of lead-based paint hazards;
     - **(B)** estimate the extent to which lead-based paint hazard evaluation and reduction activities are being conducted in the various categories of housing;
     - **(C)** monitor and report expenditures for lead-based paint hazard evaluation and reduction for programs within the jurisdiction of the Department of Housing and Urban Development;
@@ -30,3 +30,8 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 102–550, title X, § 1061](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3926](https://www.govinfo.gov/link/statute/106/3926).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a)(1), was in the original “this title”, meaning title X of Pub. L. 102–550, Oct. 28, 1992, 106 Stat. 3897, known as the Residential Lead-Based Paint Hazard Reduction Act of 1992. For complete classification of this title to the Code, see Short Title note set out under section 4851 of this title and Tables.

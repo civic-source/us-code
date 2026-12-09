@@ -3,28 +3,28 @@ title: "Section 335 - Direct broadcast satellite service obligations"
 usc_title: 47
 usc_section: "335"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "47 U.S.C. § 335"
-generated_at: "2026-11-23T21:26:35.997Z"
+generated_at: "2026-12-06T16:16:48.114Z"
 status: "active"
 ---
 
 # § 335. Direct broadcast satellite service obligations
 
-- **(a)** The Commission shall, within 180 days after October 5, 1992 , initiate a rulemaking proceeding to impose, on providers of direct broadcast satellite service, public interest or other requirements for providing video programming. Any regulations prescribed pursuant to such rulemaking shall, at a minimum, apply the access to broadcast time requirement of section 312(a)(7) of this title and the use of facilities requirements of section 315 of this title to providers of direct broadcast satellite service providing video programming. Such proceeding also shall examine the opportunities that the establishment of direct broadcast satellite service provides for the principle of localism under this chapter, and the methods by which such principle may be served through technological and other developments in, or regulation of, such service.
-- **(b)**
-  - **(1)**
-    - **(A)** Except as provided in subparagraph (B), the Commission shall require, as a condition of any provision, initial authorization, or authorization renewal for a provider of direct broadcast satellite service providing video programming, that the provider of such service reserve a portion of its channel capacity, equal to not less than 4 percent nor more than 7 percent, exclusively for noncommercial programming of an educational or informational nature.
-    - **(B)** The Commission shall require, as a condition of any provision, initial authorization, or authorization renewal for a qualified satellite provider of direct broadcast satellite service providing video programming, that such provider reserve a portion of its channel capacity, equal to not less than 3.5 percent nor more than 7 percent, exclusively for noncommercial programming of an educational or informational nature.
-  - **(2)** A provider of such service may utilize for any purpose any unused channel capacity required to be reserved under this subsection pending the actual use of such channel capacity for noncommercial programming of an educational or informational nature.
-  - **(3)** A provider of direct broadcast satellite service shall meet the requirements of this subsection by making channel capacity available to national educational programming suppliers, upon reasonable prices, terms, and conditions, as determined by the Commission under paragraph (4). The provider of direct broadcast satellite service shall not exercise any editorial control over any video programming provided pursuant to this subsection.
-  - **(4)** In determining reasonable prices under paragraph (3)—
+- **(a)** Proceeding required to review DBS responsibilities The Commission shall, within 180 days after October 5, 1992, initiate a rulemaking proceeding to impose, on providers of direct broadcast satellite service, public interest or other requirements for providing video programming. Any regulations prescribed pursuant to such rulemaking shall, at a minimum, apply the access to broadcast time requirement of section 312(a)(7) of this title and the use of facilities requirements of section 315 of this title to providers of direct broadcast satellite service providing video programming. Such proceeding also shall examine the opportunities that the establishment of direct broadcast satellite service provides for the principle of localism under this chapter, and the methods by which such principle may be served through technological and other developments in, or regulation of, such service.
+- **(b)** Carriage obligations for noncommercial, educational, State public affairs, and informational programming
+  - **(1)** Channel capacity required
+    - **(A)** In general Except as provided in subparagraph (B), the Commission shall require, as a condition of any provision, initial authorization, or authorization renewal for a provider of direct broadcast satellite service providing video programming, that the provider of such service reserve a portion of its channel capacity, equal to not less than 4 percent nor more than 7 percent, exclusively for noncommercial programming of an educational or informational nature.
+    - **(B)** Requirement for qualified satellite provider The Commission shall require, as a condition of any provision, initial authorization, or authorization renewal for a qualified satellite provider of direct broadcast satellite service providing video programming, that such provider reserve a portion of its channel capacity, equal to not less than 3.5 percent nor more than 7 percent, exclusively for noncommercial programming of an educational or informational nature.
+  - **(2)** Use of unused channel capacity A provider of such service may utilize for any purpose any unused channel capacity required to be reserved under this subsection pending the actual use of such channel capacity for noncommercial programming of an educational or informational nature.
+  - **(3)** Prices, terms, and conditions; editorial control A provider of direct broadcast satellite service shall meet the requirements of this subsection by making channel capacity available to national educational programming suppliers, upon reasonable prices, terms, and conditions, as determined by the Commission under paragraph (4). The provider of direct broadcast satellite service shall not exercise any editorial control over any video programming provided pursuant to this subsection.
+  - **(4)** Limitations In determining reasonable prices under paragraph (3)—
     - **(A)** the Commission shall take into account the nonprofit character of the programming provider and any Federal funds used to support such programming;
     - **(B)** the Commission shall not permit such prices to exceed, for any channel made available under this subsection, 50 percent of the total direct costs of making such channel available; and
     - **(C)** in the calculation of total direct costs, the Commission shall exclude—
       - **(i)** marketing costs, general administrative costs, and similar overhead costs of the provider of direct broadcast satellite service; and
       - **(ii)** the revenue that such provider might have obtained by making such channel available to a commercial provider of video programming.
-  - **(5)** For purposes of this subsection:
+  - **(5)** Definitions For purposes of this subsection:
     - **(A)** The term “provider of direct broadcast satellite service” means—
       - **(i)** a licensee for a Ku-band satellite system under part 100 of title 47 of the Code of Federal Regulations; or
       - **(ii)** any distributor who controls a minimum number of channels (as specified by Commission regulation) using a Ku-band fixed service satellite system for the provision of video programming directly to the home and licensed under part 25 of title 47 of the Code of Federal Regulations.
@@ -43,3 +43,12 @@ status: "active"
 ## Source Credit
 
 *(June 19, 1934, ch. 652, title III, § 335, as added [Pub. L. 102–385, § 25(a)](https://www.govinfo.gov/link/plaw/102/public/385), Oct. 5, 1992, [106 Stat. 1501](https://www.govinfo.gov/link/statute/106/1501); amended [Pub. L. 111–175, title II, § 209](https://www.govinfo.gov/link/plaw/111/public/175), May 27, 2010, [124 Stat. 1254](https://www.govinfo.gov/link/statute/124/1254).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in subsec. (a), was in the original “this Act”, meaning act June 19, 1934, ch. 652, 48 Stat. 1064, known as the Communications Act of 1934, which is classified principally to this chapter. For complete classification of this Act to the Code, see section 609 of this title and Tables.
+Amendments 2010—Subsec. (b). Pub. L. 111–175, § 209(1), inserted “State public affairs,” after “educational,” in heading. Subsec. (b)(1). Pub. L. 111–175, § 209(2), added par. (1) and struck out former par. (1). Prior to amendment, text read as follows: “The Commission shall require, as a condition of any provision, initial authorization, or authorization renewal for a provider of direct broadcast satellite service providing video programming, that the provider of such service reserve a portion of its channel capacity, equal to not less than 4 percent nor more than 7 percent, exclusively for noncommercial programming of an educational or informational nature.” Subsec. (b)(5). Pub. L. 111–175, § 209(3), which directed substitution of “For purposes of this subsection:” for “For purposes of the subsection—”, was executed by making the substitution for “For purposes of this subsection—” in introductory provisions, to reflect the probable intent of Congress. Subsec. (b)(5)(C), (D). Pub. L. 111–175, § 209(4), added subpars. (C) and (D).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2010 Amendment Amendment by Pub. L. 111–175 effective Feb. 27, 2010, see section 307(a) of Pub. L. 111–175, set out as a note under section 111 of Title 17, Copyrights.
+Effective Date Section effective 60 days after Oct. 5, 1992, see section 28 of Pub. L. 102–385, set out as an Effective Date of 1992 Amendment note under section 325 of this title.

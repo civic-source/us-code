@@ -1,13 +1,22 @@
 ---
-title: "Section 2854 - Repealed. Pub. L. 113–128, title V, § 511(a) , July 22, 2014 , 128 Stat. 1705"
+title: "Section 2854 - Repealed. Pub. L. 113–128, title V, § 511(a), July 22, 2014, 128 Stat. 1705"
 usc_title: 29
 usc_section: "2854"
 chapter: 30
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 2854"
-generated_at: "2026-11-23T21:26:02.319Z"
+generated_at: "2026-12-06T16:16:17.866Z"
 status: "repealed"
 ---
 
-# §§ 2851 to 2854. Repealed. Pub. L. 113–128, title V, § 511(a) , July 22, 2014 , 128 Stat. 1705
+# §§ 2851 to 2854. Repealed. Pub. L. 113–128, title V, § 511(a), July 22, 2014, 128 Stat. 1705
 
+
+## Notes
+
+Section 2851, Pub. L. 105–220, title I, § 126, Aug. 7, 1998, 112 Stat. 971, authorized allotments for workforce investment activities for eligible youth. See section 3161 of this title.
+Section 2852, Pub. L. 105–220, title I, § 127, Aug. 7, 1998, 112 Stat. 971, related to State allotments. See section 3162 of this title.
+Section 2853, Pub. L. 105–220, title I, § 128, Aug. 7, 1998, 112 Stat. 976, related to allocation within States of funds under this subchapter. See section 3163 of this title.
+Section 2854, Pub. L. 105–220, title I, § 129, Aug. 7, 1998, 112 Stat. 978, related to use of funds for youth activities. See section 3164 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of Repeal Repeal effective on the first day of the first full program year after July 22, 2014 (July 1, 2015), see section 506 of Pub. L. 113–128, set out as an Effective Date note under section 3101 of this title.

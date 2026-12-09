@@ -3,9 +3,9 @@ title: "Section 150912 - Distribution of assets on dissolution or final liquidat
 usc_title: 36
 usc_section: "150912"
 chapter: 1509
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 150912"
-generated_at: "2026-11-23T21:26:13.658Z"
+generated_at: "2026-12-06T16:16:30.024Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ On dissolution or final liquidation of the corporation, any assets remaining aft
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 150912 | 36:4515. | July 14, 1964 , Pub. L. 88–376, § 15 , 78 Stat. 324 . |
+| 150912 | 36:4515. | July 14, 1964, Pub. L. 88–376, § 15, 78 Stat. 324. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 88–376, § 15
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1397](https://www.govinfo.gov/link/statute/112/1397).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 150912 36:4515. July 14, 1964, Pub. L. 88–376, § 15, 78 Stat. 324. The word “satisfaction” is omitted as included in “discharge”, and the word “obligations” is omitted as included in “liabilities”. The words “outstanding” and “and all Federal and State laws applicable thereto” are omitted as unnecessary.

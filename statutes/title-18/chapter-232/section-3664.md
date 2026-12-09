@@ -3,9 +3,9 @@ title: "Section 3664 - Procedure for issuance and enforcement of order of restit
 usc_title: 18
 usc_section: "3664"
 chapter: 232
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3664"
-generated_at: "2026-11-23T21:25:44.224Z"
+generated_at: "2026-12-06T16:16:04.976Z"
 status: "active"
 ---
 
@@ -77,3 +77,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 97–291, § 5(a)](https://www.govinfo.gov/link/plaw/97/public/291), Oct. 12, 1982, [96 Stat. 1255](https://www.govinfo.gov/link/statute/96/1255), § 3580; renumbered § 3664, [Pub. L. 98–473, title II, § 212(a)(1)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 1987](https://www.govinfo.gov/link/statute/98/1987); amended [Pub. L. 101–647, title XXXV, § 3596](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4931](https://www.govinfo.gov/link/statute/104/4931); [Pub. L. 104–132, title II, § 206(a)](https://www.govinfo.gov/link/plaw/104/public/132), Apr. 24, 1996, [110 Stat. 1232](https://www.govinfo.gov/link/statute/110/1232); [Pub. L. 107–273, div. B, title IV, § 4002(e)(1)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1810](https://www.govinfo.gov/link/statute/116/1810).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Rules of Criminal Procedure, referred to in subsecs. (c) and (o)(1)(A), are set out in the Appendix to this title.
+Amendments 2002—Subsec. (o)(1)(C). Pub. L. 107–273 substituted “subsection (d)(5)” for “section 3664(d)(3)”. 1996—Pub. L. 104–132 amended section generally, substituting provisions relating to procedure for issuance and enforcement of orders of restitution for provisions relating to procedure for issuing orders of restitution. 1990—Subsec. (a). Pub. L. 101–647 substituted “3663” for “3579”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–132 to be effective, to extent constitutionally permissible, for sentencing proceedings in cases in which defendant is convicted on or after Apr. 24, 1996, see section 211 of Pub. L. 104–132, set out as a note under section 2248 of this title.
+Effective Date Section effective with respect to offenses occurring after Jan. 1, 1983, see section 9(b)(2) of Pub. L. 97–291, set out as a note under section 1512 of this title.

@@ -3,9 +3,9 @@ title: "Section 170105 - Exclusive right to name, seals, emblems, and badges"
 usc_title: 36
 usc_section: "170105"
 chapter: 1701
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 170105"
-generated_at: "2026-11-23T21:26:13.711Z"
+generated_at: "2026-12-06T16:16:30.065Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The corporation and its State and regional organizations and local chapters or p
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 170105 | 36:1160. | Aug. 11, 1971 , Pub. L. 92–93, § 10 , 85 Stat. 318 . |
+| 170105 | 36:1160. | Aug. 11, 1971, Pub. L. 92–93, § 10, 85 Stat. 318. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 92–93, § 10
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1441](https://www.govinfo.gov/link/statute/112/1441).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 170105 36:1160. Aug. 11, 1971, Pub. L. 92–93, § 10, 85 Stat. 318. The words “sole”, “have and”, and “in carrying out its purposes” are omitted as unnecessary.

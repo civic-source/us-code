@@ -1,13 +1,17 @@
 ---
-title: "Section 1708a - Repealed. Pub. L. 116–74, § 2(b)(1) , Nov. 27, 2019 , 133 Stat. 1157"
+title: "Section 1708a - Repealed. Pub. L. 116–74, § 2(b)(1), Nov. 27, 2019, 133 Stat. 1157"
 usc_title: 21
 usc_section: "1708a"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "21 U.S.C. § 1708a"
-generated_at: "2026-11-23T21:25:56.291Z"
+generated_at: "2026-12-06T16:16:11.426Z"
 status: "repealed"
 ---
 
-# § 1708a. Repealed. Pub. L. 116–74, § 2(b)(1) , Nov. 27, 2019 , 133 Stat. 1157
+# § 1708a. Repealed. Pub. L. 116–74, § 2(b)(1), Nov. 27, 2019, 133 Stat. 1157
 
+
+## Notes
+
+Section, Pub. L. 109–469, title II, § 203, Dec. 29, 2006, 120 Stat. 3517; Pub. L. 112–234, § 2(c), Dec. 28, 2012, 126 Stat. 1624; Pub. L. 115–271, title VIII, § 8218(b), Oct. 24, 2018, 132 Stat. 4132, required the Government Accountability Office to conduct and supervise an audit and investigation and prepare and report every 3 years.

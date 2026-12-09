@@ -3,16 +3,16 @@ title: "Section 17124 - Advisory Committee on Energy Efficiency Finance"
 usc_title: 42
 usc_section: "17124"
 chapter: 152
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 17124"
-generated_at: "2026-11-23T21:26:33.769Z"
+generated_at: "2026-12-06T16:16:46.010Z"
 status: "active"
 ---
 
 # § 17124. Advisory Committee on Energy Efficiency Finance
 
-- **(a)** The Secretary, acting through the Assistant Secretary of Energy for Energy Efficiency and Renewable Energy, shall establish an Advisory Committee on Energy Efficiency Finance to provide advice and recommendations to the Department on energy efficiency finance and investment issues, options, ideas, and trends, and to assist the energy community in identifying practical ways of lowering costs and increasing investments in energy efficiency technologies.
-- **(b)** The advisory committee established under this section shall have a balanced membership that shall include members with expertise in—
+- **(a)** Establishment The Secretary, acting through the Assistant Secretary of Energy for Energy Efficiency and Renewable Energy, shall establish an Advisory Committee on Energy Efficiency Finance to provide advice and recommendations to the Department on energy efficiency finance and investment issues, options, ideas, and trends, and to assist the energy community in identifying practical ways of lowering costs and increasing investments in energy efficiency technologies.
+- **(b)** Membership The advisory committee established under this section shall have a balanced membership that shall include members with expertise in—
   - **(1)** availability of seed capital;
   - **(2)** availability of venture capital;
   - **(3)** availability of other sources of private equity;
@@ -24,9 +24,14 @@ status: "active"
   - **(9)** sales and trading;
   - **(10)** commercial lending; and
   - **(11)** residential lending.
-- **(c)** The Advisory Committee on Energy Efficiency Finance shall terminate on the date that is 10 years after December 19, 2007 .
-- **(d)** There are authorized to be appropriated such sums as are necessary to the Secretary for carrying out this section.
+- **(c)** Termination The Advisory Committee on Energy Efficiency Finance shall terminate on the date that is 10 years after December 19, 2007.
+- **(d)** Authorization of appropriations There are authorized to be appropriated such sums as are necessary to the Secretary for carrying out this section.
 
 ## Source Credit
 
 *([Pub. L. 110–140, title IV, § 495](https://www.govinfo.gov/link/plaw/110/public/140), Dec. 19, 2007, [121 Stat. 1654](https://www.govinfo.gov/link/statute/121/1654).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective on the date that is 1 day after Dec. 19, 2007, see section 1601 of Pub. L. 110–140, set out as a note under section 1824 of Title 2, The Congress.

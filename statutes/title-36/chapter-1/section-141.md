@@ -3,9 +3,9 @@ title: "Section 141 - Thomas Jefferson’s birthday"
 usc_title: 36
 usc_section: "141"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "36 U.S.C. § 141"
-generated_at: "2026-11-23T21:26:13.479Z"
+generated_at: "2026-12-06T16:16:29.889Z"
 status: "active"
 ---
 
@@ -13,12 +13,12 @@ status: "active"
 
 The President shall issue each year a proclamation—
 
-  - **(1)** calling on officials of the United States Government to display the flag of the United States on all Government buildings on April 13; and
-  - **(2)** inviting the people of the United States to observe April 13 in schools and churches, or other suitable places, with appropriate ceremonies in commemoration of Thomas Jefferson’s birthday.
+- **(1)** calling on officials of the United States Government to display the flag of the United States on all Government buildings on April 13; and
+- **(2)** inviting the people of the United States to observe April 13 in schools and churches, or other suitable places, with appropriate ceremonies in commemoration of Thomas Jefferson’s birthday.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 141 | 36:149. | Aug. 16, 1937, ch. 666 , 50 Stat. 668 . |
+| 141 | 36:149. | Aug. 16, 1937, ch. 666, 50 Stat. 668. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Aug. 16, 1937, ch. 666
 ## Source Credit
 
 *([Pub. L. 105–225](https://www.govinfo.gov/link/plaw/105/public/225), Aug. 12, 1998, [112 Stat. 1262](https://www.govinfo.gov/link/statute/112/1262).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 141 36:149. Aug. 16, 1937, ch. 666, 50 Stat. 668.

@@ -3,9 +3,9 @@ title: "Section 4316 - Rights, benefits, and obligations of persons absent from 
 usc_title: 38
 usc_section: "4316"
 chapter: 43
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "38 U.S.C. § 4316"
-generated_at: "2026-11-23T21:26:16.803Z"
+generated_at: "2026-12-06T16:16:31.703Z"
 status: "active"
 ---
 
@@ -20,6 +20,9 @@ status: "active"
     - **(A)** Subject to subparagraph (B), a person who—
       - **(i)** is absent from a position of employment by reason of service in the uniformed services, and
       - **(ii)** knowingly provides written notice of intent not to return to a position of employment after service in the uniformed service,
+
+      is not entitled to rights and benefits under paragraph (1)(B).
+
     - **(B)** For the purposes of subparagraph (A), the employer shall have the burden of proving that a person knowingly provided clear written notice of intent not to return to a position of employment after service in the uniformed service and, in doing so, was aware of the specific rights and benefits to be lost under subparagraph (A).
   - **(3)** A person deemed to be on furlough or leave of absence under this subsection while serving in the uniformed services shall not be entitled under this subsection to any benefits to which the person would not otherwise be entitled if the person had remained continuously employed.
   - **(4)** Such person may be required to pay the employee cost, if any, of any funded benefit continued pursuant to paragraph (1) to the extent other employees on furlough or leave of absence are so required.
@@ -30,9 +33,19 @@ status: "active"
   - **(2)** within 180 days after the date of such reemployment, if the person’s period of service before the reemployment was more than 30 days but less than 181 days.
 - **(d)** Any person whose employment with an employer is interrupted by a period of service in the uniformed services shall be permitted, upon request of that person, to use during such period of service any vacation, annual, or similar leave with pay accrued by the person before the commencement of such service. No employer may require any such person to use vacation, annual, or similar leave during such period of service.
 - **(e)**
-  - **(1)** An employer shall grant an employee who is a member of a reserve component an authorized leave of absence from a position of employment to allow that employee to perform funeral honors duty as authorized by section 12503 of title 10 or section 115 of title 32 .
-  - **(2)** For purposes of section 4312(e)(1) of this title , an employee who takes an authorized leave of absence under paragraph (1) is deemed to have notified the employer of the employee’s intent to return to such position of employment.
+  - **(1)** An employer shall grant an employee who is a member of a reserve component an authorized leave of absence from a position of employment to allow that employee to perform funeral honors duty as authorized by section 12503 of title 10 or section 115 of title 32.
+  - **(2)** For purposes of section 4312(e)(1) of this title, an employee who takes an authorized leave of absence under paragraph (1) is deemed to have notified the employer of the employee’s intent to return to such position of employment.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–353, § 2(a)](https://www.govinfo.gov/link/plaw/103/public/353), Oct. 13, 1994, [108 Stat. 3160](https://www.govinfo.gov/link/statute/108/3160); amended [Pub. L. 104–275, title III, § 311(6)](https://www.govinfo.gov/link/plaw/104/public/275), Oct. 9, 1996, [110 Stat. 3335](https://www.govinfo.gov/link/statute/110/3335); [Pub. L. 106–419, title III, § 323(b)](https://www.govinfo.gov/link/plaw/106/public/419), Nov. 1, 2000, [114 Stat. 1855](https://www.govinfo.gov/link/statute/114/1855).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 4316 was renumbered section 7616 of this title.
+Amendments 2000—Subsec. (e). Pub. L. 106–419 added subsec. (e). 1996—Subsec. (d). Pub. L. 104–275 inserted at end “No employer may require any such person to use vacation, annual, or similar leave during such period of service.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2000 Amendment Amendment by Pub. L. 106–419 effective 180 days after Nov. 1, 2000, see section 323(c) of Pub. L. 106–419, set out as a note under section 4303 of this title.
+Effective Date of 1996 Amendment Amendment by Pub. L. 104–275 effective Oct. 13, 1994, see section 313 of Pub. L. 104–275, set out as a note under section 4301 of this title.
+Effective Date Section effective with respect to reemployments initiated on or after the first day after the 60-day period beginning Oct. 13, 1994, with transition rules, except that the provisions concerning insurance coverage (other than health) are effective with respect to furloughs or leaves of absence initiated on or after Oct. 13, 1994, and subsec. (b)(2) of this section is applicable only to the rights and benefits provided in subsec. (b)(1)(B) of this section and to persons who leave a position of employment for service in the uniformed services more than 60 days after Oct. 13, 1994, and not applicable to any other right or benefit of a person under this chapter, see section 8 of Pub. L. 103–353, set out as a note under section 4301 of this title.

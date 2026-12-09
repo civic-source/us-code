@@ -3,9 +3,9 @@ title: "Section 152 - Name; control, rules and regulations"
 usc_title: 24
 usc_section: "152"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "24 U.S.C. § 152"
-generated_at: "2026-11-23T21:25:53.406Z"
+generated_at: "2026-12-06T16:16:09.160Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Said reserve shall be known as the Battle Mountain Sanitarium Reserve, and shall
 ## Source Credit
 
 *(Mar. 22, 1906, ch. 1127, § 2, [34 Stat. 83](https://www.govinfo.gov/link/statute/34/83); [Pub. L. 102–54, § 13(i)(2)](https://www.govinfo.gov/link/plaw/102/public/54), June 13, 1991, [105 Stat. 276](https://www.govinfo.gov/link/statute/105/276).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1991—Pub. L. 102–54 substituted “Secretary of Veterans Affairs” for “Board of Managers of the National Home for Disabled Volunteer Soldiers” and “as the Secretary may consider necessary” for “as they may deem necessary”.

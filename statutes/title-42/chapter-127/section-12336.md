@@ -3,15 +3,15 @@ title: "Section 12336 - Independent State body"
 usc_title: 42
 usc_section: "12336"
 chapter: 127
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 12336"
-generated_at: "2026-11-23T21:26:33.470Z"
+generated_at: "2026-12-06T16:16:45.775Z"
 status: "active"
 ---
 
 # § 12336. Independent State body
 
-- **(a)** A State shall not be eligible to receive a grant from an allotment under section 12337 or 12338 of this title unless—
+- **(a)** Designation A State shall not be eligible to receive a grant from an allotment under section 12337 or 12338 of this title unless—
   - **(1)** the chief executive officer of such State designates an independent State body that is composed of—
     - **(A)** cabinet level representatives from each agency of such State that has responsibilities for programs affecting young individuals who shall comprise a majority of the independent State body; and
     - **(B)** individuals appointed from among—
@@ -23,7 +23,7 @@ status: "active"
       - **(vi)** representatives of employees of providers of services to young individuals;
       - **(vii)** representatives of general purpose local government; and
       - **(viii)** such staff as shall be necessary to—
-        - **(I)** develop a State plan to be submitted to the Commissioner for approval under section 12337 of this title ;
+        - **(I)** develop a State plan to be submitted to the Commissioner for approval under section 12337 of this title;
         - **(II)** administer and monitor the State plan within such State;
         - **(III)** assist in the coordination of all State activities related to the purpose of the chapter;
         - **(IV)** serve as an effective and visible advocate for young individuals by reviewing and commenting on all State plans, budgets, and policies that affect such individuals and the families of such individuals by providing technical assistance to any agency, organization, association, or individual representing the needs of young individuals; and
@@ -34,8 +34,13 @@ status: "active"
       - **(i)** provide a range of services organized to tailor responses to needs rather than a predetermined array of services;
       - **(ii)** are rooted in and part of the communities that such systems are designed to serve as measured by the degree to which public and private community leaders and young individuals participate in the planning of such systems; and
       - **(iii)** demonstrate an ability to develop systematic collaboration among service providers on behalf of children, youth and families, including joint planning, joint financing, joint service delivery, common intake and assessment, and other arrangements that promote more effective service systems for such individuals.
-- **(b)** The Commissioner may approve a State plan in which the chief executive officer of the State designates as the independent State body an existing State entity that is comprised of the parties described in subsection (a) and that is authorized to conduct the same range of interagency planning and coordination activities.
+- **(b)** Existing entity The Commissioner may approve a State plan in which the chief executive officer of the State designates as the independent State body an existing State entity that is comprised of the parties described in subsection (a) and that is authorized to conduct the same range of interagency planning and coordination activities.
 
 ## Source Credit
 
 *([Pub. L. 101–501, title IX, § 930](https://www.govinfo.gov/link/plaw/101/public/501), Nov. 3, 1990, [104 Stat. 1270](https://www.govinfo.gov/link/statute/104/1270).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1990, see section 1001(a) of Pub. L. 101–501, set out as an Effective Date of 1990 Amendment note under section 8621 of this title.

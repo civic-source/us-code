@@ -3,9 +3,9 @@ title: "Section 1171 - Priority claims"
 usc_title: 11
 usc_section: "1171"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1171"
-generated_at: "2026-11-23T21:25:34.959Z"
+generated_at: "2026-12-06T16:15:54.128Z"
 status: "active"
 ---
 
@@ -17,3 +17,13 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–598](https://www.govinfo.gov/link/plaw/95/public/598), Nov. 6, 1978, [92 Stat. 2643](https://www.govinfo.gov/link/statute/92/2643); [Pub. L. 98–353, title III, § 522](https://www.govinfo.gov/link/plaw/98/public/353), July 10, 1984, [98 Stat. 388](https://www.govinfo.gov/link/statute/98/388).)*
+
+## Notes
+
+Historical and Revision Notes
+legislative statements Section 1171 of the House amendment is derived from section 1170 of the House bill in lieu of section 1173(a)(9) of the Senate amendment.
+house report no. 95–595 [Section 1170] This section [enacted as section 1171] is derived from current law. Subsection (a) grants an administrative expense priority to the claim of any individual (or of the personal representative of a deceased individual) against the debtor or the estate for personal injury to or death of the individual arising out of the operation of the debtor railroad or the estate, whether the claim arose before or after commencement of the case. The priority under current law, found in section 77(n) [section 205(n) of former title 11], applies only to employees of the debtor. This subsection expands the protection provided. Subsection (b) follows present section 77(b) of the Bankruptcy Act [section 205(b) of former title 11] by giving priority to any unsecured claims that would be entitled to priority if a receiver in equity of the property of the debtor had been appointed by a Federal court on the date of the order for relief under the bankruptcy laws. As under current law, the courts will determine the precise contours of the priority recognized by this subsection in each case.
+Editorial Notes
+Amendments 1984—Subsec. (b). Pub. L. 98–353 substituted “the same” for “such”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–353 effective with respect to cases filed 90 days after July 10, 1984, see section 552(a) of Pub. L. 98–353, set out as a note under section 101 of this title.

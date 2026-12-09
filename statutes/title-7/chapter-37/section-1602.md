@@ -3,9 +3,9 @@ title: "Section 1602 - Separability"
 usc_title: 7
 usc_section: "1602"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1602"
-generated_at: "2026-11-23T21:25:28.125Z"
+generated_at: "2026-12-06T16:15:46.129Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The institution of any one of the proceedings provided for in sections 1595, 159
 ## Source Credit
 
 *(Aug. 9, 1939, ch. 615, title IV, § 412, [53 Stat. 1288](https://www.govinfo.gov/link/statute/53/1288); July 9, 1956, ch. 520, § 3, [70 Stat. 508](https://www.govinfo.gov/link/statute/70/508).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1956—Act July 9, 1956, inserted references to civil penalties as well as criminal penalties under section 1596 of this title.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1956 Amendment Amendments made by act July 9, 1956, applicable only with respect to violations occurring after July 9, 1956, see section 4 of act July 9, 1956, set out as a note under section 1596 of this title.
+Effective Date See section 1610 of this title.

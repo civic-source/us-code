@@ -3,17 +3,22 @@ title: "Section 1084 - Participation by Federal credit unions in Federal, State,
 usc_title: 20
 usc_section: "1084"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1084"
-generated_at: "2026-11-23T21:25:47.122Z"
+generated_at: "2026-12-06T16:16:03.522Z"
 status: "active"
 ---
 
 # § 1084. Participation by Federal credit unions in Federal, State, and private student loan insurance programs
 
-Notwithstanding any other provision of law, Federal credit unions shall, pursuant to regulations of the National Credit Union Administration, have power to make insured loans to student members in accordance with the provisions of this part relating to federally insured loans, or in accordance with the provisions of any State or nonprofit private student loan insurance program which meets the requirements of section 1078(a)(1)(B) of this title .
+Notwithstanding any other provision of law, Federal credit unions shall, pursuant to regulations of the National Credit Union Administration, have power to make insured loans to student members in accordance with the provisions of this part relating to federally insured loans, or in accordance with the provisions of any State or nonprofit private student loan insurance program which meets the requirements of section 1078(a)(1)(B) of this title.
 
 
 ## Source Credit
 
 *([Pub. L. 89–329, title IV, § 434](https://www.govinfo.gov/link/plaw/89/public/329), as added [Pub. L. 99–498, title IV, § 402(a)](https://www.govinfo.gov/link/plaw/99/public/498), Oct. 17, 1986, [100 Stat. 1408](https://www.govinfo.gov/link/statute/100/1408).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1084, Pub. L. 89–329, title IV, § 434, Nov. 8, 1965, 79 Stat. 1247; Pub. L. 90–575, title I, § 116(b)(4), Oct. 16, 1968, 82 Stat. 1024; Pub. L. 91–206, § 6, Mar. 10, 1970, 84 Stat. 51; Pub. L. 92–318, title I, § 132D(e), June 23, 1972, 86 Stat. 264; Pub. L. 94–482, title I, § 127(a), Oct. 12, 1976, 90 Stat. 2129; Pub. L. 95–630, title V, § 502(a), Nov. 10, 1978, 92 Stat. 3681, related to participation by Federal credit unions in Federal, State, and private student loan insurance programs, prior to the general revision of this part by Pub. L. 99–498.

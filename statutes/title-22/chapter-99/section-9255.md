@@ -3,9 +3,9 @@ title: "Section 9255 - Authority to consolidate reports"
 usc_title: 22
 usc_section: "9255"
 chapter: 99
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 9255"
-generated_at: "2026-11-23T21:25:58.769Z"
+generated_at: "2026-12-06T16:16:14.428Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Any and all reports required to be submitted to appropriate congressional commit
 ## Source Credit
 
 *([Pub. L. 114–122, title IV, § 405](https://www.govinfo.gov/link/plaw/114/public/122), Feb. 18, 2016, [130 Stat. 116](https://www.govinfo.gov/link/statute/130/116).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 114–122, Feb. 18, 2016, 130 Stat. 93, which is classified principally to this chapter. For complete classification of this Act to the Code, see Short Title note set out under section 9201 of this title and Tables. Any amendment made by this Act, referred to in text, means the amendments made by Pub. L. 114–122. See Short Title note set out under section 9201 of this title and Tables.

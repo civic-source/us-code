@@ -3,21 +3,21 @@ title: "Section 1505 - Protection from liability"
 usc_title: 6
 usc_section: "1505"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 1505"
-generated_at: "2026-11-23T21:25:25.879Z"
+generated_at: "2026-12-06T16:15:43.311Z"
 status: "active"
 ---
 
 # § 1505. Protection from liability
 
-- **(a)** No cause of action shall lie or be maintained in any court against any private entity, and such action shall be promptly dismissed, for the monitoring of an information system and information under section 1503(a) of this title that is conducted in accordance with this subchapter.
-- **(b)** No cause of action shall lie or be maintained in any court against any private entity, and such action shall be promptly dismissed, for the sharing or receipt of a cyber threat indicator or defensive measure under section 1503(c) of this title if—
+- **(a)** Monitoring of information systems No cause of action shall lie or be maintained in any court against any private entity, and such action shall be promptly dismissed, for the monitoring of an information system and information under section 1503(a) of this title that is conducted in accordance with this subchapter.
+- **(b)** Sharing or receipt of cyber threat indicators No cause of action shall lie or be maintained in any court against any private entity, and such action shall be promptly dismissed, for the sharing or receipt of a cyber threat indicator or defensive measure under section 1503(c) of this title if—
   - **(1)** such sharing or receipt is conducted in accordance with this subchapter; and
   - **(2)** in a case in which a cyber threat indicator or defensive measure is shared with the Federal Government, the cyber threat indicator or defensive measure is shared in a manner that is consistent with section 1504(c)(1)(B) of this title and the sharing or receipt, as the case may be, occurs after the earlier of—
-    - **(A)** the date on which the interim policies and procedures are submitted to Congress under section 1504(a)(1) of this title and guidelines are submitted to Congress under section 1504(b)(1) of this title ; or
-    - **(B)** the date that is 60 days after December 18, 2015 .
-- **(c)** Nothing in this subchapter shall be construed—
+    - **(A)** the date on which the interim policies and procedures are submitted to Congress under section 1504(a)(1) of this title and guidelines are submitted to Congress under section 1504(b)(1) of this title; or
+    - **(B)** the date that is 60 days after December 18, 2015.
+- **(c)** Construction Nothing in this subchapter shall be construed—
   - **(1)** to create—
     - **(A)** a duty to share a cyber threat indicator or defensive measure; or
     - **(B)** a duty to warn or act based on the receipt of a cyber threat indicator or defensive measure; or

@@ -3,9 +3,9 @@ title: "Section 1338 - Transfer of quotas"
 usc_title: 7
 usc_section: "1338"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1338"
-generated_at: "2026-11-23T21:25:28.037Z"
+generated_at: "2026-12-06T16:15:46.035Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ Farm marketing quotas for wheat shall not be transferable, but, in accordance wi
 ## Source Credit
 
 *(Feb. 16, 1938, ch. 30, title III, § 338, [52 Stat. 55](https://www.govinfo.gov/link/statute/52/55); [Pub. L. 99–198, title III, § 307](https://www.govinfo.gov/link/plaw/99/public/198), Dec. 23, 1985, [99 Stat. 1382](https://www.govinfo.gov/link/statute/99/1382).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1985—Pub. L. 99–198 amended section generally, temporarily substituting provisions for voluntary surrender of any part of a farm marketing quota by the producer and reallocation by the Secretary to other farms having farm marketing quotas for provisions authorizing allocation of excess quotas to other farms on which the acreage allotment had not been exceeded. See Effective and Termination Dates of 1985 Amendment note below.
+Statutory Notes and Related Subsidiaries
+Effective and Termination Dates of 1985 Amendment Pub. L. 99–198, title III, § 307, Dec. 23, 1985, 99 Stat. 1382, provided that the amendment made by Pub. L. 99–198 is effective only for the 1987 through 1990 crops of wheat.
+Inapplicability of Section Section inapplicable to 2014 through 2018 crops of covered commodities, cotton, and sugar and inapplicable to milk during period beginning Feb. 7, 2014, through Dec. 31, 2018, see section 9092(a)(1) of this title. Section inapplicable to 2008 through 2012 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning June 18, 2008, through Dec. 31, 2012, see section 8782(a)(1) of this title. Section inapplicable to 2002 through 2007 crops of covered commodities, peanuts, and sugar and inapplicable to milk during period beginning May 13, 2002, through Dec. 31, 2007, see section 7992(a)(1) of this title. Section inapplicable to 1996 through 2001 crops of loan commodities, peanuts, and sugar and inapplicable to milk during period beginning Apr. 4, 1996, and ending Dec. 31, 2002, see section 7301(a)(1)(A) of this title. Section inapplicable to 1991 through 1995 crops of wheat, see section 303 of Pub. L. 101–624, set out as a note under section 1331 of this title. Section inapplicable to 1986 crop of wheat, see section 310(a) of Pub. L. 99–198, set out as a note under section 1332 of this title. Section inapplicable to 1982 through 1985 crops of wheat, see section 303 of Pub. L. 97–98, set out as a note under section 1331 of this title. Section inapplicable to 1978 through 1981 crops of wheat, see section 404 of Pub. L. 95–113, set out as a note under section 1331 of this title. Pub. L. 91–524, title IV, § 404(1), Nov. 30, 1970, 84 Stat. 1366, as amended by Pub. L. 93–86, § 1(11), Aug. 10, 1973, 87 Stat. 229, provided that this section is not applicable to 1971 through 1977 crops of wheat.

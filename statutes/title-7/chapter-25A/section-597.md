@@ -3,9 +3,9 @@ title: "Section 597 - Rules and regulations; cooperation with other agencies; co
 usc_title: 7
 usc_section: "597"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 597"
-generated_at: "2026-11-23T21:25:27.977Z"
+generated_at: "2026-12-06T16:15:45.970Z"
 status: "active"
 ---
 

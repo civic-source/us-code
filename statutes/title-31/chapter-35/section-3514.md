@@ -3,9 +3,9 @@ title: "Section 3514 - Discontinuing certain accounts maintained by the Comptrol
 usc_title: 31
 usc_section: "3514"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 3514"
-generated_at: "2026-11-23T21:26:10.577Z"
+generated_at: "2026-12-06T16:16:25.669Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ The Comptroller General may discontinue an agency appropriation, expenditure, li
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 3514 | 31:66d. | Sept. 12, 1950, ch. 946, § 116 , 64 Stat. 837 . |
+| 3514 | 31:66d. | Sept. 12, 1950, ch. 946, § 116, 64 Stat. 837. |
 
 
 Historical and Revision Notes
@@ -30,3 +30,7 @@ Sept. 12, 1950, ch. 946, § 116
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 960](https://www.govinfo.gov/link/statute/96/960).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 3514 31:66d. Sept. 12, 1950, ch. 946, § 116, 64 Stat. 837. The words “Comptroller General” are substituted for “General Accounting Office” for consistency. The word “agency” is substituted for “executive, legislative, and judicial agencies” because of sections 101, 102, and 3501 of the revised title. The word “properly” is omitted as surplus.

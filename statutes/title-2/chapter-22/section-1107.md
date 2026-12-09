@@ -3,19 +3,24 @@ title: "Section 1107 - Executive Director of Center"
 usc_title: 2
 usc_section: "1107"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 1107"
-generated_at: "2026-11-23T21:25:21.213Z"
+generated_at: "2026-12-06T16:15:39.571Z"
 status: "active"
 ---
 
 # § 1107. Executive Director of Center
 
-- **(a)**
+- **(a)** Appointment by Board
   - **(1)** There shall be an Executive Director of the Center who shall be appointed by the Board. The Executive Director shall be the chief executive officer of the Center and shall carry out the functions of the Center subject to the supervision and direction of the Board. The Executive Director shall carry out such other functions consistent with the provisions of this chapter as the Board shall prescribe.
   - **(2)** The Executive Director shall not be eligible to serve as Chairman of the Board.
-- **(b)** The Executive Director of the Center shall be compensated at the rate specified for employees in grade GS–18 of the General Schedule under section 5332 of title 5 .
+- **(b)** Compensation The Executive Director of the Center shall be compensated at the rate specified for employees in grade GS–18 of the General Schedule under section 5332 of title 5.
 
 ## Source Credit
 
 *([Pub. L. 100–458, title I, § 118](https://www.govinfo.gov/link/plaw/100/public/458), Oct. 1, 1988, [102 Stat. 2175](https://www.govinfo.gov/link/statute/102/2175).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+References in Other Laws to GS–16, 17, or 18 Pay Rates References in laws to the rates of pay for GS–16, 17, or 18, or to maximum rates of pay under the General Schedule, to be considered references to rates payable under specified sections of Title 5, Government Organization and Employees, see section 529 [title I, § 101(c)(1)] of Pub. L. 101–509, set out in a note under section 5376 of Title 5.

@@ -3,15 +3,15 @@ title: "Section 2517 - Authority for certain personnel"
 usc_title: 14
 usc_section: "2517"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2517"
-generated_at: "2026-11-23T21:25:35.433Z"
+generated_at: "2026-12-06T16:15:53.712Z"
 status: "active"
 ---
 
 # § 2517. Authority for certain personnel
 
-- **(a)** The Commandant may appoint, without regard to the provisions of subchapter I of chapter 33 (other than sections 3303 and 3328 of such chapter) of title 5, qualified candidates to any of the following positions in the competitive service (as defined in section 2102 of title 5 ) in the Coast Guard:
+- **(a)** In General.— The Commandant may appoint, without regard to the provisions of subchapter I of chapter 33 (other than sections 3303 and 3328 of such chapter) of title 5, qualified candidates to any of the following positions in the competitive service (as defined in section 2102 of title 5) in the Coast Guard:
   - **(1)** Any category of medical or health professional positions within the Coast Guard.
   - **(2)** Any childcare services position.
   - **(3)** Any position in the Coast Guard housing office of a Coast Guard installation, the primary function of which is supervision of Coast Guard housing covered by subchapter III of chapter 29 of this title.
@@ -20,23 +20,21 @@ status: "active"
   - **(6)** The following positions at the Coast Guard Academy:
     - **(A)** Any civilian faculty member appointed under section 1941.
     - **(B)** A position involving the improvement of cadet health or well-being.
-- **(b)** The Commandant shall only appoint qualified candidates under the authority provided by subsections (a) and (b) 1 1 So in original. if the Commandant determines that there is a shortage of qualified candidates for the positions described in such subsection or a critical hiring need for such positions.
-- **(c)** Not later than 1 year after the date of enactment of the Coast Guard Authorization Act of 2025, and annually thereafter for the following 5 years, the Commandant shall submit to the Committee on Commerce, Science, and Transportation and the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a written briefing which describes the use of the authority provided under this section on an annual basis, including the following:
+- **(b)** Limitation.— The Commandant shall only appoint qualified candidates under the authority provided by subsections (a) and (b) 1 1 So in original. if the Commandant determines that there is a shortage of qualified candidates for the positions described in such subsection or a critical hiring need for such positions.
+- **(c)** Briefing Requirement.— Not later than 1 year after the date of enactment of the Coast Guard Authorization Act of 2025, and annually thereafter for the following 5 years, the Commandant shall submit to the Committee on Commerce, Science, and Transportation and the Committee on Homeland Security and Governmental Affairs of the Senate and the Committee on Transportation and Infrastructure of the House of Representatives a written briefing which describes the use of the authority provided under this section on an annual basis, including the following:
   - **(1)** The number of employees hired under the authority provided under this section within the year for which the briefing is provided.
   - **(2)** The positions and grades for which employees were hired.
   - **(3)** A justification for the Commandant’s determination that such positions involved a shortage of qualified candidates or a critical hiring need.
   - **(4)** The number of employees who were hired under the authority provided under this section who have separated from the Coast Guard.
   - **(5)** Steps the Coast Guard has taken to engage with the Office of Personnel Management under subpart B of part 337 of title 5, Code of Federal Regulations, for positions for which the Commandant determines a direct hire authority remains necessary.
-- **(d)** The authority provided under subsection (a) shall expire on September 30, 2030 .
-
-In General
-
-Limitation
-
-Briefing Requirement
-
-Sunset
+- **(d)** Sunset.— The authority provided under subsection (a) shall expire on September 30, 2030.
 
 ## Source Credit
 
 *(Added [Pub. L. 119–60, div. G, title LXXII, § 7228(a)](https://www.govinfo.gov/link/plaw/119/public/60), Dec. 18, 2025, [139 Stat. 1707](https://www.govinfo.gov/link/statute/139/1707).)*
+
+## Notes
+
+1 So in original.
+Editorial Notes
+References in Text The date of enactment of the Coast Guard Authorization Act of 2025, referred to in subsec. (c), is the date of enactment of div. G of Pub. L. 119–60, which was approved Dec. 18, 2025.

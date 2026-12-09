@@ -3,9 +3,9 @@ title: "Section 902 - Congressional Record: Indexes"
 usc_title: 44
 usc_section: "902"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 902"
-generated_at: "2026-11-23T21:26:18.383Z"
+generated_at: "2026-12-06T16:16:34.293Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ The Director of the Government Publishing Office shall prepare the semimonthly a
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1256](https://www.govinfo.gov/link/statute/82/1256); [Pub. L. 108–102, § 1(a)](https://www.govinfo.gov/link/plaw/108/public/102), Oct. 29, 2003, [117 Stat. 1198](https://www.govinfo.gov/link/statute/117/1198); [Pub. L. 113–235, div. H, title I, § 1301(c)(1)](https://www.govinfo.gov/link/plaw/113/public/235), Dec. 16, 2014, [128 Stat. 2537](https://www.govinfo.gov/link/statute/128/2537).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 182 (Jan. 12, 1895, ch. 23, § 14, 28 Stat. 603; June 20, 1936, ch. 630, title II, § 2, 49 Stat. 1546).
+Editorial Notes
+Amendments 2014—Pub. L. 113–235 substituted “Director of the Government Publishing Office” for “Public Printer”. 2003—Pub. L. 108–102 amended section catchline and text generally. Prior to amendment, text read as follows: “The Joint Committee on Printing shall designate to the Public Printer competent persons to prepare the semimonthly and the session index to the Congressional Record and shall fix the compensation to be paid by the Public Printer for that work, and direct the form and manner of its publication and distribution.”
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Pub. L. 108–102, § 2, Oct. 29, 2003, 117 Stat. 1198, provided that: “This Act [amending this section and enacting provisions set out as a note under this section] and the amendments made by this Act shall apply with respect to pay periods beginning on or after October 1, 2003 (or, if later, the first day of the first month which begins after the date of the enactment of this Act [Oct. 29, 2003]).”
+Transition Rule for Transferred Employees of Congressional Record Index Office Pub. L. 108–102, § 1(b), Oct. 29, 2003, 117 Stat. 1198, transferred employees of the Congressional Record Index Office to the Government Printing Office as of the effective date of Pub. L. 108–102 (see Effective Date of 2003 Amendment note above) and transferred and made available accrued annual and sick leave of such employees to the individuals as an employee of the Government Printing Office.

@@ -3,9 +3,9 @@ title: "Section 1509 - Obstruction of court orders"
 usc_title: 18
 usc_section: "1509"
 chapter: 73
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1509"
-generated_at: "2026-11-23T21:25:44.071Z"
+generated_at: "2026-12-06T16:16:04.794Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Whoever, by threats or force, willfully prevents, obstructs, impedes, or interfe
 ## Source Credit
 
 *(Added [Pub. L. 86–449, title I, § 101](https://www.govinfo.gov/link/plaw/86/public/449), May 6, 1960, [74 Stat. 86](https://www.govinfo.gov/link/statute/74/86); amended [Pub. L. 103–322, title XXXIII, § 330016(1)(H)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $1,000” in first par.

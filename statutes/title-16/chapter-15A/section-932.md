@@ -3,9 +3,9 @@ title: "Section 932 - Commissioners; appointment, number, and compensation; term
 usc_title: 16
 usc_section: "932"
 chapter: 15
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 932"
-generated_at: "2026-11-23T21:25:51.793Z"
+generated_at: "2026-12-06T16:16:07.402Z"
 status: "active"
 ---
 
@@ -21,9 +21,18 @@ status: "active"
   - **(3)** Individuals serving as such Commissioners shall not be considered to be Federal employees while performing such service, except for purposes of injury compensation or tort claims liability as provided in chapter 81 of title 5 and chapter 171 of title 28.
 - **(b)**
   - **(1)** Except as provided in paragraph (2), the term of office of Commissioners appointed under subsection (a)(1)(B) is 6 years.
-  - **(2)** Of the Commissioners first appointed under subsection (a)(1)(B) after November 14, 1986 , 1 shall be appointed for a term of 2 years, 1 shall be appointed for a term of 4 years, and 1 shall be appointed for a term of 6 years.
+  - **(2)** Of the Commissioners first appointed under subsection (a)(1)(B) after November 14, 1986, 1 shall be appointed for a term of 2 years, 1 shall be appointed for a term of 4 years, and 1 shall be appointed for a term of 6 years.
   - **(3)** Whenever a vacancy occurs among Commissioners appointed under subsection (a)(1)(B), the President shall appoint an individual to fill that vacancy for the remainder of the applicable term.
 
 ## Source Credit
 
 *(June 4, 1956, ch. 358, § 3, [70 Stat. 242](https://www.govinfo.gov/link/statute/70/242); [Pub. L. 99–659, title IV, § 405(a)](https://www.govinfo.gov/link/plaw/99/public/659), Nov. 14, 1986, [100 Stat. 3737](https://www.govinfo.gov/link/statute/100/3737); [Pub. L. 106–562, title III, § 301](https://www.govinfo.gov/link/plaw/106/public/562), Dec. 23, 2000, [114 Stat. 2806](https://www.govinfo.gov/link/statute/114/2806).)*
+
+## Notes
+
+1 So in original. Probably should be followed by “a”.
+Editorial Notes
+Amendments 2000—Subsec. (a)(3). Pub. L. 106–562 added par. (3). 1986—Pub. L. 99–659 amended section generally. Prior to amendment, section read as follows: “The United States shall be represented on the Commission by three Commissioners to be appointed by the President, to serve as such during his pleasure, and to receive no compensation for their services as such Commissioners. Of such Commissioners— “(a) one shall be an official of the United States Government; and “(b) two shall be persons residing in Great Lakes States, duly qualified by reason of knowledge of the fisheries of the Great Lakes, of whom one shall be an official of a Great Lakes State: Provided, however, That the Commissioners appointed under this subsection shall not be residents of the same State.”
+Statutory Notes and Related Subsidiaries
+Termination and Transitional Service of Incumbent Commissioners Pub. L. 99–659, title IV, § 405(b), Nov. 14, 1986, 100 Stat. 3738, provided that: “The term of office of each United States Commissioner on the Great Lakes Fishery Commission who is serving on the date of enactment of this Act [Nov. 14, 1986] is terminated (except the United States Government official appointed under section 3(a) of the Great Lakes Fishery Act of 1956 (16 U.S.C. 932(a), as in effect before the date of enactment). However, the individuals appointed to those terms shall continue to serve as Commissioners until the President makes appointments under section 3(b)(2) of the Act of 1956 (as added by subsection (a)), which appointments shall be made within 60 days after the date of enactment.”
+Alternate United States Commissioners Secretary of State authorized to designate Alternate United States Commissioners, see sections 2672a and 2672b of Title 22, Foreign Relations and Intercourse.

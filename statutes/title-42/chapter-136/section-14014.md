@@ -3,11 +3,16 @@ title: "Section 14014 - Omitted"
 usc_title: 42
 usc_section: "14014"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 14014"
-generated_at: "2026-11-23T21:26:33.629Z"
+generated_at: "2026-12-06T16:16:45.889Z"
 status: "omitted"
 ---
 
 # § 14014. Omitted
 
+
+## Notes
+
+Editorial Notes
+Codification Section, Pub. L. 103–322, title IV, § 40508, Sept. 13, 1994, 108 Stat. 1950, which related to a report on confidentiality of addresses for victims of domestic violence, was omitted as obsolete.

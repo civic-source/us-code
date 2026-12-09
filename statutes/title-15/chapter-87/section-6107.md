@@ -3,20 +3,20 @@ title: "Section 6107 - Enforcement of orders"
 usc_title: 15
 usc_section: "6107"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 6107"
-generated_at: "2026-11-23T21:25:40.018Z"
+generated_at: "2026-12-06T16:15:58.667Z"
 status: "active"
 ---
 
 # § 6107. Enforcement of orders
 
-- **(a)** Subject to subsections (b) and (c), the Federal Trade Commission may bring a criminal contempt action for violations of orders of the Commission obtained in cases brought under section 53(b) of this title .
-- **(b)** An action authorized by subsection (a) may be brought by the Federal Trade Commission only after, and pursuant to, the appointment by the Attorney General of an attorney employed by the Commission, as a special assistant United States Attorney.
-- **(c)**
-  - **(1)** A special assistant United States Attorney may be appointed under subsection (b) upon the request of the Federal Trade Commission or the court which has entered the order for which contempt is sought or upon the Attorney General’s own motion.
-  - **(2)** The Attorney General shall act upon any request made under paragraph (1) within 45 days of the receipt of the request.
-- **(d)** The authority of the Federal Trade Commission to bring a criminal contempt action under subsection (a) expires 2 years after the date of the first promulgation of rules under section 6102 of this title . The expiration of such authority shall have no effect on an action brought before the expiration date.
+- **(a)** General authority Subject to subsections (b) and (c), the Federal Trade Commission may bring a criminal contempt action for violations of orders of the Commission obtained in cases brought under section 53(b) of this title.
+- **(b)** Appointment An action authorized by subsection (a) may be brought by the Federal Trade Commission only after, and pursuant to, the appointment by the Attorney General of an attorney employed by the Commission, as a special assistant United States Attorney.
+- **(c)** Request for appointment
+  - **(1)** Appointment upon request or motion A special assistant United States Attorney may be appointed under subsection (b) upon the request of the Federal Trade Commission or the court which has entered the order for which contempt is sought or upon the Attorney General’s own motion.
+  - **(2)** Timing The Attorney General shall act upon any request made under paragraph (1) within 45 days of the receipt of the request.
+- **(d)** Termination of authority The authority of the Federal Trade Commission to bring a criminal contempt action under subsection (a) expires 2 years after the date of the first promulgation of rules under section 6102 of this title. The expiration of such authority shall have no effect on an action brought before the expiration date.
 
 ## Source Credit
 

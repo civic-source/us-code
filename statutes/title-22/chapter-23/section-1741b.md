@@ -3,16 +3,16 @@ title: "Section 1741b - Hostage Recovery Fusion Cell"
 usc_title: 22
 usc_section: "1741b"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 1741b"
-generated_at: "2026-11-23T21:25:58.413Z"
+generated_at: "2026-12-06T16:16:13.811Z"
 status: "active"
 ---
 
 # § 1741b. Hostage Recovery Fusion Cell
 
-- **(a)** The President shall establish an interagency Hostage Recovery Fusion Cell.
-- **(b)** The President shall direct the heads of each of the following executive departments, agencies, and offices to make available personnel to participate in the Hostage Recovery Fusion Cell:
+- **(a)** Establishment The President shall establish an interagency Hostage Recovery Fusion Cell.
+- **(b)** Participation The President shall direct the heads of each of the following executive departments, agencies, and offices to make available personnel to participate in the Hostage Recovery Fusion Cell:
   - **(1)** The Department of State.
   - **(2)** The Department of the Treasury.
   - **(3)** The Department of Defense.
@@ -21,13 +21,13 @@ status: "active"
   - **(6)** The Federal Bureau of Investigation.
   - **(7)** The Central Intelligence Agency.
   - **(8)** Other agencies as the President, from time to time, may designate.
-- **(c)** The Hostage Recovery Fusion Cell shall include—
+- **(c)** Personnel The Hostage Recovery Fusion Cell shall include—
   - **(1)** a Director, who shall be a full-time senior officer or employee of the United States Government;
   - **(2)** a Family Engagement Coordinator who shall—
     - **(A)** work to ensure that all interactions by executive branch officials with a hostage’s family occur in a coordinated fashion and that the family receives consistent and accurate information from the United States Government; and
     - **(B)** if directed, perform the same function as set out in subparagraph (A) with regard to the family of a United States national who is unlawfully or wrongfully detained abroad; and
   - **(3)** other officers and employees as deemed appropriate by the President.
-- **(d)** The Hostage Recovery Fusion Cell shall—
+- **(d)** Duties The Hostage Recovery Fusion Cell shall—
   - **(1)** coordinate efforts by participating agencies to ensure that all relevant information, expertise, and resources are brought to bear to secure the safe recovery of United States nationals held hostage abroad;
   - **(2)** if directed, coordinate the United States Government’s response to other hostage-takings occurring abroad in which the United States has a national interest;
   - **(3)** if directed, coordinate or assist the United States Government’s response to help secure the release of United States nationals unlawfully or wrongfully detained abroad; and
@@ -39,7 +39,7 @@ status: "active"
     - **(E)** coordinate efforts by participating agencies to provide appropriate support and assistance to hostages and their families in a coordinated and consistent manner and to provide families with timely information regarding significant events in their cases;
     - **(F)** make recommendations to agencies in order to reduce the likelihood of United States nationals’ being taken hostage abroad and enhance United States Government preparation to maximize the probability of a favorable outcome following a hostage-taking; and
     - **(G)** coordinate with agencies regarding congressional, media, and other public inquiries pertaining to hostage events.
-- **(e)** The Hostage Recovery Fusion Cell shall be located within the Federal Bureau of Investigation for administrative purposes.
+- **(e)** Administration The Hostage Recovery Fusion Cell shall be located within the Federal Bureau of Investigation for administrative purposes.
 
 ## Source Credit
 

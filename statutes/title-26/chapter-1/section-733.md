@@ -3,9 +3,9 @@ title: "Section 733 - Basis of distributee partner’s interest"
 usc_title: 26
 usc_section: "733"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 733"
-generated_at: "2026-11-23T21:26:06.376Z"
+generated_at: "2026-12-06T16:16:22.540Z"
 status: "active"
 ---
 
@@ -13,8 +13,8 @@ status: "active"
 
 In the case of a distribution by a partnership to a partner other than in liquidation of a partner’s interest, the adjusted basis to such partner of his interest in the partnership shall be reduced (but not below zero) by—
 
-  - **(1)** the amount of any money distributed to such partner, and
-  - **(2)** the amount of the basis to such partner of distributed property other than money, as determined under section 732.
+- **(1)** the amount of any money distributed to such partner, and
+- **(2)** the amount of the basis to such partner of distributed property other than money, as determined under section 732.
 
 ## Source Credit
 

@@ -3,9 +3,9 @@ title: "Section 1232 - Claim by a governmental unit based on the disposition of 
 usc_title: 11
 usc_section: "1232"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "11 U.S.C. § 1232"
-generated_at: "2026-11-23T21:25:34.970Z"
+generated_at: "2026-12-06T16:15:54.137Z"
 status: "active"
 ---
 
@@ -27,3 +27,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 115–72, div. B, § 1005(a)](https://www.govinfo.gov/link/plaw/115/public/72), Oct. 26, 2017, [131 Stat. 1232](https://www.govinfo.gov/link/statute/131/1232).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Section applicable to bankruptcy cases pending on Oct. 26, 2017, in which the plan under this chapter has not been confirmed on Oct. 26, 2017, and relating to which an order of discharge under section 1228 of this title has not been entered, and to bankruptcy cases that commence on or after Oct. 26, 2017, see section 1005(c) of Pub. L. 115–72, set out as an Effective Date of 2017 Amendment note under section 1222 of this title.

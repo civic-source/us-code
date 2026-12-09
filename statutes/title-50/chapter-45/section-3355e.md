@@ -3,9 +3,9 @@ title: "Section 3355e - Judicial review"
 usc_title: 50
 usc_section: "3355e"
 chapter: 45
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3355e"
-generated_at: "2026-11-23T21:26:39.044Z"
+generated_at: "2026-12-06T16:16:50.974Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ Nothing in this subchapter limits the protection afforded to any information und
 ## Source Credit
 
 *([Pub. L. 106–567, title VII, § 707](https://www.govinfo.gov/link/plaw/106/public/567), Dec. 27, 2000, [114 Stat. 2862](https://www.govinfo.gov/link/statute/114/2862).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly set out in a note under section 3161 of this title.

@@ -3,9 +3,9 @@ title: "Section 1 - Authorization of appropriations"
 usc_title: 29
 usc_section: "1"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 1"
-generated_at: "2026-11-23T21:26:02.164Z"
+generated_at: "2026-12-06T16:16:17.604Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ There are authorized to be appropriated such sums as may be necessary to enable 
 ## Source Credit
 
 *(June 6, 1933, ch. 49, § 14, as added [Pub. L. 97–300, title VI, § 601(h)](https://www.govinfo.gov/link/plaw/97/public/300), formerly title V, § 501(h), Oct. 13, 1982, [96 Stat. 1397](https://www.govinfo.gov/link/statute/96/1397); renumbered title VI, § 601(h), [Pub. L. 100–628, title VII, § 712(a)(1)](https://www.govinfo.gov/link/plaw/100/public/628), (2), Nov. 7, 1988, [102 Stat. 3248](https://www.govinfo.gov/link/statute/102/3248).)*
+
+## Notes
+
+1 So in original. Probably should be “reimbursable”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1983, but with Secretary authorized to use funds appropriated for fiscal 1983 to plan for orderly implementation of section, see section 181(i) of Pub. L. 97–300, which was formerly classified to section 1591(i) of this title.

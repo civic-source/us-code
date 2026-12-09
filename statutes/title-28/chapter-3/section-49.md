@@ -3,9 +3,9 @@ title: "Section 49 - Assignment of judges to division to appoint independent cou
 usc_title: 28
 usc_section: "49"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 49"
-generated_at: "2026-11-23T21:26:01.006Z"
+generated_at: "2026-12-06T16:16:16.688Z"
 status: "active"
 ---
 
@@ -21,3 +21,12 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 95–521, title VI, § 602(a)](https://www.govinfo.gov/link/plaw/95/public/521), Oct. 26, 1978, [92 Stat. 1873](https://www.govinfo.gov/link/statute/92/1873); amended [Pub. L. 97–409, § 2(b)(1)](https://www.govinfo.gov/link/plaw/97/public/409), Jan. 3, 1983, [96 Stat. 2039](https://www.govinfo.gov/link/statute/96/2039); [Pub. L. 99–554, title I, § 144(g)(3)](https://www.govinfo.gov/link/plaw/99/public/554), Oct. 27, 1986, [100 Stat. 3097](https://www.govinfo.gov/link/statute/100/3097); [Pub. L. 100–191](https://www.govinfo.gov/link/plaw/100/public/191), §§ 4, 5(a), Dec. 15, 1987, [101 Stat. 1307](https://www.govinfo.gov/link/statute/101/1307).)*
+
+## Notes
+
+Editorial Notes
+References in Text The date of enactment of this section, referred to in subsec. (a), is Oct. 26, 1978.
+Amendments 1987—Subsec. (a). Pub. L. 100–191, § 4, inserted at end: “The Clerk of the United States Court of Appeals for the District of Columbia Circuit shall serve as the clerk of such division of the court and shall provide such services as are needed by such division of the court.” Subsec. (f). Pub. L. 100–191, § 5(a), substituted “involving an independent counsel” for “involving a independent counsel”. 1986—Subsec. (f). Pub. L. 99–554 substituted “chapter 40” for “chapter 39” in two places. 1983—Pub. L. 97–409, § 2(b)(1)(B), substituted “independent counsels” for “special prosecutors” in section catchline. Subsec. (a). Pub. L. 97–409, § 2(b)(1)(B), substituted “independent counsels” for “special prosecutors”. Subsec. (f). Pub. L. 97–409, § 2(b)(1)(A), (C), substituted “independent counsel” for “special prosecutor” wherever appearing and “independent counsel’s” for “special prosecutor’s”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1986 Amendment Amendment by Pub. L. 99–554 effective 30 days after Oct. 27, 1986, see section 302(a) of Pub. L. 99–554, set out as a note under section 581 of this title.
+Effective Date Section effective Oct. 26, 1978, see section 604 of Pub. L. 95–521, set out as a note under section 591 of this title.

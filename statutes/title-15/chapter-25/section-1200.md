@@ -3,19 +3,24 @@ title: "Section 1200 - Persons excluded from operation of chapter"
 usc_title: 15
 usc_section: "1200"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1200"
-generated_at: "2026-11-23T21:25:39.801Z"
+generated_at: "2026-12-06T16:15:58.397Z"
 status: "active"
 ---
 
 # § 1200. Persons excluded from operation of chapter
 
-- **(a)** to any common carrier, contract carrier, or freight forwarder in transporting a product, fabric, or related material shipped or delivered for shipment into commerce in the ordinary course of its business;
-- **(b)** to any converter, processor, or finisher in performing a contract or commission service for the account of a person subject to the provisions of this chapter: Provided , That said converter, processor, or finisher does not cause any product, fabric, or related material to become subject to this chapter contrary to the terms of the contract or commission service; or
-- **(c)** to any product, fabric, or related material shipped or delivered for shipment into commerce for the purpose of finishing or processing such product, fabric, or related material so that it conforms with applicable flammability standards issued or amended under the provisions of section 1193 of this title .
+The provisions of this chapter shall not apply (a) to any common carrier, contract carrier, or freight forwarder in transporting a product, fabric, or related material shipped or delivered for shipment into commerce in the ordinary course of its business; (b) to any converter, processor, or finisher in performing a contract or commission service for the account of a person subject to the provisions of this chapter: Provided, That said converter, processor, or finisher does not cause any product, fabric, or related material to become subject to this chapter contrary to the terms of the contract or commission service; or (c) to any product, fabric, or related material shipped or delivered for shipment into commerce for the purpose of finishing or processing such product, fabric, or related material so that it conforms with applicable flammability standards issued or amended under the provisions of section 1193 of this title.
 
 
 ## Source Credit
 
 *(June 30, 1953, ch. 164, § 11, [67 Stat. 115](https://www.govinfo.gov/link/statute/67/115); [Pub. L. 90–189, § 8](https://www.govinfo.gov/link/plaw/90/public/189), Dec. 14, 1967, [81 Stat. 573](https://www.govinfo.gov/link/statute/81/573).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1967—Pub. L. 90–189 substituted “in transporting a product, fabric, or related material” for “with respect to an article of wearing apparel or fabric”, “product, fabric, or related material” for “article of wearing apparel or fabric” in two places, and “such product, fabric, or related material so that it conforms with applicable flammability standards issued or amended under the provisions of section 1193 of this title” for “to render such article or fabric not so highly flammable, under the provisions of section 1193 of this title, as to be dangerous when worn by individuals”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Functions of Secretary of Health, Education, and Welfare, Secretary of Commerce, and Federal Trade Commission under this chapter transferred to Consumer Product Safety Commission, along with functions of Federal Trade Commission under Federal Trade Commission Act, to extent such functions relate to administration and enforcement of this chapter, see section 2079 of this title.

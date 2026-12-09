@@ -3,16 +3,16 @@ title: "Section 2351b - Federal breakwaters and jetties"
 usc_title: 33
 usc_section: "2351b"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 2351b"
-generated_at: "2026-11-23T21:26:11.456Z"
+generated_at: "2026-12-06T16:16:27.568Z"
 status: "active"
 ---
 
 # § 2351b. Federal breakwaters and jetties
 
-- **(a)** In carrying out repair or maintenance activity of a Federal jetty, pile dike, or breakwater associated with an authorized navigation project, the Secretary shall, notwithstanding the authorized dimensions of the jetty, pile dike, or breakwater, ensure that such repair or maintenance activity is sufficient to meet the authorized purpose of such project, including ensuring that any harbor or inland harbor associated with the project is protected from projected changes in wave action or height (including changes that result from relative sea level change over the useful life of the project).
-- **(b)** The Secretary may not classify any repair or maintenance activity of a Federal jetty, pile dike, or breakwater carried out under subsection (a) as major rehabilitation of such jetty, pile dike, or breakwater—
+- **(a)** In general In carrying out repair or maintenance activity of a Federal jetty, pile dike, or breakwater associated with an authorized navigation project, the Secretary shall, notwithstanding the authorized dimensions of the jetty, pile dike, or breakwater, ensure that such repair or maintenance activity is sufficient to meet the authorized purpose of such project, including ensuring that any harbor or inland harbor associated with the project is protected from projected changes in wave action or height (including changes that result from relative sea level change over the useful life of the project).
+- **(b)** Classification of activity The Secretary may not classify any repair or maintenance activity of a Federal jetty, pile dike, or breakwater carried out under subsection (a) as major rehabilitation of such jetty, pile dike, or breakwater—
   - **(1)** if the Secretary determines that—
     - **(A)** projected changes in wave action or height, including changes that result from relative sea level change, will diminish the functionality of the jetty, pile dike, or breakwater to meet the authorized purpose of the project; and
     - **(B)** such repair or maintenance activity is necessary to restore such functionality; or
@@ -23,3 +23,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 117–263, div. H, title LXXXI, § 8101](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 3695](https://www.govinfo.gov/link/statute/136/3695); [Pub. L. 118–272, div. A, title I, § 1136](https://www.govinfo.gov/link/plaw/118/public/272), Jan. 4, 2025, [138 Stat. 3025](https://www.govinfo.gov/link/statute/138/3025).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Water Resources Development Act of 2022, and also as part of the James M. Inhofe National Defense Authorization Act for Fiscal Year 2023, and not as part of the Water Resources Development Act of 1986 which comprises this chapter.
+Amendments 2025—Subsec. (a). Pub. L. 118–272, § 1136(1), inserted “, pile dike,” after “jetty” in two places. Subsec. (b). Pub. L. 118–272, § 1136(1), inserted “, pile dike,” after “jetty” wherever appearing. Subsec. (b)(2). Pub. L. 118–272 substituted “if the Secretary” for “if—” and “(A) the Secretary”, “breakwater and—” for “breakwater; and”, redesignated former subpar. (B) as (A), and added subpar. (B).
+Statutory Notes and Related Subsidiaries
+“Secretary” Defined Secretary means the Secretary of the Army, see section 8002 of Pub. L. 117–263, set out as a note under section 2201 of this title.

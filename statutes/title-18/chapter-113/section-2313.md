@@ -3,9 +3,9 @@ title: "Section 2313 - Sale or receipt of stolen vehicles"
 usc_title: 18
 usc_section: "2313"
 chapter: 113
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 2313"
-generated_at: "2026-11-23T21:25:44.136Z"
+generated_at: "2026-12-06T16:16:04.861Z"
 status: "active"
 ---
 
@@ -16,4 +16,10 @@ status: "active"
 
 ## Source Credit
 
-*(June 25, 1948, ch. 645, [62 Stat. 806](https://www.govinfo.gov/link/statute/62/806); [Pub. L. 98–547, title II, § 203](https://www.govinfo.gov/link/plaw/98/public/547), Oct. 25, 1984, [98 Stat. 2770](https://www.govinfo.gov/link/statute/98/2770); [Pub. L. 101–647, title XII, § 1205](https://www.govinfo.gov/link/plaw/101/public/647) (l), Nov. 29, 1990, [104 Stat. 4831](https://www.govinfo.gov/link/statute/104/4831); [Pub. L. 102–519, title I, § 103](https://www.govinfo.gov/link/plaw/102/public/519), Oct. 25, 1992, [106 Stat. 3385](https://www.govinfo.gov/link/statute/106/3385); [Pub. L. 109–177, title III, § 307(b)(2)(B)](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 240](https://www.govinfo.gov/link/statute/120/240).)*
+*(June 25, 1948, ch. 645, [62 Stat. 806](https://www.govinfo.gov/link/statute/62/806); [Pub. L. 98–547, title II, § 203](https://www.govinfo.gov/link/plaw/98/public/547), Oct. 25, 1984, [98 Stat. 2770](https://www.govinfo.gov/link/statute/98/2770); [Pub. L. 101–647, title XII, § 1205](https://www.govinfo.gov/link/plaw/101/public/647)(l), Nov. 29, 1990, [104 Stat. 4831](https://www.govinfo.gov/link/statute/104/4831); [Pub. L. 102–519, title I, § 103](https://www.govinfo.gov/link/plaw/102/public/519), Oct. 25, 1992, [106 Stat. 3385](https://www.govinfo.gov/link/statute/106/3385); [Pub. L. 109–177, title III, § 307(b)(2)(B)](https://www.govinfo.gov/link/plaw/109/public/177), Mar. 9, 2006, [120 Stat. 240](https://www.govinfo.gov/link/statute/120/240).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 408 (Oct. 29, 1919, ch. 89, § 4, 41 Stat. 325; Sept. 24, 1945, ch. 383, §§ 2, 3, 59 Stat. 536). Section constitutes the fourth sentence of said section 408 of title 18, U.S.C., 1940 ed. Definitions of “aircraft,” “motor vehicle,” and “interstate or foreign commerce,” which constituted the second sentence of said section 408, are incorporated in sections 10 and 2311 of this title. The third sentence of said section 408, relating to transporting stolen aircraft or motor vehicles, is incorporated in section 2312 of this title. The first sentence of said section 408, providing the short title, and the fifth sentence thereof, relating to venue, were omitted. (See reviser’s note under section 2312 of this title.) Minor changes were made in phraseology.
+Editorial Notes
+Amendments 2006—Subsec. (a). Pub. L. 109–177 substituted “motor vehicle, vessel, or aircraft” for “motor vehicle or aircraft”. 1992—Subsec. (a). Pub. L. 102–519 substituted “fined under this title or imprisoned not more than 10 years” for “fined not more than $5,000 or imprisoned not more than five years”. 1990—Pub. L. 101–647 designated existing provisions as subsec. (a) and added subsec. (b). 1984—Pub. L. 98–547 inserted “possesses,” after “receives,” and substituted “which has crossed a State or United States boundary after being stolen,” for “moving as, or which is a part of, or which constitutes interstate or foreign commerce,”.

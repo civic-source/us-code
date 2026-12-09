@@ -3,9 +3,9 @@ title: "Section 1202 - Statement of purpose"
 usc_title: 30
 usc_section: "1202"
 chapter: 25
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "30 U.S.C. § 1202"
-generated_at: "2026-11-23T21:26:00.415Z"
+generated_at: "2026-12-06T16:16:16.126Z"
 status: "active"
 ---
 
@@ -20,7 +20,7 @@ It is the purpose of this chapter to—
 - **(e)** assure that adequate procedures are undertaken to reclaim surface areas as contemporaneously as possible with the surface coal mining operations;
 - **(f)** assure that the coal supply essential to the Nation’s energy requirements, and to its economic and social well-being is provided and strike a balance between protection of the environment and agricultural productivity and the Nation’s need for coal as an essential source of energy;
 - **(g)** assist the States in developing and implementing a program to achieve the purposes of this chapter;
-- **(h)** promote the reclamation of mined areas left without adequate reclamation prior to August 3, 1977 , and which continue, in their unreclaimed condition, to substantially degrade the quality of the environment, prevent or damage the beneficial use of land or water resources, or endanger the health or safety of the public;
+- **(h)** promote the reclamation of mined areas left without adequate reclamation prior to August 3, 1977, and which continue, in their unreclaimed condition, to substantially degrade the quality of the environment, prevent or damage the beneficial use of land or water resources, or endanger the health or safety of the public;
 - **(i)** assure that appropriate procedures are provided for the public participation in the development, revision, and enforcement of regulations, standards, reclamation plans, or programs established by the Secretary or any State under this chapter;
 - **(j)** provide a means for development of the data and analyses necessary to establish effective and reasonable regulation of surface mining operations for other minerals;
 - **(k)** encourage the full utilization of coal resources through the development and application of underground extraction technologies;

@@ -3,9 +3,9 @@ title: "Section 2604 - Allocation, transfer and availability of funds; separate 
 usc_title: 22
 usc_section: "2604"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 2604"
-generated_at: "2026-11-23T21:25:58.513Z"
+generated_at: "2026-12-06T16:16:14.034Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The President may allocate or transfer to any agency of the United States Govern
 ## Source Credit
 
 *([Pub. L. 87–510, § 4(b)](https://www.govinfo.gov/link/plaw/87/public/510), June 28, 1962, [76 Stat. 123](https://www.govinfo.gov/link/statute/76/123).)*
+
+## Notes
+
+Editorial Notes
+References in Text This chapter, referred to in text, was in the original “this Act”, meaning Pub. L. 87–510, June 28, 1962, 76 Stat. 121, known as the Migration and Refugee Assistance Act of 1962, which enacted this chapter, amended section 1104 of Title 8, Aliens and Nationality, repealed sections 1925(a), (c), (d), and 1951(c) of this title, enacted a provision set out as a note under section 2601 of this title, and amended a provision set out as a note under section 1182 of title 8. For complete classification of this Act to the Code, see Short Title note set out under section 2601 of this title and Tables.

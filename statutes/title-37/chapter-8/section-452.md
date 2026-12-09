@@ -3,16 +3,16 @@ title: "Section 452 - Allowable travel and transportation: general authorities"
 usc_title: 37
 usc_section: "452"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "37 U.S.C. § 452"
-generated_at: "2026-11-23T21:26:14.243Z"
+generated_at: "2026-12-06T16:16:29.349Z"
 status: "active"
 ---
 
 # § 452. Allowable travel and transportation: general authorities
 
-- **(a)** Except as otherwise prohibited by law, a member of the uniformed services or other authorized traveler may be provided transportation-, lodging-, or meals-in-kind, or actual and necessary expenses of travel and transportation, for, or in connection with, official travel under circumstances as specified in regulations prescribed under section 464 of this title .
-- **(b)** The authority under subsection (a) includes travel under or in connection with, but not limited to, the following circumstances, to the extent specified in regulations prescribed under section 464 of this title :
+- **(a)** In General.— Except as otherwise prohibited by law, a member of the uniformed services or other authorized traveler may be provided transportation-, lodging-, or meals-in-kind, or actual and necessary expenses of travel and transportation, for, or in connection with, official travel under circumstances as specified in regulations prescribed under section 464 of this title.
+- **(b)** Specific Circumstances.— The authority under subsection (a) includes travel under or in connection with, but not limited to, the following circumstances, to the extent specified in regulations prescribed under section 464 of this title:
   - **(1)** Temporary duty that requires travel between a permanent duty assignment location and another authorized temporary duty location, and travel in or around the temporary duty location.
   - **(2)** Permanent change of station that requires travel between an old and new temporary or permanent duty assignment location or other authorized location.
   - **(3)** Temporary duty or assignment relocation related to consecutive overseas tours or in-place-consecutive overseas tours.
@@ -29,33 +29,33 @@ status: "active"
   - **(14)** Presence of non-medical attendants for very seriously or seriously wounded, ill, or injured members.
   - **(15)** Attendance at Yellow Ribbon Reintegration Program events.
   - **(16)** Missing status, as determined by the Secretary concerned under chapter 10 of this title.
-  - **(17)** Attendance at or participation in international sports competitions described under section 717 of title 10 .
+  - **(17)** Attendance at or participation in international sports competitions described under section 717 of title 10.
   - **(18)** Travel by a dependent child to the United States to obtain formal secondary, undergraduate, graduate, or vocational education, if the permanent duty assignment location of the member of the uniformed services is outside the continental United States (other than in Alaska or Hawaii).
   - **(19)** Travel by a dependent child within the United States to obtain formal secondary, undergraduate, graduate, or vocational education, if the permanent duty assignment location of the member of the uniformed services is in Alaska or Hawaii and the school is located in a State outside of the permanent duty assignment location.
   - **(20)** Subject to subsection (i), travel by a dependent to a location where a member of the uniformed services is on permanent duty aboard a ship that is overhauling, inactivating, or under construction.
   - **(21)** Presence of family members at the funeral and memorial services of members.
   - **(22)** Permanent change of assignment to or from a naval vessel undergoing nuclear refueling or defueling and any concurrent complex overhaul, even if such assignment is within the same area as the current assignment of the member.
   - **(23)** Current assignment to a naval vessel entering or exiting nuclear refueling or defueling and any concurrent complex overhaul.
-- **(c)** Travel and transportation allowances which may be provided under subsection (a) include the following:
+- **(c)** Matters Included.— Travel and transportation allowances which may be provided under subsection (a) include the following:
   - **(1)** Allowances for transportation (including fares and tolls, without regard to distance travelled), lodging, and meals.
   - **(2)** Dislocation or relocation allowances paid in connection with a change in a member’s temporary or permanent duty assignment location.
   - **(3)** A partial dislocation allowance paid to a member ordered to occupy or vacate housing provided by the United States.
   - **(4)** Passport and visa fees required for foreign travel.
   - **(5)** Other related miscellaneous expenses.
-- **(d)** Any authorized travel and transportation may be provided—
+- **(d)** Mode of Providing Travel and Transportation Allowances.— Any authorized travel and transportation may be provided—
   - **(1)** as an actual expense;
   - **(2)** as an authorized allowance;
   - **(3)** in-kind; or
   - **(4)** using a combination of the authorities under paragraphs (1), (2), and (3).
-- **(e)** An authorized traveler whose travel and transportation order or authorization is canceled, revoked, or modified may be allowed actual and necessary expenses or travel and transportation allowances in connection with travel performed pursuant to such order or authorization.
-- **(f)** An authorized traveler may be allowed advance payments for authorized travel and transportation allowances.
-- **(g)** Any unauthorized travel or transportation expense is not the responsibility of the United States.
-- **(h)** The administering Secretary may not provide payment under this section for an expense for which payment may be provided from any other appropriate Government or non-Government entity.
-- **(i)** The authority under subsection (a) for travel in connection with circumstances described in subsection (b)(20) shall be subject to the following terms and conditions:
+- **(e)** Travel and Transportation Allowances When Travel Orders Are Modified, etc.— An authorized traveler whose travel and transportation order or authorization is canceled, revoked, or modified may be allowed actual and necessary expenses or travel and transportation allowances in connection with travel performed pursuant to such order or authorization.
+- **(f)** Advance Payments.— An authorized traveler may be allowed advance payments for authorized travel and transportation allowances.
+- **(g)** Responsibility for Unauthorized Expenses.— Any unauthorized travel or transportation expense is not the responsibility of the United States.
+- **(h)** Relationship to Other Authorities.— The administering Secretary may not provide payment under this section for an expense for which payment may be provided from any other appropriate Government or non-Government entity.
+- **(i)** Dependent Transportation Incident to Ship Construction, Inactivation, and Overhauling.— The authority under subsection (a) for travel in connection with circumstances described in subsection (b)(20) shall be subject to the following terms and conditions:
   - **(1)** The member of the uniformed services must be permanently assigned to the ship for 31 or more consecutive days to be eligible for allowances, and the transportation allowances accrue on the 31st day and every 60 days thereafter.
   - **(2)** Transportation in kind, reimbursement for personally procured transportation, or a monetary allowance for mileage in place of the cost of transportation may be provided, in lieu of the member’s entitlement to transportation, for the member’s dependents from the location that was the home port of the ship before commencement of overhaul or inactivation to the port of overhaul or inactivation.
   - **(3)** The total reimbursement for transportation for the member’s dependents may not exceed the cost of one Government-procured commercial round-trip travel.
-- **(j)**
+- **(j)** Travel for Inactive-duty Training and Muster Duty.—
   - **(1)** If a member of the uniformed services travels more than 50 miles from the member’s permanent residence (as established under paragraph (2)) for training described in paragraph (9) of subsection (b) or duty described in paragraph (10) of that subsection, the member shall be provided, in the form of actual expenses, in-kind, or a combination thereof—
     - **(A)** actual and necessary expenses of travel and transportation for, or in connection with, such travel; and
     - **(B)** meals, incidentals, and expenses related to such travel, to the same extent specified in regulations prescribed under section 464 of this title for a member on official travel.
@@ -64,26 +64,14 @@ status: "active"
     - **(B)** may not be re-established until after the member receives subsequent orders for a permanent change of assignment.
   - **(3)** In the case of a member whose permanent residence changes after the date described in subparagraph (A) of paragraph (2) and before the member receives orders described in subparagraph (B) of such paragraph, the Secretary concerned may provide the member expenses described in paragraph (1) or such other reimbursement as the Secretary determines appropriate if the member travels more than 50 miles from the new permanent residence of the member for training described in paragraph (9) of subsection (b) or duty described in paragraph (10) of such subsection.
 
-In General
-
-Specific Circumstances
-
-Matters Included
-
-Mode of Providing Travel and Transportation Allowances
-
-Travel and Transportation Allowances When Travel Orders Are Modified, etc
-
-Advance Payments
-
-Responsibility for Unauthorized Expenses
-
-Relationship to Other Authorities
-
-Dependent Transportation Incident to Ship Construction, Inactivation, and Overhauling
-
-Travel for Inactive-duty Training and Muster Duty
-
 ## Source Credit
 
 *(Added [Pub. L. 112–81, div. A, title VI, § 631(b)](https://www.govinfo.gov/link/plaw/112/public/81), Dec. 31, 2011, [125 Stat. 1455](https://www.govinfo.gov/link/statute/125/1455); amended [Pub. L. 116–92, div. A, title VI, § 607(b)](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1425](https://www.govinfo.gov/link/statute/133/1425); [Pub. L. 116–283, div. A, title VI, § 605](https://www.govinfo.gov/link/plaw/116/public/283), title XII, § 1299N, Jan. 1, 2021, [134 Stat. 3672](https://www.govinfo.gov/link/statute/134/3672), 4016; [Pub. L. 117–81, div. A, title VI](https://www.govinfo.gov/link/plaw/117/public/81), §§ 603(c)(1), (d)(1), 623, Dec. 27, 2021, [135 Stat. 1766](https://www.govinfo.gov/link/statute/135/1766), 1767, 1772; [Pub. L. 117–263, div. A, title VI, § 621](https://www.govinfo.gov/link/plaw/117/public/263), Dec. 23, 2022, [136 Stat. 2625](https://www.govinfo.gov/link/statute/136/2625); [Pub. L. 118–159, div. A, title VI, § 623(a)](https://www.govinfo.gov/link/plaw/118/public/159), Dec. 23, 2024, [138 Stat. 1933](https://www.govinfo.gov/link/statute/138/1933).)*
+
+## Notes
+
+Applicability of Amendment Amendment of section by Pub. L. 118–159 applicable to travel on or after Jan. 1, 2027. See 2024 Amendment note below.
+Editorial Notes
+Amendments 2024—Subsec. (j). Pub. L. 118–159 added subsec. (j). 2022—Subsec. (b)(18), (21). Pub. L. 117–263, § 621(1), redesignated par. (18), relating to presence of family members at the funeral and memorial services of members, as (21). Subsec. (b)(22), (23). Pub. L. 117–263, § 621(2), added pars. (22) and (23). 2021—Subsec. (b)(18). Pub. L. 117–81, § 623, added par. (18) relating to presence of family members at the funeral and memorial services of members at end of subsec. (b). Pub. L. 117–81, § 603(c)(1), added par. (18) relating to travel by a dependent child to the United States to obtain formal secondary, undergraduate, graduate, or vocational education. Subsec. (b)(19). Pub. L. 117–81, § 603(c)(1), added par. (19). Subsec. (b)(20). Pub. L. 117–81, § 603(d)(1)(A), added par. (20). Subsec. (c)(1). Pub. L. 116–283, § 605, inserted “(including fares and tolls, without regard to distance travelled)” after “transportation”. Subsec. (c)(4), (5). Pub. L. 116–283, § 1299N, added par. (4) and redesignated former par. (4) as (5). Subsec. (i). Pub. L. 117–81, § 603(d)(1)(B), added subsec. (i). 2019—Subsec. (c)(3), (4). Pub. L. 116–92 added par. (3) and redesignated former par. (3) as (4).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2024 Amendment Pub. L. 118–159, div. A, title VI, § 623(b), Dec. 23, 2024, 138 Stat. 1934, provided that: “The amendment made by subsection (a) [amending this section] shall apply to travel on or after January 1, 2027.”

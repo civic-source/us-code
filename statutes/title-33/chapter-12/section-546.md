@@ -3,9 +3,9 @@ title: "Section 546 - Investigation of stream flow and watersheds; surveys in co
 usc_title: 33
 usc_section: "546"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 546"
-generated_at: "2026-11-23T21:26:11.314Z"
+generated_at: "2026-12-06T16:16:27.315Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ The surveys of navigable streams shall include such stream-flow measurements and
 ## Source Credit
 
 *(June 25, 1910, ch. 382, § 3, [36 Stat. 669](https://www.govinfo.gov/link/statute/36/669).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is from section 3 of act June 25, 1910, popularly known as the “Rivers and Harbors Appropriation Act of 1910”. Other provisions of such section were omitted, as superseded by section 545 of this title.
+Prior Provisions General provisions regulating the construction of dams were made by the Dam Act of June 21, 1906, ch. 3508, 34 Stat. 386, as amended by act June 23, 1910, ch. 360, 36 Stat. 593, apparently omitted from the Code as superseded.

@@ -3,9 +3,9 @@ title: "Section 285m - Withdrawal rights covering United States Special Resource
 usc_title: 22
 usc_section: "285m"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 285m"
-generated_at: "2026-11-23T21:25:58.358Z"
+generated_at: "2026-12-06T16:16:13.703Z"
 status: "active"
 ---
 

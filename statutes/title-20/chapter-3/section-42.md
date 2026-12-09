@@ -3,9 +3,9 @@ title: "Section 42 - Board of Regents; members"
 usc_title: 20
 usc_section: "42"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 42"
-generated_at: "2026-11-23T21:25:46.912Z"
+generated_at: "2026-12-06T16:16:03.335Z"
 status: "active"
 ---
 
@@ -18,4 +18,10 @@ status: "active"
 
 ## Source Credit
 
-*(R.S. § 5580; Mar. 12, 1894, ch. 36, [28 Stat. 41](https://www.govinfo.gov/link/statute/28/41); [Pub. L. 91–551, § 1(a)](https://www.govinfo.gov/link/plaw/91/public/551), Dec. 15, 1970, [84 Stat. 1439](https://www.govinfo.gov/link/statute/84/1439); [Pub. L. 105–277, div. A, § 101(e) [title III, § 355]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–303.)*
+*(R.S. § 5580; Mar. 12, 1894, ch. 36, [28 Stat. 41](https://www.govinfo.gov/link/statute/28/41); [Pub. L. 91–551, § 1(a)](https://www.govinfo.gov/link/plaw/91/public/551), Dec. 15, 1970, [84 Stat. 1439](https://www.govinfo.gov/link/statute/84/1439); [Pub. L. 105–277, div. A, § 101(e) \[title III, § 355\]](https://www.govinfo.gov/link/plaw/105/public/277), Oct. 21, 1998, [112 Stat. 2681–231](https://www.govinfo.gov/link/statute/112/2681), 2681–303.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 5580 derived from acts Aug. 10, 1846, ch. 178, § 3, 9 Stat. 103; Jan. 10, 1865, ch. 11, 13 Stat. 420; Mar. 20, 1871, ch. 1, 17 Stat. 1.
+Amendments 1998—Pub. L. 105–277 designated existing provisions as subsec. (a) and added subsec. (b). 1970—Pub. L. 91–551 authorized three additional persons on the Board of Regents. 1894—Act Mar. 12, 1894, struck out “the governor of the District of Columbia” after “the Chief Justice of the United States,”.

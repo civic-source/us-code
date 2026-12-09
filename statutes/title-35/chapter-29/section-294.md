@@ -3,9 +3,9 @@ title: "Section 294 - Voluntary arbitration"
 usc_title: 35
 usc_section: "294"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "35 U.S.C. § 294"
-generated_at: "2026-11-23T21:26:08.626Z"
+generated_at: "2026-12-06T16:16:24.960Z"
 status: "active"
 ---
 
@@ -19,4 +19,13 @@ status: "active"
 
 ## Source Credit
 
-*(Added [Pub. L. 97–247, § 17(b)(1)](https://www.govinfo.gov/link/plaw/97/public/247), Aug. 27, 1982, [96 Stat. 322](https://www.govinfo.gov/link/statute/96/322); amended [Pub. L. 106–113, div. B, § 1000(a)(9) [title IV, § 4732(a)(10)(A)]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(a)(19)](https://www.govinfo.gov/link/plaw/107/public/273), (b)(1)(B), Nov. 2, 2002, [116 Stat. 1905](https://www.govinfo.gov/link/statute/116/1905), 1906; [Pub. L. 112–29, § 20(j)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 335](https://www.govinfo.gov/link/statute/125/335).)*
+*(Added [Pub. L. 97–247, § 17(b)(1)](https://www.govinfo.gov/link/plaw/97/public/247), Aug. 27, 1982, [96 Stat. 322](https://www.govinfo.gov/link/statute/96/322); amended [Pub. L. 106–113, div. B, § 1000(a)(9) \[title IV, § 4732(a)(10)(A)\]](https://www.govinfo.gov/link/plaw/106/public/113), Nov. 29, 1999, [113 Stat. 1536](https://www.govinfo.gov/link/statute/113/1536), 1501A–582; [Pub. L. 107–273, div. C, title III, § 13206(a)(19)](https://www.govinfo.gov/link/plaw/107/public/273), (b)(1)(B), Nov. 2, 2002, [116 Stat. 1905](https://www.govinfo.gov/link/statute/116/1905), 1906; [Pub. L. 112–29, § 20(j)](https://www.govinfo.gov/link/plaw/112/public/29), Sept. 16, 2011, [125 Stat. 335](https://www.govinfo.gov/link/statute/125/335).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2011—Subsec. (b). Pub. L. 112–29 struck out “of this title” after “282”. 2002—Subsec. (b). Pub. L. 107–273, § 13206(a)(19)(A), struck out “United States Code,” after “title 9,”. Subsec. (c). Pub. L. 107–273, § 13206(a)(19)(B), substituted “rendered by a court of” for “rendered by a court to”. Subsecs. (d), (e). Pub. L. 107–273, § 13206(b)(1)(B), made technical correction to directory language of Pub. L. 106–113. See 1999 Amendment note below. 1999—Subsecs. (d), (e). Pub. L. 106–113, as amended by Pub. L. 107–273, § 13206(b)(1)(B), substituted “Director” for “Commissioner” wherever appearing.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2011 Amendment Amendment by Pub. L. 112–29 effective upon the expiration of the 1-year period beginning on Sept. 16, 2011, and applicable to proceedings commenced on or after that effective date, see section 20(l) of Pub. L. 112–29, set out as a note under section 2 of this title.
+Effective Date of 1999 Amendment Amendment by Pub. L. 106–113 effective 4 months after Nov. 29, 1999, see section 1000(a)(9) [title IV, § 4731] of Pub. L. 106–113, set out as a note under section 1 of this title.
+Effective Date Pub. L. 97–247, § 17(c), Aug. 27, 1982, 96 Stat. 323, provided that: “Sections 5, 6, 8 through 12, and 17(b) of this Act [enacting this section and amending sections 21, 111, 116, and 256 of this title and sections 1058, 1063, 1064, 1065, and 1066 of Title 15, Commerce and Trade] shall take effect six months after enactment [Aug. 27, 1982].”

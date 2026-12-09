@@ -3,9 +3,9 @@ title: "Section 505 - Access to internal-revenue records"
 usc_title: 7
 usc_section: "505"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 505"
-generated_at: "2026-11-23T21:25:27.969Z"
+generated_at: "2026-12-06T16:15:45.964Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of Agriculture shall have access to the tobacco records of the Com
 ## Source Credit
 
 *(Jan. 14, 1929, ch. 69, § 5, [45 Stat. 1080](https://www.govinfo.gov/link/statute/45/1080); Aug. 27, 1935, ch. 749, § 3, [49 Stat. 894](https://www.govinfo.gov/link/statute/49/894).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1935—Act Aug. 27, 1935, reenacted section without change.
+Executive Documents
+Abolition of Offices and Transfer of Functions Offices of Internal Revenue Collector and Deputy Collector abolished by 1952 Reorg. Plan No. 1, § 1, eff. Mar. 14, 1952, 17 F.R. 2243, 66 Stat. 823, set out in the Appendix to Title 5, Government Organization and Employees, and by section 2 thereof a new office of district commissioner of internal revenue was established. Section 4 of the Plan transferred all functions, that had been vested by statute in any officer or employee of Bureau of Internal Revenue since effective date of 1950 Reorg. Plan No. 26, §§ 1, 2, 15 F.R. 4935, 64 Stat. 1280, 1281, to Secretary of the Treasury. Functions of all officers of Department of the Treasury, and functions of all agencies and employees of Department, transferred, with certain exceptions, to Secretary of the Treasury, with power vested in him to authorize their performance or performance of any of his functions, by any of those officers, agencies, and employees, by 1950 Reorg. Plan No. 26, §§ 1, 2, eff. July 31, 1950, 15 F.R. 4935, 64 Stat. 1280, 1281, set out in the Appendix to Title 5, Government Organization and Employees. Commissioner of Internal Revenue, referred to in text, is an officer of Department of the Treasury.

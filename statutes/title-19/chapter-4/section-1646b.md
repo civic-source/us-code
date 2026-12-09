@@ -3,9 +3,9 @@ title: "Section 1646b - Random customs inspections for stolen automobiles being 
 usc_title: 19
 usc_section: "1646b"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 1646b"
-generated_at: "2026-11-23T21:25:42.738Z"
+generated_at: "2026-12-06T16:16:01.546Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Commissioner of U.S. Customs and Border Protection shall direct customs offi
 ## Source Credit
 
 *(June 17, 1930, ch. 497, title IV, § 646A, as added [Pub. L. 102–519, title IV, § 401](https://www.govinfo.gov/link/plaw/102/public/519), Oct. 25, 1992, [106 Stat. 3400](https://www.govinfo.gov/link/statute/106/3400); amended [Pub. L. 114–125, title VIII, § 802(d)(2)](https://www.govinfo.gov/link/plaw/114/public/125), Feb. 24, 2016, [130 Stat. 210](https://www.govinfo.gov/link/statute/130/210).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Change of Name “Commissioner of U.S. Customs and Border Protection” substituted for “Commissioner of Customs” in text on authority of section 802(d)(2) of Pub. L. 114–125, set out as a note under section 211 of Title 6, Domestic Security.
+Transfer of Functions For transfer of functions, personnel, assets, and liabilities of the United States Customs Service of the Department of the Treasury, including functions of the Secretary of the Treasury relating thereto, to the Secretary of Homeland Security, and for treatment of related references, see sections 203(1), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6. For establishment of U.S. Customs and Border Protection in the Department of Homeland Security, treated as if included in Pub. L. 107–296 as of Nov. 25, 2002, see section 211 of Title 6, as amended generally by Pub. L. 114–125, and section 802(b) of Pub. L. 114–125, set out as a note under section 211 of Title 6.
+Pilot Study Authorizing Utility of Nondestructive Examination System Pub. L. 102–519, title IV, § 402, Oct. 25, 1992, 106 Stat. 3401, provided that: “The Secretary of the Treasury, acting through the Commissioner of Customs, shall conduct a pilot study of the utility of a nondestructive examination system to be used for inspection of containers that may contain automobiles leaving the country for the purpose of determining whether such automobiles have been stolen.”

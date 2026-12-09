@@ -3,9 +3,9 @@ title: "Section 16013 - Authorization of appropriations"
 usc_title: 42
 usc_section: "16013"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16013"
-generated_at: "2026-11-23T21:26:33.690Z"
+generated_at: "2026-12-06T16:16:45.934Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ There are authorized to be appropriated such sums as are necessary to carry out 
 ## Source Credit
 
 *([Pub. L. 109–58, title VI, § 636](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 791](https://www.govinfo.gov/link/statute/119/791).)*
+
+## Notes
+
+Editorial Notes
+References in Text This subtitle, referred to in text, is subtitle B (§§ 621–639) of title VI of Pub. L. 109–58, Aug. 8, 2005, 119 Stat. 782, which enacted this part and sections 2015b, 2210c, and 5853 of this title, amended sections 2133, 2135, 2158, 2160d, 2201, 2210a, 2214, 2297h–8, and 5851 of this title, repealed section 2213 of this title, and enacted provisions set out as notes under sections 2158 and 2214 of this title. For complete classification of this subtitle to the Code, see Tables.

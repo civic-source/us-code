@@ -3,18 +3,25 @@ title: "Section 15882 - Hydroelectric efficiency improvement incentives"
 usc_title: 42
 usc_section: "15882"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 15882"
-generated_at: "2026-11-23T21:26:33.679Z"
+generated_at: "2026-12-06T16:16:45.924Z"
 status: "active"
 ---
 
 # § 15882. Hydroelectric efficiency improvement incentives
 
-- **(a)** The Secretary shall make incentive payments to the owners or operators of hydroelectric facilities at existing dams to be used to make capital improvements in the facilities that are directly related to improving the efficiency of such facilities by at least 3 percent.
-- **(b)** Incentive payments under this section shall not exceed 30 percent of the costs of the capital improvement concerned and not more than 1 payment may be made with respect to improvements at a single facility. No payment in excess of $5,000,000 may be made with respect to improvements at a single facility in any 1 fiscal year.
-- **(c)** There is authorized to be appropriated to carry out this section $75,000,000 for fiscal year 2022 to remain available until expended.
+- **(a)** Incentive payments The Secretary shall make incentive payments to the owners or operators of hydroelectric facilities at existing dams to be used to make capital improvements in the facilities that are directly related to improving the efficiency of such facilities by at least 3 percent.
+- **(b)** Limitations Incentive payments under this section shall not exceed 30 percent of the costs of the capital improvement concerned and not more than 1 payment may be made with respect to improvements at a single facility. No payment in excess of $5,000,000 may be made with respect to improvements at a single facility in any 1 fiscal year.
+- **(c)** Authorization of appropriations There is authorized to be appropriated to carry out this section $75,000,000 for fiscal year 2022 to remain available until expended.
 
 ## Source Credit
 
 *([Pub. L. 109–58, title II, § 243](https://www.govinfo.gov/link/plaw/109/public/58), Aug. 8, 2005, [119 Stat. 678](https://www.govinfo.gov/link/statute/119/678); [Pub. L. 116–260, div. Z, title III, § 3005(b)](https://www.govinfo.gov/link/plaw/116/public/260), Dec. 27, 2020, [134 Stat. 2511](https://www.govinfo.gov/link/statute/134/2511); [Pub. L. 117–58, div. D, title III, § 40332(a)](https://www.govinfo.gov/link/plaw/117/public/58), Nov. 15, 2021, [135 Stat. 1023](https://www.govinfo.gov/link/statute/135/1023).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 117–58, § 40332(a)(1), inserted “incentives” after “improvement” in section catchline. Subsec. (b). Pub. L. 117–58, § 40332(a)(2), substituted “30 percent” for “10 percent” and “$5,000,000” for “$750,000” and inserted “in any 1 fiscal year” before period. Subsec. (c). Pub. L. 117–58, § 40332(a)(3), added subsec. (c) and struck out former subsec. (c). Prior to amendment, text read as follows: “There are authorized to be appropriated to carry out this section not more than $10,000,000 for each of fiscal years 2021 through 2036.” 2020—Subsec. (c). Pub. L. 116–260 substituted “each of fiscal years 2021 through 2036” for “each of the fiscal years 2006 through 2015”.
+Statutory Notes and Related Subsidiaries
+Wage Rate Requirements For provisions relating to rates of wages to be paid to laborers and mechanics on projects for construction, alteration, or repair work funded under div. D or an amendment by div. D of Pub. L. 117–58, including authority of Secretary of Labor, see section 18851 of this title.

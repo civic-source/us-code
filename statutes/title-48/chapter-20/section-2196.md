@@ -3,16 +3,16 @@ title: "Section 2196 - Congressional Task Force on Economic Growth in Puerto Ric
 usc_title: 48
 usc_section: "2196"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "48 U.S.C. § 2196"
-generated_at: "2026-11-23T21:26:38.143Z"
+generated_at: "2026-12-06T16:16:48.657Z"
 status: "active"
 ---
 
 # § 2196. Congressional Task Force on Economic Growth in Puerto Rico
 
-- **(a)** There is established within the legislative branch a Congressional Task Force on Economic Growth in Puerto Rico (hereinafter referred to as the “Task Force”).
-- **(b)** The Task Force shall be composed of eight members as follows:
+- **(a)** Establishment There is established within the legislative branch a Congressional Task Force on Economic Growth in Puerto Rico (hereinafter referred to as the “Task Force”).
+- **(b)** Membership The Task Force shall be composed of eight members as follows:
   - **(1)** One member of the House of Representatives, who shall be appointed by the Speaker of the House of Representatives, in coordination with the Chairman of the Committee on Natural Resources of the House of Representatives.
   - **(2)** One member of the House of Representatives, who shall be appointed by the Speaker of the House of Representatives, in coordination with the Chairman of the Committee on Ways and Means of the House of Representatives.
   - **(3)** One member of the House of Representatives, who shall be appointed by the Minority Leader of the House of Representatives, in coordination with the ranking minority member of the Committee on Natural Resources of the House of Representatives.
@@ -21,23 +21,27 @@ status: "active"
   - **(6)** One member of the Senate, who shall be appointed by the Majority Leader of the Senate, in coordination with the Chairman of the Committee on Finance of the Senate.
   - **(7)** One member of the Senate, who shall be appointed by the Minority Leader of the Senate, in coordination with the ranking minority member of the Committee on Energy and Natural Resources of the Senate.
   - **(8)** One member of the Senate, who shall be appointed by the Minority Leader of the Senate, in coordination with the ranking minority member of the Committee on Finance of the Senate.
-- **(c)** All appointments to the Task Force shall be made not later than 15 days after June 30, 2016 .
-- **(d)** The Speaker shall designate one Member to serve as chair of the Task Force.
-- **(e)** Any vacancy in the Task Force shall be filled in the same manner as the original appointment.
-- **(f)** Between September 1, 2016 , and September 15, 2016 , the Task Force shall provide a status update to the House and Senate that includes—
+- **(c)** Deadline for appointment All appointments to the Task Force shall be made not later than 15 days after June 30, 2016.
+- **(d)** Chair The Speaker shall designate one Member to serve as chair of the Task Force.
+- **(e)** Vacancies Any vacancy in the Task Force shall be filled in the same manner as the original appointment.
+- **(f)** Status update Between September 1, 2016, and September 15, 2016, the Task Force shall provide a status update to the House and Senate that includes—
   - **(1)** information the Task Force has collected; and
   - **(2)** a discussion on matters the chairman of the Task Force deems urgent for consideration by Congress.
-- **(g)** Not later than December 31, 2016 , the Task Force shall issue a report of its findings to the House and Senate regarding—
+- **(g)** Report Not later than December 31, 2016, the Task Force shall issue a report of its findings to the House and Senate regarding—
   - **(1)** impediments in current Federal law and programs to economic growth in Puerto Rico including equitable access to Federal health care programs;
   - **(2)** recommended changes to Federal law and programs that, if adopted, would serve to spur sustainable long-term economic growth, job creation, reduce child poverty, and attract investment in Puerto Rico;
   - **(3)** the economic effect of Administrative Order No. 346 of the Department of Health of the Commonwealth of Puerto Rico (relating to natural products, natural supplements, and dietary supplements) or any successor or substantially similar order, rule, or guidance of the Commonwealth of Puerto Rico; and
   - **(4)** additional information the Task Force deems appropriate.
-- **(h)** To the greatest extent practicable, the report issued under subsection (f) 1 1 So in original. Probably should be “subsection (g)”. shall reflect the shared views of all eight Members, except that the report may contain dissenting views.
-- **(i)** The Task Force may, for the purpose of carrying out this section, hold hearings, sit and act at times and places, take testimony, and receive evidence as the Task Force considers appropriate. If the Task Force holds hearings, at least one such hearing must be held in Puerto Rico.
-- **(j)** In carrying out its duties, the Task Force shall consult with the Puerto Rico Legislative Assembly, the Puerto Rico Department of Economic Development and Commerce, and the private sector of Puerto Rico.
-- **(k)** The Task Force shall carry out its duties by utilizing existing facilities, services, and staff of the House of Representatives and Senate, except that no additional funds are authorized to be appropriated to carry out this section.
-- **(l)** The Task Force shall terminate upon issuing the report required under subsection (f) 1 .
+- **(h)** Consensus views To the greatest extent practicable, the report issued under subsection (f) 1 1 So in original. Probably should be “subsection (g)”. shall reflect the shared views of all eight Members, except that the report may contain dissenting views.
+- **(i)** Hearings and sessions The Task Force may, for the purpose of carrying out this section, hold hearings, sit and act at times and places, take testimony, and receive evidence as the Task Force considers appropriate. If the Task Force holds hearings, at least one such hearing must be held in Puerto Rico.
+- **(j)** Stakeholder participation In carrying out its duties, the Task Force shall consult with the Puerto Rico Legislative Assembly, the Puerto Rico Department of Economic Development and Commerce, and the private sector of Puerto Rico.
+- **(k)** Resources The Task Force shall carry out its duties by utilizing existing facilities, services, and staff of the House of Representatives and Senate, except that no additional funds are authorized to be appropriated to carry out this section.
+- **(l)** Termination The Task Force shall terminate upon issuing the report required under subsection (f) 1.
 
 ## Source Credit
 
 *([Pub. L. 114–187, title IV, § 409](https://www.govinfo.gov/link/plaw/114/public/187), June 30, 2016, [130 Stat. 593](https://www.govinfo.gov/link/statute/130/593).)*
+
+## Notes
+
+1 So in original. Probably should be “subsection (g)”.

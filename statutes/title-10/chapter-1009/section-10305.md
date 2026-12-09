@@ -3,9 +3,9 @@ title: "Section 10305 - Air Force Reserve Forces Policy Committee"
 usc_title: 10
 usc_section: "10305"
 chapter: 1009
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 10305"
-generated_at: "2026-11-23T21:25:33.026Z"
+generated_at: "2026-12-06T16:15:51.854Z"
 status: "active"
 ---
 
@@ -29,8 +29,8 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 8033(a) 8033(b) 8033(c) 8033(d) 8033(e) 8033(f) | 10:38 (1st par., less last 37 words). 10:38 (last 37 words of 1st par.). 10:38 (1st sentence, less proviso, of 2d par.). 10:38 (proviso of 1st sentence of 2d par.). 10:38 (2d sentence, and 3d sentence less proviso, of 2d par.). 10:38 (proviso of 3d sentence, and last sentence, of 2d par.). | June 3, 1916, ch. 134, § 5 (less last par.); June 4, 1920, ch. 227 , subch. I, § 5 (1st 7 pars.); Sept. 22, 1922, ch. 423, § 1 , July 2, 1926, ch. 721, § 5 ; May 21, 1928, ch. 647 ; added June 15, 1933, ch. 87, § 2 (less last par.), 48 Stat. 153 ; June 3, 1938, ch. 319 ; July 14, 1939, ch. 269 ; June 28, 1950, ch. 383, § 401(b) , 64 Stat. 271 . |
-| 8033(g) | 5:626(f). | July 26, 1947, ch. 343, § 207(f) , 61 Stat. 503 . |
+| 8033(a) 8033(b) 8033(c) 8033(d) 8033(e) 8033(f) | 10:38 (1st par., less last 37 words). 10:38 (last 37 words of 1st par.). 10:38 (1st sentence, less proviso, of 2d par.). 10:38 (proviso of 1st sentence of 2d par.). 10:38 (2d sentence, and 3d sentence less proviso, of 2d par.). 10:38 (proviso of 3d sentence, and last sentence, of 2d par.). | June 3, 1916, ch. 134, § 5 (less last par.); June 4, 1920, ch. 227, subch. I, § 5 (1st 7 pars.); Sept. 22, 1922, ch. 423, § 1, July 2, 1926, ch. 721, § 5; May 21, 1928, ch. 647; added June 15, 1933, ch. 87, § 2 (less last par.), 48 Stat. 153; June 3, 1938, ch. 319; July 14, 1939, ch. 269; June 28, 1950, ch. 383, § 401(b), 64 Stat. 271. |
+| 8033(g) | 5:626(f). | July 26, 1947, ch. 343, § 207(f), 61 Stat. 503. |
 
 
 Historical and Revision Notes
@@ -77,8 +77,16 @@ July 26, 1947, ch. 343, § 207(f)
 
 61 Stat. 503
 
-Act
-
 ## Source Credit
 
 *(Aug. 10, 1956, ch. 1041, 70A Stat. 491, § 8033; [Pub. L. 85–861, § 33(a)(17)](https://www.govinfo.gov/link/plaw/85/public/861), Sept. 2, 1958, [72 Stat. 1565](https://www.govinfo.gov/link/statute/72/1565); [Pub. L. 90–168, § 2(21)](https://www.govinfo.gov/link/plaw/90/public/168), Dec. 1, 1967, [81 Stat. 525](https://www.govinfo.gov/link/statute/81/525); renumbered § 8021 and amended [Pub. L. 99–433, title V, § 521(a)(6)](https://www.govinfo.gov/link/plaw/99/public/433), Oct. 1, 1986, [100 Stat. 1059](https://www.govinfo.gov/link/statute/100/1059); renumbered § 10305, [Pub. L. 103–337, div. A, title XVI, § 1661(b)(2)(B)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2981](https://www.govinfo.gov/link/statute/108/2981); [Pub. L. 118–31, div. A, title V, § 511](https://www.govinfo.gov/link/plaw/118/public/31), title IX, § 916, Dec. 22, 2023, [137 Stat. 244](https://www.govinfo.gov/link/statute/137/244), 368.)*
+
+## Notes
+
+Historical and Revision Notes 1956 Act Revised section Source (U.S. Code) Source (Statutes at Large) 8033(a) 8033(b) 8033(c) 8033(d) 8033(e) 8033(f) 10:38 (1st par., less last 37 words). 10:38 (last 37 words of 1st par.). 10:38 (1st sentence, less proviso, of 2d par.). 10:38 (proviso of 1st sentence of 2d par.). 10:38 (2d sentence, and 3d sentence less proviso, of 2d par.). 10:38 (proviso of 3d sentence, and last sentence, of 2d par.). June 3, 1916, ch. 134, § 5 (less last par.); June 4, 1920, ch. 227, subch. I, § 5 (1st 7 pars.); Sept. 22, 1922, ch. 423, § 1, July 2, 1926, ch. 721, § 5; May 21, 1928, ch. 647; added June 15, 1933, ch. 87, § 2 (less last par.), 48 Stat. 153; June 3, 1938, ch. 319; July 14, 1939, ch. 269; June 28, 1950, ch. 383, § 401(b), 64 Stat. 271. 8033(g) 5:626(f). July 26, 1947, ch. 343, § 207(f), 61 Stat. 503. In subsection (a), the words “the following subjects” are inserted for clarity. In subsections (a) and (c), the words “of officers”, after the word “committee”, are inserted for clarity. The words “and of” are substituted for the words “to which shall be added”. In subsection (e), the words “For the purpose specified herein” are omitted as surplusage. The words “on that duty” are substituted for the words “so serving”. In subsection (g), the word “perform” is substituted for the words “be charged with”. All of 5:626(f) except the first proviso of the first sentence is omitted as executed. The words “Territories, Puerto Rico, the Canal Zone, and the District of Columbia” are inserted to conform to other sections of this title which, in describing the National Guard, also include these jurisdictions.
+1958 Act The change is necessary to make subsection (d) coextensive with subsection (c), to which it was a proviso in the source law, the Act of June 3, 1916, chapter 134, section 5 (1st sentence of 2d par.) (formerly 10 U.S.C. 38 (1st sentence of 2d par.)).
+Editorial Notes
+Amendments 2023—Subsec. (b). Pub. L. 118–31, § 916(2)–(4), inserted par. (1) designation before “The committee”, redesignated former pars. (1) to (3) as subpars. (A) to (C), respectively, of par. (1), and added par. (2). Pub. L. 118–31, § 916(1), substituted “shall have voting members, who shall be” for “consists of” in introductory provisions. Subsec. (b)(2). Pub. L. 118–31, § 511(1), struck out “not on active duty” after “Air National Guard of the United States”. Subsec. (b)(3). Pub. L. 118–31, § 511(1), struck out “not on active duty” before period at end. Subsec. (c). Pub. L. 118–31, § 511(2), inserted “of the reserve components” after “among the members” and struck out “not on active duty” before period at end. 1994—Pub. L. 103–337 renumbered section 8021 of this title as this section. 1986—Pub. L. 99–433, § 521(a)(6)(C), renumbered section 8033 of this title as this section, and substituted “Air Force Reserve Forces Policy Committee” for “Reserve components of Air Force; policies and regulations for government of: functions of National Guard Bureau with respect to Air National Guard” in section catchline. Subsec. (a). Pub. L. 99–433, § 521(a)(6)(A), substituted “Policy. The Committee” for “Policy which”, inserted “and the mobilization preparedness”, and substituted “Air Force. The” for “Air Force and the” and “Secretary of the Air Force and the Chief of Staff” for “Chief of Staff, and the Assistant Secretary responsible for reserve affairs”. Subsec. (b)(2). Pub. L. 99–433, § 521(a)(6)(B), inserted “and” after the semicolon. 1967—Pub. L. 90–168 amended section generally, and among other changes, redesignated subsec. (e) as (h) and increased from seven to eight the number of subsecs. in the section and in such subsecs. (a)–(h) restated with certain changes the existing authority relating to the Staff Committee on Air Force Reserve Policy within the Office of the Secretary of the Air Force, reduced the membership of the Committee from 21 to 15, reduced the grade requirements so as to permit inclusion of colonels, and provided that the Committee review and comment on all major policies affecting Air Force Reserve matters and that the Committee comments accompany any final submission to the Chief of Staff and Assistant Secretary responsible for Reserve matters. 1958—Subsec. (d). Pub. L. 85–861 substituted “affecting the organization, distribution, training, appointment, assignment, promotion, or discharge of members of the Air Force Reserve and those of either” for “affecting the Air Force Reserve and either”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1967 Amendment For effective date of amendment by Pub. L. 90–168, see section 7 of Pub. L. 90–168, set out as a note under section 138 of this title.
+Effective Date of 1958 Amendment Amendment by Pub. L. 85–861 effective Aug. 10, 1956, see section 33(g) of Pub. L. 85–861, set out as a note under section 101 of this title.

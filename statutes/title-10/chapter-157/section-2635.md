@@ -3,9 +3,9 @@ title: "Section 2635 - Medical emergency helicopter transportation assistance an
 usc_title: 10
 usc_section: "2635"
 chapter: 157
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2635"
-generated_at: "2026-11-23T21:25:32.638Z"
+generated_at: "2026-12-06T16:15:51.157Z"
 status: "active"
 ---
 
@@ -20,3 +20,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 93–155, title VIII, § 814(a)](https://www.govinfo.gov/link/plaw/93/public/155), Nov. 16, 1973, [87 Stat. 620](https://www.govinfo.gov/link/statute/87/620); amended [Pub. L. 96–513, title V, § 511(88)](https://www.govinfo.gov/link/plaw/96/public/513), Dec. 12, 1980, [94 Stat. 2928](https://www.govinfo.gov/link/statute/94/2928); [Pub. L. 107–296, title XVII, § 1704(b)(1)](https://www.govinfo.gov/link/plaw/107/public/296), Nov. 25, 2002, [116 Stat. 2314](https://www.govinfo.gov/link/statute/116/2314).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2002—Subsec. (a). Pub. L. 107–296 substituted “Department of Homeland Security” for “Department of Transportation” in introductory provisions. 1980—Subsec. (a). Pub. L. 96–513 substituted “Department of Health and Human Services” for “Department of Health, Education, and Welfare”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–296 effective on the date of transfer of the Coast Guard to the Department of Homeland Security, see section 1704(g) of Pub. L. 107–296, set out as a note under section 101 of this title.
+Effective Date of 1980 Amendment Amendment by Pub. L. 96–513 effective Dec. 12, 1980, see section 701(b)(3) of Pub. L. 96–513, set out as a note under section 101 of this title.

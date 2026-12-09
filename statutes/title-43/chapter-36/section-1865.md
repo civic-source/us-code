@@ -3,9 +3,9 @@ title: "Section 1865 - Investigation of reserves of oil and gas in Outer Contine
 usc_title: 43
 usc_section: "1865"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "43 U.S.C. § 1865"
-generated_at: "2026-11-23T21:26:19.888Z"
+generated_at: "2026-12-06T16:16:35.064Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Secretary of the Interior shall conduct a continuing investigation to determ
 ## Source Credit
 
 *([Pub. L. 95–372, title VI, § 606](https://www.govinfo.gov/link/plaw/95/public/372), as added [Pub. L. 99–367, § 2(c)](https://www.govinfo.gov/link/plaw/99/public/367), July 31, 1986, [100 Stat. 774](https://www.govinfo.gov/link/statute/100/774).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 1865, Pub. L. 95–372, title VI, § 606, Sept. 18, 1978, 92 Stat. 696, directed Secretary of the Interior to conduct a continuing investigation of reserves of oil and gas in the Outer Continental Shelf, specified items to be included in the investigation, provided for initial and subsequent reports to Congress, and required consultation with the Federal Trade Commission and information to be made available to the Federal Trade Commission, prior to repeal by Pub. L. 99–367, § 2(c).
+Statutory Notes and Related Subsidiaries
+Termination of Reporting Requirements For termination, effective May 15, 2000, of provisions in this section relating to the requirement that the Secretary of the Interior provide a biennial report to Congress, see section 3003 of Pub. L. 104–66, as amended, set out as a note under section 1113 of Title 31, Money and Finance, and the 17th item on page 111 of House Document No. 103–7.

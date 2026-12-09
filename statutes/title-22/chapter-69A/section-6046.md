@@ -3,16 +3,16 @@ title: "Section 6046 - Condemnation of Cuban attack on American aircraft"
 usc_title: 22
 usc_section: "6046"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 6046"
-generated_at: "2026-11-23T21:25:58.676Z"
+generated_at: "2026-12-06T16:16:14.283Z"
 status: "active"
 ---
 
 # § 6046. Condemnation of Cuban attack on American aircraft
 
-- **(a)** The Congress makes the following findings:
-  - **(1)** Brothers to the Rescue is a Miami-based humanitarian organization engaged in searching for and aiding Cuban refugees in the Straits of Florida, and was engaged in such a mission on Saturday, February 24, 1996 .
+- **(a)** Findings The Congress makes the following findings:
+  - **(1)** Brothers to the Rescue is a Miami-based humanitarian organization engaged in searching for and aiding Cuban refugees in the Straits of Florida, and was engaged in such a mission on Saturday, February 24, 1996.
   - **(2)** The members of Brothers to the Rescue were flying unarmed and defenseless planes in a mission identical to hundreds they have flown since 1991 and posed no threat whatsoever to the Cuban Government, the Cuban military, or the Cuban people.
   - **(3)** Statements by the Cuban Government that Brothers to the Rescue has engaged in covert operations, bombing campaigns, and commando operations against the Government of Cuba have no basis in fact.
   - **(4)** The Brothers to the Rescue aircraft notified air traffic controllers as to their flight plans, which would take them south of the 24th parallel and close to Cuban airspace.
@@ -27,8 +27,8 @@ status: "active"
   - **(13)** It is incumbent upon the United States Government to protect the lives and livelihoods of United States citizens as well as the rights of free passage and humanitarian missions.
   - **(14)** This premeditated act took place after a week-long wave of repression by the Cuban Government against Concilio Cubano, an umbrella organization of human rights activists, dissidents, independent economists, and independent journalists, among others.
   - **(15)** The wave of repression against Concilio Cubano, whose membership is committed to peaceful democratic change in Cuba, included arrests, strip searches, house arrests, and in some cases sentences to more than 1 year in jail.
-- **(b)**
-  - **(1)** The Congress strongly condemns the act of terrorism by the Castro regime in shooting down the Brothers to the Rescue aircraft on February 24, 1996 .
+- **(b)** Statements by Congress
+  - **(1)** The Congress strongly condemns the act of terrorism by the Castro regime in shooting down the Brothers to the Rescue aircraft on February 24, 1996.
   - **(2)** The Congress extends its condolences to the families of Pablo Morales, Carlos Costa, Mario de la Pena, and Armando Alejandre, the victims of the attack.
   - **(3)** The Congress urges the President to seek, in the International Court of Justice, indictment for this act of terrorism by Fidel Castro.
 

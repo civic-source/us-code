@@ -3,9 +3,9 @@ title: "Section 1592 - Rules and regulations"
 usc_title: 7
 usc_section: "1592"
 chapter: 37
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 1592"
-generated_at: "2026-11-23T21:25:28.124Z"
+generated_at: "2026-12-06T16:15:46.128Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Aug. 9, 1939, ch. 615, title IV, § 402, [53 Stat. 1285](https://www.govinfo.gov/link/statute/53/1285).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date See section 1610 of this title.

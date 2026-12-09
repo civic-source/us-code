@@ -3,9 +3,9 @@ title: "Section 3001 - Congressional findings and policy"
 usc_title: 15
 usc_section: "3001"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 3001"
-generated_at: "2026-11-23T21:25:39.959Z"
+generated_at: "2026-12-06T16:15:58.587Z"
 status: "active"
 ---
 
@@ -20,3 +20,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 95–515, § 2](https://www.govinfo.gov/link/plaw/95/public/515), Oct. 25, 1978, [92 Stat. 1811](https://www.govinfo.gov/link/statute/92/1811).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 95–515, § 9, Oct. 25, 1978, 92 Stat. 1815, provided that: “(a) The provisions of this Act [this chapter] shall take effect on the date of enactment of this Act [Oct. 25, 1978], and, except as provided in subsection (b) of this section, shall apply to any interstate off-track wager accepted on or after such date of enactment. “(b) (1) The provisions of this Act [this chapter] shall not apply to any interstate off-track wager which is accepted pursuant to a contract existing on May 1, 1978. “(2) The provisions of this Act shall not apply to any form of legal non-parimutuel off-track betting existing in a State on May 1, 1978. “(3) The provisions of subsection (b) of section 5 of this Act [section 3004(b) of this title] shall not apply to any parimutuel off-track betting system existing on May 1, 1978, in a State which does not conduct parimutuel horseracing on the date of enactment of this Act [Oct. 25, 1978].”
+Short Title Pub. L. 95–515, § 1, Oct. 25, 1978, 92 Stat. 1811, provided that: “This Act [enacting this chapter] may be cited as the ‘Interstate Horseracing Act of 1978’.”

@@ -1,13 +1,18 @@
 ---
-title: "Section 2542 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458"
+title: "Section 2542 - Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458"
 usc_title: 50
 usc_section: "2542"
 chapter: 42
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 2542"
-generated_at: "2026-11-23T21:26:38.980Z"
+generated_at: "2026-12-06T16:16:50.857Z"
 status: "repealed"
 ---
 
-# §§ 2541, 2542. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1) , Dec. 18, 2025 , 139 Stat. 1458
+# §§ 2541, 2542. Repealed. Pub. L. 119–60, div. C, title XXXI, § 3111(b)(1), Dec. 18, 2025, 139 Stat. 1458
 
+
+## Notes
+
+Section 2541, Pub. L. 107–314, div. D, title XLII, § 4231, formerly Pub. L. 104–106, div. C, title XXXI, § 3133, Feb. 10, 1996, 110 Stat. 618; renumbered Pub. L. 107–314, div. D, title XLII, § 4231, and amended Pub. L. 108–136, div. C, title XXXI, § 3141(e)(16), Nov. 24, 2003, 117 Stat. 1761; Pub. L. 112–239, div. C, title XXXI, § 3131(h), Jan. 2, 2013, 126 Stat. 2182; Pub. L. 113–66, div. C, title XXXI, § 3146(c)(11)(A), Dec. 26, 2013, 127 Stat. 1075, established a tritium production program. See section 6141 of Title 10, Armed Forces.
+Section 2542, Pub. L. 107–314, div. D, title XLII, § 4232, formerly Pub. L. 104–106, div. C, title XXXI, § 3136, Feb. 10, 1996, 110 Stat. 620; renumbered Pub. L. 107–314, div. D, title XLII, § 4232, by Pub. L. 108–136, div. C, title XXXI, § 3141(e)(17), Nov. 24, 2003, 117 Stat. 1761, related to location of tritium recycling and other tritium activities. See section 6142 of Title 10, Armed Forces.

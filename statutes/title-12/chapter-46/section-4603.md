@@ -3,17 +3,22 @@ title: "Section 4603 - Transition"
 usc_title: 12
 usc_section: "4603"
 chapter: 46
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "12 U.S.C. § 4603"
-generated_at: "2026-11-23T21:25:37.195Z"
+generated_at: "2026-12-06T16:15:56.142Z"
 status: "active"
 ---
 
 # § 4603. Transition
 
-Before the expiration of the period ending 18 months after the appointment of the Director under section 4512 of this title , any rules and regulations promulgated before October 28, 1992 , by the Secretary pursuant to the Federal National Mortgage Association Charter Act [ 12 U.S.C. 1716 et seq.] or the Federal Home Loan Mortgage Corporation Act [ 12 U.S.C. 1451 et seq.] shall remain in effect unless modified, terminated, superseded, or revoked by operation of law or in accordance with law. Such rules and regulations shall terminate, effective upon the expiration of such period.
+Before the expiration of the period ending 18 months after the appointment of the Director under section 4512 of this title, any rules and regulations promulgated before October 28, 1992, by the Secretary pursuant to the Federal National Mortgage Association Charter Act [12 U.S.C. 1716 et seq.] or the Federal Home Loan Mortgage Corporation Act [12 U.S.C. 1451 et seq.] shall remain in effect unless modified, terminated, superseded, or revoked by operation of law or in accordance with law. Such rules and regulations shall terminate, effective upon the expiration of such period.
 
 
 ## Source Credit
 
 *([Pub. L. 102–550, title XIII, § 1356](https://www.govinfo.gov/link/plaw/102/public/550), Oct. 28, 1992, [106 Stat. 3971](https://www.govinfo.gov/link/statute/106/3971).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal National Mortgage Association Charter Act, referred to in text, is title III of act June 27, 1934, ch. 847, 48 Stat. 1252, which is classified generally to subchapter III (§ 1716 et seq.) of chapter 13 of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1716 of this title and Tables. The Federal Home Loan Mortgage Corporation Act, referred to in text, is title III of Pub. L. 91–351, July 24, 1970, 84 Stat. 451, which is classified generally to chapter 11A (§ 1451 et seq.) of this title. For complete classification of this Act to the Code, see Short Title and Statement of Purpose note set out under section 1451 of this title and Tables.

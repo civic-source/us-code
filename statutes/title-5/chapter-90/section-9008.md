@@ -3,18 +3,18 @@ title: "Section 9008 - Administrative functions"
 usc_title: 5
 usc_section: "9008"
 chapter: 90
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 9008"
-generated_at: "2026-11-23T21:25:23.460Z"
+generated_at: "2026-12-06T16:15:41.471Z"
 status: "active"
 ---
 
 # § 9008. Administrative functions
 
-- **(a)** The Office of Personnel Management shall prescribe regulations necessary to carry out this chapter.
-- **(b)** The Office shall provide for periodic coordinated enrollment, promotion, and education efforts in consultation with the carriers.
-- **(c)** Any regulations necessary to effect the application and operation of this chapter with respect to an eligible individual described in paragraph (3) or (4) of section 9001, or a qualified relative thereof, shall be prescribed by the Office in consultation with the appropriate Secretary.
-- **(d)** The Office shall ensure that each eligible individual applying for long-term care insurance under this chapter is furnished the information necessary to enable that individual to evaluate the advantages and disadvantages of obtaining long-term care insurance under this chapter, including the following:
+- **(a)** In General.— The Office of Personnel Management shall prescribe regulations necessary to carry out this chapter.
+- **(b)** Enrollment Periods.— The Office shall provide for periodic coordinated enrollment, promotion, and education efforts in consultation with the carriers.
+- **(c)** Consultation.— Any regulations necessary to effect the application and operation of this chapter with respect to an eligible individual described in paragraph (3) or (4) of section 9001, or a qualified relative thereof, shall be prescribed by the Office in consultation with the appropriate Secretary.
+- **(d)** Informed Decisionmaking.— The Office shall ensure that each eligible individual applying for long-term care insurance under this chapter is furnished the information necessary to enable that individual to evaluate the advantages and disadvantages of obtaining long-term care insurance under this chapter, including the following:
   - **(1)** The principal long-term care benefits and coverage available under this chapter, and how those benefits and coverage compare to the range of long-term care benefits and coverage otherwise generally available.
   - **(2)** Representative examples of the cost of long-term care, and the sufficiency of the benefits available under this chapter relative to those costs. The information under this paragraph shall also include—
     - **(A)** the projected effect of inflation on the value of those benefits; and
@@ -26,14 +26,6 @@ status: "active"
       - **(ii)** the premium history during the last 10 years for each qualified carrier offering long-term care insurance under this chapter; and
       - **(iii)** if cost increases are anticipated, the projected premiums for a typical insured individual at various ages.
   - **(4)** The advantages and disadvantages of long-term care insurance generally, relative to other means of accumulating or otherwise acquiring the assets that may be needed to meet the costs of long-term care, such as through tax-qualified retirement programs or other investment vehicles.
-
-In General
-
-Enrollment Periods
-
-Consultation
-
-Informed Decisionmaking
 
 ## Source Credit
 

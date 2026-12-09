@@ -3,17 +3,22 @@ title: "Section 3056f - Report"
 usc_title: 42
 usc_section: "3056f"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 3056f"
-generated_at: "2026-11-23T21:26:32.513Z"
+generated_at: "2026-12-06T16:16:44.949Z"
 status: "active"
 ---
 
 # § 3056f. Report
 
-To carry out the Secretary’s responsibilities for reporting in section 3056a(g) of this title , the Secretary shall require the State agency for each State that receives funds under this subchapter to prepare and submit a report at the beginning of each fiscal year on such State’s compliance with section 3056e(b) of this title . Such report shall include the names and geographic location of all projects assisted under this subchapter and carried out in the State and the amount allocated to each such project under section 3056d of this title .
+To carry out the Secretary’s responsibilities for reporting in section 3056a(g) of this title, the Secretary shall require the State agency for each State that receives funds under this subchapter to prepare and submit a report at the beginning of each fiscal year on such State’s compliance with section 3056e(b) of this title. Such report shall include the names and geographic location of all projects assisted under this subchapter and carried out in the State and the amount allocated to each such project under section 3056d of this title.
 
 
 ## Source Credit
 
 *([Pub. L. 89–73, title V, § 508](https://www.govinfo.gov/link/plaw/89/public/73), as added [Pub. L. 109–365, title V, § 501](https://www.govinfo.gov/link/plaw/109/public/365), Oct. 17, 2006, [120 Stat. 2579](https://www.govinfo.gov/link/statute/120/2579).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions A prior section 3056f, Pub. L. 89–73, title V, § 508, as added Pub. L. 106–501, title V, § 501, Nov. 13, 2000, 114 Stat. 2280, required annual report on State’s compliance with section 3056e(b) of this title, prior to the general amendment of this subchapter by Pub. L. 109–365. Another prior section 3056f, Pub. L. 89–73, title V, § 508, formerly title IX, § 908, as added Pub. L. 94–135, title I, § 113(a), Nov. 28, 1975, 89 Stat. 725; renumbered title V, § 508, and amended Pub. L. 95–478, title I, § 105(a), (g), Oct. 18, 1978, 92 Stat. 1547, 1548; Pub. L. 97–115, § 12(g), Dec. 29, 1981, 95 Stat. 1607; Pub. L. 98–459, title V, § 504, Oct. 9, 1984, 98 Stat. 1787; Pub. L. 100–175, title I, § 165, Nov. 29, 1987, 101 Stat. 958; Pub. L. 102–375, title V, § 505, Sept. 30, 1992, 106 Stat. 1269, related to authorization of appropriations, prior to the general amendment of this subchapter by Pub. L. 106–501.

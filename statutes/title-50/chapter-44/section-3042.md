@@ -1,13 +1,17 @@
 ---
-title: "Section 3042 - Repealed. Pub. L. 116–92, div. E, title LXVII, § 6742(b)(3) , Dec. 20, 2019 , 133 Stat. 2240"
+title: "Section 3042 - Repealed. Pub. L. 116–92, div. E, title LXVII, § 6742(b)(3), Dec. 20, 2019, 133 Stat. 2240"
 usc_title: 50
 usc_section: "3042"
 chapter: 44
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "50 U.S.C. § 3042"
-generated_at: "2026-11-23T21:26:39.001Z"
+generated_at: "2026-12-06T16:16:50.901Z"
 status: "repealed"
 ---
 
-# § 3042. Repealed. Pub. L. 116–92, div. E, title LXVII, § 6742(b)(3) , Dec. 20, 2019 , 133 Stat. 2240
+# § 3042. Repealed. Pub. L. 116–92, div. E, title LXVII, § 6742(b)(3), Dec. 20, 2019, 133 Stat. 2240
 
+
+## Notes
+
+Section, act July 26, 1947, ch. 343, title I, § 107, formerly § 103, 61 Stat. 499; Sept. 3, 1954, ch. 1263, § 50, 68 Stat. 1244; renumbered § 107, Pub. L. 102–496, title VII, § 705(a)(2), Oct. 24, 1992, 106 Stat. 3190, related to emergency preparedness functions of the Director of the Office of Defense Mobilization.

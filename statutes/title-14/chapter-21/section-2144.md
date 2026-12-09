@@ -3,9 +3,9 @@ title: "Section 2144 - Regular Coast Guard; officers serving under temporary app
 usc_title: 14
 usc_section: "2144"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 2144"
-generated_at: "2026-11-23T21:25:35.419Z"
+generated_at: "2026-12-06T16:15:53.700Z"
 status: "active"
 ---
 
@@ -20,3 +20,11 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 88–130, § 1(10)(C)](https://www.govinfo.gov/link/plaw/88/public/130), Sept. 24, 1963, [77 Stat. 184](https://www.govinfo.gov/link/statute/77/184), § 284; amended [Pub. L. 94–546, § 1(23)](https://www.govinfo.gov/link/plaw/94/public/546), Oct. 18, 1976, [90 Stat. 2520](https://www.govinfo.gov/link/statute/90/2520); renumbered § 2144 and amended [Pub. L. 115–282, title I](https://www.govinfo.gov/link/plaw/115/public/282), §§ 112(b), 123(b)(2), Dec. 4, 2018, [132 Stat. 4216](https://www.govinfo.gov/link/statute/132/4216), 4240.)*
+
+## Notes
+
+Editorial Notes
+Amendments 2018—Pub. L. 115–282, § 112(b), renumbered section 284 of this title as this section. Subsec. (a). Pub. L. 115–282, § 123(b)(2), substituted “section 2104” for “section 214” in introductory provisions. 1976—Subsec. (a)(1). Pub. L. 94–546 substituted “promotion year” for “fiscal year”.
+Statutory Notes and Related Subsidiaries
+Retired Pay on or Prior to September 24, 1963 Savings provisions in section 5(g) of Pub. L. 88–130 providing that Pub. L. 88–130 does not affect the retired pay of anyone retired on or prior to Sept. 24, 1963, are set out as a note under section 2101 of this title.
+Effectiveness of Election, Change, or Revocation of Election of Annuity Savings provisions in section 5(h) of Pub. L. 88–130 providing that notwithstanding section 1431 of Title 10, Armed Forces, an election, change or revocation thereof affecting an annuity, by an officer retired under this section, is effective if made prior to the first day of the third month following September 1963, are set out as a note under section 2101 of this title.

@@ -1,13 +1,17 @@
 ---
-title: "Section 466 - Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272"
+title: "Section 466 - Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272"
 usc_title: 16
 usc_section: "466"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 466"
-generated_at: "2026-11-23T21:25:51.636Z"
+generated_at: "2026-12-06T16:16:07.172Z"
 status: "repealed"
 ---
 
-# § 466. Repealed. Pub. L. 113–287, § 7 , Dec. 19, 2014 , 128 Stat. 3272
+# § 466. Repealed. Pub. L. 113–287, § 7, Dec. 19, 2014, 128 Stat. 3272
 
+
+## Notes
+
+Section, act Aug. 21, 1935, ch. 593, § 6, 49 Stat. 668; Pub. L. 102–575, title XL, § 4023, Oct. 30, 1992, 106 Stat. 4768, related to requirement for specific authorization. See section 320106 of Title 54, National Park Service and Related Programs.

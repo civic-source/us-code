@@ -3,17 +3,22 @@ title: "Section 922 - Employee stock ownership plan for surviving portion of Mil
 usc_title: 45
 usc_section: "922"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "45 U.S.C. § 922"
-generated_at: "2026-11-23T21:26:19.235Z"
+generated_at: "2026-12-06T16:16:35.397Z"
 status: "active"
 ---
 
 # § 922. Employee stock ownership plan for surviving portion of Milwaukee Railroad
 
-If an event described in section 920(b) of this title occurs, resulting in the survival of less than the entire Milwaukee Railroad system, then any relief provided for such surviving Milwaukee Railroad system under the Emergency Rail Services Act of 1970 [ 45 U.S.C. 661 et seq.] or any other Federal legislation shall be conditioned upon good faith efforts by the trustee or the Milwaukee Railroad, or both, to establish an employee stock ownership plan which shall embrace the purchase or acquisition of qualifying employer securities of the Milwaukee Railroad equal in value to 25 per centum of the amount of such relief provided.
+If an event described in section 920(b) of this title occurs, resulting in the survival of less than the entire Milwaukee Railroad system, then any relief provided for such surviving Milwaukee Railroad system under the Emergency Rail Services Act of 1970 [45 U.S.C. 661 et seq.] or any other Federal legislation shall be conditioned upon good faith efforts by the trustee or the Milwaukee Railroad, or both, to establish an employee stock ownership plan which shall embrace the purchase or acquisition of qualifying employer securities of the Milwaukee Railroad equal in value to 25 per centum of the amount of such relief provided.
 
 
 ## Source Credit
 
 *([Pub. L. 96–101, § 26](https://www.govinfo.gov/link/plaw/96/public/101), Nov. 4, 1979, [93 Stat. 747](https://www.govinfo.gov/link/statute/93/747).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Emergency Rail Services Act of 1970, referred to in text, is Pub. L. 91–663, Jan. 8, 1971, 84 Stat. 1975, which is classified generally to chapter 15 (§ 661 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 661 of this title and Tables.

@@ -3,21 +3,23 @@ title: "Section 3907 - Use of member’s facilities"
 usc_title: 14
 usc_section: "3907"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "14 U.S.C. § 3907"
-generated_at: "2026-11-23T21:25:35.460Z"
+generated_at: "2026-12-06T16:15:53.736Z"
 status: "active"
 ---
 
 # § 3907. Use of member’s facilities
 
-- **(a)** The Coast Guard may utilize for any purpose incident to carrying out its functions and duties as authorized by the Secretary any motorboat, yacht, aircraft, or radio station placed at its disposition for any of such purposes by any member of the Auxiliary, by any corporation, partnership, or association, or by any State or political subdivision thereof.
-- **(b)** The Coast Guard may utilize to carry out its functions and duties as authorized by the Secretary any motor vehicle (as defined in section 30102 of title 49 ) placed at its disposition by any member of the Auxiliary, by any corporation, partnership, or association, or by any State or political subdivision thereof, to tow Federal Government property.
-
-Motor Boats, Yachts, Aircraft, and Radio Stations
-
-Motor Vehicles
+- **(a)** Motor Boats, Yachts, Aircraft, and Radio Stations.— The Coast Guard may utilize for any purpose incident to carrying out its functions and duties as authorized by the Secretary any motorboat, yacht, aircraft, or radio station placed at its disposition for any of such purposes by any member of the Auxiliary, by any corporation, partnership, or association, or by any State or political subdivision thereof.
+- **(b)** Motor Vehicles.— The Coast Guard may utilize to carry out its functions and duties as authorized by the Secretary any motor vehicle (as defined in section 30102 of title 49) placed at its disposition by any member of the Auxiliary, by any corporation, partnership, or association, or by any State or political subdivision thereof, to tow Federal Government property.
 
 ## Source Credit
 
 *(Aug. 4, 1949, ch. 393, [63 Stat. 555](https://www.govinfo.gov/link/statute/63/555), § 826; Aug. 3, 1950, ch. 536, § 35, [64 Stat. 408](https://www.govinfo.gov/link/statute/64/408); [Pub. L. 109–241, title II, § 208(a)](https://www.govinfo.gov/link/plaw/109/public/241), July 11, 2006, [120 Stat. 522](https://www.govinfo.gov/link/statute/120/522); [Pub. L. 115–232, div. C, title XXXV, § 3533(j)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 2321](https://www.govinfo.gov/link/statute/132/2321); renumbered § 3907, [Pub. L. 115–282, title I, § 119(b)](https://www.govinfo.gov/link/plaw/115/public/282), Dec. 4, 2018, [132 Stat. 4236](https://www.govinfo.gov/link/statute/132/4236).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 14, U.S.C., 1946 ed., § 265 (Feb. 19, 1941, ch. 8, title I, § 6, 55 Stat. 10; Nov. 23, 1942, ch. 639, § 2(1), 56 Stat. 1021; Sept. 30, 1944, ch. 453, § 3, 58 Stat. 760). Changes were made in phraseology. 81st Congress, House Report No. 557.
+Editorial Notes
+Amendments 2018—Pub. L. 115–282 renumbered section 826 of this title as this section. Subsec. (b). Pub. L. 115–232 substituted “section 30102 of title 49” for “section 154 of title 23, United States Code”. 2006—Pub. L. 109–241 designated existing provisions as subsec. (a), inserted heading, and added subsec. (b). 1950—Act Aug. 3, 1950, struck out comma after “Secretary” and substituted “any” for “and” after “Secretary”.

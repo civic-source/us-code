@@ -3,9 +3,9 @@ title: "Section 16162 - Technology transfer"
 usc_title: 42
 usc_section: "16162"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 16162"
-generated_at: "2026-11-23T21:26:33.703Z"
+generated_at: "2026-12-06T16:16:45.945Z"
 status: "active"
 ---
 
@@ -13,10 +13,10 @@ status: "active"
 
 In carrying out this subchapter, the Secretary shall carry out programs that—
 
-  - **(1)** provide for the transfer of critical hydrogen and fuel cell technologies to the private sector;
-  - **(2)** accelerate wider application of those technologies in the global market;
-  - **(3)** foster the exchange of generic, nonproprietary information; and
-  - **(4)** assess technical and commercial viability of technologies relating to the production, distribution, storage, and use of hydrogen energy and fuel cells.
+- **(1)** provide for the transfer of critical hydrogen and fuel cell technologies to the private sector;
+- **(2)** accelerate wider application of those technologies in the global market;
+- **(3)** foster the exchange of generic, nonproprietary information; and
+- **(4)** assess technical and commercial viability of technologies relating to the production, distribution, storage, and use of hydrogen energy and fuel cells.
 
 ## Source Credit
 

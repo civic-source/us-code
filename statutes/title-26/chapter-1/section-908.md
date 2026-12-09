@@ -3,23 +3,27 @@ title: "Section 908 - Reduction of credit for participation in or cooperation wi
 usc_title: 26
 usc_section: "908"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 908"
-generated_at: "2026-11-23T21:26:06.433Z"
+generated_at: "2026-12-06T16:16:22.633Z"
 status: "active"
 ---
 
 # § 908. Reduction of credit for participation in or cooperation with an international boycott
 
-- **(a)** If a person, or a member of a controlled group (within the meaning of section 993(a)(3)) which includes such person, participates in or cooperates with an international boycott during the taxable year (within the meaning of section 999(b)), the amount of the credit allowable under section 901 to such person, or under section 960 to United States shareholders of such person, for foreign taxes paid during the taxable year shall be reduced by an amount equal to the product of—
+- **(a)** In general If a person, or a member of a controlled group (within the meaning of section 993(a)(3)) which includes such person, participates in or cooperates with an international boycott during the taxable year (within the meaning of section 999(b)), the amount of the credit allowable under section 901 to such person, or under section 960 to United States shareholders of such person, for foreign taxes paid during the taxable year shall be reduced by an amount equal to the product of—
   - **(1)** the amount of the credit which, but for this section, would be allowed under section 901 for the taxable year, multiplied by
   - **(2)** the international boycott factor (determined under section 999).
-- **(b)** Section 275(a)(4) and section 78 shall not apply to any amount of taxes denied credit under subsection (a).
-
-General rule
-
-Existing contracts
+- **(b)** Application with sections 275(a)(4) and 78 Section 275(a)(4) and section 78 shall not apply to any amount of taxes denied credit under subsection (a).
 
 ## Source Credit
 
 *(Added [Pub. L. 94–455, title X, § 1061(a)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1649](https://www.govinfo.gov/link/statute/90/1649); amended [Pub. L. 115–97, title I, § 14301(c)(28)](https://www.govinfo.gov/link/plaw/115/public/97), Dec. 22, 2017, [131 Stat. 2224](https://www.govinfo.gov/link/statute/131/2224).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2017—Subsec. (a). Pub. L. 115–97 struck out “902 or” after “or under section” in introductory provisions.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2017 Amendment Amendment by Pub. L. 115–97 applicable to taxable years of foreign corporations beginning after Dec. 31, 2017, and to taxable years of United States shareholders in which or with which such taxable years of foreign corporations end, see section 14301(d) of Pub. L. 115–97, set out as a note under section 78 of this title.
+Effective Date Pub. L. 94–455, title X, § 1066(a), Oct. 4, 1976, 90 Stat. 1654, provided that: “(1) General rule.— The amendments made by this part (other than by section 1065) [enacting this section and section 999 of this title and amending sections 952 and 995 of this title] apply to participation in or cooperation with an international boycott more than 30 days after the date of enactment of this Act [Oct. 4, 1976]. “(2) Existing contracts.— In the case of operations which constitute participation in or cooperation with an international boycott and which are carried out in accordance with the terms of a binding contract entered into before September 2, 1976, the amendments made by this part (other than by section 1065) apply to such participation or cooperation after December 31, 1977.”

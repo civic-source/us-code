@@ -3,9 +3,9 @@ title: "Section 6306 - Authority to vest title in tangible personal property for
 usc_title: 31
 usc_section: "6306"
 chapter: 63
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "31 U.S.C. § 6306"
-generated_at: "2026-11-23T21:26:10.638Z"
+generated_at: "2026-12-06T16:16:25.770Z"
 status: "active"
 ---
 
@@ -13,14 +13,14 @@ status: "active"
 
 The head of an executive agency may vest title in tangible personal property in a nonprofit institution of higher education or in a nonprofit organization whose primary purpose is conducting scientific research—
 
-  - **(1)** when the property is bought with amounts provided under a procurement contract, grant agreement, or cooperative agreement with the institution or organization to conduct basic or applied scientific research;
-  - **(2)** when the head of the agency decides the vesting furthers the objectives of the agency;
-  - **(3)** without further obligation to the United States Government; and
-  - **(4)** under conditions the head of the agency considers appropriate.
+- **(1)** when the property is bought with amounts provided under a procurement contract, grant agreement, or cooperative agreement with the institution or organization to conduct basic or applied scientific research;
+- **(2)** when the head of the agency decides the vesting furthers the objectives of the agency;
+- **(3)** without further obligation to the United States Government; and
+- **(4)** under conditions the head of the agency considers appropriate.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6306 | 41:506. | Feb. 3, 1978 , Pub. L. 95–224, § 7 , 92 Stat. 5 . |
+| 6306 | 41:506. | Feb. 3, 1978, Pub. L. 95–224, § 7, 92 Stat. 5. |
 
 
 Historical and Revision Notes
@@ -36,3 +36,7 @@ Pub. L. 95–224, § 7
 ## Source Credit
 
 *([Pub. L. 97–258](https://www.govinfo.gov/link/plaw/97/public/258), Sept. 13, 1982, [96 Stat. 1004](https://www.govinfo.gov/link/statute/96/1004).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 6306 41:506. Feb. 3, 1978, Pub. L. 95–224, § 7, 92 Stat. 5. The text of 41:506(a) is omitted as unnecessary because it duplicates the requirements of sections 6303–6305 of the revised title. The word “equipment” is omitted as being included in “tangible personal property”. The words “amounts provided under a contract, grant agreement, or cooperative agreement” are substituted for “such funds” for clarity. The words “decides the vesting” are substituted for “it is deemed” for clarity. The word “conditions” is substituted for “terms and conditions” because it is inclusive.

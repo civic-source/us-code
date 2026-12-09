@@ -3,9 +3,9 @@ title: "Section 3156 - Mission readiness exercises"
 usc_title: 10
 usc_section: "3156"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 3156"
-generated_at: "2026-11-23T21:25:32.716Z"
+generated_at: "2026-12-06T16:15:51.302Z"
 status: "active"
 ---
 
@@ -17,3 +17,11 @@ The joint policy required by section 3151 of this title shall also provide for t
 ## Source Credit
 
 *(Added and amended [Pub. L. 116–283, div. A, title XVIII, § 1810(a)](https://www.govinfo.gov/link/plaw/116/public/283), (b)(6), Jan. 1, 2021, [134 Stat. 4162](https://www.govinfo.gov/link/statute/134/4162), 4164.)*
+
+## Notes
+
+Editorial Notes
+Codification The text of subsec. (e)(3) of section 2333 of this title, which was transferred to this section and amended by Pub. L. 116–283, § 1810(b)(6), was based on Pub. L. 110–181, div. A, title VIII, § 849(a), Jan. 28, 2008, 122 Stat. 245.
+Amendments 2021—Pub. L. 116–283, § 1810(b)(6), transferred subsec. (e)(3) of section 2333 of this title to this section, struck out par. (3) designation at beginning, and inserted “required by section 3151 of this title” after “The joint policy”.
+Statutory Notes and Related Subsidiaries
+Effective Date Section and amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as an Effective Date of 2021 Amendment note preceding section 3001 of this title.

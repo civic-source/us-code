@@ -3,9 +3,9 @@ title: "Section 81i - Donation of buildings thereafter revenue producing; dispos
 usc_title: 16
 usc_section: "81i"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 81i"
-generated_at: "2026-11-23T21:25:51.376Z"
+generated_at: "2026-12-06T16:16:06.879Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ In the event that lands and/or buildings, structures, and so forth, within the c
 ## Source Credit
 
 *(July 3, 1930, ch. 837, § 7, [46 Stat. 856](https://www.govinfo.gov/link/statute/46/856).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 443f of this title.

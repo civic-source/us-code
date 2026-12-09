@@ -3,32 +3,24 @@ title: "Section 14508 - Economic and energy development initiative"
 usc_title: 40
 usc_section: "14508"
 chapter: 145
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 14508"
-generated_at: "2026-11-23T21:26:14.965Z"
+generated_at: "2026-12-06T16:16:32.338Z"
 status: "active"
 ---
 
 # § 14508. Economic and energy development initiative
 
-- **(a)** The Appalachian Regional Commission may provide technical assistance, make grants, enter into contracts, or otherwise provide amounts to persons or entities in the Appalachian region for projects and activities—
+- **(a)** Projects To Be Assisted.— The Appalachian Regional Commission may provide technical assistance, make grants, enter into contracts, or otherwise provide amounts to persons or entities in the Appalachian region for projects and activities—
   - **(1)** to promote energy efficiency in the Appalachian region to enhance the economic competitiveness of the Appalachian region;
   - **(2)** to increase the use of renewable energy resources, particularly biomass, in the Appalachian region to produce alternative transportation fuels, electricity, and heat; and
   - **(3)** to support the development of regional, conventional energy resources to produce electricity and heat through advanced technologies that achieve a substantial reduction in emissions, including greenhouse gases, over the current baseline.
-- **(b)** Of the cost of any activity eligible for a grant under this section, not more than—
+- **(b)** Limitation on Available Amounts.— Of the cost of any activity eligible for a grant under this section, not more than—
   - **(1)** 50 percent may be provided from amounts appropriated to carry out this section;
   - **(2)** in the case of a project to be carried out in a county for which a distressed county designation is in effect under section 14526, 80 percent may be provided from amounts appropriated to carry out this section; or
   - **(3)** in the case of a project to be carried out in a county for which an at-risk county designation is in effect under section 14526, 70 percent may be provided from amounts appropriated to carry out this section.
-- **(c)** Subject to subsection (b), grants provided under this section may be provided from amounts made available to carry out this section in combination with amounts made available under other Federal programs or from any other source.
-- **(d)** Notwithstanding any provision of law limiting the Federal share under any other Federal program, amounts made available to carry out this section may be used to increase that Federal share, as the Commission decides is appropriate.
-
-Projects To Be Assisted
-
-Limitation on Available Amounts
-
-Sources of Assistance
-
-Federal Share
+- **(c)** Sources of Assistance.— Subject to subsection (b), grants provided under this section may be provided from amounts made available to carry out this section in combination with amounts made available under other Federal programs or from any other source.
+- **(d)** Federal Share.— Notwithstanding any provision of law limiting the Federal share under any other Federal program, amounts made available to carry out this section may be used to increase that Federal share, as the Commission decides is appropriate.
 
 ## Source Credit
 

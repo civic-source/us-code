@@ -3,28 +3,34 @@ title: "Section 20944 - Expansion of training and technology efforts"
 usc_title: 34
 usc_section: "20944"
 chapter: 209
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 20944"
-generated_at: "2026-11-23T21:26:09.803Z"
+generated_at: "2026-12-06T16:16:26.474Z"
 status: "active"
 ---
 
 # § 20944. Expansion of training and technology efforts
 
-- **(a)** The Attorney General shall—
+- **(a)** Training The Attorney General shall—
   - **(1)** expand training efforts with Federal, State, and local law enforcement officers and prosecutors to effectively respond to the threat to children and the public posed by sex offenders who use the Internet and technology to solicit or otherwise exploit children;
   - **(2)** facilitate meetings involving corporations that sell computer hardware and software or provide services to the general public related to use of the Internet, to identify problems associated with the use of technology for the purpose of exploiting children;
   - **(3)** host national conferences to train Federal, State, and local law enforcement officers, probation and parole officers, and prosecutors regarding pro-active approaches to monitoring sex offender activity on the Internet;
   - **(4)** develop and distribute, for personnel listed in paragraph (3), information regarding multidisciplinary approaches to holding offenders accountable to the terms of their probation, parole, and sex offender registration laws; and
   - **(5)** partner with other agencies to improve the coordination of joint investigations among agencies to effectively combat online solicitation of children by sex offenders.
-- **(b)** The Attorney General shall—
+- **(b)** Technology The Attorney General shall—
   - **(1)** deploy, to all Internet Crimes Against Children Task Forces and their partner agencies, technology modeled after the Canadian Child Exploitation Tracking System; and
   - **(2)** conduct training in the use of that technology.
-- **(c)** Not later than July 1, 2007 , the Attorney General, 1 1 So in original. The comma probably should not appear. shall submit to Congress a report on the activities carried out under this section. The report shall include any recommendations that the Attorney General considers appropriate.
-- **(d)** There are authorized to be appropriated to the Attorney General, for fiscal year 2007—
+- **(c)** Report Not later than July 1, 2007, the Attorney General,1 1 So in original. The comma probably should not appear. shall submit to Congress a report on the activities carried out under this section. The report shall include any recommendations that the Attorney General considers appropriate.
+- **(d)** Authorization of appropriations There are authorized to be appropriated to the Attorney General, for fiscal year 2007—
   - **(1)** $1,000,000 to carry out subsection (a); and
   - **(2)** $2,000,000 to carry out subsection (b).
 
 ## Source Credit
 
 *([Pub. L. 109–248, title I, § 145](https://www.govinfo.gov/link/plaw/109/public/248), July 27, 2006, [120 Stat. 606](https://www.govinfo.gov/link/statute/120/606).)*
+
+## Notes
+
+1 So in original. The comma probably should not appear.
+Editorial Notes
+Codification Section was formerly classified to section 16944 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section.

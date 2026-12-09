@@ -3,9 +3,9 @@ title: "Section 64 - Laws imposing fines applicable to persons acting under cust
 usc_title: 19
 usc_section: "64"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 64"
-generated_at: "2026-11-23T21:25:42.685Z"
+generated_at: "2026-12-06T16:16:01.442Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ All Acts and parts of Acts imposing fines, penalties, or other punishment for of
 ## Source Credit
 
 *(Feb. 8, 1875, ch. 36, § 23 (part), [18 Stat. 312](https://www.govinfo.gov/link/statute/18/312).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is based on section 23 (as related to persons acting under any customs law) of act Feb. 8, 1875. Provisions of section 23 (as related to persons acting under any internal revenue law or any revenue provisions of any law of the United States) were repealed effective Feb. 11, 1939, by section 4 of act Feb. 10, 1939 (53 Stat. 1) and incorporated as section 4048 of Title 26, Internal Revenue Code of 1939. The Internal Revenue Code of 1939 was repealed by the Internal Revenue Code of 1954. The Internal Revenue Code of 1954 was redesignated the Internal Revenue Code of 1986 by Pub. L. 99–514, § 2, Oct. 22, 1986, 100 Stat. 2095. Provisions of former section 4048 are covered by section 7344 of Title 26, Internal Revenue Code.

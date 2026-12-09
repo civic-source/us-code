@@ -3,9 +3,9 @@ title: "Section 5116 - Penalties"
 usc_title: 46
 usc_section: "5116"
 chapter: 51
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 5116"
-generated_at: "2026-11-23T21:26:37.072Z"
+generated_at: "2026-12-06T16:16:49.388Z"
 status: "active"
 ---
 
@@ -20,3 +20,11 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 99–509, title V, § 5101(2)](https://www.govinfo.gov/link/plaw/99/public/509), Oct. 21, 1986, [100 Stat. 1918](https://www.govinfo.gov/link/statute/100/1918); [Pub. L. 101–380, title IV, § 4302(d)](https://www.govinfo.gov/link/plaw/101/public/380), Aug. 18, 1990, [104 Stat. 538](https://www.govinfo.gov/link/statute/104/538).)*
+
+## Notes
+
+Historical and Revision Notes Revised section 5116 Source: Section (U.S. Code) 46 App. U.S.C. 86i, 88g. Section 5116 provides penalties for violations of load line requirements. The penalties are raised substantially from existing law to provide a sufficient deterrence against violations of the load line requirements and to conform with the level of penalties throughout the subtitle. The monetary penalties have not been changed since the 1930’s. Section 5116(a) raises from $1,000 to $5,000 the maximum penalty for violation of a load line provision under this chapter or a regulation promulgated under this chapter. Section 5116(b) raises from $1,000 to $10,000 the maximum penalty for loading a vessel in such a way as to submerge the load line. In addition, a violator must pay up to two times the amount of the economic benefit of the overloading. Section 5116(c) raises from $500 to $5,000 the maximum penalty for a violation of the requirement in section 5112(b) that the load line position and draft of a vessel be noted in the logbook. Section 5116(a)–(c) also states that the vessel is liable in rem for the penalty. Section 5116(d) raises from $1,000 to $10,000 the maximum penalty for a violation of a detention order and may also include imprisonment for up to one year. Section 5116(e) raises from $2,000 to $10,000 the maximum penalty for the alteration, removal, or concealment of a load line mark and may also include imprisonment for two years.
+Editorial Notes
+Amendments 1990—Subsec. (d). Pub. L. 101–380, § 4302(d)(1), substituted “commits a class A misdemeanor” for “shall be fined not more than $10,000, imprisoned for not more than one year, or both”. Subsec. (e). Pub. L. 101–380, § 4302(d)(2), substituted “commits a class A misdemeanor” for “shall be fined not more than $10,000, imprisoned for not more than 2 years, or both”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Amendment by Pub. L. 101–380 applicable to incidents occurring after Aug. 18, 1990, see section 1020 of Pub. L. 101–380, set out as an Effective Date note under section 2701 of Title 33, Navigation and Navigable Waters.

@@ -3,9 +3,9 @@ title: "Section 373 - Solicitation to commit a crime of violence"
 usc_title: 18
 usc_section: "373"
 chapter: 19
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 373"
-generated_at: "2026-11-23T21:25:43.961Z"
+generated_at: "2026-12-06T16:16:04.685Z"
 status: "active"
 ---
 
@@ -18,3 +18,8 @@ status: "active"
 ## Source Credit
 
 *(Added [Pub. L. 98–473, title II, § 1003(a)](https://www.govinfo.gov/link/plaw/98/public/473), Oct. 12, 1984, [98 Stat. 2138](https://www.govinfo.gov/link/statute/98/2138); amended [Pub. L. 99–646, § 26](https://www.govinfo.gov/link/plaw/99/public/646), Nov. 10, 1986, [100 Stat. 3597](https://www.govinfo.gov/link/statute/100/3597); [Pub. L. 103–322, title XXXIII, § 330016(2)(A)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2148](https://www.govinfo.gov/link/statute/108/2148).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (a). Pub. L. 103–322 inserted “(notwithstanding section 3571)” before “fined not more than one-half”. 1986—Subsec. (a). Pub. L. 99–646 substituted “property or against the person of another” for “the person or property of another” and inserted “life imprisonment or” before “death”.

@@ -3,9 +3,9 @@ title: "Section 3583 - Computations"
 usc_title: 5
 usc_section: "3583"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 3583"
-generated_at: "2026-11-23T21:25:23.173Z"
+generated_at: "2026-12-06T16:15:41.071Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ A computation under this subchapter before reemployment is made in the same mann
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 2333(c) . | Aug. 28, 1958 , Pub. L. 85–795, § 4(c) , 72 Stat. 961 . |
+|  | 5 U.S.C. 2333(c). | Aug. 28, 1958, Pub. L. 85–795, § 4(c), 72 Stat. 961. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 85–795, § 4(c)
 ## Source Credit
 
 *([Pub. L. 89–554](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 431](https://www.govinfo.gov/link/statute/80/431).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 2333(c). Aug. 28, 1958, Pub. L. 85–795, § 4(c), 72 Stat. 961. Standard changes are made to conform with the definitions applicable and the style of this title as outlined in the preface to the report.

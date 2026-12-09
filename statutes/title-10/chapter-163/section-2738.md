@@ -3,27 +3,24 @@ title: "Section 2738 - Property loss: reimbursement of members for certain losse
 usc_title: 10
 usc_section: "2738"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2738"
-generated_at: "2026-11-23T21:25:32.668Z"
+generated_at: "2026-12-06T16:15:51.223Z"
 status: "active"
 ---
 
 # § 2738. Property loss: reimbursement of members for certain losses of household effects caused by hostile action
 
-- **(a)** The Secretary concerned may reimburse a member of the armed forces in an amount not more than $100,000 for a loss described in subsection (b).
-- **(b)** This section applies with respect to a loss of household effects sustained during a move made incident to a change of permanent station when, as determined by the Secretary, the loss was caused by a hostile action incident to war or a warlike action by a military force.
-- **(c)** The Secretary may provide reimbursement under this section for a loss described in subsection (b) only to the extent that the loss is not reimbursed under insurance or under the authority of another provision of law.
-- **(d)** Subsections (b), (d), (e), (f), and (g) of section 2733 of this title shall apply to a request for a reimbursement under this section as if the request were a claim against the United States.
-
-Authority To Reimburse
-
-Covered Losses
-
-Limitation
-
-Applicability of Other Authorities and Requirements
+- **(a)** Authority To Reimburse.— The Secretary concerned may reimburse a member of the armed forces in an amount not more than $100,000 for a loss described in subsection (b).
+- **(b)** Covered Losses.— This section applies with respect to a loss of household effects sustained during a move made incident to a change of permanent station when, as determined by the Secretary, the loss was caused by a hostile action incident to war or a warlike action by a military force.
+- **(c)** Limitation.— The Secretary may provide reimbursement under this section for a loss described in subsection (b) only to the extent that the loss is not reimbursed under insurance or under the authority of another provision of law.
+- **(d)** Applicability of Other Authorities and Requirements.— Subsections (b), (d), (e), (f), and (g) of section 2733 of this title shall apply to a request for a reimbursement under this section as if the request were a claim against the United States.
 
 ## Source Credit
 
 *(Added [Pub. L. 103–337, div. A, title V, § 557(a)](https://www.govinfo.gov/link/plaw/103/public/337), Oct. 5, 1994, [108 Stat. 2775](https://www.govinfo.gov/link/statute/108/2775).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 103–337, div. A, title V, § 557(c), Oct. 5, 1994, 108 Stat. 2776, provided that: “(1) Section 2738 of title 10, United States Code, as added by subsection (a), applies with respect to losses incurred after June 30, 1990. “(2) In the case of a loss incurred after June 30, 1990, and before the date of the enactment of this Act [Oct. 5, 1994], a request for reimbursement shall be filed with the Secretary of the military department concerned not later than two years after such date of enactment.”

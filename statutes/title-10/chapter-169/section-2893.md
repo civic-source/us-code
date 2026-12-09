@@ -3,9 +3,9 @@ title: "Section 2893 - Treatment of incentive fees for landlords of housing unit
 usc_title: 10
 usc_section: "2893"
 chapter: 169
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2893"
-generated_at: "2026-11-23T21:25:32.701Z"
+generated_at: "2026-12-06T16:15:51.273Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary concerned shall not approve the payment of incentive fees otherwis
 ## Source Credit
 
 *(Added [Pub. L. 116–92, div. B, title XXX, § 3021](https://www.govinfo.gov/link/plaw/116/public/92), Dec. 20, 2019, [133 Stat. 1931](https://www.govinfo.gov/link/statute/133/1931); amended [Pub. L. 116–283, div. B, title XXVIII, § 2811(f)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4324](https://www.govinfo.gov/link/statute/134/4324).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Pub. L. 116–283 substituted “pattern of” for “propensity for”.

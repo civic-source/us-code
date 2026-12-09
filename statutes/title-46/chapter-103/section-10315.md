@@ -3,9 +3,9 @@ title: "Section 10315 - Allotments"
 usc_title: 46
 usc_section: "10315"
 chapter: 103
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "46 U.S.C. § 10315"
-generated_at: "2026-11-23T21:26:37.112Z"
+generated_at: "2026-12-06T16:16:49.422Z"
 status: "active"
 ---
 
@@ -19,7 +19,7 @@ status: "active"
 - **(c)** Only an allotment complying with this section is lawful. A person falsely claiming qualification as an allottee under this section is liable to the United States Government for a civil penalty of not more than $500.
 - **(d)** The owner, charterer, managing operator, agent, or master of a vessel seeking clearance from a port of the United States shall present the agreement at the office of clearance. Clearance may be granted to a vessel only if this section has been complied with.
 - **(e)** This section applies to a foreign vessel when in waters of the United States. An owner, charterer, managing operator, agent, or master of a foreign vessel violating this section is liable to the Government for the same penalty as an owner, charterer, managing operator, agent, or master of a vessel of the United States for the same violation.
-- **(f)** By written request signed by the seaman, a seaman employed on a passenger vessel capable of carrying more than 500 passengers may authorize the master, owner, or operator of the vessel, or the employer of the seaman, to make deposits of wages of the seaman into a checking, savings, investment, or retirement account, or other account to secure a payroll or debit card for the seaman if—
+- **(f)** Deposits in Seaman Account.— By written request signed by the seaman, a seaman employed on a passenger vessel capable of carrying more than 500 passengers may authorize the master, owner, or operator of the vessel, or the employer of the seaman, to make deposits of wages of the seaman into a checking, savings, investment, or retirement account, or other account to secure a payroll or debit card for the seaman if—
   - **(1)** the wages designated by the seaman for such deposit are deposited in a United States or international financial institution designated by the seaman;
   - **(2)** such deposits in the financial institution are fully guaranteed under commonly accepted international standards by the government of the country in which the financial institution is licensed;
   - **(3)** a written wage statement or pay stub, including an accounting of any direct deposit, is delivered to the seaman no less often than monthly; and
@@ -30,8 +30,6 @@ status: "active"
 | 10315 | 46:599 |
 
 
-Deposits in Seaman Account
-
 Historical and Revision Notes
 
 10315
@@ -39,3 +37,11 @@ Historical and Revision Notes
 ## Source Credit
 
 *([Pub. L. 98–89](https://www.govinfo.gov/link/plaw/98/public/89), Aug. 26, 1983, [97 Stat. 567](https://www.govinfo.gov/link/statute/97/567); [Pub. L. 111–281, title IX, § 902(a)(2)](https://www.govinfo.gov/link/plaw/111/public/281), Oct. 15, 2010, [124 Stat. 3009](https://www.govinfo.gov/link/statute/124/3009).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source section (U.S. Code) 10315 46:599 Section 10315 lists the persons to whom a seaman may allot wages, specifies the conditions which make an allotment valid, and provides a civil penalty of $500 for falsely claiming qualification as an allottee. It also requires that this section be complied with before a vessel can be cleared from a United States port. This section applies to foreign vessels.
+Editorial Notes
+Amendments 2010—Subsec. (f). Pub. L. 111–281 added subsec. (f).
+Statutory Notes and Related Subsidiaries
+Transfer of Functions Federal Savings and Loan Insurance Corporation abolished and functions transferred, see sections 401 to 406 of Pub. L. 101–73, set out as a note under section 1437 of Title 12, Banks and Banking.

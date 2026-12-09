@@ -3,9 +3,9 @@ title: "Section 1700 - Desertion of mails"
 usc_title: 18
 usc_section: "1700"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1700"
-generated_at: "2026-11-23T21:25:44.084Z"
+generated_at: "2026-12-06T16:16:04.806Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever, having taken charge of any mail, voluntarily quits or deserts the same 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 778](https://www.govinfo.gov/link/statute/62/778); [Pub. L. 103–322, title XXXIII, § 330016(1)(G)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2147](https://www.govinfo.gov/link/statute/108/2147).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., § 322 (Mar. 4, 1909, ch. 321, § 199, 35 Stat. 1126). Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “fined under this title” for “fined not more than $500”.

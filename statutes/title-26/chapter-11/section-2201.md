@@ -3,22 +3,22 @@ title: "Section 2201 - Combat zone-related deaths of members of the Armed Forces
 usc_title: 26
 usc_section: "2201"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 2201"
-generated_at: "2026-11-23T21:26:06.534Z"
+generated_at: "2026-12-06T16:16:22.801Z"
 status: "active"
 ---
 
 # § 2201. Combat zone-related deaths of members of the Armed Forces, deaths of astronauts, and deaths of victims of certain terrorist attacks
 
-- **(a)** Unless the executor elects not to have this section apply, in applying sections 2001 and 2101 to the estate of a qualified decedent, the rate schedule set forth in subsection (c) shall be deemed to be the rate schedule set forth in section 2001(c).
-- **(b)** For purposes of this section, the term “qualified decedent” means—
+- **(a)** In general Unless the executor elects not to have this section apply, in applying sections 2001 and 2101 to the estate of a qualified decedent, the rate schedule set forth in subsection (c) shall be deemed to be the rate schedule set forth in section 2001(c).
+- **(b)** Qualified decedent For purposes of this section, the term “qualified decedent” means—
   - **(1)** any citizen or resident of the United States dying while in active service of the Armed Forces of the United States, if such decedent—
     - **(A)** was killed in action while serving in a combat zone, as determined under section 112(c), or
     - **(B)** died as a result of wounds, disease, or injury suffered while serving in a combat zone (as determined under section 112(c)), and while in the line of duty, by reason of a hazard to which such decedent was subjected as an incident of such service,
   - **(2)** any specified terrorist victim (as defined in section 692(d)(4)), and
   - **(3)** any astronaut whose death occurs in the line of duty.
-- **(c)**
+- **(c)** Rate schedule
 
 | If the amount with respect to which the tentative tax to be computed is: | The tentative tax is: |
 | --- | --- |
@@ -43,7 +43,7 @@ status: "active"
 | Over $9,100,000 but not over $10,100,000 | $1,163,500 plus 19 percent of the excess over $9,100,000. |
 | Over $10,100,000 | $1,353,500 plus 20 percent of the excess over $10,100,000. |
 
-- **(d)** In the case of an estate to which this section applies, subsection (a) shall not apply in determining the credit under section 2010.
+- **(d)** Determination of unified credit In the case of an estate to which this section applies, subsection (a) shall not apply in determining the credit under section 2010.
 
 Not over $150,000
 
@@ -52,3 +52,14 @@ Over $10,100,000
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 401; [Pub. L. 93–597, § 6(b)(1)](https://www.govinfo.gov/link/plaw/93/public/597), (2), Jan. 2, 1975, [88 Stat. 1953](https://www.govinfo.gov/link/statute/88/1953); [Pub. L. 94–455, title XIX, § 1902(a)(7)(A)](https://www.govinfo.gov/link/plaw/94/public/455), Oct. 4, 1976, [90 Stat. 1805](https://www.govinfo.gov/link/statute/90/1805); [Pub. L. 107–16, title V, § 532(c)(9)](https://www.govinfo.gov/link/plaw/107/public/16), June 7, 2001, [115 Stat. 75](https://www.govinfo.gov/link/statute/115/75); [Pub. L. 107–134, title I, § 103(a)](https://www.govinfo.gov/link/plaw/107/public/134), (b)(3), Jan. 23, 2002, [115 Stat. 2430](https://www.govinfo.gov/link/statute/115/2430), 2431; [Pub. L. 108–121, title I, § 110(c)(1)](https://www.govinfo.gov/link/plaw/108/public/121), (2)(A), Nov. 11, 2003, [117 Stat. 1342](https://www.govinfo.gov/link/statute/117/1342).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2003—Pub. L. 108–121, § 110(c)(2)(A), inserted “, deaths of astronauts,” after “Forces” in section catchline. Subsec. (b)(3). Pub. L. 108–121, § 110(c)(1), added par. (3). 2002—Pub. L. 107–134 amended section catchline and text of section generally, substituting present provisions for provisions which had stated that the additional estate tax as defined in former section 2011(d) should not apply to the transfer of the taxable estate of a citizen or resident of the United States dying while in active service as a member of the Armed Forces of the United States, if such decedent was killed in action while serving in a combat zone, as determined under section 112(c), or died as a result of wounds, disease, or injury suffered, while serving in a combat zone (as determined under section 112(c)), and while in line of duty, by reason of a hazard to which he was subjected as an incident of such service. 2001—Pub. L. 107–16, § 532(c)(9)(B), which added concluding provisions which read as follows: “For purposes of this section, the additional estate tax is the difference between the tax imposed by section 2001 or 2101 and the amount equal to 125 percent of the maximum credit provided by section 2011(b), as in effect before its repeal by the Economic Growth and Tax Relief Reconciliation Act of 2001.”, was repealed by Pub. L. 107–134, § 103(b)(3). See Effective Date of 2002 Amendment note below. Pub. L. 107–16, § 532(c)(9)(A), which struck out “as defined in section 2011(d)” after “The additional estate tax” in introductory provisions, was repealed by Pub. L. 107–134, § 103(b)(3). See Effective Date of 2002 Amendment note below. 1975—Pub. L. 93–597, as amended by Pub. L. 94–455, § 1902(a)(7)(A), struck out “during an induction period (as defined in section 112(c)(5))” after “resident of the United States dying”, and substituted “Members of the Armed Forces dying in combat zone or by reason of combat-zone-incurred wounds, etc.” for “Members of the Armed Forces dying during an induction period” in section catchline.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2003 Amendment Pub. L. 108–121, title I, § 110(c)(3), Nov. 11, 2003, 117 Stat. 1343, provided that: “The amendments made by this subsection [amending this section] shall apply to estates of decedents dying after December 31, 2002.”
+Effective Date of 2002 Amendment Amendment by Pub. L. 107–134 applicable to estates of decedents dying on or after Sept. 11, 2001, and, in the case of individuals dying as a result of the Apr. 19, 1995, terrorist attack, dying on or after Apr. 19, 1995, with provisions relating to waiver of limitations, see section 103(d) of Pub. L. 107–134, set out as a note under section 2053 of this title.
+Effective Date of 2001 Amendment Amendment by Pub. L. 107–16 applicable to estates of decedents dying, and generation-skipping transfers, after Dec. 31, 2004, see section 532(d) of Pub. L. 107–16, set out as a note under section 2012 of this title.
+Effective Date of 1976 Amendment Pub. L. 94–455, title XIX, § 1902(a)(7)(B), Oct. 4, 1976, 90 Stat. 1805, provided that: “The amendment made by subsection (A) [amending section 6(b)(1) of Pub. L. 93–597] is effective July 1, 1973.”
+Effective Date of 1975 Amendment Pub. L. 93–597, § 6(c), Jan. 2, 1975, 88 Stat. 1953, provided that: “The amendments made by this section [amending this section and section 1034 of this title] shall take effect on July 1, 1973.”

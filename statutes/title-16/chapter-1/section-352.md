@@ -3,9 +3,9 @@ title: "Section 352 - Game refuge; killing game"
 usc_title: 16
 usc_section: "352"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "16 U.S.C. § 352"
-generated_at: "2026-11-23T21:25:51.415Z"
+generated_at: "2026-12-06T16:16:06.921Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The said park is established as a game refuge, and no person shall kill any game
 ## Source Credit
 
 *(Feb. 26, 1917, ch. 121, § 6, [39 Stat. 939](https://www.govinfo.gov/link/statute/39/939); May 21, 1928, ch. 654, § 2, [45 Stat. 622](https://www.govinfo.gov/link/statute/45/622).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1928—Act May 21, 1928, struck out provision that prospectors and miners could kill game or birds needed for actual necessities when short of food.

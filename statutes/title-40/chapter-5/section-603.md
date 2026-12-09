@@ -3,47 +3,33 @@ title: "Section 603 - Process for establishing motor vehicle pools and transport
 usc_title: 40
 usc_section: "603"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "40 U.S.C. § 603"
-generated_at: "2026-11-23T21:26:14.829Z"
+generated_at: "2026-12-06T16:16:32.235Z"
 status: "active"
 ---
 
 # § 603. Process for establishing motor vehicle pools and transportation systems
 
-- **(a)**
-  - **(1)** The Administrator of General Services may carry out section 602 only if the Administrator determines, after consultation with the agencies concerned and with due regard to their program activities, that doing so is advantageous to the Federal Government in terms of economy, efficiency, or service.
-  - **(2)** A determination under this section must be in writing. For each motor vehicle pool or system, the determination must set forth an analytical justification that includes—
+- **(a)** Determination Requirement.—
+  - **(1)** In general.— The Administrator of General Services may carry out section 602 only if the Administrator determines, after consultation with the agencies concerned and with due regard to their program activities, that doing so is advantageous to the Federal Government in terms of economy, efficiency, or service.
+  - **(2)** Elements of the determination.— A determination under this section must be in writing. For each motor vehicle pool or system, the determination must set forth an analytical justification that includes—
     - **(A)** a detailed comparison of estimated costs for present and proposed modes of operation; and
     - **(B)** a showing that savings can be realized by the establishment, maintenance, and operation of a motor vehicle pool or system.
-- **(b)**
-  - **(1)** The President shall prescribe regulations establishing procedures to carry out section 602 of this title .
-  - **(2)** The regulations shall provide for—
+- **(b)** Regulations Related to Establishment.—
+  - **(1)** In general.— The President shall prescribe regulations establishing procedures to carry out section 602 of this title.
+  - **(2)** Elements of the regulations.— The regulations shall provide for—
     - **(A)** adequate notice to an executive agency of any determination that affects the agency or its functions;
     - **(B)** independent review and decision as directed by the President of any determination disputed by an agency, with the possibility that the decision may include a partial or complete exemption of the agency from the determination; and
     - **(C)** enforcement of determinations that become effective under the regulations.
-  - **(3)** A determination under subsection (a) is binding on an agency only as provided in regulations issued under this subsection.
+  - **(3)** Effect of the regulations.— A determination under subsection (a) is binding on an agency only as provided in regulations issued under this subsection.
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 603(a)(1) | 40:491(b) (related to determination). | June 30, 1949, ch. 288 , title II, § 211(b) (related to determination), (c), (e), as added Sept. 5, 1950, ch. 849, § 5(c) , 64 Stat. 583 ; Sept. 1, 1954, ch. 1211, § 2 , 68 Stat. 1126 . |
+| 603(a)(1) | 40:491(b) (related to determination). | June 30, 1949, ch. 288, title II, § 211(b) (related to determination), (c), (e), as added Sept. 5, 1950, ch. 849, § 5(c), 64 Stat. 583; Sept. 1, 1954, ch. 1211, § 2, 68 Stat. 1126. |
 | 603(a)(2) | 40:491(e). |  |
 | 603(b) | 40:491(c). |  |
 
-
-Determination Requirement.—
-
-In general
-
-Elements of the determination
-
-Regulations Related to Establishment.—
-
-In general
-
-Elements of the regulations
-
-Effect of the regulations
 
 Historical and Revision Notes
 
@@ -66,3 +52,7 @@ Sept. 1, 1954, ch. 1211, § 2
 ## Source Credit
 
 *([Pub. L. 107–217](https://www.govinfo.gov/link/plaw/107/public/217), Aug. 21, 2002, [116 Stat. 1122](https://www.govinfo.gov/link/statute/116/1122).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 603(a)(1) 40:491(b) (related to determination). June 30, 1949, ch. 288, title II, § 211(b) (related to determination), (c), (e), as added Sept. 5, 1950, ch. 849, § 5(c), 64 Stat. 583; Sept. 1, 1954, ch. 1211, § 2, 68 Stat. 1126. 603(a)(2) 40:491(e). 603(b) 40:491(c). In subsection (b)(1), the words “within ninety days after the effective date of this section” are omitted as obsolete.

@@ -3,19 +3,27 @@ title: "Section 1067h - Grant application"
 usc_title: 20
 usc_section: "1067h"
 chapter: 28
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "20 U.S.C. § 1067h"
-generated_at: "2026-11-23T21:25:47.047Z"
+generated_at: "2026-12-06T16:16:03.462Z"
 status: "active"
 ---
 
 # § 1067h. Grant application
 
-- **(a)** An eligible applicant (as determined under section 1067g of this title ) that desires to receive a grant under this part shall submit to the Secretary an application therefor at such time or times, in such manner, and containing such information as the Secretary may prescribe by regulation. Such application shall set forth—
+- **(a)** Submission and contents of applications An eligible applicant (as determined under section 1067g of this title) that desires to receive a grant under this part shall submit to the Secretary an application therefor at such time or times, in such manner, and containing such information as the Secretary may prescribe by regulation. Such application shall set forth—
   - **(1)** a program of activities for carrying out one or more of the purposes described in section 1067a(b) of this title in such detail as will enable the Secretary to determine the degree to which such program will accomplish such purpose or purposes; and
   - **(2)** such other policies, procedures, and assurances as the Secretary may require by regulation.
-- **(b)** The Secretary shall approve an application only if the Secretary determines that the application sets forth a program of activities which are likely to make substantial progress toward achieving the purposes of this part.
+- **(b)** Approval based on likelihood of progress The Secretary shall approve an application only if the Secretary determines that the application sets forth a program of activities which are likely to make substantial progress toward achieving the purposes of this part.
 
 ## Source Credit
 
 *([Pub. L. 89–329, title III, § 362](https://www.govinfo.gov/link/plaw/89/public/329), formerly title X, § 1042, as added [Pub. L. 99–498, title X, § 1002](https://www.govinfo.gov/link/plaw/99/public/498), Oct. 17, 1986, [100 Stat. 1564](https://www.govinfo.gov/link/statute/100/1564); renumbered title III, § 362, and amended [Pub. L. 105–244, title III, § 301(a)(5)](https://www.govinfo.gov/link/plaw/105/public/244), (7), (c)(10), Oct. 7, 1998, [112 Stat. 1636](https://www.govinfo.gov/link/statute/112/1636), 1637.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 1135d–1 of this title prior to renumbering by Pub. L. 105–244.
+Amendments 1998—Subsec. (a). Pub. L. 105–244, § 301(c)(10), substituted “section 1067g” for “section 1135d” in introductory provisions and “section 1067a(b)” for “section 1135b(b)” in par. (1).
+Statutory Notes and Related Subsidiaries
+Effective Date of 1998 Amendment Amendment by Pub. L. 105–244 effective Oct. 1, 1998, except as otherwise provided in Pub. L. 105–244, see section 3 of Pub. L. 105–244, set out as a note under section 1001 of this title.

@@ -3,28 +3,36 @@ title: "Section 4512 - Relationship of the USMCA to United States and State law"
 usc_title: 19
 usc_section: "4512"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "19 U.S.C. § 4512"
-generated_at: "2026-11-23T21:25:42.888Z"
+generated_at: "2026-12-06T16:16:01.833Z"
 status: "active"
 ---
 
 # § 4512. Relationship of the USMCA to United States and State law
 
-- **(a)**
-  - **(1)** No provision of the USMCA, nor the application of any such provision to any person or circumstance, which is inconsistent with any law of the United States, shall have effect.
-  - **(2)** Nothing in this Act shall be construed—
+- **(a)** Relationship of USMCA to United States law
+  - **(1)** United States law to prevail in conflict No provision of the USMCA, nor the application of any such provision to any person or circumstance, which is inconsistent with any law of the United States, shall have effect.
+  - **(2)** Construction Nothing in this Act shall be construed—
     - **(A)** to amend or modify any law of the United States, or
     - **(B)** to limit any authority conferred under any law of the United States,
-- **(b)**
-  - **(1)** No State law, or the application thereof, may be declared invalid as to any person or circumstance on the ground that the provision or application is inconsistent with the USMCA, except in an action brought by the United States for the purpose of declaring such law or application invalid.
-  - **(2)** For purposes of this subsection, the term “State law” includes—
+
+    unless specifically provided for in this Act.
+
+- **(b)** Relationship of USMCA to State law
+  - **(1)** Legal challenge No State law, or the application thereof, may be declared invalid as to any person or circumstance on the ground that the provision or application is inconsistent with the USMCA, except in an action brought by the United States for the purpose of declaring such law or application invalid.
+  - **(2)** Definition of State law For purposes of this subsection, the term “State law” includes—
     - **(A)** any law of a political subdivision of a State; and
     - **(B)** any State law regulating or taxing the business of insurance.
-- **(c)** No person other than the United States—
+- **(c)** Effect of USMCA with respect to private remedies No person other than the United States—
   - **(1)** shall have any cause of action or defense under the USMCA or by virtue of congressional approval thereof; or
   - **(2)** may challenge, in any action brought under any provision of law, any action or inaction by any department, agency, or other instrumentality of the United States, any State, or any political subdivision of a State, on the ground that such action or inaction is inconsistent with the USMCA.
 
 ## Source Credit
 
 *([Pub. L. 116–113, title I, § 102](https://www.govinfo.gov/link/plaw/116/public/113), Jan. 29, 2020, [134 Stat. 15](https://www.govinfo.gov/link/statute/134/15).)*
+
+## Notes
+
+Editorial Notes
+References in Text This Act, referred to in subsec. (a)(2), is Pub. L. 116–113, Jan. 29, 2020, 134 Stat. 11, known as the United States-Mexico-Canada Agreement Implementation Act. For complete classification of this Act to the Code, see Short Title note set out under section 4501 of this title and Tables.

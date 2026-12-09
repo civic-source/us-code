@@ -3,9 +3,9 @@ title: "Section 47507 - Nonadmissibility of noise exposure map and related infor
 usc_title: 49
 usc_section: "47507"
 chapter: 475
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "49 U.S.C. § 47507"
-generated_at: "2026-11-23T21:26:40.995Z"
+generated_at: "2026-12-06T16:16:53.498Z"
 status: "active"
 ---
 
@@ -16,7 +16,7 @@ No part of a noise exposure map or related information described in section 4750
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 47507 | 49 App.:2106. | Feb. 18, 1980 , Pub. L. 96–193, § 106 , 94 Stat. 53 . |
+| 47507 | 49 App.:2106. | Feb. 18, 1980, Pub. L. 96–193, § 106, 94 Stat. 53. |
 
 
 Historical and Revision Notes
@@ -32,3 +32,7 @@ Pub. L. 96–193, § 106
 ## Source Credit
 
 *([Pub. L. 103–272, § 1(e)](https://www.govinfo.gov/link/plaw/103/public/272), July 5, 1994, [108 Stat. 1287](https://www.govinfo.gov/link/statute/108/1287).)*
+
+## Notes
+
+Historical and Revision Notes Revised Section Source (U.S. Code) Source (Statutes at Large) 47507 49 App.:2106. Feb. 18, 1980, Pub. L. 96–193, § 106, 94 Stat. 53. The words “land uses which are” are omitted as surplus. The words “civil action” are substituted for “suit or action” for consistency in the revised title and with other titles of the United States Code. The words “damages or other” are omitted as surplus.

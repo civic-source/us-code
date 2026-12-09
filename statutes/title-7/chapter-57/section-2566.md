@@ -3,9 +3,9 @@ title: "Section 2566 - Time limitation on damages"
 usc_title: 7
 usc_section: "2566"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 2566"
-generated_at: "2026-11-23T21:25:28.300Z"
+generated_at: "2026-12-06T16:15:46.354Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–577, title III, § 126](https://www.govinfo.gov/link/plaw/91/public/577), Dec. 24, 1970, [84 Stat. 1556](https://www.govinfo.gov/link/statute/84/1556); [Pub. L. 103–349, § 13(u)](https://www.govinfo.gov/link/plaw/103/public/349), Oct. 6, 1994, [108 Stat. 3144](https://www.govinfo.gov/link/statute/108/3144).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Subsec. (b). Pub. L. 103–349 substituted “the” for “his” before “claim has been denied”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1994 Amendment Amendment by Pub. L. 103–349 effective 180 days after Oct. 6, 1994, see section 15 of Pub. L. 103–349, set out as a note under section 2401 of this title.

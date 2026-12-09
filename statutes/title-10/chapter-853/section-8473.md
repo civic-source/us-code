@@ -3,9 +3,9 @@ title: "Section 8473 - Gifts, bequests, and loans of property: acceptance for be
 usc_title: 10
 usc_section: "8473"
 chapter: 853
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 8473"
-generated_at: "2026-11-23T21:25:32.925Z"
+generated_at: "2026-12-06T16:15:51.693Z"
 status: "active"
 ---
 
@@ -18,10 +18,10 @@ status: "active"
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-| 6973(a) | 34 U.S.C. 1115 . | Mar. 31, 1944, ch. 147, § 1 , 58 Stat. 135 . |
-|  | 34 U.S.C. 1115a . | Mar. 31, 1944, ch. 147, § 2 , 58 Stat. 135 . |
-| 6973(b) | 34 U.S.C. 1115b . | Mar. 31, 1944, ch. 147, § 3 , 58 Stat. 135 . |
-| 6973(c) | 34 U.S.C. 1115c . | Mar. 31, 1944, ch. 147, § 4 , 58 Stat. 135 . |
+| 6973(a) | 34 U.S.C. 1115. | Mar. 31, 1944, ch. 147, § 1, 58 Stat. 135. |
+|  | 34 U.S.C. 1115a. | Mar. 31, 1944, ch. 147, § 2, 58 Stat. 135. |
+| 6973(b) | 34 U.S.C. 1115b. | Mar. 31, 1944, ch. 147, § 3, 58 Stat. 135. |
+| 6973(c) | 34 U.S.C. 1115c. | Mar. 31, 1944, ch. 147, § 4, 58 Stat. 135. |
 
 
 Historical and Revision Notes
@@ -58,4 +58,12 @@ Mar. 31, 1944, ch. 147, § 4
 
 ## Source Credit
 
-*(Aug. 10, 1956, ch. 1041, 70A Stat. 436, § 6973; [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 942(c)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–241; renumbered § 8473, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+*(Aug. 10, 1956, ch. 1041, 70A Stat. 436, § 6973; [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title IX, § 942(c)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–241; renumbered § 8473, [Pub. L. 115–232, div. A, title VIII, § 807(c)(1)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1836](https://www.govinfo.gov/link/statute/132/1836).)*
+
+## Notes
+
+Historical and Revision Notes Revised section Source (U.S. Code) Source (Statutes at Large) 6973(a) 34 U.S.C. 1115. Mar. 31, 1944, ch. 147, § 1, 58 Stat. 135. 34 U.S.C. 1115a. Mar. 31, 1944, ch. 147, § 2, 58 Stat. 135. 6973(b) 34 U.S.C. 1115b. Mar. 31, 1944, ch. 147, § 3, 58 Stat. 135. 6973(c) 34 U.S.C. 1115c. Mar. 31, 1944, ch. 147, § 4, 58 Stat. 135.
+Editorial Notes
+Amendments 2018—Pub. L. 115–232 renumbered section 6973 of this title as this section. 2000—Pub. L. 106–398, § 1 [[div. A], title IX, § 942(c)(4)], substituted “Gifts, bequests, and loans of property: acceptance for benefit and use of Naval Academy” for “Gifts and bequests: acceptance for benefit of Naval Academy” as section catchline. Subsec. (a). Pub. L. 106–398, § 1 [[div. A], title IX, § 942(c)(1)], in first sentence, substituted “any gift or bequest of personal property, and may accept, hold, and administer any loan of personal property other than money, that is” for “gifts and bequests of personal property” and inserted “or the Naval Academy Museum, its collection, or its services” before period at end, in second sentence, substituted “United States Naval Academy Gift and Museum Fund” for “United States Naval Academy general gift fund”, and, in last sentence, inserted “(including the Naval Academy Museum)” after “the Naval Academy”. Subsecs. (b), (c). Pub. L. 106–398, § 1 [[div. A], title IX, § 942(c)(2)], added subsec. (b) and redesignated former subsec. (b) as (c). Former subsec. (c) redesignated (d). Subsec. (d). Pub. L. 106–398, § 1 [[div. A], title IX, § 942(c)(3)], substituted “United States Naval Academy Gift and Museum Fund” for “United States Naval Academy general gift fund” in two places. Pub. L. 106–398, § 1 [[div. A], title IX, § 942(c)(2)(A)], redesignated subsec. (c) as (d).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.

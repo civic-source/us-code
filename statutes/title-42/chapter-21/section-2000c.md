@@ -3,9 +3,9 @@ title: "Section 2000c - Definitions"
 usc_title: 42
 usc_section: "2000c"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 2000c"
-generated_at: "2026-11-23T21:26:32.281Z"
+generated_at: "2026-12-06T16:16:44.762Z"
 status: "active"
 ---
 
@@ -21,3 +21,10 @@ As used in this subchapter—
 ## Source Credit
 
 *([Pub. L. 88–352, title IV, § 401](https://www.govinfo.gov/link/plaw/88/public/352), July 2, 1964, [78 Stat. 246](https://www.govinfo.gov/link/statute/78/246); [Pub. L. 92–318, title IX, § 906(a)](https://www.govinfo.gov/link/plaw/92/public/318), June 23, 1972, [86 Stat. 375](https://www.govinfo.gov/link/statute/86/375); [Pub. L. 96–88, title III, § 301(a)(1)](https://www.govinfo.gov/link/plaw/96/public/88), title V, § 507, Oct. 17, 1979, [93 Stat. 677](https://www.govinfo.gov/link/statute/93/677), 692.)*
+
+## Notes
+
+Editorial Notes
+Amendments 1972—Subsec. (b). Pub. L. 92–318 inserted “sex” after “religion,”.
+Statutory Notes and Related Subsidiaries
+Transfer of Functions “Secretary means the Secretary of Education” substituted for “Commissioner means the Commissioner of Education” in subsec. (a) pursuant to sections 301(a)(1) and 507 of Pub. L. 96–88, which are classified to sections 3441(a)(1) and 3507 of Title 20, Education, and which transferred all functions of Commissioner of Education of Department of Health, Education, and Welfare to Secretary of Education.

@@ -3,9 +3,9 @@ title: "Section 1460 - Savings provisions"
 usc_title: 15
 usc_section: "1460"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "15 U.S.C. § 1460"
-generated_at: "2026-11-23T21:25:39.822Z"
+generated_at: "2026-12-06T16:15:58.416Z"
 status: "active"
 ---
 
@@ -13,10 +13,15 @@ status: "active"
 
 Nothing contained in this chapter shall be construed to repeal, invalidate, or supersede—
 
-- **(a)** the Federal Trade Commission Act [ 15 U.S.C. 41 et seq.] or any statute defined therein as an antitrust Act;
-- **(b)** the Federal Food, Drug, and Cosmetic Act [ 21 U.S.C. 301 et seq.]; or
-- **(c)** the Federal Hazardous Substances Labeling Act [ 15 U.S.C. 1261 et seq.].
+- **(a)** the Federal Trade Commission Act [15 U.S.C. 41 et seq.] or any statute defined therein as an antitrust Act;
+- **(b)** the Federal Food, Drug, and Cosmetic Act [21 U.S.C. 301 et seq.]; or
+- **(c)** the Federal Hazardous Substances Labeling Act [15 U.S.C. 1261 et seq.].
 
 ## Source Credit
 
 *([Pub. L. 89–755, § 11](https://www.govinfo.gov/link/plaw/89/public/755), Nov. 3, 1966, [80 Stat. 1302](https://www.govinfo.gov/link/statute/80/1302).)*
+
+## Notes
+
+Editorial Notes
+References in Text The Federal Trade Commission Act, referred to in text, is act Sept. 26, 1914, ch. 311, 38 Stat. 717, which is classified generally to subchapter I (§ 41 et seq.) of chapter 2 of this title. For complete classification of this Act to the Code, see section 58 of this title and Tables. The Federal Food, Drug, and Cosmetic Act, referred to in text, is act June 25, 1938, ch. 675, 52 Stat. 1040, which is classified generally to chapter 9 (§ 301 et seq.) of Title 21, Food and Drugs, For complete classification of this Act to the Code, see section 301 of Title 21 and Tables. The Federal Hazardous Substances Labeling Act, referred to in text, is Pub. L. 86–613, July 12, 1960, 74 Stat. 372, which is classified generally to chapter 30 (§ 1261 et seq.) of this title. For complete classification of this Act to the Code, see Short Title note set out under section 1261 of this title and Tables.

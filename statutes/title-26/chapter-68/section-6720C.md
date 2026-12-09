@@ -3,20 +3,26 @@ title: "Section 6720C - Penalty for failure to notify health plan of cessation o
 usc_title: 26
 usc_section: "6720C"
 chapter: 68
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 6720C"
-generated_at: "2026-11-23T21:26:06.928Z"
+generated_at: "2026-12-06T16:16:23.271Z"
 status: "active"
 ---
 
 # § 6720C. Penalty for failure to notify health plan of cessation of eligibility for continuation coverage premium assistance
 
-- **(a)** Except in the case of a failure described in subsection (b) or (c), any person required to notify a group health plan under section 9501(a)(2)(B) of the American Rescue Plan Act of 2021 who fails to make such a notification at such time and in such manner as the Secretary of Labor may require shall pay a penalty of $250 for each such failure.
-- **(b)** In the case of any such failure that is fraudulent, such person shall pay a penalty equal to the greater of—
+- **(a)** In general Except in the case of a failure described in subsection (b) or (c), any person required to notify a group health plan under section 9501(a)(2)(B) of the American Rescue Plan Act of 2021 who fails to make such a notification at such time and in such manner as the Secretary of Labor may require shall pay a penalty of $250 for each such failure.
+- **(b)** Intentional failure In the case of any such failure that is fraudulent, such person shall pay a penalty equal to the greater of—
   - **(1)** $250, or
   - **(2)** 110 percent of the premium assistance provided under section 9501(a)(1)(A) of the American Rescue Plan Act of 2021 after termination of eligibility under such section.
-- **(c)** No penalty shall be imposed under this section with respect to any failure if it is shown that such failure is due to reasonable cause and not to willful neglect.
+- **(c)** Reasonable cause exception No penalty shall be imposed under this section with respect to any failure if it is shown that such failure is due to reasonable cause and not to willful neglect.
 
 ## Source Credit
 
 *(Added [Pub. L. 117–2, title IX, § 9501(b)(2)(A)](https://www.govinfo.gov/link/plaw/117/public/2), Mar. 11, 2021, [135 Stat. 137](https://www.govinfo.gov/link/statute/135/137).)*
+
+## Notes
+
+Editorial Notes
+References in Text Section 9501(a) of the American Rescue Plan Act of 2021, referred to in subsecs. (a) and (b)(2), is section 9501(a) of title IX of Pub. L. 117–2, Mar. 11, 2021, 135 Stat. 127, which is set out as a note under section 4980B of this title.
+Prior Provisions A prior section 6720C, added Pub. L. 111–5, div. B, title III, § 3001(a)(13)(A), Feb. 17, 2009, 123 Stat. 464; amended Pub. L. 111–144, § 3(b)(5)(D), Mar. 2, 2010, 124 Stat. 45, related to penalty for failure to notify health plan of cessation of eligibility for COBRA premium assistance, prior to repeal by Pub. L. 115–141, div. U, title IV, § 401(d)(7)(B), Mar. 23, 2018, 132 Stat. 1212.

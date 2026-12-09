@@ -3,9 +3,9 @@ title: "Section 10352 - Other requirements"
 usc_title: 34
 usc_section: "10352"
 chapter: 101
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "34 U.S.C. § 10352"
-generated_at: "2026-11-23T21:26:09.644Z"
+generated_at: "2026-12-06T16:16:26.337Z"
 status: "active"
 ---
 
@@ -13,9 +13,17 @@ status: "active"
 
 Parts A and C of subchapter V of this chapter shall apply with respect to funds appropriated to carry out this subchapter, in the same manner as such parts apply to funds appropriated to carry out subchapter V, except that—
 
-  - **(1)** section 10156(a) of this title shall not apply with respect to this subchapter; and
-  - **(2)** in addition to satisfying the requirements of section 10153 of this title , each application for a grant under this subchapter shall include in its application a statement specifying how such grant will be coordinated with a grant received under section 10156 of this title for the same fiscal year.
+- **(1)** section 10156(a) of this title shall not apply with respect to this subchapter; and
+- **(2)** in addition to satisfying the requirements of section 10153 of this title, each application for a grant under this subchapter shall include in its application a statement specifying how such grant will be coordinated with a grant received under section 10156 of this title for the same fiscal year.
 
 ## Source Credit
 
 *([Pub. L. 90–351, title I, § 1502](https://www.govinfo.gov/link/plaw/90/public/351), as added [Pub. L. 101–647, title VIII, § 801(a)(3)](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4825](https://www.govinfo.gov/link/statute/104/4825); amended [Pub. L. 109–162, title XI, § 1111(c)(2)(G)](https://www.govinfo.gov/link/plaw/109/public/162), Jan. 5, 2006, [119 Stat. 3102](https://www.govinfo.gov/link/statute/119/3102).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 3796bb–1 of Title 42, The Public Health and Welfare, prior to editorial reclassification and renumbering as this section. Some section numbers or references in amendment notes below reflect the classification of such sections or references prior to editorial reclassification. Another section 1502 of Pub. L. 90–351, title X, June 19, 1968, 82 Stat. 238, is not classified to the Code.
+Amendments 2006—Par. (1). Pub. L. 109–162, § 1111(c)(2)(G)(i), substituted “section 3755(a)” for “section 3756(a)”. Par. (2). Pub. L. 109–162, § 1111(c)(2)(G)(ii), substituted “section 3752” for “section 3753(a)” and “section 3755” for “section 3756”.
+Statutory Notes and Related Subsidiaries
+Effective Date of 2006 Amendment Amendment by Pub. L. 109–162 applicable with respect to the first fiscal year beginning after Jan. 5, 2006, and each fiscal year thereafter, see section 1111(d) of Pub. L. 109–162, set out as a note under section 10151 of this title.

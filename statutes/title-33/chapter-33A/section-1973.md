@@ -3,17 +3,17 @@ title: "Section 1973 - Agreement with the Marine Debris Foundation"
 usc_title: 33
 usc_section: "1973"
 chapter: 33
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 1973"
-generated_at: "2026-11-23T21:26:11.418Z"
+generated_at: "2026-12-06T16:16:27.506Z"
 status: "active"
 ---
 
 # § 1973. Agreement with the Marine Debris Foundation
 
-- **(a)** The Secretary may offer to enter into an agreement, which may include a grant or cooperative agreement, under which the Marine Debris Foundation established under subchapter II may administer the prize competition.
-- **(b)** An agreement entered into under subsection (a) shall comply with the following requirements:
-  - **(1)** The Marine Debris Foundation shall—
+- **(a)** In general The Secretary may offer to enter into an agreement, which may include a grant or cooperative agreement, under which the Marine Debris Foundation established under subchapter II may administer the prize competition.
+- **(b)** Requirements An agreement entered into under subsection (a) shall comply with the following requirements:
+  - **(1)** Duties The Marine Debris Foundation shall—
     - **(A)** advertise the prize competition;
     - **(B)** solicit prize competition participants;
     - **(C)** administer funds relating to the prize competition;
@@ -35,10 +35,10 @@ status: "active"
     - **(I)** announce 1 or more annual winners of the prize competition;
     - **(J)** subject to paragraph (2), award 1 or more cash prizes biennially of not less than $100,000; and
     - **(K)** protect against unauthorized use or disclosure by the Marine Debris Foundation of any trade secret or confidential business information of a prize competition participant.
-  - **(2)** The Marine Debris Foundation may award more than 1 cash prize in a year—
+  - **(2)** Additional cash prizes The Marine Debris Foundation may award more than 1 cash prize in a year—
     - **(A)** if the initial cash prize referred to in paragraph (1)(J) and any additional cash prizes are awarded using only non-Federal funds; and
     - **(B)** consisting of an amount determined by the Under Secretary after the Secretary is notified by the Marine Debris Foundation that non-Federal funds are available for an additional cash prize.
-  - **(3)** The Marine Debris Foundation—
+  - **(3)** Solicitation of funds The Marine Debris Foundation—
     - **(A)** may request and accept Federal funds and non-Federal funds for a cash prize or administration of the prize competition;
     - **(B)** may accept a contribution for a cash prize in exchange for the right to name the prize; and
     - **(C)** shall not give special consideration to any Federal agency or non-Federal entity in exchange for a donation for a cash prize awarded under this section.
@@ -46,3 +46,9 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 109–449, § 123](https://www.govinfo.gov/link/plaw/109/public/449), formerly [Pub. L. 116–224, title I, § 123](https://www.govinfo.gov/link/plaw/116/public/224), Dec. 18, 2020, [134 Stat. 1082](https://www.govinfo.gov/link/statute/134/1082); renumbered [Pub. L. 109–449, § 123](https://www.govinfo.gov/link/plaw/109/public/449), and amended [Pub. L. 119–65](https://www.govinfo.gov/link/plaw/119/public/65), §§ 4(a), 6(c), Dec. 26, 2025, [139 Stat. 1989](https://www.govinfo.gov/link/statute/139/1989), 1990.)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 4233 of this title prior to renumbering by Pub. L. 119–65.
+Amendments 2025—Subsec. (a). Pub. L. 119–65, § 6(c), substituted “subchapter II” for “title I”.

@@ -3,9 +3,9 @@ title: "Section 412 - Nondisclosure of lists of names and addresses"
 usc_title: 39
 usc_section: "412"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "39 U.S.C. § 412"
-generated_at: "2026-11-23T21:26:12.769Z"
+generated_at: "2026-12-06T16:16:28.896Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ status: "active"
 ## Source Credit
 
 *([Pub. L. 91–375](https://www.govinfo.gov/link/plaw/91/public/375), Aug. 12, 1970, [84 Stat. 727](https://www.govinfo.gov/link/statute/84/727); [Pub. L. 103–430, § 4](https://www.govinfo.gov/link/plaw/103/public/430), Oct. 31, 1994, [108 Stat. 4394](https://www.govinfo.gov/link/statute/108/4394).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–430 substituted “(a) Except as specifically provided by subsection (b) or other law,” for “Except as specifically provided by law,” and added subsec. (b).
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective July 1, 1971, pursuant to Resolution No. 71–9 of the Board of Governors. See section 15(a) of Pub. L. 91–375, set out as a note preceding section 101 of this title.

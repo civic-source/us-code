@@ -3,15 +3,15 @@ title: "Section 120 - Reporting on pharmacy benefits and drug costs"
 usc_title: 42
 usc_section: "120"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 120"
-generated_at: "2026-11-23T21:26:30.919Z"
+generated_at: "2026-12-06T16:16:43.544Z"
 status: "active"
 ---
 
 # § 300gg–120. Reporting on pharmacy benefits and drug costs
 
-- **(a)** Not later than 1 year after December 27, 2020 , and not later than June 1 of each year thereafter, a group health plan or health insurance issuer offering group or individual health insurance coverage (except for a church plan) shall submit to the Secretary, the Secretary of Labor, and the Secretary of the Treasury the following information with respect to the health plan or coverage in the previous plan year:
+- **(a)** In general Not later than 1 year after December 27, 2020, and not later than June 1 of each year thereafter, a group health plan or health insurance issuer offering group or individual health insurance coverage (except for a church plan) shall submit to the Secretary, the Secretary of Labor, and the Secretary of the Treasury the following information with respect to the health plan or coverage in the previous plan year:
   - **(1)** The beginning and end dates of the plan year.
   - **(2)** The number of enrollees.
   - **(3)** Each State in which the plan or coverage is offered.
@@ -34,8 +34,8 @@ status: "active"
     - **(A)** the amounts so paid for each therapeutic class of drugs; and
     - **(B)** the amounts so paid for each of the 25 drugs that yielded the highest amount of rebates and other remuneration under the plan or coverage from drug manufacturers during the plan year.
   - **(10)** Any reduction in premiums and out-of-pocket costs associated with rebates, fees, or other remuneration described in paragraph (9).
-- **(b)** Not later than 18 months after the date on which the first report is required under subsection (a) and biannually thereafter, the Secretary, acting through the Assistant Secretary of Planning and Evaluation and in coordination with the Inspector General of the Department of Health and Human Services, shall make available on the internet website of the Department of Health and Human Services a report on prescription drug reimbursements under group health plans and group and individual health insurance coverage, prescription drug pricing trends, and the role of prescription drug costs in contributing to premium increases or decreases under such plans or coverage, aggregated in such a way as no drug or plan specific information will be made public.
-- **(c)** No confidential or trade secret information submitted to the Secretary under subsection (a) shall be included in the report under subsection (b).
+- **(b)** Report Not later than 18 months after the date on which the first report is required under subsection (a) and biannually thereafter, the Secretary, acting through the Assistant Secretary of Planning and Evaluation and in coordination with the Inspector General of the Department of Health and Human Services, shall make available on the internet website of the Department of Health and Human Services a report on prescription drug reimbursements under group health plans and group and individual health insurance coverage, prescription drug pricing trends, and the role of prescription drug costs in contributing to premium increases or decreases under such plans or coverage, aggregated in such a way as no drug or plan specific information will be made public.
+- **(c)** Privacy protections No confidential or trade secret information submitted to the Secretary under subsection (a) shall be included in the report under subsection (b).
 
 ## Source Credit
 

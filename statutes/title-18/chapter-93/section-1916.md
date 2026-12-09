@@ -3,9 +3,9 @@ title: "Section 1916 - Unauthorized employment and disposition of lapsed appropr
 usc_title: 18
 usc_section: "1916"
 chapter: 93
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1916"
-generated_at: "2026-11-23T21:25:44.103Z"
+generated_at: "2026-12-06T16:16:04.822Z"
 status: "active"
 ---
 
@@ -13,12 +13,15 @@ status: "active"
 
 Whoever—
 
-  - **(1)** violates the provision of section 3103 of title 5 that an individual may be employed in the civil service in an Executive department at the seat of Government only for services actually rendered in connection with and for the purposes of the appropriation from which he is paid; or
-  - **(2)** violates the provision of section 5501 of title 5 that money accruing from lapsed salaries or from unused appropriations for salaries shall be covered into the Treasury of the United States;
+- **(1)** violates the provision of section 3103 of title 5 that an individual may be employed in the civil service in an Executive department at the seat of Government only for services actually rendered in connection with and for the purposes of the appropriation from which he is paid; or
+- **(2)** violates the provision of section 5501 of title 5 that money accruing from lapsed salaries or from unused appropriations for salaries shall be covered into the Treasury of the United States;
+
+shall be fined under this title or imprisoned not more than one year, or both.
+
 
 | Historical and Revision Notes | Col 2 | Col 3 |
 | --- | --- | --- |
-|  | 5 U.S.C. 47 (less so much as relates to removal). | Aug. 23, 1912, ch. 350, § 5 (less so much as relates to removal), 37 Stat. 414 . |
+|  | 5 U.S.C. 47 (less so much as relates to removal). | Aug. 23, 1912, ch. 350, § 5 (less so much as relates to removal), 37 Stat. 414. |
 |  | 5 U.S.C. 50 (2d sentence, less so much as relates to removal). |  |
 
 
@@ -35,3 +38,9 @@ Aug. 23, 1912, ch. 350, § 5
 ## Source Credit
 
 *(Added [Pub. L. 89–554, § 3(d)](https://www.govinfo.gov/link/plaw/89/public/554), Sept. 6, 1966, [80 Stat. 608](https://www.govinfo.gov/link/statute/80/608); amended [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498); [Pub. L. 107–273, div. B, title III, § 3002(a)(3)](https://www.govinfo.gov/link/plaw/107/public/273), Nov. 2, 2002, [116 Stat. 1805](https://www.govinfo.gov/link/statute/116/1805).)*
+
+## Notes
+
+Historical and Revision Notes Derivation U.S. Code Revised Statutes and Statutes at Large 5 U.S.C. 47 (less so much as relates to removal). Aug. 23, 1912, ch. 350, § 5 (less so much as relates to removal), 37 Stat. 414. 5 U.S.C. 50 (2d sentence, less so much as relates to removal). The statement of the acts prohibited is supplied from section 4 of the Act of Aug. 5, 1882, ch. 389, 22 Stat. 255, as amended June 22, 1906, ch. 3514, §§ 6, 8, 34 Stat. 449, and Sept. 23, 1950, ch. 1010, § 7, 64 Stat. 986, which is codified in sections 3103 and 5501 of title 5, United States Code. The words “upon conviction thereof” are omitted as unnecessary because punishment can be imposed only after conviction.
+Editorial Notes
+Amendments 2002—Pub. L. 107–273 inserted “, or both” after “year” in concluding provisions. 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000” in concluding provisions.

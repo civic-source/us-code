@@ -3,35 +3,28 @@ title: "Section 2244a - Equipment scheduled for retirement or disposal: limitati
 usc_title: 10
 usc_section: "2244a"
 chapter: 134
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 2244a"
-generated_at: "2026-11-23T21:25:32.587Z"
+generated_at: "2026-12-06T16:15:51.073Z"
 status: "active"
 ---
 
 # § 2244a. Equipment scheduled for retirement or disposal: limitation on expenditures for modifications
 
-- **(a)** Except as otherwise provided in this section, the Secretary of a military department may not carry out a modification of an aircraft, weapon, vessel, or other item of equipment that the Secretary plans to retire or otherwise dispose of within five years after the date on which the modification, if carried out, would be completed.
-- **(b)**
-  - **(1)** The prohibition in subsection (a) does not apply to a modification for which the cost is less than $100,000.
-  - **(2)** The prohibition in subsection (a) does not apply to a modification in a case in which—
+- **(a)** Prohibition.— Except as otherwise provided in this section, the Secretary of a military department may not carry out a modification of an aircraft, weapon, vessel, or other item of equipment that the Secretary plans to retire or otherwise dispose of within five years after the date on which the modification, if carried out, would be completed.
+- **(b)** Exceptions.—
+  - **(1)** Exception for below-threshold modifications.— The prohibition in subsection (a) does not apply to a modification for which the cost is less than $100,000.
+  - **(2)** Exception for transfer of reusable items of value.— The prohibition in subsection (a) does not apply to a modification in a case in which—
     - **(A)** the reusable items of value, as determined by the Secretary, installed on the item of equipment as part of such modification will, upon the retirement or disposal of the item to be modified, be removed from such item of equipment, refurbished, and installed on another item of equipment; and
     - **(B)** the cost of such modification (including the cost of the removal and refurbishment of reusable items of value under subparagraph (A)) is less than $1,000,000.
-  - **(3)** The prohibition in subsection (a) does not apply to a safety modification.
-- **(c)** The Secretary concerned may waive the prohibition in subsection (a) in the case of any modification otherwise subject to that subsection if the Secretary determines that carrying out the modification is in the national security interest of the United States. Whenever the Secretary issues such a waiver, the Secretary shall notify the congressional defense committees in writing.
-
-Prohibition
-
-Exceptions.—
-
-Exception for below-threshold modifications
-
-Exception for transfer of reusable items of value
-
-Exception for safety modifications
-
-Waiver Authority
+  - **(3)** Exception for safety modifications.— The prohibition in subsection (a) does not apply to a safety modification.
+- **(c)** Waiver Authority.— The Secretary concerned may waive the prohibition in subsection (a) in the case of any modification otherwise subject to that subsection if the Secretary determines that carrying out the modification is in the national security interest of the United States. Whenever the Secretary issues such a waiver, the Secretary shall notify the congressional defense committees in writing.
 
 ## Source Credit
 
 *(Added [Pub. L. 109–163, div. A, title III, § 372(a)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3209](https://www.govinfo.gov/link/statute/119/3209).)*
+
+## Notes
+
+Editorial Notes
+Prior Provisions Provisions similar to those in this section were contained in Pub. L. 105–56, title VIII, § 8053, Oct. 8, 1997, 111 Stat. 1232, which was set out as a note under section 2241 of this title, prior to repeal by Pub. L. 109–163, div. A, title III, § 372(c), 119 Stat. 3210.

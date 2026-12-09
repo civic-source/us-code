@@ -3,20 +3,20 @@ title: "Section 10802 - Imposition of sanctions on certain persons affiliated wi
 usc_title: 22
 usc_section: "10802"
 chapter: 115
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "22 U.S.C. § 10802"
-generated_at: "2026-11-23T21:25:58.804Z"
+generated_at: "2026-12-06T16:16:14.477Z"
 status: "active"
 ---
 
 # § 10802. Imposition of sanctions on certain persons affiliated with or supporting the Government of the Russian Federation
 
-- **(a)** Not later than 30 days after September 18, 2026 , and every 180 days thereafter, the President shall—
+- **(a)** In general Not later than 30 days after September 18, 2026, and every 180 days thereafter, the President shall—
   - **(1)** review any persons and vessels that may be described in subsection (b); and
   - **(2)** after conducting that review—
     - **(A)** impose the sanctions described in subsection (e) with respect to any persons the President determines are described in subsection (b); and
     - **(B)** identify as blocked property any vessels the President determines are described in subsection (b).
-- **(b)** The persons and vessels described in this subsection are the following:
+- **(b)** Persons described The persons and vessels described in this subsection are the following:
   - **(1)** The following officials of the Government of the Russian Federation:
     - **(A)** The President of the Russian Federation.
     - **(B)** The Prime Minister of the Russian Federation.
@@ -43,7 +43,7 @@ status: "active"
     - **(W)** The Director of the National Guard of the Russian Federation.
     - **(X)** The Federal Guard Service of the Russian Federation.
     - **(Y)** Any other senior official of the Government of the Russian Federation, as determined by the President.
-  - **(2)** Any foreign person that the President determines, on or after September 18, 2026 —
+  - **(2)** Any foreign person that the President determines, on or after September 18, 2026—
     - **(A)** knowingly sells, leases, or provides, or facilitates selling, leasing, or providing, goods or services relating to the defense industrial base of the Russian Federation, including—
       - **(i)** computer numerical control (CNC) tools and associated machinery, software, and maintenance or upgrade services;
       - **(ii)** lubricant additives;
@@ -66,7 +66,7 @@ status: "active"
     - **(E)** is a leader, official, senior executive officer, or member of the board of directors of, or principal shareholder with a controlling or majority interest in, an entity that is operating in the defense industrial base or energy or transportation sectors of the economy of the Russian Federation in support of the Armed Forces of the Russian Federation;
     - **(F)** is an oligarch in the Russian Federation who—
       - **(i)** has not demonstrated opposition to the Russian Federation’s war on Ukraine; or
-      - **(ii)** continues, on or after September 18, 2026 , to benefit from an association with the Government of the Russian Federation;
+      - **(ii)** continues, on or after September 18, 2026, to benefit from an association with the Government of the Russian Federation;
     - **(G)** is responsible for or complicit in, or has directly or indirectly engaged in, for or on behalf of, or for the benefit of, directly or indirectly, the Government of the Russian Federation—
       - **(i)** transnational crime, corruption, bribery, extortion, or money laundering;
       - **(ii)** assassination, murder, or other unlawful killing of, or infliction of other bodily harm or other crimes against humanity against, a United States person or a citizen or national of an ally or partner of the United States;
@@ -75,7 +75,7 @@ status: "active"
     - **(H)** is a leader, official, senior executive officer, or member of the board of directors of, or principal shareholder with a controlling or majority interest in, any of the following Russian energy projects:
       - **(i)** The Yamal Liquefied Natural Gas Project or a successor project.
       - **(ii)** The Arctic 1, 2, and 3 Liquefied Natural Gas Projects or a successor project.
-      - **(iii)** Projects in the Arctic region carried out after September 18, 2026 .
+      - **(iii)** Projects in the Arctic region carried out after September 18, 2026.
   - **(3)** Any foreign vessel the President determines, based on credible information, is used by the Government of the Russian Federation or Russian persons to move crude oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, coal products, arms, or other goods for the purpose of circumventing sanctions imposed by the United States or other countries, including any vessel the owner, operator, or manager of which knowingly—
     - **(A)** exhibits or engages in unsafe or nonstandard maritime behavior in furtherance of the transportation of crude oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, or coal products that originated in the Russian Federation;
     - **(B)** lacks adequate maritime insurance for the transport of goods described in subparagraph (A); or
@@ -95,21 +95,26 @@ status: "active"
   - **(7)** Any foreign person, including a foreign person acting on behalf of a person described in this subsection (in this paragraph referred to as the “sanctioned person”), if the sanctioned person transferred property or an interest in property to the person—
     - **(A)** after the date on which the President imposed sanctions with respect to the sanctioned person; or
     - **(B)** before that date, if the sanctioned person did so in an attempt to evade the imposition of sanctions.
-- **(c)** In determining under subsection (b)(3) if a vessel is a foreign vessel used by the Government of the Russian Federation or Russian persons to move crude oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, coal products, arms, or other goods for the purpose of circumventing sanctions, the President may use as prima facie evidence that the vessel is subject to sanctions imposed by the United Kingdom, the European Union, the Group of 7, or a member of the Five Eyes intelligence alliance.
-- **(d)** Sanctions and other measures provided for under any Executive Order issued to address the national emergency that the President continued on March 24, 2026 , with respect to specified harmful foreign activities of the Government of the Russian Federation (91 Fed. Reg. 15515), as in effect on the day before September 18, 2026 , including with respect to all persons sanctioned under any such Executive Order, shall remain in effect.
-- **(e)** The sanctions described in this subsection to be imposed with respect to a person described in subsection (b) are the following:
-  - **(1)** The President shall exercise all of the powers granted by the International Emergency Economic Powers Act ( 50 U.S.C. 1701 et seq.) to block any vessel described in subsection (b), and block and prohibit all transactions in all property and interests in property of a person described in subsection (b), if such property and interests in property are in the United States, come within the United States, or are or come within the possession or control of a United States person.
-  - **(2)**
-    - **(A)** An alien described in subsection (b) shall be—
+- **(c)** Vessels subject to sanctions by the United Kingdom or European Union In determining under subsection (b)(3) if a vessel is a foreign vessel used by the Government of the Russian Federation or Russian persons to move crude oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, coal products, arms, or other goods for the purpose of circumventing sanctions, the President may use as prima facie evidence that the vessel is subject to sanctions imposed by the United Kingdom, the European Union, the Group of 7, or a member of the Five Eyes intelligence alliance.
+- **(d)** Maintenance of certain sanctions relating to specified harmful foreign activities Sanctions and other measures provided for under any Executive Order issued to address the national emergency that the President continued on March 24, 2026, with respect to specified harmful foreign activities of the Government of the Russian Federation (91 Fed. Reg. 15515), as in effect on the day before September 18, 2026, including with respect to all persons sanctioned under any such Executive Order, shall remain in effect.
+- **(e)** Sanctions described The sanctions described in this subsection to be imposed with respect to a person described in subsection (b) are the following:
+  - **(1)** Blocking of property The President shall exercise all of the powers granted by the International Emergency Economic Powers Act (50 U.S.C. 1701 et seq.) to block any vessel described in subsection (b), and block and prohibit all transactions in all property and interests in property of a person described in subsection (b), if such property and interests in property are in the United States, come within the United States, or are or come within the possession or control of a United States person.
+  - **(2)** Ineligibility for visas, admission, or parole
+    - **(A)** Visas, admission, or parole An alien described in subsection (b) shall be—
       - **(i)** inadmissible to the United States;
       - **(ii)** ineligible to receive a visa or other documentation to enter the United States; and
-      - **(iii)** otherwise ineligible to be admitted or paroled into the United States or to receive any other benefit under the Immigration and Nationality Act ( 8 U.S.C. 1101 et seq.).
-    - **(B)**
-      - **(i)** The visa or other entry documentation of an alien described in subsection (b) shall be revoked, regardless of when such visa or other entry documentation is or was issued.
-      - **(ii)** A revocation under clause (i) shall—
+      - **(iii)** otherwise ineligible to be admitted or paroled into the United States or to receive any other benefit under the Immigration and Nationality Act (8 U.S.C. 1101 et seq.).
+    - **(B)** Current visas revoked
+      - **(i)** In general The visa or other entry documentation of an alien described in subsection (b) shall be revoked, regardless of when such visa or other entry documentation is or was issued.
+      - **(ii)** Immediate effect A revocation under clause (i) shall—
         - **(I)** take effect immediately; and
         - **(II)** automatically cancel any other valid visa or entry documentation that is in the possession of the alien.
 
 ## Source Credit
 
 *([Pub. L. 119–111, div. A, title I, § 102](https://www.govinfo.gov/link/plaw/119/public/111), Sept. 18, 2026, [140 Stat. 1029](https://www.govinfo.gov/link/statute/140/1029).)*
+
+## Notes
+
+Editorial Notes
+References in Text The national emergency that the President continued on March 24, 2026, referred to in subsec. (d), refers to the national emergency declared in Ex. Ord. No. 14024, Apr. 15, 2021, 86 F.R. 20249, which is listed in a table under section 1701 of Title 50, War and National Defense. The International Emergency Economic Powers Act, referred to in subsec. (e)(1), is title II of Pub. L. 95–223, Dec. 28, 1977, 91 Stat. 1626, which is classified generally to chapter 35 (§ 1701 et seq.) of Title 50, War and National Defense. For complete classification of this Act to the Code, see Short Title note set out under section 1701 of Title 50 and Tables. The Immigration and Nationality Act, referred to in subsec. (e)(2)(A)(iii), is act June 27, 1952, ch. 477, 66 Stat. 163, which is classified principally to chapter 12 (§ 1101 et seq.) of Title 8, Aliens and Nationality. For complete classification of this Act to the Code, see Short Title note set out under section 1101 of Title 8 and Tables.

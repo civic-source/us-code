@@ -1,13 +1,19 @@
 ---
-title: "Section 763 - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8510(a), Jan. 1, 2021 , 134 Stat. 4757 ; Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(13) , Dec. 23, 2022 , 136 Stat. 4165"
+title: "Section 763 - Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8510(a), Jan. 1, 2021, 134 Stat. 4757; Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(13), Dec. 23, 2022, 136 Stat. 4165"
 usc_title: 33
 usc_section: "763"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "33 U.S.C. § 763"
-generated_at: "2026-11-23T21:26:11.340Z"
+generated_at: "2026-12-06T16:16:27.360Z"
 status: "repealed"
 ---
 
-# § 763. Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8510(a), Jan. 1, 2021 , 134 Stat. 4757 ; Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(13) , Dec. 23, 2022 , 136 Stat. 4165
+# § 763. Repealed. Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8510(a), Jan. 1, 2021, 134 Stat. 4757; Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(13), Dec. 23, 2022, 136 Stat. 4165
 
+
+## Notes
+
+Section, acts June 20, 1918, ch. 103, § 6, 40 Stat. 608; Nov. 4, 1918, ch. 201, § 1, 40 Stat. 1036; June 21, 1955, ch. 170, § 1, 69 Stat. 166; Pub. L. 85–142, Aug. 14, 1957, 71 Stat. 365; Pub. L. 90–164, § 1, Nov. 29, 1967, 81 Stat. 519; Pub. L. 92–455, § 6(a), Oct. 2, 1972, 86 Stat. 761, related to retirement of officers and employees of the Lighthouse Service.
+Editorial Notes
+Codification Section 763 consisted mostly of provisions from section 6 of act June 20, 1918, as amended, with one additional proviso from act Nov. 4, 1918, and was restated at former section 2532 of Title 14, Coast Guard. Section 6 of act June 20, 1918, was repealed by Pub. L. 116–283, div. G, title LVXXXV [LXXXV], § 8510(a), Jan. 1, 2021, 134 Stat. 4757. The proviso from act Nov. 4, 1918, was repealed by Pub. L. 117–263, div. K, title CXVIII, § 11808(a)(13), Dec. 23, 2022, 136 Stat. 4165.

@@ -3,9 +3,9 @@ title: "Section 644 - Assistance to non-Federal entities"
 usc_title: 6
 usc_section: "644"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 644"
-generated_at: "2026-11-23T21:25:25.814Z"
+generated_at: "2026-12-06T16:15:43.255Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Secretary may provide training curricula to any State, local, or tribal gove
 ## Source Credit
 
 *([Pub. L. 114–22, title IX, § 904](https://www.govinfo.gov/link/plaw/114/public/22), May 29, 2015, [129 Stat. 266](https://www.govinfo.gov/link/statute/129/266).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was enacted as part of the Justice for Victims of Trafficking Act of 2015, and not as part of the Homeland Security Act of 2002 which comprises this chapter.

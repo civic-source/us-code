@@ -3,9 +3,9 @@ title: "Section 1302 - Agriculture, Department of: monthly crop report and other
 usc_title: 44
 usc_section: "1302"
 chapter: 13
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "44 U.S.C. § 1302"
-generated_at: "2026-11-23T21:26:18.388Z"
+generated_at: "2026-12-06T16:16:34.297Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ The Secretary of Agriculture may cause to be printed the number of copies of the
 ## Source Credit
 
 *([Pub. L. 90–620](https://www.govinfo.gov/link/plaw/90/public/620), Oct. 22, 1968, [82 Stat. 1266](https://www.govinfo.gov/link/statute/82/1266).)*
+
+## Notes
+
+Historical and Revision Notes Based on 44 U.S. Code, 1964 ed., § 213 (part) (Jan. 12, 1895, ch. 23, § 89, 28 Stat. 622). This section incorporates only the first clause of the second sentence of the second paragraph of former section 213. The balance of section 213 will be found in sections 1102, 1116, 1308, 1309, 1310, 1336.

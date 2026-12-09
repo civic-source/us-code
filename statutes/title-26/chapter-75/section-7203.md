@@ -3,9 +3,9 @@ title: "Section 7203 - Willful failure to file return, supply information, or pa
 usc_title: 26
 usc_section: "7203"
 chapter: 75
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "26 U.S.C. § 7203"
-generated_at: "2026-11-23T21:26:06.942Z"
+generated_at: "2026-12-06T16:16:23.283Z"
 status: "active"
 ---
 
@@ -17,3 +17,14 @@ Any person required under this title to pay any estimated tax or tax, or require
 ## Source Credit
 
 *(Aug. 16, 1954, ch. 736, 68A Stat. 851; [Pub. L. 90–364, title I, § 103(e)(5)](https://www.govinfo.gov/link/plaw/90/public/364), June 28, 1968, [82 Stat. 264](https://www.govinfo.gov/link/statute/82/264); [Pub. L. 97–248, title III](https://www.govinfo.gov/link/plaw/97/public/248), §§ 327, 329(b), Sept. 3, 1982, [96 Stat. 617](https://www.govinfo.gov/link/statute/96/617), 618; [Pub. L. 98–369, div. A, title IV, § 412(b)(9)](https://www.govinfo.gov/link/plaw/98/public/369), July 18, 1984, [98 Stat. 792](https://www.govinfo.gov/link/statute/98/792); [Pub. L. 100–690, title VII, § 7601(a)(2)(B)](https://www.govinfo.gov/link/plaw/100/public/690), Nov. 18, 1988, [102 Stat. 4504](https://www.govinfo.gov/link/statute/102/4504); [Pub. L. 101–647, title XXXIII, § 3303(a)](https://www.govinfo.gov/link/plaw/101/public/647), Nov. 29, 1990, [104 Stat. 4918](https://www.govinfo.gov/link/statute/104/4918).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1990—Pub. L. 101–647 substituted “substituting ‘felony’ for ‘misdemeanor’ and” for “substituting”. 1988—Pub. L. 100–690 inserted at end “In the case of a willful violation of any provision of section 6050I, the first sentence of this section shall be applied by substituting ‘5 years’ for ‘1 year’.” 1984—Pub. L. 98–369 struck out “(other than a return required under the authority of section 6015)” after “to make a return”. 1982—Pub. L. 97–248, § 329(b), substituted “$25,000 ($100,000 in the case of a corporation)” for “$10,000”. Pub. L. 97–248, § 327, inserted last sentence providing that, in the case of any person with respect to whom there is a failure to pay any estimated tax, this section shall not apply to such person with respect to such failure if there is no addition to tax under section 6654 or 6655 with respect to such failure. 1968—Pub. L. 90–364 struck out reference to section 6016.
+Statutory Notes and Related Subsidiaries
+Effective Date of 1990 Amendment Pub. L. 101–647, title XXXIII, § 3303(c), Nov. 29, 1990, 104 Stat. 4918, provided that: “The amendment made by subsection (a) [amending this section] shall apply to actions, and failures to act, occurring after the date of the enactment of this Act [Nov. 29, 1990].”
+Effective Date of 1988 Amendment Amendment by Pub. L. 100–690 applicable to actions after Nov. 18, 1988, see section 7601(a)(3) of Pub. L. 100–690, set out as a note under section 6050I of this title.
+Effective Date of 1984 Amendment Amendment by Pub. L. 98–369 applicable with respect to taxable years beginning after Dec. 31, 1984, see section 414(a)(1) of Pub. L. 98–369, set out as a note under section 6654 of this title.
+Effective Date of 1982 Amendment Amendment by section 329(b) of Pub. L. 97–248 applicable to offenses committed after Sept. 3, 1982, see section 329(e) of Pub. L. 97–248, set out as a note under section 7201 of this title.
+Effective Date of 1968 Amendment Amendment by Pub. L. 90–364 applicable with respect to taxable years beginning after Dec. 31, 1967, except as provided by section 104 of Pub. L. 90–364, see section 103(f) of Pub. L. 90–364, set out as a note under section 243 of this title.

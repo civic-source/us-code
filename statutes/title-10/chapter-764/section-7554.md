@@ -3,21 +3,21 @@ title: "Section 7554 - Property management contracts and leases"
 usc_title: 10
 usc_section: "7554"
 chapter: 764
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 7554"
-generated_at: "2026-11-23T21:25:32.869Z"
+generated_at: "2026-12-06T16:15:51.602Z"
 status: "active"
 ---
 
 # § 7554. Property management contracts and leases
 
-- **(a)** In the case of each eligible facility that is made available for the ARMS Initiative, the Secretary—
+- **(a)** In General.— In the case of each eligible facility that is made available for the ARMS Initiative, the Secretary—
   - **(1)** shall make full use of facility use contracts, leases, and other such commercial contractual instruments as may be appropriate;
   - **(2)** shall evaluate, on the basis of efficiency, cost, emergency mobilization requirements, and the goals and purposes of the ARMS Initiative, the procurement of services from the property manager, including maintenance, operation, modification, infrastructure, environmental restoration and remediation, and disposal of ammunition manufacturing assets, and other services; and
   - **(3)** may, in carrying out paragraphs (1) and (2)—
     - **(A)** enter into contracts, and provide for subcontracts, for terms up to 25 years, as the Secretary considers appropriate and consistent with the needs of the Department of the Army and the goals and purposes of the ARMS Initiative; and
     - **(B)** use procedures that are authorized to be used under section 3204(a)(5) of this title when the contractor or subcontractor is a source specified in law.
-- **(b)**
+- **(b)** Consideration for Use.—
   - **(1)** To the extent provided in a contract entered into under this section for the use of property at an eligible facility that is accountable under the contract, the Secretary may accept consideration for such use that is, in whole or in part, in a form other than—
     - **(A)** rental payments; or
     - **(B)** revenue generated at the facility.
@@ -28,10 +28,15 @@ status: "active"
     - **(D)** The demilitarization and storage of conventional ammunition.
   - **(3)** The authority under paragraph (1) may be exercised without regard to section 3302(b) of title 31 and any other provision of law.
 
-In General
-
-Consideration for Use
-
 ## Source Credit
 
-*(Added [Pub. L. 106–398, § 1 [[div. A]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 344(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–69, § 4554; amended [Pub. L. 109–163, div. A, title III, § 323(b)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3194](https://www.govinfo.gov/link/statute/119/3194); renumbered § 7554, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839); [Pub. L. 116–283, div. A, title XVIII, § 1883(b)(2)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4294](https://www.govinfo.gov/link/statute/134/4294).)*
+*(Added [Pub. L. 106–398, § 1 \[\[div. A\]](https://www.govinfo.gov/link/plaw/106/public/398), title III, § 344(a)(1)], Oct. 30, 2000, [114 Stat. 1654](https://www.govinfo.gov/link/statute/114/1654), 1654A–69, § 4554; amended [Pub. L. 109–163, div. A, title III, § 323(b)](https://www.govinfo.gov/link/plaw/109/public/163), Jan. 6, 2006, [119 Stat. 3194](https://www.govinfo.gov/link/statute/119/3194); renumbered § 7554, [Pub. L. 115–232, div. A, title VIII, § 808(d)](https://www.govinfo.gov/link/plaw/115/public/232), Aug. 13, 2018, [132 Stat. 1839](https://www.govinfo.gov/link/statute/132/1839); [Pub. L. 116–283, div. A, title XVIII, § 1883(b)(2)](https://www.govinfo.gov/link/plaw/116/public/283), Jan. 1, 2021, [134 Stat. 4294](https://www.govinfo.gov/link/statute/134/4294).)*
+
+## Notes
+
+Editorial Notes
+Amendments 2021—Subsec. (a)(3)(B). Pub. L. 116–283 substituted “section 3204(a)(5)” for “section 2304(c)(5)”. 2018—Pub. L. 115–232 renumbered section 4554 of this title as this section. 2006—Subsec. (b)(2)(D). Pub. L. 109–163 added subpar. (D).
+Statutory Notes and Related Subsidiaries
+Effective Date of 2021 Amendment Amendment by Pub. L. 116–283 effective Jan. 1, 2022, with additional provisions for delayed implementation and applicability of existing law, see section 1801(d) of Pub. L. 116–283, set out as a note preceding section 3001 of this title.
+Effective Date of 2018 Amendment Amendment by Pub. L. 115–232 effective Feb. 1, 2019, with provision for the coordination of amendments and special rule for certain redesignations, see section 800 of Pub. L. 115–232, set out as a note preceding section 3001 of this title.
+Temporary Authority To Extend Contracts and Leases Under the Arms Initiative Pub. L. 114–92, div. A, title III, § 343, Nov. 25, 2015, 129 Stat. 794, as amended by Pub. L. 115–232, div. A, title VIII, § 809(b)(9), Aug. 13, 2018, 132 Stat. 1841; Pub. L. 117–81, div. A, title III, § 374, Dec. 27, 2021, 135 Stat. 1667, provided that: “Contracts or subcontracts entered into pursuant to section 7554(a)(3)(A) of title 10, United States Code, on or before November 25, 2025, may include an option to extend the term of the contract or subcontract for an additional 25 years.”

@@ -3,9 +3,9 @@ title: "Section 63 - Liability of principal for act of agent"
 usc_title: 7
 usc_section: "63"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 63"
-generated_at: "2026-11-23T21:25:27.871Z"
+generated_at: "2026-12-06T16:15:45.863Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ When construing and enforcing the provisions of this chapter, the act, omission,
 ## Source Credit
 
 *(Mar. 4, 1923, ch. 288, § 11, [42 Stat. 1519](https://www.govinfo.gov/link/statute/42/1519).)*
+
+## Notes
+
+Editorial Notes
+Codification Section is composed of the second sentence of section 11 of act Mar. 4, 1923. The first sentence of section 11 is contained in section 62 of this title.

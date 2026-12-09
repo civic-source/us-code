@@ -3,9 +3,9 @@ title: "Section 6623 - Report on telecommunications to Committee on Rules and Ad
 usc_title: 2
 usc_section: "6623"
 chapter: 65
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "2 U.S.C. § 6623"
-generated_at: "2026-11-23T21:25:21.366Z"
+generated_at: "2026-12-06T16:15:39.715Z"
 status: "active"
 ---
 
@@ -17,3 +17,10 @@ The Sergeant at Arms shall report to the Committee on Rules and Administration o
 ## Source Credit
 
 *([Pub. L. 100–123, § 3](https://www.govinfo.gov/link/plaw/100/public/123), Oct. 5, 1987, [101 Stat. 795](https://www.govinfo.gov/link/statute/101/795).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 58a–3 of this title prior to editorial reclassification and renumbering as this section.
+Statutory Notes and Related Subsidiaries
+Effective Date Section effective Oct. 1, 1987, see section 4 of Pub. L. 100–123, set out as a note under section 6621 of this title.

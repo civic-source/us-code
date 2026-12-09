@@ -3,9 +3,9 @@ title: "Section 5736 - Travel, transportation, and relocation expenses of certai
 usc_title: 5
 usc_section: "5736"
 chapter: 57
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "5 U.S.C. § 5736"
-generated_at: "2026-11-23T21:25:23.299Z"
+generated_at: "2026-12-06T16:15:41.221Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ An employee of a nonappropriated fund instrumentality of the Department of Defen
 ## Source Credit
 
 *(Added [Pub. L. 104–201, div. A, title XVI, § 1605(a)(1)](https://www.govinfo.gov/link/plaw/104/public/201), Sept. 23, 1996, [110 Stat. 2736](https://www.govinfo.gov/link/statute/110/2736).)*
+
+## Notes
+
+Statutory Notes and Related Subsidiaries
+Effective Date Pub. L. 104–201, div. A, title XVI, § 1605(b), Sept. 23, 1996, 110 Stat. 2736, provided that: “Section 5736 of title 5, United States Code (as added by subsection (a)(1)), shall apply to moves between positions as described in such section that are effective on or after October 1, 1996.”
+Transfer of Functions For transfer of authorities, functions, personnel, and assets of the Coast Guard, including the authorities and functions of the Secretary of Transportation relating thereto, to the Department of Homeland Security, and for treatment of related references, see sections 468(b), 551(d), 552(d), and 557 of Title 6, Domestic Security, and the Department of Homeland Security Reorganization Plan of November 25, 2002, as modified, set out as a note under section 542 of Title 6.

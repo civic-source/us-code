@@ -1,13 +1,17 @@
 ---
-title: "Section 75a - Repealed. Pub. L. 103–354, title II, § 293(a)(2) , Oct. 13, 1994 , 108 Stat. 3237"
+title: "Section 75a - Repealed. Pub. L. 103–354, title II, § 293(a)(2), Oct. 13, 1994, 108 Stat. 3237"
 usc_title: 7
 usc_section: "75a"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "7 U.S.C. § 75a"
-generated_at: "2026-11-23T21:25:27.872Z"
+generated_at: "2026-12-06T16:15:45.864Z"
 status: "repealed"
 ---
 
-# § 75a. Repealed. Pub. L. 103–354, title II, § 293(a)(2) , Oct. 13, 1994 , 108 Stat. 3237
+# § 75a. Repealed. Pub. L. 103–354, title II, § 293(a)(2), Oct. 13, 1994, 108 Stat. 3237
 
+
+## Notes
+
+Section, act Aug. 11, 1916, ch. 313, pt. B, § 3A, as added Oct. 21, 1976, Pub. L. 94–582, § 4, 90 Stat. 2868; amended Sept. 29, 1977, Pub. L. 95–113, title XVI, § 1604(b), 91 Stat. 1026; Nov. 24, 1993, Pub. L. 103–156, § 15, 107 Stat. 1530, established Federal Grain Inspection Service in Department of Agriculture and provided for cost containment plan to make the Service more efficient.

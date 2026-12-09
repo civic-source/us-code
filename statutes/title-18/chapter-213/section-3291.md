@@ -3,9 +3,9 @@ title: "Section 3291 - Nationality, citizenship and passports"
 usc_title: 18
 usc_section: "3291"
 chapter: 213
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 3291"
-generated_at: "2026-11-23T21:25:44.195Z"
+generated_at: "2026-12-06T16:16:04.937Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ No person shall be prosecuted, tried, or punished for violation of any provision
 ## Source Credit
 
 *(Added June 30, 1951, ch. 194, § 1, [65 Stat. 107](https://www.govinfo.gov/link/statute/65/107); amended [Pub. L. 103–322, title XXXIII, § 330008(9)](https://www.govinfo.gov/link/plaw/103/public/322), Sept. 13, 1994, [108 Stat. 2143](https://www.govinfo.gov/link/statute/108/2143).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1994—Pub. L. 103–322 substituted “violate any of such sections” for “violate any of the afore-mentioned sections”.

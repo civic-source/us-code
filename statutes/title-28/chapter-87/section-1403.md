@@ -3,9 +3,9 @@ title: "Section 1403 - Eminent domain"
 usc_title: 28
 usc_section: "1403"
 chapter: 87
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "28 U.S.C. § 1403"
-generated_at: "2026-11-23T21:26:01.088Z"
+generated_at: "2026-12-06T16:16:16.842Z"
 status: "active"
 ---
 
@@ -17,3 +17,7 @@ Proceedings to condemn real estate for the use of the United States or its depar
 ## Source Credit
 
 *(June 25, 1948, ch. 646, [62 Stat. 937](https://www.govinfo.gov/link/statute/62/937).)*
+
+## Notes
+
+Historical and Revision Notes Based on section 257 of title 40, U.S.C., 1940 ed., Public Buildings, Property, and Works (Aug. 1, 1888, ch. 728, § 1, 25 Stat. 357; Mar. 3, 1911, ch. 231, § 291, 36 Stat. 1167). Section constitutes the first clause of the second sentence of section 257, of title 40, U.S.C., 1940 ed. The revised section is expressive of the purpose of such section 257 with necessary changes in phraseology. The jurisdiction provision of section 257 of title 40, U.S.C., 1940 ed., is incorporated in section 1358 of this title. The remainder of section 257 of title 40, U.S.C., 1940 ed., is retained in said title 40. Provision with respect to property in different districts was added to conform with section 1392 of this title. See, also, section 1392 of this title which fixes venue of an action involving property in different districts in the same State.

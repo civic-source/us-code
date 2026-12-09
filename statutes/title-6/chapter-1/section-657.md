@@ -3,18 +3,18 @@ title: "Section 657 - Cyber Security Enhancement Act of 2002"
 usc_title: 6
 usc_section: "657"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "6 U.S.C. § 657"
-generated_at: "2026-11-23T21:25:25.818Z"
+generated_at: "2026-12-06T16:15:43.261Z"
 status: "active"
 ---
 
 # § 657. Cyber Security Enhancement Act of 2002
 
-- **(a)** This section may be cited as the “Cyber Security Enhancement Act of 2002”.
-- **(b)**
-  - **(1)** Pursuant to its authority under section 994(p) of title 28 and in accordance with this subsection, the United States Sentencing Commission shall review and, if appropriate, amend its guidelines and its policy statements applicable to persons convicted of an offense under section 1030 of title 18 .
-  - **(2)** In carrying out this subsection, the Sentencing Commission shall—
+- **(a)** Short title This section may be cited as the “Cyber Security Enhancement Act of 2002”.
+- **(b)** Amendment of sentencing guidelines relating to certain computer crimes
+  - **(1)** Directive to the United States Sentencing Commission Pursuant to its authority under section 994(p) of title 28 and in accordance with this subsection, the United States Sentencing Commission shall review and, if appropriate, amend its guidelines and its policy statements applicable to persons convicted of an offense under section 1030 of title 18.
+  - **(2)** Requirements In carrying out this subsection, the Sentencing Commission shall—
     - **(A)** ensure that the sentencing guidelines and policy statements reflect the serious nature of the offenses described in paragraph (1), the growing incidence of such offenses, and the need for an effective deterrent and appropriate punishment to prevent such offenses;
     - **(B)** consider the following factors and the extent to which the guidelines may or may not account for them—
       - **(i)** the potential and actual loss resulting from the offense;
@@ -28,12 +28,17 @@ status: "active"
     - **(C)** assure reasonable consistency with other relevant directives and with other sentencing guidelines;
     - **(D)** account for any additional aggravating or mitigating circumstances that might justify exceptions to the generally applicable sentencing ranges;
     - **(E)** make any necessary conforming changes to the sentencing guidelines; and
-    - **(F)** assure that the guidelines adequately meet the purposes of sentencing as set forth in section 3553(a)(2) of title 18 .
-- **(c)** Not later than May 1, 2003 , the United States Sentencing Commission shall submit a brief report to Congress that explains any actions taken by the Sentencing Commission in response to this section and includes any recommendations the Commission may have regarding statutory penalties for offenses under section 1030 of title 18 .
-- **(d)**
-  - **(1)**
-  - **(2)** A government entity that receives a disclosure under section 2702(b) of title 18 shall file, not later than 90 days after such disclosure, a report to the Attorney General stating the paragraph of that section under which the disclosure was made, the date of the disclosure, the entity to which the disclosure was made, the number of customers or subscribers to whom the information disclosed pertained, and the number of communications, if any, that were disclosed. The Attorney General shall publish all such reports into a single report to be submitted to Congress 1 year after November 25, 2002 .
+    - **(F)** assure that the guidelines adequately meet the purposes of sentencing as set forth in section 3553(a)(2) of title 18.
+- **(c)** Study and report on computer crimes Not later than May 1, 2003, the United States Sentencing Commission shall submit a brief report to Congress that explains any actions taken by the Sentencing Commission in response to this section and includes any recommendations the Commission may have regarding statutory penalties for offenses under section 1030 of title 18.
+- **(d)** Emergency disclosure exception
+  - **(1)** Omitted
+  - **(2)** Reporting of disclosures A government entity that receives a disclosure under section 2702(b) of title 18 shall file, not later than 90 days after such disclosure, a report to the Attorney General stating the paragraph of that section under which the disclosure was made, the date of the disclosure, the entity to which the disclosure was made, the number of customers or subscribers to whom the information disclosed pertained, and the number of communications, if any, that were disclosed. The Attorney General shall publish all such reports into a single report to be submitted to Congress 1 year after November 25, 2002.
 
 ## Source Credit
 
 *([Pub. L. 107–296, title XXII, § 2207](https://www.govinfo.gov/link/plaw/107/public/296), formerly title II, § 225, Nov. 25, 2002, [116 Stat. 2156](https://www.govinfo.gov/link/statute/116/2156); renumbered title XXII, § 2207, [Pub. L. 115–278, § 2(g)(2)(I)](https://www.govinfo.gov/link/plaw/115/public/278), Nov. 16, 2018, [132 Stat. 4178](https://www.govinfo.gov/link/statute/132/4178).)*
+
+## Notes
+
+Editorial Notes
+Codification Section was formerly classified to section 145 of this title prior to renumbering by Pub. L. 115–278. Section is comprised of section 2207 of Pub. L. 107–296. Subsecs. (d)(1) and (e) to (j) of section 2207 of Pub. L. 107–296 amended sections 1030, 2511, 2512, 2520, 2701 to 2703, and 3125 of Title 18, Crimes and Criminal Procedure.

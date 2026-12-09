@@ -3,9 +3,9 @@ title: "Section 285f - Purpose of Institute"
 usc_title: 42
 usc_section: "285f"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "42 U.S.C. § 285f"
-generated_at: "2026-11-23T21:26:30.500Z"
+generated_at: "2026-12-06T16:16:42.547Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The general purpose of the National Institute of Allergy and Infectious Diseases
 ## Source Credit
 
 *(July 1, 1944, ch. 373, title IV, § 446, as added [Pub. L. 99–158, § 2](https://www.govinfo.gov/link/plaw/99/public/158), Nov. 20, 1985, [99 Stat. 855](https://www.govinfo.gov/link/statute/99/855); amended [Pub. L. 103–43, title IX, § 901](https://www.govinfo.gov/link/plaw/103/public/43), June 10, 1993, [107 Stat. 164](https://www.govinfo.gov/link/statute/107/164).)*
+
+## Notes
+
+Editorial Notes
+Amendments 1993—Pub. L. 103–43 inserted before period at end “, including tropical diseases”.

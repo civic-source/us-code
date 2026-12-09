@@ -3,9 +3,9 @@ title: "Section 1851 - Coal depredations"
 usc_title: 18
 usc_section: "1851"
 chapter: 91
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "18 U.S.C. § 1851"
-generated_at: "2026-11-23T21:25:44.098Z"
+generated_at: "2026-12-06T16:16:04.818Z"
 status: "active"
 ---
 
@@ -17,3 +17,9 @@ Whoever mines or removes coal of any character, whether anthracite, bituminous, 
 ## Source Credit
 
 *(June 25, 1948, ch. 645, [62 Stat. 787](https://www.govinfo.gov/link/statute/62/787); [Pub. L. 104–294, title VI, § 601(a)(8)](https://www.govinfo.gov/link/plaw/104/public/294), Oct. 11, 1996, [110 Stat. 3498](https://www.govinfo.gov/link/statute/110/3498).)*
+
+## Notes
+
+Historical and Revision Notes Based on title 18, U.S.C., 1940 ed., §§ 103a, 103b (July 3, 1926, ch. 780, §§ 1, 2, 44 Stat. 891). Section consolidates sections 103a and 103b of title 18, U.S.C., 1940 ed. Words “deemed guilty of misdemeanor” were deleted as unnecessary in view of definitive section 1 of this title. (See also reviser’s note under section 212 of this title.) Minor changes were made in phraseology.
+Editorial Notes
+Amendments 1996—Pub. L. 104–294 substituted “fined under this title” for “fined not more than $1,000” in first par.

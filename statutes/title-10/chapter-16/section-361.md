@@ -3,35 +3,38 @@ title: "Section 361 - Prohibition on providing financial assistance to terrorist
 usc_title: 10
 usc_section: "361"
 chapter: 16
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "10 U.S.C. § 361"
-generated_at: "2026-11-23T21:25:32.257Z"
+generated_at: "2026-12-06T16:15:50.427Z"
 status: "active"
 ---
 
 # § 361. Prohibition on providing financial assistance to terrorist countries
 
-- **(a)** Funds available to the Department of Defense may not be obligated or expended to provide financial assistance to—
-  - **(1)** any country with respect to which the Secretary of State has made a determination under section 6(j)(1)(A) 1 1 See References in Text note below. of the Export Administration Act of 1979 ( 50 U.S.C. 4605(j)(1)(A) );
-  - **(2)** any country identified in the latest report submitted to Congress under section 140 of the Foreign Relations Authorization Act, Fiscal Years 1988 and 1989 ( 22 U.S.C. 2656f ), as providing significant support for international terrorism; or
+- **(a)** Prohibition.— Funds available to the Department of Defense may not be obligated or expended to provide financial assistance to—
+  - **(1)** any country with respect to which the Secretary of State has made a determination under section 6(j)(1)(A) 1 1 See References in Text note below. of the Export Administration Act of 1979 (50 U.S.C. 4605(j)(1)(A));
+  - **(2)** any country identified in the latest report submitted to Congress under section 140 of the Foreign Relations Authorization Act, Fiscal Years 1988 and 1989 (22 U.S.C. 2656f), as providing significant support for international terrorism; or
   - **(3)** any other country that, as determined by the President—
     - **(A)** grants sanctuary from prosecution to any individual or group that has committed an act of international terrorism; or
     - **(B)** otherwise supports international terrorism.
-- **(b)**
+- **(b)** Waiver.—
   - **(1)** The President may waive the application of subsection (a) to a country if the President determines—
     - **(A)** that it is in the national security interests of the United States to do so; or
     - **(B)** that the waiver should be granted for humanitarian reasons.
   - **(2)** The President shall—
     - **(A)** notify the Committee on Armed Services and the Committee on Foreign Relations of the Senate and the Committee on Armed Services and the Committee on International Relations of the House of Representatives at least 15 days before the waiver takes effect; and
     - **(B)** publish a notice of the waiver in the Federal Register.
-- **(c)** In this section, the term “international terrorism” has the meaning given that term in section 140(d) of the Foreign Relations Authorization Act, Fiscal Years 1988 and 1989 ( 22 U.S.C. 2656f(d) ).
-
-Prohibition
-
-Waiver
-
-Definition
+- **(c)** Definition.— In this section, the term “international terrorism” has the meaning given that term in section 140(d) of the Foreign Relations Authorization Act, Fiscal Years 1988 and 1989 (22 U.S.C. 2656f(d)).
 
 ## Source Credit
 
 *(Added [Pub. L. 104–106, div. A, title XIII, § 1341(a)](https://www.govinfo.gov/link/plaw/104/public/106), Feb. 10, 1996, [110 Stat. 485](https://www.govinfo.gov/link/statute/110/485), § 2249a; amended [Pub. L. 105–85, div. A, title X, § 1073(a)(40)](https://www.govinfo.gov/link/plaw/105/public/85), Nov. 18, 1997, [111 Stat. 1902](https://www.govinfo.gov/link/statute/111/1902); [Pub. L. 106–65, div. A, title X, § 1067(1)](https://www.govinfo.gov/link/plaw/106/public/65), Oct. 5, 1999, [113 Stat. 774](https://www.govinfo.gov/link/statute/113/774); renumbered § 361 and amended [Pub. L. 114–328, div. A, title X, § 1081(b)(3)(B)](https://www.govinfo.gov/link/plaw/114/public/328), title XII, § 1241(l)(1), Dec. 23, 2016, [130 Stat. 2418](https://www.govinfo.gov/link/statute/130/2418), 2509.)*
+
+## Notes
+
+1 See References in Text note below.
+Editorial Notes
+References in Text Section 6(j)(1)(A) of the Export Administration Act of 1979 (50 U.S.C. 4605(j)(1)(A)), referred to in subsec. (a)(1), was repealed by Pub. L. 115–232, div. A, title XVII, § 1766(a), Aug. 13, 2018, 132 Stat. 2232. For similar provisions, see section 4813(c)(1)(A)(i) of Title 50, War and National Defense, as enacted by Pub. L. 115–232.
+Amendments 2016—Pub. L. 114–328, § 1241(l)(1), renumbered section 2249a of this title as this section. Subsec. (a)(1). Pub. L. 114–328, § 1081(b)(3)(B), substituted “(50 U.S.C. 4605(j)(1)(A))” for “(50 U.S.C. App. 2405(j)(1)(A))”. 1999—Subsec. (b)(2)(A). Pub. L. 106–65 substituted “and the Committee on Armed Services” for “and the Committee on National Security”. 1997—Subsec. (a)(1). Pub. L. 105–85 substituted “50 U.S.C. App. 2405(j)(1)(A)” for “50 App. 2405(j)”.
+Statutory Notes and Related Subsidiaries
+Change of Name Committee on International Relations of House of Representatives changed to Committee on Foreign Affairs of House of Representatives by House Resolution No. 6, One Hundred Tenth Congress, Jan. 5, 2007.

@@ -3,9 +3,9 @@ title: "Section 555 - Solicitor"
 usc_title: 29
 usc_section: "555"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-149"
 classification: "29 U.S.C. § 555"
-generated_at: "2026-11-23T21:26:02.184Z"
+generated_at: "2026-12-06T16:16:17.642Z"
 status: "active"
 ---
 
@@ -17,3 +17,12 @@ There shall be a solicitor for the Department of Labor.
 ## Source Credit
 
 *(Mar. 18, 1904, ch. 716, § 1, [33 Stat. 135](https://www.govinfo.gov/link/statute/33/135); Mar. 4, 1913, ch. 141, § 7, [37 Stat. 738](https://www.govinfo.gov/link/statute/37/738); Ex. Ord. No. 6166, § 7, June 10, 1933.)*
+
+## Notes
+
+Editorial Notes
+Codification The words “of the Department of Justice” were omitted from text on authority of section 7 of Ex. Ord. No. 6166, which transferred the Solicitor for the Department of Labor from the Department of Justice to the Department of Labor. Section was formerly classified to section 613b of Title 5 prior to the general revision and enactment of Title 5, Government Organization and Employees, by Pub. L. 89–554, § 1, Sept. 1, 1966, 80 Stat. 378.
+Statutory Notes and Related Subsidiaries
+Compensation of Solicitor Compensation of solicitor, see section 5315 of Title 5, Government Organization and Employees.
+Executive Documents
+Transfer of Functions For transfer of functions of other officers, employees, and agencies of Department of Labor, with certain exceptions, to Secretary of Labor, with power to delegate, see Reorg. Plan No. 6, of 1950, §§ 1, 2, 15 F.R. 3174, 64 Stat. 1263, set out in the Appendix to Title 5, Government Organization and Employees.
