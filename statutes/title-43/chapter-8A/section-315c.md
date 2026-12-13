@@ -3,9 +3,9 @@ title: "Section 315c - Fences, wells, reservoirs, and other improvements; constr
 usc_title: 43
 usc_section: "315c"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 315c"
-generated_at: "2026-11-23T21:26:19.751Z"
+generated_at: "2026-12-13T22:46:13.883Z"
 status: "active"
 ---
 

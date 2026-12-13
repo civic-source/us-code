@@ -3,9 +3,9 @@ title: "Section 2679b - Prohibition against fraudulent use of “Made in America
 usc_title: 22
 usc_section: "2679b"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2679b"
-generated_at: "2026-11-23T21:25:58.525Z"
+generated_at: "2026-12-13T22:45:57.016Z"
 status: "active"
 ---
 

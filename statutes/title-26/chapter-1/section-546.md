@@ -3,9 +3,9 @@ title: "Section 546 - Income not placed on annual basis"
 usc_title: 26
 usc_section: "546"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 546"
-generated_at: "2026-11-23T21:26:06.339Z"
+generated_at: "2026-12-13T22:46:03.268Z"
 status: "active"
 ---
 

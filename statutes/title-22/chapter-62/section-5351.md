@@ -3,9 +3,9 @@ title: "Section 5351 - Short title"
 usc_title: 22
 usc_section: "5351"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 5351"
-generated_at: "2026-11-23T21:25:58.657Z"
+generated_at: "2026-12-13T22:45:57.191Z"
 status: "active"
 ---
 

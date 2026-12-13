@@ -3,9 +3,9 @@ title: "Section 9548 - State defined"
 usc_title: 20
 usc_section: "9548"
 chapter: 76
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 9548"
-generated_at: "2026-11-23T21:25:47.662Z"
+generated_at: "2026-12-13T22:45:49.103Z"
 status: "active"
 ---
 

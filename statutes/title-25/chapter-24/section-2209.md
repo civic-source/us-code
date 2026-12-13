@@ -3,9 +3,9 @@ title: "Section 2209 - Trusteeship title of United States for any Indian or Indi
 usc_title: 25
 usc_section: "2209"
 chapter: 24
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 2209"
-generated_at: "2026-11-23T21:25:54.664Z"
+generated_at: "2026-12-13T22:45:54.527Z"
 status: "active"
 ---
 

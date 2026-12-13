@@ -3,9 +3,9 @@ title: "Section 7671n - Authority of Administrator"
 usc_title: 42
 usc_section: "7671n"
 chapter: 85
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7671n"
-generated_at: "2026-11-23T21:26:33.164Z"
+generated_at: "2026-12-13T22:46:20.442Z"
 status: "active"
 ---
 

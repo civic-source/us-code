@@ -3,9 +3,9 @@ title: "Section 100802 - Interpretation and education authority"
 usc_title: 54
 usc_section: "100802"
 chapter: 1008
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "54 U.S.C. § 100802"
-generated_at: "2026-11-23T21:26:42.759Z"
+generated_at: "2026-12-13T22:46:28.673Z"
 status: "active"
 ---
 

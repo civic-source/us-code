@@ -3,9 +3,9 @@ title: "Section 2278 - Statute of limitations"
 usc_title: 42
 usc_section: "2278"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 2278"
-generated_at: "2026-11-23T21:26:32.388Z"
+generated_at: "2026-12-13T22:46:19.927Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 272 - Administration of oaths by quarantine officers"
 usc_title: 42
 usc_section: "272"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 272"
-generated_at: "2026-11-23T21:26:30.396Z"
+generated_at: "2026-12-13T22:46:18.562Z"
 status: "active"
 ---
 

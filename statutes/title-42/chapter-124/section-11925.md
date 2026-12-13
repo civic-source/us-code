@@ -3,15 +3,15 @@ title: "Section 11925 - Regulations"
 usc_title: 42
 usc_section: "11925"
 chapter: 124
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 11925"
-generated_at: "2026-11-23T21:26:33.447Z"
+generated_at: "2026-12-13T22:46:20.622Z"
 status: "active"
 ---
 
 # § 11925. Regulations
 
-Not later than 6 months after November 18, 1988 , the Secretary shall issue any regulations necessary to carry out this subchapter.
+Not later than 6 months after November 18, 1988, the Secretary shall issue any regulations necessary to carry out this subchapter.
 
 
 ## Source Credit

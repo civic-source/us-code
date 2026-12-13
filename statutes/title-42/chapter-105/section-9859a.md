@@ -3,9 +3,9 @@ title: "Section 9859a - Authorization of appropriations"
 usc_title: 42
 usc_section: "9859a"
 chapter: 105
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 9859a"
-generated_at: "2026-11-23T21:26:33.319Z"
+generated_at: "2026-12-13T22:46:20.551Z"
 status: "active"
 ---
 

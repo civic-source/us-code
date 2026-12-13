@@ -3,9 +3,9 @@ title: "Section 219 - Separability"
 usc_title: 29
 usc_section: "219"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 219"
-generated_at: "2026-11-23T21:26:02.179Z"
+generated_at: "2026-12-13T22:45:59.528Z"
 status: "active"
 ---
 

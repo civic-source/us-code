@@ -3,9 +3,9 @@ title: "Section 19035 - Research awards"
 usc_title: 42
 usc_section: "19035"
 chapter: 163
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 19035"
-generated_at: "2026-11-23T21:26:33.864Z"
+generated_at: "2026-12-13T22:46:20.874Z"
 status: "active"
 ---
 

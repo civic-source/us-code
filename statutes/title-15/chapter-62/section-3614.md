@@ -3,9 +3,9 @@ title: "Section 3614 - Waiver of rights as void"
 usc_title: 15
 usc_section: "3614"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 3614"
-generated_at: "2026-11-23T21:25:39.972Z"
+generated_at: "2026-12-13T22:45:44.922Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1393 - Allotment of appropriations"
 usc_title: 7
 usc_section: "1393"
 chapter: 35
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 1393"
-generated_at: "2026-11-23T21:25:28.060Z"
+generated_at: "2026-12-13T22:45:35.563Z"
 status: "active"
 ---
 

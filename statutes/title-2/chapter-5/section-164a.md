@@ -3,9 +3,9 @@ title: "Section 164a - Official distribution of State legislation index and dige
 usc_title: 2
 usc_section: "164a"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 164a"
-generated_at: "2026-11-23T21:25:21.139Z"
+generated_at: "2026-12-13T22:45:32.185Z"
 status: "active"
 ---
 

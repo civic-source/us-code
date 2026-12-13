@@ -3,9 +3,9 @@ title: "Section 288a - Visiting Scientist Awards"
 usc_title: 42
 usc_section: "288a"
 chapter: 6
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 288a"
-generated_at: "2026-11-23T21:26:30.529Z"
+generated_at: "2026-12-13T22:46:18.639Z"
 status: "active"
 ---
 

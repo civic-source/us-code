@@ -3,9 +3,9 @@ title: "Section 1157 - Relation to other provisions"
 usc_title: 15
 usc_section: "1157"
 chapter: 23
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 1157"
-generated_at: "2026-11-23T21:25:39.796Z"
+generated_at: "2026-12-13T22:45:44.765Z"
 status: "active"
 ---
 

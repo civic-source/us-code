@@ -3,9 +3,9 @@ title: "Section 903 - Ownership, transfer, licensing, and recordation"
 usc_title: 17
 usc_section: "903"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "17 U.S.C. § 903"
-generated_at: "2026-11-23T21:25:41.730Z"
+generated_at: "2026-12-13T22:45:46.579Z"
 status: "active"
 ---
 

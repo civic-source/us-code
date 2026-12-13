@@ -3,9 +3,9 @@ title: "Section 60 - Penalties for violations"
 usc_title: 7
 usc_section: "60"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 60"
-generated_at: "2026-11-23T21:25:27.871Z"
+generated_at: "2026-12-13T22:45:35.415Z"
 status: "active"
 ---
 

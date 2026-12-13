@@ -3,9 +3,9 @@ title: "Section 1644l - Fees for services; limitation; penalty"
 usc_title: 22
 usc_section: "1644l"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1644l"
-generated_at: "2026-11-23T21:25:58.411Z"
+generated_at: "2026-12-13T22:45:56.809Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 407 - Order for payment of money; petition for enforcement; proc
 usc_title: 47
 usc_section: "407"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "47 U.S.C. § 407"
-generated_at: "2026-11-23T21:26:36.023Z"
+generated_at: "2026-12-13T22:46:27.016Z"
 status: "active"
 ---
 

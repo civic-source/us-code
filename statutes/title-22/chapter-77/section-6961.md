@@ -3,9 +3,9 @@ title: "Section 6961 - Establishment of Task Force"
 usc_title: 22
 usc_section: "6961"
 chapter: 77
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6961"
-generated_at: "2026-11-23T21:25:58.703Z"
+generated_at: "2026-12-13T22:45:57.249Z"
 status: "active"
 ---
 

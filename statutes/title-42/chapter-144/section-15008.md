@@ -3,9 +3,9 @@ title: "Section 15008 - Construction"
 usc_title: 42
 usc_section: "15008"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15008"
-generated_at: "2026-11-23T21:26:33.651Z"
+generated_at: "2026-12-13T22:46:20.730Z"
 status: "active"
 ---
 

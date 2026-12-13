@@ -3,9 +3,9 @@ title: "Section 432 - Renumbered § 492]"
 usc_title: 37
 usc_section: "432"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "37 U.S.C. § 432"
-generated_at: "2026-11-23T21:26:14.240Z"
+generated_at: "2026-12-13T22:46:11.202Z"
 status: "renumbered"
 ---
 

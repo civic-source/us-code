@@ -3,11 +3,16 @@ title: "Section 59 - Transferred"
 usc_title: 2
 usc_section: "59"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 59"
-generated_at: "2026-11-23T21:25:21.121Z"
+generated_at: "2026-12-13T22:45:32.160Z"
 status: "transferred"
 ---
 
 # § 59. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 59 was editorially reclassified as section 6317 of this title.

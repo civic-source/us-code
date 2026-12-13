@@ -3,9 +3,9 @@ title: "Section 422i - Rules and regulations"
 usc_title: 43
 usc_section: "422i"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 422i"
-generated_at: "2026-11-23T21:26:19.778Z"
+generated_at: "2026-12-13T22:46:13.913Z"
 status: "active"
 ---
 

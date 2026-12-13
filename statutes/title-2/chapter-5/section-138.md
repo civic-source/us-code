@@ -3,9 +3,9 @@ title: "Section 138 - Law library; hours kept open"
 usc_title: 2
 usc_section: "138"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 138"
-generated_at: "2026-11-23T21:25:21.134Z"
+generated_at: "2026-12-13T22:45:32.180Z"
 status: "active"
 ---
 

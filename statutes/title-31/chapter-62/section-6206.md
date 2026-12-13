@@ -3,9 +3,9 @@ title: "Section 6206 - Data consistency and uniformity of data elements"
 usc_title: 31
 usc_section: "6206"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6206"
-generated_at: "2026-11-23T21:26:10.638Z"
+generated_at: "2026-12-13T22:46:06.703Z"
 status: "active"
 ---
 

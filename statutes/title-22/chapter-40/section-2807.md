@@ -3,9 +3,9 @@ title: "Section 2807 - Authorization of appropriations"
 usc_title: 22
 usc_section: "2807"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 2807"
-generated_at: "2026-11-23T21:25:58.573Z"
+generated_at: "2026-12-13T22:45:57.080Z"
 status: "active"
 ---
 

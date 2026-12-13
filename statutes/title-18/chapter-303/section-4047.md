@@ -3,9 +3,9 @@ title: "Section 4047 - Prison impact assessments"
 usc_title: 18
 usc_section: "4047"
 chapter: 303
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 4047"
-generated_at: "2026-11-23T21:25:44.236Z"
+generated_at: "2026-12-13T22:45:52.089Z"
 status: "active"
 ---
 

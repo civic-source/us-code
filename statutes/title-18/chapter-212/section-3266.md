@@ -3,9 +3,9 @@ title: "Section 3266 - Regulations"
 usc_title: 18
 usc_section: "3266"
 chapter: 212
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 3266"
-generated_at: "2026-11-23T21:25:44.194Z"
+generated_at: "2026-12-13T22:45:52.047Z"
 status: "active"
 ---
 

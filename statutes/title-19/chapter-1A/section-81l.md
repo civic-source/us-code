@@ -3,9 +3,9 @@ title: "Section 81l - Facilities to be provided and maintained"
 usc_title: 19
 usc_section: "81l"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 81l"
-generated_at: "2026-11-23T21:25:42.686Z"
+generated_at: "2026-12-13T22:45:47.145Z"
 status: "active"
 ---
 

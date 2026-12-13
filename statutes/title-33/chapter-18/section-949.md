@@ -3,9 +3,9 @@ title: "Section 949 - Effect of unconstitutionality"
 usc_title: 33
 usc_section: "949"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 949"
-generated_at: "2026-11-23T21:26:11.354Z"
+generated_at: "2026-12-13T22:46:07.325Z"
 status: "active"
 ---
 

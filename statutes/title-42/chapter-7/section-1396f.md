@@ -3,9 +3,9 @@ title: "Section 1396f - Observance of religious beliefs"
 usc_title: 42
 usc_section: "1396f"
 chapter: 7
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1396f"
-generated_at: "2026-11-23T21:26:31.832Z"
+generated_at: "2026-12-13T22:46:19.574Z"
 status: "active"
 ---
 

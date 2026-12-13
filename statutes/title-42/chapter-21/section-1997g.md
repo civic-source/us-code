@@ -3,9 +3,9 @@ title: "Section 1997g - Priorities for use of funds"
 usc_title: 42
 usc_section: "1997g"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 1997g"
-generated_at: "2026-11-23T21:26:32.278Z"
+generated_at: "2026-12-13T22:46:19.856Z"
 status: "active"
 ---
 

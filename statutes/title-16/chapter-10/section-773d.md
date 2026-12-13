@@ -3,9 +3,9 @@ title: "Section 773d - Cooperation of Federal agencies"
 usc_title: 16
 usc_section: "773d"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 773d"
-generated_at: "2026-11-23T21:25:51.749Z"
+generated_at: "2026-12-13T22:45:50.854Z"
 status: "active"
 ---
 

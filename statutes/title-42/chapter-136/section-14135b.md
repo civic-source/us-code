@@ -3,11 +3,16 @@ title: "Section 14135b - Transferred"
 usc_title: 42
 usc_section: "14135b"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 14135b"
-generated_at: "2026-11-23T21:26:33.633Z"
+generated_at: "2026-12-13T22:46:20.721Z"
 status: "transferred"
 ---
 
 # § 14135b. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 14135b was editorially reclassified as section 40703 of Title 34, Crime Control and Law Enforcement.

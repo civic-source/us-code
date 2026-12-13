@@ -3,9 +3,9 @@ title: "Section 231l - Penalties"
 usc_title: 45
 usc_section: "231l"
 chapter: 9
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "45 U.S.C. § 231l"
-generated_at: "2026-11-23T21:26:19.198Z"
+generated_at: "2026-12-13T22:46:21.212Z"
 status: "active"
 ---
 

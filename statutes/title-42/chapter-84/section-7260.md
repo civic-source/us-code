@@ -3,9 +3,9 @@ title: "Section 7260 - Field offices"
 usc_title: 42
 usc_section: "7260"
 chapter: 84
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 7260"
-generated_at: "2026-11-23T21:26:33.057Z"
+generated_at: "2026-12-13T22:46:20.356Z"
 status: "active"
 ---
 

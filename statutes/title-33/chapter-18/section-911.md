@@ -3,9 +3,9 @@ title: "Section 911 - Guardian for minor or incompetent"
 usc_title: 33
 usc_section: "911"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 911"
-generated_at: "2026-11-23T21:26:11.350Z"
+generated_at: "2026-12-13T22:46:07.316Z"
 status: "active"
 ---
 

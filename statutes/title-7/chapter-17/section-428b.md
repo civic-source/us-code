@@ -3,11 +3,16 @@ title: "Section 428b - Transferred"
 usc_title: 7
 usc_section: "428b"
 chapter: 17
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 428b"
-generated_at: "2026-11-23T21:25:27.958Z"
+generated_at: "2026-12-13T22:45:35.483Z"
 status: "transferred"
 ---
 
 # § 428b. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 428b was editorially reclassified as section 5942 of this title.

@@ -3,9 +3,9 @@ title: "Section 3716 - Separability"
 usc_title: 12
 usc_section: "3716"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "12 U.S.C. § 3716"
-generated_at: "2026-11-23T21:25:37.148Z"
+generated_at: "2026-12-13T22:45:43.144Z"
 status: "active"
 ---
 

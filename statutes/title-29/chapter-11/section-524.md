@@ -3,9 +3,9 @@ title: "Section 524 - Effect on State laws"
 usc_title: 29
 usc_section: "524"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "29 U.S.C. § 524"
-generated_at: "2026-11-23T21:26:02.183Z"
+generated_at: "2026-12-13T22:45:59.533Z"
 status: "active"
 ---
 

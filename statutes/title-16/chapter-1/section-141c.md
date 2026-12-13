@@ -3,9 +3,9 @@ title: "Section 141c - Disposal of surplus buffalo and elk"
 usc_title: 16
 usc_section: "141c"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 141c"
-generated_at: "2026-11-23T21:25:51.382Z"
+generated_at: "2026-12-13T22:45:50.513Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ status: "active"
 ## Source Credit
 
 *(June 16, 1938, ch. 459, §§ 1, 2, [52 Stat. 708](https://www.govinfo.gov/link/statute/52/708).)*
+
+## Notes
+
+Editorial Notes
+Codification Subsecs. (a) and (b) of this section constitute sections 1 and 2, respectively, of act June 16, 1938.

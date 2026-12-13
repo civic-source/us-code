@@ -3,9 +3,9 @@ title: "Section 85 - Contracts relating to tribal funds or property"
 usc_title: 25
 usc_section: "85"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 85"
-generated_at: "2026-11-23T21:25:54.535Z"
+generated_at: "2026-12-13T22:45:54.403Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 1756 - Expanded royalty obligations"
 usc_title: 30
 usc_section: "1756"
 chapter: 29
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "30 U.S.C. § 1756"
-generated_at: "2026-11-23T21:26:00.448Z"
+generated_at: "2026-12-13T22:45:59.032Z"
 status: "active"
 ---
 

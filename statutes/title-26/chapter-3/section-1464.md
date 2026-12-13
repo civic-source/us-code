@@ -3,9 +3,9 @@ title: "Section 1464 - Refunds and credits with respect to withheld tax"
 usc_title: 26
 usc_section: "1464"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 1464"
-generated_at: "2026-11-23T21:26:06.515Z"
+generated_at: "2026-12-13T22:46:03.483Z"
 status: "active"
 ---
 

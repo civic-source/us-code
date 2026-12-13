@@ -3,9 +3,9 @@ title: "Section 1642i - Certification of awards"
 usc_title: 22
 usc_section: "1642i"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 1642i"
-generated_at: "2026-11-23T21:25:58.408Z"
+generated_at: "2026-12-13T22:45:56.807Z"
 status: "active"
 ---
 

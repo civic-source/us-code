@@ -3,9 +3,9 @@ title: "Section 75d - Acceptance of gifts; title to property"
 usc_title: 20
 usc_section: "75d"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 75d"
-generated_at: "2026-11-23T21:25:46.918Z"
+generated_at: "2026-12-13T22:45:48.648Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 838j - Investment of excess moneys; deposit of moneys"
 usc_title: 16
 usc_section: "838j"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 838j"
-generated_at: "2026-11-23T21:25:51.786Z"
+generated_at: "2026-12-13T22:45:50.896Z"
 status: "active"
 ---
 

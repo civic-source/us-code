@@ -3,9 +3,9 @@ title: "Section 6084 - Limitation of actions"
 usc_title: 22
 usc_section: "6084"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 6084"
-generated_at: "2026-11-23T21:25:58.678Z"
+generated_at: "2026-12-13T22:45:57.220Z"
 status: "active"
 ---
 

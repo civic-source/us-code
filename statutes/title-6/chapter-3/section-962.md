@@ -3,9 +3,9 @@ title: "Section 962 - Eligible entities"
 usc_title: 6
 usc_section: "962"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 962"
-generated_at: "2026-11-23T21:25:25.855Z"
+generated_at: "2026-12-13T22:45:39.983Z"
 status: "active"
 ---
 

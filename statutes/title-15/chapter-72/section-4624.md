@@ -3,9 +3,9 @@ title: "Section 4624 - Personnel exchanges"
 usc_title: 15
 usc_section: "4624"
 chapter: 72
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 4624"
-generated_at: "2026-11-23T21:25:39.997Z"
+generated_at: "2026-12-13T22:45:44.947Z"
 status: "active"
 ---
 

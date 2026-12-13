@@ -3,9 +3,9 @@ title: "Section 535g - Federal navigable waters and commerce jurisdiction unaffe
 usc_title: 33
 usc_section: "535g"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 535g"
-generated_at: "2026-11-23T21:26:11.313Z"
+generated_at: "2026-12-13T22:46:07.265Z"
 status: "active"
 ---
 

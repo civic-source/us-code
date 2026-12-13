@@ -3,9 +3,9 @@ title: "Section 492 - Function"
 usc_title: 6
 usc_section: "492"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "6 U.S.C. § 492"
-generated_at: "2026-11-23T21:25:25.802Z"
+generated_at: "2026-12-13T22:45:39.945Z"
 status: "active"
 ---
 

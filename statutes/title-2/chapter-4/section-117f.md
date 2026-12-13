@@ -3,11 +3,16 @@ title: "Section 117f - Transferred"
 usc_title: 2
 usc_section: "117f"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 117f"
-generated_at: "2026-11-23T21:25:21.130Z"
+generated_at: "2026-12-13T22:45:32.176Z"
 status: "transferred"
 ---
 
 # § 117f. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 117f was editorially reclassified as section 5539 of this title.

@@ -3,9 +3,9 @@ title: "Section 3271 - Availability of soil surveys under soil survey program"
 usc_title: 42
 usc_section: "3271"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 3271"
-generated_at: "2026-11-23T21:26:32.551Z"
+generated_at: "2026-12-13T22:46:20.030Z"
 status: "active"
 ---
 

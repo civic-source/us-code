@@ -3,9 +3,9 @@ title: "Section 5204 - National Institute of Standards and Technology"
 usc_title: 15
 usc_section: "5204"
 chapter: 78
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 5204"
-generated_at: "2026-11-23T21:25:40.009Z"
+generated_at: "2026-12-13T22:45:44.959Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 15097 - Reporting"
 usc_title: 42
 usc_section: "15097"
 chapter: 144
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15097"
-generated_at: "2026-11-23T21:26:33.664Z"
+generated_at: "2026-12-13T22:46:20.734Z"
 status: "active"
 ---
 

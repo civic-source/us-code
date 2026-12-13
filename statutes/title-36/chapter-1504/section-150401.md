@@ -3,9 +3,9 @@ title: "Section 150401 - Organization"
 usc_title: 36
 usc_section: "150401"
 chapter: 1504
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "36 U.S.C. § 150401"
-generated_at: "2026-11-23T21:26:13.647Z"
+generated_at: "2026-12-13T22:46:09.317Z"
 status: "active"
 ---
 

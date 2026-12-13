@@ -3,9 +3,9 @@ title: "Section 7221h - Paperwork reduction"
 usc_title: 20
 usc_section: "7221h"
 chapter: 70
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "20 U.S.C. § 7221h"
-generated_at: "2026-11-23T21:25:47.561Z"
+generated_at: "2026-12-13T22:45:49.045Z"
 status: "active"
 ---
 

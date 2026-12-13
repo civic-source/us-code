@@ -3,9 +3,9 @@ title: "Section 101 - Suspension of importation of all animals"
 usc_title: 21
 usc_section: "101"
 chapter: 4
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "21 U.S.C. § 101"
-generated_at: "2026-11-23T21:25:55.955Z"
+generated_at: "2026-12-13T22:45:55.083Z"
 status: "active"
 ---
 

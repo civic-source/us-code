@@ -3,9 +3,9 @@ title: "Section 1797 - Early childhood education program"
 usc_title: 10
 usc_section: "1797"
 chapter: 88
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "10 U.S.C. § 1797"
-generated_at: "2026-11-23T21:25:32.543Z"
+generated_at: "2026-12-13T22:45:38.874Z"
 status: "active"
 ---
 

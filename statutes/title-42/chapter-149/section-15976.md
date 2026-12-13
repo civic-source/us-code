@@ -3,9 +3,9 @@ title: "Section 15976 - Electron scrubbing demonstration"
 usc_title: 42
 usc_section: "15976"
 chapter: 149
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 15976"
-generated_at: "2026-11-23T21:26:33.690Z"
+generated_at: "2026-12-13T22:46:20.751Z"
 status: "active"
 ---
 

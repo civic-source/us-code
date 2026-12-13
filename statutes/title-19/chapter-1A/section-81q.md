@@ -3,9 +3,9 @@ title: "Section 81q - Transfer of grant"
 usc_title: 19
 usc_section: "81q"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "19 U.S.C. § 81q"
-generated_at: "2026-11-23T21:25:42.687Z"
+generated_at: "2026-12-13T22:45:47.145Z"
 status: "active"
 ---
 

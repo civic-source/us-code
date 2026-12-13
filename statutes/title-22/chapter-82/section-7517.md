@@ -3,9 +3,9 @@ title: "Section 7517 - Relationship to other authority"
 usc_title: 22
 usc_section: "7517"
 chapter: 82
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "22 U.S.C. § 7517"
-generated_at: "2026-11-23T21:25:58.718Z"
+generated_at: "2026-12-13T22:45:57.270Z"
 status: "active"
 ---
 

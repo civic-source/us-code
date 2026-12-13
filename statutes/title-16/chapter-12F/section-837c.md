@@ -3,9 +3,9 @@ title: "Section 837c - Contract limitations and conditions for use of electric e
 usc_title: 16
 usc_section: "837c"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 837c"
-generated_at: "2026-11-23T21:25:51.784Z"
+generated_at: "2026-12-13T22:45:50.895Z"
 status: "active"
 ---
 

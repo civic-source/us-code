@@ -3,9 +3,9 @@ title: "Section 9805 - Data on domestic travel and tourism"
 usc_title: 15
 usc_section: "9805"
 chapter: 122
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "15 U.S.C. § 9805"
-generated_at: "2026-11-23T21:25:40.156Z"
+generated_at: "2026-12-13T22:45:45.054Z"
 status: "active"
 ---
 

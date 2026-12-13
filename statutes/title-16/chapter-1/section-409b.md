@@ -3,9 +3,9 @@ title: "Section 409b - George Washington headquarters; maintenance"
 usc_title: 16
 usc_section: "409b"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 409b"
-generated_at: "2026-11-23T21:25:51.431Z"
+generated_at: "2026-12-13T22:45:50.556Z"
 status: "active"
 ---
 

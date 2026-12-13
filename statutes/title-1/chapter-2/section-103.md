@@ -3,9 +3,9 @@ title: "Section 103 - Enacting or resolving words after first section"
 usc_title: 1
 usc_section: "103"
 chapter: 2
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "1 U.S.C. § 103"
-generated_at: "2026-11-23T21:25:19.913Z"
+generated_at: "2026-12-13T22:45:30.132Z"
 status: "active"
 ---
 

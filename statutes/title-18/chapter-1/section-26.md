@@ -3,9 +3,9 @@ title: "Section 26 - Definition of seaport"
 usc_title: 18
 usc_section: "26"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "18 U.S.C. § 26"
-generated_at: "2026-11-23T21:25:43.936Z"
+generated_at: "2026-12-13T22:45:51.836Z"
 status: "active"
 ---
 

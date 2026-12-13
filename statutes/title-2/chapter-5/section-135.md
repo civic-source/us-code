@@ -3,9 +3,9 @@ title: "Section 135 - Purchase of books for law library"
 usc_title: 2
 usc_section: "135"
 chapter: 5
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 135"
-generated_at: "2026-11-23T21:25:21.133Z"
+generated_at: "2026-12-13T22:45:32.179Z"
 status: "active"
 ---
 
@@ -17,3 +17,8 @@ The Librarian shall make the purchases of books for the law library, under the d
 ## Source Credit
 
 *(R.S. § 84.)*
+
+## Notes
+
+Editorial Notes
+Codification R.S. § 84 derived from act July 14, 1832, ch. 221, § 4, 4 Stat. 579.

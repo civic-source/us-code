@@ -3,9 +3,9 @@ title: "Section 3664 - Enforcement of orders"
 usc_title: 39
 usc_section: "3664"
 chapter: 36
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "39 U.S.C. § 3664"
-generated_at: "2026-11-23T21:26:12.795Z"
+generated_at: "2026-12-13T22:46:08.878Z"
 status: "active"
 ---
 

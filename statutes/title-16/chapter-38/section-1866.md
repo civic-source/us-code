@@ -3,9 +3,9 @@ title: "Section 1866 - Shark feeding"
 usc_title: 16
 usc_section: "1866"
 chapter: 38
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 1866"
-generated_at: "2026-11-23T21:25:51.934Z"
+generated_at: "2026-12-13T22:45:51.062Z"
 status: "active"
 ---
 

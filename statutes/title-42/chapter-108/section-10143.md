@@ -3,9 +3,9 @@ title: "Section 10143 - Title to material"
 usc_title: 42
 usc_section: "10143"
 chapter: 108
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 10143"
-generated_at: "2026-11-23T21:26:33.340Z"
+generated_at: "2026-12-13T22:46:20.562Z"
 status: "active"
 ---
 

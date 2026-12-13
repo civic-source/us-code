@@ -3,9 +3,9 @@ title: "Section 925 - Witness fees"
 usc_title: 33
 usc_section: "925"
 chapter: 18
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 925"
-generated_at: "2026-11-23T21:26:11.351Z"
+generated_at: "2026-12-13T22:46:07.319Z"
 status: "active"
 ---
 

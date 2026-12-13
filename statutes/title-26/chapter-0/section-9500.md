@@ -3,9 +3,9 @@ title: "Section 9500 - Short title"
 usc_title: 26
 usc_section: "9500"
 chapter: 0
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 9500"
-generated_at: "2026-11-23T21:26:07.031Z"
+generated_at: "2026-12-13T22:46:03.970Z"
 status: "active"
 ---
 

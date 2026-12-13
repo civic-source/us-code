@@ -3,9 +3,9 @@ title: "Section 2718 - Authorization of appropriations"
 usc_title: 7
 usc_section: "2718"
 chapter: 60
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 2718"
-generated_at: "2026-11-23T21:25:28.307Z"
+generated_at: "2026-12-13T22:45:35.796Z"
 status: "active"
 ---
 

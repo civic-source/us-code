@@ -3,9 +3,9 @@ title: "Section 902 - Cancellation; investigation before suit"
 usc_title: 43
 usc_section: "902"
 chapter: 21
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 902"
-generated_at: "2026-11-23T21:26:19.813Z"
+generated_at: "2026-12-13T22:46:13.953Z"
 status: "active"
 ---
 

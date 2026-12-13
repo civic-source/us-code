@@ -3,9 +3,9 @@ title: "Section 2607 - Fees"
 usc_title: 33
 usc_section: "2607"
 chapter: 39
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 2607"
-generated_at: "2026-11-23T21:26:11.460Z"
+generated_at: "2026-12-13T22:46:07.465Z"
 status: "active"
 ---
 

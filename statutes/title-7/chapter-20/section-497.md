@@ -3,9 +3,9 @@ title: "Section 497 - Separability"
 usc_title: 7
 usc_section: "497"
 chapter: 20
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 497"
-generated_at: "2026-11-23T21:25:27.962Z"
+generated_at: "2026-12-13T22:45:35.486Z"
 status: "active"
 ---
 

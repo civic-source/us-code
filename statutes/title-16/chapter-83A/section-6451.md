@@ -3,9 +3,9 @@ title: "Section 6451 - Establishment"
 usc_title: 16
 usc_section: "6451"
 chapter: 83
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 6451"
-generated_at: "2026-11-23T21:25:52.040Z"
+generated_at: "2026-12-13T22:45:51.183Z"
 status: "active"
 ---
 

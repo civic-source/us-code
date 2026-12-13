@@ -3,9 +3,9 @@ title: "Section 3212 - Determination of compensation"
 usc_title: 26
 usc_section: "3212"
 chapter: 22
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "26 U.S.C. § 3212"
-generated_at: "2026-11-23T21:26:06.558Z"
+generated_at: "2026-12-13T22:46:03.544Z"
 status: "active"
 ---
 

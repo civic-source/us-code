@@ -3,9 +3,9 @@ title: "Section 6707 - Urban forestry demonstration projects"
 usc_title: 7
 usc_section: "6707"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "7 U.S.C. § 6707"
-generated_at: "2026-11-23T21:25:28.396Z"
+generated_at: "2026-12-13T22:45:35.887Z"
 status: "active"
 ---
 

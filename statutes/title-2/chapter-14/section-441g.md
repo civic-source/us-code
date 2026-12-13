@@ -3,11 +3,16 @@ title: "Section 441g - Transferred"
 usc_title: 2
 usc_section: "441g"
 chapter: 14
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 441g"
-generated_at: "2026-11-23T21:25:21.163Z"
+generated_at: "2026-12-13T22:45:32.210Z"
 status: "transferred"
 ---
 
 # § 441g. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 441g was editorially reclassified as section 30123 of Title 52, Voting and Elections.

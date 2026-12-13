@@ -3,9 +3,9 @@ title: "Section 8853 - Lending for energy production and conservation projects b
 usc_title: 42
 usc_section: "8853"
 chapter: 96
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 8853"
-generated_at: "2026-11-23T21:26:33.222Z"
+generated_at: "2026-12-13T22:46:20.490Z"
 status: "active"
 ---
 

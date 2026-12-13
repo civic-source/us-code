@@ -3,9 +3,9 @@ title: "Section 361d - Additions to park"
 usc_title: 16
 usc_section: "361d"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 361d"
-generated_at: "2026-11-23T21:25:51.415Z"
+generated_at: "2026-12-13T22:45:50.541Z"
 status: "active"
 ---
 

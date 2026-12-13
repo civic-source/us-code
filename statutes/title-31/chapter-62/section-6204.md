@@ -3,9 +3,9 @@ title: "Section 6204 - Delegation"
 usc_title: 31
 usc_section: "6204"
 chapter: 62
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "31 U.S.C. § 6204"
-generated_at: "2026-11-23T21:26:10.637Z"
+generated_at: "2026-12-13T22:46:06.703Z"
 status: "active"
 ---
 

@@ -3,11 +3,16 @@ title: "Section 335 - Transferred"
 usc_title: 2
 usc_section: "335"
 chapter: 10
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "2 U.S.C. § 335"
-generated_at: "2026-11-23T21:25:21.158Z"
+generated_at: "2026-12-13T22:45:32.201Z"
 status: "transferred"
 ---
 
 # § 335. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 335 was editorially reclassified as section 4534 of this title.

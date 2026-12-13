@@ -3,11 +3,16 @@ title: "Section 13931 - Transferred"
 usc_title: 42
 usc_section: "13931"
 chapter: 136
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "42 U.S.C. § 13931"
-generated_at: "2026-11-23T21:26:33.628Z"
+generated_at: "2026-12-13T22:46:20.718Z"
 status: "transferred"
 ---
 
 # § 13931. Transferred
 
+
+## Notes
+
+Editorial Notes
+Codification Section 13931 was editorially reclassified as section 12301 of Title 34, Crime Control and Law Enforcement.

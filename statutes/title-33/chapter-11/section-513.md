@@ -3,9 +3,9 @@ title: "Section 513 - Notice, hearings, and findings"
 usc_title: 33
 usc_section: "513"
 chapter: 11
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "33 U.S.C. § 513"
-generated_at: "2026-11-23T21:26:11.310Z"
+generated_at: "2026-12-13T22:46:07.263Z"
 status: "active"
 ---
 

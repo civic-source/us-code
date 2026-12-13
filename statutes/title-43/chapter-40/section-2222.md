@@ -3,9 +3,9 @@ title: "Section 2222 - Drought contingency plans"
 usc_title: 43
 usc_section: "2222"
 chapter: 40
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 2222"
-generated_at: "2026-11-23T21:26:19.892Z"
+generated_at: "2026-12-13T22:46:14.044Z"
 status: "active"
 ---
 

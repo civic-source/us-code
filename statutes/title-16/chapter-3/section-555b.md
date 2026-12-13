@@ -3,9 +3,9 @@ title: "Section 555b - Street improvements; availability of Forest Service funds
 usc_title: 16
 usc_section: "555b"
 chapter: 3
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 555b"
-generated_at: "2026-11-23T21:25:51.674Z"
+generated_at: "2026-12-13T22:45:50.771Z"
 status: "active"
 ---
 

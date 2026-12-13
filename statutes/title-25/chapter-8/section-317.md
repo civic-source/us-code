@@ -3,9 +3,9 @@ title: "Section 317 - Regulations"
 usc_title: 25
 usc_section: "317"
 chapter: 8
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "25 U.S.C. § 317"
-generated_at: "2026-11-23T21:25:54.558Z"
+generated_at: "2026-12-13T22:45:54.419Z"
 status: "active"
 ---
 

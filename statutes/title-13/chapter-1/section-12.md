@@ -3,9 +3,9 @@ title: "Section 12 - Mechanical and electronic development"
 usc_title: 13
 usc_section: "12"
 chapter: 1
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "13 U.S.C. § 12"
-generated_at: "2026-11-23T21:25:34.403Z"
+generated_at: "2026-12-13T22:45:41.482Z"
 status: "active"
 ---
 

@@ -3,9 +3,9 @@ title: "Section 390gg - Equivalency"
 usc_title: 43
 usc_section: "390gg"
 chapter: 12
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "43 U.S.C. § 390gg"
-generated_at: "2026-11-23T21:26:19.772Z"
+generated_at: "2026-12-13T22:46:13.906Z"
 status: "active"
 ---
 

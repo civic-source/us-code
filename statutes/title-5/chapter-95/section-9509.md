@@ -3,9 +3,9 @@ title: "Section 9509 - General workforce classification and pay"
 usc_title: 5
 usc_section: "9509"
 chapter: 95
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "5 U.S.C. § 9509"
-generated_at: "2026-11-23T21:25:23.462Z"
+generated_at: "2026-12-13T22:45:31.649Z"
 status: "active"
 ---
 

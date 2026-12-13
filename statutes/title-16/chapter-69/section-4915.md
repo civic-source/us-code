@@ -3,9 +3,9 @@ title: "Section 4915 - Authorization of appropriations"
 usc_title: 16
 usc_section: "4915"
 chapter: 69
-current_through: "PL 119-142"
+current_through: "PL 119-154"
 classification: "16 U.S.C. § 4915"
-generated_at: "2026-11-23T21:25:52.025Z"
+generated_at: "2026-12-13T22:45:51.163Z"
 status: "active"
 ---
 
